@@ -133,13 +133,14 @@ const ONLINE=(()=>{
     sk:["ski",L("Ski","Sci"),L("Best score","Record"),()=>(S.ski||{}).best||0],
     fb:["foot",L("Football","Football"),L("Titles won","Titoli vinti"),()=>(S.foot||{}).titles||0],
     pz:["pz",L("Pizzeria","Pizzeria"),L("Best score","Record"),()=>Math.max((S.pz||{}).bc||0,(S.pz||{}).br||0)],
-    ns:["ns",L("Night Shift","Turno di Notte"),L("Nights survived","Notti superate"),()=>(S.ns||{}).wins||0],
+    ns:["ns",L("Night Shift (2D)","Turno di Notte (2D)"),L("Nights survived","Notti superate"),()=>(S.ns||{}).wins||0],
+    nsfr:["nsfr",L("Night Shift: Free Roam (3D)","Turno di Notte: Giro Libero (3D)"),L("Escapes","Fughe"),()=>((S.ns||{}).fr||{}).esc||0],
     dc:["dc",L("DueckCraft","DueckCraft"),L("Days survived","Giorni superati"),()=>(S.dc||{}).days||0]};
   const GBOARD=Object.fromEntries(Object.values(GAMES).map(g=>[g[0],g]));
   GBOARD.kas=["kas",L("Casino","Casinò"),L("Biggest win","Vincita più grande"),()=>(S.kas||{}).best||0];
   let metric="duecks",range="ever",gameB="td";
   const boardKey=()=>metric==="duecks"?range:metric==="games"?gameB:metric;
-  const COUNT=new Set(["ach","td","mafia","foot","ns","dc","pz","ski"]);
+  const COUNT=new Set(["ach","td","mafia","foot","ns","nsfr","dc","pz","ski"]);
   const fmtB=(b,v)=>b==="play"?time(v):COUNT.has(b)?Math.floor(v).toLocaleString():fmt(v);
   const tg=t=>t?` <span class="lbtag">(${esc(t)})</span>`:"";
   const MED=["🥇","🥈","🥉"];

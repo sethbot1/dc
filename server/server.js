@@ -49,7 +49,7 @@ function leaveClan(pid, ch, clanId) {
   if (!left) { q("DELETE FROM clans WHERE id=?").run(clanId); q("DELETE FROM clan_msgs WHERE clan_id=?").run(clanId); }
   else if (c && c.owner === pid) q("UPDATE clans SET owner=? WHERE id=?").run(left.player_id, clanId); // the longest member becomes boss
 }
-const BOARDS = ["kaswon", "kaslost", "ever", "d7", "d30", "week", "month", "best", "clicks", "play", "ach", "td", "fish", "mafia", "ski", "foot", "pz", "ns", "dc", "kas"];
+const BOARDS = ["kaswon", "kaslost", "ever", "d7", "d30", "week", "month", "best", "clicks", "play", "ach", "td", "fish", "mafia", "ski", "foot", "pz", "ns", "nsfr", "dc", "kas"];
 
 function loadEnv(f) {
   try {
@@ -93,7 +93,7 @@ CREATE INDEX IF NOT EXISTS events_day ON events(day, channel);
 CREATE INDEX IF NOT EXISTS events_sid ON events(sid);
 `);
 // newer columns and tables, added to older databases on start (never removes or changes existing data)
-const MINI = ["td", "fish", "mafia", "ski", "foot", "pz", "ns", "dc", "kas"];
+const MINI = ["td", "fish", "mafia", "ski", "foot", "pz", "ns", "nsfr", "dc", "kas"];
 function addCol(table, col, def) { if (!db.prepare(`PRAGMA table_info(${table})`).all().some(c => c.name === col)) db.exec(`ALTER TABLE ${table} ADD COLUMN ${col} ${def}`); }
 addCol("players", "tag", "TEXT");
 addCol("players", "can_rename", "INTEGER NOT NULL DEFAULT 0");
@@ -198,7 +198,7 @@ function stats(save) {
     // mini-game records, read from the save the same way the game shows them
     td: Math.max(0, ...(Array.isArray(o(save.td).best) ? o(save.td).best.map(num) : [0])),
     fish: num(o(save.fish).best), mafia: num(o(save.mafia).jobs), ski: num(o(save.ski).best), foot: num(o(save.foot).titles),
-    pz: Math.max(num(o(save.pz).bc), num(o(save.pz).br)), ns: num(o(save.ns).wins), dc: num(o(save.dc).days), kas: num(o(save.kas).best),
+    pz: Math.max(num(o(save.pz).bc), num(o(save.pz).br)), ns: num(o(save.ns).wins), nsfr: num(o(o(save.ns).fr).esc), dc: num(o(save.dc).days), kas: num(o(save.kas).best),
     kasnet: typeof o(save.kas).net === "number" && isFinite(save.kas.net) ? save.kas.net : 0,
   };
 }

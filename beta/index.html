@@ -6148,7 +6148,6 @@ function card(){const z=nsS(),o=ov();
       <div class="pzmodes">${n<6?`<button class="tdbtn go" data-night="${nx}" id="nsGo">${L("Night ","Notte ")+nx}</button>`:`<button class="tdbtn go" data-night="6" id="nsGo">${L("Night 6 again","Ancora la notte 6")}</button>`}<button class="tdbtn alt" data-menu="1">${L("All nights","Tutte le notti")}</button></div></div>`;return}
   st="menu";o.innerHTML=`<div class="tdcard nscard"><h2>Night Shift <i>at Dueck's</i></h2><p>${L("You took the night guard job at the pizzeria. Easy money, they said. But after closing, the animatronics (every one of them wearing Dueck's face) wander the building, and they don't like visitors. Survive from midnight to 6 AM.","Hai preso il lavoro da guardia notturna in pizzeria. Soldi facili, dicevano. Ma dopo la chiusura gli animatronici (tutti con la faccia di Dueck) girano per il locale, e non amano le visite. Resisti da mezzanotte alle 6.")}</p>
     <div class="nsnights">${[1,2,3,4,5,6].map(n=>`<button class="nsnight${n<=z.best?" done":""}" data-night="${n}" ${n>z.un?"disabled":""}${n===z.un?' id="nsGo"':""}><b>${L("Night ","Notte ")+n}${n<=z.best?" ✓":n>z.un?" 🔒":""}</b><small>${N(DIFF[n])}</small><em>${fmt(payFor(n))}</em></button>`).join("")}</div>
-    <button class="tdbtn nsfr" data-fr="1">🔦 ${L("FREE ROAM: walk the pizzeria in 3D","GIRO LIBERO: la pizzeria in 3D")}${FR.pc?"":" ("+L("computer only","solo computer")+")"} <b>NEW!</b></button>
     <ul class="nskeys"><li><kbd>A</kbd> <kbd>D</kbd> ${L("doors","porte")}</li><li><kbd>Q</kbd> <kbd>E</kbd> ${L("door lights (hold)","luci porte (tieni)")}</li><li><kbd>S</kbd> ${L("vent","grata")} · <kbd>X</kbd> ${L("vent light","luce grata")}</li><li><kbd>F</kbd> ${L("torch on the window (hold)","torcia sulla finestra (tieni)")}</li><li><kbd>Space</kbd> ${L("cameras","telecamere")} · <kbd>1</kbd>–<kbd>9</kbd> ${L("switch camera","cambia telecamera")}</li><li><kbd>W</kbd> ${L("rewind Nonna's tape (hold, on CAM 9)","riavvolgi la cassetta (tieni, CAM 9)")}</li><li><kbd>G</kbd> ${L("desk fan (hold)","ventola (tieni)")}</li></ul></div>`}
 let whoKey="";
 function ui(){const z=nsS();$("nsCash").textContent=fmt(S.d);$("nsBest").textContent=z.best;
@@ -6732,11 +6731,11 @@ const uiEl=()=>$("nsrui");
 function ui(html){const e=uiEl();e.innerHTML=html;e.className="dcui on"}
 function hideUI(){const e=uiEl();e.className="dcui";e.innerHTML=""}
 function menu(){st="menu";P=null;NT=null;stopLoops();unlock();const f=frS();
-  if(!PCOK){ui(`<div class="dcp menu"><h2>Night Shift <i>${L("Free Roam","Giro Libero")}</i></h2><p>${L("Free Roam is a full 3D game and needs a computer with a mouse and keyboard. The regular Night Shift works everywhere.","Il Giro Libero è un gioco 3D completo e serve un computer con mouse e tastiera. Night Shift normale funziona ovunque.")}</p><div class="dcbtns"><button data-act="back">← ${L("Back to Night Shift","Torna a Night Shift")}</button></div></div>`);return}
+  if(!PCOK){ui(`<div class="dcp menu"><h2>Night Shift <i>${L("Free Roam","Giro Libero")}</i></h2><p>${L("Free Roam is a full 3D game and needs a computer with a mouse and keyboard. The regular Night Shift works everywhere.","Il Giro Libero è un gioco 3D completo e serve un computer con mouse e tastiera. Night Shift normale funziona ovunque.")}</p><div class="dcbtns"><button data-act="back">← ${from==="games"?L("Back to the games","Torna ai giochi"):L("Back to Night Shift","Torna a Night Shift")}</button></div></div>`);return}
   ui(`<div class="dcp menu nsrp"><h2>Night Shift <i>${L("Free Roam","Giro Libero")}</i></h2><p>${L("No office this time. The power's out and you're on foot with a flashlight. Find the five breakers, keep Nonna's tape playing, and get out through the front doors. They're all awake, and they can hear you.","Niente ufficio stavolta. È saltata la corrente e sei a piedi con una torcia. Trova i cinque interruttori, tieni andare la cassetta della Nonna ed esci dalle porte d'ingresso. Sono tutti svegli, e ti sentono.")}</p>
     <div class="nsrlv">${[1,2,3].map(n=>`<button data-lv="${n}" ${n>f.un?"disabled":""}${n===f.un?" data-go=1":""}><b>${L("Night ","Notte ")+n}: ${N(LVN[n])}${n<=f.best?" ✓":n>f.un?" 🔒":""}</b><small>${LV[n].bots.map(k=>N(WHO[k].n)).join(" · ")}</small><em>${fmt(Math.round(payFor(n*2)*1.5*(n>f.best?2:1)))}</em></button>`).join("")}</div>
     <ul class="nskeys nsrk"><li><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> ${L("walk","cammina")} · ${L("mouse: look","mouse: guarda")}</li><li><kbd>Shift</kbd> ${L("run","corri")} · <kbd>C</kbd> ${L("crouch (fit under tables)","accovacciati (sotto i tavoli)")}</li><li><kbd>F</kbd> ${L("flashlight","torcia")} · <kbd>E</kbd> ${L("use / hide","usa / nasconditi")}</li><li><kbd>Tab</kbd> ${L("tablet: cameras and map","tablet: telecamere e mappa")}</li><li><kbd>Space</kbd> ${L("hold your breath while hiding","trattieni il fiato da nascosto")}</li><li><kbd>Esc</kbd> ${L("pause","pausa")}</li></ul>
-    <div class="dcbtns"><button data-act="back">← ${L("Back to Night Shift","Torna a Night Shift")}</button></div><p class="dchint">🎧 ${L("Headphones on, lights off. Escapes: ","Cuffie in testa, luci spente. Fughe: ")}${f.esc} · ${L("caught: ","preso: ")}${f.deaths}</p></div>`)}
+    <div class="dcbtns"><button data-act="back">← ${from==="games"?L("Back to the games","Torna ai giochi"):L("Back to Night Shift","Torna a Night Shift")}</button></div><p class="dchint">🎧 ${L("Headphones on, lights off. Escapes: ","Cuffie in testa, luci spente. Fughe: ")}${f.esc} · ${L("caught: ","preso: ")}${f.deaths}</p></div>`)}
 function lock(){try{const r=cv.requestPointerLock&&cv.requestPointerLock();if(r&&r.catch)r.catch(()=>{})}catch(e){}}
 function unlock(){try{if(document.pointerLockElement===cv)document.exitPointerLock()}catch(e){}}
 function start(lv){if(!initGL()){menu();return}hideUI();newRun(lv);lock()}
@@ -6776,8 +6775,9 @@ function initInput(){if(initInput.done)return;initInput.done=1;cv.addEventListen
   uiEl().addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;if(b.dataset.lv){start(+b.dataset.lv);return}const a=b.dataset.act;
     if(a==="back")close(true);else if(a==="resume")resume();else if(a==="restart")start(NT?NT.lv:1);else if(a==="menu")menu()})}
 function frame(now){raf=0;if(!isOpen)return;const dt=Math.min(.05,(now-(lastF||now))/1000);lastF=now;T+=dt;try{step(dt);if(gl)render(dt);hudDraw()}catch(err){console.error(err)}raf=requestAnimationFrame(frame)}
-function open(){closeAllWins();isOpen=true;$("nsrw").hidden=false;hideTip();cv=$("nsrgl");hud=$("nsrhud");hg=hud.getContext("2d");initInput();if(PCOK)initGL();menu();lastF=0;if(!raf)raf=requestAnimationFrame(frame)}
-function close(back){stopLoops();unlock();isOpen=false;paused=false;$("nsrw").hidden=true;hideUI();st="menu";P=null;NT=null;K={};if(back)openNS()}
+let from="ns";
+function open(src){from=src==="games"?"games":"ns";closeAllWins();isOpen=true;$("nsrw").hidden=false;hideTip();cv=$("nsrgl");hud=$("nsrhud");hg=hud.getContext("2d");initInput();if(PCOK)initGL();menu();lastF=0;if(!raf)raf=requestAnimationFrame(frame)}
+function close(back){stopLoops();unlock();isOpen=false;paused=false;$("nsrw").hidden=true;hideUI();st="menu";P=null;NT=null;K={};if(back){if(from==="games")openGames();else openNS()}}
 return{open,close:()=>close(false),get isOpen(){return isOpen},pc:PCOK,_dbg:()=>({get P(){return P},get NT(){return NT},get BOTS(){return BOTS},get st(){return st},get J(){return J},K,step,newRun,start,kill,win,enterHide,leaveHide,interactTarget,seenByPlayer,sees,los,field,GRID,COL,HIDE,BRK,CAMS3,nV:()=>nV,render})}})();
 
 // a still for the games room card
@@ -7965,7 +7965,7 @@ return{open:openDC,close:closeDC,get isOpen(){return isOpen},mini,stats,pcok:PCO
 const GM={open:false};
 function openGames(){closeAllWins();GM.open=true;$("gmw").hidden=false;hideTip();renderGames()}
 function closeGames(){GM.open=false;$("gmw").hidden=true}
-function renderGames(){const sl=TD.slots().filter(Boolean),td=S.td||{},fs=FS.stats(),mf=MF.stats(),sk=SK.stats(),fb=FB.stats(),pz=PZ.stats(),ns=NS.stats(),dc=DC.stats();
+function renderGames(){const sl=TD.slots().filter(Boolean),td=S.td||{},fs=FS.stats(),mf=MF.stats(),sk=SK.stats(),fb=FB.stats(),pz=PZ.stats(),ns=NS.stats(),nf=(NS.stats().fr&&typeof NS.stats().fr==="object")?NS.stats().fr:{},dc=DC.stats();
   $("gmGrid").innerHTML=`<button class="gmcard" data-game="td"><canvas width="400" height="240"></canvas><div class="gmc"><span class="gmtag">${L("Tower defense","Tower defense")}</span><b>Difesa Dueck</b>
     <p>${L("Mice, pigeons, food critics and the tax man are marching on the trattoria. Build towers, survive 30 waves, and earn Duecks for every wave you clear.","Topi, piccioni, critici e l'esattore marciano sulla trattoria. Costruisci torri, resisti a 30 ondate e guadagna Dueck per ogni ondata superata.")}</p>
     <div class="gmst"><span>${L("Saved games","Partite salvate")} <b>${sl.length}/3</b></span>${sl.length?`<span>${L("Furthest","Più lontano")} <b>${L("wave","ondata")} ${Math.max(...sl.map(x=>x.wave))}</b></span>`:""}<span>${L("Wins","Vittorie")} <b>${td.wins||0}</b></span></div>
@@ -7990,17 +7990,21 @@ function renderGames(){const sl=TD.slots().filter(Boolean),td=S.td||{},fs=FS.sta
     <p>${L("The oven is roaring and the orders are flying across the kitchen. Swipe to slice pizzas, tomatoes, mushrooms and cheese in mid-air, chain combos, and never, ever slice the pineapple. Every point pays Duecks.","Il forno è al massimo e gli ordini volano per la cucina. Trascina per tagliare al volo pizze, pomodori, funghi e formaggio, concatena combo e mai, mai tagliare l'ananas. Ogni punto paga Dueck.")}</p>
     <div class="gmst"><span>${L("Best","Record")} <b>${Math.max(pz.bc,pz.br).toLocaleString(LANG==="it"?"it-IT":"en-US")}</b></span><span>${L("Sliced","Tagliati")} <b>${fmt(pz.sliced)}</b></span><span>${L("Earned","Guadagnati")} <b>${fmt(pz.earned)}</b></span></div>
     <span class="gmplay">${L("Start slicing","Inizia a tagliare")}</span></div></button>
-    <button class="gmcard" data-game="ns"><canvas width="400" height="240"></canvas><div class="gmc"><span class="gmtag fear">${L("Horror","Horror")}</span><b>Night Shift at Dueck's</b>
+    <button class="gmcard" data-game="ns"><canvas width="400" height="240"></canvas><div class="gmc"><span class="gmtag fear">${L("Horror · 2D","Horror · 2D")}</span><b>Night Shift at Dueck's</b>
     <p>${L("Take the night guard job at the pizzeria. After closing, the animatronics, all wearing Dueck's face, roam the halls. Watch the cameras, shut the doors, save your power and survive until 6 AM. Every night survived pays Duecks.","Fai la guardia notturna in pizzeria. Dopo la chiusura gli animatronici, tutti con la faccia di Dueck, girano per i corridoi. Guarda le telecamere, chiudi le porte, risparmia energia e resisti fino alle 6. Ogni notte superata paga Dueck.")}</p>
     <div class="gmst"><span>${L("Best night","Notte migliore")} <b>${ns.best||"–"}</b></span><span>${L("Survived","Superate")} <b>${fmt(ns.wins)}</b></span><span>${L("Earned","Guadagnati")} <b>${fmt(ns.earned)}</b></span></div>
     <span class="gmplay">${L("Clock in","Inizia il turno")}</span></div></button>
+    <button class="gmcard" data-game="nsfr"><canvas width="400" height="240"></canvas><div class="gmc"><span class="gmtag dcpc">${L("Horror · 3D · PC only","Horror · 3D · Solo PC")}</span><b>Night Shift: Free Roam</b><span class="gmupd">${L("NEW!","NUOVO!")}</span>
+    <p>${L("No office this time. The power's out and you're on foot with a flashlight. Find the five breakers, keep Nonna's tape playing, and get out through the front doors while the animatronics hunt you through the whole pizzeria in 3D.","Niente ufficio stavolta. È saltata la corrente e sei a piedi con una torcia. Trova i cinque interruttori, tieni andare la cassetta della Nonna ed esci dalle porte d'ingresso mentre gli animatronici ti danno la caccia per tutta la pizzeria in 3D.")}</p>
+    <div class="gmst"><span>${L("Escapes","Fughe")} <b>${fmt(nf.esc||0)}</b></span><span>${L("Best night","Notte migliore")} <b>${nf.best?nf.best+"/3":"–"}</b></span><span>${L("Earned","Guadagnati")} <b>${fmt(nf.earned||0)}</b></span></div>
+    <span class="gmplay">${NS.fr().pc?L("Clock in","Inizia il turno"):L("Needs a PC","Serve un PC")}</span></div></button>
     <button class="gmcard" data-game="dc"><canvas width="400" height="240"></canvas><div class="gmc"><span class="gmtag dcpc">${L("3D · PC only","3D · Solo PC")}</span><b>DueckCraft</b><span class="gmupd">${L("NEW!","NUOVO!")}</span>
     <p>${L("A whole 3D island to explore and build on. Chop olive trees, dig to the mozzarella caves and the lava, craft tools up to the Dueck Pickaxe, bake pizza, ride a Vespa, trade with a village of Duecks, and survive nights of zombies, angry pineapples and the exploding Petardo. Two bosses wait at the end.","Un'intera isola 3D da esplorare e costruire. Taglia ulivi, scava fino alle grotte di mozzarella e alla lava, crea attrezzi fino al Piccone di Dueck, inforna pizze, guida una Vespa, commercia con un paese di Dueck e sopravvivi a notti di zombi, ananas arrabbiati e il Petardo che esplode. Alla fine ti aspettano due boss.")}</p>
     <div class="gmst"><span>${L("Quests","Missioni")} <b>${dc.q}/20</b></span><span>${L("Bosses","Boss")} <b>${(dc.king?1:0)+(dc.golem?1:0)}/2</b></span><span>${L("Earned","Guadagnati")} <b>${fmt(dc.earned)}</b></span></div>
     <span class="gmplay">${DC.pcok?L("Play","Gioca"):L("Needs a PC","Serve un PC")}</span></div></button>
     <div class="gmcard soon"><div class="gmq">?</div><div class="gmc"><b>${L("Coming soon","In arrivo")}</b><p>${L("More games are on the way. The kitchen is busy cooking them up.","Altri giochi in arrivo. La cucina li sta preparando.")}</p></div></div>`;
-  const cvs=$("gmGrid").querySelectorAll("canvas");TD.mini(cvs[0],0);FS.mini(cvs[1]);MF.mini(cvs[2]);SK.mini(cvs[3]);FB.mini(cvs[4]);PZ.mini(cvs[5]);NS.mini(cvs[6]);DC.mini(cvs[7])}
-$("gmGrid").onclick=e=>{const c=e.target.closest("[data-game]");if(!c)return;SFX.chip();if(c.dataset.game==="td")TD.open();else if(c.dataset.game==="fs")FS.open();else if(c.dataset.game==="mf")MF.open();else if(c.dataset.game==="sk")SK.open();else if(c.dataset.game==="fb")FB.open();else if(c.dataset.game==="pz")PZ.open();else if(c.dataset.game==="ns")NS.open();else if(c.dataset.game==="dc")DC.open()};
+  const cvs=$("gmGrid").querySelectorAll("canvas");TD.mini(cvs[0],0);FS.mini(cvs[1]);MF.mini(cvs[2]);SK.mini(cvs[3]);FB.mini(cvs[4]);PZ.mini(cvs[5]);NS.mini(cvs[6]);NS.mini(cvs[7]);cvs[7].style.filter="brightness(.45) contrast(1.2)";DC.mini(cvs[8])}
+$("gmGrid").onclick=e=>{const c=e.target.closest("[data-game]");if(!c)return;SFX.chip();if(c.dataset.game==="td")TD.open();else if(c.dataset.game==="fs")FS.open();else if(c.dataset.game==="mf")MF.open();else if(c.dataset.game==="sk")SK.open();else if(c.dataset.game==="fb")FB.open();else if(c.dataset.game==="pz")PZ.open();else if(c.dataset.game==="ns")NS.open();else if(c.dataset.game==="nsfr")NS.fr().open("games");else if(c.dataset.game==="dc")DC.open()};
 $("gmClose").onclick=closeGames;
 
 // ---------- The Phoenix: a newspaper blows across the table now and then ----------
@@ -8267,13 +8271,14 @@ const ONLINE=(()=>{
     sk:["ski",L("Ski","Sci"),L("Best score","Record"),()=>(S.ski||{}).best||0],
     fb:["foot",L("Football","Football"),L("Titles won","Titoli vinti"),()=>(S.foot||{}).titles||0],
     pz:["pz",L("Pizzeria","Pizzeria"),L("Best score","Record"),()=>Math.max((S.pz||{}).bc||0,(S.pz||{}).br||0)],
-    ns:["ns",L("Night Shift","Turno di Notte"),L("Nights survived","Notti superate"),()=>(S.ns||{}).wins||0],
+    ns:["ns",L("Night Shift (2D)","Turno di Notte (2D)"),L("Nights survived","Notti superate"),()=>(S.ns||{}).wins||0],
+    nsfr:["nsfr",L("Night Shift: Free Roam (3D)","Turno di Notte: Giro Libero (3D)"),L("Escapes","Fughe"),()=>((S.ns||{}).fr||{}).esc||0],
     dc:["dc",L("DueckCraft","DueckCraft"),L("Days survived","Giorni superati"),()=>(S.dc||{}).days||0]};
   const GBOARD=Object.fromEntries(Object.values(GAMES).map(g=>[g[0],g]));
   GBOARD.kas=["kas",L("Casino","Casinò"),L("Biggest win","Vincita più grande"),()=>(S.kas||{}).best||0];
   let metric="duecks",range="ever",gameB="td";
   const boardKey=()=>metric==="duecks"?range:metric==="games"?gameB:metric;
-  const COUNT=new Set(["ach","td","mafia","foot","ns","dc","pz","ski"]);
+  const COUNT=new Set(["ach","td","mafia","foot","ns","nsfr","dc","pz","ski"]);
   const fmtB=(b,v)=>b==="play"?time(v):COUNT.has(b)?Math.floor(v).toLocaleString():fmt(v);
   const tg=t=>t?` <span class="lbtag">(${esc(t)})</span>`:"";
   const MED=["🥇","🥈","🥉"];
