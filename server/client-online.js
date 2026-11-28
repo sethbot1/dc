@@ -123,42 +123,62 @@ const ONLINE=(()=>{
   function signOut(){push().finally(()=>{st.token=null;st.name=null;st.sync=null;st.pending=null;showCode=false;synced=false;choice=null;me=null;keep();loadBoard()})}
 
   // ---- leaderboard pane ----
-  const GROUPS=[[L("Overall","Generale"),[["ever",L("Duecks made, all time","Dueck prodotti, in totale")],["week",L("Duecks made this week","Dueck prodotti questa settimana")],["month",L("Duecks made this month","Dueck prodotti questo mese")],["best",L("Best per second","Miglior al secondo")],["clicks",L("Face clicks","Clic sulla faccia")],["play",L("Time played","Tempo di gioco")],["ach",L("Trophies","Trofei")]]],
-    [L("Games","Giochi"),[["td",L("Difesa Dueck: best wave","Difesa Dueck: ondata migliore")],["fish",L("Fishing: best catch","Pesca: pesca migliore")],["mafia",L("Famiglia: jobs done","Famiglia: lavori fatti")],["ski",L("Ski: best score","Sci: record")],["foot",L("Football: titles","Football: titoli")],["pz",L("Pizzeria: best score","Pizzeria: record")],["ns",L("Night Shift: nights survived","Turni di notte superati")],["dc",L("DueckCraft: days survived","DueckCraft: giorni superati")],["kas",L("Casino: biggest win","Casinò: vincita più grande")]]]];
+  const METRICS=[["duecks",L("Duecks","Dueck")],["best",L("Per second","Al secondo")],["clicks",L("Clicks","Clic")],["play",L("Time played","Tempo")],["ach",L("Trophies","Trofei")],["games",L("Games","Giochi")]];
+  const RANGES=[["ever",L("All time","Sempre")],["d7",L("7 days","7 giorni")],["d30",L("30 days","30 giorni")]];
+  // game card in the Games menu -> its leaderboard, how the game counts it, and how to read your own best from the save
+  const GAMES={td:["td",L("Difesa Dueck","Difesa Dueck"),L("Best wave","Ondata migliore"),()=>Math.max(0,...((S.td||{}).best||[0]))],
+    fs:["fish",L("Fishing","Pesca"),L("Best single catch","Pesca migliore"),()=>(S.fish||{}).best||0],
+    mf:["mafia",L("La Famiglia","La Famiglia"),L("Jobs done","Lavori fatti"),()=>(S.mafia||{}).jobs||0],
+    sk:["ski",L("Ski","Sci"),L("Best score","Record"),()=>(S.ski||{}).best||0],
+    fb:["foot",L("Football","Football"),L("Titles won","Titoli vinti"),()=>(S.foot||{}).titles||0],
+    pz:["pz",L("Pizzeria","Pizzeria"),L("Best score","Record"),()=>Math.max((S.pz||{}).bc||0,(S.pz||{}).br||0)],
+    ns:["ns",L("Night Shift","Turno di Notte"),L("Nights survived","Notti superate"),()=>(S.ns||{}).wins||0],
+    dc:["dc",L("DueckCraft","DueckCraft"),L("Days survived","Giorni superati"),()=>(S.dc||{}).days||0]};
+  const GBOARD=Object.fromEntries(Object.values(GAMES).map(g=>[g[0],g]));
+  GBOARD.kas=["kas",L("Casino","Casinò"),L("Biggest win","Vincita più grande"),()=>(S.kas||{}).best||0];
+  let metric="duecks",range="ever",gameB="td";
+  const boardKey=()=>metric==="duecks"?range:metric==="games"?gameB:metric;
   const COUNT=new Set(["ach","td","mafia","foot","ns","dc","pz","ski"]);
-  const val=v=>board==="play"?time(v):COUNT.has(board)?Math.floor(v).toLocaleString():fmt(v);
+  const fmtB=(b,v)=>b==="play"?time(v):COUNT.has(b)?Math.floor(v).toLocaleString():fmt(v);
   const tg=t=>t?` <span class="lbtag">(${esc(t)})</span>`:"";
+  const MED=["🥇","🥈","🥉"];
+  const rowsHtml=(d,b)=>{const m=d.me;let h=d.rows.length?`<table class="lbt"><tbody>${d.rows.map(r=>`<tr class="${r.rank<=3?"lbtop":""}${m&&r.name===m.name?" me":""}"><td>${MED[r.rank-1]||r.rank}</td><td>${esc(r.name)}${tg(r.tag)}</td><td>${fmtB(b,r.v)}</td></tr>`).join("")}</tbody></table>`:`<p class="lbsub">${L("Nobody here yet. Be the first!","Ancora nessuno. Sii il primo!")}</p>`;
+    if(m&&m.rank&&m.rank>d.rows.length)h+=`<table class="lbt"><tbody><tr class="me"><td>${m.rank}</td><td>${esc(m.name)}${tg(m.tag)}</td><td>${fmtB(b,m.v)}</td></tr></tbody></table>`;return h};
   async function loadBoard(){if(!api()){render();return}
-    try{boardData=await call("GET",`/api/leaderboard?channel=${CH}&board=${board}&limit=50`);if(status&&!st.token)status=""}catch(e){boardData=null;status=e.message}render()}
-  const row=(r,me)=>`<tr class="${me&&r.name===me.name?"me":""}"><td>${r.rank}</td><td>${esc(r.name)}${tg(r.tag)}</td><td>${val(r.v)}</td></tr>`;
+    const b=boardKey();try{const d=await call("GET",`/api/leaderboard?channel=${CH}&board=${b}&limit=50`);if(b!==boardKey())return;boardData=d;if(status&&!st.token)status=""}catch(e){boardData=null;status=e.message}render()}
   function render(){const p=$("p-lb");if(!p)return;
     // keep whatever is half-typed in the boxes when the pane redraws
     const kept={},fid=document.activeElement&&document.activeElement.id;["lbName","lbCode","lbApi","lbNew"].forEach(id=>{const e=$(id);if(e)kept[id]=e.value});
-    const ago=lastSync?Math.round((Date.now()-lastSync)/1000):null;
-    let acct;
-    if(!api())acct=`<div class="lbnote">${L("Not connected to a server yet.","Non ancora collegato a un server.")}</div>`;
-    else if(!st.token)acct=`<p class="lbsub">${L("Pick a name to join the leaderboard. Your game will also save to the server, so you can play on other devices.","Scegli un nome per entrare in classifica. La partita si salverà anche sul server, così puoi giocare su altri dispositivi.")}</p>
+    const acctOpen=$("lbAcct")?$("lbAcct").open:false;
+    const ago=lastSync?Math.round((Date.now()-lastSync)/1000):null,b=boardKey();
+    const notes=[];
+    if(live&&live.announce)notes.push(`<div class="lbnote lbann">📣 ${esc(live.announce.text)}</div>`);
+    if(live&&live.event&&live.event.ends>live.time)notes.push(`<div class="lbnote lbev">✨ <b>${esc(live.event.name)}</b> · ${L("live for everyone","attivo per tutti")}</div>`);
+    if(status&&status!=="cheat")notes.push(`<div class="lbnote lbann">${esc(status)}</div>`);
+    if(formErr)notes.push(`<div class="lbnote lbann">${esc(formErr)}</div>`);
+    let top="",acct="";
+    if(!api())top=`<div class="lbnote">${L("Not connected to a server yet.","Non ancora collegato a un server.")}</div>`;
+    else if(!st.token)top=`<div class="lbjoin"><b>${L("Join the leaderboard","Entra in classifica")}</b><p class="lbsub">${L("Just pick a name. Your game also saves to the server, so you can play on other devices.","Scegli solo un nome. La partita si salva anche sul server, così puoi giocare su altri dispositivi.")}</p>
       <div class="lbrow"><input id="lbName" maxlength="16" placeholder="${L("Your name","Il tuo nome")}" aria-label="${L("Your name","Il tuo nome")}"><button class="btn hot" id="lbJoin" ${busy?"disabled":""}>${L("Join","Entra")}</button></div>
-      <details class="lbmore"><summary>${L("Already joined on another device?","Già iscritto su un altro dispositivo?")}</summary><div class="lbrow"><input id="lbCode" placeholder="${L("Login code","Codice di accesso")}" aria-label="${L("Login code","Codice di accesso")}"><button class="btn" id="lbUse" ${busy?"disabled":""}>${L("Sign in","Accedi")}</button></div></details>`;
-    else acct=`<p class="lbsub">${L("Playing as","Giochi come")} <b>${esc(st.name)}</b>${ago!=null?` · ${L("saved to server","salvato sul server")} ${ago<5?L("just now","ora"):time(ago)+L(" ago"," fa")}`:""}</p>
-      ${choice?`<div class="lbnote"><b>${L("Which game do you want to keep?","Quale partita vuoi tenere?")}</b><br>${L("On this device","Su questo dispositivo")}: ${fmt(S.ever||0)} ${L("Duecks made","Dueck prodotti")} · ${L("On the server","Sul server")}: ${fmt(everOf(choice.save))}<br>${L("The other one is kept as a backup, so nothing is lost.","L'altra resta come copia di sicurezza, quindi non si perde niente.")}
-        <div class="lbrow" style="margin:10px 0 0"><button class="btn hot" id="lbKeepHere">${L("Keep this device's game","Tieni quella di questo dispositivo")}</button><button class="btn" id="lbTakeCloud">${L("Load the server's game","Carica quella del server")}</button></div></div>`:""}
-      ${me&&me.canRename?`<div class="lbnote">${L("A moderator changed your name. Pick a new one:","Un moderatore ha cambiato il tuo nome. Scegline uno nuovo:")}<div class="lbrow" style="margin:10px 0 0"><input id="lbNew" maxlength="16" placeholder="${L("New name","Nuovo nome")}" aria-label="${L("New name","Nuovo nome")}"><button class="btn hot" id="lbRename" ${busy?"disabled":""}>${L("Change name","Cambia nome")}</button></div></div>`:""}
-      ${status==="cheat"?`<div class="lbnote">${L("This save used <b>Beta Tools</b>, so it isn't shown on the leaderboard. Wipe your save in Stats to get back on.","Questo salvataggio ha usato gli <b>Strumenti Beta</b>, quindi non appare in classifica. Cancella il salvataggio in Statistiche per tornarci.")}</div>`:""}
-      <div class="btnrow"><button class="btn" id="lbSync">${L("Save to server now","Salva sul server ora")}</button><button class="btn" id="lbShow">${showCode?L("Hide login code","Nascondi codice"):L("Show login code","Mostra codice di accesso")}</button><button class="btn${outArm?" hot":""}" id="lbOut">${outArm?L("Click again to sign out","Clicca ancora per uscire"):L("Sign out","Esci")}</button></div>
-      ${outArm?`<div class="lbnote lbann">${L("<b>Sure?</b> To get back in you need your login code, so copy it first with <b>Show login code</b>. Your game stays on this device either way.","<b>Sicuro?</b> Per rientrare ti serve il codice di accesso, quindi copialo prima con <b>Mostra codice di accesso</b>. La partita resta comunque su questo dispositivo.")}</div>`:""}
-      ${showCode?`<p class="lbsub">${L("Use this code to play on another device. Keep it secret: anyone with it can play as you.","Usa questo codice per giocare su un altro dispositivo. Tienilo segreto: chi lo ha può giocare al posto tuo.")}</p><textarea readonly id="lbCodeOut" aria-label="${L("Login code","Codice di accesso")}">${esc(st.token)}</textarea>`:""}`;
-    const err=(status&&status!=="cheat"?`<div class="lbnote lbann">${esc(status)}</div>`:"")+(formErr?`<div class="lbnote lbann">${esc(formErr)}</div>`:"");
-    const ann=live&&live.announce?`<div class="lbnote lbann">📣 ${esc(live.announce.text)}</div>`:"";
-    const evb=live&&live.event&&live.event.ends>live.time?`<div class="lbnote lbev">✨ <b>${esc(live.event.name)}</b> · ${L("live for everyone","attivo per tutti")}</div>`:"";
-    const pick=`<select id="lbBoard" aria-label="${L("Leaderboard","Classifica")}">${GROUPS.map(([g,bs])=>`<optgroup label="${esc(g)}">${bs.map(([k,n])=>`<option value="${k}"${k===board?" selected":""}>${esc(n)}</option>`).join("")}</optgroup>`).join("")}</select>`;
-    let rows="";
-    if(boardData){const m=boardData.me;
-      if(boardData.ends)rows+=`<p class="lbsub">${L("Resets in","Si azzera tra")} ${time((boardData.ends-boardData.time)/1000)}${boardData.prev&&boardData.prev.length?` · ${board==="week"?L("Last week's winner","Vincitore della settimana scorsa"):L("Last month's winner","Vincitore del mese scorso")}: <b>👑 ${esc(boardData.prev[0].name)}</b>`:""}</p>`;
-      rows+=boardData.rows.length?`<table class="lbt"><tbody>${boardData.rows.map(r=>row(r,m)).join("")}</tbody></table>`:`<p class="lbsub">${L("Nobody here yet. Be the first!","Ancora nessuno. Sii il primo!")}</p>`;
-      if(m&&m.rank&&m.rank>boardData.rows.length)rows+=`<table class="lbt"><tbody>${row({rank:m.rank,name:m.name,tag:m.tag,v:m.v},m)}</tbody></table>`}
-    else if(api())rows=`<p class="lbsub">${L("Loading…","Caricamento…")}</p>`;
-    p.innerHTML=`<h3>${L("Leaderboard","Classifica")}</h3>${ann}${evb}${err}${acct}${api()?`<div class="lbpick">${pick}</div>`+rows:""}
+      <details class="lbmore"><summary>${L("Already joined on another device? Sign in","Già iscritto su un altro dispositivo? Accedi")}</summary><div class="lbrow"><input id="lbCode" placeholder="${L("Login code","Codice di accesso")}" aria-label="${L("Login code","Codice di accesso")}"><button class="btn" id="lbUse" ${busy?"disabled":""}>${L("Sign in","Accedi")}</button></div></details></div>`;
+    else{const m=boardData&&boardData.me;
+      top=`<div class="lbme"><span>${esc(st.name)}${tg(m&&m.tag)}</span><b>${m&&m.rank?"#"+m.rank.toLocaleString():m&&m.off?L("not ranked","fuori classifica"):"–"}</b><small>${m&&m.rank?fmtB(b,m.v):""}</small></div>`;
+      if(choice)notes.push(`<div class="lbnote"><b>${L("Which game do you want to keep?","Quale partita vuoi tenere?")}</b><br>${L("On this device","Su questo dispositivo")}: ${fmt(S.ever||0)} ${L("Duecks made","Dueck prodotti")} · ${L("On the server","Sul server")}: ${fmt(everOf(choice.save))}<br>${L("The other one is kept as a backup, so nothing is lost.","L'altra resta come copia di sicurezza, quindi non si perde niente.")}
+        <div class="lbrow" style="margin:10px 0 0"><button class="btn hot" id="lbKeepHere">${L("Keep this device's game","Tieni quella di questo dispositivo")}</button><button class="btn" id="lbTakeCloud">${L("Load the server's game","Carica quella del server")}</button></div></div>`);
+      if(me&&me.canRename)notes.push(`<div class="lbnote">${L("A moderator changed your name. Pick a new one:","Un moderatore ha cambiato il tuo nome. Scegline uno nuovo:")}<div class="lbrow" style="margin:10px 0 0"><input id="lbNew" maxlength="16" placeholder="${L("New name","Nuovo nome")}" aria-label="${L("New name","Nuovo nome")}"><button class="btn hot" id="lbRename" ${busy?"disabled":""}>${L("Change name","Cambia nome")}</button></div></div>`);
+      if(status==="cheat")notes.push(`<div class="lbnote">${L("This save used <b>Beta Tools</b>, so it isn't shown on the leaderboard. Wipe your save in Stats to get back on.","Questo salvataggio ha usato gli <b>Strumenti Beta</b>, quindi non appare in classifica. Cancella il salvataggio in Statistiche per tornarci.")}</div>`);
+      acct=`<details class="lbmore" id="lbAcct"${acctOpen||outArm||showCode?" open":""}><summary>${L("Your account","Il tuo account")}${ago!=null?` · ${L("saved","salvato")} ${ago<5?L("just now","ora"):time(ago)+L(" ago"," fa")}`:""}</summary>
+        <div class="btnrow"><button class="btn" id="lbSync">${L("Save to server now","Salva sul server ora")}</button><button class="btn" id="lbShow">${showCode?L("Hide login code","Nascondi codice"):L("Show login code","Mostra codice di accesso")}</button><button class="btn${outArm?" hot":""}" id="lbOut">${outArm?L("Click again to sign out","Clicca ancora per uscire"):L("Sign out","Esci")}</button></div>
+        ${outArm?`<div class="lbnote lbann">${L("<b>Sure?</b> To get back in you need your login code, so copy it first with <b>Show login code</b>. Your game stays on this device either way.","<b>Sicuro?</b> Per rientrare ti serve il codice di accesso, quindi copialo prima con <b>Mostra codice di accesso</b>. La partita resta comunque su questo dispositivo.")}</div>`:""}
+        ${showCode?`<p class="lbsub">${L("Use this code to play on another device. Keep it secret: anyone with it can play as you.","Usa questo codice per giocare su un altro dispositivo. Tienilo segreto: chi lo ha può giocare al posto tuo.")}</p><textarea readonly id="lbCodeOut" aria-label="${L("Login code","Codice di accesso")}">${esc(st.token)}</textarea>`:""}</details>`}
+    let board="";
+    if(api()){const ri=RANGES.findIndex(r=>r[0]===range);
+      board=`<div class="lbpills" role="tablist">${METRICS.map(([k,n])=>`<button class="lbpill${k===metric?" on":""}" data-m="${k}" role="tab" aria-selected="${k===metric}">${n}</button>`).join("")}</div>`;
+      if(metric==="duecks")board+=`<div class="lbseg" id="lbSeg" style="--i:${ri}"><i></i>${RANGES.map(([k,n])=>`<button class="${k===range?"on":""}" data-r="${k}">${n}</button>`).join("")}</div>`;
+      if(metric==="games")board+=`<select id="lbGame" class="lbsel" aria-label="${L("Game","Gioco")}">${Object.values(GBOARD).map(g=>`<option value="${g[0]}"${g[0]===gameB?" selected":""}>${esc(g[1])}: ${esc(g[2])}</option>`).join("")}</select>`;
+      board+=boardData&&boardData.board===b?rowsHtml(boardData,b):`<p class="lbsub">${L("Loading…","Caricamento…")}</p>`;
+      if(metric==="duecks"&&range!=="ever")board+=`<p class="lbsub">${range==="d7"?L("Duecks made over the last 7 days.","Dueck prodotti negli ultimi 7 giorni."):L("Duecks made over the last 30 days.","Dueck prodotti negli ultimi 30 giorni.")}</p>`}
+    p.innerHTML=`<h3>${L("Leaderboard","Classifica")}</h3>${top}${notes.join("")}${board}${acct}
       ${C.lock?"":`<details class="lbmore"><summary>${L("Server settings","Impostazioni server")}</summary><div class="lbrow"><input id="lbApi" value="${esc(st.api||"")}" placeholder="${esc(C.api||"https://…")}" aria-label="${L("Server address","Indirizzo del server")}"><button class="btn" id="lbApiSet">${L("Use","Usa")}</button></div></details>`}`;
     Object.entries(kept).forEach(([id,v])=>{const e=$(id);if(e)e.value=v});if(fid&&$(fid))$(fid).focus();
     const on=(id,f)=>{const e=$(id);if(e)e.onclick=f};
@@ -171,9 +191,36 @@ const ONLINE=(()=>{
     on("lbShow",()=>{showCode=!showCode;render()});
     on("lbOut",()=>{if(outArm&&Date.now()-outArm<5000){outArm=0;signOut();return}outArm=Date.now();render();setTimeout(()=>{if(outArm&&Date.now()-outArm>=5000){outArm=0;render()}},5100)});
     on("lbApiSet",()=>{st.api=$("lbApi").value.trim();keep();status="";boardData=null;synced=false;ev("view");start().then(loadBoard)});
-    const bs=$("lbBoard");if(bs)bs.onchange=()=>{board=bs.value;boardData=null;loadBoard()};
+    p.querySelectorAll("[data-m]").forEach(x=>x.onclick=()=>{metric=x.dataset.m;loadBoard();render()});
+    const seg=$("lbSeg");if(seg)seg.querySelectorAll("[data-r]").forEach((x,i)=>x.onclick=()=>{if(range===x.dataset.r)return;range=x.dataset.r;
+      // slide the highlight first, then load the new board
+      seg.style.setProperty("--i",i);seg.querySelectorAll("button").forEach(y=>y.classList.toggle("on",y===x));setTimeout(loadBoard,180)});
+    const gs=$("lbGame");if(gs)gs.onchange=()=>{gameB=gs.value;loadBoard();render()};
   }
   setInterval(()=>{if(tab==="lb"&&!document.hidden)loadBoard()},30000);
+
+  // ---- a game's leaderboard, shown right before you play it ----
+  let bypass=false;
+  function gameSheet(card){const g=GAMES[card.dataset.game];if(!g)return false;
+    const [bk,name,what,mine]=g;
+    const bg=document.createElement("div");bg.className="lbsheet-bg";
+    bg.innerHTML=`<div class="lbsheet" role="dialog" aria-modal="true" aria-label="${esc(name)}"><h2>${esc(name)}</h2><p class="lbsub">${esc(what)} · ${L("your best","il tuo record")}: <b>${fmtB(bk,mine())}</b></p>
+      <div class="lbsheet-list"><p class="lbsub">${L("Loading the leaderboard…","Caricamento della classifica…")}</p></div>
+      ${st.token?"":`<p class="lbsub">${L("Join in the Leaderboard tab to get on this board.","Entra nella scheda Classifica per comparire qui.")}</p>`}
+      <div class="lbsheet-btns"><button class="btn" data-x="back">${L("Back","Indietro")}</button><button class="btn hot" data-x="play">${L("Play","Gioca")}</button></div></div>`;
+    document.body.appendChild(bg);
+    const close=()=>{bg.remove();removeEventListener("keydown",key,true)};
+    const play=()=>{close();bypass=true;try{card.click()}finally{bypass=false}};
+    const key=e=>{if(e.key==="Escape"){e.stopPropagation();close()}else if(e.key==="Enter"){e.preventDefault();e.stopPropagation();play()}};
+    addEventListener("keydown",key,true);
+    bg.onclick=e=>{const x=e.target.closest("[data-x]");if(x)x.dataset.x==="play"?play():close();else if(e.target===bg)close()};
+    bg.querySelector('[data-x="play"]').focus();
+    call("GET",`/api/leaderboard?channel=${CH}&board=${bk}&limit=10`,null,{ms:5000}).then(d=>{const l=bg.querySelector(".lbsheet-list");if(l)l.innerHTML=rowsHtml(d,bk)})
+      .catch(()=>{const l=bg.querySelector(".lbsheet-list");if(l)l.innerHTML=`<p class="lbsub">${L("Leaderboard unavailable right now.","Classifica non disponibile adesso.")}</p>`});
+    return true}
+  document.addEventListener("click",e=>{if(bypass||!api())return;const c=e.target.closest("#gmGrid [data-game]");if(!c||!GAMES[c.dataset.game])return;
+    if(gameSheet(c)){e.stopPropagation();e.preventDefault()}},true);
+
   setTimeout(start,1500);
   return{open:()=>{render();loadBoard()},push};
 })();

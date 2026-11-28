@@ -19,7 +19,7 @@ const ORIGINS = (process.env.ALLOWED_ORIGINS || "https://sethbot1.github.io,http
 const CHANNELS = new Set(["main", "beta"]);
 const MAX_SAVE = 4 * 1024 * 1024;
 const AUTOCLICK_CPS = 30;
-const BOARDS = ["ever", "week", "month", "best", "clicks", "play", "ach", "td", "fish", "mafia", "ski", "foot", "pz", "ns", "dc", "kas"];
+const BOARDS = ["ever", "d7", "d30", "week", "month", "best", "clicks", "play", "ach", "td", "fish", "mafia", "ski", "foot", "pz", "ns", "dc", "kas"];
 
 function loadEnv(f) {
   try {
@@ -180,20 +180,10 @@ function checkSave(pid, ch, save, st, prev) {
   }
 }
 
-// ---------- weekly and monthly boards (they reset Monday 00:00 UTC and on the 1st) ----------
-function periodKeys(t) {
-  const d = new Date(t), wd = (d.getUTCDay() + 6) % 7;
-  const mon = Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate() - wd);
-  const m1 = Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), 1);
-  return {
-    w: "w" + day(mon), m: "m" + day(m1).slice(0, 7),
-    wPrev: "w" + day(mon - 7 * 86400e3), mPrev: "m" + day(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() - 1, 1)).slice(0, 7),
-    wEnds: mon + 7 * 86400e3, mEnds: Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 1),
-  };
-}
+// ---------- 7- and 30-day boards: each day keeps where a player started and ended ----------
 function trackPeriods(pid, ch, ever) {
-  const k = periodKeys(now());
-  for (const per of [k.w, k.m]) {
+  // one row per player per day; the 7- and 30-day boards add up the days in their window
+  for (const per of ["d" + day(now())]) {
     // the first save in a period sets the starting point; if a save is wiped, the start moves down with it
     q(`INSERT INTO periods(player_id,channel,period,start,cur) VALUES(?,?,?,?,?)
        ON CONFLICT(player_id,channel,period) DO UPDATE SET cur=excluded.cur, start=MIN(start, excluded.cur)`).run(pid, ch, per, ever, ever);
@@ -318,31 +308,27 @@ const routes = {
     const ch = url.searchParams.get("channel"), board = url.searchParams.get("board") || "ever";
     if (!CHANNELS.has(ch) || !BOARDS.includes(board)) return [400, { error: "Bad board." }];
     const limit = Math.min(100, Math.max(1, +url.searchParams.get("limit") || 50));
-    const k = periodKeys(now());
-    const per = board === "week" ? k.w : board === "month" ? k.m : null;
-    // one query shape for every board: v is the number being ranked
-    const base = per
-      ? `FROM periods x JOIN scores s ON s.player_id=x.player_id AND s.channel=x.channel JOIN players p ON p.id=x.player_id WHERE x.channel=? AND x.period=?`
-      : `FROM scores s JOIN players p ON p.id=s.player_id WHERE s.channel=?`;
-    const V = per ? "(x.cur-x.start)" : `s.${board}`;
-    const ok = `AND s.cheat=0 AND p.banned=0 AND p.hidden=0 AND ${V}>0`;
-    const args = per ? [ch, per] : [ch];
-    const rows = q(`SELECT p.name, p.tag, ${V} AS v ${base} ${ok} ORDER BY v DESC, s.updated ASC LIMIT ?`).all(...args, limit);
+    // "week" and "month" were the old names of the 7- and 30-day boards
+    const days = { d7: 7, week: 7, d30: 30, month: 30 }[board];
+    // src gives one number (v) per player for this board
+    const src = days
+      ? `(SELECT player_id AS pid, MAX(cur)-MIN(start) AS v FROM periods WHERE channel=? AND period LIKE 'd%' AND period>=? GROUP BY player_id)`
+      : `(SELECT player_id AS pid, ${board} AS v FROM scores WHERE channel=?)`;
+    const sargs = days ? [ch, "d" + day(now() - (days - 1) * 86400e3)] : [ch];
+    const from = `FROM ${src} x JOIN scores s ON s.player_id=x.pid AND s.channel=? JOIN players p ON p.id=x.pid`;
+    const ok = `s.cheat=0 AND p.banned=0 AND p.hidden=0 AND x.v>0`;
+    const rows = q(`SELECT p.name, p.tag, x.v ${from} WHERE ${ok} ORDER BY x.v DESC, s.updated ASC LIMIT ?`).all(...sargs, ch, limit);
     let me = null;
     const p = auth(req);
     if (p) {
-      const m = q(`SELECT ${V} AS v, s.cheat ${base.replace("WHERE", "WHERE p.id=? AND")}`).get(p.id, ...args);
+      const m = q(`SELECT x.v, s.cheat ${from} WHERE x.pid=?`).get(...sargs, ch, p.id);
       if (m) {
         const off = m.cheat || p.banned || p.hidden;
-        const rank = off || !(m.v > 0) ? null : q(`SELECT COUNT(*) AS n ${base} ${ok} AND ${V}>?`).get(...args, m.v).n + 1;
+        const rank = off || !(m.v > 0) ? null : q(`SELECT COUNT(*) AS n ${from} WHERE ${ok} AND x.v>?`).get(...sargs, ch, m.v).n + 1;
         me = { name: p.name, tag: p.tag || null, v: m.v, rank, off: off ? (m.cheat ? "cheat" : "hidden") : null };
       }
     }
-    let prev = null, ends = null;
-    if (per) {
-      ends = board === "week" ? k.wEnds : k.mEnds;
-      prev = q(`SELECT p.name, p.tag, ${V} AS v ${base} ${ok} ORDER BY v DESC LIMIT 3`).all(ch, board === "week" ? k.wPrev : k.mPrev);
-    }
+    const prev = null, ends = null;
     return { board, rows: rows.map((r, i) => ({ rank: i + 1, name: r.name, tag: r.tag || null, v: r.v })), me, prev, ends, time: now() };
   },
 
@@ -540,6 +526,7 @@ function upkeep() {
     const old = fs.readdirSync(BACKUP_DIR).filter(n => /^dueck-\d{4}-\d\d-\d\d\.db$/.test(n)).sort();
     for (const n of old.slice(0, Math.max(0, old.length - 14))) fs.unlinkSync(path.join(BACKUP_DIR, n));
     q("DELETE FROM events WHERE at<?").run(now() - 400 * 86400e3);
+    q("DELETE FROM periods WHERE period LIKE 'd%' AND period<?").run("d" + day(now() - 40 * 86400e3));
   } catch (e) { console.error("upkeep failed:", e.message); }
 }
 setTimeout(upkeep, 10e3).unref();
