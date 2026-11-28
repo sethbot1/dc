@@ -1072,6 +1072,7 @@ html.dcon,html.dcon body{overflow:hidden}
       <button class="tab" data-t="games"><span data-i="tGames">Games</span></button>
       <button class="tab" data-t="asc"><span data-i="tAsc">Rebirth</span></button>
       <button class="tab" data-t="lb"><span data-i="tLb">Leaderboard</span></button>
+      <button class="tab" data-t="clan"><span data-i="tClan">Clans</span></button>
       <button class="tab" data-t="stat"><span data-i="tStat">Stats</span></button>
     </nav>
     <div class="body">
@@ -1116,6 +1117,7 @@ html.dcon,html.dcon body{overflow:hidden}
         <div class="hlist" id="clist"></div>
       </div>
       <div class="pane" id="p-lb" hidden></div>
+      <div class="pane" id="p-clan" hidden></div>
       <div class="pane" id="p-play" hidden></div>
       <div class="pane" id="p-stat" hidden>
         <h3 data-i="tStat">Stats</h3>
@@ -1496,7 +1498,7 @@ const IT={mfPropH:"Proprietà",mfPropS:"guadagnano anche quando non ci sei",nsNi
  shoeH:"Il sabot",showCnt:"Mostra il conteggio Hi-Lo",tblH:"Regole del tavolo",decksL:"Mazzi nel sabot",soft17L:"Banco sul 17 morbido",stands:"Sta",hits:"Chiede",
  bjFine:"Un vero sabot: ogni carta esce da mazzi mescolati e resta fuori finché non esce la carta di taglio, quindi <b>contare le carte funziona davvero</b>. Il blackjack paga 3 a 2. Raddoppio su due carte qualsiasi, anche dopo una divisione. Dividi fino a 4 mani (gli assi ricevono una carta ciascuno). Resa tardiva. Assicurazione e pari pagano 2 a 1. Le regole nuove valgono dal prossimo mescolamento.",
  rHow:"Scegli quanto puntare, poi premi una quota per scommettere. <b>Vincente</b>: il cavallo arriva 1°. <b>Piazzato</b>: 1° o 2°. <b>Terzo</b>: tra i primi 3. Il numero è quanto ricevi per ogni Dueck puntato.",slipH:"Schedina",rGo:"Via alla corsa",rFast:"Avanti veloce",rNext:"Prossima corsa",
- tStore:"Bottega",tUpg:"Ingredienti",tAch:"Trofei",tAsc:"Rinascita",tStat:"Il Conto",tLb:"Classifica",storeH:"La Bottega",
+ tStore:"Bottega",tUpg:"Ingredienti",tAch:"Trofei",tAsc:"Rinascita",tStat:"Il Conto",tLb:"Classifica",tClan:"Clan",storeH:"La Bottega",
  upgHint:"Ingredienti migliori fanno produrre di più tutta la bottega.",buyAll:"Compra tutto il possibile",
  unone:"Ancora niente sullo scaffale. Compra qualche negozio e continua a cliccare.",pantry:"In dispensa",
  ascHint:"Rinuncia ai tuoi Dueck, ai negozi e agli ingredienti e ricevi Allori in base a tutto ciò che hai prodotto. Ogni Alloro dà <b>+2% di produzione</b> per sempre e si può spendere qui sotto.",
@@ -1844,6 +1846,9 @@ function renderCrowns(){const free=S.crown-S.cspent,g=crownsFor(S.halo);
 setInterval(()=>{if(crn("c4")){const av=avail();let b=false;av.forEach(u=>{if(S.d>=u.cost){S.d-=u.cost;S.up.add(u.id);b=true}});if(b){lastUKey="";recalc()}}},1000);
 
 // ---------- market ----------
+// shared market: other players' buying and selling pushes each price (from the server); 1 = no push
+const MKT_M={};const esc0=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));const mm=st=>(MKT_M[st.sy]&&MKT_M[st.sy].m)||1;
+function mktTell(st,side,w){if(typeof ONLINE!=="undefined"&&ONLINE.trade)ONLINE.trade(st.sy,side,w)}
 // Every price is a pure function of the clock: same time -> same price on every device, no server.
 // Layers of hashed smooth noise (seconds to weeks) + a market-wide mood + news shocks that fade.
 const MX=[0x6b43a9b5,0x2f8e1d63,0x9a1c55e7,0x3d7f0b29];
@@ -1892,7 +1897,7 @@ function lpx(st,t,res=0){let v=Math.log(st.base);const T=tau(t);
   const w0=Math.floor(t/EVW);for(let w=w0;w>w0-7;w--){const e=evAt(st,w);if(e&&t>=e.te){const dt=t-e.te;v+=e.mag*Math.exp(-dt/7000)*Math.min(1,dt/300)}}
   return v}
 // the Dueck Index is the average of the nine main stocks (each scaled to its own starting price), times 1000
-const pxAt=(st,t,res)=>{const q=Math.floor(t/TICK)*TICK;if(!st.idx)return Math.exp(lpx(st,q,res));let a=0;for(let i=0;i<9;i++)a+=Math.exp(lpx(STK[i],q,res))/STK[i].base;return a/9*1000};
+const pxAt=(st,t,res)=>{const q=Math.floor(t/TICK)*TICK;if(!st.idx)return Math.exp(lpx(st,q,res))*mm(st);let a=0;for(let i=0;i<9;i++)a+=Math.exp(lpx(STK[i],q,res))*mm(STK[i])/STK[i].base;return a/9*1000*mm(st)};
 const nowS=()=>Date.now()/1000;
 let TOV=null;const mNow=()=>TOV??nowS();
 let sel=0,tf=600,chartCache=null,mkHover=null;
@@ -1907,10 +1912,10 @@ const locked=st=>st.rank>rankOf();
 const DIVP=300;
 function hold(k){return S.pf[k]||(S.pf[k]={sh:0,cost:0})}
 function mBuy(f){const st=STK[sel];if(locked(st))return;const p=pxAt(st,nowS()),cash=S.d*f;const sh=cash/(p*(1+fee()));if(cash<=0||sh<=0)return;
-  const h=hold(st.k);h.sh+=sh;h.cost+=cash;S.d-=cash;S.trades++;blip(520,.06,"square",.05);
+  const h=hold(st.k);h.sh+=sh;h.cost+=cash;S.d-=cash;S.trades++;blip(520,.06,"square",.05);mktTell(st,1,cash/(S.d+cash));
   toast(L("Bought","Comprato"),`${fmt(sh)} ${st.sy} @ ${pfmt(p)}`,2000)}
 function mSell(f,k=sel,why){const st=STK[k],h=hold(st.k);if(h.sh<=0)return;const p=pxAt(st,mNow()),sh=h.sh*f,got=sh*p*(1-fee()),basis=h.cost*f;
-  h.sh-=sh;h.cost-=basis;if(f>=1){h.sh=0;h.cost=0}S.d+=got;const pl=got-basis;S.profit+=pl;if(pl>0){S.total+=pl;S.all+=pl;S.ever+=pl}S.trades++;addRP(1+(pl>0&&basis>0?Math.min(200,pl/basis*1000):0));
+  h.sh-=sh;h.cost-=basis;if(f>=1){h.sh=0;h.cost=0}S.d+=got;mktTell(st,-1,got/Math.max(S.d,got));const pl=got-basis;S.profit+=pl;if(pl>0){S.total+=pl;S.all+=pl;S.ever+=pl}S.trades++;addRP(1+(pl>0&&basis>0?Math.min(200,pl/basis*1000):0));
   blip(pl>=0?780:260,.08,"square",.05);if(h.sh<=0)delete S.ord[k];
   toast(why||(pl>=0?L("Sold for a profit","Venduto in guadagno"):L("Sold at a loss","Venduto in perdita")),`${st.sy} @ ${pfmt(p)}: ${pl>=0?"+":"-"}${fmt(Math.abs(pl))}`,why?5000:2200)}
 // stop-loss / take-profit: checked every second, even with the market window closed
@@ -1951,10 +1956,10 @@ function payDivs(t){let tot=0;STK.forEach(st=>{const h=S.pf[st.k];if(!st.div||!h
   if(tot>0){earn(tot);S.divs+=tot;toast(L("Dividends paid","Dividendi pagati"),"+"+fmt(tot)+" Dueck",3000);blip(700,.06,"sine",.06)}}
 // short-selling: you put up cash, and gain what the price loses (lose what it gains). Closed automatically if it rises 90%.
 function openShort(f){const st=STK[sel];if(rankOf()<3||locked(st))return;const coll=S.d*f;if(coll<=0)return;const p=pxAt(st,nowS()),sh=coll/(p*(1+fee()));
-  const x=S.shs[st.k]||(S.shs[st.k]={sh:0,coll:0});x.sh+=sh;x.coll+=coll;S.d-=coll;S.trades++;blip(300,.08,"square",.05);toast(L("Shorted","Allo scoperto"),L(`${st.sy}: you profit if it falls below ${pfmt(x.coll/x.sh)}.`,`${st.sy}: guadagni se scende sotto ${pfmt(x.coll/x.sh)}.`),3000)}
+  const x=S.shs[st.k]||(S.shs[st.k]={sh:0,coll:0});x.sh+=sh;x.coll+=coll;S.d-=coll;S.trades++;blip(300,.08,"square",.05);mktTell(st,-1,coll/(S.d+coll));toast(L("Shorted","Allo scoperto"),L(`${st.sy}: you profit if it falls below ${pfmt(x.coll/x.sh)}.`,`${st.sy}: guadagni se scende sotto ${pfmt(x.coll/x.sh)}.`),3000)}
 function shortVal(k,p){const x=S.shs[k];return x?Math.max(0,x.sh*(2*x.coll/x.sh-p))*(1-fee()):0}
 function cover(f,k=sel,why){const st=STK[k],x=S.shs[k];if(!x||x.sh<=0)return;const p=pxAt(st,mNow()),back=shortVal(k,p)*f,coll=x.coll*f;
-  x.sh-=x.sh*f;x.coll-=coll;if(f>=1)delete S.shs[k];S.d+=back;const pl=back-coll;S.profit+=pl;if(pl>0){S.total+=pl;S.all+=pl;S.ever+=pl}S.trades++;
+  x.sh-=x.sh*f;x.coll-=coll;if(f>=1)delete S.shs[k];S.d+=back;mktTell(st,1,back/Math.max(S.d,back));const pl=back-coll;S.profit+=pl;if(pl>0){S.total+=pl;S.all+=pl;S.ever+=pl}S.trades++;
   addRP(1+(pl>0&&coll>0?Math.min(200,pl/coll*1000):0));blip(pl>=0?780:260,.08,"square",.05);
   toast(why||(pl>=0?L("Short closed in profit","Scoperto chiuso in guadagno"):L("Short closed at a loss","Scoperto chiuso in perdita")),`${st.sy} @ ${pfmt(p)}: ${pl>=0?"+":"-"}${fmt(Math.abs(pl))}`,why?6000:2500)}
 function setTrail(pc){const st=STK[sel],h=S.pf[st.k];if(rankOf()<2)return;if(!h||h.sh<=0){toast(L("No shares","Nessuna azione"),L(`Buy some ${st.sy} first.`,`Compra prima qualche azione ${st.sy}.`));return}
@@ -2060,7 +2065,7 @@ function renderMkt(force){const t=nowS();if(!force&&t-mkLast<(PERF?2:1))return;m
     {const x=S.pf[k],xs=S.shs[k],own=el.querySelector(".own"),has=!!(x&&x.sh>0);el.classList.toggle("has",has||!!xs);own.hidden=!has&&!xs;
      if(!has&&xs){const v=shortVal(k,p),r=(v/xs.coll-1)*100;own.innerHTML=`<span class="ownt sht">SHORT</span> ${fmt(v)} <span class="${r>=0?"up":"dn"}">${r>=0?"+":""}${r.toFixed(1)}%</span>`}
      if(has){const v=x.sh*p*(1-fee()),r=(v/x.cost-1)*100;own.innerHTML=`<span class="ownt">${L("OWNED","IN PORTAFOGLIO")}</span> ${fmt(x.sh)} ${L("shares","azioni")} · ${fmt(v)} <span class="${r>=0?"up":"dn"}">${r>=0?"+":""}${r.toFixed(1)}%</span>${S.ord[k]?` · <span class="ownt">${L("AUTO-SELL","AUTO")}</span>`:""}`}}if(sp)spark(el.querySelector("canvas"),st,t)});
-  const st=STK[sel],p=pxAt(st,t);$("selSym").textContent=st.sy;$("selPx").textContent=pfmt(p);$("selCh").innerHTML=pct(p,pxAt(st,t-tf))+` <span style="color:#7f958d;font-size:11px">${$("tfs").querySelector(".on").textContent}</span>`;$("selNm").textContent=st.name;
+  const st=STK[sel],p=pxAt(st,t);$("selSym").textContent=st.sy;$("selPx").textContent=pfmt(p);$("selCh").innerHTML=pct(p,pxAt(st,t-tf))+` <span style="color:#7f958d;font-size:11px">${$("tfs").querySelector(".on").textContent}</span>`;$("selNm").textContent=st.name;{const c=MKT_M[st.sy];const pc=c?(c.m-1)*100:0;$("selNm").innerHTML=esc0(st.name)+(Math.abs(pc)>=.05?` <span class="crowd ${pc>0?"up":"dn"}" title="${L("How much other players' buying and selling has moved this price","Quanto gli acquisti e le vendite degli altri giocatori hanno spostato questo prezzo")}">👥 ${pc>0?"+":""}${pc.toFixed(1)}% · ${c.n} ${c.n>1?L("players","giocatori"):L("player","giocatore")}</span>`:"")}
   drawChart(t);
   const h=S.pf[st.k]||{sh:0,cost:0},val=h.sh*p*(1-fee()),pl=val-h.cost;
   $("pos").innerHTML=`<dt>${L("Shares owned","Azioni possedute")}</dt><dd>${fmt(h.sh)}</dd><dt>${L("Avg price paid","Prezzo medio")}</dt><dd>${h.sh?pfmt(h.cost/h.sh):"—"}</dd><dt>${L("Value now","Valore ora")}</dt><dd>${fmt(val)}</dd><dt>${L("Profit / loss","Guadagno / perdita")}</dt><dd class="${pl>=0?"up":"dn"}">${h.sh?(pl>=0?"+":"-")+fmt(Math.abs(pl))+` (${(pl/h.cost*100).toFixed(1)}%)`:"—"}</dd>`;
@@ -8025,7 +8030,7 @@ let wipeArm=0;$("wipeBtn").onclick=()=>{if(Date.now()-wipeArm>3000){wipeArm=Date
 // ---------- tabs / layout ----------
 let tab="upg";
 $("tabs").onclick=e=>{const b=e.target.closest(".tab");if(!b)return;if(b.dataset.t==="mkt"){if(lastX==="cx")openCx();else openMkt();return}if(b.dataset.t==="kas"){openKas();return}if(b.dataset.t==="games"){openGames();return}tab=b.dataset.t;[...$("tabs").children].forEach(x=>x.classList.toggle("on",x===b));
-  ["store","upg","ach","asc","stat","lb","play"].forEach(t=>$("p-"+t).hidden=t!==tab);hideTip();if(tab==="lb")ONLINE.open();
+  ["store","upg","ach","asc","stat","lb","clan","play"].forEach(t=>$("p-"+t).hidden=t!==tab);hideTip();if(tab==="lb")ONLINE.open();if(tab==="clan")ONLINE.openClan();
   if(tab==="ach")renderAch();if(tab==="asc")renderAsc();if(tab==="stat")renderStats()};
 const mq=matchMedia("(max-width:900px)");
 function place(){if(mq.matches){$("p-store").appendChild($("store"));$("store").style.display="flex"}else{$("app").appendChild($("store"));$("store").style.display="";if(tab==="store")document.querySelector('.tab[data-t="upg"]').click()}setTimeout(resize,0)}
@@ -8094,7 +8099,7 @@ if(LOADFAIL)setTimeout(()=>save(),600);
 place();resize();setPerf(PERF);draw();news(true);
 </script>
 <script>
-const ONLINE_CFG={ch:"main",api:"https://seth-macmini51.tail9d6271.ts.net",lock:true,look:true,saveKey:KEY,acct:"dueck-clicker-online"};
+const ONLINE_CFG={ch:"main",api:"https://seth-macmini51.tail9d6271.ts.net",lock:true,labs:true,look:true,saveKey:KEY,acct:"dueck-clicker-online"};
 // ---------- online: leaderboards, cloud save, events and visit stats (talks to the Dueck server) ----------
 // Shared by the main game and the beta; server/inject-client.py copies it into both pages.
 // The page sets ONLINE_CFG first: {ch, api, lock, saveKey, acct}.
@@ -8335,7 +8340,7 @@ const ONLINE=(()=>{
       [["kaslost",L("Most lost","Chi ha perso di più")],["kaswon",L("Most won","Chi ha vinto di più")],["kas",L("Biggest win","Vincita più grande")]])}
   Object.assign(GBOARD,{kaslost:["kaslost","",""],kaswon:["kaswon","",""]});
 
-  // ---------- labs (beta only for now): feedback, clans with Famiglia chat, shared stock market ----------
+  // ---------- labs: feedback, clans with Famiglia chat, shared stock market ----------
   function feedback(){
     const bg=document.createElement("div");bg.className="lbsheet-bg";
     bg.innerHTML=`<div class="lbsheet" role="dialog" aria-modal="true" aria-label="${L("Feedback","Feedback")}"><h2>${L("Feedback","Feedback")}</h2>
@@ -8434,10 +8439,10 @@ const ONLINE=(()=>{
 </script>
 <script>
 // ---------- beta labs: grouped tabs (with a switch back to the normal tabs), Christmas theme, and buttons ----------
-// Copied into both pages by server/inject-client.py. The main game gets the grouped tabs and the Christmas theme;
-// the beta also gets clans, the casino board, the feedback button and the yellow BETA VIEW bar to compare looks.
+// Copied into both pages by server/inject-client.py: grouped tabs, Christmas theme, clans, casino board and feedback.
+// Only the beta gets the yellow BETA VIEW bar to compare looks; the main game is Christmassy in season.
 (()=>{
-  const BETA=!!ONLINE_CFG.labs;
+  const BETA=ONLINE_CFG.ch==="beta",FULL=!!ONLINE_CFG.labs; // FULL: clans, casino board, feedback, shared market
   const K=BETA?"dueck-clicker-beta-labs":"dueck-clicker-look";let o={};try{o=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
   const keep=()=>{try{localStorage.setItem(K,JSON.stringify(o))}catch(e){}};
   if(o.grouped===undefined||!BETA)o.grouped=true;
@@ -8447,11 +8452,11 @@ const ONLINE=(()=>{
   const tabs=$("tabs"),T=t=>tabs.querySelector(`.tab[data-t="${t}"]`);
   // groups: a group button shows a little row of its tabs underneath
   const GROUPS={prog:{name:L("Progress","Progressi"),members:["ach","asc","stat"]}};
-  if(BETA){GROUPS.multi={name:L("Multiplayer","Multigiocatore"),members:["lb","clan"]};document.documentElement.classList.add("gmulti")}
+  if(FULL){GROUPS.multi={name:L("Multiplayer","Multigiocatore"),members:["lb","clan"]};document.documentElement.classList.add("gmulti")}
   const NAMES={ach:L("Trophies","Trofei"),asc:L("Rebirth","Rinascita"),stat:L("Stats","Statistiche"),lb:L("Leaderboard","Classifica"),clan:L("Clans","Clan")};
   const last={prog:"ach",multi:"lb"};
   const mk=(attrs,html)=>{const b=document.createElement("button");b.className="tab grp";for(const k in attrs)b.dataset[k]=attrs[k];b.innerHTML=html;return b};
-  const gProg=mk({g:"prog"},`<span>${GROUPS.prog.name}</span>`),gPlay=mk({t:"play"},`<span>${L("Play","Gioca")}</span>`),gMulti=BETA?mk({g:"multi"},`<span>${GROUPS.multi.name}</span>`):null;
+  const gProg=mk({g:"prog"},`<span>${GROUPS.prog.name}</span>`),gPlay=mk({t:"play"},`<span>${L("Play","Gioca")}</span>`),gMulti=FULL?mk({g:"multi"},`<span>${GROUPS.multi.name}</span>`):null;
   const gBtns=[gProg,gMulti].filter(Boolean);
   T("upg").after(...gBtns.slice(0,1),gPlay,...gBtns.slice(1));
   const sub=document.createElement("div");sub.className="subnav";sub.id="subnav";sub.hidden=true;tabs.after(sub);
@@ -8471,12 +8476,12 @@ const ONLINE=(()=>{
   $("p-play").innerHTML=`<h3>${L("Play","Gioca")}</h3><div class="playgrid">
     <button class="playcard" data-open="games"><span>🎮</span><b>${L("Games room","Sala giochi")}</b><small>${L("Mini-games, each with its own leaderboard","Minigiochi, ognuno con la sua classifica")}</small></button>
     <button class="playcard" data-open="kas"><span>🎰</span><b>${L("Casino","Casinò")}</b><small>${L("Slots, blackjack, horses, roulette","Slot, blackjack, cavalli, roulette")}</small></button>
-    <button class="playcard" data-open="mkt"><span>📈</span><b>${L("Markets","Mercati")}</b><small>${BETA?L("Stocks and crypto, now moved by other players","Azioni e cripto, ora mosse dagli altri giocatori"):L("Stocks and crypto","Azioni e cripto")}</small></button></div>`;
+    <button class="playcard" data-open="mkt"><span>📈</span><b>${L("Markets","Mercati")}</b><small>${FULL?L("Stocks and crypto, now moved by other players","Azioni e cripto, ora mosse dagli altri giocatori"):L("Stocks and crypto","Azioni e cripto")}</small></button></div>`;
   $("p-play").onclick=e=>{const c=e.target.closest("[data-open]");if(c)T(c.dataset.open).click()};
   // casino leaderboard button
-  const kc=$("kClose");if(kc&&BETA){const kb=document.createElement("button");kb.className="mclose klb";kb.innerHTML=`🏆 <span>${L("Leaderboard","Classifica")}</span>`;kb.onclick=()=>ONLINE.casinoBoard();kc.before(kb)}
+  const kc=$("kClose");if(kc&&FULL){const kb=document.createElement("button");kb.className="mclose klb";kb.innerHTML=`🏆 <span>${L("Leaderboard","Classifica")}</span>`;kb.onclick=()=>ONLINE.casinoBoard();kc.before(kb)}
   // feedback button in the top bar
-  if(BETA){const fb=document.createElement("button");fb.className="mute";fb.id="fbBtn";fb.innerHTML=`💬<span class="fbl"> ${L("Feedback","Feedback")}</span>`;fb.onclick=()=>ONLINE.feedback();$("langBtn").before(fb)}
+  if(FULL){const fb=document.createElement("button");fb.className="mute";fb.id="fbBtn";fb.innerHTML=`💬<span class="fbl"> ${L("Feedback","Feedback")}</span>`;fb.onclick=()=>ONLINE.feedback();$("langBtn").before(fb)}
   let tb=null,xb=null;
   if(BETA){// the beta's own view switches, in a little yellow bar like the beta tag
     const bar=document.createElement("div");bar.className="labbar";bar.innerHTML=`<b>${L("BETA VIEW","VISTA BETA")}</b>`;
