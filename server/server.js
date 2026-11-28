@@ -91,6 +91,9 @@ CREATE TABLE IF NOT EXISTS events(
   vid TEXT NOT NULL, sid TEXT NOT NULL, type TEXT NOT NULL, name TEXT, secs INTEGER);
 CREATE INDEX IF NOT EXISTS events_day ON events(day, channel);
 CREATE INDEX IF NOT EXISTS events_sid ON events(sid);
+CREATE INDEX IF NOT EXISTS events_at ON events(at);
+CREATE TABLE IF NOT EXISTS online_log(at INTEGER NOT NULL, channel TEXT NOT NULL, n INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS online_log_c ON online_log(channel, at);
 `);
 // newer columns and tables, added to older databases on start (never removes or changes existing data)
 const MINI = ["td", "fish", "mafia", "ski", "foot", "pz", "ns", "nsfr", "dc", "kas"];
@@ -664,6 +667,7 @@ function adminPage(url) {
   const bars = days.map(d => { const r = per.get(d) || { people: 0, visits: 0, avg: 0 }; return `<div class="bar" title="${d}: ${r.people} people, ${r.visits} visits, avg ${dur(r.avg)}"><i style="height:${Math.round(r.people / maxP * 100)}%"></i><b>${r.people}</b><span>${d.slice(5)}</span></div>`; }).join("");
   const btn = (act, id, label) => `<form method="post" action="/admin/${act}?channel=${ch}"><input type="hidden" name="id" value="${id}"><button>${label}</button></form>`;
   return page("Dueck Clicker admin", `<div class="sub">Showing <b>${ch}</b> · switch to <a href="?channel=${ch === "beta" ? "main" : "beta"}">${ch === "beta" ? "main" : "beta"}</a></div>
+${onlineHtml(ch)}
 ${liveHtml(ch)}
 ${communityHtml(ch)}
 <h2>Last 7 days</h2><div class="tiles">
@@ -739,6 +743,7 @@ const server = http.createServer(async (req, res) => {
       }
       if (req.method === "POST" && url.pathname.startsWith("/admin/")) return adminAction(req, res, url, url.pathname.slice(7));
       if (url.pathname === "/admin/history") return send(res, 200, historyPage(url));
+      if (url.pathname === "/admin/online") { const ch = CHANNELS.has(url.searchParams.get("channel")) ? url.searchParams.get("channel") : "beta"; return send(res, 200, { n: onlineNow(ch), other: onlineNow(ch === "beta" ? "main" : "beta"), who: playingNow(ch) }); }
       return send(res, 200, adminPage(url));
     }
     if (req.method === "OPTIONS") {
@@ -759,6 +764,35 @@ const server = http.createServer(async (req, res) => {
 });
 
 // ---------- upkeep: nightly backup, and drop analytics older than 400 days ----------
+// ---------- who's on the site right now ----------
+// An open, visible tab sends a heartbeat every minute, so anyone heard from in the last 2.5 minutes counts as here.
+const HERE_MS = 150e3;
+const onlineNow = ch => q("SELECT COUNT(DISTINCT vid) AS n FROM events WHERE type='view' AND at>? AND channel=?").get(now() - HERE_MS, ch).n;
+const playingNow = ch => q(`SELECT p.name, p.tag FROM scores s JOIN players p ON p.id=s.player_id WHERE s.channel=? AND s.updated>? AND p.banned=0 ORDER BY s.updated DESC LIMIT 100`).all(ch, now() - 3 * 60e3);
+// one reading a minute, so the admin page can show today's peak and a 24-hour chart
+setInterval(() => { try { const t = now(); for (const ch of CHANNELS) q("INSERT INTO online_log(at,channel,n) VALUES(?,?,?)").run(t, ch, onlineNow(ch)); } catch (e) {} }, 60e3).unref();
+function onlineHtml(ch) {
+  const t = now(), other = ch === "beta" ? "main" : "beta", n = onlineNow(ch), who = playingNow(ch);
+  const midnight = new Date(t); midnight.setHours(0, 0, 0, 0);
+  const peak = q("SELECT n, at FROM online_log WHERE channel=? AND at>=? ORDER BY n DESC, at ASC LIMIT 1").get(ch, +midnight);
+  const hours = [];
+  for (let i = 23; i >= 0; i--) { const h0 = new Date(t - i * 3600e3); h0.setMinutes(0, 0, 0); hours.push(+h0); }
+  const per = new Map(q("SELECT (at/3600000)*3600000 AS h, MAX(n) AS n FROM online_log WHERE channel=? AND at>=? GROUP BY at/3600000").all(ch, hours[0]).map(r => [r.h, r.n]));
+  const maxH = Math.max(1, ...hours.map(h => per.get(h) || 0));
+  const hm = x => new Date(x).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
+  const bars = hours.map(h => { const v = per.get(h) || 0; return `<div class="bar" title="${hm(h)}: up to ${v} at once"><i style="height:${Math.round(v / maxH * 100)}%"></i><b>${v || ""}</b><span>${new Date(h).getHours()}</span></div>`; }).join("");
+  return `<h2>On the site right now</h2><div class="tiles">
+<div class="tile"><b id="onNow">${n}</b><span>${n === 1 ? "person" : "people"} on ${ch} now · updates by itself</span></div>
+<div class="tile"><b id="onOther">${onlineNow(other)}</b><span>on ${other} now</span></div>
+<div class="tile"><b id="onPlay">${who.length}</b><span>signed-in players playing</span></div>
+<div class="tile"><b>${peak ? peak.n : n}</b><span>most at once today${peak && peak.n ? ", at " + hm(peak.at) : ""}</span></div></div>
+<p class="sub" id="onWho">${who.length ? "Playing: " + who.map(w => esc(w.name) + (w.tag ? ` <span class="tag">${esc(w.tag)}</span>` : "")).join(", ") : "No signed-in players playing right now."} People who haven't joined the leaderboard count above but have no name.</p>
+<h2>Most at once, last 24 hours</h2><div class="chart">${bars}</div>
+<script>setInterval(async()=>{try{const j=await (await fetch("/admin/online?channel=${ch}",{cache:"no-store"})).json();
+document.getElementById("onNow").textContent=j.n;document.getElementById("onOther").textContent=j.other;document.getElementById("onPlay").textContent=j.who.length;
+const e=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById("onWho").innerHTML=(j.who.length?"Playing: "+j.who.map(w=>e(w.name)+(w.tag?' <span class="tag">'+e(w.tag)+'</span>':"")).join(", "):"No signed-in players playing right now.")+" People who haven't joined the leaderboard count above but have no name."}catch(err){}},20000)</script>`;
+}
 function upkeep() {
   try {
     const f = path.join(BACKUP_DIR, `dueck-${day(now())}.db`);
@@ -768,6 +802,7 @@ function upkeep() {
     q("DELETE FROM events WHERE at<?").run(now() - 400 * 86400e3);
     q("DELETE FROM periods WHERE period LIKE 'd%' AND period<?").run("d" + day(now() - 40 * 86400e3));
     q("DELETE FROM mkt WHERE at<?").run(now() - 86400e3);
+    q("DELETE FROM online_log WHERE at<?").run(now() - 30 * 86400e3);
   } catch (e) { console.error("upkeep failed:", e.message); }
 }
 setTimeout(upkeep, 10e3).unref();
