@@ -6,14 +6,14 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 API = "https://seth-macmini51.tail9d6271.ts.net"
 PAGES = [
     # page, settings for that page. The main game's server address is locked: no settings box, no ?api= override.
-    ("index.html", '{ch:"main",api:"%s",lock:true,saveKey:KEY,acct:"dueck-clicker-online"}' % API),
+    ("index.html", '{ch:"main",api:"%s",lock:true,look:true,saveKey:KEY,acct:"dueck-clicker-online"}' % API),
     ("beta/index.html", '{ch:"beta",api:"%s",lock:false,labs:true,saveKey:SAVEKEY,acct:"dueck-clicker-beta-online"}' % API),
 ]
 LABS_SRC = open(os.path.join(ROOT, "server", "client-labs.js"), encoding="utf-8").read().strip()
 INP = "#p-lb input,#p-lb select,#p-clan input"
 LABS_CSS = (
     # grouped tabs: hide the tabs that live inside a group, or hide the group buttons in normal mode
-    "html.grouped #tabs .tab[data-t=ach],html.grouped #tabs .tab[data-t=asc],html.grouped #tabs .tab[data-t=stat],html.grouped #tabs .tab[data-t=lb],html.grouped #tabs .tab[data-t=clan],"
+    "html.grouped #tabs .tab[data-t=ach],html.grouped #tabs .tab[data-t=asc],html.grouped #tabs .tab[data-t=stat],html.grouped.gmulti #tabs .tab[data-t=lb],html.grouped #tabs .tab[data-t=clan],"
     "html.grouped #tabs .tab[data-t=mkt],html.grouped #tabs .tab[data-t=kas],html.grouped #tabs .tab[data-t=games]{display:none}html:not(.grouped) #tabs .tab.grp{display:none}"
     ".subnav{display:flex;gap:6px;padding:10px 14px 0;overflow-x:auto;scrollbar-width:none}.subnav[hidden]{display:none}"
     ".subnav button{white-space:nowrap;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);cursor:pointer}"
@@ -59,7 +59,7 @@ LABS_CSS = (
     "html.xmas .btn.hot{background-image:repeating-linear-gradient(-45deg,rgba(255,255,255,.2) 0 6px,transparent 6px 12px)}"
     "html.xmas .lbme,html.xmas .clhead{background:#8f1218}html.xmas .subnav button.on,html.xmas .lbseg i{background:#1d7a4b}"
     "html.xmas .playcard span{filter:drop-shadow(0 0 6px rgba(255,216,74,.6))}"
-    ".xsnow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9000}"
+    ".xsnow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}.xbtn{font-size:15px;padding-left:10px;padding-right:10px}.xbtn:not(.on){filter:grayscale(1);opacity:.6}"
 )
 CSS = (".lbsub{font-size:13px;color:var(--mute);margin:0 0 12px;line-height:1.45}"
        ".lbmore{margin:14px 0;font-size:13px}.lbmore summary{cursor:pointer;color:var(--mute);margin-bottom:10px}"
@@ -115,9 +115,12 @@ for rel, cfg in PAGES:
             a = '<button class="tab" data-t="lb"><span data-i="tLb">Leaderboard</span></button>'
             s = s.replace(a, a + '\n      <button class="tab" data-t="clan"><span data-i="tClan">Clans</span></button>')
         if 'id="p-clan"' not in s:
-            s = s.replace('<div class="pane" id="p-lb" hidden></div>', '<div class="pane" id="p-lb" hidden></div>\n      <div class="pane" id="p-clan" hidden></div>\n      <div class="pane" id="p-play" hidden></div>')
+            s = s.replace('<div class="pane" id="p-lb" hidden></div>', '<div class="pane" id="p-lb" hidden></div>\n      <div class="pane" id="p-clan" hidden></div>')
         if 'tClan:"Clan"' not in s:
             s = s.replace('tLb:"Classifica"', 'tLb:"Classifica",tClan:"Clan"', 1)
+    if "labs:true" in cfg or "look:true" in cfg:
+        if 'id="p-play"' not in s:
+            s = s.replace('<div class="pane" id="p-lb" hidden></div>', '<div class="pane" id="p-lb" hidden></div>\n      <div class="pane" id="p-play" hidden></div>')
         lb = '<script>\n' + LABS_SRC + '\n</script>'
         m2 = re.search(r"<script>\n// ---------- beta labs: .*?</script>", s, re.S)
         if m2: s = s[:m2.start()] + lb + s[m2.end():]
@@ -125,15 +128,15 @@ for rel, cfg in PAGES:
             i = s.rstrip().rfind("</html>")
             s = s[:i].rstrip() + "\n" + lb + "\n</html>\n"
     # tab switching knows about the pane
-    extra = ',"clan","play"' if "labs:true" in cfg else ""
-    s = re.sub(r'\["store","upg","ach","asc","stat"(?:,"lb")?(?:,"clan","play")?((?:,"dev")?)\]\.forEach\(t=>\$\("p-"\+t\)\.hidden=t!==tab\);hideTip\(\);(?:if\(tab==="lb"\)ONLINE\.open\(\);)?(?:if\(tab==="clan"\)ONLINE\.openClan\(\);)?',
-               lambda m: '["store","upg","ach","asc","stat","lb"' + extra + m.group(1) + '].forEach(t=>$("p-"+t).hidden=t!==tab);hideTip();if(tab==="lb")ONLINE.open();' + ('if(tab==="clan")ONLINE.openClan();' if extra else ''), s)
+    extra = ',"clan","play"' if "labs:true" in cfg else ',"play"' if "look:true" in cfg else ""
+    s = re.sub(r'\["store","upg","ach","asc","stat"(?:,"lb")?(?:,"clan")?(?:,"play")?((?:,"dev")?)\]\.forEach\(t=>\$\("p-"\+t\)\.hidden=t!==tab\);hideTip\(\);(?:if\(tab==="lb"\)ONLINE\.open\(\);)?(?:if\(tab==="clan"\)ONLINE\.openClan\(\);)?',
+               lambda m: '["store","upg","ach","asc","stat","lb"' + extra + m.group(1) + '].forEach(t=>$("p-"+t).hidden=t!==tab);hideTip();if(tab==="lb")ONLINE.open();' + ('if(tab==="clan")ONLINE.openClan();' if "clan" in extra else ''), s)
     assert 'if(tab==="lb")ONLINE.open();' in s, rel
     # styles: replace the old leaderboard styles or add them after .btnrow
     s = re.sub(r"\n?/\*lb\*/[^\n]*", "", s)
     s = re.sub(r"\n\.lbsub\{[^\n]*\n\.lbt\{[^\n]*\n#p-lb input\{max-width:100%\}", "", s)
     a = re.search(r"\.btnrow\{[^}]*\}", s)
-    css = CSS + (LABS_CSS if "labs:true" in cfg else "")
+    css = CSS + (LABS_CSS if "labs:true" in cfg or "look:true" in cfg else "")
     css = css.replace("#p-lb input,#p-lb select{", INP + "{")
     s = s[:a.end()] + "\n/*lb*/" + css + s[a.end():]
     open(p, "w", encoding="utf-8").write(s)
