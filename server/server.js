@@ -19,6 +19,7 @@ const ORIGINS = (process.env.ALLOWED_ORIGINS || "https://sethbot1.github.io,http
 const CHANNELS = new Set(["main", "beta"]);
 const MAX_SAVE = 4 * 1024 * 1024;
 const AUTOCLICK_CPS = 30;
+const BOARDS = ["ever", "week", "month", "best", "clicks", "play", "ach", "td", "fish", "mafia", "ski", "foot", "pz", "ns", "dc", "kas"];
 
 function loadEnv(f) {
   try {
@@ -61,8 +62,27 @@ CREATE TABLE IF NOT EXISTS events(
 CREATE INDEX IF NOT EXISTS events_day ON events(day, channel);
 CREATE INDEX IF NOT EXISTS events_sid ON events(sid);
 `);
-// newer columns, added to older databases on start
-if (!db.prepare("PRAGMA table_info(players)").all().some(c => c.name === "tag")) db.exec("ALTER TABLE players ADD COLUMN tag TEXT");
+// newer columns and tables, added to older databases on start (never removes or changes existing data)
+const MINI = ["td", "fish", "mafia", "ski", "foot", "pz", "ns", "dc", "kas"];
+function addCol(table, col, def) { if (!db.prepare(`PRAGMA table_info(${table})`).all().some(c => c.name === col)) db.exec(`ALTER TABLE ${table} ADD COLUMN ${col} ${def}`); }
+addCol("players", "tag", "TEXT");
+addCol("players", "can_rename", "INTEGER NOT NULL DEFAULT 0");
+addCol("players", "vid", "TEXT"); // the anonymous device id it was made on, to limit accounts per device
+addCol("saves", "rev", "INTEGER NOT NULL DEFAULT 0"); // goes up when a moderator restores a save
+addCol("saves", "ver", "INTEGER NOT NULL DEFAULT 0"); // goes up on every save
+addCol("saves", "usid", "TEXT"); // random id the device gave its last upload, so it can tell its own upload apart
+for (const m of MINI) addCol("scores", m, "REAL NOT NULL DEFAULT 0");
+db.exec(`
+CREATE TABLE IF NOT EXISTS save_history(
+  id INTEGER PRIMARY KEY, player_id INTEGER NOT NULL, channel TEXT NOT NULL, data TEXT NOT NULL, updated INTEGER NOT NULL,
+  ever REAL NOT NULL DEFAULT 0, play REAL NOT NULL DEFAULT 0);
+CREATE INDEX IF NOT EXISTS save_history_p ON save_history(player_id, channel, id);
+CREATE TABLE IF NOT EXISTS periods(
+  player_id INTEGER NOT NULL, channel TEXT NOT NULL, period TEXT NOT NULL, start REAL NOT NULL, cur REAL NOT NULL,
+  PRIMARY KEY(player_id, channel, period));
+CREATE INDEX IF NOT EXISTS periods_c ON periods(channel, period);
+CREATE TABLE IF NOT EXISTS live(key TEXT PRIMARY KEY, value TEXT NOT NULL);
+`);
 const q = sql => db.prepare(sql);
 
 // ---------- helpers ----------
@@ -91,7 +111,8 @@ function readBody(req, limit) {
 }
 
 // simple in-memory rate limits: [max requests, per this many ms]
-const LIMITS = { register: [20, 3600e3], save: [30, 60e3], load: [30, 60e3], event: [240, 60e3], board: [120, 60e3], adminFail: [10, 900e3] };
+// per player: save, load. Per internet address (a whole house or school shares one): event, board, adminFail, set high on purpose.
+const LIMITS = { save: [30, 60e3], load: [30, 60e3], event: [3000, 60e3], board: [1500, 60e3], adminFail: [10, 900e3] };
 const hits = new Map();
 function limited(kind, key) {
   // if the tunnel didn't pass the visitor's address, everyone looks the same; skip the limit rather than block real players
@@ -126,8 +147,13 @@ function stats(save) {
   return {
     ever: num(save.ever != null ? save.ever : save.all), best: num(save.best), clicks: num(save.clicks), play: num(save.play),
     asc: Math.floor(num(save.asc)), crown: num(save.crown), ach: Array.isArray(save.ach) ? save.ach.length : 0, cheat: save.cheat ? 1 : 0,
+    // mini-game records, read from the save the same way the game shows them
+    td: Math.max(0, ...(Array.isArray(o(save.td).best) ? o(save.td).best.map(num) : [0])),
+    fish: num(o(save.fish).best), mafia: num(o(save.mafia).jobs), ski: num(o(save.ski).best), foot: num(o(save.foot).titles),
+    pz: Math.max(num(o(save.pz).bc), num(o(save.pz).br)), ns: num(o(save.ns).wins), dc: num(o(save.dc).days), kas: num(o(save.kas).best),
   };
 }
+const o = v => (v && typeof v === "object" && !Array.isArray(v) ? v : {});
 function addFlag(pid, ch, reason, detail) {
   if (q("SELECT 1 FROM flags WHERE player_id=? AND channel=? AND reason=? AND reviewed=0").get(pid, ch, reason)) return;
   q("INSERT INTO flags(player_id,channel,at,reason,detail) VALUES(?,?,?,?,?)").run(pid, ch, now(), reason, detail);
@@ -154,26 +180,94 @@ function checkSave(pid, ch, save, st, prev) {
   }
 }
 
+// ---------- weekly and monthly boards (they reset Monday 00:00 UTC and on the 1st) ----------
+function periodKeys(t) {
+  const d = new Date(t), wd = (d.getUTCDay() + 6) % 7;
+  const mon = Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate() - wd);
+  const m1 = Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), 1);
+  return {
+    w: "w" + day(mon), m: "m" + day(m1).slice(0, 7),
+    wPrev: "w" + day(mon - 7 * 86400e3), mPrev: "m" + day(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() - 1, 1)).slice(0, 7),
+    wEnds: mon + 7 * 86400e3, mEnds: Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 1),
+  };
+}
+function trackPeriods(pid, ch, ever) {
+  const k = periodKeys(now());
+  for (const per of [k.w, k.m]) {
+    // the first save in a period sets the starting point; if a save is wiped, the start moves down with it
+    q(`INSERT INTO periods(player_id,channel,period,start,cur) VALUES(?,?,?,?,?)
+       ON CONFLICT(player_id,channel,period) DO UPDATE SET cur=excluded.cur, start=MIN(start, excluded.cur)`).run(pid, ch, per, ever, ever);
+  }
+}
+
+// ---------- save history: so no progress is ever lost for good ----------
+// Before a save is replaced, the old one is kept if the last kept copy is over an hour old, or if the new
+// save has less progress than the old one. The newest 48 copies per player are kept.
+function keepHistory(pid, ch, old, oldStats) {
+  const last = q("SELECT updated FROM save_history WHERE player_id=? AND channel=? ORDER BY id DESC LIMIT 1").get(pid, ch);
+  return { pid, ch, old, oldStats, due: !last || now() - last.updated > 3600e3 };
+}
+function writeHistory(h, newEver) {
+  if (!h.old || !(h.due || newEver < h.oldStats.ever)) return;
+  q("INSERT INTO save_history(player_id,channel,data,updated,ever,play) VALUES(?,?,?,?,?,?)").run(h.pid, h.ch, h.old.data, h.old.updated, h.oldStats.ever, h.oldStats.play);
+  q(`DELETE FROM save_history WHERE player_id=? AND channel=? AND id NOT IN
+     (SELECT id FROM save_history WHERE player_id=? AND channel=? ORDER BY id DESC LIMIT 48)`).run(h.pid, h.ch, h.pid, h.ch);
+}
+function writeScores(pid, ch, st, t) {
+  const cols = ["ever", "best", "clicks", "play", "asc", "crown", "ach", "cheat", ...MINI];
+  q(`INSERT INTO scores(player_id,channel,${cols.join(",")},updated) VALUES(?,?,${cols.map(() => "?").join(",")},?)
+     ON CONFLICT(player_id,channel) DO UPDATE SET ${cols.map(c => `${c}=excluded.${c}`).join(",")},updated=excluded.updated`)
+    .run(pid, ch, ...cols.map(c => st[c]), t);
+}
+function getLive(ch) {
+  const r = k => { const v = q("SELECT value FROM live WHERE key=?").get(k + ":" + ch); return v ? JSON.parse(v.value) : null; };
+  const ev = r("event");
+  return { announce: r("announce"), event: ev && ev.ends > now() ? ev : null };
+}
+
 // ---------- routes ----------
 const routes = {
   "GET /api/health": () => ({ ok: true, time: now() }),
   "GET /api/time": () => ({ time: now() }),
 
   async "POST /api/register"(req) {
-    if (limited("register", clientIp(req))) return [429, { error: "Too many new accounts from here. Try again later." }];
     const b = await readBody(req, 4096);
     const c = cleanName(b.name);
     if (c.err) return [400, { error: c.err }];
+    // at most 2 new accounts a day from one device (kept in the database, so restarts don't reset it)
+    const vid = isId(b.vid) ? b.vid : null;
+    if (!vid) return [400, { error: "Please reload the page and try again." }];
+    if (q("SELECT COUNT(*) AS n FROM players WHERE vid=? AND created>?").get(vid, now() - 86400e3).n >= 2) return [429, { error: "You've made enough accounts for today. Sign in with your login code instead." }];
     if (q("SELECT 1 FROM players WHERE name=?").get(c.name)) return [409, { error: "That name is taken." }];
     const token = crypto.randomBytes(32).toString("base64url");
-    q("INSERT INTO players(name,token_hash,created,last_seen) VALUES(?,?,?,?)").run(c.name, sha(token), now(), now());
+    q("INSERT INTO players(name,token_hash,created,last_seen,vid) VALUES(?,?,?,?,?)").run(c.name, sha(token), now(), now(), vid);
     return { name: c.name, token };
   },
 
   "GET /api/me"(req) {
     const p = auth(req);
     if (!p) return [401, { error: "Not signed in." }];
-    return { name: p.name, tag: p.tag || null, banned: !!p.banned };
+    return { name: p.name, tag: p.tag || null, banned: !!p.banned, canRename: !!p.can_rename };
+  },
+
+  // only players whose name was changed by a moderator can pick a new one, once
+  async "POST /api/rename"(req) {
+    const p = auth(req);
+    if (!p) return [401, { error: "Not signed in." }];
+    if (!p.can_rename) return [403, { error: "You can't change your name right now." }];
+    const b = await readBody(req, 4096);
+    const c = cleanName(b.name);
+    if (c.err) return [400, { error: c.err }];
+    if (q("SELECT 1 FROM players WHERE name=? AND id<>?").get(c.name, p.id)) return [409, { error: "That name is taken." }];
+    q("UPDATE players SET name=?, can_rename=0 WHERE id=?").run(c.name, p.id);
+    return { name: c.name };
+  },
+
+  "GET /api/live"(req, url) {
+    if (limited("board", clientIp(req))) return [429, { error: "Slow down." }];
+    const ch = url.searchParams.get("channel");
+    if (!CHANNELS.has(ch)) return [400, { error: "Bad channel." }];
+    return { time: now(), ...getLive(ch) };
   },
 
   async "PUT /api/save"(req) {
@@ -188,14 +282,25 @@ const routes = {
     try { save = JSON.parse(b.save); } catch { return [400, { error: "That save isn't readable." }]; }
     if (!save || typeof save !== "object" || Array.isArray(save)) return [400, { error: "That save isn't readable." }];
     const st = stats(save), t = now();
+    const old = q("SELECT data, updated, rev, ver FROM saves WHERE player_id=? AND channel=?").get(p.id, ch);
+    // Never let a device save over a newer save it hasn't seen (from another device, or a moderator's restore).
+    // It's told to load the newer one first, and the player picks if both have new progress.
+    if (old && b.ver != null && old.ver !== +b.ver) {
+      if (b.rev != null && old.rev > +b.rev) return [409, { error: "Your save was restored. Loading it now.", restored: true }];
+      return [409, { error: "This game was saved from another device.", conflict: true }];
+    }
     const prev = q("SELECT * FROM scores WHERE player_id=? AND channel=?").get(p.id, ch);
+    const hist = keepHistory(p.id, ch, old, prev || { ever: 0, play: 0 });
     checkSave(p.id, ch, save, st, prev);
-    q("INSERT INTO saves(player_id,channel,data,updated) VALUES(?,?,?,?) ON CONFLICT(player_id,channel) DO UPDATE SET data=excluded.data, updated=excluded.updated").run(p.id, ch, b.save, t);
-    q(`INSERT INTO scores(player_id,channel,ever,best,clicks,play,asc,crown,ach,cheat,updated) VALUES(?,?,?,?,?,?,?,?,?,?,?)
-       ON CONFLICT(player_id,channel) DO UPDATE SET ever=excluded.ever,best=excluded.best,clicks=excluded.clicks,play=excluded.play,
-       asc=excluded.asc,crown=excluded.crown,ach=excluded.ach,cheat=excluded.cheat,updated=excluded.updated`)
-      .run(p.id, ch, st.ever, st.best, st.clicks, st.play, st.asc, st.crown, st.ach, st.cheat, t);
-    return { ok: true, savedAt: t, cheat: !!st.cheat };
+    db.exec("BEGIN");
+    try {
+      writeHistory(hist, st.ever);
+      q("INSERT INTO saves(player_id,channel,data,updated,ver,usid) VALUES(?,?,?,?,1,?) ON CONFLICT(player_id,channel) DO UPDATE SET data=excluded.data, updated=excluded.updated, ver=ver+1, usid=excluded.usid").run(p.id, ch, b.save, t, isId(b.usid) ? b.usid : null);
+      writeScores(p.id, ch, st, t);
+      trackPeriods(p.id, ch, st.ever);
+      db.exec("COMMIT");
+    } catch (e) { db.exec("ROLLBACK"); throw e; }
+    return { ok: true, savedAt: t, cheat: !!st.cheat, rev: old ? old.rev : 0, ver: old ? old.ver + 1 : 1 };
   },
 
   "GET /api/save"(req, url) {
@@ -204,28 +309,41 @@ const routes = {
     if (limited("load", p.id)) return [429, { error: "Loading too often." }];
     const ch = url.searchParams.get("channel");
     if (!CHANNELS.has(ch)) return [400, { error: "Bad channel." }];
-    const r = q("SELECT data, updated FROM saves WHERE player_id=? AND channel=?").get(p.id, ch);
-    return { save: r ? r.data : null, savedAt: r ? r.updated : null, time: now() };
+    const r = q("SELECT data, updated, rev, ver, usid FROM saves WHERE player_id=? AND channel=?").get(p.id, ch);
+    return { save: r ? r.data : null, savedAt: r ? r.updated : null, rev: r ? r.rev : 0, ver: r ? r.ver : 0, usid: r ? r.usid : null, time: now() };
   },
 
   "GET /api/leaderboard"(req, url) {
     if (limited("board", clientIp(req))) return [429, { error: "Slow down." }];
     const ch = url.searchParams.get("channel"), board = url.searchParams.get("board") || "ever";
-    if (!CHANNELS.has(ch) || !["ever", "best", "clicks", "play", "ach"].includes(board)) return [400, { error: "Bad board." }];
+    if (!CHANNELS.has(ch) || !BOARDS.includes(board)) return [400, { error: "Bad board." }];
     const limit = Math.min(100, Math.max(1, +url.searchParams.get("limit") || 50));
-    const rows = q(`SELECT p.name, p.tag, s.${board} AS v, s.updated FROM scores s JOIN players p ON p.id=s.player_id
-      WHERE s.channel=? AND s.cheat=0 AND p.banned=0 AND p.hidden=0 ORDER BY s.${board} DESC, s.updated ASC LIMIT ?`).all(ch, limit);
+    const k = periodKeys(now());
+    const per = board === "week" ? k.w : board === "month" ? k.m : null;
+    // one query shape for every board: v is the number being ranked
+    const base = per
+      ? `FROM periods x JOIN scores s ON s.player_id=x.player_id AND s.channel=x.channel JOIN players p ON p.id=x.player_id WHERE x.channel=? AND x.period=?`
+      : `FROM scores s JOIN players p ON p.id=s.player_id WHERE s.channel=?`;
+    const V = per ? "(x.cur-x.start)" : `s.${board}`;
+    const ok = `AND s.cheat=0 AND p.banned=0 AND p.hidden=0 AND ${V}>0`;
+    const args = per ? [ch, per] : [ch];
+    const rows = q(`SELECT p.name, p.tag, ${V} AS v ${base} ${ok} ORDER BY v DESC, s.updated ASC LIMIT ?`).all(...args, limit);
     let me = null;
     const p = auth(req);
     if (p) {
-      const m = q(`SELECT ${board} AS v, cheat FROM scores WHERE player_id=? AND channel=?`).get(p.id, ch);
+      const m = q(`SELECT ${V} AS v, s.cheat ${base.replace("WHERE", "WHERE p.id=? AND")}`).get(p.id, ...args);
       if (m) {
         const off = m.cheat || p.banned || p.hidden;
-        const rank = off ? null : q(`SELECT COUNT(*) AS n FROM scores s JOIN players p ON p.id=s.player_id WHERE s.channel=? AND s.cheat=0 AND p.banned=0 AND p.hidden=0 AND s.${board}>?`).get(ch, m.v).n + 1;
+        const rank = off || !(m.v > 0) ? null : q(`SELECT COUNT(*) AS n ${base} ${ok} AND ${V}>?`).get(...args, m.v).n + 1;
         me = { name: p.name, tag: p.tag || null, v: m.v, rank, off: off ? (m.cheat ? "cheat" : "hidden") : null };
       }
     }
-    return { board, rows: rows.map((r, i) => ({ rank: i + 1, name: r.name, tag: r.tag || null, v: r.v })), me };
+    let prev = null, ends = null;
+    if (per) {
+      ends = board === "week" ? k.wEnds : k.mEnds;
+      prev = q(`SELECT p.name, p.tag, ${V} AS v ${base} ${ok} ORDER BY v DESC LIMIT 3`).all(ch, board === "week" ? k.wPrev : k.mPrev);
+    }
+    return { board, rows: rows.map((r, i) => ({ rank: i + 1, name: r.name, tag: r.tag || null, v: r.v })), me, prev, ends, time: now() };
   },
 
   async "POST /api/event"(req) {
@@ -248,6 +366,10 @@ const routes = {
 };
 
 // ---------- admin ----------
+const EVENTS = {
+  p2: { name: "Production ×2", cm: 2 }, p3: { name: "Production ×3", cm: 3 }, p7: { name: "Production ×7", cm: 7 },
+  c2: { name: "Clicks ×2", km: 2 }, c5: { name: "Clicks ×5", km: 5 }, both: { name: "Everything ×2", cm: 2, km: 2 },
+};
 function adminOk(req) {
   if (!ADMIN_PASSWORD) return false;
   const m = String(req.headers.authorization || "").match(/^Basic (.+)$/);
@@ -260,6 +382,51 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;"
 const big = n => { n = +n || 0; if (n < 1e6) return Math.floor(n).toLocaleString("en-US"); const s = ["", "K", "M", "B", "T", "Qa", "Qi", "Sx", "Sp", "Oc", "No", "Dc"]; const e = Math.floor(Math.log10(n) / 3); return e < s.length ? (n / 10 ** (e * 3)).toFixed(2) + " " + s[e] : n.toExponential(2); };
 const dur = s => { s = Math.round(s || 0); return s >= 3600 ? Math.floor(s / 3600) + "h " + Math.floor(s % 3600 / 60) + "m" : s >= 60 ? Math.floor(s / 60) + "m " + (s % 60) + "s" : s + "s"; };
 
+function liveHtml(ch) {
+  const L = getLive(ch), t = now();
+  const chSel = `<select name="ch"><option value="${ch}">${ch} only</option><option value="both">beta and main</option></select>`;
+  return `<h2>Live in the game (${ch})</h2><div class="cards">
+<div class="tile"><b style="font-size:16px">Announcement</b>
+${L.announce ? `<p>Showing now: <i>${esc(L.announce.text)}</i></p><form method="post" action="/admin/announce?channel=${ch}"><input type="hidden" name="clear" value="1">${chSel} <button>Take it down</button></form>` : `<p class="sub">Nothing showing.</p>`}
+<form method="post" action="/admin/announce?channel=${ch}" class="stack"><textarea name="text" maxlength="200" rows="2" placeholder="e.g. New update! Try Free Roam in Night Shift." required></textarea>${chSel} <button>Show to everyone</button></form>
+<p class="sub">Pops up once for each player, and runs in the news ticker.</p></div>
+<div class="tile"><b style="font-size:16px">Global event</b>
+${L.event ? `<p>Running: <strong>${esc(L.event.name)}</strong>, ${dur((L.event.ends - t) / 1000)} left</p><form method="post" action="/admin/event?channel=${ch}"><input type="hidden" name="stop" value="1">${chSel} <button>Stop it</button></form>` : `<p class="sub">No event running.</p>`}
+<form method="post" action="/admin/event?channel=${ch}" class="stack"><select name="kind">${Object.entries(EVENTS).map(([k, e]) => `<option value="${k}">${e.name}</option>`).join("")}</select>
+<select name="mins"><option value="15">15 minutes</option><option value="30">30 minutes</option><option value="60" selected>1 hour</option><option value="180">3 hours</option><option value="720">12 hours</option><option value="1440">24 hours</option></select>
+<input name="label" maxlength="40" placeholder="Name (optional), e.g. Golden Hour">${chSel} <button>Start for everyone</button></form>
+<p class="sub">Everyone playing gets the boost until it ends. It doesn't count toward offline earnings.</p></div></div>`;
+}
+function page(title, inner) {
+  return `<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dueck Admin</title><style>
+:root{--bg:#faf6ee;--card:#fff;--ink:#2a2420;--mute:#7a6f66;--line:#e6dccd;--acc:#c9252b;--ok:#1d7a4b}
+@media(prefers-color-scheme:dark){:root{--bg:#1b1715;--card:#26201d;--ink:#f2ebe3;--mute:#a69a8f;--line:#3a322d}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,sans-serif}main{max-width:1100px;margin:0 auto;padding:20px 16px 60px}
+h1{margin:0 0 4px}h2{margin:28px 0 10px;font-size:18px}.sub{color:var(--mute)}a{color:var(--acc)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}.tile b{display:block;font-size:24px}.tile span{color:var(--mute);font-size:13px}
+.chart{display:flex;gap:4px;align-items:flex-end;height:160px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 10px 26px}
+.bar{flex:1;height:100%;position:relative;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}.bar i{width:100%;background:var(--acc);border-radius:4px 4px 0 0;min-height:2px}.bar b{font-size:11px;position:absolute;top:-2px}.bar span{position:absolute;bottom:-20px;font-size:10px;color:var(--mute)}
+.wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:12px}table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}th{color:var(--mute);font-weight:600}tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}form{display:inline}button{font:inherit;font-size:13px;padding:3px 9px;border-radius:7px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.tag{font-size:12px;padding:1px 7px;border-radius:99px;border:1px solid var(--line);color:var(--mute)}.tag.bad{color:var(--acc);border-color:var(--acc)}.wrapok{white-space:normal;min-width:260px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:10px}.tile p{margin:8px 0}.stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+textarea,select,input{font:inherit;font-size:14px;padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}textarea{width:100%;box-sizing:border-box}</style></head><body><main><h1>${esc(title)}</h1>
+${inner}</main></body></html>`;
+}
+function historyPage(url) {
+  const ch = CHANNELS.has(url.searchParams.get("channel")) ? url.searchParams.get("channel") : "beta";
+  const id = +url.searchParams.get("id");
+  const p = q("SELECT * FROM players WHERE id=?").get(id);
+  if (!p) return "No such player.";
+  const cur = q("SELECT updated FROM saves WHERE player_id=? AND channel=?").get(id, ch);
+  const sc = q("SELECT ever, play FROM scores WHERE player_id=? AND channel=?").get(id, ch);
+  const rows = q("SELECT id, updated, ever, play FROM save_history WHERE player_id=? AND channel=? ORDER BY id DESC").all(id, ch);
+  return page(`Saves for ${p.name}`, `<div class="sub"><a href="/admin?channel=${ch}">← back</a></div>
+<p>Current save: ${sc ? `${big(sc.ever)} Duecks made, ${dur(sc.play)} played, saved ${new Date(cur.updated).toLocaleString()}` : "none"}</p>
+<p class="sub">Restoring swaps in an older save. The current one is kept here too, so a restore can be undone. If the player has the game open, it loads the restored save within a minute.</p>
+<div class="wrap"><table><tr><th>Saved</th><th class="num">Duecks made</th><th class="num">Played</th><th></th></tr>
+${rows.map(r => `<tr><td>${new Date(r.updated).toLocaleString()}</td><td class="num">${big(r.ever)}</td><td class="num">${dur(r.play)}</td><td><form method="post" action="/admin/restore?channel=${ch}"><input type="hidden" name="id" value="${r.id}"><button>Restore this</button></form></td></tr>`).join("") || `<tr><td colspan="4" class="sub">No older saves yet. One is kept each hour.</td></tr>`}</table></div>`);
+}
 function adminPage(url) {
   const ch = CHANNELS.has(url.searchParams.get("channel")) ? url.searchParams.get("channel") : "beta";
   const t = now(), days = [];
@@ -274,19 +441,8 @@ function adminPage(url) {
   const maxP = Math.max(1, ...days.map(d => per.get(d)?.people || 0));
   const bars = days.map(d => { const r = per.get(d) || { people: 0, visits: 0, avg: 0 }; return `<div class="bar" title="${d}: ${r.people} people, ${r.visits} visits, avg ${dur(r.avg)}"><i style="height:${Math.round(r.people / maxP * 100)}%"></i><b>${r.people}</b><span>${d.slice(5)}</span></div>`; }).join("");
   const btn = (act, id, label) => `<form method="post" action="/admin/${act}?channel=${ch}"><input type="hidden" name="id" value="${id}"><button>${label}</button></form>`;
-  return `<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dueck Admin</title><style>
-:root{--bg:#faf6ee;--card:#fff;--ink:#2a2420;--mute:#7a6f66;--line:#e6dccd;--acc:#c9252b;--ok:#1d7a4b}
-@media(prefers-color-scheme:dark){:root{--bg:#1b1715;--card:#26201d;--ink:#f2ebe3;--mute:#a69a8f;--line:#3a322d}}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,sans-serif}main{max-width:1100px;margin:0 auto;padding:20px 16px 60px}
-h1{margin:0 0 4px}h2{margin:28px 0 10px;font-size:18px}.sub{color:var(--mute)}a{color:var(--acc)}
-.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}.tile b{display:block;font-size:24px}.tile span{color:var(--mute);font-size:13px}
-.chart{display:flex;gap:4px;align-items:flex-end;height:160px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 10px 26px}
-.bar{flex:1;height:100%;position:relative;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}.bar i{width:100%;background:var(--acc);border-radius:4px 4px 0 0;min-height:2px}.bar b{font-size:11px;position:absolute;top:-2px}.bar span{position:absolute;bottom:-20px;font-size:10px;color:var(--mute)}
-.wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:12px}table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}th{color:var(--mute);font-weight:600}tr:last-child td{border-bottom:0}
-td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}form{display:inline}button{font:inherit;font-size:13px;padding:3px 9px;border-radius:7px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
-.tag{font-size:12px;padding:1px 7px;border-radius:99px;border:1px solid var(--line);color:var(--mute)}.tag.bad{color:var(--acc);border-color:var(--acc)}.wrapok{white-space:normal;min-width:260px}
-</style></head><body><main>
-<h1>Dueck Clicker admin</h1><div class="sub">Showing <b>${ch}</b> · switch to <a href="?channel=${ch === "beta" ? "main" : "beta"}">${ch === "beta" ? "main" : "beta"}</a></div>
+  return page("Dueck Clicker admin", `<div class="sub">Showing <b>${ch}</b> · switch to <a href="?channel=${ch === "beta" ? "main" : "beta"}">${ch === "beta" ? "main" : "beta"}</a></div>
+${liveHtml(ch)}
 <h2>Last 7 days</h2><div class="tiles">
 <div class="tile"><b>${tot.people}</b><span>people</span></div><div class="tile"><b>${tot.visits}</b><span>visits</span></div>
 <div class="tile"><b>${dur(tot.avg)}</b><span>average visit</span></div><div class="tile"><b>${players}</b><span>players on the leaderboard</span></div><div class="tile"><b>${active}</b><span>played in the last 24h</span></div></div>
@@ -298,15 +454,43 @@ ${opens.map(o => `<tr><td>${esc(o.name || "?")}</td><td class="num">${o.n}</td><
 ${flags.map(f => `<tr><td>${esc(f.name)}${f.hidden ? ' <span class="tag">hidden</span>' : ""}${f.banned ? ' <span class="tag bad">banned</span>' : ""}</td><td class="wrapok"><b>${esc(f.reason)}</b><br><span class="sub">${esc(f.detail)}</span></td><td>${new Date(f.at).toLocaleString()}</td><td>${btn("dismiss", f.id, "Looks fine")} ${f.tag ? btn("untag", f.player_id, "Remove tag") + " " : ""}${f.hidden ? "" : btn("hide", f.player_id, "Hide from board")}</td></tr>`).join("") || `<tr><td colspan="4" class="sub">Nothing to review.</td></tr>`}</table></div>
 <h2>Players (top 100 by Duecks made)</h2><div class="wrap"><table><tr><th>Name</th><th class="num">Duecks made</th><th class="num">Best /sec</th><th class="num">Clicks</th><th class="num">Played</th><th>Last save</th><th></th></tr>
 ${top.map(r => `<tr><td>${esc(r.name)}${r.tag ? ' <span class="tag bad">' + esc(r.tag) + "</span>" : ""}${r.cheat ? ' <span class="tag">beta tools</span>' : ""}${r.hidden ? ' <span class="tag">hidden</span>' : ""}${r.banned ? ' <span class="tag bad">banned</span>' : ""}</td><td class="num">${big(r.ever)}</td><td class="num">${big(r.best)}</td><td class="num">${big(r.clicks)}</td><td class="num">${dur(r.play)}</td><td>${new Date(r.updated).toLocaleString()}</td>
-<td>${btn("rename", r.id, "Rename")} ${r.tag ? btn("untag", r.id, "Remove tag") + " " : ""}${r.hidden ? btn("unhide", r.id, "Show") : btn("hide", r.id, "Hide")} ${r.banned ? btn("unban", r.id, "Unban") : btn("ban", r.id, "Ban")}</td></tr>`).join("") || `<tr><td colspan="7" class="sub">No players yet.</td></tr>`}</table></div>
-</main></body></html>`;
+<td><a href="/admin/history?id=${r.id}&channel=${ch}">Saves</a> ${btn("rename", r.id, "Rename")} ${r.tag ? btn("untag", r.id, "Remove tag") + " " : ""}${r.hidden ? btn("unhide", r.id, "Show") : btn("hide", r.id, "Hide")} ${r.banned ? btn("unban", r.id, "Unban") : btn("ban", r.id, "Ban")}</td></tr>`).join("") || `<tr><td colspan="7" class="sub">No players yet.</td></tr>`}</table></div>
+`);
 }
 async function adminAction(req, res, url, act) {
-  const body = await new Promise(ok => { let s = ""; req.on("data", c => { if (s.length < 1000) s += c; }); req.on("end", () => ok(s)); });
-  const id = +new URLSearchParams(body).get("id");
+  const body = await new Promise(ok => { let s = ""; req.on("data", c => { if (s.length < 5000) s += c; }); req.on("end", () => ok(s)); });
+  const f = new URLSearchParams(body), id = +f.get("id");
+  const chs = f.get("ch") === "both" ? ["beta", "main"] : CHANNELS.has(f.get("ch")) ? [f.get("ch")] : [];
+  const setLive = (k, v) => { for (const c of chs) { if (v) q("INSERT INTO live(key,value) VALUES(?,?) ON CONFLICT(key) DO UPDATE SET value=excluded.value").run(k + ":" + c, JSON.stringify(v)); else q("DELETE FROM live WHERE key=?").run(k + ":" + c); } };
+  if (act === "announce") {
+    const text = String(f.get("text") || "").replace(/\s+/g, " ").trim().slice(0, 200);
+    setLive("announce", f.get("clear") || !text ? null : { id: crypto.randomBytes(6).toString("hex"), text, at: now() });
+  }
+  if (act === "event") {
+    const e = EVENTS[f.get("kind")], mins = Math.min(1440, Math.max(5, +f.get("mins") || 60));
+    const label = String(f.get("label") || "").replace(/[^\p{L}\p{N} ×x!'.,:-]/gu, "").trim().slice(0, 40);
+    setLive("event", f.get("stop") || !e ? null : { id: crypto.randomBytes(6).toString("hex"), name: label ? `${label} (${e.name})` : e.name, cm: e.cm || 1, km: e.km || 1, ends: now() + mins * 60e3 });
+  }
+  if (act === "restore" && id > 0) {
+    const h = q("SELECT * FROM save_history WHERE id=?").get(id);
+    if (h) {
+      const cur = q("SELECT data, updated FROM saves WHERE player_id=? AND channel=?").get(h.player_id, h.channel);
+      const sc = q("SELECT ever, play FROM scores WHERE player_id=? AND channel=?").get(h.player_id, h.channel) || { ever: 0, play: 0 };
+      db.exec("BEGIN");
+      try {
+        if (cur) q("INSERT INTO save_history(player_id,channel,data,updated,ever,play) VALUES(?,?,?,?,?,?)").run(h.player_id, h.channel, cur.data, cur.updated, sc.ever, sc.play);
+        q("UPDATE saves SET data=?, updated=?, rev=rev+1, ver=ver+1, usid=NULL WHERE player_id=? AND channel=?").run(h.data, now(), h.player_id, h.channel);
+        let st = null; try { st = stats(JSON.parse(h.data)); } catch {}
+        if (st) writeScores(h.player_id, h.channel, st, now());
+        db.exec("COMMIT");
+      } catch (e) { db.exec("ROLLBACK"); throw e; }
+      res.writeHead(303, { Location: `/admin/history?id=${h.player_id}&channel=${h.channel}` });
+      return res.end();
+    }
+  }
   if (id > 0) {
     if (act === "dismiss") q("UPDATE flags SET reviewed=1 WHERE id=?").run(id);
-    if (act === "rename") { let n = "Player" + id; while (q("SELECT 1 FROM players WHERE name=? AND id<>?").get(n, id)) n = "Player" + id + "_" + crypto.randomInt(1000); q("UPDATE players SET name=? WHERE id=?").run(n, id); }
+    if (act === "rename") { let n = "Player" + id; while (q("SELECT 1 FROM players WHERE name=? AND id<>?").get(n, id)) n = "Player" + id + "_" + crypto.randomInt(1000); q("UPDATE players SET name=?, can_rename=1 WHERE id=?").run(n, id); }
     if (act === "untag") { q("UPDATE players SET tag=NULL WHERE id=?").run(id); q("UPDATE flags SET reviewed=1 WHERE player_id=? AND reason='AutoClicker tag'").run(id); }
     if (act === "hide" || act === "unhide") q("UPDATE players SET hidden=? WHERE id=?").run(act === "hide" ? 1 : 0, id);
     if (act === "ban" || act === "unban") q("UPDATE players SET banned=? WHERE id=?").run(act === "ban" ? 1 : 0, id);
@@ -328,6 +512,7 @@ const server = http.createServer(async (req, res) => {
         return send(res, 401, ADMIN_PASSWORD ? "Password needed." : "Set ADMIN_PASSWORD in the .env file to turn this page on.", { "WWW-Authenticate": 'Basic realm="Dueck admin"' });
       }
       if (req.method === "POST" && url.pathname.startsWith("/admin/")) return adminAction(req, res, url, url.pathname.slice(7));
+      if (url.pathname === "/admin/history") return send(res, 200, historyPage(url));
       return send(res, 200, adminPage(url));
     }
     if (req.method === "OPTIONS") {
