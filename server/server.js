@@ -28,6 +28,20 @@ const okPass = pw => typeof pw === "string" && pw.length >= 3 && pw.length <= 32
 const SYMS = new Set(["DUEK", "NONA", "ESPR", "FORN", "RAPD", "GOND", "TRUF", "VINO", "LUNA", "DIDX", "MOZZ", "CANN", "TOGA"]);
 const MKT_STEP = 0.03, MKT_CAP = 0.05, MKT_MAX = 0.35, MKT_HALF = 45 * 60e3;
 const fade = dt => Math.pow(0.5, Math.max(0, dt) / MKT_HALF);
+const CLAN_RANGES = { ever: 0, d7: 7, d30: 30 };
+// what each player made over the last N days, from the daily rows (same as the 7- and 30-day leaderboards)
+const gainSql = `(SELECT player_id AS pid, MAX(cur)-MIN(start) AS g FROM periods WHERE channel=? AND period LIKE 'd%' AND period>=? GROUP BY player_id)`;
+const gainArgs = (ch, days) => [ch, "d" + day(now() - (days - 1) * 86400e3)];
+function clanMembers(ch, c, me) {
+  const rows = q(`SELECT p.id, p.name, p.tag, p.banned, p.hidden, s.cheat, COALESCE(s.ever,0) AS ever, s.updated, COALESCE(a.g,0) AS d7, COALESCE(b.g,0) AS d30
+    FROM clan_members m JOIN players p ON p.id=m.player_id LEFT JOIN scores s ON s.player_id=m.player_id AND s.channel=?
+    LEFT JOIN ${gainSql} a ON a.pid=m.player_id LEFT JOIN ${gainSql} b ON b.pid=m.player_id
+    WHERE m.clan_id=? ORDER BY ever DESC, m.joined ASC`).all(ch, ...gainArgs(ch, 7), ...gainArgs(ch, 30), c.id);
+  return rows.map(x => {
+    const off = !!(x.cheat || x.banned || x.hidden); // they don't count towards the clan total, same as the leaderboard
+    return { name: x.name, tag: x.tag, ever: off ? 0 : x.ever, d7: off ? 0 : x.d7, d30: off ? 0 : x.d30, off, boss: x.id === c.owner, online: x.updated > now() - 3 * 60e3, me: x.id === me };
+  });
+}
 function leaveClan(pid, ch, clanId) {
   q("DELETE FROM clan_members WHERE player_id=? AND channel=?").run(pid, ch);
   const c = q("SELECT owner FROM clans WHERE id=?").get(clanId);
@@ -383,17 +397,30 @@ const routes = {
 
   // ---------- clans ----------
   "GET /api/clans"(req, url) {
+    const ch = url.searchParams.get("channel"), range = CLAN_RANGES[url.searchParams.get("range")] ? url.searchParams.get("range") : "ever";
+    if (!CHANNELS.has(ch)) return [400, { error: "Bad channel." }];
+    if (limited("board", clientIp(req))) return [429, { error: "Slow down." }];
+    const days = CLAN_RANGES[range];
+    // a clan's total is its current members' Duecks added up (all time), or what they made over the last 7 or 30 days
+    const rows = q(`SELECT c.id, c.name, c.tag, c.motto, c.pass_hash IS NOT NULL AS locked, COUNT(m.player_id) AS members,
+        COALESCE(SUM(CASE WHEN s.cheat=0 AND p.banned=0 AND p.hidden=0 THEN ${days ? "x.g" : "s.ever"} END),0) AS total
+      FROM clans c LEFT JOIN clan_members m ON m.clan_id=c.id LEFT JOIN players p ON p.id=m.player_id
+      LEFT JOIN scores s ON s.player_id=m.player_id AND s.channel=c.channel
+      ${days ? "LEFT JOIN " + gainSql + " x ON x.pid=m.player_id" : ""}
+      WHERE c.channel=? GROUP BY c.id ORDER BY total DESC, c.created ASC LIMIT 100`).all(...(days ? gainArgs(ch, days) : []), ch);
+    const p = auth(req);
+    const mine = p ? q("SELECT clan_id FROM clan_members WHERE player_id=? AND channel=?").get(p.id, ch) : null;
+    return { range, clans: rows.map((r, i) => ({ rank: i + 1, ...r, locked: !!r.locked })), mine: mine ? mine.clan_id : null, max: CLAN_MAX };
+  },
+  // anyone can look inside a clan: who's in it and what they've made (never the chat or the password)
+  "GET /api/clans/view"(req, url) {
     const ch = url.searchParams.get("channel");
     if (!CHANNELS.has(ch)) return [400, { error: "Bad channel." }];
     if (limited("board", clientIp(req))) return [429, { error: "Slow down." }];
-    const rows = q(`SELECT c.id, c.name, c.tag, c.motto, c.pass_hash IS NOT NULL AS locked, COUNT(m.player_id) AS members,
-        COALESCE(SUM(CASE WHEN s.cheat=0 AND p.banned=0 AND p.hidden=0 THEN s.ever END),0) AS total
-      FROM clans c LEFT JOIN clan_members m ON m.clan_id=c.id LEFT JOIN players p ON p.id=m.player_id
-      LEFT JOIN scores s ON s.player_id=m.player_id AND s.channel=c.channel
-      WHERE c.channel=? GROUP BY c.id ORDER BY total DESC LIMIT 100`).all(ch);
+    const c = q("SELECT * FROM clans WHERE id=? AND channel=?").get(+url.searchParams.get("id"), ch);
+    if (!c) return [404, { error: "That clan doesn't exist any more." }];
     const p = auth(req);
-    const mine = p ? q("SELECT clan_id FROM clan_members WHERE player_id=? AND channel=?").get(p.id, ch) : null;
-    return { clans: rows.map((r, i) => ({ rank: i + 1, ...r, locked: !!r.locked })), mine: mine ? mine.clan_id : null, max: CLAN_MAX };
+    return { clan: { id: c.id, name: c.name, tag: c.tag, motto: c.motto, created: c.created, locked: !!c.pass_hash }, members: clanMembers(ch, c, p ? p.id : 0) };
   },
   "GET /api/clans/mine"(req, url) {
     const p = auth(req), ch = url.searchParams.get("channel");
@@ -401,10 +428,8 @@ const routes = {
     const m = q("SELECT clan_id FROM clan_members WHERE player_id=? AND channel=?").get(p.id, ch);
     if (!m) return { clan: null };
     const c = q("SELECT * FROM clans WHERE id=?").get(m.clan_id);
-    const members = q(`SELECT p.id, p.name, p.tag, COALESCE(s.ever,0) AS ever, s.updated FROM clan_members m JOIN players p ON p.id=m.player_id
-      LEFT JOIN scores s ON s.player_id=m.player_id AND s.channel=? WHERE m.clan_id=? ORDER BY ever DESC`).all(ch, c.id);
-    return { clan: { id: c.id, name: c.name, tag: c.tag, motto: c.motto, boss: c.owner === p.id, hasPass: !!c.pass_hash, bossName: (members.find(x => x.id === c.owner) || {}).name || "" },
-      members: members.map(x => ({ name: x.name, tag: x.tag, ever: x.ever, boss: x.id === c.owner, online: x.updated > now() - 3 * 60e3, me: x.id === p.id })) };
+    const members = clanMembers(ch, c, p.id);
+    return { clan: { id: c.id, name: c.name, tag: c.tag, motto: c.motto, boss: c.owner === p.id, hasPass: !!c.pass_hash, bossName: (members.find(x => x.boss) || {}).name || "" }, members };
   },
   async "POST /api/clans/create"(req) {
     const p = auth(req); if (!p) return [401, { error: "Join the leaderboard first." }];
@@ -463,11 +488,14 @@ const routes = {
   },
   async "POST /api/clans/kick"(req) {
     const p = auth(req); if (!p) return [401, { error: "Not signed in." }];
+    if (limited("clan", p.id)) return [429, { error: "Slow down." }];
     const b = await readBody(req, 4096), ch = CHANNELS.has(b.channel) ? b.channel : null;
     const c = q("SELECT c.* FROM clans c JOIN clan_members m ON m.clan_id=c.id WHERE m.player_id=? AND m.channel=?").get(p.id, ch);
     if (!c || c.owner !== p.id) return [403, { error: "Only the boss can do that." }];
     const t = q("SELECT p.id FROM players p JOIN clan_members m ON m.player_id=p.id WHERE p.name=? AND m.clan_id=?").get(String(b.name || ""), c.id);
-    if (t && t.id !== p.id) q("DELETE FROM clan_members WHERE player_id=? AND channel=?").run(t.id, ch);
+    if (!t) return [404, { error: "They're not in your clan any more." }];
+    if (t.id === p.id) return [400, { error: "You can't kick yourself. Leave the clan instead." }];
+    q("DELETE FROM clan_members WHERE player_id=? AND channel=?").run(t.id, ch);
     return { ok: true };
   },
   "GET /api/clans/chat"(req, url) {

@@ -33,7 +33,10 @@ LABS_CSS = (
     ".clmsg{max-width:85%;background:var(--paper);border:1px solid var(--line);border-radius:12px 12px 12px 4px;padding:6px 10px;font-size:14px;align-self:flex-start;overflow-wrap:anywhere}"
     ".clmsg.me{align-self:flex-end;background:#e4f2e9;border-radius:12px 12px 4px 12px}.clmsg b{display:block;font-size:11px;color:var(--verde)}.clmsg small{display:block;font-size:10px;color:var(--mute);text-align:right}"
     ".clsay{margin:8px 0 4px}.cldot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--dim);margin-right:6px;vertical-align:middle}.cldot.on{background:#2ecc71}"
-    ".clkick{border:0;background:none;color:var(--mute);cursor:pointer;font-size:12px;margin-left:4px}#p-clan .lbt td:last-child .btn{padding:6px 10px;margin-top:4px}"
+    ".clkick.btn{padding:4px 10px!important;font-size:11px;margin-top:4px}.clhead em small.clhr{font-size:10px;opacity:.75;letter-spacing:.06em;text-transform:uppercase}"
+    ".clbh{margin:18px 0 8px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}"
+    ".clview{border:0;background:none;padding:2px 0;color:var(--verde);font-weight:700;font-size:12px;cursor:pointer}.clview:hover{text-decoration:underline}"
+    ".clpeek>td{background:var(--paper);padding:6px 8px 10px!important}.clpeek .lbt{margin:0}#p-clan .lbt td:last-child .btn{padding:6px 10px;margin-top:4px}"
     ".crowd{font-size:11px;font-weight:700;margin-left:6px}"
     # Christmas
     "html.xmas .top{background:linear-gradient(#0d3b24,#08301c)}"
