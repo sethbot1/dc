@@ -56,7 +56,9 @@ Go to `https://seth-macmini51.tail9d6271.ts.net/admin`. Any username works, and 
 ## Community features (beta for now)
 
 - **Feedback:** the 💬 button sends bugs and ideas to the **Feedback** list on the admin page. Press Done to clear one.
-- **Clans:** players start or join a clan (up to 25 members) in Multiplayer → Clans. A clan's score is its
+- **Clans:** players start or join a clan (up to 25 members) in Multiplayer → Clans. Joining needs the clan's
+  **password**, which the boss picks and can change; 10 wrong guesses an hour at most. A clan with no password
+  (made before passwords existed) takes no new members until its boss sets one. A clan's score is its
   members' Duecks added together. If the boss leaves, the longest member becomes boss. Delete a clan from the admin page.
 - **La Famiglia chat:** each clan has its own chat. Bad words are turned into dots and links are hidden. The admin
   page shows the latest messages with a Delete button, and banned players' messages disappear.
@@ -75,8 +77,9 @@ Go to `https://seth-macmini51.tail9d6271.ts.net/admin`. Any username works, and 
 
 ## Accounts
 
-Joining needs only a name. One device can make at most 2 accounts a day. Signing out asks first and reminds
-the player to copy their login code. Weekly boards reset Monday 00:00 UTC, monthly boards on the 1st.
+Joining needs only a name. Each device gets **one account** (the main game and the beta share it). To play on
+another device, use the login code. Anyone can change their name once a week from "Your account"; a player
+renamed by a moderator gets a free change. Signing out asks first and reminds the player to copy their login code. Weekly boards reset Monday 00:00 UTC, monthly boards on the 1st.
 
 ## Name filter
 

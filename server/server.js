@@ -20,6 +20,9 @@ const CHANNELS = new Set(["main", "beta"]);
 const MAX_SAVE = 4 * 1024 * 1024;
 const AUTOCLICK_CPS = 30;
 const CLAN_MAX = 25;
+const RENAME_EVERY = 7 * 86400e3;
+const clanPass = (id, pw) => sha(id + ":" + String(pw));
+const okPass = pw => typeof pw === "string" && pw.length >= 3 && pw.length <= 32;
 // shared market: each trade nudges a stock by up to 3% (scaled by how much of your cash it was), one player
 // can push a stock at most 5%, everyone together at most about ±40%, and the push fades by half every 45 minutes
 const SYMS = new Set(["DUEK", "NONA", "ESPR", "FORN", "RAPD", "GOND", "TRUF", "VINO", "LUNA", "DIDX", "MOZZ", "CANN", "TOGA"]);
@@ -80,7 +83,8 @@ const MINI = ["td", "fish", "mafia", "ski", "foot", "pz", "ns", "dc", "kas"];
 function addCol(table, col, def) { if (!db.prepare(`PRAGMA table_info(${table})`).all().some(c => c.name === col)) db.exec(`ALTER TABLE ${table} ADD COLUMN ${col} ${def}`); }
 addCol("players", "tag", "TEXT");
 addCol("players", "can_rename", "INTEGER NOT NULL DEFAULT 0");
-addCol("players", "vid", "TEXT"); // the anonymous device id it was made on, to limit accounts per device
+addCol("players", "vid", "TEXT"); // the anonymous device id it was made on: one account per device
+addCol("players", "name_changed", "INTEGER NOT NULL DEFAULT 0"); // when the player last changed their own name
 addCol("saves", "rev", "INTEGER NOT NULL DEFAULT 0"); // goes up when a moderator restores a save
 addCol("saves", "ver", "INTEGER NOT NULL DEFAULT 0"); // goes up on every save
 addCol("saves", "usid", "TEXT"); // random id the device gave its last upload, so it can tell its own upload apart
@@ -112,6 +116,7 @@ CREATE TABLE IF NOT EXISTS mkt(
   PRIMARY KEY(channel, player_id, sym));
 `);
 addCol("scores", "kasnet", "REAL NOT NULL DEFAULT 0");
+addCol("clans", "pass_hash", "TEXT"); // joining a clan needs its password; clans without one can't take new members
 const q = sql => db.prepare(sql);
 
 // ---------- helpers ----------
@@ -141,7 +146,7 @@ function readBody(req, limit) {
 
 // simple in-memory rate limits: [max requests, per this many ms]
 // per player: save, load. Per internet address (a whole house or school shares one): event, board, adminFail, set high on purpose.
-const LIMITS = { save: [30, 60e3], load: [30, 60e3], chat: [20, 60e3], clan: [30, 60e3], mkt: [60, 60e3], feedback: [5, 3600e3], event: [3000, 60e3], board: [1500, 60e3], adminFail: [10, 900e3] };
+const LIMITS = { save: [30, 60e3], load: [30, 60e3], chat: [20, 60e3], clan: [30, 60e3], clanpw: [10, 3600e3], mkt: [60, 60e3], feedback: [5, 3600e3], event: [3000, 60e3], board: [1500, 60e3], adminFail: [10, 900e3] };
 const hits = new Map();
 function limited(kind, key) {
   // if the tunnel didn't pass the visitor's address, everyone looks the same; skip the limit rather than block real players
@@ -254,10 +259,11 @@ const routes = {
     const b = await readBody(req, 4096);
     const c = cleanName(b.name);
     if (c.err) return [400, { error: c.err }];
-    // at most 2 new accounts a day from one device (kept in the database, so restarts don't reset it)
+    // one account per device
     const vid = isId(b.vid) ? b.vid : null;
     if (!vid) return [400, { error: "Please reload the page and try again." }];
-    if (q("SELECT COUNT(*) AS n FROM players WHERE vid=? AND created>?").get(vid, now() - 86400e3).n >= 2) return [429, { error: "You've made enough accounts for today. Sign in with your login code instead." }];
+    const had = q("SELECT name FROM players WHERE vid=? ORDER BY id LIMIT 1").get(vid);
+    if (had) return [409, { error: `This device already has an account: ${had.name}. Sign in with its login code instead.` }];
     if (q("SELECT 1 FROM players WHERE name=?").get(c.name)) return [409, { error: "That name is taken." }];
     const token = crypto.randomBytes(32).toString("base64url");
     q("INSERT INTO players(name,token_hash,created,last_seen,vid) VALUES(?,?,?,?,?)").run(c.name, sha(token), now(), now(), vid);
@@ -267,20 +273,21 @@ const routes = {
   "GET /api/me"(req) {
     const p = auth(req);
     if (!p) return [401, { error: "Not signed in." }];
-    return { name: p.name, tag: p.tag || null, banned: !!p.banned, canRename: !!p.can_rename };
+    return { name: p.name, tag: p.tag || null, banned: !!p.banned, canRename: !!p.can_rename, renameAt: p.can_rename ? 0 : p.name_changed + RENAME_EVERY };
   },
 
-  // only players whose name was changed by a moderator can pick a new one, once
+  // anyone can change their name once a week; a player renamed by a moderator gets a free change
   async "POST /api/rename"(req) {
     const p = auth(req);
     if (!p) return [401, { error: "Not signed in." }];
-    if (!p.can_rename) return [403, { error: "You can't change your name right now." }];
+    const wait = p.name_changed + RENAME_EVERY - now();
+    if (!p.can_rename && wait > 0) return [429, { error: `You can change your name again in ${Math.ceil(wait / 86400e3)} day${wait > 86400e3 ? "s" : ""}.` }];
     const b = await readBody(req, 4096);
     const c = cleanName(b.name);
     if (c.err) return [400, { error: c.err }];
     if (q("SELECT 1 FROM players WHERE name=? AND id<>?").get(c.name, p.id)) return [409, { error: "That name is taken." }];
-    q("UPDATE players SET name=?, can_rename=0 WHERE id=?").run(c.name, p.id);
-    return { name: c.name };
+    q("UPDATE players SET name=?, can_rename=0, name_changed=? WHERE id=?").run(c.name, now(), p.id);
+    return { name: c.name, renameAt: now() + RENAME_EVERY };
   },
 
   "GET /api/live"(req, url) {
@@ -379,14 +386,14 @@ const routes = {
     const ch = url.searchParams.get("channel");
     if (!CHANNELS.has(ch)) return [400, { error: "Bad channel." }];
     if (limited("board", clientIp(req))) return [429, { error: "Slow down." }];
-    const rows = q(`SELECT c.id, c.name, c.tag, c.motto, COUNT(m.player_id) AS members,
+    const rows = q(`SELECT c.id, c.name, c.tag, c.motto, c.pass_hash IS NOT NULL AS locked, COUNT(m.player_id) AS members,
         COALESCE(SUM(CASE WHEN s.cheat=0 AND p.banned=0 AND p.hidden=0 THEN s.ever END),0) AS total
       FROM clans c LEFT JOIN clan_members m ON m.clan_id=c.id LEFT JOIN players p ON p.id=m.player_id
       LEFT JOIN scores s ON s.player_id=m.player_id AND s.channel=c.channel
       WHERE c.channel=? GROUP BY c.id ORDER BY total DESC LIMIT 100`).all(ch);
     const p = auth(req);
     const mine = p ? q("SELECT clan_id FROM clan_members WHERE player_id=? AND channel=?").get(p.id, ch) : null;
-    return { clans: rows.map((r, i) => ({ rank: i + 1, ...r })), mine: mine ? mine.clan_id : null, max: CLAN_MAX };
+    return { clans: rows.map((r, i) => ({ rank: i + 1, ...r, locked: !!r.locked })), mine: mine ? mine.clan_id : null, max: CLAN_MAX };
   },
   "GET /api/clans/mine"(req, url) {
     const p = auth(req), ch = url.searchParams.get("channel");
@@ -396,7 +403,7 @@ const routes = {
     const c = q("SELECT * FROM clans WHERE id=?").get(m.clan_id);
     const members = q(`SELECT p.id, p.name, p.tag, COALESCE(s.ever,0) AS ever, s.updated FROM clan_members m JOIN players p ON p.id=m.player_id
       LEFT JOIN scores s ON s.player_id=m.player_id AND s.channel=? WHERE m.clan_id=? ORDER BY ever DESC`).all(ch, c.id);
-    return { clan: { id: c.id, name: c.name, tag: c.tag, motto: c.motto, boss: c.owner === p.id, bossName: (members.find(x => x.id === c.owner) || {}).name || "" },
+    return { clan: { id: c.id, name: c.name, tag: c.tag, motto: c.motto, boss: c.owner === p.id, hasPass: !!c.pass_hash, bossName: (members.find(x => x.id === c.owner) || {}).name || "" },
       members: members.map(x => ({ name: x.name, tag: x.tag, ever: x.ever, boss: x.id === c.owner, online: x.updated > now() - 3 * 60e3, me: x.id === p.id })) };
   },
   async "POST /api/clans/create"(req) {
@@ -410,10 +417,12 @@ const routes = {
     if (tag.length < 2 || isBadName(tag)) return [400, { error: "The tag is 2 to 4 letters or numbers." }];
     const motto = String(b.motto || "").replace(/\s+/g, " ").trim().slice(0, 60);
     if (motto && cleanText(motto) !== motto) return [400, { error: "Please pick a friendlier motto." }];
+    if (!okPass(b.password)) return [400, { error: "Pick a clan password, 3 to 32 characters." }];
     if (q("SELECT 1 FROM clans WHERE channel=? AND name=?").get(ch, n.name)) return [409, { error: "That clan name is taken." }];
     db.exec("BEGIN");
     try {
       const r = q("INSERT INTO clans(channel,name,tag,motto,owner,created) VALUES(?,?,?,?,?,?)").run(ch, n.name, tag, motto, p.id, now());
+      q("UPDATE clans SET pass_hash=? WHERE id=?").run(clanPass(r.lastInsertRowid, b.password), r.lastInsertRowid);
       q("INSERT INTO clan_members(player_id,channel,clan_id,joined) VALUES(?,?,?,?)").run(p.id, ch, r.lastInsertRowid, now());
       db.exec("COMMIT");
     } catch (e) { db.exec("ROLLBACK"); throw e; }
@@ -427,6 +436,10 @@ const routes = {
     if (!c) return [404, { error: "That clan doesn't exist any more." }];
     if (q("SELECT 1 FROM clan_members WHERE player_id=? AND channel=?").get(p.id, ch)) return [409, { error: "Leave your clan first." }];
     if (q("SELECT COUNT(*) AS n FROM clan_members WHERE clan_id=?").get(c.id).n >= CLAN_MAX) return [409, { error: "That clan is full." }];
+    if (!c.pass_hash) return [403, { error: "That clan's boss hasn't set a password yet, so it can't take new members." }];
+    if (limited("clanpw", p.id)) return [429, { error: "Too many wrong passwords. Try again in an hour." }];
+    const a = Buffer.from(clanPass(c.id, b.password || "")), e = Buffer.from(c.pass_hash);
+    if (!crypto.timingSafeEqual(a, e)) return [403, { error: "Wrong clan password." }];
     q("INSERT INTO clan_members(player_id,channel,clan_id,joined) VALUES(?,?,?,?)").run(p.id, ch, c.id, now());
     return { ok: true };
   },
@@ -436,6 +449,16 @@ const routes = {
     const m = q("SELECT clan_id FROM clan_members WHERE player_id=? AND channel=?").get(p.id, ch);
     if (!m) return { ok: true };
     leaveClan(p.id, ch, m.clan_id);
+    return { ok: true };
+  },
+  async "POST /api/clans/password"(req) {
+    const p = auth(req); if (!p) return [401, { error: "Not signed in." }];
+    if (limited("clan", p.id)) return [429, { error: "Slow down." }];
+    const b = await readBody(req, 4096), ch = CHANNELS.has(b.channel) ? b.channel : null;
+    const c = q("SELECT c.* FROM clans c JOIN clan_members m ON m.clan_id=c.id WHERE m.player_id=? AND m.channel=?").get(p.id, ch);
+    if (!c || c.owner !== p.id) return [403, { error: "Only the boss can do that." }];
+    if (!okPass(b.password)) return [400, { error: "The password is 3 to 32 characters." }];
+    q("UPDATE clans SET pass_hash=? WHERE id=?").run(clanPass(c.id, b.password), c.id);
     return { ok: true };
   },
   async "POST /api/clans/kick"(req) {
