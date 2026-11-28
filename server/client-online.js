@@ -238,7 +238,7 @@ const ONLINE=(()=>{
       [["kaslost",L("Most lost","Chi ha perso di più")],["kaswon",L("Most won","Chi ha vinto di più")],["kas",L("Biggest win","Vincita più grande")]])}
   Object.assign(GBOARD,{kaslost:["kaslost","",""],kaswon:["kaswon","",""]});
 
-  // ---------- labs (beta only for now): feedback, clans with Famiglia chat, shared stock market ----------
+  // ---------- labs: feedback, clans with Famiglia chat, shared stock market ----------
   function feedback(){
     const bg=document.createElement("div");bg.className="lbsheet-bg";
     bg.innerHTML=`<div class="lbsheet" role="dialog" aria-modal="true" aria-label="${L("Feedback","Feedback")}"><h2>${L("Feedback","Feedback")}</h2>

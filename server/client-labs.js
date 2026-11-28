@@ -1,8 +1,8 @@
 // ---------- beta labs: grouped tabs (with a switch back to the normal tabs), Christmas theme, and buttons ----------
-// Copied into both pages by server/inject-client.py. The main game gets the grouped tabs and the Christmas theme;
-// the beta also gets clans, the casino board, the feedback button and the yellow BETA VIEW bar to compare looks.
+// Copied into both pages by server/inject-client.py: grouped tabs, Christmas theme, clans, casino board and feedback.
+// Only the beta gets the yellow BETA VIEW bar to compare looks; the main game is Christmassy in season.
 (()=>{
-  const BETA=!!ONLINE_CFG.labs;
+  const BETA=ONLINE_CFG.ch==="beta",FULL=!!ONLINE_CFG.labs; // FULL: clans, casino board, feedback, shared market
   const K=BETA?"dueck-clicker-beta-labs":"dueck-clicker-look";let o={};try{o=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
   const keep=()=>{try{localStorage.setItem(K,JSON.stringify(o))}catch(e){}};
   if(o.grouped===undefined||!BETA)o.grouped=true;
@@ -12,11 +12,11 @@
   const tabs=$("tabs"),T=t=>tabs.querySelector(`.tab[data-t="${t}"]`);
   // groups: a group button shows a little row of its tabs underneath
   const GROUPS={prog:{name:L("Progress","Progressi"),members:["ach","asc","stat"]}};
-  if(BETA){GROUPS.multi={name:L("Multiplayer","Multigiocatore"),members:["lb","clan"]};document.documentElement.classList.add("gmulti")}
+  if(FULL){GROUPS.multi={name:L("Multiplayer","Multigiocatore"),members:["lb","clan"]};document.documentElement.classList.add("gmulti")}
   const NAMES={ach:L("Trophies","Trofei"),asc:L("Rebirth","Rinascita"),stat:L("Stats","Statistiche"),lb:L("Leaderboard","Classifica"),clan:L("Clans","Clan")};
   const last={prog:"ach",multi:"lb"};
   const mk=(attrs,html)=>{const b=document.createElement("button");b.className="tab grp";for(const k in attrs)b.dataset[k]=attrs[k];b.innerHTML=html;return b};
-  const gProg=mk({g:"prog"},`<span>${GROUPS.prog.name}</span>`),gPlay=mk({t:"play"},`<span>${L("Play","Gioca")}</span>`),gMulti=BETA?mk({g:"multi"},`<span>${GROUPS.multi.name}</span>`):null;
+  const gProg=mk({g:"prog"},`<span>${GROUPS.prog.name}</span>`),gPlay=mk({t:"play"},`<span>${L("Play","Gioca")}</span>`),gMulti=FULL?mk({g:"multi"},`<span>${GROUPS.multi.name}</span>`):null;
   const gBtns=[gProg,gMulti].filter(Boolean);
   T("upg").after(...gBtns.slice(0,1),gPlay,...gBtns.slice(1));
   const sub=document.createElement("div");sub.className="subnav";sub.id="subnav";sub.hidden=true;tabs.after(sub);
@@ -36,12 +36,12 @@
   $("p-play").innerHTML=`<h3>${L("Play","Gioca")}</h3><div class="playgrid">
     <button class="playcard" data-open="games"><span>🎮</span><b>${L("Games room","Sala giochi")}</b><small>${L("Mini-games, each with its own leaderboard","Minigiochi, ognuno con la sua classifica")}</small></button>
     <button class="playcard" data-open="kas"><span>🎰</span><b>${L("Casino","Casinò")}</b><small>${L("Slots, blackjack, horses, roulette","Slot, blackjack, cavalli, roulette")}</small></button>
-    <button class="playcard" data-open="mkt"><span>📈</span><b>${L("Markets","Mercati")}</b><small>${BETA?L("Stocks and crypto, now moved by other players","Azioni e cripto, ora mosse dagli altri giocatori"):L("Stocks and crypto","Azioni e cripto")}</small></button></div>`;
+    <button class="playcard" data-open="mkt"><span>📈</span><b>${L("Markets","Mercati")}</b><small>${FULL?L("Stocks and crypto, now moved by other players","Azioni e cripto, ora mosse dagli altri giocatori"):L("Stocks and crypto","Azioni e cripto")}</small></button></div>`;
   $("p-play").onclick=e=>{const c=e.target.closest("[data-open]");if(c)T(c.dataset.open).click()};
   // casino leaderboard button
-  const kc=$("kClose");if(kc&&BETA){const kb=document.createElement("button");kb.className="mclose klb";kb.innerHTML=`🏆 <span>${L("Leaderboard","Classifica")}</span>`;kb.onclick=()=>ONLINE.casinoBoard();kc.before(kb)}
+  const kc=$("kClose");if(kc&&FULL){const kb=document.createElement("button");kb.className="mclose klb";kb.innerHTML=`🏆 <span>${L("Leaderboard","Classifica")}</span>`;kb.onclick=()=>ONLINE.casinoBoard();kc.before(kb)}
   // feedback button in the top bar
-  if(BETA){const fb=document.createElement("button");fb.className="mute";fb.id="fbBtn";fb.innerHTML=`💬<span class="fbl"> ${L("Feedback","Feedback")}</span>`;fb.onclick=()=>ONLINE.feedback();$("langBtn").before(fb)}
+  if(FULL){const fb=document.createElement("button");fb.className="mute";fb.id="fbBtn";fb.innerHTML=`💬<span class="fbl"> ${L("Feedback","Feedback")}</span>`;fb.onclick=()=>ONLINE.feedback();$("langBtn").before(fb)}
   let tb=null,xb=null;
   if(BETA){// the beta's own view switches, in a little yellow bar like the beta tag
     const bar=document.createElement("div");bar.className="labbar";bar.innerHTML=`<b>${L("BETA VIEW","VISTA BETA")}</b>`;
