@@ -89,6 +89,7 @@ h3{font-family:var(--fd);font-weight:400;font-size:20px;color:var(--verde-d);mar
 .ut.no{opacity:.45}
 .ut.ok{border:2px solid var(--verde);box-shadow:0 4px 12px rgba(29,122,75,.3)}
 .btnrow{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+/*lb*/.lbsub{font-size:13px;color:var(--mute);margin:0 0 12px;line-height:1.45}.lbmore{margin:14px 0;font-size:13px}.lbmore summary{cursor:pointer;color:var(--mute);margin-bottom:10px}.lbnote{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--oro);border-radius:10px;padding:10px 12px;font-size:13px;line-height:1.45;margin-bottom:12px}.lbnote.lbann{border-left-color:var(--rosso)}.lbnote.lbev{border-left-color:var(--verde)}.lbrow{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:10px}#p-lb input,#p-lb select{font:500 13px var(--fm);padding:9px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-width:0;flex:1;max-width:280px}#p-lb select{font-family:var(--fb);font-weight:700;max-width:100%;width:100%;cursor:pointer}.lbpick{margin:6px 0 12px}.lbt{width:100%;border-collapse:collapse;font-size:14px;margin-bottom:10px}.lbt td{padding:7px 6px;border-bottom:1px solid var(--line)}.lbt td:first-child{width:36px;color:var(--mute);font-variant-numeric:tabular-nums}.lbt td:last-child{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}.lbt tr.me td{background:rgba(255,210,122,.25)}.lbtag{color:var(--rosso);font-size:12px;font-weight:700}
 .btn{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:10px 14px;border-radius:10px;background:var(--card);border:1px solid var(--line)}
 .btn.hot{background:var(--rosso);color:#fff;border-color:var(--rosso-d);box-shadow:0 3px 0 var(--rosso-d)}
 .btn.danger{border-color:var(--rosso);color:var(--rosso)}
@@ -165,9 +166,6 @@ textarea{width:100%;min-height:90px;background:var(--card);color:var(--ink);bord
 .app{box-sizing:border-box;padding:6px}
 .betanote{background:#fff4c2;border:1px dashed #b38a00;border-radius:10px;padding:10px 12px;font-size:13px;line-height:1.45;color:#4a3a00;margin-bottom:14px}
 .tool{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
-.lbsub{font-size:13px;color:var(--mute);margin:0 0 12px;line-height:1.45}.lbmore{margin:14px 0;font-size:13px}.lbmore summary{cursor:pointer;color:var(--mute);margin-bottom:10px}
-.lbt{width:100%;border-collapse:collapse;font-size:14px;margin-bottom:10px}.lbt td{padding:7px 6px;border-bottom:1px solid var(--line)}.lbt td:first-child{width:36px;color:var(--mute);font-variant-numeric:tabular-nums}.lbt td:last-child{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}.lbt tr.me td{background:rgba(255,210,122,.25)}.lbtag{color:var(--rosso);font-size:12px;font-weight:700}
-#p-lb input{max-width:100%}
 .tool input{font:500 13px var(--fm);padding:9px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);width:150px}
 .lbar{height:9px;border-radius:9px;background:var(--paper2);overflow:hidden;margin:-4px 0 14px}
 .lbar i{display:block;height:100%;background:linear-gradient(90deg,var(--oro),#ffd27a);border-radius:9px}
@@ -8127,35 +8125,38 @@ else setTimeout(()=>toast("Beta",L("Welcome to the beta! It saves in its own slo
 place();resize();setPerf(PERF);draw();news(true);
 </script>
 <script>
-// ---------- online: leaderboard, cloud save and visit stats (talks to the Dueck server) ----------
+const ONLINE_CFG={ch:"beta",api:"https://seth-macmini51.tail9d6271.ts.net",lock:false,saveKey:SAVEKEY,acct:"dueck-clicker-beta-online"};
+// ---------- online: leaderboards, cloud save, events and visit stats (talks to the Dueck server) ----------
+// Shared by the main game and the beta; server/inject-client.py copies it into both pages.
+// The page sets ONLINE_CFG first: {ch, api, lock, saveKey, acct}.
 // Offline farming stays here in the browser. The server keeps accounts, saves, leaderboards and visit counts.
+// Progress safety: before a server save ever replaces this browser's save, the browser's save is backed up,
+// and this browser never uploads until it has checked the server first, so an old save can't overwrite a newer one.
 const ONLINE=(()=>{
-  // Put your server's address here once it's running, e.g. "https://dueck-mini.tail1234.ts.net".
-  // For testing you can also open the beta with ?api=https://your-address and it is remembered.
-  const DEFAULT_API="https://seth-macmini51.tail9d6271.ts.net";
-  const CH="beta",K="dueck-clicker-beta-online";
+  const C=ONLINE_CFG,CH=C.ch,K=C.acct,SK=C.saveKey;
   const rid=()=>{const a=new Uint8Array(16);crypto.getRandomValues(a);return[...a].map(b=>b.toString(36).padStart(2,"0")).join("").slice(0,22)};
   let st={};try{st=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
   const keep=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
-  const qa=new URLSearchParams(location.search).get("api");if(qa){st.api=qa;keep()}
+  if(!C.lock){const qa=new URLSearchParams(location.search).get("api");if(qa){st.api=qa;keep()}}
   if(!st.vid){st.vid=rid();keep()}
   const sid=rid(),esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-  const api=()=>String(st.api||DEFAULT_API||"").replace(/\/+$/,"");
-  let hadLocal=false,localLast=0;try{const r=localStorage.getItem(SAVEKEY);if(r){hadLocal=true;localLast=+JSON.parse(r).last||0}}catch(e){}
-  let status="",lastSync=0,board="ever",boardData=null,busy=false,showCode=false;
+  const api=()=>String((C.lock?"":st.api)||C.api||"").replace(/\/+$/,"");
+  // what this browser had saved before the game started (before offline earnings were added)
+  let hadLocal=false,localLast=0,localEver=0;try{const r=localStorage.getItem(SK);if(r){const o=JSON.parse(r);hadLocal=true;localLast=+o.last||0;localEver=+(o.ever!=null?o.ever:o.all)||0}}catch(e){}
+  let outArm=0,formErr="",status="",lastSync=0,board="ever",boardData=null,busy=false,showCode=false,synced=false,rev=null,ver=null,choice=null,me=null,live=null;
 
   async function call(method,p,body,opt={}){
     if(!api())throw new Error(L("No server address set yet.","Nessun indirizzo del server."));
-    const h={};if(body!=null)h["Content-Type"]="application/json";if(st.token)h.Authorization="Bearer "+st.token;
+    const h={};if(body!=null)h["Content-Type"]="application/json";if(st.token&&!opt.anon)h.Authorization="Bearer "+st.token;
     const ac=new AbortController(),to=setTimeout(()=>ac.abort(),opt.ms||10000);
     try{const r=await fetch(api()+p,{method,headers:h,body:body==null?undefined:JSON.stringify(body),signal:ac.signal,keepalive:!!opt.keepalive});
-      if(r.status===204)return{};const j=await r.json().catch(()=>({}));if(!r.ok)throw Object.assign(new Error(j.error||("Error "+r.status)),{status:r.status});return j}
+      if(r.status===204)return{};const j=await r.json().catch(()=>({}));if(!r.ok)throw Object.assign(new Error(j.error||("Error "+r.status)),{status:r.status,body:j});return j}
     catch(e){if(e.name==="AbortError")throw new Error(L("The server didn't answer.","Il server non risponde."));if(e instanceof TypeError)throw new Error(L("Can't reach the server.","Server non raggiungibile."));throw e}
     finally{clearTimeout(to)}}
 
   // ---- visit stats: anonymous ids, no names, no IP addresses kept ----
   let seen=0,lastT=performance.now();
-  function ev(type,extra){if(!api())return;call("POST","/api/event",{channel:CH,vid:st.vid,sid,type,...extra},{keepalive:true,ms:6000}).catch(()=>{})}
+  function ev(type,extra){if(!api())return;call("POST","/api/event",{channel:CH,vid:st.vid,sid,type,...extra},{keepalive:true,ms:6000,anon:true}).catch(()=>{})}
   setInterval(()=>{const t=performance.now();if(!document.hidden)seen+=(t-lastT)/1000;lastT=t},1000);
   setInterval(()=>{if(!document.hidden)ev("beat",{secs:Math.round(seen)})},60000);
   addEventListener("visibilitychange",()=>{if(document.hidden)ev("beat",{secs:Math.round(seen)})});
@@ -8163,83 +8164,142 @@ const ONLINE=(()=>{
     const g=e.target.closest("#gmGrid [data-game]");if(g)ev("open",{name:"game:"+g.dataset.game})},true);
   ev("view");
 
+  // ---- announcements and global events ----
+  async function pollLive(){if(!api())return;let j;try{j=await call("GET","/api/live?channel="+CH,null,{anon:true})}catch(e){return}live=j;
+    const a=j.announce;if(a&&a.id!==st.seenAnn){st.seenAnn=a.id;keep();toast(L("Announcement","Annuncio"),esc(a.text),12000);const n=$("news");if(n){n.textContent=a.text;n.style.animation="none";void n.offsetWidth;n.style.animation=""}}
+    const e=j.event;S.buffs=S.buffs.filter(b=>!b.ev||(e&&b.ev===e.id));
+    if(e&&e.ends>j.time&&!S.buffs.some(b=>b.ev===e.id)){
+      // the end time comes from the server's clock, so every player's event ends together
+      S.buffs.push({name:e.name,end:Date.now()+(e.ends-j.time),ev:e.id,cm:e.cm||1,km:e.km||1});
+      if(e.id!==st.seenEv){st.seenEv=e.id;keep();toast(L("Event!","Evento!"),L(`<b>${esc(e.name)}</b> for everyone, for ${time((e.ends-j.time)/1000)}.`,`<b>${esc(e.name)}</b> per tutti, per ${time((e.ends-j.time)/1000)}.`),8000)}}
+    if(tab==="lb")render()}
+  setInterval(()=>{if(!document.hidden)pollLive()},120000);
+  addEventListener("visibilitychange",()=>{if(!document.hidden)pollLive()});
+
   // ---- cloud save ----
   function offline(away){recalc();if(away>60&&G.base>0){const rate=hv("h5")?.75:hv("h0")?.3:.1;const v=G.base*Math.min(away,7*86400)*rate;earn(v);
     toast(L("Welcome back!","Bentornato!"),L(`You were away ${time(away)}. Your shops made ${fmt(v)} Duecks.`,`Sei stato via ${time(away)}. I tuoi negozi hanno prodotto ${fmt(v)} Dueck.`),6000)}}
-  function adopt(j){hydrate(JSON.parse(j.save));LOADFAIL=false;lastUKey="";
+  const everOf=raw=>{try{const o=JSON.parse(raw);return+(o.ever!=null?o.ever:o.all)||0}catch(e){return 0}};
+  // st.sync remembers the server version this browser last matched, and how far along the game was then.
+  // st.pending is the same for an upload sent while the page was closing (its answer can't be read).
+  const synced_=(v)=>{ver=v;st.sync={ver:v,ever:S.ever||0};st.pending=null;keep()};
+  function adopt(j){
+    // keep a copy of this browser's save first, so loading from the server can always be undone
+    try{const cur=localStorage.getItem(SK);if(cur)localStorage.setItem(SK+"-backup-before-server-load",cur)}catch(e){}
+    hydrate(JSON.parse(j.save));LOADFAIL=false;lastUKey="";rev=j.rev||0;
     // time away is measured with the server's clock, so changing the computer's clock doesn't change it
-    offline(Math.max(0,(j.time-j.savedAt)/1000));recalc();save(true)}
-  async function pull(force){
-    const j=await call("GET","/api/save?channel="+CH);
-    if(!j.save)return false;
-    const off=j.time-Date.now(),cloudAt=j.savedAt-off;
-    if(force||!hadLocal||cloudAt>localLast+5000){adopt(j);toast(L("Loaded from server","Caricato dal server"),L("Your saved game came from the server.","La partita salvata arriva dal server."));return true}
-    return false}
+    offline(Math.max(0,(j.time-j.savedAt)/1000));recalc();save(true);synced=true;choice=null;synced_(j.ver||0)}
+  function ask(j){choice=j;synced=false;rev=j.rev||0;
+    toast(L("Pick a save","Scegli un salvataggio"),L("This device and the server have different games. Choose which to keep in the Leaderboard tab.","Questo dispositivo e il server hanno partite diverse. Scegli quale tenere nella scheda Classifica."),9000);if(tab==="lb")render()}
+  const loaded=()=>toast(L("Loaded from server","Caricato dal server"),L("Your saved game came from the server.","La partita salvata arriva dal server."));
+  async function pull(mode){
+    const j=await call("GET","/api/save?channel="+CH);rev=j.rev||0;
+    if(!j.save){synced=true;ver=0;return"none"}
+    if(mode==="force"){adopt(j);return"loaded"}
+    const ce=everOf(j.save);
+    if(mode==="signin"){if((S.ever||0)<=ce*1.0001||(S.ever||0)<1000){adopt(j);loaded();return"loaded"}ask(j);return"choice"}
+    if(mode==="conflict"){ask(j);return"choice"}
+    // boot
+    if(!hadLocal){adopt(j);loaded();return"loaded"}
+    const sy=st.sync,pe=st.pending;
+    if(pe&&j.usid&&j.usid===pe.usid){synced=true;synced_(j.ver);return"kept"} // our last upload made it: nothing new on the server
+    if(sy&&j.ver===sy.ver){synced=true;ver=j.ver;return"kept"}                // server unchanged since we last matched it
+    // only the server has new progress: load it, unless it somehow has LESS than this device (then ask)
+    if(sy&&localEver<=Math.max(sy.ever,pe?pe.ever:0)*1.0001+1&&ce>=localEver*0.9999){adopt(j);loaded();return"loaded"}
+    if(!sy){                                                                  // first time on this version: compare the two
+      const cloudAt=j.savedAt-(j.time-Date.now());
+      if(cloudAt>localLast+5000&&ce>=localEver*0.9999){adopt(j);loaded();return"loaded"}
+      if(cloudAt<=localLast+5000&&localEver>=ce*0.9999){synced=true;ver=j.ver;return"kept"}}
+    ask(j);return"choice"}                                                    // both have new progress: the player picks
   let pushing=false;
   async function push(keepalive){
-    if(!st.token||!api()||LOADFAIL||pushing)return;
+    if(!st.token||!api()||LOADFAIL||pushing||!synced)return;
     const data=ser();if(keepalive&&data.length>60000)return;
+    const usid=rid();if(keepalive){st.pending={usid,ever:S.ever||0};keep()}
     pushing=true;
-    try{const j=await call("PUT","/api/save",{channel:CH,save:data},{keepalive});lastSync=Date.now();status="";if(j.cheat)status="cheat"}
-    catch(e){if(e.status===401){status=L("Your login code stopped working. Sign in again.","Il codice di accesso non funziona più. Accedi di nuovo.");st.token=null;st.name=null;keep()}else status=e.message}
+    try{const j=await call("PUT","/api/save",{channel:CH,save:data,rev,ver,usid},{keepalive});lastSync=Date.now();status=j.cheat?"cheat":"";rev=j.rev;synced_(j.ver)}
+    catch(e){pushing=false;
+      if(e.status===409&&e.body&&e.body.restored){try{await pull("force");toast(L("Save restored","Salvataggio ripristinato"),L("A moderator restored your save, so it was loaded.","Un moderatore ha ripristinato il tuo salvataggio, ed è stato caricato."),8000)}catch(_){}}
+      else if(e.status===409){try{await pull("conflict")}catch(_){}}
+      else if(e.status===401){status=L("Your login code stopped working. Sign in again.","Il codice di accesso non funziona più. Accedi di nuovo.");st.token=null;st.name=null;keep()}else status=e.message}
     finally{pushing=false;if(tab==="lb")render()}}
   setInterval(()=>{if(!document.hidden)push()},60000);
   addEventListener("visibilitychange",()=>{if(document.hidden)push(true)});
+  addEventListener("pagehide",()=>push(true));
 
+  async function refreshMe(){me=await call("GET","/api/me");if(me.name!==st.name){st.name=me.name;keep()}
+    if(me.canRename&&!st.toldRename){st.toldRename=1;keep();toast(L("Name changed","Nome cambiato"),L("A moderator changed your name. You can pick a new one in the Leaderboard tab.","Un moderatore ha cambiato il tuo nome. Puoi sceglierne uno nuovo nella scheda Classifica."),9000)}}
   async function start(){
+    pollLive();
     if(!st.token||!api())return;
-    try{await call("GET","/api/me");await pull(false);await push()}
+    try{await refreshMe();await pull("boot");await push()}
     catch(e){if(e.status===401){st.token=null;st.name=null;keep()}status=e.message}
     if(tab==="lb")render()}
 
   // ---- account ----
-  async function join(name){busy=true;render();
-    try{const j=await call("POST","/api/register",{name});st.token=j.token;st.name=j.name;keep();status="";await push();
+  async function join(name){busy=true;formErr="";render();
+    try{const j=await call("POST","/api/register",{name,vid:st.vid});st.token=j.token;st.name=j.name;st.toldRename=0;st.sync=null;st.pending=null;keep();status="";synced=true;rev=0;ver=0;await push();me={name:j.name};
       toast(L("You're on the board!","Sei in classifica!"),L(`Playing as ${esc(j.name)}. Your game now saves to the server too.`,`Giochi come ${esc(j.name)}. Ora la partita si salva anche sul server.`))}
-    catch(e){status=e.message}busy=false;loadBoard()}
-  async function useCode(code){busy=true;render();const old=st.token;st.token=code.trim();
-    try{const me=await call("GET","/api/me");st.name=me.name;keep();status="";const got=await pull(true);if(!got)await push();
-      toast(L("Signed in","Accesso fatto"),L(`Playing as ${esc(me.name)} on this device.`,`Giochi come ${esc(me.name)} su questo dispositivo.`))}
-    catch(e){st.token=old;status=e.status===401?L("That login code doesn't work.","Quel codice di accesso non funziona."):e.message}busy=false;loadBoard()}
-  function signOut(){push().finally(()=>{st.token=null;st.name=null;showCode=false;keep();loadBoard()})}
+    catch(e){formErr=e.message}busy=false;loadBoard()}
+  async function useCode(code){busy=true;formErr="";render();const old=st.token,oldSync=st.sync;st.token=code.trim();st.sync=null;st.pending=null;
+    try{await refreshMe();status="";const r=await pull("signin");if(r==="none")await push();
+      toast(L("Signed in","Accesso fatto"),L(`Playing as ${esc(st.name)} on this device.`,`Giochi come ${esc(st.name)} su questo dispositivo.`))}
+    catch(e){st.token=old;st.sync=oldSync;formErr=e.status===401?L("That login code doesn't work.","Quel codice di accesso non funziona."):e.message}busy=false;loadBoard()}
+  async function rename(name){busy=true;formErr="";render();
+    try{const j=await call("POST","/api/rename",{name});st.name=j.name;keep();me.canRename=false;status="";toast(L("Name changed","Nome cambiato"),L(`You're now ${esc(j.name)}.`,`Ora sei ${esc(j.name)}.`))}
+    catch(e){formErr=e.message}busy=false;loadBoard()}
+  function signOut(){push().finally(()=>{st.token=null;st.name=null;st.sync=null;st.pending=null;showCode=false;synced=false;choice=null;me=null;keep();loadBoard()})}
 
   // ---- leaderboard pane ----
-  const BOARDS=[["ever",L("Duecks made","Dueck prodotti")],["best",L("Best per second","Miglior al secondo")],["clicks",L("Clicks","Clic")],["play",L("Time played","Tempo di gioco")],["ach",L("Trophies","Trofei")]];
-  const val=v=>board==="play"?time(v):board==="ach"?String(v):fmt(v);
+  const GROUPS=[[L("Overall","Generale"),[["ever",L("Duecks made, all time","Dueck prodotti, in totale")],["week",L("Duecks made this week","Dueck prodotti questa settimana")],["month",L("Duecks made this month","Dueck prodotti questo mese")],["best",L("Best per second","Miglior al secondo")],["clicks",L("Face clicks","Clic sulla faccia")],["play",L("Time played","Tempo di gioco")],["ach",L("Trophies","Trofei")]]],
+    [L("Games","Giochi"),[["td",L("Difesa Dueck: best wave","Difesa Dueck: ondata migliore")],["fish",L("Fishing: best catch","Pesca: pesca migliore")],["mafia",L("Famiglia: jobs done","Famiglia: lavori fatti")],["ski",L("Ski: best score","Sci: record")],["foot",L("Football: titles","Football: titoli")],["pz",L("Pizzeria: best score","Pizzeria: record")],["ns",L("Night Shift: nights survived","Turni di notte superati")],["dc",L("DueckCraft: days survived","DueckCraft: giorni superati")],["kas",L("Casino: biggest win","Casinò: vincita più grande")]]]];
+  const COUNT=new Set(["ach","td","mafia","foot","ns","dc","pz","ski"]);
+  const val=v=>board==="play"?time(v):COUNT.has(board)?Math.floor(v).toLocaleString():fmt(v);
   const tg=t=>t?` <span class="lbtag">(${esc(t)})</span>`:"";
   async function loadBoard(){if(!api()){render();return}
     try{boardData=await call("GET",`/api/leaderboard?channel=${CH}&board=${board}&limit=50`);if(status&&!st.token)status=""}catch(e){boardData=null;status=e.message}render()}
+  const row=(r,me)=>`<tr class="${me&&r.name===me.name?"me":""}"><td>${r.rank}</td><td>${esc(r.name)}${tg(r.tag)}</td><td>${val(r.v)}</td></tr>`;
   function render(){const p=$("p-lb");if(!p)return;
     // keep whatever is half-typed in the boxes when the pane redraws
-    const kept={},fid=document.activeElement&&document.activeElement.id;["lbName","lbCode","lbApi"].forEach(id=>{const e=$(id);if(e)kept[id]=e.value});
+    const kept={},fid=document.activeElement&&document.activeElement.id;["lbName","lbCode","lbApi","lbNew"].forEach(id=>{const e=$(id);if(e)kept[id]=e.value});
     const ago=lastSync?Math.round((Date.now()-lastSync)/1000):null;
     let acct;
-    if(!api())acct=`<div class="betanote">${L("Not connected to a server yet. Put the server's address in <b>Server settings</b> below.","Non ancora collegato a un server. Metti l'indirizzo in <b>Impostazioni server</b> qui sotto.")}</div>`;
+    if(!api())acct=`<div class="lbnote">${L("Not connected to a server yet.","Non ancora collegato a un server.")}</div>`;
     else if(!st.token)acct=`<p class="lbsub">${L("Pick a name to join the leaderboard. Your game will also save to the server, so you can play on other devices.","Scegli un nome per entrare in classifica. La partita si salverà anche sul server, così puoi giocare su altri dispositivi.")}</p>
-      <div class="tool"><input id="lbName" maxlength="16" placeholder="${L("Your name","Il tuo nome")}" aria-label="${L("Your name","Il tuo nome")}"><button class="btn hot" id="lbJoin" ${busy?"disabled":""}>${L("Join","Entra")}</button></div>
-      <details class="lbmore"><summary>${L("Already joined on another device?","Già iscritto su un altro dispositivo?")}</summary><div class="tool"><input id="lbCode" placeholder="${L("Login code","Codice di accesso")}" aria-label="${L("Login code","Codice di accesso")}"><button class="btn" id="lbUse" ${busy?"disabled":""}>${L("Sign in","Accedi")}</button></div><p class="lbsub">${L("This device will load the game saved on the server.","Questo dispositivo caricherà la partita salvata sul server.")}</p></details>`;
+      <div class="lbrow"><input id="lbName" maxlength="16" placeholder="${L("Your name","Il tuo nome")}" aria-label="${L("Your name","Il tuo nome")}"><button class="btn hot" id="lbJoin" ${busy?"disabled":""}>${L("Join","Entra")}</button></div>
+      <details class="lbmore"><summary>${L("Already joined on another device?","Già iscritto su un altro dispositivo?")}</summary><div class="lbrow"><input id="lbCode" placeholder="${L("Login code","Codice di accesso")}" aria-label="${L("Login code","Codice di accesso")}"><button class="btn" id="lbUse" ${busy?"disabled":""}>${L("Sign in","Accedi")}</button></div></details>`;
     else acct=`<p class="lbsub">${L("Playing as","Giochi come")} <b>${esc(st.name)}</b>${ago!=null?` · ${L("saved to server","salvato sul server")} ${ago<5?L("just now","ora"):time(ago)+L(" ago"," fa")}`:""}</p>
-      ${status==="cheat"?`<div class="betanote">${L("This save used <b>Beta Tools</b>, so it isn't shown on the leaderboard. Wipe your save in Stats to get back on.","Questo salvataggio ha usato gli <b>Strumenti Beta</b>, quindi non appare in classifica. Cancella il salvataggio in Statistiche per tornarci.")}</div>`:""}
-      <div class="btnrow"><button class="btn" id="lbSync">${L("Save to server now","Salva sul server ora")}</button><button class="btn" id="lbShow">${showCode?L("Hide login code","Nascondi codice"):L("Show login code","Mostra codice di accesso")}</button><button class="btn" id="lbOut">${L("Sign out","Esci")}</button></div>
+      ${choice?`<div class="lbnote"><b>${L("Which game do you want to keep?","Quale partita vuoi tenere?")}</b><br>${L("On this device","Su questo dispositivo")}: ${fmt(S.ever||0)} ${L("Duecks made","Dueck prodotti")} · ${L("On the server","Sul server")}: ${fmt(everOf(choice.save))}<br>${L("The other one is kept as a backup, so nothing is lost.","L'altra resta come copia di sicurezza, quindi non si perde niente.")}
+        <div class="lbrow" style="margin:10px 0 0"><button class="btn hot" id="lbKeepHere">${L("Keep this device's game","Tieni quella di questo dispositivo")}</button><button class="btn" id="lbTakeCloud">${L("Load the server's game","Carica quella del server")}</button></div></div>`:""}
+      ${me&&me.canRename?`<div class="lbnote">${L("A moderator changed your name. Pick a new one:","Un moderatore ha cambiato il tuo nome. Scegline uno nuovo:")}<div class="lbrow" style="margin:10px 0 0"><input id="lbNew" maxlength="16" placeholder="${L("New name","Nuovo nome")}" aria-label="${L("New name","Nuovo nome")}"><button class="btn hot" id="lbRename" ${busy?"disabled":""}>${L("Change name","Cambia nome")}</button></div></div>`:""}
+      ${status==="cheat"?`<div class="lbnote">${L("This save used <b>Beta Tools</b>, so it isn't shown on the leaderboard. Wipe your save in Stats to get back on.","Questo salvataggio ha usato gli <b>Strumenti Beta</b>, quindi non appare in classifica. Cancella il salvataggio in Statistiche per tornarci.")}</div>`:""}
+      <div class="btnrow"><button class="btn" id="lbSync">${L("Save to server now","Salva sul server ora")}</button><button class="btn" id="lbShow">${showCode?L("Hide login code","Nascondi codice"):L("Show login code","Mostra codice di accesso")}</button><button class="btn${outArm?" hot":""}" id="lbOut">${outArm?L("Click again to sign out","Clicca ancora per uscire"):L("Sign out","Esci")}</button></div>
+      ${outArm?`<div class="lbnote lbann">${L("<b>Sure?</b> To get back in you need your login code, so copy it first with <b>Show login code</b>. Your game stays on this device either way.","<b>Sicuro?</b> Per rientrare ti serve il codice di accesso, quindi copialo prima con <b>Mostra codice di accesso</b>. La partita resta comunque su questo dispositivo.")}</div>`:""}
       ${showCode?`<p class="lbsub">${L("Use this code to play on another device. Keep it secret: anyone with it can play as you.","Usa questo codice per giocare su un altro dispositivo. Tienilo segreto: chi lo ha può giocare al posto tuo.")}</p><textarea readonly id="lbCodeOut" aria-label="${L("Login code","Codice di accesso")}">${esc(st.token)}</textarea>`:""}`;
-    const err=status&&status!=="cheat"?`<div class="betanote">${esc(status)}</div>`:"";
-    const tabs=`<div class="btnrow" id="lbBoards">${BOARDS.map(([k,n])=>`<button class="btn${k===board?" hot":""}" data-b="${k}">${n}</button>`).join("")}</div>`;
+    const err=(status&&status!=="cheat"?`<div class="lbnote lbann">${esc(status)}</div>`:"")+(formErr?`<div class="lbnote lbann">${esc(formErr)}</div>`:"");
+    const ann=live&&live.announce?`<div class="lbnote lbann">📣 ${esc(live.announce.text)}</div>`:"";
+    const evb=live&&live.event&&live.event.ends>live.time?`<div class="lbnote lbev">✨ <b>${esc(live.event.name)}</b> · ${L("live for everyone","attivo per tutti")}</div>`:"";
+    const pick=`<select id="lbBoard" aria-label="${L("Leaderboard","Classifica")}">${GROUPS.map(([g,bs])=>`<optgroup label="${esc(g)}">${bs.map(([k,n])=>`<option value="${k}"${k===board?" selected":""}>${esc(n)}</option>`).join("")}</optgroup>`).join("")}</select>`;
     let rows="";
-    if(boardData){const me=boardData.me;
-      rows=boardData.rows.length?`<table class="lbt"><tbody>${boardData.rows.map(r=>`<tr class="${me&&r.name===me.name?"me":""}"><td>${r.rank}</td><td>${esc(r.name)}${tg(r.tag)}</td><td>${val(r.v)}</td></tr>`).join("")}</tbody></table>`:`<p class="lbsub">${L("Nobody here yet. Be the first!","Ancora nessuno. Sii il primo!")}</p>`;
-      if(me&&me.rank&&me.rank>boardData.rows.length)rows+=`<table class="lbt"><tbody><tr class="me"><td>${me.rank}</td><td>${esc(me.name)}${tg(me.tag)}</td><td>${val(me.v)}</td></tr></tbody></table>`}
+    if(boardData){const m=boardData.me;
+      if(boardData.ends)rows+=`<p class="lbsub">${L("Resets in","Si azzera tra")} ${time((boardData.ends-boardData.time)/1000)}${boardData.prev&&boardData.prev.length?` · ${board==="week"?L("Last week's winner","Vincitore della settimana scorsa"):L("Last month's winner","Vincitore del mese scorso")}: <b>👑 ${esc(boardData.prev[0].name)}</b>`:""}</p>`;
+      rows+=boardData.rows.length?`<table class="lbt"><tbody>${boardData.rows.map(r=>row(r,m)).join("")}</tbody></table>`:`<p class="lbsub">${L("Nobody here yet. Be the first!","Ancora nessuno. Sii il primo!")}</p>`;
+      if(m&&m.rank&&m.rank>boardData.rows.length)rows+=`<table class="lbt"><tbody>${row({rank:m.rank,name:m.name,tag:m.tag,v:m.v},m)}</tbody></table>`}
     else if(api())rows=`<p class="lbsub">${L("Loading…","Caricamento…")}</p>`;
-    p.innerHTML=`<h3>${L("Leaderboard","Classifica")}</h3>${err}${acct}${api()?tabs+rows:""}
-      <details class="lbmore"><summary>${L("Server settings","Impostazioni server")}</summary><div class="tool"><input id="lbApi" style="width:260px" value="${esc(st.api||"")}" placeholder="${esc(DEFAULT_API||"https://…")}" aria-label="${L("Server address","Indirizzo del server")}"><button class="btn" id="lbApiSet">${L("Use","Usa")}</button></div></details>`;
+    p.innerHTML=`<h3>${L("Leaderboard","Classifica")}</h3>${ann}${evb}${err}${acct}${api()?`<div class="lbpick">${pick}</div>`+rows:""}
+      ${C.lock?"":`<details class="lbmore"><summary>${L("Server settings","Impostazioni server")}</summary><div class="lbrow"><input id="lbApi" value="${esc(st.api||"")}" placeholder="${esc(C.api||"https://…")}" aria-label="${L("Server address","Indirizzo del server")}"><button class="btn" id="lbApiSet">${L("Use","Usa")}</button></div></details>`}`;
     Object.entries(kept).forEach(([id,v])=>{const e=$(id);if(e)e.value=v});if(fid&&$(fid))$(fid).focus();
     const on=(id,f)=>{const e=$(id);if(e)e.onclick=f};
     on("lbJoin",()=>{const n=$("lbName").value;if(n.trim())join(n)});
     on("lbUse",()=>{const c=$("lbCode").value;if(c.trim())useCode(c)});
-    on("lbSync",()=>{push().then(()=>{if(!status||status==="cheat")toast(L("Saved","Salvato"),L("Your game is saved on the server.","La partita è salvata sul server."))});loadBoard()});
+    on("lbRename",()=>{const n=$("lbNew").value;if(n.trim())rename(n)});
+    on("lbKeepHere",()=>{ver=choice.ver||0;rev=choice.rev||0;choice=null;synced=true;push().then(()=>toast(L("Kept","Tenuta"),L("This device's game is now saved on the server too.","La partita di questo dispositivo ora è salvata anche sul server.")));render()});
+    on("lbTakeCloud",()=>{const j=choice;if(!j)return;adopt(j);toast(L("Loaded from server","Caricato dal server"),L("This device's old game is kept as a backup in this browser.","La vecchia partita di questo dispositivo resta come copia in questo browser."));render()});
+    on("lbSync",()=>{if(!synced){toast(L("Not yet","Non ancora"),L("Choose which game to keep first.","Prima scegli quale partita tenere."));return}push().then(()=>{if(!status||status==="cheat")toast(L("Saved","Salvato"),L("Your game is saved on the server.","La partita è salvata sul server."))});loadBoard()});
     on("lbShow",()=>{showCode=!showCode;render()});
-    on("lbOut",signOut);
-    on("lbApiSet",()=>{st.api=$("lbApi").value.trim();keep();status="";boardData=null;ev("view");start().then(loadBoard)});
-    const bb=$("lbBoards");if(bb)bb.onclick=e=>{const b=e.target.closest("[data-b]");if(!b)return;board=b.dataset.b;boardData=null;loadBoard()};
+    on("lbOut",()=>{if(outArm&&Date.now()-outArm<5000){outArm=0;signOut();return}outArm=Date.now();render();setTimeout(()=>{if(outArm&&Date.now()-outArm>=5000){outArm=0;render()}},5100)});
+    on("lbApiSet",()=>{st.api=$("lbApi").value.trim();keep();status="";boardData=null;synced=false;ev("view");start().then(loadBoard)});
+    const bs=$("lbBoard");if(bs)bs.onchange=()=>{board=bs.value;boardData=null;loadBoard()};
   }
   setInterval(()=>{if(tab==="lb"&&!document.hidden)loadBoard()},30000);
   setTimeout(start,1500);

@@ -42,9 +42,28 @@ port forwarding is needed.
 
 ## Admin page
 
-Go to `https://your-address/admin`. Any username works, and the password is the admin password from step 2
-(it's also in `~/dueck-data/server.env`). It shows visits, what people open, the players, and anti-cheat
-notes, with buttons to hide, ban or remove a tag.
+Go to `https://seth-macmini51.tail9d6271.ts.net/admin`. Any username works, and the password is the admin password
+(it's in `~/dueck-data/server.env`). Switch between **main** and **beta** at the top.
+
+- **Announcement:** type a message and it pops up once for every player and runs in the news ticker.
+- **Global event:** Production or Clicks ×2/×3/×5/×7 for everyone, from 15 minutes to 24 hours. It doesn't
+  count toward offline earnings.
+- **Visits:** people per day, average visit, and which tabs and games get opened.
+- **Players:** hide, ban, remove the AutoClicker tag, or **Rename** (the player can then pick a new name once).
+- **Saves:** every player's older saves (one kept each hour, plus any time a save goes down). **Restore this**
+  puts one back, and the player's open game loads it within a minute. The save it replaced is kept too.
+
+## Keeping progress safe
+
+- Before a server save replaces a browser's save, the browser's save is backed up in that browser.
+- A device can't save over a newer server save it hasn't seen. If both have new progress, the player picks
+  which to keep, and a server save with less progress is never loaded without asking.
+- The server keeps 48 older versions of every save, plus a full database backup every day.
+
+## Accounts
+
+Joining needs only a name. One device can make at most 2 accounts a day. Signing out asks first and reminds
+the player to copy their login code. Weekly boards reset Monday 00:00 UTC, monthly boards on the 1st.
 
 ## Name filter
 
