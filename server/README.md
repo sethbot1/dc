@@ -53,6 +53,19 @@ Go to `https://seth-macmini51.tail9d6271.ts.net/admin`. Any username works, and 
 - **Saves:** every player's older saves (one kept each hour, plus any time a save goes down). **Restore this**
   puts one back, and the player's open game loads it within a minute. The save it replaced is kept too.
 
+## Community features (beta for now)
+
+- **Feedback:** the 💬 button sends bugs and ideas to the **Feedback** list on the admin page. Press Done to clear one.
+- **Clans:** players start or join a clan (up to 25 members) in Multiplayer → Clans. A clan's score is its
+  members' Duecks added together. If the boss leaves, the longest member becomes boss. Delete a clan from the admin page.
+- **La Famiglia chat:** each clan has its own chat. Bad words are turned into dots and links are hidden. The admin
+  page shows the latest messages with a Delete button, and banned players' messages disappear.
+- **Shared stock market:** when a joined player buys or sells, that stock's price moves for everyone else. A trade
+  moves it at most 3%, one player at most 5%, everyone together about ±40%, and the push fades by half every
+  45 minutes. Your own trades never move the price you see, so you can't pump a stock and sell to yourself.
+  Beta Tools saves don't move it.
+- **Casino leaderboard:** most lost, most won and biggest win, from the 🏆 button in the casino.
+
 ## Keeping progress safe
 
 - Before a server save replaces a browser's save, the browser's save is backed up in that browser.

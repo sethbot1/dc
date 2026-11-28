@@ -7,8 +7,57 @@ API = "https://seth-macmini51.tail9d6271.ts.net"
 PAGES = [
     # page, settings for that page. The main game's server address is locked: no settings box, no ?api= override.
     ("index.html", '{ch:"main",api:"%s",lock:true,saveKey:KEY,acct:"dueck-clicker-online"}' % API),
-    ("beta/index.html", '{ch:"beta",api:"%s",lock:false,saveKey:SAVEKEY,acct:"dueck-clicker-beta-online"}' % API),
+    ("beta/index.html", '{ch:"beta",api:"%s",lock:false,labs:true,saveKey:SAVEKEY,acct:"dueck-clicker-beta-online"}' % API),
 ]
+LABS_SRC = open(os.path.join(ROOT, "server", "client-labs.js"), encoding="utf-8").read().strip()
+INP = "#p-lb input,#p-lb select,#p-clan input"
+LABS_CSS = (
+    # grouped tabs: hide the tabs that live inside a group, or hide the group buttons in normal mode
+    "html.grouped #tabs .tab[data-t=ach],html.grouped #tabs .tab[data-t=asc],html.grouped #tabs .tab[data-t=stat],html.grouped #tabs .tab[data-t=lb],html.grouped #tabs .tab[data-t=clan],"
+    "html.grouped #tabs .tab[data-t=mkt],html.grouped #tabs .tab[data-t=kas],html.grouped #tabs .tab[data-t=games]{display:none}html:not(.grouped) #tabs .tab.grp{display:none}"
+    ".subnav{display:flex;gap:6px;padding:10px 14px 0;overflow-x:auto;scrollbar-width:none}.subnav[hidden]{display:none}"
+    ".subnav button{white-space:nowrap;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);cursor:pointer}"
+    ".subnav button.on{background:var(--verde);border-color:var(--verde);color:#fff}"
+    ".playgrid{display:grid;gap:10px}.playcard{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;align-items:center;text-align:left;padding:16px;border-radius:14px;border:1px solid var(--line);background:var(--card);cursor:pointer;transition:transform .15s,border-color .15s}"
+    ".playcard span{grid-row:span 2;font-size:34px}.playcard b{font-family:var(--fd);font-weight:400;font-size:22px;color:var(--verde-d)}.playcard small{color:var(--mute);font-size:13px}.playcard:hover{border-color:var(--oro);transform:translateY(-1px)}"
+    ".labbar{position:fixed;left:12px;bottom:12px;z-index:9500;display:flex;gap:6px;align-items:center;background:#ffd21f;color:#1b1b1b;border:2px solid #1b1b1b;border-radius:999px;padding:4px 5px 4px 12px;font:800 11px var(--fb);letter-spacing:.08em;box-shadow:0 4px 14px rgba(0,0,0,.3)}"
+    ".labbar button{font:700 11px var(--fb);border:1.5px solid #1b1b1b;border-radius:999px;padding:5px 10px;background:#fff8d0;color:#1b1b1b;cursor:pointer}.labbar button.on{background:#1b1b1b;color:#ffd21f}"
+    "@media(max-width:900px){#fbBtn .fbl{display:none}.labbar{left:8px;bottom:8px}}"
+    # clans and chat
+    ".clhead{display:flex;align-items:center;gap:12px;background:var(--verde-d);color:var(--crema);border-radius:14px;padding:12px 14px;margin-bottom:12px}.clhead div{flex:1;min-width:0}"
+    ".clhead b{font-family:var(--fd);font-weight:400;font-size:22px;display:block;line-height:1.1}.clhead div small{display:block;opacity:.85;font-size:12px;margin-top:2px}"
+    ".clhead em{font-style:normal;text-align:right;font-family:var(--fd);font-size:22px;color:var(--oro)}.clhead em small{display:block;font-family:var(--fm);font-size:12px;color:var(--crema)}"
+    ".cltag{font:800 13px var(--fm);background:var(--oro);color:#2a1a08;border-radius:8px;padding:6px 8px}.cltag.sm{font-size:10px;padding:2px 5px}"
+    ".clgrid{display:grid;gap:14px}.clgrid h4{margin:4px 0 8px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}"
+    ".clchat{height:260px;overflow-y:auto;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;flex-direction:column;gap:6px}"
+    ".clmsg{max-width:85%;background:var(--paper);border:1px solid var(--line);border-radius:12px 12px 12px 4px;padding:6px 10px;font-size:14px;align-self:flex-start;overflow-wrap:anywhere}"
+    ".clmsg.me{align-self:flex-end;background:#e4f2e9;border-radius:12px 12px 4px 12px}.clmsg b{display:block;font-size:11px;color:var(--verde)}.clmsg small{display:block;font-size:10px;color:var(--mute);text-align:right}"
+    ".clsay{margin:8px 0 4px}.cldot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--dim);margin-right:6px;vertical-align:middle}.cldot.on{background:#2ecc71}"
+    ".clkick{border:0;background:none;color:var(--mute);cursor:pointer;font-size:12px;margin-left:4px}#p-clan .lbt td:last-child .btn{padding:6px 10px;margin-top:4px}"
+    ".crowd{font-size:11px;font-weight:700;margin-left:6px}"
+    # Christmas
+    "html.xmas .top{background:linear-gradient(#0d3b24,#08301c)}"
+    "html.xmas .top::after{bottom:-10px;height:16px;background:radial-gradient(circle at 50% 70%,#ff3b3b 0 3.5px,transparent 4.5px) 0 0/60px 16px,radial-gradient(circle at 50% 70%,#ffd84a 0 3.5px,transparent 4.5px) 20px 0/60px 16px,"
+    "radial-gradient(circle at 50% 70%,#55d0ff 0 3.5px,transparent 4.5px) 40px 0/60px 16px,linear-gradient(transparent 6px,#173b22 6px 7.5px,transparent 7.5px);animation:xblink 1.4s steps(2) infinite}"
+    "html.xmas .gmbar::after{height:6px;background:repeating-linear-gradient(90deg,#d6202a 0 14px,#fff 14px 20px,#1d7a4b 20px 34px,#fff 34px 40px)}"
+    "@keyframes xblink{50%{filter:brightness(1.7) saturate(1.4)}}"
+    "html.xmas .brand::after{content:' 🎄';font-size:.8em}"
+    "html.xmas .stage{background-color:#f3faf5;background-image:linear-gradient(90deg,rgba(29,122,75,.42) 50%,transparent 50%),linear-gradient(rgba(201,37,43,.38) 50%,transparent 50%)}"
+    "html.xmas .count{background:#a3161c;box-shadow:0 0 0 3px #fff,0 0 0 5px #a3161c,0 12px 30px rgba(0,0,0,.35)}"
+    "html.xmas .count::before{content:'';position:absolute;left:-5px;right:-5px;top:-11px;height:20px;border-radius:12px 12px 0 0;background:radial-gradient(circle at 11px 11px,#fff 10px,transparent 11px) 0 0/22px 20px repeat-x;filter:drop-shadow(0 2px 1px rgba(0,0,0,.15))}"
+    "html.xmas .count .l{color:#fff}html.xmas .count .ps{color:#ffd6d6}"
+    "html.xmas .plate{box-shadow:inset 0 0 0 3px #fff,inset 0 0 0 7px #1d7a4b,inset 0 0 0 10px #d6202a,inset 0 -10px 24px rgba(120,90,40,.18),0 18px 40px rgba(50,10,10,.45)}"
+    "html.xmas .facewrap::after{content:'';position:absolute;z-index:4;pointer-events:none;width:64%;aspect-ratio:100/80;left:21%;top:-31%;transform:rotate(-14deg);background:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80'%3E%3Cpath d='M10 64C20 30 48 4 80 12C70 26 74 44 90 64Z' fill='%23d6202a'/%3E%3Cpath d='M80 12C90 16 95 26 93 36' stroke='%23d6202a' stroke-width='9' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='92' cy='40' r='8' fill='%23fff'/%3E%3Crect x='3' y='58' width='94' height='19' rx='9.5' fill='%23fff'/%3E%3C/svg%3E\") center/contain no-repeat;filter:drop-shadow(0 4px 6px rgba(0,0,0,.3))}"
+    "html.xmas .goal{border-color:#a3161c}html.xmas .goal .gb i{background:repeating-linear-gradient(-45deg,#d6202a 0 7px,#fff 7px 14px)}"
+    "html.xmas .tab.on{border-bottom-color:transparent;background:repeating-linear-gradient(90deg,#d6202a 0 10px,#fff 10px 14px,#1d7a4b 14px 24px,#fff 24px 28px) bottom/100% 3px no-repeat}"
+    "html.xmas .bld{border-left:4px solid #1d7a4b}html.xmas .bld:nth-child(even){border-left-color:#d6202a}"
+    "html.xmas .pane h3::before{content:'❄ ';color:#5fb6dc}"
+    "html.xmas .toast{background:#8f1218;border-top:4px solid #fff;box-shadow:0 -4px 0 #1d7a4b inset,0 8px 24px rgba(0,0,0,.3)}"
+    "html.xmas .btn.hot{background-image:repeating-linear-gradient(-45deg,rgba(255,255,255,.2) 0 6px,transparent 6px 12px)}"
+    "html.xmas .lbme,html.xmas .clhead{background:#8f1218}html.xmas .subnav button.on,html.xmas .lbseg i{background:#1d7a4b}"
+    "html.xmas .playcard span{filter:drop-shadow(0 0 6px rgba(255,216,74,.6))}"
+    ".xsnow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9000}"
+)
 CSS = (".lbsub{font-size:13px;color:var(--mute);margin:0 0 12px;line-height:1.45}"
        ".lbmore{margin:14px 0;font-size:13px}.lbmore summary{cursor:pointer;color:var(--mute);margin-bottom:10px}"
        ".lbnote{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--oro);border-radius:10px;padding:10px 12px;font-size:13px;line-height:1.45;margin-bottom:12px}"
@@ -58,14 +107,31 @@ for rel, cfg in PAGES:
         s = s.replace(a, '<div class="pane" id="p-lb" hidden></div>\n      ' + a)
     if 'tLb:"Classifica"' not in s:
         s = s.replace('tStat:"Il Conto"', 'tStat:"Il Conto",tLb:"Classifica"', 1)
+    if "labs:true" in cfg:
+        if 'data-t="clan"' not in s:
+            a = '<button class="tab" data-t="lb"><span data-i="tLb">Leaderboard</span></button>'
+            s = s.replace(a, a + '\n      <button class="tab" data-t="clan"><span data-i="tClan">Clans</span></button>')
+        if 'id="p-clan"' not in s:
+            s = s.replace('<div class="pane" id="p-lb" hidden></div>', '<div class="pane" id="p-lb" hidden></div>\n      <div class="pane" id="p-clan" hidden></div>\n      <div class="pane" id="p-play" hidden></div>')
+        if 'tClan:"Clan"' not in s:
+            s = s.replace('tLb:"Classifica"', 'tLb:"Classifica",tClan:"Clan"', 1)
+        lb = '<script>\n' + LABS_SRC + '\n</script>'
+        m2 = re.search(r"<script>\n// ---------- beta labs: .*?</script>", s, re.S)
+        if m2: s = s[:m2.start()] + lb + s[m2.end():]
+        else:
+            i = s.rstrip().rfind("</html>")
+            s = s[:i].rstrip() + "\n" + lb + "\n</html>\n"
     # tab switching knows about the pane
-    s = re.sub(r'\["store","upg","ach","asc","stat"(,"lb")?((?:,"dev")?)\]\.forEach\(t=>\$\("p-"\+t\)\.hidden=t!==tab\);hideTip\(\);(if\(tab==="lb"\)ONLINE\.open\(\);)?',
-               r'["store","upg","ach","asc","stat","lb"\2].forEach(t=>$("p-"+t).hidden=t!==tab);hideTip();if(tab==="lb")ONLINE.open();', s)
+    extra = ',"clan","play"' if "labs:true" in cfg else ""
+    s = re.sub(r'\["store","upg","ach","asc","stat"(?:,"lb")?(?:,"clan","play")?((?:,"dev")?)\]\.forEach\(t=>\$\("p-"\+t\)\.hidden=t!==tab\);hideTip\(\);(?:if\(tab==="lb"\)ONLINE\.open\(\);)?(?:if\(tab==="clan"\)ONLINE\.openClan\(\);)?',
+               lambda m: '["store","upg","ach","asc","stat","lb"' + extra + m.group(1) + '].forEach(t=>$("p-"+t).hidden=t!==tab);hideTip();if(tab==="lb")ONLINE.open();' + ('if(tab==="clan")ONLINE.openClan();' if extra else ''), s)
     assert 'if(tab==="lb")ONLINE.open();' in s, rel
     # styles: replace the old leaderboard styles or add them after .btnrow
     s = re.sub(r"\n?/\*lb\*/[^\n]*", "", s)
     s = re.sub(r"\n\.lbsub\{[^\n]*\n\.lbt\{[^\n]*\n#p-lb input\{max-width:100%\}", "", s)
     a = re.search(r"\.btnrow\{[^}]*\}", s)
-    s = s[:a.end()] + "\n/*lb*/" + CSS + s[a.end():]
+    css = CSS + (LABS_CSS if "labs:true" in cfg else "")
+    css = css.replace("#p-lb input,#p-lb select{", INP + "{")
+    s = s[:a.end()] + "\n/*lb*/" + css + s[a.end():]
     open(p, "w", encoding="utf-8").write(s)
     print("updated", rel)

@@ -6,7 +6,7 @@ const crypto = require("node:crypto");
 const fs = require("node:fs");
 const path = require("node:path");
 const { DatabaseSync } = require("node:sqlite");
-const { isBadName } = require("./names.js");
+const { isBadName, cleanText } = require("./names.js");
 
 // ---------- config (set these in the .env file next to this script) ----------
 loadEnv(process.env.ENV_FILE || path.join(__dirname, ".env"));
@@ -19,7 +19,20 @@ const ORIGINS = (process.env.ALLOWED_ORIGINS || "https://sethbot1.github.io,http
 const CHANNELS = new Set(["main", "beta"]);
 const MAX_SAVE = 4 * 1024 * 1024;
 const AUTOCLICK_CPS = 30;
-const BOARDS = ["ever", "d7", "d30", "week", "month", "best", "clicks", "play", "ach", "td", "fish", "mafia", "ski", "foot", "pz", "ns", "dc", "kas"];
+const CLAN_MAX = 25;
+// shared market: each trade nudges a stock by up to 3% (scaled by how much of your cash it was), one player
+// can push a stock at most 5%, everyone together at most about ±40%, and the push fades by half every 45 minutes
+const SYMS = new Set(["DUEK", "NONA", "ESPR", "FORN", "RAPD", "GOND", "TRUF", "VINO", "LUNA", "DIDX", "MOZZ", "CANN", "TOGA"]);
+const MKT_STEP = 0.03, MKT_CAP = 0.05, MKT_MAX = 0.35, MKT_HALF = 45 * 60e3;
+const fade = dt => Math.pow(0.5, Math.max(0, dt) / MKT_HALF);
+function leaveClan(pid, ch, clanId) {
+  q("DELETE FROM clan_members WHERE player_id=? AND channel=?").run(pid, ch);
+  const c = q("SELECT owner FROM clans WHERE id=?").get(clanId);
+  const left = q("SELECT player_id FROM clan_members WHERE clan_id=? ORDER BY joined LIMIT 1").get(clanId);
+  if (!left) { q("DELETE FROM clans WHERE id=?").run(clanId); q("DELETE FROM clan_msgs WHERE clan_id=?").run(clanId); }
+  else if (c && c.owner === pid) q("UPDATE clans SET owner=? WHERE id=?").run(left.player_id, clanId); // the longest member becomes boss
+}
+const BOARDS = ["kaswon", "kaslost", "ever", "d7", "d30", "week", "month", "best", "clicks", "play", "ach", "td", "fish", "mafia", "ski", "foot", "pz", "ns", "dc", "kas"];
 
 function loadEnv(f) {
   try {
@@ -82,7 +95,23 @@ CREATE TABLE IF NOT EXISTS periods(
   PRIMARY KEY(player_id, channel, period));
 CREATE INDEX IF NOT EXISTS periods_c ON periods(channel, period);
 CREATE TABLE IF NOT EXISTS live(key TEXT PRIMARY KEY, value TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS feedback(
+  id INTEGER PRIMARY KEY, at INTEGER NOT NULL, channel TEXT NOT NULL, player_id INTEGER, vid TEXT NOT NULL,
+  kind TEXT NOT NULL, text TEXT NOT NULL, done INTEGER NOT NULL DEFAULT 0);
+CREATE TABLE IF NOT EXISTS clans(
+  id INTEGER PRIMARY KEY, channel TEXT NOT NULL, name TEXT NOT NULL COLLATE NOCASE, tag TEXT NOT NULL, motto TEXT NOT NULL DEFAULT '',
+  owner INTEGER NOT NULL, created INTEGER NOT NULL, UNIQUE(channel, name));
+CREATE TABLE IF NOT EXISTS clan_members(
+  player_id INTEGER NOT NULL, channel TEXT NOT NULL, clan_id INTEGER NOT NULL, joined INTEGER NOT NULL,
+  PRIMARY KEY(player_id, channel));
+CREATE INDEX IF NOT EXISTS clan_members_c ON clan_members(clan_id);
+CREATE TABLE IF NOT EXISTS clan_msgs(id INTEGER PRIMARY KEY, clan_id INTEGER NOT NULL, player_id INTEGER NOT NULL, text TEXT NOT NULL, at INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS clan_msgs_c ON clan_msgs(clan_id, id);
+CREATE TABLE IF NOT EXISTS mkt(
+  channel TEXT NOT NULL, player_id INTEGER NOT NULL, sym TEXT NOT NULL, imp REAL NOT NULL, at INTEGER NOT NULL,
+  PRIMARY KEY(channel, player_id, sym));
 `);
+addCol("scores", "kasnet", "REAL NOT NULL DEFAULT 0");
 const q = sql => db.prepare(sql);
 
 // ---------- helpers ----------
@@ -112,7 +141,7 @@ function readBody(req, limit) {
 
 // simple in-memory rate limits: [max requests, per this many ms]
 // per player: save, load. Per internet address (a whole house or school shares one): event, board, adminFail, set high on purpose.
-const LIMITS = { save: [30, 60e3], load: [30, 60e3], event: [3000, 60e3], board: [1500, 60e3], adminFail: [10, 900e3] };
+const LIMITS = { save: [30, 60e3], load: [30, 60e3], chat: [20, 60e3], clan: [30, 60e3], mkt: [60, 60e3], feedback: [5, 3600e3], event: [3000, 60e3], board: [1500, 60e3], adminFail: [10, 900e3] };
 const hits = new Map();
 function limited(kind, key) {
   // if the tunnel didn't pass the visitor's address, everyone looks the same; skip the limit rather than block real players
@@ -151,6 +180,7 @@ function stats(save) {
     td: Math.max(0, ...(Array.isArray(o(save.td).best) ? o(save.td).best.map(num) : [0])),
     fish: num(o(save.fish).best), mafia: num(o(save.mafia).jobs), ski: num(o(save.ski).best), foot: num(o(save.foot).titles),
     pz: Math.max(num(o(save.pz).bc), num(o(save.pz).br)), ns: num(o(save.ns).wins), dc: num(o(save.dc).days), kas: num(o(save.kas).best),
+    kasnet: typeof o(save.kas).net === "number" && isFinite(save.kas.net) ? save.kas.net : 0,
   };
 }
 const o = v => (v && typeof v === "object" && !Array.isArray(v) ? v : {});
@@ -204,7 +234,7 @@ function writeHistory(h, newEver) {
      (SELECT id FROM save_history WHERE player_id=? AND channel=? ORDER BY id DESC LIMIT 48)`).run(h.pid, h.ch, h.pid, h.ch);
 }
 function writeScores(pid, ch, st, t) {
-  const cols = ["ever", "best", "clicks", "play", "asc", "crown", "ach", "cheat", ...MINI];
+  const cols = ["ever", "best", "clicks", "play", "asc", "crown", "ach", "cheat", ...MINI, "kasnet"];
   q(`INSERT INTO scores(player_id,channel,${cols.join(",")},updated) VALUES(?,?,${cols.map(() => "?").join(",")},?)
      ON CONFLICT(player_id,channel) DO UPDATE SET ${cols.map(c => `${c}=excluded.${c}`).join(",")},updated=excluded.updated`)
     .run(pid, ch, ...cols.map(c => st[c]), t);
@@ -313,7 +343,7 @@ const routes = {
     // src gives one number (v) per player for this board
     const src = days
       ? `(SELECT player_id AS pid, MAX(cur)-MIN(start) AS v FROM periods WHERE channel=? AND period LIKE 'd%' AND period>=? GROUP BY player_id)`
-      : `(SELECT player_id AS pid, ${board} AS v FROM scores WHERE channel=?)`;
+      : `(SELECT player_id AS pid, ${{ kaswon: "kasnet", kaslost: "-kasnet" }[board] || board} AS v FROM scores WHERE channel=?)`;
     const sargs = days ? [ch, "d" + day(now() - (days - 1) * 86400e3)] : [ch];
     const from = `FROM ${src} x JOIN scores s ON s.player_id=x.pid AND s.channel=? JOIN players p ON p.id=x.pid`;
     const ok = `s.cheat=0 AND p.banned=0 AND p.hidden=0 AND x.v>0`;
@@ -330,6 +360,148 @@ const routes = {
     }
     const prev = null, ends = null;
     return { board, rows: rows.map((r, i) => ({ rank: i + 1, name: r.name, tag: r.tag || null, v: r.v })), me, prev, ends, time: now() };
+  },
+
+  // ---------- feedback ----------
+  async "POST /api/feedback"(req) {
+    const b = await readBody(req, 8192);
+    const ch = CHANNELS.has(b.channel) ? b.channel : null, vid = isId(b.vid) ? b.vid : null;
+    const text = String(b.text || "").replace(/\s+/g, " ").trim().slice(0, 1000), kind = ["bug", "idea", "other"].includes(b.kind) ? b.kind : "other";
+    if (!ch || !vid || text.length < 3) return [400, { error: "Please write a little more." }];
+    if (limited("feedback", vid) || q("SELECT COUNT(*) AS n FROM feedback WHERE vid=? AND at>?").get(vid, now() - 86400e3).n >= 10) return [429, { error: "Thanks! That's plenty of feedback for today." }];
+    const p = auth(req);
+    q("INSERT INTO feedback(at,channel,player_id,vid,kind,text) VALUES(?,?,?,?,?,?)").run(now(), ch, p ? p.id : null, vid, kind, text);
+    return { ok: true };
+  },
+
+  // ---------- clans ----------
+  "GET /api/clans"(req, url) {
+    const ch = url.searchParams.get("channel");
+    if (!CHANNELS.has(ch)) return [400, { error: "Bad channel." }];
+    if (limited("board", clientIp(req))) return [429, { error: "Slow down." }];
+    const rows = q(`SELECT c.id, c.name, c.tag, c.motto, COUNT(m.player_id) AS members,
+        COALESCE(SUM(CASE WHEN s.cheat=0 AND p.banned=0 AND p.hidden=0 THEN s.ever END),0) AS total
+      FROM clans c LEFT JOIN clan_members m ON m.clan_id=c.id LEFT JOIN players p ON p.id=m.player_id
+      LEFT JOIN scores s ON s.player_id=m.player_id AND s.channel=c.channel
+      WHERE c.channel=? GROUP BY c.id ORDER BY total DESC LIMIT 100`).all(ch);
+    const p = auth(req);
+    const mine = p ? q("SELECT clan_id FROM clan_members WHERE player_id=? AND channel=?").get(p.id, ch) : null;
+    return { clans: rows.map((r, i) => ({ rank: i + 1, ...r })), mine: mine ? mine.clan_id : null, max: CLAN_MAX };
+  },
+  "GET /api/clans/mine"(req, url) {
+    const p = auth(req), ch = url.searchParams.get("channel");
+    if (!p) return [401, { error: "Not signed in." }];
+    const m = q("SELECT clan_id FROM clan_members WHERE player_id=? AND channel=?").get(p.id, ch);
+    if (!m) return { clan: null };
+    const c = q("SELECT * FROM clans WHERE id=?").get(m.clan_id);
+    const members = q(`SELECT p.id, p.name, p.tag, COALESCE(s.ever,0) AS ever, s.updated FROM clan_members m JOIN players p ON p.id=m.player_id
+      LEFT JOIN scores s ON s.player_id=m.player_id AND s.channel=? WHERE m.clan_id=? ORDER BY ever DESC`).all(ch, c.id);
+    return { clan: { id: c.id, name: c.name, tag: c.tag, motto: c.motto, boss: c.owner === p.id, bossName: (members.find(x => x.id === c.owner) || {}).name || "" },
+      members: members.map(x => ({ name: x.name, tag: x.tag, ever: x.ever, boss: x.id === c.owner, online: x.updated > now() - 3 * 60e3, me: x.id === p.id })) };
+  },
+  async "POST /api/clans/create"(req) {
+    const p = auth(req); if (!p) return [401, { error: "Join the leaderboard first." }];
+    if (limited("clan", p.id)) return [429, { error: "Slow down." }];
+    const b = await readBody(req, 4096), ch = CHANNELS.has(b.channel) ? b.channel : null;
+    if (!ch) return [400, { error: "Bad channel." }];
+    if (q("SELECT 1 FROM clan_members WHERE player_id=? AND channel=?").get(p.id, ch)) return [409, { error: "Leave your clan first." }];
+    const n = cleanName(b.name); if (n.err) return [400, { error: "Clan name: " + n.err }];
+    const tag = String(b.tag || "").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 4);
+    if (tag.length < 2 || isBadName(tag)) return [400, { error: "The tag is 2 to 4 letters or numbers." }];
+    const motto = String(b.motto || "").replace(/\s+/g, " ").trim().slice(0, 60);
+    if (motto && cleanText(motto) !== motto) return [400, { error: "Please pick a friendlier motto." }];
+    if (q("SELECT 1 FROM clans WHERE channel=? AND name=?").get(ch, n.name)) return [409, { error: "That clan name is taken." }];
+    db.exec("BEGIN");
+    try {
+      const r = q("INSERT INTO clans(channel,name,tag,motto,owner,created) VALUES(?,?,?,?,?,?)").run(ch, n.name, tag, motto, p.id, now());
+      q("INSERT INTO clan_members(player_id,channel,clan_id,joined) VALUES(?,?,?,?)").run(p.id, ch, r.lastInsertRowid, now());
+      db.exec("COMMIT");
+    } catch (e) { db.exec("ROLLBACK"); throw e; }
+    return { ok: true };
+  },
+  async "POST /api/clans/join"(req) {
+    const p = auth(req); if (!p) return [401, { error: "Join the leaderboard first." }];
+    if (limited("clan", p.id)) return [429, { error: "Slow down." }];
+    const b = await readBody(req, 4096), ch = CHANNELS.has(b.channel) ? b.channel : null;
+    const c = q("SELECT * FROM clans WHERE id=? AND channel=?").get(+b.id, ch);
+    if (!c) return [404, { error: "That clan doesn't exist any more." }];
+    if (q("SELECT 1 FROM clan_members WHERE player_id=? AND channel=?").get(p.id, ch)) return [409, { error: "Leave your clan first." }];
+    if (q("SELECT COUNT(*) AS n FROM clan_members WHERE clan_id=?").get(c.id).n >= CLAN_MAX) return [409, { error: "That clan is full." }];
+    q("INSERT INTO clan_members(player_id,channel,clan_id,joined) VALUES(?,?,?,?)").run(p.id, ch, c.id, now());
+    return { ok: true };
+  },
+  async "POST /api/clans/leave"(req) {
+    const p = auth(req); if (!p) return [401, { error: "Not signed in." }];
+    const b = await readBody(req, 4096), ch = CHANNELS.has(b.channel) ? b.channel : null;
+    const m = q("SELECT clan_id FROM clan_members WHERE player_id=? AND channel=?").get(p.id, ch);
+    if (!m) return { ok: true };
+    leaveClan(p.id, ch, m.clan_id);
+    return { ok: true };
+  },
+  async "POST /api/clans/kick"(req) {
+    const p = auth(req); if (!p) return [401, { error: "Not signed in." }];
+    const b = await readBody(req, 4096), ch = CHANNELS.has(b.channel) ? b.channel : null;
+    const c = q("SELECT c.* FROM clans c JOIN clan_members m ON m.clan_id=c.id WHERE m.player_id=? AND m.channel=?").get(p.id, ch);
+    if (!c || c.owner !== p.id) return [403, { error: "Only the boss can do that." }];
+    const t = q("SELECT p.id FROM players p JOIN clan_members m ON m.player_id=p.id WHERE p.name=? AND m.clan_id=?").get(String(b.name || ""), c.id);
+    if (t && t.id !== p.id) q("DELETE FROM clan_members WHERE player_id=? AND channel=?").run(t.id, ch);
+    return { ok: true };
+  },
+  "GET /api/clans/chat"(req, url) {
+    const p = auth(req), ch = url.searchParams.get("channel");
+    if (!p) return [401, { error: "Not signed in." }];
+    if (limited("load", "chat" + p.id)) return [429, { error: "Slow down." }];
+    const m = q("SELECT clan_id FROM clan_members WHERE player_id=? AND channel=?").get(p.id, ch);
+    if (!m) return { msgs: [] };
+    const after = Math.max(0, +url.searchParams.get("after") || 0);
+    const rows = q(`SELECT * FROM (SELECT x.id, x.text, x.at, p.name, p.id AS pid FROM clan_msgs x JOIN players p ON p.id=x.player_id
+      WHERE x.clan_id=? AND x.id>? AND p.banned=0 ORDER BY x.id DESC LIMIT 60) ORDER BY id`).all(m.clan_id, after);
+    return { msgs: rows.map(r => ({ id: r.id, text: r.text, at: r.at, name: r.name, me: r.pid === p.id })), time: now() };
+  },
+  async "POST /api/clans/chat"(req) {
+    const p = auth(req); if (!p) return [401, { error: "Not signed in." }];
+    if (p.banned) return [403, { error: "This account is banned." }];
+    if (limited("chat", p.id)) return [429, { error: "You're sending messages too fast." }];
+    const b = await readBody(req, 4096), ch = CHANNELS.has(b.channel) ? b.channel : null;
+    const m = q("SELECT clan_id FROM clan_members WHERE player_id=? AND channel=?").get(p.id, ch);
+    if (!m) return [403, { error: "Join a clan to chat." }];
+    const raw = String(b.text || "").replace(/\s+/g, " ").trim().slice(0, 200);
+    if (!raw) return [400, { error: "Type a message first." }];
+    const text = cleanText(raw);
+    q("INSERT INTO clan_msgs(clan_id,player_id,text,at) VALUES(?,?,?,?)").run(m.clan_id, p.id, text, now());
+    q("DELETE FROM clan_msgs WHERE clan_id=? AND id NOT IN (SELECT id FROM clan_msgs WHERE clan_id=? ORDER BY id DESC LIMIT 500)").run(m.clan_id, m.clan_id);
+    return { ok: true, filtered: text !== raw };
+  },
+
+  // ---------- shared stock market ----------
+  async "POST /api/market/trade"(req) {
+    const p = auth(req); if (!p) return [401, { error: "Not signed in." }];
+    if (p.banned || limited("mkt", p.id)) return [204, null];
+    const b = await readBody(req, 2048), ch = CHANNELS.has(b.channel) ? b.channel : null;
+    if (!ch || !SYMS.has(b.sym) || ![1, -1].includes(b.side)) return [400, { error: "Bad trade." }];
+    const sc = q("SELECT cheat FROM scores WHERE player_id=? AND channel=?").get(p.id, ch);
+    if (sc && sc.cheat) return [204, null]; // Beta Tools saves don't move the shared market
+    const w = Math.min(1, Math.max(0, num(b.w))), t = now();
+    const r = q("SELECT imp, at FROM mkt WHERE channel=? AND player_id=? AND sym=?").get(ch, p.id, b.sym);
+    const imp = Math.max(-MKT_CAP, Math.min(MKT_CAP, (r ? r.imp * fade(t - r.at) : 0) + b.side * MKT_STEP * w));
+    q("INSERT INTO mkt(channel,player_id,sym,imp,at) VALUES(?,?,?,?,?) ON CONFLICT(channel,player_id,sym) DO UPDATE SET imp=excluded.imp, at=excluded.at").run(ch, p.id, b.sym, imp, t);
+    return [204, null];
+  },
+  "GET /api/market"(req, url) {
+    const ch = url.searchParams.get("channel");
+    if (!CHANNELS.has(ch)) return [400, { error: "Bad channel." }];
+    if (limited("board", clientIp(req))) return [429, { error: "Slow down." }];
+    const p = auth(req), t = now(), sum = {}, traders = {};
+    // everyone else's buying and selling; your own trades never move the price you see
+    for (const r of q("SELECT player_id, sym, imp, at FROM mkt WHERE channel=? AND at>?").all(ch, t - 8 * MKT_HALF)) {
+      if (p && r.player_id === p.id) continue;
+      const v = r.imp * fade(t - r.at);
+      if (Math.abs(v) < 1e-5) continue;
+      sum[r.sym] = (sum[r.sym] || 0) + v; traders[r.sym] = (traders[r.sym] || 0) + 1;
+    }
+    const m = {};
+    for (const k in sum) m[k] = { m: Math.exp(Math.max(-MKT_MAX, Math.min(MKT_MAX, sum[k]))), n: traders[k] };
+    return { m, time: t };
   },
 
   async "POST /api/event"(req) {
@@ -399,6 +571,19 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}form{display:in
 textarea,select,input{font:inherit;font-size:14px;padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}textarea{width:100%;box-sizing:border-box}</style></head><body><main><h1>${esc(title)}</h1>
 ${inner}</main></body></html>`;
 }
+function communityHtml(ch) {
+  const fb = q(`SELECT f.*, p.name FROM feedback f LEFT JOIN players p ON p.id=f.player_id WHERE f.channel=? AND f.done=0 ORDER BY f.id DESC LIMIT 50`).all(ch);
+  const clans = q(`SELECT c.id, c.name, c.tag, c.motto, p.name AS boss, (SELECT COUNT(*) FROM clan_members m WHERE m.clan_id=c.id) AS n FROM clans c LEFT JOIN players p ON p.id=c.owner WHERE c.channel=? ORDER BY n DESC LIMIT 100`).all(ch);
+  const msgs = q(`SELECT x.id, x.text, x.at, p.name, c.name AS clan FROM clan_msgs x JOIN clans c ON c.id=x.clan_id JOIN players p ON p.id=x.player_id WHERE c.channel=? ORDER BY x.id DESC LIMIT 40`).all(ch);
+  const b = (act, id, label) => `<form method="post" action="/admin/${act}?channel=${ch}"><input type="hidden" name="id" value="${id}"><button>${label}</button></form>`;
+  const kind = { bug: "🐞 Bug", idea: "💡 Idea", other: "💬 Other" };
+  return `<h2>Feedback (${fb.length} new)</h2><div class="wrap"><table><tr><th>What</th><th>From</th><th>When</th><th></th></tr>
+${fb.map(f => `<tr><td class="wrapok"><b>${kind[f.kind] || f.kind}</b><br>${esc(f.text)}</td><td>${f.name ? esc(f.name) : '<span class="sub">not joined</span>'}</td><td>${new Date(f.at).toLocaleString()}</td><td>${b("fbdone", f.id, "Done")}</td></tr>`).join("") || `<tr><td colspan="4" class="sub">No new feedback.</td></tr>`}</table></div>
+<h2>Clans (${clans.length})</h2><div class="wrap"><table><tr><th>Clan</th><th>Boss</th><th class="num">Members</th><th></th></tr>
+${clans.map(c => `<tr><td>[${esc(c.tag)}] <b>${esc(c.name)}</b>${c.motto ? `<br><span class="sub">${esc(c.motto)}</span>` : ""}</td><td>${esc(c.boss || "?")}</td><td class="num">${c.n}</td><td>${b("clandel", c.id, "Delete clan")}</td></tr>`).join("") || `<tr><td colspan="4" class="sub">No clans yet.</td></tr>`}</table></div>
+<h2>Recent clan chat</h2><div class="wrap"><table><tr><th>Clan</th><th>Player</th><th>Message</th><th>When</th><th></th></tr>
+${msgs.map(m => `<tr><td>${esc(m.clan)}</td><td>${esc(m.name)}</td><td class="wrapok">${esc(m.text)}</td><td>${new Date(m.at).toLocaleString()}</td><td>${b("msgdel", m.id, "Delete")}</td></tr>`).join("") || `<tr><td colspan="5" class="sub">No messages yet.</td></tr>`}</table></div>`;
+}
 function historyPage(url) {
   const ch = CHANNELS.has(url.searchParams.get("channel")) ? url.searchParams.get("channel") : "beta";
   const id = +url.searchParams.get("id");
@@ -429,6 +614,7 @@ function adminPage(url) {
   const btn = (act, id, label) => `<form method="post" action="/admin/${act}?channel=${ch}"><input type="hidden" name="id" value="${id}"><button>${label}</button></form>`;
   return page("Dueck Clicker admin", `<div class="sub">Showing <b>${ch}</b> · switch to <a href="?channel=${ch === "beta" ? "main" : "beta"}">${ch === "beta" ? "main" : "beta"}</a></div>
 ${liveHtml(ch)}
+${communityHtml(ch)}
 <h2>Last 7 days</h2><div class="tiles">
 <div class="tile"><b>${tot.people}</b><span>people</span></div><div class="tile"><b>${tot.visits}</b><span>visits</span></div>
 <div class="tile"><b>${dur(tot.avg)}</b><span>average visit</span></div><div class="tile"><b>${players}</b><span>players on the leaderboard</span></div><div class="tile"><b>${active}</b><span>played in the last 24h</span></div></div>
@@ -475,6 +661,9 @@ async function adminAction(req, res, url, act) {
     }
   }
   if (id > 0) {
+    if (act === "fbdone") q("UPDATE feedback SET done=1 WHERE id=?").run(id);
+    if (act === "msgdel") q("DELETE FROM clan_msgs WHERE id=?").run(id);
+    if (act === "clandel") { q("DELETE FROM clan_members WHERE clan_id=?").run(id); q("DELETE FROM clan_msgs WHERE clan_id=?").run(id); q("DELETE FROM clans WHERE id=?").run(id); }
     if (act === "dismiss") q("UPDATE flags SET reviewed=1 WHERE id=?").run(id);
     if (act === "rename") { let n = "Player" + id; while (q("SELECT 1 FROM players WHERE name=? AND id<>?").get(n, id)) n = "Player" + id + "_" + crypto.randomInt(1000); q("UPDATE players SET name=?, can_rename=1 WHERE id=?").run(n, id); }
     if (act === "untag") { q("UPDATE players SET tag=NULL WHERE id=?").run(id); q("UPDATE flags SET reviewed=1 WHERE player_id=? AND reason='AutoClicker tag'").run(id); }
@@ -527,6 +716,7 @@ function upkeep() {
     for (const n of old.slice(0, Math.max(0, old.length - 14))) fs.unlinkSync(path.join(BACKUP_DIR, n));
     q("DELETE FROM events WHERE at<?").run(now() - 400 * 86400e3);
     q("DELETE FROM periods WHERE period LIKE 'd%' AND period<?").run("d" + day(now() - 40 * 86400e3));
+    q("DELETE FROM mkt WHERE at<?").run(now() - 86400e3);
   } catch (e) { console.error("upkeep failed:", e.message); }
 }
 setTimeout(upkeep, 10e3).unref();
