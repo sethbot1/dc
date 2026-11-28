@@ -15,7 +15,7 @@ const ONLINE=(()=>{
   const api=()=>String((C.lock?"":st.api)||C.api||"").replace(/\/+$/,"");
   // what this browser had saved before the game started (before offline earnings were added)
   let hadLocal=false,localLast=0,localEver=0;try{const r=localStorage.getItem(SK);if(r){const o=JSON.parse(r);hadLocal=true;localLast=+o.last||0;localEver=+(o.ever!=null?o.ever:o.all)||0}}catch(e){}
-  let outArm=0,formErr="",status="",lastSync=0,board="ever",boardData=null,busy=false,showCode=false,synced=false,rev=null,ver=null,choice=null,me=null,live=null;
+  let outArm=0,formErr="",boardErr="",status="",lastSync=0,board="ever",boardData=null,busy=false,showCode=false,synced=false,rev=null,ver=null,choice=null,me=null,live=null;
 
   async function call(method,p,body,opt={}){
     if(!api())throw new Error(L("No server address set yet.","Nessun indirizzo del server."));
@@ -145,7 +145,7 @@ const ONLINE=(()=>{
   const rowsHtml=(d,b)=>{const m=d.me;let h=d.rows.length?`<table class="lbt"><tbody>${d.rows.map(r=>`<tr class="${r.rank<=3?"lbtop":""}${m&&r.name===m.name?" me":""}"><td>${MED[r.rank-1]||r.rank}</td><td>${esc(r.name)}${tg(r.tag)}</td><td>${fmtB(b,r.v)}</td></tr>`).join("")}</tbody></table>`:`<p class="lbsub">${L("Nobody here yet. Be the first!","Ancora nessuno. Sii il primo!")}</p>`;
     if(m&&m.rank&&m.rank>d.rows.length)h+=`<table class="lbt"><tbody><tr class="me"><td>${m.rank}</td><td>${esc(m.name)}${tg(m.tag)}</td><td>${fmtB(b,m.v)}</td></tr></tbody></table>`;return h};
   async function loadBoard(){if(!api()){render();return}
-    const b=boardKey();try{const d=await call("GET",`/api/leaderboard?channel=${CH}&board=${b}&limit=50`);if(b!==boardKey())return;boardData=d;if(status&&!st.token)status=""}catch(e){boardData=null;status=e.message}render()}
+    const b=boardKey();try{const d=await call("GET",`/api/leaderboard?channel=${CH}&board=${b}&limit=50`);if(b!==boardKey())return;boardData=d;boardErr=""}catch(e){boardData=null;boardErr=e.message}render()}
   function render(){const p=$("p-lb");if(!p)return;
     // keep whatever is half-typed in the boxes when the pane redraws
     const kept={},fid=document.activeElement&&document.activeElement.id;["lbName","lbCode","lbApi","lbNew"].forEach(id=>{const e=$(id);if(e)kept[id]=e.value});
@@ -156,6 +156,7 @@ const ONLINE=(()=>{
     if(live&&live.event&&live.event.ends>live.time)notes.push(`<div class="lbnote lbev">✨ <b>${esc(live.event.name)}</b> · ${L("live for everyone","attivo per tutti")}</div>`);
     if(status&&status!=="cheat")notes.push(`<div class="lbnote lbann">${esc(status)}</div>`);
     if(formErr)notes.push(`<div class="lbnote lbann">${esc(formErr)}</div>`);
+    if(boardErr)notes.push(`<div class="lbnote lbann">${esc(boardErr)}</div>`);
     let top="",acct="";
     if(!api())top=`<div class="lbnote">${L("Not connected to a server yet.","Non ancora collegato a un server.")}</div>`;
     else if(!st.token)top=`<div class="lbjoin"><b>${L("Join the leaderboard","Entra in classifica")}</b><p class="lbsub">${L("Just pick a name. Your game also saves to the server, so you can play on other devices.","Scegli solo un nome. La partita si salva anche sul server, così puoi giocare su altri dispositivi.")}</p>
@@ -199,28 +200,108 @@ const ONLINE=(()=>{
   }
   setInterval(()=>{if(tab==="lb"&&!document.hidden)loadBoard()},30000);
 
-  // ---- a game's leaderboard, shown right before you play it ----
+  // ---- a pop-up leaderboard card: before a game starts, and in the casino ----
+  function sheet(title,sub,boards,play){
+    let bk=boards[0][0];
+    const bg=document.createElement("div");bg.className="lbsheet-bg";
+    bg.innerHTML=`<div class="lbsheet" role="dialog" aria-modal="true" aria-label="${esc(title)}"><h2>${esc(title)}</h2>${sub?`<p class="lbsub">${sub}</p>`:""}
+      ${boards.length>1?`<div class="lbpills">${boards.map(([k,n],i)=>`<button class="lbpill${i?"":" on"}" data-b="${k}">${esc(n)}</button>`).join("")}</div>`:""}
+      <div class="lbsheet-list"><p class="lbsub">${L("Loading the leaderboard…","Caricamento della classifica…")}</p></div>
+      ${st.token?"":`<p class="lbsub">${L("Join in the Leaderboard tab to get on this board.","Entra nella scheda Classifica per comparire qui.")}</p>`}
+      <div class="lbsheet-btns${play?"":" one"}"><button class="btn" data-x="back">${play?L("Back","Indietro"):L("Close","Chiudi")}</button>${play?`<button class="btn hot" data-x="play">${L("Play","Gioca")}</button>`:""}</div></div>`;
+    document.body.appendChild(bg);
+    const close=()=>{bg.remove();removeEventListener("keydown",key,true)};
+    const go=()=>{close();if(play)play()};
+    const key=e=>{if(e.key==="Escape"){e.stopPropagation();close()}else if(e.key==="Enter"&&play){e.preventDefault();e.stopPropagation();go()}};
+    addEventListener("keydown",key,true);
+    const load=()=>{const k=bk,l=bg.querySelector(".lbsheet-list");call("GET",`/api/leaderboard?channel=${CH}&board=${k}&limit=10`,null,{ms:5000}).then(d=>{if(k===bk&&l)l.innerHTML=rowsHtml(d,k)})
+      .catch(()=>{if(l)l.innerHTML=`<p class="lbsub">${L("Leaderboard unavailable right now.","Classifica non disponibile adesso.")}</p>`})};
+    bg.onclick=e=>{const x=e.target.closest("[data-x]"),pb=e.target.closest("[data-b]");
+      if(pb){bk=pb.dataset.b;bg.querySelectorAll("[data-b]").forEach(y=>y.classList.toggle("on",y===pb));bg.querySelector(".lbsheet-list").innerHTML=`<p class="lbsub">${L("Loading…","Caricamento…")}</p>`;load();return}
+      if(x)x.dataset.x==="play"?go():close();else if(e.target===bg)close()};
+    (bg.querySelector('[data-x="play"]')||bg.querySelector('[data-x="back"]')).focus();
+    load()}
   let bypass=false;
   function gameSheet(card){const g=GAMES[card.dataset.game];if(!g)return false;
     const [bk,name,what,mine]=g;
-    const bg=document.createElement("div");bg.className="lbsheet-bg";
-    bg.innerHTML=`<div class="lbsheet" role="dialog" aria-modal="true" aria-label="${esc(name)}"><h2>${esc(name)}</h2><p class="lbsub">${esc(what)} · ${L("your best","il tuo record")}: <b>${fmtB(bk,mine())}</b></p>
-      <div class="lbsheet-list"><p class="lbsub">${L("Loading the leaderboard…","Caricamento della classifica…")}</p></div>
-      ${st.token?"":`<p class="lbsub">${L("Join in the Leaderboard tab to get on this board.","Entra nella scheda Classifica per comparire qui.")}</p>`}
-      <div class="lbsheet-btns"><button class="btn" data-x="back">${L("Back","Indietro")}</button><button class="btn hot" data-x="play">${L("Play","Gioca")}</button></div></div>`;
-    document.body.appendChild(bg);
-    const close=()=>{bg.remove();removeEventListener("keydown",key,true)};
-    const play=()=>{close();bypass=true;try{card.click()}finally{bypass=false}};
-    const key=e=>{if(e.key==="Escape"){e.stopPropagation();close()}else if(e.key==="Enter"){e.preventDefault();e.stopPropagation();play()}};
-    addEventListener("keydown",key,true);
-    bg.onclick=e=>{const x=e.target.closest("[data-x]");if(x)x.dataset.x==="play"?play():close();else if(e.target===bg)close()};
-    bg.querySelector('[data-x="play"]').focus();
-    call("GET",`/api/leaderboard?channel=${CH}&board=${bk}&limit=10`,null,{ms:5000}).then(d=>{const l=bg.querySelector(".lbsheet-list");if(l)l.innerHTML=rowsHtml(d,bk)})
-      .catch(()=>{const l=bg.querySelector(".lbsheet-list");if(l)l.innerHTML=`<p class="lbsub">${L("Leaderboard unavailable right now.","Classifica non disponibile adesso.")}</p>`});
+    sheet(name,`${esc(what)} · ${L("your best","il tuo record")}: <b>${fmtB(bk,mine())}</b>`,[[bk,what]],()=>{bypass=true;try{card.click()}finally{bypass=false}});
     return true}
   document.addEventListener("click",e=>{if(bypass||!api())return;const c=e.target.closest("#gmGrid [data-game]");if(!c||!GAMES[c.dataset.game])return;
     if(gameSheet(c)){e.stopPropagation();e.preventDefault()}},true);
+  // the casino's own board: how much people have won and lost
+  function casinoBoard(){const k=S.kas||{},net=k.net||0;
+    sheet(L("Casino leaderboard","Classifica del casinò"),`${L("Your casino total","Il tuo saldo al casinò")}: <b class="${net<0?"dn":"up"}">${net<0?"-":"+"}${fmt(Math.abs(net))}</b> · ${L("biggest win","vincita più grande")}: <b>${fmt(k.best||0)}</b>`,
+      [["kaslost",L("Most lost","Chi ha perso di più")],["kaswon",L("Most won","Chi ha vinto di più")],["kas",L("Biggest win","Vincita più grande")]])}
+  Object.assign(GBOARD,{kaslost:["kaslost","",""],kaswon:["kaswon","",""]});
+
+  // ---------- labs (beta only for now): feedback, clans with Famiglia chat, shared stock market ----------
+  function feedback(){
+    const bg=document.createElement("div");bg.className="lbsheet-bg";
+    bg.innerHTML=`<div class="lbsheet" role="dialog" aria-modal="true" aria-label="${L("Feedback","Feedback")}"><h2>${L("Feedback","Feedback")}</h2>
+      <p class="lbsub">${L("Found a bug or have an idea? It goes straight to the developer.","Hai trovato un bug o hai un'idea? Arriva dritto allo sviluppatore.")}</p>
+      <div class="lbpills">${[["bug",L("🐞 Bug","🐞 Bug")],["idea",L("💡 Idea","💡 Idea")],["other",L("💬 Other","💬 Altro")]].map(([k,n],i)=>`<button class="lbpill${i===1?" on":""}" data-k="${k}">${n}</button>`).join("")}</div>
+      <textarea id="fbText" maxlength="1000" rows="5" placeholder="${L("What happened, or what would you like?","Cos'è successo, o cosa ti piacerebbe?")}" aria-label="${L("Your feedback","Il tuo feedback")}"></textarea>
+      <p class="lbsub" id="fbMsg"></p>
+      <div class="lbsheet-btns"><button class="btn" data-x="back">${L("Cancel","Annulla")}</button><button class="btn hot" data-x="send">${L("Send","Invia")}</button></div></div>`;
+    document.body.appendChild(bg);let kind="idea";
+    const close=()=>{bg.remove();removeEventListener("keydown",key,true)};const key=e=>{if(e.key==="Escape"){e.stopPropagation();close()}};addEventListener("keydown",key,true);
+    bg.onclick=async e=>{const k=e.target.closest("[data-k]"),x=e.target.closest("[data-x]");
+      if(k){kind=k.dataset.k;bg.querySelectorAll("[data-k]").forEach(y=>y.classList.toggle("on",y===k));return}
+      if(e.target===bg||(x&&x.dataset.x==="back"))return close();
+      if(x&&x.dataset.x==="send"){const t=$("fbText").value.trim();if(t.length<3){$("fbMsg").textContent=L("Please write a little more.","Scrivi qualcosa in più.");return}
+        x.disabled=true;try{await call("POST","/api/feedback",{channel:CH,vid:st.vid,kind,text:t});close();toast(L("Thank you!","Grazie!"),L("Your feedback was sent.","Il tuo feedback è stato inviato."))}
+        catch(err){x.disabled=false;$("fbMsg").textContent=err.message}}};
+    $("fbText").focus()}
+
+  // ---- clans ----
+  let clanList=null,myClan=null,chat=[],chatAfter=0,clanErr="",leaveArm=0,clanBusy=false;
+  const clanOpen=()=>tab==="clan";
+  async function loadClans(){if(!api())return;try{clanList=await call("GET","/api/clans?channel="+CH);
+      if(st.token&&clanList.mine){const j=await call("GET","/api/clans/mine?channel="+CH);if(!myClan||!j.clan||myClan.clan.id!==j.clan.id){chat=[];chatAfter=0}myClan=j.clan?j:null;await loadChat()}else{myClan=null;chat=[];chatAfter=0}
+      clanErr=""}catch(e){clanErr=e.message}renderClan()}
+  async function loadChat(){if(!myClan)return;try{const j=await call("GET",`/api/clans/chat?channel=${CH}&after=${chatAfter}`);if(j.msgs.length){chat=chat.concat(j.msgs).slice(-150);chatAfter=chat[chat.length-1].id;drawChat(true)}}catch(e){}}
+  function drawChat(scroll){const box=$("clChat");if(!box)return;const near=box.scrollHeight-box.scrollTop-box.clientHeight<60;
+    box.innerHTML=chat.length?chat.map(m=>`<div class="clmsg${m.me?" me":""}"><b>${esc(m.name)}</b><span>${esc(m.text)}</span><small>${new Date(m.at).toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"})}</small></div>`).join(""):`<p class="lbsub">${L("No messages yet. Say ciao!","Ancora nessun messaggio. Di' ciao!")}</p>`;
+    if(scroll&&near||scroll==="force")box.scrollTop=box.scrollHeight}
+  async function clanDo(path,body,ok){clanBusy=true;clanErr="";renderClan();try{await call("POST",path,{channel:CH,...body});if(ok)toast(...ok);await loadClans()}catch(e){clanErr=e.message}clanBusy=false;renderClan()}
+  function renderClan(){const p=$("p-clan");if(!p)return;
+    const kept={},fid=document.activeElement&&document.activeElement.id;["clName","clTag","clMotto","clSay"].forEach(id=>{const e=$(id);if(e)kept[id]=e.value});
+    let h=`<h3>${L("Clans","Clan")}</h3>`;
+    if(clanErr)h+=`<div class="lbnote lbann">${esc(clanErr)}</div>`;
+    if(!api())h+=`<div class="lbnote">${L("Not connected to a server yet.","Non ancora collegato a un server.")}</div>`;
+    else if(!st.token)h+=`<div class="lbjoin"><b>${L("Join the leaderboard first","Prima entra in classifica")}</b><p class="lbsub">${L("Clans are for players on the leaderboard. It only takes a name.","I clan sono per chi è in classifica. Serve solo un nome.")}</p><button class="btn hot" id="clGoLb">${L("Go to the leaderboard","Vai alla classifica")}</button></div>`;
+    else if(myClan){const c=myClan.clan,tot=myClan.members.reduce((a,m)=>a+m.ever,0),rk=clanList&&clanList.clans.find(x=>x.id===c.id);
+      h+=`<div class="clhead"><span class="cltag">${esc(c.tag)}</span><div><b>${esc(c.name)}</b>${c.motto?`<small>“${esc(c.motto)}”</small>`:""}</div><em>${rk?"#"+rk.rank:""}<small>${fmt(tot)}</small></em></div>
+        <div class="clgrid"><div><h4>${L("La Famiglia chat","Chat della Famiglia")}</h4><div class="clchat" id="clChat"></div>
+          <div class="lbrow clsay"><input id="clSay" maxlength="200" placeholder="${L("Message your clan…","Scrivi al tuo clan…")}" aria-label="${L("Message","Messaggio")}"><button class="btn hot" id="clSend">${L("Send","Invia")}</button></div>
+          <p class="lbsub">${L("Be nice. Bad words are hidden, and moderators can see the chat.","Sii gentile. Le parolacce vengono nascoste e i moderatori vedono la chat.")}</p></div>
+        <div><h4>${L("Members","Membri")} · ${myClan.members.length}/${clanList?clanList.max:25}</h4><table class="lbt"><tbody>${myClan.members.map((m,i)=>`<tr class="${m.me?"me":""}"><td>${i+1}</td><td><i class="cldot${m.online?" on":""}" title="${m.online?L("Playing now","In gioco ora"):""}"></i>${m.boss?"👑 ":""}${esc(m.name)}${tg(m.tag)}</td><td>${fmt(m.ever)}${c.boss&&!m.me?` <button class="clkick" data-kick="${esc(m.name)}" title="${L("Remove from clan","Togli dal clan")}">✕</button>`:""}</td></tr>`).join("")}</tbody></table>
+          <button class="btn${leaveArm?" hot":""}" id="clLeave">${leaveArm?L("Click again to leave","Clicca ancora per uscire"):L("Leave clan","Esci dal clan")}</button>${leaveArm&&c.boss?`<p class="lbsub">${L("The longest member becomes the new boss.","Il membro più anziano diventa il nuovo capo.")}</p>`:""}</div></div>`}
+    else{h+=`<p class="lbsub">${L("Team up! A clan's score is everyone's Duecks added together, and every clan gets its own chat.","Unisciti a una squadra! Il punteggio di un clan è la somma dei Dueck di tutti, e ogni clan ha la sua chat.")}</p>`;
+      h+=clanList?(clanList.clans.length?`<table class="lbt"><tbody>${clanList.clans.map(c=>`<tr class="${c.rank<=3?"lbtop":""}"><td>${MED[c.rank-1]||c.rank}</td><td><span class="cltag sm">${esc(c.tag)}</span> ${esc(c.name)}<br><small class="lbsub">${c.members}/${clanList.max} ${L("members","membri")}${c.motto?" · “"+esc(c.motto)+"”":""}</small></td><td>${fmt(c.total)}<br>${c.members<clanList.max?`<button class="btn" data-join="${c.id}" ${clanBusy?"disabled":""}>${L("Join","Entra")}</button>`:`<small class="lbsub">${L("Full","Pieno")}</small>`}</td></tr>`).join("")}</tbody></table>`:`<p class="lbsub">${L("No clans yet. Start the first one!","Ancora nessun clan. Fonda il primo!")}</p>`):`<p class="lbsub">${L("Loading…","Caricamento…")}</p>`;
+      h+=`<div class="lbjoin"><b>${L("Start a clan","Fonda un clan")}</b><div class="lbrow" style="margin-top:8px"><input id="clName" maxlength="16" placeholder="${L("Clan name","Nome del clan")}" aria-label="${L("Clan name","Nome del clan")}"><input id="clTag" maxlength="4" style="max-width:80px;text-transform:uppercase" placeholder="${L("TAG","SIGLA")}" aria-label="${L("Clan tag, 2 to 4 letters","Sigla del clan, da 2 a 4 lettere")}"></div>
+        <div class="lbrow"><input id="clMotto" maxlength="60" placeholder="${L("Motto (optional)","Motto (facoltativo)")}" aria-label="${L("Motto","Motto")}"><button class="btn hot" id="clMake" ${clanBusy?"disabled":""}>${L("Start","Fonda")}</button></div></div>`}
+    p.innerHTML=h;
+    Object.entries(kept).forEach(([id,v])=>{const e=$(id);if(e)e.value=v});if(fid&&$(fid))$(fid).focus();
+    drawChat("force");
+    const on=(id,f)=>{const e=$(id);if(e)e.onclick=f};
+    on("clGoLb",()=>{const b=document.querySelector('#tabs .tab[data-t="lb"]');if(b)b.click()});
+    on("clMake",()=>clanDo("/api/clans/create",{name:$("clName").value,tag:$("clTag").value,motto:$("clMotto").value},[L("Clan started!","Clan fondato!"),L("Invite friends to join it from the Clans tab.","Invita gli amici a entrare dalla scheda Clan.")]));
+    const send=async()=>{const i=$("clSay"),t=i.value.trim();if(!t)return;i.value="";try{const r=await call("POST","/api/clans/chat",{channel:CH,text:t});if(r.filtered)toast(L("Message cleaned","Messaggio ripulito"),L("Some words were hidden.","Alcune parole sono state nascoste."),2500);await loadChat()}catch(e){clanErr=e.message;renderClan()}};
+    on("clSend",send);const si=$("clSay");if(si)si.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();send()}};
+    on("clLeave",()=>{if(leaveArm&&Date.now()-leaveArm<5000){leaveArm=0;clanDo("/api/clans/leave",{},[L("You left the clan","Sei uscito dal clan"),""]);return}leaveArm=Date.now();renderClan();setTimeout(()=>{if(leaveArm&&Date.now()-leaveArm>=5000){leaveArm=0;renderClan()}},5100)});
+    p.querySelectorAll("[data-join]").forEach(b=>b.onclick=()=>clanDo("/api/clans/join",{id:+b.dataset.join},[L("Welcome to the clan!","Benvenuto nel clan!"),""]));
+    p.querySelectorAll("[data-kick]").forEach(b=>b.onclick=()=>{if(b.dataset.arm){clanDo("/api/clans/kick",{name:b.dataset.kick});return}b.dataset.arm=1;b.textContent=L("Sure?","Sicuro?")});
+  }
+  setInterval(()=>{if(clanOpen()&&!document.hidden)loadChat()},4000);
+  setInterval(()=>{if(clanOpen()&&!document.hidden)loadClans()},30000);
+
+  // ---- shared stock market: other players' buying and selling moves prices for everyone ----
+  async function pollMarket(){if(typeof MKT_M==="undefined"||!api())return;try{const j=await call("GET","/api/market?channel="+CH,null,{ms:6000});
+      for(const k in MKT_M)delete MKT_M[k];for(const k in j.m)MKT_M[k]=j.m[k];if(typeof chartCache!=="undefined")chartCache=null}catch(e){}}
+  function trade(sym,side,w){if(!st.token||!api()||!isFinite(w))return;call("POST","/api/market/trade",{channel:CH,sym,side,w:Math.min(1,Math.max(0,w))},{ms:6000}).then(pollMarket,()=>{})}
+  if(C.labs){setInterval(()=>{if(!document.hidden)pollMarket()},30000);setTimeout(pollMarket,2000)}
 
   setTimeout(start,1500);
-  return{open:()=>{render();loadBoard()},push};
+  return{open:()=>{render();loadBoard()},push,casinoBoard,feedback,trade,openClan:()=>{renderClan();loadClans()}};
 })();

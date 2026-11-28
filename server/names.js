@@ -53,4 +53,24 @@ function isBadName(name) {
   return BAD_SQUASHED.some(w => cut(sq, OK_SQUASHED).includes(w));
 }
 
-module.exports = { isBadName };
+// Chat filter: bad words become dots. Runs of single letters ("f u c k") are checked together,
+// and links are hidden so nobody can post spam or dodgy sites.
+function cleanText(text) {
+  const parts = String(text).split(/(\s+)/);
+  const out = parts.slice();
+  // join runs of single letters/digits separated by spaces and check them as one word
+  for (let i = 0; i < parts.length; i += 2) {
+    let j = i, word = "";
+    while (j < parts.length && /^[\p{L}\p{N}@$!.*_-]$/u.test(parts[j])) { word += parts[j]; j += 2; }
+    if (j - i >= 6 && isBadName(word)) for (let k = i; k < j; k += 2) out[k] = "•";
+  }
+  for (let i = 0; i < out.length; i += 2) {
+    const w = out[i];
+    if (!w || w === "•") continue;
+    if (/(https?:|www\.|\.(com|net|org|gg|io|xyz|ru|ly|me|tv)\b|discord\.)/i.test(w)) { out[i] = "[link]"; continue; }
+    if (flatten(w).length >= 2 && isBadName(w)) out[i] = "•".repeat(Math.min(8, Math.max(3, w.length)));
+  }
+  return out.join("");
+}
+
+module.exports = { isBadName, cleanText };
