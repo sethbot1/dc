@@ -91,7 +91,7 @@ Go to `https://seth-macmini51.tail9d6271.ts.net/admin`. Any username works, and 
   share of it pays 1 Buck. **Cancel + refund** gives everyone back what they put in. Prices move as people buy
   (an LMSR market maker), and players can sell before betting closes. Limits: 500 Bucks per bet, 1,000 per
   question per player. **Gifting:** players can send each other up to 200 Bucks a day; the admin page lists recent gifts.
-- **Automatic sports (Predict):** every 3 minutes the server checks ESPN's free scoreboard for US games only: the NFL,
+- **Automatic sports (Predict):** the server checks ESPN's free scoreboard (every 10 minutes while a game is on, otherwise every hour or few) for US games only: the NFL,
   NBA, NHL, MLB, and college football and basketball (only games with a top-25 team). Games that haven't
   started get a market, opening at the bookmakers' odds (or a guess from the teams' records when there's no
   line yet). Betting closes at kick-off, live scores show while the game is on, and it pays out by itself when

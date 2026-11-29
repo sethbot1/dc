@@ -525,35 +525,69 @@ function sportsEventIn(ch, k, L, e) {
     pmSettle(m.id, win);
   }
 }
-let sportsBusy = false, sportsFar = 0, sportsLast = { at: 0, games: 0, err: "" };
+let sportsBusy = false, sportsLast = { at: 0, games: 0, err: "", fetched: 0 };
+const sportsAt = new Map(); // "league|day" -> when that scoreboard was last downloaded
+// Downloads one ESPN scoreboard, squeezed, and counts the bytes that actually came over the internet.
+function espnGet(url) {
+  return new Promise((ok, bad) => {
+    const mod = url.startsWith("https:") ? require("node:https") : require("node:http");
+    const req = mod.get(url, { headers: { "Accept-Encoding": "gzip, br", "User-Agent": "dueck-server" }, timeout: 15e3 }, res => {
+      const parts = []; let wire = 0;
+      res.on("data", c => { wire += c.length; parts.push(c); });
+      res.on("end", () => {
+        addUse("ESPN sports scores (the server downloading)", 300, wire + 500);
+        try {
+          let buf = Buffer.concat(parts), enc = String(res.headers["content-encoding"] || "");
+          if (enc.includes("br")) buf = zlib.brotliDecompressSync(buf); else if (enc.includes("gzip")) buf = zlib.gunzipSync(buf);
+          ok({ ok: res.statusCode >= 200 && res.statusCode < 300, status: res.statusCode, text: buf.toString("utf8") });
+        } catch (e) { bad(e); }
+      });
+      res.on("error", bad);
+    });
+    req.on("timeout", () => req.destroy(new Error("timed out")));
+    req.on("error", bad);
+  });
+}
+// How often each scoreboard is downloaded (each is about 5 to 15 KB):
+//   a day with a game being played: every 10 minutes (20 in low usage mode), for live scores and payouts.
+//     Betting closes at kick-off by the clock, so that needs no download.
+//   today and tomorrow: every hour (3 hours in low usage mode), for new games and the bookmakers' odds
+//   further ahead (football is listed a week ahead): every 3 hours (6 in low usage mode)
+// Nothing else, so quiet days cost almost nothing.
+const SPORT_EVERY = () => LOW_USAGE ? { live: 20 * 60e3, near: 3 * 3600e3, far: 6 * 3600e3 } : { live: 10 * 60e3, near: 3600e3, far: 3 * 3600e3 };
 async function syncSports(force) {
   if (sportsBusy) return;
   sportsBusy = true;
-  const t = now(), far = force || t - sportsFar > 30 * 60e3; // days further ahead only every 30 minutes
-  if (far) sportsFar = t;
-  let games = 0, err = "";
+  const t = now();
+  let games = 0, err = "", fetched = 0;
   try {
+    const live = new Set(), E = SPORT_EVERY();
+    for (const m of q("SELECT src, starts FROM pm_markets WHERE status='open' AND src LIKE 'espn:%' AND starts<=?").all(t + 15 * 60e3))
+      live.add(m.src.split(":")[1] + "|" + ymd(m.starts));
     for (const k of pmLeagues()) {
       const L = LEAGUES[k]; if (!L) continue;
-      for (let i = -1; i <= L.days; i++) {
-        if (i > 0 && !far) continue;
+      const days = new Map(); // day -> how often (ms)
+      for (let i = 0; i <= L.days; i++) days.set(ymd(t + i * 86400e3), i <= 1 ? E.near : E.far);
+      for (const x of live) if (x.startsWith(k + "|")) days.set(x.slice(k.length + 1), E.live);
+      for (const [d, every] of days) {
+        const key = k + "|" + d;
+        if (!force && t - (sportsAt.get(key) || 0) < every - 30e3) continue; // (30 s slack so a 10-minute check doesn't slip to 12)
+        sportsAt.set(key, t); fetched++;
         let j;
         try {
-          const r = await fetch(`${SPORTS_BASE}/${L.path}/scoreboard?dates=${ymd(t + i * 86400e3)}&limit=200`, { signal: AbortSignal.timeout(15e3) });
-          const txt = await r.text();
-          // what the download cost the Mac mini (fetch unsqueezes it, so this is the unsqueezed size: a bit over the real number)
-          addUse("ESPN sports scores (the server downloading)", 400, txt.length + 600);
+          const r = await espnGet(`${SPORTS_BASE}/${L.path}/scoreboard?dates=${d}&limit=200`);
           if (!r.ok) { err = `${L.name}: error ${r.status}`; continue; }
-          j = JSON.parse(txt);
+          j = JSON.parse(r.text);
         } catch (e) { err = `${L.name}: ${e.message}`; continue; }
         for (const e of j.events || []) { games++; try { sportsEvent(k, L, e); } catch (x) { console.error("sports game failed:", x.message); } }
       }
     }
+    for (const [key, at] of sportsAt) if (t - at > 2 * 86400e3) sportsAt.delete(key);
     // games from a league that's no longer offered (e.g. the Premier League) are cancelled and refunded
     for (const m of q("SELECT id, src FROM pm_markets WHERE src LIKE 'espn:%' AND status='open'").all()) if (!LEAGUES[m.src.split(":")[1]]) pmSettle(m.id, null);
     // games the feed lost track of: everyone gets refunded 3 days after the start time
     for (const m of q("SELECT id FROM pm_markets WHERE src IS NOT NULL AND status='open' AND starts<?").all(t - 3 * 86400e3)) pmSettle(m.id, null);
-  } finally { sportsBusy = false; sportsLast = { at: t, games, err }; }
+  } finally { sportsBusy = false; if (fetched || force) sportsLast = { at: t, games, err, fetched }; }
 }
 function pmSettle(id, win) {
   const m = q("SELECT * FROM pm_markets WHERE id=?").get(id);
@@ -1050,7 +1084,7 @@ function usageHtml(ch) {
   return `<h2>Data usage (the whole server, main and beta together)</h2>
 <form method="post" action="/admin/lowusage?channel=${ch}" class="tile" style="margin-bottom:10px;${LOW_USAGE ? "border-color:var(--acc)" : ""}"><b style="font-size:16px">Low usage mode is ${LOW_USAGE ? '<span style="color:var(--acc)">ON</span>' : "off"}</b>
 <input type="hidden" name="on" value="${LOW_USAGE ? "" : "1"}"> <button>${LOW_USAGE ? "Turn it off" : "Turn low usage mode on"}</button>
-<p class="sub" style="margin:6px 0 0">When it's on, open games check the server about 3 to 4 times less often: saves every 3 minutes instead of every minute, leaderboards, the stock market and clans every 2 minutes, clan chat every 15 seconds, Predict every minute. Leaderboards show the top 25 and price charts have fewer points. Nothing is lost; things just update more slowly. Games pick it up within 2 minutes.</p></form>
+<p class="sub" style="margin:6px 0 0">When it's on, open games check the server about 3 to 4 times less often: saves every 3 minutes instead of every minute, leaderboards, the stock market and clans every 2 minutes, clan chat every 15 seconds, Predict every minute. Leaderboards show the top 25 and price charts have fewer points. Sports scores are downloaded half as often. Nothing is lost; things just update more slowly. Games pick it up within 2 minutes.</p></form>
 <div class="tiles">${tiles}</div>
 <h2 style="font-size:15px">Last 24 hours</h2>${chart(perH, hours, h => new Date(h).getHours(), h => new Date(h).toLocaleString([], { weekday: "short", hour: "numeric" }))}
 <h2 style="font-size:15px">Last 14 days</h2>${chart(perD, days, d => new Date(d).getDate(), d => new Date(d).toLocaleDateString())}
@@ -1098,7 +1132,7 @@ function pmHtml(ch) {
 <button>Open it for betting</button></form>
 <p class="sub">Everyone starts with ${PM.start} Bucks and can claim ${PM.daily} free a day. Each share of the right answer pays 1 Buck. Bets are capped at ${PM.maxBuy} at a time and ${PM.maxIn} per question per player. Gifts are capped at ${PM.giftDay} a day. Bucks are separate from Duecks, so saves are never touched.</p></div>
 <div class="tile"><b style="font-size:16px">Automatic sports</b>
-<p class="sub">Games from ESPN appear by themselves with the bookmakers' odds, close at kick-off and pay out when they're final. ${auto.o || 0} open for betting, ${(auto.n || 0) - (auto.o || 0)} being played. Last check: ${sportsLast.at ? new Date(sportsLast.at).toLocaleTimeString() + `, ${sportsLast.games} games seen` : "not yet"}${sportsLast.err ? ` <span class="tag bad">${esc(sportsLast.err)}</span>` : ""}.</p>
+<p class="sub">Games from ESPN appear by themselves with the bookmakers' odds, close at kick-off and pay out when they're final. Scores are downloaded every 10 minutes while a game is on, otherwise every hour or few. ${auto.o || 0} open for betting, ${(auto.n || 0) - (auto.o || 0)} being played. Last check: ${sportsLast.at ? new Date(sportsLast.at).toLocaleTimeString() + `, ${sportsLast.games} games seen` : "not yet"}${sportsLast.err ? ` <span class="tag bad">${esc(sportsLast.err)}</span>` : ""}.</p>
 <form method="post" action="/admin/pmleagues?channel=${ch}" class="stack">${Object.entries(LEAGUES).map(([k, L]) => `<label><input type="checkbox" name="lg_${k}" value="1"${on.includes(k) ? " checked" : ""}> ${L.name}</label>`).join(" ")}<button>Save leagues</button></form>
 <form method="post" action="/admin/pmsync?channel=${ch}" style="display:block;margin-top:6px"><button>Check for games now</button></form>
 <p class="sub">Turning a league off stops new games; ones already listed still finish. Sports games stuck 8+ hours after they started show in the table below so you can settle them by hand.</p>
