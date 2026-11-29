@@ -49,6 +49,10 @@ Go to `https://seth-macmini51.tail9d6271.ts.net/admin`. Any username works, and 
 - **Global event:** Production or Clicks ×2/×3/×5/×7 for everyone, from 15 minutes to 24 hours. It doesn't
   count toward offline earnings.
 - **Visits:** people per day, average visit, and which tabs and games get opened.
+- **Data usage:** how many MB the server has sent and received (this hour, today, 7 and 30 days, charts per hour and
+  per day, and which kind of request used it), headers included. **Low usage mode** makes open games check the server
+  3 to 4 times less often and get smaller answers; turn it on and off with one button. Answers over 1 KB and big save
+  uploads are always gzip-squeezed.
 - **Players:** hide, ban, remove the AutoClicker tag, or **Rename** (the player can then pick a new name once).
 - **Score-jump notes:** the server notes players whose numbers can't come from real play: Duecks made
   jumping far beyond what their last save could reach (it allows a 1,000x casino jackpot, 100,000 seconds of their best

@@ -58,8 +58,9 @@
     busy=false;await load()}
   async function openMarket(id,opt){openId=id;pick=opt||0;side="buy";detail=null;render();$("pmScroll").scrollTop=0;
     try{detail=await call("GET",`/api/pm/market?channel=${CH}&id=${id}`)}catch(e){err=e.message}render()}
-  setInterval(()=>{if(isOpen()&&!document.hidden)load()},20000);
-  setInterval(()=>{if(!isOpen()&&!document.hidden&&ONLINE.signedIn())load()},120000);setTimeout(()=>{if(ONLINE.signedIn())load()},4000);
+  const every=ONLINE.every||((ms,_,f)=>setInterval(f,ms)); // checks less often in low usage mode
+  every(20000,60000,()=>{if(isOpen()&&!document.hidden)load()});
+  every(120000,600000,()=>{if(!isOpen()&&!document.hidden&&ONLINE.signedIn())load()});setTimeout(()=>{if(ONLINE.signedIn())load()},4000);
 
   // ---- bits shared by cards and market pages ----
   const teamOf=(m,i)=>!m.sport||!m.sport.teams?null:m.opts.length===3?(i===0?m.sport.teams[0]:i===2?m.sport.teams[1]:null):m.sport.teams[i];

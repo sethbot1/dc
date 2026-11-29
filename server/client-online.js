@@ -13,6 +13,9 @@ const ONLINE=(()=>{
   // one device id shared by the main game and the beta (one account per device)
   {let v=null;try{v=localStorage.getItem("dueck-clicker-vid")}catch(e){}if(!/^[a-z0-9]{8,64}$/.test(v||"")){v=st.vid||rid();try{localStorage.setItem("dueck-clicker-vid",v)}catch(e){}}if(st.vid!==v){st.vid=v;keep()}}
   const sid=rid(),esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  // low usage mode (switched on from the admin page): everything that checks the server checks less often
+  let LOW=false,GZ=false; // GZ: the server said it can take squeezed (gzip) uploads
+  const every=(ms,lowMs,f)=>{const go=()=>setTimeout(()=>{try{f()}catch(e){}go()},LOW?lowMs:ms);go()};
   const api=()=>String((C.lock?"":st.api)||C.api||"").replace(/\/+$/,"");
   // what this browser had saved before the game started (before offline earnings were added)
   let hadLocal=false,localLast=0,localEver=0;try{const r=localStorage.getItem(SK);if(r){const o=JSON.parse(r);hadLocal=true;localLast=+o.last||0;localEver=+(o.ever!=null?o.ever:o.all)||0}}catch(e){}
@@ -22,7 +25,10 @@ const ONLINE=(()=>{
     if(!api())throw new Error(L("No server address set yet.","Nessun indirizzo del server."));
     const h={};if(body!=null)h["Content-Type"]="application/json";if(st.token&&!opt.anon)h.Authorization="Bearer "+st.token;
     const ac=new AbortController(),to=setTimeout(()=>ac.abort(),opt.ms||10000);
-    try{const r=await fetch(api()+p,{method,headers:h,body:body==null?undefined:JSON.stringify(body),signal:ac.signal,keepalive:!!opt.keepalive});
+    let data=body==null?undefined:JSON.stringify(body);
+    // big uploads (saves) are squeezed first, usually to a tenth of the size. Not while the page is closing: there's no time.
+    if(opt.gz&&GZ&&!opt.keepalive&&data&&data.length>2048&&typeof CompressionStream!=="undefined"){try{data=await new Response(new Blob([data]).stream().pipeThrough(new CompressionStream("gzip"))).arrayBuffer();h["Content-Encoding"]="gzip"}catch(e){data=JSON.stringify(body)}}
+    try{const r=await fetch(api()+p,{method,headers:h,body:data,signal:ac.signal,keepalive:!!opt.keepalive});
       if(r.status===204)return{};const j=await r.json().catch(()=>({}));if(!r.ok)throw Object.assign(new Error(j.error||("Error "+r.status)),{status:r.status,body:j});return j}
     catch(e){if(e.name==="AbortError")throw new Error(L("The server didn't answer.","Il server non risponde."));if(e instanceof TypeError)throw new Error(L("Can't reach the server.","Server non raggiungibile."));throw e}
     finally{clearTimeout(to)}}
@@ -31,14 +37,14 @@ const ONLINE=(()=>{
   let seen=0,lastT=performance.now();
   function ev(type,extra){if(!api())return;call("POST","/api/event",{channel:CH,vid:st.vid,sid,type,...extra},{keepalive:true,ms:6000,anon:true}).catch(()=>{})}
   setInterval(()=>{const t=performance.now();if(!document.hidden)seen+=(t-lastT)/1000;lastT=t},1000);
-  setInterval(()=>{if(!document.hidden)ev("beat",{secs:Math.round(seen)})},60000);
+  every(60000,180000,()=>{if(!document.hidden)ev("beat",{secs:Math.round(seen)})});
   addEventListener("visibilitychange",()=>{if(document.hidden)ev("beat",{secs:Math.round(seen)})});
   document.addEventListener("click",e=>{const t=e.target.closest("#tabs .tab[data-t]");if(t){ev("open",{name:"tab:"+t.dataset.t});return}
     const g=e.target.closest("#gmGrid [data-game]");if(g)ev("open",{name:"game:"+g.dataset.game})},true);
   ev("view");
 
   // ---- announcements and global events ----
-  async function pollLive(){if(!api())return;let j;try{j=await call("GET","/api/live?channel="+CH,null,{anon:true})}catch(e){return}live=j;
+  async function pollLive(){if(!api())return;let j;try{j=await call("GET","/api/live?channel="+CH,null,{anon:true})}catch(e){return}live=j;LOW=!!j.low;GZ=!!j.gz;
     const a=j.announce;if(a&&a.id!==st.seenAnn){st.seenAnn=a.id;keep();toast(L("Announcement","Annuncio"),esc(a.text),12000);const n=$("news");if(n){n.textContent=a.text;n.style.animation="none";void n.offsetWidth;n.style.animation=""}}
     const e=j.event;S.buffs=S.buffs.filter(b=>!b.ev||(e&&b.ev===e.id));
     if(e&&e.ends>j.time&&!S.buffs.some(b=>b.ev===e.id)){
@@ -46,7 +52,7 @@ const ONLINE=(()=>{
       S.buffs.push({name:e.name,end:Date.now()+(e.ends-j.time),ev:e.id,cm:e.cm||1,km:e.km||1});
       if(e.id!==st.seenEv){st.seenEv=e.id;keep();toast(L("Event!","Evento!"),L(`<b>${esc(e.name)}</b> for everyone, for ${time((e.ends-j.time)/1000)}.`,`<b>${esc(e.name)}</b> per tutti, per ${time((e.ends-j.time)/1000)}.`),8000)}}
     if(tab==="lb")render()}
-  setInterval(()=>{if(!document.hidden)pollLive()},120000);
+  every(120000,300000,()=>{if(!document.hidden)pollLive()});
   addEventListener("visibilitychange",()=>{if(!document.hidden)pollLive()});
 
   // ---- cloud save ----
@@ -90,13 +96,13 @@ const ONLINE=(()=>{
     const data=ser();if(keepalive&&data.length>60000)return;
     const usid=rid();if(keepalive){st.pending={usid,ever:S.ever||0};keep()}
     pushing=true;
-    try{const j=await call("PUT","/api/save",{channel:CH,save:data,rev,ver,usid},{keepalive});lastSync=Date.now();status=j.cheat?"cheat":"";rev=j.rev;synced_(j.ver)}
+    try{const j=await call("PUT","/api/save",{channel:CH,save:data,rev,ver,usid},{keepalive,gz:true});lastSync=Date.now();status=j.cheat?"cheat":"";rev=j.rev;synced_(j.ver)}
     catch(e){pushing=false;
       if(e.status===409&&e.body&&e.body.restored){try{await pull("force");toast(L("Save restored","Salvataggio ripristinato"),L("A moderator restored your save, so it was loaded.","Un moderatore ha ripristinato il tuo salvataggio, ed è stato caricato."),8000)}catch(_){}}
       else if(e.status===409){try{await pull("conflict")}catch(_){}}
       else if(e.status===401){status=L("Your login code stopped working. Sign in again.","Il codice di accesso non funziona più. Accedi di nuovo.");st.token=null;st.name=null;keep()}else status=e.message}
     finally{pushing=false;if(tab==="lb")render()}}
-  setInterval(()=>{if(!document.hidden)push()},60000);
+  every(60000,180000,()=>{if(!document.hidden)push()});
   addEventListener("visibilitychange",()=>{if(document.hidden)push(true)});
   addEventListener("pagehide",()=>push(true));
 
@@ -222,7 +228,7 @@ const ONLINE=(()=>{
       seg.style.setProperty("--i",i);seg.querySelectorAll("button").forEach(y=>y.classList.toggle("on",y===x));setTimeout(loadBoard,180)});
     const gs=$("lbGame");if(gs)gs.onchange=()=>{gameB=gs.value;loadBoard();render()};
   }
-  setInterval(()=>{if(tab==="lb"&&!document.hidden)loadBoard()},30000);
+  every(30000,120000,()=>{if(tab==="lb"&&!document.hidden)loadBoard()});
 
   // ---- a pop-up leaderboard card: before a game starts, and in the casino ----
   function sheet(title,sub,boards,play){
@@ -342,15 +348,15 @@ const ONLINE=(()=>{
     const cs=$("clSeg");if(cs)cs.querySelectorAll("[data-cr]").forEach((x,i)=>x.onclick=()=>{if(clanRange===x.dataset.cr)return;clanRange=x.dataset.cr;cs.style.setProperty("--i",i);setTimeout(loadClans,180)});
     p.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>{const id=+b.dataset.view;if(viewId===id){viewId=null;viewData=null;renderClan();return}viewId=id;viewData=null;renderClan();loadView().then(renderClan)});
   }
-  setInterval(()=>{if(clanOpen()&&!document.hidden)loadChat()},4000);
-  setInterval(()=>{if(clanOpen()&&!document.hidden)loadClans()},30000);
+  every(4000,15000,()=>{if(clanOpen()&&!document.hidden)loadChat()});
+  every(30000,120000,()=>{if(clanOpen()&&!document.hidden)loadClans()});
 
   // ---- shared stock market: other players' buying and selling moves prices for everyone ----
   async function pollMarket(){if(typeof MKT_M==="undefined"||!api())return;try{const j=await call("GET","/api/market?channel="+CH,null,{ms:6000});
       for(const k in MKT_M)delete MKT_M[k];for(const k in j.m)MKT_M[k]=j.m[k];if(typeof chartCache!=="undefined")chartCache=null}catch(e){}}
   function trade(sym,side,w){if(!st.token||!api()||!isFinite(w))return;call("POST","/api/market/trade",{channel:CH,sym,side,w:Math.min(1,Math.max(0,w))},{ms:6000}).then(pollMarket,()=>{})}
-  if(C.labs){setInterval(()=>{if(!document.hidden)pollMarket()},30000);setTimeout(pollMarket,2000)}
+  if(C.labs){every(30000,120000,()=>{if(!document.hidden)pollMarket()});setTimeout(pollMarket,2000)}
 
   setTimeout(start,1500);
-  return{open:()=>{render();loadBoard()},push,casinoBoard,feedback,trade,openClan:()=>{renderClan();loadClans()},call,signedIn:()=>!!st.token};
+  return{open:()=>{render();loadBoard()},push,casinoBoard,feedback,trade,openClan:()=>{renderClan();loadClans()},call,signedIn:()=>!!st.token,every};
 })();

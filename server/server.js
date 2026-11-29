@@ -5,6 +5,7 @@ const http = require("node:http");
 const crypto = require("node:crypto");
 const fs = require("node:fs");
 const path = require("node:path");
+const zlib = require("node:zlib");
 const { DatabaseSync } = require("node:sqlite");
 const { isBadName, cleanText, hideLinks, noTags } = require("./names.js");
 
@@ -166,6 +167,7 @@ addCol("pm_wallets", "gift_in", "REAL NOT NULL DEFAULT 0");
 addCol("pm_markets", "src", "TEXT"); // where an automatic market came from, e.g. espn:nfl:401873087
 addCol("pm_markets", "meta", "TEXT"); // teams, live score, the bookmakers' odds, and where players last left the price
 addCol("pm_markets", "starts", "INTEGER");
+db.exec("CREATE TABLE IF NOT EXISTS usage(hour INTEGER NOT NULL, route TEXT NOT NULL, n INTEGER NOT NULL, bin REAL NOT NULL, bout REAL NOT NULL, PRIMARY KEY(hour, route))");
 db.exec("CREATE UNIQUE INDEX IF NOT EXISTS pm_markets_src ON pm_markets(src) WHERE src IS NOT NULL");
 const q = sql => db.prepare(sql);
 
@@ -178,18 +180,54 @@ const isId = s => typeof s === "string" && /^[A-Za-z0-9_-]{8,64}$/.test(s);
 
 function send(res, code, body, headers = {}) {
   const isStr = typeof body === "string";
-  res.writeHead(code, { "Content-Type": isStr ? "text/html; charset=utf-8" : "application/json", "Cache-Control": "no-store", ...headers });
-  res.end(isStr ? body : JSON.stringify(body));
+  let out = Buffer.from(isStr ? body : JSON.stringify(body));
+  const h = { "Content-Type": isStr ? "text/html; charset=utf-8" : "application/json", "Cache-Control": "no-store", ...headers };
+  // squeeze anything bigger than 1 KB (every browser can unsqueeze it); leaderboards and markets shrink to about a fifth
+  if (out.length > 1024 && /\bgzip\b/.test(String(res.req && res.req.headers["accept-encoding"] || ""))) { out = zlib.gzipSync(out, { level: 6 }); h["Content-Encoding"] = "gzip"; h.Vary = h.Vary ? h.Vary + ", Accept-Encoding" : "Accept-Encoding"; }
+  res.writeHead(code, h);
+  res.end(out);
 }
+
+// ---------- data usage: every byte in and out of the server, counted per hour and per kind of request ----------
+// Counted from the connection itself, so headers are included, not just the data. "In" is what reached the
+// Mac mini (players' uploads), "out" is what it sent (players' downloads). Kept for 90 days.
+const useMem = new Map();
+function addUse(route, bin, bout) {
+  if (!(bin > 0) && !(bout > 0)) return;
+  const hour = Math.floor(now() / 3600e3) * 3600e3, k = hour + "|" + route;
+  let u = useMem.get(k); if (!u) useMem.set(k, u = { hour, route, n: 0, bin: 0, bout: 0 });
+  u.n++; u.bin += bin || 0; u.bout += bout || 0;
+}
+function meter(req, res, route) {
+  const s = req.socket; let done = false;
+  const fin = () => { if (done) return; done = true;
+    const r = s.bytesRead, w = s.bytesWritten, dr = r - (s._useR || 0), dw = w - (s._useW || 0); s._useR = r; s._useW = w;
+    addUse(route, dr, dw); };
+  res.on("finish", fin); res.on("close", fin);
+}
+function flushUse() {
+  if (!useMem.size) return;
+  const st = q(`INSERT INTO usage(hour,route,n,bin,bout) VALUES(?,?,?,?,?) ON CONFLICT(hour,route) DO UPDATE SET n=n+excluded.n, bin=bin+excluded.bin, bout=bout+excluded.bout`);
+  db.exec("BEGIN");
+  try { for (const u of useMem.values()) st.run(u.hour, u.route, u.n, u.bin, u.bout); db.exec("COMMIT"); useMem.clear(); }
+  catch (e) { db.exec("ROLLBACK"); console.error("usage save failed:", e.message); }
+}
+setInterval(flushUse, 60e3).unref();
+// low usage mode, switched on and off from the admin page: the game checks the server less often and gets smaller answers
+let LOW_USAGE = (() => { try { const r = db.prepare("SELECT value FROM live WHERE key='lowUsage'").get(); return !!r && r.value === "true"; } catch { return false; } })();
 function clientIp(req) {
   // the tunnel adds the real visitor address; it is only used for rate limits and is never stored
   return String(req.headers["cf-connecting-ip"] || (req.headers["x-forwarded-for"] || "").split(",")[0] || req.socket.remoteAddress || "").trim();
 }
 function readBody(req, limit) {
   return new Promise((ok, bad) => {
-    let size = 0; const parts = [];
+    let size = 0; const parts = [], gz = String(req.headers["content-encoding"] || "").toLowerCase() === "gzip";
     req.on("data", c => { size += c.length; if (size > limit) { bad(Object.assign(new Error("too big"), { code: 413 })); req.destroy(); } else parts.push(c); });
-    req.on("end", () => { try { ok(parts.length ? JSON.parse(Buffer.concat(parts).toString("utf8")) : {}); } catch { bad(Object.assign(new Error("bad json"), { code: 400 })); } });
+    req.on("end", () => {
+      let buf = Buffer.concat(parts);
+      // squeezed uploads (saves) are unsqueezed here, with the same size limit on what comes out
+      if (gz && buf.length) { try { buf = zlib.gunzipSync(buf, { maxOutputLength: limit }); } catch (e) { return bad(Object.assign(new Error("bad gzip"), { code: e.code === "ERR_BUFFER_TOO_LARGE" || e instanceof RangeError ? 413 : 400 })); } }
+      try { ok(buf.length ? JSON.parse(buf.toString("utf8")) : {}); } catch { bad(Object.assign(new Error("bad json"), { code: 400 })); } });
     req.on("error", bad);
   });
 }
@@ -347,7 +385,7 @@ function writeScores(pid, ch, st, t) {
 function getLive(ch) {
   const r = k => { const v = q("SELECT value FROM live WHERE key=?").get(k + ":" + ch); return v ? JSON.parse(v.value) : null; };
   const ev = r("event");
-  return { announce: r("announce"), event: ev && ev.ends > now() ? ev : null };
+  return { announce: r("announce"), event: ev && ev.ends > now() ? ev : null, low: LOW_USAGE, gz: true };
 }
 
 // ---------- prediction market ----------
@@ -372,7 +410,7 @@ function pmView(m, pid, long) {
     opt: x.opt, shares: x.shares, spent: x.spent, worth: st === "open" ? lmsr.sell(qty, m.b, x.opt, x.shares) : st === "done" ? (x.opt === m.winner ? x.shares : 0) : x.spent })) : [];
   const meta = m.meta ? JSON.parse(m.meta) : {};
   // price history for the charts (24 points on cards, 200 on a market's own page), ending with the price now
-  const N = long ? 200 : 24;
+  const N = long ? (LOW_USAGE ? 80 : 200) : (LOW_USAGE ? 8 : 24);
   let rows = q("SELECT at, p FROM pm_hist WHERE market_id=? ORDER BY at").all(m.id);
   if (rows.length > N - 1) { const k = (rows.length - 1) / (N - 2); rows = Array.from({ length: N - 1 }, (_, j) => rows[Math.round(j * k)]); }
   const hist = rows.map(r => JSON.parse(r.p)), histT = rows.map(r => r.at);
@@ -496,8 +534,11 @@ async function syncSports(force) {
         let j;
         try {
           const r = await fetch(`${SPORTS_BASE}/${L.path}/scoreboard?dates=${ymd(t + i * 86400e3)}&limit=200`, { signal: AbortSignal.timeout(15e3) });
+          const txt = await r.text();
+          // what the download cost the Mac mini (fetch unsqueezes it, so this is the unsqueezed size: a bit over the real number)
+          addUse("ESPN sports scores (the server downloading)", 400, txt.length + 600);
           if (!r.ok) { err = `${L.name}: error ${r.status}`; continue; }
-          j = await r.json();
+          j = JSON.parse(txt);
         } catch (e) { err = `${L.name}: ${e.message}`; continue; }
         for (const e of j.events || []) { games++; try { sportsEvent(k, L, e); } catch (x) { console.error("sports game failed:", x.message); } }
       }
@@ -622,7 +663,7 @@ const routes = {
     if (limited("board", clientIp(req))) return [429, { error: "Slow down." }];
     const ch = url.searchParams.get("channel"), board = url.searchParams.get("board") || "ever";
     if (!CHANNELS.has(ch) || !BOARDS.includes(board)) return [400, { error: "Bad board." }];
-    const limit = Math.min(100, Math.max(1, +url.searchParams.get("limit") || 50));
+    const limit = Math.min(LOW_USAGE ? 25 : 100, Math.max(1, +url.searchParams.get("limit") || 50));
     // "week" and "month" were the old names of the 7- and 30-day boards
     const days = { d7: 7, week: 7, d30: 30, month: 30 }[board];
     // src gives one number (v) per player for this board
@@ -984,6 +1025,33 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;"
 const big = n => { n = +n || 0; if (n < 1e6) return Math.floor(n).toLocaleString("en-US"); const s = ["", "K", "M", "B", "T", "Qa", "Qi", "Sx", "Sp", "Oc", "No", "Dc"]; const e = Math.floor(Math.log10(n) / 3); return e < s.length ? (n / 10 ** (e * 3)).toFixed(2) + " " + s[e] : n.toExponential(2); };
 const dur = s => { s = Math.round(s || 0); return s >= 3600 ? Math.floor(s / 3600) + "h " + Math.floor(s % 3600 / 60) + "m" : s >= 60 ? Math.floor(s / 60) + "m " + (s % 60) + "s" : s + "s"; };
 
+const mb = b => { b = +b || 0; return b >= 1e9 ? (b / 1e9).toFixed(2) + " GB" : b >= 1e6 ? (b / 1e6).toFixed(1) + " MB" : (b / 1e3).toFixed(0) + " KB"; };
+function usageHtml(ch) {
+  flushUse();
+  const t = now(), hr = Math.floor(t / 3600e3) * 3600e3;
+  const sum = since => q("SELECT COALESCE(SUM(n),0) AS n, COALESCE(SUM(bin),0) AS i, COALESCE(SUM(bout),0) AS o FROM usage WHERE hour>=?").get(since);
+  const midnight = new Date(t); midnight.setHours(0, 0, 0, 0);
+  const tiles = [["this hour", hr], ["today", +midnight], ["last 7 days", hr - 7 * 86400e3 + 3600e3], ["last 30 days", hr - 30 * 86400e3 + 3600e3]].map(([n, since]) => {
+    const u = sum(since); return `<div class="tile"><b>${mb(u.i + u.o)}</b><span>${n} · ${mb(u.o)} out, ${mb(u.i)} in · ${u.n.toLocaleString()} requests</span></div>`; }).join("");
+  const chart = (rows, keys, label, tip) => { const max = Math.max(1, ...keys.map(k => rows.get(k) || 0));
+    return `<div class="chart">${keys.map(k => { const v = rows.get(k) || 0; return `<div class="bar" title="${tip(k)}: ${mb(v)}"><i style="height:${Math.round(v / max * 100)}%"></i><b style="font-size:9px">${v ? mb(v).replace(" ", "") : ""}</b><span>${label(k)}</span></div>`; }).join("")}</div>`; };
+  const hours = []; for (let i = 23; i >= 0; i--) hours.push(hr - i * 3600e3);
+  const perH = new Map(q("SELECT hour, SUM(bin+bout) AS v FROM usage WHERE hour>=? GROUP BY hour").all(hours[0]).map(r => [r.hour, r.v]));
+  const days = []; for (let i = 13; i >= 0; i--) { const d = new Date(+midnight); d.setDate(d.getDate() - i); days.push(+d); }
+  const perD = new Map(); for (const r of q("SELECT hour, SUM(bin+bout) AS v FROM usage WHERE hour>=? GROUP BY hour").all(days[0])) { const d = new Date(r.hour); d.setHours(0, 0, 0, 0); perD.set(+d, (perD.get(+d) || 0) + r.v); }
+  const routes = q("SELECT route, SUM(n) AS n, SUM(bin) AS i, SUM(bout) AS o FROM usage WHERE hour>=? GROUP BY route ORDER BY SUM(bin+bout) DESC").all(hr - 23 * 3600e3);
+  const tot = routes.reduce((a, r) => a + r.i + r.o, 0) || 1;
+  return `<h2>Data usage (the whole server, main and beta together)</h2>
+<form method="post" action="/admin/lowusage?channel=${ch}" class="tile" style="margin-bottom:10px;${LOW_USAGE ? "border-color:var(--acc)" : ""}"><b style="font-size:16px">Low usage mode is ${LOW_USAGE ? '<span style="color:var(--acc)">ON</span>' : "off"}</b>
+<input type="hidden" name="on" value="${LOW_USAGE ? "" : "1"}"> <button>${LOW_USAGE ? "Turn it off" : "Turn low usage mode on"}</button>
+<p class="sub" style="margin:6px 0 0">When it's on, open games check the server about 3 to 4 times less often: saves every 3 minutes instead of every minute, leaderboards, the stock market and clans every 2 minutes, clan chat every 15 seconds, Predict every minute. Leaderboards show the top 25 and price charts have fewer points. Nothing is lost; things just update more slowly. Games pick it up within 2 minutes.</p></form>
+<div class="tiles">${tiles}</div>
+<h2 style="font-size:15px">Last 24 hours</h2>${chart(perH, hours, h => new Date(h).getHours(), h => new Date(h).toLocaleString([], { weekday: "short", hour: "numeric" }))}
+<h2 style="font-size:15px">Last 14 days</h2>${chart(perD, days, d => new Date(d).getDate(), d => new Date(d).toLocaleDateString())}
+<h2 style="font-size:15px">What used it (last 24 hours)</h2><div class="wrap"><table><tr><th>Kind of request</th><th class="num">Requests</th><th class="num">In</th><th class="num">Out</th><th class="num">Total</th><th class="num">Share</th><th class="num">Per request</th></tr>
+${routes.map(r => `<tr><td>${esc(r.route)}</td><td class="num">${r.n.toLocaleString()}</td><td class="num">${mb(r.i)}</td><td class="num">${mb(r.o)}</td><td class="num"><b>${mb(r.i + r.o)}</b></td><td class="num">${Math.round((r.i + r.o) / tot * 100)}%</td><td class="num">${mb((r.i + r.o) / Math.max(1, r.n))}</td></tr>`).join("") || `<tr><td colspan="7" class="sub">Nothing counted yet.</td></tr>`}</table></div>
+<p class="sub">Counted on the Mac mini, headers included. The Tailscale tunnel adds a little on top (encryption, roughly 5 to 10%). The game page itself comes from GitHub, so loading the game doesn't use the Mac mini's internet. "In" = sent to the server (mostly saves), "out" = sent by the server.</p>`;
+}
 function liveHtml(ch) {
   const L = getLive(ch), t = now();
   const chSel = `<select name="ch"><option value="${ch}">${ch} only</option><option value="both">beta and main</option></select>`;
@@ -1093,6 +1161,7 @@ function adminPage(url) {
   const btn = (act, id, label) => `<form method="post" action="/admin/${act}?channel=${ch}"><input type="hidden" name="id" value="${id}"><button>${label}</button></form>`;
   return page("Dueck Clicker admin", `<div class="sub">Showing <b>${ch}</b> · switch to <a href="?channel=${ch === "beta" ? "main" : "beta"}">${ch === "beta" ? "main" : "beta"}</a></div>
 ${onlineHtml(ch)}
+${usageHtml(ch)}
 ${liveHtml(ch)}
 ${pmHtml(ch)}
 ${communityHtml(ch)}
@@ -1117,6 +1186,7 @@ async function adminAction(req, res, url, act) {
   const f = new URLSearchParams(body), id = +f.get("id");
   const chs = f.get("ch") === "both" ? ["beta", "main"] : CHANNELS.has(f.get("ch")) ? [f.get("ch")] : [];
   const setLive = (k, v) => { for (const c of chs) { if (v) q("INSERT INTO live(key,value) VALUES(?,?) ON CONFLICT(key) DO UPDATE SET value=excluded.value").run(k + ":" + c, JSON.stringify(v)); else q("DELETE FROM live WHERE key=?").run(k + ":" + c); } };
+  if (act === "lowusage") { LOW_USAGE = !!f.get("on"); q("INSERT INTO live(key,value) VALUES('lowUsage',?) ON CONFLICT(key) DO UPDATE SET value=excluded.value").run(LOW_USAGE ? "true" : "false"); }
   if (act === "autotag") q("INSERT INTO live(key,value) VALUES('showAutoTag',?) ON CONFLICT(key) DO UPDATE SET value=excluded.value").run(f.get("on") ? "true" : "false");
   const pch = CHANNELS.has(url.searchParams.get("channel")) ? url.searchParams.get("channel") : "beta";
   if (act === "pmnew") {
@@ -1189,6 +1259,8 @@ async function adminAction(req, res, url, act) {
 // ---------- server ----------
 const server = http.createServer(async (req, res) => {
   const url = new URL(req.url, "http://x");
+  const isAdmin = url.pathname === "/admin" || url.pathname.startsWith("/admin/");
+  meter(req, res, isAdmin ? "Admin page (you)" : req.method === "OPTIONS" ? "Browser pre-checks (OPTIONS)" : routes[req.method + " " + url.pathname] ? req.method + " " + url.pathname : "Unknown addresses (bots, typos)");
   const origin = req.headers.origin;
   const cors = origin && ORIGINS.includes(origin) ? { "Access-Control-Allow-Origin": origin, Vary: "Origin" } : {};
   try {
@@ -1203,7 +1275,7 @@ const server = http.createServer(async (req, res) => {
       return send(res, 200, adminPage(url));
     }
     if (req.method === "OPTIONS") {
-      return send(res, 204, "", { ...cors, "Access-Control-Allow-Methods": "GET,POST,PUT", "Access-Control-Allow-Headers": "Content-Type,Authorization", "Access-Control-Max-Age": "86400" });
+      return send(res, 204, "", { ...cors, "Access-Control-Allow-Methods": "GET,POST,PUT", "Access-Control-Allow-Headers": "Content-Type,Authorization,Content-Encoding", "Access-Control-Max-Age": "86400" });
     }
     const h = routes[req.method + " " + url.pathname];
     if (!h) return send(res, 404, { error: "Not found." }, cors);
@@ -1223,7 +1295,8 @@ const server = http.createServer(async (req, res) => {
 // ---------- who's on the site right now ----------
 // An open, visible tab sends a heartbeat every minute, so anyone heard from in the last 2.5 minutes counts as here.
 const HERE_MS = 150e3;
-const onlineNow = ch => q("SELECT COUNT(DISTINCT vid) AS n FROM events WHERE type='view' AND at>? AND channel=?").get(now() - HERE_MS, ch).n;
+// (in low usage mode the open tabs only check in every 3 minutes, so the window is longer)
+const onlineNow = ch => q("SELECT COUNT(DISTINCT vid) AS n FROM events WHERE type='view' AND at>? AND channel=?").get(now() - (LOW_USAGE ? 400e3 : HERE_MS), ch).n;
 const playingNow = ch => q(`SELECT p.name, p.tag FROM scores s JOIN players p ON p.id=s.player_id WHERE s.channel=? AND s.updated>? AND p.banned=0 ORDER BY s.updated DESC LIMIT 100`).all(ch, now() - 3 * 60e3);
 // one reading a minute, so the admin page can show today's peak and a 24-hour chart
 setInterval(() => { try { const t = now(); for (const ch of CHANNELS) q("INSERT INTO online_log(at,channel,n) VALUES(?,?,?)").run(t, ch, onlineNow(ch)); } catch (e) {} }, 60e3).unref();
@@ -1260,6 +1333,7 @@ function upkeep() {
     q("DELETE FROM mkt WHERE at<?").run(now() - 86400e3);
     q("DELETE FROM online_log WHERE at<?").run(now() - 30 * 86400e3);
     q("DELETE FROM pm_hist WHERE at<?").run(now() - 30 * 86400e3);
+    q("DELETE FROM usage WHERE hour<?").run(now() - 90 * 86400e3);
   } catch (e) { console.error("upkeep failed:", e.message); }
 }
 setTimeout(upkeep, 10e3).unref();
@@ -1269,4 +1343,4 @@ setInterval(() => { syncSports().catch(e => console.error("sports sync failed:",
 setInterval(upkeep, 6 * 3600e3).unref();
 
 server.listen(PORT, HOST, () => console.log(`Dueck server listening on http://${HOST}:${PORT}  (allowed sites: ${ORIGINS.join(", ")})`));
-for (const sig of ["SIGINT", "SIGTERM"]) process.on(sig, () => { server.close(); db.close(); process.exit(0); });
+for (const sig of ["SIGINT", "SIGTERM"]) process.on(sig, () => { server.close(); try { flushUse(); } catch {} db.close(); process.exit(0); });
