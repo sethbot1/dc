@@ -138,15 +138,17 @@ const ONLINE=(()=>{
     mf:["mafia",L("La Famiglia","La Famiglia"),L("Jobs done","Lavori fatti"),()=>(S.mafia||{}).jobs||0],
     sk:["ski",L("Ski","Sci"),L("Best score","Record"),()=>(S.ski||{}).best||0],
     fb:["foot",L("Football","Football"),L("Titles won","Titoli vinti"),()=>(S.foot||{}).titles||0],
-    pz:["pz",L("Pizzeria","Pizzeria"),L("Best score","Record"),()=>Math.max((S.pz||{}).bc||0,(S.pz||{}).br||0)],
+    pz:["pz",L("Pizzeria","Pizzeria"),L("Best score, Classic","Record, Classica"),()=>(S.pz||{}).bc||0],
     ns:["ns",L("Night Shift (2D)","Turno di Notte (2D)"),L("Nights survived","Notti superate"),()=>(S.ns||{}).wins||0],
     nsfr:["nsfr",L("Night Shift: Free Roam (3D)","Turno di Notte: Giro Libero (3D)"),L("Escapes","Fughe"),()=>((S.ns||{}).fr||{}).esc||0],
     dc:["dc",L("DueckCraft","DueckCraft"),L("Days survived","Giorni superati"),()=>(S.dc||{}).days||0]};
-  const GBOARD=Object.fromEntries(Object.values(GAMES).map(g=>[g[0],g]));
+  // Pizzeria has two modes with their own boards: Classic (pz) and Rush (pzr)
+  const PZR=["pzr",L("Pizzeria","Pizzeria"),L("Best score, Rush","Record, Rush"),()=>(S.pz||{}).br||0];
+  const GBOARD={};for(const g of Object.values(GAMES)){GBOARD[g[0]]=g;if(g[0]==="pz")GBOARD.pzr=PZR}
   GBOARD.kas=["kas",L("Casino","Casinò"),L("Biggest win","Vincita più grande"),()=>(S.kas||{}).best||0];
   let metric="duecks",range="ever",gameB="td";
   const boardKey=()=>metric==="duecks"?range:metric==="games"?gameB:metric;
-  const COUNT=new Set(["ach","td","mafia","foot","ns","nsfr","dc","pz","ski"]);
+  const COUNT=new Set(["ach","td","mafia","foot","ns","nsfr","dc","pz","pzr","ski"]);
   const fmtB=(b,v)=>b==="play"?time(v):COUNT.has(b)?Math.floor(v).toLocaleString():fmt(v);
   const tg=t=>t?` <span class="lbtag">(${esc(t)})</span>`:"";
   const MED=["🥇","🥈","🥉"];
@@ -254,6 +256,7 @@ const ONLINE=(()=>{
   let bypass=false;
   function gameSheet(card){const g=GAMES[card.dataset.game];if(!g)return false;
     const [bk,name,what,mine]=g;
+    if(bk==="pz"){sheet(name,`${L("Your best","Il tuo record")}: Classic <b>${fmtB("pz",mine())}</b> · Rush <b>${fmtB("pzr",PZR[3]())}</b>`,[["pz",L("Classic","Classica")],["pzr","Rush"]],()=>{bypass=true;try{card.click()}finally{bypass=false}});return true}
     sheet(name,`${esc(what)} · ${L("your best","il tuo record")}: <b>${fmtB(bk,mine())}</b>`,[[bk,what]],()=>{bypass=true;try{card.click()}finally{bypass=false}});
     return true}
   document.addEventListener("click",e=>{if(bypass||!api())return;const c=e.target.closest("#gmGrid [data-game]");if(!c||!GAMES[c.dataset.game])return;

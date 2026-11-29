@@ -57,7 +57,7 @@ function leaveClan(pid, ch, clanId) {
   if (!left) { q("DELETE FROM clans WHERE id=?").run(clanId); q("DELETE FROM clan_msgs WHERE clan_id=?").run(clanId); }
   else if (c && c.owner === pid) q("UPDATE clans SET owner=? WHERE id=?").run(left.player_id, clanId); // the longest member becomes boss
 }
-const BOARDS = ["kaswon", "kaslost", "ever", "d7", "d30", "week", "month", "best", "clicks", "play", "ach", "td", "fish", "mafia", "ski", "foot", "pz", "ns", "nsfr", "dc", "kas"];
+const BOARDS = ["kaswon", "kaslost", "ever", "d7", "d30", "week", "month", "best", "clicks", "play", "ach", "td", "fish", "mafia", "ski", "foot", "pz", "pzr", "ns", "nsfr", "dc", "kas"];
 
 function loadEnv(f) {
   try {
@@ -104,7 +104,7 @@ CREATE TABLE IF NOT EXISTS online_log(at INTEGER NOT NULL, channel TEXT NOT NULL
 CREATE INDEX IF NOT EXISTS online_log_c ON online_log(channel, at);
 `);
 // newer columns and tables, added to older databases on start (never removes or changes existing data)
-const MINI = ["td", "fish", "mafia", "ski", "foot", "pz", "ns", "nsfr", "dc", "kas"];
+const MINI = ["td", "fish", "mafia", "ski", "foot", "pz", "pzr", "ns", "nsfr", "dc", "kas"];
 function addCol(table, col, def) { if (!db.prepare(`PRAGMA table_info(${table})`).all().some(c => c.name === col)) db.exec(`ALTER TABLE ${table} ADD COLUMN ${col} ${def}`); }
 addCol("players", "tag", "TEXT");
 addCol("players", "can_rename", "INTEGER NOT NULL DEFAULT 0");
@@ -170,6 +170,16 @@ addCol("pm_markets", "starts", "INTEGER");
 db.exec("CREATE TABLE IF NOT EXISTS usage(hour INTEGER NOT NULL, route TEXT NOT NULL, n INTEGER NOT NULL, bin REAL NOT NULL, bout REAL NOT NULL, PRIMARY KEY(hour, route))");
 db.exec("CREATE UNIQUE INDEX IF NOT EXISTS pm_markets_src ON pm_markets(src) WHERE src IS NOT NULL");
 const q = sql => db.prepare(sql);
+// Pizzeria used to be one board (the higher of Classic and Rush). It's two now, so every stored save fills
+// in its Classic (pz) and Rush (pzr) scores once, here, instead of waiting for each player's next save.
+if (!q("SELECT 1 FROM live WHERE key='pzSplit'").get()) {
+  const up = q("UPDATE scores SET pz=?, pzr=? WHERE player_id=? AND channel=?");
+  const n = v => (typeof v === "number" && isFinite(v) && v > 0 ? v : 0);
+  for (const r of q("SELECT player_id, channel, data FROM saves").all()) {
+    try { const z = JSON.parse(r.data).pz || {}; up.run(n(z.bc), n(z.br), r.player_id, r.channel); } catch {}
+  }
+  q("INSERT INTO live(key,value) VALUES('pzSplit','true')").run();
+}
 // AutoClicker tags got switched to "shown to everyone" without the admin meaning to, so they're hidden again once here.
 // After this, only the admin page's clearly labelled button shows them to players.
 if (!q("SELECT 1 FROM live WHERE key='autoTagReset'").get()) {
@@ -278,7 +288,7 @@ function stats(save) {
     // mini-game records, read from the save the same way the game shows them
     td: Math.max(0, ...(Array.isArray(o(save.td).best) ? o(save.td).best.map(num) : [0])),
     fish: num(o(save.fish).best), mafia: num(o(save.mafia).jobs), ski: num(o(save.ski).best), foot: num(o(save.foot).titles),
-    pz: Math.max(num(o(save.pz).bc), num(o(save.pz).br)), ns: num(o(save.ns).wins), nsfr: num(o(o(save.ns).fr).esc), dc: num(o(save.dc).days), kas: num(o(save.kas).best),
+    pz: num(o(save.pz).bc), pzr: num(o(save.pz).br), ns: num(o(save.ns).wins), nsfr: num(o(o(save.ns).fr).esc), dc: num(o(save.dc).days), kas: num(o(save.kas).best),
     kasnet: typeof o(save.kas).net === "number" && isFinite(save.kas.net) ? save.kas.net : 0,
   };
 }
@@ -326,7 +336,7 @@ const JUMP = { casino: 1000, burst: 1e5, offline: 7 * 86400, floor: 1e9, ahead: 
 const JUMP_REASONS = ["impossible jump", "numbers don't add up", "new account, straight into the top 10", "far ahead of everyone"];
 // every leaderboard number, and how to read it from a scores row (kaslost is the casino loss, so it's -kasnet)
 const BOARD_COLS = { ever: "Duecks made", best: "best per second", clicks: "clicks", play: "play time", ach: "trophies", td: "Tower Defense", fish: "fishing",
-  mafia: "Mafia jobs", ski: "skiing", foot: "football titles", pz: "pizza", ns: "Night Shift", nsfr: "Night Shift free roam", dc: "Dueckcraft days", kas: "casino biggest win", kasnet: "casino winnings", "-kasnet": "casino losses" };
+  mafia: "Mafia jobs", ski: "skiing", foot: "football titles", pz: "Pizzeria Classic", pzr: "Pizzeria Rush", ns: "Night Shift", nsfr: "Night Shift free roam", dc: "Dueckcraft days", kas: "casino biggest win", kasnet: "casino winnings", "-kasnet": "casino losses" };
 const colVal = (row, c) => c === "-kasnet" ? -(row.kasnet || 0) : row[c] || 0;
 function checkJumps(pid, ch, st, prev) {
   const f = n => big(n);
