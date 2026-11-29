@@ -25,7 +25,6 @@ const newRules = ch => NEW_RULES.has(ch);
 const MAX_SAVE = 4 * 1024 * 1024;
 const AUTOCLICK_CPS = 30;
 const CLAN_MAX = 25;
-const RENAME_EVERY = 7 * 86400e3;
 const clanPass = (id, pw) => sha(id + ":" + String(pw));
 const okPass = pw => typeof pw === "string" && pw.length >= 3 && pw.length <= 32;
 // shared market: each trade nudges a stock by up to 3% (scaled by how much of your cash it was), one player
@@ -641,21 +640,19 @@ const routes = {
   "GET /api/me"(req) {
     const p = auth(req);
     if (!p) return [401, { error: "Not signed in." }];
-    return { name: p.name, tag: pubTag(p.tag), banned: !!p.banned, canRename: !!p.can_rename, renameAt: p.can_rename ? 0 : p.name_changed + RENAME_EVERY };
+    return { name: p.name, tag: pubTag(p.tag), banned: !!p.banned, canRename: !!p.can_rename, renameAt: 0 }; // names can be changed any time
   },
 
-  // anyone can change their name once a week; a player renamed by a moderator gets a free change
+  // anyone can change their name as often as they like
   async "POST /api/rename"(req) {
     const p = auth(req);
     if (!p) return [401, { error: "Not signed in." }];
-    const wait = p.name_changed + RENAME_EVERY - now();
-    if (!p.can_rename && wait > 0) return [429, { error: `You can change your name again in ${Math.ceil(wait / 86400e3)} day${wait > 86400e3 ? "s" : ""}.` }];
     const b = await readBody(req, 4096);
     const c = cleanName(b.name);
     if (c.err) return [400, { error: c.err }];
     if (q("SELECT 1 FROM players WHERE name=? AND id<>?").get(c.name, p.id)) return [409, { error: "That name is taken." }];
     q("UPDATE players SET name=?, can_rename=0, name_changed=? WHERE id=?").run(c.name, now(), p.id);
-    return { name: c.name, renameAt: now() + RENAME_EVERY };
+    return { name: c.name, renameAt: 0 };
   },
 
   "GET /api/live"(req, url) {
