@@ -32,6 +32,9 @@ const CLAN_RANGES = { ever: 0, d7: 7, d30: 30 };
 // what each player made over the last N days, from the daily rows (same as the 7- and 30-day leaderboards)
 const gainSql = `(SELECT player_id AS pid, MAX(cur)-MIN(start) AS g FROM periods WHERE channel=? AND period LIKE 'd%' AND period>=? GROUP BY player_id)`;
 const gainArgs = (ch, days) => [ch, "d" + day(now() - (days - 1) * 86400e3)];
+// The AutoClicker tag is only shown to players if the admin turns it on (off by default). Admins always see it.
+const showAutoTag = () => { const r = q("SELECT value FROM live WHERE key='showAutoTag'").get(); return !!r && r.value === "true"; };
+const pubTag = t => (!t ? null : t === "AutoClicker" && !showAutoTag() ? null : t);
 function clanMembers(ch, c, me) {
   const rows = q(`SELECT p.id, p.name, p.tag, p.banned, p.hidden, s.cheat, COALESCE(s.ever,0) AS ever, s.updated, COALESCE(a.g,0) AS d7, COALESCE(b.g,0) AS d30
     FROM clan_members m JOIN players p ON p.id=m.player_id LEFT JOIN scores s ON s.player_id=m.player_id AND s.channel=?
@@ -39,7 +42,7 @@ function clanMembers(ch, c, me) {
     WHERE m.clan_id=? ORDER BY ever DESC, m.joined ASC`).all(ch, ...gainArgs(ch, 7), ...gainArgs(ch, 30), c.id);
   return rows.map(x => {
     const off = !!(x.cheat || x.banned || x.hidden); // they don't count towards the clan total, same as the leaderboard
-    return { name: x.name, tag: x.tag, ever: off ? 0 : x.ever, d7: off ? 0 : x.d7, d30: off ? 0 : x.d30, off, boss: x.id === c.owner, online: x.updated > now() - 3 * 60e3, me: x.id === me };
+    return { name: x.name, tag: pubTag(x.tag), ever: off ? 0 : x.ever, d7: off ? 0 : x.d7, d30: off ? 0 : x.d30, off, boss: x.id === c.owner, online: x.updated > now() - 3 * 60e3, me: x.id === me };
   });
 }
 function leaveClan(pid, ch, clanId) {
@@ -290,7 +293,7 @@ const routes = {
   "GET /api/me"(req) {
     const p = auth(req);
     if (!p) return [401, { error: "Not signed in." }];
-    return { name: p.name, tag: p.tag || null, banned: !!p.banned, canRename: !!p.can_rename, renameAt: p.can_rename ? 0 : p.name_changed + RENAME_EVERY };
+    return { name: p.name, tag: pubTag(p.tag), banned: !!p.banned, canRename: !!p.can_rename, renameAt: p.can_rename ? 0 : p.name_changed + RENAME_EVERY };
   },
 
   // anyone can change their name once a week; a player renamed by a moderator gets a free change
@@ -379,11 +382,11 @@ const routes = {
       if (m) {
         const off = m.cheat || p.banned || p.hidden;
         const rank = off || !(m.v > 0) ? null : q(`SELECT COUNT(*) AS n ${from} WHERE ${ok} AND x.v>?`).get(...sargs, ch, m.v).n + 1;
-        me = { name: p.name, tag: p.tag || null, v: m.v, rank, off: off ? (m.cheat ? "cheat" : "hidden") : null };
+        me = { name: p.name, tag: pubTag(p.tag), v: m.v, rank, off: off ? (m.cheat ? "cheat" : "hidden") : null };
       }
     }
     const prev = null, ends = null;
-    return { board, rows: rows.map((r, i) => ({ rank: i + 1, name: r.name, tag: r.tag || null, v: r.v })), me, prev, ends, time: now() };
+    return { board, rows: rows.map((r, i) => ({ rank: i + 1, name: r.name, tag: pubTag(r.tag), v: r.v })), me, prev, ends, time: now() };
   },
 
   // ---------- feedback ----------
@@ -677,6 +680,7 @@ ${communityHtml(ch)}
 <h2>What people open (7 days)</h2><div class="wrap"><table><tr><th>Thing opened</th><th class="num">Times</th><th class="num">People</th></tr>
 ${opens.map(o => `<tr><td>${esc(o.name || "?")}</td><td class="num">${o.n}</td><td class="num">${o.people}</td></tr>`).join("") || `<tr><td colspan="3" class="sub">Nothing yet.</td></tr>`}</table></div>
 <h2>Anti-cheat notes to review (${flags.length})</h2><div class="sub" style="margin-bottom:8px">Nothing happens to these players unless you press a button.</div>
+<form method="post" action="/admin/autotag?channel=${ch}" class="sub" style="margin-bottom:10px">AutoClicker tags are <b>${showAutoTag() ? "shown" : "hidden"}</b> on the public leaderboards and clans (you always see them here). <input type="hidden" name="on" value="${showAutoTag() ? "" : "1"}"><button>${showAutoTag() ? "Hide them" : "Show them"}</button></form>
 <div class="wrap"><table><tr><th>Player</th><th>Why</th><th>When</th><th></th></tr>
 ${flags.map(f => `<tr><td>${esc(f.name)}${f.hidden ? ' <span class="tag">hidden</span>' : ""}${f.banned ? ' <span class="tag bad">banned</span>' : ""}</td><td class="wrapok"><b>${esc(f.reason)}</b><br><span class="sub">${esc(f.detail)}</span></td><td>${new Date(f.at).toLocaleString()}</td><td>${btn("dismiss", f.id, "Looks fine")} ${f.tag ? btn("untag", f.player_id, "Remove tag") + " " : ""}${f.hidden ? "" : btn("hide", f.player_id, "Hide from board")}</td></tr>`).join("") || `<tr><td colspan="4" class="sub">Nothing to review.</td></tr>`}</table></div>
 <h2>Players (top 100 by Duecks made)</h2><div class="wrap"><table><tr><th>Name</th><th class="num">Duecks made</th><th class="num">Best /sec</th><th class="num">Clicks</th><th class="num">Played</th><th>Last save</th><th></th></tr>
@@ -689,6 +693,7 @@ async function adminAction(req, res, url, act) {
   const f = new URLSearchParams(body), id = +f.get("id");
   const chs = f.get("ch") === "both" ? ["beta", "main"] : CHANNELS.has(f.get("ch")) ? [f.get("ch")] : [];
   const setLive = (k, v) => { for (const c of chs) { if (v) q("INSERT INTO live(key,value) VALUES(?,?) ON CONFLICT(key) DO UPDATE SET value=excluded.value").run(k + ":" + c, JSON.stringify(v)); else q("DELETE FROM live WHERE key=?").run(k + ":" + c); } };
+  if (act === "autotag") q("INSERT INTO live(key,value) VALUES('showAutoTag',?) ON CONFLICT(key) DO UPDATE SET value=excluded.value").run(f.get("on") ? "true" : "false");
   if (act === "announce") {
     const text = String(f.get("text") || "").replace(/\s+/g, " ").trim().slice(0, 200);
     setLive("announce", f.get("clear") || !text ? null : { id: crypto.randomBytes(6).toString("hex"), text, at: now() });
