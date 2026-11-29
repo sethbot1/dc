@@ -333,5 +333,5 @@ const ONLINE=(()=>{
   if(C.labs){setInterval(()=>{if(!document.hidden)pollMarket()},30000);setTimeout(pollMarket,2000)}
 
   setTimeout(start,1500);
-  return{open:()=>{render();loadBoard()},push,casinoBoard,feedback,trade,openClan:()=>{renderClan();loadClans()}};
+  return{open:()=>{render();loadBoard()},push,casinoBoard,feedback,trade,openClan:()=>{renderClan();loadClans()},call,signedIn:()=>!!st.token};
 })();

@@ -137,6 +137,23 @@ CREATE TABLE IF NOT EXISTS mkt(
 `);
 addCol("scores", "kasnet", "REAL NOT NULL DEFAULT 0");
 addCol("clans", "pass_hash", "TEXT"); // joining a clan needs its password; clans without one can't take new members
+// prediction market: play-money Dueck Bucks live here on the server, never in a save, so betting can't touch game progress
+db.exec(`
+CREATE TABLE IF NOT EXISTS pm_wallets(
+  player_id INTEGER NOT NULL, channel TEXT NOT NULL, bal REAL NOT NULL, daily TEXT NOT NULL DEFAULT '',
+  gift_day TEXT NOT NULL DEFAULT '', gift_out REAL NOT NULL DEFAULT 0, created INTEGER NOT NULL, PRIMARY KEY(player_id, channel));
+CREATE TABLE IF NOT EXISTS pm_markets(
+  id INTEGER PRIMARY KEY, channel TEXT NOT NULL, question TEXT NOT NULL, cat TEXT NOT NULL, opts TEXT NOT NULL, qty TEXT NOT NULL,
+  b REAL NOT NULL, closes INTEGER NOT NULL, status TEXT NOT NULL DEFAULT 'open', winner INTEGER, created INTEGER NOT NULL, settled INTEGER);
+CREATE INDEX IF NOT EXISTS pm_markets_c ON pm_markets(channel, status);
+CREATE TABLE IF NOT EXISTS pm_pos(
+  market_id INTEGER NOT NULL, player_id INTEGER NOT NULL, opt INTEGER NOT NULL, shares REAL NOT NULL, spent REAL NOT NULL,
+  PRIMARY KEY(market_id, player_id, opt));
+CREATE TABLE IF NOT EXISTS pm_trades(id INTEGER PRIMARY KEY, market_id INTEGER NOT NULL, player_id INTEGER NOT NULL, opt INTEGER NOT NULL, shares REAL NOT NULL, bucks REAL NOT NULL, at INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS pm_trades_m ON pm_trades(market_id);
+CREATE TABLE IF NOT EXISTS pm_gifts(id INTEGER PRIMARY KEY, channel TEXT NOT NULL, from_id INTEGER NOT NULL, to_id INTEGER NOT NULL, amt REAL NOT NULL, at INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS pm_gifts_to ON pm_gifts(to_id, channel, id);
+`);
 const q = sql => db.prepare(sql);
 
 // ---------- helpers ----------
@@ -166,7 +183,7 @@ function readBody(req, limit) {
 
 // simple in-memory rate limits: [max requests, per this many ms]
 // per player: save, load. Per internet address (a whole house or school shares one): event, board, adminFail, set high on purpose.
-const LIMITS = { save: [30, 60e3], load: [30, 60e3], chat: [20, 60e3], clan: [30, 60e3], clanpw: [10, 3600e3], mkt: [60, 60e3], feedback: [5, 3600e3], event: [3000, 60e3], board: [1500, 60e3], adminFail: [10, 900e3] };
+const LIMITS = { pm: [60, 60e3], save: [30, 60e3], load: [30, 60e3], chat: [20, 60e3], clan: [30, 60e3], clanpw: [10, 3600e3], mkt: [60, 60e3], feedback: [5, 3600e3], event: [3000, 60e3], board: [1500, 60e3], adminFail: [10, 900e3] };
 const hits = new Map();
 function limited(kind, key) {
   // if the tunnel didn't pass the visitor's address, everyone looks the same; skip the limit rather than block real players
@@ -268,6 +285,45 @@ function getLive(ch) {
   const r = k => { const v = q("SELECT value FROM live WHERE key=?").get(k + ":" + ch); return v ? JSON.parse(v.value) : null; };
   const ev = r("event");
   return { announce: r("announce"), event: ev && ev.ends > now() ? ev : null };
+}
+
+// ---------- prediction market ----------
+// Prices come from a standard market maker (LMSR): buying an answer makes it dearer, and each share of the
+// winning answer pays 1 Buck. b is how much Bucks it takes to move the price; bigger b moves slower.
+const PM = { start: 500, daily: 100, giftDay: 200, maxIn: 1000, maxBuy: 500, liq: { low: 150, mid: 400, high: 1000 }, cats: ["General", "Sports", "Dueck", "Clans", "School"] };
+const lmsr = {
+  prices(qty, b) { const m = Math.max(...qty), e = qty.map(x => Math.exp((x - m) / b)), s = e.reduce((a, c) => a + c, 0); return e.map(x => x / s); },
+  buy(qty, b, i, bucks) { const pr = lmsr.prices(qty, b)[i]; return b * Math.log(1 + (Math.exp(bucks / b) - 1) / pr); }, // shares you get
+  sell(qty, b, i, sh) { const pr = lmsr.prices(qty, b)[i]; return -b * Math.log(1 - pr + pr * Math.exp(-sh / b)); }, // Bucks you get back
+};
+function pmWallet(pid, ch) {
+  let w = q("SELECT * FROM pm_wallets WHERE player_id=? AND channel=?").get(pid, ch);
+  if (!w) { q("INSERT INTO pm_wallets(player_id,channel,bal,created) VALUES(?,?,?,?)").run(pid, ch, PM.start, now()); w = q("SELECT * FROM pm_wallets WHERE player_id=? AND channel=?").get(pid, ch); }
+  return w;
+}
+const pmState = m => m.status === "open" ? (m.closes > now() ? "open" : "wait") : m.status === "void" ? "void" : "done";
+function pmView(m, pid) {
+  const opts = JSON.parse(m.opts), qty = JSON.parse(m.qty), pr = lmsr.prices(qty, m.b), st = pmState(m);
+  const v = q("SELECT COALESCE(SUM(ABS(bucks)),0) AS vol, COUNT(DISTINCT player_id) AS n FROM pm_trades WHERE market_id=?").get(m.id);
+  const mine = pid ? q("SELECT opt, shares, spent FROM pm_pos WHERE market_id=? AND player_id=?").all(m.id, pid).map(x => ({
+    opt: x.opt, shares: x.shares, spent: x.spent, worth: st === "open" ? lmsr.sell(qty, m.b, x.opt, x.shares) : st === "done" ? (x.opt === m.winner ? x.shares : 0) : x.spent })) : [];
+  return { id: m.id, q: m.question, cat: m.cat, opts: opts.map((name, i) => ({ name, p: pr[i] })), qty, b: m.b, closes: m.closes, state: st, winner: m.winner, vol: v.vol, traders: v.n, mine };
+}
+function pmSettle(id, win) {
+  const m = q("SELECT * FROM pm_markets WHERE id=?").get(id);
+  if (!m || m.status !== "open") return;
+  const n = JSON.parse(m.opts).length, t = now();
+  db.exec("BEGIN");
+  try {
+    for (const x of q("SELECT * FROM pm_pos WHERE market_id=?").all(id)) {
+      const pay = win === null ? x.spent : x.opt === win ? x.shares : 0; // void: everyone gets back what they put in
+      if (pay > 0) { pmWallet(x.player_id, m.channel); q("UPDATE pm_wallets SET bal=bal+? WHERE player_id=? AND channel=?").run(pay, x.player_id, m.channel); }
+    }
+    if (win === null) q("UPDATE pm_markets SET status='void', settled=?, closes=MIN(closes,?) WHERE id=?").run(t, t, id);
+    else if (win >= 0 && win < n) q("UPDATE pm_markets SET status='resolved', winner=?, settled=?, closes=MIN(closes,?) WHERE id=?").run(win, t, t, id);
+    else throw new Error("bad answer");
+    db.exec("COMMIT");
+  } catch (e) { db.exec("ROLLBACK"); if (e.message !== "bad answer") throw e; }
 }
 
 // ---------- routes ----------
@@ -561,6 +617,111 @@ const routes = {
     return { m, time: t };
   },
 
+  // ---------- prediction market ----------
+  "GET /api/pm"(req, url) {
+    const ch = url.searchParams.get("channel");
+    if (!CHANNELS.has(ch)) return [400, { error: "Bad channel." }];
+    if (limited("board", clientIp(req))) return [429, { error: "Slow down." }];
+    const p = auth(req), t = now();
+    const ms = q(`SELECT * FROM pm_markets WHERE channel=? AND (status='open' OR settled>?) ORDER BY CASE WHEN status='open' THEN 0 ELSE 1 END, closes ASC LIMIT 60`).all(ch, t - 14 * 86400e3);
+    const top = q(`SELECT p.name, w.bal FROM pm_wallets w JOIN players p ON p.id=w.player_id WHERE w.channel=? AND p.banned=0 AND p.hidden=0 ORDER BY w.bal DESC LIMIT 10`).all(ch);
+    let wallet = null, gifts = [];
+    if (p) {
+      const w = pmWallet(p.id, ch);
+      wallet = { bal: w.bal, daily: w.daily !== day(t), giftLeft: PM.giftDay - (w.gift_day === day(t) ? w.gift_out : 0), nextDaily: Date.parse(day(t + 86400e3)) };
+      gifts = q(`SELECT g.id, g.amt, g.at, p.name FROM pm_gifts g JOIN players p ON p.id=g.from_id WHERE g.to_id=? AND g.channel=? ORDER BY g.id DESC LIMIT 5`).all(p.id, ch);
+    }
+    return { markets: ms.map(m => pmView(m, p ? p.id : 0)), wallet, gifts, top: top.map(r => ({ name: r.name, bal: r.bal, me: !!p && r.name === p.name })), rules: { daily: PM.daily, giftDay: PM.giftDay, maxIn: PM.maxIn, maxBuy: PM.maxBuy }, time: t };
+  },
+  async "POST /api/pm/daily"(req) {
+    const p = auth(req); if (!p) return [401, { error: "Join the leaderboard first." }];
+    if (p.banned) return [403, { error: "This account is banned." }];
+    const b = await readBody(req, 2048), ch = CHANNELS.has(b.channel) ? b.channel : null;
+    if (!ch) return [400, { error: "Bad channel." }];
+    const w = pmWallet(p.id, ch), d = day(now());
+    if (w.daily === d) return [409, { error: "You already got today's Bucks. Come back tomorrow!" }];
+    q("UPDATE pm_wallets SET bal=bal+?, daily=? WHERE player_id=? AND channel=?").run(PM.daily, d, p.id, ch);
+    return { ok: true, got: PM.daily };
+  },
+  async "POST /api/pm/buy"(req) {
+    const p = auth(req); if (!p) return [401, { error: "Join the leaderboard first." }];
+    if (p.banned) return [403, { error: "This account is banned." }];
+    if (limited("pm", p.id)) return [429, { error: "Slow down a little." }];
+    const b = await readBody(req, 2048), ch = CHANNELS.has(b.channel) ? b.channel : null;
+    const m = ch && q("SELECT * FROM pm_markets WHERE id=? AND channel=?").get(+b.id, ch);
+    if (!m) return [404, { error: "That question is gone." }];
+    if (m.status !== "open" || m.closes <= now()) return [409, { error: "Betting on this one has closed." }];
+    const opts = JSON.parse(m.opts), qty = JSON.parse(m.qty), i = +b.opt, amt = Math.floor(num(b.amount));
+    if (!Number.isInteger(i) || i < 0 || i >= opts.length) return [400, { error: "Pick an answer." }];
+    if (amt < 1) return [400, { error: "Bet at least 1 Buck." }];
+    if (amt > PM.maxBuy) return [400, { error: `You can bet up to ${PM.maxBuy} Bucks at a time.` }];
+    const w = pmWallet(p.id, ch);
+    if (w.bal < amt) return [400, { error: "You don't have that many Bucks." }];
+    const inIt = q("SELECT COALESCE(SUM(spent),0) AS s FROM pm_pos WHERE market_id=? AND player_id=?").get(m.id, p.id).s;
+    if (inIt + amt > PM.maxIn + 1e-9) return [400, { error: `You can have at most ${PM.maxIn} Bucks in one question (you have ${Math.round(inIt)} in already).` }];
+    const sh = lmsr.buy(qty, m.b, i, amt);
+    qty[i] += sh;
+    db.exec("BEGIN");
+    try {
+      q("UPDATE pm_markets SET qty=? WHERE id=?").run(JSON.stringify(qty), m.id);
+      q("UPDATE pm_wallets SET bal=bal-? WHERE player_id=? AND channel=?").run(amt, p.id, ch);
+      q(`INSERT INTO pm_pos(market_id,player_id,opt,shares,spent) VALUES(?,?,?,?,?)
+         ON CONFLICT(market_id,player_id,opt) DO UPDATE SET shares=shares+excluded.shares, spent=spent+excluded.spent`).run(m.id, p.id, i, sh, amt);
+      q("INSERT INTO pm_trades(market_id,player_id,opt,shares,bucks,at) VALUES(?,?,?,?,?,?)").run(m.id, p.id, i, sh, amt, now());
+      db.exec("COMMIT");
+    } catch (e) { db.exec("ROLLBACK"); throw e; }
+    return { ok: true, shares: sh };
+  },
+  async "POST /api/pm/sell"(req) {
+    const p = auth(req); if (!p) return [401, { error: "Join the leaderboard first." }];
+    if (p.banned) return [403, { error: "This account is banned." }];
+    if (limited("pm", p.id)) return [429, { error: "Slow down a little." }];
+    const b = await readBody(req, 2048), ch = CHANNELS.has(b.channel) ? b.channel : null;
+    const m = ch && q("SELECT * FROM pm_markets WHERE id=? AND channel=?").get(+b.id, ch);
+    if (!m) return [404, { error: "That question is gone." }];
+    if (m.status !== "open" || m.closes <= now()) return [409, { error: "Trading on this one has closed. Wait for the result." }];
+    const i = +b.opt, pos = q("SELECT * FROM pm_pos WHERE market_id=? AND player_id=? AND opt=?").get(m.id, p.id, i);
+    if (!pos || pos.shares <= 1e-9) return [400, { error: "You don't have any of those shares." }];
+    const part = Math.min(1, Math.max(0, num(b.part) || 1)), sh = pos.shares * part, qty = JSON.parse(m.qty);
+    const back = lmsr.sell(qty, m.b, i, sh);
+    qty[i] = Math.max(0, qty[i] - sh);
+    db.exec("BEGIN");
+    try {
+      q("UPDATE pm_markets SET qty=? WHERE id=?").run(JSON.stringify(qty), m.id);
+      q("UPDATE pm_wallets SET bal=bal+? WHERE player_id=? AND channel=?").run(back, p.id, ch);
+      if (part >= 1) q("DELETE FROM pm_pos WHERE market_id=? AND player_id=? AND opt=?").run(m.id, p.id, i);
+      else q("UPDATE pm_pos SET shares=?, spent=? WHERE market_id=? AND player_id=? AND opt=?").run(pos.shares - sh, pos.spent * (1 - part), m.id, p.id, i);
+      q("INSERT INTO pm_trades(market_id,player_id,opt,shares,bucks,at) VALUES(?,?,?,?,?,?)").run(m.id, p.id, i, -sh, -back, now());
+      db.exec("COMMIT");
+    } catch (e) { db.exec("ROLLBACK"); throw e; }
+    return { ok: true, got: back };
+  },
+  // gifting Bucks to another player: up to PM.giftDay a day, so nobody can pile one account up from others
+  async "POST /api/pm/gift"(req) {
+    const p = auth(req); if (!p) return [401, { error: "Join the leaderboard first." }];
+    if (p.banned) return [403, { error: "This account is banned." }];
+    if (limited("pm", p.id)) return [429, { error: "Slow down a little." }];
+    const b = await readBody(req, 2048), ch = CHANNELS.has(b.channel) ? b.channel : null;
+    if (!ch) return [400, { error: "Bad channel." }];
+    const amt = Math.floor(num(b.amount));
+    if (amt < 1) return [400, { error: "Send at least 1 Buck." }];
+    const to = q("SELECT id, name, banned FROM players WHERE name=?").get(String(b.to || "").trim());
+    if (!to || to.banned) return [404, { error: "There's no player with that name." }];
+    if (to.id === p.id) return [400, { error: "You can't send Bucks to yourself." }];
+    const w = pmWallet(p.id, ch), d = day(now()), out = w.gift_day === d ? w.gift_out : 0;
+    if (out + amt > PM.giftDay) return [400, { error: out >= PM.giftDay ? `You've sent your ${PM.giftDay} Bucks for today.` : `You can send ${PM.giftDay - out} more Bucks today.` }];
+    if (w.bal < amt) return [400, { error: "You don't have that many Bucks." }];
+    pmWallet(to.id, ch);
+    db.exec("BEGIN");
+    try {
+      q("UPDATE pm_wallets SET bal=bal-?, gift_day=?, gift_out=? WHERE player_id=? AND channel=?").run(amt, d, out + amt, p.id, ch);
+      q("UPDATE pm_wallets SET bal=bal+? WHERE player_id=? AND channel=?").run(amt, to.id, ch);
+      q("INSERT INTO pm_gifts(channel,from_id,to_id,amt,at) VALUES(?,?,?,?,?)").run(ch, p.id, to.id, amt, now());
+      db.exec("COMMIT");
+    } catch (e) { db.exec("ROLLBACK"); throw e; }
+    return { ok: true, to: to.name, left: PM.giftDay - out - amt };
+  },
+
   async "POST /api/event"(req) {
     if (limited("event", clientIp(req))) return [204, null];
     const b = await readBody(req, 4096);
@@ -611,6 +772,33 @@ ${L.event ? `<p>Running: <strong>${esc(L.event.name)}</strong>, ${dur((L.event.e
 <select name="mins"><option value="15">15 minutes</option><option value="30">30 minutes</option><option value="60" selected>1 hour</option><option value="180">3 hours</option><option value="720">12 hours</option><option value="1440">24 hours</option></select>
 <input name="label" maxlength="40" placeholder="Name (optional), e.g. Golden Hour">${chSel} <button>Start for everyone</button></form>
 <p class="sub">Everyone playing gets the boost until it ends. It doesn't count toward offline earnings.</p></div></div>`;
+}
+function pmHtml(ch) {
+  const t = now(), ms = q(`SELECT * FROM pm_markets WHERE channel=? AND (status='open' OR settled>?) ORDER BY CASE WHEN status='open' THEN 0 ELSE 1 END, closes ASC LIMIT 60`).all(ch, t - 7 * 86400e3);
+  const gifts = q(`SELECT g.amt, g.at, a.name AS fromn, b.name AS ton FROM pm_gifts g JOIN players a ON a.id=g.from_id JOIN players b ON b.id=g.to_id WHERE g.channel=? ORDER BY g.id DESC LIMIT 15`).all(ch);
+  const rich = q(`SELECT p.name, w.bal FROM pm_wallets w JOIN players p ON p.id=w.player_id WHERE w.channel=? ORDER BY w.bal DESC LIMIT 5`).all(ch);
+  const form = (act, id, extra, label) => `<form method="post" action="/admin/${act}?channel=${ch}"><input type="hidden" name="id" value="${id}">${extra}<button>${label}</button></form>`;
+  const row = m => {
+    const v = pmView(m, 0);
+    const state = v.state === "open" ? `closes ${new Date(m.closes).toLocaleString()}` : v.state === "wait" ? "<b>betting closed, pick the result</b>" : v.state === "done" ? `result: <b>${esc(v.opts[m.winner].name)}</b>` : "cancelled, everyone refunded";
+    const acts = v.state === "open" || v.state === "wait"
+      ? `<div class="stack">${v.opts.map((o, i) => form("pmresolve", m.id, `<input type="hidden" name="win" value="${i}">`, `✅ ${esc(o.name)} won`)).join(" ")} ${v.state === "open" ? form("pmclose", m.id, "", "Close betting now") : ""} ${form("pmvoid", m.id, "", "Cancel + refund")}</div>` : "";
+    return `<tr><td class="wrapok"><span class="tag">${esc(m.cat)}</span> <b>${esc(m.question)}</b><br><span class="sub">${v.opts.map(o => `${esc(o.name)} ${Math.round(o.p * 100)}%`).join(" · ")}</span>${acts}</td><td class="sub">${state}</td><td class="num">${big(v.vol)}</td><td class="num">${v.traders}</td></tr>`;
+  };
+  return `<h2>Prediction market (${ch})</h2><div class="cards"><div class="tile"><b style="font-size:16px">New question</b>
+<form method="post" action="/admin/pmnew?channel=${ch}" class="stack"><textarea name="question" maxlength="140" rows="2" placeholder="e.g. Will the Chiefs beat the Bills on Sunday?" required></textarea>
+<textarea name="opts" rows="3" placeholder="Answers, one per line (2 to 6). Leave empty for Yes / No."></textarea>
+<select name="cat">${PM.cats.map(c => `<option>${c}</option>`).join("")}</select>
+<select name="hours">${[[1, "1 hour"], [3, "3 hours"], [6, "6 hours"], [12, "12 hours"], [24, "1 day"], [48, "2 days"], [72, "3 days"], [168, "1 week"], [336, "2 weeks"], [720, "30 days"]].map(([h, n]) => `<option value="${h}"${h === 24 ? " selected" : ""}>Betting closes in ${n}</option>`).join("")}</select>
+<label class="sub">or at exactly <input type="datetime-local" name="at"></label>
+<select name="liq"><option value="mid">Prices move: normal</option><option value="low">Prices move: a lot (few players)</option><option value="high">Prices move: slowly (lots of players)</option></select>
+<button>Open it for betting</button></form>
+<p class="sub">Everyone starts with ${PM.start} Bucks and can claim ${PM.daily} free a day. Each share of the right answer pays 1 Buck. Bets are capped at ${PM.maxBuy} at a time and ${PM.maxIn} per question per player. Gifts are capped at ${PM.giftDay} a day. Bucks are separate from Duecks, so saves are never touched.</p></div>
+<div class="tile"><b style="font-size:16px">Recent gifts</b>${gifts.length ? `<p>${gifts.map(g => `${esc(g.fromn)} → ${esc(g.ton)}: <b>${big(g.amt)}</b> <span class="sub">${new Date(g.at).toLocaleString()}</span>`).join("<br>")}</p>` : `<p class="sub">No gifts yet.</p>`}
+<b style="font-size:16px">Most Bucks</b>${rich.length ? `<p>${rich.map(r => `${esc(r.name)}: <b>${big(r.bal)}</b>`).join("<br>")}</p>` : `<p class="sub">Nobody has Bucks yet.</p>`}</div></div>
+<div class="wrap" style="margin-top:10px"><table><tr><th>Question</th><th>Status</th><th class="num">Bucks traded</th><th class="num">Players</th></tr>
+${ms.map(row).join("") || `<tr><td colspan="4" class="sub">No questions yet. Make one above.</td></tr>`}</table></div>
+<p class="sub">When you pick the result, everyone holding the right answer gets 1 Buck per share straight away. Cancel gives everyone back what they put in.</p>`;
 }
 function page(title, inner) {
   return `<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dueck Admin</title><style>
@@ -672,6 +860,7 @@ function adminPage(url) {
   return page("Dueck Clicker admin", `<div class="sub">Showing <b>${ch}</b> · switch to <a href="?channel=${ch === "beta" ? "main" : "beta"}">${ch === "beta" ? "main" : "beta"}</a></div>
 ${onlineHtml(ch)}
 ${liveHtml(ch)}
+${pmHtml(ch)}
 ${communityHtml(ch)}
 <h2>Last 7 days</h2><div class="tiles">
 <div class="tile"><b>${tot.people}</b><span>people</span></div><div class="tile"><b>${tot.visits}</b><span>visits</span></div>
@@ -694,6 +883,20 @@ async function adminAction(req, res, url, act) {
   const chs = f.get("ch") === "both" ? ["beta", "main"] : CHANNELS.has(f.get("ch")) ? [f.get("ch")] : [];
   const setLive = (k, v) => { for (const c of chs) { if (v) q("INSERT INTO live(key,value) VALUES(?,?) ON CONFLICT(key) DO UPDATE SET value=excluded.value").run(k + ":" + c, JSON.stringify(v)); else q("DELETE FROM live WHERE key=?").run(k + ":" + c); } };
   if (act === "autotag") q("INSERT INTO live(key,value) VALUES('showAutoTag',?) ON CONFLICT(key) DO UPDATE SET value=excluded.value").run(f.get("on") ? "true" : "false");
+  const pch = CHANNELS.has(url.searchParams.get("channel")) ? url.searchParams.get("channel") : "beta";
+  if (act === "pmnew") {
+    const question = String(f.get("question") || "").replace(/\s+/g, " ").trim().slice(0, 140);
+    let opts = String(f.get("opts") || "").split("\n").map(x => x.replace(/\s+/g, " ").trim().slice(0, 40)).filter(Boolean);
+    if (!opts.length) opts = ["Yes", "No"];
+    opts = [...new Set(opts)].slice(0, 6);
+    const at = f.get("at") ? new Date(f.get("at")).getTime() : NaN;
+    const closes = isFinite(at) && at > now() ? at : now() + Math.min(720, Math.max(1, +f.get("hours") || 24)) * 3600e3;
+    const cat = PM.cats.includes(f.get("cat")) ? f.get("cat") : "General";
+    if (question && opts.length >= 2) q("INSERT INTO pm_markets(channel,question,cat,opts,qty,b,closes,created) VALUES(?,?,?,?,?,?,?,?)").run(pch, question, cat, JSON.stringify(opts), JSON.stringify(opts.map(() => 0)), PM.liq[f.get("liq")] || PM.liq.mid, closes, now());
+  }
+  if (act === "pmclose" && id > 0) q("UPDATE pm_markets SET closes=MIN(closes,?) WHERE id=? AND status='open'").run(now(), id);
+  if (act === "pmresolve" && id > 0 && f.get("win") !== null) pmSettle(id, Math.floor(+f.get("win")));
+  if (act === "pmvoid" && id > 0) pmSettle(id, null);
   if (act === "announce") {
     const text = String(f.get("text") || "").replace(/\s+/g, " ").trim().slice(0, 200);
     setLive("announce", f.get("clear") || !text ? null : { id: crypto.randomBytes(6).toString("hex"), text, at: now() });
