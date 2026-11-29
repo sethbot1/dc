@@ -1117,7 +1117,7 @@ html.dcon,html.dcon body{overflow:hidden}
   .top{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.top .mute{white-space:nowrap;flex:none}
   .kgames{order:5;width:100%;overflow-x:auto;scrollbar-width:none}.kgames button{white-space:nowrap;padding:8px 10px}
 }
-/* ===== Looks: whole-site design directions to try (picker at the top). Each is html[data-dir=...]. Remove once one is chosen. ===== */
+/* ===== Themes: whole-site looks a player picks from the top bar. Each is html[data-dir=...]; Trattoria is the default. ===== */
 :root{--awn-line:#3d7a58;--awn-text:#cfe3d4;--awn-accent:#ffd27a;--stripe:linear-gradient(90deg,var(--verde) 0 33.3%,#fff 33.3% 66.6%,var(--rosso) 66.6%);--sheet:#fbf4e4;--sheet-ink:#2a1a12;--sheet-mute:#7b6654}
 .td,.kas{--paper:var(--sheet);--ink:var(--sheet-ink);--imt:var(--sheet-mute)}
 .goal{background:var(--card);color:var(--ink);border-color:var(--verde-d)}.goal .gb{background:var(--paper2)}
@@ -1135,23 +1135,19 @@ html.dcon,html.dcon body{overflow:hidden}
 .pmx .pmbar input{border-color:var(--awn-line);color:var(--crema)}
 html[data-dir]:not([data-dir=""]) .stage::before{background:radial-gradient(ellipse at 50% 58%,transparent 38%,rgba(0,0,0,.3) 100%)}
 html[data-dir]:not([data-dir=""]) .stage{background-position:center}
-/* Christmas, in whichever colours the look uses: the hat, the snow and a string of lights where the stripe is */
-html[data-xmas=off] .facewrap::after,html[data-xmas=off] .xsnow,html[data-xmas=off] .brand::after{display:none!important}
-html[data-xmas=lights] :is(.top,.mbar,.cxbar,.kbar,.gmbar,.tdbar,.pmbar)::after{height:12px!important;
-  background:radial-gradient(circle at 50% 65%,var(--rosso) 0 3px,transparent 4px) 0 0/64px 12px,radial-gradient(circle at 50% 65%,#fff 0 3px,transparent 4px) 16px 0/64px 12px,
-  radial-gradient(circle at 50% 65%,var(--awn-accent) 0 3px,transparent 4px) 32px 0/64px 12px,radial-gradient(circle at 50% 65%,var(--rise) 0 3px,transparent 4px) 48px 0/64px 12px,
-  linear-gradient(transparent 4px,rgba(0,0,0,.35) 4px 5px,transparent 5px)!important}
 
 html[data-dir=espresso]{--paper:#1e1512;--paper2:#17100d;--card:#2a1e19;--line:#3d2d25;--ink:#f3e6d3;--mute:#b49c86;--dim:#6d5a4c;--rosso:#e2574c;--rosso-d:#a93a32;--verde:#6f9e4c;--verde-d:#120c0a;--oro:#e0a85a;--crema:#f3e6d3;--awn-accent:#e0a85a;--awn-text:#b49c86;--awn-line:#3d2d25;--stripe:linear-gradient(90deg,#e0a85a,#e0a85a);--board:#15100d;--board2:#0f0b09;--panel:#221813;--panel2:#2c201a;--rule:#3d2d25;--chalk:#f3e6d3;--chalk-mute:#b49c86;--rise:#8fbf6a;--fall:#e2574c;--sheet:#2a1e19;--sheet-ink:#f3e6d3;--sheet-mute:#b49c86;--fd:'Young Serif',Georgia,serif;--fb:'Instrument Sans',system-ui,sans-serif;--fm:'Instrument Sans',system-ui,sans-serif;color-scheme:dark}
-html[data-dir=espresso] .stage{background-color:#1a120e;background-image:radial-gradient(circle at 50% 56%,#4a3426 0 22%,#2a1d16 40%,#120c0a 75%);background-size:auto}
+html[data-dir=espresso] .stage{background-color:#120c0a;background-image:none}
+html[data-dir=espresso] .plate::before{content:'';position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);border-radius:50%;z-index:-1;pointer-events:none;box-sizing:border-box;width:1100px;height:1100px;background:radial-gradient(circle,#4a3426 0 18%,#2a1d16 36%,transparent 62%)}
 html[data-dir=espresso] .hu.own,html[data-dir=espresso] .clmsg.me{background:var(--panel2)}html[data-dir=espresso] .lbt tr.me td{background:rgba(255,255,255,.08)}
 html[data-dir=vespa]{--paper:#e4f1ec;--paper2:#d3e8e0;--card:#f5fbf8;--line:#b6d3c8;--ink:#18322c;--mute:#4f6f66;--dim:#95b3a9;--rosso:#c8323a;--rosso-d:#9a222a;--verde:#1f7a63;--verde-d:#c8323a;--oro:#c9900f;--crema:#fff5f4;--awn-accent:#ffffff;--awn-text:#fde3e2;--awn-line:#e0767c;--stripe:repeating-linear-gradient(90deg,#fff 0 8px,#c9d8d3 8px 10px);--board:#10302a;--board2:#0b241f;--panel:#173b34;--panel2:#1e4840;--rule:#2a5a50;--chalk:#e8f5f0;--chalk-mute:#9cc2b6;--rise:#6fd3b0;--fall:#ff7a7f;--sheet:#f5fbf8;--sheet-ink:#18322c;--sheet-mute:#4f6f66;--fd:'Bricolage Grotesque',system-ui,sans-serif;--fb:'Bricolage Grotesque',system-ui,sans-serif;--fm:'Bricolage Grotesque',system-ui,sans-serif;color-scheme:light}
 html[data-dir=vespa] .stage{background-color:#cfe7de;background-image:repeating-linear-gradient(90deg,transparent 0 46px,rgba(255,255,255,.75) 46px 48px,transparent 48px 52px,rgba(200,50,58,.35) 52px 53px);background-size:auto}
-html[data-dir=vespa] :is(h3,.shead h2,.brand,.count .n,.mlogo,.cxlogo,.klogo,.gmlogo,.tdlogo,.pmlogo,.gmc b,.tdcard h2,.tdp h4,.kpanel h4,.lbjoin>b,.lbsheet h2,.playcard b,.clhead b,#tip b,.bld .ow,.lbme b,.looks .lkd b){font-weight:800!important}
+html[data-dir=vespa] :is(h3,.shead h2,.brand,.count .n,.mlogo,.cxlogo,.klogo,.gmlogo,.tdlogo,.pmlogo,.gmc b,.tdcard h2,.tdp h4,.kpanel h4,.lbjoin>b,.lbsheet h2,.playcard b,.clhead b,#tip b,.bld .ow,.lbme b,.thmenu b){font-weight:800!important}
 html[data-dir=amalfi]{--paper:#fbfaf5;--paper2:#eef1f7;--card:#ffffff;--line:#d5dcea;--ink:#14244a;--mute:#55638a;--dim:#a3aec8;--rosso:#d9452b;--rosso-d:#a8321e;--verde:#1d4fb8;--verde-d:#14306e;--oro:#d9a400;--crema:#ffffff;--awn-accent:#f6cf3a;--awn-text:#d8e2f7;--awn-line:#3a56a0;--stripe:linear-gradient(90deg,#f6cf3a,#f6cf3a);--board:#0f1d3d;--board2:#0a1530;--panel:#16274d;--panel2:#1d315c;--rule:#2a4278;--chalk:#eef2fb;--chalk-mute:#a0afd0;--rise:#4fc79a;--fall:#ff7a6a;--sheet:#ffffff;--sheet-ink:#14244a;--sheet-mute:#55638a;--fd:'Gloock',Georgia,serif;--fb:'Figtree',system-ui,sans-serif;--fm:'Figtree',system-ui,sans-serif;color-scheme:light}
 html[data-dir=amalfi] .stage{background-color:#f7f5ec;background-image:radial-gradient(circle,#f6cf3a 0 5px,transparent 6px),radial-gradient(circle,transparent 15px,#1d4fb8 16px 18px,transparent 19px),linear-gradient(45deg,transparent 47%,rgba(29,79,184,.55) 48% 52%,transparent 53%),linear-gradient(-45deg,transparent 47%,rgba(29,79,184,.55) 48% 52%,transparent 53%);background-size:72px 72px}
 html[data-dir=neon]{--paper:#1a1128;--paper2:#140d20;--card:#241836;--line:#3a2a52;--ink:#f6ecff;--mute:#b6a3d1;--dim:#6e5c8a;--rosso:#ff5b6b;--rosso-d:#c43a4a;--verde:#e8408f;--verde-d:#0f0919;--oro:#ffc247;--crema:#f6ecff;--awn-accent:#ff6fb5;--awn-text:#c9b6e6;--awn-line:#3a2a52;--stripe:linear-gradient(90deg,#ff4fa3,#ffc247);--board:#140d20;--board2:#0e0918;--panel:#1f1530;--panel2:#291c3e;--rule:#3a2a52;--chalk:#f6ecff;--chalk-mute:#b6a3d1;--rise:#4ee39a;--fall:#ff5b6b;--sheet:#241836;--sheet-ink:#f6ecff;--sheet-mute:#b6a3d1;--fd:'Bungee',system-ui,sans-serif;--fb:'Rubik',system-ui,sans-serif;--fm:'Rubik',system-ui,sans-serif;color-scheme:dark}
-html[data-dir=neon] .stage{background-color:#120a1e;background-image:linear-gradient(rgba(255,79,163,.22) 1px,transparent 1px),linear-gradient(90deg,rgba(255,79,163,.22) 1px,transparent 1px),radial-gradient(ellipse at 50% 60%,rgba(255,79,163,.28),transparent 60%);background-size:44px 44px,44px 44px,auto}
+html[data-dir=neon] .stage{background-color:#120a1e;background-image:linear-gradient(rgba(255,79,163,.22) 1px,transparent 1px),linear-gradient(90deg,rgba(255,79,163,.22) 1px,transparent 1px),none;background-size:44px 44px,44px 44px,auto}
+html[data-dir=neon] .plate::before{content:'';position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);border-radius:50%;z-index:-1;pointer-events:none;box-sizing:border-box;width:900px;height:900px;background:radial-gradient(circle,rgba(255,79,163,.32),transparent 60%)}
 html[data-dir=neon] .hu.own,html[data-dir=neon] .clmsg.me{background:var(--panel2)}html[data-dir=neon] .lbt tr.me td{background:rgba(255,255,255,.08)}
 html[data-dir=neon] :is(h3,.shead h2,.brand,.count .n,.mlogo,.cxlogo,.klogo,.gmlogo,.tdlogo,.pmlogo){text-shadow:0 0 12px rgba(255,79,163,.7)}html[data-dir=neon] :is(h3,.shead h2,.mlogo,.cxlogo,.klogo,.gmlogo,.tdlogo,.pmlogo,.brand){font-size:19px!important}
 html[data-dir=quaderno]{--paper:#fdfdf8;--paper2:#f1f3ee;--card:#ffffff;--line:#cfdbe8;--ink:#1b2a59;--mute:#5d6a8f;--dim:#a7b0c6;--rosso:#d83a3a;--rosso-d:#a82828;--verde:#2346b0;--verde-d:#2346b0;--oro:#c9a400;--crema:#ffffff;--awn-accent:#fbe36a;--awn-text:#dfe6fb;--awn-line:#5a75cf;--stripe:linear-gradient(90deg,#d83a3a,#d83a3a);--board:#22392e;--board2:#1b2f25;--panel:#2a4639;--panel2:#33523f;--rule:#3f5f4c;--chalk:#f2f5ee;--chalk-mute:#a9bfb0;--rise:#9be59b;--fall:#ff9a8a;--sheet:#ffffff;--sheet-ink:#1b2a59;--sheet-mute:#5d6a8f;--fd:'Caveat Brush',cursive;--fb:'Nunito Sans',system-ui,sans-serif;--fm:'Nunito Sans',system-ui,sans-serif;color-scheme:light}
@@ -1161,65 +1157,60 @@ html[data-dir=mortadella]{--paper:#fbe6df;--paper2:#f6d3c8;--card:#fff3ee;--line
 html[data-dir=mortadella] .stage{background-color:#f0a796;background-image:radial-gradient(circle at 20% 30%,#fff3ec 0 6px,transparent 7px),radial-gradient(circle at 70% 65%,#fff3ec 0 9px,transparent 10px),radial-gradient(circle at 45% 85%,#7fb24f 0 4px,transparent 5px),radial-gradient(circle at 85% 20%,#7fb24f 0 3px,transparent 4px),radial-gradient(circle at 10% 70%,#fff3ec 0 4px,transparent 5px);background-size:110px 110px}
 html[data-dir=mortadella] :is(h3,.shead h2,.mlogo,.cxlogo,.klogo,.gmlogo,.tdlogo,.pmlogo,.brand){font-size:20px!important}
 html[data-dir=totocalcio]{--paper:#f4f6ef;--paper2:#e6ecd9;--card:#ffffff;--line:#cfd8bf;--ink:#101a12;--mute:#4b5a4d;--dim:#a2ad9e;--rosso:#e0302a;--rosso-d:#b0221d;--verde:#138a3d;--verde-d:#0b5d2a;--oro:#e0b000;--crema:#ffffff;--awn-accent:#ffd21f;--awn-text:#d7f0dc;--awn-line:#2f7d4a;--stripe:linear-gradient(90deg,#ffd21f,#ffd21f);--board:#0e2416;--board2:#0a1c11;--panel:#15301f;--panel2:#1b3b27;--rule:#285237;--chalk:#f0f7f1;--chalk-mute:#a3c2ab;--rise:#4fd17a;--fall:#ff6a5c;--sheet:#ffffff;--sheet-ink:#101a12;--sheet-mute:#4b5a4d;--fd:'Anton',Impact,sans-serif;--fb:'Barlow',system-ui,sans-serif;--fm:'Barlow',system-ui,sans-serif;color-scheme:light}
-html[data-dir=totocalcio] .stage{background-color:#2f9b4f;background-image:radial-gradient(circle at 50% 56%,transparent 33%,rgba(255,255,255,.7) 33.4% 34%,transparent 34.4%),repeating-linear-gradient(0deg,#2f9b4f 0 60px,#2a8c47 60px 120px);background-size:auto}
+html[data-dir=totocalcio] .stage{background-color:#2f9b4f;background-image:repeating-linear-gradient(0deg,#2f9b4f 0 60px,#2a8c47 60px 120px);background-size:auto}
+html[data-dir=totocalcio] .plate::before{content:'';position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);border-radius:50%;z-index:-1;pointer-events:none;box-sizing:border-box;width:132%;height:132%;border:3px solid rgba(255,255,255,.7)}
 html[data-dir=totocalcio] :is(h3,.shead h2,.mlogo,.cxlogo,.klogo,.gmlogo,.tdlogo,.pmlogo,.brand){letter-spacing:.01em}
 html[data-dir=gelato]{--paper:#fffaf6;--paper2:#fbefe8;--card:#ffffff;--line:#f0dcd2;--ink:#3b2430;--mute:#8b6f7b;--dim:#d4bcc4;--rosso:#d9506b;--rosso-d:#b13a52;--verde:#3f8f66;--verde-d:#d9506b;--oro:#c98f1c;--crema:#fffaf6;--awn-accent:#fff1b8;--awn-text:#ffe2e8;--awn-line:#ee8da0;--stripe:linear-gradient(90deg,#a6d9a8 0 33.3%,#fff1c9 33.3% 66.6%,#f7a1b3 66.6%);--board:#2e1d1c;--board2:#241615;--panel:#3a2725;--panel2:#47302d;--rule:#5a3e3a;--chalk:#fff3ef;--chalk-mute:#d2b2ac;--rise:#9be0b0;--fall:#ff8fa3;--sheet:#ffffff;--sheet-ink:#3b2430;--sheet-mute:#8b6f7b;--fd:'Baloo 2',system-ui,sans-serif;--fb:'Nunito',system-ui,sans-serif;--fm:'Nunito',system-ui,sans-serif;color-scheme:light}
 html[data-dir=gelato] .stage{background-color:#fff4e3;background-image:radial-gradient(circle at 25% 25%,#a6d9a8 0 16px,transparent 17px),radial-gradient(circle at 75% 75%,#f7a1b3 0 16px,transparent 17px),radial-gradient(circle at 75% 25%,#f3e2b5 0 10px,transparent 11px),radial-gradient(circle at 25% 75%,#c8a28a 0 10px,transparent 11px);background-size:96px 96px}
-html[data-dir=gelato] :is(h3,.shead h2,.brand,.count .n,.mlogo,.cxlogo,.klogo,.gmlogo,.tdlogo,.pmlogo,.gmc b,.tdcard h2,.tdp h4,.kpanel h4,.lbjoin>b,.lbsheet h2,.playcard b,.clhead b,#tip b,.bld .ow,.lbme b,.looks .lkd b){font-weight:800!important}
+html[data-dir=gelato] :is(h3,.shead h2,.brand,.count .n,.mlogo,.cxlogo,.klogo,.gmlogo,.tdlogo,.pmlogo,.gmc b,.tdcard h2,.tdp h4,.kpanel h4,.lbjoin>b,.lbsheet h2,.playcard b,.clhead b,#tip b,.bld .ow,.lbme b,.thmenu b){font-weight:800!important}
 html[data-dir=gelato] :is(.btn,.bld,.ut,.hu,.goal,.count,.playcard,.lbjoin,.tdp,.kpanel,.gmcard){border-radius:18px}
 html[data-dir=arcade]{--paper:#0f1630;--paper2:#0b1126;--card:#161f40;--line:#26325e;--ink:#eaf0ff;--mute:#8f9cc8;--dim:#4e5a85;--rosso:#ff4d6d;--rosso-d:#c7334f;--verde:#2fbf6e;--verde-d:#070b1c;--oro:#ffd23f;--crema:#eaf0ff;--awn-accent:#ffd23f;--awn-text:#8f9cc8;--awn-line:#26325e;--stripe:linear-gradient(90deg,#ff4d6d 0 25%,#ffd23f 25% 50%,#3ddc84 50% 75%,#4da3ff 75%);--board:#0b1126;--board2:#070b1c;--panel:#131b38;--panel2:#1a2446;--rule:#26325e;--chalk:#eaf0ff;--chalk-mute:#8f9cc8;--rise:#3ddc84;--fall:#ff4d6d;--sheet:#161f40;--sheet-ink:#eaf0ff;--sheet-mute:#8f9cc8;--fd:'Silkscreen',monospace;--fb:'Rubik',system-ui,sans-serif;--fm:'Rubik',system-ui,sans-serif;color-scheme:dark}
 html[data-dir=arcade] .stage{background-color:#0a1024;background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.04) 0 1px,transparent 1px 3px),radial-gradient(ellipse at 50% 55%,#1c2a5e,#070b1c 70%);background-size:auto}
 html[data-dir=arcade] .hu.own,html[data-dir=arcade] .clmsg.me{background:var(--panel2)}html[data-dir=arcade] .lbt tr.me td{background:rgba(255,255,255,.08)}
 html[data-dir=arcade] :is(h3,.shead h2,.mlogo,.cxlogo,.klogo,.gmlogo,.tdlogo,.pmlogo,.brand,.gmc b,.tdcard h2,.tdp h4,.kpanel h4,.playcard b){font-size:17px!important}html[data-dir=arcade] .count .n{font-size:clamp(22px,3vw,34px)}
 html[data-dir=lido]{--paper:#f2f8fb;--paper2:#e2eff5;--card:#ffffff;--line:#c9dfea;--ink:#0d3550;--mute:#4b6f86;--dim:#9fbccc;--rosso:#e2552b;--rosso-d:#b5401d;--verde:#0f78b8;--verde-d:#0f6fa8;--oro:#e08a00;--crema:#ffffff;--awn-accent:#ffb35c;--awn-text:#d5ecf9;--awn-line:#4b9bd0;--stripe:repeating-linear-gradient(90deg,#ff8a3d 0 22px,#fff 22px 44px);--board:#0c2a3e;--board2:#082133;--panel:#12364d;--panel2:#18425c;--rule:#245470;--chalk:#eef7fc;--chalk-mute:#9ec3d8;--rise:#5bd6a6;--fall:#ff8a6a;--sheet:#ffffff;--sheet-ink:#0d3550;--sheet-mute:#4b6f86;--fd:'Righteous',system-ui,sans-serif;--fb:'Outfit',system-ui,sans-serif;--fm:'Outfit',system-ui,sans-serif;color-scheme:light}
-html[data-dir=lido] .stage{background-color:#f6e7c8;background-image:repeating-conic-gradient(from 0deg at 50% 56%,#ff8a3d 0 15deg,#fff 15deg 30deg);background-size:auto}
+html[data-dir=lido] .stage{background-color:#ff8a3d;background-image:none}
+html[data-dir=lido] .plate::before{content:'';position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);border-radius:50%;z-index:-1;pointer-events:none;box-sizing:border-box;width:2400px;height:2400px;background:repeating-conic-gradient(#ff8a3d 0 15deg,#fff 15deg 30deg)}
 html[data-dir=marmo]{--paper:#f7f6f3;--paper2:#eeece7;--card:#ffffff;--line:#dedad2;--ink:#1a1a1a;--mute:#66625b;--dim:#b3aea5;--rosso:#d43d2a;--rosso-d:#a52e1f;--verde:#1a1a1a;--verde-d:#1a1a1a;--oro:#b07d1a;--crema:#f7f6f3;--awn-accent:#ff6a52;--awn-text:#bdbab3;--awn-line:#3a3a3a;--stripe:linear-gradient(90deg,#d43d2a,#d43d2a);--board:#1b1b1b;--board2:#141414;--panel:#242424;--panel2:#2e2e2e;--rule:#3a3a3a;--chalk:#f3f2ee;--chalk-mute:#a8a59e;--rise:#5cc28c;--fall:#ff6a52;--sheet:#ffffff;--sheet-ink:#1a1a1a;--sheet-mute:#66625b;--fd:'DM Serif Display',Georgia,serif;--fb:'Inter Tight',system-ui,sans-serif;--fm:'Inter Tight',system-ui,sans-serif;color-scheme:light}
 html[data-dir=marmo] .stage{background-color:#ecebe8;background-image:linear-gradient(118deg,transparent 40%,rgba(120,120,125,.18) 41%,transparent 43%),linear-gradient(32deg,transparent 62%,rgba(120,120,125,.12) 63%,transparent 64%),radial-gradient(ellipse at 25% 30%,rgba(160,160,170,.22),transparent 45%);background-size:auto}
 
-/* ===== the picker ===== */
-.looks{position:fixed;top:0;left:50%;transform:translateX(-50%);z-index:10050;width:min(1180px,calc(100vw - 16px));background:#fff;color:#1a1a1a;border:1px solid #ddd;border-top:0;border-radius:0 0 14px 14px;box-shadow:0 14px 40px rgba(0,0,0,.35);font:400 13px system-ui,sans-serif;user-select:none}
-.looks.shut{width:auto}
-.looks .lkhead{display:flex;align-items:center;gap:8px;padding:8px 12px;flex-wrap:wrap}
-.looks .lkhead>b{font:700 15px system-ui,sans-serif}.looks .lkhead>span{color:#666;flex:1;min-width:160px}
-.looks button{font:600 12px system-ui,sans-serif;border:1px solid #ddd;background:#fff;color:#1a1a1a;border-radius:99px;padding:6px 11px;cursor:pointer;white-space:nowrap}
-.looks button.on{background:#1a1a1a;border-color:#1a1a1a;color:#fff}
-.looks .lkbody{max-height:min(62vh,460px);overflow:auto;padding:0 12px 12px}
-.looks.shut .lkbody,.looks.shut .lkhead>span,.looks.shut .lkxm{display:none}
-.looks .lkgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
-.looks .lkd{display:grid;gap:4px;text-align:left;white-space:normal;border-radius:12px!important;padding:10px 12px!important;font-weight:400!important;align-content:start}
-.looks .lkd b{font-size:20px;line-height:1.1;font-weight:400}
-.looks .lkd small{color:#666;font-size:12px;line-height:1.35}.looks .lkd.on small{color:#ddd}
-.looks .lkd .sw{display:flex;gap:4px;margin-top:2px}.looks .lkd .sw i{width:18px;height:18px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.18)}
-.looks .lkxm{display:inline-flex;gap:4px;align-items:center}
-@media (max-width:640px){.looks .lkgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.looks .lkd small{display:none}}
+/* ===== the theme menu (top bar) ===== */
+.thmenu{position:fixed;z-index:10050;width:min(340px,calc(100vw - 16px));max-height:min(72vh,620px);overflow:auto;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 44px rgba(0,0,0,.4);padding:6px;font-family:var(--fb)}
+.thmenu[hidden]{display:none}
+.thmenu button{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;align-items:center;width:100%;text-align:left;padding:9px 10px;border-radius:10px;color:var(--ink)}
+.thmenu button:hover,.thmenu button:focus-visible{background:var(--paper2);outline:none}
+.thmenu button.on{background:var(--paper2);box-shadow:inset 3px 0 0 var(--verde)}
+.thmenu .sw{grid-row:span 2;display:grid;grid-template-columns:repeat(2,13px);gap:3px}.thmenu .sw i{width:13px;height:13px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.18)}
+.thmenu b{font-size:18px;line-height:1.15;font-weight:400}
+.thmenu small{color:var(--mute);font-size:12px;line-height:1.35}
 </style>
 <div class="betaframe" aria-hidden="true"></div><div class="betatag">BETA · TEST SAVE</div>
 <script>
-// ---------- looks picker: whole-site design directions to try. Remove this script and the Looks CSS block once one is chosen.
+// ---------- themes: a Theme button in the top bar picks a whole-site look. Saved per device.
 (()=>{
-  const K="dueck-looks2",H=document.documentElement,D=[{"id": "", "name": "Trattoria", "pitch": "What's there now: cream menu, red gingham, basil-green awning.", "sw": ["#fbf4e4", "#c9252b", "#0e4429", "#d4951a"], "fd": "'Abril Fatface',Georgia,serif"}, {"id": "espresso", "name": "Espresso bar", "pitch": "Closing time at the bar. Dark coffee everywhere, crema gold, pistachio for go.", "sw": ["#1e1512", "#e0a85a", "#6f9e4c", "#f3e6d3"], "fd": "'Young Serif',Georgia,serif"}, {"id": "vespa", "name": "Vespa", "pitch": "A 1960s scooter showroom. Seafoam paint, cherry-red trim, chrome pinstripes.", "sw": ["#e4f1ec", "#c8323a", "#1f7a63", "#18322c"], "fd": "'Bricolage Grotesque',system-ui,sans-serif"}, {"id": "amalfi", "name": "Amalfi", "pitch": "Majolica tiles on the coast. White plaster, cobalt blue, lemon yellow.", "sw": ["#fbfaf5", "#1d4fb8", "#f6cf3a", "#d9452b"], "fd": "'Gloock',Georgia,serif"}, {"id": "neon", "name": "Neon pizzeria", "pitch": "The sign still glowing after midnight. Deep plum, hot pink neon, amber.", "sw": ["#1a1128", "#ff4fa3", "#ffc247", "#4ee39a"], "fd": "'Bungee',system-ui,sans-serif"}, {"id": "quaderno", "name": "Quaderno", "pitch": "Dueck drawn in the back of a school notebook. Lined paper, red margin, biro blue, highlighter. The back rooms are the chalkboard.", "sw": ["#fdfdf8", "#2346b0", "#d83a3a", "#fbe36a"], "fd": "'Caveat Brush',cursive"}, {"id": "mortadella", "name": "Mortadella", "pitch": "The deli counter. Salmon pink with pistachio, oxblood lettering, chunky slab type.", "sw": ["#fbe6df", "#f0a796", "#9cc96c", "#4a1420"], "fd": "'Alfa Slab One',Georgia,serif"}, {"id": "totocalcio", "name": "Totocalcio", "pitch": "A football sticker album. Striped pitch, sticker yellow, tall condensed type.", "sw": ["#2f9b4f", "#ffd21f", "#e0302a", "#101a12"], "fd": "'Anton',Impact,sans-serif"}, {"id": "gelato", "name": "Gelato", "pitch": "A row of scoops behind the glass. Pistachio, strawberry and vanilla, round friendly type.", "sw": ["#fffaf6", "#a6d9a8", "#f7a1b3", "#fff1c9"], "fd": "'Baloo 2',system-ui,sans-serif"}, {"id": "arcade", "name": "Arcade", "pitch": "The game cabinet in the corner. Navy CRT glass, scanlines, pixel lettering for names and numbers.", "sw": ["#0f1630", "#ffd23f", "#3ddc84", "#ff4d6d"], "fd": "'Silkscreen',monospace"}, {"id": "lido", "name": "Lido", "pitch": "A beach club on the Adriatic. Sky blue, umbrella orange, rounded seventies lettering.", "sw": ["#f2f8fb", "#0f6fa8", "#ff8a3d", "#f6e7c8"], "fd": "'Righteous',system-ui,sans-serif"}, {"id": "marmo", "name": "Marmo", "pitch": "Quiet and grown-up. White marble, near-black ink, one tomato red, a sharp high-contrast serif.", "sw": ["#f7f6f3", "#1a1a1a", "#d43d2a", "#ecebe8"], "fd": "'DM Serif Display',Georgia,serif"}];
-  let o={};try{o=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
-  const save=()=>{try{localStorage.setItem(K,JSON.stringify(o))}catch(e){}};
-  const fonts=()=>{if(document.getElementById("lkFonts"))return;const l=document.createElement("link");l.id="lkFonts";l.rel="stylesheet";l.href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:wght@400;600;700&family=Bricolage+Grotesque:wght@400;600;800&family=Gloock&family=Figtree:wght@400;600;700&family=Bungee&family=Rubik:wght@400;500;700&family=Caveat+Brush&family=Nunito+Sans:wght@400;600;700&family=Alfa+Slab+One&family=Karla:wght@400;600;700&family=Anton&family=Barlow:wght@400;600;700&family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700&family=Silkscreen:wght@400;700&family=Righteous&family=Outfit:wght@400;600;700&family=DM+Serif+Display&family=Inter+Tight:wght@400;600;700&display=swap";document.head.appendChild(l)};
-  const xmasBtn=()=>document.getElementById("xmasBtn")||[...document.querySelectorAll(".labbar button")].find(b=>/🎄/.test(b.textContent));
-  const syncXmas=()=>{const want=o.xmas!=="off",has=H.classList.contains("xmas"),b=xmasBtn();if(b&&want!==has)b.click()};
-  const apply=()=>{if(o.dir){fonts();H.dataset.dir=o.dir}else delete H.dataset.dir;if(o.xmas)H.dataset.xmas=o.xmas;else delete H.dataset.xmas};
+  const K="dueck-theme",H=document.documentElement,D=[{"id": "", "name": "Trattoria", "pitch": "What's there now: cream menu, red gingham, basil-green awning.", "sw": ["#fbf4e4", "#c9252b", "#0e4429", "#d4951a"], "fd": "'Abril Fatface',Georgia,serif"}, {"id": "espresso", "name": "Espresso bar", "pitch": "Closing time at the bar. Dark coffee everywhere, crema gold, pistachio for go.", "sw": ["#1e1512", "#e0a85a", "#6f9e4c", "#f3e6d3"], "fd": "'Young Serif',Georgia,serif"}, {"id": "vespa", "name": "Vespa", "pitch": "A 1960s scooter showroom. Seafoam paint, cherry-red trim, chrome pinstripes.", "sw": ["#e4f1ec", "#c8323a", "#1f7a63", "#18322c"], "fd": "'Bricolage Grotesque',system-ui,sans-serif"}, {"id": "amalfi", "name": "Amalfi", "pitch": "Majolica tiles on the coast. White plaster, cobalt blue, lemon yellow.", "sw": ["#fbfaf5", "#1d4fb8", "#f6cf3a", "#d9452b"], "fd": "'Gloock',Georgia,serif"}, {"id": "neon", "name": "Neon pizzeria", "pitch": "The sign still glowing after midnight. Deep plum, hot pink neon, amber.", "sw": ["#1a1128", "#ff4fa3", "#ffc247", "#4ee39a"], "fd": "'Bungee',system-ui,sans-serif"}, {"id": "quaderno", "name": "Quaderno", "pitch": "Dueck drawn in the back of a school notebook. Lined paper, red margin, biro blue, highlighter. The back rooms are the chalkboard.", "sw": ["#fdfdf8", "#2346b0", "#d83a3a", "#fbe36a"], "fd": "'Caveat Brush',cursive"}, {"id": "mortadella", "name": "Mortadella", "pitch": "The deli counter. Salmon pink with pistachio, oxblood lettering, chunky slab type.", "sw": ["#fbe6df", "#f0a796", "#9cc96c", "#4a1420"], "fd": "'Alfa Slab One',Georgia,serif"}, {"id": "totocalcio", "name": "Totocalcio", "pitch": "A football sticker album. Striped pitch, sticker yellow, tall condensed type.", "sw": ["#2f9b4f", "#ffd21f", "#e0302a", "#101a12"], "fd": "'Anton',Impact,sans-serif"}, {"id": "gelato", "name": "Gelato", "pitch": "A row of scoops behind the glass. Pistachio, strawberry and vanilla, round friendly type.", "sw": ["#fffaf6", "#a6d9a8", "#f7a1b3", "#fff1c9"], "fd": "'Baloo 2',system-ui,sans-serif"}, {"id": "arcade", "name": "Arcade", "pitch": "The game cabinet in the corner. Navy CRT glass, scanlines, pixel lettering for names and numbers.", "sw": ["#0f1630", "#ffd23f", "#3ddc84", "#ff4d6d"], "fd": "'Silkscreen',monospace"}, {"id": "lido", "name": "Lido", "pitch": "A beach club on the Adriatic. Sky blue, umbrella orange, rounded seventies lettering.", "sw": ["#f2f8fb", "#0f6fa8", "#ff8a3d", "#f6e7c8"], "fd": "'Righteous',system-ui,sans-serif"}, {"id": "marmo", "name": "Marmo", "pitch": "Quiet and grown-up. White marble, near-black ink, one tomato red, a sharp high-contrast serif.", "sw": ["#f7f6f3", "#1a1a1a", "#d43d2a", "#ecebe8"], "fd": "'DM Serif Display',Georgia,serif"}];
+  // charts read their colours from the theme
+  window.CV=n=>getComputedStyle(H).getPropertyValue(n).trim();
+  let cur="";try{cur=localStorage.getItem(K)||""}catch(e){}
+  if(!D.some(d=>d.id===cur))cur="";
+  const fonts=()=>{if(document.getElementById("thFonts"))return;const l=document.createElement("link");l.id="thFonts";l.rel="stylesheet";l.href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:wght@400;600;700&family=Bricolage+Grotesque:wght@400;600;800&family=Gloock&family=Figtree:wght@400;600;700&family=Bungee&family=Rubik:wght@400;500;700&family=Caveat+Brush&family=Nunito+Sans:wght@400;600;700&family=Alfa+Slab+One&family=Karla:wght@400;600;700&family=Anton&family=Barlow:wght@400;600;700&family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700&family=Silkscreen:wght@400;700&family=Righteous&family=Outfit:wght@400;600;700&family=DM+Serif+Display&family=Inter+Tight:wght@400;600;700&display=swap";document.head.appendChild(l)};
+  const apply=()=>{if(cur){fonts();H.dataset.dir=cur}else delete H.dataset.dir};
   apply();
   function build(){
-    const el=document.createElement("div");el.className="looks"+(o.shut?" shut":"");
-    const X=[["off","Off"],["","Hat + snow"],["lights","+ lights"]];
-    el.innerHTML=`<div class="lkhead"><b>Try a look</b><span>Each one redesigns the whole site: colours, type, tablecloth, every room.</span>
-      <span class="lkxm">Christmas ${X.map(([v,l])=>`<button data-x="${v}" class="${(o.xmas||"")===v?"on":""}">${l}</button>`).join("")}</span>
-      <button data-act="prev">‹</button><button data-act="next">›</button><button data-act="shut">${o.shut?"Show looks":"Hide"}</button></div>
-      <div class="lkbody"><div class="lkgrid">${D.map(d=>`<button class="lkd ${(o.dir||"")===d.id?"on":""}" data-d="${d.id}"><b style="font-family:${d.fd}">${d.name}</b><small>${d.pitch}</small><span class="sw">${d.sw.map(c=>`<i style="background:${c}"></i>`).join("")}</span></button>`).join("")}</div></div>`;
-    const mark=()=>{el.querySelectorAll("[data-d]").forEach(x=>x.classList.toggle("on",(o.dir||"")===x.dataset.d));el.querySelectorAll("[data-x]").forEach(x=>x.classList.toggle("on",(o.xmas||"")===x.dataset.x))};
-    el.onclick=e=>{const b=e.target.closest("button");if(!b)return;
-      if(b.dataset.act==="shut"){o.shut=!o.shut;el.classList.toggle("shut",o.shut);b.textContent=o.shut?"Show looks":"Hide"}
-      else if(b.dataset.act==="next"||b.dataset.act==="prev"){const i=D.findIndex(d=>d.id===(o.dir||""));o.dir=D[(i+(b.dataset.act==="next"?1:D.length-1))%D.length].id}
-      else if("d" in b.dataset)o.dir=b.dataset.d;
-      else if("x" in b.dataset){o.xmas=b.dataset.x;syncXmas()}
-      save();apply();mark()};
-    fonts();document.body.appendChild(el);setTimeout(syncXmas,300)}
+    const it=window.L||((a)=>a);
+    const btn=document.createElement("button");btn.className="mute";btn.id="themeBtn";btn.setAttribute("aria-haspopup","true");btn.setAttribute("aria-expanded","false");
+    btn.innerHTML=`🎨<span class="fbl"> ${it("Theme","Tema")}</span>`;
+    const menu=document.createElement("div");menu.className="thmenu";menu.hidden=true;menu.setAttribute("role","menu");menu.setAttribute("aria-label",it("Theme","Tema"));
+    menu.innerHTML=D.map(d=>`<button role="menuitemradio" data-d="${d.id}"><span class="sw">${d.sw.map(c=>`<i style="background:${c}"></i>`).join("")}</span><b style="font-family:${d.fd}">${d.name}</b><small>${d.pitch}</small></button>`).join("");
+    const mark=()=>menu.querySelectorAll("[data-d]").forEach(b=>{const on=b.dataset.d===cur;b.classList.toggle("on",on);b.setAttribute("aria-checked",on)});
+    const place=()=>{const r=btn.getBoundingClientRect(),w=menu.offsetWidth;menu.style.top=(r.bottom+8)+"px";menu.style.left=Math.max(8,Math.min(innerWidth-w-8,r.right-w))+"px"};
+    const show=on=>{menu.hidden=!on;btn.setAttribute("aria-expanded",on);if(on){fonts();mark();place();(menu.querySelector(".on")||menu.querySelector("button")).focus()}};
+    btn.onclick=e=>{e.stopPropagation();show(menu.hidden)};
+    menu.onclick=e=>{const b=e.target.closest("[data-d]");if(!b)return;cur=b.dataset.d;try{localStorage.setItem(K,cur)}catch(e){}apply();mark()};
+    document.addEventListener("click",e=>{if(!menu.hidden&&!menu.contains(e.target)&&e.target!==btn)show(false)});
+    document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!menu.hidden){show(false);btn.focus()}});
+    addEventListener("resize",()=>{if(!menu.hidden)place()});
+    const lang=document.getElementById("langBtn");lang.before(btn);document.body.appendChild(menu)}
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",build);else build();
 })();
 </script>
@@ -2182,7 +2173,7 @@ const srows=STK.map(st=>{const el=document.createElement("button");el.className=
 function series(st,t,span,N){const step=span/N,pts=[];for(let i=0;i<=N;i++)pts.push(pxAt(st,t-span+i*step,step));const r=pxAt(st,t)/pts[N];
   if(r!==1)for(let i=0;i<=N;i++)pts[i]*=Math.pow(r,Math.pow(i/N,3));return pts}
 function spark(cv,st,t){const c=cv.getContext("2d"),w=cv.width,h=cv.height,n=40,pts=series(st,t,tf,n);
-  const mn=Math.min(...pts),mx=Math.max(...pts);c.clearRect(0,0,w,h);c.strokeStyle=pts[n]>=pts[0]?"#5cc28c":"#ef6a5f";c.lineWidth=2;c.beginPath();
+  const mn=Math.min(...pts),mx=Math.max(...pts);c.clearRect(0,0,w,h);c.strokeStyle=pts[n]>=pts[0]?CV("--rise"):CV("--fall");c.lineWidth=2;c.beginPath();
   pts.forEach((p,i)=>{const x=i/n*w,y=h-3-(p-mn)/(mx-mn||1)*(h-6);i?c.lineTo(x,y):c.moveTo(x,y)});c.stroke()}
 function drawChart(t){const cv=$("chart"),r=cv.getBoundingClientRect();if(!r.width)return;const dpr=Math.min(2,devicePixelRatio||1);
   if(cv.width!==Math.round(r.width*dpr)||cv.height!==Math.round(r.height*dpr)){cv.width=Math.round(r.width*dpr);cv.height=Math.round(r.height*dpr)}
@@ -2192,20 +2183,20 @@ function drawChart(t){const cv=$("chart"),r=cv.getBoundingClientRect();if(!r.wid
   const lbv=S.lim[st.k]?S.lim[st.k].px:0,trv=od.tr?od.pk*(1-od.tr):0,sev=S.shs[st.k]?S.shs[st.k].coll/S.shs[st.k].sh:0;
   [od.sl,lbv,trv].forEach(v=>{if(v&&v>pn*.7)mn=Math.min(mn,v)});[od.tp,sev].forEach(v=>{if(v&&v<pn*1.4)mx=Math.max(mx,v)});
   const pad=(mx-mn)*.12||mx*.01,lo=mn-pad,hi=mx+pad,R=52;
-  const X=i=>i/N*(W2-R),Y=p=>H2-18-(p-lo)/(hi-lo)*(H2-28);const upc=pts[N]>=pts[0],col=upc?"#5cc28c":"#ef6a5f";
-  c.font="11px DM Sans, sans-serif";c.fillStyle="#b8a48f";c.strokeStyle="#3a2b23";c.lineWidth=1;
+  const X=i=>i/N*(W2-R),Y=p=>H2-18-(p-lo)/(hi-lo)*(H2-28);const upc=pts[N]>=pts[0],col=upc?CV("--rise"):CV("--fall");
+  c.font="11px DM Sans, sans-serif";c.fillStyle=CV("--chalk-mute");c.strokeStyle=CV("--panel2");c.lineWidth=1;
   for(let g=0;g<=4;g++){const p=lo+(hi-lo)*g/4,y=Y(p);c.beginPath();c.moveTo(0,y);c.lineTo(W2-R,y);c.stroke();c.fillText(pfmt(p),W2-R+6,y+3)}
   const lab=s=>{const d=new Date(s*1000);return tf>=86400*2?d.toLocaleDateString([], {month:"short",day:"numeric"}):d.toLocaleTimeString([], {hour:"2-digit",minute:"2-digit",second:tf<=600?"2-digit":undefined})};
   const NL=W2<480?2:3;for(let g=0;g<=NL;g++){const i=Math.round(N*g/NL),x=X(i);c.fillText(lab(t-tf+i*step),Math.min(W2-R-50,Math.max(0,x-20)),H2-3)}
   const gr=c.createLinearGradient(0,0,0,H2);gr.addColorStop(0,upc?"rgba(47,210,127,.28)":"rgba(255,90,95,.28)");gr.addColorStop(1,"rgba(0,0,0,0)");
   c.beginPath();pts.forEach((p,i)=>i?c.lineTo(X(i),Y(p)):c.moveTo(X(i),Y(p)));c.lineTo(X(N),H2-18);c.lineTo(0,H2-18);c.closePath();c.fillStyle=gr;c.fill();
   c.beginPath();pts.forEach((p,i)=>i?c.lineTo(X(i),Y(p)):c.moveTo(X(i),Y(p)));c.strokeStyle=col;c.lineWidth=1.8;c.stroke();
-  const h=S.pf[st.k];if(h&&h.sh>0){const avg=h.cost/h.sh;if(avg>lo&&avg<hi){c.setLineDash([4,4]);c.strokeStyle="#ffcf1f";c.beginPath();c.moveTo(0,Y(avg));c.lineTo(W2-R,Y(avg));c.stroke();c.setLineDash([]);c.fillStyle="#d4951a";c.fillText(L("your avg","tua media"),4,Y(avg)-4)}}
-  [[od.sl,"#ef6a5f","stop-loss",1],[od.tp,"#5cc28c","take-profit",0],[trv,"#ff9f43","trailing stop",1],[lbv,"#5fb7ff","limit buy",1],[sev,"#c58cff","short entry",0]].forEach(([v,cl,nm,below])=>{if(!v||v<lo||v>hi)return;const y=Y(v),k=below?"sl":"tp";c.setLineDash([6,4]);c.strokeStyle=cl;c.beginPath();c.moveTo(0,y);c.lineTo(W2-R,y);c.stroke();c.setLineDash([]);c.fillStyle=cl;c.fillText(`${nm} ${pfmt(v)}`,4,k==="sl"?y+12:y-4)});
-  const ly=Y(pts[N]);c.fillStyle=col;c.fillRect(W2-R+1,ly-8,R-1,16);c.fillStyle="#241a15";c.fillText(pfmt(pts[N]),W2-R+5,ly+3);
+  const h=S.pf[st.k];if(h&&h.sh>0){const avg=h.cost/h.sh;if(avg>lo&&avg<hi){c.setLineDash([4,4]);c.strokeStyle="#ffcf1f";c.beginPath();c.moveTo(0,Y(avg));c.lineTo(W2-R,Y(avg));c.stroke();c.setLineDash([]);c.fillStyle=CV("--oro");c.fillText(L("your avg","tua media"),4,Y(avg)-4)}}
+  [[od.sl,CV("--fall"),"stop-loss",1],[od.tp,CV("--rise"),"take-profit",0],[trv,"#ff9f43","trailing stop",1],[lbv,"#5fb7ff","limit buy",1],[sev,"#c58cff","short entry",0]].forEach(([v,cl,nm,below])=>{if(!v||v<lo||v>hi)return;const y=Y(v),k=below?"sl":"tp";c.setLineDash([6,4]);c.strokeStyle=cl;c.beginPath();c.moveTo(0,y);c.lineTo(W2-R,y);c.stroke();c.setLineDash([]);c.fillStyle=cl;c.fillText(`${nm} ${pfmt(v)}`,4,k==="sl"?y+12:y-4)});
+  const ly=Y(pts[N]);c.fillStyle=col;c.fillRect(W2-R+1,ly-8,R-1,16);c.fillStyle=CV("--board");c.fillText(pfmt(pts[N]),W2-R+5,ly+3);
   c.beginPath();c.arc(X(N),ly,3.5,0,7);c.fillStyle=col;c.fill();
   if(mkHover!=null){const i=Math.max(0,Math.min(N,Math.round(mkHover/(W2-R)*N))),x=X(i),y=Y(pts[i]);c.strokeStyle="#55707a";c.beginPath();c.moveTo(x,0);c.lineTo(x,H2-18);c.stroke();
-    c.beginPath();c.arc(x,y,4,0,7);c.fillStyle="#fff";c.fill();const s=`${pfmt(pts[i])}  ${lab(t-tf+i*step)}`;c.fillStyle="rgba(36,26,21,.92)";c.fillRect(Math.min(x+8,W2-R-130),4,128,18);c.fillStyle="#f5ecdb";c.fillText(s,Math.min(x+12,W2-R-126),16)}}
+    c.beginPath();c.arc(x,y,4,0,7);c.fillStyle="#fff";c.fill();const s=`${pfmt(pts[i])}  ${lab(t-tf+i*step)}`;c.fillStyle=CV("--board");c.fillRect(Math.min(x+8,W2-R-130),4,128,18);c.fillStyle=CV("--chalk");c.fillText(s,Math.min(x+12,W2-R-126),16)}}
 $("chart").addEventListener("pointermove",e=>{const r=$("chart").getBoundingClientRect();mkHover=e.clientX-r.left;drawChart(nowS())});
 $("chart").addEventListener("pointerleave",()=>{mkHover=null;drawChart(nowS())});
 const PH={night:L("Night","Notte"),pre:L("Pre-market","Pre-apertura"),open:L("Opening bell","Apertura"),sess:L("Session open","Seduta aperta"),lunch:L("Lunch lull","Pausa pranzo"),close:L("Closing rush","Chiusura"),after:L("After hours","Dopo chiusura")};
@@ -2242,7 +2233,7 @@ function renderMkt(force){const t=nowS();if(!force&&t-mkLast<(PERF?2:1))return;m
     {const x=S.pf[k],xs=S.shs[k],own=el.querySelector(".own"),has=!!(x&&x.sh>0);el.classList.toggle("has",has||!!xs);own.hidden=!has&&!xs;
      if(!has&&xs){const v=shortVal(k,p),r=(v/xs.coll-1)*100;own.innerHTML=`<span class="ownt sht">SHORT</span> ${fmt(v)} <span class="${r>=0?"up":"dn"}">${r>=0?"+":""}${r.toFixed(1)}%</span>`}
      if(has){const v=x.sh*p*(1-fee()),r=(v/x.cost-1)*100;own.innerHTML=`<span class="ownt">${L("OWNED","IN PORTAFOGLIO")}</span> ${fmt(x.sh)} ${L("shares","azioni")} · ${fmt(v)} <span class="${r>=0?"up":"dn"}">${r>=0?"+":""}${r.toFixed(1)}%</span>${S.ord[k]?` · <span class="ownt">${L("AUTO-SELL","AUTO")}</span>`:""}`}}if(sp)spark(el.querySelector("canvas"),st,t)});
-  const st=STK[sel],p=pxAt(st,t);$("selSym").textContent=st.sy;$("selPx").textContent=pfmt(p);$("selCh").innerHTML=pct(p,pxAt(st,t-tf))+` <span style="color:#b8a48f;font-size:12px">${$("tfs").querySelector(".on").textContent}</span>`;$("selNm").textContent=st.name;{const c=MKT_M[st.sy];const pc=c?(c.m-1)*100:0;$("selNm").innerHTML=esc0(st.name)+(Math.abs(pc)>=.05?` <span class="crowd ${pc>0?"up":"dn"}" title="${L("How much other players' buying and selling has moved this price","Quanto gli acquisti e le vendite degli altri giocatori hanno spostato questo prezzo")}">👥 ${pc>0?"+":""}${pc.toFixed(1)}% · ${c.n} ${c.n>1?L("players","giocatori"):L("player","giocatore")}</span>`:"")}
+  const st=STK[sel],p=pxAt(st,t);$("selSym").textContent=st.sy;$("selPx").textContent=pfmt(p);$("selCh").innerHTML=pct(p,pxAt(st,t-tf))+` <span style="color:var(--chalk-mute);font-size:12px">${$("tfs").querySelector(".on").textContent}</span>`;$("selNm").textContent=st.name;{const c=MKT_M[st.sy];const pc=c?(c.m-1)*100:0;$("selNm").innerHTML=esc0(st.name)+(Math.abs(pc)>=.05?` <span class="crowd ${pc>0?"up":"dn"}" title="${L("How much other players' buying and selling has moved this price","Quanto gli acquisti e le vendite degli altri giocatori hanno spostato questo prezzo")}">👥 ${pc>0?"+":""}${pc.toFixed(1)}% · ${c.n} ${c.n>1?L("players","giocatori"):L("player","giocatore")}</span>`:"")}
   drawChart(t);
   const h=S.pf[st.k]||{sh:0,cost:0},val=h.sh*p*(1-fee()),pl=val-h.cost;
   $("pos").innerHTML=`<dt>${L("Shares owned","Azioni possedute")}</dt><dd>${fmt(h.sh)}</dd><dt>${L("Avg price paid","Prezzo medio")}</dt><dd>${h.sh?pfmt(h.cost/h.sh):"—"}</dd><dt>${L("Value now","Valore ora")}</dt><dd>${fmt(val)}</dd><dt>${L("Profit / loss","Guadagno / perdita")}</dt><dd class="${pl>=0?"up":"dn"}">${h.sh?(pl>=0?"+":"-")+fmt(Math.abs(pl))+` (${(pl/h.cost*100).toFixed(1)}%)`:"—"}</dd>`;
@@ -2323,19 +2314,19 @@ function drawCx(t){const cv=$("cxChart"),r=cv.getBoundingClientRect();if(!r.widt
   const h=S.cx[c.sy];const avg=h&&h.q>0?h.cost/h.q/(1+CXFEE):0;if(avg&&avg>mn*.8&&avg<mx*1.25){mn=Math.min(mn,avg);mx=Math.max(mx,avg)}
   const pad=(mx-mn)*.1||mx*.01,lo=mn-pad,hi=mx+pad,R=62,VB=H2*.16,cw=(W2-R)/N;
   const Y=p=>H2-20-VB-(p-lo)/(hi-lo)*(H2-32-VB);
-  g.font="11px DM Sans, sans-serif";g.strokeStyle="#3a2b23";g.fillStyle="#b8a48f";g.lineWidth=1;
+  g.font="11px DM Sans, sans-serif";g.strokeStyle=CV("--panel2");g.fillStyle=CV("--chalk-mute");g.lineWidth=1;
   for(let i=0;i<=4;i++){const p=lo+(hi-lo)*i/4,y=Y(p);g.beginPath();g.moveTo(0,y);g.lineTo(W2-R,y);g.stroke();g.fillText(cfmt(p),W2-R+6,y+3)}
   const lab=s=>{const d=new Date(s*1000);return ctf>=86400*2?d.toLocaleDateString([], {month:"short",day:"numeric"}):d.toLocaleTimeString([], {hour:"2-digit",minute:"2-digit"})};
   const NL=W2<480?2:4;for(let i=0;i<=NL;i++){const x=i/NL*(W2-R);g.fillText(lab(t-ctf+ctf*i/NL),Math.min(W2-R-44,Math.max(0,x-20)),H2-4)}
-  cs.forEach((k,i)=>{const x=i*cw+cw/2,up=k.c>=k.o,col=up?"#5cc28c":"#ef6a5f";
+  cs.forEach((k,i)=>{const x=i*cw+cw/2,up=k.c>=k.o,col=up?CV("--rise"):CV("--fall");
     g.fillStyle=up?"rgba(92,194,140,.22)":"rgba(239,106,95,.22)";const vh=k.v/vm*VB;g.fillRect(x-cw*.35,H2-20-vh,cw*.7,vh);
     g.strokeStyle=col;g.beginPath();g.moveTo(x,Y(k.h));g.lineTo(x,Y(k.l));g.stroke();
     const y1=Y(Math.max(k.o,k.c)),y2=Y(Math.min(k.o,k.c));g.fillStyle=col;g.fillRect(x-cw*.32,y1,Math.max(1,cw*.64),Math.max(1,y2-y1))});
-  if(avg&&avg>lo&&avg<hi){g.setLineDash([4,4]);g.strokeStyle="#d4951a";g.beginPath();g.moveTo(0,Y(avg));g.lineTo(W2-R,Y(avg));g.stroke();g.setLineDash([]);g.fillStyle="#d4951a";g.fillText(L("your avg","tua media"),4,Y(avg)-4)}
-  const live=cs[cs.length-1].c,ly=Y(live),up=live>=cs[0].o;g.fillStyle=up?"#5cc28c":"#ef6a5f";g.fillRect(W2-R+1,ly-9,R-1,18);g.fillStyle="#241a15";g.fillText(cfmt(live),W2-R+5,ly+3);
-  g.setLineDash([2,3]);g.strokeStyle=up?"#5cc28c":"#ef6a5f";g.beginPath();g.moveTo(0,ly);g.lineTo(W2-R,ly);g.stroke();g.setLineDash([]);
+  if(avg&&avg>lo&&avg<hi){g.setLineDash([4,4]);g.strokeStyle=CV("--oro");g.beginPath();g.moveTo(0,Y(avg));g.lineTo(W2-R,Y(avg));g.stroke();g.setLineDash([]);g.fillStyle=CV("--oro");g.fillText(L("your avg","tua media"),4,Y(avg)-4)}
+  const live=cs[cs.length-1].c,ly=Y(live),up=live>=cs[0].o;g.fillStyle=up?CV("--rise"):CV("--fall");g.fillRect(W2-R+1,ly-9,R-1,18);g.fillStyle=CV("--board");g.fillText(cfmt(live),W2-R+5,ly+3);
+  g.setLineDash([2,3]);g.strokeStyle=up?CV("--rise"):CV("--fall");g.beginPath();g.moveTo(0,ly);g.lineTo(W2-R,ly);g.stroke();g.setLineDash([]);
   if(cHover!=null){const i=Math.max(0,Math.min(N-1,Math.floor(cHover/cw))),k=cs[i],x=i*cw+cw/2;g.strokeStyle="#7a5c4b";g.beginPath();g.moveTo(x,0);g.lineTo(x,H2-20);g.stroke();
-    const s=`O ${cfmt(k.o)}  H ${cfmt(k.h)}  L ${cfmt(k.l)}  C ${cfmt(k.c)}`,w=g.measureText(s).width+12;g.fillStyle="rgba(36,26,21,.95)";g.fillRect(Math.min(Math.max(0,x-w/2),W2-R-w),2,w,18);g.fillStyle="#f5ecdb";g.fillText(s,Math.min(Math.max(0,x-w/2),W2-R-w)+6,14)}}
+    const s=`O ${cfmt(k.o)}  H ${cfmt(k.h)}  L ${cfmt(k.l)}  C ${cfmt(k.c)}`,w=g.measureText(s).width+12;g.fillStyle=CV("--board");g.fillRect(Math.min(Math.max(0,x-w/2),W2-R-w),2,w,18);g.fillStyle=CV("--chalk");g.fillText(s,Math.min(Math.max(0,x-w/2),W2-R-w)+6,14)}}
 $("cxChart").addEventListener("pointermove",e=>{cHover=e.clientX-$("cxChart").getBoundingClientRect().left;drawCx(nowS())});
 $("cxChart").addEventListener("pointerleave",()=>{cHover=null;drawCx(nowS())});
 $("cxTf").onclick=e=>{const b=e.target.closest("button");if(!b)return;ctf=+b.dataset.tf;[...$("cxTf").children].forEach(x=>x.classList.toggle("on",x===b));renderCx(true)};
@@ -8843,7 +8834,7 @@ const ONLINE=(()=>{
   if(o.grouped===undefined||!BETA)o.grouped=true;
   // the main game is Christmassy from 20 November to 6 January, unless you turn it off
   const d=new Date(),SEASON=(d.getMonth()===10&&d.getDate()>=20)||d.getMonth()===11||(d.getMonth()===0&&d.getDate()<=6);
-  if(!BETA)o.xmas=SEASON&&!o.noXmas;
+  o.xmas=SEASON; // always Christmassy in season; there is no switch (the top-bar button picks a theme instead)
   const tabs=$("tabs"),T=t=>tabs.querySelector(`.tab[data-t="${t}"]`);
   // groups: a group button shows a little row of its tabs underneath
   const GROUPS={prog:{name:L("Progress","Progressi"),members:["ach","asc","stat"]}};
@@ -8882,13 +8873,9 @@ const ONLINE=(()=>{
   let tb=null,xb=null;
   if(BETA){// the beta's own view switches, in a little yellow bar like the beta tag
     const bar=document.createElement("div");bar.className="labbar";bar.innerHTML=`<b>${L("BETA VIEW","VISTA BETA")}</b>`;
-    tb=document.createElement("button");xb=document.createElement("button");xb.textContent=L("🎄 Christmas","🎄 Natale");
+    tb=document.createElement("button");
     tb.onclick=()=>{o.grouped=!o.grouped;keep();if(!o.grouped&&tab==="play")T("upg").click();sync()};
-    xb.onclick=()=>{o.xmas=!o.xmas;keep();xmas(o.xmas);sync()};
-    bar.append(tb,xb);document.body.appendChild(bar)}
-  else if(SEASON){// main game: a little tree button up top turns the Christmas look on and off
-    xb=document.createElement("button");xb.className="mute xbtn";xb.id="xmasBtn";xb.textContent="🎄";xb.setAttribute("aria-label",L("Christmas look","Look natalizio"));
-    xb.onclick=()=>{o.noXmas=!!o.xmas;o.xmas=!o.xmas;keep();xmas(o.xmas);sync()};$("langBtn").before(xb)}
+    bar.append(tb);document.body.appendChild(bar)}
 
   // ---- Christmas theme ----
   let snow=null,flakes=[],raf=0;
