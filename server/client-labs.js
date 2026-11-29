@@ -12,8 +12,9 @@
   const tabs=$("tabs"),T=t=>tabs.querySelector(`.tab[data-t="${t}"]`);
   // groups: a group button shows a little row of its tabs underneath
   const GROUPS={prog:{name:L("Progress","Progressi"),members:["ach","asc","stat"]}};
-  if(FULL){GROUPS.multi={name:L("Multiplayer","Multigiocatore"),members:["lb","clan"]};document.documentElement.classList.add("gmulti")}
-  const NAMES={ach:L("Trophies","Trofei"),asc:L("Rebirth","Rinascita"),stat:L("Stats","Statistiche"),lb:L("Leaderboard","Classifica"),clan:L("Clans","Clan")};
+  const PM=!!T("pm"); // the beta's Predict tab
+  if(FULL){GROUPS.multi={name:L("Multiplayer","Multigiocatore"),members:PM?["lb","clan","pm"]:["lb","clan"]};document.documentElement.classList.add("gmulti")}
+  const NAMES={ach:L("Trophies","Trofei"),asc:L("Rebirth","Rinascita"),stat:L("Stats","Statistiche"),lb:L("Leaderboard","Classifica"),clan:L("Clans","Clan"),pm:L("Predict","Pronostici")};
   const last={prog:"ach",multi:"lb"};
   const mk=(attrs,html)=>{const b=document.createElement("button");b.className="tab grp";for(const k in attrs)b.dataset[k]=attrs[k];b.innerHTML=html;return b};
   const gProg=mk({g:"prog"},`<span>${GROUPS.prog.name}</span>`),gPlay=mk({t:"play"},`<span>${L("Play","Gioca")}</span>`),gMulti=FULL?mk({g:"multi"},`<span>${GROUPS.multi.name}</span>`):null;
@@ -36,7 +37,8 @@
   $("p-play").innerHTML=`<h3>${L("Play","Gioca")}</h3><div class="playgrid">
     <button class="playcard" data-open="games"><span>🎮</span><b>${L("Games room","Sala giochi")}</b><small>${L("Mini-games, each with its own leaderboard","Minigiochi, ognuno con la sua classifica")}</small></button>
     <button class="playcard" data-open="kas"><span>🎰</span><b>${L("Casino","Casinò")}</b><small>${L("Slots, blackjack, horses, roulette","Slot, blackjack, cavalli, roulette")}</small></button>
-    <button class="playcard" data-open="mkt"><span>📈</span><b>${L("Markets","Mercati")}</b><small>${FULL?L("Stocks and crypto, now moved by other players","Azioni e cripto, ora mosse dagli altri giocatori"):L("Stocks and crypto","Azioni e cripto")}</small></button></div>`;
+    <button class="playcard" data-open="mkt"><span>📈</span><b>${L("Markets","Mercati")}</b><small>${FULL?L("Stocks and crypto, now moved by other players","Azioni e cripto, ora mosse dagli altri giocatori"):L("Stocks and crypto","Azioni e cripto")}</small></button>${PM?`
+    <button class="playcard" data-open="pm"><span>🔮</span><b>${L("Predict","Pronostici")}</b><small>${L("Bet Dueck Bucks on what happens next","Punta Dueck Bucks su cosa succederà")}</small></button>`:""}</div>`;
   $("p-play").onclick=e=>{const c=e.target.closest("[data-open]");if(c)T(c.dataset.open).click()};
   // casino leaderboard button
   const kc=$("kClose");if(kc&&FULL){const kb=document.createElement("button");kb.className="mclose klb";kb.innerHTML=`🏆 <span>${L("Leaderboard","Classifica")}</span>`;kb.onclick=()=>ONLINE.casinoBoard();kc.before(kb)}

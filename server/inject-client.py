@@ -7,10 +7,40 @@ API = "https://seth-macmini51.tail9d6271.ts.net"
 PAGES = [
     # page, settings for that page. The main game's server address is locked: no settings box, no ?api= override.
     ("index.html", '{ch:"main",api:"%s",lock:true,labs:true,look:true,saveKey:KEY,acct:"dueck-clicker-online"}' % API),
-    ("beta/index.html", '{ch:"beta",api:"%s",lock:false,labs:true,saveKey:SAVEKEY,acct:"dueck-clicker-beta-online"}' % API),
+    ("beta/index.html", '{ch:"beta",api:"%s",lock:false,labs:true,predict:true,saveKey:SAVEKEY,acct:"dueck-clicker-beta-online"}' % API),
 ]
 LABS_SRC = open(os.path.join(ROOT, "server", "client-labs.js"), encoding="utf-8").read().strip()
-INP = "#p-lb input,#p-lb select,#p-clan input"
+INP = "#p-lb input,#p-lb select,#p-clan input,#p-pm input"
+PM_SRC = open(os.path.join(ROOT, "server", "client-predict.js"), encoding="utf-8").read().strip()
+PM_MARK = "// ---------- predictions: "
+PM_CSS = (
+    "html.grouped.gmulti #tabs .tab[data-t=pm]{display:none}"
+    ".pmw{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:var(--verde-d);color:var(--crema);border-radius:14px;padding:12px 14px;margin-bottom:12px}"
+    ".pmw small{display:block;font-size:12px;opacity:.85}.pmw b{font-family:var(--fd);font-weight:400;font-size:28px;color:var(--oro)}"
+    ".pmc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px}.pmc.pmdone{opacity:.92}"
+    ".pmtop{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:6px}.pmtop small{color:var(--mute);font-size:12px}"
+    ".pmcat{font:700 10px var(--fb);letter-spacing:.08em;text-transform:uppercase;background:var(--paper2);border:1px solid var(--line);border-radius:99px;padding:2px 8px;color:var(--mute)}"
+    ".pmq{display:block;font-size:16px;line-height:1.3;margin-bottom:10px;overflow-wrap:anywhere}.pmopts{display:grid;gap:6px}"
+    ".pmo{position:relative;display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:600 14px var(--fb);cursor:pointer;overflow:hidden}"
+    ".pmo .pmfill{position:absolute;left:0;top:0;bottom:0;opacity:.13;transition:width .4s ease}.pmo>span,.pmo>b{position:relative;min-width:0;overflow-wrap:anywhere}.pmo>span{flex:1}"
+    ".pmo .pmyou{display:block;font-size:11px;color:var(--verde);font-weight:700}.pmo>b{font:700 15px var(--fm);color:var(--verde-d);text-align:right}.pmo>b small{display:block;font-size:10px;color:var(--mute);font-weight:500}"
+    ".pmbadge{position:relative;flex:none;font:800 10px var(--fm);font-style:normal;border-radius:6px;padding:4px 0;width:38px;text-align:center}"
+    ".pmrk{color:var(--mute);font-weight:700}.pmrec{color:var(--mute);font-weight:500;font-size:11px}"
+    ".pmhead{display:flex;gap:10px;align-items:flex-start;margin-bottom:10px}.pmhead .pmq{flex:1;margin:0}.pmchart{flex:none;width:96px;height:34px;background:var(--paper);border:1px solid var(--line);border-radius:8px}"
+    ".pmchart .pmmid{stroke:var(--line);stroke-dasharray:2 2;vector-effect:non-scaling-stroke}"
+    ".pmscore{display:flex;align-items:center;gap:10px;margin:-2px 0 10px;font:700 20px var(--fm)}.pmscore span{display:flex;align-items:center;gap:6px}.pmscore i{font:800 10px var(--fm);font-style:normal;border-radius:6px;padding:3px 6px}.pmscore em{color:var(--mute);font-style:normal}"
+    ".pmlivetag{color:var(--rosso);animation:pmblink 1.4s ease-in-out infinite}@keyframes pmblink{50%{opacity:.35}}"
+    ".pmday{margin:16px 0 8px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}.pmday:empty{display:none}"
+    "#p-pm input.pmsearch{width:100%;max-width:none;box-sizing:border-box;margin-bottom:4px;font:500 14px var(--fb);padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}"
+    ".pmmore{width:100%;margin:4px 0 8px}#pmLg{margin-top:2px}"
+    ".pmo:not(:disabled):hover{border-color:var(--verde)}.pmo.on{border-color:var(--verde);box-shadow:0 0 0 2px var(--verde) inset}.pmo:disabled{cursor:default}"
+    ".pmo.win{border-color:var(--oro);box-shadow:0 0 0 2px var(--oro) inset}.pmo.win i{background:rgba(212,149,26,.25)}"
+    ".pmbuy{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}.pmbuy .lbrow input{max-width:120px}.pmbuy .btn{padding:8px 12px}.pmbuy .btn.hot{width:100%;padding:12px}"
+    ".pmmine{margin-top:10px;display:grid;gap:6px;font-size:13px}.pmmine>div{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 10px}"
+    ".pmmine span{display:flex;gap:6px;margin-top:6px}.pmmine .btn{padding:6px 10px;font-size:11px}.pmup{color:var(--verde);font-weight:700}.pmdn{color:var(--rosso);font-weight:700}"
+    ".pmfoot{display:block;margin-top:8px;color:var(--mute);font-size:12px}.pmgift{margin-top:16px}"
+    "#p-pm .lbseg button{font-size:11px;padding:8px 2px}"
+)
 LABS_CSS = (
     # grouped tabs: hide the tabs that live inside a group, or hide the group buttons in normal mode
     "html.grouped #tabs .tab[data-t=ach],html.grouped #tabs .tab[data-t=asc],html.grouped #tabs .tab[data-t=stat],html.grouped.gmulti #tabs .tab[data-t=lb],html.grouped #tabs .tab[data-t=clan],"
@@ -99,6 +129,14 @@ for rel, cfg in PAGES:
     else:
         i = s.rstrip().rfind("</html>")
         s = s[:i].rstrip() + "\n" + block + "\n</html>\n"
+    # prediction market script, right after the online script (before the labs script, which groups its tab)
+    if "predict:true" in cfg:
+        pblock = "<script>\n" + PM_SRC + "\n</script>"
+        m3 = re.search(r"<script>\n" + re.escape(PM_MARK) + r".*?</script>", s, re.S)
+        if m3: s = s[:m3.start()] + pblock + s[m3.end():]
+        else:
+            m = re.search(r"<script>\n(?:const ONLINE_CFG=[^\n]*\n)?" + re.escape(MARK) + r".*?</script>", s, re.S)
+            s = s[:m.end()] + "\n" + pblock + s[m.end():]
     # Leaderboard tab button and pane
     if 'data-t="lb"' not in s:
         a = '<button class="tab" data-t="stat"><span data-i="tStat">Stats</span></button>'
@@ -136,7 +174,7 @@ for rel, cfg in PAGES:
     s = re.sub(r"\n?/\*lb\*/[^\n]*", "", s)
     s = re.sub(r"\n\.lbsub\{[^\n]*\n\.lbt\{[^\n]*\n#p-lb input\{max-width:100%\}", "", s)
     a = re.search(r"\.btnrow\{[^}]*\}", s)
-    css = CSS + (LABS_CSS if "labs:true" in cfg or "look:true" in cfg else "")
+    css = CSS + (LABS_CSS if "labs:true" in cfg or "look:true" in cfg else "") + (PM_CSS if "predict:true" in cfg else "")
     css = css.replace("#p-lb input,#p-lb select{", INP + "{")
     s = s[:a.end()] + "\n/*lb*/" + css + s[a.end():]
     open(p, "w", encoding="utf-8").write(s)
