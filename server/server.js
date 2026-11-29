@@ -196,7 +196,7 @@ function readBody(req, limit) {
 
 // simple in-memory rate limits: [max requests, per this many ms]
 // per player: save, load. Per internet address (a whole house or school shares one): event, board, adminFail, set high on purpose.
-const LIMITS = { pm: [60, 60e3], save: [30, 60e3], load: [30, 60e3], chat: [20, 60e3], clan: [30, 60e3], clanpw: [10, 3600e3], mkt: [60, 60e3], feedback: [5, 3600e3], event: [3000, 60e3], board: [1500, 60e3], adminFail: [10, 900e3], register: [40, 3600e3] };
+const LIMITS = { pm: [60, 60e3], save: [30, 60e3], load: [30, 60e3], chat: [20, 60e3], clan: [30, 60e3], clanpw: [10, 3600e3], mkt: [60, 60e3], feedback: [5, 3600e3], event: [3000, 60e3], board: [1500, 60e3], adminFail: [10, 900e3], register: [500, 3600e3] };
 const hits = new Map();
 function limited(kind, key) {
   // if the tunnel didn't pass the visitor's address, everyone looks the same; skip the limit rather than block real players
@@ -531,7 +531,7 @@ const routes = {
   "GET /api/time": () => ({ time: now() }),
 
   async "POST /api/register"(req) {
-    // 40 new accounts an hour from one internet address: plenty for a whole classroom, but stops a script making hundreds
+    // 500 new accounts an hour from one internet address: a whole school can sign up at once, but a script making thousands is stopped
     if (limited("register", clientIp(req))) return [429, { error: "Too many new accounts from your network right now. Please try again later." }];
     const b = await readBody(req, 4096);
     const c = cleanName(b.name);

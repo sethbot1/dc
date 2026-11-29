@@ -58,7 +58,7 @@ Go to `https://seth-macmini51.tail9d6271.ts.net/admin`. Any username works, and 
   (**Untrust** undoes it). To switch these rules on for the main game too, add `NEW_RULES=beta,main` to `server.env`.
 - **Sock accounts (beta only for now):** besides sending at most 200 Bucks a day, a player can only *receive* 200 Bucks of
   gifts a day, and a brand-new wallet only shows on Most Bucks once it's a day old or has made a bet. Chat and clan mottos
-  turn `<` and `>` into `‹` and `›`. New accounts are limited to 40 an hour from one internet address (main and beta).
+  turn `<` and `>` into `‹` and `›`. New accounts are limited to 500 an hour from one internet address (main and beta), so a whole school can sign up together.
 - **Saves:** every player's older saves (one kept each hour, plus any time a save goes down). **Restore this**
   puts one back, and the player's open game loads it within a minute. The save it replaced is kept too.
 
