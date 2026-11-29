@@ -170,6 +170,12 @@ addCol("pm_markets", "starts", "INTEGER");
 db.exec("CREATE TABLE IF NOT EXISTS usage(hour INTEGER NOT NULL, route TEXT NOT NULL, n INTEGER NOT NULL, bin REAL NOT NULL, bout REAL NOT NULL, PRIMARY KEY(hour, route))");
 db.exec("CREATE UNIQUE INDEX IF NOT EXISTS pm_markets_src ON pm_markets(src) WHERE src IS NOT NULL");
 const q = sql => db.prepare(sql);
+// AutoClicker tags got switched to "shown to everyone" without the admin meaning to, so they're hidden again once here.
+// After this, only the admin page's clearly labelled button shows them to players.
+if (!q("SELECT 1 FROM live WHERE key='autoTagReset'").get()) {
+  q("INSERT INTO live(key,value) VALUES('showAutoTag','false') ON CONFLICT(key) DO UPDATE SET value='false'").run();
+  q("INSERT INTO live(key,value) VALUES('autoTagReset','true')").run();
+}
 
 // ---------- helpers ----------
 const now = () => Date.now();
@@ -1173,7 +1179,9 @@ ${communityHtml(ch)}
 ${opens.map(o => `<tr><td>${esc(o.name || "?")}</td><td class="num">${o.n}</td><td class="num">${o.people}</td></tr>`).join("") || `<tr><td colspan="3" class="sub">Nothing yet.</td></tr>`}</table></div>
 <h2>Anti-cheat notes to review (${flags.length})</h2><div class="sub" style="margin-bottom:8px">Nothing happens to these players unless you press a button. They stay on the boards until you press Hide.
 <b>Trust</b> means "I checked, they're fine": the score-jump notes stop for that player for good (Untrust in the players table undoes it).${NEW_RULES.has(ch) ? "" : " The score-jump checks are only switched on for: " + ([...NEW_RULES].join(", ") || "nothing") + "."}</div>
-<form method="post" action="/admin/autotag?channel=${ch}" class="sub" style="margin-bottom:10px">AutoClicker tags are <b>${showAutoTag() ? "shown" : "hidden"}</b> on the public leaderboards and clans (you always see them here). <input type="hidden" name="on" value="${showAutoTag() ? "" : "1"}"><button>${showAutoTag() ? "Hide them" : "Show them"}</button></form>
+<form method="post" action="/admin/autotag?channel=${ch}" class="sub" style="margin-bottom:10px"${showAutoTag() ? "" : ` onsubmit="return confirm('Show the AutoClicker tag next to tagged players\\' names for EVERY player, on the leaderboards and in clans?')"`}>
+${showAutoTag() ? `<b style="color:var(--acc)">Every player can see AutoClicker tags right now.</b>` : `<b>Only you can see AutoClicker tags.</b> Players are tagged automatically, but the tag only shows here on the admin page.`}
+<input type="hidden" name="on" value="${showAutoTag() ? "" : "1"}"> <button>${showAutoTag() ? "Hide tags from players again" : "Show tags to all players"}</button></form>
 <div class="wrap"><table><tr><th>Player</th><th>Why</th><th>When</th><th></th></tr>
 ${flags.map(f => `<tr><td>${esc(f.name)}${f.hidden ? ' <span class="tag">hidden</span>' : ""}${f.banned ? ' <span class="tag bad">banned</span>' : ""}</td><td class="wrapok"><b>${esc(f.reason)}</b><br><span class="sub">${esc(f.detail)}</span></td><td>${new Date(f.at).toLocaleString()}</td><td>${btn("dismiss", f.id, "Looks fine")} ${JUMP_REASONS.includes(f.reason) && !f.trusted ? btn("trust", f.player_id, "Trust") + " " : ""}${f.tag ? btn("untag", f.player_id, "Remove tag") + " " : ""}${f.hidden ? "" : btn("hide", f.player_id, "Hide from board")}</td></tr>`).join("") || `<tr><td colspan="4" class="sub">Nothing to review.</td></tr>`}</table></div>
 <h2>Players (top 100 by Duecks made)</h2><div class="wrap"><table><tr><th>Name</th><th class="num">Duecks made</th><th class="num">Best /sec</th><th class="num">Clicks</th><th class="num">Played</th><th>Last save</th><th></th></tr>
