@@ -19,11 +19,21 @@
   // team badges: dark text on light team colours so the letters stay readable
   const badge=c=>{const n=parseInt(c,16),l=(.299*(n>>16)+.587*(n>>8&255)+.114*(n&255))/255;return `background:#${c};color:${l>.62?"#1b1b1b":"#fff"};text-shadow:${l>.62?"none":"0 1px 1px rgba(0,0,0,.4)"}`};
 
-  // the tab and its page, next to Clans
+  // its own full-screen window, like the casino: opened from the Play page (or its tab, with normal tabs)
   const tb=document.createElement("button");tb.className="tab";tb.dataset.t="pm";tb.innerHTML=`<span>${L("Predict","Pronostici")}</span>`;
-  document.querySelector('#tabs .tab[data-t="clan"]').after(tb);
-  const pane=document.createElement("div");pane.className="pane";pane.id="p-pm";pane.hidden=true;$("p-clan").after(pane);
-  $("tabs").addEventListener("click",()=>setTimeout(()=>{const on=tab==="pm";if(on===!pane.hidden)return;pane.hidden=!on;if(on){render();load()}},0));
+  document.querySelector('#tabs .tab[data-t="games"]').after(tb);
+  const win=document.createElement("div");win.className="pmwin";win.id="pmwin";win.hidden=true;win.setAttribute("role","dialog");win.setAttribute("aria-modal","true");win.setAttribute("aria-label",L("Predict","Pronostici"));
+  win.innerHTML=`<div class="pmx"><header class="pmbar"><b class="pmlogo">🔮 ${L("Predict","Pronostici")}</b><div class="pmcash" id="pmCash"></div>
+    <button class="mclose" id="pmClose" aria-label="${L("Close Predict","Chiudi Pronostici")}">${L("Back to the shop","Torna al negozio")} ✕</button></header><div class="pmscroll"><div class="pmbody" id="pmBody"></div></div></div>`;
+  document.body.appendChild(win);
+  const pane=$("pmBody"),isOpen=()=>!win.hidden;
+  function openPm(){if(typeof closeAllWins==="function")closeAllWins();win.hidden=false;if(typeof hideTip==="function")hideTip();render();load()}
+  function closePm(){win.hidden=true;pick=null}
+  // opening another window (casino, games…) closes this one
+  if(typeof closeAllWins==="function"){const orig=closeAllWins;closeAllWins=function(){orig.apply(this,arguments);closePm()}}
+  $("tabs").addEventListener("click",e=>{if(e.target.closest('.tab[data-t="pm"]')){e.stopPropagation();openPm()}},true);
+  $("pmClose").onclick=closePm;
+  addEventListener("keydown",e=>{if(e.key==="Escape"&&isOpen()&&!(pick&&e.target.tagName==="INPUT"))closePm()});
 
   let data=null,err="",busy=false,filter="open",lg="all",search="",shown=25,pick=null,amt=50,giftTo="",giftAmt=50;
   let seenGift=0;try{seenGift=+localStorage.getItem("dueck-pm-gift-"+CH)||0}catch(e){}
@@ -33,18 +43,18 @@
         seenGift=data.gifts[0].id;try{localStorage.setItem("dueck-pm-gift-"+CH,seenGift)}catch(e){}}}
     catch(e){err=e.message}
     // don't redraw under someone who is typing
-    if(!pane.hidden&&!(document.activeElement&&pane.contains(document.activeElement)&&document.activeElement.tagName==="INPUT"))render()}
+    if(isOpen()&&!(document.activeElement&&pane.contains(document.activeElement)&&document.activeElement.tagName==="INPUT"))render()}
   async function act(path,body,ok){busy=true;err="";render();
     try{const r=await call("POST",path,{channel:CH,...body});if(ok)ok(r)}catch(e){err=e.message}
     busy=false;await load()}
-  setInterval(()=>{if(tab==="pm"&&!document.hidden)load()},20000);
+  setInterval(()=>{if(isOpen()&&!document.hidden)load()},20000);
   // gifts can arrive while you're on another tab too
-  setInterval(()=>{if(tab!=="pm"&&!document.hidden&&ONLINE.signedIn())load()},120000);setTimeout(()=>{if(ONLINE.signedIn())load()},4000);
+  setInterval(()=>{if(!isOpen()&&!document.hidden&&ONLINE.signedIn())load()},120000);setTimeout(()=>{if(ONLINE.signedIn())load()},4000);
 
   // little price chart: one line per answer
   function chart(m,cols){const H=m.hist||[];if(H.length<2)return"";const W=100,h=30,n=H.length;
     const lines=m.opts.map((o,i)=>`<polyline fill="none" stroke="${cols[i]}" stroke-width="1.6" vector-effect="non-scaling-stroke" stroke-linejoin="round" points="${H.map((p,j)=>`${(j/(n-1)*W).toFixed(1)},${(h-(p[i]||0)*h).toFixed(1)}`).join(" ")}"/>`).join("");
-    return `<svg class="pmchart" viewBox="0 0 ${W} ${h}" preserveAspectRatio="none" aria-hidden="true"><line x1="0" x2="${W}" y1="${h/2}" y2="${h/2}" class="pmmid"/>${lines}</svg>`}
+    return `<div class="pmchartw"><small>${L("Chances over time","Probabilità nel tempo")}</small><svg class="pmchart" viewBox="0 0 ${W} ${h}" preserveAspectRatio="none" aria-hidden="true"><line x1="0" x2="${W}" y1="${h/2}" y2="${h/2}" class="pmmid"/>${lines}</svg></div>`}
 
   function card(m){const W=data.wallet,open=m.state==="open",mine={},S=m.sport;m.mine.forEach(x=>mine[x.opt]=x);
     // which team (if any) each answer is; soccer has a Draw in the middle
@@ -57,11 +67,11 @@
     else status=`✅ ${L("Result","Risultato")}: <b>${esc(m.opts[m.winner].name)}</b>`;
     const score=S&&S.teams&&S.teams[0].score!=null?`<div class="pmscore">${S.teams.map(t=>`<span><i style="${badge(t.color)}">${esc(t.abbr)}</i> <b>${t.score}</b></span>`).join(`<em>–</em>`)}</div>`:"";
     let h=`<div class="pmc${m.state==="done"||m.state==="void"?" pmdone":""}"><div class="pmtop"><span class="pmcat">${esc(m.cat)}</span><small>${status}</small></div>
-      <div class="pmhead"><b class="pmq">${esc(m.q)}</b>${chart(m,cols)}</div>${score}<div class="pmopts">`;
+      <div class="pmhead"><div class="pmq"><b>${esc(m.q)}</b>${open?`<small>${S?L("Who wins? Tap a team to bet.","Chi vince? Tocca una squadra per puntare."):L("Tap an answer to bet.","Tocca una risposta per puntare.")}</small>`:""}</div>${chart(m,cols)}</div>${score}<div class="pmopts">`;
     m.opts.forEach((o,i)=>{const sel=pick&&pick.id===m.id&&pick.opt===i,win=m.state==="done"&&m.winner===i,mx=mine[i],t=teamOf(i);
       const label=t?`<i class="pmbadge" style="${badge(t.color)}">${esc(t.abbr)}</i><span>${t.rank?`<small class="pmrk">#${t.rank}</small> `:""}${esc(o.name)}${t.rec?` <small class="pmrec">${esc(t.rec)}</small>`:""}`:`<span>${esc(o.name)}`;
       h+=`<button class="pmo${sel?" on":""}${win?" win":""}" data-m="${m.id}" data-o="${i}" ${open&&W?"":"disabled"}><i class="pmfill" style="width:${pc(o.p)}%;background:${cols[i]}"></i>${label}${mx?`<small class="pmyou">${L("You","Tu")}: ${n0(mx.shares)} ${L("shares","quote")}</small>`:""}</span>
-        <b>${pc(o.p)}¢<small>${open?"×"+(1/o.p).toFixed(o.p>.5?2:1):pc(o.p)+"%"}</small></b></button>`});
+        <b>${pc(o.p)}%<small>${open?`${L("Bet","Punta")} 10 → ${L("win","vinci")} ${Math.round(10/o.p)}`:L("chance","prob.")}</small></b></button>`});
     h+=`</div>`;
     if(pick&&pick.id===m.id&&open&&W){const o=m.opts[pick.opt],a=Math.max(0,Math.floor(amt)||0),sh=a>0?buyShares(m.qty,m.b,pick.opt,a):0;
       const inIt=m.mine.reduce((s,x)=>s+x.spent,0),cap=Math.max(0,Math.min(data.rules.maxBuy,data.rules.maxIn-inIt,W.bal));
@@ -78,7 +88,7 @@
     if(m.vol>0)h+=`<small class="pmfoot">${n0(m.vol)} Bucks ${L("bet by","puntati da")} ${m.traders} ${m.traders===1?L("player","giocatore"):L("players","giocatori")}</small>`;
     return h+`</div>`}
   function prev(m,a){if(!(a>0))return L("How many Bucks?","Quanti Bucks?");const o=m.opts[pick.opt],sh=buyShares(m.qty,m.b,pick.opt,a);
-    return `${L("You get","Ricevi")} <b>${n0(sh)}</b> ${L("shares of","quote di")} “${esc(o.name)}” ${L("at about","a circa")} ${pc(a/sh)}¢ ${L("each","l'una")}. ${L("If it wins you get","Se vince ricevi")} <b>${n0(sh)}</b> Bucks (<span class="pmup">+${n0(sh-a)}</span>).`}
+    return `${L("You get","Ricevi")} <b>${n0(sh)}</b> ${L("shares of","quote di")} “${esc(o.name)}” . ${L("If it wins you get","Se vince ricevi")} <b>${n0(sh)}</b> Bucks (<span class="pmup">+${n0(sh-a)}</span>).`}
 
   // what the filters let through, newest games first in date order
   function visible(){if(!data)return[];const want=filter==="open"?["open"]:filter==="wait"?["wait"]:["done","void"],s=search.trim().toLowerCase();
@@ -94,29 +104,31 @@
     if(list.length>shown)h+=`<button class="btn pmmore" id="pmMore">${L("Show more","Mostra altro")} (${list.length-shown})</button>`;
     box.innerHTML=h;wireList()}
 
-  function render(){if(pane.hidden)return;
-    let h=`<h3>${L("Predict","Pronostici")} 🔮</h3><p class="hint">${L("Bet Dueck Bucks on games and anything else. Prices are set by what players think: 63¢ means about a 63% chance. Every share of the right answer pays 1 Buck, so buying at 63¢ makes you 37¢ a share if you're right (×1.6). Bucks are play money, separate from your Duecks.","Punta Dueck Bucks su partite e altro. I prezzi li fanno i giocatori: 63¢ vuol dire circa il 63% di probabilità. Ogni quota della risposta giusta paga 1 Buck, quindi comprando a 63¢ guadagni 37¢ a quota se hai ragione (×1,6). I Bucks sono finti, separati dai tuoi Dueck.")}</p>`;
-    if(err)h+=`<div class="lbnote lbann">${esc(err)}</div>`;
-    if(!data){pane.innerHTML=h+`<p class="lbsub">${L("Loading…","Caricamento…")}</p>`;return}
+  function render(){if(!isOpen())return;
+    const cash=$("pmCash");
+    if(!data){cash.innerHTML="";pane.innerHTML=`<div class="pmmain">${err?`<div class="lbnote lbann">${esc(err)}</div>`:""}<p class="lbsub">${L("Loading…","Caricamento…")}</p></div>`;return}
     const W=data.wallet;
+    cash.innerHTML=W?`<div><small>${L("Your Bucks","I tuoi Bucks")}</small><b>💵 ${n0(W.bal)}</b></div>${W.daily?`<button class="btn hot" id="pmDaily" ${busy?"disabled":""}>+${data.rules.daily} ${L("free","gratis")}</button>`:`<small>${L("More free in","Altri gratis tra")} ${left(W.nextDaily-data.time)}</small>`}`:"";
+    let h=`<div class="pmmain">`;
+    if(err)h+=`<div class="lbnote lbann">${esc(err)}</div>`;
     if(!W)h+=`<div class="lbjoin"><b>${L("Join the leaderboard to play","Entra in classifica per giocare")}</b><p class="lbsub">${L("You'll get","Riceverai")} 500 Bucks ${L("to start, and","per iniziare, e")} ${data.rules.daily} ${L("free every day.","gratis ogni giorno.")}</p><button class="btn hot" id="pmJoin">${L("Go to the leaderboard","Vai alla classifica")}</button></div>`;
-    else h+=`<div class="pmw"><div><small>${L("Your Dueck Bucks","I tuoi Dueck Bucks")}</small><b>💵 ${n0(W.bal)}</b></div>${W.daily?`<button class="btn hot" id="pmDaily" ${busy?"disabled":""}>${L("Get","Prendi")} ${data.rules.daily} ${L("free","gratis")}</button>`:`<small>${L("More free Bucks in","Altri Bucks gratis tra")} ${left(W.nextDaily-data.time)}</small>`}</div>`;
     const cnt=k=>data.markets.filter(m=>k==="open"?m.state==="open":k==="wait"?m.state==="wait":m.state==="done"||m.state==="void").length;
     const F=[["open",L("Open","Aperte")],["wait",L("Live","In corso")],["done",L("Settled","Concluse")]],fi=F.findIndex(f=>f[0]===filter);
     h+=`<div class="lbseg" id="pmSeg" style="--i:${fi}"><i></i>${F.map(([k,n])=>`<button class="${k===filter?"on":""}" data-f="${k}">${n}${cnt(k)?` (${cnt(k)})`:""}</button>`).join("")}</div>`;
     // league chips: only the ones that have something in them
-    const has=new Set(data.markets.map(m=>m.sport?m.sport.league:"custom")),names={};data.leagues.forEach(x=>names[x.k]=x.name);data.markets.forEach(m=>{if(m.sport&&!names[m.sport.league])names[m.sport.league]=m.cat});
+    const has=new Set(data.markets.map(m=>m.sport?m.sport.league:"custom")),names={};data.leagues.forEach(x=>names[x.k]=x.name); // only leagues still offered get a chip
     const chips=[["all",L("All","Tutto")],...Object.keys(names).filter(k=>has.has(k)).map(k=>[k,names[k]]),...(has.has("custom")?[["custom",L("Specials","Speciali")]]:[])];
     if(!chips.some(c=>c[0]===lg))lg="all";
     h+=`<div class="lbpills" id="pmLg">${chips.map(([k,n])=>`<button class="lbpill${k===lg?" on":""}" data-lg="${k}">${esc(n)}</button>`).join("")}</div>
-      <input id="pmSearch" class="pmsearch" type="search" placeholder="${L("Search teams or questions","Cerca squadre o domande")}" aria-label="${L("Search","Cerca")}" value="${esc(search)}"><div id="pmList"></div>`;
+      <input id="pmSearch" class="pmsearch" type="search" placeholder="${L("Search teams or questions","Cerca squadre o domande")}" aria-label="${L("Search","Cerca")}" value="${esc(search)}"><div id="pmList"></div></div><aside class="pmside">
+      <div class="lbjoin pmhow"><b>${L("How it works","Come funziona")}</b><p class="lbsub">${L("Each answer shows its chance of happening, set by what players bet: 71% means people think it's likely. Pick one and bet Bucks. If you're right you win more than you bet, and long shots pay the most (Bet 10 → win 35). You can sell before betting closes. Bucks are play money, separate from your Duecks.","Ogni risposta mostra la sua probabilità, decisa da cosa puntano i giocatori: 71% vuol dire che si pensa sia probabile. Scegline una e punta Bucks. Se hai ragione vinci più di quanto hai puntato, e le sorprese pagano di più (Punta 10 → vinci 35). Puoi vendere prima che chiudano le scommesse. I Bucks sono finti, separati dai tuoi Dueck.")}</p></div>`;
     if(W)h+=`<div class="lbjoin pmgift"><b>${L("Gift Bucks","Regala Bucks")} 🎁</b><p class="lbsub">${L("Send Bucks to a friend. You can send up to","Manda Bucks a un amico. Puoi mandarne fino a")} ${data.rules.giftDay} ${L("a day","al giorno")} (${n0(Math.max(0,W.giftLeft))} ${L("left today","rimasti oggi")}).</p>
       <div class="lbrow"><input id="pmTo" maxlength="16" placeholder="${L("Player name","Nome del giocatore")}" aria-label="${L("Player name","Nome del giocatore")}" value="${esc(giftTo)}"><input id="pmGa" type="number" min="1" max="${Math.floor(Math.min(W.giftLeft,W.bal))}" value="${giftAmt}" inputmode="numeric" aria-label="${L("Bucks to send","Bucks da mandare")}" style="max-width:110px"><button class="btn" id="pmSend" ${busy||W.giftLeft<1?"disabled":""}>${L("Send","Manda")}</button></div></div>`;
     if(data.top.length)h+=`<h4 class="clbh">${L("Most Bucks","Più Bucks")}</h4><table class="lbt"><tbody>${data.top.map((r,i)=>`<tr class="${i<3?"lbtop":""}${r.me?" me":""}"><td>${["🥇","🥈","🥉"][i]||i+1}</td><td>${esc(r.name)}</td><td>${n0(r.bal)}</td></tr>`).join("")}</tbody></table>`;
-    pane.innerHTML=h;wire();renderList()}
+    pane.innerHTML=h+`</aside>`;wire();renderList()}
 
   function wire(){const on=(id,f)=>{const e=$(id);if(e)e.onclick=f};
-    on("pmJoin",()=>document.querySelector('#tabs .tab[data-t="lb"]').click());
+    on("pmJoin",()=>{closePm();document.querySelector('#tabs .tab[data-t="lb"]').click()});
     on("pmDaily",()=>act("/api/pm/daily",{},r=>toast("💵 +"+r.got,L("Free Bucks! Come back tomorrow for more.","Bucks gratis! Torna domani per altri."))));
     const seg=$("pmSeg");seg.querySelectorAll("[data-f]").forEach((b,i)=>b.onclick=()=>{filter=b.dataset.f;pick=null;shown=25;seg.style.setProperty("--i",i);setTimeout(render,180)});
     $("pmLg").querySelectorAll("[data-lg]").forEach(b=>b.onclick=()=>{lg=b.dataset.lg;pick=null;shown=25;render()});

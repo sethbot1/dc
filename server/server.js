@@ -348,7 +348,7 @@ function houseTick() {
   }
 }
 
-// ---------- automatic sports markets, from ESPN's free scoreboard feed ----------
+// ---------- automatic sports markets, from ESPN's free scoreboard feed (US leagues only) ----------
 // Only games that haven't started get a market. Betting closes at kick-off, and the market pays out by
 // itself when the game is final (a tie, postponement or cancellation refunds everyone).
 const SPORTS_BASE = process.env.SPORTS_BASE || "https://site.api.espn.com/apis/site/v2/sports";
@@ -360,7 +360,6 @@ const LEAGUES = {
   mlb: { name: "MLB", path: "baseball/mlb", days: 2 },
   ncaaf: { name: "College Football", path: "football/college-football", days: 7, ranked: true }, // only games with a top-25 team
   ncaam: { name: "College Basketball", path: "basketball/mens-college-basketball", days: 2, ranked: true },
-  epl: { name: "Premier League", path: "soccer/eng.1", days: 7, draw: true },
 };
 const pmLeagues = () => { const r = q("SELECT value FROM live WHERE key='pmLeagues'").get(); return r ? JSON.parse(r.value) : Object.keys(LEAGUES); };
 const ymd = t => new Date(t - 5 * 3600e3).toISOString().slice(0, 10).replace(/-/g, ""); // ESPN's days are US Eastern
@@ -443,6 +442,8 @@ async function syncSports(force) {
         for (const e of j.events || []) { games++; try { sportsEvent(k, L, e); } catch (x) { console.error("sports game failed:", x.message); } }
       }
     }
+    // games from a league that's no longer offered (e.g. the Premier League) are cancelled and refunded
+    for (const m of q("SELECT id, src FROM pm_markets WHERE src LIKE 'espn:%' AND status='open'").all()) if (!LEAGUES[m.src.split(":")[1]]) pmSettle(m.id, null);
     // games the feed lost track of: everyone gets refunded 3 days after the start time
     for (const m of q("SELECT id FROM pm_markets WHERE src IS NOT NULL AND status='open' AND starts<?").all(t - 3 * 86400e3)) pmSettle(m.id, null);
   } finally { sportsBusy = false; sportsLast = { at: t, games, err }; }

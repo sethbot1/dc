@@ -10,20 +10,32 @@ PAGES = [
     ("beta/index.html", '{ch:"beta",api:"%s",lock:false,labs:true,predict:true,saveKey:SAVEKEY,acct:"dueck-clicker-beta-online"}' % API),
 ]
 LABS_SRC = open(os.path.join(ROOT, "server", "client-labs.js"), encoding="utf-8").read().strip()
-INP = "#p-lb input,#p-lb select,#p-clan input,#p-pm input"
+INP = "#p-lb input,#p-lb select,#p-clan input,#pmwin input"
 PM_SRC = open(os.path.join(ROOT, "server", "client-predict.js"), encoding="utf-8").read().strip()
 PM_MARK = "// ---------- predictions: "
 PM_CSS = (
-    "html.grouped.gmulti #tabs .tab[data-t=pm]{display:none}"
-    ".pmw{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:var(--verde-d);color:var(--crema);border-radius:14px;padding:12px 14px;margin-bottom:12px}"
-    ".pmw small{display:block;font-size:12px;opacity:.85}.pmw b{font-family:var(--fd);font-weight:400;font-size:28px;color:var(--oro)}"
+    "html.grouped #tabs .tab[data-t=pm]{display:none}"
+    # the full-screen window
+    ".pmwin{position:fixed;inset:6px;z-index:75;display:flex}.pmwin[hidden]{display:none}"
+    ".pmx{flex:1;min-height:0;display:flex;flex-direction:column;background:var(--paper);color:var(--ink);border-radius:10px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.55)}"
+    ".pmbar{display:flex;align-items:center;gap:10px 16px;padding:10px 18px;min-height:58px;background:var(--verde-d);color:var(--crema);flex-wrap:wrap}"
+    ".pmlogo{font-family:var(--fd);font-weight:400;font-size:26px;color:var(--oro)}"
+    ".pmcash{margin-left:auto;display:flex;align-items:center;gap:12px}.pmcash small{display:block;font-size:11px;opacity:.8}.pmcash b{font:700 20px var(--fm);color:var(--oro)}.pmcash .btn{padding:8px 12px}"
+    ".pmbar .mclose{font:500 13px var(--fb);letter-spacing:0;text-transform:none;color:var(--crema);border:1px solid rgba(255,248,234,.35)!important;background:transparent;padding:8px 14px;border-radius:8px;cursor:pointer}"
+    ".pmscroll{flex:1;min-height:0;overflow-y:auto}"
+    ".pmbody{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:22px;max-width:1320px;margin:0 auto;padding:18px}"
+    ".pmside{position:sticky;top:18px;align-self:start}.pmhow{margin-bottom:14px}.pmhow .lbsub{margin-bottom:0}"
+    "#pmList{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:10px;align-items:start}#pmList>.pmday,#pmList>.pmmore,#pmList>p{grid-column:1/-1}#pmList .pmc{margin:0}"
+    "@media(max-width:900px){.pmwin{inset:0}.pmx{border-radius:0}.pmbar{padding:26px 12px 10px}.pmlogo{font-size:21px}.pmbody{grid-template-columns:minmax(0,1fr);padding:14px}.pmside{position:static}#pmList{grid-template-columns:minmax(0,1fr)}}"
+    "@media(max-width:520px){.pmcash{order:5;width:100%;margin-left:0;justify-content:space-between}.pmbar .mclose{margin-left:auto}}"
     ".pmc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px}.pmc.pmdone{opacity:.92}"
     ".pmtop{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:6px}.pmtop small{color:var(--mute);font-size:12px}"
     ".pmcat{font:700 10px var(--fb);letter-spacing:.08em;text-transform:uppercase;background:var(--paper2);border:1px solid var(--line);border-radius:99px;padding:2px 8px;color:var(--mute)}"
-    ".pmq{display:block;font-size:16px;line-height:1.3;margin-bottom:10px;overflow-wrap:anywhere}.pmopts{display:grid;gap:6px}"
+    ".pmq{display:block;font-size:16px;line-height:1.3;margin-bottom:10px;overflow-wrap:anywhere}.pmq small{display:block;font-size:12px;color:var(--mute);font-weight:500;margin-top:3px}"
+    ".pmchartw{flex:none;text-align:center}.pmchartw small{display:block;font-size:9px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin-bottom:2px}.pmopts{display:grid;gap:6px}"
     ".pmo{position:relative;display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:600 14px var(--fb);cursor:pointer;overflow:hidden}"
     ".pmo .pmfill{position:absolute;left:0;top:0;bottom:0;opacity:.13;transition:width .4s ease}.pmo>span,.pmo>b{position:relative;min-width:0;overflow-wrap:anywhere}.pmo>span{flex:1}"
-    ".pmo .pmyou{display:block;font-size:11px;color:var(--verde);font-weight:700}.pmo>b{font:700 15px var(--fm);color:var(--verde-d);text-align:right}.pmo>b small{display:block;font-size:10px;color:var(--mute);font-weight:500}"
+    ".pmo .pmyou{display:block;font-size:11px;color:var(--verde);font-weight:700}.pmo>b{font:700 15px var(--fm);color:var(--verde-d);text-align:right}.pmo>b small{display:block;font:500 11px var(--fb);color:var(--mute);white-space:nowrap}"
     ".pmbadge{position:relative;flex:none;font:800 10px var(--fm);font-style:normal;border-radius:6px;padding:4px 0;width:38px;text-align:center}"
     ".pmrk{color:var(--mute);font-weight:700}.pmrec{color:var(--mute);font-weight:500;font-size:11px}"
     ".pmhead{display:flex;gap:10px;align-items:flex-start;margin-bottom:10px}.pmhead .pmq{flex:1;margin:0}.pmchart{flex:none;width:96px;height:34px;background:var(--paper);border:1px solid var(--line);border-radius:8px}"
@@ -31,15 +43,15 @@ PM_CSS = (
     ".pmscore{display:flex;align-items:center;gap:10px;margin:-2px 0 10px;font:700 20px var(--fm)}.pmscore span{display:flex;align-items:center;gap:6px}.pmscore i{font:800 10px var(--fm);font-style:normal;border-radius:6px;padding:3px 6px}.pmscore em{color:var(--mute);font-style:normal}"
     ".pmlivetag{color:var(--rosso);animation:pmblink 1.4s ease-in-out infinite}@keyframes pmblink{50%{opacity:.35}}"
     ".pmday{margin:16px 0 8px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}.pmday:empty{display:none}"
-    "#p-pm input.pmsearch{width:100%;max-width:none;box-sizing:border-box;margin-bottom:4px;font:500 14px var(--fb);padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}"
+    "#pmwin input.pmsearch{width:100%;max-width:none;box-sizing:border-box;margin-bottom:4px;font:500 14px var(--fb);padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}"
     ".pmmore{width:100%;margin:4px 0 8px}#pmLg{margin-top:2px}"
     ".pmo:not(:disabled):hover{border-color:var(--verde)}.pmo.on{border-color:var(--verde);box-shadow:0 0 0 2px var(--verde) inset}.pmo:disabled{cursor:default}"
     ".pmo.win{border-color:var(--oro);box-shadow:0 0 0 2px var(--oro) inset}.pmo.win i{background:rgba(212,149,26,.25)}"
     ".pmbuy{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}.pmbuy .lbrow input{max-width:120px}.pmbuy .btn{padding:8px 12px}.pmbuy .btn.hot{width:100%;padding:12px}"
     ".pmmine{margin-top:10px;display:grid;gap:6px;font-size:13px}.pmmine>div{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 10px}"
     ".pmmine span{display:flex;gap:6px;margin-top:6px}.pmmine .btn{padding:6px 10px;font-size:11px}.pmup{color:var(--verde);font-weight:700}.pmdn{color:var(--rosso);font-weight:700}"
-    ".pmfoot{display:block;margin-top:8px;color:var(--mute);font-size:12px}.pmgift{margin-top:16px}"
-    "#p-pm .lbseg button{font-size:11px;padding:8px 2px}"
+    ".pmfoot{display:block;margin-top:8px;color:var(--mute);font-size:12px}.pmgift{margin-top:16px}.pmside .pmgift{margin-top:0}#pmwin .pmgift #pmTo{flex:1 1 100%;max-width:none}#pmwin .pmgift #pmGa{flex:1;max-width:none!important}"
+    "#pmwin .lbseg button{font-size:11px;padding:8px 2px}"
 )
 LABS_CSS = (
     # grouped tabs: hide the tabs that live inside a group, or hide the group buttons in normal mode

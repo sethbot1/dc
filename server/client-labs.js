@@ -12,9 +12,9 @@
   const tabs=$("tabs"),T=t=>tabs.querySelector(`.tab[data-t="${t}"]`);
   // groups: a group button shows a little row of its tabs underneath
   const GROUPS={prog:{name:L("Progress","Progressi"),members:["ach","asc","stat"]}};
-  const PM=!!T("pm"); // the beta's Predict tab
-  if(FULL){GROUPS.multi={name:L("Multiplayer","Multigiocatore"),members:PM?["lb","clan","pm"]:["lb","clan"]};document.documentElement.classList.add("gmulti")}
-  const NAMES={ach:L("Trophies","Trofei"),asc:L("Rebirth","Rinascita"),stat:L("Stats","Statistiche"),lb:L("Leaderboard","Classifica"),clan:L("Clans","Clan"),pm:L("Predict","Pronostici")};
+  const PM=!!T("pm"); // the beta's Predict window
+  if(FULL){GROUPS.multi={name:L("Multiplayer","Multigiocatore"),members:["lb","clan"]};document.documentElement.classList.add("gmulti")}
+  const NAMES={ach:L("Trophies","Trofei"),asc:L("Rebirth","Rinascita"),stat:L("Stats","Statistiche"),lb:L("Leaderboard","Classifica"),clan:L("Clans","Clan")};
   const last={prog:"ach",multi:"lb"};
   const mk=(attrs,html)=>{const b=document.createElement("button");b.className="tab grp";for(const k in attrs)b.dataset[k]=attrs[k];b.innerHTML=html;return b};
   const gProg=mk({g:"prog"},`<span>${GROUPS.prog.name}</span>`),gPlay=mk({t:"play"},`<span>${L("Play","Gioca")}</span>`),gMulti=FULL?mk({g:"multi"},`<span>${GROUPS.multi.name}</span>`):null;
