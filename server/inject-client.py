@@ -6,7 +6,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 API = "https://seth-macmini51.tail9d6271.ts.net"
 PAGES = [
     # page, settings for that page. The main game's server address is locked: no settings box, no ?api= override.
-    ("index.html", '{ch:"main",api:"%s",lock:true,labs:true,look:true,saveKey:KEY,acct:"dueck-clicker-online"}' % API),
+    ("index.html", '{ch:"main",api:"%s",lock:true,labs:true,look:true,predict:true,saveKey:KEY,acct:"dueck-clicker-online"}' % API),
     ("beta/index.html", '{ch:"beta",api:"%s",lock:false,labs:true,predict:true,saveKey:SAVEKEY,acct:"dueck-clicker-beta-online"}' % API),
 ]
 LABS_SRC = open(os.path.join(ROOT, "server", "client-labs.js"), encoding="utf-8").read().strip()

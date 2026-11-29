@@ -68,7 +68,7 @@ Go to `https://seth-macmini51.tail9d6271.ts.net/admin`. Any username works, and 
   45 minutes. Your own trades never move the price you see, so you can't pump a stock and sell to yourself.
   Beta Tools saves don't move it.
 - **Casino leaderboard:** most lost, most won and biggest win, from the 🏆 button in the casino.
-- **Predict (beta only):** a Polymarket-style market in its own full-screen window (Play → Predict), played with **Dueck Bucks**. Bucks
+- **Predict (main game and beta):** a Polymarket-style market in its own full-screen window (Play → Predict), played with **Dueck Bucks**. Bucks
   are play money kept on the server, never in a save, so betting can't touch anyone's progress. Everyone starts
   with 500 and can claim 100 free a day. You make the questions in the admin page's **Prediction market** box
   (yes/no, or 2 to 6 answers, with a closing time), and when it's decided you press the winning answer: each

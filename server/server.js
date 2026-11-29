@@ -354,7 +354,7 @@ function houseTick() {
 // Only games that haven't started get a market. Betting closes at kick-off, and the market pays out by
 // itself when the game is final (a tie, postponement or cancellation refunds everyone).
 const SPORTS_BASE = process.env.SPORTS_BASE || "https://site.api.espn.com/apis/site/v2/sports";
-const SPORTS_CH = "beta", SPORT_B = 300;
+const SPORTS_CHS = ["main", "beta"], SPORT_B = 300; // each game gets its own market in the main game and in the beta
 const LEAGUES = {
   nfl: { name: "NFL", path: "football/nfl", days: 7 },
   nba: { name: "NBA", path: "basketball/nba", days: 2 },
@@ -382,12 +382,13 @@ function fairOdds(comp, draw) {
   const sum = a + h + d; // bookmakers' chances add up to a bit over 100%, so scale them back
   return (draw ? [h, d, a] : [a, h]).map(x => Math.min(.95, Math.max(.05, x / sum)));
 }
-function sportsEvent(k, L, e) {
+function sportsEvent(k, L, e) { for (const ch of SPORTS_CHS) sportsEventIn(ch, k, L, e); }
+function sportsEventIn(ch, k, L, e) {
   const comp = e.competitions && e.competitions[0];
   if (!comp || !comp.competitors || comp.competitors.length !== 2) return;
   const home = comp.competitors.find(c => c.homeAway === "home"), away = comp.competitors.find(c => c.homeAway === "away");
   if (!home || !away) return;
-  const src = `espn:${k}:${e.id}`, st = e.status.type, start = Date.parse(e.date), t = now();
+  const src = ch === "beta" ? `espn:${k}:${e.id}` : `espn:${k}:${e.id}:${ch}`, st = e.status.type, start = Date.parse(e.date), t = now();
   const team = c => ({ name: c.team.shortDisplayName || c.team.name || c.team.displayName, full: c.team.displayName || c.team.name, abbr: c.team.abbreviation || "",
     color: /^[0-9a-f]{6}$/i.test(c.team.color || "") ? c.team.color : "555555", rec: (((c.records || []).find(x => x.type === "total") || (c.records || [])[0]) || {}).summary || "",
     rank: c.curatedRank && c.curatedRank.current <= 25 ? c.curatedRank.current : 0, score: st.state === "pre" || c.score == null ? null : +c.score || 0 });
@@ -402,7 +403,7 @@ function sportsEvent(k, L, e) {
     if (new Set(opts).size !== opts.length) return;
     const meta = { league: k, teams, state: st.state, detail: st.shortDetail || "", fair, anchor: fair };
     const r = q("INSERT INTO pm_markets(channel,question,cat,opts,qty,b,closes,created,src,meta,starts) VALUES(?,?,?,?,?,?,?,?,?,?,?)")
-      .run(SPORTS_CH, L.draw ? `${teams[0].full} vs ${teams[1].full}` : `${teams[0].full} at ${teams[1].full}`, L.name, JSON.stringify(opts), JSON.stringify(seedQty(fair, SPORT_B)), SPORT_B, start, t, src, JSON.stringify(meta), start);
+      .run(ch, L.draw ? `${teams[0].full} vs ${teams[1].full}` : `${teams[0].full} at ${teams[1].full}`, L.name, JSON.stringify(opts), JSON.stringify(seedQty(fair, SPORT_B)), SPORT_B, start, t, src, JSON.stringify(meta), start);
     pmHist(r.lastInsertRowid, fair, true);
     return;
   }
@@ -953,7 +954,7 @@ function pmHtml(ch) {
 <select name="liq"><option value="mid">Prices move: normal</option><option value="low">Prices move: a lot (few players)</option><option value="high">Prices move: slowly (lots of players)</option></select>
 <button>Open it for betting</button></form>
 <p class="sub">Everyone starts with ${PM.start} Bucks and can claim ${PM.daily} free a day. Each share of the right answer pays 1 Buck. Bets are capped at ${PM.maxBuy} at a time and ${PM.maxIn} per question per player. Gifts are capped at ${PM.giftDay} a day. Bucks are separate from Duecks, so saves are never touched.</p></div>
-<div class="tile"><b style="font-size:16px">Automatic sports (${SPORTS_CH} only)</b>
+<div class="tile"><b style="font-size:16px">Automatic sports</b>
 <p class="sub">Games from ESPN appear by themselves with the bookmakers' odds, close at kick-off and pay out when they're final. ${auto.o || 0} open for betting, ${(auto.n || 0) - (auto.o || 0)} being played. Last check: ${sportsLast.at ? new Date(sportsLast.at).toLocaleTimeString() + `, ${sportsLast.games} games seen` : "not yet"}${sportsLast.err ? ` <span class="tag bad">${esc(sportsLast.err)}</span>` : ""}.</p>
 <form method="post" action="/admin/pmleagues?channel=${ch}" class="stack">${Object.entries(LEAGUES).map(([k, L]) => `<label><input type="checkbox" name="lg_${k}" value="1"${on.includes(k) ? " checked" : ""}> ${L.name}</label>`).join(" ")}<button>Save leagues</button></form>
 <form method="post" action="/admin/pmsync?channel=${ch}" style="display:block;margin-top:6px"><button>Check for games now</button></form>
