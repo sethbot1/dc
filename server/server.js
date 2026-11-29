@@ -17,9 +17,9 @@ const BACKUP_DIR = process.env.BACKUP_DIR || path.join(__dirname, "data", "backu
 const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || "";
 const ORIGINS = (process.env.ALLOWED_ORIGINS || "https://sethbot1.github.io,http://localhost:8000,http://127.0.0.1:8000").split(",").map(s => s.trim()).filter(Boolean);
 const CHANNELS = new Set(["main", "beta"]);
-// New anti-cheat and anti-sock-account rules are tried on these channels first (beta only, for now).
-// To turn them on for the main game too, set NEW_RULES=beta,main in the .env file (or change the default here).
-const NEW_RULES = new Set((process.env.NEW_RULES || "beta").split(",").map(s => s.trim()).filter(c => CHANNELS.has(c)));
+// Channels with the newer anti-cheat and anti-sock-account rules (both, now). A new rule can be tried on
+// the beta first by setting NEW_RULES=beta in the .env file.
+const NEW_RULES = new Set((process.env.NEW_RULES || "beta,main").split(",").map(s => s.trim()).filter(c => CHANNELS.has(c)));
 const newRules = ch => NEW_RULES.has(ch);
 const MAX_SAVE = 4 * 1024 * 1024;
 const AUTOCLICK_CPS = 30;

@@ -50,13 +50,16 @@ Go to `https://seth-macmini51.tail9d6271.ts.net/admin`. Any username works, and 
   count toward offline earnings.
 - **Visits:** people per day, average visit, and which tabs and games get opened.
 - **Players:** hide, ban, remove the AutoClicker tag, or **Rename** (the player can then pick a new name once).
-- **Score-jump notes (beta only for now):** the server notes players whose numbers can't come from real play: Duecks made
+- **Score-jump notes:** the server notes players whose numbers can't come from real play: Duecks made
   jumping far beyond what their last save could reach (it allows a 1,000x casino jackpot, 100,000 seconds of their best
   per second for every real second, plus 7 days offline), casino numbers bigger than everything they've ever made, a brand-new
   account landing straight in the top 10, or anyone more than 10x ahead of the next player on any board. These are only notes:
   nobody is hidden or banned automatically. **Trust** means you checked them, and stops these notes for that player
-  (**Untrust** undoes it). To switch these rules on for the main game too, add `NEW_RULES=beta,main` to `server.env`.
-- **Sock accounts (beta only for now):** besides sending at most 200 Bucks a day, a player can only *receive* 200 Bucks of
+  (**Untrust** undoes it). These and the sock-account rules below run on main and beta (to try a change on the beta only,
+  add `NEW_RULES=beta` to `server.env`).
+- **Signing out:** players have to paste their login code back in before they can sign out, so nobody loses their account
+  by signing out without it.
+- **Sock accounts:** besides sending at most 200 Bucks a day, a player can only *receive* 200 Bucks of
   gifts a day, and a brand-new wallet only shows on Most Bucks once it's a day old or has made a bet. Chat and clan mottos
   turn `<` and `>` into `‹` and `›`. New accounts are limited to 500 an hour from one internet address (main and beta), so a whole school can sign up together.
 - **Saves:** every player's older saves (one kept each hour, plus any time a save goes down). **Restore this**
