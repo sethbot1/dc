@@ -60,25 +60,27 @@ Go to `https://seth-macmini51.tail9d6271.ts.net/admin`. Any username works, and 
   **password**, which the boss picks and can change; 10 wrong guesses an hour at most. A clan with no password
   (made before passwords existed) takes no new members until its boss sets one. A clan's score is its
   members' Duecks added together. If the boss leaves, the longest member becomes boss. Delete a clan from the admin page.
-- **La Famiglia chat:** each clan has its own chat. Bad words are turned into dots and links are hidden. The admin
+- **La Famiglia chat:** each clan has its own chat. There's no word filter in chat (player names, clan names and
+  mottos are still filtered), but links are hidden. The admin
   page shows the latest messages with a Delete button, and banned players' messages disappear.
 - **Shared stock market:** when a joined player buys or sells, that stock's price moves for everyone else. A trade
   moves it at most 3%, one player at most 5%, everyone together about ±40%, and the push fades by half every
   45 minutes. Your own trades never move the price you see, so you can't pump a stock and sell to yourself.
   Beta Tools saves don't move it.
 - **Casino leaderboard:** most lost, most won and biggest win, from the 🏆 button in the casino.
-- **Predict (beta only):** a Polymarket-style market in Multiplayer → Predict, played with **Dueck Bucks**. Bucks
+- **Predict (beta only):** a Polymarket-style market in its own full-screen window (Play → Predict), played with **Dueck Bucks**. Bucks
   are play money kept on the server, never in a save, so betting can't touch anyone's progress. Everyone starts
   with 500 and can claim 100 free a day. You make the questions in the admin page's **Prediction market** box
   (yes/no, or 2 to 6 answers, with a closing time), and when it's decided you press the winning answer: each
   share of it pays 1 Buck. **Cancel + refund** gives everyone back what they put in. Prices move as people buy
   (an LMSR market maker), and players can sell before betting closes. Limits: 500 Bucks per bet, 1,000 per
   question per player. **Gifting:** players can send each other up to 200 Bucks a day; the admin page lists recent gifts.
-- **Automatic sports (Predict):** every 3 minutes the server checks ESPN's free scoreboard for the NFL, NBA, NHL,
-  MLB, Premier League, and college football and basketball (only games with a top-25 team). Games that haven't
+- **Automatic sports (Predict):** every 3 minutes the server checks ESPN's free scoreboard for US games only: the NFL,
+  NBA, NHL, MLB, and college football and basketball (only games with a top-25 team). Games that haven't
   started get a market, opening at the bookmakers' odds (or a guess from the teams' records when there's no
   line yet). Betting closes at kick-off, live scores show while the game is on, and it pays out by itself when
   it's final. A tie, postponement or cancellation refunds everyone. Turn leagues on or off in the admin page.
+  Games from a league that's no longer offered are cancelled and refunded.
 - **The house's made-up bets:** every few minutes the house makes small pretend trades so prices are never flat,
   even before anyone bets. They only move prices (never anyone's Bucks), and drift back toward where players
   last left the price (for sports, partly toward the bookmakers' odds). They don't count as volume.

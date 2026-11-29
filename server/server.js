@@ -6,7 +6,7 @@ const crypto = require("node:crypto");
 const fs = require("node:fs");
 const path = require("node:path");
 const { DatabaseSync } = require("node:sqlite");
-const { isBadName, cleanText } = require("./names.js");
+const { isBadName, cleanText, hideLinks } = require("./names.js");
 
 // ---------- config (set these in the .env file next to this script) ----------
 loadEnv(process.env.ENV_FILE || path.join(__dirname, ".env"));
@@ -308,18 +308,20 @@ function pmWallet(pid, ch) {
   return w;
 }
 const pmState = m => m.status === "open" ? (m.closes > now() ? "open" : "wait") : m.status === "void" ? "void" : "done";
-function pmView(m, pid) {
+function pmView(m, pid, long) {
   const opts = JSON.parse(m.opts), qty = JSON.parse(m.qty), pr = lmsr.prices(qty, m.b), st = pmState(m);
   const v = q("SELECT COALESCE(SUM(ABS(bucks)),0) AS vol, COUNT(DISTINCT player_id) AS n FROM pm_trades WHERE market_id=?").get(m.id);
   const mine = pid ? q("SELECT opt, shares, spent FROM pm_pos WHERE market_id=? AND player_id=?").all(m.id, pid).map(x => ({
     opt: x.opt, shares: x.shares, spent: x.spent, worth: st === "open" ? lmsr.sell(qty, m.b, x.opt, x.shares) : st === "done" ? (x.opt === m.winner ? x.shares : 0) : x.spent })) : [];
   const meta = m.meta ? JSON.parse(m.meta) : {};
-  // price history for the little chart: up to 24 points, ending with the price now
-  let hist = q("SELECT p FROM pm_hist WHERE market_id=? ORDER BY at").all(m.id).map(r => JSON.parse(r.p));
-  if (hist.length > 23) { const k = (hist.length - 1) / 22; hist = Array.from({ length: 23 }, (_, j) => hist[Math.round(j * k)]); }
-  if (st === "open" || st === "wait") hist.push(pr.map(x => Math.round(x * 1000) / 1000));
+  // price history for the charts (24 points on cards, 200 on a market's own page), ending with the price now
+  const N = long ? 200 : 24;
+  let rows = q("SELECT at, p FROM pm_hist WHERE market_id=? ORDER BY at").all(m.id);
+  if (rows.length > N - 1) { const k = (rows.length - 1) / (N - 2); rows = Array.from({ length: N - 1 }, (_, j) => rows[Math.round(j * k)]); }
+  const hist = rows.map(r => JSON.parse(r.p)), histT = rows.map(r => r.at);
+  if (st === "open" || st === "wait") { hist.push(pr.map(x => Math.round(x * 1000) / 1000)); histT.push(now()); }
   const sport = m.src ? { league: meta.league, teams: meta.teams, live: meta.state, detail: meta.detail, starts: m.starts } : null;
-  return { id: m.id, q: m.question, cat: m.cat, opts: opts.map((name, i) => ({ name, p: pr[i] })), qty, b: m.b, closes: m.closes, state: st, winner: m.winner, vol: v.vol, traders: v.n, mine, sport, hist };
+  return { id: m.id, q: m.question, cat: m.cat, opts: opts.map((name, i) => ({ name, p: pr[i] })), qty, b: m.b, closes: m.closes, state: st, winner: m.winner, vol: v.vol, traders: v.n, mine, sport, hist, histT: long ? histT : undefined, created: m.created };
 }
 // after a player trades, that's where the price "should" be: the house's made-up bets wobble around it
 function pmAnchor(m, qty) { const meta = m.meta ? JSON.parse(m.meta) : {}; meta.anchor = lmsr.prices(qty, m.b); return JSON.stringify(meta); }
@@ -348,7 +350,7 @@ function houseTick() {
   }
 }
 
-// ---------- automatic sports markets, from ESPN's free scoreboard feed ----------
+// ---------- automatic sports markets, from ESPN's free scoreboard feed (US leagues only) ----------
 // Only games that haven't started get a market. Betting closes at kick-off, and the market pays out by
 // itself when the game is final (a tie, postponement or cancellation refunds everyone).
 const SPORTS_BASE = process.env.SPORTS_BASE || "https://site.api.espn.com/apis/site/v2/sports";
@@ -360,7 +362,6 @@ const LEAGUES = {
   mlb: { name: "MLB", path: "baseball/mlb", days: 2 },
   ncaaf: { name: "College Football", path: "football/college-football", days: 7, ranked: true }, // only games with a top-25 team
   ncaam: { name: "College Basketball", path: "basketball/mens-college-basketball", days: 2, ranked: true },
-  epl: { name: "Premier League", path: "soccer/eng.1", days: 7, draw: true },
 };
 const pmLeagues = () => { const r = q("SELECT value FROM live WHERE key='pmLeagues'").get(); return r ? JSON.parse(r.value) : Object.keys(LEAGUES); };
 const ymd = t => new Date(t - 5 * 3600e3).toISOString().slice(0, 10).replace(/-/g, ""); // ESPN's days are US Eastern
@@ -443,6 +444,8 @@ async function syncSports(force) {
         for (const e of j.events || []) { games++; try { sportsEvent(k, L, e); } catch (x) { console.error("sports game failed:", x.message); } }
       }
     }
+    // games from a league that's no longer offered (e.g. the Premier League) are cancelled and refunded
+    for (const m of q("SELECT id, src FROM pm_markets WHERE src LIKE 'espn:%' AND status='open'").all()) if (!LEAGUES[m.src.split(":")[1]]) pmSettle(m.id, null);
     // games the feed lost track of: everyone gets refunded 3 days after the start time
     for (const m of q("SELECT id FROM pm_markets WHERE src IS NOT NULL AND status='open' AND starts<?").all(t - 3 * 86400e3)) pmSettle(m.id, null);
   } finally { sportsBusy = false; sportsLast = { at: t, games, err }; }
@@ -718,7 +721,7 @@ const routes = {
     if (!m) return [403, { error: "Join a clan to chat." }];
     const raw = String(b.text || "").replace(/\s+/g, " ").trim().slice(0, 200);
     if (!raw) return [400, { error: "Type a message first." }];
-    const text = cleanText(raw);
+    const text = hideLinks(raw); // no word filter in clan chat (names, clan names and mottos are still filtered)
     q("INSERT INTO clan_msgs(clan_id,player_id,text,at) VALUES(?,?,?,?)").run(m.clan_id, p.id, text, now());
     q("DELETE FROM clan_msgs WHERE clan_id=? AND id NOT IN (SELECT id FROM clan_msgs WHERE clan_id=? ORDER BY id DESC LIMIT 500)").run(m.clan_id, m.clan_id);
     return { ok: true, filtered: text !== raw };
@@ -773,6 +776,18 @@ const routes = {
     }
     const on = pmLeagues();
     return { markets: ms.map(m => pmView(m, p ? p.id : 0)), leagues: Object.keys(LEAGUES).filter(k => on.includes(k)).map(k => ({ k, name: LEAGUES[k].name })), wallet, gifts, top: top.map(r => ({ name: r.name, bal: r.bal, me: !!p && r.name === p.name })), rules: { daily: PM.daily, giftDay: PM.giftDay, maxIn: PM.maxIn, maxBuy: PM.maxBuy }, time: t };
+  },
+  // one market's own page: the full chart and who bet what lately (the house's made-up bets aren't listed)
+  "GET /api/pm/market"(req, url) {
+    const ch = url.searchParams.get("channel");
+    if (!CHANNELS.has(ch)) return [400, { error: "Bad channel." }];
+    if (limited("board", clientIp(req))) return [429, { error: "Slow down." }];
+    const m = q("SELECT * FROM pm_markets WHERE id=? AND channel=?").get(+url.searchParams.get("id"), ch);
+    if (!m) return [404, { error: "That question is gone." }];
+    const p = auth(req);
+    const activity = q(`SELECT t.opt, t.shares, t.bucks, t.at, p.name FROM pm_trades t JOIN players p ON p.id=t.player_id
+      WHERE t.market_id=? AND p.banned=0 AND p.hidden=0 ORDER BY t.id DESC LIMIT 15`).all(m.id);
+    return { market: pmView(m, p ? p.id : 0, true), activity, time: now() };
   },
   async "POST /api/pm/daily"(req) {
     const p = auth(req); if (!p) return [401, { error: "Join the leaderboard first." }];
