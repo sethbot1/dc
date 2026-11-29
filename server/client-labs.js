@@ -8,7 +8,7 @@
   if(o.grouped===undefined||!BETA)o.grouped=true;
   // the main game is Christmassy from 20 November to 6 January, unless you turn it off
   const d=new Date(),SEASON=(d.getMonth()===10&&d.getDate()>=20)||d.getMonth()===11||(d.getMonth()===0&&d.getDate()<=6);
-  if(!BETA)o.xmas=SEASON&&!o.noXmas;
+  o.xmas=SEASON; // always Christmassy in season; there is no switch (the top-bar button picks a theme instead)
   const tabs=$("tabs"),T=t=>tabs.querySelector(`.tab[data-t="${t}"]`);
   // groups: a group button shows a little row of its tabs underneath
   const GROUPS={prog:{name:L("Progress","Progressi"),members:["ach","asc","stat"]}};
@@ -47,13 +47,9 @@
   let tb=null,xb=null;
   if(BETA){// the beta's own view switches, in a little yellow bar like the beta tag
     const bar=document.createElement("div");bar.className="labbar";bar.innerHTML=`<b>${L("BETA VIEW","VISTA BETA")}</b>`;
-    tb=document.createElement("button");xb=document.createElement("button");xb.textContent=L("🎄 Christmas","🎄 Natale");
+    tb=document.createElement("button");
     tb.onclick=()=>{o.grouped=!o.grouped;keep();if(!o.grouped&&tab==="play")T("upg").click();sync()};
-    xb.onclick=()=>{o.xmas=!o.xmas;keep();xmas(o.xmas);sync()};
-    bar.append(tb,xb);document.body.appendChild(bar)}
-  else if(SEASON){// main game: a little tree button up top turns the Christmas look on and off
-    xb=document.createElement("button");xb.className="mute xbtn";xb.id="xmasBtn";xb.textContent="🎄";xb.setAttribute("aria-label",L("Christmas look","Look natalizio"));
-    xb.onclick=()=>{o.noXmas=!!o.xmas;o.xmas=!o.xmas;keep();xmas(o.xmas);sync()};$("langBtn").before(xb)}
+    bar.append(tb);document.body.appendChild(bar)}
 
   // ---- Christmas theme ----
   let snow=null,flakes=[],raf=0;

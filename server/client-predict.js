@@ -78,7 +78,7 @@
   const score=m=>m.sport&&m.sport.teams&&m.sport.teams[0].score!=null?`<div class="pmscore">${m.sport.teams.map(t=>`<span><i style="${badge(t.color)}">${esc(t.abbr)}</i><b>${t.score}</b></span>`).join("")}</div>`:"";
   const vol=m=>`💵 ${n0(m.vol)} ${L("Vol.","Vol.")}`;
   // half-circle "chance" gauge, like the big number on a yes/no market
-  const gauge=p=>`<div class="pmgauge"><svg viewBox="0 0 80 44"><path d="M6 40a34 34 0 0 1 68 0" class="g0" pathLength="100"/><path d="M6 40a34 34 0 0 1 68 0" class="g1" pathLength="100" stroke-dasharray="${pc(p)} 100" style="stroke:${p>=.5?"#3ecf8e":"#e5484d"}"/></svg><b>${pc(p)}%</b><small>${L("chance","prob.")}</small></div>`;
+  const gauge=p=>`<div class="pmgauge"><svg viewBox="0 0 80 44"><path d="M6 40a34 34 0 0 1 68 0" class="g0" pathLength="100"/><path d="M6 40a34 34 0 0 1 68 0" class="g1" pathLength="100" stroke-dasharray="${pc(p)} 100" style="stroke:${p>=.5?"var(--rise)":"var(--fall)"}"/></svg><b>${pc(p)}%</b><small>${L("chance","prob.")}</small></div>`;
 
   function card(m){const cols=colors(m),open=m.state==="open",S=m.sport;
     let h=`<div class="pmcard${open?"":" pmshut"}" data-open="${m.id}">`;
