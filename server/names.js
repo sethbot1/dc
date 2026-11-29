@@ -55,6 +55,10 @@ function isBadName(name) {
 
 // Chat filter: bad words become dots. Runs of single letters ("f u c k") are checked together,
 // and links are hidden so nobody can post spam or dodgy sites.
+// clan chat: no word filter, but links are still hidden so nobody gets sent to scam or phishing sites
+function hideLinks(text) {
+  return String(text).split(/(\s+)/).map((w, i) => i % 2 === 0 && /(https?:|www\.|\.(com|net|org|gg|io|xyz|ru|ly|me|tv)\b|discord\.)/i.test(w) ? "[link]" : w).join("");
+}
 function cleanText(text) {
   const parts = String(text).split(/(\s+)/);
   const out = parts.slice();
@@ -73,4 +77,4 @@ function cleanText(text) {
   return out.join("");
 }
 
-module.exports = { isBadName, cleanText };
+module.exports = { isBadName, cleanText, hideLinks };

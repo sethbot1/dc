@@ -312,7 +312,7 @@ const ONLINE=(()=>{
     const on=(id,f)=>{const e=$(id);if(e)e.onclick=f};
     on("clGoLb",()=>{const b=document.querySelector('#tabs .tab[data-t="lb"]');if(b)b.click()});
     on("clMake",()=>clanDo("/api/clans/create",{name:$("clName").value,tag:$("clTag").value,motto:$("clMotto").value,password:$("clPass").value},[L("Clan started!","Clan fondato!"),L("Invite friends to join it from the Clans tab.","Invita gli amici a entrare dalla scheda Clan.")]));
-    const send=async()=>{const i=$("clSay"),t=i.value.trim();if(!t)return;i.value="";try{const r=await call("POST","/api/clans/chat",{channel:CH,text:t});if(r.filtered)toast(L("Message cleaned","Messaggio ripulito"),L("Some words were hidden.","Alcune parole sono state nascoste."),2500);await loadChat()}catch(e){clanErr=e.message;renderClan()}};
+    const send=async()=>{const i=$("clSay"),t=i.value.trim();if(!t)return;i.value="";try{const r=await call("POST","/api/clans/chat",{channel:CH,text:t});if(r.filtered)toast(L("Link hidden","Link nascosto"),L("Links aren't allowed in clan chat.","I link non sono permessi nella chat del clan."),2500);await loadChat()}catch(e){clanErr=e.message;renderClan()}};
     on("clSend",send);const si=$("clSay");if(si)si.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();send()}};
     on("clLeave",()=>{if(leaveArm&&Date.now()-leaveArm<5000){leaveArm=0;clanDo("/api/clans/leave",{},[L("You left the clan","Sei uscito dal clan"),""]);return}leaveArm=Date.now();renderClan();setTimeout(()=>{if(leaveArm&&Date.now()-leaveArm>=5000){leaveArm=0;renderClan()}},5100)});
     p.querySelectorAll("[data-join]").forEach(b=>b.onclick=()=>{joinPick=+b.dataset.join;clanErr="";renderClan();const i=$("clPw");if(i)i.focus()});

@@ -60,7 +60,8 @@ Go to `https://seth-macmini51.tail9d6271.ts.net/admin`. Any username works, and 
   **password**, which the boss picks and can change; 10 wrong guesses an hour at most. A clan with no password
   (made before passwords existed) takes no new members until its boss sets one. A clan's score is its
   members' Duecks added together. If the boss leaves, the longest member becomes boss. Delete a clan from the admin page.
-- **La Famiglia chat:** each clan has its own chat. Bad words are turned into dots and links are hidden. The admin
+- **La Famiglia chat:** each clan has its own chat. There's no word filter in chat (player names, clan names and
+  mottos are still filtered), but links are hidden. The admin
   page shows the latest messages with a Delete button, and banned players' messages disappear.
 - **Shared stock market:** when a joined player buys or sells, that stock's price moves for everyone else. A trade
   moves it at most 3%, one player at most 5%, everyone together about ±40%, and the push fades by half every
