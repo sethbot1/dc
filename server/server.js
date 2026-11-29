@@ -153,7 +153,13 @@ CREATE TABLE IF NOT EXISTS pm_trades(id INTEGER PRIMARY KEY, market_id INTEGER N
 CREATE INDEX IF NOT EXISTS pm_trades_m ON pm_trades(market_id);
 CREATE TABLE IF NOT EXISTS pm_gifts(id INTEGER PRIMARY KEY, channel TEXT NOT NULL, from_id INTEGER NOT NULL, to_id INTEGER NOT NULL, amt REAL NOT NULL, at INTEGER NOT NULL);
 CREATE INDEX IF NOT EXISTS pm_gifts_to ON pm_gifts(to_id, channel, id);
+CREATE TABLE IF NOT EXISTS pm_hist(market_id INTEGER NOT NULL, at INTEGER NOT NULL, p TEXT NOT NULL);
+CREATE INDEX IF NOT EXISTS pm_hist_m ON pm_hist(market_id, at);
 `);
+addCol("pm_markets", "src", "TEXT"); // where an automatic market came from, e.g. espn:nfl:401873087
+addCol("pm_markets", "meta", "TEXT"); // teams, live score, the bookmakers' odds, and where players last left the price
+addCol("pm_markets", "starts", "INTEGER");
+db.exec("CREATE UNIQUE INDEX IF NOT EXISTS pm_markets_src ON pm_markets(src) WHERE src IS NOT NULL");
 const q = sql => db.prepare(sql);
 
 // ---------- helpers ----------
@@ -307,7 +313,139 @@ function pmView(m, pid) {
   const v = q("SELECT COALESCE(SUM(ABS(bucks)),0) AS vol, COUNT(DISTINCT player_id) AS n FROM pm_trades WHERE market_id=?").get(m.id);
   const mine = pid ? q("SELECT opt, shares, spent FROM pm_pos WHERE market_id=? AND player_id=?").all(m.id, pid).map(x => ({
     opt: x.opt, shares: x.shares, spent: x.spent, worth: st === "open" ? lmsr.sell(qty, m.b, x.opt, x.shares) : st === "done" ? (x.opt === m.winner ? x.shares : 0) : x.spent })) : [];
-  return { id: m.id, q: m.question, cat: m.cat, opts: opts.map((name, i) => ({ name, p: pr[i] })), qty, b: m.b, closes: m.closes, state: st, winner: m.winner, vol: v.vol, traders: v.n, mine };
+  const meta = m.meta ? JSON.parse(m.meta) : {};
+  // price history for the little chart: up to 24 points, ending with the price now
+  let hist = q("SELECT p FROM pm_hist WHERE market_id=? ORDER BY at").all(m.id).map(r => JSON.parse(r.p));
+  if (hist.length > 23) { const k = (hist.length - 1) / 22; hist = Array.from({ length: 23 }, (_, j) => hist[Math.round(j * k)]); }
+  if (st === "open" || st === "wait") hist.push(pr.map(x => Math.round(x * 1000) / 1000));
+  const sport = m.src ? { league: meta.league, teams: meta.teams, live: meta.state, detail: meta.detail, starts: m.starts } : null;
+  return { id: m.id, q: m.question, cat: m.cat, opts: opts.map((name, i) => ({ name, p: pr[i] })), qty, b: m.b, closes: m.closes, state: st, winner: m.winner, vol: v.vol, traders: v.n, mine, sport, hist };
+}
+// after a player trades, that's where the price "should" be: the house's made-up bets wobble around it
+function pmAnchor(m, qty) { const meta = m.meta ? JSON.parse(m.meta) : {}; meta.anchor = lmsr.prices(qty, m.b); return JSON.stringify(meta); }
+function pmHist(id, pr, force) {
+  const last = q("SELECT at FROM pm_hist WHERE market_id=? ORDER BY at DESC LIMIT 1").get(id);
+  if (force || !last || now() - last.at > 15 * 60e3) q("INSERT INTO pm_hist(market_id,at,p) VALUES(?,?,?)").run(id, now(), JSON.stringify(pr.map(x => Math.round(x * 1000) / 1000)));
+}
+const seedQty = (fair, b) => fair.map(x => b * Math.log(x)); // makes the opening prices equal these chances
+const gauss = () => Math.sqrt(-2 * Math.log(1 - Math.random())) * Math.cos(2 * Math.PI * Math.random());
+// The house makes small made-up bets every few minutes so prices are never flat, even before anyone bets.
+// They only move the price (never anyone's Bucks), nudge it toward where players last left it, and for
+// sports a quarter of the way toward the bookmakers' odds. They don't count as volume or as a player.
+function houseTick() {
+  const t = now();
+  for (const m of q("SELECT * FROM pm_markets WHERE status='open' AND closes>?").all(t)) {
+    try {
+      const qty = JSON.parse(m.qty), meta = m.meta ? JSON.parse(m.meta) : {}, p = lmsr.prices(qty, m.b), n = p.length;
+      const anchor = meta.anchor && meta.anchor.length === n ? meta.anchor : p, fair = meta.fair && meta.fair.length === n ? meta.fair : anchor;
+      const i = crypto.randomInt(n), goal = .75 * anchor[i] + .25 * fair[i];
+      let target = p[i] + (goal - p[i]) * .35 + gauss() * .012;
+      target = Math.min(.97, Math.max(.03, Math.min(p[i] + .03, Math.max(p[i] - .03, target))));
+      qty[i] += m.b * Math.log(target * (1 - p[i]) / (p[i] * (1 - target)));
+      q("UPDATE pm_markets SET qty=? WHERE id=?").run(JSON.stringify(qty), m.id);
+      pmHist(m.id, lmsr.prices(qty, m.b));
+    } catch (e) { console.error("house bet failed:", e.message); }
+  }
+}
+
+// ---------- automatic sports markets, from ESPN's free scoreboard feed ----------
+// Only games that haven't started get a market. Betting closes at kick-off, and the market pays out by
+// itself when the game is final (a tie, postponement or cancellation refunds everyone).
+const SPORTS_BASE = process.env.SPORTS_BASE || "https://site.api.espn.com/apis/site/v2/sports";
+const SPORTS_CH = "beta", SPORT_B = 300;
+const LEAGUES = {
+  nfl: { name: "NFL", path: "football/nfl", days: 7 },
+  nba: { name: "NBA", path: "basketball/nba", days: 2 },
+  nhl: { name: "NHL", path: "hockey/nhl", days: 2 },
+  mlb: { name: "MLB", path: "baseball/mlb", days: 2 },
+  ncaaf: { name: "College Football", path: "football/college-football", days: 7, ranked: true }, // only games with a top-25 team
+  ncaam: { name: "College Basketball", path: "basketball/mens-college-basketball", days: 2, ranked: true },
+  epl: { name: "Premier League", path: "soccer/eng.1", days: 7, draw: true },
+};
+const pmLeagues = () => { const r = q("SELECT value FROM live WHERE key='pmLeagues'").get(); return r ? JSON.parse(r.value) : Object.keys(LEAGUES); };
+const ymd = t => new Date(t - 5 * 3600e3).toISOString().slice(0, 10).replace(/-/g, ""); // ESPN's days are US Eastern
+const mlProb = v => { v = String(v == null ? "" : v).toUpperCase(); if (v === "EVEN") return .5; const x = parseFloat(v); return !isFinite(x) || x === 0 ? null : x < 0 ? -x / (-x + 100) : 100 / (x + 100); };
+const recPct = c => { const r = (c.records || []).find(x => x.type === "total") || (c.records || [])[0], mm = r && String(r.summary).match(/(\d+)-(\d+)(?:-(\d+))?/);
+  return mm ? (+mm[1] + (+mm[3] || 0) / 2 + 2) / (+mm[1] + +mm[2] + (+mm[3] || 0) + 4) : .5; };
+function fairOdds(comp, draw) {
+  const home = comp.competitors.find(c => c.homeAway === "home"), away = comp.competitors.find(c => c.homeAway === "away");
+  const o = (comp.odds || [])[0] || {}, ml = o.moneyline || {};
+  const line = side => mlProb(ml[side] && (ml[side].close || ml[side].open || {}).odds) ?? mlProb(o[side + "TeamOdds"] && o[side + "TeamOdds"].moneyLine);
+  let a = line("away"), h = line("home"), d = draw ? (mlProb(ml.draw && (ml.draw.close || ml.draw.open || {}).odds) ?? mlProb(o.drawOdds && o.drawOdds.moneyLine)) : 0;
+  if (a == null || h == null || d == null) {
+    // no betting line yet: guess from the teams' records, with a little home advantage
+    const pa = recPct(away), ph = recPct(home), x = ph * (1 - pa), y = pa * (1 - ph);
+    h = Math.min(.88, Math.max(.12, (x + y ? x / (x + y) : .5) + (comp.neutralSite ? 0 : .04))); a = 1 - h; d = 0;
+    if (draw) { d = .26; h *= .74; a *= .74; }
+  }
+  const sum = a + h + d; // bookmakers' chances add up to a bit over 100%, so scale them back
+  return (draw ? [h, d, a] : [a, h]).map(x => Math.min(.95, Math.max(.05, x / sum)));
+}
+function sportsEvent(k, L, e) {
+  const comp = e.competitions && e.competitions[0];
+  if (!comp || !comp.competitors || comp.competitors.length !== 2) return;
+  const home = comp.competitors.find(c => c.homeAway === "home"), away = comp.competitors.find(c => c.homeAway === "away");
+  if (!home || !away) return;
+  const src = `espn:${k}:${e.id}`, st = e.status.type, start = Date.parse(e.date), t = now();
+  const team = c => ({ name: c.team.shortDisplayName || c.team.name || c.team.displayName, full: c.team.displayName || c.team.name, abbr: c.team.abbreviation || "",
+    color: /^[0-9a-f]{6}$/i.test(c.team.color || "") ? c.team.color : "555555", rec: (((c.records || []).find(x => x.type === "total") || (c.records || [])[0]) || {}).summary || "",
+    rank: c.curatedRank && c.curatedRank.current <= 25 ? c.curatedRank.current : 0, score: st.state === "pre" || c.score == null ? null : +c.score || 0 });
+  const teams = L.draw ? [team(home), team(away)] : [team(away), team(home)];
+  const m = q("SELECT * FROM pm_markets WHERE src=?").get(src);
+  const dead = ["STATUS_POSTPONED", "STATUS_CANCELED", "STATUS_FORFEIT"].includes(st.name);
+  if (!m) {
+    if (st.state !== "pre" || dead || !(start > t + 5 * 60e3)) return; // only games that haven't started
+    if (L.ranked && !teams.some(x => x.rank)) return;
+    const fair = fairOdds(comp, L.draw);
+    const opts = L.draw ? [teams[0].name, "Draw", teams[1].name] : [teams[0].name, teams[1].name];
+    if (new Set(opts).size !== opts.length) return;
+    const meta = { league: k, teams, state: st.state, detail: st.shortDetail || "", fair, anchor: fair };
+    const r = q("INSERT INTO pm_markets(channel,question,cat,opts,qty,b,closes,created,src,meta,starts) VALUES(?,?,?,?,?,?,?,?,?,?,?)")
+      .run(SPORTS_CH, L.draw ? `${teams[0].full} vs ${teams[1].full}` : `${teams[0].full} at ${teams[1].full}`, L.name, JSON.stringify(opts), JSON.stringify(seedQty(fair, SPORT_B)), SPORT_B, start, t, src, JSON.stringify(meta), start);
+    pmHist(r.lastInsertRowid, fair, true);
+    return;
+  }
+  if (m.status !== "open") return;
+  const meta = JSON.parse(m.meta || "{}");
+  Object.assign(meta, { teams, state: st.state, detail: st.shortDetail || st.detail || "" });
+  if (dead) { q("UPDATE pm_markets SET meta=? WHERE id=?").run(JSON.stringify(meta), m.id); return pmSettle(m.id, null); }
+  if (st.state === "pre") {
+    if (comp.odds) meta.fair = fairOdds(comp, L.draw); // the bookmakers' odds move before the game
+    const closes = m.closes < m.starts ? m.closes : start; // keep it closed if the admin closed it early
+    q("UPDATE pm_markets SET meta=?, closes=?, starts=? WHERE id=?").run(JSON.stringify(meta), closes, start, m.id);
+    return;
+  }
+  q("UPDATE pm_markets SET meta=?, closes=MIN(closes,?) WHERE id=?").run(JSON.stringify(meta), Math.max(start, t - 1), m.id);
+  if (st.completed) {
+    const hs = +home.score || 0, as = +away.score || 0;
+    const win = L.draw ? (hs > as ? 0 : hs < as ? 2 : 1) : hs === as ? null : hs > as ? 1 : 0;
+    pmSettle(m.id, win);
+  }
+}
+let sportsBusy = false, sportsFar = 0, sportsLast = { at: 0, games: 0, err: "" };
+async function syncSports(force) {
+  if (sportsBusy) return;
+  sportsBusy = true;
+  const t = now(), far = force || t - sportsFar > 30 * 60e3; // days further ahead only every 30 minutes
+  if (far) sportsFar = t;
+  let games = 0, err = "";
+  try {
+    for (const k of pmLeagues()) {
+      const L = LEAGUES[k]; if (!L) continue;
+      for (let i = -1; i <= L.days; i++) {
+        if (i > 0 && !far) continue;
+        let j;
+        try {
+          const r = await fetch(`${SPORTS_BASE}/${L.path}/scoreboard?dates=${ymd(t + i * 86400e3)}&limit=200`, { signal: AbortSignal.timeout(15e3) });
+          if (!r.ok) { err = `${L.name}: error ${r.status}`; continue; }
+          j = await r.json();
+        } catch (e) { err = `${L.name}: ${e.message}`; continue; }
+        for (const e of j.events || []) { games++; try { sportsEvent(k, L, e); } catch (x) { console.error("sports game failed:", x.message); } }
+      }
+    }
+    // games the feed lost track of: everyone gets refunded 3 days after the start time
+    for (const m of q("SELECT id FROM pm_markets WHERE src IS NOT NULL AND status='open' AND starts<?").all(t - 3 * 86400e3)) pmSettle(m.id, null);
+  } finally { sportsBusy = false; sportsLast = { at: t, games, err }; }
 }
 function pmSettle(id, win) {
   const m = q("SELECT * FROM pm_markets WHERE id=?").get(id);
@@ -623,7 +761,9 @@ const routes = {
     if (!CHANNELS.has(ch)) return [400, { error: "Bad channel." }];
     if (limited("board", clientIp(req))) return [429, { error: "Slow down." }];
     const p = auth(req), t = now();
-    const ms = q(`SELECT * FROM pm_markets WHERE channel=? AND (status='open' OR settled>?) ORDER BY CASE WHEN status='open' THEN 0 ELSE 1 END, closes ASC LIMIT 60`).all(ch, t - 14 * 86400e3);
+    // open and live ones, plus what was settled lately (sports for 2 days, unless you had a bet on it)
+    const ms = q(`SELECT * FROM pm_markets WHERE channel=? AND (status='open' OR settled>? OR (settled>? AND (src IS NULL OR id IN (SELECT market_id FROM pm_pos WHERE player_id=?))))
+      ORDER BY closes ASC LIMIT 400`).all(ch, t - 2 * 86400e3, t - 14 * 86400e3, p ? p.id : 0);
     const top = q(`SELECT p.name, w.bal FROM pm_wallets w JOIN players p ON p.id=w.player_id WHERE w.channel=? AND p.banned=0 AND p.hidden=0 ORDER BY w.bal DESC LIMIT 10`).all(ch);
     let wallet = null, gifts = [];
     if (p) {
@@ -631,7 +771,8 @@ const routes = {
       wallet = { bal: w.bal, daily: w.daily !== day(t), giftLeft: PM.giftDay - (w.gift_day === day(t) ? w.gift_out : 0), nextDaily: Date.parse(day(t + 86400e3)) };
       gifts = q(`SELECT g.id, g.amt, g.at, p.name FROM pm_gifts g JOIN players p ON p.id=g.from_id WHERE g.to_id=? AND g.channel=? ORDER BY g.id DESC LIMIT 5`).all(p.id, ch);
     }
-    return { markets: ms.map(m => pmView(m, p ? p.id : 0)), wallet, gifts, top: top.map(r => ({ name: r.name, bal: r.bal, me: !!p && r.name === p.name })), rules: { daily: PM.daily, giftDay: PM.giftDay, maxIn: PM.maxIn, maxBuy: PM.maxBuy }, time: t };
+    const on = pmLeagues();
+    return { markets: ms.map(m => pmView(m, p ? p.id : 0)), leagues: Object.keys(LEAGUES).filter(k => on.includes(k)).map(k => ({ k, name: LEAGUES[k].name })), wallet, gifts, top: top.map(r => ({ name: r.name, bal: r.bal, me: !!p && r.name === p.name })), rules: { daily: PM.daily, giftDay: PM.giftDay, maxIn: PM.maxIn, maxBuy: PM.maxBuy }, time: t };
   },
   async "POST /api/pm/daily"(req) {
     const p = auth(req); if (!p) return [401, { error: "Join the leaderboard first." }];
@@ -663,7 +804,7 @@ const routes = {
     qty[i] += sh;
     db.exec("BEGIN");
     try {
-      q("UPDATE pm_markets SET qty=? WHERE id=?").run(JSON.stringify(qty), m.id);
+      q("UPDATE pm_markets SET qty=?, meta=? WHERE id=?").run(JSON.stringify(qty), pmAnchor(m, qty), m.id);
       q("UPDATE pm_wallets SET bal=bal-? WHERE player_id=? AND channel=?").run(amt, p.id, ch);
       q(`INSERT INTO pm_pos(market_id,player_id,opt,shares,spent) VALUES(?,?,?,?,?)
          ON CONFLICT(market_id,player_id,opt) DO UPDATE SET shares=shares+excluded.shares, spent=spent+excluded.spent`).run(m.id, p.id, i, sh, amt);
@@ -684,10 +825,10 @@ const routes = {
     if (!pos || pos.shares <= 1e-9) return [400, { error: "You don't have any of those shares." }];
     const part = Math.min(1, Math.max(0, num(b.part) || 1)), sh = pos.shares * part, qty = JSON.parse(m.qty);
     const back = lmsr.sell(qty, m.b, i, sh);
-    qty[i] = Math.max(0, qty[i] - sh);
+    qty[i] -= sh;
     db.exec("BEGIN");
     try {
-      q("UPDATE pm_markets SET qty=? WHERE id=?").run(JSON.stringify(qty), m.id);
+      q("UPDATE pm_markets SET qty=?, meta=? WHERE id=?").run(JSON.stringify(qty), pmAnchor(m, qty), m.id);
       q("UPDATE pm_wallets SET bal=bal+? WHERE player_id=? AND channel=?").run(back, p.id, ch);
       if (part >= 1) q("DELETE FROM pm_pos WHERE market_id=? AND player_id=? AND opt=?").run(m.id, p.id, i);
       else q("UPDATE pm_pos SET shares=?, spent=? WHERE market_id=? AND player_id=? AND opt=?").run(pos.shares - sh, pos.spent * (1 - part), m.id, p.id, i);
@@ -774,7 +915,9 @@ ${L.event ? `<p>Running: <strong>${esc(L.event.name)}</strong>, ${dur((L.event.e
 <p class="sub">Everyone playing gets the boost until it ends. It doesn't count toward offline earnings.</p></div></div>`;
 }
 function pmHtml(ch) {
-  const t = now(), ms = q(`SELECT * FROM pm_markets WHERE channel=? AND (status='open' OR settled>?) ORDER BY CASE WHEN status='open' THEN 0 ELSE 1 END, closes ASC LIMIT 60`).all(ch, t - 7 * 86400e3);
+  const t = now(), ms = q(`SELECT * FROM pm_markets WHERE channel=? AND ((src IS NULL AND (status='open' OR settled>?)) OR (src IS NOT NULL AND status='open' AND starts<?))
+    ORDER BY CASE WHEN status='open' THEN 0 ELSE 1 END, closes ASC LIMIT 80`).all(ch, t - 7 * 86400e3, t - 8 * 3600e3);
+  const auto = q("SELECT COUNT(*) AS n, SUM(closes>?) AS o FROM pm_markets WHERE channel=? AND src IS NOT NULL AND status='open'").get(t, ch), on = pmLeagues();
   const gifts = q(`SELECT g.amt, g.at, a.name AS fromn, b.name AS ton FROM pm_gifts g JOIN players a ON a.id=g.from_id JOIN players b ON b.id=g.to_id WHERE g.channel=? ORDER BY g.id DESC LIMIT 15`).all(ch);
   const rich = q(`SELECT p.name, w.bal FROM pm_wallets w JOIN players p ON p.id=w.player_id WHERE w.channel=? ORDER BY w.bal DESC LIMIT 5`).all(ch);
   const form = (act, id, extra, label) => `<form method="post" action="/admin/${act}?channel=${ch}"><input type="hidden" name="id" value="${id}">${extra}<button>${label}</button></form>`;
@@ -787,14 +930,20 @@ function pmHtml(ch) {
   };
   return `<h2>Prediction market (${ch})</h2><div class="cards"><div class="tile"><b style="font-size:16px">New question</b>
 <form method="post" action="/admin/pmnew?channel=${ch}" class="stack"><textarea name="question" maxlength="140" rows="2" placeholder="e.g. Will the Chiefs beat the Bills on Sunday?" required></textarea>
-<textarea name="opts" rows="3" placeholder="Answers, one per line (2 to 6). Leave empty for Yes / No."></textarea>
+<textarea name="opts" rows="3" placeholder="Answers, one per line (2 to 6), optionally with a starting chance: Pizza Gang | 50. Leave empty for Yes / No."></textarea>
+<label class="sub">Starting chance of Yes <input name="yes" type="number" min="3" max="97" value="50" style="width:70px">%</label>
 <select name="cat">${PM.cats.map(c => `<option>${c}</option>`).join("")}</select>
 <select name="hours">${[[1, "1 hour"], [3, "3 hours"], [6, "6 hours"], [12, "12 hours"], [24, "1 day"], [48, "2 days"], [72, "3 days"], [168, "1 week"], [336, "2 weeks"], [720, "30 days"]].map(([h, n]) => `<option value="${h}"${h === 24 ? " selected" : ""}>Betting closes in ${n}</option>`).join("")}</select>
 <label class="sub">or at exactly <input type="datetime-local" name="at"></label>
 <select name="liq"><option value="mid">Prices move: normal</option><option value="low">Prices move: a lot (few players)</option><option value="high">Prices move: slowly (lots of players)</option></select>
 <button>Open it for betting</button></form>
 <p class="sub">Everyone starts with ${PM.start} Bucks and can claim ${PM.daily} free a day. Each share of the right answer pays 1 Buck. Bets are capped at ${PM.maxBuy} at a time and ${PM.maxIn} per question per player. Gifts are capped at ${PM.giftDay} a day. Bucks are separate from Duecks, so saves are never touched.</p></div>
-<div class="tile"><b style="font-size:16px">Recent gifts</b>${gifts.length ? `<p>${gifts.map(g => `${esc(g.fromn)} → ${esc(g.ton)}: <b>${big(g.amt)}</b> <span class="sub">${new Date(g.at).toLocaleString()}</span>`).join("<br>")}</p>` : `<p class="sub">No gifts yet.</p>`}
+<div class="tile"><b style="font-size:16px">Automatic sports (${SPORTS_CH} only)</b>
+<p class="sub">Games from ESPN appear by themselves with the bookmakers' odds, close at kick-off and pay out when they're final. ${auto.o || 0} open for betting, ${(auto.n || 0) - (auto.o || 0)} being played. Last check: ${sportsLast.at ? new Date(sportsLast.at).toLocaleTimeString() + `, ${sportsLast.games} games seen` : "not yet"}${sportsLast.err ? ` <span class="tag bad">${esc(sportsLast.err)}</span>` : ""}.</p>
+<form method="post" action="/admin/pmleagues?channel=${ch}" class="stack">${Object.entries(LEAGUES).map(([k, L]) => `<label><input type="checkbox" name="lg_${k}" value="1"${on.includes(k) ? " checked" : ""}> ${L.name}</label>`).join(" ")}<button>Save leagues</button></form>
+<form method="post" action="/admin/pmsync?channel=${ch}" style="display:block;margin-top:6px"><button>Check for games now</button></form>
+<p class="sub">Turning a league off stops new games; ones already listed still finish. Sports games stuck 8+ hours after they started show in the table below so you can settle them by hand.</p>
+<b style="font-size:16px">Recent gifts</b>${gifts.length ? `<p>${gifts.map(g => `${esc(g.fromn)} → ${esc(g.ton)}: <b>${big(g.amt)}</b> <span class="sub">${new Date(g.at).toLocaleString()}</span>`).join("<br>")}</p>` : `<p class="sub">No gifts yet.</p>`}
 <b style="font-size:16px">Most Bucks</b>${rich.length ? `<p>${rich.map(r => `${esc(r.name)}: <b>${big(r.bal)}</b>`).join("<br>")}</p>` : `<p class="sub">Nobody has Bucks yet.</p>`}</div></div>
 <div class="wrap" style="margin-top:10px"><table><tr><th>Question</th><th>Status</th><th class="num">Bucks traded</th><th class="num">Players</th></tr>
 ${ms.map(row).join("") || `<tr><td colspan="4" class="sub">No questions yet. Make one above.</td></tr>`}</table></div>
@@ -886,13 +1035,24 @@ async function adminAction(req, res, url, act) {
   const pch = CHANNELS.has(url.searchParams.get("channel")) ? url.searchParams.get("channel") : "beta";
   if (act === "pmnew") {
     const question = String(f.get("question") || "").replace(/\s+/g, " ").trim().slice(0, 140);
-    let opts = String(f.get("opts") || "").split("\n").map(x => x.replace(/\s+/g, " ").trim().slice(0, 40)).filter(Boolean);
-    if (!opts.length) opts = ["Yes", "No"];
-    opts = [...new Set(opts)].slice(0, 6);
+    // answers, one per line, each optionally with a starting chance: "Pizza Gang | 50"
+    const seen = new Set(), lines = [];
+    for (const raw of String(f.get("opts") || "").split("\n")) {
+      const [nm, pct] = raw.split("|"), name = nm.replace(/\s+/g, " ").trim().slice(0, 40);
+      if (name && !seen.has(name.toLowerCase()) && lines.length < 6) { seen.add(name.toLowerCase()); lines.push({ name, pct: parseFloat(pct) }); }
+    }
+    if (!lines.length) { const y = parseFloat(f.get("yes")); lines.push({ name: "Yes", pct: y }, { name: "No", pct: 100 - y }); }
+    const opts = lines.map(x => x.name), given = lines.filter(x => x.pct > 0 && x.pct < 100), rest = Math.max(0, 100 - given.reduce((a, x) => a + x.pct, 0));
+    let fair = lines.map(x => x.pct > 0 && x.pct < 100 ? x.pct : (given.length < lines.length ? rest / (lines.length - given.length) : 0) || 1);
+    const tot = fair.reduce((a, x) => a + x, 0); fair = fair.map(x => Math.min(.95, Math.max(.03, x / tot)));
     const at = f.get("at") ? new Date(f.get("at")).getTime() : NaN;
     const closes = isFinite(at) && at > now() ? at : now() + Math.min(720, Math.max(1, +f.get("hours") || 24)) * 3600e3;
     const cat = PM.cats.includes(f.get("cat")) ? f.get("cat") : "General";
-    if (question && opts.length >= 2) q("INSERT INTO pm_markets(channel,question,cat,opts,qty,b,closes,created) VALUES(?,?,?,?,?,?,?,?)").run(pch, question, cat, JSON.stringify(opts), JSON.stringify(opts.map(() => 0)), PM.liq[f.get("liq")] || PM.liq.mid, closes, now());
+    const b = PM.liq[f.get("liq")] || PM.liq.mid;
+    if (question && opts.length >= 2) { const r = q("INSERT INTO pm_markets(channel,question,cat,opts,qty,b,closes,created,meta) VALUES(?,?,?,?,?,?,?,?,?)").run(pch, question, cat, JSON.stringify(opts), JSON.stringify(seedQty(fair, b)), b, closes, now(), JSON.stringify({ anchor: fair })); pmHist(r.lastInsertRowid, lmsr.prices(seedQty(fair, b), b), true); }
+  }
+  if (act === "pmleagues") q("INSERT INTO live(key,value) VALUES('pmLeagues',?) ON CONFLICT(key) DO UPDATE SET value=excluded.value").run(JSON.stringify(Object.keys(LEAGUES).filter(k => f.get("lg_" + k))));
+  if (act === "pmleagues" || act === "pmsync") { syncSports(true).catch(() => {}); 
   }
   if (act === "pmclose" && id > 0) q("UPDATE pm_markets SET closes=MIN(closes,?) WHERE id=? AND status='open'").run(now(), id);
   if (act === "pmresolve" && id > 0 && f.get("win") !== null) pmSettle(id, Math.floor(+f.get("win")));
@@ -1011,9 +1171,13 @@ function upkeep() {
     q("DELETE FROM periods WHERE period LIKE 'd%' AND period<?").run("d" + day(now() - 40 * 86400e3));
     q("DELETE FROM mkt WHERE at<?").run(now() - 86400e3);
     q("DELETE FROM online_log WHERE at<?").run(now() - 30 * 86400e3);
+    q("DELETE FROM pm_hist WHERE at<?").run(now() - 30 * 86400e3);
   } catch (e) { console.error("upkeep failed:", e.message); }
 }
 setTimeout(upkeep, 10e3).unref();
+// sports games and the house's made-up bets, every 3 minutes
+setTimeout(() => syncSports().catch(e => console.error("sports sync failed:", e.message)), 15e3).unref();
+setInterval(() => { syncSports().catch(e => console.error("sports sync failed:", e.message)); try { houseTick(); } catch (e) { console.error(e); } }, +process.env.PM_TICK_MS || 3 * 60e3).unref();
 setInterval(upkeep, 6 * 3600e3).unref();
 
 server.listen(PORT, HOST, () => console.log(`Dueck server listening on http://${HOST}:${PORT}  (allowed sites: ${ORIGINS.join(", ")})`));
