@@ -1107,7 +1107,131 @@ html.dcon,html.dcon body{overflow:hidden}
   .top{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.top .mute{white-space:nowrap;flex:none}
   .kgames{order:5;width:100%;overflow-x:auto;scrollbar-width:none}.kgames button{white-space:nowrap;padding:8px 10px}
 }
+/* ===== Looks: try-on options (picker at the top). Each choice is a data- attribute on <html>. ===== */
+:root{--awn-line:#3d7a58;--awn-text:#cfe3d4}
+.mute{border-color:var(--awn-line);color:var(--awn-text)}.ticker{color:var(--awn-text)}
+.mclose,.pmclose{border-color:var(--awn-line)!important}
+.mbar,.cxbar,.kbar,.gmbar,.tdbar,.pmbar,.mbar .live,.mbar .msess,.mbar .clock,.cx247,.fg,.gmsub,.tdst,.knet{color:var(--awn-text)}
+.xsw,.tdspd{box-shadow:inset 0 0 0 1px var(--awn-line)}
+
+/* --- awning (header colour) --- */
+html[data-awning=rosso]{--verde-d:#8c1a1f;--awn-line:#b9535a;--awn-text:#f6dcd8}
+html[data-awning=blu]{--verde-d:#16305a;--awn-line:#3f5f92;--awn-text:#d3def0}
+html[data-awning=espresso]{--verde-d:#2a1a12;--awn-line:#5a4033;--awn-text:#e6d6c3}
+html[data-awning=oliva]{--verde-d:#3c4521;--awn-line:#69764a;--awn-text:#e3e8cf}
+html[data-awning=nero]{--verde-d:#141414;--awn-line:#444;--awn-text:#d8d8d8}
+
+/* --- back rooms (markets, casino, Predict, games) --- */
+html[data-room=bottiglia]{--board:#14261d;--board2:#0e1c15;--panel:#1c3328;--panel2:#244033;--rule:#2f4d3e;--chalk:#eef3e8;--chalk-mute:#9fb8a8}
+html[data-room=vino]{--board:#2a1316;--board2:#1f0d10;--panel:#371b1f;--panel2:#442328;--rule:#56303a;--chalk:#f6e8e2;--chalk-mute:#c3a19c}
+html[data-room=notte]{--board:#161d2b;--board2:#101521;--panel:#1e2738;--panel2:#273246;--rule:#344260;--chalk:#eaf0fa;--chalk-mute:#9daac2}
+html[data-room=carbone]{--board:#1c1c1d;--board2:#141415;--panel:#262628;--panel2:#303033;--rule:#3d3d41;--chalk:#f1f1ee;--chalk-mute:#a8a8a2}
+html[data-room=noce]{--board:#3a281d;--board2:#2c1e15;--panel:#463226;--panel2:#523b2d;--rule:#634936;--chalk:#f8eedf;--chalk-mute:#cdb59a}
+html[data-room=oliva]{--board:#23251a;--board2:#1a1c13;--panel:#2d3022;--panel2:#373b2a;--rule:#474c36;--chalk:#f1f0e2;--chalk-mute:#b2b294}
+html[data-room=carta]{--board:#efe4cc;--board2:#e6d8bb;--panel:#f8f0de;--panel2:#f2e7cf;--rule:#d8c6a2;--chalk:#2a1a12;--chalk-mute:#7b6654;--rise:#1d7a4b;--fall:#c9252b}
+
+/* --- main room paper --- */
+html[data-paper=bianco]{--paper:#fdfcf9;--paper2:#f4f2ec;--card:#fff;--line:#e4e0d6}
+html[data-paper=sabbia]{--paper:#f2e6cd;--paper2:#e9dabb;--card:#f8efdc;--line:#d6c29c}
+html[data-paper=rosa]{--paper:#fbefe9;--paper2:#f5e1d8;--card:#fff7f3;--line:#e9cfc4}
+html[data-paper=salvia]{--paper:#eef1e6;--paper2:#e1e7d4;--card:#f7f9f1;--line:#cdd6bd}
+html[data-paper=notte]{--paper:#241a15;--paper2:#1b130f;--card:#2f231d;--line:#4a382e;--ink:#f5ecdb;--mute:#b8a48f;--dim:#7d6b5b;color-scheme:dark}
+html[data-paper=notte] .hu.own{background:#1f3a2a}html[data-paper=notte] .lbt tr.me td{background:rgba(212,149,26,.18)}
+html[data-paper=notte] .clmsg.me{background:#1f3a2a}
+
+/* --- tablecloth (behind the face) --- */
+html[data-cloth=verde] .stage{background-image:linear-gradient(90deg,rgba(29,122,75,.5) 50%,transparent 50%),linear-gradient(rgba(29,122,75,.5) 50%,transparent 50%)}
+html[data-cloth=blu] .stage{background-image:linear-gradient(90deg,rgba(40,84,160,.48) 50%,transparent 50%),linear-gradient(rgba(40,84,160,.48) 50%,transparent 50%)}
+html[data-cloth=fine] .stage{background-size:26px 26px}
+html[data-cloth=grande] .stage{background-size:120px 120px}
+html[data-cloth=lino] .stage{background-color:#efe5d1;background-image:repeating-linear-gradient(0deg,rgba(120,90,50,.06) 0 1px,transparent 1px 4px),repeating-linear-gradient(90deg,rgba(120,90,50,.05) 0 1px,transparent 1px 5px);background-size:auto}
+html[data-cloth=legno] .stage{background-color:#7a4e31;background-image:repeating-linear-gradient(90deg,rgba(0,0,0,.28) 0 2px,transparent 2px 120px),repeating-linear-gradient(90deg,rgba(255,220,170,.06) 0 7px,rgba(0,0,0,.05) 7px 15px,transparent 15px 27px);background-size:auto}
+html[data-cloth=marmo] .stage{background-color:#efedea;background-image:radial-gradient(ellipse at 20% 30%,rgba(150,150,160,.25),transparent 40%),radial-gradient(ellipse at 75% 70%,rgba(140,140,150,.22),transparent 45%),linear-gradient(115deg,transparent 45%,rgba(120,120,130,.18) 46%,transparent 48%),linear-gradient(35deg,transparent 60%,rgba(120,120,130,.12) 61%,transparent 62%);background-size:auto}
+html[data-cloth=terrazzo] .stage{background-color:#f3ece0;background-image:radial-gradient(circle at 20% 30%,#c9252b 0 3px,transparent 4px),radial-gradient(circle at 70% 60%,#1d7a4b 0 4px,transparent 5px),radial-gradient(circle at 45% 80%,#d4951a 0 3px,transparent 4px),radial-gradient(circle at 85% 15%,#7b6654 0 2px,transparent 3px),radial-gradient(circle at 10% 75%,#e2d2b3 0 6px,transparent 7px);background-size:90px 90px}
+html[data-cloth=piastrelle] .stage{background-color:#f4efe4;background-image:conic-gradient(#2a1a12 25%,transparent 0 50%,#2a1a12 0 75%,transparent 0);background-size:56px 56px}
+html[data-cloth=maiolica] .stage{background-color:#f6f1e6;background-image:radial-gradient(circle,transparent 9px,#1e4f8f 10px 12px,transparent 13px),radial-gradient(circle,#d4951a 0 4px,transparent 5px),linear-gradient(45deg,transparent 46%,rgba(30,79,143,.35) 47% 53%,transparent 54%),linear-gradient(-45deg,transparent 46%,rgba(30,79,143,.35) 47% 53%,transparent 54%);background-size:60px 60px}
+html[data-cloth=tricolore] .stage{background-color:#fff;background-image:linear-gradient(90deg,rgba(29,122,75,.55) 0 33.3%,transparent 33.3% 66.6%,rgba(201,37,43,.55) 66.6%);background-size:auto}
+html[data-cloth=righe] .stage{background-color:#fffdf7;background-image:repeating-linear-gradient(90deg,rgba(201,37,43,.55) 0 28px,transparent 28px 56px);background-size:auto}
+html[data-cloth=pietra] .stage{background-color:#b9ad9a;background-image:radial-gradient(ellipse 26px 18px at 25% 30%,#cbbfac 60%,transparent 64%),radial-gradient(ellipse 22px 20px at 75% 35%,#c4b8a4 60%,transparent 64%),radial-gradient(ellipse 28px 18px at 50% 78%,#cdc2b0 60%,transparent 64%),radial-gradient(ellipse 18px 16px at 5% 80%,#c2b6a2 60%,transparent 64%);background-size:72px 64px}
+html[data-cloth=sera] .stage{background-color:#1b130f;background-image:radial-gradient(circle,rgba(255,210,122,.55) 0 2px,transparent 3px),radial-gradient(ellipse at 50% 0,rgba(212,149,26,.25),transparent 60%);background-size:44px 44px,auto}
+html[data-cloth=tinta] .stage{background-color:var(--paper2);background-image:none}
+
+/* --- Christmas, in the house colours --- */
+html[data-xmas=off] .facewrap::after,html[data-xmas=off] .xsnow,html[data-xmas=off] .brand::after{display:none!important}
+/* lights: a string of bulbs where the stripe is, in green, white, red and gold */
+html[data-xmas=lights] :is(.top,.mbar,.cxbar,.kbar,.gmbar,.tdbar,.pmbar)::after,html[data-xmas=festa] :is(.top,.mbar,.cxbar,.kbar,.gmbar,.tdbar,.pmbar)::after{height:12px!important;
+  background:radial-gradient(circle at 50% 65%,#3fbf7f 0 3px,transparent 4px) 0 0/64px 12px,radial-gradient(circle at 50% 65%,#fff 0 3px,transparent 4px) 16px 0/64px 12px,
+  radial-gradient(circle at 50% 65%,#e8403f 0 3px,transparent 4px) 32px 0/64px 12px,radial-gradient(circle at 50% 65%,#ffd27a 0 3px,transparent 4px) 48px 0/64px 12px,
+  linear-gradient(transparent 4px,rgba(0,0,0,.35) 4px 5px,transparent 5px)!important}
+/* plaid: a red and green tartan tablecloth */
+html[data-xmas=plaid] .stage,html[data-xmas=festa] .stage{background-color:#a8191f;background-image:repeating-linear-gradient(90deg,rgba(14,68,41,.7) 0 18px,transparent 18px 48px,rgba(255,255,255,.18) 48px 50px,transparent 50px 64px),repeating-linear-gradient(0deg,rgba(14,68,41,.7) 0 18px,transparent 18px 48px,rgba(255,255,255,.18) 48px 50px,transparent 50px 64px);background-size:auto}
+/* snowy: snow settles at the bottom of the table and on the score box */
+html[data-xmas=snowy] .stage::after,html[data-xmas=festa] .stage::after{content:"";position:absolute;left:0;right:0;bottom:0;height:70px;z-index:1;pointer-events:none;background:radial-gradient(ellipse 60px 34px at 30px 70px,#fff 98%,transparent) 0 0/90px 70px repeat-x,linear-gradient(transparent 50px,#fff 50px)}
+html[data-xmas=snowy] .count::before,html[data-xmas=festa] .count::before{content:"";position:absolute;left:-4px;right:-4px;top:-9px;height:16px;border-radius:12px 12px 0 0;background:radial-gradient(circle at 10px 10px,#fff 9px,transparent 10px) 0 0/20px 16px repeat-x}
+/* winter night: a dark starry table */
+html[data-xmas=notte] .stage{background-color:#121a2c;background-image:radial-gradient(circle,rgba(255,255,255,.7) 0 1px,transparent 2px),radial-gradient(circle,rgba(255,210,122,.6) 0 1.5px,transparent 2.5px),radial-gradient(ellipse at 50% 110%,#2c3c63,transparent 70%);background-size:70px 70px,130px 110px,auto;background-position:0 0,35px 50px,0 0}
+/* gingerbread: a biscuit-brown cloth with icing stripes */
+html[data-xmas=zenzero] .stage{background-color:#9a5b2e;background-image:repeating-linear-gradient(135deg,transparent 0 26px,rgba(255,255,255,.85) 26px 29px,transparent 29px 34px,rgba(255,255,255,.85) 34px 37px),radial-gradient(circle,#e8403f 0 4px,transparent 5px);background-size:auto,80px 80px}
+/* candy cane: red and white diagonal stripes */
+html[data-xmas=bastoncino] .stage{background-color:#fff;background-image:repeating-linear-gradient(45deg,rgba(201,37,43,.75) 0 22px,transparent 22px 44px);background-size:auto}
+/* holly: green cloth with red berries, and a sprig by every heading */
+html[data-xmas=agrifoglio] .stage{background-color:#1d5a3a;background-image:radial-gradient(circle at 30% 30%,#e8403f 0 4px,transparent 5px),radial-gradient(circle at 36% 36%,#e8403f 0 4px,transparent 5px),radial-gradient(ellipse 14px 7px at 20% 40%,#2f8a57 98%,transparent),radial-gradient(ellipse 14px 7px at 46% 22%,#2f8a57 98%,transparent);background-size:76px 76px}
+html[data-xmas=agrifoglio] .mid h3::after,html[data-xmas=festa] .mid h3::after{content:" \1F33F";font-size:.7em}
+/* gold: warm gold rings on the plate and gold tree lights feel */
+html[data-xmas=oro] .plate{box-shadow:inset 0 0 0 3px #fff,inset 0 0 0 7px #d4951a,inset 0 0 0 9px #fff,inset 0 0 0 11px #d4951a,0 18px 40px rgba(50,10,10,.45)}
+html[data-xmas=oro] .stage{background-color:#1b130f;background-image:radial-gradient(circle,rgba(255,210,122,.75) 0 2px,transparent 3px),radial-gradient(circle,rgba(255,210,122,.35) 0 1px,transparent 2px);background-size:40px 40px,23px 23px}
+
+/* ===== the picker itself ===== */
+.looks{position:fixed;top:0;left:50%;transform:translateX(-50%);z-index:10050;width:min(1100px,calc(100vw - 16px));background:#fffaf0;color:#2a1a12;border:1px solid #e2d2b3;border-top:0;border-radius:0 0 14px 14px;box-shadow:0 14px 40px rgba(0,0,0,.35);font:400 13px 'DM Sans',system-ui,sans-serif;user-select:none}
+.looks.shut{width:auto}
+.looks .lkhead{display:flex;align-items:center;gap:10px;padding:8px 12px}
+.looks .lkhead b{font:400 18px 'Abril Fatface',Georgia,serif}
+.looks .lkhead span{color:#7b6654;flex:1}
+.looks button{font:600 12px 'DM Sans',system-ui,sans-serif;border:1px solid #e2d2b3;background:#fff;color:#2a1a12;border-radius:99px;padding:6px 11px;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
+.looks button:hover{border-color:#1d7a4b}
+.looks button.on{background:#1d7a4b;border-color:#1d7a4b;color:#fff}
+.looks .lkbody{max-height:min(60vh,420px);overflow:auto;padding:0 12px 12px;display:grid;gap:8px}
+.looks.shut .lkbody,.looks.shut .lkhead span,.looks.shut .lkx{display:none}
+.looks .lkrow{display:grid;grid-template-columns:120px minmax(0,1fr);gap:10px;align-items:start}
+.looks .lkrow>small{font-weight:700;padding-top:7px}
+.looks .lkopts{display:flex;flex-wrap:wrap;gap:6px}
+.looks i{display:inline-block;width:14px;height:14px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.2);background-size:8px 8px}
+@media (max-width:640px){.looks .lkrow{grid-template-columns:minmax(0,1fr)}.looks .lkrow>small{padding:0}.looks .lkopts{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}}
 </style>
+<script>
+// ---------- looks picker: try backgrounds and colours live. Remove this script and the Looks CSS block once a look is chosen.
+(()=>{
+  const K="dueck-looks",H=document.documentElement;
+  const G=[
+    ["cloth","Tablecloth","Behind the face",[["","Red gingham","repeating-conic-gradient(#c9252b 0 25%,#fff 0 50%)"],["verde","Green gingham","repeating-conic-gradient(#1d7a4b 0 25%,#fff 0 50%)"],["blu","Blue gingham","repeating-conic-gradient(#2854a0 0 25%,#fff 0 50%)"],["fine","Small check","repeating-conic-gradient(#c9252b 0 25%,#fff 0 50%)"],["grande","Big check","repeating-conic-gradient(#c9252b 0 25%,#fff 0 50%)"],["righe","Red stripes","repeating-linear-gradient(90deg,#c9252b 0 4px,#fff 4px 8px)"],["tricolore","Tricolore","linear-gradient(90deg,#1d7a4b 33%,#fff 33% 66%,#c9252b 66%)"],["lino","Plain linen","#efe5d1"],["tinta","Plain paper","#f4e9d2"],["legno","Wood table","#7a4e31"],["marmo","Marble","#efedea"],["terrazzo","Terrazzo","radial-gradient(circle,#c9252b 0 2px,#f3ece0 3px)"],["piastrelle","Checker tiles","repeating-conic-gradient(#2a1a12 0 25%,#f4efe4 0 50%)"],["maiolica","Blue majolica","radial-gradient(circle,#f6f1e6 30%,#1e4f8f 35% 50%,#f6f1e6 55%)"],["pietra","Piazza stone","#b9ad9a"],["sera","Evening lights","radial-gradient(circle,#ffd27a 0 2px,#1b130f 3px)"]]],
+    ["room","Back rooms","Markets, casino, Predict, games",[["","Espresso","#241a15"],["bottiglia","Bottle green","#14261d"],["vino","Wine","#2a1316"],["notte","Night blue","#161d2b"],["carbone","Charcoal","#1c1c1d"],["noce","Walnut","#3a281d"],["oliva","Olive","#23251a"],["carta","Light (paper)","#efe4cc"]]],
+    ["awning","Header bar","Top bar in every room",[["","Basil green","#0e4429"],["rosso","Tomato red","#8c1a1f"],["blu","Navy","#16305a"],["espresso","Espresso","#2a1a12"],["oliva","Olive","#3c4521"],["nero","Black","#141414"]]],
+    ["paper","Main room","The menu and the store",[["","Cream","#fbf4e4"],["bianco","White","#fdfcf9"],["sabbia","Sand","#f2e6cd"],["rosa","Blush","#fbefe9"],["salvia","Sage","#eef1e6"],["notte","Dark","#241a15"]]],
+    ["xmas","Christmas","Hat and snow stay on unless Off",[["","Hat + snow","#fff"],["off","Off","#ccc"],["lights","Lights on the bar","radial-gradient(circle,#e8403f 0 3px,#0e4429 4px)"],["snowy","Snowdrift","linear-gradient(#c9252b 55%,#fff 55%)"],["plaid","Tartan cloth","repeating-linear-gradient(90deg,#0e4429 0 4px,#a8191f 4px 9px)"],["agrifoglio","Holly","radial-gradient(circle,#e8403f 0 3px,#1d5a3a 4px)"],["bastoncino","Candy cane","repeating-linear-gradient(45deg,#c9252b 0 3px,#fff 3px 6px)"],["zenzero","Gingerbread","#9a5b2e"],["notte","Winter night","radial-gradient(circle,#fff 0 1px,#121a2c 2px)"],["oro","Gold lights","radial-gradient(circle,#ffd27a 0 2px,#1b130f 3px)"],["festa","Everything","linear-gradient(90deg,#a8191f 50%,#0e4429 50%)"]]]
+  ];
+  let o={};try{o=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+  const save=()=>{try{localStorage.setItem(K,JSON.stringify(o))}catch(e){}};
+  // Christmas looks need the game's own Christmas switch (the hat and the snow) turned on
+  const xmasBtn=()=>document.getElementById("xmasBtn")||[...document.querySelectorAll(".labbar button")].find(b=>/🎄/.test(b.textContent));
+  const syncXmas=()=>{const want=o.xmas!=="off",has=H.classList.contains("xmas"),b=xmasBtn();if(b&&want!==has)b.click()};
+  const apply=()=>{for(const [k] of G){if(o[k])H.dataset[k]=o[k];else delete H.dataset[k]}};
+  apply();
+  function build(){
+    const el=document.createElement("div");el.className="looks"+(o.shut?" shut":"");
+    el.innerHTML=`<div class="lkhead"><b>Looks</b><span>Mix and match. Changes show everywhere, in every room, and stay after reload.</span>
+      <button data-act="rand">Surprise me</button><button data-act="reset" class="lkx">Reset</button><button data-act="shut">${o.shut?"Show":"Hide"}</button></div>
+      <div class="lkbody">${G.map(([k,name,sub,opts])=>`<div class="lkrow"><small title="${sub}">${name}<br><span style="font-weight:400;color:#7b6654">${sub}</span></small><div class="lkopts">${opts.map(([v,l,sw])=>`<button data-k="${k}" data-v="${v}" class="${(o[k]||"")===v?"on":""}"><i style="background:${sw}"></i>${l}</button>`).join("")}</div></div>`).join("")}</div>`;
+    el.onclick=e=>{const b=e.target.closest("button");if(!b)return;
+      if(b.dataset.act==="shut"){o.shut=!o.shut;save();el.classList.toggle("shut",o.shut);b.textContent=o.shut?"Show":"Hide";return}
+      if(b.dataset.act==="reset"){for(const [k] of G)delete o[k]}
+      else if(b.dataset.act==="rand"){for(const [k,,,opts] of G)o[k]=opts[Math.floor(Math.random()*opts.length)][0]}
+      else o[b.dataset.k]=b.dataset.v;
+      save();apply();syncXmas();
+      el.querySelectorAll("[data-k]").forEach(x=>x.classList.toggle("on",(o[x.dataset.k]||"")===x.dataset.v))};
+    document.body.appendChild(el);setTimeout(syncXmas,300)}
+  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",build);else build();
+})();
+</script>
 <div class="app" id="app">
   <header class="top">
     <span class="seal" id="seal" role="img" aria-label="Signore Approved"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.4 6.3 5 8.8 9.8 3.4" fill="none" stroke="#0f3d26" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
