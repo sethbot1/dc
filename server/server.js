@@ -6,7 +6,7 @@ const crypto = require("node:crypto");
 const fs = require("node:fs");
 const path = require("node:path");
 const { DatabaseSync } = require("node:sqlite");
-const { isBadName, cleanText, hideLinks } = require("./names.js");
+const { isBadName, cleanText, hideLinks, noTags } = require("./names.js");
 
 // ---------- config (set these in the .env file next to this script) ----------
 loadEnv(process.env.ENV_FILE || path.join(__dirname, ".env"));
@@ -17,6 +17,10 @@ const BACKUP_DIR = process.env.BACKUP_DIR || path.join(__dirname, "data", "backu
 const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || "";
 const ORIGINS = (process.env.ALLOWED_ORIGINS || "https://sethbot1.github.io,http://localhost:8000,http://127.0.0.1:8000").split(",").map(s => s.trim()).filter(Boolean);
 const CHANNELS = new Set(["main", "beta"]);
+// New anti-cheat and anti-sock-account rules are tried on these channels first (beta only, for now).
+// To turn them on for the main game too, set NEW_RULES=beta,main in the .env file (or change the default here).
+const NEW_RULES = new Set((process.env.NEW_RULES || "beta").split(",").map(s => s.trim()).filter(c => CHANNELS.has(c)));
+const newRules = ch => NEW_RULES.has(ch);
 const MAX_SAVE = 4 * 1024 * 1024;
 const AUTOCLICK_CPS = 30;
 const CLAN_MAX = 25;
@@ -156,6 +160,9 @@ CREATE INDEX IF NOT EXISTS pm_gifts_to ON pm_gifts(to_id, channel, id);
 CREATE TABLE IF NOT EXISTS pm_hist(market_id INTEGER NOT NULL, at INTEGER NOT NULL, p TEXT NOT NULL);
 CREATE INDEX IF NOT EXISTS pm_hist_m ON pm_hist(market_id, at);
 `);
+addCol("players", "trusted", "INTEGER NOT NULL DEFAULT 0"); // an admin checked them: the "impossible jump" notes stop
+addCol("pm_wallets", "gift_in_day", "TEXT NOT NULL DEFAULT ''"); // Bucks received as gifts today, so many sock accounts can't pile Bucks onto one
+addCol("pm_wallets", "gift_in", "REAL NOT NULL DEFAULT 0");
 addCol("pm_markets", "src", "TEXT"); // where an automatic market came from, e.g. espn:nfl:401873087
 addCol("pm_markets", "meta", "TEXT"); // teams, live score, the bookmakers' odds, and where players last left the price
 addCol("pm_markets", "starts", "INTEGER");
@@ -189,7 +196,7 @@ function readBody(req, limit) {
 
 // simple in-memory rate limits: [max requests, per this many ms]
 // per player: save, load. Per internet address (a whole house or school shares one): event, board, adminFail, set high on purpose.
-const LIMITS = { pm: [60, 60e3], save: [30, 60e3], load: [30, 60e3], chat: [20, 60e3], clan: [30, 60e3], clanpw: [10, 3600e3], mkt: [60, 60e3], feedback: [5, 3600e3], event: [3000, 60e3], board: [1500, 60e3], adminFail: [10, 900e3] };
+const LIMITS = { pm: [60, 60e3], save: [30, 60e3], load: [30, 60e3], chat: [20, 60e3], clan: [30, 60e3], clanpw: [10, 3600e3], mkt: [60, 60e3], feedback: [5, 3600e3], event: [3000, 60e3], board: [1500, 60e3], adminFail: [10, 900e3], register: [40, 3600e3] };
 const hits = new Map();
 function limited(kind, key) {
   // if the tunnel didn't pass the visitor's address, everyone looks the same; skip the limit rather than block real players
@@ -236,9 +243,10 @@ function addFlag(pid, ch, reason, detail) {
   if (q("SELECT 1 FROM flags WHERE player_id=? AND channel=? AND reason=? AND reviewed=0").get(pid, ch, reason)) return;
   q("INSERT INTO flags(player_id,channel,at,reason,detail) VALUES(?,?,?,?,?)").run(pid, ch, now(), reason, detail);
 }
-function checkSave(pid, ch, save, st, prev) {
+function checkSave(pid, ch, save, st, prev, player) {
   const broken = ["d", "total", "all", "ever", "best", "clicks", "play"].filter(k => save[k] != null && (typeof save[k] !== "number" || !isFinite(save[k]) || save[k] < 0));
   if (broken.length) addFlag(pid, ch, "broken numbers", `These numbers are not normal positive numbers: ${broken.join(", ")}. Could be save editing, or a game bug.`);
+  if (newRules(ch) && player && !player.trusted && !st.cheat) checkJumps(pid, ch, st, prev);
   if (!prev) return;
   const dt = (now() - prev.updated) / 1000, dplay = st.play - prev.play, dclicks = st.clicks - prev.clicks;
   // play time only grows while the game is open, at most one second per real second
@@ -255,6 +263,55 @@ function checkSave(pid, ch, save, st, prev) {
         addFlag(pid, ch, "AutoClicker tag", `Tagged automatically: ${Math.round(cps)} clicks per second averaged over ${Math.round(Math.max(dplay, dt))}s. Remove the tag here if it's wrong.`);
       }
     }
+  }
+}
+
+// "Impossible jump" notes. Like everything above, these only write a note for the admin page: the player
+// stays on the boards and nothing in their save changes. Pressing Trust on the admin page stops them for that player.
+// The game has no fixed top speed (Laurels and Crowns keep multiplying production), so instead of one
+// "max Duecks per second" for everyone, each save is compared with the SAME player's last save on the server:
+//   casino:     one bet can pay at most 500x its stake (a jackpot on all 5 slot lines), and you can't bet more
+//               than you have, so a lucky bet can multiply what you'd made by about 500. Allowed: 1,000x.
+//   production: golden Duecks (x7 production, x777 clicks), admin events (up to x7), combos (up to x3) and
+//               mini-game prizes (the biggest is about 30,000 seconds of production for a hard tower-defence win).
+//               Allowed: 100,000 seconds of the player's best Duecks-per-second for every real second.
+//   offline:    the game pays at most 7 days at 75% of production. Allowed: 7 full days at their best.
+// Honest play can't get near that. Playing offline (or on another device) for a long time without the server
+// seeing it, or loading an old save from a file, can, and the note says so.
+const JUMP = { casino: 1000, burst: 1e5, offline: 7 * 86400, floor: 1e9, ahead: 10 };
+const JUMP_REASONS = ["impossible jump", "numbers don't add up", "new account, straight into the top 10", "far ahead of everyone"];
+// every leaderboard number, and how to read it from a scores row (kaslost is the casino loss, so it's -kasnet)
+const BOARD_COLS = { ever: "Duecks made", best: "best per second", clicks: "clicks", play: "play time", ach: "trophies", td: "Tower Defense", fish: "fishing",
+  mafia: "Mafia jobs", ski: "skiing", foot: "football titles", pz: "pizza", ns: "Night Shift", nsfr: "Night Shift free roam", dc: "Dueckcraft days", kas: "casino biggest win", kasnet: "casino winnings", "-kasnet": "casino losses" };
+const colVal = (row, c) => c === "-kasnet" ? -(row.kasnet || 0) : row[c] || 0;
+function checkJumps(pid, ch, st, prev) {
+  const f = n => big(n);
+  // casino winnings are counted into Duecks made, and you can't lose Duecks you never had
+  const bad = [];
+  if (Math.abs(st.kasnet) > st.ever + 1) bad.push(`casino ${st.kasnet > 0 ? "winnings" : "losses"} ${f(Math.abs(st.kasnet))} are more than all the Duecks they've ever made (${f(st.ever)})`);
+  if (st.kas > st.ever + 1) bad.push(`their biggest casino win ${f(st.kas)} is more than all the Duecks they've ever made (${f(st.ever)})`);
+  if (bad.length) addFlag(pid, ch, "numbers don't add up", `In their save, ${bad.join("; ")}. A real game can't do that, so the save was probably edited.`);
+  if (prev) {
+    const dt = Math.max(0, (now() - prev.updated) / 1000);
+    const ceiling = prev.ever * JUMP.casino + prev.best * (JUMP.burst * dt + JUMP.offline) + JUMP.floor;
+    if (st.ever > ceiling) addFlag(pid, ch, "impossible jump", `Duecks made went from ${f(prev.ever)} to ${f(st.ever)} in ${dur(dt)}. Their best was ${f(prev.best)}/sec, so even the luckiest play tops out around ${f(ceiling)}. ` +
+      `Innocent if they played for a long time offline or on another device, or loaded an old save. Press Trust if it looks fine.`);
+  } else {
+    // a brand-new account's first save: importing a game played before joining is normal, so only the very top is noted
+    const others = q("SELECT COUNT(*) AS n FROM scores WHERE channel=? AND player_id<>?").get(ch, pid).n;
+    const above = q("SELECT COUNT(*) AS n FROM scores s JOIN players p ON p.id=s.player_id WHERE s.channel=? AND s.player_id<>? AND s.cheat=0 AND p.banned=0 AND p.hidden=0 AND s.ever>=?").get(ch, pid, st.ever).n;
+    if (others >= 20 && above < 10 && st.ever > JUMP.floor) addFlag(pid, ch, "new account, straight into the top 10", `Their very first save already has ${f(st.ever)} Duecks made (#${above + 1}). ` +
+      `Often a real game played before joining the leaderboard. Press Trust if it looks fine.`);
+  }
+  // far ahead of everyone else on any board, however they got there
+  const cols = Object.keys(BOARD_COLS).filter(c => colVal(st, c) > 0 && (!prev || colVal(st, c) > colVal(prev, c)));
+  if (cols.length) {
+    const top = q(`SELECT ${Object.keys(BOARD_COLS).filter(c => c !== "-kasnet").map(c => `MAX(s.${c}) AS ${c}`).join(",")}, -MIN(s.kasnet) AS neg
+      FROM scores s JOIN players p ON p.id=s.player_id WHERE s.channel=? AND s.player_id<>? AND s.cheat=0 AND p.banned=0 AND p.hidden=0`).get(ch, pid);
+    const best = c => c === "-kasnet" ? top.neg || 0 : top[c] || 0;
+    const far = cols.filter(c => best(c) > 0 && colVal(st, c) > best(c) * JUMP.ahead);
+    if (far.length) addFlag(pid, ch, "far ahead of everyone", `More than ${JUMP.ahead}x the next player on: ${far.map(c => `${BOARD_COLS[c]} (${c === "play" ? dur(colVal(st, c)) : f(colVal(st, c))} vs ${c === "play" ? dur(best(c)) : f(best(c))})`).join(", ")}. ` +
+      `Could just be a very good player. Press Trust if it looks fine.`);
   }
 }
 
@@ -474,6 +531,8 @@ const routes = {
   "GET /api/time": () => ({ time: now() }),
 
   async "POST /api/register"(req) {
+    // 40 new accounts an hour from one internet address: plenty for a whole classroom, but stops a script making hundreds
+    if (limited("register", clientIp(req))) return [429, { error: "Too many new accounts from your network right now. Please try again later." }];
     const b = await readBody(req, 4096);
     const c = cleanName(b.name);
     if (c.err) return [400, { error: c.err }];
@@ -530,13 +589,14 @@ const routes = {
     const old = q("SELECT data, updated, rev, ver FROM saves WHERE player_id=? AND channel=?").get(p.id, ch);
     // Never let a device save over a newer save it hasn't seen (from another device, or a moderator's restore).
     // It's told to load the newer one first, and the player picks if both have new progress.
-    if (old && b.ver != null && old.ver !== +b.ver) {
+    // (the real game always sends ver; on the new-rules channels a save without one is treated as a conflict too)
+    if (old && (b.ver != null ? old.ver !== +b.ver : newRules(ch))) {
       if (b.rev != null && old.rev > +b.rev) return [409, { error: "Your save was restored. Loading it now.", restored: true }];
       return [409, { error: "This game was saved from another device.", conflict: true }];
     }
     const prev = q("SELECT * FROM scores WHERE player_id=? AND channel=?").get(p.id, ch);
     const hist = keepHistory(p.id, ch, old, prev || { ever: 0, play: 0 });
-    checkSave(p.id, ch, save, st, prev);
+    checkSave(p.id, ch, save, st, prev, p);
     db.exec("BEGIN");
     try {
       writeHistory(hist, st.ever);
@@ -644,7 +704,8 @@ const routes = {
     const n = cleanName(b.name); if (n.err) return [400, { error: "Clan name: " + n.err }];
     const tag = String(b.tag || "").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 4);
     if (tag.length < 2 || isBadName(tag)) return [400, { error: "The tag is 2 to 4 letters or numbers." }];
-    const motto = String(b.motto || "").replace(/\s+/g, " ").trim().slice(0, 60);
+    let motto = String(b.motto || "").replace(/\s+/g, " ").trim().slice(0, 60);
+    if (newRules(ch)) motto = noTags(motto);
     if (motto && cleanText(motto) !== motto) return [400, { error: "Please pick a friendlier motto." }];
     if (!okPass(b.password)) return [400, { error: "Pick a clan password, 3 to 32 characters." }];
     if (q("SELECT 1 FROM clans WHERE channel=? AND name=?").get(ch, n.name)) return [409, { error: "That clan name is taken." }];
@@ -720,7 +781,8 @@ const routes = {
     const b = await readBody(req, 4096), ch = CHANNELS.has(b.channel) ? b.channel : null;
     const m = q("SELECT clan_id FROM clan_members WHERE player_id=? AND channel=?").get(p.id, ch);
     if (!m) return [403, { error: "Join a clan to chat." }];
-    const raw = String(b.text || "").replace(/\s+/g, " ").trim().slice(0, 200);
+    let raw = String(b.text || "").replace(/\s+/g, " ").trim().slice(0, 200);
+    if (newRules(ch)) raw = noTags(raw); // < and > become look-alikes, so stored chat can never be HTML ("<3" still reads fine)
     if (!raw) return [400, { error: "Type a message first." }];
     const text = hideLinks(raw); // no word filter in clan chat (names, clan names and mottos are still filtered)
     q("INSERT INTO clan_msgs(clan_id,player_id,text,at) VALUES(?,?,?,?)").run(m.clan_id, p.id, text, now());
@@ -768,7 +830,10 @@ const routes = {
     // open and live ones, plus what was settled lately (sports for 2 days, unless you had a bet on it)
     const ms = q(`SELECT * FROM pm_markets WHERE channel=? AND (status='open' OR settled>? OR (settled>? AND (src IS NULL OR id IN (SELECT market_id FROM pm_pos WHERE player_id=?))))
       ORDER BY closes ASC LIMIT 400`).all(ch, t - 2 * 86400e3, t - 14 * 86400e3, p ? p.id : 0);
-    const top = q(`SELECT p.name, w.bal FROM pm_wallets w JOIN players p ON p.id=w.player_id WHERE w.channel=? AND p.banned=0 AND p.hidden=0 ORDER BY w.bal DESC LIMIT 10`).all(ch);
+    // new-rules channels: a wallet only shows on Most Bucks once it's a day old or has made a bet, so the free
+    // starting Bucks of freshly made accounts don't fill the board
+    const fresh = newRules(ch) ? `AND (w.created<? OR EXISTS (SELECT 1 FROM pm_trades t JOIN pm_markets k ON k.id=t.market_id WHERE t.player_id=w.player_id AND k.channel=w.channel))` : "";
+    const top = q(`SELECT p.name, w.bal FROM pm_wallets w JOIN players p ON p.id=w.player_id WHERE w.channel=? AND p.banned=0 AND p.hidden=0 ${fresh} ORDER BY w.bal DESC LIMIT 10`).all(ch, ...(fresh ? [t - 86400e3] : []));
     let wallet = null, gifts = [];
     if (p) {
       const w = pmWallet(p.id, ch);
@@ -868,11 +933,15 @@ const routes = {
     const w = pmWallet(p.id, ch), d = day(now()), out = w.gift_day === d ? w.gift_out : 0;
     if (out + amt > PM.giftDay) return [400, { error: out >= PM.giftDay ? `You've sent your ${PM.giftDay} Bucks for today.` : `You can send ${PM.giftDay - out} more Bucks today.` }];
     if (w.bal < amt) return [400, { error: "You don't have that many Bucks." }];
-    pmWallet(to.id, ch);
+    // a player can also only RECEIVE PM.giftDay a day in total (new-rules channels), so lots of sock accounts
+    // can't each send their 200 to one account. The Bucks just stay with the sender.
+    // (No await between these reads and the writes below, so two gifts at once can't both slip through.)
+    const tw = pmWallet(to.id, ch), got = tw.gift_in_day === d ? tw.gift_in : 0;
+    if (newRules(ch) && got + amt > PM.giftDay) return [400, { error: got >= PM.giftDay ? `${to.name} has already been sent ${PM.giftDay} Bucks today. Try again tomorrow.` : `${to.name} can only get ${PM.giftDay - got} more Bucks in gifts today.` }];
     db.exec("BEGIN");
     try {
       q("UPDATE pm_wallets SET bal=bal-?, gift_day=?, gift_out=? WHERE player_id=? AND channel=?").run(amt, d, out + amt, p.id, ch);
-      q("UPDATE pm_wallets SET bal=bal+? WHERE player_id=? AND channel=?").run(amt, to.id, ch);
+      q("UPDATE pm_wallets SET bal=bal+?, gift_in_day=?, gift_in=? WHERE player_id=? AND channel=?").run(amt, d, got + amt, to.id, ch);
       q("INSERT INTO pm_gifts(channel,from_id,to_id,amt,at) VALUES(?,?,?,?,?)").run(ch, p.id, to.id, amt, now());
       db.exec("COMMIT");
     } catch (e) { db.exec("ROLLBACK"); throw e; }
@@ -1017,8 +1086,8 @@ function adminPage(url) {
   const tot = q(`SELECT COUNT(DISTINCT vid) AS people, COUNT(*) AS visits, AVG(secs) AS avg FROM events WHERE channel=? AND type='view' AND day>=?`).get(ch, days[7]);
   const players = q("SELECT COUNT(*) AS n FROM scores WHERE channel=?").get(ch).n;
   const active = q("SELECT COUNT(*) AS n FROM scores WHERE channel=? AND updated>?").get(ch, t - 86400e3).n;
-  const flags = q(`SELECT f.*, p.name, p.tag, p.hidden, p.banned FROM flags f JOIN players p ON p.id=f.player_id WHERE f.channel=? AND f.reviewed=0 ORDER BY f.at DESC LIMIT 100`).all(ch);
-  const top = q(`SELECT p.id, p.name, p.tag, p.hidden, p.banned, s.* FROM scores s JOIN players p ON p.id=s.player_id WHERE s.channel=? ORDER BY s.ever DESC LIMIT 100`).all(ch);
+  const flags = q(`SELECT f.*, p.name, p.tag, p.hidden, p.banned, p.trusted FROM flags f JOIN players p ON p.id=f.player_id WHERE f.channel=? AND f.reviewed=0 ORDER BY f.at DESC LIMIT 100`).all(ch);
+  const top = q(`SELECT p.id, p.name, p.tag, p.hidden, p.banned, p.trusted, s.* FROM scores s JOIN players p ON p.id=s.player_id WHERE s.channel=? ORDER BY s.ever DESC LIMIT 100`).all(ch);
   const maxP = Math.max(1, ...days.map(d => per.get(d)?.people || 0));
   const bars = days.map(d => { const r = per.get(d) || { people: 0, visits: 0, avg: 0 }; return `<div class="bar" title="${d}: ${r.people} people, ${r.visits} visits, avg ${dur(r.avg)}"><i style="height:${Math.round(r.people / maxP * 100)}%"></i><b>${r.people}</b><span>${d.slice(5)}</span></div>`; }).join("");
   const btn = (act, id, label) => `<form method="post" action="/admin/${act}?channel=${ch}"><input type="hidden" name="id" value="${id}"><button>${label}</button></form>`;
@@ -1033,13 +1102,14 @@ ${communityHtml(ch)}
 <h2>People per day</h2><div class="chart">${bars}</div>
 <h2>What people open (7 days)</h2><div class="wrap"><table><tr><th>Thing opened</th><th class="num">Times</th><th class="num">People</th></tr>
 ${opens.map(o => `<tr><td>${esc(o.name || "?")}</td><td class="num">${o.n}</td><td class="num">${o.people}</td></tr>`).join("") || `<tr><td colspan="3" class="sub">Nothing yet.</td></tr>`}</table></div>
-<h2>Anti-cheat notes to review (${flags.length})</h2><div class="sub" style="margin-bottom:8px">Nothing happens to these players unless you press a button.</div>
+<h2>Anti-cheat notes to review (${flags.length})</h2><div class="sub" style="margin-bottom:8px">Nothing happens to these players unless you press a button. They stay on the boards until you press Hide.
+<b>Trust</b> means "I checked, they're fine": the score-jump notes stop for that player for good (Untrust in the players table undoes it).${NEW_RULES.has(ch) ? "" : " The score-jump checks are only switched on for: " + ([...NEW_RULES].join(", ") || "nothing") + "."}</div>
 <form method="post" action="/admin/autotag?channel=${ch}" class="sub" style="margin-bottom:10px">AutoClicker tags are <b>${showAutoTag() ? "shown" : "hidden"}</b> on the public leaderboards and clans (you always see them here). <input type="hidden" name="on" value="${showAutoTag() ? "" : "1"}"><button>${showAutoTag() ? "Hide them" : "Show them"}</button></form>
 <div class="wrap"><table><tr><th>Player</th><th>Why</th><th>When</th><th></th></tr>
-${flags.map(f => `<tr><td>${esc(f.name)}${f.hidden ? ' <span class="tag">hidden</span>' : ""}${f.banned ? ' <span class="tag bad">banned</span>' : ""}</td><td class="wrapok"><b>${esc(f.reason)}</b><br><span class="sub">${esc(f.detail)}</span></td><td>${new Date(f.at).toLocaleString()}</td><td>${btn("dismiss", f.id, "Looks fine")} ${f.tag ? btn("untag", f.player_id, "Remove tag") + " " : ""}${f.hidden ? "" : btn("hide", f.player_id, "Hide from board")}</td></tr>`).join("") || `<tr><td colspan="4" class="sub">Nothing to review.</td></tr>`}</table></div>
+${flags.map(f => `<tr><td>${esc(f.name)}${f.hidden ? ' <span class="tag">hidden</span>' : ""}${f.banned ? ' <span class="tag bad">banned</span>' : ""}</td><td class="wrapok"><b>${esc(f.reason)}</b><br><span class="sub">${esc(f.detail)}</span></td><td>${new Date(f.at).toLocaleString()}</td><td>${btn("dismiss", f.id, "Looks fine")} ${JUMP_REASONS.includes(f.reason) && !f.trusted ? btn("trust", f.player_id, "Trust") + " " : ""}${f.tag ? btn("untag", f.player_id, "Remove tag") + " " : ""}${f.hidden ? "" : btn("hide", f.player_id, "Hide from board")}</td></tr>`).join("") || `<tr><td colspan="4" class="sub">Nothing to review.</td></tr>`}</table></div>
 <h2>Players (top 100 by Duecks made)</h2><div class="wrap"><table><tr><th>Name</th><th class="num">Duecks made</th><th class="num">Best /sec</th><th class="num">Clicks</th><th class="num">Played</th><th>Last save</th><th></th></tr>
-${top.map(r => `<tr><td>${esc(r.name)}${r.tag ? ' <span class="tag bad">' + esc(r.tag) + "</span>" : ""}${r.cheat ? ' <span class="tag">beta tools</span>' : ""}${r.hidden ? ' <span class="tag">hidden</span>' : ""}${r.banned ? ' <span class="tag bad">banned</span>' : ""}</td><td class="num">${big(r.ever)}</td><td class="num">${big(r.best)}</td><td class="num">${big(r.clicks)}</td><td class="num">${dur(r.play)}</td><td>${new Date(r.updated).toLocaleString()}</td>
-<td><a href="/admin/history?id=${r.id}&channel=${ch}">Saves</a> ${btn("rename", r.id, "Rename")} ${r.tag ? btn("untag", r.id, "Remove tag") + " " : ""}${r.hidden ? btn("unhide", r.id, "Show") : btn("hide", r.id, "Hide")} ${r.banned ? btn("unban", r.id, "Unban") : btn("ban", r.id, "Ban")}</td></tr>`).join("") || `<tr><td colspan="7" class="sub">No players yet.</td></tr>`}</table></div>
+${top.map(r => `<tr><td>${esc(r.name)}${r.tag ? ' <span class="tag bad">' + esc(r.tag) + "</span>" : ""}${r.cheat ? ' <span class="tag">beta tools</span>' : ""}${r.trusted ? ' <span class="tag">trusted</span>' : ""}${r.hidden ? ' <span class="tag">hidden</span>' : ""}${r.banned ? ' <span class="tag bad">banned</span>' : ""}</td><td class="num">${big(r.ever)}</td><td class="num">${big(r.best)}</td><td class="num">${big(r.clicks)}</td><td class="num">${dur(r.play)}</td><td>${new Date(r.updated).toLocaleString()}</td>
+<td><a href="/admin/history?id=${r.id}&channel=${ch}">Saves</a> ${btn("rename", r.id, "Rename")} ${r.tag ? btn("untag", r.id, "Remove tag") + " " : ""}${r.trusted ? btn("untrust", r.id, "Untrust") : btn("trust", r.id, "Trust")} ${r.hidden ? btn("unhide", r.id, "Show") : btn("hide", r.id, "Hide")} ${r.banned ? btn("unban", r.id, "Unban") : btn("ban", r.id, "Ban")}</td></tr>`).join("") || `<tr><td colspan="7" class="sub">No players yet.</td></tr>`}</table></div>
 `);
 }
 async function adminAction(req, res, url, act) {
@@ -1106,6 +1176,8 @@ async function adminAction(req, res, url, act) {
     if (act === "dismiss") q("UPDATE flags SET reviewed=1 WHERE id=?").run(id);
     if (act === "rename") { let n = "Player" + id; while (q("SELECT 1 FROM players WHERE name=? AND id<>?").get(n, id)) n = "Player" + id + "_" + crypto.randomInt(1000); q("UPDATE players SET name=?, can_rename=1 WHERE id=?").run(n, id); }
     if (act === "untag") { q("UPDATE players SET tag=NULL WHERE id=?").run(id); q("UPDATE flags SET reviewed=1 WHERE player_id=? AND reason='AutoClicker tag'").run(id); }
+    if (act === "trust") { q("UPDATE players SET trusted=1 WHERE id=?").run(id); q(`UPDATE flags SET reviewed=1 WHERE player_id=? AND reason IN (${JUMP_REASONS.map(() => "?").join(",")})`).run(id, ...JUMP_REASONS); }
+    if (act === "untrust") q("UPDATE players SET trusted=0 WHERE id=?").run(id);
     if (act === "hide" || act === "unhide") q("UPDATE players SET hidden=? WHERE id=?").run(act === "hide" ? 1 : 0, id);
     if (act === "ban" || act === "unban") q("UPDATE players SET banned=? WHERE id=?").run(act === "ban" ? 1 : 0, id);
     if (act === "hide" || act === "ban") q("UPDATE flags SET reviewed=1 WHERE player_id=?").run(id);

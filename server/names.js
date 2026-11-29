@@ -77,4 +77,8 @@ function cleanText(text) {
   return out.join("");
 }
 
-module.exports = { isBadName, cleanText, hideLinks };
+// < and > become the look-alike ‹ and ›, so text people type can never turn into HTML, even if a page
+// forgets to escape it one day. "<3" still reads as "‹3".
+const noTags = text => String(text).replace(/</g, "‹").replace(/>/g, "›");
+
+module.exports = { isBadName, cleanText, hideLinks, noTags };
