@@ -160,7 +160,8 @@ CREATE INDEX IF NOT EXISTS pm_gifts_to ON pm_gifts(to_id, channel, id);
 CREATE TABLE IF NOT EXISTS pm_hist(market_id INTEGER NOT NULL, at INTEGER NOT NULL, p TEXT NOT NULL);
 CREATE INDEX IF NOT EXISTS pm_hist_m ON pm_hist(market_id, at);
 `);
-addCol("players", "trusted", "INTEGER NOT NULL DEFAULT 0"); // an admin checked them: the "impossible jump" notes stop
+addCol("players", "trusted", "INTEGER NOT NULL DEFAULT 0");
+addCol("players", "fake", "REAL"); // fake players made on the admin page: NULL = real, >0 = stays that many times the real #1, <0 = a fixed score of -fake // an admin checked them: the "impossible jump" notes stop
 addCol("pm_wallets", "gift_in_day", "TEXT NOT NULL DEFAULT ''"); // Bucks received as gifts today, so many sock accounts can't pile Bucks onto one
 addCol("pm_wallets", "gift_in", "REAL NOT NULL DEFAULT 0");
 addCol("pm_markets", "src", "TEXT"); // where an automatic market came from, e.g. espn:nfl:401873087
@@ -352,7 +353,7 @@ function checkJumps(pid, ch, st, prev) {
   } else {
     // a brand-new account's first save: importing a game played before joining is normal, so only the very top is noted
     const others = q("SELECT COUNT(*) AS n FROM scores WHERE channel=? AND player_id<>?").get(ch, pid).n;
-    const above = q("SELECT COUNT(*) AS n FROM scores s JOIN players p ON p.id=s.player_id WHERE s.channel=? AND s.player_id<>? AND s.cheat=0 AND p.banned=0 AND p.hidden=0 AND s.ever>=?").get(ch, pid, st.ever).n;
+    const above = q("SELECT COUNT(*) AS n FROM scores s JOIN players p ON p.id=s.player_id WHERE s.channel=? AND s.player_id<>? AND s.cheat=0 AND p.banned=0 AND p.hidden=0 AND p.fake IS NULL AND s.ever>=?").get(ch, pid, st.ever).n;
     if (others >= 20 && above < 10 && st.ever > JUMP.floor) addFlag(pid, ch, "new account, straight into the top 10", `Their very first save already has ${f(st.ever)} Duecks made (#${above + 1}). ` +
       `Often a real game played before joining the leaderboard. Press Trust if it looks fine.`);
   }
@@ -360,7 +361,7 @@ function checkJumps(pid, ch, st, prev) {
   const cols = Object.keys(BOARD_COLS).filter(c => colVal(st, c) > 0 && (!prev || colVal(st, c) > colVal(prev, c)));
   if (cols.length) {
     const top = q(`SELECT ${Object.keys(BOARD_COLS).filter(c => c !== "-kasnet").map(c => `MAX(s.${c}) AS ${c}`).join(",")}, -MIN(s.kasnet) AS neg
-      FROM scores s JOIN players p ON p.id=s.player_id WHERE s.channel=? AND s.player_id<>? AND s.cheat=0 AND p.banned=0 AND p.hidden=0`).get(ch, pid);
+      FROM scores s JOIN players p ON p.id=s.player_id WHERE s.channel=? AND s.player_id<>? AND s.cheat=0 AND p.banned=0 AND p.hidden=0 AND p.fake IS NULL`).get(ch, pid);
     const best = c => c === "-kasnet" ? top.neg || 0 : top[c] || 0;
     const far = cols.filter(c => best(c) > 0 && colVal(st, c) > best(c) * JUMP.ahead);
     if (far.length) addFlag(pid, ch, "far ahead of everyone", `More than ${JUMP.ahead}x the next player on: ${far.map(c => `${BOARD_COLS[c]} (${c === "play" ? dur(colVal(st, c)) : f(colVal(st, c))} vs ${c === "play" ? dur(best(c)) : f(best(c))})`).join(", ")}. ` +
@@ -614,6 +615,39 @@ function pmSettle(id, win) {
     db.exec("COMMIT");
   } catch (e) { db.exec("ROLLBACK"); if (e.message !== "bad answer") throw e; }
 }
+
+// ---------- fake players (made on the admin page) ----------
+// They're ordinary leaderboard rows with no way to log in (their login code is random and thrown away).
+// One can have a fixed Duecks score, or stay a set multiple of the best real player (checked every minute).
+const realTop = ch => q(`SELECT COALESCE(MAX(s.ever),0) AS v FROM scores s JOIN players p ON p.id=s.player_id
+  WHERE s.channel=? AND p.fake IS NULL AND s.cheat=0 AND p.banned=0 AND p.hidden=0`).get(ch).v;
+function fakeScores() {
+  const tops = {};
+  for (const f of q("SELECT p.id, p.fake, s.channel, s.ever FROM players p JOIN scores s ON s.player_id=p.id WHERE p.fake IS NOT NULL").all()) {
+    const v = f.fake > 0 ? Math.round((tops[f.channel] ??= realTop(f.channel)) * f.fake) : -f.fake;
+    if (v !== f.ever) q("UPDATE scores SET ever=? WHERE player_id=? AND channel=?").run(v, f.id, f.channel);
+  }
+}
+function addFake(name, chs, fake) {
+  const c = cleanName(name); if (c.err && !/^[A-Za-z0-9 _.-]{3,16}$/.test(String(name).trim())) return c.err;
+  const nm = c.name || String(name).trim();
+  if (q("SELECT 1 FROM players WHERE name=?").get(nm)) return "That name is taken.";
+  const r = q("INSERT INTO players(name,token_hash,created,last_seen,fake) VALUES(?,?,?,?,?)").run(nm, sha(crypto.randomBytes(32).toString("hex")), now(), now(), fake);
+  for (const ch of chs) writeScores(r.lastInsertRowid, ch, { ever: 0, best: 0, clicks: 0, play: 0, asc: 0, crown: 0, ach: 0, cheat: 0, ...Object.fromEntries(MINI.map(m => [m, 0])), kasnet: 0 }, now());
+  fakeScores();
+  return null;
+}
+function delFake(id) {
+  if (!q("SELECT 1 FROM players WHERE id=? AND fake IS NOT NULL").get(id)) return;
+  for (const t of ["scores", "periods", "clan_members", "flags", "saves", "save_history"]) q(`DELETE FROM ${t} WHERE player_id=?`).run(id);
+  q("DELETE FROM players WHERE id=?").run(id);
+}
+// "daddy puff" on the main game, 20 times the top real player (made once; remove it on the admin page)
+if (!q("SELECT 1 FROM live WHERE key='fakeDaddyPuff'").get()) {
+  q("INSERT INTO live(key,value) VALUES('fakeDaddyPuff','true')").run();
+  if (!q("SELECT 1 FROM players WHERE name='daddy puff'").get()) setTimeout(() => { try { addFake("daddy puff", ["main"], 20); } catch (e) { console.error(e); } }, 0);
+}
+setInterval(() => { try { fakeScores(); } catch (e) { console.error("fake players:", e.message); } }, 60e3).unref();
 
 // ---------- routes ----------
 const routes = {
@@ -1165,6 +1199,17 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}form{display:in
 textarea,select,input{font:inherit;font-size:14px;padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}textarea{width:100%;box-sizing:border-box}</style></head><body><main><h1>${esc(title)}</h1>
 ${inner}</main></body></html>`;
 }
+function fakeHtml(ch) {
+  const rows = q(`SELECT p.id, p.name, p.fake, s.ever FROM players p JOIN scores s ON s.player_id=p.id AND s.channel=? WHERE p.fake IS NOT NULL ORDER BY s.ever DESC`).all(ch);
+  const top = realTop(ch);
+  return `<h2>Fake players (${ch})</h2><div class="cards"><div class="tile"><b style="font-size:16px">Add a fake player</b>
+<form method="post" action="/admin/fakeadd?channel=${ch}" class="stack"><input name="name" maxlength="16" placeholder="Name, e.g. daddy puff" required>
+<select name="how"><option value="x">times the real #1</option><option value="n">exact Duecks</option></select>
+<input name="amt" value="20" placeholder="20, or e.g. 5e15" style="width:120px">
+<select name="ch"><option value="${ch}">${ch} only</option><option value="both">beta and main</option></select> <button>Add</button></form>
+<p class="sub">Shows on the all-time Duecks board like a real player, but nobody can log in as it. "Times the real #1" keeps it that far ahead as the real top player grows (checked every minute). The real #1 on ${ch} has ${big(top)} right now.</p></div>
+<div class="tile"><b style="font-size:16px">Fake players on ${ch}</b>${rows.length ? `<table>${rows.map(r => `<tr><td><b>${esc(r.name)}</b><br><span class="sub">${r.fake > 0 ? `${r.fake}× the real #1` : "fixed score"}</span></td><td class="num">${big(r.ever)}</td><td><form method="post" action="/admin/fakedel?channel=${ch}"><input type="hidden" name="id" value="${r.id}"><button>Remove</button></form></td></tr>`).join("")}</table>` : `<p class="sub">None.</p>`}</div></div>`;
+}
 function communityHtml(ch) {
   const fb = q(`SELECT f.*, p.name FROM feedback f LEFT JOIN players p ON p.id=f.player_id WHERE f.channel=? AND f.done=0 ORDER BY f.id DESC LIMIT 50`).all(ch);
   const clans = q(`SELECT c.id, c.name, c.tag, c.motto, p.name AS boss, (SELECT COUNT(*) FROM clan_members m WHERE m.clan_id=c.id) AS n FROM clans c LEFT JOIN players p ON p.id=c.owner WHERE c.channel=? ORDER BY n DESC LIMIT 100`).all(ch);
@@ -1202,7 +1247,7 @@ function adminPage(url) {
   const players = q("SELECT COUNT(*) AS n FROM scores WHERE channel=?").get(ch).n;
   const active = q("SELECT COUNT(*) AS n FROM scores WHERE channel=? AND updated>?").get(ch, t - 86400e3).n;
   const flags = q(`SELECT f.*, p.name, p.tag, p.hidden, p.banned, p.trusted FROM flags f JOIN players p ON p.id=f.player_id WHERE f.channel=? AND f.reviewed=0 ORDER BY f.at DESC LIMIT 100`).all(ch);
-  const top = q(`SELECT p.id, p.name, p.tag, p.hidden, p.banned, p.trusted, s.* FROM scores s JOIN players p ON p.id=s.player_id WHERE s.channel=? ORDER BY s.ever DESC LIMIT 100`).all(ch);
+  const top = q(`SELECT p.id, p.name, p.tag, p.hidden, p.banned, p.trusted, p.fake, s.* FROM scores s JOIN players p ON p.id=s.player_id WHERE s.channel=? ORDER BY s.ever DESC LIMIT 100`).all(ch);
   const maxP = Math.max(1, ...days.map(d => per.get(d)?.people || 0));
   const bars = days.map(d => { const r = per.get(d) || { people: 0, visits: 0, avg: 0 }; return `<div class="bar" title="${d}: ${r.people} people, ${r.visits} visits, avg ${dur(r.avg)}"><i style="height:${Math.round(r.people / maxP * 100)}%"></i><b>${r.people}</b><span>${d.slice(5)}</span></div>`; }).join("");
   const btn = (act, id, label) => `<form method="post" action="/admin/${act}?channel=${ch}"><input type="hidden" name="id" value="${id}"><button>${label}</button></form>`;
@@ -1211,6 +1256,7 @@ ${onlineHtml(ch)}
 ${usageHtml(ch)}
 ${liveHtml(ch)}
 ${pmHtml(ch)}
+${fakeHtml(ch)}
 ${communityHtml(ch)}
 <h2>Last 7 days</h2><div class="tiles">
 <div class="tile"><b>${tot.people}</b><span>people</span></div><div class="tile"><b>${tot.visits}</b><span>visits</span></div>
@@ -1226,7 +1272,7 @@ ${showAutoTag() ? `<b style="color:var(--acc)">Every player can see AutoClicker 
 <div class="wrap"><table><tr><th>Player</th><th>Why</th><th>When</th><th></th></tr>
 ${flags.map(f => `<tr><td>${esc(f.name)}${f.hidden ? ' <span class="tag">hidden</span>' : ""}${f.banned ? ' <span class="tag bad">banned</span>' : ""}</td><td class="wrapok"><b>${esc(f.reason)}</b><br><span class="sub">${esc(f.detail)}</span></td><td>${new Date(f.at).toLocaleString()}</td><td>${btn("dismiss", f.id, "Looks fine")} ${JUMP_REASONS.includes(f.reason) && !f.trusted ? btn("trust", f.player_id, "Trust") + " " : ""}${f.tag ? btn("untag", f.player_id, "Remove tag") + " " : ""}${f.hidden ? "" : btn("hide", f.player_id, "Hide from board")}</td></tr>`).join("") || `<tr><td colspan="4" class="sub">Nothing to review.</td></tr>`}</table></div>
 <h2>Players (top 100 by Duecks made)</h2><div class="wrap"><table><tr><th>Name</th><th class="num">Duecks made</th><th class="num">Best /sec</th><th class="num">Clicks</th><th class="num">Played</th><th>Last save</th><th></th></tr>
-${top.map(r => `<tr><td>${esc(r.name)}${r.tag ? ' <span class="tag bad">' + esc(r.tag) + "</span>" : ""}${r.cheat ? ' <span class="tag">beta tools</span>' : ""}${r.trusted ? ' <span class="tag">trusted</span>' : ""}${r.hidden ? ' <span class="tag">hidden</span>' : ""}${r.banned ? ' <span class="tag bad">banned</span>' : ""}</td><td class="num">${big(r.ever)}</td><td class="num">${big(r.best)}</td><td class="num">${big(r.clicks)}</td><td class="num">${dur(r.play)}</td><td>${new Date(r.updated).toLocaleString()}</td>
+${top.map(r => `<tr><td>${esc(r.name)}${r.tag ? ' <span class="tag bad">' + esc(r.tag) + "</span>" : ""}${r.cheat ? ' <span class="tag">beta tools</span>' : ""}${r.trusted ? ' <span class="tag">trusted</span>' : ""}${r.fake != null ? ' <span class="tag">fake</span>' : ""}${r.hidden ? ' <span class="tag">hidden</span>' : ""}${r.banned ? ' <span class="tag bad">banned</span>' : ""}</td><td class="num">${big(r.ever)}</td><td class="num">${big(r.best)}</td><td class="num">${big(r.clicks)}</td><td class="num">${dur(r.play)}</td><td>${new Date(r.updated).toLocaleString()}</td>
 <td><a href="/admin/history?id=${r.id}&channel=${ch}">Saves</a> ${btn("rename", r.id, "Rename")} ${r.tag ? btn("untag", r.id, "Remove tag") + " " : ""}${r.trusted ? btn("untrust", r.id, "Untrust") : btn("trust", r.id, "Trust")} ${r.hidden ? btn("unhide", r.id, "Show") : btn("hide", r.id, "Hide")} ${r.banned ? btn("unban", r.id, "Unban") : btn("ban", r.id, "Ban")}</td></tr>`).join("") || `<tr><td colspan="7" class="sub">No players yet.</td></tr>`}</table></div>
 `);
 }
@@ -1235,6 +1281,11 @@ async function adminAction(req, res, url, act) {
   const f = new URLSearchParams(body), id = +f.get("id");
   const chs = f.get("ch") === "both" ? ["beta", "main"] : CHANNELS.has(f.get("ch")) ? [f.get("ch")] : [];
   const setLive = (k, v) => { for (const c of chs) { if (v) q("INSERT INTO live(key,value) VALUES(?,?) ON CONFLICT(key) DO UPDATE SET value=excluded.value").run(k + ":" + c, JSON.stringify(v)); else q("DELETE FROM live WHERE key=?").run(k + ":" + c); } };
+  if (act === "fakeadd") {
+    const amt = parseFloat(String(f.get("amt") || "").replace(/,/g, ""));
+    if (amt > 0 && isFinite(amt) && chs.length) addFake(String(f.get("name") || ""), chs, f.get("how") === "n" ? -amt : amt);
+  }
+  if (act === "fakedel" && id > 0) delFake(id);
   if (act === "lowusage") { LOW_USAGE = !!f.get("on"); q("INSERT INTO live(key,value) VALUES('lowUsage',?) ON CONFLICT(key) DO UPDATE SET value=excluded.value").run(LOW_USAGE ? "true" : "false"); }
   if (act === "autotag") q("INSERT INTO live(key,value) VALUES('showAutoTag',?) ON CONFLICT(key) DO UPDATE SET value=excluded.value").run(f.get("on") ? "true" : "false");
   const pch = CHANNELS.has(url.searchParams.get("channel")) ? url.searchParams.get("channel") : "beta";
