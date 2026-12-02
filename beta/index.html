@@ -9875,10 +9875,20 @@ function wouldClear(s,gx,gy){const rows=new Set(),cols=new Set(),set=new Set(s.c
   for(const[x,y]of s.c){const Y=gy+y,X=gx+x;let full=true;for(let i=0;i<GN;i++)if(!grid[Y][i]&&!set.has(Y*GN+i)){full=false;break}if(full)rows.add(Y);
     full=true;for(let i=0;i<GN;i++)if(!grid[i][X]&&!set.has(i*GN+X)){full=false;break}if(full)cols.add(X)}return{rows,cols}}
 function helpful(s){for(let y=0;y<=GN-s.H;y++)for(let x=0;x<=GN-s.W;x++)if(fits(s,x,y)){const w=wouldClear(s,x,y);if(w.rows.size+w.cols.size)return true}return false}
-// a fresh tray of three. At least one always fits if anything can, and now and then one is a piece that finishes a line
-function deal(){let best=null;for(let k=0;k<40;k++){const tr=[0,1,2].map(()=>({s:pickShape(),c:Math.random()*COL.length|0,used:0,pop:0}));
-    const ok=tr.some(p=>canPlace(p.s));if(!ok)continue;best=tr;if(Math.random()<.45||tr.some(p=>helpful(p.s)))break}
-  if(!best){best=[0,1,2].map(()=>({s:SHAPES[0],c:Math.random()*COL.length|0,used:0,pop:0}))}
+// a fresh tray of three, picked to help: each candidate tray is tried on a copy of the board, and the one that can all go down
+// (in some order) and finishes the most lines wins. A little randomness keeps it from feeling rigged.
+const ORDS=[[0,1,2],[0,2,1],[1,0,2],[1,2,0],[2,0,1],[2,1,0]];
+function snug(s,gx,gy){let n=0;for(const[x,y]of s.c)for(const[dx,dy]of[[1,0],[-1,0],[0,1],[0,-1]]){const X=gx+x+dx,Y=gy+y+dy;if(X<0||Y<0||X>=GN||Y>=GN||grid[Y][X])n++}return n}
+function simTray(tr){const real=grid;let best=-1;
+  for(const ord of ORDS){grid=real.map(r=>r.slice());let lines=0,ok=true;
+    for(const i of ord){const s=tr[i].s;let bp=null;for(let y=0;y<=GN-s.H;y++)for(let x=0;x<=GN-s.W;x++)if(fits(s,x,y)){const w=wouldClear(s,x,y),n=w.rows.size+w.cols.size,sc=n*20+snug(s,x,y);if(!bp||sc>bp.sc)bp={x,y,sc,w,n}}
+      if(!bp){ok=false;break}for(const[x,y]of s.c)grid[bp.y+y][bp.x+x]=1;for(const y of bp.w.rows)for(let x=0;x<GN;x++)grid[y][x]=null;for(const x of bp.w.cols)for(let y=0;y<GN;y++)grid[y][x]=null;lines+=bp.n}
+    if(ok){best=Math.max(best,lines);if(best>=3)break}}
+  grid=real;return best}
+function deal(){let best=null,bs=-1e9;const fill=grid.flat().filter(Boolean).length/64;
+  for(let k=0;k<(PERF?14:26);k++){const tr=[0,1,2].map(()=>({s:pickShape(),c:Math.random()*COL.length|0,used:0,pop:0})),sim=simTray(tr);
+    const sc=(sim>=0?100:tr.some(p=>canPlace(p.s))?0:-500)+Math.max(0,sim)*(8+fill*14)+Math.random()*10;if(sc>bs){bs=sc;best=tr}}
+  if(!best||bs<-100)best=[0,1,2].map(()=>({s:SHAPES[0],c:Math.random()*COL.length|0,used:0,pop:0}));
   tray=best;tray.forEach((p,i)=>p.pop=.25+i*.07);SFX.card()}
 function newGame(){const z=bbS();grid=empty();R={score:0,shown:0,lines:0,combo:0,since:0,best:0,moves:0,clears:0,rr:1+z.rr,paid:0,end:0,why:""};
   fx=[];parts=[];pops=[];drag=null;hover=null;st="play";ov().innerHTML="";deal();SFX.chip();msg(L("Drag a piece onto the board · fill a row or column","Trascina un pezzo sulla tavola · riempi una riga o una colonna"),2.6)}
@@ -10089,7 +10099,7 @@ const rr=(a,b)=>a+Math.random()*(b-a),cl=(v,a,b)=>Math.max(a,Math.min(b,v)),pick
 const base=()=>Math.max(G.cps||0,(G.click||1)*3,1),priceOf=c=>Math.round(Math.max(c[0],base()*c[1]));
 const nf=n=>Math.round(n).toLocaleString(LANG==="it"?"it-IT":"en-US"),N=a=>L(a[0],a[1]);
 const sr=(s,i)=>{const v=Math.sin(s*12.9898+i*78.233)*43758.5453;return v-Math.floor(v)};
-const VH=12,TOP=10.2,PH=1.5,PR=.48,GRAV=31,PAYM=.05,PAYC=.12;
+const VH=12,TOP=10.2,PH=1.5,PR=.42,GRAV=31,PAYM=.05,PAYC=.12;
 // the jetpacks: tank = seconds of thrust, th = push, m = pay multiplier
 const PK=[
  {n:["Moka pot","Moka"],d:["Nonna's stovetop, strapped to your back","La caffettiera della Nonna, legata alla schiena"],tank:5,th:1,m:1,fl:["#ffe9a0","#ff9a2a","#e0401a"]},
@@ -10117,7 +10127,7 @@ let open=false,raf=0,lastF=0,lay={W:0,H:0,dpr:1,ppm:40,gy:0},U=1,cv=null,st="men
 let coins=[],zaps=[],cups=[],rings=[],bubbles=[],miss=[],lasers=[],parts=[],pops=[],layers={};
 const ov=()=>$("jtOv");
 // ---------- the run ----------
-function newRun(){const z=jtS(),p=PK[z.pk];R={dist:0,v:10,y:0,vy:0,fuel:p.tank,tank:p.tank,th:p.th,coins:0,tb:1+z.tb,tbMax:1+z.tb,turbo:0,ring:0,boost:0,sh:z.hel,inv:0,ground:1,run:0,nextX:30,cupAt:60,ringAt:260,bubAt:700,misT:6,lasAt:900,calm:0,dead:0,end:0,spin:0,tv:0,bio:0,paid:0,zaps:0,coinTb:0,sput:0,best:z.best,beat:0,thrust:0};
+function newRun(){const z=jtS(),p=PK[z.pk];R={dist:0,v:10,y:0,vy:0,fuel:p.tank,tank:p.tank,th:p.th,coins:0,tb:1+z.tb,tbMax:1+z.tb,turbo:0,ring:0,boost:0,sh:z.hel,inv:0,ground:1,run:0,nextX:45,cupAt:60,ringAt:260,bubAt:700,misT:6,lasAt:900,calm:0,dead:0,end:0,spin:0,tv:0,bio:0,paid:0,zaps:0,coinTb:0,sput:0,best:z.best,beat:0,thrust:0};
   coins=[];zaps=[];cups=[];rings=[];bubbles=[];miss=[];lasers=[];parts=[];pops=[];st="play";paused=false;ov().innerHTML="";t=0;SFX.chip();
   msg(L("Hold to fly · Shift or ⚡ for turbo","Tieni premuto per volare · Shift o ⚡ per il turbo"),2.6)}
 const cam=()=>R.dist-lay.W*.22/lay.ppm,viewW=()=>lay.W/lay.ppm;
@@ -10130,24 +10140,24 @@ function coinPat(x,len){const k=Math.random(),y0=rr(1.5,8.5),out=[];
   for(const[a,b]of out)coins.push({x:a,y:b,got:0});return len}
 function zap(x,y,len,ang,spin=0){zaps.push({x,y,len,ang,spin,hit:0,seed:Math.random()*99})}
 function chunk(){const x=R.nextX,d=R.dist,df=cl(d/4500,0,1);let len;
-  if(x>=R.cupAt){cups.push({x,y:rr(2,8.5),got:0});R.cupAt=x+rr(85,120)+d*.03}
+  if(x>=R.cupAt){cups.push({x,y:rr(2,8.5),got:0});R.cupAt=x+rr(70,100)+d*.02}
   if(x>=R.ringAt){rings.push({x:x+rr(2,6),y:rr(3,7.5),got:0});R.ringAt=x+rr(260,420)}
   if(x>=R.bubAt){bubbles.push({x:x+3,y:rr(2.5,8),got:0});R.bubAt=x+rr(700,1100)}
   if(x<R.calm){len=coinPat(x,rr(8,14))}
   else{const k=Math.random();
     if(k<.28-df*.12)len=coinPat(x,rr(8,16));
-    else if(k<.5){const v=Math.random()<.6,l=v?rr(2.4,4.2+df):rr(3,5);if(v){const y=rr(l/2+.1,TOP-l/2);zap(x+1,y,l,Math.PI/2);if(Math.random()<.6)coinPat(x+4,6)}else{zap(x+l/2,rr(.5,9.4),l,0);coinPat(x,l+2)}len=l+3}
-    else if(k<.66){const l=rr(3,4.5);zap(x+1,rr(2.4,8),l,pick([.79,-.79]));len=5}
-    else if(k<.8){const l=rr(3,4.2);zap(x+1,TOP-l/2,l,Math.PI/2);zap(x+rr(6,8),l/2,l,Math.PI/2);coinPat(x+2,7);len=10}
-    else if(k<.92||d<1400){const gap=rr(3.1,3.8)-df*.4,c=rr(gap/2+1,TOP-gap/2-1);zap(x+1,(c-gap/2)/2,c-gap/2,Math.PI/2);zap(x+1,(TOP+c+gap/2)/2,TOP-(c+gap/2),Math.PI/2);for(let i=0;i<5;i++)coins.push({x:x-1+i*.8,y:c,got:0});len=6}
-    else{zap(x+2.5,rr(3.2,7.2),rr(3.2,4),rr(0,3),rr(1.2,2)*(Math.random()<.5?-1:1));len=7}}
-  R.nextX=x+len+rr(8,16)*(1-df*.4)}
+    else if(k<.5){const v=Math.random()<.6,l=v?rr(2.2,3.4+df*.6):rr(2.6,4.2);if(v){const y=rr(l/2+.1,TOP-l/2);zap(x+1,y,l,Math.PI/2);if(Math.random()<.6)coinPat(x+4,6)}else{zap(x+l/2,rr(.5,9.4),l,0);coinPat(x,l+2)}len=l+3}
+    else if(k<.66){const l=rr(2.6,3.8);zap(x+1,rr(2.4,8),l,pick([.79,-.79]));len=5}
+    else if(k<.8){const l=rr(2.6,3.6);zap(x+1,TOP-l/2,l,Math.PI/2);zap(x+rr(9,12),l/2,l,Math.PI/2);coinPat(x+2,7);len=13}
+    else if(k<.92||d<1400){const gap=rr(4.4,5.2)-df*.5,c=rr(gap/2+1,TOP-gap/2-1);zap(x+1,(c-gap/2)/2,c-gap/2,Math.PI/2);zap(x+1,(TOP+c+gap/2)/2,TOP-(c+gap/2),Math.PI/2);for(let i=0;i<5;i++)coins.push({x:x-1+i*.8,y:c,got:0});len=6}
+    else{zap(x+2.5,rr(3.2,7.2),rr(2.8,3.4),rr(0,3),rr(1,1.6)*(Math.random()<.5?-1:1));len=7}}
+  R.nextX=x+len+rr(14,24)*(1-df*.3)}
 function hazards(dt){const d=R.dist,df=cl(d/4500,0,1),z=jtS();
   // pineapple rockets: a warning tracks your height at the edge, then locks, then it comes
-  if(d>160){R.misT-=dt;if(R.misT<=0){const n=d>1800&&Math.random()<.35?(d>3500&&Math.random()<.4?3:2):1;for(let i=0;i<n;i++)miss.push({y:cl(R.y+.8+(i?rr(-3,3):0),.6,TOP),warn:1.25+i*.35,lock:.45,x:0,st:"warn",trk:!i});R.misT=rr(4.5,8.5)*(1-df*.45)}}
+  if(d>160){R.misT-=dt;if(R.misT<=0){const n=d>2500&&Math.random()<.3?(d>4500&&Math.random()<.4?3:2):1;for(let i=0;i<n;i++)miss.push({y:cl(R.y+.8+(i?rr(-3,3):0),.6,TOP),warn:1.25+i*.35,lock:.45,x:0,st:"warn",trk:!i});R.misT=rr(6.5,11)*(1-df*.35)}}
   // oven beams: the course goes quiet, two ovens open at the edges and blast a line across
-  if(d>R.lasAt&&!lasers.length){const n=d>3000?pick([1,2,2,3]):pick([1,1,2]),ys=[];const slots=[1.2,3.2,5.2,7.2,9.2];while(ys.length<n){const y=pick(slots);if(!ys.includes(y))ys.push(y)}
-    for(const y of ys)lasers.push({y,warn:1.6,fire:1.3,st:"warn"});R.calm=R.nextX+R.v*4.5;R.lasAt=d+rr(300,520)}
+  if(d>R.lasAt&&!lasers.length){const n=d>4500?pick([1,2,2,3]):pick([1,1,2]),ys=[];const slots=[1.2,3.2,5.2,7.2,9.2];while(ys.length<n){const y=pick(slots);if(!ys.includes(y))ys.push(y)}
+    for(const y of ys)lasers.push({y,warn:2,fire:1.3,st:"warn"});R.calm=R.nextX+R.v*4.5;R.lasAt=d+rr(300,520)}
   for(const m of miss){if(m.st==="warn"){if(m.trk)m.y=lerp(m.y,cl(R.y+.8,.6,TOP),cl(dt*3,0,1));m.warn-=dt;if(m.warn<=0){m.st="lock"}}
     else if(m.st==="lock"){m.lock-=dt;if(m.lock<=0){m.st="fly";m.x=cam()+viewW()+1.5;SFX.hiss(.6,700,.8,.12,0,"lowpass");SFX.tone(140,.5,"sawtooth",.04,0,70)}}
     else{m.x-=(17+df*6)*dt;if(Math.random()<.7)parts.push({x:m.x+.6,y:m.y+rr(-.1,.1),vx:rr(2,5),vy:rr(-.5,.5),r:rr(.12,.3),c:pick(["#ffb347","#ff7a2a","#fff2a0"]),life:rr(.2,.45),glow:1});if(Math.random()<.4)parts.push({x:m.x+.9,y:m.y,vx:rr(1,3),vy:rr(.3,1),r:rr(.2,.45),c:"rgba(120,110,100,.5)",life:rr(.5,1),smoke:1})}}
@@ -10191,10 +10201,10 @@ function step(dt){t+=dt;shake=Math.max(0,shake-dt*1.8);flash=Math.max(0,flash-dt
   for(const c of bubbles)if(Math.hypot(px-c.x,py-c.y)<1.1){c.got=1;R.sh=Math.min(3,R.sh+1);SFX.tone(740,.12,"sine",.06);SFX.tone(1110,.2,"sine",.05,.1);pops.push({x:c.x,y:c.y+1,txt:L("Shield!","Scudo!"),c:"#bfe8ff",life:1})}
   // hazards
   for(const q of zaps){q.ang+=q.spin*dt;if(q.hit)continue;const hx=Math.cos(q.ang)*q.len/2,hy=Math.sin(q.ang)*q.len/2;
-    if(segDist(px,py,q.x-hx,q.y-hy,q.x+hx,q.y+hy)<PR+.2){if(R.turbo>0){q.hit=1;R.zaps++;SFX.hiss(.3,2200,.6,.15);SFX.tone(300,.15,"square",.04,0,60);shake=.25;
+    if(segDist(px,py,q.x-hx,q.y-hy,q.x+hx,q.y+hy)<PR+.14){if(R.turbo>0){q.hit=1;R.zaps++;SFX.hiss(.3,2200,.6,.15);SFX.tone(300,.15,"square",.04,0,60);shake=.25;
         for(let i=0;i<18;i++){const a=rr(0,TAU),v=rr(2,8);parts.push({x:q.x+rr(-hx,hx),y:q.y+rr(-hy,hy),vx:Math.cos(a)*v,vy:Math.sin(a)*v,r:rr(.05,.14),c:pick(["#ffffff","#9ae0ff","#5ab0ff"]),life:rr(.2,.5),glow:1})}pops.push({x:q.x,y:q.y+1,txt:L("Smashed!","Distrutto!"),c:"#9ae0ff",life:.8})}
       else if(hit(L("Zapped by the wires.","Fulminato dai fili."))){q.hit=1;return}}}
-  for(const m of miss)if(m.st==="fly"&&Math.hypot(px-m.x,py-m.y)<PR+.35){if(R.turbo>0){m.x=-1e9;SFX.hiss(.3,800,.5,.15);continue}if(hit(L("Hit by a pineapple rocket.","Colpito da un razzo ananas."))){m.x=-1e9;return}}
+  for(const m of miss)if(m.st==="fly"&&Math.hypot(px-m.x,py-m.y)<PR+.28){if(R.turbo>0){m.x=-1e9;SFX.hiss(.3,800,.5,.15);continue}if(hit(L("Hit by a pineapple rocket.","Colpito da un razzo ananas."))){m.x=-1e9;return}}
   for(const l of lasers)if(l.st==="fire"&&Math.abs(py-l.y)<.38+PR*.8){if(hit(L("Toasted by the oven beam.","Cotto dal raggio del forno.")))return}
   // a new place
   const b=bioAt(R.dist);if(b!==R.bio){R.bio=b;msg("📍 "+N(BIO[b].n),2.4);SFX.bell();z.bio=Math.max(z.bio,b)}
