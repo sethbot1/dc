@@ -9623,7 +9623,7 @@ function cutArt(g,w,h,cut,dt){const a=cut.c.art,t=cut.t,fx=a.fx||[],line=cut.c.l
   const figs=a.figs||[],sp=figs.find(f=>f.w===who),cam=cut.cam||(cut.cam={x:.5,z:1.02});
   const tx=sp?lerp(.5,sp.x,.5):.5,tz=(sp?1.14:1.05)+Math.min(.06,t*.004);cam.x=lerp(cam.x,tx,Math.min(1,dt*1.1));cam.z=lerp(cam.z,tz,Math.min(1,dt*.8));
   const Lay=(k,fn)=>{g.save();const cx=w/2,cy=h*.66,z=1+(cam.z-1)*(.4+.6*k);g.translate(cx+(.5-cam.x)*w*k*.8+Math.sin(t*.21)*w*.006*k,cy+Math.sin(t*.17)*h*.004*k);g.scale(z,z);g.translate(-cx,-cy);fn();g.restore()};
-  g.setTransform(1,0,0,1,0,0);g.fillStyle="#000";g.fillRect(0,0,w,h);(BGP[a.bg]||BGP.square)(g,w,h,t,Lay,fx);
+  g.fillStyle="#000";g.fillRect(0,0,w,h);(BGP[a.bg]||BGP.square)(g,w,h,t,Lay,fx);
   const sad=SADC.has(cut.id),gy=h*.79;
   Lay(1,()=>{// the bed goes under whoever is in it
     for(const f of figs)if(f.pose==="bed"){const x=f.x*w;g.fillStyle="#5a3420";g.fillRect(x-w*.15,gy-h*.16,w*.3,h*.1);g.fillRect(x-w*.15,gy-h*.28,12,h*.28);g.fillRect(x+w*.15-12,gy-h*.22,12,h*.22);g.fillStyle="#f4f0e8";g.beginPath();g.ellipse(x-w*.1,gy-h*.18,w*.045,h*.03,0,0,TAU);g.fill()}
