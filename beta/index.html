@@ -9892,7 +9892,18 @@ function deal(){let best=null,bs=-1e9;const fill=grid.flat().filter(Boolean).len
   if(!best||bs<-100)best=[0,1,2].map(()=>({s:SHAPES[0],c:Math.random()*COL.length|0,used:0,pop:0}));
   tray=best;tray.forEach((p,i)=>p.pop=.25+i*.07);SFX.card()}
 function newGame(){const z=bbS();grid=empty();R={score:0,shown:0,lines:0,combo:0,since:0,best:0,moves:0,clears:0,rr:1+z.rr,paid:0,end:0,why:""};
-  fx=[];parts=[];pops=[];drag=null;hover=null;st="play";ov().innerHTML="";deal();SFX.chip();msg(L("Drag a piece onto the board · fill a row or column","Trascina un pezzo sulla tavola · riempi una riga o una colonna"),2.6)}
+  fx=[];parts=[];pops=[];drag=null;hover=null;st="play";ov().innerHTML="";deal();snap();SFX.chip();msg(L("Drag a piece onto the board · fill a row or column","Trascina un pezzo sulla tavola · riempi una riga o una colonna"),2.6)}
+// the game in progress is kept in the save, so leaving (closing the window, the tab or the page) never loses it
+function snap(){if(st!=="play"||!R)return;const z=bbS();
+  z.run={g:grid.map(r=>r.map(c=>c?c.c:-1)),tr:tray.map(p=>[SHAPES.indexOf(p.s),p.c,p.used?1:0]),r:["score","lines","combo","since","best","moves","clears","rr","paid"].map(k=>R[k]|0)}}
+function resume(){const z=bbS(),v=z.run;try{
+    if(!v||!Array.isArray(v.g)||v.g.length!==GN||!Array.isArray(v.tr)||v.tr.length!==3||!Array.isArray(v.r))throw 0;
+    const g=v.g.map(r=>{if(!Array.isArray(r)||r.length!==GN)throw 0;return r.map(c=>c>=0&&c<COL.length?{c:c|0,t:0}:null)});
+    const tr=v.tr.map(([i,c,u])=>{if(!SHAPES[i])throw 0;return{s:SHAPES[i],c:cl(c|0,0,COL.length-1),used:u?1:0,pop:0}});
+    const R0={shown:0,end:0,why:""};["score","lines","combo","since","best","moves","clears","rr","paid"].forEach((k,j)=>R0[k]=Math.max(0,+v.r[j]||0));
+    grid=g;tray=tr;R=R0;R.shown=R.score;fx=[];parts=[];pops=[];drag=null;hover=null;st="play";ov().innerHTML="";
+    if(tray.every(q=>q.used))deal();checkStuck();msg(L("Welcome back! Your game was saved","Bentornato! La partita era salvata"),2.4);return true}
+  catch(e){delete z.run;return false}}
 function place(i,gx,gy){const p=tray[i];if(!p||p.used||!fits(p.s,gx,gy))return false;p.used=1;R.moves++;const z=bbS();z.placed++;
   for(const[x,y]of p.s.c)grid[gy+y][gx+x]={c:p.c,t};
   let pts=p.s.n;const rows=[],cols=[];for(let y=0;y<GN;y++)if(grid[y].every(Boolean))rows.push(y);for(let x=0;x<GN;x++)if(grid.every(r=>r[x]))cols.push(x);
@@ -9910,14 +9921,14 @@ function place(i,gx,gy){const p=tray[i];if(!p||p.used||!fits(p.s,gx,gy))return f
   else{R.since++;if(R.since>=3&&R.combo){R.combo=0;pops.push({x:cx,y:cy-cs,txt:L("Combo over","Combo finita"),c:"#e9d6b8",life:.9,sm:1})}}
   R.score+=pts;
   if(tray.every(q=>q.used))deal();
-  checkStuck();return true}
+  checkStuck();snap();return true}
 function checkStuck(){if(st!=="play")return;const left=tray.filter(q=>!q.used);if(left.some(q=>canPlace(q.s)))return;
   if(R.rr>0){msg(L("No room! Tap 🔀 to shuffle the tray","Niente spazio! Tocca 🔀 per rimescolare"),3);R.stuck=1;return}
   endGame(L("No piece fits anywhere. The board is full!","Nessun pezzo entra. La tavola è piena!"))}
-function shuffle(){if(st!=="play"||R.rr<=0)return;R.rr--;R.stuck=0;const used=tray.map(q=>q.used);deal();tray.forEach((q,i)=>{if(used[i]&&tray.some(p=>!p.used))q.used=0});SFX.shuffle();checkStuck()}
+function shuffle(){if(st!=="play"||R.rr<=0)return;R.rr--;R.stuck=0;const used=tray.map(q=>q.used);deal();tray.forEach((q,i)=>{if(used[i]&&tray.some(p=>!p.used))q.used=0});SFX.shuffle();checkStuck();snap()}
 function endGame(why){if(st!=="play")return;st="end";R.why=why;R.end=1.5;drag=null;SFX.lose()}
 function payOut(v){if(!(v>0))return;earn(v);bbS().earned+=v;R.paid+=v}
-function finish(){const z=bbS(),v=Math.round(R.score*base()*PAY*SKN[z.sk].m);payOut(v);z.games++;z.lines+=R.lines;z.clears+=R.clears;z.combo=Math.max(z.combo,R.best);
+function finish(){const z=bbS();delete z.run;const v=Math.round(R.score*base()*PAY*SKN[z.sk].m);payOut(v);z.games++;z.lines+=R.lines;z.clears+=R.clears;z.combo=Math.max(z.combo,R.best);
   const nb=R.score>z.best&&R.score>0;z.best=Math.max(z.best,R.score);if(nb){SFX.big();coinRain(24)}else if(v>0){SFX.win();coinRain(10)}st="over";R.nb=nb;card();ui(true);if(typeof save==="function")save(true)}
 // ---------- tiles: drawn once per colour and per skin, then stamped ----------
 function rrect(g,x,y,w,h,r){g.beginPath();g.roundRect(x,y,w,h,r)}
@@ -10065,9 +10076,9 @@ $("bbShop").addEventListener("click",e=>{const z=bbS(),b=e.target.closest("[data
   if(b.hasAttribute("data-rr")){if(z.rr>=RRC.length)return;const c=priceOf(RRC[z.rr]);if(S.d<c)return;S.d-=c;z.rr++;if(R&&st==="play")R.rr++;SFX.coin();ui(true);return}
   const i=+b.dataset.buy;if(i!==z.own+1)return;const c=priceOf(SKN[i].cost);if(S.d<c)return;S.d-=c;z.own=i;z.sk=i;tiles.key="";SFX.coin();msg(L(`New tiles: ${N(SKN[i].n)}`,`Nuove piastrelle: ${N(SKN[i].n)}`),2);ui(true);if(st!=="play")card()});
 // ---------- window and input ----------
-function openBB(){closeAllWins();open=true;$("bbw").hidden=false;hideTip();cv=$("bbcv");drag=null;labels();if(st!=="play"&&st!=="end"){st="menu";grid=empty();tray=[];card()}
+function openBB(){closeAllWins();open=true;$("bbw").hidden=false;hideTip();cv=$("bbcv");drag=null;labels();if(st!=="play"&&st!=="end"&&!resume()){st="menu";grid=empty();tray=[];card()}
   requestAnimationFrame(()=>{layout();lastF=0;if(!raf)raf=requestAnimationFrame(frame)});ui(true)}
-function closeBB(){if(st==="play"||st==="end"){if(st==="play"){st="end"}R.why="";finish()}open=false;$("bbw").hidden=true;drag=null;ov().innerHTML="";st="menu";R=null;tray=[];fx=[];parts=[];pops=[]}
+function closeBB(){if(st==="play"){snap();if(typeof save==="function")save(true)}else if(st==="end"){R.why="";finish()}open=false;$("bbw").hidden=true;drag=null;ov().innerHTML="";st="menu";R=null;tray=[];fx=[];parts=[];pops=[]}
 const fld=$("bbField"),rel=e=>{const r=fld.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
 function trayAt(x,y){for(let i=0;i<3;i++){const p=tray[i];if(!p||p.used)continue;const s=lay.slots[i];if(x>=s.x&&x<=s.x+s.w&&y>=s.y&&y<=s.y+s.h)return i}return -1}
 fld.addEventListener("pointerdown",e=>{if(e.target.closest(".tdcard"))return;if(e.button>0||st!=="play")return;e.preventDefault();const[x,y]=rel(e),b=shufBtn();
@@ -10081,6 +10092,7 @@ addEventListener("keydown",e=>{if(!open||/INPUT|TEXTAREA/.test(e.target.tagName)
   if((k===" "||k==="Enter")&&(st==="menu"||st==="over")){e.preventDefault();const go=$("bbGo");if(go)go.click()}if((k==="r"||k==="R")&&st==="play")shuffle()},true);
 addEventListener("resize",()=>{if(open)layout()});
 $("bbClose").onclick=closeBB;
+addEventListener("pagehide",snap);document.addEventListener("visibilitychange",()=>{if(document.hidden)snap()});
 // a still for the games room card
 function mini(c){if(open)return;const sv={grid,tray,fx,parts,pops,drag,R,lay,U,t,st,bg};const W=c.width,H=c.height;U=.62;t=9;R=null;st="menu";fx=[];parts=[];pops=[];drag=null;
   const cs=24;lay={W,H,dpr:1,cs,bx:24,by:(H-cs*GN)/2,slots:[{x:24+cs*GN+20,y:24,w:W-24-cs*GN-36,h:60},{x:24+cs*GN+20,y:88,w:W-24-cs*GN-36,h:60},{x:24+cs*GN+20,y:152,w:W-24-cs*GN-36,h:60}],land:1};tiles.key="";bg=null;
