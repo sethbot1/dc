@@ -8898,8 +8898,8 @@ function stepShip(dt){const s=R.ship;if(!s||s.done)return;const core=s.core;
 function stepP(dt){if(P.dead)return;if(P.veh)return P.veh.kind==="tank"?stepTankP(dt):stepPlane(dt);
   const d=WP[curW()],fw=(K.w?1:0)-(K.s?1:0),sd=(K.d?1:0)-(K.a?1:0),cy=Math.cos(P.yaw),sy=Math.sin(P.yaw);
   let wx=sy*fw+cy*sd,wz=-cy*fw+sy*sd;const wl=hyp(wx,wz);if(wl>0){wx/=wl;wz/=wl}
-  P.spr=lerp(P.spr,K.shift&&fw>0&&!MB[1]&&P.reloadT<=0?1:0,dt*8);if(P.spr>.5)P.crouch=0;
-  P.ads=cl(P.ads+(MB[1]&&P.spr<.5&&P.swap<=0?1:-1)*dt*(d.scope?5:7),0,1);
+  P.spr=lerp(P.spr,K.shift&&fw>0&&!MB[1]&&!K.q&&P.reloadT<=0?1:0,dt*8);if(P.spr>.5)P.crouch=0;
+  P.ads=cl(P.ads+((MB[1]||K.q)&&P.spr<.5&&P.swap<=0?1:-1)*dt*(d.scope?5:7),0,1);
   const spd=(P.crouch?2.7:lerp(5.2,8.2,P.spr))*lerp(1,.62,P.ads)*(d.slow||1);
   const acc=P.onG?14:3;P.v[0]=lerp(P.v[0],wx*spd,Math.min(1,acc*dt));P.v[2]=lerp(P.v[2],wz*spd,Math.min(1,acc*dt));
   if(K[" "]&&P.onG){P.v[1]=5.8;P.onG=0}P.v[1]-=16*dt;
@@ -8929,7 +8929,7 @@ function stepTankP(dt){const v=P.veh,fw=(K.w?1:0)-(K.s?1:0),tr=(K.d?1:0)-(K.a?1:
   v.fireCd-=dt;v.mgCd-=dt;engineSet(Math.abs(v.spd)/11);
   if(MB[0]&&v.fireCd<=0){v.fireCd=1.5;const o=[v.p[0]+Math.sin(v.tyaw)*Math.cos(v.tp)*5,v.p[1]+2.55+Math.sin(v.tp)*5,v.p[2]-Math.cos(v.tyaw)*Math.cos(v.tp)*5],tp=aimPoint(),d=norm([tp[0]-o[0],tp[1]-o[1],tp[2]-o[2]]),dist=hyp(tp[0]-o[0],tp[2]-o[2]);
     {const tt=dist/130;d[1]+=2*tt*tt/Math.max(dist,1)}PROJ.push({p:o,v:norm(d).map(x=>x*130),team:"pl",kind:"shell",dmg:420,r:7.5,life:3,g:4});SND.boom(5);shake(.5);for(let i=0;i<14;i++)part(o,[d[0]*6+rr(-2,2),rr(0,2),d[2]*6+rr(-2,2)],.9,[.55,.55,.55],.7,-1,0,"smoke");LTX.push({p:o,r:10,c:[3,2,.8],t:.08})}
-  if(MB[1]&&v.mgCd<=0){v.mgCd=.08;const o=[v.p[0]+Math.sin(v.tyaw)*2.5,v.p[1]+2.4,v.p[2]-Math.cos(v.tyaw)*2.5],tp=aimPoint(),d=norm([tp[0]-o[0]+rr(-.5,.5),tp[1]-o[1]+rr(-.3,.3),tp[2]-o[2]+rr(-.5,.5)]);const h=shoot(o,d,18,"pl",200);PROJ.push({p:o,v:d.map(x=>x*240),team:"fx",kind:"tr",life:Math.min(.4,h/240),c:[1,.8,.4]});SND.shot("lm")}
+  if((MB[1]||K.q)&&v.mgCd<=0){v.mgCd=.08;const o=[v.p[0]+Math.sin(v.tyaw)*2.5,v.p[1]+2.4,v.p[2]-Math.cos(v.tyaw)*2.5],tp=aimPoint(),d=norm([tp[0]-o[0]+rr(-.5,.5),tp[1]-o[1]+rr(-.3,.3),tp[2]-o[2]+rr(-.5,.5)]);const h=shoot(o,d,18,"pl",200);PROJ.push({p:o,v:d.map(x=>x*240),team:"fx",kind:"tr",life:Math.min(.4,h/240),c:[1,.8,.4]});SND.shot("lm")}
   if(v.hp<v.max&&P.hurtT>5)v.hp=Math.min(v.max,v.hp+20*dt);P.hurtT+=dt}
 function aimPoint(){const c=camP,f=CF,r=rayBoxes(c,f,400);let t=r.t;for(const e of ENTS){if(e.dead||e.team!=="en")continue;const h=hitTest(e,c,f,t);if(h)t=h[0]}if(f[1]<-1e-3){const tg=-c[1]/f[1];if(tg<t)t=tg}return[c[0]+f[0]*t,c[1]+f[1]*t,c[2]+f[2]*t]}
 // ---------- plane ----------
@@ -8943,7 +8943,7 @@ function stepPlane(dt){const v=P.veh;if(K.w)v.spd=Math.min(115,v.spd+30*dt);if(K
   v.fireCd-=dt;v.bombCd-=dt;
   if(MB[0]&&v.fireCd<=0){v.fireCd=.055;v.side=1-v.side;const r=[Math.cos(v.yaw),0,Math.sin(v.yaw)],s=v.side?2.6:-2.6,o=[v.p[0]+r[0]*s+v.d[0]*2,v.p[1]-.3,v.p[2]+r[2]*s+v.d[2]*2],aim=norm([v.d[0]+rr(-.01,.01),v.d[1]+rr(-.01,.01),v.d[2]+rr(-.01,.01)]);
     PROJ.push({p:o,v:aim.map(x=>x*430+0),team:"pl",kind:"pb",dmg:24,life:1.1,c:[1,.9,.4]});SND.shot("sm",4)}
-  if((K[" "]||MB[1])&&v.bombCd<=0){v.bombCd=.7;PROJ.push({p:[v.p[0],v.p[1]-1.5,v.p[2]],v:[v.d[0]*v.spd*.9,v.d[1]*v.spd*.9-2,v.d[2]*v.spd*.9],team:"pl",kind:"pbomb",dmg:700,r:13,life:12,g:9.8});SND.click()}
+  if((K[" "]||MB[1]||K.q)&&v.bombCd<=0){v.bombCd=.7;PROJ.push({p:[v.p[0],v.p[1]-1.5,v.p[2]],v:[v.d[0]*v.spd*.9,v.d[1]*v.spd*.9-2,v.d[2]*v.spd*.9],team:"pl",kind:"pbomb",dmg:700,r:13,life:12,g:9.8});SND.click()}
   P.hurtT+=dt;if(v.hp<v.max&&P.hurtT>6)v.hp=Math.min(v.max,v.hp+25*dt)}
 // ---------- drawing people (boxes, like toy soldiers, with real light on them) ----------
 const BOOT=[.12,.1,.09],BELT=[.16,.12,.08];
@@ -9260,7 +9260,7 @@ const CUTS={
 // steps run one after another. t: what kind of step; text: the objective shown on screen
 const MIS=[
  {n:["The Kitchen","La Cucina"],map:"kitchen",pre:"intro",post:"m1post",load:["tb","bp"],allies:[["nonna",-6,3,{calm:1,hold:1}]],steps:[
-  {t:"talk",lines:[["nonna","Shoot the pizza boards on the walls. Left mouse to shoot, right mouse to aim.","Spara alle tavole della pizza sui muri. Tasto sinistro per sparare, destro per mirare."]]},
+  {t:"talk",lines:[["nonna","Shoot the pizza boards on the walls. Left mouse to shoot, right mouse or hold Q to aim.","Spara alle tavole della pizza sui muri. Tasto sinistro per sparare, destro o tieni premuto Q per mirare."]]},
   {t:"targets",text:["Shoot the 6 pizza boards","Colpisci le 6 tavole della pizza"]},
   {t:"do",what:"reload",text:["Reload (R)","Ricarica (R)"]},
   {t:"do",what:"gren",text:["Throw a garlic bomb (G)","Lancia una bomba all'aglio (G)"]},
@@ -9681,7 +9681,7 @@ function hudDraw(dt){const g=hg,W_=hud.width,H_=hud.height,dpr=W_/Math.max(1,hud
   // ammo and health
   font(13);if(P.veh){const v=P.veh;g.fillStyle="rgba(0,0,0,.45)";g.fillRect(w-250,h-74,232,56);txt(v.kind==="tank"?L("TANK","CARRO"):L("FIGHTER","CACCIA"),w-30,h-54,"#ffcf3a","right");
     g.fillStyle="#333";g.fillRect(w-240,h-42,212,10);g.fillStyle=v.hp/v.max>.35?"#5ad06a":"#ff5a4a";g.fillRect(w-240,h-42,212*v.hp/v.max,10);
-    font(12);txt(v.kind==="tank"?(v.fireCd>0?L("Loading…","Carico…"):L("Cannon ready (left click) · machine gun (right)","Cannone pronto (sinistro) · mitragliatrice (destro)")):`${Math.round(v.spd*3.6)} km/h · ${Math.round(v.p[1])} m · ${L("bombs: space","bombe: spazio")}`,w-30,h-22,"#d8cfbd","right")}
+    font(12);txt(v.kind==="tank"?(v.fireCd>0?L("Loading…","Carico…"):L("Cannon ready (left click) · machine gun (right click or Q)","Cannone pronto (sinistro) · mitragliatrice (destro o Q)")):`${Math.round(v.spd*3.6)} km/h · ${Math.round(v.p[1])} m · ${L("bombs: space","bombe: spazio")}`,w-30,h-22,"#d8cfbd","right")}
   else{const a=P.am[curW()];g.fillStyle="rgba(0,0,0,.4)";g.fillRect(w-230,h-86,212,70);font(30,800);txt(`${a.mag}`,w-110,h-40,a.mag<=WP[curW()].mag*.25?"#ff5a4a":"#fff","right");font(15);txt(`/ ${a.res}`,w-104,h-40,"#d8cfbd","left");
     font(13);txt(N(d.n),w-30,h-24,"#ffcf3a","right");txt(`🧄 ×${P.gren}`,w-216,h-24,"#fff","left");if(P.reloadT>0){font(14);txt(L("RELOADING","RICARICA"),cx,cy+54,"#ffe9a0")}else if(a.mag===0&&a.res===0){font(14);txt(L("OUT OF AMMO","MUNIZIONI FINITE"),cx,cy+54,"#ff5a4a")}else if(a.mag<=WP[curW()].mag*.25){font(14);txt(L("Reload (R)","Ricarica (R)"),cx,cy+54,"#ffe9a0")}
     g.fillStyle="rgba(0,0,0,.4)";g.fillRect(18,h-34,180,14);g.fillStyle=P.hp>40?"#e8e0d0":"#ff5a4a";g.fillRect(20,h-32,176*P.hp/100,10)}
@@ -9728,7 +9728,7 @@ function menu(){st="menu";R=null;P=null;clearAll();unlock();engine(null);song(tr
   ui(`<div class="dcp menu codp"><h2>Call of <i>Dueck</i></h2><p class="codsub">${L("The Last Recipe","L'Ultima Ricetta")}</p>
    <div class="dcbtns"><button class="big" data-act="story" data-go=1>${L("Story","Storia")} <small>${Math.min(11,Object.keys(z.done).length)}/11</small></button><button data-act="surv">${L("Survival","Sopravvivenza")} · ${L("best wave","ondata record")} ${z.best}</button>
    <button data-act="load">${L("Loadout","Equipaggiamento")}</button><button data-act="set">${L("Settings","Impostazioni")}</button></div>
-   <ul class="nskeys nsrk"><li><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> ${L("move","muoviti")} · ${L("mouse: look","mouse: guarda")}</li><li>${L("Left click: shoot · right: aim","Sinistro: spara · destro: mira")}</li><li><kbd>R</kbd> ${L("reload","ricarica")} · <kbd>1</kbd><kbd>2</kbd> ${L("guns","armi")} · <kbd>G</kbd> ${L("garlic bomb","bomba all'aglio")}</li><li><kbd>Shift</kbd> ${L("sprint","scatto")} · <kbd>C</kbd> ${L("crouch","accovacciati")} · <kbd>Space</kbd> ${L("jump","salta")}</li><li><kbd>V</kbd> ${L("melee","corpo a corpo")} · <kbd>E</kbd> ${L("use","usa")}</li><li><kbd>4</kbd><kbd>5</kbd><kbd>6</kbd> ${L("killstreaks","serie")} · <kbd>Esc</kbd> ${L("pause","pausa")}</li></ul>
+   <ul class="nskeys nsrk"><li><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> ${L("move","muoviti")} · ${L("mouse: look","mouse: guarda")}</li><li>${L("Left click: shoot · right click or hold Q: aim","Sinistro: spara · destro o tieni Q: mira")}</li><li><kbd>R</kbd> ${L("reload","ricarica")} · <kbd>1</kbd><kbd>2</kbd> ${L("guns","armi")} · <kbd>G</kbd> ${L("garlic bomb","bomba all'aglio")}</li><li><kbd>Shift</kbd> ${L("sprint","scatto")} · <kbd>C</kbd> ${L("crouch","accovacciati")} · <kbd>Space</kbd> ${L("jump","salta")}</li><li><kbd>V</kbd> ${L("melee","corpo a corpo")} · <kbd>E</kbd> ${L("use","usa")}</li><li><kbd>4</kbd><kbd>5</kbd><kbd>6</kbd> ${L("killstreaks","serie")} · <kbd>Esc</kbd> ${L("pause","pausa")}</li></ul>
    <div class="dcbtns"><button data-act="back">← ${L("Back to the games","Torna ai giochi")}</button></div><p class="dchint">${L(`Kills ${fmt(z.kills)} · headshots ${fmt(z.heads)} · earned ${fmt(z.earned)} Duecks`,`Uccisioni ${fmt(z.kills)} · colpi alla testa ${fmt(z.heads)} · guadagnati ${fmt(z.earned)} Dueck`)}</p></div>`)}
 function storyMenu(){const z=codS();ui(`<div class="dcp menu codp wide2"><h2>${L("The Last Recipe","L'Ultima Ricetta")}</h2><div class="nsrlv codlv">${MIS.map((m,i)=>`<button data-mi="${i}" ${i+1>z.un?"disabled":""}${i+1===z.un?" data-go=1":""}><b>${i+1}. ${N(m.n)}${z.done[i]?" ✓":i+1>z.un?" 🔒":""}</b><small>${i===10?L("Tanks, planes and the whole French army","Carri, aerei e tutto l'esercito francese"):N(MIS_SUB[i])}</small><em>${fmt(payOf(3000*(i+1),700*(i+1))*(z.done[i]?.35:1))}</em></button>`).join("")}</div>
   <div class="dcbtns"><button data-act="menu">← ${L("Back","Indietro")}</button></div></div>`)}
@@ -9762,7 +9762,7 @@ addEventListener("keydown",e=>{if(!isOpen||/INPUT|TEXTAREA/.test(e.target.tagNam
   if(st!=="play"||paused){if((k==="enter"||k===" ")&&!e.target.closest("button")){const b=uiEl().querySelector("[data-go]");if(b){e.preventDefault();b.click()}}return}
   if([" ","tab","arrowup","arrowdown"].includes(k))e.preventDefault();K[k]=true;K.shift=e.shiftKey;if(e.repeat)return;if(P.veh)return;
   if(k==="r")reload();else if(k==="1")swapTo(0);else if(k==="2")swapTo(1);else if(k==="g")throwGren();else if(k==="v")melee();else if(k==="c"||k==="control")P.crouch=P.crouch?0:1;
-  else if(k==="e"){if(R.near)swapGun(R.near);else R.used=1}else if(k==="4")useStreak("pig");else if(k==="5")useStreak("pz");else if(k==="6")useStreak("mm");else if(k==="q")swapTo(1-P.wi)},true);
+  else if(k==="e"){if(R.near)swapGun(R.near);else R.used=1}else if(k==="4")useStreak("pig");else if(k==="5")useStreak("pz");else if(k==="6")useStreak("mm");},true);
 addEventListener("keyup",e=>{if(!isOpen)return;const k=e.key.toLowerCase();K[k]=false;K.shift=e.shiftKey},true);
 addEventListener("blur",()=>{K={};MB=[0,0];if(isOpen&&st==="play")pause()});
 document.addEventListener("pointerlockchange",()=>{const was=locked;locked=document.pointerLockElement===cv;if(was&&!locked&&isOpen&&st==="play")pause()});
