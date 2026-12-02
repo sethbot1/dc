@@ -144,13 +144,15 @@ const ONLINE=(()=>{
     dc:["dc",L("DueckCraft","DueckCraft"),L("Days survived","Giorni superati"),()=>(S.dc||{}).days||0]};
   // Pizzeria has two modes with their own boards: Classic (pz) and Rush (pzr)
   // Call of Dueck (only where the game exists, so far the beta): best Survival wave
+  if(typeof BB!=="undefined")GAMES.bb=["bb","Dueck Blast",L("Best score","Record"),()=>(S.bb||{}).best||0];
+  if(typeof JT!=="undefined")GAMES.jt=["jet","Espresso Jet",L("Farthest flight (m)","Volo più lungo (m)"),()=>(S.jet||{}).best||0];
   if(typeof COD!=="undefined")GAMES.cod=["cod","Call of Dueck",L("Best Survival wave","Ondata record in Sopravvivenza"),()=>(S.cod||{}).best||0];
   const PZR=["pzr",L("Pizzeria","Pizzeria"),L("Best score, Rush","Record, Rush"),()=>(S.pz||{}).br||0];
   const GBOARD={};for(const g of Object.values(GAMES)){GBOARD[g[0]]=g;if(g[0]==="pz")GBOARD.pzr=PZR}
   GBOARD.kas=["kas",L("Casino","Casinò"),L("Biggest win","Vincita più grande"),()=>(S.kas||{}).best||0];
   let metric="duecks",range="ever",gameB="td";
   const boardKey=()=>metric==="duecks"?range:metric==="games"?gameB:metric;
-  const COUNT=new Set(["ach","td","mafia","foot","ns","nsfr","dc","pz","pzr","ski","cod"]);
+  const COUNT=new Set(["ach","td","mafia","foot","ns","nsfr","dc","pz","pzr","ski","cod","bb","jet"]);
   const fmtB=(b,v)=>b==="play"?time(v):COUNT.has(b)?Math.floor(v).toLocaleString():fmt(v);
   const tg=t=>t?` <span class="lbtag">(${esc(t)})</span>`:"";
   const MED=["🥇","🥈","🥉"];
