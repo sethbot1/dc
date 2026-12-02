@@ -39,6 +39,9 @@ const gainArgs = (ch, days) => [ch, "d" + day(now() - (days - 1) * 86400e3)];
 // The AutoClicker tag is only shown to players if the admin turns it on (off by default). Admins always see it.
 const showAutoTag = () => { const r = q("SELECT value FROM live WHERE key='showAutoTag'").get(); return !!r && r.value === "true"; };
 const pubTag = t => (!t ? null : t === "AutoClicker" && !showAutoTag() ? null : t);
+// Cheater: set by the admin. Shown to everyone, sorted to the bottom of every board, and announced in the game.
+const CHEAT = "Cheater", notCheat = "COALESCE(p.tag,'')<>'Cheater'";
+const cheaterNames = ch => q(`SELECT p.name FROM players p JOIN scores s ON s.player_id=p.id AND s.channel=? WHERE p.tag=? AND p.banned=0 ORDER BY p.name`).all(ch, CHEAT).map(r => r.name);
 function clanMembers(ch, c, me) {
   const rows = q(`SELECT p.id, p.name, p.tag, p.banned, p.hidden, s.cheat, COALESCE(s.ever,0) AS ever, s.updated, COALESCE(a.g,0) AS d7, COALESCE(b.g,0) AS d30
     FROM clan_members m JOIN players p ON p.id=m.player_id LEFT JOIN scores s ON s.player_id=m.player_id AND s.channel=?
@@ -185,6 +188,12 @@ if (!q("SELECT 1 FROM live WHERE key='pzSplit'").get()) {
 if (!q("SELECT 1 FROM live WHERE key='autoTagReset'").get()) {
   q("INSERT INTO live(key,value) VALUES('showAutoTag','false') ON CONFLICT(key) DO UPDATE SET value='false'").run();
   q("INSERT INTO live(key,value) VALUES('autoTagReset','true')").run();
+}
+
+// Bennett Treacy's save was edited (casino losses of 8e297 against 6e128 ever made), so he's marked once here.
+if (!q("SELECT 1 FROM live WHERE key='cheaterBennett'").get()) {
+  q("UPDATE players SET tag='Cheater', trusted=0 WHERE name='Bennett Treacy' COLLATE NOCASE AND fake IS NULL").run();
+  q("INSERT INTO live(key,value) VALUES('cheaterBennett','true')").run();
 }
 
 // ---------- helpers ----------
@@ -361,7 +370,7 @@ function checkJumps(pid, ch, st, prev) {
   const cols = Object.keys(BOARD_COLS).filter(c => colVal(st, c) > 0 && (!prev || colVal(st, c) > colVal(prev, c)));
   if (cols.length) {
     const top = q(`SELECT ${Object.keys(BOARD_COLS).filter(c => c !== "-kasnet").map(c => `MAX(s.${c}) AS ${c}`).join(",")}, -MIN(s.kasnet) AS neg
-      FROM scores s JOIN players p ON p.id=s.player_id WHERE s.channel=? AND s.player_id<>? AND s.cheat=0 AND p.banned=0 AND p.hidden=0 AND p.fake IS NULL`).get(ch, pid);
+      FROM scores s JOIN players p ON p.id=s.player_id WHERE s.channel=? AND s.player_id<>? AND s.cheat=0 AND p.banned=0 AND p.hidden=0 AND p.fake IS NULL AND ${notCheat}`).get(ch, pid);
     const best = c => c === "-kasnet" ? top.neg || 0 : top[c] || 0;
     const far = cols.filter(c => best(c) > 0 && colVal(st, c) > best(c) * JUMP.ahead);
     if (far.length) addFlag(pid, ch, "far ahead of everyone", `More than ${JUMP.ahead}x the next player on: ${far.map(c => `${BOARD_COLS[c]} (${c === "play" ? dur(colVal(st, c)) : f(colVal(st, c))} vs ${c === "play" ? dur(best(c)) : f(best(c))})`).join(", ")}. ` +
@@ -401,7 +410,7 @@ function writeScores(pid, ch, st, t) {
 function getLive(ch) {
   const r = k => { const v = q("SELECT value FROM live WHERE key=?").get(k + ":" + ch); return v ? JSON.parse(v.value) : null; };
   const ev = r("event");
-  return { announce: r("announce"), event: ev && ev.ends > now() ? ev : null, low: LOW_USAGE, gz: true };
+  return { announce: r("announce"), event: ev && ev.ends > now() ? ev : null, cheaters: cheaterNames(ch), low: LOW_USAGE, gz: true };
 }
 
 // ---------- prediction market ----------
@@ -620,7 +629,7 @@ function pmSettle(id, win) {
 // They're ordinary leaderboard rows with no way to log in (their login code is random and thrown away).
 // One can have a fixed Duecks score, or stay a set multiple of the best real player (checked every minute).
 const realTop = ch => q(`SELECT COALESCE(MAX(s.ever),0) AS v FROM scores s JOIN players p ON p.id=s.player_id
-  WHERE s.channel=? AND p.fake IS NULL AND s.cheat=0 AND p.banned=0 AND p.hidden=0`).get(ch).v;
+  WHERE s.channel=? AND p.fake IS NULL AND s.cheat=0 AND p.banned=0 AND p.hidden=0 AND ${notCheat}`).get(ch).v;
 function fakeScores() {
   const tops = {};
   for (const f of q("SELECT p.id, p.fake, s.channel, s.ever FROM players p JOIN scores s ON s.player_id=p.id WHERE p.fake IS NOT NULL").all()) {
@@ -753,20 +762,25 @@ const routes = {
       : `(SELECT player_id AS pid, ${{ kaswon: "kasnet", kaslost: "-kasnet" }[board] || board} AS v FROM scores WHERE channel=?)`;
     const sargs = days ? [ch, "d" + day(now() - (days - 1) * 86400e3)] : [ch];
     const from = `FROM ${src} x JOIN scores s ON s.player_id=x.pid AND s.channel=? JOIN players p ON p.id=x.pid`;
-    const ok = `s.cheat=0 AND p.banned=0 AND p.hidden=0 AND x.v>0`;
+    const ok = `s.cheat=0 AND p.banned=0 AND p.hidden=0 AND x.v>0 AND ${notCheat}`, okC = `s.cheat=0 AND p.banned=0 AND p.hidden=0 AND p.tag='${CHEAT}'`;
     const rows = q(`SELECT p.name, p.tag, x.v ${from} WHERE ${ok} ORDER BY x.v DESC, s.updated ASC LIMIT ?`).all(...sargs, ch, limit);
+    // cheaters always show, below everyone else, however short the list is
+    const honest = q(`SELECT COUNT(*) AS n ${from} WHERE ${ok}`).get(...sargs, ch).n;
+    const cheats = q(`SELECT p.name, p.tag, x.v ${from} WHERE ${okC} ORDER BY x.v DESC LIMIT 20`).all(...sargs, ch);
     let me = null;
     const p = auth(req);
     if (p) {
       const m = q(`SELECT x.v, s.cheat ${from} WHERE x.pid=?`).get(...sargs, ch, p.id);
       if (m) {
         const off = m.cheat || p.banned || p.hidden;
-        const rank = off || !(m.v > 0) ? null : q(`SELECT COUNT(*) AS n ${from} WHERE ${ok} AND x.v>?`).get(...sargs, ch, m.v).n + 1;
+        const isC = p.tag === CHEAT, ci = cheats.findIndex(c => c.name === p.name);
+        const rank = off ? null : isC ? honest + (ci < 0 ? cheats.length : ci) + 1 : !(m.v > 0) ? null : q(`SELECT COUNT(*) AS n ${from} WHERE ${ok} AND x.v>?`).get(...sargs, ch, m.v).n + 1;
         me = { name: p.name, tag: pubTag(p.tag), v: m.v, rank, off: off ? (m.cheat ? "cheat" : "hidden") : null };
       }
     }
     const prev = null, ends = null;
-    return { board, rows: rows.map((r, i) => ({ rank: i + 1, name: r.name, tag: pubTag(r.tag), v: r.v })), me, prev, ends, time: now() };
+    const list = rows.map((r, i) => ({ rank: i + 1, name: r.name, tag: pubTag(r.tag), v: r.v })).concat(cheats.map((r, i) => ({ rank: honest + i + 1, name: r.name, tag: CHEAT, v: r.v, cheater: true })));
+    return { board, rows: list, me, prev, ends, time: now() };
   },
 
   // ---------- feedback ----------
@@ -1270,10 +1284,10 @@ ${opens.map(o => `<tr><td>${esc(o.name || "?")}</td><td class="num">${o.n}</td><
 ${showAutoTag() ? `<b style="color:var(--acc)">Every player can see AutoClicker tags right now.</b>` : `<b>Only you can see AutoClicker tags.</b> Players are tagged automatically, but the tag only shows here on the admin page.`}
 <input type="hidden" name="on" value="${showAutoTag() ? "" : "1"}"> <button>${showAutoTag() ? "Hide tags from players again" : "Show tags to all players"}</button></form>
 <div class="wrap"><table><tr><th>Player</th><th>Why</th><th>When</th><th></th></tr>
-${flags.map(f => `<tr><td>${esc(f.name)}${f.hidden ? ' <span class="tag">hidden</span>' : ""}${f.banned ? ' <span class="tag bad">banned</span>' : ""}</td><td class="wrapok"><b>${esc(f.reason)}</b><br><span class="sub">${esc(f.detail)}</span></td><td>${new Date(f.at).toLocaleString()}</td><td>${btn("dismiss", f.id, "Looks fine")} ${JUMP_REASONS.includes(f.reason) && !f.trusted ? btn("trust", f.player_id, "Trust") + " " : ""}${f.tag ? btn("untag", f.player_id, "Remove tag") + " " : ""}${f.hidden ? "" : btn("hide", f.player_id, "Hide from board")}</td></tr>`).join("") || `<tr><td colspan="4" class="sub">Nothing to review.</td></tr>`}</table></div>
+${flags.map(f => `<tr><td>${esc(f.name)}${f.hidden ? ' <span class="tag">hidden</span>' : ""}${f.banned ? ' <span class="tag bad">banned</span>' : ""}</td><td class="wrapok"><b>${esc(f.reason)}</b><br><span class="sub">${esc(f.detail)}</span></td><td>${new Date(f.at).toLocaleString()}</td><td>${btn("dismiss", f.id, "Looks fine")} ${JUMP_REASONS.includes(f.reason) && !f.trusted ? btn("trust", f.player_id, "Trust") + " " : ""}${f.tag && f.tag !== CHEAT ? btn("untag", f.player_id, "Remove tag") + " " : ""}${f.tag === CHEAT ? "" : btn("cheater", f.player_id, "Cheater") + " "}${f.hidden ? "" : btn("hide", f.player_id, "Hide from board")}</td></tr>`).join("") || `<tr><td colspan="4" class="sub">Nothing to review.</td></tr>`}</table></div>
 <h2>Players (top 100 by Duecks made)</h2><div class="wrap"><table><tr><th>Name</th><th class="num">Duecks made</th><th class="num">Best /sec</th><th class="num">Clicks</th><th class="num">Played</th><th>Last save</th><th></th></tr>
 ${top.map(r => `<tr><td>${esc(r.name)}${r.tag ? ' <span class="tag bad">' + esc(r.tag) + "</span>" : ""}${r.cheat ? ' <span class="tag">beta tools</span>' : ""}${r.trusted ? ' <span class="tag">trusted</span>' : ""}${r.fake != null ? ' <span class="tag">fake</span>' : ""}${r.hidden ? ' <span class="tag">hidden</span>' : ""}${r.banned ? ' <span class="tag bad">banned</span>' : ""}</td><td class="num">${big(r.ever)}</td><td class="num">${big(r.best)}</td><td class="num">${big(r.clicks)}</td><td class="num">${dur(r.play)}</td><td>${new Date(r.updated).toLocaleString()}</td>
-<td><a href="/admin/history?id=${r.id}&channel=${ch}">Saves</a> ${btn("rename", r.id, "Rename")} ${r.tag ? btn("untag", r.id, "Remove tag") + " " : ""}${r.trusted ? btn("untrust", r.id, "Untrust") : btn("trust", r.id, "Trust")} ${r.hidden ? btn("unhide", r.id, "Show") : btn("hide", r.id, "Hide")} ${r.banned ? btn("unban", r.id, "Unban") : btn("ban", r.id, "Ban")}</td></tr>`).join("") || `<tr><td colspan="7" class="sub">No players yet.</td></tr>`}</table></div>
+<td><a href="/admin/history?id=${r.id}&channel=${ch}">Saves</a> ${btn("rename", r.id, "Rename")} ${r.tag === CHEAT ? btn("uncheater", r.id, "Not a cheater") : btn("cheater", r.id, "Cheater")} ${r.tag && r.tag !== CHEAT ? btn("untag", r.id, "Remove tag") + " " : ""}${r.trusted ? btn("untrust", r.id, "Untrust") : btn("trust", r.id, "Trust")} ${r.hidden ? btn("unhide", r.id, "Show") : btn("hide", r.id, "Hide")} ${r.banned ? btn("unban", r.id, "Unban") : btn("ban", r.id, "Ban")}</td></tr>`).join("") || `<tr><td colspan="7" class="sub">No players yet.</td></tr>`}</table></div>
 `);
 }
 async function adminAction(req, res, url, act) {
@@ -1345,6 +1359,8 @@ async function adminAction(req, res, url, act) {
     if (act === "clandel") { q("DELETE FROM clan_members WHERE clan_id=?").run(id); q("DELETE FROM clan_msgs WHERE clan_id=?").run(id); q("DELETE FROM clans WHERE id=?").run(id); }
     if (act === "dismiss") q("UPDATE flags SET reviewed=1 WHERE id=?").run(id);
     if (act === "rename") { let n = "Player" + id; while (q("SELECT 1 FROM players WHERE name=? AND id<>?").get(n, id)) n = "Player" + id + "_" + crypto.randomInt(1000); q("UPDATE players SET name=?, can_rename=1 WHERE id=?").run(n, id); }
+    if (act === "cheater") { q("UPDATE players SET tag=?, trusted=0 WHERE id=?").run(CHEAT, id); q("UPDATE flags SET reviewed=1 WHERE player_id=?").run(id); }
+    if (act === "uncheater") q("UPDATE players SET tag=NULL WHERE id=? AND tag=?").run(id, CHEAT);
     if (act === "untag") { q("UPDATE players SET tag=NULL WHERE id=?").run(id); q("UPDATE flags SET reviewed=1 WHERE player_id=? AND reason='AutoClicker tag'").run(id); }
     if (act === "trust") { q("UPDATE players SET trusted=1 WHERE id=?").run(id); q(`UPDATE flags SET reviewed=1 WHERE player_id=? AND reason IN (${JUMP_REASONS.map(() => "?").join(",")})`).run(id, ...JUMP_REASONS); }
     if (act === "untrust") q("UPDATE players SET trusted=0 WHERE id=?").run(id);
