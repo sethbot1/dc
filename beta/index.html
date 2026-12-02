@@ -11749,6 +11749,7 @@ function camera(dt){let eye,ctr,up=[0,1,0];
   else if(FP()){const e=[P.p[0],P.p[1]+eyeH(),P.p[2]],f=fwdOf(P.yaw,P.pitch);eye=e;ctr=[e[0]+f[0],e[1]+f[1],e[2]+f[2]]}
   else{const f=fwdOf(P.yaw,P.pitch),r=[Math.cos(P.yaw),0,Math.sin(P.yaw)],a=P.ads,sh=lerp(.55,.62,a),pv=[P.p[0]+r[0]*sh,P.p[1]+(P.crouch?1.15:1.58),P.p[2]+r[2]*sh],dist=lerp(3.4,1.55,a)+P.spr*.4;
     eye=camRay([P.p[0],pv[1],P.p[2]],[pv[0]-f[0]*dist,pv[1]-f[1]*dist,pv[2]-f[2]*dist]);ctr=[eye[0]+f[0]*10,eye[1]+f[1]*10,eye[2]+f[2]*10]}
+  if(camSm&&hyp(camSm[0]-eye[0],camSm[2]-eye[2])>25)camSm=null;
   if(camSm&&!R.cam&&!FP()){const k=Math.min(1,dt*(P.veh?14:22));eye=[lerp(camSm[0],eye[0],k),lerp(camSm[1],eye[1],k),lerp(camSm[2],eye[2],k)];if(P.veh)eye=camRay([P.veh.p[0],P.veh.p[1]+CM[P.veh.m].H+.5,P.veh.p[2]],eye)}camSm=eye;
   const sk=shk>0?[rr(-1,1)*shk*.08,rr(-1,1)*shk*.08,rr(-1,1)*shk*.08]:[0,0,0];shk=Math.max(0,shk-dt*2.5);return[[eye[0]+sk[0],eye[1]+sk[1],eye[2]+sk[2]],ctr,up]}
 // ---------- the frame ----------
