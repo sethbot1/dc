@@ -12100,7 +12100,7 @@ function clearAll(){ENTS.length=0;PROJ.length=0;PART.length=0;DECAL.length=0;PIC
 let builtTod=-1;
 function ensureCity(){const z=famS();if(W&&builtTod===z.tod&&W.ints)return;city(z.tod);buildStatic();builtTod=z.tod;MAPC=null}
 function newRun(){clearAll();ensureCity();R={T:0,mode:"free",subs:[],feed:[],dirs:[],want:0,lost:0,hurtFlash:0,kills:0,mis:[],hm:0,hmK:0,hmH:0,parkOn:new Set(),radio:1};
-  P=newPlayer(W.start[0],W.start[1],-Math.PI/2);P.yaw=-Math.PI/2;P.by=P.yaw;popT=0;camSm=null;for(let i=0;i<6;i++)population(1);
+  P=newPlayer(W.start[0],W.start[1],Math.PI/2);P.yaw=Math.PI/2;P.by=P.yaw;popT=0;camSm=null;for(let i=0;i<6;i++)population(1);
   if(famS().st===0)startMission(0)}
 // sleeping at a new time of day rebuilds the light (and the lit windows) around you
 function rebuild(){const keep=P.veh,pos=[...P.p];const misOn=!!R.m;clearAll();city(famS().tod);buildStatic();builtTod=famS().tod;MAPC=null;R.parkOn=new Set();
