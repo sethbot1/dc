@@ -13532,6 +13532,16 @@ const ONLINE=(()=>{
     <button class="playcard" data-open="mkt"><span>📈</span><b>${L("Markets","Mercati")}</b><small>${FULL?L("Stocks and crypto, now moved by other players","Azioni e cripto, ora mosse dagli altri giocatori"):L("Stocks and crypto","Azioni e cripto")}</small></button>${PM?`
     <button class="playcard" data-open="pm"><span>🔮</span><b>${L("Predict","Pronostici")}</b><small>${L("Bet Dueck Bucks on what happens next","Punta Dueck Bucks su cosa succederà")}</small></button>`:""}</div>`;
   $("p-play").onclick=e=>{const c=e.target.closest("[data-open]");if(c)T(c.dataset.open).click()};
+  // Credits: a tab after Multiplayer with the people behind the game
+  {const CRED=[["🎯","Benjimen Natenyahu",L("Marketing","Marketing")],["😎","Dueck",L("The face of it all","Il volto di tutto")],["🎨","Puff",L("Graphic design","Grafica")],
+      ["🕹️","Theobold",L("Playtester","Collaudatore")],["🤝","Thauli",L("Main endorser","Testimonial principale")],["📈","Economy",L("The stock market guy","Il tizio della borsa")],
+      ["🙏","Father Aric",L("Blessed it once","L'ha benedetto una volta")],["🍪","Walstrom",L("Bakes the cookies","Sforna i biscotti")],["😤","Kannel",L("D1 hater","Hater numero uno")]];
+    const st=document.createElement("style");st.textContent=".credgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}.credcard{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;align-items:center;padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:var(--card)}.credcard span{grid-row:span 2;font-size:30px}.credcard b{font-family:var(--fd);font-weight:400;font-size:21px;color:var(--ink);overflow-wrap:anywhere}.credcard small{color:var(--mute);font-size:13px}.credcard.star{border-color:var(--oro);border-width:2px}.credfoot{color:var(--mute);font-size:13px;text-align:center;margin:16px 0 4px}";document.head.appendChild(st);
+    const cp=document.createElement("div");cp.className="pane";cp.id="p-cred";cp.hidden=true;
+    cp.innerHTML=`<h3>${L("Credits","Riconoscimenti")}</h3><div class="credgrid">${CRED.map(([i,n,r])=>`<div class="credcard${n==="Dueck"?" star":""}"><span>${i}</span><b>${n}</b><small>${r}</small></div>`).join("")}</div><p class="credfoot">${L("Grazie a tutti. Made with love and too much espresso.","Grazie a tutti. Fatto con amore e troppo espresso.")}</p>`;
+    $("p-play").after(cp);
+    const cb=document.createElement("button");cb.className="tab";cb.dataset.t="cred";cb.innerHTML=`<span>${L("Credits","Riconoscimenti")}</span>`;tabs.appendChild(cb);
+    tabs.addEventListener("click",e=>{if(e.target.closest(".tab[data-t]"))cp.hidden=tab!=="cred"})}
   // casino leaderboard button
   const kc=$("kClose");if(kc&&FULL){const kb=document.createElement("button");kb.className="mclose klb";kb.innerHTML=`🏆 <span>${L("Leaderboard","Classifica")}</span>`;kb.onclick=()=>ONLINE.casinoBoard();kc.before(kb)}
   // feedback button in the top bar
