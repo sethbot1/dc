@@ -195,6 +195,11 @@ if (!q("SELECT 1 FROM live WHERE key='cheaterBennett'").get()) {
   q("UPDATE players SET tag='Cheater', trusted=0 WHERE name='Bennett Treacy' COLLATE NOCASE AND fake IS NULL").run();
   q("INSERT INTO live(key,value) VALUES('cheaterBennett','true')").run();
 }
+// Aiden Segna's save was edited too (41 to 9.75e223 Duecks in 42s, casino winnings with nothing ever made).
+if (!q("SELECT 1 FROM live WHERE key='cheaterAiden'").get()) {
+  q("UPDATE players SET tag='Cheater', trusted=0 WHERE name='Aiden Segna' COLLATE NOCASE AND fake IS NULL").run();
+  q("INSERT INTO live(key,value) VALUES('cheaterAiden','true')").run();
+}
 
 // ---------- helpers ----------
 const now = () => Date.now();
