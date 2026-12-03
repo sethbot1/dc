@@ -11670,7 +11670,7 @@ function drive(c,thr,steer,hb,dt){if(c.air||c.flip)return airDrive(c,dt);const M
   groundCar(c,dt,fv,yr,thr,top);
   if(Math.abs(lv)>4.5&&sp>6&&Math.random()<.6){const bk=[c.p[0]-f2[0]*CM[c.m].L*.4,c.p[1]+.2,c.p[2]-f2[1]*CM[c.m].L*.4];part(bk,[rr(-.5,.5),rr(.3,1),rr(-.5,.5)],rr(.6,1.2),[.75,.74,.72],rr(.3,.6),-.4,0,"smoke");if(c===P.veh)SND.skid()}}
 // cars push each other apart and trade a bit of speed
-function carBumps(dt){for(let i=0;i<CARS.length;i++){const A=CARS[i];for(let j=i+1;j<CARS.length;j++){const Bc=CARS[j];if(Math.abs(A.p[0]-Bc.p[0])>7||Math.abs(A.p[2]-Bc.p[2])>7)continue;
+function carBumps(dt){for(let i=0;i<CARS.length;i++){const A=CARS[i];for(let j=i+1;j<CARS.length;j++){const Bc=CARS[j];if(Math.abs(A.p[0]-Bc.p[0])>7||Math.abs(A.p[2]-Bc.p[2])>7||Math.abs(A.p[1]-Bc.p[1])>2.5)continue;
   const ca=circ(A),cb=circ(Bc);for(const p of[ca[0],ca[1]])for(const q of[cb[0],cb[1]]){const dx=p[0]-q[0],dz=p[1]-q[1],d=hyp(dx,dz),mn=ca[2]+cb[2];if(d<mn&&d>1e-4){const nx=dx/d,nz=dz/d,o=(mn-d)/2;
     const ha=CM[A.m].heavy,hb_=CM[Bc.m].heavy,wa=ha&&!hb_?.03:hb_&&!ha?1.6:A.parked&&!Bc.parked?.25:1,wb=hb_&&!ha?.03:ha&&!hb_?1.6:Bc.parked&&!A.parked?.25:1;if(ha!==hb_){const T_=ha?A:Bc,O=ha?Bc:A;if(Math.abs(T_.spd)>1.2&&!O.blown){hurtCar(O,O.hp>40?14:4,T_===P.veh?"pl":"x");if(O.m==="vespa"&&O.driver)throwRider(O,6)}}A.p[0]+=nx*o*wa;A.p[2]+=nz*o*wa;Bc.p[0]-=nx*o*wb;Bc.p[2]-=nz*o*wb;
     const rv=(A.v[0]-Bc.v[0])*nx+(A.v[1]-Bc.v[1])*nz;if(rv<0){const k=-rv*.6;A.v[0]+=nx*k*wa;A.v[1]+=nz*k*wa;Bc.v[0]-=nx*k*wb;Bc.v[1]-=nz*k*wb;A.parked=Bc.parked=0;
@@ -11749,7 +11749,7 @@ function enterCar(c){if(c.driver&&c.driver!==P){const d=c.driver,r=rgtC(c);d.car
     if(ET[d.k].cop){d.hostile=1;crime(2,c.p,1)}else if(ET[d.k].civ){d.flee=9;d.from=[P.p[0],P.p[2]];crime(1,c.p)}else d.hostile=1;c.driver=null;R.toast={text:L("Car jacked!","Auto rubata!"),t:1.4}}
   else if(c.parked&&!c.mine&&Math.random()<.25&&!c.cop){SND.alarm();crime(1,c.p)}
   if(c.cop){crime(1,c.p);c.siren=0}
-  c.ai=null;c.driver=P;c.parked=0;P.veh=c;P.ads=0;P.reloadT=0;engine("car");R.radio&&radioOn(R.radio);const M=CM[c.m];R.toast={text:N(M.n),t:1.6};R.camYaw=c.yaw;R.freeLook=0;
+  c.ai=null;c.driver=P;c.parked=0;P.veh=c;P.ads=0;P.reloadT=0;engine("car");R.radio&&radioOn(R.radio);const M=CM[c.m];R.toast={text:N(M.n),t:1.6};if(M.jet&&!c.fly&&onDeck(c.p[0],c.p[2])&&Math.abs(c.p[1]-CARRIER.deck)<1){c.p=[CATX,CARRIER.deck,CATZ];c.yaw=-Math.PI/2;c.spd=0;c.thr=0;c.v=[0,0];c.cat=1;R.camYaw=c.yaw;R.toast={text:L("On the catapult! Hold W, then look up to lift off","Sulla catapulta! Tieni W, poi guarda in alto per decollare"),t:3.5}}R.camYaw=c.yaw;R.freeLook=0;
   if(!WP[curW()].car){const i=P.w.findIndex(w=>WP[w].car);if(i>=0)P.wi=i}}
 function exitCar(){const c=P.veh;if(!c)return;if(c.drift)driftEnd(c,true);const r=rgtC(c),M=CM[c.m];let spot=null;for(const s of[-1,1]){const x=c.p[0]-r[0]*s*(M.Wd/2+.8),z=c.p[2]-r[1]*s*(M.Wd/2+.8);let ok=true;for(const b of near(x,z,1))if(x+.4>b.x0&&x-.4<b.x1&&z+.4>b.z0&&z-.4<b.z1&&b.y1>c.p[1]+.45&&b.y0<c.p[1]+1.9){ok=false;break}if(ok){spot=[x,z];break}}
   if(!spot)spot=freePt(c.p[0],c.p[2],.4,6);P.veh=null;c.driver=null;c.mine=1;P.p=[spot[0],floorAt(spot[0],spot[1],c.p[1]+1),spot[1]];P.v=[c.v[0]*.3,0,c.v[1]*.3];P.yaw=c.yaw;P.by=c.yaw;engine(null);radioOff();R.lastCar=c;
@@ -13026,7 +13026,7 @@ function planeCrash(c){if(c.blown)return;const sea=inSea(c.p[0],c.p[2])&&c.p[1]<
   c.hp=0;c.dead=1;blowCar(c);if(sea){c.p[1]=-1.2}}
 function planeStep(c,dt){const M=CM[c.m],thrIn=(K.w||K.arrowup?1:0)-(K.s||K.arrowdown?1:0),rud=(K.d||K.arrowright?1:0)-(K.a||K.arrowleft?1:0);
   if(c.dead){c.thr=0}else c.thr=cl((c.thr==null?0:c.thr)+thrIn*dt*.8,0,1);let spd=c.spd||0;c.pitch=c.pitch||0;c.roll=c.roll||0;
-  spd+=(M.acc*c.thr*(1-spd/M.top)-spd*(c.fly?.006:.03)-Math.sin(c.pitch)*7)*dt;if(!c.fly&&thrIn<0)spd-=9*dt;if(!c.fly&&c.p[1]>8&&inSea(c.p[0],c.p[2])&&c.thr<.5)spd-=16*dt;spd=Math.max(0,spd);
+  spd+=(M.acc*c.thr*(1-spd/M.top)-spd*(c.fly?.006:.03)-Math.sin(c.pitch)*7)*dt;if(c.cat&&!c.fly&&thrIn>0&&onDeck(c.p[0],c.p[2])){spd+=34*dt;if(Math.random()<.5)part([c.p[0],c.p[1]+.2,c.p[2]],[rr(-1,1),rr(.5,1.5),rr(-1,1)],rr(.6,1.2),[.85,.85,.85],rr(.3,.6),-.4,0,"smoke")}if(c.fly)c.cat=0;if(!c.fly&&thrIn<0)spd-=9*dt;if(!c.fly&&c.p[1]>8&&inSea(c.p[0],c.p[2])&&c.thr<.5)spd-=16*dt;spd=Math.max(0,spd);
   if(!c.fly){c.roll=lerp(c.roll,0,Math.min(1,dt*5));c.yaw+=rud*dt*cl(spd/5,0,1)*(spd>35?.35:.9);
     c.pitch=lerp(c.pitch,spd>32?cl(Math.max(P.pitch+.12,.1),0,.32):0,Math.min(1,dt*2.5));const f=fwdOf(c.yaw,0);
     const nx=c.p[0]+f[0]*spd*dt,nz=c.p[2]+f[2]*spd*dt;if(solidAt(nx+f[0]*3.6,c.p[1]+1.2,nz+f[2]*3.6)||solidAt(nx+Math.cos(c.yaw)*5,c.p[1]+1.4,nz+Math.sin(c.yaw)*5)||solidAt(nx-Math.cos(c.yaw)*5,c.p[1]+1.4,nz-Math.sin(c.yaw)*5)){if(spd>14){planeCrash(c);vehTail(c,dt);return}spd=0}
@@ -13242,7 +13242,7 @@ function shopX(k,s,money,btn){const z=famS();
 function actX(a,b){const z=famS(),done=(f,c)=>{feed(f);SND.pick();if(c!==false)closeShop();return true};
   if(a==="reqplane"){if(!spend(priceOf([600,45])))return true;closeShop();spawnMine("plane",251,108,0);return done("✈️ "+L("Plane fuelled at the south end of the runway","Aereo pronto in fondo alla pista"),false)}
   if(a==="reqheli"){if(!spend(priceOf([700,50])))return true;closeShop();spawnMine("heli",232,28,-Math.PI/2);return done("🚁 "+L("Helicopter waiting by the helipads","Elicottero pronto vicino alle piazzole"),false)}
-  if(a==="reqjet"){if(!spend(priceOf([900,70])))return true;closeShop();const j=spawnMine("jet",122,346,-Math.PI/2);j.p[1]=CARRIER.deck;P.p=[128,CARRIER.deck,352];P.v=[0,0,0];P.yaw=-Math.PI/2;P.by=P.yaw;camSm=null;return done("⚓ "+L("Welcome aboard the Dueck carrier. Your jet is on the deck: full throttle (W), then pull the mouse back","Benvenuto sulla portaerei Dueck. Il tuo jet è sul ponte: tutto gas (W), poi tira indietro il mouse"),false)}
+  if(a==="reqjet"){if(!spend(priceOf([900,70])))return true;closeShop();const j=spawnMine("jet",CATX,CATZ,-Math.PI/2);j.p[1]=CARRIER.deck;j.cat=1;P.p=[CATX+6,CARRIER.deck,CATZ+6];P.v=[0,0,0];P.yaw=-Math.PI/2;P.by=P.yaw;camSm=null;return done("⚓ "+L("Welcome aboard the Dueck carrier. Your jet is on the deck: full throttle (W), then pull the mouse back","Benvenuto sulla portaerei Dueck. Il tuo jet è sul ponte: tutto gas (W), poi tira indietro il mouse"),false)}
   if(a==="reqtank"){if(!spend(priceOf([800,60])))return true;closeShop();spawnMine("tank",222,-8,-Math.PI/2);return done("🛡️ "+L("Tank waiting by the gate","Carro armato al cancello"),false)}
   if(a==="drk0"){if(!spend(priceOf([40,2])))return true;P.hp=Math.min(100,P.hp+30);R.drunk=Math.max(R.drunk||0,6);return done("🍹 "+L("Spritz. Salute!","Spritz. Salute!"))}
   if(a==="drk1"){if(!spend(priceOf([60,3])))return true;P.hp=Math.min(100,P.hp+50);R.drunk=(R.drunk||0)+20;return done("🥃 "+L("Negroni. Bitter, strong, perfect.","Negroni. Amaro, forte, perfetto."))}
@@ -13462,6 +13462,7 @@ function bigLand(){const lit_=W.night,rd=(x0,z0,x1,z1)=>{withM(19,()=>D(Math.min
 function turbFX(){if(!W.turb)return;MT=4;for(const[x,y,z,k]of W.turb){if(hyp(x-camP[0],z-camP[2])>500)continue;const a=(R?R.T:0)*1.2+k;for(let b=0;b<3;b++)bx(sub(FR0(x,y,z,ID),0,0,0,rot(0,0,a+b*TAU/3)),0,6.5,0,.35,6.5,.1,[.95,.95,.94])}MT=0}
 // ---------- the Dueck aircraft carrier, out at sea south of the port ----------
 const CARRIER={x0:-60,x1:200,z0:330,z1:372,deck:14};
+const CATX=196,CATZ=351;function onDeck(x,z){const C=CARRIER;return x>C.x0-26&&x<C.x1+4&&z>C.z0&&z<C.z1}
 function carrier(){const{x0,x1,z0,z1,deck}=CARRIER,zc=(z0+z1)/2,lit_=W.night;
   withM(4,()=>{B(x0,z0+2,x1,z1-2,deck-.4+1,"#5a6068",-1);B(x0-14,z0+7,x0,z1-7,deck-.4+1,"#5a6068",-1);B(x0-26,z0+13,x0-14,z1-13,deck-.4+1,"#5a6068",-1)});
   withM(19,()=>{B(x0-26,z0+13,x0-14,z1-13,.4,"#3a3c40",deck-.4);B(x0-14,z0+7,x0,z1-7,.4,"#3a3c40",deck-.4);B(x0,z0,x1+4,z1,.4,"#3a3c40",deck-.4)});
@@ -13475,9 +13476,9 @@ function carrier(){const{x0,x1,z0,z1,deck}=CARRIER,zc=(z0+z1)/2,lit_=W.night;
   for(let x=x0;x<x1;x+=12)for(const z of[z0+.3,z1-.3])GL(x,deck+.2,z,.2,"#ffd84a",lit_?2:.5);
   LT(80,deck+8,zc,30,"#ffe8c8");LT(10,deck+8,zc,30,"#ffe8c8");LT(150,deck+8,zc,30,"#ffe8c8");
   // jets lined up at the stern facing the bow, a helicopter by the island, and the deck crew
-  for(const[x,z]of[[180,z0+8],[180,zc+.5],[160,z0+8],[160,zc+.5]])W.park.push({x,z,yaw:-Math.PI/2,veh:"jet",col:"#8a929a",mil:1,py:deck});
+  for(const[x,z]of[[180,z0+7],[160,z0+7],[140,z0+7],[180,z1-8]])W.park.push({x,z,yaw:-Math.PI/2,veh:"jet",col:"#8a929a",mil:1,py:deck});
   W.park.push({x:95,z:z1-8,yaw:-Math.PI/2,veh:"heli",col:"#5a6068",mil:1,py:deck});
-  for(const[x,z]of[[170,z0+14],[150,zc+6],[100,zc],[40,zc+8],[0,zc-8],[130,z0+6],[188,zc+10],[60,z1-6]])npc("crew",x,z,rr(0,TAU),{look:"army",py:deck});
+  for(const[x,z]of[[170,z0+15],[150,zc+8],[100,z0+4],[40,zc+9],[0,zc-9],[120,z0+15],[196,zc+7],[60,z1-6]])npc("crew",x,z,rr(0,TAU),{look:"army",py:deck});
   W.icons.push({x:70,z:zc,k:"carrier",n:["Portaerei Dueck","Portaerei Dueck"]})}
 function carrierFX(){turbFX();if(!R)return;const d=hyp(camP[0]-120,camP[2]-351);if(d>900)return;MT=4;const a=R.T*1.6,F=FR0(125,CARRIER.deck+25.2,367,rot(a));bx(F,0,0,0,2.2,.5,.12,[.75,.78,.8]);bx(F,0,-.3,0,.12,.3,.12,[.5,.5,.5]);MT=0;
   if(W.night||Math.floor(R.T*1.5)%2)glow(125,CARRIER.deck+25.8,367,.5,[1,.15,.1],2.5)}
