@@ -11476,7 +11476,7 @@ const ET={
  guest:{n:["Clubber","Ballerino"],hp:55,spd:0,calm:1,still:1},dancer2:{n:["Clubber","Ballerino"],hp:55,spd:0,calm:1,still:1,dance:3},
  crew:{n:["Deck crew","Equipaggio"],hp:9999,spd:0,calm:1,still:1}};
 const SKIN=["#f0c8a8","#e0b090","#c89070","#a87050","#8a5a3a","#f4d4b8"];
-const hx=h=>typeof h==="string"?hexc(h):h;
+const hx=h=>typeof h==="string"&&h[0]==="#"?hexc(h):h;
 function lookOf(k){const s=pick(SKIN);
   if(k==="cop")return["#1e2c4e","#1e2c4e",s,"#f4f4f4","cop"];if(k==="bouncer")return["#141418","#141418",s,"#141418","none"];if(k==="army")return["#4a5a3a","#3e4c32",s,"#2a3a2a","helm"];if(k==="dj")return["#1a1a1e","#2a2a2e",s,"#ff3a8a","cap"];if(k==="dancer")return[pick(["#ff3a8a","#3a8aff","#ffd84a","#9a3aff","#f4f4f4","#2affc8"]),pick(["#1a1a1e","#2a2a3a","#f4f4f4"]),s,"#ffd84a",pick(["hair","bun","none","hair"])];if(k==="swat")return["#2a2e34","#2a2e34",s,"#d8c030","helm"];
   if(k==="rossi"||k==="rossiS")return[pick(["#3a1818","#2a2a2e","#4a2a20"]),"#1e1e22",s,"#c9252b",pick(["fedora","fedora","none"])];
