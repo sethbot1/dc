@@ -110,7 +110,7 @@ Go to `https://seth-macmini51.tail9d6271.ts.net/admin`. Any username works, and 
 
 ## Accounts
 
-Joining needs only a name. Each device gets **one account** (the main game and the beta share it). To play on
+Joining needs only a name. Each device can make **up to 3 accounts** (the main game and the beta share the count). A second or third account starts a fresh game; the other accounts keep theirs on the server. To play on
 another device, use the login code. Anyone can change their name as often as they like from "Your account". Signing out asks first and reminds the player to copy their login code. Weekly boards reset Monday 00:00 UTC, monthly boards on the 1st.
 
 ## Name filter

@@ -14565,7 +14565,7 @@ const ONLINE=(()=>{
   let st={};try{st=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
   const keep=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
   if(!C.lock){const qa=new URLSearchParams(location.search).get("api");if(qa){st.api=qa;keep()}}
-  // one device id shared by the main game and the beta (one account per device)
+  // one device id shared by the main game and the beta (up to 3 accounts per device)
   {let v=null;try{v=localStorage.getItem("dueck-clicker-vid")}catch(e){}if(!/^[a-z0-9]{8,64}$/.test(v||"")){v=st.vid||rid();try{localStorage.setItem("dueck-clicker-vid",v)}catch(e){}}if(st.vid!==v){st.vid=v;keep()}}
   const sid=rid(),esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   // low usage mode (switched on from the admin page): everything that checks the server checks less often
@@ -14677,17 +14677,20 @@ const ONLINE=(()=>{
 
   // ---- account ----
   async function join(name){busy=true;formErr="";render();
-    try{const j=await call("POST","/api/register",{name,vid:st.vid});st.token=j.token;st.name=j.name;st.toldRename=0;st.sync=null;st.pending=null;keep();status="";synced=true;rev=0;ver=0;await push();me={name:j.name};
+    try{const j=await call("POST","/api/register",{name,vid:st.vid});
+      // a second (or third) account on this device starts a fresh game: the old account's game stays on the server, and a copy stays in this browser
+      if(st.hadAcct){try{const cur=localStorage.getItem(SK);if(cur)localStorage.setItem(SK+"-backup-before-new-account",cur)}catch(e){}const mute=S.mute;S=fresh();S.mute=mute;lastUKey="";recalc();save(true)}
+      st.token=j.token;st.name=j.name;st.hadAcct=1;st.toldRename=0;st.sync=null;st.pending=null;keep();status="";synced=true;rev=0;ver=0;await push();me={name:j.name};
       toast(L("You're on the board!","Sei in classifica!"),L(`Playing as ${esc(j.name)}. Your game now saves to the server too.`,`Giochi come ${esc(j.name)}. Ora la partita si salva anche sul server.`))}
     catch(e){formErr=e.message}busy=false;loadBoard()}
   async function useCode(code){busy=true;formErr="";render();const old=st.token,oldSync=st.sync;st.token=code.trim();st.sync=null;st.pending=null;
-    try{await refreshMe();status="";const r=await pull("signin");if(r==="none")await push();
+    try{await refreshMe();status="";st.hadAcct=1;keep();const r=await pull("signin");if(r==="none")await push();
       toast(L("Signed in","Accesso fatto"),L(`Playing as ${esc(st.name)} on this device.`,`Giochi come ${esc(st.name)} su questo dispositivo.`))}
     catch(e){st.token=old;st.sync=oldSync;formErr=e.status===401?L("That login code doesn't work.","Quel codice di accesso non funziona."):e.message}busy=false;loadBoard()}
   async function rename(name){busy=true;acctRedo=true;formErr="";render();
     try{const j=await call("POST","/api/rename",{name});st.name=j.name;keep();me.canRename=false;me.renameAt=j.renameAt;status="";toast(L("Name changed","Nome cambiato"),L(`You're now ${esc(j.name)}.`,`Ora sei ${esc(j.name)}.`))}
     catch(e){formErr=e.message}busy=false;acctRedo=true;loadBoard()}
-  function signOut(){push().finally(()=>{st.token=null;st.name=null;st.sync=null;st.pending=null;showCode=false;synced=false;choice=null;me=null;keep();loadBoard()})}
+  function signOut(){push().finally(()=>{st.hadAcct=1;st.token=null;st.name=null;st.sync=null;st.pending=null;showCode=false;synced=false;choice=null;me=null;keep();loadBoard()})}
 
   // ---- leaderboard pane ----
   const METRICS=[["duecks",L("Duecks","Dueck")],["best",L("Per second","Al secondo")],["clicks",L("Clicks","Clic")],["play",L("Time played","Tempo")],["ach",L("Trophies","Trofei")],["games",L("Games","Giochi")]];
@@ -14737,7 +14740,7 @@ const ONLINE=(()=>{
     if(boardErr)notes.push(`<div class="lbnote lbann">${esc(boardErr)}</div>`);
     let top="",acct="";
     if(!api())top=`<div class="lbnote">${L("Not connected to a server yet.","Non ancora collegato a un server.")}</div>`;
-    else if(!st.token)top=`<div class="lbjoin"><b>${L("Join the leaderboard","Entra in classifica")}</b><p class="lbsub">${L("Just pick a name. Your game also saves to the server, so you can play on other devices.","Scegli solo un nome. La partita si salva anche sul server, così puoi giocare su altri dispositivi.")}</p>
+    else if(!st.token)top=`<div class="lbjoin"><b>${L("Join the leaderboard","Entra in classifica")}</b><p class="lbsub">${st.hadAcct?L("A new account starts a new game. Your other account's game is safe on the server: sign in with its login code to play it. Up to 3 accounts per device.","Un nuovo account inizia una nuova partita. La partita dell'altro account è al sicuro sul server: accedi con il suo codice per giocarla. Massimo 3 account per dispositivo."):L("Just pick a name. Your game also saves to the server, so you can play on other devices.","Scegli solo un nome. La partita si salva anche sul server, così puoi giocare su altri dispositivi.")}</p>
       <div class="lbrow"><input id="lbName" maxlength="16" placeholder="${L("Your name","Il tuo nome")}" aria-label="${L("Your name","Il tuo nome")}"><button class="btn hot" id="lbJoin" ${busy?"disabled":""}>${L("Join","Entra")}</button></div>
       <details class="lbmore"><summary>${L("Already joined on another device? Sign in","Già iscritto su un altro dispositivo? Accedi")}</summary><div class="lbrow"><input id="lbCode" placeholder="${L("Login code","Codice di accesso")}" aria-label="${L("Login code","Codice di accesso")}"><button class="btn" id="lbUse" ${busy?"disabled":""}>${L("Sign in","Accedi")}</button></div></details></div>`;
     else{const m=boardData&&boardData.me;

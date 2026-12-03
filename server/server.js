@@ -110,7 +110,7 @@ const MINI = ["td", "fish", "mafia", "ski", "foot", "pz", "pzr", "ns", "nsfr", "
 function addCol(table, col, def) { if (!db.prepare(`PRAGMA table_info(${table})`).all().some(c => c.name === col)) db.exec(`ALTER TABLE ${table} ADD COLUMN ${col} ${def}`); }
 addCol("players", "tag", "TEXT");
 addCol("players", "can_rename", "INTEGER NOT NULL DEFAULT 0");
-addCol("players", "vid", "TEXT"); // the anonymous device id it was made on: one account per device
+addCol("players", "vid", "TEXT"); // the anonymous device id it was made on: up to 3 accounts per device
 addCol("players", "name_changed", "INTEGER NOT NULL DEFAULT 0"); // when the player last changed their own name
 addCol("saves", "rev", "INTEGER NOT NULL DEFAULT 0"); // goes up when a moderator restores a save
 addCol("saves", "ver", "INTEGER NOT NULL DEFAULT 0"); // goes up on every save
@@ -674,11 +674,11 @@ const routes = {
     const b = await readBody(req, 4096);
     const c = cleanName(b.name);
     if (c.err) return [400, { error: c.err }];
-    // one account per device
+    // up to 3 accounts per device
     const vid = isId(b.vid) ? b.vid : null;
     if (!vid) return [400, { error: "Please reload the page and try again." }];
-    const had = q("SELECT name FROM players WHERE vid=? ORDER BY id LIMIT 1").get(vid);
-    if (had) return [409, { error: `This device already has an account: ${had.name}. Sign in with its login code instead.` }];
+    const had = q("SELECT name FROM players WHERE vid=? ORDER BY id").all(vid);
+    if (had.length >= 3) return [409, { error: `This device already has 3 accounts: ${had.map(h => h.name).join(", ")}. Sign in to one of them with its login code instead.` }];
     if (q("SELECT 1 FROM players WHERE name=?").get(c.name)) return [409, { error: "That name is taken." }];
     const token = crypto.randomBytes(32).toString("base64url");
     q("INSERT INTO players(name,token_hash,created,last_seen,vid) VALUES(?,?,?,?,?)").run(c.name, sha(token), now(), now(), vid);
