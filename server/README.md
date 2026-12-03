@@ -54,6 +54,9 @@ Go to `https://seth-macmini51.tail9d6271.ts.net/admin`. Any username works, and 
   3 to 4 times less often and get smaller answers; turn it on and off with one button. Answers over 1 KB and big save
   uploads are always gzip-squeezed.
 - **Players:** hide, ban, remove the AutoClicker tag, or **Rename** (the player can then pick a new name once).
+- **Lost login code:** type the player's name (or press **New login code** on their row) to make them a new code.
+  It's shown once, so copy it and give it to the player. Their old code stops working; their game is kept.
+  Old codes can't be looked up, because the server only stores a scrambled version of each one.
 - **Score-jump notes:** the server notes players whose numbers can't come from real play: Duecks made
   jumping far beyond what their last save could reach (it allows a 1,000x casino jackpot, 100,000 seconds of their best
   per second for every real second, plus 7 days offline), casino numbers bigger than everything they've ever made, a brand-new

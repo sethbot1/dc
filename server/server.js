@@ -1290,9 +1290,10 @@ ${showAutoTag() ? `<b style="color:var(--acc)">Every player can see AutoClicker 
 <input type="hidden" name="on" value="${showAutoTag() ? "" : "1"}"> <button>${showAutoTag() ? "Hide tags from players again" : "Show tags to all players"}</button></form>
 <div class="wrap"><table><tr><th>Player</th><th>Why</th><th>When</th><th></th></tr>
 ${flags.map(f => `<tr><td>${esc(f.name)}${f.hidden ? ' <span class="tag">hidden</span>' : ""}${f.banned ? ' <span class="tag bad">banned</span>' : ""}</td><td class="wrapok"><b>${esc(f.reason)}</b><br><span class="sub">${esc(f.detail)}</span></td><td>${new Date(f.at).toLocaleString()}</td><td>${btn("dismiss", f.id, "Looks fine")} ${JUMP_REASONS.includes(f.reason) && !f.trusted ? btn("trust", f.player_id, "Trust") + " " : ""}${f.tag && f.tag !== CHEAT ? btn("untag", f.player_id, "Remove tag") + " " : ""}${f.tag === CHEAT ? "" : btn("cheater", f.player_id, "Cheater") + " "}${f.hidden ? "" : btn("hide", f.player_id, "Hide from board")}</td></tr>`).join("") || `<tr><td colspan="4" class="sub">Nothing to review.</td></tr>`}</table></div>
+<h2>Lost login code</h2><form method="post" action="/admin/newcode?channel=${ch}" class="tile stack" onsubmit="return confirm('Make a new login code for this player? Their old code stops working right away.')"><span class="sub">Type the player's name exactly. They get a new login code (shown once on the next page) and their old code stops working. Their game on the server is kept.</span><input name="name" maxlength="32" placeholder="Player name, e.g. dihlong" required><button>Make a new login code</button></form>
 <h2>Players (top 100 by Duecks made)</h2><div class="wrap"><table><tr><th>Name</th><th class="num">Duecks made</th><th class="num">Best /sec</th><th class="num">Clicks</th><th class="num">Played</th><th>Last save</th><th></th></tr>
 ${top.map(r => `<tr><td>${esc(r.name)}${r.tag ? ' <span class="tag bad">' + esc(r.tag) + "</span>" : ""}${r.cheat ? ' <span class="tag">beta tools</span>' : ""}${r.trusted ? ' <span class="tag">trusted</span>' : ""}${r.fake != null ? ' <span class="tag">fake</span>' : ""}${r.hidden ? ' <span class="tag">hidden</span>' : ""}${r.banned ? ' <span class="tag bad">banned</span>' : ""}</td><td class="num">${big(r.ever)}</td><td class="num">${big(r.best)}</td><td class="num">${big(r.clicks)}</td><td class="num">${dur(r.play)}</td><td>${new Date(r.updated).toLocaleString()}</td>
-<td><a href="/admin/history?id=${r.id}&channel=${ch}">Saves</a> ${btn("rename", r.id, "Rename")} ${r.tag === CHEAT ? btn("uncheater", r.id, "Not a cheater") : btn("cheater", r.id, "Cheater")} ${r.tag && r.tag !== CHEAT ? btn("untag", r.id, "Remove tag") + " " : ""}${r.trusted ? btn("untrust", r.id, "Untrust") : btn("trust", r.id, "Trust")} ${r.hidden ? btn("unhide", r.id, "Show") : btn("hide", r.id, "Hide")} ${r.banned ? btn("unban", r.id, "Unban") : btn("ban", r.id, "Ban")}</td></tr>`).join("") || `<tr><td colspan="7" class="sub">No players yet.</td></tr>`}</table></div>
+<td><a href="/admin/history?id=${r.id}&channel=${ch}">Saves</a> ${btn("rename", r.id, "Rename")} ${r.tag === CHEAT ? btn("uncheater", r.id, "Not a cheater") : btn("cheater", r.id, "Cheater")} ${r.tag && r.tag !== CHEAT ? btn("untag", r.id, "Remove tag") + " " : ""}${r.trusted ? btn("untrust", r.id, "Untrust") : btn("trust", r.id, "Trust")} ${r.hidden ? btn("unhide", r.id, "Show") : btn("hide", r.id, "Hide")} ${r.banned ? btn("unban", r.id, "Unban") : btn("ban", r.id, "Ban")} ${r.fake == null ? `<form method="post" action="/admin/newcode?channel=${ch}" onsubmit="return confirm('Make a new login code for ${esc(r.name).replace(/'/g, "")}? Their old code stops working right away.')"><input type="hidden" name="id" value="${r.id}"><button>New login code</button></form>` : ""}</td></tr>`).join("") || `<tr><td colspan="7" class="sub">No players yet.</td></tr>`}</table></div>
 `);
 }
 async function adminAction(req, res, url, act) {
@@ -1357,6 +1358,18 @@ async function adminAction(req, res, url, act) {
       res.writeHead(303, { Location: `/admin/history?id=${h.player_id}&channel=${h.channel}` });
       return res.end();
     }
+  }
+  // a lost login code: make a new one (only its hash is stored, like every code) and show it once
+  if (act === "newcode") {
+    const nm = String(f.get("name") || "").trim();
+    const p = id > 0 ? q("SELECT id, name FROM players WHERE id=?").get(id) : nm ? q("SELECT id, name FROM players WHERE name=? COLLATE NOCASE ORDER BY id LIMIT 1").get(nm) : null;
+    if (!p) return send(res, 404, page("No such player", `<div class="sub"><a href="/admin?channel=${pch}">← back</a></div><p>Nobody is called <b>${esc(nm)}</b>. Check the spelling on the leaderboard.</p>`));
+    const token = crypto.randomBytes(32).toString("base64url");
+    q("UPDATE players SET token_hash=? WHERE id=?").run(sha(token), p.id);
+    return send(res, 200, page(`New login code for ${p.name}`, `<div class="sub"><a href="/admin?channel=${pch}">← back</a></div>
+<div class="tile"><p>New login code for <b>${esc(p.name)}</b>. Their old code no longer works. This code is only shown now, so copy it before leaving this page.</p>
+<textarea readonly rows="2" style="width:100%;font:600 15px monospace" onclick="this.select()">${token}</textarea>
+<p class="sub">Give it to the player privately. In the game: Leaderboard tab, "Already joined on another device? Sign in", paste the code. Anyone with this code can play as them.</p></div>`), { "Cache-Control": "no-store" });
   }
   if (id > 0) {
     if (act === "fbdone") q("UPDATE feedback SET done=1 WHERE id=?").run(id);
