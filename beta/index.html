@@ -13551,7 +13551,7 @@ function manFrames(e,sd){const s=e.sc||1,sp=e.walk||0,run=sp>3.2,ph=e.anim*(run?
   const F=FR0(e.p[0],e.p[1],e.p[2],rot(e.yaw,0)),Tz=sub(F,0,.86*s+bobY,0,rot(0,run?-.12:0));
   const hands=(ET[e.k].civ&&e.flee>0)||e.handsUntil>R.T;let ax=hands?-.5:sd>0?e.armX:e.armL;if(ax==null)ax=walk*-sd*.7;
   const A=sub(Tz,.33*sd*s,.66*s,0,rot(0,ax,0)),H=sub(A,0,-.58*s,0),hw=mv3(H,0,0,0);return{s,F,Tz,H,hw,Hb:FR0(hw[0],hw[1],hw[2],rot(e.yaw))}}
-function seg(a,b,r,c){const dx=b[0]-a[0],dy=b[1]-a[1],dz=b[2]-a[2],l=hyp(dx,dy,dz);if(l<.01)return;bx(FR0((a[0]+b[0])/2,(a[1]+b[1])/2,(a[2]+b[2])/2,rot(Math.atan2(dx,-dz),Math.atan2(dy,hyp(dx,dz)))),0,0,0,r,r,l/2,c)}
+function rod(a,b,r,c){const dx=b[0]-a[0],dy=b[1]-a[1],dz=b[2]-a[2],l=hyp(dx,dy,dz);if(l<.01)return;bx(FR0((a[0]+b[0])/2,(a[1]+b[1])/2,(a[2]+b[2])/2,rot(Math.atan2(dx,-dz),Math.atan2(dy,hyp(dx,dz)))),0,0,0,r,r,l/2,c)}
 const DK=[.1,.1,.11],WH=[.95,.95,.93];
 function drawCivX(e){if(e.dead||e.down>0||e.rag||e.fly)return;const{s,F,Tz,H,hw,Hb}=manFrames(e,1),p=e.prop,k=e.k;MT=12;
   if(e.tie)bx(Tz,0,.5*s,-.176*s,.035*s,.2*s,.008*s,e.tie);if(e.collar){bx(Tz,0,.73*s,-.176*s,.06*s,.03*s,.008*s,WH)}
@@ -13559,25 +13559,25 @@ function drawCivX(e){if(e.dead||e.down>0||e.rag||e.fly)return;const{s,F,Tz,H,hw,
   if(p==="scarf"){bx(Tz,0,.73*s,0,.2*s,.05*s,.19*s,e.lc[3]);bx(Tz,.1*s,.5*s,-.19*s,.045*s,.2*s,.01*s,e.lc[3])}
   if(p==="case"){MT=4;bx(H,0,-.17*s,0,.045*s,.13*s,.19*s,[.28,.17,.09])}
   if(p==="bags"){bx(H,0,-.2*s,0,.07*s,.16*s,.14*s,e.bcol);const L_=manFrames(e,-1);bx(L_.H,0,-.2*s,0,.07*s,.15*s,.13*s,[.92,.9,.85])}
-  if(p==="cane"){MT=4;const f=fwdOf(e.yaw,0);seg(hw,[hw[0]+f[0]*.12,e.p[1],hw[2]+f[2]*.12],.018,[.3,.2,.12])}
+  if(p==="cane"){MT=4;const f=fwdOf(e.yaw,0);rod(hw,[hw[0]+f[0]*.12,e.p[1],hw[2]+f[2]*.12],.018,[.3,.2,.12])}
   if(p==="camera"){MT=4;if(e.idle>0){bx(Hb,-.12*s,.03*s,-.05*s,.11*s,.07*s,.05*s,DK);bx(Hb,-.12*s,.03*s,-.12*s,.04*s,.04*s,.03*s,[.05,.05,.06]);if((R.T*.7+e.id*.37)%3<.06)glow(hw[0],hw[1],hw[2],1.6,[1,1,1],3)}
     else bx(Tz,0,.42*s,-.2*s,.09*s,.06*s,.04*s,DK)}
   if(p==="phone"){MT=4;bx(Hb,0,.06*s,0,.04*s,.075*s,.008*s,DK);MT=7;bx(Hb,0,.06*s,.009*s,.035*s,.065*s,.002,[.45,.65,1],W.night?1.5:.6)}
   if(p==="gelato"){MT=0;bx(Hb,0,.07*s,-.03*s,.03*s,.07*s,.03*s,[.85,.62,.32]);bx(Hb,0,.17*s,-.03*s,.05*s,.05*s,.05*s,e.bcol)}
   if(p==="book"){MT=0;bx(Hb,0,.04*s,-.06*s,.07*s,.09*s,.02*s,[.08,.06,.06]);bx(Hb,0,.06*s,-.083*s,.01*s,.04*s,.002,[.85,.7,.3])}
-  if(p==="balloon"){const sw=Math.sin(R.T*1.3+e.id)*.15,top=[hw[0]+sw,hw[1]+1.05,hw[2]+sw*.5];MT=0;seg(hw,top,.004,[.9,.9,.9]);MT=17;bx(FR0(top[0],top[1]+.2,top[2],rot(e.yaw)),0,0,0,.17,.21,.17,e.bcol,.15)}
+  if(p==="balloon"){const sw=Math.sin(R.T*1.3+e.id)*.15,top=[hw[0]+sw,hw[1]+1.05,hw[2]+sw*.5];MT=0;rod(hw,top,.004,[.9,.9,.9]);MT=17;bx(FR0(top[0],top[1]+.2,top[2],rot(e.yaw)),0,0,0,.17,.21,.17,e.bcol,.15)}
   if(p==="leash")e.handW=hw;
   if(k==="busker"){const pump=Math.sin(R.T*4)*.04;MT=17;bx(Tz,-(.2+pump)*s,.4*s,-.32*s,.06*s,.16*s,.1*s,[.75,.1,.12]);bx(Tz,(.2+pump)*s,.4*s,-.32*s,.06*s,.16*s,.1*s,[.75,.1,.12]);
     MT=12;bx(Tz,0,.4*s,-.32*s,(.14+pump)*s,.14*s,.09*s,[.12,.12,.14]);MT=0;bx(Tz,(.265+pump)*s,.42*s,-.32*s,.01,.13*s,.06*s,WH);
     MT=12;bx(F,.1,.05,-.85,.2,.05,.16,[.15,.12,.1]);MT=4;for(let i=0;i<4;i++)bx(F,.02+i*.06,.1,-.85+(i%2)*.06,.025,.008,.025,[.9,.75,.3],.3);
     if(Math.random()<.05)part([e.p[0]+rr(-.3,.3),e.p[1]+1.9,e.p[2]+rr(-.3,.3)],[rr(-.4,.4),.9,rr(-.4,.4)],1.6,[1,.85,.3],.07,0,2)}
-  if(k==="painter"){MT=3;const W_=[.45,.32,.2];seg(mv3(F,-.28,0,-.95),mv3(F,0,1.7,-.88),.02,W_);seg(mv3(F,.28,0,-.95),mv3(F,0,1.7,-.88),.02,W_);seg(mv3(F,0,0,-.6),mv3(F,0,1.6,-.88),.02,W_);
+  if(k==="painter"){MT=3;const W_=[.45,.32,.2];rod(mv3(F,-.28,0,-.95),mv3(F,0,1.7,-.88),.02,W_);rod(mv3(F,.28,0,-.95),mv3(F,0,1.7,-.88),.02,W_);rod(mv3(F,0,0,-.6),mv3(F,0,1.6,-.88),.02,W_);
     MT=0;bx(F,0,1.22,-.9,.36,.28,.02,WH);bx(F,0,1.32,-.878,.32,.12,.003,[1,.65,.55]);bx(F,0,1.1,-.878,.32,.1,.003,[.25,.5,.75]);bx(F,.15,1.36,-.876,.05,.05,.003,[1,.85,.3]);bx(F,-.12,1.18,-.876,.1,.015,.003,[.95,.95,.95]);
     bx(H,0,-.1,0,.012,.1,.012,[.4,.25,.15]);bx(H,0,-.21,0,.014,.02,.014,[.25,.5,.75])}
-  if(k==="fisher"){const f=fwdOf(e.yaw,0),tip=[hw[0]+f[0]*3.2,hw[1]+1.7,hw[2]+f[2]*3.2],bob=Math.sin(R.T*1.7+e.id)*.05;MT=4;seg(hw,tip,.018,[.15,.12,.1]);MT=0;seg(tip,[tip[0],-.3+bob,tip[2]],.004,[.85,.85,.85]);bx(FR0(tip[0],-.3+bob,tip[2],ID),0,0,0,.05,.05,.05,[.9,.15,.1]);
+  if(k==="fisher"){const f=fwdOf(e.yaw,0),tip=[hw[0]+f[0]*3.2,hw[1]+1.7,hw[2]+f[2]*3.2],bob=Math.sin(R.T*1.7+e.id)*.05;MT=4;rod(hw,tip,.018,[.15,.12,.1]);MT=0;rod(tip,[tip[0],-.3+bob,tip[2]],.004,[.85,.85,.85]);bx(FR0(tip[0],-.3+bob,tip[2],ID),0,0,0,.05,.05,.05,[.9,.15,.1]);
     MT=4;bx(F,.55,.17,.1,.15,.16,.15,[.5,.52,.56])}
   if(k==="gelataio"){MT=17;bx(F,0,.78,-1.15,.85,.4,.45,[.96,.93,.86]);bx(F,0,.75,-1.61,.85,.1,.01,[1,.55,.7]);MT=0;const cs=[[1,.55,.7],[.55,.35,.2],[.98,.92,.7],[.5,.85,.45],[1,.8,.3]];for(let i=0;i<5;i++)bx(F,-.64+i*.32,1.2,-1.15,.13,.03,.2,cs[i]);
-    MT=4;for(const sd of[-1,1])bx(F,sd*.75,.25,-1.15,.04,.25,.25,DK);seg(mv3(F,.6,1.2,-1.15),mv3(F,.6,2.5,-1.15),.03,[.85,.85,.85]);MT=12;cyl(FR0(...mv3(F,.6,2.5,-1.15),ID),0,0,0,1.3,.18,[1,.6,.75],0,10,.1)}
+    MT=4;for(const sd of[-1,1])bx(F,sd*.75,.25,-1.15,.04,.25,.25,DK);rod(mv3(F,.6,1.2,-1.15),mv3(F,.6,2.5,-1.15),.03,[.85,.85,.85]);MT=12;cyl(FR0(...mv3(F,.6,2.5,-1.15),ID),0,0,0,1.3,.18,[1,.6,.75],0,10,.1)}
   MT=0}
 // ---------- dogs ----------
 const DOGS=[],DOGN=["Fido","Bruno","Luna","Pippo","Biscotto","Nina","Rocco","Stella","Tartufo","Polpetta","Gnocchi","Pepe","Lola","Zeus"];
@@ -13648,7 +13648,7 @@ function drawDog(d){const b=d.b,sit=d.sit&&d.spd<.3,moving=d.spd>.2,run=d.spd>2.
     else bx(sub(Hf,sx*hs*.8,hs*1.4,-hs*.2,rot(0,0,sx*-.6)),0,0,0,hs*.4,hs*.55,hs*.06,c)}
   // collar and the lead to the owner's hand
   MT=0;bx(Bf,0,b.W*.75,-b.L*1.68,b.W*.78,b.W*.2,b.W*.55,[.8,.15,.15]);const o=d.owner;
-  if(o&&!o.dead&&o.handW&&d.flee<=0&&ENTS.includes(o)){const col=mv3(Bf,0,b.W*.9,-b.L*1.68),h=o.handW,m=[(col[0]+h[0])/2,(col[1]+h[1])/2-.12,(col[2]+h[2])/2];seg(h,m,.012,[.6,.1,.1]);seg(m,col,.012,[.6,.1,.1])}
+  if(o&&!o.dead&&o.handW&&d.flee<=0&&ENTS.includes(o)){const col=mv3(Bf,0,b.W*.9,-b.L*1.68),h=o.handW,m=[(col[0]+h[0])/2,(col[1]+h[1])/2-.12,(col[2]+h[2])/2];rod(h,m,.012,[.6,.1,.1]);rod(m,col,.012,[.6,.1,.1])}
   if(d.pal&&!P.veh)glow(d.p[0],d.p[1]+b.H+b.W*2.4+.35,d.p[2],.22,[1,.35,.5],.9);MT=0}
 // the people who stand in one place: a busker, a painter, fishermen, gelato sellers; and where dogs live
 function streetChars(){W.dogSpots=[];const face=(x,z,tx,tz)=>Math.atan2(tx-x,-(tz-z));
@@ -13729,7 +13729,7 @@ function fishTick(dt){const f=R.fish;if(!f)return;if(P.veh||P.dead||hyp(f.x-P.p[
   if(f.bite>0){f.bite-=dt;if(f.bite<=0){f.t=rr(3,8);R.toast={text:L("It got away…","È scappato…"),t:1.6}}return}
   f.t-=dt;if(f.t<=0){f.bite=1.2;R.toast={text:L("🐟 A BITE! Press E!","🐟 ABBOCCA! Premi E!"),t:1.2};tone(880,.08,"square",.08);tone(660,.1,"square",.08,.1)}}
 function drawFishing(){const f=R&&R.fish;if(!f||P.veh)return;const fw=fwdOf(P.by,0),rx=Math.cos(P.by),rz=Math.sin(P.by),h=[P.p[0]+rx*.35+fw[0]*.3,P.p[1]+1.25,P.p[2]+rz*.35+fw[2]*.3],tip=[h[0]+fw[0]*2.6,h[1]+1.4,h[2]+fw[2]*2.6],wy=-.3-(f.bite>0?.25+Math.sin(R.T*30)*.08:Math.sin(R.T*2)*.04);
-  MT=4;seg(h,tip,.018,[.2,.15,.1]);MT=0;seg(tip,[tip[0]+fw[0]*1.5,wy,tip[2]+fw[2]*1.5],.004,[.9,.9,.9]);bx(FR0(tip[0]+fw[0]*1.5,wy,tip[2]+fw[2]*1.5,ID),0,0,0,.06,.06,.06,[.95,.15,.1],.3)}
+  MT=4;rod(h,tip,.018,[.2,.15,.1]);MT=0;rod(tip,[tip[0]+fw[0]*1.5,wy,tip[2]+fw[2]*1.5],.004,[.9,.9,.9]);bx(FR0(tip[0]+fw[0]*1.5,wy,tip[2]+fw[2]*1.5,ID),0,0,0,.06,.06,.06,[.95,.15,.1],.3)}
 // ---------- dents: cars crumple where they get hit ----------
 let HITC=null,HITP=null;
 function addDent(c,d){const M=CM[c.m];if(M.fly||M.heavy||c.m==="vespa"||c.m==="roadster"||d<3)return;let px,pz;
