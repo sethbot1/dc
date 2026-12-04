@@ -178,7 +178,6 @@ const ONLINE=(()=>{
     const ago=lastSync?Math.round((Date.now()-lastSync)/1000):null,b=boardKey();
     const notes=[];
     if(live&&live.announce)notes.push(`<div class="lbnote lbann">📣 ${esc(live.announce.text)}</div>`);
-    if(live&&live.cheaters&&live.cheaters.length)notes.push(`<div class="lbnote lbann" style="border-color:#d8262b">🚨 ${L("Caught cheating","Beccati a imbrogliare")}: <b>${live.cheaters.map(esc).join(", ")}</b>. ${L("Their scores are moved to the bottom of every board.","I loro punteggi sono spostati in fondo a ogni classifica.")}</div>`);
     if(live&&live.event&&live.event.ends>live.time)notes.push(`<div class="lbnote lbev">✨ <b>${esc(live.event.name)}</b> · ${L("live for everyone","attivo per tutti")}</div>`);
     if(status&&status!=="cheat")notes.push(`<div class="lbnote lbann">${esc(status)}</div>`);
     if(formErr)notes.push(`<div class="lbnote lbann">${esc(formErr)}</div>`);

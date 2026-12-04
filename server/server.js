@@ -39,7 +39,7 @@ const gainArgs = (ch, days) => [ch, "d" + day(now() - (days - 1) * 86400e3)];
 // The AutoClicker tag is only shown to players if the admin turns it on (off by default). Admins always see it.
 const showAutoTag = () => { const r = q("SELECT value FROM live WHERE key='showAutoTag'").get(); return !!r && r.value === "true"; };
 const pubTag = t => (!t ? null : t === "AutoClicker" && !showAutoTag() ? null : t);
-// Cheater: set by the admin. Shown to everyone, sorted to the bottom of every board, and announced in the game.
+// Cheater: set by the admin. Left off every leaderboard and out of clan totals.
 const CHEAT = "Cheater", notCheat = "COALESCE(p.tag,'')<>'Cheater'";
 const cheaterNames = ch => q(`SELECT p.name FROM players p JOIN scores s ON s.player_id=p.id AND s.channel=? WHERE p.tag=? AND p.banned=0 ORDER BY p.name`).all(ch, CHEAT).map(r => r.name);
 function clanMembers(ch, c, me) {
@@ -48,7 +48,7 @@ function clanMembers(ch, c, me) {
     LEFT JOIN ${gainSql} a ON a.pid=m.player_id LEFT JOIN ${gainSql} b ON b.pid=m.player_id
     WHERE m.clan_id=? ORDER BY ever DESC, m.joined ASC`).all(ch, ...gainArgs(ch, 7), ...gainArgs(ch, 30), c.id);
   return rows.map(x => {
-    const off = !!(x.cheat || x.banned || x.hidden); // they don't count towards the clan total, same as the leaderboard
+    const off = !!(x.cheat || x.banned || x.hidden || x.tag === CHEAT); // they don't count towards the clan total, same as the leaderboard
     return { name: x.name, tag: pubTag(x.tag), ever: off ? 0 : x.ever, d7: off ? 0 : x.d7, d30: off ? 0 : x.d30, off, boss: x.id === c.owner, online: x.updated > now() - 3 * 60e3, me: x.id === me };
   });
 }
@@ -199,6 +199,12 @@ if (!q("SELECT 1 FROM live WHERE key='cheaterBennett'").get()) {
 if (!q("SELECT 1 FROM live WHERE key='cheaterAiden'").get()) {
   q("UPDATE players SET tag='Cheater', trusted=0 WHERE name='Aiden Segna' COLLATE NOCASE AND fake IS NULL").run();
   q("INSERT INTO live(key,value) VALUES('cheaterAiden','true')").run();
+}
+
+// Alden Heinz's save was edited too (1.00e+100 Duecks), marked once here.
+if (!q("SELECT 1 FROM live WHERE key='cheaterAlden'").get()) {
+  q("UPDATE players SET tag='Cheater', trusted=0 WHERE name='Alden Heinz' COLLATE NOCASE AND fake IS NULL").run();
+  q("INSERT INTO live(key,value) VALUES('cheaterAlden','true')").run();
 }
 
 // ---------- helpers ----------
@@ -767,24 +773,22 @@ const routes = {
       : `(SELECT player_id AS pid, ${{ kaswon: "kasnet", kaslost: "-kasnet" }[board] || board} AS v FROM scores WHERE channel=?)`;
     const sargs = days ? [ch, "d" + day(now() - (days - 1) * 86400e3)] : [ch];
     const from = `FROM ${src} x JOIN scores s ON s.player_id=x.pid AND s.channel=? JOIN players p ON p.id=x.pid`;
-    const ok = `s.cheat=0 AND p.banned=0 AND p.hidden=0 AND x.v>0 AND ${notCheat}`, okC = `s.cheat=0 AND p.banned=0 AND p.hidden=0 AND p.tag='${CHEAT}'`;
+    const ok = `s.cheat=0 AND p.banned=0 AND p.hidden=0 AND x.v>0 AND ${notCheat}`;
     const rows = q(`SELECT p.name, p.tag, x.v ${from} WHERE ${ok} ORDER BY x.v DESC, s.updated ASC LIMIT ?`).all(...sargs, ch, limit);
-    // cheaters always show, below everyone else, however short the list is
-    const honest = q(`SELECT COUNT(*) AS n ${from} WHERE ${ok}`).get(...sargs, ch).n;
-    const cheats = q(`SELECT p.name, p.tag, x.v ${from} WHERE ${okC} ORDER BY x.v DESC LIMIT 20`).all(...sargs, ch);
+    // cheaters are left off the boards entirely
     let me = null;
     const p = auth(req);
     if (p) {
       const m = q(`SELECT x.v, s.cheat ${from} WHERE x.pid=?`).get(...sargs, ch, p.id);
       if (m) {
         const off = m.cheat || p.banned || p.hidden;
-        const isC = p.tag === CHEAT, ci = cheats.findIndex(c => c.name === p.name);
-        const rank = off ? null : isC ? honest + (ci < 0 ? cheats.length : ci) + 1 : !(m.v > 0) ? null : q(`SELECT COUNT(*) AS n ${from} WHERE ${ok} AND x.v>?`).get(...sargs, ch, m.v).n + 1;
-        me = { name: p.name, tag: pubTag(p.tag), v: m.v, rank, off: off ? (m.cheat ? "cheat" : "hidden") : null };
+        const isC = p.tag === CHEAT;
+        const rank = off || isC ? null : !(m.v > 0) ? null : q(`SELECT COUNT(*) AS n ${from} WHERE ${ok} AND x.v>?`).get(...sargs, ch, m.v).n + 1;
+        me = { name: p.name, tag: pubTag(p.tag), v: m.v, rank, off: off || isC ? (m.cheat ? "cheat" : "hidden") : null };
       }
     }
     const prev = null, ends = null;
-    const list = rows.map((r, i) => ({ rank: i + 1, name: r.name, tag: pubTag(r.tag), v: r.v })).concat(cheats.map((r, i) => ({ rank: honest + i + 1, name: r.name, tag: CHEAT, v: r.v, cheater: true })));
+    const list = rows.map((r, i) => ({ rank: i + 1, name: r.name, tag: pubTag(r.tag), v: r.v }));
     return { board, rows: list, me, prev, ends, time: now() };
   },
 
@@ -808,7 +812,7 @@ const routes = {
     const days = CLAN_RANGES[range];
     // a clan's total is its current members' Duecks added up (all time), or what they made over the last 7 or 30 days
     const rows = q(`SELECT c.id, c.name, c.tag, c.motto, c.pass_hash IS NOT NULL AS locked, COUNT(m.player_id) AS members,
-        COALESCE(SUM(CASE WHEN s.cheat=0 AND p.banned=0 AND p.hidden=0 THEN ${days ? "x.g" : "s.ever"} END),0) AS total
+        COALESCE(SUM(CASE WHEN s.cheat=0 AND p.banned=0 AND p.hidden=0 AND ${notCheat} THEN ${days ? "x.g" : "s.ever"} END),0) AS total
       FROM clans c LEFT JOIN clan_members m ON m.clan_id=c.id LEFT JOIN players p ON p.id=m.player_id
       LEFT JOIN scores s ON s.player_id=m.player_id AND s.channel=c.channel
       ${days ? "LEFT JOIN " + gainSql + " x ON x.pid=m.player_id" : ""}
