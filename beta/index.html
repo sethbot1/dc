@@ -16214,6 +16214,24 @@ setInterval(step,50);
 
 
 setInterval(()=>save(true),15000);
+// ---------- "you're an update behind": every 10 minutes the page checks itself for a newer version ----------
+(()=>{const EVERY=10*60*1000;let base=null,shown=false,lastC=0;
+  const hash=t=>{let h=2166136261;for(let i=0;i<t.length;i++){h^=t.charCodeAt(i);h=Math.imul(h,16777619)}return(h>>>0).toString(36)+":"+t.length};
+  const url=()=>location.origin+location.pathname+"?upd="+Date.now();
+  async function get(){try{const r=await fetch(url(),{cache:"no-store"});if(!r.ok)return null;return hash(await r.text())}catch(e){return null}}
+  function show(){if(shown)return;shown=true;const st=document.createElement("style");st.textContent=`#updPop{position:fixed;right:16px;bottom:16px;z-index:2147483000;display:flex;align-items:center;gap:12px;max-width:min(360px,calc(100vw - 32px));padding:12px 14px;border-radius:14px;background:rgba(22,18,28,.96);color:#fff;font:600 14px var(--fb,system-ui);box-shadow:0 0 0 1px rgba(255,210,90,.35),0 14px 40px rgba(0,0,0,.45);animation:updIn .35s ease-out}
+#updPop b{display:block;font-weight:800;color:#ffd84a}#updPop span{display:block;color:#d6cfc2;font-weight:500;font-size:13px;margin-top:2px}
+#updPop button{flex:none;border:0;cursor:pointer;font:800 14px var(--fb,system-ui)}#updPop .go{padding:9px 14px;border-radius:10px;background:linear-gradient(180deg,#3fae5a,#2a8a44);color:#fff}#updPop .x{background:none;color:#9a90a8;font-size:18px;padding:4px}
+@keyframes updIn{from{transform:translateY(20px);opacity:0}to{transform:none;opacity:1}}`;document.head.appendChild(st);
+    const d=document.createElement("div");d.id="updPop";d.setAttribute("role","status");
+    d.innerHTML=`<div style="font-size:24px">🔄</div><div style="flex:1;min-width:0"><b>${L("New update!","Nuovo aggiornamento!")}</b><span>${L("You're a version behind. Refresh to get it.","Sei una versione indietro. Ricarica per averla.")}</span></div><button class="go">${L("Refresh","Ricarica")}</button><button class="x" aria-label="${L("Later","Più tardi")}">✕</button>`;
+    d.querySelector(".go").onclick=()=>{try{save(true)}catch(e){}setTimeout(()=>location.reload(),150)};
+    d.querySelector(".x").onclick=()=>{d.remove();shown=false;base=cur};document.body.appendChild(d)}
+  let cur=null;
+  async function check(){lastC=Date.now();const h=await get();if(!h)return;if(!base){base=h;return}cur=h;if(h!==base)show()}
+  setTimeout(check,3000);setInterval(()=>{if(!document.hidden)check()},EVERY);
+  document.addEventListener("visibilitychange",()=>{if(!document.hidden&&Date.now()-lastC>EVERY)check()});
+  window._updCheck=check})();
 addEventListener("visibilitychange",()=>{if(document.hidden)save(true)});
 addEventListener("pagehide",()=>save(true));
 
