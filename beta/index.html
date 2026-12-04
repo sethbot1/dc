@@ -1639,6 +1639,7 @@ html[data-dir=marmo] .stage{background-color:#ecebe8;background-image:linear-gra
 @media (max-width:560px){.typ .tygl{grid-template-columns:1fr}.typ .tyrow button{min-width:84px}}
 </style>
 <div class="dcw codw tyw" id="tyw" hidden role="dialog" aria-modal="true" aria-label="Dueck Tycoon, a 3D factory tycoon game"><canvas id="tygl"></canvas><canvas id="tyhud"></canvas><div class="dcui" id="tyui"></div></div>
+<div id="low" hidden role="dialog" aria-modal="true" aria-label="Lights Out, a black screen" style="position:fixed;inset:0;z-index:2147482000;background:#000;cursor:none"><button id="lox" aria-label="Leave" style="position:absolute;top:14px;right:16px;opacity:0;transition:opacity .6s;background:none;border:0;color:#fff;font:700 22px system-ui;cursor:pointer;padding:8px">✕</button></div>
 <div class="dcw codw" id="codw" hidden role="dialog" aria-modal="true" aria-label="Call of Dueck, a 3D shooter"><canvas id="codgl"></canvas><canvas id="codhud"></canvas><div class="dcui" id="codui"></div><div class="codcut" id="codcut" hidden><canvas id="codcutc"></canvas><div class="codbox"><b id="codcutw"></b><p id="codcutt"></p><span id="codcutn"></span><button data-skip>Skip ▸▸</button></div></div></div>
 <div class="tdw" id="nsw" hidden role="dialog" aria-modal="true" aria-label="Night Shift at Dueck's, a survival horror game">
   <div class="td ns">
@@ -2975,7 +2976,7 @@ function kHead(){$("kCash").textContent=fmt(S.d);$("slCred").textContent=fmt(S.d
 $("kClose").onclick=closeKas;
 setInterval(()=>{if(kOpen){kHead();syncBets()}},250);
 addEventListener("resize",()=>{if(kOpen&&kg==="race"&&rState!=="run")drawTrack(rRace?RC.hs.map((_,i)=>posAt(rRace.t,i)):null);if(cOpen)renderCx(true)});
-function closeAllWins(){if(typeof mOpen!=="undefined"&&mOpen)closeMkt();if(cOpen)closeCx();if(kOpen)closeKas();if(typeof TD!=="undefined"&&TD.isOpen)TD.close();if(typeof FS!=="undefined"&&FS.isOpen)FS.close();if(typeof MF!=="undefined"&&MF.isOpen)MF.close();if(typeof SK!=="undefined"&&SK.isOpen)SK.close();if(typeof FB!=="undefined"&&FB.isOpen)FB.close();if(typeof PZ!=="undefined"&&PZ.isOpen)PZ.close();if(typeof NS!=="undefined"&&NS.isOpen)NS.close();if(typeof DC!=="undefined"&&DC.isOpen)DC.close();if(typeof COD!=="undefined"&&COD.isOpen)COD.close();if(typeof FAM!=="undefined"&&FAM.isOpen)FAM.close();if(typeof BB!=="undefined"&&BB.isOpen)BB.close();if(typeof JT!=="undefined"&&JT.isOpen)JT.close();if(typeof TY!=="undefined"&&TY.isOpen)TY.close();if(typeof SL!=="undefined"&&SL.isOpen)SL.close();if(typeof GM!=="undefined"&&GM.open)closeGames()}
+function closeAllWins(){if(typeof mOpen!=="undefined"&&mOpen)closeMkt();if(cOpen)closeCx();if(kOpen)closeKas();if(typeof TD!=="undefined"&&TD.isOpen)TD.close();if(typeof FS!=="undefined"&&FS.isOpen)FS.close();if(typeof MF!=="undefined"&&MF.isOpen)MF.close();if(typeof SK!=="undefined"&&SK.isOpen)SK.close();if(typeof FB!=="undefined"&&FB.isOpen)FB.close();if(typeof PZ!=="undefined"&&PZ.isOpen)PZ.close();if(typeof NS!=="undefined"&&NS.isOpen)NS.close();if(typeof DC!=="undefined"&&DC.isOpen)DC.close();if(typeof COD!=="undefined"&&COD.isOpen)COD.close();if(typeof FAM!=="undefined"&&FAM.isOpen)FAM.close();if(typeof BB!=="undefined"&&BB.isOpen)BB.close();if(typeof JT!=="undefined"&&JT.isOpen)JT.close();if(typeof LO!=="undefined"&&LO.isOpen)LO.close();if(typeof TY!=="undefined"&&TY.isOpen)TY.close();if(typeof SL!=="undefined"&&SL.isOpen)SL.close();if(typeof GM!=="undefined"&&GM.open)closeGames()}
 addEventListener("keydown",e=>{if(e.key!=="Escape")return;if(kOpen)closeKas();if(cOpen)closeCx();if(GM.open)closeGames()});
 
 // crypto tab badge: how many coins you hold
@@ -13934,6 +13935,19 @@ const stats=()=>famS();
 return{open,close:()=>close(false),get isOpen(){return isOpen},mini,stats,pcok:PCOK,MIS,_dbg:()=>({DOGS,petDog,addDog,BREEDS,spawnE,hoverToggle,liftUse,fishUse,respawn,playerDown,newCar,RACES,startRace,get dynN(){return dynN},get R(){return R},get P(){return P},ENTS,CARS,PROJ,get W(){return W},get st(){return st},set st(v){st=v},K,MB,step,render,fire,startMission,nextStep,interact,boom,knock,startRace,startRampage,stepEvents,ragP,RAGS,famS,actNear,blowCar,hurtCar,enterCar,exitCar,nearCar,population,spawnE,newCar,crime,shopUI,closeShop,bigMap,rebuild,hurtE,ET,CM,play,X:()=>({startEnter,startExit,doKick,spawnMine,curW,GUNS,WP,give,shopAct:b=>shopAct(b)}),
   halt(v){HALT=v},snap(n=1){for(let i=0;i<n;i++){if(st==="play"&&R)step(1/60);render(1/60)}hudDraw(0);const c=document.createElement("canvas");c.width=cv.width;c.height=cv.height;const g=c.getContext("2d");g.drawImage(cv,0,0);g.drawImage(hud,0,0,c.width,c.height);return c.toDataURL("image/jpeg",.9)}})}})();
 // ===== /La Famiglia 3D =====
+// ===== Lights Out: a black screen. Time only counts while you're looking at it (tab visible and focused) =====
+const LO=(()=>{let isOpen=false,raf=0,last=0,hideT=0,saveT=0;
+const loS=()=>{if(!S.dark||typeof S.dark!=="object"||Array.isArray(S.dark))S.dark={};const z=S.dark;z.t=+z.t||0;if(!(z.t>=0)||!isFinite(z.t))z.t=0;return z};
+const looking=()=>!document.hidden&&document.hasFocus();
+function tick(now){raf=requestAnimationFrame(tick);const dt=last?Math.min(.5,(now-last)/1000):0;last=now;if(looking()){loS().t+=dt;saveT+=dt;if(saveT>30){saveT=0;if(typeof save==="function")save(true)}}}
+function peek(){const x=$("lox");if(!x)return;x.style.opacity=".35";clearTimeout(hideT);hideT=setTimeout(()=>{x.style.opacity="0"},1800)}
+function key(e){if(!isOpen)return;if(e.key==="Escape"){e.preventDefault();e.stopPropagation();close(true)}}
+function open(){closeAllWins();hideTip();loS();isOpen=true;const w=$("low");w.hidden=false;last=0;saveT=0;cancelAnimationFrame(raf);raf=requestAnimationFrame(tick);
+  w.onmousemove=peek;w.ontouchstart=peek;$("lox").onclick=e=>{e.stopPropagation();close(true)};addEventListener("keydown",key,true);peek()}
+function close(back){if(!isOpen)return;isOpen=false;cancelAnimationFrame(raf);raf=0;$("low").hidden=true;removeEventListener("keydown",key,true);if(typeof save==="function")save(true);if(back&&typeof openGames==="function")openGames()}
+function mini(c){const g=c.getContext("2d");g.fillStyle="#000";g.fillRect(0,0,c.width,c.height)}
+return{open,close:()=>close(false),get isOpen(){return isOpen},mini,stats:loS}})();
+// ===== /Lights Out =====
 // ===== Dueck Tycoon: build a 3D food empire, one machine at a time =====
 // Walk onto the glowing pads to build. Four production lines (pasta, pizza, gelato, espresso) carry food along
 // belts through machines that make it worth more; the vans at the end sell it into the till. Serve customers in
@@ -16096,9 +16110,13 @@ function renderGames(){const bbs=BB.stats(),jts=JT.stats(),nf_=n=>Math.round(n||
     <p>${L("Dueck straps Nonna's moka pot to his back and takes off. Fly over the old town, the harbour, the vineyards and the Alps, dodging zappers, oven beams and pineapple rockets. Upgrade to a Vespa engine, a Ferrari V12 or a golden rocket to fly farther, with turbo boosts to smash through it all.","Dueck si lega la moka della Nonna alla schiena e decolla. Vola sopra il centro storico, il porto, i vigneti e le Alpi, schivando fili elettrici, raggi del forno e razzi ananas. Passa a un motore Vespa, una Ferrari V12 o un razzo d'oro per volare più lontano, con il turbo per sfondare tutto.")}</p>
     <div class="gmst"><span>${L("Farthest","Più lontano")} <b>${nf_(jts.best)} m</b></span><span>${L("Coins","Monete")} <b>${fmt(jts.coins)}</b></span><span>${L("Earned","Guadagnati")} <b>${fmt(jts.earned)}</b></span></div>
     <span class="gmplay">${L("Take off","Decolla")}</span></div></button>
+    <button class="gmcard" data-game="lo"><canvas width="400" height="240"></canvas><div class="gmc"><span class="gmtag" style="background:#000;color:#fff">${L("Black screen","Schermo nero")}</span><b>Lights Out</b><span class="gmupd">${L("NEW!","NUOVO!")}</span>
+    <p>${L("A black screen. That's it. Your time only goes up while you're looking at it. Most time in the dark tops the leaderboard. Esc to leave.","Uno schermo nero. Tutto qui. Il tempo sale solo mentre lo guardi. Chi resta più a lungo al buio vince la classifica. Esc per uscire.")}</p>
+    <div class="gmst"><span>${L("In the dark","Al buio")} <b>${time((S.dark||{}).t||0)}</b></span></div>
+    <span class="gmplay">${L("Turn off the lights","Spegni la luce")}</span></div></button>
     <div class="gmcard soon"><div class="gmq">?</div><div class="gmc"><b>${L("Coming soon","In arrivo")}</b><p>${L("More games are on the way. The kitchen is busy cooking them up.","Altri giochi in arrivo. La cucina li sta preparando.")}</p></div></div>`;
-  const cvs=[...$("gmGrid").querySelectorAll("canvas")];SL.mini(cvs.shift());TD.mini(cvs[0],0);FS.mini(cvs[1]);(FAM.pcok?FAM:MF).mini(cvs[2]);SK.mini(cvs[3]);FB.mini(cvs[4]);PZ.mini(cvs[5]);NS.mini(cvs[6]);NS.mini(cvs[7]);cvs[7].style.filter="brightness(.45) contrast(1.2)";DC.mini(cvs[8]);TY.mini(cvs[9]);COD.mini(cvs[10]);BB.mini(cvs[11]);JT.mini(cvs[12])}
-$("gmGrid").onclick=e=>{const c=e.target.closest("[data-game]");if(!c)return;SFX.chip();if(c.dataset.game==="sl")SL.open();else if(c.dataset.game==="td")TD.open();else if(c.dataset.game==="fs")FS.open();else if(c.dataset.game==="mf")(FAM.pcok?FAM:MF).open();else if(c.dataset.game==="sk")SK.open();else if(c.dataset.game==="fb")FB.open();else if(c.dataset.game==="pz")PZ.open();else if(c.dataset.game==="ns")NS.open();else if(c.dataset.game==="nsfr")NS.fr().open("games");else if(c.dataset.game==="dc")DC.open();else if(c.dataset.game==="cod")COD.open();else if(c.dataset.game==="bb")BB.open();else if(c.dataset.game==="jt")JT.open();else if(c.dataset.game==="ty")TY.open()};
+  const cvs=[...$("gmGrid").querySelectorAll("canvas")];SL.mini(cvs.shift());TD.mini(cvs[0],0);FS.mini(cvs[1]);(FAM.pcok?FAM:MF).mini(cvs[2]);SK.mini(cvs[3]);FB.mini(cvs[4]);PZ.mini(cvs[5]);NS.mini(cvs[6]);NS.mini(cvs[7]);cvs[7].style.filter="brightness(.45) contrast(1.2)";DC.mini(cvs[8]);TY.mini(cvs[9]);COD.mini(cvs[10]);BB.mini(cvs[11]);JT.mini(cvs[12]);LO.mini(cvs[13])}
+$("gmGrid").onclick=e=>{const c=e.target.closest("[data-game]");if(!c)return;SFX.chip();if(c.dataset.game==="sl")SL.open();else if(c.dataset.game==="td")TD.open();else if(c.dataset.game==="fs")FS.open();else if(c.dataset.game==="mf")(FAM.pcok?FAM:MF).open();else if(c.dataset.game==="sk")SK.open();else if(c.dataset.game==="fb")FB.open();else if(c.dataset.game==="pz")PZ.open();else if(c.dataset.game==="ns")NS.open();else if(c.dataset.game==="nsfr")NS.fr().open("games");else if(c.dataset.game==="dc")DC.open();else if(c.dataset.game==="cod")COD.open();else if(c.dataset.game==="bb")BB.open();else if(c.dataset.game==="jt")JT.open();else if(c.dataset.game==="lo")LO.open();else if(c.dataset.game==="ty")TY.open()};
 $("gmClose").onclick=closeGames;
 
 // ---------- The Phoenix: a newspaper blows across the table now and then ----------
@@ -16404,6 +16422,7 @@ const ONLINE=(()=>{
   // Call of Dueck (only where the game exists, so far the beta): best Survival wave
   if(typeof BB!=="undefined")GAMES.bb=["bb","Dueck Blast",L("Best score","Record"),()=>(S.bb||{}).best||0];
   if(typeof JT!=="undefined")GAMES.jt=["jet","Espresso Jet",L("Farthest flight (m)","Volo più lungo (m)"),()=>(S.jet||{}).best||0];
+  if(typeof LO!=="undefined")GAMES.lo=["dark","Lights Out",L("Time in the dark","Tempo al buio"),()=>(S.dark||{}).t||0];
   if(typeof COD!=="undefined")GAMES.cod=["cod","Call of Dueck",L("Best Survival wave","Ondata record in Sopravvivenza"),()=>(S.cod||{}).best||0];
   const PZR=["pzr",L("Pizzeria","Pizzeria"),L("Best score, Rush","Record, Rush"),()=>(S.pz||{}).br||0];
   const GBOARD={};for(const g of Object.values(GAMES)){GBOARD[g[0]]=g;if(g[0]==="pz")GBOARD.pzr=PZR}
@@ -16411,7 +16430,7 @@ const ONLINE=(()=>{
   let metric="duecks",range="ever",gameB="td";
   const boardKey=()=>metric==="duecks"?range:metric==="games"?gameB:metric;
   const COUNT=new Set(["ach","td","mafia","foot","ns","nsfr","dc","pz","pzr","ski","cod","bb","jet"]);
-  const fmtB=(b,v)=>b==="play"?time(v):COUNT.has(b)?Math.floor(v).toLocaleString():fmt(v);
+  const fmtB=(b,v)=>b==="play"||b==="dark"?time(v):COUNT.has(b)?Math.floor(v).toLocaleString():fmt(v);
   const tg=t=>t==="Cheater"?` <span class="lbtag" style="color:#fff;background:#d8262b;border-radius:6px;padding:1px 6px;font-weight:800;font-size:11px;letter-spacing:.04em">🚨 ${L("CHEATER","IMBROGLIONE")}</span>`:t?` <span class="lbtag">(${esc(t)})</span>`:"";
   const MED=["🥇","🥈","🥉"];
   const rowsHtml=(d,b)=>{const m=d.me;let h=d.rows.length?`<table class="lbt"><tbody>${d.rows.map(r=>`<tr class="${r.rank<=3?"lbtop":""}${m&&r.name===m.name?" me":""}"><td>${MED[r.rank-1]||r.rank}</td><td>${esc(r.name)}${tg(r.tag)}</td><td>${fmtB(b,r.v)}</td></tr>`).join("")}</tbody></table>`:`<p class="lbsub">${L("Nobody here yet. Be the first!","Ancora nessuno. Sii il primo!")}</p>`;
