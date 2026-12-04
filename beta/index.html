@@ -13948,7 +13948,7 @@ const base=()=>Math.max(G.cps||0,(G.click||1)*3,1),payOf=(a,m)=>Math.round(Math.
 const tyS=()=>{if(!S.ty||typeof S.ty!=="object"||Array.isArray(S.ty))S.ty={};const z=S.ty;
   for(const k of["cash","life","fr","served","rats","con","crit","earned","time","pend","rate","tower","sold","gold"])z[k]=Math.max(0,+z[k]||0);
   if(!isFinite(z.cash))z.cash=0;if(!Array.isArray(z.built))z.built=[];if(!Array.isArray(z.can))z.can=[];if(!Array.isArray(z.goals))z.goals=[];if(!z.v){z.v=1;if(!z.built.length&&!z.fr)z.cash=Math.max(z.cash,30)}
-  if(!z.rs||typeof z.rs!=="object"||Array.isArray(z.rs))z.rs={};if(z.gq!=null)z.gq=cl(Math.round(+z.gq||0),0,3);z.music=z.music===0?0:1;return z};
+  if(!z.rs||typeof z.rs!=="object"||Array.isArray(z.rs))z.rs={};if(z.gq!=null)z.gq=cl(Math.round(+z.gq||0),0,3);z.music=z.music===0?0:1;if(z.v<2){z.v=2;z.cash+=z.pend}return z};
 function payOut(v){v=Math.round(v);if(!(v>0))return 0;earn(v);tyS().earned+=v;if(R)R.paid+=v;return v}
 
 let AC=null,NB=null,MG=null;
@@ -13983,12 +13983,12 @@ vec3 skyc(vec3 d){float h=clamp(d.y,0.,1.);return mix(uHor,uTop,pow(h,.55))*1.05
 vec3 bump(vec3 n,float h){vec3 dpx=dFdx(vP),dpy=dFdy(vP);float dhx=dFdx(h),dhy=dFdy(h);vec3 r1=cross(dpy,n),r2=cross(n,dpx);float det=dot(dpx,r1);
  if(abs(det)<1e-9)return n;vec3 g=sign(det)*(dhx*r1+dhy*r2),b=abs(det)*n-g;float l=dot(b,b);return l>1e-20&&!(l!=l)?b*inversesqrt(l):n;}
 void main(){vec3 n=normalize(vN);int m=int(vM+.5);vec3 al=vC*vC;float dd=length(vP-uEye);vec3 V=(uEye-vP)/max(dd,.001);
- float px=length(fwidth(vP)),spec=.03,shin=12.,wrap=0.,h=0.,lod=clamp(1.-dd/70.,0.,1.)*clamp(1.5-px*28.,0.,1.),refl=0.,ao=1.;
+ float px=length(fwidth(vP)),spec=.03,shin=12.,wrap=0.,h=0.,lod=clamp(1.-dd/70.,0.,1.)*clamp(1.5-px*28.,0.,1.),refl=0.,ao=1.,pud=0.;
  vec2 tp=abs(n.y)>.6?vP.xz:abs(n.x)>.6?vP.zy:vP.xy;   // the face's own flat coordinates
  if(m==1||m==9||m==10||m==13){ // ground: tiles, grass, snow, sand
    if(m==1){vec2 uv=vP.xz/uTile,c=floor(uv),f=fract(uv);float e=min(min(f.x,1.-f.x),min(f.y,1.-f.y)),r=h1(vec3(c,3.)),fw=fwidth(uv.x)+fwidth(uv.y),mo=mix(1.,smoothstep(.015,.055+fw*1.5,e),clamp(1.2-fw*5.,0.,1.));
      vec3 g2=uG2*uG2;al=mix(al,g2,step(.5,r))*(.86+.24*h1(vec3(c,9.)))*(.82+.32*fbm(vP*.32));al=mix(al*.5,al,mo);h=mo*.7*lod+fbm(vP*3.)*.15;spec=uGSpec*mix(1.,mo,lod);shin=40.;
-     float pud=smoothstep(.55,.62,fbm(vP*.07+5.))*uWet;spec=mix(spec,.9,pud);shin=mix(shin,120.,pud);al*=1.-pud*.35;h*=1.-pud;}
+     pud=smoothstep(.55,.62,fbm(vP*.07+5.))*uWet;spec=mix(spec,.9,pud);shin=mix(shin,120.,pud);al*=1.-pud*.35;h*=1.-pud;}
    else if(m==9){vec3 g2=uG2*uG2;float a=fbm(vP*.09),b=vn(vP*7.)*lod;al=mix(al,g2,smoothstep(.35,.65,a))*(.78+.3*b+.2*fbm(vP*.6));al=mix(al,vec3(.32,.26,.16)*.45,smoothstep(.62,.72,fbm(vP*.05+3.))*.6);h=b*.6;}
    else if(m==10){float a=fbm(vP*.5);al=al*(.9+.12*a);h=a*.8;float sp=step(.99,h1(floor(vP*18.)))*lod*lod;spec=.2+sp*1.5;shin=60.+sp*200.;}
    else{float a=fbm(vP*.4);al*=.88+.22*a;float pb=smoothstep(.74,.8,vn(vP*5.))*lod;al=mix(al,al*.8,pb);h=a*.3+pb*.4;}}
@@ -14029,7 +14029,8 @@ void main(){vec3 n=normalize(vN);int m=int(vM+.5);vec3 al=vC*vC;float dd=length(
  c+=al*max(vE,0.)*2.4;
  float fg=exp(-pow(dd*uFog,1.6));vec3 fc=uFogC*uFogC;fc+=uSunC*.18*pow(max(dot(-V,uSun),0.),8.);c=mix(fc,c,fg);
  c=max(c,vec3(0.));if(uTone>.5){c=vec3(1.)-exp(-c*1.05);c=pow(c,vec3(1./2.2));c+=(hh(gl_FragCoord.xy)-.5)*.008;}
- o=vec4(c,1.);}`;
+ float fz=pow(1.-max(dot(normalize(vN),V),0.),5.),ssa=m==6?.5+.5*clamp(refl,0.,1.)*fg:.5*fg*clamp(m==7?refl*.8:m==4?.3+.55*fz:m==17?.35+.5*fz:m==5?.13+.5*fz+uWet*.35:m==1?.05+.4*fz+pud*.8:m==0?.06+.4*fz:m==3?.03+.2*fz:m==14?.02+.15*fz+uWet*.2:m==2?.01+.08*fz:0.,0.,.98);
+ o=vec4(c,ssa);}`;
 // soft sprites: glow (added on top) and smoke (see-through). uv rides in the normal.
 const PVS=`#version 300 es
 layout(location=0)in vec3 aP;layout(location=1)in vec3 aN;layout(location=2)in vec3 aC;layout(location=3)in float aE;
@@ -14076,6 +14077,27 @@ void main(){float d=texture(uD,vT).r;if(d>=.99999){o=vec4(1);return;}vec3 P=vp(v
    vec2 uv=S.xy/(-S.z)/uTan*.5+.5;if(uv.x<0.||uv.x>1.||uv.y<0.||uv.y>1.)continue;float sd=lin(texture(uD,uv).r);
    occ+=step(sd,-S.z-.03)*smoothstep(0.,1.,R/abs(-P.z-sd));}
  o=vec4(vec3(clamp(1.-occ/12.*1.35*fade,0.,1.)),1.);}`;
+const SSRFS=`#version 300 es
+precision highp float;in vec2 vT;uniform sampler2D uS,uD;uniform vec2 uTan,uPx;uniform float uN,uF,uTime;out vec4 o;
+float lin(float d){float z=d*2.-1.;return 2.*uN*uF/(uF+uN-z*(uF-uN));}
+vec3 vp(vec2 uv){float z=lin(texture(uD,uv).r);return vec3((uv*2.-1.)*uTan*z,-z);}
+vec2 sc(vec3 S){return S.xy/(-S.z)/uTan*.5+.5;}
+float hh(vec2 p){return fract(sin(dot(p,vec2(12.9898,78.233)))*43758.5453);}
+void main(){vec4 c=texture(uS,vT);float d=texture(uD,vT).r,a=c.a;o=vec4(c.rgb,1.);if(d>=.99999||a<.008)return;
+ bool wt=a>.5;float k=wt?(a-.5)*2.:a*2.;vec3 P=vp(vT);
+ vec3 ea=vp(vT+vec2(uPx.x,0))-P,eb=P-vp(vT-vec2(uPx.x,0)),ec=vp(vT+vec2(0,uPx.y))-P,ed=P-vp(vT-vec2(0,uPx.y));
+ vec3 N=normalize(cross(abs(ea.z)<abs(eb.z)?ea:eb,abs(ec.z)<abs(ed.z)?ec:ed));if(dot(N,P)>0.)N=-N;
+ vec3 Rd=reflect(normalize(P),N);if(Rd.z>.5)return;
+ float st=.06+.012*(-P.z),t=st*hh(gl_FragCoord.xy),lt=0.;vec2 uv;bool hit=false;
+ for(int i=0;i<48;i++){lt=t;t+=st;st*=1.09;vec3 S=P+Rd*t;if(-S.z<uN)break;uv=sc(S);if(uv.x<0.||uv.x>1.||uv.y<0.||uv.y>1.)break;
+   float dz=-S.z-lin(texture(uD,uv).r);if(dz>0.&&dz<max(.35,st*2.5)){float lo=lt,hi=t;
+     for(int j=0;j<6;j++){float mi=(lo+hi)*.5;vec3 M=P+Rd*mi;if(-M.z-lin(texture(uD,sc(M)).r)>0.)hi=mi;else lo=mi;}
+     uv=sc(P+Rd*hi);hit=true;break;}}
+ if(!hit)return;
+ vec2 e=min(uv,1.-uv);float f=smoothstep(0.,.1,min(e.x,e.y))*(1.-smoothstep(.1,.5,Rd.z))*(1.-smoothstep(40.,90.,t));
+ if(wt)uv+=vec2(sin(uv.y*110.+uTime*3.1),cos(uv.x*90.+uTime*2.3))*.0035;
+ vec3 h=texture(uS,uv).rgb;if(!wt&&k<.3)h=(h*2.+texture(uS,uv+uPx*vec2(2,1)).rgb+texture(uS,uv-uPx*vec2(1,2)).rgb)*.25;
+ o=vec4(mix(c.rgb,h,clamp(k*f,0.,1.)),1.);}`;
 const BLURAO=`#version 300 es
 precision highp float;in vec2 vT;uniform sampler2D uT;uniform vec2 uPx;out vec4 o;
 void main(){float s=0.;for(int i=-2;i<=1;i++)for(int j=-2;j<=1;j++)s+=texture(uT,vT+(vec2(i,j)+.5)*uPx).r;o=vec4(vec3(s/16.),1.);}`;
@@ -14131,7 +14153,7 @@ function initGL(){if(gl)return true;cv=$("tygl");hud=$("tyhud");hg=hud.getContex
   [pprog,PU]=mk(PVS,PFS,["uVP","uEye","uMode","uFog","uFogC","uAmb","uTone"]);[dprog,DU]=mk(DVS,DFS,["uL"]);
   HDR=!!gl.getExtension("EXT_color_buffer_float");
   const post=(f,us)=>mk(QVS,f,us);
-  PP.ao=post(AOFS,["uD","uTan","uPx","uN","uF","uRad"]);PP.blurao=post(BLURAO,["uT","uPx"]);PP.mul=post(MULFS,["uT","uK"]);PP.pre=post(PREFS,["uT","uPx","uTh"]);PP.down=post(DOWNFS,["uT","uPx"]);PP.up=post(UPFS,["uT","uPx"]);
+  PP.ao=post(AOFS,["uD","uTan","uPx","uN","uF","uRad"]);PP.blurao=post(BLURAO,["uT","uPx"]);PP.ssr=post(SSRFS,["uS","uD","uTan","uPx","uN","uF","uTime"]);PP.mul=post(MULFS,["uT","uK"]);PP.pre=post(PREFS,["uT","uPx","uTh"]);PP.down=post(DOWNFS,["uT","uPx"]);PP.up=post(UPFS,["uT","uPx"]);
   PP.shm=post(SHMFS,["uD","uSp","uAsp"]);PP.shb=post(SHBFS,["uT","uSp"]);PP.comp=post(COMPFS,["uS","uB","uSh","uExp","uBloom","uShaft","uHdr","uHurt","uTime","uSat","uAsp","uVig","uCon","uShC","uLift","uGain"]);PP.fx=post(FXFS,["uT","uPx"]);
   const attr=()=>{for(let i=0;i<5;i++)gl.enableVertexAttribArray(i);const S=VF*4;gl.vertexAttribPointer(0,3,gl.FLOAT,false,S,0);gl.vertexAttribPointer(1,3,gl.FLOAT,false,S,12);gl.vertexAttribPointer(2,3,gl.FLOAT,false,S,24);gl.vertexAttribPointer(3,1,gl.FLOAT,false,S,36);gl.vertexAttribPointer(4,1,gl.FLOAT,false,S,40)};
   svao=gl.createVertexArray();gl.bindVertexArray(svao);sbuf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,sbuf);attr();
@@ -14149,7 +14171,7 @@ function target(w,h,kind,depth){const f=gl.createFramebuffer();gl.bindFramebuffe
   return{f,t,d,w,h}}
 function freeT(x){if(!x)return;gl.deleteFramebuffer(x.f);gl.deleteTexture(x.t);if(x.d)gl.deleteTexture(x.d)}
 function makeTargets(w,h){if(FBS){for(const k in FBS)if(Array.isArray(FBS[k]))FBS[k].forEach(freeT);else freeT(FBS[k])}
-  const h2=[Math.max(1,w>>1),Math.max(1,h>>1)];FBS={w,h,scene:target(w,h,"hdr",1),ldr:target(w,h,"ldr"),ao:target(...h2,"ldr"),ao2:target(...h2,"ldr"),sm:target(...h2,"ldr"),sb:target(...h2,"ldr"),bl:[]};
+  const h2=[Math.max(1,w>>1),Math.max(1,h>>1)];FBS={w,h,scene:target(w,h,"hdr",1),ssr:target(w,h,"hdr"),ldr:target(w,h,"ldr"),ao:target(...h2,"ldr"),ao2:target(...h2,"ldr"),sm:target(...h2,"ldr"),sb:target(...h2,"ldr"),bl:[]};
   for(let i=1;i<=5;i++)FBS.bl.push(target(Math.max(1,w>>i),Math.max(1,h>>i),"hdr"));gl.bindFramebuffer(gl.FRAMEBUFFER,null)}
 function shadowTarget(n){if(shSize===n)return;if(shFB){gl.deleteFramebuffer(shFB);gl.deleteTexture(shTex)}shSize=n;if(!n){shFB=null;return}
   shTex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,shTex);gl.texImage2D(gl.TEXTURE_2D,0,gl.DEPTH_COMPONENT24,n,n,0,gl.DEPTH_COMPONENT,gl.UNSIGNED_INT,null);
@@ -14277,7 +14299,7 @@ add("statue",["Golden Dueck Statue","Statua d'Oro di Dueck"],25e6,"eu3",[0,-20],
 const RS=[
  {k:"spd",n:["Greased Gears","Ingranaggi Oliati"],d:["+10% machine and belt speed","+10% velocità di macchine e nastri"],max:8,c:5000,g:2.3},
  {k:"val",n:["Nonna's Recipes","Ricette della Nonna"],d:["+25% value for everything","+25% di valore su tutto"],max:10,c:8000,g:2.4},
- {k:"auto",n:["Auto-Collect","Raccolta Automatica"],d:["The till empties itself into your pocket","La cassa si svuota da sola nelle tue tasche"],max:1,c:25000,g:1},
+ {k:"pkg",n:["Fancy Packaging","Confezioni di Lusso"],d:["+40% value for everything","+40% di valore su tutto"],max:3,c:25000,g:5},
  {k:"mkt",n:["Marketing","Pubblicità"],d:["Customers come faster and tip 30% more","I clienti arrivano prima e lasciano il 30% in più"],max:5,c:6000,g:2.4},
  {k:"gold",n:["Golden Dough","Impasto d'Oro"],d:["+2% chance of golden items worth ×8","+2% di probabilità di prodotti d'oro che valgono ×8"],max:5,c:20000,g:2.6},
  {k:"rush",n:["Rush Hour Planning","Ora di Punta"],d:["Rush hours last 10 seconds longer","Le ore di punta durano 10 secondi in più"],max:3,c:40000,g:3},
@@ -14292,7 +14314,7 @@ const CAN=(()=>{let s=1337;const r=()=>{s=(s*16807)%2147483647;return s/21474836
 let BS=new Set();
 const has=id=>BS.has(id),rsl=k=>tyS().rs[k]||0;
 const workers=()=>["w1","w2","w3","w4"].filter(has).length;
-function mult(){const z=tyS();return(1+.25*rsl("val"))*Math.pow(1.6,z.fr)*(1+.03*z.can.length)}
+function mult(){const z=tyS();return(1+.25*rsl("val"))*(1+.4*rsl("pkg"))*Math.pow(1.6,z.fr)*(1+.03*z.can.length)}
 function itemValue(k,gold){const Ln=LK[k];let v=Ln.base;for(let i=0;i<3;i++)if(has(k+"u"+(i+1)))v*=UPM[i];return v*mult()*(gold?8:1)}
 function spdK(){return(1+.1*rsl("spd"))*(1+.12*workers())}
 function dropInt(k){return 2*(has(k+"t")?.7:1)/spdK()*(R&&R.rats.length?1.33:1)}
@@ -14373,7 +14395,7 @@ function buildPlot(){OUT=SARR;on=0;SOL=[...TSOL];PLAT=[];LIGHTS=[];SPIN=[];FIRES
   // painted walkways and the welcome sign
   bxs(-2.2,.06,-36,2.2,.07,40,"#d8c8a0",5);
   if(!has("p0")){bxs(-3,0,33,-2.8,2.4,33.2,"#5a4030",3);bxs(2.8,0,33,3,2.4,33.2,"#5a4030",3);bxs(-3.2,1.6,32.95,3.2,2.8,33.1,"#f2e8d0",3);sign("BUILD",0,1.82,33.15,.18,"#2a8a44")}
-  // the till: step on it to collect
+  // the cash register by the gate
   if(has("p0")){const F=FR0(0,0,22,ID);MT=5;cyl(F,0,.35,0,1.5,.35,C("#e8dcc0"),0,20);MT=4;cyl(F,0,.75,0,1.2,.05,C("#ffd84a"),.4,20);bxs(-.5,.8,21.6,.5,1.5,22.4,"#c9a030",4);bxs(-.45,1.5,21.9,.45,1.8,22.35,"#2a2a2e",4);bxs(-.3,1.55,21.85,.3,1.75,21.9,"#7aff9a",0,1.5)}
   for(const Ln of LINES)if(has(Ln.k+"0"))buildLine(Ln);
   if(has("shop"))bottega();if(has("cashier"))bxs(-27.2,1.1,26.6,-26,1.5,27.4,"#c9a030",4);
@@ -14526,7 +14548,7 @@ function stepLines(dt){const gch=.01+.02*rsl("gold"),boom=R.ev&&R.ev.k==="golden
     const oz=it.z;it.z+=beltSpd(it.k)*dt;
     for(let u=0;u<3;u++)if(oz<UPZ[u]&&it.z>=UPZ[u]&&has(it.k+"u"+(u+1))){it.st=u;it.m|=1<<u;const Lx=LK[it.k].x;for(let j=0;j<4;j++)part([Lx,1.3,UPZ[u]+1.2],[rr(-1,1),rr(1,3),rr(.5,2)],.5,it.gold?[1,.8,.2]:[1,1,.9],.06,6,2)}
     if(it.z>=BZ1+1.4){R.items.splice(i,1);sell(it)}}}
-function sell(it){let v=itemValue(it.k,it.gold);if(R.ev&&R.ev.k==="rush")v*=2;if(R.ev&&R.ev.k==="boom"&&R.ev.line===it.k)v*=2;const z=tyS();z.pend+=v;z.life+=v;z.sold++;if(it.gold)z.gold++;
+function sell(it){let v=itemValue(it.k,it.gold);if(R.ev&&R.ev.k==="rush")v*=2;if(R.ev&&R.ev.k==="boom"&&R.ev.line===it.k)v*=2;const z=tyS();z.cash+=v;z.pend+=v;z.life+=v;z.sold++;if(it.gold)z.gold++;
   R.acc[it.k]=(R.acc[it.k]||0)+v;R.sales.push([R.T,v]);const c=R.con;if(c&&c.t==="sell"&&c.line===it.k)c.got++;if(c&&c.t==="earn")c.got+=v}
 // ---------- the shop: customers walk in from the road and queue at the counter ----------
 const QX=-29,QZ=29.2;
@@ -14603,9 +14625,7 @@ function stepPlayer(dt){if(P.veh)return stepVespa(dt);const fw=(K.w||K.arrowup?1
   if(P.p[1]>20&&has("tower"))tyS().tower=1;
   // stepping on a pad buys it
   for(const b of BL)if(avail(b)&&hyp(P.p[0]-b.pad[0],P.p[2]-b.pad[1])<1.25&&P.p[1]<1){if(!R.onPad||R.onPad!==b.id){R.onPad=b.id;buy(b)}return}R.onPad=null;
-  // the till
-  if(has("p0")&&hyp(P.p[0],P.p[2]-22)<1.7&&P.p[1]<1.3)collect()}
-function collect(){const z=tyS();if(z.pend<1)return;const v=z.pend;z.pend=0;z.cash+=v;const secs=v/Math.max(1,incomeRate());payOut(payOf(1,Math.min(120,secs)*.25));SND.cash();ft([0,2.6,22],"+"+fmtL(v),"#ffd84a",1);for(let i=0;i<14;i++)part([rr(-.5,.5),1.8,22+rr(-.5,.5)],[rr(-2,2),rr(3,6),rr(-2,2)],.9,[1,.85,.25],.1,9,2.5);checkGoals()}
+}
 function stepVespa(dt){const v=P.veh;const th=(K.w||K.arrowup?1:0)-(K.s||K.arrowdown?1:0),st=(K.d?1:0)-(K.a?1:0);v.spd+=th*(th>0?11:18)*dt;v.spd*=1-dt*(th?0.15:.8);v.spd=cl(v.spd,-5,K.shift?26:19);
   v.yaw+=st*dt*cl(Math.abs(v.spd)/6,0,1)*1.8*Math.sign(v.spd||1);v.lean=lerp(v.lean||0,st*cl(v.spd/15,0,1)*.35,dt*6);
   const nx=v.p[0]+Math.sin(v.yaw)*v.spd*dt,nz=v.p[2]-Math.cos(v.yaw)*v.spd*dt;if(blocked(nx,nz,.06,.7)){v.spd*=-.3;if(Math.abs(v.spd)>3)SND.err()}else{v.p[0]=cl(nx,-420,420);v.p[2]=cl(nz,-420,420)}
@@ -14675,8 +14695,6 @@ function drawDyn(dt){const ne=night(),T=R.T;MT=0;
   const z=tyS();for(const b of BL){if(!avail(b))continue;const[x,zz]=b.pad,ok=z.cash>=b.cost,c=ok?[.3,1,.45]:[1,.42,.25],pu=.75+.25*Math.sin(T*4+x);
     MT=0;const F=FR0(x,.07,zz,ID);cyl(F,0,0,0,1.15,.025,c,1.2*pu,24);cyl(F,0,.03,0,.85,.03,[.1,.1,.1],0,24);cyl(F,0,.05,0,.7,.02,c,.6*pu,24);
     const by=1.5+Math.sin(T*2+x)*.15;bx(FR0(x,by,zz,rot(T*1.5)),0,0,0,.22,.22,.22,c,1.4);glow(x,by,zz,1.3,c,.7);glow(x,1,zz,1.6,c,.25)}
-  // the till's cash pile
-  if(has("p0")&&z.pend>0){const n=Math.min(12,1+Math.floor(Math.log10(z.pend+1)*1.5));for(let i=0;i<n;i++)bx(FR0(Math.sin(i*2.4)*.5,.86+i*.06,22+Math.cos(i*1.7)*.4,rot(i)),0,0,0,.22,.03,.12,C("#5ab85a"),.1);glow(0,1.3,22,1.6,[1,.85,.3],.5+.3*Math.sin(T*5))}
   // people
   drawMan(P.veh?{p:[P.p[0],P.p[1]+.38,P.p[2]],yaw:P.yaw,anim:0,walk:0}:P,{shirt:"#1e4888",pants:"#c8b890",skin:"#f0c8a0",hair:"#5a3a1a",glasses:1,hat:P.veh?"cap":null,capC:"#c8261e"});
   if(P.veh)drawVespa(P.veh,1);else if(R.vespa)drawVespa(R.vespa);else if(has("garage"))drawVespa({p:[47,.06,38.5],yaw:Math.PI,lean:0,wh:0});
@@ -14754,15 +14772,18 @@ function render(dt){const q=QS[GQ()],w=cv.clientWidth,h=cv.clientHeight,dpr=Math
     if(cw>0){sp=[cx/cw*.5+.5,cy/cw*.5+.5];const face=Math.max(0,fz[0]*W.sun[0]+fz[1]*W.sun[1]+fz[2]*W.sun[2]);shaftK=G.shaft*Math.pow(face,2)*.5*cl(1.4-Math.max(Math.abs(sp[0]-.5),Math.abs(sp[1]-.5)),0,1)}}
   if(shaftK>.01){gl.disable(gl.DEPTH_TEST);gl.depthMask(false);gl.disable(gl.BLEND);let u=pass(PP.shm,FBS.sm);useT(u.uD,FBS.scene.d,0);gl.uniform2f(u.uSp,...sp);gl.uniform1f(u.uAsp,asp);tri();u=pass(PP.shb,FBS.sb);useT(u.uT,FBS.sm.t,0);gl.uniform2f(u.uSp,...sp);tri()}
   gl.bindFramebuffer(gl.FRAMEBUFFER,post?FBS.scene.f:null);gl.viewport(0,0,CW,CH);gl.enable(gl.DEPTH_TEST);gl.depthMask(false);gl.enable(gl.BLEND);
-  gl.useProgram(pprog);gl.uniformMatrix4fv(PU.uVP,false,VPm);gl.uniform3fv(PU.uEye,eye);gl.uniform1f(PU.uFog,W.fog);gl.uniform3fv(PU.uFogC,hexc(W.fogC));gl.uniform1f(PU.uTone,tone);
+  gl.useProgram(pprog);gl.uniformMatrix4fv(PU.uVP,false,VPm);gl.uniform3fv(PU.uEye,eye);gl.uniform1f(PU.uFog,W.fog);gl.uniform3fv(PU.uFogC,hexc(W.fogC));gl.uniform1f(PU.uTone,tone);gl.colorMask(true,true,true,false);
   gl.uniform3fv(PU.uAmb,[W.sky[0]*.8+W.sunC[0]*.45,W.sky[1]*.8+W.sunC[1]*.45,W.sky[2]*.8+W.sunC[2]*.45]);
   if(SPA.n){gl.uniform1f(PU.uMode,1);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.bindVertexArray(avao);gl.bindBuffer(gl.ARRAY_BUFFER,abuf);gl.bufferSubData(gl.ARRAY_BUFFER,0,SPA.a,0,SPA.n);gl.drawArrays(gl.TRIANGLES,0,SPA.n/VF)}
   if(SPG.n){gl.uniform1f(PU.uMode,0);gl.blendFunc(gl.ONE,gl.ONE);gl.bindVertexArray(gvao);gl.bindBuffer(gl.ARRAY_BUFFER,gbuf);gl.bufferSubData(gl.ARRAY_BUFFER,0,SPG.a,0,SPG.n);gl.drawArrays(gl.TRIANGLES,0,SPG.n/VF)}
-  gl.disable(gl.BLEND);gl.depthMask(true);gl.bindVertexArray(null);if(!post)return;
-  gl.disable(gl.DEPTH_TEST);gl.depthMask(false);gl.disable(gl.BLEND);const BL_=FBS.bl;let u=pass(PP.pre,BL_[0]);useT(u.uT,FBS.scene.t,0);gl.uniform2f(u.uPx,.5/CW,.5/CH);gl.uniform1f(u.uTh,tone?.82:1.05);tri();
+  gl.disable(gl.BLEND);gl.colorMask(true,true,true,true);gl.depthMask(true);gl.bindVertexArray(null);if(!post)return;
+  gl.disable(gl.DEPTH_TEST);gl.depthMask(false);gl.disable(gl.BLEND);
+  // reflections: march each mirror-like pixel's reflected ray through the depth buffer
+  let src=FBS.scene.t;{const u=pass(PP.ssr,FBS.ssr);useT(u.uS,FBS.scene.t,0);useT(u.uD,FBS.scene.d,1);gl.uniform2f(u.uTan,ty*asp,ty);gl.uniform2f(u.uPx,1/CW,1/CH);gl.uniform1f(u.uN,NEAR);gl.uniform1f(u.uF,far);gl.uniform1f(u.uTime,R.T%1000);tri();src=FBS.ssr.t}
+  const BL_=FBS.bl;let u=pass(PP.pre,BL_[0]);useT(u.uT,src,0);gl.uniform2f(u.uPx,.5/CW,.5/CH);gl.uniform1f(u.uTh,tone?.82:1.05);tri();
   for(let i=1;i<BL_.length;i++){u=pass(PP.down,BL_[i]);useT(u.uT,BL_[i-1].t,0);gl.uniform2f(u.uPx,1/BL_[i-1].w,1/BL_[i-1].h);tri()}
   gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE);for(let i=BL_.length-1;i>0;i--){u=pass(PP.up,BL_[i-1]);useT(u.uT,BL_[i].t,0);gl.uniform2f(u.uPx,.5/BL_[i].w,.5/BL_[i].h);tri()}gl.disable(gl.BLEND);
-  u=pass(PP.comp,FBS.ldr);useT(u.uS,FBS.scene.t,0);useT(u.uB,BL_[0].t,1);useT(u.uSh,shaftK>.01?FBS.sb.t:FBS.ao.t,2);
+  u=pass(PP.comp,FBS.ldr);useT(u.uS,src,0);useT(u.uB,BL_[0].t,1);useT(u.uSh,shaftK>.01?FBS.sb.t:FBS.ao.t,2);
   gl.uniform1f(u.uExp,G.exp*.82);gl.uniform1f(u.uBloom,G.bloom*.12);gl.uniform1f(u.uShaft,shaftK);gl.uniform3fv(u.uShC,W.sunC.map(v=>v*.5));gl.uniform1f(u.uHdr,tone?0:1);gl.uniform1f(u.uHurt,0);gl.uniform1f(u.uTime,R.T);
   gl.uniform1f(u.uSat,G.sat*1.06);gl.uniform1f(u.uAsp,asp);gl.uniform1f(u.uVig,G.vig);gl.uniform1f(u.uCon,G.con+.14);gl.uniform3fv(u.uLift,G.lift);gl.uniform3fv(u.uGain,G.gain);tri();
   u=pass(PP.fx,null,CW,CH);useT(u.uT,FBS.ldr.t,0);gl.uniform2f(u.uPx,1/CW,1/CH);tri();gl.enable(gl.DEPTH_TEST);gl.depthMask(true)}
@@ -14778,8 +14799,6 @@ function drawHUD(dt){const g=hg,w=cv.clientWidth,h=cv.clientHeight,hd=hud.width/
     rrect(g,s[0]-w1/2,s[1]-hh,w1,hh,10*k);g.fillStyle="rgba(14,12,20,.78)";g.fill();g.lineWidth=2;g.strokeStyle=ok?"#5aff8a":"#ff7a5a";g.stroke();g.textAlign="center";
     g.font=`700 ${Math.round(13*k)}px ${FF}`;g.fillStyle="#f4efe4";g.fillText(t1,s[0],s[1]-hh*.68);g.font=`900 ${Math.round(17*k)}px ${FF}`;g.fillStyle=ok?"#7aff9a":"#ffa08a";g.fillText(t2,s[0],s[1]-hh*.27)}
   g.globalAlpha=1;
-  // the till's label
-  if(has("p0")&&z.pend>=1){const s=proj2([0,2.4,22]);if(s&&s[2]<60){g.textAlign="center";g.font=`900 18px ${FF}`;g.fillStyle="#ffd84a";g.strokeStyle="rgba(0,0,0,.6)";g.lineWidth=4;const t=fmtL(z.pend);g.strokeText(t,s[0],s[1]);g.fillText(t,s[0],s[1]);g.font=`700 11px ${FF}`;g.fillStyle="#fff";g.strokeText(rsl("auto")?L("AUTO-COLLECT","RACCOLTA AUTO"):L("STEP HERE TO COLLECT","SALI QUI PER RACCOGLIERE"),s[0],s[1]+16);g.fillText(rsl("auto")?L("AUTO-COLLECT","RACCOLTA AUTO"):L("STEP HERE TO COLLECT","SALI QUI PER RACCOGLIERE"),s[0],s[1]+16)}}
   // floating money
   for(let i=R.ft.length-1;i>=0;i--){const f=R.ft[i];f.t+=dt;if(f.t>1.8){R.ft.splice(i,1);continue}const s=proj2([f.p[0],f.p[1]+f.t*1.2,f.p[2]]);if(!s)continue;g.globalAlpha=cl(2-f.t*1.1,0,1);g.textAlign="center";g.font=`900 ${f.big?22:16}px ${FF}`;g.strokeStyle="rgba(0,0,0,.55)";g.lineWidth=4;g.strokeText(f.txt,s[0],s[1]);g.fillStyle=f.col;g.fillText(f.txt,s[0],s[1])}g.globalAlpha=1;
   // line income over the vans
@@ -14787,7 +14806,7 @@ function drawHUD(dt){const g=hg,w=cv.clientWidth,h=cv.clientHeight,hd=hud.width/
   // money card
   while(R.sales.length&&R.sales[0][0]<R.T-10)R.sales.shift();const ps=R.sales.reduce((a,s)=>a+s[1],0)/10;
   rrect(g,14,14,250,86,14);g.fillStyle="rgba(14,12,20,.72)";g.fill();g.textAlign="left";g.font=`900 30px ${FF}`;g.fillStyle="#7aff9a";g.fillText(fmtL(z.cash),28,42);
-  g.font=`700 13px ${FF}`;g.fillStyle="#cfc6b4";g.fillText(`+${fmtL(ps)}/s  ·  ${L("till","cassa")} ${fmtL(z.pend)}`,28,66);g.fillStyle="#ffd84a";g.fillText(`🏙 ${CITY[z.fr%CITY.length]}${z.fr?" #"+(z.fr+1):""}  ·  ×${fmt(mult())}`,28,86);
+  g.font=`700 13px ${FF}`;g.fillStyle="#cfc6b4";g.fillText(`+${fmtL(ps)}/s  ·  ${L("straight to your pocket","dritto in tasca")}`,28,66);g.fillStyle="#ffd84a";g.fillText(`🏙 ${CITY[z.fr%CITY.length]}${z.fr?" #"+(z.fr+1):""}  ·  ×${fmt(mult())}`,28,86);
   // clock and Duecks
   const hr=(R.clock*24+24)%24,tm=`${String(Math.floor(hr)).padStart(2,"0")}:${String(Math.floor(hr%1*60)).padStart(2,"0")}`;g.textAlign="right";rrect(g,w-184,14,170,52,14);g.fillStyle="rgba(14,12,20,.72)";g.fill();
   g.font=`800 18px ${FF}`;g.fillStyle="#fff";g.fillText((night()>.5?"🌙 ":"☀ ")+tm,w-28,34);g.font=`700 12px ${FF}`;g.fillStyle="#ffd84a";g.fillText("+"+fmt(R.paid)+" Duecks",w-28,54);
@@ -14853,7 +14872,7 @@ function menu(){st="menu";const z=tyS();song(false);engine(false);
   ui(`<div class="dcp menu typ"><h2>Dueck <i>Tycoon</i></h2><p class="tysub">${L("Build a food empire in the Italian hills","Costruisci un impero del cibo sulle colline italiane")}</p>
    <div class="dcbtns"><button class="big" data-act="play">${started?L("Continue","Continua"):L("Start your empire","Inizia il tuo impero")} <small>${started?fmtL(z.cash)+" · "+CITY[z.fr%CITY.length]:""}</small></button>
    <button data-act="goals">${L("Goals","Obiettivi")} <small>${z.goals.length}/${GOALS.length}</small></button><button data-act="set">${L("Settings","Impostazioni")}</button></div>
-   <ul class="nskeys nsrk"><li><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> ${L("walk","cammina")} · <kbd>Shift</kbd> ${L("run","corri")}</li><li>${L("Drag the mouse to look · wheel to zoom","Trascina il mouse per guardare · rotella per lo zoom")}</li><li>${L("Step on glowing pads to build","Sali sui cerchi luminosi per costruire")}</li><li>${L("Step on the golden till to collect","Sali sulla cassa d'oro per raccogliere")}</li><li><kbd>E</kbd> ${L("serve, research, contracts, Vespa","servi, ricerca, contratti, Vespa")}</li><li><kbd>Tab</kbd> ${L("goals","obiettivi")} · <kbd>Esc</kbd> ${L("menu","menu")}</li></ul>
+   <ul class="nskeys nsrk"><li><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> ${L("walk","cammina")} · <kbd>Shift</kbd> ${L("run","corri")}</li><li>${L("Drag the mouse to look · wheel to zoom","Trascina il mouse per guardare · rotella per lo zoom")}</li><li>${L("Step on glowing pads to build","Sali sui cerchi luminosi per costruire")}</li><li>${L("Sales go straight into your pocket","Le vendite vanno dritte in tasca")}</li><li><kbd>E</kbd> ${L("serve, research, contracts, Vespa","servi, ricerca, contratti, Vespa")}</li><li><kbd>Tab</kbd> ${L("goals","obiettivi")} · <kbd>Esc</kbd> ${L("menu","menu")}</li></ul>
    <div class="dcbtns"><button data-act="back">← ${L("Back to the games","Torna ai giochi")}</button></div><p class="dchint">${L(`Lifetime ₤${fmt(z.life)} · franchises ${z.fr} · earned ${fmt(z.earned)} Duecks`,`In tutto ₤${fmt(z.life)} · franchising ${z.fr} · guadagnati ${fmt(z.earned)} Dueck`)}</p></div>`)}
 function settings(back){const z=tyS(),q=GQ();panel(`<div class="dcp menu typ"><h3>${L("Settings","Impostazioni")}</h3><p>${L("Graphics","Grafica")}</p><div class="dcbtns">${QN.map((n,i)=>`<button data-act="gq" data-q="${i}" class="${q===i?"on":""}">${N(n)}</button>`).join("")}</div>
   <div class="dcbtns"><button data-act="music" class="${z.music?"on":""}">🎵 ${L("Music","Musica")}: ${z.music?L("on","sì"):L("off","no")}</button></div><div class="dcbtns"><button data-act="${back}">${L("Back","Indietro")}</button></div></div>`);if(back==="menu")st="menu"}
@@ -14867,7 +14886,7 @@ const time_=s=>s>=3600?Math.floor(s/3600)+"h "+Math.floor(s%3600/60)+"m":Math.fl
 // ---------- the loop ----------
 function step(dt){const z=tyS();R.T+=dt;R.clock=(R.clock+dt/DAY)%1;z.clock=R.clock;z.time+=dt;R.errT=(R.errT||0)-dt;
   stepLines(dt);stepShop(dt);stepWorkers(dt);stepEvents(dt);stepHeli(dt);stepFireworks(dt);if(st==="play")stepPlayer(dt);
-  if(rsl("auto")&&z.pend>0){R.cashT+=dt;if(R.cashT>1.5){R.cashT=0;const v=z.pend;z.pend=0;z.cash+=v;payOut(payOf(1,Math.min(120,v/Math.max(1,incomeRate()))*.25))}}
+  if(z.pend>0){R.cashT+=dt;if(R.cashT>1.5){R.cashT=0;const v=z.pend;z.pend=0;payOut(payOf(1,Math.min(120,v/Math.max(1,incomeRate()))*.25))}}
   R.goalT+=dt;if(R.goalT>1){R.goalT=0;checkGoals();z.rate=incomeRate();z.last=Date.now()}}
 function frame(now){raf=0;if(!isOpen)return;raf=requestAnimationFrame(frame);const dt=Math.min(.05,lastF?(now-lastF)/1000:.016);lastF=now;
   if(!PCOK){hg.clearRect(0,0,hud.width,hud.height);return}if(!R)newRun();if(st!=="menu")step(dt);else{R.T+=dt;cam.yaw+=dt*.05}
@@ -14908,7 +14927,7 @@ function mini(c){const g=c.getContext("2d"),w=c.width,h=c.height,sk=g.createLine
   g.fillStyle="#ffd84a";g.beginPath();g.arc(w*.2,h*.86,14,0,TAU);g.fill();g.fillStyle="#2a2a2e";g.font="900 20px 'DM Sans',sans-serif";g.textAlign="center";g.textBaseline="middle";g.fillText("₤",w*.2,h*.865);
   g.font="900 30px 'DM Sans',sans-serif";g.fillStyle="#fff";g.strokeStyle="rgba(0,0,0,.45)";g.lineWidth=5;g.strokeText("DUECK & CO",w/2,h*.16);g.fillText("DUECK & CO",w/2,h*.16)}
 const stats=()=>tyS();
-return{open,close:()=>close(false),get isOpen(){return isOpen},mini,stats,pcok:PCOK,_dbg:()=>({get R(){return R},get P(){return P},get st(){return st},set st(v){st=v},BL,LINES,buy,BS:()=>BS,step,render,start,newRun,K,cam,collect,useSpot,incomeRate,openLab,openOffice,openGoals,franchise,findCan,CAN,has,checkGoals,tyS,serve,buildPlot})}})();
+return{open,close:()=>close(false),get isOpen(){return isOpen},mini,stats,pcok:PCOK,_dbg:()=>({get R(){return R},get P(){return P},get st(){return st},set st(v){st=v},BL,LINES,buy,BS:()=>BS,step,render,start,newRun,K,cam,useSpot,incomeRate,openLab,openOffice,openGoals,franchise,findCan,CAN,has,checkGoals,tyS,serve,buildPlot})}})();
 
 // ===== /Dueck Tycoon =====
 
