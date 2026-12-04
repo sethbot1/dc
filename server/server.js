@@ -350,7 +350,7 @@ const JUMP = { casino: 1000, burst: 1e5, offline: 7 * 86400, floor: 1e9, ahead: 
 const JUMP_REASONS = ["impossible jump", "numbers don't add up", "new account, straight into the top 10", "far ahead of everyone"];
 // every leaderboard number, and how to read it from a scores row (kaslost is the casino loss, so it's -kasnet)
 const BOARD_COLS = { ever: "Duecks made", best: "best per second", clicks: "clicks", play: "play time", ach: "trophies", td: "Tower Defense", fish: "fishing",
-  mafia: "Mafia jobs", ski: "skiing", foot: "football titles", pz: "Pizzeria Classic", pzr: "Pizzeria Rush", ns: "Night Shift", nsfr: "Night Shift free roam", dc: "Dueckcraft days", cod: "Call of Dueck survival wave", bb: "Dueck Blast", jet: "Espresso Jet", kas: "casino biggest win", dark: "Lights Out time", kasnet: "casino winnings", "-kasnet": "casino losses" };
+  mafia: "Mafia jobs", ski: "skiing", foot: "football titles", pz: "Pizzeria Classic", pzr: "Pizzeria Rush", ns: "Night Shift", nsfr: "Night Shift free roam", dc: "Dueckcraft days", cod: "Call of Dueck survival wave", bb: "Dueck Blast", jet: "Espresso Jet", kas: "casino biggest win", dark: "Helen Keller Simulator time", kasnet: "casino winnings", "-kasnet": "casino losses" };
 const colVal = (row, c) => c === "-kasnet" ? -(row.kasnet || 0) : row[c] || 0;
 function checkJumps(pid, ch, st, prev) {
   const f = n => big(n);
