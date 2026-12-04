@@ -2061,7 +2061,7 @@ function renderUpg(av){const key=av.map(u=>u.id).join()+"|"+S.up.size;
 
 // ---------- achievements ----------
 const atiles=A.map((a,i)=>{const el=document.createElement("div");el.className="ach";el.textContent=i+1;
-  tipOn(el,()=>S.ach.has(i)?`<b>${a.n}</b>${a.d}<div class="q">${L("Won · +1% production","Vinto · +1% di produzione")}</div>`:`<b>${a.secret?"???":a.n}</b>${a.secret?L("A secret.","Un segreto."):a.d}<div class="q">${L("Not yet","Non ancora")}</div>`);$("agrid").appendChild(el);return el});
+  tipOn(el,()=>S.ach.has(i)?`<b>${a.n}</b>${a.d}<div class="q">${L("Won · +1% production","Vinto · +1% di produzione")}</div>`:`<b>${a.secret?"???":a.n}</b>${a.secret?L("A secret. Hint: the name at the top of the page likes attention. Lots of it.","Un segreto. Indizio: il nome in cima alla pagina vuole attenzioni. Tante."):a.d}<div class="q">${L("Not yet","Non ancora")}</div>`);$("agrid").appendChild(el);return el});
 function checkAch(){A.forEach((a,i)=>{if(!S.ach.has(i)&&a.c()){S.ach.add(i);toast(L("Trophy!","Trofeo!"),a.n);blip(990,.1,"sine",.08);recalc()}})}
 function renderAch(){atiles.forEach((el,i)=>el.classList.toggle("got",S.ach.has(i)));
   $("achInfo").innerHTML=L(`<b>${S.ach.size}</b> of ${A.length} trophies. Each one adds +1% production, more with Love upgrades.`,`<b>${S.ach.size}</b> di ${A.length} trofei. Ognuno aggiunge +1% di produzione, di più con gli ingredienti Amore.`)}
