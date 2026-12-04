@@ -16367,10 +16367,8 @@ const ONLINE=(()=>{
   let cheatNews=[];
   async function pollLive(){if(!api())return;let j;try{j=await call("GET","/api/live?channel="+CH,null,{anon:true})}catch(e){return}live=j;LOW=!!j.low;GZ=!!j.gz;
     const a=j.announce;if(a&&a.id!==st.seenAnn){st.seenAnn=a.id;keep();toast(L("Announcement","Annuncio"),esc(a.text),12000);const n=$("news");if(n){n.textContent=a.text;n.style.animation="none";void n.offsetWidth;n.style.animation=""}}
-    // cheaters: everyone gets told once per name, and they stay in the news ticker
-    const ch_=(j.cheaters||[]).filter(n=>typeof n==="string");st.seenCheat=Array.isArray(st.seenCheat)?st.seenCheat:[];
-    const newC=ch_.filter(n=>!st.seenCheat.includes(n));if(newC.length){st.seenCheat=st.seenCheat.concat(newC).slice(-50);keep();toast("🚨 "+L("Cheater caught","Imbroglione beccato"),L(`${newC.map(esc).join(", ")} edited their save to cheat. Their score is moved to the bottom of the leaderboard.`,`${newC.map(esc).join(", ")} ha modificato il salvataggio per imbrogliare. Il punteggio è spostato in fondo alla classifica.`),14000)}
-    if(typeof NEWS!=="undefined"){cheatNews.forEach(f=>{const i=NEWS.indexOf(f);if(i>=0)NEWS.splice(i,1)});cheatNews=ch_.map(n=>()=>L(`🚨 ${n} got caught cheating. Their score now sits at the bottom of the leaderboard.`,`🚨 ${n} è stato beccato a imbrogliare. Il suo punteggio ora è in fondo alla classifica.`));NEWS.push(...cheatNews)}
+    // cheaters are not named in the game any more; take out any ticker lines from before
+    if(typeof NEWS!=="undefined"&&cheatNews.length){cheatNews.forEach(f=>{const i=NEWS.indexOf(f);if(i>=0)NEWS.splice(i,1)});cheatNews=[]}
     const e=j.event;S.buffs=S.buffs.filter(b=>!b.ev||(e&&b.ev===e.id));
     if(e&&e.ends>j.time&&!S.buffs.some(b=>b.ev===e.id)){
       // the end time comes from the server's clock, so every player's event ends together

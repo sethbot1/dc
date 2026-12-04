@@ -41,7 +41,6 @@ const showAutoTag = () => { const r = q("SELECT value FROM live WHERE key='showA
 const pubTag = t => (!t ? null : t === "AutoClicker" && !showAutoTag() ? null : t);
 // Cheater: set by the admin. Left off every leaderboard and out of clan totals.
 const CHEAT = "Cheater", notCheat = "COALESCE(p.tag,'')<>'Cheater'";
-const cheaterNames = ch => q(`SELECT p.name FROM players p JOIN scores s ON s.player_id=p.id AND s.channel=? WHERE p.tag=? AND p.banned=0 ORDER BY p.name`).all(ch, CHEAT).map(r => r.name);
 function clanMembers(ch, c, me) {
   const rows = q(`SELECT p.id, p.name, p.tag, p.banned, p.hidden, s.cheat, COALESCE(s.ever,0) AS ever, s.updated, COALESCE(a.g,0) AS d7, COALESCE(b.g,0) AS d30
     FROM clan_members m JOIN players p ON p.id=m.player_id LEFT JOIN scores s ON s.player_id=m.player_id AND s.channel=?
@@ -421,7 +420,7 @@ function writeScores(pid, ch, st, t) {
 function getLive(ch) {
   const r = k => { const v = q("SELECT value FROM live WHERE key=?").get(k + ":" + ch); return v ? JSON.parse(v.value) : null; };
   const ev = r("event");
-  return { announce: r("announce"), event: ev && ev.ends > now() ? ev : null, cheaters: cheaterNames(ch), low: LOW_USAGE, gz: true };
+  return { announce: r("announce"), event: ev && ev.ends > now() ? ev : null, cheaters: [], low: LOW_USAGE, gz: true };
 }
 
 // ---------- prediction market ----------
