@@ -1594,7 +1594,7 @@ html[data-dir=marmo] .stage{background-color:#ecebe8;background-image:linear-gra
 <div class="dcw nsrw" id="nsrw" hidden role="dialog" aria-modal="true" aria-label="Night Shift Free Roam, a 3D horror game"><canvas id="nsrgl"></canvas><canvas id="nsrhud"></canvas><div class="dcui" id="nsrui"></div></div>
 <div class="dcw slw" id="slw" hidden role="dialog" aria-modal="true" aria-label="Il Salto, a 2.5D platformer"><canvas id="slgl"></canvas><canvas id="slhud"></canvas><div class="dcui" id="slui"></div></div>
 <div class="dcw codw famw" id="famw" hidden role="dialog" aria-modal="true" aria-label="La Famiglia, an open-world crime game in 3D"><canvas id="famgl"></canvas><canvas id="famhud"></canvas><div class="dcui" id="famui"></div></div>
-<div id="low" hidden role="dialog" aria-modal="true" aria-label="Helen Keller Simulator, a black screen" style="position:fixed;inset:0;z-index:2147482000;background:#000;cursor:none"><button id="lox" aria-label="Leave" style="position:absolute;top:14px;right:16px;opacity:0;transition:opacity .6s;background:none;border:0;color:#fff;font:700 22px system-ui;cursor:pointer;padding:8px">✕</button></div>
+<div id="low" hidden role="dialog" aria-modal="true" aria-label="Helen Keller Simulator, a black screen" style="position:fixed;inset:0;z-index:2147482000;background:#000;cursor:none"><button id="lox" aria-label="Leave" style="position:absolute;top:14px;right:16px;opacity:0;transition:opacity .6s;background:none;border:0;color:#fff;font:700 22px system-ui;cursor:pointer;padding:8px">✕</button><button id="loq" aria-label="Think (Q)" style="position:absolute;top:14px;right:60px;opacity:0;transition:opacity .6s;background:none;border:0;color:#fff;font:700 15px system-ui;cursor:pointer;padding:12px 8px">Q · think</button><div id="lot" aria-live="polite" style="position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;color:#fff;font:italic 600 20px system-ui;opacity:0;transition:opacity .8s;pointer-events:none"></div></div>
 <div class="dcw codw" id="codw" hidden role="dialog" aria-modal="true" aria-label="Call of Dueck, a 3D shooter"><canvas id="codgl"></canvas><canvas id="codhud"></canvas><div class="dcui" id="codui"></div><div class="codcut" id="codcut" hidden><canvas id="codcutc"></canvas><div class="codbox"><b id="codcutw"></b><p id="codcutt"></p><span id="codcutn"></span><button data-skip>Skip ▸▸</button></div></div></div>
 <div class="tdw" id="nsw" hidden role="dialog" aria-modal="true" aria-label="Night Shift at Dueck's, a survival horror game">
   <div class="td ns">
@@ -13902,11 +13902,26 @@ const LO=(()=>{let isOpen=false,raf=0,last=0,hideT=0,saveT=0;
 const loS=()=>{if(!S.dark||typeof S.dark!=="object"||Array.isArray(S.dark))S.dark={};const z=S.dark;z.t=+z.t||0;if(!(z.t>=0)||!isFinite(z.t))z.t=0;return z};
 const looking=()=>!document.hidden&&document.hasFocus();
 function tick(now){raf=requestAnimationFrame(tick);const dt=last?Math.min(.5,(now-last)/1000):0;last=now;if(looking()){loS().t+=dt;saveT+=dt;if(saveT>30){saveT=0;if(typeof save==="function")save(true)}}}
-function peek(){const x=$("lox");if(!x)return;x.style.opacity=".35";clearTimeout(hideT);hideT=setTimeout(()=>{x.style.opacity="0"},1800)}
-function key(e){if(!isOpen)return;if(e.key==="Escape"){e.preventDefault();e.stopPropagation();close(true)}}
+function peek(){const x=$("lox"),q=$("loq");if(!x)return;x.style.opacity=q.style.opacity=".35";clearTimeout(hideT);hideT=setTimeout(()=>{x.style.opacity=q.style.opacity="0"},1800)}
+// Q: think, then a random documentary on YouTube (40% Helen Keller, 20% each 9/11, Hitler, the Holocaust)
+const DOCS=[[40,"Helen Keller",["Helen Keller documentary","Helen Keller and Anne Sullivan documentary","Helen Keller life story documentary"]],
+  [20,"9/11",["9/11 documentary","September 11 attacks documentary","9/11 timeline documentary"]],
+  [20,"Adolf Hitler",["Adolf Hitler documentary","rise of Adolf Hitler documentary","Hitler history documentary"]],
+  [20,"the Holocaust",["Holocaust documentary","Holocaust survivors documentary","history of the Holocaust documentary"]]];
+let thinking=false,thinkT=0;
+function pickDoc(){let r=Math.random()*100;for(const d of DOCS){if((r-=d[0])<0)return d}return DOCS[0]}
+function think(){if(!isOpen||thinking)return;thinking=true;const d=pickDoc(),q=d[2][Math.floor(Math.random()*d[2].length)],url="https://www.youtube.com/results?search_query="+encodeURIComponent(q),t=$("lot");
+  t.textContent=L("thinking…","sto pensando…");t.style.opacity=".55";
+  // open the tab now, while the key press still counts, so popup blockers let it through; it shows the thinking, then goes to YouTube
+  let w=null;try{w=window.open("","_blank")}catch(e){}
+  if(w){try{w.opener=null;w.document.write('<!doctype html><title>'+L("Thinking…","Sto pensando…")+'</title><body style="margin:0;background:#000;color:#fff;font:italic 600 20px system-ui;display:grid;place-items:center;height:100vh">'+L("thinking…","sto pensando…")+'</body>');w.document.close()}catch(e){}}
+  clearTimeout(thinkT);thinkT=setTimeout(()=>{thinking=false;t.style.opacity="0";
+    if(w&&!w.closed){try{w.location.replace(url)}catch(e){w.location=url}}
+    else{t.innerHTML="";const a=document.createElement("a");a.href=url;a.target="_blank";a.rel="noopener";a.textContent=L("Watch a documentary about ","Guarda un documentario su ")+d[1];a.style.cssText="color:#fff;pointer-events:auto;cursor:pointer";t.appendChild(a);t.style.opacity=".7";setTimeout(()=>{if(t.contains(a))t.style.opacity="0"},8000)}},2200)}
+function key(e){if(!isOpen)return;if(e.key==="Escape"){e.preventDefault();e.stopPropagation();close(true)}else if((e.key==="q"||e.key==="Q")&&!e.repeat&&!e.ctrlKey&&!e.metaKey&&!e.altKey){e.preventDefault();e.stopPropagation();think()}}
 function open(){closeAllWins();hideTip();loS();isOpen=true;const w=$("low");w.hidden=false;last=0;saveT=0;cancelAnimationFrame(raf);raf=requestAnimationFrame(tick);
-  w.onmousemove=peek;w.ontouchstart=peek;$("lox").onclick=e=>{e.stopPropagation();close(true)};addEventListener("keydown",key,true);peek()}
-function close(back){if(!isOpen)return;isOpen=false;cancelAnimationFrame(raf);raf=0;$("low").hidden=true;removeEventListener("keydown",key,true);if(typeof save==="function")save(true);if(back&&typeof openGames==="function")openGames()}
+  w.onmousemove=peek;w.ontouchstart=peek;$("lox").onclick=e=>{e.stopPropagation();close(true)};$("loq").onclick=e=>{e.stopPropagation();think()};addEventListener("keydown",key,true);peek()}
+function close(back){if(!isOpen)return;isOpen=false;thinking=false;clearTimeout(thinkT);$("lot").style.opacity="0";cancelAnimationFrame(raf);raf=0;$("low").hidden=true;removeEventListener("keydown",key,true);if(typeof save==="function")save(true);if(back&&typeof openGames==="function")openGames()}
 function mini(c){const g=c.getContext("2d");g.fillStyle="#000";g.fillRect(0,0,c.width,c.height)}
 return{open,close:()=>close(false),get isOpen(){return isOpen},mini,stats:loS}})();
 // ===== /Helen Keller Simulator =====
@@ -15073,7 +15088,7 @@ function renderGames(){const bbs=BB.stats(),jts=JT.stats(),nf_=n=>Math.round(n||
     <div class="gmst"><span>${L("Farthest","Più lontano")} <b>${nf_(jts.best)} m</b></span><span>${L("Coins","Monete")} <b>${fmt(jts.coins)}</b></span><span>${L("Earned","Guadagnati")} <b>${fmt(jts.earned)}</b></span></div>
     <span class="gmplay">${L("Take off","Decolla")}</span></div></button>
     <button class="gmcard" data-game="lo"><canvas width="400" height="240"></canvas><div class="gmc"><span class="gmtag" style="background:#000;color:#fff">${L("Black screen","Schermo nero")}</span><b>Helen Keller Simulator</b><span class="gmupd">${L("NEW!","NUOVO!")}</span>
-    <p>${L("A black screen. That's it. Your time only goes up while you're looking at it, and the most time tops the leaderboard. Esc to leave.","Uno schermo nero. Tutto qui. Il tempo sale solo mentre lo guardi, e chi resta più a lungo vince la classifica. Esc per uscire.")}</p>
+    <p>${L("A black screen. That's it. Your time only goes up while you're looking at it, and the most time tops the leaderboard. Press Q to think. Esc to leave.","Uno schermo nero. Tutto qui. Il tempo sale solo mentre lo guardi, e chi resta più a lungo vince la classifica. Premi Q per pensare. Esc per uscire.")}</p>
     <div class="gmst"><span>${L("In the dark","Al buio")} <b>${time((S.dark||{}).t||0)}</b></span></div>
     <span class="gmplay">${L("Turn off the lights","Spegni la luce")}</span></div></button>
     <div class="gmcard soon"><div class="gmq">?</div><div class="gmc"><b>${L("Coming soon","In arrivo")}</b><p>${L("More games are on the way. The kitchen is busy cooking them up.","Altri giochi in arrivo. La cucina li sta preparando.")}</p></div></div>`;
