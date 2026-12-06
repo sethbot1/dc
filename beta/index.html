@@ -1891,6 +1891,8 @@ B.slice(0,21).forEach(b=>[1,50,100,200,300].forEach(v=>A.push({n:`${b.name} ${v}
 A.push({n:L("Self-Aware","Consapevole"),d:L("Click the title 10 times.","Clicca il titolo 10 volte."),c:()=>S.brand>=10,secret:1});
 // school shops (ids 21+): their trophies go last so older trophies keep their numbers
 B.slice(21).forEach(b=>[1,50,100,200,300].forEach(v=>A.push({n:`${b.name} ${v}`,d:L(`Own ${v} ${v>1?b.pl:b.name}.`,`Possiedi ${v} ${v>1?b.pl:b.name}.`),c:()=>S.own[b.i]>=v})));
+// big Crown goals, up to a million (appended so older trophies keep their numbers)
+[1e3,1e4,1e5,1e6].forEach((v,k)=>A.push({n:L(["King of Kings","Holy Roman Emperor","Ruler of the Multiverse","The Millionth Crown"][k],["Re dei Re","Sacro Romano Imperatore","Sovrano del Multiverso","La Milionesima Corona"][k]),d:L(`Own ${fmt(v)} Crowns.`,`Possiedi ${fmt(v)} Corone.`),c:()=>S.crown>=v}));
 
 // ---------- state ----------
 function fresh(){return{d:0,total:0,all:0,hand:0,clicks:0,own:B.map(()=>0),up:new Set(),ach:new Set(),halo:0,spent:0,hv:new Set(),asc:0,gold:0,play:0,run:0,last:Date.now(),buffs:[],brand:0,mute:false,lang:LANG,pf:{},ord:{},lim:{},shs:{},trades:0,profit:0,best:0,rp:0,divs:0,divEp:null,tips:[],combo:0,crown:0,cspent:0,cv:new Set(),ever:0,ascn:0,mchk:0,cx:{},ctr:0,cprof:0,kas:{net:0,played:0,best:0,spins:0,hands:0,races:0,rl:0},td:{waves:0,earned:0,wins:0,best:[0,0,0]},fish:{n:0,earned:0,sp:{},rod:0,bait:0,best:0},mafia:{jobs:0,earned:0,rep:0,car:0,best:0},ski:{runs:0,earned:0,best:0,far:0,ski:0,gd:[],combo:0},foot:null,pz:null,ns:null,dc:null}}
@@ -1926,7 +1928,7 @@ function recalc(){
   m*=1+S.ach.size*0.01*joy;
   m*=1+S.halo*(hv("h14")?.05:hv("h7")?.03:.02);
   if(hv("h3"))m*=1.15;if(hv("h6"))m*=1.4;if(hv("h9"))m*=2;if(hv("h13"))m*=3;if(hv("h16"))m*=5;if(hv("h18"))m*=10;if(hv("h19"))m*=20;if(hv("h20"))m*=50;
-  m*=1+S.crown*.1;if(crn("c7"))m*=5;
+  m*=1+S.crown*.1;if(crn("c7"))m*=5;if(crn("c8"))m*=10;if(crn("c11"))m*=100;if(crn("c13"))m*=1000;
   G.mult=m;
   const nb=S.own.reduce((a,b)=>a+b,0);G.nb=nb;const nonF=nb-S.own[0];
   let fd=0,fb=0;for(let t=0;t<TIER_AT.length;t++)if(has("b0_"+t)){if(t<3)fd++;else if(t===3)fb=.1;else fb*=[5,10,20,20,20,20,20][t-4]}
@@ -2064,7 +2066,7 @@ function renderAch(){atiles.forEach((el,i)=>el.classList.toggle("got",S.ach.has(
 // ---------- rebirth ----------
 // BETA: Laurels scale with the square root (was cube root of all/1T), and rebirth opens at 10 B
 function startShops(){const g=(k,n)=>{S.own[k]=Math.max(S.own[k]||0,n)};if(hv("h2"))g(0,10);if(hv("h8")){g(1,5);g(2,5)}if(hv("h12"))for(let k=0;k<6;k++)g(k,25)}
-const lMul=()=>crn("c5")?2:1;
+const lMul=()=>(crn("c5")?2:1)*(crn("c9")?3:1);
 const LEXP=.26;
 const halosFor=all=>all<1e12?0:Math.floor(Math.pow(all/1e12,LEXP)*lMul()+1e-9);
 const laurelAt=n=>Math.pow(n/lMul(),1/LEXP)*1e12;
@@ -2074,7 +2076,7 @@ $("ascBtn").onclick=()=>{const gain=halosFor(S.all)-S.halo;if(gain<1)return;
   if(Date.now()-ascArm>3000){ascArm=Date.now();$("ascBtn").textContent=L(`Sure? Start over for +${fmt(gain)} Laurels`,`Sicuro? Ricomincia per +${fmt(gain)} Allori`);setTimeout(()=>{ascArm=0},3000);return}
   ascArm=0;const keep={all:S.all,halo:S.halo+gain,spent:S.spent,hv:S.hv,asc:S.asc+1,gold:S.gold,play:S.play,ach:S.ach,clicks:S.clicks,brand:S.brand,mute:S.mute};
   const kept=hv("h17")?[...S.up].filter(id=>{const u=UM[id];return u.kind==="b"&&u.t<2}):[];keep.trades=S.trades;keep.profit=S.profit;keep.best=S.best;Object.assign(keep,{rp:S.rp,crown:S.crown,cspent:S.cspent,cv:S.cv,ever:S.ever,ascn:S.ascn,divs:S.divs,combo:S.combo,kas:S.kas,ctr:S.ctr,cprof:S.cprof});
-  S=Object.assign(fresh(),keep);kept.forEach(id=>S.up.add(id));startShops();if(crn("c0"))S.d=1e9;
+  S=Object.assign(fresh(),keep);kept.forEach(id=>S.up.add(id));startShops();if(crn("c0"))S.d=1e9;if(crn("c10"))S.d=Math.max(S.d,1e15);
   lastUKey="";recalc();save(true);const p=hv("h14")?5:hv("h7")?3:2;toast(L("Reborn!","Rinascita!"),L(`+${fmt(gain)} Laurels. Production +${p}% each.`,`+${fmt(gain)} Allori. Produzione +${p}% ciascuno.`));blip(220,.4,"sine",.15)};
 const hrows=H.map(([id,name,desc,cost])=>{const el=document.createElement("button");el.className="hu";
   el.innerHTML=`<div class="t"><b>${name}</b><small>${desc}</small></div><div class="c"></div>`;
@@ -2087,7 +2089,7 @@ function renderAsc(){const free=S.halo-S.spent,gain=Math.max(0,halosFor(S.all)-S
   hrows.forEach((el,k)=>{const id=H[k][0],cost=H[k][3];el.classList.toggle("own",hv(id));el.querySelector(".c").textContent=hv(id)?L("Yours","Tuo"):fmt(cost)+" "+LAUR.toLowerCase();el.disabled=!hv(id)&&free<cost;el.style.opacity=!hv(id)&&free<cost?.55:1});
   renderCrowns()}
 // ---------- ascension (crowns) ----------
-const CROWN1=25000;const crownsFor=h=>Math.floor(Math.sqrt(h/CROWN1));
+const CROWN1=25000;const cBase=h=>Math.floor(Math.sqrt(h/CROWN1));const crownsFor=h=>cBase(h)*(crn("c12")?2:1);
 const CR=[["c0","Royal Treasury","Tesoro Reale","Start every run with 1 B Duecks.","Inizia ogni partita con 1 B di Dueck.",1],
  ["c1","Combo Master","Maestro del Combo","Click combos go up to ×3 instead of ×2.","Le combo arrivano a ×3 invece di ×2.",2],
  ["c2","Golden Touch","Tocco d'Oro","Golden Duecks click themselves after 2 seconds.","I Dueck d'Oro si cliccano da soli dopo 2 secondi.",3],
@@ -2095,7 +2097,13 @@ const CR=[["c0","Royal Treasury","Tesoro Reale","Start every run with 1 B Duecks
  ["c4","Auto-Chef","Chef Automatico","Upgrades are bought automatically when you can afford them.","Gli ingredienti si comprano da soli quando puoi permetterteli.",6],
  ["c5","Royal Laurels","Allori Reali","Earn twice as many Laurels from rebirth.","Guadagni il doppio degli Allori dalla rinascita.",8],
  ["c6","Eternal Blessings","Benedizioni Eterne","Keep the first seven Blessings when you Ascend.","Conservi le prime sette Benedizioni quando ascendi.",12],
- ["c7","Crown of Rome","Corona di Roma","Production ×5.","Produzione ×5.",20]].map(([id,en,it,den,dit,cost])=>[id,L(en,it),L(den,dit),cost]);
+ ["c7","Crown of Rome","Corona di Roma","Production ×5.","Produzione ×5.",20],
+ ["c8","Papal Crown","Corona Papale","Production ×10.","Produzione ×10.",100],
+ ["c9","Golden Laurels","Allori d'Oro","Earn three times as many Laurels from rebirth (on top of Royal Laurels).","Guadagni il triplo degli Allori dalla rinascita (oltre agli Allori Reali).",500],
+ ["c10","Imperial Treasury","Tesoro Imperiale","Start every run with 1 Qa Duecks.","Inizia ogni partita con 1 Qa di Dueck.",2500],
+ ["c11","Crown of the Multiverse","Corona del Multiverso","Production ×100.","Produzione ×100.",1e4],
+ ["c12","Valedictorian's Crown","Corona del Primo della Classe","Ascending gives twice as many Crowns.","Ascendere dà il doppio delle Corone.",1e5],
+ ["c13","The Dueck Crown","La Corona di Dueck","Production ×1,000. Only the most devoted ever wear it.","Produzione ×1.000. Solo i più devoti la indossano.",1e6]].map(([id,en,it,den,dit,cost])=>[id,L(en,it),L(den,dit),cost]);
 const crows=CR.map(([id,name,desc,cost])=>{const el=document.createElement("button");el.className="hu crown";
   el.innerHTML=`<div class="t"><b>${name}</b><small>${desc}</small></div><div class="c"></div>`;
   el.onclick=()=>{if(crn(id)||S.crown-S.cspent<cost)return;S.cspent+=cost;S.cv.add(id);recalc();blip(990,.25,"sine",.12);toast(L("Royal perk","Privilegio reale"),name)};$("clist").appendChild(el);return el});
@@ -2103,10 +2111,10 @@ let crArm=0;
 $("ascendBtn").onclick=()=>{const g=crownsFor(S.halo);if(g<1)return;
   if(Date.now()-crArm>3000){crArm=Date.now();$("ascendBtn").textContent=L(`Sure? Lose ALL Laurels & Blessings for +${fmt(g)} Crowns`,`Sicuro? Perdi TUTTI gli Allori e le Benedizioni per +${fmt(g)} Corone`);setTimeout(()=>{crArm=0},3000);return}
   crArm=0;const keep={crown:S.crown+g,cspent:S.cspent,cv:S.cv,ach:S.ach,rp:S.rp,trades:S.trades,profit:S.profit,best:S.best,gold:S.gold,play:S.play,clicks:S.clicks,brand:S.brand,mute:S.mute,asc:S.asc,ascn:S.ascn+1,ever:S.ever,divs:S.divs,combo:S.combo,kas:S.kas,ctr:S.ctr,cprof:S.cprof};
-  S=Object.assign(fresh(),keep);if(crn("c6"))["h0","h1","h2","h3","h4","h5","h6"].forEach(id=>S.hv.add(id));if(crn("c0"))S.d=1e9;startShops();
+  S=Object.assign(fresh(),keep);if(crn("c6"))["h0","h1","h2","h3","h4","h5","h6"].forEach(id=>S.hv.add(id));if(crn("c0"))S.d=1e9;if(crn("c10"))S.d=Math.max(S.d,1e15);startShops();
   lastUKey="";recalc();toast(L("Ascended!","Asceso!"),L(`+${fmt(g)} Crowns. Every Crown is +10% production forever.`,`+${fmt(g)} Corone. Ogni Corona dà +10% di produzione per sempre.`),6000);blip(160,.6,"sine",.18)};
 function renderCrowns(){const free=S.crown-S.cspent,g=crownsFor(S.halo);
-  $("crOwn").textContent=fmt(S.crown);$("crFree").textContent=fmt(free);$("crNext").textContent="+"+fmt(g);$("crAt").textContent=fmt(Math.pow(g+1,2)*1e4)+" "+LAUR.toLowerCase();
+  $("crOwn").textContent=fmt(S.crown);$("crFree").textContent=fmt(free);$("crNext").textContent="+"+fmt(g);$("crAt").textContent=fmt(Math.pow(cBase(S.halo)+1,2)*CROWN1)+" "+LAUR.toLowerCase();
   if(!crArm)$("ascendBtn").textContent=g>0?L(`Ascend for +${fmt(g)} Crowns`,`Ascendi per +${fmt(g)} Corone`):L(`Ascend (need ${fmt(CROWN1)} Laurels)`,`Ascendi (servono ${fmt(CROWN1)} Allori)`);$("ascendBtn").disabled=g<1;
   crows.forEach((el,k)=>{const id=CR[k][0],cost=CR[k][3];el.classList.toggle("own",crn(id));el.querySelector(".c").textContent=crn(id)?L("Yours","Tuo"):fmt(cost)+" "+L(cost>1?"crowns":"crown",cost>1?"corone":"corona");el.disabled=!crn(id)&&free<cost;el.style.opacity=!crn(id)&&free<cost?.55:1})}
 setInterval(()=>{if(crn("c4")){const av=avail();let b=false;av.forEach(u=>{if(S.d>=u.cost){S.d-=u.cost;S.up.add(u.id);b=true}});if(b){lastUKey="";recalc()}}},1000);
