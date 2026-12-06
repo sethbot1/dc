@@ -50,25 +50,6 @@
     $("p-play").after(cp);
     const cb=document.createElement("button");cb.className="tab";cb.dataset.t="cred";cb.innerHTML=`<span>${L("Credits","Riconoscimenti")}</span>`;tabs.appendChild(cb);
     tabs.addEventListener("click",e=>{if(e.target.closest(".tab[data-t]"))cp.hidden=tab!=="cred"})}
-  // ???: a beta-only tab after Credits, a Fortnite-style countdown to 11:40 AM on 11 December 2026 (player's own time)
-  if(BETA){const END=new Date(2026,11,11,11,40,0).getTime();
-    const st=document.createElement("style");st.textContent=".qqbox{container-type:inline-size;border-radius:4px;padding:clamp(28px,9cqi,64px) 10px;display:flex;justify-content:center;align-items:flex-start;gap:clamp(4px,2cqi,16px);color:#fff;background:radial-gradient(42% 60% at 50% 48%,rgba(10,40,90,.85) 0%,rgba(20,70,130,.55) 45%,rgba(60,150,200,0) 100%),linear-gradient(180deg,#5fc4ea 0%,#4bb3e0 55%,#3a9fd0 100%);font-family:'Burbank Big Condensed','Bebas Neue',Oswald,Impact,'Arial Narrow',sans-serif}"
-      +".qqu{text-align:center}.qqu b{display:block;font-weight:400;font-size:clamp(40px,16cqi,110px);line-height:1;letter-spacing:.02em;font-variant-numeric:tabular-nums}"
-      +".qqu small{display:block;margin-top:2px;font-size:clamp(10px,3.6cqi,22px);font-weight:400;letter-spacing:.04em}"
-      +".qqc{display:flex;flex-direction:column;justify-content:center;gap:clamp(5px,1.8cqi,12px);height:clamp(40px,16cqi,110px)}.qqc i{display:block;width:clamp(6px,2.2cqi,14px);height:clamp(6px,2.2cqi,14px);border-radius:2px;background:#fff}";
-    document.head.appendChild(st);
-    const U=[["d","DAY"],["h","HRS"],["m","MIN"],["s","SEC"]];
-    const qp=document.createElement("div");qp.className="pane";qp.id="p-qq";qp.hidden=true;
-    qp.innerHTML=`<div class="qqbox">${U.map(([k,n])=>`<div class="qqu" data-u="${k}"><b>00</b><small>${n}</small></div>`).join(`<span class="qqc"><i></i><i></i></span>`)}</div>`;
-    ($("p-cred")||$("p-play")).after(qp);
-    const qb=document.createElement("button");qb.className="tab";qb.dataset.t="qq";qb.innerHTML=`<span>???</span>`;tabs.appendChild(qb);
-    const els={};qp.querySelectorAll(".qqu").forEach(e=>els[e.dataset.u]=e.firstChild);
-    const pad=n=>String(n).padStart(2,"0");
-    function qtick(){if(qp.hidden)return;const s=Math.max(0,Math.floor((END-Date.now())/1000));
-      const v={d:Math.floor(s/86400),h:Math.floor(s/3600)%24,m:Math.floor(s/60)%60,s:s%60};
-      for(const k in v)els[k].textContent=pad(v[k])}
-    setInterval(qtick,250);
-    tabs.addEventListener("click",e=>{if(e.target.closest(".tab[data-t]")){qp.hidden=tab!=="qq";qtick()}})}
   // casino leaderboard button
   const kc=$("kClose");if(kc&&FULL){const kb=document.createElement("button");kb.className="mclose klb";kb.innerHTML=`🏆 <span>${L("Leaderboard","Classifica")}</span>`;kb.onclick=()=>ONLINE.casinoBoard();kc.before(kb)}
   // feedback button in the top bar

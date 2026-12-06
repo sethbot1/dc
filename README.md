@@ -1,0 +1,21 @@
+# Dueck Clicker
+
+Plain static site (GitHub Pages, no build step). Every path is relative, so it works at `/dc/` on Pages and at `/` locally.
+
+```
+index.html        main game          css/  js/        its styles and scripts (loaded in order, see the <script> tags)
+beta/index.html   beta game          beta/css  beta/js
+server/           the Mac mini server (leaderboards, clans, cloud saves, admin page, fake players);
+                  inject-client.py copies the online/predict/labs clients into js/
+```
+
+## Run it locally
+```
+python -m http.server 8080
+```
+then open http://localhost:8080/ (main) or /beta/.
+The online features (leaderboards, cloud saves) talk to the real server and are blocked by CORS from localhost; that is expected.
+
+## Saves
+Main saves under `dueck-clicker-v1`, beta under its own key, so the beta never touches a real save.
+New trophies are always appended to the end of the trophy list, because saves store trophies by their position.

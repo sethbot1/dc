@@ -371,7 +371,7 @@ function checkJumps(pid, ch, st, prev) {
       `Innocent if they played for a long time offline or on another device, or loaded an old save. Press Trust if it looks fine.`);
   } else {
     // a brand-new account's first save: importing a game played before joining is normal, so only the very top is noted
-    const others = q("SELECT COUNT(*) AS n FROM scores WHERE channel=? AND player_id<>?").get(ch, pid).n;
+    const others = q("SELECT COUNT(*) AS n FROM scores s JOIN players p ON p.id=s.player_id WHERE s.channel=? AND s.player_id<>? AND p.fake IS NULL").get(ch, pid).n; // fake players don't count
     const above = q("SELECT COUNT(*) AS n FROM scores s JOIN players p ON p.id=s.player_id WHERE s.channel=? AND s.player_id<>? AND s.cheat=0 AND p.banned=0 AND p.hidden=0 AND p.fake IS NULL AND s.ever>=?").get(ch, pid, st.ever).n;
     if (others >= 20 && above < 10 && st.ever > JUMP.floor) addFlag(pid, ch, "new account, straight into the top 10", `Their very first save already has ${f(st.ever)} Duecks made (#${above + 1}). ` +
       `Often a real game played before joining the leaderboard. Press Trust if it looks fine.`);
@@ -642,7 +642,7 @@ const realTop = ch => q(`SELECT COALESCE(MAX(s.ever),0) AS v FROM scores s JOIN 
   WHERE s.channel=? AND p.fake IS NULL AND s.cheat=0 AND p.banned=0 AND p.hidden=0 AND ${notCheat}`).get(ch).v;
 function fakeScores() {
   const tops = {};
-  for (const f of q("SELECT p.id, p.fake, s.channel, s.ever FROM players p JOIN scores s ON s.player_id=p.id WHERE p.fake IS NOT NULL").all()) {
+  for (const f of q("SELECT p.id, p.fake, s.channel, s.ever FROM players p JOIN scores s ON s.player_id=p.id WHERE p.fake IS NOT NULL AND p.fake<>0").all()) { // (fake = 0 are the simulated ones in fakes.js)
     const v = f.fake > 0 ? Math.round((tops[f.channel] ??= realTop(f.channel)) * f.fake) : -f.fake;
     if (v !== f.ever) q("UPDATE scores SET ever=? WHERE player_id=? AND channel=?").run(v, f.id, f.channel);
   }
@@ -656,11 +656,11 @@ function addFake(name, chs, fake) {
   fakeScores();
   return null;
 }
-function delFake(id) {
-  if (!q("SELECT 1 FROM players WHERE id=? AND fake IS NOT NULL").get(id)) return;
-  for (const t of ["scores", "periods", "clan_members", "flags", "saves", "save_history"]) q(`DELETE FROM ${t} WHERE player_id=?`).run(id);
-  q("DELETE FROM players WHERE id=?").run(id);
-}
+const delFake = id => fakes.remove(id);
+// simulated fake players on every board (settings on the admin page); see fakes.js
+const fakes = require("./fakes.js")({ db, q, now, day, sha, crypto, cleanName, cleanText, writeScores, MINI, CHANNELS, notCheat, leaveClan });
+setTimeout(() => { try { fakes.sync(); } catch (e) { console.error("fake players:", e.message); } }, 2e3).unref();
+setInterval(() => { try { fakes.tick(); } catch (e) { console.error("fake players:", e.message); } }, 60e3).unref();
 // "daddy puff" on the main game, 20 times the top real player (made once; remove it on the admin page)
 if (!q("SELECT 1 FROM live WHERE key='fakeDaddyPuff'").get()) {
   q("INSERT INTO live(key,value) VALUES('fakeDaddyPuff','true')").run();
@@ -1112,6 +1112,8 @@ const routes = {
 };
 
 // ---------- admin ----------
+// One page with tabs (Overview, Players, Anti-cheat, Fake players, Community, Predict, Usage). Every button is a
+// plain form POST to /admin/<action>, which redirects back here; the page remembers which tab and where you were.
 const EVENTS = {
   p2: { name: "Production ×2", cm: 2 }, p3: { name: "Production ×3", cm: 3 }, p7: { name: "Production ×7", cm: 7 },
   c2: { name: "Clicks ×2", km: 2 }, c5: { name: "Clicks ×5", km: 5 }, both: { name: "Everything ×2", cm: 2, km: 2 },
@@ -1127,191 +1129,390 @@ function adminOk(req) {
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const big = n => { n = +n || 0; if (n < 1e6) return Math.floor(n).toLocaleString("en-US"); const s = ["", "K", "M", "B", "T", "Qa", "Qi", "Sx", "Sp", "Oc", "No", "Dc"]; const e = Math.floor(Math.log10(n) / 3); return e < s.length ? (n / 10 ** (e * 3)).toFixed(2) + " " + s[e] : n.toExponential(2); };
 const dur = s => { s = Math.round(s || 0); return s >= 3600 ? Math.floor(s / 3600) + "h " + Math.floor(s % 3600 / 60) + "m" : s >= 60 ? Math.floor(s / 60) + "m " + (s % 60) + "s" : s + "s"; };
-
 const mb = b => { b = +b || 0; return b >= 1e9 ? (b / 1e9).toFixed(2) + " GB" : b >= 1e6 ? (b / 1e6).toFixed(1) + " MB" : (b / 1e3).toFixed(0) + " KB"; };
+const when = t => new Date(t).toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+const ago = t => { const s = (now() - t) / 1000; return s < 90 ? "just now" : s < 5400 ? Math.round(s / 60) + " min ago" : s < 129600 ? Math.round(s / 3600) + " h ago" : Math.round(s / 86400) + " days ago"; };
+const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
+
+// small building blocks, so every tab looks the same
+const ui = {
+  btn: (ch, act, id, label, cls = "", confirmText = "", extra = "") => `<form method="post" action="/admin/${act}?channel=${ch}"${confirmText ? ` onsubmit="return confirm('${esc(confirmText).replace(/&#39;/g, "\\'")}')"` : ""}>${id != null ? `<input type="hidden" name="id" value="${id}">` : ""}${extra}<button class="btn ${cls}">${label}</button></form>`,
+  card: (title, body, hint = "", cls = "") => `<div class="card ${cls}">${title ? `<h3>${title}</h3>` : ""}${body}${hint ? `<p class="hint">${hint}</p>` : ""}</div>`,
+  stat: (v, label, id = "", cls = "") => `<div class="stat ${cls}"><b${id ? ` id="${id}"` : ""}>${v}</b><span>${label}</span></div>`,
+  tag: (t, cls = "") => `<span class="tag ${cls}">${t}</span>`,
+  head: (title, sub = "") => `<div class="phead"><h2>${title}</h2>${sub ? `<p>${sub}</p>` : ""}</div>`,
+  table: (cols, rows, empty) => `<div class="tw"><table><thead><tr>${cols.map(c => `<th${c.startsWith("#") ? ' class="num"' : ""}>${esc(c.replace(/^#/, ""))}</th>`).join("")}</tr></thead><tbody>${rows.join("") || `<tr><td colspan="${cols.length}" class="empty">${empty}</td></tr>`}</tbody></table></div>`,
+  chart: (keys, val, label, tip, fmt = v => v || "") => { const max = Math.max(1, ...keys.map(val));
+    return `<div class="chart">${keys.map(k => { const v = val(k); return `<div class="bar" title="${esc(tip(k))}: ${esc(String(fmt(v) || 0))}"><i style="height:${Math.max(v ? 3 : 0, Math.round(v / max * 100))}%"></i><b>${fmt(v)}</b><span>${label(k)}</span></div>`; }).join("")}</div>`; },
+};
+const chSel = ch => `<select name="ch"><option value="${ch}">${ch} only</option><option value="both">beta and main</option></select>`;
+
+// ---------- Overview ----------
+function overviewHtml(ch, n) {
+  const L = getLive(ch), t = now(), other = ch === "beta" ? "main" : "beta", on = onlineNow(ch), who = playingNow(ch);
+  const midnight = new Date(t); midnight.setHours(0, 0, 0, 0);
+  const peak = q("SELECT n, at FROM online_log WHERE channel=? AND at>=? ORDER BY n DESC, at ASC LIMIT 1").get(ch, +midnight);
+  const hours = []; for (let i = 23; i >= 0; i--) { const h0 = new Date(t - i * 3600e3); h0.setMinutes(0, 0, 0); hours.push(+h0); }
+  const perH = new Map(q("SELECT (at/3600000)*3600000 AS h, MAX(n) AS n FROM online_log WHERE channel=? AND at>=? GROUP BY at/3600000").all(ch, hours[0]).map(r => [r.h, r.n]));
+  const days = []; for (let i = 13; i >= 0; i--) days.push(day(t - i * 86400e3));
+  const per = new Map(q(`SELECT day, COUNT(DISTINCT vid) AS people, COUNT(*) AS visits, AVG(secs) AS avg FROM events WHERE channel=? AND type='view' AND day>=? GROUP BY day`).all(ch, days[0]).map(r => [r.day, r]));
+  const tot = q(`SELECT COUNT(DISTINCT vid) AS people, COUNT(*) AS visits, AVG(secs) AS avg FROM events WHERE channel=? AND type='view' AND day>=?`).get(ch, days[7]);
+  const players = q("SELECT COUNT(*) AS n FROM scores s JOIN players p ON p.id=s.player_id WHERE s.channel=? AND p.fake IS NULL").get(ch).n;
+  const active = q("SELECT COUNT(*) AS n FROM scores s JOIN players p ON p.id=s.player_id WHERE s.channel=? AND s.updated>? AND p.fake IS NULL").get(ch, t - 86400e3).n;
+  const todo = (count, label, tab, good) => `<a class="todo ${count ? "hot" : ""}" href="#${tab}" data-go="${tab}"><b>${count}</b><span>${count ? label : good}</span></a>`;
+  const whoTxt = who.length ? who.map(w => esc(w.name) + (w.tag ? " " + ui.tag(esc(w.tag), "bad") : "")).join(", ") : "No signed-in players playing right now.";
+  const evMins = [[15, "15 minutes"], [30, "30 minutes"], [60, "1 hour"], [180, "3 hours"], [720, "12 hours"], [1440, "24 hours"]];
+  return `${ui.head("Overview", `What's happening on <b>${ch}</b> right now, and what needs you.`)}
+<div class="todos">${todo(n.flags, plural(n.flags, "anti-cheat note") + " to review", "anticheat", "No anti-cheat notes")}${todo(n.fb, plural(n.fb, "new feedback message").replace("messages", "messages"), "community", "No new feedback")}${todo(n.pm, plural(n.pm, "Predict question") + " waiting for a result", "predict", "No Predict results to pick")}</div>
+<div class="stats">${ui.stat(on, `on ${ch} now · live`, "onNow", "accent")}${ui.stat(onlineNow(other), `on ${other} now`, "onOther")}${ui.stat(who.length, "signed-in players playing", "onPlay")}${ui.stat(peak ? peak.n : on, `most at once today${peak && peak.n ? ", at " + new Date(peak.at).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : ""}`)}</div>
+<p class="hint" id="onWho">${whoTxt}</p>
+<div class="grid2">
+${ui.card("📣 Announcement", `${L.announce ? `<div class="now"><span class="dot"></span>Showing now: <i>${esc(L.announce.text)}</i>${ui.btn(ch, "announce", null, "Take it down", "small", "", `<input type="hidden" name="clear" value="1"><input type="hidden" name="ch" value="${ch}">`)}</div>` : `<div class="now off">Nothing showing.</div>`}
+<form method="post" action="/admin/announce?channel=${ch}" class="col"><textarea name="text" maxlength="200" rows="2" placeholder="e.g. New update! Try Free Roam in Night Shift." required></textarea><div class="row">${chSel(ch)}<button class="btn primary">Show to everyone</button></div></form>`, "Pops up once for each player, and runs in the news ticker.")}
+${ui.card("⚡ Global event", `${L.event ? `<div class="now"><span class="dot"></span>Running: <b>${esc(L.event.name)}</b>, ${dur((L.event.ends - t) / 1000)} left${ui.btn(ch, "event", null, "Stop it", "small", "", `<input type="hidden" name="stop" value="1"><input type="hidden" name="ch" value="${ch}">`)}</div>` : `<div class="now off">No event running.</div>`}
+<form method="post" action="/admin/event?channel=${ch}" class="col"><div class="row"><select name="kind">${Object.entries(EVENTS).map(([k, e]) => `<option value="${k}">${e.name}</option>`).join("")}</select><select name="mins">${evMins.map(([m, s]) => `<option value="${m}"${m === 60 ? " selected" : ""}>${s}</option>`).join("")}</select></div>
+<div class="row"><input name="label" maxlength="40" placeholder="Name (optional), e.g. Golden Hour">${chSel(ch)}<button class="btn primary">Start for everyone</button></div></form>`, "Everyone playing gets the boost until it ends. It doesn't count toward offline earnings.")}
+</div>
+<div class="grid2">
+${ui.card("🔎 Find a player", `<form method="get" action="/admin" class="row" data-tab-to="players"><input type="hidden" name="channel" value="${ch}"><input name="q" placeholder="Part of their name" required><button class="btn">Search</button></form>`, "Opens the Players tab with everyone whose name matches, real and fake.")}
+${ui.card("🔑 Lost login code", `<form method="post" action="/admin/newcode?channel=${ch}" class="row" onsubmit="return confirm('Make a new login code for this player? Their old code stops working right away.')"><input name="name" maxlength="32" placeholder="Exact player name, e.g. dihlong" required><button class="btn">Make a new code</button></form>`, "They get a new code (shown once on the next page) and the old one stops working. Their game is kept.")}
+</div>
+<h3 class="sec">Most at once, last 24 hours</h3>${ui.chart(hours, h => perH.get(h) || 0, h => new Date(h).getHours(), h => new Date(h).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) + ", up to")}
+<h3 class="sec">Last 7 days</h3><div class="stats">${ui.stat(tot.people, "people")}${ui.stat(tot.visits, "visits")}${ui.stat(dur(tot.avg), "average visit")}${ui.stat(players, "real players on the leaderboard")}${ui.stat(active, "played in the last 24h")}</div>
+<h3 class="sec">People per day, last 14 days</h3>${ui.chart(days, d => (per.get(d) || {}).people || 0, d => d.slice(8), d => d + ", people")}
+<script>setInterval(async()=>{try{const j=await (await fetch("/admin/online?channel=${ch}",{cache:"no-store"})).json();
+const s=(i,v)=>{const e=document.getElementById(i);if(e)e.textContent=v};s("onNow",j.n);s("onOther",j.other);s("onPlay",j.who.length);s("hdrOn",j.n);
+const e=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const w=document.getElementById("onWho");if(w)w.innerHTML=j.who.length?j.who.map(x=>e(x.name)+(x.tag?' <span class="tag bad">'+e(x.tag)+'</span>':"")).join(", "):"No signed-in players playing right now."}catch(err){}},20000)</script>`;
+}
+
+// ---------- Players ----------
+function playersHtml(ch, url) {
+  const search = String(url.searchParams.get("q") || "").trim().slice(0, 32);
+  const rows = search
+    ? q(`SELECT p.id, p.name, p.tag, p.hidden, p.banned, p.trusted, p.fake, s.* FROM players p LEFT JOIN scores s ON s.player_id=p.id AND s.channel=? WHERE p.name LIKE ? ESCAPE '\\' ORDER BY COALESCE(s.ever,0) DESC LIMIT 100`).all(ch, "%" + search.replace(/[\\%_]/g, c => "\\" + c) + "%")
+    : q(`SELECT p.id, p.name, p.tag, p.hidden, p.banned, p.trusted, p.fake, s.* FROM scores s JOIN players p ON p.id=s.player_id WHERE s.channel=? AND p.fake IS NULL ORDER BY s.ever DESC LIMIT 100`).all(ch);
+  const b = (act, id, label, cls, c) => ui.btn(ch, act, id, label, "small " + (cls || ""), c);
+  const tr = r => {
+    const kind = r.tag === CHEAT ? "cheater" : r.tag ? "tagged" : r.hidden ? "hidden" : r.banned ? "banned" : r.fake != null ? "fake" : "ok";
+    const tags = (r.tag === CHEAT ? ui.tag("🚨 Cheater", "bad solid") : r.tag ? ui.tag(esc(r.tag), "bad") : "") + (r.cheat ? ui.tag("beta tools") : "") + (r.trusted ? ui.tag("trusted", "ok") : "") +
+      (r.fake != null ? ui.tag("fake", "fake") : "") + (r.hidden ? ui.tag("hidden") : "") + (r.banned ? ui.tag("banned", "bad") : "");
+    const nm = esc(r.name).replace(/'/g, "");
+    const more = r.fake != null ? `<a class="btn small" href="#fakes" data-go="fakes">Fake players tab</a>` : `<details class="menu"><summary class="btn small">More ▾</summary><div class="pop">
+${b("rename", r.id, "Reset name (they pick a new one)", "", `Reset ${nm}'s name to Player${r.id}? They can pick a new one in the game.`)}
+${r.trusted ? b("untrust", r.id, "Untrust") : b("trust", r.id, "Trust (stop score-jump notes)")}
+${r.tag && r.tag !== CHEAT ? b("untag", r.id, "Remove " + esc(r.tag) + " tag") : ""}
+${r.hidden ? b("unhide", r.id, "Show on boards") : b("hide", r.id, "Hide from boards")}
+${r.banned ? b("unban", r.id, "Unban") : b("ban", r.id, "Ban", "danger", `Ban ${nm}? They can't save or chat any more.`)}
+${ui.btn(ch, "newcode", r.id, "New login code", "small", `Make a new login code for ${nm}? Their old code stops working right away.`)}</div></details>`;
+    return `<tr data-kind="${kind}" data-name="${esc(r.name.toLowerCase())}"><td><b>${esc(r.name)}</b> ${tags}</td><td class="num">${big(r.ever)}</td><td class="num">${big(r.best)}</td><td class="num">${big(r.clicks)}</td><td class="num">${dur(r.play)}</td><td class="muted">${r.updated ? ago(r.updated) : "–"}</td>
+<td class="acts">${r.fake == null ? `<a class="btn small" href="/admin/history?id=${r.id}&channel=${ch}">Saves</a> ${r.tag === CHEAT ? b("uncheater", r.id, "Not a cheater") : b("cheater", r.id, "Cheater", "danger", `Mark ${nm} as a cheater? They're taken off every leaderboard and clan total.`)}` : ""} ${more}</td></tr>`;
+  };
+  const chips = [["all", "All"], ["cheater", "Cheaters"], ["tagged", "Tagged"], ["hidden", "Hidden"], ["banned", "Banned"]];
+  return `${ui.head("Players", search ? `Everyone whose name has “<b>${esc(search)}</b>” in it, real and fake. <a href="/admin?channel=${ch}#players">Show the top 100 again</a>` : `The top 100 real players on <b>${ch}</b> by Duecks made. Fake players are in their own tab.`)}
+<div class="toolbar"><form method="get" action="/admin" class="row" data-tab-to="players"><input type="hidden" name="channel" value="${ch}"><input name="q" value="${esc(search)}" placeholder="Search all players by name"><button class="btn">Search</button></form>
+<input id="pfilter" class="grow" placeholder="Filter this list as you type…" oninput="pf()"><div class="chips">${chips.map(([k, n], i) => `<button type="button" class="chip${i ? "" : " on"}" data-k="${k}" onclick="pk(this)">${n}</button>`).join("")}</div></div>
+${ui.table(["Name", "#Duecks made", "#Best /sec", "#Clicks", "#Played", "Last save", ""], rows.map(tr), search ? "Nobody has that in their name." : "No players yet.")}
+<p class="hint"><b>Cheater</b> takes them off every board and out of clan totals, and shows a 🚨 tag. <b>Hide</b> only takes them off the boards, quietly. <b>Ban</b> stops saving and chat. Everything can be undone.</p>
+<script>let pkind="all";function pk(b){document.querySelectorAll(".chip").forEach(c=>c.classList.toggle("on",c===b));pkind=b.dataset.k;pf()}
+function pf(){const s=(document.getElementById("pfilter").value||"").toLowerCase();document.querySelectorAll("#t-players tbody tr[data-name]").forEach(r=>{r.style.display=(!s||r.dataset.name.includes(s))&&(pkind==="all"||r.dataset.kind===pkind)?"":"none"})}</script>`;
+}
+
+// ---------- Anti-cheat ----------
+function antiCheatHtml(ch) {
+  const flags = q(`SELECT f.*, p.name, p.tag, p.hidden, p.banned, p.trusted FROM flags f JOIN players p ON p.id=f.player_id WHERE f.channel=? AND f.reviewed=0 ORDER BY f.at DESC LIMIT 100`).all(ch);
+  const cheaters = q(`SELECT p.id, p.name FROM players p WHERE p.tag=? ORDER BY p.name`).all(CHEAT);
+  const b = (act, id, label, cls) => ui.btn(ch, act, id, label, "small " + (cls || ""));
+  const shown = showAutoTag();
+  return `${ui.head("Anti-cheat", "Notes the server wrote about suspicious saves. Nothing happens to anyone unless you press a button.")}
+<div class="grid2">
+${ui.card("AutoClicker tags", `<form method="post" action="/admin/autotag?channel=${ch}" class="row"${shown ? "" : ` onsubmit="return confirm('Show the AutoClicker tag next to tagged players\\' names for EVERY player, on the leaderboards and in clans?')"`}><div class="grow">${shown ? `<b class="red">Every player can see AutoClicker tags right now.</b>` : `<b>Only you can see AutoClicker tags.</b>`}</div><input type="hidden" name="on" value="${shown ? "" : "1"}"><button class="btn${shown ? " primary" : ""}">${shown ? "Hide them from players" : "Show them to all players"}</button></form>`, "Players are tagged automatically at 30+ clicks a second, averaged over 20 seconds or more.")}
+${ui.card(`Marked as cheaters (${cheaters.length})`, cheaters.length ? `<div class="pills">${cheaters.map(c => `<span class="pill">${esc(c.name)} ${ui.btn(ch, "uncheater", c.id, "×", "x", `Take the cheater mark off ${esc(c.name).replace(/'/g, "")}?`)}</span>`).join("")}</div>` : `<p class="muted">Nobody.</p>`, "Left off every leaderboard and out of clan totals, on main and beta.")}
+</div>
+<div class="phead sub"><h3>Notes to review (${flags.length})</h3><p><b>Looks fine</b> clears one note. <b>Trust</b> means "I checked, they're fine": the score-jump notes stop for that player for good (Untrust on the Players tab undoes it).${NEW_RULES.has(ch) ? "" : " The score-jump checks are only switched on for: " + ([...NEW_RULES].join(", ") || "nothing") + "."}</p></div>
+${flags.length ? `<div class="notes">${flags.map(f => `<div class="note"><div class="nh"><b>${esc(f.name)}</b>${f.tag ? ui.tag(esc(f.tag), "bad") : ""}${f.hidden ? ui.tag("hidden") : ""}${f.banned ? ui.tag("banned", "bad") : ""}<span class="muted">${when(f.at)}</span></div>
+<div class="nr">${esc(f.reason)}</div><p>${esc(f.detail)}</p><div class="row">${b("dismiss", f.id, "Looks fine")}${JUMP_REASONS.includes(f.reason) && !f.trusted ? b("trust", f.player_id, "Trust") : ""}${f.tag && f.tag !== CHEAT ? b("untag", f.player_id, "Remove tag") : ""}${f.tag === CHEAT ? "" : b("cheater", f.player_id, "Cheater", "danger")}${f.hidden ? "" : b("hide", f.player_id, "Hide from boards")}<a class="btn small" href="/admin/history?id=${f.player_id}&channel=${ch}">Saves</a></div></div>`).join("")}</div>` : `<div class="card empty">✅ Nothing to review.</div>`}`;
+}
+
+// ---------- Fake players ----------
+// where the fakes land on each board right now (same rules as the real leaderboard)
+function fakeRanks(ch) {
+  const out = [];
+  for (const [board, name] of [["ever", "Duecks, all time"], ["d7", "Duecks, 7 days"], ["d30", "Duecks, 30 days"], ["best", "Per second"], ["clicks", "Clicks"], ["play", "Time played"], ["ach", "Trophies"],
+    ["td", "Difesa Dueck"], ["fish", "Fishing"], ["mafia", "La Famiglia"], ["ski", "Ski"], ["foot", "Football"], ["pz", "Pizzeria Classic"], ["pzr", "Pizzeria Rush"], ["ns", "Night Shift"], ["nsfr", "NS Free Roam"],
+    ["dc", "DueckCraft"], ["cod", "Call of Dueck"], ["bb", "Dueck Blast"], ["jet", "Espresso Jet"], ["dark", "Helen Keller Sim"], ["kas", "Casino biggest win"], ["kaswon", "Casino won"], ["kaslost", "Casino lost"]]) {
+    const days = { d7: 7, d30: 30 }[board];
+    const src = days ? `(SELECT player_id AS pid, MAX(cur)-MIN(start) AS v FROM periods WHERE channel=? AND period LIKE 'd%' AND period>=? GROUP BY player_id)`
+      : `(SELECT player_id AS pid, ${{ kaswon: "kasnet", kaslost: "-kasnet" }[board] || board} AS v FROM scores WHERE channel=?)`;
+    const rows = q(`SELECT p.fake FROM ${src} x JOIN scores s ON s.player_id=x.pid AND s.channel=? JOIN players p ON p.id=x.pid WHERE s.cheat=0 AND p.banned=0 AND p.hidden=0 AND x.v>0 AND ${notCheat} ORDER BY x.v DESC, s.updated ASC LIMIT 50`)
+      .all(...(days ? [ch, "d" + day(now() - (days - 1) * 86400e3)] : [ch]), ch);
+    const f = rows.map(r => r.fake != null), first = f.indexOf(true);
+    out.push({ board, name, total: rows.length, fakes: f.filter(Boolean).length, real: f.filter(x => !x).length, first: first + 1, top: f[0], old: rows.length && rows[0].fake ? true : false });
+  }
+  const c = q(`SELECT c.id, (SELECT COUNT(*) FROM clan_members m JOIN players p ON p.id=m.player_id WHERE m.clan_id=c.id AND p.fake IS NOT NULL) AS f FROM clans c WHERE c.channel=?`).all(ch);
+  out.push({ board: "clans", name: "Clans", total: c.length, fakes: c.filter(x => x.f).length, real: c.filter(x => !x.f).length, first: 0 });
+  return out;
+}
+function fakesHtml(ch) {
+  const cfg = fakes.getCfg(), list = fakes.view(ch), ranks = fakeRanks(ch), legacy = q(`SELECT p.id, p.name, p.fake, s.ever FROM players p LEFT JOIN scores s ON s.player_id=p.id AND s.channel=? WHERE p.fake IS NOT NULL AND p.fake<>0`).all(ch);
+  const cal = fakes.calib(ch), here = cfg.channels.includes(ch);
+  const slider = (name, val, lo, hi) => `<div class="slider"><span>${lo}</span><input type="range" name="${name}" min="0" max="100" value="${val}"><span>${hi}</span></div>`;
+  const skillName = v => v < 20 ? "mostly beginners" : v < 40 ? "a bit below average" : v <= 60 ? "like your real players" : v <= 80 ? "a bit better" : "mostly pros";
+  const sk = Object.keys(fakes.SKILLS), ac = Object.keys(fakes.ACTS), actName = { rarely: "Rarely", sometimes: "Sometimes", often: "Often", daily: "Every day", nolife: "All the time" };
+  const settings = `<form method="post" action="/admin/fakecfg?channel=${ch}" class="fcfg">
+<div class="frow"><label class="switch"><input type="checkbox" name="on" value="1"${cfg.on ? " checked" : ""}><span></span> Fake players are <b>${cfg.on ? "on" : "off"}</b></label>
+<label>How many <input type="number" name="count" min="0" max="300" value="${cfg.count}" style="width:80px"></label>
+<label class="cb"><input type="checkbox" name="ch_main" value="1"${cfg.channels.includes("main") ? " checked" : ""}> main</label><label class="cb"><input type="checkbox" name="ch_beta" value="1"${cfg.channels.includes("beta") ? " checked" : ""}> beta</label></div>
+<div class="fgrid">
+<div><b>Skill</b> <span class="muted">(now: ${skillName(cfg.skill)})</span>${slider("skill", cfg.skill, "Beginners", "Pros")}</div>
+<div><b>Variety</b> <span class="muted">how different they are from each other</span>${slider("spread", cfg.spread, "All alike", "All over")}</div>
+<div><b>How much they play</b>${slider("activity", cfg.activity, "Now and then", "Every day")}</div>
+<div><b>Clans</b><div class="row"><label>Fake clans <input type="number" name="clans" min="0" max="12" value="${cfg.clans}" style="width:64px"></label><label>% in a clan <input type="number" name="clanShare" min="0" max="100" value="${cfg.clanShare}" style="width:64px"></label></div></div>
+</div>
+<div class="frow"><label class="cb"><input type="checkbox" name="canLead" value="1"${cfg.canLead ? " checked" : ""}> Let fake players beat the real #1 on a board</label>
+<label>Names <select name="nameStyle">${[["mixed", "Mixed (real names and gamer tags)"], ["real", "Real-looking names (First Last)"], ["gamer", "Gamer tags"]].map(([k, n]) => `<option value="${k}"${cfg.nameStyle === k ? " selected" : ""}>${n}</option>`).join("")}</select></label></div>
+<details class="sub"${cfg.names.length ? " open" : ""}><summary>Your own names (${cfg.names.length})</summary><textarea name="names" rows="4" placeholder="One name per line. These are used first; the rest are made up.">${esc(cfg.names.join("\n"))}</textarea></details>
+<details class="sub"><summary>Which boards they show up on (${fakes.BOARD_LIST.filter(([k]) => cfg.boards[k] !== false).length} of ${fakes.BOARD_LIST.length})</summary><div class="boards">${fakes.BOARD_LIST.map(([k, n]) => `<label class="cb"><input type="checkbox" name="b_${k}" value="1"${cfg.boards[k] !== false ? " checked" : ""}> ${esc(n)}</label>`).join("")}</div></details>
+<div class="row end"><button class="btn primary">Save and apply</button></div></form>`;
+  const rankRows = ranks.map(r => `<div class="rk${r.top ? " warn" : ""}"><span>${esc(r.name)}</span><b>${r.board === "clans" ? (r.fakes ? `${r.fakes} fake clan${r.fakes === 1 ? "" : "s"}` : "none") : !r.fakes ? `<span class="muted">none in top 50</span>` : r.top ? (r.old ? "old-style fake #1" : "a fake is #1") : `best #${r.first}`}</b><small>${r.real} real · ${r.fakes} fake</small></div>`).join("");
+  const lv = r => `<tr><td><span class="odot${r.online ? " on" : ""}" title="${r.online ? "playing right now" : "not playing right now"}"></span><b>${esc(r.name)}</b>${r.clan ? ` <span class="muted">[${esc(r.clan.tag)}]</span>` : ""}${r.p.auto ? "" : ui.tag("your name")}</td>
+<td class="muted">${Math.max(0, Math.round((now() - r.p.joined) / 86400e3))} days ago</td><td class="muted">${r.p.skill ? esc(r.p.skill) : "auto"} · ${r.p.act ? esc(actName[r.p.act]) : "auto"}</td>
+<td class="num">${r.s ? big(r.s.ever) : "–"}</td><td class="num">${r.s ? dur(r.s.play) : "–"}</td><td class="num">${r.games}</td><td class="muted">${r.s ? ago(r.s.updated) : "not started"}</td>
+<td class="acts"><details class="menu"><summary class="btn small">Edit ▾</summary><div class="pop wide"><form method="post" action="/admin/fakeedit?channel=${ch}" class="col"><input type="hidden" name="id" value="${r.id}">
+<label>Name <input name="name" value="${esc(r.name)}" maxlength="16"></label><label>Skill <select name="skill"><option value="">Auto (from the settings)</option>${sk.map(k => `<option value="${k}"${r.p.skill === k ? " selected" : ""}>${k[0].toUpperCase() + k.slice(1)}</option>`).join("")}</select></label>
+<label>Plays <select name="act"><option value="">Auto (from the settings)</option>${ac.map(k => `<option value="${k}"${r.p.act === k ? " selected" : ""}>${actName[k]}</option>`).join("")}</select></label><button class="btn primary small">Save</button></form>
+<div class="row">${ui.btn(ch, "fakereroll", r.id, "New life (new stats)", "small")}${ui.btn(ch, "fakedel", r.id, "Remove", "small danger", `Remove ${esc(r.name).replace(/'/g, "")}?`)}</div></div></details></td></tr>`;
+  return `${ui.head("Fake players", `Made-up players that fill out every leaderboard and the clan board. Each one has its own schedule (mostly after school and evenings, more at weekends, the odd week off), plays only some of the mini-games, and climbs while it's "playing". Their numbers are matched to your ${cal.n} real active players on <b>${ch}</b>.`)}
+${here ? "" : `<div class="card warn">Fake players are switched off for <b>${ch}</b>. Tick ${ch} below to add them here.</div>`}
+${ui.card("Settings", settings, `Saving rebuilds everyone's numbers from these settings. Turning them off (or 0) removes them, with their clans.`)}
+${ui.card("Where they rank on " + ch, `<div class="rks">${rankRows}</div>`, "Top 50 of each board right now, the same list players see. Orange means a fake is #1 there.")}
+<div>
+<div>${ui.head(`On ${ch} now (${list.length})`, `${list.filter(r => r.online).length} playing right now. <span class="odot on"></span> = playing.`)}
+<div class="row" style="margin-bottom:10px">${ui.btn(ch, "fakenames", null, "New made-up names", "small", "Give every made-up name a new one? Names you typed stay.")}${ui.btn(ch, "fakerebuild", null, "Start over with new people", "small danger", "Remove every fake player and make new ones from scratch?")}</div>
+${ui.table(["Name", "Started", "Skill · plays", "#Duecks", "#Played", "#Games", "Last played", ""], here ? list.map(lv) : [], here ? "None yet. Set a number above and save." : `Not on ${ch}.`)}</div></div>
+${ui.card("Old-style fake players", `${legacy.length ? ui.table(["Name", "How", "#Duecks", ""], legacy.map(r => `<tr><td><b>${esc(r.name)}</b></td><td class="muted">${r.fake > 0 ? `${r.fake}× the real #1` : "fixed score"}</td><td class="num">${r.ever != null ? big(r.ever) : "–"}</td><td class="acts">${ui.btn(ch, "fakeconvert", r.id, "Make realistic", "small primary")} ${ui.btn(ch, "fakedel", r.id, "Remove", "small danger", "Remove " + esc(r.name).replace(/'/g, "") + "?")}</td></tr>`), "") : `<p class="muted">None.</p>`}
+<details class="sub"><summary>Add one with a pinned score</summary><form method="post" action="/admin/fakeadd?channel=${ch}" class="row"><input name="name" maxlength="16" placeholder="Name" required><select name="how"><option value="x">times the real #1</option><option value="n">exact Duecks</option></select><input name="amt" value="20" placeholder="20, or e.g. 5e15" style="width:120px">${chSel(ch)}<button class="btn">Add</button></form></details>`,
+    legacy.some(r => r.fake > 0) ? "These only show on the all-time Duecks board, with nothing anywhere else. One far ahead of everyone (like 20× the real #1) is the giveaway that it's fake. <b>Make realistic</b> keeps the name and turns it into a normal simulated player." : "")}`;
+}
+
+// ---------- Community ----------
+function communityHtml(ch) {
+  const fb = q(`SELECT f.*, p.name FROM feedback f LEFT JOIN players p ON p.id=f.player_id WHERE f.channel=? AND f.done=0 ORDER BY f.id DESC LIMIT 50`).all(ch);
+  const clans = q(`SELECT c.id, c.name, c.tag, c.motto, p.name AS boss, p.fake AS bossFake, (SELECT COUNT(*) FROM clan_members m WHERE m.clan_id=c.id) AS n FROM clans c LEFT JOIN players p ON p.id=c.owner WHERE c.channel=? ORDER BY (p.fake IS NOT NULL), n DESC LIMIT 100`).all(ch);
+  const msgs = q(`SELECT x.id, x.text, x.at, p.name, c.name AS clan FROM clan_msgs x JOIN clans c ON c.id=x.clan_id JOIN players p ON p.id=x.player_id WHERE c.channel=? ORDER BY x.id DESC LIMIT 40`).all(ch);
+  const kind = { bug: ["🐞 Bug", "bad"], idea: ["💡 Idea", "ok"], other: ["💬 Other", ""] };
+  return `${ui.head("Community", "Feedback from players, clans and clan chat.")}
+<h3 class="sec">Feedback (${fb.length} new)</h3>
+${fb.length ? `<div class="notes">${fb.map(f => `<div class="note"><div class="nh">${ui.tag((kind[f.kind] || [f.kind])[0], (kind[f.kind] || [])[1] || "")}<b>${f.name ? esc(f.name) : '<span class="muted">not joined</span>'}</b><span class="muted">${when(f.at)}</span></div><p>${esc(f.text)}</p><div class="row">${ui.btn(ch, "fbdone", f.id, "Done", "small")}</div></div>`).join("")}</div>` : `<div class="card empty">📭 No new feedback.</div>`}
+<div class="grid2">
+<div><h3 class="sec">Clans (${clans.filter(c => c.bossFake == null).length} real, ${clans.filter(c => c.bossFake != null).length} fake)</h3>
+${ui.table(["Clan", "Boss", "#Members", ""], clans.map(c => `<tr><td><b>[${esc(c.tag)}] ${esc(c.name)}</b>${c.bossFake != null ? ui.tag("fake", "fake") : ""}${c.motto ? `<br><span class="muted">${esc(c.motto)}</span>` : ""}</td><td>${esc(c.boss || "?")}</td><td class="num">${c.n}</td><td class="acts">${c.bossFake != null ? "" : ui.btn(ch, "clandel", c.id, "Delete", "small danger", `Delete the clan ${esc(c.name).replace(/'/g, "")}? Its members and chat go too.`)}</td></tr>`), "No clans yet.")}</div>
+<div><h3 class="sec">Recent clan chat</h3>
+${ui.table(["Who", "Message", ""], msgs.map(m => `<tr><td><b>${esc(m.name)}</b><br><span class="muted">${esc(m.clan)} · ${when(m.at)}</span></td><td class="wrap">${esc(m.text)}</td><td class="acts">${ui.btn(ch, "msgdel", m.id, "Delete", "small")}</td></tr>`), "No messages yet.")}</div></div>`;
+}
+
+// ---------- Predict ----------
+function pmHtml(ch) {
+  const t = now(), ms = q(`SELECT * FROM pm_markets WHERE channel=? AND ((src IS NULL AND (status='open' OR settled>?)) OR (src IS NOT NULL AND status='open' AND starts<?))
+    ORDER BY CASE WHEN status='open' THEN 0 ELSE 1 END, closes ASC LIMIT 80`).all(ch, t - 7 * 86400e3, t - 8 * 3600e3);
+  const auto = q("SELECT COUNT(*) AS n, SUM(closes>?) AS o FROM pm_markets WHERE channel=? AND src IS NOT NULL AND status='open'").get(t, ch), on = pmLeagues();
+  const gifts = q(`SELECT g.amt, g.at, a.name AS fromn, b.name AS ton FROM pm_gifts g JOIN players a ON a.id=g.from_id JOIN players b ON b.id=g.to_id WHERE g.channel=? ORDER BY g.id DESC LIMIT 15`).all(ch);
+  const rich = q(`SELECT p.name, p.fake, w.bal FROM pm_wallets w JOIN players p ON p.id=w.player_id WHERE w.channel=? ORDER BY w.bal DESC LIMIT 8`).all(ch);
+  const form = (act, id, extra, label, cls = "small") => `<form method="post" action="/admin/${act}?channel=${ch}"><input type="hidden" name="id" value="${id}">${extra}<button class="btn ${cls}">${label}</button></form>`;
+  const row = m => {
+    const v = pmView(m, 0);
+    const state = v.state === "open" ? `closes ${when(m.closes)}` : v.state === "wait" ? ui.tag("pick the result", "warn") : v.state === "done" ? `result: <b>${esc(v.opts[m.winner].name)}</b>` : "cancelled, refunded";
+    const acts = v.state === "open" || v.state === "wait"
+      ? `<div class="row">${v.opts.map((o, i) => form("pmresolve", m.id, `<input type="hidden" name="win" value="${i}">`, `✅ ${esc(o.name)} won`)).join("")}${v.state === "open" ? form("pmclose", m.id, "", "Close betting now") : ""}${form("pmvoid", m.id, "", "Cancel + refund", "small danger")}</div>` : "";
+    return `<tr><td class="wrap">${ui.tag(esc(m.cat))} <b>${esc(m.question)}</b><br><span class="muted">${v.opts.map(o => `${esc(o.name)} ${Math.round(o.p * 100)}%`).join(" · ")}</span>${acts}</td><td>${state}</td><td class="num">${big(v.vol)}</td><td class="num">${v.traders}</td></tr>`;
+  };
+  return `${ui.head("Predict", `The prediction market on <b>${ch}</b>. Bucks are play money, separate from Duecks, so saves are never touched.`)}
+<div class="grid2">
+${ui.card("New question", `<form method="post" action="/admin/pmnew?channel=${ch}" class="col"><textarea name="question" maxlength="140" rows="2" placeholder="e.g. Will the Chiefs beat the Bills on Sunday?" required></textarea>
+<textarea name="opts" rows="3" placeholder="Answers, one per line (2 to 6), optionally with a starting chance: Pizza Gang | 50. Leave empty for Yes / No."></textarea>
+<div class="row"><label>Starting chance of Yes <input name="yes" type="number" min="3" max="97" value="50" style="width:70px">%</label><select name="cat">${PM.cats.map(c => `<option>${c}</option>`).join("")}</select></div>
+<div class="row"><select name="hours">${[[1, "1 hour"], [3, "3 hours"], [6, "6 hours"], [12, "12 hours"], [24, "1 day"], [48, "2 days"], [72, "3 days"], [168, "1 week"], [336, "2 weeks"], [720, "30 days"]].map(([h, n]) => `<option value="${h}"${h === 24 ? " selected" : ""}>Betting closes in ${n}</option>`).join("")}</select>
+<label>or at <input type="datetime-local" name="at"></label></div>
+<div class="row"><select name="liq"><option value="mid">Prices move: normal</option><option value="low">Prices move: a lot (few players)</option><option value="high">Prices move: slowly (lots of players)</option></select><button class="btn primary">Open it for betting</button></div></form>`,
+    `Everyone starts with ${PM.start} Bucks and can claim ${PM.daily} free a day. Each share of the right answer pays 1 Buck. Bets are capped at ${PM.maxBuy} at a time and ${PM.maxIn} per question per player. Gifts are capped at ${PM.giftDay} a day.`)}
+${ui.card("Automatic sports", `<p>${auto.o || 0} open for betting, ${(auto.n || 0) - (auto.o || 0)} being played. Last check: ${sportsLast.at ? new Date(sportsLast.at).toLocaleTimeString() + `, ${sportsLast.games} games seen` : "not yet"}${sportsLast.err ? " " + ui.tag(esc(sportsLast.err), "bad") : ""}.</p>
+<form method="post" action="/admin/pmleagues?channel=${ch}" class="col"><div class="boards">${Object.entries(LEAGUES).map(([k, L]) => `<label class="cb"><input type="checkbox" name="lg_${k}" value="1"${on.includes(k) ? " checked" : ""}> ${L.name}</label>`).join("")}</div><div class="row"><button class="btn">Save leagues</button></div></form>
+${ui.btn(ch, "pmsync", null, "Check for games now", "small")}`, "Games from ESPN appear by themselves with the bookmakers' odds, close at kick-off and pay out when they're final. Turning a league off stops new games; ones already listed still finish. Games stuck 8+ hours after they started show below so you can settle them by hand.")}
+</div>
+<h3 class="sec">Questions</h3>${ui.table(["Question", "Status", "#Bucks traded", "#Players"], ms.map(row), "No questions yet. Make one above.")}
+<p class="hint">When you pick the result, everyone holding the right answer gets 1 Buck per share straight away. Cancel gives everyone back what they put in.</p>
+<div class="grid2">${ui.card("Most Bucks", rich.length ? `<ol class="list">${rich.map(r => `<li>${esc(r.name)}${r.fake != null ? " " + ui.tag("fake", "fake") : ""}<b>${big(r.bal)}</b></li>`).join("")}</ol>` : `<p class="muted">Nobody has Bucks yet.</p>`)}
+${ui.card("Recent gifts", gifts.length ? `<ol class="list">${gifts.map(g => `<li>${esc(g.fromn)} → ${esc(g.ton)} <span class="muted">${when(g.at)}</span><b>${big(g.amt)}</b></li>`).join("")}</ol>` : `<p class="muted">No gifts yet.</p>`)}</div>`;
+}
+
+// ---------- Usage ----------
 function usageHtml(ch) {
   flushUse();
   const t = now(), hr = Math.floor(t / 3600e3) * 3600e3;
   const sum = since => q("SELECT COALESCE(SUM(n),0) AS n, COALESCE(SUM(bin),0) AS i, COALESCE(SUM(bout),0) AS o FROM usage WHERE hour>=?").get(since);
   const midnight = new Date(t); midnight.setHours(0, 0, 0, 0);
   const tiles = [["this hour", hr], ["today", +midnight], ["last 7 days", hr - 7 * 86400e3 + 3600e3], ["last 30 days", hr - 30 * 86400e3 + 3600e3]].map(([n, since]) => {
-    const u = sum(since); return `<div class="tile"><b>${mb(u.i + u.o)}</b><span>${n} · ${mb(u.o)} out, ${mb(u.i)} in · ${u.n.toLocaleString()} requests</span></div>`; }).join("");
-  const chart = (rows, keys, label, tip) => { const max = Math.max(1, ...keys.map(k => rows.get(k) || 0));
-    return `<div class="chart">${keys.map(k => { const v = rows.get(k) || 0; return `<div class="bar" title="${tip(k)}: ${mb(v)}"><i style="height:${Math.round(v / max * 100)}%"></i><b style="font-size:9px">${v ? mb(v).replace(" ", "") : ""}</b><span>${label(k)}</span></div>`; }).join("")}</div>`; };
+    const u = sum(since); return ui.stat(mb(u.i + u.o), `${n} · ${mb(u.o)} out, ${mb(u.i)} in · ${u.n.toLocaleString()} requests`); }).join("");
   const hours = []; for (let i = 23; i >= 0; i--) hours.push(hr - i * 3600e3);
   const perH = new Map(q("SELECT hour, SUM(bin+bout) AS v FROM usage WHERE hour>=? GROUP BY hour").all(hours[0]).map(r => [r.hour, r.v]));
   const days = []; for (let i = 13; i >= 0; i--) { const d = new Date(+midnight); d.setDate(d.getDate() - i); days.push(+d); }
   const perD = new Map(); for (const r of q("SELECT hour, SUM(bin+bout) AS v FROM usage WHERE hour>=? GROUP BY hour").all(days[0])) { const d = new Date(r.hour); d.setHours(0, 0, 0, 0); perD.set(+d, (perD.get(+d) || 0) + r.v); }
   const routes = q("SELECT route, SUM(n) AS n, SUM(bin) AS i, SUM(bout) AS o FROM usage WHERE hour>=? GROUP BY route ORDER BY SUM(bin+bout) DESC").all(hr - 23 * 3600e3);
   const tot = routes.reduce((a, r) => a + r.i + r.o, 0) || 1;
-  return `<h2>Data usage (the whole server, main and beta together)</h2>
-<form method="post" action="/admin/lowusage?channel=${ch}" class="tile" style="margin-bottom:10px;${LOW_USAGE ? "border-color:var(--acc)" : ""}"><b style="font-size:16px">Low usage mode is ${LOW_USAGE ? '<span style="color:var(--acc)">ON</span>' : "off"}</b>
-<input type="hidden" name="on" value="${LOW_USAGE ? "" : "1"}"> <button>${LOW_USAGE ? "Turn it off" : "Turn low usage mode on"}</button>
-<p class="sub" style="margin:6px 0 0">When it's on, open games check the server about 3 to 4 times less often: saves every 3 minutes instead of every minute, leaderboards, the stock market and clans every 2 minutes, clan chat every 15 seconds, Predict every minute. Leaderboards show the top 25 and price charts have fewer points. Sports scores are downloaded half as often. Nothing is lost; things just update more slowly. Games pick it up within 2 minutes.</p></form>
-<div class="tiles">${tiles}</div>
-<h2 style="font-size:15px">Last 24 hours</h2>${chart(perH, hours, h => new Date(h).getHours(), h => new Date(h).toLocaleString([], { weekday: "short", hour: "numeric" }))}
-<h2 style="font-size:15px">Last 14 days</h2>${chart(perD, days, d => new Date(d).getDate(), d => new Date(d).toLocaleDateString())}
-<h2 style="font-size:15px">What used it (last 24 hours)</h2><div class="wrap"><table><tr><th>Kind of request</th><th class="num">Requests</th><th class="num">In</th><th class="num">Out</th><th class="num">Total</th><th class="num">Share</th><th class="num">Per request</th></tr>
-${routes.map(r => `<tr><td>${esc(r.route)}</td><td class="num">${r.n.toLocaleString()}</td><td class="num">${mb(r.i)}</td><td class="num">${mb(r.o)}</td><td class="num"><b>${mb(r.i + r.o)}</b></td><td class="num">${Math.round((r.i + r.o) / tot * 100)}%</td><td class="num">${mb((r.i + r.o) / Math.max(1, r.n))}</td></tr>`).join("") || `<tr><td colspan="7" class="sub">Nothing counted yet.</td></tr>`}</table></div>
-<p class="sub">Counted on the Mac mini, headers included. The Tailscale tunnel adds a little on top (encryption, roughly 5 to 10%). The game page itself comes from GitHub, so loading the game doesn't use the Mac mini's internet. "In" = sent to the server (mostly saves), "out" = sent by the server.</p>`;
+  const opens = q(`SELECT name, COUNT(*) AS n, COUNT(DISTINCT vid) AS people FROM events WHERE channel=? AND type='open' AND day>=? GROUP BY name ORDER BY n DESC LIMIT 25`).all(ch, day(t - 7 * 86400e3));
+  const short = v => v ? mb(v).replace(" ", "") : "";
+  return `${ui.head("Usage", "How much internet the Mac mini uses (main and beta together), and what people open in the game.")}
+${ui.card("", `<form method="post" action="/admin/lowusage?channel=${ch}" class="row"><div class="grow"><b class="lg">Low usage mode is ${LOW_USAGE ? '<span class="red">ON</span>' : "off"}</b></div><input type="hidden" name="on" value="${LOW_USAGE ? "" : "1"}"><button class="btn${LOW_USAGE ? "" : " primary"}">${LOW_USAGE ? "Turn it off" : "Turn low usage mode on"}</button></form>`,
+    "When it's on, open games check the server about 3 to 4 times less often: saves every 3 minutes instead of every minute, leaderboards, the stock market and clans every 2 minutes, clan chat every 15 seconds, Predict every minute. Leaderboards show the top 25 and price charts have fewer points. Sports scores are downloaded half as often. Nothing is lost; things just update more slowly. Games pick it up within 2 minutes.", LOW_USAGE ? "hot" : "")}
+<div class="stats">${tiles}</div>
+<h3 class="sec">Last 24 hours</h3>${ui.chart(hours, h => perH.get(h) || 0, h => new Date(h).getHours(), h => new Date(h).toLocaleString([], { weekday: "short", hour: "numeric" }), short)}
+<h3 class="sec">Last 14 days</h3>${ui.chart(days, d => perD.get(d) || 0, d => new Date(d).getDate(), d => new Date(d).toLocaleDateString(), short)}
+<div class="grid2"><div><h3 class="sec">What used it (last 24 hours)</h3>
+${ui.table(["Kind of request", "#Requests", "#Total", "#Share"], routes.map(r => `<tr><td>${esc(r.route)}<br><span class="muted">${mb(r.i)} in · ${mb(r.o)} out · ${mb((r.i + r.o) / Math.max(1, r.n))} each</span></td><td class="num">${r.n.toLocaleString()}</td><td class="num"><b>${mb(r.i + r.o)}</b></td><td class="num">${Math.round((r.i + r.o) / tot * 100)}%</td></tr>`), "Nothing counted yet.")}</div>
+<div><h3 class="sec">What people open on ${ch} (7 days)</h3>${ui.table(["Thing opened", "#Times", "#People"], opens.map(o => `<tr><td>${esc(o.name || "?")}</td><td class="num">${o.n}</td><td class="num">${o.people}</td></tr>`), "Nothing yet.")}</div></div>
+<p class="hint">Counted on the Mac mini, headers included. The Tailscale tunnel adds a little on top (roughly 5 to 10%). The game page itself comes from GitHub, so loading the game doesn't use the Mac mini's internet. "In" = sent to the server (mostly saves), "out" = sent by the server.</p>`;
 }
-function liveHtml(ch) {
-  const L = getLive(ch), t = now();
-  const chSel = `<select name="ch"><option value="${ch}">${ch} only</option><option value="both">beta and main</option></select>`;
-  return `<h2>Live in the game (${ch})</h2><div class="cards">
-<div class="tile"><b style="font-size:16px">Announcement</b>
-${L.announce ? `<p>Showing now: <i>${esc(L.announce.text)}</i></p><form method="post" action="/admin/announce?channel=${ch}"><input type="hidden" name="clear" value="1">${chSel} <button>Take it down</button></form>` : `<p class="sub">Nothing showing.</p>`}
-<form method="post" action="/admin/announce?channel=${ch}" class="stack"><textarea name="text" maxlength="200" rows="2" placeholder="e.g. New update! Try Free Roam in Night Shift." required></textarea>${chSel} <button>Show to everyone</button></form>
-<p class="sub">Pops up once for each player, and runs in the news ticker.</p></div>
-<div class="tile"><b style="font-size:16px">Global event</b>
-${L.event ? `<p>Running: <strong>${esc(L.event.name)}</strong>, ${dur((L.event.ends - t) / 1000)} left</p><form method="post" action="/admin/event?channel=${ch}"><input type="hidden" name="stop" value="1">${chSel} <button>Stop it</button></form>` : `<p class="sub">No event running.</p>`}
-<form method="post" action="/admin/event?channel=${ch}" class="stack"><select name="kind">${Object.entries(EVENTS).map(([k, e]) => `<option value="${k}">${e.name}</option>`).join("")}</select>
-<select name="mins"><option value="15">15 minutes</option><option value="30">30 minutes</option><option value="60" selected>1 hour</option><option value="180">3 hours</option><option value="720">12 hours</option><option value="1440">24 hours</option></select>
-<input name="label" maxlength="40" placeholder="Name (optional), e.g. Golden Hour">${chSel} <button>Start for everyone</button></form>
-<p class="sub">Everyone playing gets the boost until it ends. It doesn't count toward offline earnings.</p></div></div>`;
-}
-function pmHtml(ch) {
-  const t = now(), ms = q(`SELECT * FROM pm_markets WHERE channel=? AND ((src IS NULL AND (status='open' OR settled>?)) OR (src IS NOT NULL AND status='open' AND starts<?))
-    ORDER BY CASE WHEN status='open' THEN 0 ELSE 1 END, closes ASC LIMIT 80`).all(ch, t - 7 * 86400e3, t - 8 * 3600e3);
-  const auto = q("SELECT COUNT(*) AS n, SUM(closes>?) AS o FROM pm_markets WHERE channel=? AND src IS NOT NULL AND status='open'").get(t, ch), on = pmLeagues();
-  const gifts = q(`SELECT g.amt, g.at, a.name AS fromn, b.name AS ton FROM pm_gifts g JOIN players a ON a.id=g.from_id JOIN players b ON b.id=g.to_id WHERE g.channel=? ORDER BY g.id DESC LIMIT 15`).all(ch);
-  const rich = q(`SELECT p.name, w.bal FROM pm_wallets w JOIN players p ON p.id=w.player_id WHERE w.channel=? ORDER BY w.bal DESC LIMIT 5`).all(ch);
-  const form = (act, id, extra, label) => `<form method="post" action="/admin/${act}?channel=${ch}"><input type="hidden" name="id" value="${id}">${extra}<button>${label}</button></form>`;
-  const row = m => {
-    const v = pmView(m, 0);
-    const state = v.state === "open" ? `closes ${new Date(m.closes).toLocaleString()}` : v.state === "wait" ? "<b>betting closed, pick the result</b>" : v.state === "done" ? `result: <b>${esc(v.opts[m.winner].name)}</b>` : "cancelled, everyone refunded";
-    const acts = v.state === "open" || v.state === "wait"
-      ? `<div class="stack">${v.opts.map((o, i) => form("pmresolve", m.id, `<input type="hidden" name="win" value="${i}">`, `✅ ${esc(o.name)} won`)).join(" ")} ${v.state === "open" ? form("pmclose", m.id, "", "Close betting now") : ""} ${form("pmvoid", m.id, "", "Cancel + refund")}</div>` : "";
-    return `<tr><td class="wrapok"><span class="tag">${esc(m.cat)}</span> <b>${esc(m.question)}</b><br><span class="sub">${v.opts.map(o => `${esc(o.name)} ${Math.round(o.p * 100)}%`).join(" · ")}</span>${acts}</td><td class="sub">${state}</td><td class="num">${big(v.vol)}</td><td class="num">${v.traders}</td></tr>`;
-  };
-  return `<h2>Prediction market (${ch})</h2><div class="cards"><div class="tile"><b style="font-size:16px">New question</b>
-<form method="post" action="/admin/pmnew?channel=${ch}" class="stack"><textarea name="question" maxlength="140" rows="2" placeholder="e.g. Will the Chiefs beat the Bills on Sunday?" required></textarea>
-<textarea name="opts" rows="3" placeholder="Answers, one per line (2 to 6), optionally with a starting chance: Pizza Gang | 50. Leave empty for Yes / No."></textarea>
-<label class="sub">Starting chance of Yes <input name="yes" type="number" min="3" max="97" value="50" style="width:70px">%</label>
-<select name="cat">${PM.cats.map(c => `<option>${c}</option>`).join("")}</select>
-<select name="hours">${[[1, "1 hour"], [3, "3 hours"], [6, "6 hours"], [12, "12 hours"], [24, "1 day"], [48, "2 days"], [72, "3 days"], [168, "1 week"], [336, "2 weeks"], [720, "30 days"]].map(([h, n]) => `<option value="${h}"${h === 24 ? " selected" : ""}>Betting closes in ${n}</option>`).join("")}</select>
-<label class="sub">or at exactly <input type="datetime-local" name="at"></label>
-<select name="liq"><option value="mid">Prices move: normal</option><option value="low">Prices move: a lot (few players)</option><option value="high">Prices move: slowly (lots of players)</option></select>
-<button>Open it for betting</button></form>
-<p class="sub">Everyone starts with ${PM.start} Bucks and can claim ${PM.daily} free a day. Each share of the right answer pays 1 Buck. Bets are capped at ${PM.maxBuy} at a time and ${PM.maxIn} per question per player. Gifts are capped at ${PM.giftDay} a day. Bucks are separate from Duecks, so saves are never touched.</p></div>
-<div class="tile"><b style="font-size:16px">Automatic sports</b>
-<p class="sub">Games from ESPN appear by themselves with the bookmakers' odds, close at kick-off and pay out when they're final. Scores are downloaded every 10 minutes while a game is on, otherwise every hour or few. ${auto.o || 0} open for betting, ${(auto.n || 0) - (auto.o || 0)} being played. Last check: ${sportsLast.at ? new Date(sportsLast.at).toLocaleTimeString() + `, ${sportsLast.games} games seen` : "not yet"}${sportsLast.err ? ` <span class="tag bad">${esc(sportsLast.err)}</span>` : ""}.</p>
-<form method="post" action="/admin/pmleagues?channel=${ch}" class="stack">${Object.entries(LEAGUES).map(([k, L]) => `<label><input type="checkbox" name="lg_${k}" value="1"${on.includes(k) ? " checked" : ""}> ${L.name}</label>`).join(" ")}<button>Save leagues</button></form>
-<form method="post" action="/admin/pmsync?channel=${ch}" style="display:block;margin-top:6px"><button>Check for games now</button></form>
-<p class="sub">Turning a league off stops new games; ones already listed still finish. Sports games stuck 8+ hours after they started show in the table below so you can settle them by hand.</p>
-<b style="font-size:16px">Recent gifts</b>${gifts.length ? `<p>${gifts.map(g => `${esc(g.fromn)} → ${esc(g.ton)}: <b>${big(g.amt)}</b> <span class="sub">${new Date(g.at).toLocaleString()}</span>`).join("<br>")}</p>` : `<p class="sub">No gifts yet.</p>`}
-<b style="font-size:16px">Most Bucks</b>${rich.length ? `<p>${rich.map(r => `${esc(r.name)}: <b>${big(r.bal)}</b>`).join("<br>")}</p>` : `<p class="sub">Nobody has Bucks yet.</p>`}</div></div>
-<div class="wrap" style="margin-top:10px"><table><tr><th>Question</th><th>Status</th><th class="num">Bucks traded</th><th class="num">Players</th></tr>
-${ms.map(row).join("") || `<tr><td colspan="4" class="sub">No questions yet. Make one above.</td></tr>`}</table></div>
-<p class="sub">When you pick the result, everyone holding the right answer gets 1 Buck per share straight away. Cancel gives everyone back what they put in.</p>`;
-}
-function page(title, inner) {
-  return `<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dueck Admin</title><style>
-:root{--bg:#faf6ee;--card:#fff;--ink:#2a2420;--mute:#7a6f66;--line:#e6dccd;--acc:#c9252b;--ok:#1d7a4b}
-@media(prefers-color-scheme:dark){:root{--bg:#1b1715;--card:#26201d;--ink:#f2ebe3;--mute:#a69a8f;--line:#3a322d}}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,sans-serif}main{max-width:1100px;margin:0 auto;padding:20px 16px 60px}
-h1{margin:0 0 4px}h2{margin:28px 0 10px;font-size:18px}.sub{color:var(--mute)}a{color:var(--acc)}
-.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}.tile b{display:block;font-size:24px}.tile span{color:var(--mute);font-size:13px}
-.chart{display:flex;gap:4px;align-items:flex-end;height:160px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 10px 26px}
-.bar{flex:1;height:100%;position:relative;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}.bar i{width:100%;background:var(--acc);border-radius:4px 4px 0 0;min-height:2px}.bar b{font-size:11px;position:absolute;top:-2px}.bar span{position:absolute;bottom:-20px;font-size:10px;color:var(--mute)}
-.wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:12px}table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}th{color:var(--mute);font-weight:600}tr:last-child td{border-bottom:0}
-td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}form{display:inline}button{font:inherit;font-size:13px;padding:3px 9px;border-radius:7px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
-.tag{font-size:12px;padding:1px 7px;border-radius:99px;border:1px solid var(--line);color:var(--mute)}.tag.bad{color:var(--acc);border-color:var(--acc)}.wrapok{white-space:normal;min-width:260px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:10px}.tile p{margin:8px 0}.stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-textarea,select,input{font:inherit;font-size:14px;padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}textarea{width:100%;box-sizing:border-box}</style></head><body><main><h1>${esc(title)}</h1>
-${inner}</main></body></html>`;
-}
-function fakeHtml(ch) {
-  const rows = q(`SELECT p.id, p.name, p.fake, s.ever FROM players p JOIN scores s ON s.player_id=p.id AND s.channel=? WHERE p.fake IS NOT NULL ORDER BY s.ever DESC`).all(ch);
-  const top = realTop(ch);
-  return `<h2>Fake players (${ch})</h2><div class="cards"><div class="tile"><b style="font-size:16px">Add a fake player</b>
-<form method="post" action="/admin/fakeadd?channel=${ch}" class="stack"><input name="name" maxlength="16" placeholder="Name, e.g. daddy puff" required>
-<select name="how"><option value="x">times the real #1</option><option value="n">exact Duecks</option></select>
-<input name="amt" value="20" placeholder="20, or e.g. 5e15" style="width:120px">
-<select name="ch"><option value="${ch}">${ch} only</option><option value="both">beta and main</option></select> <button>Add</button></form>
-<p class="sub">Shows on the all-time Duecks board like a real player, but nobody can log in as it. "Times the real #1" keeps it that far ahead as the real top player grows (checked every minute). The real #1 on ${ch} has ${big(top)} right now.</p></div>
-<div class="tile"><b style="font-size:16px">Fake players on ${ch}</b>${rows.length ? `<table>${rows.map(r => `<tr><td><b>${esc(r.name)}</b><br><span class="sub">${r.fake > 0 ? `${r.fake}× the real #1` : "fixed score"}</span></td><td class="num">${big(r.ever)}</td><td><form method="post" action="/admin/fakedel?channel=${ch}"><input type="hidden" name="id" value="${r.id}"><button>Remove</button></form></td></tr>`).join("")}</table>` : `<p class="sub">None.</p>`}</div></div>`;
-}
-function communityHtml(ch) {
-  const fb = q(`SELECT f.*, p.name FROM feedback f LEFT JOIN players p ON p.id=f.player_id WHERE f.channel=? AND f.done=0 ORDER BY f.id DESC LIMIT 50`).all(ch);
-  const clans = q(`SELECT c.id, c.name, c.tag, c.motto, p.name AS boss, (SELECT COUNT(*) FROM clan_members m WHERE m.clan_id=c.id) AS n FROM clans c LEFT JOIN players p ON p.id=c.owner WHERE c.channel=? ORDER BY n DESC LIMIT 100`).all(ch);
-  const msgs = q(`SELECT x.id, x.text, x.at, p.name, c.name AS clan FROM clan_msgs x JOIN clans c ON c.id=x.clan_id JOIN players p ON p.id=x.player_id WHERE c.channel=? ORDER BY x.id DESC LIMIT 40`).all(ch);
-  const b = (act, id, label) => `<form method="post" action="/admin/${act}?channel=${ch}"><input type="hidden" name="id" value="${id}"><button>${label}</button></form>`;
-  const kind = { bug: "🐞 Bug", idea: "💡 Idea", other: "💬 Other" };
-  return `<h2>Feedback (${fb.length} new)</h2><div class="wrap"><table><tr><th>What</th><th>From</th><th>When</th><th></th></tr>
-${fb.map(f => `<tr><td class="wrapok"><b>${kind[f.kind] || f.kind}</b><br>${esc(f.text)}</td><td>${f.name ? esc(f.name) : '<span class="sub">not joined</span>'}</td><td>${new Date(f.at).toLocaleString()}</td><td>${b("fbdone", f.id, "Done")}</td></tr>`).join("") || `<tr><td colspan="4" class="sub">No new feedback.</td></tr>`}</table></div>
-<h2>Clans (${clans.length})</h2><div class="wrap"><table><tr><th>Clan</th><th>Boss</th><th class="num">Members</th><th></th></tr>
-${clans.map(c => `<tr><td>[${esc(c.tag)}] <b>${esc(c.name)}</b>${c.motto ? `<br><span class="sub">${esc(c.motto)}</span>` : ""}</td><td>${esc(c.boss || "?")}</td><td class="num">${c.n}</td><td>${b("clandel", c.id, "Delete clan")}</td></tr>`).join("") || `<tr><td colspan="4" class="sub">No clans yet.</td></tr>`}</table></div>
-<h2>Recent clan chat</h2><div class="wrap"><table><tr><th>Clan</th><th>Player</th><th>Message</th><th>When</th><th></th></tr>
-${msgs.map(m => `<tr><td>${esc(m.clan)}</td><td>${esc(m.name)}</td><td class="wrapok">${esc(m.text)}</td><td>${new Date(m.at).toLocaleString()}</td><td>${b("msgdel", m.id, "Delete")}</td></tr>`).join("") || `<tr><td colspan="5" class="sub">No messages yet.</td></tr>`}</table></div>`;
+
+// ---------- the page shell ----------
+const ADMIN_CSS = `
+:root{--bg:#f5f3f0;--card:#fff;--ink:#1f1b18;--mute:#746b63;--line:#e6e0d8;--soft:#f0ece6;--acc:#cf2a30;--acc2:#a81f24;--ok:#1d7a4b;--warn:#b26a00;--fake:#6b4fd8;--shadow:0 1px 2px rgba(40,30,20,.06),0 2px 8px rgba(40,30,20,.04)}
+@media(prefers-color-scheme:dark){:root{--bg:#161311;--card:#211c19;--ink:#f3ece5;--mute:#a59a90;--line:#352e29;--soft:#2a2420;--acc:#ff5a5f;--acc2:#e0474c;--ok:#4cc38a;--warn:#f0a83a;--fake:#a28bff;--shadow:none}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14.5px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc)}b.red,.red{color:var(--acc)}.muted{color:var(--mute)}.lg{font-size:16px}
+header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hbar{max-width:1180px;margin:0 auto;padding:12px 20px 0;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{white-space:nowrap;flex:none;font-weight:800;font-size:17px;letter-spacing:-.01em;display:flex;align-items:center;gap:8px}.brand i{font-style:normal;background:var(--acc);color:#fff;border-radius:8px;width:28px;height:28px;display:grid;place-items:center;font-size:16px}.brand span{color:var(--mute);font-weight:600}
+.seg{display:inline-flex;background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:3px}.seg a{padding:4px 14px;border-radius:7px;color:var(--mute);text-decoration:none;font-weight:600;font-size:13px}.seg a.on{background:var(--card);color:var(--ink);box-shadow:var(--shadow)}
+.live{white-space:nowrap;margin-left:auto;color:var(--mute);font-size:13px;display:flex;align-items:center;gap:6px}.live b{color:var(--ink)}
+.dot,.odot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 3px color-mix(in srgb,var(--ok) 20%,transparent);flex:none}.odot{background:var(--line);box-shadow:none;margin-right:7px;vertical-align:1px}.odot.on{background:var(--ok);box-shadow:0 0 0 3px color-mix(in srgb,var(--ok) 20%,transparent)}
+nav.tabs{max-width:1180px;margin:0 auto;padding:8px 14px 0;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+nav.tabs a{padding:8px 12px 10px;color:var(--mute);text-decoration:none;font-weight:600;white-space:nowrap;border-bottom:2px solid transparent;display:flex;align-items:center;gap:6px}nav.tabs a:hover{color:var(--ink)}nav.tabs a.on{color:var(--ink);border-bottom-color:var(--acc)}
+.badge{background:var(--acc);color:#fff;border-radius:99px;font-size:11px;padding:0 7px;line-height:18px;font-weight:700}
+main{max-width:1180px;margin:0 auto;padding:22px 20px 80px}.pane{display:none}.pane.on{display:block;animation:fade .15s ease}@keyframes fade{from{opacity:.4}to{opacity:1}}
+.phead{margin:0 0 16px}.phead h2{margin:0;font-size:22px;letter-spacing:-.02em}.phead p{margin:4px 0 0;color:var(--mute);max-width:820px}.phead.sub{margin-top:26px}.phead h3{margin:0;font-size:16px}
+h3.sec{font-size:15px;margin:26px 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow);margin-bottom:14px}.card h3{margin:0 0 10px;font-size:15px}.card.empty{text-align:center;color:var(--mute);padding:26px}.card.warn{border-color:var(--warn);color:var(--warn)}.card.hot{border-color:var(--acc)}
+.hint{color:var(--mute);font-size:13px;margin:10px 0 0}.card>.hint:last-child{margin-bottom:0}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:14px;align-items:start}.grid2>.card{margin-bottom:0}.grid2+.grid2,.grid2+h3,.stats+.grid2{margin-top:14px}.grid2.wide-left{grid-template-columns:minmax(0,1.9fr) minmax(300px,1fr);margin-top:8px}
+@media(max-width:900px){.grid2.wide-left{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:14px}.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow)}.stat b{display:block;font-size:26px;letter-spacing:-.02em;line-height:1.2}.stat span{color:var(--mute);font-size:12.5px}.stat.accent b{color:var(--acc)}
+.todos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-bottom:14px}.todo{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;text-decoration:none;color:var(--mute);box-shadow:var(--shadow)}.todo b{font-size:22px;color:var(--ok)}.todo.hot{border-color:var(--acc);color:var(--ink)}.todo.hot b{color:var(--acc)}.todo:hover{border-color:var(--ink)}
+.now{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--soft);border-radius:10px;padding:8px 12px;margin-bottom:10px}.now.off{color:var(--mute)}.now form{margin-left:auto}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.row.end{justify-content:flex-end}.col{display:flex;flex-direction:column;gap:8px}.grow{flex:1;min-width:160px}form{margin:0;display:inline}form.col,form.row,form.fcfg{display:flex}form.fcfg{flex-direction:column;gap:14px}
+.btn{font:inherit;font-size:13.5px;font-weight:600;padding:6px 13px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;line-height:1.35}.btn:hover{border-color:var(--mute)}
+.btn.primary{background:var(--acc);border-color:var(--acc);color:#fff}.btn.primary:hover{background:var(--acc2)}.btn.danger{color:var(--acc)}.btn.danger:hover{border-color:var(--acc)}.btn.small{font-size:12.5px;padding:3px 10px;border-radius:8px}.btn.x{padding:0 6px;border:0;background:none;color:var(--mute)}
+input,select,textarea{font:inherit;font-size:14px;padding:6px 10px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--ink)}input:focus,select:focus,textarea:focus{outline:2px solid color-mix(in srgb,var(--acc) 35%,transparent);border-color:var(--acc)}textarea{width:100%;resize:vertical}label{display:inline-flex;align-items:center;gap:6px}label.cb{gap:6px;cursor:pointer}
+.tag{display:inline-block;font-size:11.5px;font-weight:600;padding:0 8px;line-height:19px;border-radius:99px;border:1px solid var(--line);color:var(--mute);margin-left:4px;vertical-align:1px}.tag.bad{color:var(--acc);border-color:color-mix(in srgb,var(--acc) 45%,transparent)}.tag.bad.solid{background:var(--acc);color:#fff}.tag.ok{color:var(--ok);border-color:color-mix(in srgb,var(--ok) 45%,transparent)}.tag.warn{color:var(--warn);border-color:var(--warn)}.tag.fake{color:var(--fake);border-color:color-mix(in srgb,var(--fake) 45%,transparent)}
+.tw{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:auto;box-shadow:var(--shadow)}table{border-collapse:collapse;width:100%}th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap;vertical-align:top}thead th{position:sticky;top:0;background:var(--soft);color:var(--mute);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}tbody tr:last-child td{border-bottom:0}tbody tr:hover{background:color-mix(in srgb,var(--soft) 60%,transparent)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}td.wrap{white-space:normal;min-width:260px}td.acts{text-align:right}td.acts form,td.acts>a{margin-left:4px}td.empty{text-align:center;color:var(--mute);padding:22px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px}.chips{display:flex;gap:6px;flex-wrap:wrap}.chip{font:inherit;font-size:12.5px;font-weight:600;padding:4px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--mute);cursor:pointer}.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+details.menu{display:inline-block;position:relative}details.menu summary{list-style:none}details.menu summary::-webkit-details-marker{display:none}.pop{position:absolute;right:0;top:calc(100% + 6px);z-index:10;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.15);padding:8px;display:flex;flex-direction:column;gap:4px;min-width:220px;text-align:left}.pop.wide{min-width:280px;padding:12px;gap:10px}.pop form{display:flex}.pop form .btn{width:100%;justify-content:flex-start}.pop form.col .btn{justify-content:center}.pop label{justify-content:space-between}.pop .row form{flex:1}
+details.sub summary{cursor:pointer;font-weight:600;color:var(--mute);padding:2px 0}details.sub[open] summary{margin-bottom:8px}
+.notes{display:grid;gap:10px}.note{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;box-shadow:var(--shadow)}.nh{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.nh .muted{margin-left:auto;font-size:12.5px}.nr{font-weight:700;color:var(--acc);margin-top:2px}.note p{margin:4px 0 10px;color:var(--mute)}
+.pills{display:flex;flex-wrap:wrap;gap:6px}.pill{display:inline-flex;align-items:center;background:var(--soft);border-radius:99px;padding:2px 4px 2px 12px;font-weight:600;font-size:13px}
+.chart{display:flex;gap:4px;align-items:flex-end;height:150px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 12px 28px;box-shadow:var(--shadow)}
+.bar{flex:1;height:100%;position:relative;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}.bar i{width:100%;max-width:34px;background:linear-gradient(var(--acc),color-mix(in srgb,var(--acc) 70%,var(--card)));border-radius:5px 5px 2px 2px}.bar b{font-size:10.5px;color:var(--mute);position:absolute;top:-18px}.bar span{position:absolute;bottom:-21px;font-size:10.5px;color:var(--mute)}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px 24px}.frow{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+.slider{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--mute);margin-top:4px}.slider input{flex:1;accent-color:var(--acc);padding:0}
+.switch{gap:10px;cursor:pointer;font-size:15px}.switch input{display:none}.switch span{width:40px;height:22px;border-radius:99px;background:var(--line);position:relative;transition:.15s}.switch span:after{content:"";position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:.15s;box-shadow:0 1px 2px rgba(0,0,0,.3)}.switch input:checked+span{background:var(--ok)}.switch input:checked+span:after{left:21px}
+.boards{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px 14px}
+ol.list{margin:0;padding:0;list-style:none}ol.list li{display:flex;align-items:center;gap:6px;padding:6px 0;border-bottom:1px solid var(--line)}ol.list li:last-child{border:0}ol.list li b{margin-left:auto;font-variant-numeric:tabular-nums}
+.rks{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px}.rk{background:var(--soft);border-radius:10px;padding:8px 12px;display:grid;grid-template-columns:1fr auto;gap:0 8px}.rk span{font-weight:600}.rk b{font-size:13px;color:var(--ok)}.rk small{grid-column:1/3;color:var(--mute);font-size:12px}.rk.warn{outline:1px solid var(--warn)}.rk.warn b{color:var(--warn)}
+.back{display:inline-block;margin-bottom:14px;font-weight:600;text-decoration:none}`;
+const TABS = [["overview", "Overview"], ["players", "Players"], ["anticheat", "Anti-cheat"], ["fakes", "Fake players"], ["community", "Community"], ["predict", "Predict"], ["usage", "Usage"]];
+function page(title, inner, o = {}) {
+  const ch = o.ch || "beta";
+  const nav = o.tabs ? `<nav class="tabs">${TABS.map(([k, n]) => `<a href="#${k}" data-go="${k}">${n}${o.badges && o.badges[k] ? `<span class="badge">${o.badges[k]}</span>` : ""}</a>`).join("")}</nav>` : "";
+  return `<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)} · Dueck Admin</title><style>${ADMIN_CSS}</style></head><body>
+<header class="top"><div class="hbar"><div class="brand"><i>D</i>Dueck Clicker <span>admin</span></div>
+<div class="seg">${[...CHANNELS].sort().map(c => `<a href="/admin?channel=${c}" class="${c === ch ? "on" : ""}" data-keep-tab>${c}</a>`).join("")}</div>
+${o.tabs ? `<div class="live"><span class="dot"></span><b id="hdrOn">${onlineNow(ch)}</b> on ${ch} now</div>` : ""}</div>${nav}</header>
+<main>${inner}</main>
+<script>
+(function(){const panes=[...document.querySelectorAll(".pane")];if(!panes.length)return;
+const names=panes.map(p=>p.id.slice(2));
+function show(k,push){if(!names.includes(k))k=names[0];panes.forEach(p=>p.classList.toggle("on",p.id==="t-"+k));document.querySelectorAll("nav.tabs a").forEach(a=>a.classList.toggle("on",a.dataset.go===k));
+sessionStorage.setItem("dcTab",k);if(push&&location.hash!=="#"+k)history.replaceState(null,"","#"+k)}
+document.addEventListener("click",e=>{const a=e.target.closest("[data-go]");if(a){e.preventDefault();show(a.dataset.go,true);scrollTo(0,0)}
+const s=e.target.closest("[data-keep-tab]");if(s){e.preventDefault();location.href=s.getAttribute("href")+"#"+(sessionStorage.getItem("dcTab")||"overview")}
+if(!e.target.closest("details.menu"))document.querySelectorAll("details.menu[open]").forEach(d=>d.open=false)});
+// after pressing a button the page comes back on the same tab, at the same spot
+document.addEventListener("submit",e=>{const t=e.target.dataset.tabTo;if(t){sessionStorage.setItem("dcTab",t);return}sessionStorage.setItem("dcY",String(scrollY));sessionStorage.setItem("dcYTab",sessionStorage.getItem("dcTab"))});
+window.addEventListener("hashchange",()=>show(location.hash.slice(1)));
+// menus float over the page (tables scroll sideways, which would cut them off)
+document.addEventListener("toggle",e=>{const d=e.target;if(!d.matches||!d.matches("details.menu")||!d.open)return;
+document.querySelectorAll("details.menu[open]").forEach(o=>{if(o!==d)o.open=false});
+const p=d.querySelector(".pop"),r=d.querySelector("summary").getBoundingClientRect();p.style.position="fixed";p.style.right=Math.max(8,innerWidth-r.right)+"px";p.style.top=(r.bottom+6)+"px";
+const h=p.offsetHeight;if(r.bottom+6+h>innerHeight-8)p.style.top=Math.max(8,r.top-6-h)+"px"},true);
+addEventListener("scroll",()=>document.querySelectorAll("details.menu[open]").forEach(d=>d.open=false),{passive:true});
+const want=location.hash.slice(1)||sessionStorage.getItem("dcTab")||"overview";show(want,true);
+const y=sessionStorage.getItem("dcY");if(y!=null&&sessionStorage.getItem("dcYTab")===want)scrollTo(0,+y);sessionStorage.removeItem("dcY")})();
+</script></body></html>`;
 }
 function historyPage(url) {
   const ch = CHANNELS.has(url.searchParams.get("channel")) ? url.searchParams.get("channel") : "beta";
   const id = +url.searchParams.get("id");
   const p = q("SELECT * FROM players WHERE id=?").get(id);
-  if (!p) return "No such player.";
+  if (!p) return page("No such player", `<a class="back" href="/admin?channel=${ch}" data-keep-tab>← Back to admin</a><div class="card empty">No such player.</div>`, { ch });
   const cur = q("SELECT updated FROM saves WHERE player_id=? AND channel=?").get(id, ch);
   const sc = q("SELECT ever, play FROM scores WHERE player_id=? AND channel=?").get(id, ch);
   const rows = q("SELECT id, updated, ever, play FROM save_history WHERE player_id=? AND channel=? ORDER BY id DESC").all(id, ch);
-  return page(`Saves for ${p.name}`, `<div class="sub"><a href="/admin?channel=${ch}">← back</a></div>
-<p>Current save: ${sc ? `${big(sc.ever)} Duecks made, ${dur(sc.play)} played, saved ${new Date(cur.updated).toLocaleString()}` : "none"}</p>
-<p class="sub">Restoring swaps in an older save. The current one is kept here too, so a restore can be undone. If the player has the game open, it loads the restored save within a minute.</p>
-<div class="wrap"><table><tr><th>Saved</th><th class="num">Duecks made</th><th class="num">Played</th><th></th></tr>
-${rows.map(r => `<tr><td>${new Date(r.updated).toLocaleString()}</td><td class="num">${big(r.ever)}</td><td class="num">${dur(r.play)}</td><td><form method="post" action="/admin/restore?channel=${ch}"><input type="hidden" name="id" value="${r.id}"><button>Restore this</button></form></td></tr>`).join("") || `<tr><td colspan="4" class="sub">No older saves yet. One is kept each hour.</td></tr>`}</table></div>`);
+  return page(`Saves for ${p.name}`, `<a class="back" href="/admin?channel=${ch}" data-keep-tab>← Back to admin</a>
+${ui.head(`Saves for ${esc(p.name)}`, `On <b>${ch}</b>. Current save: ${sc && cur ? `${big(sc.ever)} Duecks made, ${dur(sc.play)} played, saved ${when(cur.updated)}` : "none"}.`)}
+${ui.card("", `Restoring swaps in an older save. The current one is kept in this list too, so a restore can be undone. If the player has the game open, it loads the restored save within a minute.`, "", "")}
+${ui.table(["Saved", "#Duecks made", "#Played", ""], rows.map(r => `<tr><td>${when(r.updated)} <span class="muted">(${ago(r.updated)})</span></td><td class="num">${big(r.ever)}</td><td class="num">${dur(r.play)}</td><td class="acts">${ui.btn(ch, "restore", r.id, "Restore this", "small primary", "Restore this older save? The current one is kept in the list.")}</td></tr>`), "No older saves yet. One is kept each hour.")}`, { ch });
 }
 function adminPage(url) {
   const ch = CHANNELS.has(url.searchParams.get("channel")) ? url.searchParams.get("channel") : "beta";
-  const t = now(), days = [];
-  for (let i = 13; i >= 0; i--) days.push(day(t - i * 86400e3));
-  const per = new Map(q(`SELECT day, COUNT(DISTINCT vid) AS people, COUNT(*) AS visits, AVG(secs) AS avg FROM events WHERE channel=? AND type='view' AND day>=? GROUP BY day`).all(ch, days[0]).map(r => [r.day, r]));
-  const opens = q(`SELECT name, COUNT(*) AS n, COUNT(DISTINCT vid) AS people FROM events WHERE channel=? AND type='open' AND day>=? GROUP BY name ORDER BY n DESC LIMIT 25`).all(ch, days[7]);
-  const tot = q(`SELECT COUNT(DISTINCT vid) AS people, COUNT(*) AS visits, AVG(secs) AS avg FROM events WHERE channel=? AND type='view' AND day>=?`).get(ch, days[7]);
-  const players = q("SELECT COUNT(*) AS n FROM scores WHERE channel=?").get(ch).n;
-  const active = q("SELECT COUNT(*) AS n FROM scores WHERE channel=? AND updated>?").get(ch, t - 86400e3).n;
-  const flags = q(`SELECT f.*, p.name, p.tag, p.hidden, p.banned, p.trusted FROM flags f JOIN players p ON p.id=f.player_id WHERE f.channel=? AND f.reviewed=0 ORDER BY f.at DESC LIMIT 100`).all(ch);
-  const top = q(`SELECT p.id, p.name, p.tag, p.hidden, p.banned, p.trusted, p.fake, s.* FROM scores s JOIN players p ON p.id=s.player_id WHERE s.channel=? ORDER BY s.ever DESC LIMIT 100`).all(ch);
-  const maxP = Math.max(1, ...days.map(d => per.get(d)?.people || 0));
-  const bars = days.map(d => { const r = per.get(d) || { people: 0, visits: 0, avg: 0 }; return `<div class="bar" title="${d}: ${r.people} people, ${r.visits} visits, avg ${dur(r.avg)}"><i style="height:${Math.round(r.people / maxP * 100)}%"></i><b>${r.people}</b><span>${d.slice(5)}</span></div>`; }).join("");
-  const btn = (act, id, label) => `<form method="post" action="/admin/${act}?channel=${ch}"><input type="hidden" name="id" value="${id}"><button>${label}</button></form>`;
-  return page("Dueck Clicker admin", `<div class="sub">Showing <b>${ch}</b> · switch to <a href="?channel=${ch === "beta" ? "main" : "beta"}">${ch === "beta" ? "main" : "beta"}</a></div>
-${onlineHtml(ch)}
-${usageHtml(ch)}
-${liveHtml(ch)}
-${pmHtml(ch)}
-${fakeHtml(ch)}
-${communityHtml(ch)}
-<h2>Last 7 days</h2><div class="tiles">
-<div class="tile"><b>${tot.people}</b><span>people</span></div><div class="tile"><b>${tot.visits}</b><span>visits</span></div>
-<div class="tile"><b>${dur(tot.avg)}</b><span>average visit</span></div><div class="tile"><b>${players}</b><span>players on the leaderboard</span></div><div class="tile"><b>${active}</b><span>played in the last 24h</span></div></div>
-<h2>People per day</h2><div class="chart">${bars}</div>
-<h2>What people open (7 days)</h2><div class="wrap"><table><tr><th>Thing opened</th><th class="num">Times</th><th class="num">People</th></tr>
-${opens.map(o => `<tr><td>${esc(o.name || "?")}</td><td class="num">${o.n}</td><td class="num">${o.people}</td></tr>`).join("") || `<tr><td colspan="3" class="sub">Nothing yet.</td></tr>`}</table></div>
-<h2>Anti-cheat notes to review (${flags.length})</h2><div class="sub" style="margin-bottom:8px">Nothing happens to these players unless you press a button. They stay on the boards until you press Hide.
-<b>Trust</b> means "I checked, they're fine": the score-jump notes stop for that player for good (Untrust in the players table undoes it).${NEW_RULES.has(ch) ? "" : " The score-jump checks are only switched on for: " + ([...NEW_RULES].join(", ") || "nothing") + "."}</div>
-<form method="post" action="/admin/autotag?channel=${ch}" class="sub" style="margin-bottom:10px"${showAutoTag() ? "" : ` onsubmit="return confirm('Show the AutoClicker tag next to tagged players\\' names for EVERY player, on the leaderboards and in clans?')"`}>
-${showAutoTag() ? `<b style="color:var(--acc)">Every player can see AutoClicker tags right now.</b>` : `<b>Only you can see AutoClicker tags.</b> Players are tagged automatically, but the tag only shows here on the admin page.`}
-<input type="hidden" name="on" value="${showAutoTag() ? "" : "1"}"> <button>${showAutoTag() ? "Hide tags from players again" : "Show tags to all players"}</button></form>
-<div class="wrap"><table><tr><th>Player</th><th>Why</th><th>When</th><th></th></tr>
-${flags.map(f => `<tr><td>${esc(f.name)}${f.hidden ? ' <span class="tag">hidden</span>' : ""}${f.banned ? ' <span class="tag bad">banned</span>' : ""}</td><td class="wrapok"><b>${esc(f.reason)}</b><br><span class="sub">${esc(f.detail)}</span></td><td>${new Date(f.at).toLocaleString()}</td><td>${btn("dismiss", f.id, "Looks fine")} ${JUMP_REASONS.includes(f.reason) && !f.trusted ? btn("trust", f.player_id, "Trust") + " " : ""}${f.tag && f.tag !== CHEAT ? btn("untag", f.player_id, "Remove tag") + " " : ""}${f.tag === CHEAT ? "" : btn("cheater", f.player_id, "Cheater") + " "}${f.hidden ? "" : btn("hide", f.player_id, "Hide from board")}</td></tr>`).join("") || `<tr><td colspan="4" class="sub">Nothing to review.</td></tr>`}</table></div>
-<h2>Lost login code</h2><form method="post" action="/admin/newcode?channel=${ch}" class="tile stack" onsubmit="return confirm('Make a new login code for this player? Their old code stops working right away.')"><span class="sub">Type the player's name exactly. They get a new login code (shown once on the next page) and their old code stops working. Their game on the server is kept.</span><input name="name" maxlength="32" placeholder="Player name, e.g. dihlong" required><button>Make a new login code</button></form>
-<h2>Players (top 100 by Duecks made)</h2><div class="wrap"><table><tr><th>Name</th><th class="num">Duecks made</th><th class="num">Best /sec</th><th class="num">Clicks</th><th class="num">Played</th><th>Last save</th><th></th></tr>
-${top.map(r => `<tr><td>${esc(r.name)}${r.tag ? ' <span class="tag bad">' + esc(r.tag) + "</span>" : ""}${r.cheat ? ' <span class="tag">beta tools</span>' : ""}${r.trusted ? ' <span class="tag">trusted</span>' : ""}${r.fake != null ? ' <span class="tag">fake</span>' : ""}${r.hidden ? ' <span class="tag">hidden</span>' : ""}${r.banned ? ' <span class="tag bad">banned</span>' : ""}</td><td class="num">${big(r.ever)}</td><td class="num">${big(r.best)}</td><td class="num">${big(r.clicks)}</td><td class="num">${dur(r.play)}</td><td>${new Date(r.updated).toLocaleString()}</td>
-<td><a href="/admin/history?id=${r.id}&channel=${ch}">Saves</a> ${btn("rename", r.id, "Rename")} ${r.tag === CHEAT ? btn("uncheater", r.id, "Not a cheater") : btn("cheater", r.id, "Cheater")} ${r.tag && r.tag !== CHEAT ? btn("untag", r.id, "Remove tag") + " " : ""}${r.trusted ? btn("untrust", r.id, "Untrust") : btn("trust", r.id, "Trust")} ${r.hidden ? btn("unhide", r.id, "Show") : btn("hide", r.id, "Hide")} ${r.banned ? btn("unban", r.id, "Unban") : btn("ban", r.id, "Ban")} ${r.fake == null ? `<form method="post" action="/admin/newcode?channel=${ch}" onsubmit="return confirm('Make a new login code for ${esc(r.name).replace(/'/g, "")}? Their old code stops working right away.')"><input type="hidden" name="id" value="${r.id}"><button>New login code</button></form>` : ""}</td></tr>`).join("") || `<tr><td colspan="7" class="sub">No players yet.</td></tr>`}</table></div>
-`);
+  const n = {
+    flags: q("SELECT COUNT(*) AS n FROM flags WHERE channel=? AND reviewed=0").get(ch).n,
+    fb: q("SELECT COUNT(*) AS n FROM feedback WHERE channel=? AND done=0").get(ch).n,
+    pm: q("SELECT COUNT(*) AS n FROM pm_markets WHERE channel=? AND status='open' AND closes<=?").get(ch, now()).n,
+  };
+  const pane = (k, html) => `<section class="pane" id="t-${k}">${html}</section>`;
+  const safe = (k, f) => { try { return f(); } catch (e) { console.error("admin " + k + ":", e); return `<div class="card warn">This part of the page failed to load: ${esc(e.message)}</div>`; } };
+  return page("Dueck Clicker admin", [
+    pane("overview", safe("overview", () => overviewHtml(ch, n))), pane("players", safe("players", () => playersHtml(ch, url))), pane("anticheat", safe("anticheat", () => antiCheatHtml(ch))),
+    pane("fakes", safe("fakes", () => fakesHtml(ch))), pane("community", safe("community", () => communityHtml(ch))), pane("predict", safe("predict", () => pmHtml(ch))), pane("usage", safe("usage", () => usageHtml(ch))),
+  ].join("\n"), { ch, tabs: true, badges: { anticheat: n.flags, community: n.fb, predict: n.pm } });
 }
 async function adminAction(req, res, url, act) {
-  const body = await new Promise(ok => { let s = ""; req.on("data", c => { if (s.length < 5000) s += c; }); req.on("end", () => ok(s)); });
+  const body = await new Promise(ok => { let s = ""; req.on("data", c => { if (s.length < 20000) s += c; }); req.on("end", () => ok(s)); });
   const f = new URLSearchParams(body), id = +f.get("id");
   const chs = f.get("ch") === "both" ? ["beta", "main"] : CHANNELS.has(f.get("ch")) ? [f.get("ch")] : [];
   const setLive = (k, v) => { for (const c of chs) { if (v) q("INSERT INTO live(key,value) VALUES(?,?) ON CONFLICT(key) DO UPDATE SET value=excluded.value").run(k + ":" + c, JSON.stringify(v)); else q("DELETE FROM live WHERE key=?").run(k + ":" + c); } };
+  const pch = CHANNELS.has(url.searchParams.get("channel")) ? url.searchParams.get("channel") : "beta";
   if (act === "fakeadd") {
     const amt = parseFloat(String(f.get("amt") || "").replace(/,/g, ""));
     if (amt > 0 && isFinite(amt) && chs.length) addFake(String(f.get("name") || ""), chs, f.get("how") === "n" ? -amt : amt);
   }
-  if (act === "fakedel" && id > 0) delFake(id);
+  // ---- fake players (simulated) ----
+  if (act === "fakecfg") {
+    const c = fakes.getCfg(), n = (k, lo, hi, d) => { const v = Math.round(+f.get(k)); return isFinite(v) && f.get(k) !== null && f.get(k) !== "" ? Math.min(hi, Math.max(lo, v)) : d; };
+    const names = [], seen = new Set();
+    for (const raw of String(f.get("names") || "").split(/\r?\n/)) { const cn = cleanName(raw); if (raw.trim() && !cn.err && !seen.has(cn.name.toLowerCase()) && names.length < 300) { seen.add(cn.name.toLowerCase()); names.push(cn.name); } }
+    fakes.setCfg({ ...c, on: !!f.get("on"), count: n("count", 0, 300, c.count), channels: [...CHANNELS].filter(x => f.get("ch_" + x)), skill: n("skill", 0, 100, c.skill), spread: n("spread", 0, 100, c.spread),
+      activity: n("activity", 0, 100, c.activity), canLead: !!f.get("canLead"), clans: n("clans", 0, 12, c.clans), clanShare: n("clanShare", 0, 100, c.clanShare),
+      nameStyle: ["mixed", "real", "gamer"].includes(f.get("nameStyle")) ? f.get("nameStyle") : c.nameStyle, names, boards: Object.fromEntries(fakes.BOARD_LIST.map(([k]) => [k, !!f.get("b_" + k)])) });
+    fakes.sync();
+  }
+  if (act === "fakenames") fakes.sync({ renameAuto: true });
+  if (act === "fakerebuild") fakes.sync({ rebuild: true });
+  if (act === "fakeedit" && id > 0) {
+    const nm = String(f.get("name") || "").trim(), cur = q("SELECT name FROM players WHERE id=?").get(id);
+    if (cur && nm && nm !== cur.name) fakes.rename(id, nm);
+    fakes.setPersona(id, { skill: fakes.SKILLS[f.get("skill")] != null ? f.get("skill") : null, act: fakes.ACTS[f.get("act")] ? f.get("act") : null });
+    fakes.sync();
+  }
+  if (act === "fakereroll" && id > 0) { fakes.reroll(id); fakes.sync(); }
+  if (act === "fakeconvert" && id > 0) { const c = fakes.getCfg(); fakes.convert(id); fakes.setCfg({ ...c, count: Math.min(300, c.count + 1) }); fakes.sync(); }
+  if (act === "fakedel" && id > 0) {
+    const sim = q("SELECT 1 FROM fake_players WHERE player_id=?").get(id);
+    delFake(id);
+    if (sim) { const c = fakes.getCfg(); fakes.setCfg({ ...c, count: Math.max(0, c.count - 1) }); } // so it stays gone
+  }
   if (act === "lowusage") { LOW_USAGE = !!f.get("on"); q("INSERT INTO live(key,value) VALUES('lowUsage',?) ON CONFLICT(key) DO UPDATE SET value=excluded.value").run(LOW_USAGE ? "true" : "false"); }
   if (act === "autotag") q("INSERT INTO live(key,value) VALUES('showAutoTag',?) ON CONFLICT(key) DO UPDATE SET value=excluded.value").run(f.get("on") ? "true" : "false");
-  const pch = CHANNELS.has(url.searchParams.get("channel")) ? url.searchParams.get("channel") : "beta";
   if (act === "pmnew") {
     const question = String(f.get("question") || "").replace(/\s+/g, " ").trim().slice(0, 140);
     // answers, one per line, each optionally with a starting chance: "Pizza Gang | 50"
@@ -1331,8 +1532,7 @@ async function adminAction(req, res, url, act) {
     if (question && opts.length >= 2) { const r = q("INSERT INTO pm_markets(channel,question,cat,opts,qty,b,closes,created,meta) VALUES(?,?,?,?,?,?,?,?,?)").run(pch, question, cat, JSON.stringify(opts), JSON.stringify(seedQty(fair, b)), b, closes, now(), JSON.stringify({ anchor: fair })); pmHist(r.lastInsertRowid, lmsr.prices(seedQty(fair, b), b), true); }
   }
   if (act === "pmleagues") q("INSERT INTO live(key,value) VALUES('pmLeagues',?) ON CONFLICT(key) DO UPDATE SET value=excluded.value").run(JSON.stringify(Object.keys(LEAGUES).filter(k => f.get("lg_" + k))));
-  if (act === "pmleagues" || act === "pmsync") { syncSports(true).catch(() => {}); 
-  }
+  if (act === "pmleagues" || act === "pmsync") syncSports(true).catch(() => {});
   if (act === "pmclose" && id > 0) q("UPDATE pm_markets SET closes=MIN(closes,?) WHERE id=? AND status='open'").run(now(), id);
   if (act === "pmresolve" && id > 0 && f.get("win") !== null) pmSettle(id, Math.floor(+f.get("win")));
   if (act === "pmvoid" && id > 0) pmSettle(id, null);
@@ -1365,14 +1565,13 @@ async function adminAction(req, res, url, act) {
   // a lost login code: make a new one (only its hash is stored, like every code) and show it once
   if (act === "newcode") {
     const nm = String(f.get("name") || "").trim();
-    const p = id > 0 ? q("SELECT id, name FROM players WHERE id=?").get(id) : nm ? q("SELECT id, name FROM players WHERE name=? COLLATE NOCASE ORDER BY id LIMIT 1").get(nm) : null;
-    if (!p) return send(res, 404, page("No such player", `<div class="sub"><a href="/admin?channel=${pch}">← back</a></div><p>Nobody is called <b>${esc(nm)}</b>. Check the spelling on the leaderboard.</p>`));
+    const p = id > 0 ? q("SELECT id, name FROM players WHERE id=? AND fake IS NULL").get(id) : nm ? q("SELECT id, name FROM players WHERE name=? COLLATE NOCASE AND fake IS NULL ORDER BY id LIMIT 1").get(nm) : null;
+    if (!p) return send(res, 404, page("No such player", `<a class="back" href="/admin?channel=${pch}" data-keep-tab>← Back to admin</a><div class="card empty">Nobody is called <b>${esc(nm)}</b>. Check the spelling on the leaderboard.</div>`, { ch: pch }));
     const token = crypto.randomBytes(32).toString("base64url");
     q("UPDATE players SET token_hash=? WHERE id=?").run(sha(token), p.id);
-    return send(res, 200, page(`New login code for ${p.name}`, `<div class="sub"><a href="/admin?channel=${pch}">← back</a></div>
-<div class="tile"><p>New login code for <b>${esc(p.name)}</b>. Their old code no longer works. This code is only shown now, so copy it before leaving this page.</p>
-<textarea readonly rows="2" style="width:100%;font:600 15px monospace" onclick="this.select()">${token}</textarea>
-<p class="sub">Give it to the player privately. In the game: Leaderboard tab, "Already joined on another device? Sign in", paste the code. Anyone with this code can play as them.</p></div>`), { "Cache-Control": "no-store" });
+    return send(res, 200, page(`New login code for ${p.name}`, `<a class="back" href="/admin?channel=${pch}" data-keep-tab>← Back to admin</a>
+${ui.card(`New login code for ${esc(p.name)}`, `<p>Their old code no longer works. This code is only shown now, so copy it before leaving this page.</p>
+<textarea readonly rows="2" style="font:600 15px ui-monospace,monospace" onclick="this.select()">${token}</textarea>`, `Give it to the player privately. In the game: Leaderboard tab, "Already joined on another device? Sign in", paste the code. Anyone with this code can play as them.`)}`, { ch: pch }), { "Cache-Control": "no-store" });
   }
   if (id > 0) {
     if (act === "fbdone") q("UPDATE feedback SET done=1 WHERE id=?").run(id);
@@ -1389,7 +1588,7 @@ async function adminAction(req, res, url, act) {
     if (act === "ban" || act === "unban") q("UPDATE players SET banned=? WHERE id=?").run(act === "ban" ? 1 : 0, id);
     if (act === "hide" || act === "ban") q("UPDATE flags SET reviewed=1 WHERE player_id=?").run(id);
   }
-  res.writeHead(303, { Location: "/admin?channel=" + (CHANNELS.has(url.searchParams.get("channel")) ? url.searchParams.get("channel") : "beta") });
+  res.writeHead(303, { Location: "/admin?channel=" + pch });
   res.end();
 }
 
@@ -1434,31 +1633,9 @@ const server = http.createServer(async (req, res) => {
 const HERE_MS = 150e3;
 // (in low usage mode the open tabs only check in every 3 minutes, so the window is longer)
 const onlineNow = ch => q("SELECT COUNT(DISTINCT vid) AS n FROM events WHERE type='view' AND at>? AND channel=?").get(now() - (LOW_USAGE ? 400e3 : HERE_MS), ch).n;
-const playingNow = ch => q(`SELECT p.name, p.tag FROM scores s JOIN players p ON p.id=s.player_id WHERE s.channel=? AND s.updated>? AND p.banned=0 ORDER BY s.updated DESC LIMIT 100`).all(ch, now() - 3 * 60e3);
+const playingNow = ch => q(`SELECT p.name, p.tag FROM scores s JOIN players p ON p.id=s.player_id WHERE s.channel=? AND s.updated>? AND p.banned=0 AND p.fake IS NULL ORDER BY s.updated DESC LIMIT 100`).all(ch, now() - 3 * 60e3);
 // one reading a minute, so the admin page can show today's peak and a 24-hour chart
 setInterval(() => { try { const t = now(); for (const ch of CHANNELS) q("INSERT INTO online_log(at,channel,n) VALUES(?,?,?)").run(t, ch, onlineNow(ch)); } catch (e) {} }, 60e3).unref();
-function onlineHtml(ch) {
-  const t = now(), other = ch === "beta" ? "main" : "beta", n = onlineNow(ch), who = playingNow(ch);
-  const midnight = new Date(t); midnight.setHours(0, 0, 0, 0);
-  const peak = q("SELECT n, at FROM online_log WHERE channel=? AND at>=? ORDER BY n DESC, at ASC LIMIT 1").get(ch, +midnight);
-  const hours = [];
-  for (let i = 23; i >= 0; i--) { const h0 = new Date(t - i * 3600e3); h0.setMinutes(0, 0, 0); hours.push(+h0); }
-  const per = new Map(q("SELECT (at/3600000)*3600000 AS h, MAX(n) AS n FROM online_log WHERE channel=? AND at>=? GROUP BY at/3600000").all(ch, hours[0]).map(r => [r.h, r.n]));
-  const maxH = Math.max(1, ...hours.map(h => per.get(h) || 0));
-  const hm = x => new Date(x).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
-  const bars = hours.map(h => { const v = per.get(h) || 0; return `<div class="bar" title="${hm(h)}: up to ${v} at once"><i style="height:${Math.round(v / maxH * 100)}%"></i><b>${v || ""}</b><span>${new Date(h).getHours()}</span></div>`; }).join("");
-  return `<h2>On the site right now</h2><div class="tiles">
-<div class="tile"><b id="onNow">${n}</b><span>${n === 1 ? "person" : "people"} on ${ch} now · updates by itself</span></div>
-<div class="tile"><b id="onOther">${onlineNow(other)}</b><span>on ${other} now</span></div>
-<div class="tile"><b id="onPlay">${who.length}</b><span>signed-in players playing</span></div>
-<div class="tile"><b>${peak ? peak.n : n}</b><span>most at once today${peak && peak.n ? ", at " + hm(peak.at) : ""}</span></div></div>
-<p class="sub" id="onWho">${who.length ? "Playing: " + who.map(w => esc(w.name) + (w.tag ? ` <span class="tag">${esc(w.tag)}</span>` : "")).join(", ") : "No signed-in players playing right now."} People who haven't joined the leaderboard count above but have no name.</p>
-<h2>Most at once, last 24 hours</h2><div class="chart">${bars}</div>
-<script>setInterval(async()=>{try{const j=await (await fetch("/admin/online?channel=${ch}",{cache:"no-store"})).json();
-document.getElementById("onNow").textContent=j.n;document.getElementById("onOther").textContent=j.other;document.getElementById("onPlay").textContent=j.who.length;
-const e=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-document.getElementById("onWho").innerHTML=(j.who.length?"Playing: "+j.who.map(w=>e(w.name)+(w.tag?' <span class="tag">'+e(w.tag)+'</span>':"")).join(", "):"No signed-in players playing right now.")+" People who haven't joined the leaderboard count above but have no name."}catch(err){}},20000)</script>`;
-}
 function upkeep() {
   try {
     const f = path.join(BACKUP_DIR, `dueck-${day(now())}.db`);

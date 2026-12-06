@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Copies server/client-online.js into the main game and the beta, and adds the Leaderboard tab where it's missing.
+"""Copies server/client-online.js into the main game and the beta, into js/ for the main game and the beta (js/online.js, predict.js, labs.js).
 Safe to run again after changing client-online.js:  python3 server/inject-client.py"""
 import os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -164,63 +164,26 @@ CSS = (".lbsub{font-size:13px;color:var(--mute);margin:0 0 12px;line-height:1.45
 SRC = open(os.path.join(ROOT, "server", "client-online.js"), encoding="utf-8").read().strip()
 MARK = "// ---------- online: "
 
+def put(path, text):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    open(path, "w", encoding="utf-8", newline="").write(text)
+
 for rel, cfg in PAGES:
-    p = os.path.join(ROOT, rel)
-    s = open(p, encoding="utf-8").read()
-    block = "<script>\nconst ONLINE_CFG=" + cfg + ";\n" + SRC + "\n</script>"
-    # replace an existing online script, or add one before </html>
-    m = re.search(r"<script>\n(?:const ONLINE_CFG=[^\n]*\n)?" + re.escape(MARK) + r".*?</script>", s, re.S)
-    if m: s = s[:m.start()] + block + s[m.end():]
-    else:
-        i = s.rstrip().rfind("</html>")
-        s = s[:i].rstrip() + "\n" + block + "\n</html>\n"
-    # prediction market script, right after the online script (before the labs script, which groups its tab)
+    base = os.path.dirname(os.path.join(ROOT, rel))
+    # the pages load these as plain script files (js/online.js, js/predict.js, js/labs.js); this just rewrites them
+    put(os.path.join(base, "js", "online.js"), "\nconst ONLINE_CFG=" + cfg + ";\n" + SRC + "\n")
     if "predict:true" in cfg:
-        pblock = "<script>\n" + PM_SRC + "\n</script>"
-        m3 = re.search(r"<script>\n" + re.escape(PM_MARK) + r".*?</script>", s, re.S)
-        if m3: s = s[:m3.start()] + pblock + s[m3.end():]
-        else:
-            m = re.search(r"<script>\n(?:const ONLINE_CFG=[^\n]*\n)?" + re.escape(MARK) + r".*?</script>", s, re.S)
-            s = s[:m.end()] + "\n" + pblock + s[m.end():]
-    # Leaderboard tab button and pane
-    if 'data-t="lb"' not in s:
-        a = '<button class="tab" data-t="stat"><span data-i="tStat">Stats</span></button>'
-        assert s.count(a) == 1, rel
-        s = s.replace(a, '<button class="tab" data-t="lb"><span data-i="tLb">Leaderboard</span></button>\n      ' + a)
-    if 'id="p-lb"' not in s:
-        a = '<div class="pane" id="p-stat" hidden>'
-        assert s.count(a) == 1, rel
-        s = s.replace(a, '<div class="pane" id="p-lb" hidden></div>\n      ' + a)
-    if 'tLb:"Classifica"' not in s:
-        s = s.replace('tStat:"Il Conto"', 'tStat:"Il Conto",tLb:"Classifica"', 1)
-    if "labs:true" in cfg:
-        if 'data-t="clan"' not in s:
-            a = '<button class="tab" data-t="lb"><span data-i="tLb">Leaderboard</span></button>'
-            s = s.replace(a, a + '\n      <button class="tab" data-t="clan"><span data-i="tClan">Clans</span></button>')
-        if 'id="p-clan"' not in s:
-            s = s.replace('<div class="pane" id="p-lb" hidden></div>', '<div class="pane" id="p-lb" hidden></div>\n      <div class="pane" id="p-clan" hidden></div>')
-        if 'tClan:"Clan"' not in s:
-            s = s.replace('tLb:"Classifica"', 'tLb:"Classifica",tClan:"Clan"', 1)
+        put(os.path.join(base, "js", "predict.js"), "\n" + PM_SRC + "\n")
     if "labs:true" in cfg or "look:true" in cfg:
-        if 'id="p-play"' not in s:
-            s = s.replace('<div class="pane" id="p-lb" hidden></div>', '<div class="pane" id="p-lb" hidden></div>\n      <div class="pane" id="p-play" hidden></div>')
-        lb = '<script>\n' + LABS_SRC + '\n</script>'
-        m2 = re.search(r"<script>\n// ---------- beta labs: .*?</script>", s, re.S)
-        if m2: s = s[:m2.start()] + lb + s[m2.end():]
-        else:
-            i = s.rstrip().rfind("</html>")
-            s = s[:i].rstrip() + "\n" + lb + "\n</html>\n"
-    # tab switching knows about the pane
-    extra = ',"clan","play"' if "labs:true" in cfg else ',"play"' if "look:true" in cfg else ""
-    s = re.sub(r'\["store","upg","ach","asc","stat"(?:,"lb")?(?:,"clan")?(?:,"play")?((?:,"dev")?)\]\.forEach\(t=>\$\("p-"\+t\)\.hidden=t!==tab\);hideTip\(\);(?:if\(tab==="lb"\)ONLINE\.open\(\);)?(?:if\(tab==="clan"\)ONLINE\.openClan\(\);)?',
-               lambda m: '["store","upg","ach","asc","stat","lb"' + extra + m.group(1) + '].forEach(t=>$("p-"+t).hidden=t!==tab);hideTip();if(tab==="lb")ONLINE.open();' + ('if(tab==="clan")ONLINE.openClan();' if "clan" in extra else ''), s)
-    assert 'if(tab==="lb")ONLINE.open();' in s, rel
-    # styles: replace the old leaderboard styles or add them after .btnrow
+        put(os.path.join(base, "js", "labs.js"), "\n" + LABS_SRC + "\n")
+    # styles live in css/style.css: replace the old leaderboard styles, or add them after .btnrow
+    cp = os.path.join(base, "css", "style.css")
+    s = open(cp, encoding="utf-8").read()
     s = re.sub(r"\n?/\*lb\*/[^\n]*", "", s)
     s = re.sub(r"\n\.lbsub\{[^\n]*\n\.lbt\{[^\n]*\n#p-lb input\{max-width:100%\}", "", s)
     a = re.search(r"\.btnrow\{[^}]*\}", s)
     css = CSS + (LABS_CSS if "labs:true" in cfg or "look:true" in cfg else "") + (PM_CSS if "predict:true" in cfg else "")
     css = css.replace("#p-lb input,#p-lb select{", INP + "{")
     s = s[:a.end()] + "\n/*lb*/" + css + s[a.end():]
-    open(p, "w", encoding="utf-8").write(s)
+    put(cp, s)
     print("updated", rel)

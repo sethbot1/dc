@@ -152,6 +152,7 @@ const ONLINE=(()=>{
   // Call of Dueck (only where the game exists, so far the beta): best Survival wave
   if(typeof BB!=="undefined")GAMES.bb=["bb","Dueck Blast",L("Best score","Record"),()=>(S.bb||{}).best||0];
   if(typeof JT!=="undefined")GAMES.jt=["jet","Espresso Jet",L("Farthest flight (m)","Volo più lungo (m)"),()=>(S.jet||{}).best||0];
+  if(typeof LO!=="undefined")GAMES.lo=["dark","Helen Keller Simulator",L("Time in the dark","Tempo al buio"),()=>(S.dark||{}).t||0];
   if(typeof COD!=="undefined")GAMES.cod=["cod","Call of Dueck",L("Best Survival wave","Ondata record in Sopravvivenza"),()=>(S.cod||{}).best||0];
   const PZR=["pzr",L("Pizzeria","Pizzeria"),L("Best score, Rush","Record, Rush"),()=>(S.pz||{}).br||0];
   const GBOARD={};for(const g of Object.values(GAMES)){GBOARD[g[0]]=g;if(g[0]==="pz")GBOARD.pzr=PZR}
@@ -159,7 +160,7 @@ const ONLINE=(()=>{
   let metric="duecks",range="ever",gameB="td";
   const boardKey=()=>metric==="duecks"?range:metric==="games"?gameB:metric;
   const COUNT=new Set(["ach","td","mafia","foot","ns","nsfr","dc","pz","pzr","ski","cod","bb","jet"]);
-  const fmtB=(b,v)=>b==="play"?time(v):COUNT.has(b)?Math.floor(v).toLocaleString():fmt(v);
+  const fmtB=(b,v)=>b==="play"||b==="dark"?time(v):COUNT.has(b)?Math.floor(v).toLocaleString():fmt(v);
   const tg=t=>t==="Cheater"?` <span class="lbtag" style="color:#fff;background:#d8262b;border-radius:6px;padding:1px 6px;font-weight:800;font-size:11px;letter-spacing:.04em">🚨 ${L("CHEATER","IMBROGLIONE")}</span>`:t?` <span class="lbtag">(${esc(t)})</span>`:"";
   const MED=["🥇","🥈","🥉"];
   const rowsHtml=(d,b)=>{const m=d.me;let h=d.rows.length?`<table class="lbt"><tbody>${d.rows.map(r=>`<tr class="${r.rank<=3?"lbtop":""}${m&&r.name===m.name?" me":""}"><td>${MED[r.rank-1]||r.rank}</td><td>${esc(r.name)}${tg(r.tag)}</td><td>${fmtB(b,r.v)}</td></tr>`).join("")}</tbody></table>`:`<p class="lbsub">${L("Nobody here yet. Be the first!","Ancora nessuno. Sii il primo!")}</p>`;
