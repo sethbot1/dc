@@ -60,7 +60,7 @@ export class Geo {
     ];
     for (const [a, b, c2, d, nn, uw, uh] of faces) {
       const n = N(...nn), k = uvS ? 1 / uvS : 0, ids = [a, b, c2, d].map((q, j) => { const w = T(...q); return this.vert(w[0], w[1], w[2], n[0], n[1], n[2], c, [0, uw * k, uw * k, 0][j], [0, 0, uh * k, uh * k][j]); });
-      this.quad(ids[0], ids[1], ids[2], ids[3]);
+      this.quad(ids[0], ids[3], ids[2], ids[1]);
     }
   }
   // a vertical cylinder or cone with smooth sides; r0 at the bottom, r1 at the top

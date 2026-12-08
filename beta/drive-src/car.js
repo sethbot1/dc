@@ -111,7 +111,7 @@ export function makeCarModel(def, color, opts = {}) {
   // trims: bumpers, skirts, grille, splitter, wing, exhausts, mirrors
   const trim = ghost ? paint : C.trimM, tr = new Geo(), dk = '#0e0f12', gr = '#2a2d33', sv = '#b8bec8';
   const top = ys;
-  tr.box(0, lo + 0.1, hl - 0.04, W * 2.0, 0.22, 0.2, 0, dk); tr.box(0, lo + 0.1, -hl + 0.04, W * 2.0, 0.22, 0.2, 0, dk); // bumpers
+  tr.box(0, lo + 0.05, hl - 0.06, W * 1.96, 0.13, 0.16, 0, dk); tr.box(0, lo + 0.08, -hl + 0.06, W * 1.96, 0.16, 0.16, 0, dk); // bumpers
   tr.box(0, lo - 0.02, hl + 0.02, W * 1.9, 0.05, 0.3, 0, gr); // splitter
   tr.box(0, lo + 0.04, 0, W * 2.0, 0.1, L * 0.78, 0, dk); // skirts / underbody
   tr.box(0, ys - 0.17, hl + 0.005, W * 0.8, 0.16, 0.04, 0, gr); for (let i = 0; i < 3; i++) tr.box(0, ys - 0.2 + i * 0.05, hl + 0.025, W * 0.7, 0.012, 0.01, 0, sv); // grille
@@ -125,7 +125,7 @@ export function makeCarModel(def, color, opts = {}) {
   const tail = ghost ? paint : new THREE.MeshBasicMaterial({ color: new THREE.Color(0.7, 0.02, 0.02), toneMapped: false });
   const tg = new Geo(); tg.box(0, ys - 0.05, -hl - 0.012, W * 1.7, 0.06, 0.04, 0, wh); for (const s of [-1, 1]) tg.box(s * W * 0.72, ys - 0.12, -hl - 0.012, W * 0.46, 0.1, 0.04, 0, wh);
   const tailMesh = new THREE.Mesh(tg.build(), tail); g.add(tailMesh);
-  const pg = new Geo(); pg.box(0, lo + 0.32, -hl - 0.02, 0.5, 0.12, 0.02, 0, '#e8e8e8'); pg.box(0, lo + 0.32, hl + 0.03, 0.5, 0.12, 0.02, 0, '#e8e8e8'); g.add(new THREE.Mesh(pg.build(), trim));
+  const pg = new Geo(); pg.box(0, lo + 0.26, -hl - 0.02, 0.4, 0.1, 0.02, 0, '#e8e8e8'); g.add(new THREE.Mesh(pg.build(), trim));
   const night = [];
   if (!ghost) {
     const mk = (map, col, w, h, x, y, z, rotX) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map, color: col, transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false, side: THREE.DoubleSide, fog: false })); m.position.set(x, y, z); m.rotation.set(rotX, 0, 0); m.renderOrder = 3; g.add(m); return m; };
