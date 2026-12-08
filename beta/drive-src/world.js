@@ -273,8 +273,8 @@ export async function createWorld(opt = {}) {
       if (r.surface === 'dirt') continue; const hw = r.width / 2 + 1.2;
       for (let i = 0; i < r.m; i += 6) {
         const p = r.pts[i], a = r.pts[(i + 1) % r.m], tx = a.x - p.x, tz = a.z - p.z, l = Math.hypot(tx, tz) || 1, nx = -tz / l, nz = tx / l;
-        for (const sd of [-1, 1]) { pm.push([p.x + nx * hw * sd, r.ys[i], p.z + nz * hw * sd, Math.atan2(-nz * sd, nx * sd)]); }
-        if (i % 24 === 0 && (r.id.startsWith('town') || r.id === 'auto' || r.id === 'hwy' && i % 48 === 0)) lm.push([p.x + nx * (hw + 0.8), r.ys[i], p.z + nz * (hw + 0.8), Math.atan2(nz, -nx)]);
+        for (const sd of [-1, 1]) { pm.push([p.x + nx * hw * sd, H(p.x + nx * hw * sd, p.z + nz * hw * sd) - 0.05, p.z + nz * hw * sd, Math.atan2(-nz * sd, nx * sd)]); }
+        if (i % 24 === 0 && (r.id.startsWith('town') || r.id === 'auto' || r.id === 'hwy' && i % 48 === 0)) lm.push([p.x + nx * (hw + 0.8), H(p.x + nx * (hw + 0.8), p.z + nz * (hw + 0.8)) - 0.05, p.z + nz * (hw + 0.8), Math.atan2(nz, -nx)]);
       }
     }
     const mk = (geo, list, mat, shadow) => { const im = new THREE.InstancedMesh(geo.build(), mat, list.length), d = new THREE.Object3D(); list.forEach((v, k) => { d.position.set(v[0], v[1], v[2]); d.rotation.set(0, v[3], 0); d.updateMatrix(); im.setMatrixAt(k, d.matrix); }); im.castShadow = shadow; im.frustumCulled = false; W.group.add(im); return im; };
@@ -336,10 +336,11 @@ export async function createWorld(opt = {}) {
     plant(kind, x, z, s, R() * TAU, 0.82 + R() * 0.3); treeCount++;
     if (kind === 'pine' || kind === 'broad' || kind === 'palm' || kind === 'cyp') addCol(x, z, 0.55 * s, true); else if (kind === 'rock') addCol(x, z, 1.2 * s, false);
   }
+  const inBuilding = (x, z, mg) => { for (const r of bRect) { const dx = x - r[0], dz = z - r[1]; if (Math.abs(dx) > 30 || Math.abs(dz) > 30) continue; const c2 = Math.cos(r[4]), s2 = Math.sin(r[4]); if (Math.abs(dx * c2 - dz * s2) < r[2] / 2 + mg && Math.abs(dx * s2 + dz * c2) < r[3] / 2 + mg) return true; } return false; };
   function flushTrees() {
   const dummy = new THREE.Object3D(), col3 = new THREE.Color(), built = {};
   for (const [k, c] of chunks) for (const kind in c) {
-    const list = c[kind], [geo] = kinds[kind], im = new THREE.InstancedMesh(built[kind] || (built[kind] = geo.build()), treeMat, list.length);
+    const list = c[kind].filter(v => !nearAnyRoad(v[0], v[1], 1.6) && !inBuilding(v[0], v[1], 4)), [geo] = kinds[kind], im = new THREE.InstancedMesh(built[kind] || (built[kind] = geo.build()), treeMat, list.length);
     list.forEach((v, i) => { const [x, z, s, yaw, tint] = v; dummy.position.set(x, H(x, z) - 0.15, z); dummy.rotation.set(0, yaw, 0); dummy.scale.set(s, s * (0.9 + (tint - 0.8) * 0.5), s); dummy.updateMatrix(); im.setMatrixAt(i, dummy.matrix); col3.setRGB(tint, tint * (0.95 + (yaw % 1) * 0.1), tint * 0.95); im.setColorAt(i, col3); });
     im.instanceMatrix.needsUpdate = true; if (im.instanceColor) im.instanceColor.needsUpdate = true; im.computeBoundingSphere(); im.castShadow = kind !== 'bush'; im.receiveShadow = false; W.group.add(im);
   }
@@ -360,8 +361,11 @@ export async function createWorld(opt = {}) {
   function building(x, z, sx, sz, floors, yaw) {
     { const co = Math.cos(yaw), si = Math.sin(yaw), mg = 4; // never put a building on or beside a road
       for (let u = -1; u <= 1; u += 0.5) for (let v = -1; v <= 1; v += 0.5) { const lx = u * (sx / 2 + mg), lz = v * (sz / 2 + mg), q = W.near(x + lx * co + lz * si, z - lx * si + lz * co); if (q.road >= 0 && q.d < q.hw + 2.5) return false; } }
-    const y0 = H(x, z), h = floors * 3.3 + 0.6, wc = wallC[(R() * wallC.length) | 0], rc = roofC[(R() * roofC.length) | 0];
-    bw.box(x, y0 + h / 2 - 0.3, z, sx, h, sz, yaw, wc, 6.6); br.roof(x, y0 + h - 0.35, z, sx, sz, 2 + R() * 1.4, yaw, rc, 0.45);
+    // sit on the highest ground under the footprint and carry the walls down to the lowest, so nothing floats or sinks
+    let hmax = -1e9, hmin = 1e9; { const co0 = Math.cos(yaw), si0 = Math.sin(yaw); for (let u = -1; u <= 1; u += 0.5) for (let v = -1; v <= 1; v += 0.5) { const lx = u * sx / 2, lz = v * sz / 2, gh = H(x + lx * co0 + lz * si0, z - lx * si0 + lz * co0); if (gh > hmax) hmax = gh; if (gh < hmin) hmin = gh; } }
+    if (hmax - hmin > 3.2) return false;
+    const y0 = hmax, h = floors * 3.3 + 0.6, wc = wallC[(R() * wallC.length) | 0], rc = roofC[(R() * roofC.length) | 0], wb = hmin - 0.7, wt = y0 + h - 0.3;
+    bw.box(x, (wb + wt) / 2, z, sx, wt - wb, sz, yaw, wc, 6.6); br.roof(x, y0 + h - 0.35, z, sx, sz, 2 + R() * 1.4, yaw, rc, 0.45);
     bRect.push([x, z, sx, sz, yaw]);
     { // shopfront, awnings, chimney and rooftop clutter
       const co = Math.cos(yaw), si = Math.sin(yaw), P = (lx, lz) => [x + lx * co + lz * si, z - lx * si + lz * co], AWN = ['#c9252b', '#2f6fb0', '#2e8b57', '#e0a21b', '#8a3cff'], ac = AWN[(R() * AWN.length) | 0];
@@ -430,7 +434,7 @@ export async function createWorld(opt = {}) {
       let nx = -tnz, nz = tnx; if (nx * -p.x + nz * -p.z < 0) { nx = -nx; nz = -nz; }
       const d = hwy.width / 2 + 16, x = p.x + nx * d, z = p.z + nz * d, y = H(x, z); if (y < 4 || Math.abs(H(x + 8, z) - y) > 2 || Math.abs(H(x, z + 8) - y) > 2) continue;
       const cl = Math.cos(yaw), sl = Math.sin(yaw), P = (lx, lz) => [x + lx * cl + lz * sl, z - lx * sl + lz * cl];
-      { const hw0 = hwy.width / 2, cm = hw0 + (d - hw0) / 2 + 4, cxp = p.x + nx * cm, czp = p.z + nz * cm; gs.box(cxp, y + 0.1, czp, d - hw0 + 8, 0.34, 24, yaw, '#4a4c52'); }
+      { const hw0 = hwy.width / 2, cm = hw0 + (d - hw0) / 2 + 4, cxp = p.x + nx * cm, czp = p.z + nz * cm; gs.box(cxp, y - 1.2, czp, d - hw0 + 8, 2.9, 24, yaw, '#4a4c52'); }
       for (const [lx, lz] of [[-7, -3], [7, -3], [-7, 3], [7, 3]]) { const [a, b] = P(lx, lz); gs.box(a, y + 2.6, b, 0.5, 5.2, 0.5, yaw, '#e8e8e8'); }
       gs.box(x, y + 5.4, z, 17, 0.5, 9, yaw, '#e8e8e8'); gs.box(x, y + 5.75, z, 17.2, 0.3, 9.2, yaw, '#c9252b');
       for (const lx of [-3.5, 3.5]) { const [a, b] = P(lx, 0); gs.box(a, y + 0.6, b, 0.9, 1.2, 1.8, yaw, '#d8d8d8'); gs.box(a, y + 1.0, b, 0.95, 0.5, 1.4, yaw, '#e0a21b'); }
@@ -443,7 +447,7 @@ export async function createWorld(opt = {}) {
     for (let k = 0; k < 18; k++) {
       const f = (k + 0.37) / 18, i0 = Math.floor(f * hwy.m), p = hwy.pts[i0], q = hwy.pts[(i0 + 3) % hwy.m], tx = q.x - p.x, tz = q.z - p.z, l = Math.hypot(tx, tz) || 1, tnx = tx / l, tnz = tz / l, yaw = Math.atan2(tnx, tnz);
       let nx = -tnz, nz = tnx; if (R() < 0.5) { nx = -nx; nz = -nz; } const d = hwy.width / 2 + 7 + R() * 3, x = p.x + nx * d, z = p.z + nz * d, y = H(x, z); if (y < 3 || nearAnyRoad(x, z, 3.5)) continue;
-      const c = BC[(R() * BC.length) | 0], fy = yaw + Math.PI / 2; gs.box(x, y + 3, z, 0.4, 6, 0.4, 0, '#444'); gs.box(x, y + 7.2, z, 9, 4.2, 0.35, yaw + (nx * tnz - nz * tnx > 0 ? 0 : 0), '#2a2d34'); gs.box(x, y + 7.2, z, 8.4, 3.6, 0.4, yaw, c); gs.box(x, y + 7.2, z, 5, 0.5, 0.45, yaw, '#fff'); void fy;
+      const c = BC[(R() * BC.length) | 0], fy = yaw + Math.PI / 2; gs.box(x, y + 2.5, z, 0.4, 7.4, 0.4, 0, '#444'); gs.box(x, y + 7.2, z, 9, 4.2, 0.35, yaw + (nx * tnz - nz * tnx > 0 ? 0 : 0), '#2a2d34'); gs.box(x, y + 7.2, z, 8.4, 3.6, 0.4, yaw, c); gs.box(x, y + 7.2, z, 5, 0.5, 0.45, yaw, '#fff'); void fy;
     }
     // harbour: container stacks and a gantry crane near the pier
     { const ha = Math.PI * 0.55; let hr2 = 1700; for (; hr2 > 300; hr2 -= 3) if (baseH(Math.cos(ha) * hr2, Math.sin(ha) * hr2) >= 1) break; const bx = Math.cos(ha) * (hr2 - 60), bz = Math.sin(ha) * (hr2 - 60), yaw = ha + Math.PI / 2, CC = ['#c9252b', '#2f6fb0', '#e0a21b', '#2e8b57', '#d8d8d0', '#8a3cff'];
