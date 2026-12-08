@@ -681,7 +681,21 @@ function parkBlock(){const b=blkR(1,0),cx=(b.x0+b.x1)/2,cz=(b.z0+b.z1)/2;
   withM(5,()=>{B(cx-2.2,cz-2.2,cx+2.2,cz+2.2,1.4,"#d8ccb0",Y0);B(cx-1.4,cz-1.4,cx+1.4,cz+1.4,1.2,"#d8ccb0",Y0+1.4)});
   SH(()=>{MT=4;const gc=[.75,.6,.3];cyl(FR0(cx,Y0+3.6,cz,ID),0,0,0,.55,.8,gc,0,10);blob(cx,Y0+5,cz,.75,.85,.75,gc,0,7,.05,1);cyl(FR0(cx,Y0+5.7,cz,ID),0,0,0,.9,.06,gc,0,12);cyl(FR0(cx,Y0+5.95,cz,ID),0,0,0,.55,.22,gc,0,12);MT=0});
   for(const[dx,dz,ax]of[[-6,4,0],[6,-4,0],[4,-14,1],[-4,14,1],[-14,4,1],[14,-4,1]])bench(cx+dx,cz+dz,ax);
-  keep(cx,cz,5);for(let k=0;k<26;k++){const x=lerp(b.x0+8,b.x1-8,sr.r()),z=lerp(b.z0+8,b.z1-8,sr.r());if(Math.abs(x-cx)<5||Math.abs(z-cz)<5||(x>cx+5&&x<cx+27&&z>cz+5&&z<cz+25))continue;rt(sr.r()<.3?ccyp:ctree,x,z,.9+sr.r()*.4,2)}}
+  keep(cx,cz,5);for(let k=0;k<26;k++){const x=lerp(b.x0+8,b.x1-8,sr.r()),z=lerp(b.z0+8,b.z1-8,sr.r());if(Math.abs(x-cx)<5||Math.abs(z-cz)<5||(x>cx+5&&x<cx+27&&z>cz+5&&z<cz+25)||(x<b.x0+30&&z<b.z0+30))continue;rt(sr.r()<.3?ccyp:ctree,x,z,.9+sr.r()*.4,2)}dogPark()}
+// ---------- the dog park: a fenced wood-chip yard in the north-west corner of Parco Dueck, with jumps, a tunnel, weave poles, a water bowl and a pack of dogs ----------
+function dogParkRect(){const b=blkR(1,0);return[b.x0+7,b.z0+7,b.x0+25,b.z0+25]}
+function dogPark(){const[x0,z0,x1,z1]=dogParkRect(),gx=(x0+x1)/2,gz=(z0+z1)/2,wood="#8a6a45";keep(gx,gz,13);
+  withM(13,()=>D(x0,z0,x1,z1,.03,"#b8996a",Y0));
+  const rx=(a,b,z)=>{for(const y of[.35,.8])B(a,z-.05,b,z+.05,.1,wood,Y0+y)},rz=(x,a,b)=>{for(const y of[.35,.8])B(x-.05,a,x+.05,b,.1,wood,Y0+y)},post=(x,z)=>B(x-.08,z-.08,x+.08,z+.08,1.2,"#6a4a2a",Y0);
+  withM(4,()=>{rx(x0,x1,z0);rz(x0,z0,z1);rz(x1,z0,z1);rx(x0,gx-1.6,z1);rx(gx+1.6,x1,z1);
+    for(let x=x0;x<=x1+.01;x+=3){post(x,z0);if(Math.abs(x-gx)>1.7)post(x,z1)}post(gx-1.6,z1);post(gx+1.6,z1);for(let z=z0+3;z<z1;z+=3){post(x0,z);post(x1,z)}
+    // two jumps with a red bar, a blue tunnel, and a row of weave poles
+    for(const[jx,jz]of[[gx-5,gz-4],[gx+4,gz-1]]){B(jx-1.1,jz-.07,jx-.95,jz+.07,1,"#f4f4f0",Y0);B(jx+.95,jz-.07,jx+1.1,jz+.07,1,"#f4f4f0",Y0);D(jx-.95,jz-.04,jx+.95,jz+.04,.08,"#c9252b",Y0+.85)}
+    B(gx-1.5,gz+1.2,gx+1.5,gz+2.2,.9,"#2a5a9a",Y0);D(gx-1.5,gz+1.35,gx-1.3,gz+2.05,.8,"#0c1c30",Y0);
+    for(let k=0;k<5;k++)B(gx-6+k*1.1-.04,gz+3.5-.04+(k%2?.35:-.35),gx-6+k*1.1+.04,gz+3.5+.04+(k%2?.35:-.35),.9,k%2?"#f4f4f0":"#2f8a4a",Y0);
+    D(gx+5.2,gz+4.8,gx+6.2,gz+5.8,.12,"#3a8ad8",Y0)});
+  bench(gx-6,z1-1.6,1);bench(gx+6,z1-1.6,1);prop("bin",x1+1.2,z1-2,0);
+  W.labels.push({x:gx,z:z0,y:4,n:["Dog Park","Parco dei Cani"]})}
 function piazza(){const b=blkR(2,1),cx=(b.x0+b.x1)/2,cz=(b.z0+b.z1)/2;
   for(let x=b.x0+SWK;x<b.x1-SWK-1;x+=6)for(let z=b.z0+SWK;z<b.z1-SWK-1;z+=6)if(((x+z)/6&1)===0)FL(x,z,x+6,z+6,Y0+.004,"#c8b898",5);
   for(let r=8;r<=24;r+=8)for(let k=0;k<48;k++){const a=k/48*TAU,a2=(k+.5)/48*TAU;FL(cx+Math.cos(a)*r-.3,cz+Math.sin(a)*r-.3,cx+Math.cos(a)*r+.3,cz+Math.sin(a)*r+.3,Y0+.006,"#8a6a4a",5)}
@@ -2953,7 +2967,7 @@ const BREEDS=[{L:.36,H:.3,W:.13,c:"#d8a860",c2:"#c89850",ear:0},{L:.36,H:.3,W:.1
   {L:.15,H:.11,W:.07,c:"#e0b080",c2:"#c89868",ear:2},{L:.3,H:.1,W:.13,c:"#d88a3a",c2:"#f4f0ea",ear:1,belly:1}].map(b=>({...b,c:hx(b.c),c2:hx(b.c2)}));
 function addDog(x,z,owner,o){const d={p:[x,0,z],yaw:rr(0,TAU),b:pick(BREEDS),anim:rr(0,9),spd:0,owner:owner||null,t:rr(1,4),tgt:null,sit:0,flee:0,wag:0,barkT:rr(3,9),id:nid++,name:pick(DOGN),...o};
   d.p[1]=floorAt(x,z,(owner?owner.p[1]:Y0)+.5);DOGS.push(d);return d}
-function dogMove(d,tx,tz,spd,dt,stop=0){const dx=tx-d.p[0],dz=tz-d.p[2],l=hyp(dx,dz);if(l<=stop+.03){d.spd=lerp(d.spd,0,Math.min(1,dt*8));return l}
+function dogMove(d,tx,tz,spd,dt,stop=0){if(d.pen){tx=cl(tx,d.pen[0]+.7,d.pen[2]-.7);tz=cl(tz,d.pen[1]+.7,d.pen[3]-.7)}const dx=tx-d.p[0],dz=tz-d.p[2],l=hyp(dx,dz);if(l<=stop+.03){d.spd=lerp(d.spd,0,Math.min(1,dt*8));return l}
   const v=Math.min(spd,(l-stop)/dt);d.p[0]+=dx/l*v*dt;d.p[2]+=dz/l*v*dt;collide(d.p,.25,.6);
   for(const c of CARS){if(Math.abs(c.p[0]-d.p[0])>5||Math.abs(c.p[2]-d.p[2])>5)continue;const[a,b,r]=circ(c);for(const q of[a,b]){const ox=d.p[0]-q[0],oz=d.p[2]-q[1],od=hyp(ox,oz);if(od<r+.35&&od>.01){d.p[0]=q[0]+ox/od*(r+.35);d.p[2]=q[1]+oz/od*(r+.35)}}}
   d.p[1]=floorAt(d.p[0],d.p[2],d.p[1]+.35);d.yaw+=angD(d.yaw,Math.atan2(dx,-dz))*Math.min(1,dt*8);d.spd=lerp(d.spd,v,Math.min(1,dt*10));return l}
@@ -2964,14 +2978,14 @@ function killDog(d,dir){d.dead=1;d.deadAt=R?R.T:0;d.owner=null;d.pal=0;d.flee=0;
 function dogNear(){if(!P||P.veh||P.dead||P.rag)return null;let best=null,bd=1.9;for(const d of DOGS){if(d.dead)continue;const dd=hyp(d.p[0]-P.p[0],d.p[2]-P.p[2]);if(dd<bd&&Math.abs(d.p[1]-P.p[1])<1.2){bd=dd;best=d}}return best}
 function petDog(){const d=dogNear();if(!d)return false;d.pet=2.4;d.flee=0;d.wag=3;tone(880,.12,"sine",.05,0,1300);tone(1100,.15,"sine",.04,.15,1500);
   for(let i=0;i<7;i++)part([d.p[0],d.p[1]+d.b.H+.4,d.p[2]],[rr(-.6,.6),rr(1,2.2),rr(-.6,.6)],1.3,[1,.3,.45],.09,0,2.5);
-  if(!d.owner||d.owner.dead){for(const o of DOGS)o.pal=0;d.pal=1;d.spot=null;d.home=null;feed(L(`🐶 ${d.name} wants to come with you!`,`🐶 ${d.name} vuole venire con te!`))}
+  if(!d.owner||d.owner.dead){for(const o of DOGS)o.pal=0;d.pal=1;d.spot=null;d.home=null;d.pen=null;feed(L(`🐶 ${d.name} wants to come with you!`,`🐶 ${d.name} vuole venire con te!`))}
   else feed(L(`🐶 You pet ${d.name}. Good dog!`,`🐶 Accarezzi ${d.name}. Bravo cane!`));return true}
 let dogT=0,buskT=0,buskI=0;const BUSK=[392,440,494,587,494,440,392,330,392,440,392,294,330,392,440,494];
 function dogStep(dt){if(!R||!P)return;const pp=posOf(P);
   dogT-=dt;if(dogT<=0){dogT=1;
     for(let i=DOGS.length-1;i>=0;i--){const d=DOGS[i];if(d.owner&&!ENTS.includes(d.owner))d.owner=null;if(hyp(d.p[0]-pp[0],d.p[2]-pp[2])>(d.pal?400:160)||(d.dead&&R.T-d.deadAt>120)){if(d.spot)d.spot.d=null;DOGS.splice(i,1)}}
     if(DOGS.filter(d=>!d.dead&&!d.owner&&!d.spot&&!d.pal).length<3&&Math.random()<.4&&!P.veh){const s=sidewalkPt(40,100);if(s)addDog(s[0],s[1])}
-    for(const s of W.dogSpots||[]){if(s.killed||(s.d&&DOGS.includes(s.d)))continue;if(hyp(s.x-pp[0],s.z-pp[2])<90)s.d=addDog(s.x,s.z,null,{spot:s,home:[s.x,s.z]})}}
+    for(const s of W.dogSpots||[]){if(s.killed||(s.d&&DOGS.includes(s.d)))continue;if(hyp(s.x-pp[0],s.z-pp[2])<90)s.d=addDog(s.x,s.z,null,{spot:s,home:[s.x,s.z],pen:s.pen})}}
   // the busker plays when you're near
   buskT-=dt;if(buskT<=0){buskT=.3;const b=ENTS.find(e=>e.k==="busker"&&!e.dead&&hyp(e.p[0]-camP[0],e.p[2]-camP[2])<20);if(b){const v=1-hyp(b.p[0]-camP[0],b.p[2]-camP[2])/20,f=BUSK[buskI++%BUSK.length];tone(f,.28,"square",.009*v);tone(f*1.006,.28,"sawtooth",.007*v);if(buskI%4===0)tone(f/2,.55,"triangle",.012*v)}}
   for(const d of DOGS){if(d.dead)continue;d.anim+=dt*(1+d.spd*2.2/(.25+d.b.H));d.wag=Math.max(0,d.wag-dt);d.pet=Math.max(0,(d.pet||0)-dt);d.barkV=Math.max(0,(d.barkV||0)-dt);
@@ -3026,6 +3040,7 @@ function streetChars(){W.dogSpots=[];const face=(x,z,tx,tz)=>Math.atan2(tx-x,-(t
   npc("painter",-212,-40,-Math.PI/2);npc("painter",-212,64,-Math.PI/2);W.dogSpots.push({x:-216,z:20},{x:-216,z:-130});
   for(const x of[-80,100]){npc("fisher",x-1.6,237,Math.PI,{py:.15});npc("fisher",x+1.6,236,Math.PI+.2,{py:.15})}
   npc("gelataio",404,-72,Math.PI*.75);npc("busker",386,-88,Math.PI*.25);W.dogSpots.push({x:398,z:-86},{x:388,z:-70},{x:410,z:-95});
+  {const pen=dogParkRect(),gx=(pen[0]+pen[2])/2,gz=(pen[1]+pen[3])/2;for(const[dx,dz]of[[-4,-1],[3,-5],[-1,5.5],[5,3],[-6,6]])W.dogSpots.push({x:gx+dx,z:gz+dz,pen})}
   for(const s of W.dogSpots){const f=freePt(s.x,s.z,.4,8);s.x=f[0];s.z=f[1]}}
 
 // ---------- races on any path: the street races use grid nodes, the new ones use points ----------
