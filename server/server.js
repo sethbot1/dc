@@ -1192,14 +1192,17 @@ const w=document.getElementById("onWho");if(w)w.innerHTML=j.who.length?j.who.map
 function playersHtml(ch, url) {
   const search = String(url.searchParams.get("q") || "").trim().slice(0, 32);
   const rows = search
-    ? q(`SELECT p.id, p.name, p.tag, p.hidden, p.banned, p.trusted, p.fake, s.* FROM players p LEFT JOIN scores s ON s.player_id=p.id AND s.channel=? WHERE p.name LIKE ? ESCAPE '\\' ORDER BY COALESCE(s.ever,0) DESC LIMIT 100`).all(ch, "%" + search.replace(/[\\%_]/g, c => "\\" + c) + "%")
-    : q(`SELECT p.id, p.name, p.tag, p.hidden, p.banned, p.trusted, p.fake, s.* FROM scores s JOIN players p ON p.id=s.player_id WHERE s.channel=? AND p.fake IS NULL ORDER BY s.ever DESC LIMIT 100`).all(ch);
+    ? q(`SELECT p.id, p.name, p.tag, p.hidden, p.banned, p.trusted, p.fake, p.vid, s.* FROM players p LEFT JOIN scores s ON s.player_id=p.id AND s.channel=? WHERE p.name LIKE ? ESCAPE '\\' ORDER BY COALESCE(s.ever,0) DESC LIMIT 100`).all(ch, "%" + search.replace(/[\\%_]/g, c => "\\" + c) + "%")
+    : q(`SELECT p.id, p.name, p.tag, p.hidden, p.banned, p.trusted, p.fake, p.vid, s.* FROM scores s JOIN players p ON p.id=s.player_id WHERE s.channel=? AND p.fake IS NULL ORDER BY s.ever DESC LIMIT 100`).all(ch);
   const b = (act, id, label, cls, c) => ui.btn(ch, act, id, label, "small " + (cls || ""), c);
   const tr = r => {
     const kind = r.tag === CHEAT ? "cheater" : r.tag ? "tagged" : r.hidden ? "hidden" : r.banned ? "banned" : r.fake != null ? "fake" : "ok";
     const tags = (r.tag === CHEAT ? ui.tag("🚨 Cheater", "bad solid") : r.tag ? ui.tag(esc(r.tag), "bad") : "") + (r.cheat ? ui.tag("beta tools") : "") + (r.trusted ? ui.tag("trusted", "ok") : "") +
       (r.fake != null ? ui.tag("fake", "fake") : "") + (r.hidden ? ui.tag("hidden") : "") + (r.banned ? ui.tag("banned", "bad") : "");
     const nm = esc(r.name).replace(/'/g, "");
+    // other accounts made on the same device (same browser id). For the admin's eyes only: nothing happens to anyone because of it.
+    const alts = r.vid && r.fake == null ? q("SELECT name, banned, tag FROM players WHERE vid=? AND id<>? AND fake IS NULL ORDER BY id").all(r.vid, r.id) : [];
+    const altNote = alts.length ? `<div class="muted" title="Accounts made on the same device. Nothing is done automatically.">👥 Same device: ${alts.map(a => `<a href="/admin?channel=${ch}&q=${encodeURIComponent(a.name)}#players">${esc(a.name)}</a>${a.banned ? " (banned)" : a.tag === CHEAT ? " (cheater)" : ""}`).join(", ")}</div>` : "";
     const more = r.fake != null ? `<a class="btn small" href="#fakes" data-go="fakes">Fake players tab</a>` : `<details class="menu"><summary class="btn small">More ▾</summary><div class="pop">
 ${b("rename", r.id, "Reset name (they pick a new one)", "", `Reset ${nm}'s name to Player${r.id}? They can pick a new one in the game.`)}
 ${r.trusted ? b("untrust", r.id, "Untrust") : b("trust", r.id, "Trust (stop score-jump notes)")}
@@ -1207,17 +1210,17 @@ ${r.tag && r.tag !== CHEAT ? b("untag", r.id, "Remove " + esc(r.tag) + " tag") :
 ${r.hidden ? b("unhide", r.id, "Show on boards") : b("hide", r.id, "Hide from boards")}
 ${r.banned ? b("unban", r.id, "Unban") : b("ban", r.id, "Ban", "danger", `Ban ${nm}? They can't save or chat any more.`)}
 ${ui.btn(ch, "newcode", r.id, "New login code", "small", `Make a new login code for ${nm}? Their old code stops working right away.`)}</div></details>`;
-    return `<tr data-kind="${kind}" data-name="${esc(r.name.toLowerCase())}"><td><b>${esc(r.name)}</b> ${tags}</td><td class="num">${big(r.ever)}</td><td class="num">${big(r.best)}</td><td class="num">${big(r.clicks)}</td><td class="num">${dur(r.play)}</td><td class="muted">${r.updated ? ago(r.updated) : "–"}</td>
+    return `<tr data-kind="${kind}" data-alts="${alts.length ? 1 : 0}" data-name="${esc(r.name.toLowerCase())}"><td><b>${esc(r.name)}</b> ${tags}${altNote}</td><td class="num">${big(r.ever)}</td><td class="num">${big(r.best)}</td><td class="num">${big(r.clicks)}</td><td class="num">${dur(r.play)}</td><td class="muted">${r.updated ? ago(r.updated) : "–"}</td>
 <td class="acts">${r.fake == null ? `<a class="btn small" href="/admin/history?id=${r.id}&channel=${ch}">Saves</a> ${r.tag === CHEAT ? b("uncheater", r.id, "Not a cheater") : b("cheater", r.id, "Cheater", "danger", `Mark ${nm} as a cheater? They're taken off every leaderboard and clan total.`)}` : ""} ${more}</td></tr>`;
   };
-  const chips = [["all", "All"], ["cheater", "Cheaters"], ["tagged", "Tagged"], ["hidden", "Hidden"], ["banned", "Banned"]];
+  const chips = [["all", "All"], ["cheater", "Cheaters"], ["tagged", "Tagged"], ["hidden", "Hidden"], ["banned", "Banned"], ["alts", "Has alts"]];
   return `${ui.head("Players", search ? `Everyone whose name has “<b>${esc(search)}</b>” in it, real and fake. <a href="/admin?channel=${ch}#players">Show the top 100 again</a>` : `The top 100 real players on <b>${ch}</b> by Duecks made. Fake players are in their own tab.`)}
 <div class="toolbar"><form method="get" action="/admin" class="row" data-tab-to="players"><input type="hidden" name="channel" value="${ch}"><input name="q" value="${esc(search)}" placeholder="Search all players by name"><button class="btn">Search</button></form>
 <input id="pfilter" class="grow" placeholder="Filter this list as you type…" oninput="pf()"><div class="chips">${chips.map(([k, n], i) => `<button type="button" class="chip${i ? "" : " on"}" data-k="${k}" onclick="pk(this)">${n}</button>`).join("")}</div></div>
 ${ui.table(["Name", "#Duecks made", "#Best /sec", "#Clicks", "#Played", "Last save", ""], rows.map(tr), search ? "Nobody has that in their name." : "No players yet.")}
-<p class="hint"><b>Cheater</b> takes them off every board and out of clan totals, and shows a 🚨 tag. <b>Hide</b> only takes them off the boards, quietly. <b>Ban</b> stops saving and chat. Everything can be undone.</p>
+<p class="hint"><b>Cheater</b> takes them off every board and out of clan totals, and shows a 🚨 tag. <b>Hide</b> only takes them off the boards, quietly. <b>Ban</b> stops saving and chat. <b>👥 Same device</b> lists other accounts made on the same browser. It\'s only a hint (shared computers show up too) and nothing happens automatically. Everything can be undone.</p>
 <script>let pkind="all";function pk(b){document.querySelectorAll(".chip").forEach(c=>c.classList.toggle("on",c===b));pkind=b.dataset.k;pf()}
-function pf(){const s=(document.getElementById("pfilter").value||"").toLowerCase();document.querySelectorAll("#t-players tbody tr[data-name]").forEach(r=>{r.style.display=(!s||r.dataset.name.includes(s))&&(pkind==="all"||r.dataset.kind===pkind)?"":"none"})}</script>`;
+function pf(){const s=(document.getElementById("pfilter").value||"").toLowerCase();document.querySelectorAll("#t-players tbody tr[data-name]").forEach(r=>{r.style.display=(!s||r.dataset.name.includes(s))&&(pkind==="all"||r.dataset.kind===pkind||(pkind==="alts"&&r.dataset.alts==="1"))?"":"none"})}</script>`;
 }
 
 // ---------- Anti-cheat ----------
