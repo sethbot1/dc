@@ -1,0 +1,1 @@
+{"name":"dueck-drive-src","private":true,"description":"Source of Dueck Drive. Run build.sh to bundle it into ../js/drive.bundle.js","dependencies":{"three":"0.187.0"},"devDependencies":{"esbuild":"*"}}

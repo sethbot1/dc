@@ -58,7 +58,7 @@ function leaveClan(pid, ch, clanId) {
   if (!left) { q("DELETE FROM clans WHERE id=?").run(clanId); q("DELETE FROM clan_msgs WHERE clan_id=?").run(clanId); }
   else if (c && c.owner === pid) q("UPDATE clans SET owner=? WHERE id=?").run(left.player_id, clanId); // the longest member becomes boss
 }
-const BOARDS = ["kaswon", "kaslost", "ever", "d7", "d30", "week", "month", "best", "clicks", "play", "ach", "td", "fish", "mafia", "ski", "foot", "pz", "pzr", "ns", "nsfr", "dc", "cod", "bb", "jet", "kas", "dark"];
+const BOARDS = ["kaswon", "kaslost", "ever", "d7", "d30", "week", "month", "best", "clicks", "play", "ach", "td", "fish", "mafia", "ski", "foot", "pz", "pzr", "ns", "nsfr", "dc", "cod", "bb", "jet", "kas", "dark", "drive"];
 
 function loadEnv(f) {
   try {
@@ -105,7 +105,7 @@ CREATE TABLE IF NOT EXISTS online_log(at INTEGER NOT NULL, channel TEXT NOT NULL
 CREATE INDEX IF NOT EXISTS online_log_c ON online_log(channel, at);
 `);
 // newer columns and tables, added to older databases on start (never removes or changes existing data)
-const MINI = ["td", "fish", "mafia", "ski", "foot", "pz", "pzr", "ns", "nsfr", "dc", "cod", "bb", "jet", "kas", "dark"];
+const MINI = ["td", "fish", "mafia", "ski", "foot", "pz", "pzr", "ns", "nsfr", "dc", "cod", "bb", "jet", "kas", "dark", "drive"];
 function addCol(table, col, def) { if (!db.prepare(`PRAGMA table_info(${table})`).all().some(c => c.name === col)) db.exec(`ALTER TABLE ${table} ADD COLUMN ${col} ${def}`); }
 addCol("players", "tag", "TEXT");
 addCol("players", "can_rename", "INTEGER NOT NULL DEFAULT 0");
@@ -269,7 +269,7 @@ function readBody(req, limit) {
 
 // simple in-memory rate limits: [max requests, per this many ms]
 // per player: save, load. Per internet address (a whole house or school shares one): event, board, adminFail, set high on purpose.
-const LIMITS = { pm: [60, 60e3], save: [30, 60e3], load: [30, 60e3], chat: [20, 60e3], clan: [30, 60e3], clanpw: [10, 3600e3], mkt: [60, 60e3], feedback: [5, 3600e3], event: [3000, 60e3], board: [1500, 60e3], adminFail: [10, 900e3], register: [500, 3600e3] };
+const LIMITS = { pm: [60, 60e3], save: [30, 60e3], load: [30, 60e3], chat: [20, 60e3], clan: [30, 60e3], clanpw: [10, 3600e3], mkt: [60, 60e3], feedback: [5, 3600e3], driveup: [20, 60e3], event: [3000, 60e3], board: [1500, 60e3], adminFail: [10, 900e3], register: [500, 3600e3] };
 const hits = new Map();
 function limited(kind, key) {
   // if the tunnel didn't pass the visitor's address, everyone looks the same; skip the limit rather than block real players
@@ -297,6 +297,12 @@ function cleanName(n) {
   return { name: n };
 }
 
+// ---------- Dueck Drive: one ghost (the fastest time trial run) per player per track ----------
+db.exec(`CREATE TABLE IF NOT EXISTS drive_ghosts(channel TEXT NOT NULL, track TEXT NOT NULL, player_id INTEGER NOT NULL, ms INTEGER NOT NULL, car TEXT NOT NULL, data TEXT NOT NULL, at INTEGER NOT NULL, PRIMARY KEY(channel, track, player_id))`);
+db.exec("CREATE INDEX IF NOT EXISTS drive_ghosts_t ON drive_ghosts(channel, track, ms)");
+// where each route starts and the least ground a real run covers (metres); a ghost that doesn't fit is turned away
+const DRIVE = { auto: [819, -738, 6600], coast: [-886, 677, 2000], town: [162, 386, 5200], pass: [-1027, -374, 2900], rally: [-264, -120, 4200], grand: [93, 1186, 6700] };
+
 // ---------- anti-cheat ----------
 // Nothing here ever bans, hides or changes anyone by itself, so it can't punish an innocent player.
 // It only writes a note on the admin page, with the innocent explanations next to it, and a person decides.
@@ -307,7 +313,7 @@ function stats(save) {
     // mini-game records, read from the save the same way the game shows them
     td: Math.max(0, ...(Array.isArray(o(save.td).best) ? o(save.td).best.map(num) : [0])),
     fish: num(o(save.fish).best), mafia: num(o(save.mafia).jobs), ski: num(o(save.ski).best), foot: num(o(save.foot).titles),
-    pz: num(o(save.pz).bc), pzr: num(o(save.pz).br), ns: num(o(save.ns).wins), nsfr: num(o(o(save.ns).fr).esc), dc: num(o(save.dc).days), cod: num(o(save.cod).best), bb: num(o(save.bb).best), jet: num(o(save.jet).best), kas: num(o(save.kas).best), dark: num(o(save.dark).t),
+    pz: num(o(save.pz).bc), pzr: num(o(save.pz).br), ns: num(o(save.ns).wins), nsfr: num(o(o(save.ns).fr).esc), dc: num(o(save.dc).days), cod: num(o(save.cod).best), bb: num(o(save.bb).best), jet: num(o(save.jet).best), drive: num(o(save.drv).pts), kas: num(o(save.kas).best), dark: num(o(save.dark).t),
     kasnet: typeof o(save.kas).net === "number" && isFinite(save.kas.net) ? save.kas.net : 0,
   };
 }
@@ -355,7 +361,7 @@ const JUMP = { casino: 1000, burst: 1e5, offline: 7 * 86400, floor: 1e9, ahead: 
 const JUMP_REASONS = ["impossible jump", "numbers don't add up", "new account, straight into the top 10", "far ahead of everyone"];
 // every leaderboard number, and how to read it from a scores row (kaslost is the casino loss, so it's -kasnet)
 const BOARD_COLS = { ever: "Duecks made", best: "best per second", clicks: "clicks", play: "play time", ach: "trophies", td: "Tower Defense", fish: "fishing",
-  mafia: "Mafia jobs", ski: "skiing", foot: "football titles", pz: "Pizzeria Classic", pzr: "Pizzeria Rush", ns: "Night Shift", nsfr: "Night Shift free roam", dc: "Dueckcraft days", cod: "Call of Dueck survival wave", bb: "Dueck Blast", jet: "Espresso Jet", kas: "casino biggest win", dark: "Helen Keller Simulator time", kasnet: "casino winnings", "-kasnet": "casino losses" };
+  mafia: "Mafia jobs", ski: "skiing", foot: "football titles", pz: "Pizzeria Classic", pzr: "Pizzeria Rush", ns: "Night Shift", nsfr: "Night Shift free roam", dc: "Dueckcraft days", cod: "Call of Dueck survival wave", bb: "Dueck Blast", jet: "Espresso Jet", drive: "Dueck Drive", kas: "casino biggest win", dark: "Helen Keller Simulator time", kasnet: "casino winnings", "-kasnet": "casino losses" };
 const colVal = (row, c) => c === "-kasnet" ? -(row.kasnet || 0) : row[c] || 0;
 function checkJumps(pid, ch, st, prev) {
   const f = n => big(n);
@@ -757,6 +763,43 @@ const routes = {
     if (!CHANNELS.has(ch)) return [400, { error: "Bad channel." }];
     const r = q("SELECT data, updated, rev, ver, usid FROM saves WHERE player_id=? AND channel=?").get(p.id, ch);
     return { save: r ? r.data : null, savedAt: r ? r.updated : null, rev: r ? r.rev : 0, ver: r ? r.ver : 0, usid: r ? r.usid : null, time: now() };
+  },
+
+  // ---------- Dueck Drive: time trial ghosts ----------
+  async "POST /api/drive/ghost"(req) {
+    const p = auth(req); if (!p) return [401, { error: "Sign in first." }];
+    if (p.banned || limited("driveup", p.id)) return [204, null];
+    const b = await readBody(req, 70000), ch = CHANNELS.has(b.channel) ? b.channel : null, tr = String(b.track || ""), ms = Math.round(num(b.ms)), d = b.data;
+    if (!ch || !DRIVE[tr] || !(ms >= 15000 && ms <= 1500000) || !d || !Array.isArray(d.p)) return [400, { error: "Bad ghost." }];
+    const a = d.p, hz = num(d.hz) || 8, n = a.length / 3;
+    if (hz !== 8 || a.length < 30 || a.length > 24000 || a.length % 3 || Math.abs(n / hz - ms / 1000) > 3.5) return [400, { error: "Bad ghost." }];
+    let len = 0;
+    for (let i = 0; i < a.length; i++) if (!Number.isInteger(a[i]) || Math.abs(a[i]) > 40000) return [400, { error: "Bad ghost." }];
+    for (let i = 1; i < n; i++) { const dd = Math.hypot(a[i * 3] - a[i * 3 - 3], a[i * 3 + 1] - a[i * 3 - 2]) / 10; len += dd; if (dd * hz > 140) return [400, { error: "That run isn't possible." }]; }
+    const [sx, sz, minLen] = DRIVE[tr];
+    if (len < minLen || len / (ms / 1000) > 105 || Math.hypot(a[0] / 10 - sx, a[1] / 10 - sz) > 200) return [400, { error: "That run doesn't fit the route." }];
+    const car = String(b.car || "").replace(/[^A-Za-z0-9 ]/g, "").slice(0, 16) || "Car", old = q("SELECT ms FROM drive_ghosts WHERE channel=? AND track=? AND player_id=?").get(ch, tr, p.id);
+    const vis = `FROM drive_ghosts g JOIN players p ON p.id=g.player_id LEFT JOIN scores s ON s.player_id=g.player_id AND s.channel=g.channel WHERE g.channel=? AND g.track=? AND COALESCE(s.cheat,0)=0 AND p.banned=0 AND p.hidden=0 AND ${notCheat}`;
+    let improved = false;
+    if (!old || ms < old.ms) { q("INSERT INTO drive_ghosts(channel,track,player_id,ms,car,data,at) VALUES(?,?,?,?,?,?,?) ON CONFLICT(channel,track,player_id) DO UPDATE SET ms=excluded.ms, car=excluded.car, data=excluded.data, at=excluded.at").run(ch, tr, p.id, ms, car, JSON.stringify({ v: 1, hz: 8, ms, car: Math.max(0, Math.min(9, num(d.car) | 0)), color: String(d.color || "").slice(0, 9), p: a }), now()); improved = true; }
+    const best = improved ? ms : old.ms, rank = q(`SELECT COUNT(*) AS n ${vis} AND g.ms<?`).get(ch, tr, best).n + 1;
+    return { ok: true, improved, rank };
+  },
+  "GET /api/drive/board"(req, url) {
+    const ch = url.searchParams.get("channel"), tr = url.searchParams.get("track");
+    if (!CHANNELS.has(ch) || !DRIVE[tr]) return [400, { error: "Bad track." }];
+    if (limited("board", clientIp(req))) return [429, { error: "Slow down." }];
+    const me = auth(req);
+    const rows = q(`SELECT g.rowid AS pid, g.player_id AS own, p.name, g.car, g.ms FROM drive_ghosts g JOIN players p ON p.id=g.player_id LEFT JOIN scores s ON s.player_id=g.player_id AND s.channel=g.channel WHERE g.channel=? AND g.track=? AND COALESCE(s.cheat,0)=0 AND p.banned=0 AND p.hidden=0 AND ${notCheat} ORDER BY g.ms ASC, g.at ASC LIMIT 20`).all(ch, tr);
+    return { rows: rows.map(r => ({ pid: r.pid, name: r.name, car: r.car, ms: r.ms, me: !!(me && me.id === r.own) })) };
+  },
+  "GET /api/drive/ghost"(req, url) {
+    const ch = url.searchParams.get("channel"), tr = url.searchParams.get("track"), pid = Math.floor(+url.searchParams.get("pid") || 0);
+    if (!CHANNELS.has(ch) || !DRIVE[tr] || !(pid > 0)) return [400, { error: "Bad ghost." }];
+    if (limited("board", clientIp(req))) return [429, { error: "Slow down." }];
+    const r = q(`SELECT g.data FROM drive_ghosts g JOIN players p ON p.id=g.player_id LEFT JOIN scores s ON s.player_id=g.player_id AND s.channel=g.channel WHERE g.rowid=? AND g.channel=? AND g.track=? AND COALESCE(s.cheat,0)=0 AND p.banned=0 AND p.hidden=0 AND ${notCheat}`).get(pid, ch, tr);
+    if (!r) return [404, { error: "No such ghost." }];
+    return { data: JSON.parse(r.data) };
   },
 
   "GET /api/leaderboard"(req, url) {
@@ -1245,7 +1288,7 @@ function fakeRanks(ch) {
   const out = [];
   for (const [board, name] of [["ever", "Duecks, all time"], ["d7", "Duecks, 7 days"], ["d30", "Duecks, 30 days"], ["best", "Per second"], ["clicks", "Clicks"], ["play", "Time played"], ["ach", "Trophies"],
     ["td", "Difesa Dueck"], ["fish", "Fishing"], ["mafia", "La Famiglia"], ["ski", "Ski"], ["foot", "Football"], ["pz", "Pizzeria Classic"], ["pzr", "Pizzeria Rush"], ["ns", "Night Shift"], ["nsfr", "NS Free Roam"],
-    ["dc", "DueckCraft"], ["cod", "Call of Dueck"], ["bb", "Dueck Blast"], ["jet", "Espresso Jet"], ["dark", "Helen Keller Sim"], ["kas", "Casino biggest win"], ["kaswon", "Casino won"], ["kaslost", "Casino lost"]]) {
+    ["dc", "DueckCraft"], ["cod", "Call of Dueck"], ["bb", "Dueck Blast"], ["jet", "Espresso Jet"], ["drive", "Dueck Drive"], ["dark", "Helen Keller Sim"], ["kas", "Casino biggest win"], ["kaswon", "Casino won"], ["kaslost", "Casino lost"]]) {
     const days = { d7: 7, d30: 30 }[board];
     const src = days ? `(SELECT player_id AS pid, MAX(cur)-MIN(start) AS v FROM periods WHERE channel=? AND period LIKE 'd%' AND period>=? GROUP BY player_id)`
       : `(SELECT player_id AS pid, ${{ kaswon: "kasnet", kaslost: "-kasnet" }[board] || board} AS v FROM scores WHERE channel=?)`;
