@@ -97,7 +97,7 @@ export class Bot {
       if (this.hit > 0) this.hit -= dt;
       if (this.s >= this.total()) { this.done = true; this.s = this.total(); this.finish = this.t; }
     } else if (this.done) { this.v *= Math.exp(-0.5 * dt); this.s += this.v * dt; }
-    this.laneT += dt; this.off += ((this.lane + Math.sin(this.laneT * 0.35) * 1.3) - this.off) * Math.min(1, dt * 0.8);
+    if (go) { this.laneT += dt; this.off += ((this.lane + Math.sin(this.laneT * 0.35) * 1.3) - this.off) * Math.min(1, dt * 0.8); } else this.off = this.lane;
     this.place(dt);
     const m = this.model.group; m.position.set(this.x, this.y, this.z); m.rotation.set(this.pitch, this.yaw, 0, 'YXZ');
     this.wspin = (this.wspin + this.v / this.model.wr * dt) % TAU; for (const w of this.model.wheels) w.spin.rotation.x = this.wspin;

@@ -525,7 +525,7 @@ export async function boot(host, mount) {
     // night lights
     const night = sk.night; if (W.mats.windows && 'emissiveIntensity' in W.mats.windows) W.mats.windows.emissiveIntensity = night * 1.4;
     if (lampHeads) { lampHeads.visible = lampPools.visible = night > 0.25; lampPools.material.opacity = clamp((night - 0.2) * 0.9, 0, 0.7); }
-    playerModel.setLights(night > 0.3 || rainV > 0.5);
+    { const nk = clamp((night - 0.15) * 1.5 + (rainV > 0.5 ? 0.4 : 0), 0, 1); playerModel.setLights(nk > 0.3); playerModel.setNight(nk, player.brakeOn); if (ev) for (const b of ev.bots) { b.model.setLights(nk > 0.3); b.model.setNight(nk, 0); } }
     spot.intensity = clamp((night - 0.2) * 1.4, 0, 1) * 1800; if (spot.intensity > 0) { player.pt(0, 0.7, 2.0, P3); spot.position.set(P3.x, P3.y, P3.z); player.pt(0, 0.2, 40, P3); spot.target.position.set(P3.x, P3.y, P3.z); spot.target.updateMatrixWorld(); }
     // water, trees, beams
     W.seaTex && W.seaTex.forEach((t, i) => { t.offset.x = clock * (i ? -0.004 : 0.003); t.offset.y = clock * (i ? 0.002 : 0.004); });

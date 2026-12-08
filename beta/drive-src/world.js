@@ -67,6 +67,8 @@ export async function createWorld(opt = {}) {
 
   // the mountain pass: winds up from the west and comes down in the north
   const passC = []; for (let k = 0; k <= 46; k++) { const u = k / 46, r = 230 + (hr[0] - 200) * Math.pow(Math.abs(2 * u - 1), 1.15), a = (200 + 175 * u + 13 * Math.sin(u * Math.PI * 9) * (0.4 + 0.6 * Math.sin(u * Math.PI))) * Math.PI / 180; passC.push([Math.cos(a) * r, Math.sin(a) * r]); }
+  // keep the pass clear of the flat plateaus (its heights would fight theirs)
+  for (const P of [AUTO, TOWN]) { const R = 330 + (P === AUTO ? 190 : 160) + 60; for (const q of passC) { const dx = q[0] - P.x, dz = q[1] - P.z, d = Math.hypot(dx, dz); if (d < R) { q[0] = P.x + dx / d * R; q[1] = P.z + dz / d * R; } } }
   const nearHwy = (x, z) => { let best = 1e9, bi = 0; for (let i = 0; i < hwy.m; i++) { const d = (hwy.pts[i].x - x) ** 2 + (hwy.pts[i].z - z) ** 2; if (d < best) { best = d; bi = i; } } return bi; };
   { const a = nearHwy(passC[0][0], passC[0][1]), b = nearHwy(passC[passC.length - 1][0], passC[passC.length - 1][1]); passC.unshift([hwy.pts[a].x, hwy.pts[a].z]); passC.push([hwy.pts[b].x, hwy.pts[b].z]); }
   const pass = makeRoad('pass', passC, { width: 11, name: 'Passo del Fulmine', smoothLen: 70, grade: 0.17, pin: [hwy.ys[nearHwy(passC[0][0], passC[0][1])], hwy.ys[nearHwy(passC[passC.length - 1][0], passC[passC.length - 1][1])]] });
@@ -84,8 +86,8 @@ export async function createWorld(opt = {}) {
     makeRoad('townV2', lc(TOWN.x, TOWN.z, TOWN.rot, [[170, -th], [170, 0], [170, th]]), { width: 11, flat: TOWN.y, shoulder: 20 })];
 
   // the rally loop: a dirt road through the western forest
-  const RAL = { x: -700, z: -120 };
-  const ralPts = []; for (let k = 0; k < 28; k++) { const a = (k / 28) * TAU, r = 1 + 0.32 * Math.sin(2 * a + 1) + 0.2 * Math.sin(3 * a + 0.4) + 0.12 * Math.sin(6 * a); ralPts.push([RAL.x + Math.cos(a) * 270 * r * 1.2, RAL.z + Math.sin(a) * 270 * r]); }
+  const RAL = { x: -560, z: -150 };
+  const ralPts = []; for (let k = 0; k < 28; k++) { const a = (k / 28) * TAU, r = 1 + 0.32 * Math.sin(2 * a + 1) + 0.2 * Math.sin(3 * a + 0.4) + 0.12 * Math.sin(6 * a); ralPts.push([RAL.x + Math.cos(a) * 185 * r * 1.2, RAL.z + Math.sin(a) * 185 * r]); }
   const rally = makeRoad('rally', ralPts, { closed: true, width: 9, surface: 'dirt', name: 'Sterrato del Bosco', smoothLen: 100, grade: 0.14, shoulder: 18, lines: false });
 
   // spurs that join everything to the highway
@@ -375,7 +377,7 @@ export async function createWorld(opt = {}) {
     for (let t = 0; t < 30; t++) { const a = R() * TAU, r = 300 + R() * 950, x = Math.cos(a) * r, z = Math.sin(a) * r, h = H(x, z); if (h < 9 || h > 90 || nearAnyRoad(x, z, 20)) continue; if (W.plateaus.some(p => hyp(x - p.x, z - p.z) < p.r + 40)) continue; if (Math.abs(H(x + 6, z) - h) > 2 || Math.abs(H(x, z + 6) - h) > 2) continue; building(x, z, 11 + R() * 4, 8 + R() * 3, 1 + (R() < 0.3 ? 1 : 0), R() * TAU); for (let q = 0; q < 4; q++) { plant('cyp', x + 12 + q * 4, z + 12, 1, 0, 1); } break; }
   }
   const wallMesh = new THREE.Mesh(bw.build(), bMat); wallMesh.castShadow = true; wallMesh.receiveShadow = true; W.group.add(wallMesh);
-  const roofMesh = new THREE.Mesh(br.build(), rMat); roofMesh.castShadow = true; W.group.add(roofMesh);
+  rMat.side = THREE.DoubleSide; const roofMesh = new THREE.Mesh(br.build(), rMat); roofMesh.castShadow = true; W.group.add(roofMesh);
   flushTrees();
 
   // ---------- landmarks ----------
@@ -445,6 +447,8 @@ export async function createWorld(opt = {}) {
   // spawn on the highway near the harbour
   { const i = Math.floor(hwy.m * 0.285), p = hwy.pts[i], q = hwy.pts[i + 3]; W.spawn = { x: p.x, z: p.z, yaw: Math.atan2(q.x - p.x, q.z - p.z) }; }
   W.size = SIZE; W.near = near;
+  // never let a prop block a road: drop colliders that sit on the tarmac or its verge
+  { const keep = {}; for (const [k, L] of W.colliders) { const out = L.filter(c => { const q = W.near(c[0], c[1]); return !(q.road >= 0 && q.d < q.hw + c[2] + 2.2); }); if (out.length) keep[k] = out; else W.colliders.delete(k); if (out.length) W.colliders.set(k, out); } void keep; }
   W.addCollider = addCol;
   return W;
 }
