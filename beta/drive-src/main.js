@@ -110,6 +110,43 @@ export async function boot(host, mount) {
     g.position.set(e.start.x, e.start.y, e.start.z); scene.add(g); return { g, bm, ring, lb, e }; });
   // checkpoint gates (pooled)
   const mkGate = (c) => { const g = new THREE.Group(), bm = beamMat(c, 0.7); g.add(new THREE.Mesh(new THREE.CylinderGeometry(1.2, 1.2, 150, 12, 1, true).translate(0, 75, 0), bm)); const ring = new THREE.Mesh(new THREE.TorusGeometry(8, 0.5, 8, 48), new THREE.MeshBasicMaterial({ color: c, toneMapped: false })); g.add(ring); g.visible = false; scene.add(g); return { g, ring, bm, c }; };
+
+  // ---------- turn arrows (like La Famiglia's race chevrons): neon chevrons on the far side of every coming bend ----------
+  const chevTex = canvasTex(128, 128, (g, w, h) => { g.clearRect(0, 0, w, h); g.lineJoin = 'miter'; for (const [lw, col] of [[34, 'rgba(40,120,255,0.35)'], [22, 'rgba(70,160,255,0.8)'], [9, 'rgba(235,250,255,1)']]) { g.strokeStyle = col; g.lineWidth = lw; g.beginPath(); g.moveTo(34, 18); g.lineTo(88, 64); g.lineTo(34, 110); g.stroke(); } });
+  const chevMats = Array.from({ length: 8 }, () => new THREE.MeshBasicMaterial({ map: chevTex, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false, side: THREE.DoubleSide, opacity: 0 }));
+  const chevGeo = new THREE.PlaneGeometry(6.4, 6.4);
+  const chevRows = [0, 1].map(() => { const g = new THREE.Group(); g.visible = false; const arr = []; for (let k = 0; k < 8; k++) { const m = new THREE.Mesh(chevGeo, chevMats[k]); m.frustumCulled = false; g.add(m); arr.push(m); } scene.add(g); return { g, arr }; });
+  function findCorners(P) {
+    const out = [], step = 6, span = 28, n = Math.floor(P.len / step); let run = null;
+    const yawAt = (s) => sampleS(P, s, 0).yaw;
+    for (let i = 0; i <= n; i++) {
+      const s = i * step, d = angDiff(yawAt(s - span), yawAt(s + span)), a = Math.abs(d);
+      if (a > 0.34) { if (!run || Math.sign(d) !== run.sg) { if (run) out.push(run); run = { sg: Math.sign(d), best: 0, s: s }; } if (a > run.best) { run.best = a; run.s = s; } }
+      else if (run) { out.push(run); run = null; }
+    }
+    if (run) out.push(run);
+    return out.map(c => { const q = sampleS(P, c.s, 0), a = sampleS(P, c.s - 24, 0), din = [Math.sin(a.yaw), Math.cos(a.yaw)]; return { s: c.s, x: q.x, z: q.z, din, left: c.sg > 0, mag: c.best }; });
+  }
+  function updateChevrons() {
+    if (!ev || ev.state === 'done' || !ev.P) { for (const r of chevRows) r.g.visible = false; return; }
+    const P = ev.P; if (!P.corners) P.corners = findCorners(P);
+    const ps = P.s0 + ev.prog, base = P.closed ? ((ps % P.len) + P.len) % P.len : ps; const show = [];
+    for (const c of P.corners) { let d = c.s - base; if (P.closed) { if (d < -20) d += P.len; } if (d > -12 && d < 230) show.push([d, c]); }
+    show.sort((a, b) => a[0] - b[0]);
+    const tt = clock * 1.3;
+    for (let r = 0; r < 2; r++) {
+      const row = chevRows[r], it = show[r]; if (!it) { row.g.visible = false; continue; }
+      const c = it[1], d = it[0], hw = P.hw, left = c.left, dx = c.din[0], dz = c.din[1], sdx = left ? dz : -dz, sdz = left ? -dx : dx;
+      const N = Math.min(8, Math.ceil((hw * 2 + 8) / 6.4)), alpha = (r === 0 ? 1 : 0.6) * clamp((230 - d) / 80, 0, 1) * clamp((d + 12) / 14, 0, 1);
+      row.g.visible = true;
+      for (let k = 0; k < 8; k++) {
+        const m = row.arr[k]; if (k >= N) { m.visible = false; continue; } m.visible = true;
+        const off = -hw + 1.6 + k * 6.4, x = c.x + dx * (hw + 3) + sdx * off, z = c.z + dz * (hw + 3) + sdz * off, y = W.H(x, z) + 4.2;
+        m.position.set(x, y, z); m.rotation.set(0, Math.atan2(-dx, -dz), 0); m.scale.set(left ? -1 : 1, 1, 1);
+        const ph = (((tt - k * 0.15) % 1) + 1) % 1; chevMats[k].opacity = alpha * (0.55 + 0.7 * Math.pow(1 - ph, 2.5));
+      }
+    }
+  }
   const gates = [mkGate(0xffd33a), mkGate(0x39d6ff), mkGate(0x39d6ff), mkGate(0xffffff)];
   const placeGate = (gt, cp, hw, c) => { if (!cp) { gt.g.visible = false; return; } gt.g.visible = true; gt.g.position.set(cp.x, cp.y, cp.z); gt.ring.rotation.y = cp.yaw + Math.PI / 2 * 0; gt.ring.geometry.dispose(); gt.ring.geometry = new THREE.TorusGeometry(hw + 1.5, 0.45, 8, 48); if (c != null) { gt.ring.material.color.set(c); gt.bm.uniforms.uC.value.set(c); } };
 
@@ -532,6 +569,7 @@ export async function boot(host, mount) {
     W.treeTime.value = clock; if (W.windmillBlades) W.windmillBlades.rotation.z = clock * 0.6;
     for (const b of beacons) { b.bm.uniforms.uT.value = clock; b.ring.rotation.z = clock * 0.5; b.g.visible = (mode !== 'event' || !ev) && mode !== 'menu'; b.lb.visible = Math.hypot(player.x - b.e.start.x, player.z - b.e.start.z) < 1400; b.lb.scale.setScalar(Math.max(1, Math.hypot(camera.position.x - b.e.start.x, camera.position.z - b.e.start.z) / 160)); }
     for (const g of gates) { g.bm.uniforms.uT.value = clock; }
+    updateChevrons();
     updateCamera(dt);
     smoke.update(dt, camera.fov, renderer.domElement.height); spark.update(dt, camera.fov, renderer.domElement.height);
     rain.update(clock, camera.position, rainV, tmpV.set(player.vx, player.vy, player.vz));

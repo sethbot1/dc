@@ -32,6 +32,8 @@ export async function createWorld(opt = {}) {
   W.AUTO = AUTO; W.TOWN = TOWN;
 
   // ---------- roads ----------
+  // terrain including the plateau skirts, so roads ride over them instead of fighting them
+  const hb = (x, z) => { let h = baseH(x, z); for (const p of W.plateaus) { const d = hyp(x - p.x, z - p.z); if (d < p.r + p.fade) h = lerp(h, p.y, 1 - smooth(p.r, p.r + p.fade, d)); } return h; };
   function makeRoad(id, ctrl, o = {}) {
     const closed = !!o.closed, curve = new THREE.CatmullRomCurve3(ctrl.map(p => new THREE.Vector3(p[0], 0, p[1])), closed, 'centripetal');
     const len = curve.getLength(), n = Math.max(12, Math.round(len / 4));
@@ -41,7 +43,7 @@ export async function createWorld(opt = {}) {
     for (let i = 0; i < m; i++) {
       if (o.flat != null) { ys[i] = o.flat; continue; }
       let s = 0, c = 0;
-      for (let k = -win; k <= win; k++) { let j = i + k; if (closed) j = ((j % m) + m) % m; else j = clamp(j, 0, m - 1); s += baseH(pts[j].x, pts[j].z); c++; }
+      for (let k = -win; k <= win; k++) { let j = i + k; if (closed) j = ((j % m) + m) % m; else j = clamp(j, 0, m - 1); s += hb(pts[j].x, pts[j].z); c++; }
       ys[i] = Math.max(o.minY != null ? o.minY : 3, s / c);
     }
     const maxG = (o.grade || 0.16) * 4;
@@ -49,6 +51,11 @@ export async function createWorld(opt = {}) {
       for (let i = 1; i < m; i++) ys[i] = clamp(ys[i], ys[i - 1] - maxG, ys[i - 1] + maxG);
       for (let i = m - 2; i >= 0; i--) ys[i] = clamp(ys[i], ys[i + 1] - maxG, ys[i + 1] + maxG);
       if (closed) { ys[0] = (ys[0] + ys[m - 1]) / 2; ys[m - 1] = ys[0]; }
+    }
+    if (o.flat == null) { // iron out every bump and kink: a wide box blur, so nothing launches the car
+      const R = 5, ys0 = Float32Array.from(ys), keepEnds = !closed;
+      for (let pass = 0; pass < 8; pass++) { const src = Float32Array.from(ys); for (let i = 0; i < m; i++) { if (keepEnds && (i < 2 || i > m - 3)) continue; let sum = 0; for (let k = -R; k <= R; k++) { let j = i + k; j = closed ? ((j % m) + m) % m : clamp(j, 0, m - 1); sum += src[j]; } ys[i] = sum / (2 * R + 1); } }
+      void ys0;
     }
     if (o.pin) { // match the road it joins at both ends
       const L = Math.min(40, m >> 1);
@@ -66,9 +73,7 @@ export async function createWorld(opt = {}) {
   const hwy = makeRoad('hwy', hr.map((r, k) => { const a = (k / HN) * TAU, w = 28 * NZ.n2(k * 0.33, 7.7); return [Math.cos(a) * (r + w), Math.sin(a) * (r + w)]; }), { closed: true, width: 13, name: 'Autostrada del Mare', smoothLen: 140, grade: 0.12 });
 
   // the mountain pass: winds up from the west and comes down in the north
-  const passC = []; for (let k = 0; k <= 46; k++) { const u = k / 46, r = 230 + (hr[0] - 200) * Math.pow(Math.abs(2 * u - 1), 1.15), a = (200 + 175 * u + 13 * Math.sin(u * Math.PI * 9) * (0.4 + 0.6 * Math.sin(u * Math.PI))) * Math.PI / 180; passC.push([Math.cos(a) * r, Math.sin(a) * r]); }
-  // keep the pass clear of the flat plateaus (its heights would fight theirs)
-  for (const P of [AUTO, TOWN]) { const R = 330 + (P === AUTO ? 190 : 160) + 60; for (const q of passC) { const dx = q[0] - P.x, dz = q[1] - P.z, d = Math.hypot(dx, dz); if (d < R) { q[0] = P.x + dx / d * R; q[1] = P.z + dz / d * R; } } }
+  const passC = []; for (let k = 0; k <= 46; k++) { const u = k / 46, r = 230 + (hr[0] - 200) * Math.pow(Math.abs(2 * u - 1), 1.15), a = (214 + 161 * u + 13 * Math.sin(u * Math.PI * 9) * (0.4 + 0.6 * Math.sin(u * Math.PI))) * Math.PI / 180; passC.push([Math.cos(a) * r, Math.sin(a) * r]); }
   const nearHwy = (x, z) => { let best = 1e9, bi = 0; for (let i = 0; i < hwy.m; i++) { const d = (hwy.pts[i].x - x) ** 2 + (hwy.pts[i].z - z) ** 2; if (d < best) { best = d; bi = i; } } return bi; };
   { const a = nearHwy(passC[0][0], passC[0][1]), b = nearHwy(passC[passC.length - 1][0], passC[passC.length - 1][1]); passC.unshift([hwy.pts[a].x, hwy.pts[a].z]); passC.push([hwy.pts[b].x, hwy.pts[b].z]); }
   const pass = makeRoad('pass', passC, { width: 11, name: 'Passo del Fulmine', smoothLen: 70, grade: 0.17, pin: [hwy.ys[nearHwy(passC[0][0], passC[0][1])], hwy.ys[nearHwy(passC[passC.length - 1][0], passC[passC.length - 1][1])]] });
@@ -91,14 +96,14 @@ export async function createWorld(opt = {}) {
   const rally = makeRoad('rally', ralPts, { closed: true, width: 9, surface: 'dirt', name: 'Sterrato del Bosco', smoothLen: 100, grade: 0.14, shoulder: 18, lines: false });
 
   // spurs that join everything to the highway
-  const closestPair = (A, B) => { let best = 1e18, ai = 0, bi = 0; for (let i = 0; i < A.m; i += 3) for (let j = 0; j < B.m; j += 3) { const d = (A.pts[i].x - B.pts[j].x) ** 2 + (A.pts[i].z - B.pts[j].z) ** 2; if (d < best) { best = d; ai = i; bi = j; } } return [ai, bi]; };
+  const closestPair = (A, B, avoid) => { let best = 1e18, ai = 0, bi = 0; for (let i = 0; i < A.m; i += 3) for (let j = 0; j < B.m; j += 3) { if (avoid && Math.hypot(B.pts[j].x - avoid[0], B.pts[j].z - avoid[1]) < 500) continue; const d = (A.pts[i].x - B.pts[j].x) ** 2 + (A.pts[i].z - B.pts[j].z) ** 2; if (d < best) { best = d; ai = i; bi = j; } } return [ai, bi]; };
   function spur(id, A, B, o = {}) {
-    const [ai, bi] = closestPair(A, B), a = A.pts[ai], b = B.pts[bi], dx = b.x - a.x, dz = b.z - a.z, L = Math.hypot(dx, dz) || 1, nx = -dz / L, nz = dx / L;
+    const [ai, bi] = closestPair(A, B, o.avoid), a = A.pts[ai], b = B.pts[bi], dx = b.x - a.x, dz = b.z - a.z, L = Math.hypot(dx, dz) || 1, nx = -dz / L, nz = dx / L;
     const c = [[a.x, a.z], [a.x + dx * 0.33 + nx * L * 0.06, a.z + dz * 0.33 + nz * L * 0.06], [a.x + dx * 0.66 - nx * L * 0.05, a.z + dz * 0.66 - nz * L * 0.05], [b.x, b.z]];
     return makeRoad(id, c, { width: 11, name: o.name || id, smoothLen: 60, pin: [A.ys[ai], B.ys[bi]], shoulder: 22 });
   }
   spur('spurAuto', auto, hwy, { name: 'Via dell\'Autodromo' }); spur('spurTown', townR, hwy, { name: 'Via del Centro' }); spur('spurRally', rally, hwy, { name: 'Via del Bosco' });
-  spur('spurTown2', townR, hwy, { name: 'Via del Porto' });
+  spur('spurTown2', townR, hwy, { name: 'Via del Porto', avoid: [hwy.pts[closestPair(townR, hwy)[1]].x, hwy.pts[closestPair(townR, hwy)[1]].z] });
   W.loops = { hwy, pass, auto, town: townR, rally };
 
   // ---------- fast road lookup ----------
@@ -135,7 +140,7 @@ export async function createWorld(opt = {}) {
     }
     return h;
   }
-  W.ramps.length = 0;
+  W.ramps.length = 0; W.rampH = rampH;
 
   function H(x, z) {
     let h = baseH(x, z);

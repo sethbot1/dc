@@ -170,7 +170,7 @@ export class Vehicle {
   constructor(def, model, lv) {
     this.def = def; this.model = model; this.lv = lv || [0, 0, 0];
     this.x = 0; this.y = 0; this.z = 0; this.yaw = 0; this.vx = 0; this.vz = 0; this.vy = 0; this.yr = 0; this.steer = 0;
-    this.nitro = 1; this.boost = false; this.grounded = true; this.pitch = 0; this.roll = 0; this.surf = 'asphalt'; this.onRoad = true; this.slip = 0; this.impact = 0; this.landed = 0; this.water = false; this.airT = 0; this.rpm = 0.2; this.gear = 1; this.brakeOn = 0;
+    this.nitro = 1; this.boost = false; this.grounded = true; this.pitch = 0; this.rampT = 0; this.roll = 0; this.surf = 'asphalt'; this.onRoad = true; this.slip = 0; this.impact = 0; this.landed = 0; this.water = false; this.airT = 0; this.rampT = 0; this.rpm = 0.2; this.gear = 1; this.brakeOn = 0;
     this.wspin = 0; this.drifting = false; this.drift = false; this.slipA = 0; this.dT = 0; this.driftAng = 0; this.accel = 0; this.latG = 0; this.hp = 0;
     this.spf = 0; this.wh = [0, 0, 0, 0]; this.lastSafe = { x: 0, z: 0, yaw: 0, y: 0 }; this.safeT = 0; this.rq = { n: 0 };
   }
@@ -257,14 +257,16 @@ export class Vehicle {
     }
     // ----- height
     const g = W.H(this.x, this.z);
+    if (W.rampH && W.rampH(this.x, this.z) > 0.05) this.rampT = 0.5; else if (this.rampT > 0) this.rampT -= dt;
     this.vy -= GRAV * dt; this.y += this.vy * dt;
     if (this.y <= g) {
       if (!this.grounded && this.vy < -6) { this.landed = -this.vy; this.vx *= 0.985; this.vz *= 0.985; }
       // carry the slope's speed, so a ramp launches you
       let cv = (g - this.gPrev) / dt || 0; if (!isFinite(cv)) cv = 0;
-      this.y = g; this.vy = cv > 5 ? Math.min(cv * 0.8, 24) : 0; this.grounded = true; this.airT = 0;
-    } else if (this.y > g + 0.5 || (this.y > g + 0.2 && this.vy > 4)) { if (this.grounded) { this.grounded = false; this.airT = 0; } this.airT += dt; }
-    else if (this.grounded && this.vy < 5) { this.y = g; this.vy = 0; }
+      // only the stunt ramps launch the car: everything else is glued to the road
+      this.y = g; this.vy = cv > 4 && this.rampT > 0 ? Math.min(cv * 0.9, 26) : 0; this.grounded = true; this.airT = 0;
+    } else if (this.rampT > 0 ? (this.y > g + 0.5 || (this.y > g + 0.2 && this.vy > 4)) : this.y > g + 2.5) { if (this.grounded) { this.grounded = false; this.airT = 0; } this.airT += dt; }
+    else if (this.grounded && (this.vy < 5 || !(this.rampT > 0))) { this.y = g; this.vy = 0; }
     else this.grounded = true;
     this.gPrev = g;
     this.wh[0] = hF; this.wh[1] = hR; this.wh[2] = hLt; this.wh[3] = hRt; this.sl = sl; this.sw = sw;

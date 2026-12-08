@@ -301,7 +301,7 @@ function cleanName(n) {
 db.exec(`CREATE TABLE IF NOT EXISTS drive_ghosts(channel TEXT NOT NULL, track TEXT NOT NULL, player_id INTEGER NOT NULL, ms INTEGER NOT NULL, car TEXT NOT NULL, data TEXT NOT NULL, at INTEGER NOT NULL, PRIMARY KEY(channel, track, player_id))`);
 db.exec("CREATE INDEX IF NOT EXISTS drive_ghosts_t ON drive_ghosts(channel, track, ms)");
 // where each route starts and the least ground a real run covers (metres); a ghost that doesn't fit is turned away
-const DRIVE = { auto: [819, -738, 6600], coast: [-886, 677, 2000], town: [162, 386, 5200], pass: [-1027, -374, 2900], rally: [-264, -120, 4200], grand: [93, 1186, 6700] };
+const DRIVE = { auto: [819, -738, 6600], coast: [-886, 677, 2000], town: [162, 386, 5200], pass: [-919, -599, 2800], rally: [-261, -150, 2700], grand: [93, 1186, 6700] };
 
 // ---------- anti-cheat ----------
 // Nothing here ever bans, hides or changes anyone by itself, so it can't punish an innocent player.
