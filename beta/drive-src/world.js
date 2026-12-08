@@ -358,6 +358,8 @@ export async function createWorld(opt = {}) {
   const bw = new Geo(), br = new Geo();
   const bRect = [];
   function building(x, z, sx, sz, floors, yaw) {
+    { const co = Math.cos(yaw), si = Math.sin(yaw), mg = 4; // never put a building on or beside a road
+      for (let u = -1; u <= 1; u += 0.5) for (let v = -1; v <= 1; v += 0.5) { const lx = u * (sx / 2 + mg), lz = v * (sz / 2 + mg), q = W.near(x + lx * co + lz * si, z - lx * si + lz * co); if (q.road >= 0 && q.d < q.hw + 2.5) return false; } }
     const y0 = H(x, z), h = floors * 3.3 + 0.6, wc = wallC[(R() * wallC.length) | 0], rc = roofC[(R() * roofC.length) | 0];
     bw.box(x, y0 + h / 2 - 0.3, z, sx, h, sz, yaw, wc, 6.6); br.roof(x, y0 + h - 0.35, z, sx, sz, 2 + R() * 1.4, yaw, rc, 0.45);
     bRect.push([x, z, sx, sz, yaw]);
@@ -375,7 +377,7 @@ export async function createWorld(opt = {}) {
       if (R() < 0.7) { const [wx, wz] = L((x0 + x1) / 2, (z0 + z1) / 2); for (let k = 0; k < 5; k++) { const qx = wx + (R() - 0.5) * 30, qz = wz + (R() - 0.5) * 20; plant('broad', qx, qz, 0.8 + R() * 0.4, R() * TAU, 0.9); addCol(qx, qz, 0.6, true); } }
     }
     // a bell tower in the middle
-    const [tx, tz] = L(55, 0), ty = H(tx, tz); bw.box(tx, ty + 17, tz, 8, 34, 8, 0, '#e4d4b2', 8); br.roof(tx, ty + 34, tz, 8, 8, 7, 0, '#9a3f2c', 0.6); br.box(tx, ty + 30.5, tz, 5, 3, 5, 0, '#b8a888'); addCol(tx, tz, 6, false); W.items.tower = [tx, tz];
+    const [tx, tz] = L(55, 108), ty = H(tx, tz); bw.box(tx, ty + 17, tz, 8, 34, 8, 0, '#e4d4b2', 8); br.roof(tx, ty + 34, tz, 8, 8, 7, 0, '#9a3f2c', 0.6); br.box(tx, ty + 30.5, tz, 5, 3, 5, 0, '#b8a888'); addCol(tx, tz, 6, false); W.items.tower = [tx, tz];
   }
   // farmhouses scattered inland
   for (let k = 0; k < 26; k++) {
