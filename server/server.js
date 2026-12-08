@@ -420,7 +420,7 @@ function writeScores(pid, ch, st, t) {
 function getLive(ch) {
   const r = k => { const v = q("SELECT value FROM live WHERE key=?").get(k + ":" + ch); return v ? JSON.parse(v.value) : null; };
   const ev = r("event");
-  return { announce: r("announce"), event: ev && ev.ends > now() ? ev : null, cheaters: [], low: LOW_USAGE, gz: true };
+  return { announce: r("announce"), refresh: r("refresh"), event: ev && ev.ends > now() ? ev : null, cheaters: [], low: LOW_USAGE, gz: true };
 }
 
 // ---------- prediction market ----------
@@ -1174,6 +1174,8 @@ ${ui.card("⚡ Global event", `${L.event ? `<div class="now"><span class="dot"><
 <div class="row"><input name="label" maxlength="40" placeholder="Name (optional), e.g. Golden Hour">${chSel(ch)}<button class="btn primary">Start for everyone</button></div></form>`, "Everyone playing gets the boost until it ends. It doesn't count toward offline earnings.")}
 </div>
 <div class="grid2">
+${ui.card("🔄 Force a refresh", `${L.refresh ? `<div class="now"><span class="dot"></span>Last sent ${dur((t - L.refresh.at) / 1000)} ago.</div>` : `<div class="now off">Never sent.</div>`}
+<form method="post" action="/admin/refresh?channel=${ch}" class="row" onsubmit="return confirm('Make everyone playing right now reload the game? It saves their progress first and gives them a few seconds of warning.')">${chSel(ch)}<button class="btn danger">Refresh everyone now</button></form>`, "For an important update. Players who have the game open get a warning, their save is sent, then the page reloads. Only pages that already have this feature can be refreshed this way; older open tabs reload on their own next visit.")}
 ${ui.card("🔎 Find a player", `<form method="get" action="/admin" class="row" data-tab-to="players"><input type="hidden" name="channel" value="${ch}"><input name="q" placeholder="Part of their name" required><button class="btn">Search</button></form>`, "Opens the Players tab with everyone whose name matches, real and fake.")}
 ${ui.card("🔑 Lost login code", `<form method="post" action="/admin/newcode?channel=${ch}" class="row" onsubmit="return confirm('Make a new login code for this player? Their old code stops working right away.')"><input name="name" maxlength="32" placeholder="Exact player name, e.g. dihlong" required><button class="btn">Make a new code</button></form>`, "They get a new code (shown once on the next page) and the old one stops working. Their game is kept.")}
 </div>
@@ -1536,6 +1538,7 @@ async function adminAction(req, res, url, act) {
   if (act === "pmclose" && id > 0) q("UPDATE pm_markets SET closes=MIN(closes,?) WHERE id=? AND status='open'").run(now(), id);
   if (act === "pmresolve" && id > 0 && f.get("win") !== null) pmSettle(id, Math.floor(+f.get("win")));
   if (act === "pmvoid" && id > 0) pmSettle(id, null);
+  if (act === "refresh") setLive("refresh", { id: crypto.randomBytes(6).toString("hex"), at: now() });
   if (act === "announce") {
     const text = String(f.get("text") || "").replace(/\s+/g, " ").trim().slice(0, 200);
     setLive("announce", f.get("clear") || !text ? null : { id: crypto.randomBytes(6).toString("hex"), text, at: now() });

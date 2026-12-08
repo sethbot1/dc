@@ -24,6 +24,7 @@ const ONLINE=(()=>{
   const api=()=>String((C.lock?"":st.api)||C.api||"").replace(/\/+$/,"");
   // what this browser had saved before the game started (before offline earnings were added)
   let hadLocal=false,localLast=0,localEver=0;try{const r=localStorage.getItem(SK);if(r){const o=JSON.parse(r);hadLocal=true;localLast=+o.last||0;localEver=+(o.ever!=null?o.ever:o.all)||0}}catch(e){}
+  let rfBase,rfGo=false;
   let outArm=0,outStep=false,copied=false,acctRedo=false,formErr="",boardErr="",status="",lastSync=0,board="ever",boardData=null,busy=false,showCode=false,synced=false,rev=null,ver=null,choice=null,me=null,live=null;
 
   async function call(method,p,body,opt={}){
@@ -51,6 +52,8 @@ const ONLINE=(()=>{
   // ---- announcements and global events ----
   let cheatNews=[];
   async function pollLive(){if(!api())return;let j;try{j=await call("GET","/api/live?channel="+CH,null,{anon:true})}catch(e){return}live=j;LOW=!!j.low;GZ=!!j.gz;
+    // the admin's "Force a refresh" button: warn, send the save, then reload (once per press). The first poll of a page just notes the current press.
+    {const rf=j.refresh?j.refresh.id:null;if(rfBase===undefined)rfBase=rf;else if(rf&&rf!==rfBase&&!rfGo){rfGo=true;try{save(true)}catch(e){}push().catch(()=>{});toast(L("Update!","Aggiornamento!"),L("The game is about to refresh with an important update. Your progress is being saved.","Il gioco si aggiorna tra poco con un aggiornamento importante. I tuoi progressi vengono salvati."),9000);setTimeout(()=>location.reload(),7000)}}
     const a=j.announce;if(a&&a.id!==st.seenAnn){st.seenAnn=a.id;keep();toast(L("Announcement","Annuncio"),esc(a.text),12000);const n=$("news");if(n){n.textContent=a.text;n.style.animation="none";void n.offsetWidth;n.style.animation=""}}
     // cheaters are not named in the game any more; take out any ticker lines from before
     if(typeof NEWS!=="undefined"&&cheatNews.length){cheatNews.forEach(f=>{const i=NEWS.indexOf(f);if(i>=0)NEWS.splice(i,1)});cheatNews=[]}
