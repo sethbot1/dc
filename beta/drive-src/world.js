@@ -355,7 +355,7 @@ export async function createWorld(opt = {}) {
   const rMat = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.8 });
   W.mats.windows = bMat;
   const wallC = ['#e9d3a8', '#d9b88a', '#e3a57a', '#cfc2a8', '#e8c9b0', '#c9a37f', '#efe3c6', '#d98f6a'], roofC = ['#b4533a', '#a64a34', '#c0603f', '#8c4030'];
-  const bw = new Geo(), br = new Geo();
+  W.items.land = []; const bw = new Geo(), br = new Geo();
   const bRect = [];
   function building(x, z, sx, sz, floors, yaw) {
     { const co = Math.cos(yaw), si = Math.sin(yaw), mg = 4; // never put a building on or beside a road
@@ -363,6 +363,12 @@ export async function createWorld(opt = {}) {
     const y0 = H(x, z), h = floors * 3.3 + 0.6, wc = wallC[(R() * wallC.length) | 0], rc = roofC[(R() * roofC.length) | 0];
     bw.box(x, y0 + h / 2 - 0.3, z, sx, h, sz, yaw, wc, 6.6); br.roof(x, y0 + h - 0.35, z, sx, sz, 2 + R() * 1.4, yaw, rc, 0.45);
     bRect.push([x, z, sx, sz, yaw]);
+    { // shopfront, awnings, chimney and rooftop clutter
+      const co = Math.cos(yaw), si = Math.sin(yaw), P = (lx, lz) => [x + lx * co + lz * si, z - lx * si + lz * co], AWN = ['#c9252b', '#2f6fb0', '#2e8b57', '#e0a21b', '#8a3cff'], ac = AWN[(R() * AWN.length) | 0];
+      if (sx > 11 && floors >= 1) for (const sd of [-1, 1]) { const [px, pz] = P(0, sd * (sz / 2 + 0.9)); br.box(px, y0 + 3.3, pz, sx * 0.8, 0.22, 1.9, yaw, ac); }
+      const cx0 = P(sx * 0.22, sz * 0.12); br.box(cx0[0], y0 + h + 0.9, cx0[1], 1.1, 3.2, 1.1, yaw, '#6b5a50');
+      if (floors >= 3) { const t = P(-sx * 0.2, -sz * 0.15); br.box(t[0], y0 + h + 0.7, t[1], 2.6, 1.6, 2.6, yaw, '#7d7f86'); br.cyl(t[0] + 2.4, y0 + h, t[1], 1.1, 1.1, 2.2, 10, '#9a7a52'); }
+    }
     const n = Math.max(1, Math.round(Math.max(sx, sz) / 8)); for (let k = 0; k < n; k++) { const f = (k + 0.5) / n - 0.5, ox = Math.cos(yaw) * (sx >= sz ? f * sx : 0) + Math.sin(yaw) * (sx >= sz ? 0 : f * sz), oz = -Math.sin(yaw) * (sx >= sz ? f * sx : 0) + Math.cos(yaw) * (sx >= sz ? 0 : f * sz); addCol(x + ox, z + oz, Math.min(sx, sz) * 0.5 + 1.5, false); }
   }
   // town blocks: between the streets
@@ -383,13 +389,75 @@ export async function createWorld(opt = {}) {
   for (let k = 0; k < 26; k++) {
     for (let t = 0; t < 30; t++) { const a = R() * TAU, r = 300 + R() * 950, x = Math.cos(a) * r, z = Math.sin(a) * r, h = H(x, z); if (h < 9 || h > 90 || nearAnyRoad(x, z, 20)) continue; if (W.plateaus.some(p => hyp(x - p.x, z - p.z) < p.r + 40)) continue; if (Math.abs(H(x + 6, z) - h) > 2 || Math.abs(H(x, z + 6) - h) > 2) continue; building(x, z, 11 + R() * 4, 8 + R() * 3, 1 + (R() < 0.3 ? 1 : 0), R() * TAU); for (let q = 0; q < 4; q++) { plant('cyp', x + 12 + q * 4, z + 12, 1, 0, 1); } break; }
   }
+  // ---------- more to see: downtown towers, plaza, villages, petrol stations, billboards, harbour ----------
+  {
+    const co = Math.cos(TOWN.rot), si = Math.sin(TOWN.rot), L = (lx, lz) => [TOWN.x + lx * co - lz * si, TOWN.z + lx * si + lz * co];
+    const xs = [-tw, -60, 170, tw], zs = [-th, 0, th];
+    // interior blocks: taller towards the centre
+    for (let a = 0; a < 3; a++) for (let b = 0; b < 2; b++) {
+      const x0 = xs[a] + 50, x1 = xs[a + 1] - 50, z0 = zs[b] + 55, z1 = zs[b + 1] - 55, mid = a === 1 ? 1 : 0;
+      for (let x = x0; x < x1 - 10; x += 34 + R() * 8) for (let z = z0; z < z1 - 10; z += 36 + R() * 8) {
+        if (R() < 0.15) continue; const [wx, wz] = L(x + 8, z + 8); if (Math.hypot(wx - W.items.tower[0], wz - W.items.tower[1]) < 26) continue;
+        building(wx, wz, 15 + R() * 8, 14 + R() * 8, mid ? 3 + ((R() * 6) | 0) : 1 + ((R() * 4) | 0), -TOWN.rot);
+      }
+    }
+    // a fountain plaza
+    { const [fx, fz] = L(55, -108), fy = H(fx, fz); br.cyl(fx, fy, fz, 7.5, 7.5, 0.9, 24, '#bdb6a6'); br.cyl(fx, fy + 0.9, fz, 6.4, 6.4, 0.2, 24, '#4a9bd0'); br.cyl(fx, fy, fz, 1.6, 1.0, 3.6, 12, '#cfc8b8'); br.cyl(fx, fy + 3.4, fz, 3.2, 3.2, 0.4, 16, '#cfc8b8'); br.cyl(fx, fy + 3.8, fz, 0.5, 0.2, 1.6, 8, '#cfc8b8'); addCol(fx, fz, 8.5, false); W.items.land.push({ id: 'fountain', name: 'Piazza della Fontana', x: fx, z: fz }); }
+    // plane trees and benches along the streets
+    for (const rd of W.roads) if (rd.id.startsWith('town')) for (let i = 4; i < rd.m - 2; i += 6) {
+      const p = rd.pts[i], q = rd.pts[(i + 1) % rd.m], tx = q.x - p.x, tz = q.z - p.z, l = Math.hypot(tx, tz) || 1, nx = -tz / l, nz = tx / l, off = rd.width / 2 + 4.2;
+      for (const sd of [-1, 1]) { const x = p.x + nx * off * sd, z = p.z + nz * off * sd; if (bRect.some(r => Math.abs(r[0] - x) < 14 && Math.abs(r[1] - z) < 14 && (() => { const dx = x - r[0], dz = z - r[1], c2 = Math.cos(r[4]), s2 = Math.sin(r[4]); return Math.abs(dx * c2 - dz * s2) < r[2] / 2 + 1.5 && Math.abs(dx * s2 + dz * c2) < r[3] / 2 + 1.5; })())) continue; if (R() < 0.7) { plant('broad', x, z, 0.65 + R() * 0.25, R() * TAU, 0.9); addCol(x, z, 0.5, true); } else br.box(x, H(x, z) + 0.5, z, 0.5, 0.9, 2.2, Math.atan2(nx, nz), '#6b4a2e'); }
+    }
+  }
+  // villages along the coast road
+  {
+    const sp = [0.07, 0.19, 0.31, 0.46, 0.62, 0.78, 0.9];
+    for (const f of sp) {
+      const i0 = Math.floor(f * hwy.m), p = hwy.pts[i0], q = hwy.pts[(i0 + 3) % hwy.m], tx = q.x - p.x, tz = q.z - p.z, l = Math.hypot(tx, tz) || 1, tnx = tx / l, tnz = tz / l, ix = -p.x, iz = -p.z, il = Math.hypot(ix, iz) || 1; let nx = -tnz, nz = tnx; if (nx * ix + nz * iz < 0) { nx = -nx; nz = -nz; }
+      const yaw = Math.atan2(tnx, tnz);
+      let made = 0; for (let k = -4; k <= 4 && made < 12; k++) for (const row of [0, 1]) {
+        const d = 24 + row * 22 + R() * 6, x = p.x + tnx * k * 17 + nx * d, z = p.z + tnz * k * 17 + nz * d, h = H(x, z); if (h < 4 || h > 95 || W.plateaus.some(pl => hyp(x - pl.x, z - pl.z) < pl.r + 30)) continue; if (Math.abs(H(x + 7, z) - h) > 2.4 || Math.abs(H(x, z + 7) - h) > 2.4) continue;
+        if (R() < 0.18) continue; const n0 = bRect.length; building(x, z, 8 + R() * 5, 8 + R() * 4, 1 + (R() < 0.35 ? 1 : 0), yaw + (R() - 0.5) * 0.25); if (bRect.length > n0) { made++; if (R() < 0.6) plant('cyp', x + 6, z + 6, 0.9, 0, 1); }
+      }
+      if (made > 2) W.items.land.push({ id: 'vil' + f, name: ['Borgo Rosa', 'San Dueck', 'Porto Vecchio', 'Casa Mare', 'Le Dune', 'Villa Sole', 'Monte Alto'][sp.indexOf(f)], x: p.x + nx * 40, z: p.z + nz * 40 });
+    }
+  }
+  // petrol stations and billboards beside the road
+  {
+    const gs = new Geo();
+    for (const f of [0.14, 0.4, 0.68, 0.86]) {
+      const i0 = Math.floor(f * hwy.m), p = hwy.pts[i0], q = hwy.pts[(i0 + 3) % hwy.m], tx = q.x - p.x, tz = q.z - p.z, l = Math.hypot(tx, tz) || 1, tnx = tx / l, tnz = tz / l, yaw = Math.atan2(tnx, tnz);
+      let nx = -tnz, nz = tnx; if (nx * -p.x + nz * -p.z < 0) { nx = -nx; nz = -nz; }
+      const d = hwy.width / 2 + 16, x = p.x + nx * d, z = p.z + nz * d, y = H(x, z); if (y < 4 || Math.abs(H(x + 8, z) - y) > 2 || Math.abs(H(x, z + 8) - y) > 2) continue;
+      const cl = Math.cos(yaw), sl = Math.sin(yaw), P = (lx, lz) => [x + lx * cl + lz * sl, z - lx * sl + lz * cl];
+      { const hw0 = hwy.width / 2, cm = hw0 + (d - hw0) / 2 + 4, cxp = p.x + nx * cm, czp = p.z + nz * cm; gs.box(cxp, y + 0.1, czp, d - hw0 + 8, 0.34, 24, yaw, '#4a4c52'); }
+      for (const [lx, lz] of [[-7, -3], [7, -3], [-7, 3], [7, 3]]) { const [a, b] = P(lx, lz); gs.box(a, y + 2.6, b, 0.5, 5.2, 0.5, yaw, '#e8e8e8'); }
+      gs.box(x, y + 5.4, z, 17, 0.5, 9, yaw, '#e8e8e8'); gs.box(x, y + 5.75, z, 17.2, 0.3, 9.2, yaw, '#c9252b');
+      for (const lx of [-3.5, 3.5]) { const [a, b] = P(lx, 0); gs.box(a, y + 0.6, b, 0.9, 1.2, 1.8, yaw, '#d8d8d8'); gs.box(a, y + 1.0, b, 0.95, 0.5, 1.4, yaw, '#e0a21b'); }
+      { const [a, b] = P(0, 11); gs.box(a, y + 2, b, 14, 4, 6, yaw, '#e9e1cc'); gs.box(a, y + 4.2, b, 14.6, 0.5, 6.6, yaw, '#c9252b'); gs.box(a, y + 1.4, b - 0, 12, 1.6, 0.2 + 6.05, yaw, '#4a6a88'); addCol(a, b, 6, false); }
+      { const [a, b] = P(-12, 0); gs.box(a, y + 5, b, 0.5, 10, 0.5, yaw, '#555'); gs.box(a, y + 10, b, 3, 3.4, 0.5, yaw, '#c9252b'); }
+      W.items.land.push({ id: 'gas' + f, name: 'Stazione di servizio', x, z });
+    }
+    // billboards: a wall of sponsor colours
+    const BC = ['#f2c230', '#2f6fb0', '#c9252b', '#2e8b57', '#ff7a1a', '#8a3cff'];
+    for (let k = 0; k < 18; k++) {
+      const f = (k + 0.37) / 18, i0 = Math.floor(f * hwy.m), p = hwy.pts[i0], q = hwy.pts[(i0 + 3) % hwy.m], tx = q.x - p.x, tz = q.z - p.z, l = Math.hypot(tx, tz) || 1, tnx = tx / l, tnz = tz / l, yaw = Math.atan2(tnx, tnz);
+      let nx = -tnz, nz = tnx; if (R() < 0.5) { nx = -nx; nz = -nz; } const d = hwy.width / 2 + 7 + R() * 3, x = p.x + nx * d, z = p.z + nz * d, y = H(x, z); if (y < 3 || nearAnyRoad(x, z, 3.5)) continue;
+      const c = BC[(R() * BC.length) | 0], fy = yaw + Math.PI / 2; gs.box(x, y + 3, z, 0.4, 6, 0.4, 0, '#444'); gs.box(x, y + 7.2, z, 9, 4.2, 0.35, yaw + (nx * tnz - nz * tnx > 0 ? 0 : 0), '#2a2d34'); gs.box(x, y + 7.2, z, 8.4, 3.6, 0.4, yaw, c); gs.box(x, y + 7.2, z, 5, 0.5, 0.45, yaw, '#fff'); void fy;
+    }
+    // harbour: container stacks and a gantry crane near the pier
+    { const ha = Math.PI * 0.55; let hr2 = 1700; for (; hr2 > 300; hr2 -= 3) if (baseH(Math.cos(ha) * hr2, Math.sin(ha) * hr2) >= 1) break; const bx = Math.cos(ha) * (hr2 - 60), bz = Math.sin(ha) * (hr2 - 60), yaw = ha + Math.PI / 2, CC = ['#c9252b', '#2f6fb0', '#e0a21b', '#2e8b57', '#d8d8d0', '#8a3cff'];
+      const cl = Math.cos(yaw), sl = Math.sin(yaw), P = (lx, lz) => [bx + lx * cl + lz * sl, bz - lx * sl + lz * cl]; const y = H(bx, bz);
+      if (y > 1 && !nearAnyRoad(bx, bz, 40)) { for (let a = 0; a < 6; a++) for (let b = 0; b < 3; b++) { const st = (R() * 3 | 0) + 1; for (let k = 0; k < st; k++) { const [px, pz] = P(a * 6.4 - 16, b * 2.9 - 8); gs.box(px, y + 1.4 + k * 2.7, pz, 6.1, 2.6, 2.5, yaw, CC[(R() * CC.length) | 0]); } } addCol(...P(0, -6), 14, false);
+        for (const sd of [-1, 1]) { const [px, pz] = P(-22 + 0, sd * 9); gs.box(px, y + 9, pz, 1, 18, 1, yaw, '#f2c230'); } const [cx1, cz1] = P(-22, 0); gs.box(cx1, y + 18, cz1, 1.2, 1.2, 28, yaw + Math.PI / 2, '#f2c230'); W.items.land.push({ id: 'harbour', name: 'Porto Container', x: bx, z: bz }); } }
+    const m = new THREE.Mesh(gs.build(), new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.7 })); m.castShadow = true; m.receiveShadow = true; W.group.add(m);
+  }
   const wallMesh = new THREE.Mesh(bw.build(), bMat); wallMesh.castShadow = true; wallMesh.receiveShadow = true; W.group.add(wallMesh);
   rMat.side = THREE.DoubleSide; const roofMesh = new THREE.Mesh(br.build(), rMat); roofMesh.castShadow = true; W.group.add(roofMesh);
   flushTrees();
 
   // ---------- landmarks ----------
   prog(0.75, 'Raising landmarks'); await tick();
-  W.items.land = [];
   const lm = new Geo(), lmGlow = [];
   // lighthouse on the coast, where the highway touches the shore on the east
   {
