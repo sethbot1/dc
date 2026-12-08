@@ -371,8 +371,10 @@ const LAUR=L("Laurels","Allori");
 let ascArm=0;
 $("ascBtn").onclick=()=>{const gain=halosFor(S.all)-S.halo;if(gain<1)return;
   if(Date.now()-ascArm>3000){ascArm=Date.now();$("ascBtn").textContent=L(`Sure? Start over for +${fmt(gain)} Laurels`,`Sicuro? Ricomincia per +${fmt(gain)} Allori`);setTimeout(()=>{ascArm=0},3000);return}
-  ascArm=0;const keep={all:S.all,halo:S.halo+gain,spent:S.spent,hv:S.hv,asc:S.asc+1,gold:S.gold,play:S.play,ach:S.ach,clicks:S.clicks,brand:S.brand,mute:S.mute};
-  const kept=hv("h17")?[...S.up].filter(id=>{const u=UM[id];return u.kind==="b"&&u.t<2}):[];keep.trades=S.trades;keep.profit=S.profit;keep.best=S.best;Object.assign(keep,{rp:S.rp,crown:S.crown,cspent:S.cspent,cv:S.cv,ever:S.ever,ascn:S.ascn,divs:S.divs,combo:S.combo,kas:S.kas,td:S.td,fish:S.fish,mafia:S.mafia,ski:S.ski,foot:S.foot,pz:S.pz,ns:S.ns,dc:S.dc,ctr:S.ctr,cprof:S.cprof,ac:S.ac});
+  ascArm=0;const RUN=new Set(["d","total","hand","own","up","buffs","run","last","pf","ord","lim","shs","tips","divEp","mchk","cx","lang"]);
+  // a rebirth only resets this run (Duecks, shops, upgrades). Everything else, every game save included (Helen Keller, Il Salto, the 3D games, anything added later), is carried over untouched.
+  const keep={};for(const k of Object.keys(S))if(!RUN.has(k))keep[k]=S[k];Object.assign(keep,{halo:S.halo+gain,asc:S.asc+1});
+  const kept=hv("h17")?[...S.up].filter(id=>{const u=UM[id];return u.kind==="b"&&u.t<2}):[];
   S=Object.assign(fresh(),keep);kept.forEach(id=>S.up.add(id));startShops();if(crn("c0"))S.d=1e9;if(crn("c10"))S.d=Math.max(S.d,1e15);
   lastUKey="";recalc();save(true);const p=hv("h14")?5:hv("h7")?3:2;toast(L("Reborn!","Rinascita!"),L(`+${fmt(gain)} Laurels. Production +${p}% each.`,`+${fmt(gain)} Allori. Produzione +${p}% ciascuno.`));blip(220,.4,"sine",.15)};
 const hrows=H.map(([id,name,desc,cost])=>{const el=document.createElement("button");el.className="hu";

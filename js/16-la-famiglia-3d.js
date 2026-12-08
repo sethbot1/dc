@@ -837,8 +837,8 @@ const ET={
  heli:{n:["Police helicopter","Elicottero della polizia"],hp:900,air:1,dmg:6,rate:.09,burst:[6,10],range:95,acc:.045,cop:1},
  tank:{n:["Army tank","Carro armato"],hp:1600,spd:5,veh:1,cop:1},
  clerk:{n:["Shopkeeper","Negoziante"],hp:9999,spd:0,calm:1,still:1},sun:{n:["Sunbather","Bagnante"],hp:9999,spd:0,calm:1,still:1},nonna:{n:["Nonna","Nonna"],hp:9999,spd:0,calm:1,still:1},fam:{n:["Family soldier","Soldato della famiglia"],hp:9999,spd:0,calm:1,still:1},
- dancer:{n:["Clubber","Ballerino"],hp:55,spd:0,calm:1,still:1,dance:1},dj:{n:["DJ Dueckino","DJ Dueckino"],hp:9999,spd:0,calm:1,still:1,dance:2},bouncer:{n:["Bouncer","Buttafuori"],hp:9999,spd:0,calm:1,still:1,sc:1.12},
- guest:{n:["Clubber","Ballerino"],hp:55,spd:0,calm:1,still:1},dancer2:{n:["Clubber","Ballerino"],hp:55,spd:0,calm:1,still:1,dance:3},
+ dancer:{n:["Clubber","Ballerino"],hp:55,kill:1,spd:0,calm:1,still:1,dance:1},dj:{n:["DJ Dueckino","DJ Dueckino"],hp:9999,spd:0,calm:1,still:1,dance:2},bouncer:{n:["Bouncer","Buttafuori"],hp:9999,spd:0,calm:1,still:1,sc:1.12},
+ guest:{n:["Clubber","Ballerino"],hp:55,kill:1,spd:0,calm:1,still:1},dancer2:{n:["Clubber","Ballerino"],hp:55,kill:1,spd:0,calm:1,still:1,dance:3},
  crew:{n:["Deck crew","Equipaggio"],hp:9999,spd:0,calm:1,still:1},busker:{n:["Street musician","Musicista di strada"],hp:55,spd:0,calm:1,still:1},painter:{n:["Painter","Pittore"],hp:55,spd:0,calm:1,still:1},fisher:{n:["Fisherman","Pescatore"],hp:55,spd:0,calm:1,still:1},gelataio:{n:["Gelato seller","Gelataio"],hp:55,spd:0,calm:1,still:1}};
 const SKIN=["#f0c8a8","#e0b090","#c89070","#a87050","#8a5a3a","#f4d4b8"];
 const hx=h=>typeof h==="string"&&h[0]==="#"?hexc(h):h;
@@ -880,11 +880,11 @@ function boom(p,r,dmg,team,src){SND.boom(hyp(p[0]-camP[0],p[1]-camP[1],p[2]-camP
   if(src!=="pl"||true){const d=hyp(pp[0]-p[0],pp[1]+1-p[1],pp[2]-p[2]);if(d<r&&!(src==="pl"&&P.veh)){hurtP(dmg*(1-d/(r*1.5))*(P.veh?.5:.35),p);if(!P.veh&&d<r*.85){const n=Math.max(d,.5),k=(r-d)*1.3/n;ragP([(pp[0]-p[0])*k,2+(r-d)*.5,(pp[2]-p[2])*k],null,1.5)}}}
   if(src==="pl")crime(2,p,1)}
 // ---------- damage ----------
-function hurtE(e,d,src,dir,head,expl){if(e.dead||d<=0)return;const t=ET[e.k];if(t.calm&&e.k!=="snitch")return;if(e.inv)return;
+function hurtE(e,d,src,dir,head,expl){if(e.dead||d<=0)return;const t=ET[e.k];if(t.calm&&!t.kill&&e.k!=="snitch")return;if(e.inv)return;
   if(t.veh&&!expl&&src==="pl"&&!P.veh)d*=.08;e.hp-=d;e.hitT=.12;e.lastD=d;
   if(!t.veh&&!t.air)sauce([e.p[0],e.p[1]+1.2*e.sc,e.p[2]],head?10:5,dir,head);else for(let i=0;i<6;i++)part([e.p[0],e.p[1]+1.5,e.p[2]],[rr(-6,6),rr(2,8),rr(-6,6)],.4,[1,.8,.3],.08,9,2,"spark");
   if(src==="pl"){if(e.thief){}else if(t.civ){e.flee=8;e.from=[P.p[0],P.p[2]]}else if(!e.hostile){e.hostile=1;if(e.team==="en")for(const o of ENTS)if(o.team==="en"&&!o.dead&&hyp(o.p[0]-e.p[0],o.p[2]-e.p[2])<30)o.hostile=1}e.tgt=P;
-    if(t.cop)crime(e.hp<=0?3:2,e.p,1);else if(t.civ&&e.k!=="snitch"&&!e.thief)crime(1,e.p)}
+    if(t.cop)crime(e.hp<=0?3:2,e.p,1);else if((t.civ||t.kill)&&e.k!=="snitch"&&!e.thief)crime(1,e.p)}
   if(e.hp<=0)killE(e,src,dir,head,expl);
   else if(expl&&d>10&&!t.veh&&!t.air&&!e.car&&!t.boss){const dd=dir||[rr(-1,1),0,rr(-1,1)];ragHit(e,[dd[0]*6,0,dd[2]*6],8,1)}}
 function killE(e,src,dir,head,expl){if(R){if(e.k==="heli")R.heliT=R.T+90;if(e.k==="tank")R.tankT=R.T+60}e.dead=1;e.deadT=0;e.hp=0;const t=ET[e.k];e.fallDir=dir?Math.atan2(dir[0],-dir[2]):e.yaw;if(e.car){const c=e.car;e.car=null;if(c.driver===e)c.driver=null;const r=rgtC(c);e.p=[c.p[0]-r[0]*1.3,c.p[1],c.p[2]-r[1]*1.3];e.yaw=c.yaw}
@@ -892,7 +892,7 @@ function killE(e,src,dir,head,expl){if(R){if(e.k==="heli")R.heliT=R.T+90;if(e.k=
   if(!t.veh&&!t.air&&!e.rag){const kb=expl?8:Math.min(6,1.2+(e.lastD||20)*.035)+(head?.6:0),d=dir||[Math.sin(e.yaw),0,-Math.cos(e.yaw)];e.rag=newRag(e.p,e.yaw,e.sc||1,[d[0]*kb,expl?4.5:.3,d[2]*kb],expl?null:[d[0]*-.6,0,d[2]*-.6],expl?2:.35);e.rag.hatOff=Math.random()<.4}
   if(t.veh||t.air){boom([e.p[0],e.p[1]+1.5,e.p[2]],t.air?10:8,120,"x","x");if(t.air)e.fallV=[0,-2,0]}
   else{sauce([e.p[0],e.p[1]+1.2*e.sc,e.p[2]],head?24:14,dir,true);e.pool=1;if(famS().sauce===0)for(let i=0;i<30;i++)part([e.p[0],e.p[1]+1.2,e.p[2]],[rr(-4,4),rr(3,8),rr(-4,4)],rr(.8,1.6),pick(saucePal()),.1,6,.5,"conf")}
-  if(src==="pl"){R.kills++;famS().kills++;if(!t.civ){feed(N(t.n),head,expl);SND.kill()}hitMark(1);if(t.cop)crime(3,e.p,1);else if(t.civ&&!e.thief)crime(2,e.p)}
+  if(src==="pl"){R.kills++;famS().kills++;if(!t.civ){feed(N(t.n),head,expl);SND.kill()}hitMark(1);if(t.cop)crime(3,e.p,1);else if((t.civ||t.kill)&&!e.thief)crime(2,e.p)}
   // what people drop: money (Duecks) from anyone, guns and ammo from the armed
   if(!t.air&&!t.veh&&e.k!=="snitch"){const m=t.civ?payOf(15,.4):payOf(40,1.2);PICK.push({k:"cash",v:Math.round(m*rr(.6,1.4)),x:e.p[0],z:e.p[2],y:e.p[1],t:0,life:40});
     if(!t.civ&&Math.random()<.55)PICK.push({k:"ammo",x:e.p[0]+rr(-.6,.6),z:e.p[2]+rr(-.6,.6),y:e.p[1],t:0,life:40});
@@ -947,13 +947,15 @@ function fire(){const w=curW(),d=WP[w],a=P.am[w];if(P.swap>0||P.reloadT>0||P.fir
   const sp=spread();for(let k=0;k<d.p;k++){const a1=rr(0,TAU),m=sp*Math.sqrt(Math.random()),dir=norm3([f[0]+r[0]*Math.cos(a1)*m+u[0]*Math.sin(a1)*m,f[1]+r[1]*Math.cos(a1)*m+u[1]*Math.sin(a1)*m,f[2]+r[2]*Math.cos(a1)*m+u[2]*Math.sin(a1)*m]);
     const hit=shoot(o,dir,d.d,"pl",260);if(k<3)PROJ.push({p:[...mz],v:[dir[0]*260,dir[1]*260,dir[2]*260],team:"fx",kind:"tr",life:Math.min(.25,hit/260),c:[1,.85,.5]})}}
 // a bullet along a ray: walls stop it; the first body or car in the way takes the damage
-function shoot(o,d,dmg,team,max){const wall=rayBoxes(o,d,max);let best=wall.t,he=null,head=0,hc=null;
+function shoot(o,d,dmg,team,max){const wall=rayBoxes(o,d,max);let best=wall.t,he=null,head=0,hc=null,hd=null;
   if(team==="pl")for(const e of ENTS){if(!e.rag||!e.dead)continue;const q=e.rag.x[0],t=(q[0]-o[0])*d[0]+(q[1]-o[1])*d[1]+(q[2]-o[2])*d[2];if(t<0||t>best)continue;const m=hyp(o[0]+d[0]*t-q[0],o[1]+d[1]*t-q[1],o[2]+d[2]*t-q[2]);if(m<.5){pushRag(e.rag,[d[0]*Math.min(4,dmg*.05),.5,d[2]*Math.min(4,dmg*.05)],[o[0]+d[0]*t,o[1]+d[1]*t,o[2]+d[2]*t],.6);sauce([q[0],q[1],q[2]],2,d)}}
   for(const e of ENTS){if(e.dead||e.team===team||(e.k==="don"||e.k==="vinny"))continue;if(e.car&&!ET[e.k].air)continue;const h=hitTest(e,o,d,best);if(h&&h[0]<best){best=h[0];he=e;head=h[1];hc=null}}
   for(const c of CARS){if(team==="pl"&&c===P.veh)continue;if(team!=="pl"&&c.driver&&c.driver.team===team)continue;const h=hitCar(c,o,d,best);if(h!=null&&h<best){best=h;hc=c;he=null}}
+  if(team==="pl")for(const dg of DOGS){if(dg.dead)continue;const h=sph(o,d,[dg.p[0],dg.p[1]+.3,dg.p[2]],.42);if(h!=null&&h<best){best=h;hd=dg;he=null;hc=null}}
   if(team!=="pl"&&P&&!P.dead){const tp=P.veh?P.veh.p:P.p,c=[tp[0],tp[1]+(P.veh?.9:P.crouch?.8:1.1),tp[2]],h=sph(o,d,c,P.veh?2:.5);if(h!=null&&h<best){hurtP(dmg,o);return h}}
   const hp=[o[0]+d[0]*best,o[1]+d[1]*best,o[2]+d[2]*best];
-  if(he){hurtE(he,dmg*(head?2.2:1),team,d,head);if(team==="pl"){hitMark(0,head);if(head)SND.head();else SND.hit()}}
+  if(hd){hurtDog(hd,dmg,d);hitMark(0);SND.hit()}
+  else if(he){hurtE(he,dmg*(head?2.2:1),team,d,head);if(team==="pl"){hitMark(0,head);if(head)SND.head();else SND.hit()}}
   else if(hc){hurtCar(hc,dmg*.7,team);for(let i=0;i<4;i++)part(hp,[rr(-2,2),rr(1,3),rr(-2,2)],.3,[1,.8,.4],.04,9,2,"spark");if(team==="pl")hitMark(0)}
   else if(best<max){if(wall.b&&wall.b.prop&&team==="pl")shotProp(wall.b.prop,o);for(let i=0;i<4;i++)part(hp,[rr(-2,2)+wall.n[0]*3,rr(1,3),rr(-2,2)+wall.n[2]*3],.35,wall.b?shade(wall.b.c,.8):[.75,.7,.6],.04,9,0,"debris");part(hp,[wall.n[0]*.6,.4,wall.n[2]*.6],.5,[.6,.58,.55],.12,-.3,0,"smoke")}
   return best}
@@ -964,7 +966,8 @@ function hitTest(e,o,d,max){const t=ET[e.k],s=e.sc;
   let best=null;if(hh!=null&&hh<max&&!e.dead)best=[hh,1];if(bb&&bb[0]<max&&(!best||bb[0]<best[0]))best=[bb[0],0];return best}
 function sph(o,d,c,r){const oc=[o[0]-c[0],o[1]-c[1],o[2]-c[2]],b=oc[0]*d[0]+oc[1]*d[1]+oc[2]*d[2],q=oc[0]**2+oc[1]**2+oc[2]**2-r*r,h=b*b-q;if(h<0)return null;const t=-b-Math.sqrt(h);return t>=0?t:null}
 function melee(){if(P.meleeT>0)return;P.meleeT=.45;P.fireCd=.45;SND.melee();const f=FP()?aimDir():[Math.sin(P.yaw),0,-Math.cos(P.yaw)];P.by=Math.atan2(f[0],-f[2]);P.aimT=.8;
-  for(const e of ENTS){if(e.dead||ET[e.k].veh||ET[e.k].air||e.k==="don"||e.k==="vinny")continue;const dx=e.p[0]-P.p[0],dz=e.p[2]-P.p[2],d=hyp(dx,dz);if(d<1.9&&d>.01&&Math.abs(e.p[1]-P.p[1])<1.2){const dot=(dx*f[0]+dz*f[2])/d;if(dot>.4){hurtE(e,(ET[e.k].boss?40:WP.fist.d)*(1+.25*(famS().gym||0)),"pl",[dx/d,0,dz/d],0);if(!e.dead&&!ET[e.k].boss&&Math.random()<(P.boost>0?.6:.3))ragHit(e,[dx/d*4,0,dz/d*4],5,0);else{e.p[0]+=dx/d*.5;e.p[2]+=dz/d*.5}hitMark(0);SND.hit();crime(1,e.p);break}}}}
+  for(const e of ENTS){if(e.dead||ET[e.k].veh||ET[e.k].air||e.k==="don"||e.k==="vinny")continue;const dx=e.p[0]-P.p[0],dz=e.p[2]-P.p[2],d=hyp(dx,dz);if(d<1.9&&d>.01&&Math.abs(e.p[1]-P.p[1])<1.2){const dot=(dx*f[0]+dz*f[2])/d;if(dot>.4){hurtE(e,(ET[e.k].boss?40:WP.fist.d)*(1+.25*(famS().gym||0)),"pl",[dx/d,0,dz/d],0);if(!e.dead&&!ET[e.k].boss&&Math.random()<(P.boost>0?.6:.3))ragHit(e,[dx/d*4,0,dz/d*4],5,0);else{e.p[0]+=dx/d*.5;e.p[2]+=dz/d*.5}hitMark(0);SND.hit();crime(1,e.p);break}}}
+  for(const dg of DOGS){if(dg.dead)continue;const dx=dg.p[0]-P.p[0],dz=dg.p[2]-P.p[2],d=hyp(dx,dz);if(d<1.9&&d>.01&&Math.abs(dg.p[1]-P.p[1])<1.2&&(dx*f[0]+dz*f[2])/d>.4){hurtDog(dg,WP.fist.d*(1+.25*(famS().gym||0)),[dx/d,0,dz/d]);hitMark(0);SND.hit();break}}}
 function throwGren(){}
 // ---------- projectiles ----------
 function stepProj(dt){for(let i=PROJ.length-1;i>=0;i--){const q=PROJ[i];q.life-=dt;if(q.g)q.v[1]-=q.g*dt;const o=[...q.p],sp=hyp(...q.v),d=[q.v[0]/sp,q.v[1]/sp,q.v[2]/sp],step=sp*dt;
@@ -1917,7 +1920,7 @@ function stepRag(r,dt){if(r.sleep)return;r.t+=dt;const x=r.x,v=r.v,n=x.length,ol
 function pushRag(r,v,at,rad){wakeRag(r);for(let i=0;i<r.x.length;i++){if(at&&hyp(r.x[i][0]-at[0],r.x[i][1]-at[1],r.x[i][2]-at[2])>rad)continue;for(let k=0;k<3;k++)r.v[i][k]+=v[k]}}
 function ragCenter(r){return r.x[0]}
 // someone gets hit hard enough to go flying (by a car, a blast, a heavy hit); alive ones get up again after a while
-function ragHit(e,v,sp,blast,sweep){if(e.car||ET[e.k].air||ET[e.k].veh||ET[e.k].calm)return;if(e.rag){pushRag(e.rag,v);return}
+function ragHit(e,v,sp,blast,sweep){if(e.car||ET[e.k].air||ET[e.k].veh||(ET[e.k].calm&&!ET[e.k].kill))return;if(e.rag){pushRag(e.rag,v);return}
   const up=blast?Math.min(9,3+sp*.4):Math.min(7,1.6+sp*.22);e.rag=newRag(e.p,e.yaw,e.sc||1,[v[0],v[1]+up,v[2]],sweep,blast?2:.6);e.fly=null;e.down=0;e.getUp=rr(1.2,2.2)}
 function ragGetUp(e){const r=e.rag,pv=r.x[0];e.rag=null;const i=RAGS.indexOf(r);if(i>=0)RAGS.splice(i,1);const fp=freePt(pv[0],pv[2],.4,4);e.p=[fp[0],floorAt(fp[0],fp[1],pv[1]+.5),fp[1]];e.down=.7;e.yaw=Math.atan2(r.x[2][0]-r.x[0][0],-(r.x[2][2]-r.x[0][2]))||e.yaw}
 // the player goes flying
@@ -2354,6 +2357,7 @@ function flame(mz,f,d){const a=P.am[curW()];if(a.mag<=0){if(a.res>0)reload();els
   if(Math.random()<.3)LTX.push({p:[mz[0]+f[0]*3,mz[1],mz[2]+f[2]*3],r:6,c:[2.4,1.2,.4],t:.06});crime(1,P.p,1);
   const pp=posOf(P);for(const e of ENTS){if(e.dead||e.team==="pl"||e.k==="don"||e.k==="vinny"||ET[e.k].air)continue;const dx=e.p[0]-pp[0],dy=e.p[1]+1-mz[1],dz=e.p[2]-pp[2],dd=hyp(dx,dy,dz);
     if(dd<rg+.6&&dd>.1&&(dx*f[0]+dy*f[1]+dz*f[2])/dd>.9){hurtE(e,d.d,"pl",[dx/dd,0,dz/dd],0);e.burnT=2.5;if(!e.dead&&ET[e.k].civ){e.flee=6;e.from=[pp[0],pp[2]]}}}
+  for(const dg of DOGS){if(dg.dead)continue;const dx=dg.p[0]-pp[0],dy=dg.p[1]+.3-mz[1],dz=dg.p[2]-pp[2],dd=hyp(dx,dy,dz);if(dd<rg+.6&&dd>.1&&(dx*f[0]+dy*f[1]+dz*f[2])/dd>.9)hurtDog(dg,d.d,[dx/dd,0,dz/dd])}
   for(const c of CARS){if(c===P.veh)continue;const dx=c.p[0]-pp[0],dz=c.p[2]-pp[2],dd=hyp(dx,dz);if(dd<rg+1.5&&dd>.1&&(dx*f[0]+dz*f[2])/dd>.85)hurtCar(c,d.d*.5,"pl")}}
 // ---------- a kick ----------
 function kickMove(){if(P.kickT>0||P.meleeT>0||P.dead||P.rag||P.ent||!P.onG)return;P.kickT=.5;P.kickHit=0;P.fireCd=Math.max(P.fireCd,.45);const f=FP()?aimDir():[Math.sin(P.yaw),0,-Math.cos(P.yaw)];P.by=Math.atan2(f[0],-f[2]);P.aimT=.8;SND.melee()}
@@ -2361,6 +2365,7 @@ function doKick(){const f=[Math.sin(P.by),0,-Math.cos(P.by)],pp=P.p,pw=1+.25*(fa
   for(const e of ENTS){if(e.dead||ET[e.k].veh||ET[e.k].air||e.k==="don"||e.k==="vinny"||e.car)continue;const dx=e.p[0]-pp[0],dz=e.p[2]-pp[2],d=hyp(dx,dz);
     if(d<2.2&&d>.01&&Math.abs(e.p[1]-pp[1])<1.2&&(dx*f[0]+dz*f[2])/d>.35){hurtE(e,(ET[e.k].boss?30:42)*pw,"pl",[dx/d,0,dz/d],0);if(!e.dead&&!ET[e.k].boss)ragHit(e,[f[0]*7*pw,2.5,f[2]*7*pw],7,0,[f[0]*6,2,f[2]*6]);else if(!e.dead){e.p[0]+=f[0]*.6;e.p[2]+=f[2]*.6}
       if(!e.dead&&ET[e.k].civ){e.flee=8;e.from=[pp[0],pp[2]]}crime(1,e.p);hit=1}}
+  for(const dg of DOGS){if(dg.dead)continue;const dx=dg.p[0]-pp[0],dz=dg.p[2]-pp[2],d=hyp(dx,dz);if(d<2.2&&d>.01&&Math.abs(dg.p[1]-pp[1])<1.2&&(dx*f[0]+dz*f[2])/d>.35){hurtDog(dg,42*pw,[dx/d,0,dz/d]);hit=1}}
   for(const pr of W.props){if(pr.st||pr.gone)continue;const d=hyp(pr.x-pp[0],pr.z-pp[2]);if(d<2&&((pr.x-pp[0])*f[0]+(pr.z-pp[2])*f[2])/Math.max(d,.01)>.3){pr.by="pl";knock(pr,[f[0]*7,f[2]*7],"kick");hit=1}}
   for(const c of CARS){if(c===P.veh||CM[c.m].heavy||CM[c.m].fly)continue;const[a,b,r]=circ(c);if(segD(pp[0]+f[0]*.9,pp[2]+f[2]*.9,a,b)<r+.3){c.v[0]+=f[0]*(c.m==="vespa"?5:1.6);c.v[1]+=f[2]*(c.m==="vespa"?5:1.6);c.parked=0;hurtCar(c,6,"pl");
     if(c.m==="vespa"&&c.driver&&c.driver!==P)throwRider(c,8);else if(!c.mine&&!c.cop&&Math.random()<.5){SND.alarm()}hit=1;break}}
@@ -2954,6 +2959,8 @@ function dogMove(d,tx,tz,spd,dt,stop=0){const dx=tx-d.p[0],dz=tz-d.p[2],l=hyp(dx
   d.p[1]=floorAt(d.p[0],d.p[2],d.p[1]+.35);d.yaw+=angD(d.yaw,Math.atan2(dx,-dz))*Math.min(1,dt*8);d.spd=lerp(d.spd,v,Math.min(1,dt*10));return l}
 function bark(d,whine){const dist=hyp(d.p[0]-camP[0],d.p[2]-camP[2]);if(dist>45)return;const v=.07*(1-dist/45),f=d.b.H<.15&&d.b.L<.2?760:d.b.L>.35?300:450;
   if(whine){tone(f*1.6,.45,"sine",v*.5,0,f*1.1);return}tone(f,.07,"square",v,0,f*.6);tone(f*.95,.08,"square",v,.14,f*.55);d.barkV=.3}
+function hurtDog(d,dmg,dir){if(d.dead||dmg<=0)return;d.hp=(d.hp==null?30:d.hp)-dmg;sauce([d.p[0],d.p[1]+.3,d.p[2]],4,dir);if(d.hp>0){d.flee=5;d.from=[P.p[0],P.p[2]];d.pet=0;bark(d,1);return}killDog(d,dir)}
+function killDog(d,dir){d.dead=1;const i=DOGS.indexOf(d);if(i>=0)DOGS.splice(i,1);if(d.spot)d.spot.killed=1;sauce([d.p[0],d.p[1]+.3,d.p[2]],16,dir,true);bark(d,1);crime(1,d.p);feed(L(`🐶 You killed ${d.name}.`,`🐶 Hai ucciso ${d.name}.`))}
 function dogNear(){if(!P||P.veh||P.dead||P.rag)return null;let best=null,bd=1.9;for(const d of DOGS){const dd=hyp(d.p[0]-P.p[0],d.p[2]-P.p[2]);if(dd<bd&&Math.abs(d.p[1]-P.p[1])<1.2){bd=dd;best=d}}return best}
 function petDog(){const d=dogNear();if(!d)return false;d.pet=2.4;d.flee=0;d.wag=3;tone(880,.12,"sine",.05,0,1300);tone(1100,.15,"sine",.04,.15,1500);
   for(let i=0;i<7;i++)part([d.p[0],d.p[1]+d.b.H+.4,d.p[2]],[rr(-.6,.6),rr(1,2.2),rr(-.6,.6)],1.3,[1,.3,.45],.09,0,2.5);
@@ -2964,7 +2971,7 @@ function dogStep(dt){if(!R||!P)return;const pp=posOf(P);
   dogT-=dt;if(dogT<=0){dogT=1;
     for(let i=DOGS.length-1;i>=0;i--){const d=DOGS[i];if(d.owner&&!ENTS.includes(d.owner))d.owner=null;if(hyp(d.p[0]-pp[0],d.p[2]-pp[2])>(d.pal?400:160)){if(d.spot)d.spot.d=null;DOGS.splice(i,1)}}
     if(DOGS.filter(d=>!d.owner&&!d.spot&&!d.pal).length<3&&Math.random()<.4&&!P.veh){const s=sidewalkPt(40,100);if(s)addDog(s[0],s[1])}
-    for(const s of W.dogSpots||[]){if(s.d&&DOGS.includes(s.d))continue;if(hyp(s.x-pp[0],s.z-pp[2])<90)s.d=addDog(s.x,s.z,null,{spot:s,home:[s.x,s.z]})}}
+    for(const s of W.dogSpots||[]){if(s.killed||(s.d&&DOGS.includes(s.d)))continue;if(hyp(s.x-pp[0],s.z-pp[2])<90)s.d=addDog(s.x,s.z,null,{spot:s,home:[s.x,s.z]})}}
   // the busker plays when you're near
   buskT-=dt;if(buskT<=0){buskT=.3;const b=ENTS.find(e=>e.k==="busker"&&!e.dead&&hyp(e.p[0]-camP[0],e.p[2]-camP[2])<20);if(b){const v=1-hyp(b.p[0]-camP[0],b.p[2]-camP[2])/20,f=BUSK[buskI++%BUSK.length];tone(f,.28,"square",.009*v);tone(f*1.006,.28,"sawtooth",.007*v);if(buskI%4===0)tone(f/2,.55,"triangle",.012*v)}}
   for(const d of DOGS){d.anim+=dt*(1+d.spd*2.2/(.25+d.b.H));d.wag=Math.max(0,d.wag-dt);d.pet=Math.max(0,(d.pet||0)-dt);d.barkV=Math.max(0,(d.barkV||0)-dt);
