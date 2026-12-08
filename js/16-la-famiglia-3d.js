@@ -2960,8 +2960,8 @@ function dogMove(d,tx,tz,spd,dt,stop=0){const dx=tx-d.p[0],dz=tz-d.p[2],l=hyp(dx
 function bark(d,whine){const dist=hyp(d.p[0]-camP[0],d.p[2]-camP[2]);if(dist>45)return;const v=.07*(1-dist/45),f=d.b.H<.15&&d.b.L<.2?760:d.b.L>.35?300:450;
   if(whine){tone(f*1.6,.45,"sine",v*.5,0,f*1.1);return}tone(f,.07,"square",v,0,f*.6);tone(f*.95,.08,"square",v,.14,f*.55);d.barkV=.3}
 function hurtDog(d,dmg,dir){if(d.dead||dmg<=0)return;d.hp=(d.hp==null?30:d.hp)-dmg;sauce([d.p[0],d.p[1]+.3,d.p[2]],4,dir);if(d.hp>0){d.flee=5;d.from=[P.p[0],P.p[2]];d.pet=0;bark(d,1);return}killDog(d,dir)}
-function killDog(d,dir){d.dead=1;const i=DOGS.indexOf(d);if(i>=0)DOGS.splice(i,1);if(d.spot)d.spot.killed=1;sauce([d.p[0],d.p[1]+.3,d.p[2]],16,dir,true);bark(d,1);crime(1,d.p);feed(L(`🐶 You killed ${d.name}.`,`🐶 Hai ucciso ${d.name}.`))}
-function dogNear(){if(!P||P.veh||P.dead||P.rag)return null;let best=null,bd=1.9;for(const d of DOGS){const dd=hyp(d.p[0]-P.p[0],d.p[2]-P.p[2]);if(dd<bd&&Math.abs(d.p[1]-P.p[1])<1.2){bd=dd;best=d}}return best}
+function killDog(d,dir){d.dead=1;d.deadAt=R?R.T:0;d.owner=null;d.pal=0;d.flee=0;d.wag=0;d.sit=0;d.spd=0;d.pet=0;d.barkV=0;d.sniff=0;d.tgt=null;if(d.spot)d.spot.killed=1;sauce([d.p[0],d.p[1]+.3,d.p[2]],16,dir,true);bark(d,1);crime(1,d.p);feed(L(`🐶 You killed ${d.name}.`,`🐶 Hai ucciso ${d.name}.`))}
+function dogNear(){if(!P||P.veh||P.dead||P.rag)return null;let best=null,bd=1.9;for(const d of DOGS){if(d.dead)continue;const dd=hyp(d.p[0]-P.p[0],d.p[2]-P.p[2]);if(dd<bd&&Math.abs(d.p[1]-P.p[1])<1.2){bd=dd;best=d}}return best}
 function petDog(){const d=dogNear();if(!d)return false;d.pet=2.4;d.flee=0;d.wag=3;tone(880,.12,"sine",.05,0,1300);tone(1100,.15,"sine",.04,.15,1500);
   for(let i=0;i<7;i++)part([d.p[0],d.p[1]+d.b.H+.4,d.p[2]],[rr(-.6,.6),rr(1,2.2),rr(-.6,.6)],1.3,[1,.3,.45],.09,0,2.5);
   if(!d.owner||d.owner.dead){for(const o of DOGS)o.pal=0;d.pal=1;d.spot=null;d.home=null;feed(L(`🐶 ${d.name} wants to come with you!`,`🐶 ${d.name} vuole venire con te!`))}
@@ -2969,12 +2969,12 @@ function petDog(){const d=dogNear();if(!d)return false;d.pet=2.4;d.flee=0;d.wag=
 let dogT=0,buskT=0,buskI=0;const BUSK=[392,440,494,587,494,440,392,330,392,440,392,294,330,392,440,494];
 function dogStep(dt){if(!R||!P)return;const pp=posOf(P);
   dogT-=dt;if(dogT<=0){dogT=1;
-    for(let i=DOGS.length-1;i>=0;i--){const d=DOGS[i];if(d.owner&&!ENTS.includes(d.owner))d.owner=null;if(hyp(d.p[0]-pp[0],d.p[2]-pp[2])>(d.pal?400:160)){if(d.spot)d.spot.d=null;DOGS.splice(i,1)}}
-    if(DOGS.filter(d=>!d.owner&&!d.spot&&!d.pal).length<3&&Math.random()<.4&&!P.veh){const s=sidewalkPt(40,100);if(s)addDog(s[0],s[1])}
+    for(let i=DOGS.length-1;i>=0;i--){const d=DOGS[i];if(d.owner&&!ENTS.includes(d.owner))d.owner=null;if(hyp(d.p[0]-pp[0],d.p[2]-pp[2])>(d.pal?400:160)||(d.dead&&R.T-d.deadAt>120)){if(d.spot)d.spot.d=null;DOGS.splice(i,1)}}
+    if(DOGS.filter(d=>!d.dead&&!d.owner&&!d.spot&&!d.pal).length<3&&Math.random()<.4&&!P.veh){const s=sidewalkPt(40,100);if(s)addDog(s[0],s[1])}
     for(const s of W.dogSpots||[]){if(s.killed||(s.d&&DOGS.includes(s.d)))continue;if(hyp(s.x-pp[0],s.z-pp[2])<90)s.d=addDog(s.x,s.z,null,{spot:s,home:[s.x,s.z]})}}
   // the busker plays when you're near
   buskT-=dt;if(buskT<=0){buskT=.3;const b=ENTS.find(e=>e.k==="busker"&&!e.dead&&hyp(e.p[0]-camP[0],e.p[2]-camP[2])<20);if(b){const v=1-hyp(b.p[0]-camP[0],b.p[2]-camP[2])/20,f=BUSK[buskI++%BUSK.length];tone(f,.28,"square",.009*v);tone(f*1.006,.28,"sawtooth",.007*v);if(buskI%4===0)tone(f/2,.55,"triangle",.012*v)}}
-  for(const d of DOGS){d.anim+=dt*(1+d.spd*2.2/(.25+d.b.H));d.wag=Math.max(0,d.wag-dt);d.pet=Math.max(0,(d.pet||0)-dt);d.barkV=Math.max(0,(d.barkV||0)-dt);
+  for(const d of DOGS){if(d.dead)continue;d.anim+=dt*(1+d.spd*2.2/(.25+d.b.H));d.wag=Math.max(0,d.wag-dt);d.pet=Math.max(0,(d.pet||0)-dt);d.barkV=Math.max(0,(d.barkV||0)-dt);
     const dp=hyp(d.p[0]-pp[0],d.p[2]-pp[2]);if(dp>130&&!d.pal)continue;d.sniff=0;
     for(const c of CARS){if(Math.abs(c.spd||0)<4||c.blown)continue;if(hyp(c.p[0]-d.p[0],c.p[2]-d.p[2])<CM[c.m].L*.5+3.5&&!(d.pal&&c===P.veh)){d.flee=Math.max(d.flee,1.5);d.from=[c.p[0],c.p[2]];break}}
     if(d.pet>0){d.spd=0;d.sit=1;d.yaw+=angD(d.yaw,Math.atan2(pp[0]-d.p[0],-(pp[2]-d.p[2])))*Math.min(1,dt*6);continue}
@@ -2996,7 +2996,7 @@ function dogStep(dt){if(!R||!P)return;const pp=posOf(P);
     if(d.barkT<=0){d.barkT=rr(7,15);if(dp<20)bark(d)}}}
 function drawDogs(){for(const d of DOGS){if(Math.abs(d.p[0]-camP[0])>80||Math.abs(d.p[2]-camP[2])>80)continue;drawDog(d)}}
 function drawDog(d){const b=d.b,sit=d.sit&&d.spd<.3,moving=d.spd>.2,run=d.spd>2.5,ph=d.anim,leg=moving?Math.sin(ph)*(run?.9:.55):0,c=b.c,c2=b.c2,lw=Math.max(.025,b.W*.32),T_=R.T;
-  const hipY=sit?b.H*.45+.03:b.H+(moving?Math.abs(Math.sin(ph))*.025:0),pit=sit?.55:0,F0=FR0(d.p[0],d.p[1],d.p[2],rot(d.yaw)),Bf=sub(F0,0,hipY,b.L*.8,rot(0,pit));MT=12;
+  const dead=d.dead,hipY=dead?b.W*.95:sit?b.H*.45+.03:b.H+(moving?Math.abs(Math.sin(ph))*.025:0),pit=sit?.55:0,F0=FR0(d.p[0],d.p[1],d.p[2],rot(d.yaw)),Bf=sub(F0,0,hipY,b.L*.8,rot(0,pit,dead?1.5:0));MT=12;
   bx(Bf,0,b.W*.3,-b.L*.8,b.W,b.W*.85,b.L,c);if(b.saddle)bx(Bf,0,b.W*.75,-b.L*.7,b.W*1.02,b.W*.45,b.L*.62,c2);if(b.belly)bx(Bf,0,-b.W*.2,-b.L*1.35,b.W*.92,b.W*.5,b.L*.45,c2);
   if(b.fluff){bx(Bf,0,b.W*.4,-b.L*1.5,b.W*1.35,b.W*1.15,b.L*.55,c2);bx(Bf,0,b.W*.4,-b.L*.05,b.W*1.1,b.W*1,b.L*.3,c2)}
   if(b.spots){MT=0;for(let k=0;k<10;k++){const sd=k%2?1:-1,u=((d.id*7+k*13)%17)/17,v=((d.id*3+k*29)%11)/11;bx(Bf,sd*(b.W+.004),b.W*(v-.2),-b.L*(.2+u*1.4),.003,.03,.035,[.06,.06,.06])}MT=12}
@@ -3006,9 +3006,9 @@ function drawDog(d){const b=d.b,sit=d.sit&&d.spd<.3,moving=d.spd>.2,run=d.spd>2.
     const len=Math.max(.04,top[1]-d.p[1]),sw=sit?0:leg*(front?sx:-sx),Lf=sub(FR0(top[0],top[1],top[2],rot(d.yaw)),0,0,0,rot(0,sw));
     bx(Lf,0,-len/2,0,lw,len/2,lw,c);bx(Lf,0,-len+.02,-.02,lw*1.25,.02,lw*1.5,b.fluff?c2:shade(c,.85))}
   // tail
-  const wf=d.wag>0?22:5,wa=d.wag>0?.75:.22,Tf=sub(Bf,0,b.W*.8,0,rot(Math.sin(T_*wf+d.id)*wa,sit?-.1:-.75));bx(Tf,0,0,b.L*.32,.022+b.W*.14,.022+b.W*.14,b.L*.32,c);if(b.fluff)bx(Tf,0,0,b.L*.66,b.W*.45,b.W*.45,b.W*.45,c2);
+  const wf=d.wag>0?22:5,wa=dead?0:d.wag>0?.75:.22,Tf=sub(Bf,0,b.W*.8,0,rot(Math.sin(T_*wf+d.id)*wa,sit?-.1:-.75));bx(Tf,0,0,b.L*.32,.022+b.W*.14,.022+b.W*.14,b.L*.32,c);if(b.fluff)bx(Tf,0,0,b.L*.66,b.W*.45,b.W*.45,b.W*.45,c2);
   // head: looks at you when you're close
-  const pp=posOf(P),dp=hyp(pp[0]-d.p[0],pp[2]-d.p[2]),hy=dp<6?cl(angD(d.yaw,Math.atan2(pp[0]-d.p[0],-(pp[2]-d.p[2]))),-.9,.9):0,hp=(d.sniff?-.7:0)-(sit?pit:0)+(d.barkV>0?.25:0);
+  const pp=posOf(P),dp=hyp(pp[0]-d.p[0],pp[2]-d.p[2]),hy=dp<6&&!d.dead?cl(angD(d.yaw,Math.atan2(pp[0]-d.p[0],-(pp[2]-d.p[2]))),-.9,.9):0,hp=(d.sniff?-.7:0)-(sit?pit:0)+(d.barkV>0?.25:0);
   const hs=b.L<.2?b.W*1.25:Math.max(.07,b.W*.85),Hf=sub(Bf,0,b.W*.85,-b.L*1.75,rot(hy,hp));
   bx(Hf,0,hs*.6,-hs*.4,hs*.85,hs*.8,hs*.85,c);if(b.fluff)bx(Hf,0,hs*1.5,-hs*.3,hs*.75,hs*.45,hs*.75,c2);bx(Hf,0,hs*.32,-hs*1.45,hs*.45,hs*.38,hs*.55,b.saddle?c2:shade(c,.93));
   MT=0;bx(Hf,0,hs*.6,-hs*2,hs*.16,hs*.12,hs*.06,[.05,.04,.04]);for(const sx of[-1,1])bx(Hf,sx*hs*.42,hs*.85,-hs*1.26,hs*.1,hs*.1,.005,[.05,.04,.04]);
