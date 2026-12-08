@@ -682,6 +682,8 @@ const routes = {
     // up to 3 accounts per device
     const vid = isId(b.vid) ? b.vid : null;
     if (!vid) return [400, { error: "Please reload the page and try again." }];
+    // a banned account bans its device: no new accounts from a device that has one. Unbanning that account lifts it (nothing extra is stored).
+    if (q("SELECT 1 FROM players WHERE vid=? AND banned=1").get(vid)) return [403, { error: "This device is banned, so it can't make new accounts." }];
     const had = q("SELECT name FROM players WHERE vid=? ORDER BY id").all(vid);
     if (had.length >= 3) return [409, { error: `This device already has 3 accounts: ${had.map(h => h.name).join(", ")}. Sign in to one of them with its login code instead.` }];
     if (q("SELECT 1 FROM players WHERE name=?").get(c.name)) return [409, { error: "That name is taken." }];
