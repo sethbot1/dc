@@ -74,7 +74,7 @@ function osa(a,b,max){const n=a.length,m=b.length;if(Math.abs(n-m)>max)return ma
   for(let i=1;i<=n;i++){const c=[i];let lo=i;for(let j=1;j<=m;j++){const cost=a[i-1]===b[j-1]?0:1;let v=Math.min(p[j]+1,c[j-1]+1,p[j-1]+cost);
       if(p2&&i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])v=Math.min(v,p2[j-2]+1);c[j]=v;if(v<lo)lo=v}
     if(lo>max)return max+1;p2=p;p=c}return p[m]}
-const slack=n=>n<=3?0:n<=5?1:n<=8?2:3;
+const slack=n=>n<=4?0:n<=7?1:n<=11?2:3;
 function check(q,input){const c=cat(q),k=norm(input);if(!k)return{blank:1};
   let idx=c.keys.get(k),fix=false;
   if(idx==null)for(const v of[k.replace(/es$/,""),k.replace(/s$/,""),k+"s",k+"es"])if(v.length>1&&c.keys.has(v)){idx=c.keys.get(v);break}
@@ -82,7 +82,10 @@ function check(q,input){const c=cat(q),k=norm(input);if(!k)return{blank:1};
   // the start of a long answer ("tyrannosaur", "cinnamon toast") when only one answer starts that way
   if(idx==null&&k.length>=6){let hit=null;for(const[key,i]of c.keys)if(key.startsWith(k)){if(hit!=null&&hit!==i){hit=-1;break}hit=i}if(hit!=null&&hit>=0)idx=hit}
   if(idx==null){const lim=slack(k.length);if(lim){let best=lim+1,bi=null,inQ=false;
-      for(const[key,i]of[...c.keys,...c.toks]){const mx=Math.min(lim,slack(key.length));if(!mx||Math.abs(key.length-k.length)>mx)continue;const d=osa(k,key,mx);if(d>mx)continue;const ok=q.set.has(i);
+      // a bigger fix, or a fix to one word of a name, must at least start with the same letter ("banana" isn't "Canada", "sleeping" isn't "leaping")
+      const toks=[...c.toks].map(([key,i])=>[key,i,1]);
+      for(const[key,i,tok]of[...c.keys,...toks]){const mx=Math.min(tok?1:lim,slack(key.length));if(!mx||Math.abs(key.length-k.length)>mx)continue;const d=osa(k,key,mx);if(d>mx)continue;
+        if((d>=2||tok)&&key[0]!==k[0])continue;const ok=q.set.has(i);
         if(d<best||(d===best&&ok&&!inQ)){best=d;bi=i;inQ=ok}}
       if(bi!=null&&best<=lim){idx=bi;fix=true}}}
   if(idx==null)return{miss:1};const it=c.items[idx];if(!q.set.has(idx))return{off:it,fix};return{item:it,fix}}

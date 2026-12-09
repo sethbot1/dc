@@ -235,6 +235,7 @@ def clean(s, kind):
     if re.search(r"\b(subsp|var|cv|Ltd|Inc|Co|GmbH|S\.p\.A|restaurant|pizzeria|trattoria|osteria|company|brand)\b|,", s, re.I): return None
     s = re.sub(r"\s*\([^)]*\)", "", s).strip()
     if JUNK.search(s) or len(s) < 2 or len(s) > 38: return None
+    if re.search(r"\b(in|of the) [A-Z]", s): return None  # "Cheese in Canada" is a topic, not an answer
     if BIN.match(s) or re.match(r"^[A-Z][a-z]+(us|um) [a-z]+$", s): return None
     if not re.search(r"[A-Za-z]", s): return None
     return s[0].upper() + s[1:]
