@@ -442,12 +442,21 @@ export async function createWorld(opt = {}) {
       { const [a, b] = P(-12, 0); gs.box(a, y + 5, b, 0.5, 10, 0.5, yaw, '#555'); gs.box(a, y + 10, b, 3, 3.4, 0.5, yaw, '#c9252b'); }
       W.items.land.push({ id: 'gas' + f, name: 'Stazione di servizio', x, z });
     }
-    // billboards: a wall of sponsor colours
-    const BC = ['#f2c230', '#2f6fb0', '#c9252b', '#2e8b57', '#ff7a1a', '#8a3cff'];
+    // billboards: the sponsor ads (img/billboards), angled towards traffic, lit a little so they read at night
+    const ADS = ['puffs-tennis', 'boing-shampoo', 'grape-expectations', 'shirt-happens', 'duecks-cars'], BW = 18, BH = BW * 640 / 1840, adMats = {}, tl = new THREE.TextureLoader(), adSlot = [4, 2, 0, 3, 1];
+    const adMat = id => adMats[id] || (adMats[id] = (() => { const t = tl.load(new URL('img/billboards/' + id + '.webp', document.baseURI).href); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return new THREE.MeshStandardMaterial({ map: t, emissiveMap: t, emissive: 0xffffff, emissiveIntensity: 0.55, roughness: 0.85, metalness: 0 }); })());
+    let placed = 0;
     for (let k = 0; k < 18; k++) {
-      const f = (k + 0.37) / 18, i0 = Math.floor(f * hwy.m), p = hwy.pts[i0], q = hwy.pts[(i0 + 3) % hwy.m], tx = q.x - p.x, tz = q.z - p.z, l = Math.hypot(tx, tz) || 1, tnx = tx / l, tnz = tz / l, yaw = Math.atan2(tnx, tnz);
-      let nx = -tnz, nz = tnx; if (R() < 0.5) { nx = -nx; nz = -nz; } const d = hwy.width / 2 + 7 + R() * 3, x = p.x + nx * d, z = p.z + nz * d, y = H(x, z); if (y < 3 || nearAnyRoad(x, z, 3.5)) continue;
-      const c = BC[(R() * BC.length) | 0], fy = yaw + Math.PI / 2; gs.box(x, y + 2.5, z, 0.4, 7.4, 0.4, 0, '#444'); gs.box(x, y + 7.2, z, 9, 4.2, 0.35, yaw + (nx * tnz - nz * tnx > 0 ? 0 : 0), '#2a2d34'); gs.box(x, y + 7.2, z, 8.4, 3.6, 0.4, yaw, c); gs.box(x, y + 7.2, z, 5, 0.5, 0.45, yaw, '#fff'); void fy;
+      const f = (k + 0.37) / 18, i0 = Math.floor(f * hwy.m), p = hwy.pts[i0], q = hwy.pts[(i0 + 3) % hwy.m], tx = q.x - p.x, tz = q.z - p.z, l = Math.hypot(tx, tz) || 1, tnx = tx / l, tnz = tz / l;
+      let nx = -tnz, nz = tnx; if (R() < 0.5) { nx = -nx; nz = -nz; } const d = hwy.width / 2 + 15 + R() * 3, x = p.x + nx * d, z = p.z + nz * d, y = H(x, z); if (y < 3 || nearAnyRoad(x, z, 8)) continue; R();
+      // board normal: back along the road and tilted towards it, so the face looks at oncoming cars
+      const ca = Math.cos(0.45), sa = Math.sin(0.45), Nx = -tnx * ca - nx * sa, Nz = -tnz * ca - nz * sa, yawN = Math.atan2(Nx, Nz), wx = Nz, wz = -Nx; // wx,wz: along the board
+      const ends = [-1, 1].map(e => H(x + wx * BW / 2 * e, z + wz * BW / 2 * e)); if (Math.abs(ends[0] - y) > 4 || Math.abs(ends[1] - y) > 4 || nearAnyRoad(x + wx * BW / 2, z + wz * BW / 2, 6) || nearAnyRoad(x - wx * BW / 2, z - wz * BW / 2, 6)) continue;
+      const base = Math.max(y, ends[0], ends[1]), cy = base + 5.2 + BH / 2, id = ADS[adSlot[placed % 5] % 5]; placed++;
+      for (const e of [-1, 1]) { const px = x + wx * 5.6 * e, pz = z + wz * 5.6 * e; gs.box(px, (cy - BH / 2 + H(px, pz) - 1) / 2, pz, 0.55, cy - BH / 2 - H(px, pz) + 1, 0.55, yawN, '#3b3e46'); }
+      gs.box(x, cy, z, BW + 0.9, BH + 0.9, 0.5, yawN, '#23262c'); gs.box(x, cy - BH / 2 - 0.55, z, BW + 0.9, 0.3, 1.4, yawN, '#4a4d55');
+      for (const s of [1, -1]) { const m = new THREE.Mesh(new THREE.PlaneGeometry(BW, BH), adMat(id)); m.position.set(x + Nx * 0.27 * s, cy, z + Nz * 0.27 * s); m.rotation.y = yawN + (s > 0 ? 0 : Math.PI); W.group.add(m); }
+      addCol(x, z, 1.2, false);
     }
     // harbour: container stacks and a gantry crane near the pier
     { const ha = Math.PI * 0.55; let hr2 = 1700; for (; hr2 > 300; hr2 -= 3) if (baseH(Math.cos(ha) * hr2, Math.sin(ha) * hr2) >= 1) break; const bx = Math.cos(ha) * (hr2 - 60), bz = Math.sin(ha) * (hr2 - 60), yaw = ha + Math.PI / 2, CC = ['#c9252b', '#2f6fb0', '#e0a21b', '#2e8b57', '#d8d8d0', '#8a3cff'];
