@@ -31,7 +31,6 @@ CATS = {
     "dogbreed": (["haswbstatement:P31=Q39367"], 4, "thing"),
     "catbreed": (["haswbstatement:P31=Q43577"], 3, "thing"),
     "pasta": (["haswbstatement:P279=Q178", "haswbstatement:P31=Q178"], 2, "thing"),
-    "italianfood": (["haswbstatement:P2012=Q192786"], 3, "thing"),
     "dessert": (["haswbstatement:P279=Q182940", "haswbstatement:P31=Q182940"], 4, "thing"),
     "bread": (["haswbstatement:P279=Q7802", "haswbstatement:P31=Q7802"], 3, "thing"),
     "sandwich": (["haswbstatement:P279=Q28803", "haswbstatement:P31=Q28803"], 3, "thing"),
@@ -228,13 +227,14 @@ MARK = "# more answers from open data (Wikidata, dariusk/corpora; CC0), most kno
 BIN = re.compile(r"^[A-Z][a-z]+ [a-z]+(us|um|a|is|ae|ii|i|ensis|oides|ix|ex)( [a-z]+)?$")  # Latin species name, like "Allium sativum"
 JUNK = re.compile(r"[;/|#{}<>\[\]=_]|^Q\d+$|\b(list of|category:|template:|disambiguation)\b", re.I)
 SUFFIX = re.compile(r"\s+(PDO|PGI|DOP|IGP|TSG|STG)$")
-NOUN = re.compile(r"\s+(cheese|cat|dog|hound|pasta|bread|soup|sauce|cake|cookie|biscuit|candy|language|river|lake|island|mountain|dance)$", re.I)
+NOUN = re.compile(r"\s+(cheese|cat|dog|language|river|lake|island)$", re.I)
 
 GENERIC = re.compile(r"^(Italian|French|British|Spanish|German|Swiss|Dutch|Greek|American|English|Irish|Japanese|Chinese|Indian|Mexican|Turkish|Polish|Portuguese|Russian|Korean|Thai|Austrian|Belgian|Danish|Swedish|Norwegian|fresh|raw|industrial|farmstead|sheep|cow'?s?|goat|dairy|stuffed|egg|durum|frozen|Christmas|cold|traditional|regional|homemade|processed|aged|soft|hard|semi.?hard|semi.?soft|brined|dried|instant|filled|mixed|domestic|wild|extinct|fictional|type of|types of|cuisine of|.*-milk|.*-shaped|.*-like)\\b", re.I)
 def clean(s, kind):
     if not s: return None
     if " " in s.strip() and GENERIC.match(s.strip()): return None
-    if re.search(r"\b(products?|dish(es)?|cuisine|breeds?|group|family|genus|species|stub|list|variety|varieties|in .+ cuisine)$", s, re.I): return None
+    if re.search(r"\b(products?|dish(es)?|cuisine|breeds?|group|family|genus|species|stub|list|variety|varieties|in .+ cuisine|fruits?|vegetables?|pasta|desserts?|foods?|sweets|confectionery|drinks?|beverages?|sauces|soups|breads|cookies|biscuits|instruments?|vehicles?|games|sports|genres?|tools|languages|people|characters?)$", s, re.I): return None
+    if re.search(r"\b(subsp|var|cv|Ltd|Inc|Co|GmbH|S\.p\.A|restaurant|pizzeria|trattoria|osteria|company|brand)\b|,", s, re.I): return None
     s = re.sub(r"\s*\([^)]*\)", "", s).strip()
     if JUNK.search(s) or len(s) < 2 or len(s) > 38: return None
     if BIN.match(s): return None
@@ -271,8 +271,8 @@ def merge():
                 d = clean(SUFFIX.sub("", e["en"] or ""), kind)
                 if not d: continue
                 al = [d]
-                short = NOUN.sub("", d)
-                for x in [e["en"], short if short != d and len(short) >= 4 else None, e.get("it")] + e.get("al", [])[:4]:
+                short = NOUN.sub("", d) if (e["en"] or "")[:1].isupper() else d  # "Roquefort cheese" -> "Roquefort", but not "fresh cheese" -> "Fresh"
+                for x in [e["en"], short if short != d and len(short) >= 4 else None, e.get("it")] + e.get("al", [])[:3]:
                     c = clean(SUFFIX.sub("", x or ""), kind)
                     if c and c not in al and len(norm(c)) >= 3: al.append(c)
                 ks = [norm(a) for a in al]
