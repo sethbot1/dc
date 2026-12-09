@@ -68,7 +68,6 @@ CATS = {
     "composer": (["haswbstatement:P106=Q36834 haswbstatement:P136=Q9730", "haswbstatement:P106=Q36834 haswbstatement:P136=Q1344"], 40, "person"),
     "writer": (["haswbstatement:P106=Q6625963", "haswbstatement:P106=Q214917", "haswbstatement:P106=Q4853732"], 60, "person"),
     "athlete": (["haswbstatement:P106=Q937857", "haswbstatement:P106=Q3665646", "haswbstatement:P106=Q10833314", "haswbstatement:P106=Q10871364", "haswbstatement:P106=Q19204627", "haswbstatement:P106=Q11338576", "haswbstatement:P106=Q10843402", "haswbstatement:P106=Q11513337", "haswbstatement:P106=Q10349745", "haswbstatement:P106=Q11774891"], 40, "person"),
-    "famousitalian": (["haswbstatement:P27=Q38 haswbstatement:P31=Q5"], 50, "person"),
     "emperor": (["haswbstatement:P39=Q842606"], 5, "person"),
     "godroman": (["haswbstatement:P31=Q22989102", "haswbstatement:P31=Q11688446"], 4, "person"),
     "mythical": (["haswbstatement:P31=Q2239243"], 6, "thing"),
