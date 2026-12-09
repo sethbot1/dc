@@ -100,15 +100,13 @@ CATS = {
     "italycity": (["haswbstatement:P31=Q747074"], 25, "thing"),
     "uscity": (["haswbstatement:P31=Q1093829"], 40, "thing"),
     "worldcity": (["haswbstatement:P31=Q1549591", "haswbstatement:P31=Q515"], 60, "thing"),
-    "dance": (["haswbstatement:P31=Q11639", "haswbstatement:P279=Q11639", "haswbstatement:P31=Q1150958"], 6, "thing"),
+    "dance": (["haswbstatement:P31=Q11639", "haswbstatement:P279=Q11639"], 6, "thing"),
     "drink": (["haswbstatement:P279=Q40050", "haswbstatement:P279=Q147538", "haswbstatement:P31=Q147538"], 8, "thing"),
-    "soda": (["haswbstatement:P31=Q147538", "haswbstatement:P279=Q147538", "haswbstatement:P31=Q2095 soda"], 3, "thing"),
-    "emotion": (["haswbstatement:P31=Q9415", "haswbstatement:P279=Q9415"], 10, "thing"),
     "element": ([], 0, "thing"),
 }
 # people nobody should be rewarded for naming in a party game
-BAD = re.compile(r"\bsex|adult|erotic|porn|fetish|bondage|condom|dildo|vibrator|lingerie|nude|naked|drug|cocaine|heroin|marijuana|cannabis|weed\b|gun\b|rifle|pistol|bomb|grenade|torture|execution|gallows|guillotine|noose|Hitler|Goebbels|Himmler|Göring|Goering|Mussolini|Stalin|Pol Pot|bin Laden|Mengele|Eichmann|Heydrich|Manson|Bundy|Dahmer|Epstein|Kim Jong|Saddam|Gaddafi|Franco\b|Pinochet|Idi Amin|Mao Zedong|Lenin|Ted Kaczynski|Charles Manson|Osama", re.I)
-BLOCK = re.compile(r"\b(Disney|Voices|International|Studios?|Pictures|Entertainment|franchise|series|universe|Super Mario|Bros|music|staff|Eaters?|Koopalings|Bowsette|Springfield|Beer|Mart|Show|D.oh|Krusty Krab|Krabby|Bikini Bottom|Chum Bucket|Episodes?|Season|Hogwarts|Ministry|Quidditch|Galaxy|Death Star|Millennium Falcon|Lightsabers?|Kingdom|Order of|House of|Template|Category|Fox McCloud|Falco|Wolf O.Donnell|Enderman|Star Fox|house|Tavern|Terrace|Bar|Restaurant|School|Plant|microphone|multimedia|phonograph|beatboxing|idiophone|membranophone|aerophone|chordophone|electrophone|Mixing|Vocaloid|String|Stellantis|Groupe|colorfulness|monochrome|Clothing|Weapons?|Feminism|Translation|Footwear|Undergarment|Seat|Street furniture|January|February|March|April|May|June|July|August|September|October|November|December)\b", re.I)  # companies and franchises, not answers
+BAD = re.compile(r"\bsex|pole dance|strip|lap dance|burlesque|adult|erotic|porn|fetish|bondage|condom|dildo|vibrator|lingerie|nude|naked|drug|cocaine|heroin|marijuana|cannabis|weed\b|gun\b|rifle|pistol|bomb|grenade|torture|execution|gallows|guillotine|noose|Hitler|Goebbels|Himmler|Göring|Goering|Mussolini|Stalin|Pol Pot|bin Laden|Mengele|Eichmann|Heydrich|Manson|Bundy|Dahmer|Epstein|Kim Jong|Saddam|Gaddafi|Franco\b|Pinochet|Idi Amin|Mao Zedong|Lenin|Ted Kaczynski|Charles Manson|Osama", re.I)
+BLOCK = re.compile(r"\b(Disney|Voices|International|Studios?|Pictures|Entertainment|franchise|series|universe|Super Mario|Bros|music|staff|Eaters?|Koopalings|Bowsette|Springfield|Beer|Mart|Show|D.oh|Krusty Krab|Krabby|Bikini Bottom|Chum Bucket|Episodes?|Season|Hogwarts|Ministry|Quidditch|Galaxy|Death Star|Millennium Falcon|Lightsabers?|Kingdom|Order of|House of|Template|Category|Fox McCloud|Falco|Wolf O.Donnell|Enderman|Star Fox|house|Tavern|Terrace|Bar|Restaurant|School|Plant|microphone|multimedia|phonograph|beatboxing|idiophone|membranophone|aerophone|chordophone|electrophone|Mixing|Vocaloid|String|Stellantis|Groupe|colorfulness|monochrome|Clothing|Weapons?|ayahuasca|formula|alcoholic beverage|drinking water|Soma|Feminism|Translation|Footwear|Undergarment|Seat|Street furniture|January|February|March|April|May|June|July|August|September|October|November|December)\b", re.I)  # companies and franchises, not answers
 CATS.pop("cheese2"); CATS.pop("element")
 
 last = [0.0]
