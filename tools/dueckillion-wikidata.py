@@ -263,6 +263,10 @@ def merge():
                     for a in part.split("/"):
                         k = norm(a)
                         if k: have.add(k)
+            if cid == "worldcity":  # "a city outside the US": treat every US city as already taken
+                us = os.path.join(CACHE, "uscity.json")
+                for n in corpora_names("uscity") + ([x["en"] for x in json.load(open(us)).values() if x["en"]] if os.path.exists(us) else []):
+                    have.add(norm(n))
             ents = sorted(json.load(open(f)).values(), key=lambda e: -e["sl"]) if os.path.exists(f) and cid in CATS else []
             ents += [{"en": n, "it": None, "al": [], "sl": 10**6} for n in corpora_names(cid)]
             new = []
