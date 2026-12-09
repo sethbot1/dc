@@ -108,7 +108,7 @@ CATS = {
     "emotion": (["haswbstatement:P31=Q9415", "haswbstatement:P279=Q9415"], 10, "thing"),
     "element": ([], 0, "thing"),
 }
-BLOCK = re.compile(r"\b(Disney|Voices|International|Studios?|Pictures|Entertainment|franchise|series|universe)\b", re.I)  # companies and franchises, not answers
+BLOCK = re.compile(r"\b(Disney|Voices|International|Studios?|Pictures|Entertainment|franchise|series|universe|Super Mario|Bros|music|staff|Eaters?|Koopalings|Bowsette|Springfield|Beer|Mart|Show|D.oh|Krusty Krab|Krabby|Bikini Bottom|Chum Bucket|Episodes?|Season|Hogwarts|Ministry|Quidditch|Galaxy|Death Star|Millennium Falcon|Lightsabers?|Kingdom|Order of|House of|Template|Category|Fox McCloud|Falco|Wolf O.Donnell|Enderman|Star Fox|house|Tavern|Terrace|Bar|Restaurant|School|Plant)\b", re.I)  # companies and franchises, not answers
 CATS.pop("cheese2"); CATS.pop("element")
 
 last = [0.0]
@@ -276,7 +276,8 @@ def merge():
                     c = clean(SUFFIX.sub("", x or ""), kind)
                     if c and c not in al and len(norm(c)) >= 3: al.append(c)
                 ks = [norm(a) for a in al]
-                if not ks[0] or any(k in have for k in ks[:2]): continue  # already on the list (maybe as "Persian" for "Persian cat")
+                if not ks[0] or any(k in have for k in ks[:2]): continue
+                if kind == "person" and any(norm(w) in have for w in re.split(r"[\s-]+", d) if len(norm(w)) >= 3): continue  # "Homer Simpson" when "Homer" is listed  # already on the list (maybe as "Persian" for "Persian cat")
                 al = [a for a, k in zip(al, ks) if k and k not in have]
                 if not al: continue
                 for a in al: have.add(norm(a))
