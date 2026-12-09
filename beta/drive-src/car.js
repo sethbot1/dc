@@ -202,7 +202,7 @@ export class Vehicle {
     if (!this.grounded) grip = 0.04;
     // ----- the La Famiglia driving model: simple, grippy and fun, with a proper arcade drift
     const hand = !!inp.hand, thr = inp.thr || 0, brk = inp.brk || 0, net = thr - brk, gk0 = d.gk * um.tyr * sg[0] * (!this.grounded ? 0.05 : 1) * ((surf === 'asphalt' || surf === 'dirt') && env.rain ? 1 - 0.28 * env.rain : 1);
-    const top = vmax0 * (this.boost ? 1.18 : 1) * (surf === 'grass' ? 0.9 : surf === 'sand' ? 0.8 : 1); this.boost = false;
+    const bp = 1 + (um.nit - 1) * 0.4, top = vmax0 * (this.boost ? 1.5 + 0.05 * (um.nit - 1) / 0.3 : 1) * (surf === 'grass' ? 0.9 : surf === 'sand' ? 0.8 : 1); this.boost = false;
     let sy3 = Math.sin(this.yaw), cy3 = Math.cos(this.yaw);
     const hlf = d.L * 0.36, tk = d.W * 0.45;
     let hF = W.H(this.x + sy3 * hlf, this.z + cy3 * hlf), hR = W.H(this.x - sy3 * hlf, this.z - cy3 * hlf);
@@ -222,14 +222,14 @@ export class Vehicle {
       this.steer += (inp.steer - this.steer) * Math.min(1, dt * 6); const turn = -this.steer * 1.25 * clamp(sp / 10, 0, 1); vh += turn * dt;
       const tg = -this.steer * 0.7; this.slipA += (tg - this.slipA) * Math.min(1, dt * (Math.abs(tg) > Math.abs(this.slipA) ? 3.2 : 4.5));
       this.yaw = vh + this.slipA; this.yr = turn;
-      if (net > 0) sp += (d.acc * 0.6 + nit * 8) * net * Math.max(0, 1 - sp / top) * dt; else if (net < 0) sp -= 14 * -net * dt;
+      if (net > 0) sp += (d.acc * 0.6 + nit * 30 * bp) * net * Math.max(0, 1 - sp / top) * dt; else if (net < 0) sp -= 14 * -net * dt;
       sp -= (1 + Math.abs(this.slipA) * 2) * dt; if (hand) sp -= 2.5 * dt; sp = Math.max(0, sp);
       this.vx = Math.sin(vh) * sp; this.vz = Math.cos(vh) * sp;
       if (sp < 6 || !this.grounded || (!hand && Math.abs(inp.steer) < 0.15 && Math.abs(this.slipA) < 0.12 && this.dT > 0.3)) this.drift = false;
       sy3 = Math.sin(this.yaw); cy3 = Math.cos(this.yaw); vF = this.vx * sy3 + this.vz * cy3; vS = this.vx * cy3 - this.vz * sy3;
       this.driftAng = Math.abs(this.slipA);
     } else {
-      if (net > 0) { if (vF < -0.5) vF += 22 * net * dt; else vF += (d.acc * (this.boost ? 1.5 : 1)) * traction * net * dt * Math.max(0, 1 - vF / top) * (1.3 - 0.3 * clamp(vF / top, 0, 1)) + nit * 10 * dt * clamp(1 - vF / top, 0, 1); }
+      if (net > 0) { if (vF < -0.5) vF += 22 * net * dt; else vF += (d.acc * (this.boost ? 2.6 * bp : 1)) * traction * net * dt * Math.max(0, 1 - vF / top) * (1.3 - 0.3 * clamp(vF / top, 0, 1)) + nit * 32 * bp * dt * clamp(1.15 - vF / top, 0, 1); }
       else if (net < 0) { if (vF > 0.5) vF += d.brake * 0.8 * net * dt * clamp(traction + 0.3, 0.5, 1); else vF = Math.max(-10, vF + 6 * net * dt); }
       else vF *= Math.max(0, 1 - 0.5 * dt);
       if (hand) vF *= Math.max(0, 1 - 1.4 * dt);
