@@ -89,7 +89,6 @@ CATS = {
     "musical": (["haswbstatement:P31=Q2743"], 6, "thing"),
     "holiday": (["haswbstatement:P31=Q1197685", "haswbstatement:P31=Q1445650"], 15, "thing"),
     "color": (["haswbstatement:P31=Q1075"], 8, "thing"),
-    "job": (["haswbstatement:P31=Q28640", "haswbstatement:P31=Q12737077"], 25, "thing"),
     "tool": (["haswbstatement:P279=Q39546", "haswbstatement:P279=Q1501161"], 12, "thing"),
     "furniture": (["haswbstatement:P279=Q14745"], 6, "thing"),
     "clothing": (["haswbstatement:P279=Q11460", "haswbstatement:P279=Q80151", "haswbstatement:P279=Q22676"], 10, "thing"),
@@ -108,8 +107,8 @@ CATS = {
     "element": ([], 0, "thing"),
 }
 # people nobody should be rewarded for naming in a party game
-BAD = re.compile(r"Hitler|Goebbels|Himmler|Göring|Goering|Mussolini|Stalin|Pol Pot|bin Laden|Mengele|Eichmann|Heydrich|Manson|Bundy|Dahmer|Epstein|Kim Jong|Saddam|Gaddafi|Franco\b|Pinochet|Idi Amin|Mao Zedong|Lenin|Ted Kaczynski|Charles Manson|Osama", re.I)
-BLOCK = re.compile(r"\b(Disney|Voices|International|Studios?|Pictures|Entertainment|franchise|series|universe|Super Mario|Bros|music|staff|Eaters?|Koopalings|Bowsette|Springfield|Beer|Mart|Show|D.oh|Krusty Krab|Krabby|Bikini Bottom|Chum Bucket|Episodes?|Season|Hogwarts|Ministry|Quidditch|Galaxy|Death Star|Millennium Falcon|Lightsabers?|Kingdom|Order of|House of|Template|Category|Fox McCloud|Falco|Wolf O.Donnell|Enderman|Star Fox|house|Tavern|Terrace|Bar|Restaurant|School|Plant|microphone|multimedia|phonograph|beatboxing|idiophone|membranophone|aerophone|chordophone|electrophone|Mixing|Vocaloid|String|Stellantis|Groupe|colorfulness|monochrome|January|February|March|April|May|June|July|August|September|October|November|December)\b", re.I)  # companies and franchises, not answers
+BAD = re.compile(r"\bsex|adult|erotic|porn|fetish|bondage|condom|dildo|vibrator|lingerie|nude|naked|drug|cocaine|heroin|marijuana|cannabis|weed\b|gun\b|rifle|pistol|bomb|grenade|torture|execution|gallows|guillotine|noose|Hitler|Goebbels|Himmler|Göring|Goering|Mussolini|Stalin|Pol Pot|bin Laden|Mengele|Eichmann|Heydrich|Manson|Bundy|Dahmer|Epstein|Kim Jong|Saddam|Gaddafi|Franco\b|Pinochet|Idi Amin|Mao Zedong|Lenin|Ted Kaczynski|Charles Manson|Osama", re.I)
+BLOCK = re.compile(r"\b(Disney|Voices|International|Studios?|Pictures|Entertainment|franchise|series|universe|Super Mario|Bros|music|staff|Eaters?|Koopalings|Bowsette|Springfield|Beer|Mart|Show|D.oh|Krusty Krab|Krabby|Bikini Bottom|Chum Bucket|Episodes?|Season|Hogwarts|Ministry|Quidditch|Galaxy|Death Star|Millennium Falcon|Lightsabers?|Kingdom|Order of|House of|Template|Category|Fox McCloud|Falco|Wolf O.Donnell|Enderman|Star Fox|house|Tavern|Terrace|Bar|Restaurant|School|Plant|microphone|multimedia|phonograph|beatboxing|idiophone|membranophone|aerophone|chordophone|electrophone|Mixing|Vocaloid|String|Stellantis|Groupe|colorfulness|monochrome|Clothing|Weapons?|Feminism|Translation|Footwear|Undergarment|Seat|Street furniture|January|February|March|April|May|June|July|August|September|October|November|December)\b", re.I)  # companies and franchises, not answers
 CATS.pop("cheese2"); CATS.pop("element")
 
 last = [0.0]
@@ -227,6 +226,7 @@ BIN = re.compile(r"^[A-Z][a-z]+ [a-z]+(us|um|a|is|ae|ii|i|o|ensis|oides|ix|ex|es
 JUNK = re.compile(r"[;/|#{}<>\[\]=_]|^Q\d+$|\b(list of|category:|template:|disambiguation)\b", re.I)
 SUFFIX = re.compile(r"\s+(PDO|PGI|DOP|IGP|TSG|STG)$")
 CORP = re.compile(r"\s+(Motor Company|Motor Corporation|Motor Co\.?|Motor Cars|Automobiles|Automobili|Group|AG|S\.p\.A\.|SpA|Company|Corporation)$")
+TEAM = re.compile(r"^(SSC|SS|AC|AS|US|ACF|FC|SSD|ASD|ACR|UC|U\.C\.|A\.C\.|S\.S\.|A\.S\.|U\.S\.|F\.C\.|S\.C\.)\s+|\s+(FC|F\.C\.|BC|SC|S\.C\.|Calcio|Football Club|\d{4})$")
 NOUN = re.compile(r"\s+(cheese|cat|dog|language|river|lake|island)$", re.I)
 
 GENERIC = re.compile(r"^(Italian|French|British|Spanish|German|Swiss|Dutch|Greek|American|English|Irish|Japanese|Chinese|Indian|Mexican|Turkish|Polish|Portuguese|Russian|Korean|Thai|Austrian|Belgian|Danish|Swedish|Norwegian|fresh|raw|industrial|farmstead|sheep|cow'?s?|goat|dairy|stuffed|egg|durum|frozen|Christmas|cold|traditional|regional|homemade|processed|aged|soft|hard|semi.?hard|semi.?soft|brined|dried|instant|filled|mixed|domestic|wild|extinct|fictional|type of|types of|cuisine of|.*-milk|.*-shaped|.*-like)\\b", re.I)
@@ -263,12 +263,13 @@ def merge():
                     for a in part.split("/"):
                         k = norm(a)
                         if k: have.add(k)
-            ents = sorted(json.load(open(f)).values(), key=lambda e: -e["sl"]) if os.path.exists(f) else []
+            ents = sorted(json.load(open(f)).values(), key=lambda e: -e["sl"]) if os.path.exists(f) and cid in CATS else []
             ents += [{"en": n, "it": None, "al": [], "sl": 10**6} for n in corpora_names(cid)]
             new = []
             for e in ents:
                 if e["sl"] < mn: continue
                 e["en"] = CORP.sub("", e["en"] or "")
+                for _ in range(3): e["en"] = TEAM.sub("", e["en"])
                 d = clean(SUFFIX.sub("", e["en"]), kind)
                 if not d and kind == "species":  # a Latin label: use its English nickname instead, if it has one
                     d = next((c for c in (clean(SUFFIX.sub("", a), kind) for a in e.get("al", [])) if c), None)
