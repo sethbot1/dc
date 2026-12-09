@@ -49,7 +49,7 @@ const famS=()=>{if(!S.fam||typeof S.fam!=="object"||Array.isArray(S.fam))S.fam={
   z.gym=cl(Math.floor(+z.gym||0),0,5);z.arm=cl(Math.floor(+z.arm||0),0,100);z.drift=Math.max(0,Math.floor(+z.drift||0));if(!["none","hair","bun","fedora","flat","cap","toque"].includes(z.hat))z.hat=null;z.robs=Math.max(0,Math.floor(+z.robs||0));
   if(!Array.isArray(z.lots))z.lots=[];z.lots=[...new Set(z.lots.filter(i=>Number.isInteger(i)&&i>=0&&i<6))];if(!Array.isArray(z.garage))z.garage=[];z.garage=[...new Set(z.garage.filter(m=>["vespa","small","sedan","van","sport","limo","tempesta","fulmine","diavolo"].includes(m)))];
   if(!Array.isArray(z.stunts))z.stunts=[];z.stunts=[...new Set(z.stunts.filter(i=>Number.isInteger(i)&&i>=0&&i<16))];if(!Array.isArray(z.ramp))z.ramp=[];z.ramp=[...new Set(z.ramp.filter(i=>Number.isInteger(i)&&i>=0&&i<8))];
-  if(!z.race||typeof z.race!=="object"||Array.isArray(z.race))z.race={};for(const k of Object.keys(z.race)){const v=+z.race[k];if(!(v>0)||!/^[0-9]$/.test(k))delete z.race[k];else z.race[k]=v}z.st=Math.min(z.st,MIS.length);return z};
+  if(!z.race||typeof z.race!=="object"||Array.isArray(z.race))z.race={};for(const k of Object.keys(z.race)){const v=+z.race[k];if(!(v>0)||!/^[0-9]$/.test(k))delete z.race[k];else z.race[k]=v}if(!Array.isArray(z.dogs))z.dogs=[];z.dogs=z.dogs.filter(d=>d&&typeof d==='object'&&Number.isInteger(d.b)&&d.b>=0&&d.b<8&&typeof d.n==='string'&&typeof d.k==='string').slice(0,8).map(d=>({k:d.k.slice(0,16),n:d.n.slice(0,16),b:d.b}));z.st=Math.min(z.st,MIS.length);return z};
 // pay real Duecks, and count it for the family's leaderboard too
 function payOut(v,job){v=Math.max(0,Math.round(v));if(!v)return 0;earn(v);const z=famS();z.earned+=v;if(job){z.jobs++;try{const m=MF.stats();m.jobs++;m.earned+=v}catch(e){}}return v}
 function spend(v){if(S.d<v)return false;S.d-=v;famS().spent+=v;return true}
@@ -2974,16 +2974,25 @@ function dogMove(d,tx,tz,spd,dt,stop=0){if(d.pen){tx=cl(tx,d.pen[0]+.7,d.pen[2]-
 function bark(d,whine){const dist=hyp(d.p[0]-camP[0],d.p[2]-camP[2]);if(dist>45)return;const v=.07*(1-dist/45),f=d.b.H<.15&&d.b.L<.2?760:d.b.L>.35?300:450;
   if(whine){tone(f*1.6,.45,"sine",v*.5,0,f*1.1);return}tone(f,.07,"square",v,0,f*.6);tone(f*.95,.08,"square",v,.14,f*.55);d.barkV=.3}
 function hurtDog(d,dmg,dir){if(d.dead||dmg<=0)return;d.hp=(d.hp==null?30:d.hp)-dmg;sauce([d.p[0],d.p[1]+.3,d.p[2]],4,dir);if(d.hp>0){d.flee=5;d.from=[P.p[0],P.p[2]];d.pet=0;bark(d,1);return}killDog(d,dir)}
-function killDog(d,dir){d.dead=1;d.deadAt=R?R.T:0;d.owner=null;d.pal=0;d.flee=0;d.wag=0;d.sit=0;d.spd=0;d.pet=0;d.barkV=0;d.sniff=0;d.tgt=null;if(d.spot)d.spot.killed=1;sauce([d.p[0],d.p[1]+.3,d.p[2]],16,dir,true);bark(d,1);crime(1,d.p);feed(L(`🐶 You killed ${d.name}.`,`🐶 Hai ucciso ${d.name}.`))}
+// a sad, falling whimper: three drooping notes and a little sigh (small dogs squeak higher, big dogs go lower)
+function whimper(d){const dist=hyp(d.p[0]-camP[0],d.p[2]-camP[2]);if(dist>45)return;const v=.1*(1-dist/45),f=d.b.H<.15&&d.b.L<.2?1100:d.b.L>.35?620:820;
+  tone(f,.22,"sine",v,0,f*.62);tone(f*.92,.3,"sine",v*.9,.3,f*.5);tone(f*.8,.5,"triangle",v*.75,.7,f*.34);tone(f*.4,.55,"sine",v*.3,.7,f*.24)}
+function killDog(d,dir){d.dead=1;if(d.fk){const z=famS();z.dogs=z.dogs.filter(x=>x.k!==d.fk)}d.deadAt=R?R.T:0;d.owner=null;d.pal=0;d.flee=0;d.wag=0;d.sit=0;d.spd=0;d.pet=0;d.barkV=0;d.sniff=0;d.tgt=null;if(d.spot)d.spot.killed=1;sauce([d.p[0],d.p[1]+.3,d.p[2]],16,dir,true);whimper(d);crime(1,d.p);feed(L(`🐶 You killed ${d.name}.`,`🐶 Hai ucciso ${d.name}.`))}
+// a dog you pet (or bring home to the safehouse) joins la famiglia for good: you can have a whole pack, it's saved, and they follow you around
+function adoptDog(d){const z=famS();if(z.dogs.length>=8){feed(L("🐶 Your pack is full (8 dogs).","🐶 Il tuo branco è al completo (8 cani)."));return false}
+  d.mine=1;d.pal=1;d.fk="d"+Date.now().toString(36)+(nid++);if(d.spot)d.spot.killed=1;d.spot=null;d.home=null;d.pen=null;d.owner=null;d.flee=0;d.tgt=null;
+  z.dogs.push({k:d.fk,n:d.name,b:BREEDS.indexOf(d.b)});feed(L(`🐶 ${d.name} is yours now. Welcome to la famiglia!`,`🐶 ${d.name} è tuo ora. Benvenuto nella famiglia!`));if(typeof save==="function")save(true);return true}
 function dogNear(){if(!P||P.veh||P.dead||P.rag)return null;let best=null,bd=1.9;for(const d of DOGS){if(d.dead)continue;const dd=hyp(d.p[0]-P.p[0],d.p[2]-P.p[2]);if(dd<bd&&Math.abs(d.p[1]-P.p[1])<1.2){bd=dd;best=d}}return best}
 function petDog(){const d=dogNear();if(!d)return false;d.pet=2.4;d.flee=0;d.wag=3;tone(880,.12,"sine",.05,0,1300);tone(1100,.15,"sine",.04,.15,1500);
   for(let i=0;i<7;i++)part([d.p[0],d.p[1]+d.b.H+.4,d.p[2]],[rr(-.6,.6),rr(1,2.2),rr(-.6,.6)],1.3,[1,.3,.45],.09,0,2.5);
-  if(!d.owner||d.owner.dead){for(const o of DOGS)o.pal=0;d.pal=1;d.spot=null;d.home=null;d.pen=null;feed(L(`🐶 ${d.name} wants to come with you!`,`🐶 ${d.name} vuole venire con te!`))}
+  if(d.mine)feed(L(`🐶 You pet ${d.name}. Good dog!`,`🐶 Accarezzi ${d.name}. Bravo cane!`));
+  else if(!d.owner||d.owner.dead)adoptDog(d);
   else feed(L(`🐶 You pet ${d.name}. Good dog!`,`🐶 Accarezzi ${d.name}. Bravo cane!`));return true}
 let dogT=0,buskT=0,buskI=0;const BUSK=[392,440,494,587,494,440,392,330,392,440,392,294,330,392,440,494];
 function dogStep(dt){if(!R||!P)return;const pp=posOf(P);
-  dogT-=dt;if(dogT<=0){dogT=1;
-    for(let i=DOGS.length-1;i>=0;i--){const d=DOGS[i];if(d.owner&&!ENTS.includes(d.owner))d.owner=null;if(hyp(d.p[0]-pp[0],d.p[2]-pp[2])>(d.pal?400:160)||(d.dead&&R.T-d.deadAt>120)){if(d.spot)d.spot.d=null;DOGS.splice(i,1)}}
+  if(!R.fd){R.fd=1;for(const e of famS().dogs){if(DOGS.some(x=>x.fk===e.k))continue;const a=rr(0,TAU),d=addDog(pp[0]+Math.cos(a)*2.5,pp[2]+Math.sin(a)*2.5,null,{b:BREEDS[e.b],name:e.n,mine:1,pal:1,fk:e.k});d.p[1]=pp[1]}}
+  dogT-=dt;if(dogT<=0){dogT=1;for(const d of DOGS)if(!d.dead&&!d.mine&&!d.owner&&d.p[0]>-145.5&&d.p[0]<-129.5&&d.p[2]>-91&&d.p[2]<-69)adoptDog(d);
+    for(let i=DOGS.length-1;i>=0;i--){const d=DOGS[i];if(d.owner&&!ENTS.includes(d.owner))d.owner=null;if(hyp(d.p[0]-pp[0],d.p[2]-pp[2])>(d.mine?1e9:d.pal?400:160)||(d.dead&&R.T-d.deadAt>120)){if(d.spot)d.spot.d=null;DOGS.splice(i,1)}}
     if(DOGS.filter(d=>!d.dead&&!d.owner&&!d.spot&&!d.pal).length<3&&Math.random()<.4&&!P.veh){const s=sidewalkPt(40,100);if(s)addDog(s[0],s[1])}
     for(const s of W.dogSpots||[]){if(s.killed||(s.d&&DOGS.includes(s.d)))continue;if(hyp(s.x-pp[0],s.z-pp[2])<90)s.d=addDog(s.x,s.z,null,{spot:s,home:[s.x,s.z],pen:s.pen})}}
   // the busker plays when you're near
@@ -2999,7 +3008,7 @@ function dogStep(dt){if(!R||!P)return;const pp=posOf(P);
       if(l>15){d.p=[tx,o.p[1],tz];continue}d.sit=!moving&&l<.6&&(d.id%2===0);if(!moving&&l<.6)d.sniff=d.id%2;dogMove(d,tx,tz,l>2.5?6:Math.max(.8,(o.walk||0)*1.15),dt,moving?0:.4);
       const ox=d.p[0]-o.p[0],oz=d.p[2]-o.p[2],od=hyp(ox,oz);if(od>2.4){d.p[0]=o.p[0]+ox/od*2.4;d.p[2]=o.p[2]+oz/od*2.4}
       if(d.barkT<=0){d.barkT=rr(6,14);if(dp<15)bark(d)}continue}
-    if(d.pal){if(P.veh){d.sit=1;d.spd=0;continue}const rx=Math.cos(P.yaw),rz=Math.sin(P.yaw),f=fwdOf(P.yaw,0),tx=pp[0]-f[0]*1.2+rx*1,tz=pp[2]-f[2]*1.2+rz*1,l=hyp(tx-d.p[0],tz-d.p[2]);
+    if(d.pal){if(P.veh){d.sit=1;d.spd=0;continue}const rx=Math.cos(P.yaw),rz=Math.sin(P.yaw),f=fwdOf(P.yaw,0),tx=pp[0]-f[0]*(1.2+(d.id%3)*.55)+rx*(1+((d.id%4)-1.5)*.75),tz=pp[2]-f[2]*(1.2+(d.id%3)*.55)+rz*(1+((d.id%4)-1.5)*.75),l=hyp(tx-d.p[0],tz-d.p[2]);
       if(l>30){d.p=[tx,pp[1],tz];continue}const ps=hyp(P.v[0],P.v[2]);d.sit=ps<.3&&l<.8;dogMove(d,tx,tz,l>4?8.5:Math.max(1.2,ps*1.15),dt,ps<.3?.5:0);
       if(ps<.3&&l<1)d.yaw+=angD(d.yaw,Math.atan2(pp[0]-d.p[0],-(pp[2]-d.p[2])))*Math.min(1,dt*4);if(d.barkT<=0){d.barkT=rr(8,16);bark(d)}continue}
     // strays and dogs at home: wander, sit, sniff, come and say hello
