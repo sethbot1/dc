@@ -1,8 +1,8 @@
-// A "???" tab to the right of Multiplayer that opens a countdown to Monday 14 December, 11:40 am US Eastern (16:40 UTC), then removes itself.
+// A "???" tab to the right of Multiplayer that opens a countdown to Monday 14 December, 11:40 am US Central (CST, 17:40 UTC), then removes itself.
 // Everyone counts to the same instant, and the clock is taken from the web server's time (not the player's device), so every screen shows the same time left.
 (function(){
   const tabs=document.getElementById("tabs"),after=document.getElementById("p-play");if(!tabs||!after)return;
-  const T=Date.UTC(2026,11,14,16,40,0);let off=0;const now=()=>Date.now()+off;if(now()>=T)return;
+  const T=Date.UTC(2026,11,14,17,40,0);let off=0;const now=()=>Date.now()+off;if(now()>=T)return;
   const st=document.createElement("style");
   st.textContent=".cdbig{display:flex;gap:26px;justify-content:center;padding:56px 12px;font-variant-numeric:tabular-nums;text-align:center}.cdbig b{display:block;font-size:54px;line-height:1;font-weight:800;color:var(--ink)}.cdbig small{display:block;margin-top:8px;font-size:13px;font-weight:800;letter-spacing:.14em;color:var(--mute)}";
   document.head.appendChild(st);
