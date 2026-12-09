@@ -458,7 +458,8 @@ export async function createWorld(opt = {}) {
     }
     // billboards: the sponsor ads (img/billboards), angled towards traffic, lit a little so they read at night
     const ADS = ['puffs-tennis', 'boing-shampoo', 'grape-expectations', 'shirt-happens', 'duecks-cars'], BW = 18, BH = BW * 640 / 1840, adMats = {}, tl = new THREE.TextureLoader(), adSlot = [4, 2, 0, 3, 1];
-    const adMat = id => adMats[id] || (adMats[id] = (() => { const t = tl.load(new URL('img/billboards/' + id + '.webp', document.baseURI).href); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return new THREE.MeshStandardMaterial({ map: t, emissiveMap: t, emissive: 0xffffff, emissiveIntensity: 0.55, roughness: 0.85, metalness: 0 }); })());
+    const adMat = id => adMats[id] || (adMats[id] = (() => { const t = tl.load(new URL('img/billboards/' + id + '.webp', document.baseURI).href); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return new THREE.MeshStandardMaterial({ map: t, emissiveMap: t, emissive: 0xffffff, emissiveIntensity: 0.55, roughness: 0.85, metalness: 0, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 }); })());
+    W.adMat = adMat;
     let placed = 0;
     for (let k = 0; k < 18; k++) {
       const f = (k + 0.37) / 18, i0 = Math.floor(f * hwy.m), p = hwy.pts[i0], q = hwy.pts[(i0 + 3) % hwy.m], tx = q.x - p.x, tz = q.z - p.z, l = Math.hypot(tx, tz) || 1, tnx = tx / l, tnz = tz / l;
@@ -469,8 +470,41 @@ export async function createWorld(opt = {}) {
       const base = Math.max(y, ends[0], ends[1]), cy = base + 5.2 + BH / 2, id = ADS[adSlot[placed % 5] % 5]; placed++;
       for (const e of [-1, 1]) { const px = x + wx * 5.6 * e, pz = z + wz * 5.6 * e; gs.box(px, (cy - BH / 2 + H(px, pz) - 1) / 2, pz, 0.55, cy - BH / 2 - H(px, pz) + 1, 0.55, yawN, '#3b3e46'); }
       gs.box(x, cy, z, BW + 0.9, BH + 0.9, 0.5, yawN, '#23262c'); gs.box(x, cy - BH / 2 - 0.55, z, BW + 0.9, 0.3, 1.4, yawN, '#4a4d55');
-      for (const s of [1, -1]) { const m = new THREE.Mesh(new THREE.PlaneGeometry(BW, BH), adMat(id)); m.position.set(x + Nx * 0.27 * s, cy, z + Nz * 0.27 * s); m.rotation.y = yawN + (s > 0 ? 0 : Math.PI); W.group.add(m); }
+      for (const s of [1, -1]) { const m = new THREE.Mesh(new THREE.PlaneGeometry(BW, BH), adMat(id)); m.position.set(x + Nx * 0.36 * s, cy, z + Nz * 0.36 * s); m.rotation.y = yawN + (s > 0 ? 0 : Math.PI); W.group.add(m); }
       addCol(x, z, 1.2, false);
+    }
+    // autodromo trackside: barriers, tyre walls on the outside of the bends, sponsor boards, flags, a pit building and trees, so the circuit isn't an empty strip
+    {
+      const RA = rng(4242), hw = auto.width / 2, m = auto.m, AI = ['puffs-tennis', 'boing-shampoo', 'grape-expectations', 'shirt-happens', 'duecks-cars'], FC = ['#c9252b', '#f2c230', '#2f6fb0', '#2e8b57'];
+      const T = i => { const a = auto.pts[((i % m) + m) % m], b = auto.pts[(((i + 1) % m) + m) % m], dx = b.x - a.x, dz = b.z - a.z, l = Math.hypot(dx, dz) || 1; return [dx / l, dz / l]; };
+      const skipJ = (x, z) => { const q = near(x, z); return q.road >= 0 && q.road !== auto.idx && q.d < q.hw + 14; };
+      for (let i = 0; i < m; i += 2) {
+        const p = auto.pts[i], [tx, tz] = T(i), nx = -tz, nz = tx, yaw = Math.atan2(tx, tz), y = auto.ys[i], [ax, az] = T(i - 4), [bx, bz] = T(i + 4), cx = bx - ax, cz = bz - az, mag = Math.hypot(cx, cz), corner = mag > 0.3, ox = corner ? -cx / mag : 0, oz = corner ? -cz / mag : 0, alt = (i / 2) % 2;
+        for (const sd of [-1, 1]) {
+          const px = (o) => p.x + nx * o * sd, pz = (o) => p.z + nz * o * sd; if (skipJ(px(hw + 7.5), pz(hw + 7.5))) continue;
+          const outer = corner && nx * sd * ox + nz * sd * oz > 0.4;
+          // crash barrier: a low concrete wall with a red/white top
+          gs.box(px(hw + 7.5), y + 0.45, pz(hw + 7.5), 0.45, 0.9, 8.1, yaw, '#c4c7cc'); gs.box(px(hw + 7.5), y + 0.95, pz(hw + 7.5), 0.5, 0.18, 8.1, yaw, alt ? '#d23a34' : '#f2f2f2');
+          if (outer) { // tyre wall: stacks of three, red and white tops
+            for (let k = 0; k < 3; k++) { const o2 = hw + 4.6, tx2 = p.x + nx * o2 * sd + tx * (k * 2.6 - 2.6), tz2 = p.z + nz * o2 * sd + tz * (k * 2.6 - 2.6); for (let h = 0; h < 3; h++) gs.cyl(tx2, y + h * 0.55, tz2, 0.62, 0.62, 0.55, 10, h === 2 ? ((k + i) % 2 ? '#d23a34' : '#f2f2f2') : '#1b1c20'); }
+          }
+          // sponsor boards facing the track, on the straights
+          if (!corner && i % 18 === 6 && (sd > 0) === ((i / 18 | 0) % 2 === 0)) {
+            const o3 = hw + 12, bx2 = px(o3), bz2 = pz(o3), fx = -nx * sd, fz = -nz * sd, yawN = Math.atan2(fx, fz), BWd = 14, BHd = BWd * 640 / 1840;
+            if (!skipJ(bx2, bz2) && W.adMat) { for (const e of [-5.5, 5.5]) gs.box(bx2 + tx * e, y + 1.2, bz2 + tz * e, 0.4, 2.4, 0.4, yawN, '#3b3e46'); gs.box(bx2, y + 2.4 + BHd / 2, bz2, BWd + 0.7, BHd + 0.7, 0.4, yawN, '#23262c');
+              const mm = new THREE.Mesh(new THREE.PlaneGeometry(BWd, BHd), W.adMat(AI[(i / 18 | 0) % 5])); mm.position.set(bx2 + fx * 0.3, y + 2.4 + BHd / 2, bz2 + fz * 0.3); mm.rotation.y = yawN; W.group.add(mm); }
+          }
+          // flags
+          if (i % 22 === 4) { const o4 = hw + 11, fx0 = px(o4), fz0 = pz(o4); gs.box(fx0, y + 3.5, fz0, 0.22, 7, 0.22, yaw, '#dcdcdc'); gs.box(fx0 + tx * 1.3, y + 6.3, fz0 + tz * 1.3, 0.06, 1.5, 2.5, yaw, FC[((i / 22 | 0) + (sd > 0 ? 1 : 0)) % 4]); }
+        }
+        // trees and shrubs beyond the barriers
+        if (i % 3 === 0 && RA() < 0.6) { const sd = RA() < 0.5 ? -1 : 1, off = hw + 16 + RA() * 44, al = (RA() - 0.5) * 10, x = p.x + nx * off * sd + tx * al, z = p.z + nz * off * sd + tz * al; if (!nearAnyRoad(x, z, 15) && Math.abs(H(x + 5, z) - H(x, z)) < 2.5 && Math.abs(H(x, z + 5) - H(x, z)) < 2.5) { plant(RA() < 0.6 ? 'broad' : 'cyp', x, z, 0.8 + RA() * 0.6, RA() * TAU, 0.9 + RA() * 0.2); addCol(x, z, 0.5, true); } }
+      }
+      // pit building along the start straight, opposite the grandstand, with garage doors and a race-control tower
+      { const i0 = 2, i1 = 17, side = -1; for (let i = i0; i <= i1; i += 2) { const p = auto.pts[i], [tx, tz] = T(i), nx = -tz, nz = tx, yaw = Math.atan2(tx, tz), y = auto.ys[i], o = hw + 22, x = p.x + nx * o * side, z = p.z + nz * o * side, fxx = p.x + nx * (o - 4.7) * side, fzz = p.z + nz * (o - 4.7) * side;
+          gs.box(x, y + 2.4, z, 9, 4.8, 8.2, yaw, '#e9e1cc'); gs.box(x, y + 5, z, 10, 0.5, 9.2, yaw, '#c9252b'); gs.box(x, y + 6.3, z, 7, 2.2, 6, yaw, '#cfd8e0');
+          gs.box(fxx, y + 1.7, fzz, 0.3, 3.4, 6.2, yaw, '#2a2d34'); gs.box(fxx, y + 3.7, fzz, 0.4, 0.5, 7.2, yaw, FC[(i / 2) % 4]); if ((i - i0) % 4 === 0) addCol(x, z, 6, false); }
+        const pe = auto.pts[i1 + 3], [tx, tz] = T(i1 + 3), nx = -tz, nz = tx, x = pe.x + nx * (hw + 22) * side, z = pe.z + nz * (hw + 22) * side, y = auto.ys[i1 + 3], yaw = Math.atan2(tx, tz); gs.box(x, y + 7, z, 6, 14, 6, yaw, '#e9e1cc'); gs.box(x, y + 14.8, z, 8, 0.6, 8, yaw, '#c9252b'); gs.box(x, y + 12.2, z, 6.4, 2.6, 6.4, yaw, '#4a6a88'); addCol(x, z, 4.5, false); }
     }
     // harbour: container stacks and a gantry crane near the pier
     { const ha = Math.PI * 0.55; let hr2 = 1700; for (; hr2 > 300; hr2 -= 3) if (baseH(Math.cos(ha) * hr2, Math.sin(ha) * hr2) >= 1) break; const bx = Math.cos(ha) * (hr2 - 60), bz = Math.sin(ha) * (hr2 - 60), yaw = ha + Math.PI / 2, CC = ['#c9252b', '#2f6fb0', '#e0a21b', '#2e8b57', '#d8d8d0', '#8a3cff'];
@@ -502,7 +536,7 @@ export async function createWorld(opt = {}) {
   }
   // windmill
   {
-    for (let t = 0; t < 400; t++) { const a = R() * TAU, r = 500 + R() * 600, x = Math.cos(a) * r, z = Math.sin(a) * r, h = H(x, z); if (h < 25 || h > 80 || nearAnyRoad(x, z, 25) || Math.abs(H(x + 8, z) - h) > 3) continue; lm.cyl(x, h, z, 4.2, 2.6, 11, 10, '#efe6d2'); lm.cyl(x, h + 11, z, 3.2, 0.1, 3.2, 10, '#8c4030'); addCol(x, z, 4.5, false); W.items.windmill = [x, h + 9, z]; W.items.land.push({ id: 'windmill', name: 'Il Mulino', x, z }); break; }
+    for (let t = 0; t < 400; t++) { const a = R() * TAU, r = 500 + R() * 600, x = Math.cos(a) * r, z = Math.sin(a) * r, h = H(x, z); if (h < 25 || h > 80 || nearAnyRoad(x, z, 25) || Math.abs(H(x + 8, z) - h) > 3) continue; lm.cyl(x, h - 1, z, 4.3, 2.6, 15, 12, '#efe6d2'); lm.cyl(x, h + 14, z, 3.4, 0.1, 3.4, 12, '#8c4030'); lm.cyl(x, h + 5.5, z, 3.55, 3.55, 0.35, 12, '#8a6a46'); lm.box(x, h + 1.2, z + 4.0, 1.7, 2.5, 0.35, 0, '#4a3322'); lm.box(x, h + 8, z + 3.0, 0.9, 1.3, 0.35, 0, '#3a3a44'); lm.box(x, h + 11, z + 2.8, 0.8, 1.1, 0.35, 0, '#3a3a44'); addCol(x, z, 4.5, false); W.items.windmill = [x, h + 12, z]; W.items.land.push({ id: 'windmill', name: 'Il Mulino', x, z }); break; }
   }
   // villa on a hill, a harbour pier, a stone arch
   {
@@ -514,7 +548,11 @@ export async function createWorld(opt = {}) {
   }
   const lmMesh = new THREE.Mesh(lm.build(), new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.75 })); lmMesh.castShadow = true; lmMesh.receiveShadow = true; W.group.add(lmMesh);
   // windmill blades
-  if (W.items.windmill) { const g = new Geo(); for (let k = 0; k < 4; k++) { const a = k * Math.PI / 2; g.box(Math.cos(a) * 5, Math.sin(a) * 5, 0, 1.2, 9, 0.15, 0, '#f3ecd8'); } const m = new THREE.Mesh(g.build(), new THREE.MeshStandardMaterial({ vertexColors: true })); const [wx, wy, wz] = W.items.windmill; m.position.set(wx, wy, wz + 3.4); W.group.add(m); W.windmillBlades = m; }
+  if (W.items.windmill) { // four proper sails on a hub, spinning about the shaft
+    const [wx, wy, wz] = W.items.windmill, g = new THREE.Group(), wood = new THREE.MeshStandardMaterial({ color: 0x6b4a2e, roughness: 0.8 }), cloth = new THREE.MeshStandardMaterial({ color: 0xf3ecd8, roughness: 0.9, side: THREE.DoubleSide });
+    for (let k = 0; k < 4; k++) { const arm = new THREE.Group(); arm.rotation.z = k * Math.PI / 2; const bar = new THREE.Mesh(new THREE.BoxGeometry(0.5, 10.5, 0.3), wood); bar.position.y = 5.5; const sail = new THREE.Mesh(new THREE.BoxGeometry(2.2, 7.4, 0.08), cloth); sail.position.set(1.35, 6.2, 0.08); sail.rotation.y = 0.28; for (const o of [bar, sail]) { o.castShadow = true; arm.add(o); } g.add(arm); }
+    const hub = new THREE.Mesh(new THREE.CylinderGeometry(0.8, 0.8, 1.4, 10).rotateX(Math.PI / 2), wood); hub.castShadow = true; g.add(hub);
+    const holder = new THREE.Group(); holder.position.set(wx, wy, wz + 3.3); holder.add(g); W.group.add(holder); W.windmillBlades = g; }
 
   // the autodromo: start gantry and grandstands
   {

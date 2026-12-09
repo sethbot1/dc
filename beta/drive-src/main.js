@@ -114,18 +114,18 @@ export async function boot(host, mount) {
   // ---------- turn arrows (like La Famiglia's race chevrons): neon chevrons on the far side of every coming bend ----------
   const chevTex = canvasTex(128, 128, (g, w, h) => { g.clearRect(0, 0, w, h); g.lineJoin = 'miter'; for (const [lw, col] of [[34, 'rgba(40,120,255,0.35)'], [22, 'rgba(70,160,255,0.8)'], [9, 'rgba(235,250,255,1)']]) { g.strokeStyle = col; g.lineWidth = lw; g.beginPath(); g.moveTo(34, 18); g.lineTo(88, 64); g.lineTo(34, 110); g.stroke(); } });
   const chevMats = Array.from({ length: 8 }, () => new THREE.MeshBasicMaterial({ map: chevTex, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false, side: THREE.DoubleSide, opacity: 0 }));
-  const chevGeo = new THREE.PlaneGeometry(6.4, 6.4);
+  const chevGeo = new THREE.PlaneGeometry(7.5, 7.5);
   const chevRows = [0, 1].map(() => { const g = new THREE.Group(); g.visible = false; const arr = []; for (let k = 0; k < 8; k++) { const m = new THREE.Mesh(chevGeo, chevMats[k]); m.frustumCulled = false; g.add(m); arr.push(m); } scene.add(g); return { g, arr }; });
   function findCorners(P) {
     const out = [], step = 6, span = 28, n = Math.floor(P.len / step); let run = null;
     const yawAt = (s) => sampleS(P, s, 0).yaw;
     for (let i = 0; i <= n; i++) {
       const s = i * step, d = angDiff(yawAt(s - span), yawAt(s + span)), a = Math.abs(d);
-      if (a > 0.34) { if (!run || Math.sign(d) !== run.sg) { if (run) out.push(run); run = { sg: Math.sign(d), best: 0, s: s }; } if (a > run.best) { run.best = a; run.s = s; } }
+      if (a > 0.34) { if (!run || Math.sign(d) !== run.sg) { if (run) out.push(run); run = { sg: Math.sign(d), best: 0, s: s, s0: s, s1: s }; } run.s1 = s; if (a > run.best) { run.best = a; run.s = s; } }
       else if (run) { out.push(run); run = null; }
     }
     if (run) out.push(run);
-    return out.map(c => { const q = sampleS(P, c.s, 0), a = sampleS(P, c.s - 24, 0), din = [Math.sin(a.yaw), Math.cos(a.yaw)]; return { s: c.s, x: q.x, z: q.z, din, left: c.sg > 0, mag: c.best }; });
+    return out.map(c => { const q = sampleS(P, c.s, 0), a = sampleS(P, c.s - 24, 0), din = [Math.sin(a.yaw), Math.cos(a.yaw)]; return { s: c.s, s0: c.s0, s1: c.s1, x: q.x, z: q.z, din, left: c.sg > 0, mag: c.best }; });
   }
   function updateChevrons() {
     if (!ev || ev.state === 'done' || !ev.P) { for (const r of chevRows) r.g.visible = false; return; }
@@ -136,12 +136,14 @@ export async function boot(host, mount) {
     const tt = clock * 1.3;
     for (let r = 0; r < 2; r++) {
       const row = chevRows[r], it = show[r]; if (!it) { row.g.visible = false; continue; }
-      const c = it[1], d = it[0], hw = P.hw, left = c.left, dx = c.din[0], dz = c.din[1], sdx = left ? dz : -dz, sdz = left ? -dx : dx;
-      const N = Math.min(8, Math.ceil((hw * 2 + 8) / 6.4)), alpha = (r === 0 ? 1 : 0.6) * clamp((230 - d) / 80, 0, 1) * clamp((d + 12) / 14, 0, 1);
+      // chevrons stand on the OUTSIDE edge of the bend, spread along the whole curve, each turned to follow the track and pointing round the bend
+      const c = it[1], d = it[0], hw = P.hw, left = c.left, ext = Math.max(0, c.s1 - c.s0), N = clamp(Math.round(ext / 9) + 3, 4, 8), sp = (ext + 14) / (N - 1), alpha = (r === 0 ? 1 : 0.6) * clamp((230 - d) / 80, 0, 1) * clamp((d + 12) / 14, 0, 1);
       row.g.visible = true;
       for (let k = 0; k < 8; k++) {
         const m = row.arr[k]; if (k >= N) { m.visible = false; continue; } m.visible = true;
-        const off = -hw + 1.6 + k * 6.4, x = c.x + dx * (hw + 3) + sdx * off, z = c.z + dz * (hw + 3) + sdz * off, y = W.H(x, z) + 4.2;
+        let sk = c.s0 - 7 + k * sp; if (P.closed) sk = ((sk % P.len) + P.len) % P.len; else sk = clamp(sk, 0, P.len);
+        const q = sampleS(P, sk, 0), dx = Math.sin(q.yaw), dz = Math.cos(q.yaw), ox = left ? -dz : dz, oz = left ? dx : -dx, off = hw + 4.2;
+        const x = q.x + ox * off, z = q.z + oz * off, y = W.H(x, z) + 3.4;
         m.position.set(x, y, z); m.rotation.set(0, Math.atan2(-dx, -dz), 0); m.scale.set(left ? -1 : 1, 1, 1);
         const ph = (((tt - k * 0.15) % 1) + 1) % 1; chevMats[k].opacity = alpha * (0.55 + 0.7 * Math.pow(1 - ph, 2.5));
       }
