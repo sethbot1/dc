@@ -55,7 +55,6 @@ CATS = {
     "cardgame": (["haswbstatement:P31=Q142714"], 4, "thing"),
     "movie": (["haswbstatement:P31=Q202866"], 25, "thing"),
     "pixar": (["haswbstatement:P272=Q127552 haswbstatement:P31=Q11424", "haswbstatement:P272=Q127552 haswbstatement:P31=Q202866"], 3, "thing"),
-    "cartoon": (["haswbstatement:P31=Q15711870", "haswbstatement:P31=Q30061417"], 8, "person"),
     "disney": (['"Disney character"', 'haswbstatement:P1080=Q1047337'], 4, "person"),
     "superhero": (["haswbstatement:P31=Q188784"], 6, "person"),
     "marvel": (['haswbstatement:P31=Q1062729 Marvel', 'haswbstatement:P1080=Q931597 villain'], 4, "person"),
@@ -109,6 +108,7 @@ CATS = {
     "emotion": (["haswbstatement:P31=Q9415", "haswbstatement:P279=Q9415"], 10, "thing"),
     "element": ([], 0, "thing"),
 }
+BLOCK = re.compile(r"\b(Disney|Voices|International|Studios?|Pictures|Entertainment|franchise|series|universe)\b", re.I)  # companies and franchises, not answers
 CATS.pop("cheese2"); CATS.pop("element")
 
 last = [0.0]
@@ -269,7 +269,7 @@ def merge():
                 d = clean(SUFFIX.sub("", e["en"] or ""), kind)
                 if not d and kind == "species":  # a Latin label: use its English nickname instead, if it has one
                     d = next((c for c in (clean(SUFFIX.sub("", a), kind) for a in e.get("al", [])) if c), None)
-                if not d: continue
+                if not d or BLOCK.search(d): continue
                 al = [d]
                 short = NOUN.sub("", d) if (e["en"] or "")[:1].isupper() else d  # "Roquefort cheese" -> "Roquefort", but not "fresh cheese" -> "Fresh"
                 for x in [e["en"], short if short != d and len(short) >= 4 else None, e.get("it")] + e.get("al", [])[:3]:
