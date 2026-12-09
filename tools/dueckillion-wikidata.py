@@ -154,8 +154,11 @@ def fetch(only=None):
         f = os.path.join(CACHE, cid + ".json")
         if os.path.exists(f) or not qs: continue
         ents = {}
-        for q in qs:
-            en, it = query(q, "en"), query(q, "it")
+        try:
+            res = [(query(q, "en"), query(q, "it")) for q in qs]
+        except RuntimeError as e:
+            print(f"{cid}: skipped for now ({e})", flush=True); continue
+        for en, it in res:
             for qid, e in en.items():
                 if qid in ents: continue
                 ents[qid] = {"en": e["lab"], "it": (it.get(qid) or {}).get("lab"), "al": e["al"][:6], "sl": e["sl"]}
