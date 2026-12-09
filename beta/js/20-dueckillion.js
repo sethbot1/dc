@@ -25,6 +25,8 @@ const nextGame=()=>{const b=kS().best;for(let g=1;g<=GAMES;g++)if(b[g]==null)ret
 // "the", "a", accents, spaces and punctuation don't matter; "St." is "Saint", "&" is "and"
 function norm(s){s=String(s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/&/g," and ").replace(/\bst\b\.?/g,"saint").replace(/\bmt\b\.?/g,"mount").trim();
   s=s.replace(/^(the|a|an)\s+/,"");return s.replace(/[^a-z0-9]/g,"")}
+const STOPW=new Set("the and of in on a an to for with from de da di del la le el los las van von der mr mrs ms dr st saint sir lady lord king queen prince princess captain great big little old new north south east west san santa mount lake river city island cape fort jr sr ii iii".split(" "));
+const words=d=>{const ws=String(d).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().split(/[^a-z0-9]+/).filter(w=>w.length>=4&&!STOPW.has(w));return ws.length>1||(ws.length===1&&norm(d)!==ws[0])?ws:[]};
 let DATA=null,loading=null,loadErr="";
 function parse(txt){const cats=[];let cur=null;
   for(const raw of txt.split("\n")){const line=raw.trim();if(!line)continue;
@@ -33,6 +35,9 @@ function parse(txt){const cats=[];let cur=null;
     for(const part of line.split(";")){const al=part.split("/").map(x=>x.trim()).filter(Boolean);if(!al.length)continue;
       const ks=[...new Set(al.map(norm).filter(Boolean))];if(!ks.length||cur.keys.has(ks[0]))continue;
       const it={d:al[0],i:cur.items.length,k0:ks[0]};cur.items.push(it);for(const k of ks)if(!cur.keys.has(k))cur.keys.set(k,it.i)}}
+  // one distinctive word of a longer answer also counts ("Mickey" for Mickey Mouse, "Vader" for Darth Vader), when only one answer has it
+  for(const c of cats){const tk=new Map();for(const it of c.items)for(const w of words(it.d))tk.set(w,tk.has(w)&&tk.get(w)!==it.i?-1:it.i);
+    c.toks=new Map([...tk].filter(([w,i])=>i>=0&&!c.keys.has(w)))}
   // the questions: every category, plus "...that starts with X" and "...with exactly N letters" where there are enough answers
   const qs=[];
   cats.forEach((c,ci)=>{if(c.items.length<6)return;qs.push({id:c.id,c:ci,kind:"",v:"",list:c.items.map(x=>x.i)});
@@ -73,8 +78,11 @@ const slack=n=>n<=3?0:n<=5?1:n<=8?2:3;
 function check(q,input){const c=cat(q),k=norm(input);if(!k)return{blank:1};
   let idx=c.keys.get(k),fix=false;
   if(idx==null)for(const v of[k.replace(/es$/,""),k.replace(/s$/,""),k+"s",k+"es"])if(v.length>1&&c.keys.has(v)){idx=c.keys.get(v);break}
+  if(idx==null&&c.toks.has(k))idx=c.toks.get(k);
+  // the start of a long answer ("tyrannosaur", "cinnamon toast") when only one answer starts that way
+  if(idx==null&&k.length>=6){let hit=null;for(const[key,i]of c.keys)if(key.startsWith(k)){if(hit!=null&&hit!==i){hit=-1;break}hit=i}if(hit!=null&&hit>=0)idx=hit}
   if(idx==null){const lim=slack(k.length);if(lim){let best=lim+1,bi=null,inQ=false;
-      for(const[key,i]of c.keys){const mx=Math.min(lim,slack(key.length));if(!mx||Math.abs(key.length-k.length)>mx)continue;const d=osa(k,key,mx);if(d>mx)continue;const ok=q.set.has(i);
+      for(const[key,i]of[...c.keys,...c.toks]){const mx=Math.min(lim,slack(key.length));if(!mx||Math.abs(key.length-k.length)>mx)continue;const d=osa(k,key,mx);if(d>mx)continue;const ok=q.set.has(i);
         if(d<best||(d===best&&ok&&!inQ)){best=d;bi=i;inQ=ok}}
       if(bi!=null&&best<=lim){idx=bi;fix=true}}}
   if(idx==null)return{miss:1};const it=c.items[idx];if(!q.set.has(idx))return{off:it,fix};return{item:it,fix}}
