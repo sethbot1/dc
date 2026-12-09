@@ -35,9 +35,9 @@ function parse(txt){const cats=[];let cur=null;
     for(const part of line.split(";")){const al=part.split("/").map(x=>x.trim()).filter(Boolean);if(!al.length)continue;
       const ks=[...new Set(al.map(norm).filter(Boolean))];if(!ks.length||cur.keys.has(ks[0]))continue;
       const it={d:al[0],i:cur.items.length,k0:ks[0]};cur.items.push(it);for(const k of ks)if(!cur.keys.has(k))cur.keys.set(k,it.i)}}
-  // one distinctive word of a longer answer also counts ("Mickey" for Mickey Mouse, "Vader" for Darth Vader), when only one answer has it
-  for(const c of cats){const tk=new Map();for(const it of c.items)for(const w of words(it.d))tk.set(w,tk.has(w)&&tk.get(w)!==it.i?-1:it.i);
-    c.toks=new Map([...tk].filter(([w,i])=>i>=0&&!c.keys.has(w)))}
+  // one distinctive word of a longer answer also counts ("Mickey" for Mickey Mouse, "Vader" for Darth Vader); when several answers share it, the best known wins
+  for(const c of cats){const tk=new Map();for(const it of c.items)for(const w of words(it.d))if(!tk.has(w))tk.set(w,it.i);
+    c.toks=new Map([...tk].filter(([w])=>!c.keys.has(w)))}
   // the questions: every category, plus "...that starts with X" and "...with exactly N letters" where there are enough answers
   const qs=[];
   cats.forEach((c,ci)=>{if(c.items.length<6)return;qs.push({id:c.id,c:ci,kind:"",v:"",list:c.items.map(x=>x.i)});
@@ -59,7 +59,7 @@ function buildGames(qs){const n=qs.length,games=[];let deck=[],cyc=0,pos=0;const
     games.push(pick)}
   return games}
 function load(){if(DATA)return Promise.resolve(DATA);if(loading)return loading;loadErr="";
-  loading=fetch("data/dueckillion.txt?v=1").then(r=>{if(!r.ok)throw new Error(r.status);return r.text()}).then(t=>{DATA=parse(t);loading=null;return DATA})
+  loading=fetch("data/dueckillion.txt?v=2").then(r=>{if(!r.ok)throw new Error(r.status);return r.text()}).then(t=>{DATA=parse(t);loading=null;return DATA})
     .catch(e=>{loading=null;loadErr=L("The questions couldn't load. Check your connection and try again.","Le domande non si sono caricate. Controlla la connessione e riprova.");throw e});
   return loading}
 const cat=q=>DATA.cats[q.c];

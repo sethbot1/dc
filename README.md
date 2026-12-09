@@ -27,3 +27,8 @@ Dueck Clicker is an online game with shared leaderboards and clans. Cheating or 
 The trivia game reads its questions from `beta/data/dueckillion.txt` (the format is explained at the top of that file).
 Answers are listed most common first. Add a category or answers there and push; the server picks up the new file by
 itself within a minute, so crowd counts work for new questions too.
+
+The hand-written answers come first. After them, each category can have a block of extra answers taken from open
+data: Wikidata and the dariusk/corpora word lists, both CC0 (public domain). `tools/dueckillion-wikidata.py`
+downloads and merges them; run `fetch`, `corpora` and then `merge`. Merging again replaces that block, and the
+hand-written answers are never changed.
