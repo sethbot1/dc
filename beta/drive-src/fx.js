@@ -91,11 +91,11 @@ export function createLights(scene, renderer, quality) {
   function update(sk, rain, follow) {
     const useSun = sk.e > -0.1, dir = useSun ? sk.sun : sk.sun.clone().multiplyScalar(-1);
     const sunI = 3.4 * smooth(-0.04, 0.3, sk.e) * (1 - rain * 0.65), moonI = 0.95 * sk.night * (1 - rain * 0.4);
-    sun.intensity = Math.max(sunI, moonI) + 0.0001; sun.color.copy(C('#fff0d6')).lerp(C('#ff9d5c'), clamp(1 - sk.e * 3.4, 0, 1) * (useSun ? 1 : 0)).lerp(C('#9db6ff'), sk.night * 0.8);
+    sun.intensity = Math.max(sunI, moonI) + 0.0001; sun.color.copy(C('#fff0d6')).lerp(C('#ff9d5c'), clamp(1 - sk.e * 3.4, 0, 1) * (useSun ? 1 : 0)).lerp(C('#ff7a3a'), clamp(1 - sk.e * 7, 0, 1) * (useSun ? 0.6 : 0)).lerp(C('#9db6ff'), sk.night * 0.8);
     // keep the shadow box centred on the car, snapped to whole texels so shadows don't shimmer
     tmp.copy(follow); tmp.x = Math.round(tmp.x / texel) * texel; tmp.z = Math.round(tmp.z / texel) * texel; tmp.y = Math.round(tmp.y / texel) * texel;
     sun.target.position.copy(tmp); sun.position.copy(tmp).addScaledVector(dir, 260); sun.target.updateMatrixWorld();
-    hemi.intensity = (0.2 + 0.42 * sk.day) * (1 - rain * 0.2) + 0.4 * sk.night + 0.25 * sk.dusk; hemi.color.copy(sk.zen).lerp(C('#ffffff'), 0.45); hemi.groundColor.copy(C('#4a4030')).multiplyScalar(0.4 + 0.6 * sk.day);
+    hemi.intensity = (0.2 + 0.42 * sk.day) * (1 - rain * 0.2) + 0.4 * sk.night + 0.25 * sk.dusk; hemi.color.copy(sk.zen).lerp(C('#ffffff'), 0.45 * (1 - sk.dusk)).lerp(C('#ff9a6a'), sk.dusk * 0.55); hemi.groundColor.copy(C('#4a4030')).lerp(C('#6a3a24'), sk.dusk * 0.6).multiplyScalar(0.4 + 0.6 * sk.day);
     scene.environmentIntensity = 0.4 + 0.85 * sk.day * (1 - rain * 0.35) + 0.55 * sk.night + 0.2 * sk.dusk;
     scene.fog.color.copy(sk.hor); scene.fog.near = lerp(150, 40, rain); scene.fog.far = lerp(2600, 700, rain) * (0.75 + 0.25 * sk.day);
     renderer.toneMappingExposure = 0.9 + 0.2 * sk.day + 0.25 * sk.night + 0.1 * sk.dusk;
