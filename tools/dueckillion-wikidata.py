@@ -48,8 +48,6 @@ CATS = {
     "primate": ([SP("species of primate")], 25, "species"),
     "shark": ([SP("species of shark"), SP("species of cetacean"), SP("species of whale")], 25, "species"),
     "fishfood": ([SP("species of fish")], 40, "species"),
-    "tree": ([SP("species of tree"), SP("species of conifer")], 40, "species"),
-    "flower": ([SP("species of flowering plant"), SP("species of plant")], 50, "species"),
     "dino": (['dinosaur haswbstatement:P105=Q34740', '"genus of dinosaurs"', '"genus of reptiles" dinosaur'], 4, "species"),
     "pokemon": (["haswbstatement:P31=Q3966183"], 1, "thing"),
     "videogame": (["haswbstatement:P31=Q7889"], 25, "thing"),
@@ -224,7 +222,7 @@ def norm(s):  # same as the game
     s = re.sub(r"^(the|a|an)\s+", "", s); return re.sub(r"[^a-z0-9]", "", s)
 
 MARK = "# more answers from open data (Wikidata, dariusk/corpora; CC0), most known first"
-BIN = re.compile(r"^[A-Z][a-z]+ [a-z]+(us|um|a|is|ae|ii|i|ensis|oides|ix|ex)( [a-z]+)?$")  # Latin species name, like "Allium sativum"
+BIN = re.compile(r"^[A-Z][a-z]+ [a-z]+(us|um|a|is|ae|ii|i|o|ensis|oides|ix|ex|es|on)( [a-z]+)?( L\.)?$")  # Latin species name, like "Allium sativum"
 JUNK = re.compile(r"[;/|#{}<>\[\]=_]|^Q\d+$|\b(list of|category:|template:|disambiguation)\b", re.I)
 SUFFIX = re.compile(r"\s+(PDO|PGI|DOP|IGP|TSG|STG)$")
 NOUN = re.compile(r"\s+(cheese|cat|dog|language|river|lake|island)$", re.I)
@@ -237,7 +235,7 @@ def clean(s, kind):
     if re.search(r"\b(subsp|var|cv|Ltd|Inc|Co|GmbH|S\.p\.A|restaurant|pizzeria|trattoria|osteria|company|brand)\b|,", s, re.I): return None
     s = re.sub(r"\s*\([^)]*\)", "", s).strip()
     if JUNK.search(s) or len(s) < 2 or len(s) > 38: return None
-    if BIN.match(s): return None
+    if BIN.match(s) or re.match(r"^[A-Z][a-z]+(us|um) [a-z]+$", s): return None
     if not re.search(r"[A-Za-z]", s): return None
     return s[0].upper() + s[1:]
 
@@ -269,6 +267,8 @@ def merge():
             for e in ents:
                 if e["sl"] < mn: continue
                 d = clean(SUFFIX.sub("", e["en"] or ""), kind)
+                if not d and kind == "species":  # a Latin label: use its English nickname instead, if it has one
+                    d = next((c for c in (clean(SUFFIX.sub("", a), kind) for a in e.get("al", [])) if c), None)
                 if not d: continue
                 al = [d]
                 short = NOUN.sub("", d) if (e["en"] or "")[:1].isupper() else d  # "Roquefort cheese" -> "Roquefort", but not "fresh cheese" -> "Fresh"
