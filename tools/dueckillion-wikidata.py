@@ -109,7 +109,7 @@ CATS = {
 }
 # people nobody should be rewarded for naming in a party game
 BAD = re.compile(r"Hitler|Goebbels|Himmler|Göring|Goering|Mussolini|Stalin|Pol Pot|bin Laden|Mengele|Eichmann|Heydrich|Manson|Bundy|Dahmer|Epstein|Kim Jong|Saddam|Gaddafi|Franco\b|Pinochet|Idi Amin|Mao Zedong|Lenin|Ted Kaczynski|Charles Manson|Osama", re.I)
-BLOCK = re.compile(r"\b(Disney|Voices|International|Studios?|Pictures|Entertainment|franchise|series|universe|Super Mario|Bros|music|staff|Eaters?|Koopalings|Bowsette|Springfield|Beer|Mart|Show|D.oh|Krusty Krab|Krabby|Bikini Bottom|Chum Bucket|Episodes?|Season|Hogwarts|Ministry|Quidditch|Galaxy|Death Star|Millennium Falcon|Lightsabers?|Kingdom|Order of|House of|Template|Category|Fox McCloud|Falco|Wolf O.Donnell|Enderman|Star Fox|house|Tavern|Terrace|Bar|Restaurant|School|Plant)\b", re.I)  # companies and franchises, not answers
+BLOCK = re.compile(r"\b(Disney|Voices|International|Studios?|Pictures|Entertainment|franchise|series|universe|Super Mario|Bros|music|staff|Eaters?|Koopalings|Bowsette|Springfield|Beer|Mart|Show|D.oh|Krusty Krab|Krabby|Bikini Bottom|Chum Bucket|Episodes?|Season|Hogwarts|Ministry|Quidditch|Galaxy|Death Star|Millennium Falcon|Lightsabers?|Kingdom|Order of|House of|Template|Category|Fox McCloud|Falco|Wolf O.Donnell|Enderman|Star Fox|house|Tavern|Terrace|Bar|Restaurant|School|Plant|microphone|multimedia|phonograph|beatboxing|idiophone|membranophone|aerophone|chordophone|electrophone|Mixing|Vocaloid|String|Stellantis|Groupe)\b", re.I)  # companies and franchises, not answers
 CATS.pop("cheese2"); CATS.pop("element")
 
 last = [0.0]
@@ -226,6 +226,7 @@ MARK = "# more answers from open data (Wikidata, dariusk/corpora; CC0), most kno
 BIN = re.compile(r"^[A-Z][a-z]+ [a-z]+(us|um|a|is|ae|ii|i|o|ensis|oides|ix|ex|es|on)( [a-z]+)?( L\.)?$")  # Latin species name, like "Allium sativum"
 JUNK = re.compile(r"[;/|#{}<>\[\]=_]|^Q\d+$|\b(list of|category:|template:|disambiguation)\b", re.I)
 SUFFIX = re.compile(r"\s+(PDO|PGI|DOP|IGP|TSG|STG)$")
+CORP = re.compile(r"\s+(Motor Company|Motor Corporation|Motor Co\.?|Motor Cars|Automobiles|Automobili|Group|AG|S\.p\.A\.|SpA|Company|Corporation)$")
 NOUN = re.compile(r"\s+(cheese|cat|dog|language|river|lake|island)$", re.I)
 
 GENERIC = re.compile(r"^(Italian|French|British|Spanish|German|Swiss|Dutch|Greek|American|English|Irish|Japanese|Chinese|Indian|Mexican|Turkish|Polish|Portuguese|Russian|Korean|Thai|Austrian|Belgian|Danish|Swedish|Norwegian|fresh|raw|industrial|farmstead|sheep|cow'?s?|goat|dairy|stuffed|egg|durum|frozen|Christmas|cold|traditional|regional|homemade|processed|aged|soft|hard|semi.?hard|semi.?soft|brined|dried|instant|filled|mixed|domestic|wild|extinct|fictional|type of|types of|cuisine of|.*-milk|.*-shaped|.*-like)\\b", re.I)
@@ -267,7 +268,8 @@ def merge():
             new = []
             for e in ents:
                 if e["sl"] < mn: continue
-                d = clean(SUFFIX.sub("", e["en"] or ""), kind)
+                e["en"] = CORP.sub("", e["en"] or "")
+                d = clean(SUFFIX.sub("", e["en"]), kind)
                 if not d and kind == "species":  # a Latin label: use its English nickname instead, if it has one
                     d = next((c for c in (clean(SUFFIX.sub("", a), kind) for a in e.get("al", [])) if c), None)
                 if not d or BLOCK.search(d) or BAD.search(" ".join(filter(None, [e["en"], d] + e.get("al", [])))): continue
