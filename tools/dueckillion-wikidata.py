@@ -66,7 +66,7 @@ CATS = {
     "scientist": (["haswbstatement:P106=Q901", "haswbstatement:P106=Q169470", "haswbstatement:P106=Q593644", "haswbstatement:P106=Q864503", "haswbstatement:P106=Q170790", "haswbstatement:P106=Q11063"], 40, "person"),
     "painter": (["haswbstatement:P106=Q1028181"], 40, "person"),
     "composer": (["haswbstatement:P106=Q36834 haswbstatement:P136=Q9730", "haswbstatement:P106=Q36834 haswbstatement:P136=Q1344"], 40, "person"),
-    "writer": (["haswbstatement:P106=Q36180", "haswbstatement:P106=Q6625963"], 60, "person"),
+    "writer": (["haswbstatement:P106=Q6625963", "haswbstatement:P106=Q214917", "haswbstatement:P106=Q4853732"], 60, "person"),
     "athlete": (["haswbstatement:P106=Q937857", "haswbstatement:P106=Q3665646", "haswbstatement:P106=Q10833314", "haswbstatement:P106=Q10871364", "haswbstatement:P106=Q19204627", "haswbstatement:P106=Q11338576", "haswbstatement:P106=Q10843402", "haswbstatement:P106=Q11513337", "haswbstatement:P106=Q10349745", "haswbstatement:P106=Q11774891"], 40, "person"),
     "famousitalian": (["haswbstatement:P27=Q38 haswbstatement:P31=Q5"], 50, "person"),
     "emperor": (["haswbstatement:P39=Q842606"], 5, "person"),
@@ -108,6 +108,8 @@ CATS = {
     "emotion": (["haswbstatement:P31=Q9415", "haswbstatement:P279=Q9415"], 10, "thing"),
     "element": ([], 0, "thing"),
 }
+# people nobody should be rewarded for naming in a party game
+BAD = re.compile(r"Hitler|Goebbels|Himmler|Göring|Goering|Mussolini|Stalin|Pol Pot|bin Laden|Mengele|Eichmann|Heydrich|Manson|Bundy|Dahmer|Epstein|Kim Jong|Saddam|Gaddafi|Franco\b|Pinochet|Idi Amin|Mao Zedong|Lenin|Ted Kaczynski|Charles Manson|Osama", re.I)
 BLOCK = re.compile(r"\b(Disney|Voices|International|Studios?|Pictures|Entertainment|franchise|series|universe|Super Mario|Bros|music|staff|Eaters?|Koopalings|Bowsette|Springfield|Beer|Mart|Show|D.oh|Krusty Krab|Krabby|Bikini Bottom|Chum Bucket|Episodes?|Season|Hogwarts|Ministry|Quidditch|Galaxy|Death Star|Millennium Falcon|Lightsabers?|Kingdom|Order of|House of|Template|Category|Fox McCloud|Falco|Wolf O.Donnell|Enderman|Star Fox|house|Tavern|Terrace|Bar|Restaurant|School|Plant)\b", re.I)  # companies and franchises, not answers
 CATS.pop("cheese2"); CATS.pop("element")
 
@@ -269,7 +271,7 @@ def merge():
                 d = clean(SUFFIX.sub("", e["en"] or ""), kind)
                 if not d and kind == "species":  # a Latin label: use its English nickname instead, if it has one
                     d = next((c for c in (clean(SUFFIX.sub("", a), kind) for a in e.get("al", [])) if c), None)
-                if not d or BLOCK.search(d): continue
+                if not d or BLOCK.search(d) or BAD.search(" ".join(filter(None, [e["en"], d] + e.get("al", [])))): continue
                 al = [d]
                 short = NOUN.sub("", d) if (e["en"] or "")[:1].isupper() else d  # "Roquefort cheese" -> "Roquefort", but not "fresh cheese" -> "Fresh"
                 for x in [e["en"], short if short != d and len(short) >= 4 else None, e.get("it")] + e.get("al", [])[:3]:
