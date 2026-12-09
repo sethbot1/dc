@@ -27,7 +27,7 @@ export async function createWorld(opt = {}) {
 
   // ---------- plateaus: flat places for the circuit, the town ----------
   const addPlateau = (x, z, r, fade) => { const y = Math.max(6, baseH(x, z) * 0.7 + 4); W.plateaus.push({ x, z, r, fade, y }); return y; };
-  const AUTO = { x: 330, z: -560, rot: -0.35 }; AUTO.y = addPlateau(AUTO.x, AUTO.z, 330, 190);
+  const AUTO = { x: 330, z: -560, rot: -0.35 }; AUTO.y = addPlateau(AUTO.x, AUTO.z, 450, 240);
   const TOWN = { x: 360, z: 640, rot: 0.2 }; TOWN.y = addPlateau(TOWN.x, TOWN.z, 330, 160);
   W.AUTO = AUTO; W.TOWN = TOWN;
 
@@ -73,14 +73,28 @@ export async function createWorld(opt = {}) {
   const hwy = makeRoad('hwy', hr.map((r, k) => { const a = (k / HN) * TAU, w = 28 * NZ.n2(k * 0.33, 7.7); return [Math.cos(a) * (r + w), Math.sin(a) * (r + w)]; }), { closed: true, width: 13, name: 'Autostrada del Mare', smoothLen: 140, grade: 0.12 });
 
   // the mountain pass: winds up from the west and comes down in the north
+  const lc = (cx, cz, rot, pts) => pts.map(([x, z]) => [cx + x * Math.cos(rot) - z * Math.sin(rot), cz + x * Math.sin(rot) + z * Math.cos(rot)]);
+  const autoPts = []; for (let k = 0; k < 40; k++) { const a = (k / 40) * TAU, r = 1 + 0.30 * Math.sin(2 * a + 0.6) + 0.17 * Math.sin(3 * a + 2.1) + 0.06 * Math.sin(5 * a + 0.3) + 0.03 * Math.sin(7 * a); autoPts.push([Math.cos(a) * 180 * r * 1.55, Math.sin(a) * 180 * r * 0.95]); }
   const passC = []; for (let k = 0; k <= 46; k++) { const u = k / 46, r = 230 + (hr[0] - 200) * Math.pow(Math.abs(2 * u - 1), 1.15), a = (214 + 161 * u + 13 * Math.sin(u * Math.PI * 9) * (0.4 + 0.6 * Math.sin(u * Math.PI))) * Math.PI / 180; passC.push([Math.cos(a) * r, Math.sin(a) * r]); }
+  // keep the pass well clear of the autodromo: relax its line away from the circuit (and its infield), so no road crosses the track at another height
+  {
+    const poly = new THREE.CatmullRomCurve3(lc(AUTO.x, AUTO.z, AUTO.rot, autoPts).map(p => new THREE.Vector3(p[0], 0, p[1])), true, 'centripetal').getSpacedPoints(300); poly.pop();
+    // the circuit is star-shaped about its centre, so keep-out is a radius per bearing; projecting radially never folds the line back on itself
+    const NB = 720, Rb = new Float32Array(NB).fill(0); for (const v of poly) { const k = Math.floor(((Math.atan2(v.z - AUTO.z, v.x - AUTO.x) + TAU) % TAU) / TAU * NB); Rb[k] = Math.max(Rb[k], Math.hypot(v.x - AUTO.x, v.z - AUTO.z)); }
+    for (let it = 0; it < 4; it++) for (let k = 0; k < NB; k++) if (!Rb[k]) { const p = Rb[(k + NB - 1) % NB], n = Rb[(k + 1) % NB]; Rb[k] = p && n ? (p + n) / 2 : p || n; }
+    const keep = (x, z) => { const t = ((Math.atan2(z - AUTO.z, x - AUTO.x) + TAU) % TAU) / TAU * NB, k = Math.floor(t) % NB, f = t - Math.floor(t); return lerp(Rb[k], Rb[(k + 1) % NB], f); };
+    const CLR = 105, P = new THREE.CatmullRomCurve3(passC.map(p => new THREE.Vector3(p[0], 0, p[1])), false, 'centripetal').getSpacedPoints(360).map(v => [v.x, v.z]);
+    const push = () => { for (let i = 1; i < P.length - 1; i++) { const dx = P[i][0] - AUTO.x, dz = P[i][1] - AUTO.z, d = Math.hypot(dx, dz) || 1, K = keep(P[i][0], P[i][1]) + CLR; if (d < K) { P[i][0] = AUTO.x + dx / d * K; P[i][1] = AUTO.z + dz / d * K; } } };
+    for (let it = 0; it < 80; it++) { push(); const Q = P.map(p => p.slice()); for (let i = 1; i < P.length - 1; i++) { P[i][0] = (Q[i - 1][0] + Q[i][0] * 2 + Q[i + 1][0]) / 4; P[i][1] = (Q[i - 1][1] + Q[i][1] * 2 + Q[i + 1][1]) / 4; } }
+    const smoothP = w => { const Q = P.map(p => p.slice()); for (let i = 1; i < P.length - 1; i++) { P[i][0] += ((Q[i - 1][0] + Q[i + 1][0]) / 2 - Q[i][0]) * w; P[i][1] += ((Q[i - 1][1] + Q[i + 1][1]) / 2 - Q[i][1]) * w; } };
+    for (let it = 0; it < 60; it++) smoothP(0.5); push(); for (let it = 0; it < 12; it++) smoothP(0.5);
+    passC.length = 0; for (let i = 0; i < P.length; i += 5) passC.push(P[i]); if ((P.length - 1) % 5) passC.push(P[P.length - 1]);
+  }
   const nearHwy = (x, z) => { let best = 1e9, bi = 0; for (let i = 0; i < hwy.m; i++) { const d = (hwy.pts[i].x - x) ** 2 + (hwy.pts[i].z - z) ** 2; if (d < best) { best = d; bi = i; } } return bi; };
   { const a = nearHwy(passC[0][0], passC[0][1]), b = nearHwy(passC[passC.length - 1][0], passC[passC.length - 1][1]); passC.unshift([hwy.pts[a].x, hwy.pts[a].z]); passC.push([hwy.pts[b].x, hwy.pts[b].z]); }
   const pass = makeRoad('pass', passC, { width: 11, name: 'Passo del Fulmine', smoothLen: 70, grade: 0.17, pin: [hwy.ys[nearHwy(passC[0][0], passC[0][1])], hwy.ys[nearHwy(passC[passC.length - 1][0], passC[passC.length - 1][1])]] });
 
   // the autodromo: a closed circuit on its own flat plateau
-  const lc = (cx, cz, rot, pts) => pts.map(([x, z]) => [cx + x * Math.cos(rot) - z * Math.sin(rot), cz + x * Math.sin(rot) + z * Math.cos(rot)]);
-  const autoPts = []; for (let k = 0; k < 40; k++) { const a = (k / 40) * TAU, r = 1 + 0.30 * Math.sin(2 * a + 0.6) + 0.17 * Math.sin(3 * a + 2.1) + 0.09 * Math.sin(5 * a + 0.3) + 0.05 * Math.sin(7 * a); autoPts.push([Math.cos(a) * 250 * r * 1.55, Math.sin(a) * 250 * r * 0.95]); }
   const auto = makeRoad('auto', lc(AUTO.x, AUTO.z, AUTO.rot, autoPts), { closed: true, width: 15, flat: AUTO.y, kerbs: true, name: 'Autodromo di Porto Dueck', shoulder: 34 });
 
   // the town: a grid of streets on its own plateau
