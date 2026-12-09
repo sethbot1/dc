@@ -141,7 +141,7 @@ export class Particles {
   }
 }
 
-// ---------- tyre marks: a ring of little quads on the ground ----------
+// ---------- tire marks: a ring of little quads on the ground ----------
 export class Skids {
   constructor(scene, max = 1600) {
     this.max = max; this.head = 0;

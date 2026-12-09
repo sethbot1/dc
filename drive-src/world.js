@@ -473,7 +473,7 @@ export async function createWorld(opt = {}) {
       for (const s of [1, -1]) { const m = new THREE.Mesh(new THREE.PlaneGeometry(BW, BH), adMat(id)); m.position.set(x + Nx * 0.36 * s, cy, z + Nz * 0.36 * s); m.rotation.y = yawN + (s > 0 ? 0 : Math.PI); W.group.add(m); }
       addCol(x, z, 1.2, false);
     }
-    // autodromo trackside: barriers, tyre walls on the outside of the bends, sponsor boards, flags, a pit building and trees, so the circuit isn't an empty strip
+    // autodromo trackside: barriers, tire walls on the outside of the bends, sponsor boards, flags, a pit building and trees, so the circuit isn't an empty strip
     {
       const RA = rng(4242), hw = auto.width / 2, m = auto.m, AI = ['puffs-tennis', 'boing-shampoo', 'grape-expectations', 'shirt-happens', 'duecks-cars'], FC = ['#c9252b', '#f2c230', '#2f6fb0', '#2e8b57'];
       const T = i => { const a = auto.pts[((i % m) + m) % m], b = auto.pts[(((i + 1) % m) + m) % m], dx = b.x - a.x, dz = b.z - a.z, l = Math.hypot(dx, dz) || 1; return [dx / l, dz / l]; };
@@ -485,7 +485,7 @@ export async function createWorld(opt = {}) {
           const outer = corner && nx * sd * ox + nz * sd * oz > 0.4;
           // crash barrier: a low concrete wall with a red/white top
           gs.box(px(hw + 7.5), y + 0.45, pz(hw + 7.5), 0.45, 0.9, 8.1, yaw, '#c4c7cc'); gs.box(px(hw + 7.5), y + 0.95, pz(hw + 7.5), 0.5, 0.18, 8.1, yaw, alt ? '#d23a34' : '#f2f2f2');
-          if (outer) { // tyre wall: stacks of three, red and white tops
+          if (outer) { // tire wall: stacks of three, red and white tops
             for (let k = 0; k < 3; k++) { const o2 = hw + 4.6, tx2 = p.x + nx * o2 * sd + tx * (k * 2.6 - 2.6), tz2 = p.z + nz * o2 * sd + tz * (k * 2.6 - 2.6); for (let h = 0; h < 3; h++) gs.cyl(tx2, y + h * 0.55, tz2, 0.62, 0.62, 0.55, 10, h === 2 ? ((k + i) % 2 ? '#d23a34' : '#f2f2f2') : '#1b1c20'); }
           }
           // sponsor boards facing the track, on the straights

@@ -1,4 +1,4 @@
-// Engine, tyres, wind, little sound effects and three synth radio stations, all made with the Web Audio API.
+// Engine, tires, wind, little sound effects and three synth radio stations, all made with the Web Audio API.
 export function createAudio() {
   const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return null;
   const ac = new AC(), master = ac.createGain(); master.gain.value = 0.8; master.connect(ac.destination);
@@ -11,7 +11,7 @@ export function createAudio() {
   eo1.type = 'sawtooth'; eo2.type = 'square'; eo3.type = 'triangle'; ef.type = 'lowpass'; ef.frequency.value = 600; ef.Q.value = 2; eg.gain.value = 0;
   const g1 = ac.createGain(), g2 = ac.createGain(), g3 = ac.createGain(); g1.gain.value = 0.5; g2.gain.value = 0.22; g3.gain.value = 0.5;
   eo1.connect(g1).connect(ef); eo2.connect(g2).connect(ef); eo3.connect(g3).connect(ef); ef.connect(eg).connect(sfxBus); eo1.start(); eo2.start(); eo3.start();
-  // tyres
+  // tires
   const tn = noise(), tf = ac.createBiquadFilter(), tg = ac.createGain(); tf.type = 'bandpass'; tf.frequency.value = 1500; tf.Q.value = 3; tg.gain.value = 0; tn.connect(tf).connect(tg).connect(sfxBus);
   // wind + road roar
   const wn = noise(), wf = ac.createBiquadFilter(), wg = ac.createGain(); wf.type = 'lowpass'; wf.frequency.value = 400; wg.gain.value = 0; wn.connect(wf).connect(wg).connect(sfxBus);

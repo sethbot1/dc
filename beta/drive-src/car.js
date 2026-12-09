@@ -4,7 +4,7 @@ import { Geo, clamp, lerp, TAU, angDiff, canvasTex } from './util.js';
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 
 // ---------- the garage ----------
-// speed = top speed m/s, acc = m/s^2, grip = tyre grip, drift = how eager the tail is, price = [floor, seconds of income]
+// speed = top speed m/s, acc = m/s^2, grip = tire grip, drift = how eager the tail is, price = [floor, seconds of income]
 export const CARS = [
   { id: 'pico', name: 'Pico', kind: 'City hatch', speed: 38, acc: 9, grip: 1.0, gk: 7.5, drift: 0.9, brake: 28, price: [0, 0], L: 3.7, W: 1.74, H: 1.0, cab: 0.56, cabLen: 1.9, hood: 0.7, tail: 0.88, wheel: 0.31, spoiler: 0, color: '#f2c230' },
   { id: 'vento', name: 'Vento', kind: 'Sport coupe', speed: 52, acc: 14, grip: 1.05, gk: 8.5, drift: 1.0, brake: 31, price: [4e3, 240], L: 4.2, W: 1.82, H: 0.98, cab: 0.5, cabLen: 1.75, hood: 0.78, tail: 0.84, wheel: 0.33, spoiler: 1, color: '#d63a3a' },
@@ -13,7 +13,7 @@ export const CARS = [
   { id: 'spettro', name: 'Spettro', kind: 'Hypercar', speed: 84, acc: 27, grip: 1.25, gk: 11, drift: 0.85, brake: 40, price: [4e5, 9000], L: 4.6, W: 2.0, H: 0.86, cab: 0.4, cabLen: 1.45, hood: 0.92, tail: 0.74, wheel: 0.36, spoiler: 4, color: '#14e0b8' },
 ];
 export const PAINTS = ['#f2c230', '#d63a3a', '#e8641c', '#2f6bff', '#14e0b8', '#f4f4f4', '#18181c', '#8a3cff', '#ff4fa3', '#3aa84a', '#9aa4b2', '#0b2a6b'];
-export const UPS = [{ id: 'eng', name: 'Engine', desc: '+7% power & top speed per level' }, { id: 'tyr', name: 'Tyres', desc: '+8% grip per level' }, { id: 'nit', name: 'Nitro', desc: '+30% tank & stronger boost per level' }];
+export const UPS = [{ id: 'eng', name: 'Engine', desc: '+7% power & top speed per level' }, { id: 'tyr', name: 'Tires', desc: '+8% grip per level' }, { id: 'nit', name: 'Nitro', desc: '+30% tank & stronger boost per level' }];
 export const upMult = (lv) => ({ eng: 1 + 0.07 * (lv[0] || 0), tyr: 1 + 0.08 * (lv[1] || 0), nit: 1 + 0.3 * (lv[2] || 0) });
 export const topSpeed = (def, lv) => def.speed * upMult(lv || []).eng;
 
