@@ -8,6 +8,7 @@ const path = require("node:path");
 const zlib = require("node:zlib");
 const { DatabaseSync } = require("node:sqlite");
 const { isBadName, cleanText, hideLinks, noTags } = require("./names.js");
+const DQ = require("./dueckillion.js");
 
 // ---------- config (set these in the .env file next to this script) ----------
 loadEnv(process.env.ENV_FILE || path.join(__dirname, ".env"));
@@ -269,7 +270,7 @@ function readBody(req, limit) {
 
 // simple in-memory rate limits: [max requests, per this many ms]
 // per player: save, load. Per internet address (a whole house or school shares one): event, board, adminFail, set high on purpose.
-const LIMITS = { pm: [60, 60e3], save: [30, 60e3], load: [30, 60e3], chat: [20, 60e3], clan: [30, 60e3], clanpw: [10, 3600e3], mkt: [60, 60e3], feedback: [5, 3600e3], driveup: [20, 60e3], event: [3000, 60e3], board: [1500, 60e3], adminFail: [10, 900e3], register: [500, 3600e3] };
+const LIMITS = { pm: [60, 60e3], save: [30, 60e3], load: [30, 60e3], chat: [20, 60e3], clan: [30, 60e3], clanpw: [10, 3600e3], mkt: [60, 60e3], feedback: [5, 3600e3], driveup: [20, 60e3], event: [3000, 60e3], board: [1500, 60e3], adminFail: [10, 900e3], register: [500, 3600e3], dq: [240, 60e3] };
 const hits = new Map();
 function limited(kind, key) {
   // if the tunnel didn't pass the visitor's address, everyone looks the same; skip the limit rather than block real players
@@ -298,6 +299,9 @@ function cleanName(n) {
 }
 
 // ---------- Dueck Drive: one ghost (the fastest time trial run) per player per track ----------
+// ---------- Dueckillion: how many players gave each answer to each prompt (the crowd rarity) ----------
+db.exec(`CREATE TABLE IF NOT EXISTS dq_answers(channel TEXT NOT NULL, q TEXT NOT NULL, a TEXT NOT NULL, n INTEGER NOT NULL, PRIMARY KEY(channel, q, a))`);
+db.exec(`CREATE TABLE IF NOT EXISTS dq_totals(channel TEXT NOT NULL, q TEXT NOT NULL, total INTEGER NOT NULL, PRIMARY KEY(channel, q))`);
 db.exec(`CREATE TABLE IF NOT EXISTS drive_ghosts(channel TEXT NOT NULL, track TEXT NOT NULL, player_id INTEGER NOT NULL, ms INTEGER NOT NULL, car TEXT NOT NULL, data TEXT NOT NULL, at INTEGER NOT NULL, PRIMARY KEY(channel, track, player_id))`);
 db.exec("CREATE INDEX IF NOT EXISTS drive_ghosts_t ON drive_ghosts(channel, track, ms)");
 // where each route starts and the least ground a real run covers (metres); a ghost that doesn't fit is turned away
@@ -787,6 +791,21 @@ const routes = {
     if (!old || ms < old.ms) { q("INSERT INTO drive_ghosts(channel,track,player_id,ms,car,data,at) VALUES(?,?,?,?,?,?,?) ON CONFLICT(channel,track,player_id) DO UPDATE SET ms=excluded.ms, car=excluded.car, data=excluded.data, at=excluded.at").run(ch, tr, p.id, ms, car, JSON.stringify({ v: 1, hz: 8, ms, car: Math.max(0, Math.min(9, num(d.car) | 0)), color: String(d.color || "").slice(0, 9), p: a }), now()); improved = true; }
     const best = improved ? ms : old.ms, rank = q(`SELECT COUNT(*) AS n ${vis} AND g.ms<?`).get(ch, tr, best).n + 1;
     return { ok: true, improved, rank };
+  },
+  // Dueckillion: the game sends the answer it matched (only on a player's first try of a game); a real answer to
+  // that prompt is counted, and the reply says how many players gave it, out of how many, plus the top three.
+  async "POST /api/dq/answer"(req) {
+    const d = await readBody(req, 1024);
+    const ch = d.channel, qid = String(d.q || ""), a = String(d.a || "");
+    if (!CHANNELS.has(ch) || !/^[a-z0-9_]{1,24}(:[a-z]|:n\d{1,2})?$/.test(qid) || !/^[a-z0-9]{1,40}$/.test(a)) return [400, { error: "Bad answer." }];
+    if (limited("dq", clientIp(req))) return [429, { error: "Slow down." }];
+    if (!DQ.valid(ch, qid, a)) return [404, { error: "Not on the list." }];
+    q("INSERT INTO dq_answers(channel,q,a,n) VALUES(?,?,?,1) ON CONFLICT(channel,q,a) DO UPDATE SET n=n+1").run(ch, qid, a);
+    q("INSERT INTO dq_totals(channel,q,total) VALUES(?,?,1) ON CONFLICT(channel,q) DO UPDATE SET total=total+1").run(ch, qid);
+    const n = q("SELECT n FROM dq_answers WHERE channel=? AND q=? AND a=?").get(ch, qid, a).n;
+    const total = q("SELECT total FROM dq_totals WHERE channel=? AND q=?").get(ch, qid).total;
+    const top = q("SELECT a, n FROM dq_answers WHERE channel=? AND q=? ORDER BY n DESC, a ASC LIMIT 3").all(ch, qid).map(r => [r.a, r.n]);
+    return { n, total, top };
   },
   "GET /api/drive/board"(req, url) {
     const ch = url.searchParams.get("channel"), tr = url.searchParams.get("track");
