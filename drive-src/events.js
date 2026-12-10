@@ -71,7 +71,7 @@ export function profileTime(P, v) { let t = 0; for (let i = 1; i < P.n; i++) { c
 export function parTimes(W, def) {
   const P = buildPath(W, def), dirt = P.road.surface === 'dirt';
   const v = buildProfile(P, dirt ? 42 : 66, dirt ? 22 : 38, 17, 30), t = profileTime(P, v);
-  return { gold: t * 1.04, silver: t * 1.14, bronze: t * 1.3 };
+  return { gold: t * 1040, silver: t * 1140, bronze: t * 1300 }; // in ms, like every other time in the game
 }
 
 // ---------- the bots ----------
@@ -133,7 +133,7 @@ export class GhostPlayer {
 export function ghostOK(d, ms) {
   if (!d || !Array.isArray(d.p) || d.p.length < 12 || d.p.length > 24000 || d.p.length % 3) return false;
   const hz = d.hz || GHOST_HZ, n = d.p.length / 3; if (Math.abs(n / hz - ms / 1000) > 3) return false;
-  for (let i = 1; i < n; i++) { const dx = d.p[i * 3] - d.p[i * 3 - 3], dz = d.p[i * 3 + 1] - d.p[i * 3 - 2]; if (Math.hypot(dx, dz) / 10 * hz > 140) return false; }
+  for (let i = 1; i < n; i++) { const dx = d.p[i * 3] - d.p[i * 3 - 3], dz = d.p[i * 3 + 1] - d.p[i * 3 - 2]; if (Math.hypot(dx, dz) / 10 * hz > 220) return false; }
   return true;
 }
 

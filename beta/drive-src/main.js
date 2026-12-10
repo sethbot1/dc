@@ -332,7 +332,8 @@ export async function boot(host, mount) {
       let bonus = 0; for (let m = old + 1; m <= medal; m++) bonus += MEDAL_PAY[m - 1] * def.pay; if (medal > old) D.medals[def.id] = medal;
       pay = host.pay(def.pay * 0.12 + bonus); lines.push(`Reward ${money(pay)}${medal > old ? ' (medal bonus!)' : ''}`);
       if (medal > old && audio) audio.medal();
-      if (isPB) { const gd = ev.rec.data(ms, Math.max(0, CARS.findIndex(c => c.id === D.car)), D.cars[D.car].color); if (ghostOK(gd, ms)) { gSave(def.id, gd); uploadGhost(def.id, ms, gd); } }
+      // every finished run goes to the server, which keeps only your fastest: a run that beats your world time counts even if it isn't a personal best here
+      { const gd = ev.rec.data(ms, Math.max(0, CARS.findIndex(c => c.id === D.car)), D.cars[D.car].color); if (ghostOK(gd, ms)) { if (isPB) gSave(def.id, gd); uploadGhost(def.id, ms, gd); } }
       if (ev.ghT && ev.gh) { const gms = ev.gh.d.ms; lines.push(ms < gms ? `Beat the ghost by ${((gms - ms) / 1000).toFixed(2)}s` : `Ghost won by ${((ms - gms) / 1000).toFixed(2)}s`); }
     }
     host.save(); save();

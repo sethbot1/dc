@@ -784,12 +784,14 @@ const routes = {
     const b = await readBody(req, 70000), ch = CHANNELS.has(b.channel) ? b.channel : null, tr = String(b.track || ""), ms = Math.round(num(b.ms)), d = b.data;
     if (!ch || !DRIVE[tr] || !(ms >= 15000 && ms <= 1500000) || !d || !Array.isArray(d.p)) return [400, { error: "Bad ghost." }];
     const a = d.p, hz = num(d.hz) || 8, n = a.length / 3;
+    // speed limits, in metres a second: the fastest car fully upgraded tops out near 170 with nitro, so 220 at any moment and
+    // 160 on average leave room for jumps and downhills; anything faster is a faked run
     if (hz !== 8 || a.length < 30 || a.length > 24000 || a.length % 3 || Math.abs(n / hz - ms / 1000) > 3.5) return [400, { error: "Bad ghost." }];
     let len = 0;
     for (let i = 0; i < a.length; i++) if (!Number.isInteger(a[i]) || Math.abs(a[i]) > 40000) return [400, { error: "Bad ghost." }];
-    for (let i = 1; i < n; i++) { const dd = Math.hypot(a[i * 3] - a[i * 3 - 3], a[i * 3 + 1] - a[i * 3 - 2]) / 10; len += dd; if (dd * hz > 140) return [400, { error: "That run isn't possible." }]; }
+    for (let i = 1; i < n; i++) { const dd = Math.hypot(a[i * 3] - a[i * 3 - 3], a[i * 3 + 1] - a[i * 3 - 2]) / 10; len += dd; if (dd * hz > 220) return [400, { error: "That run isn't possible." }]; }
     const [sx, sz, minLen] = DRIVE[tr];
-    if (len < minLen || len / (ms / 1000) > 105 || Math.hypot(a[0] / 10 - sx, a[1] / 10 - sz) > 200) return [400, { error: "That run doesn't fit the route." }];
+    if (len < minLen || len / (ms / 1000) > 160 || Math.hypot(a[0] / 10 - sx, a[1] / 10 - sz) > 200) return [400, { error: "That run doesn't fit the route." }];
     const car = String(b.car || "").replace(/[^A-Za-z0-9 ]/g, "").slice(0, 16) || "Car", old = q("SELECT ms FROM drive_ghosts WHERE channel=? AND track=? AND player_id=?").get(ch, tr, p.id);
     const vis = `FROM drive_ghosts g JOIN players p ON p.id=g.player_id LEFT JOIN scores s ON s.player_id=g.player_id AND s.channel=g.channel WHERE g.channel=? AND g.track=? AND COALESCE(s.cheat,0)=0 AND p.banned=0 AND p.hidden=0 AND ${notCheat}`;
     let improved = false;
