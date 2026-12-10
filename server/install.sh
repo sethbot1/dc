@@ -44,7 +44,7 @@ if [ ! -f "$DATA/server.env" ]; then
 PORT=8787
 HOST=127.0.0.1
 ADMIN_PASSWORD=$pw
-ALLOWED_ORIGINS=https://sethbot1.github.io,http://localhost:8000,http://127.0.0.1:8000
+ALLOWED_ORIGINS=https://sethbot1.github.io
 DB_PATH=$DATA/dueck.db
 BACKUP_DIR=$DATA/backups
 ENV

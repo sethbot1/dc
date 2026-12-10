@@ -17,7 +17,12 @@ const HOST = process.env.HOST || "127.0.0.1"; // only the tunnel talks to us, ne
 const DB_PATH = process.env.DB_PATH || path.join(__dirname, "data", "dueck.db");
 const BACKUP_DIR = process.env.BACKUP_DIR || path.join(__dirname, "data", "backups");
 const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || "";
-const ORIGINS = (process.env.ALLOWED_ORIGINS || "https://sethbot1.github.io,http://localhost:8000,http://127.0.0.1:8000").split(",").map(s => s.trim()).filter(Boolean);
+// Only the real game site may use the server. Copies of the game run from someone's own computer (localhost, 127.0.0.1,
+// a file opened from Downloads, which says "null") are refused, even if an older .env still lists them.
+// For testing a copy on this computer, set ALLOW_LOCAL_COPIES=1 in the .env file.
+const isLocalOrigin = o => o === "null" || /^https?:\/\/(localhost|127\.\d+\.\d+\.\d+|\[::1\]|0\.0\.0\.0)(:\d+)?$/i.test(o);
+const ORIGINS = (process.env.ALLOWED_ORIGINS || "https://sethbot1.github.io").split(",").map(s => s.trim()).filter(Boolean)
+  .filter(o => process.env.ALLOW_LOCAL_COPIES === "1" || !isLocalOrigin(o));
 const CHANNELS = new Set(["main", "beta"]);
 // Channels with the newer anti-cheat and anti-sock-account rules (both, now). A new rule can be tried on
 // the beta first by setting NEW_RULES=beta in the .env file.
@@ -1681,6 +1686,10 @@ const server = http.createServer(async (req, res) => {
       if (url.pathname === "/admin/online") { const ch = CHANNELS.has(url.searchParams.get("channel")) ? url.searchParams.get("channel") : "beta"; return send(res, 200, { n: onlineNow(ch), other: onlineNow(ch === "beta" ? "main" : "beta"), who: playingNow(ch) }); }
       return send(res, 200, adminPage(url));
     }
+    // A browser always says which site a request came from, and a page can't fake it. Anything from another site
+    // (like a changed copy of the game) is turned away here, before it can sign in, save or reach a leaderboard.
+    // Requests that name no site at all aren't from a web page's code; the save checks further down still apply to them.
+    if (origin && !ORIGINS.includes(origin)) return send(res, 403, { error: "Only the real Dueck Clicker site can use this server." });
     if (req.method === "OPTIONS") {
       return send(res, 204, "", { ...cors, "Access-Control-Allow-Methods": "GET,POST,PUT", "Access-Control-Allow-Headers": "Content-Type,Authorization,Content-Encoding", "Access-Control-Max-Age": "86400" });
     }
