@@ -18,6 +18,46 @@ const DFACE=(()=>{const K="dueck-face",list=[{id:"",name:"Classic",src:FACE},{id
   return{list,set,get cur(){return cur}}})();
 window.DFACE=DFACE;
 const $=id=>document.getElementById(id);
+// ---------- save packing ----------
+// The save in localStorage is scrambled and signed, so it can't be edited by hand. Old plain saves still load and are converted.
+const SVZ=(()=>{
+  const AL="fsCbPpKVruoLqI3j6_vezOncX12AND40Ydi7-E9kBTtwRUaxGQmJlS8WZMgHh5yF",B64="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
+  const TO={},FROM={};for(let i=0;i<64;i++){TO[B64[i]]=AL[i];FROM[AL[i]]=B64[i]}
+  const hash=(s,seed)=>{let h1=0xdeadbeef^seed,h2=0x41c6ce57^seed;for(let i=0;i<s.length;i++){const c=s.charCodeAt(i);h1=Math.imul(h1^c,2654435761);h2=Math.imul(h2^c,1597334677)}
+    h1=Math.imul(h1^(h1>>>16),2246822507)^Math.imul(h2^(h2>>>13),3266489909);h2=Math.imul(h2^(h2>>>16),2246822507)^Math.imul(h1^(h1>>>13),3266489909);
+    return(4294967296*(2097151&h2)+(h1>>>0)).toString(36)};
+  const rng=a=>()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+  // mix: xor with a seeded stream, chained so one changed byte garbles the rest; then flip the order and swap each pair
+  function mix(b,seed,back){const r=rng(seed^0x5DEECE6D),n=b.length,o=new Uint8Array(n);let c=seed&255;
+    if(!back){for(let i=0;i<n;i++){const v=b[i]^(r()*256|0)^c;o[i]=v;c=(v*31+i)&255}o.reverse();for(let i=0;i+1<n;i+=2){const t=o[i];o[i]=o[i+1];o[i+1]=t}return o}
+    const w=b.slice();for(let i=0;i+1<n;i+=2){const t=w[i];w[i]=w[i+1];w[i+1]=t}w.reverse();for(let i=0;i<n;i++){const v=w[i];o[i]=v^(r()*256|0)^c;c=(v*31+i)&255}return o}
+  function b64(u){let s="";for(let i=0;i<u.length;i+=0x8000)s+=String.fromCharCode.apply(null,u.subarray(i,i+0x8000));return btoa(s).replace(/=+$/,"").replace(/./g,ch=>TO[ch])}
+  function unb64(s){const t=s.replace(/./g,ch=>{const v=FROM[ch];if(!v)throw 0;return v});const p=t+"===".slice((t.length+3)%4);const bin=atob(p),u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);return u}
+  const SALT=0x1D0E7C4;
+  function seal(plain){const seed=(Math.random()*4294967296)>>>0,body=b64(mix(new TextEncoder().encode(hash(plain,SALT)+"~"+plain),seed,false));
+    const sd=seed.toString(36).padStart(7,"0").split("").reverse().join(""),p=Math.floor(body.length/3);return body.slice(0,p)+sd+body.slice(p)}
+  function open(x){if(typeof x!=="string"||x.length<8)return null;try{const p=Math.floor((x.length-7)/3),seed=parseInt(x.slice(p,p+7).split("").reverse().join(""),36)>>>0;
+    const txt=new TextDecoder().decode(mix(unb64(x.slice(0,p)+x.slice(p+7)),seed,true)),k=txt.indexOf("~");if(k<1)return null;
+    const plain=txt.slice(k+1);return hash(plain,SALT)===txt.slice(0,k)?plain:null}catch(e){return null}}
+  // what goes in localStorage: a few plain fields up front (shown to people peeking; the game never reads them back) and the real save in "sync"
+  function pack(plain){let o={};try{o=JSON.parse(plain)}catch(e){}
+    return JSON.stringify({lang:o.lang,d:o.d,total:o.total,all:o.all,ever:o.ever,last:o.last,sync:seal(plain)})}
+  // -> {o: the save object, ok: signed and untouched} or {o:null, bad:true}, or {old: plain save from before} ; throws if it isn't a save at all
+  function unpack(raw){const w=JSON.parse(raw);if(!w||typeof w!=="object")throw new Error("bad save");
+    if(typeof w.sync==="string"){const plain=open(w.sync);if(plain==null)return{o:null,bad:true};return{o:JSON.parse(plain),ok:true}}
+    return{o:w,old:true}}
+  return{pack,unpack,seal,open}})();
+// the second copy, kept under another name: if the save was edited, this one loads instead
+function svzLoad(key,mirror){let r=null,m=null;try{r=localStorage.getItem(key);m=localStorage.getItem(mirror)}catch(e){return{none:true}}
+  const fromMirror=()=>{if(!m)return null;const plain=SVZ.open(m);if(plain==null)return null;try{return JSON.parse(plain)}catch(e){return null}};
+  if(!r){const o=fromMirror();return o?{o}:{none:true}}
+  let u=null;try{u=SVZ.unpack(r)}catch(e){u={o:null,bad:true}}
+  if(u.ok)return{o:u.o,raw:r};
+  const mo=fromMirror();if(mo)return{o:mo,raw:r,fixed:true};
+  if(u.old)return{o:u.o,raw:r,old:true}; // a save from before scrambling, loaded once and converted
+  return{bad:true,raw:r}}
+function svzSave(key,mirror,plain){const v=SVZ.pack(plain);try{localStorage.setItem(key,v)}catch(e){try{localStorage.removeItem(mirror)}catch(_){}localStorage.setItem(key,v);return}
+  try{localStorage.setItem(mirror,SVZ.seal(plain))}catch(e){}}
 const KEY="dueck-clicker-v1";
 // language: English by default; switching saves the choice and reloads so every name is rebuilt
 let LANG="en";try{LANG=JSON.parse(localStorage.getItem(KEY)).lang==="it"?"it":"en"}catch(e){}
@@ -185,7 +225,8 @@ function fixSpent(){const free=crn("c6")?new Set(["h0","h1","h2","h3","h4","h5",
 // If a save exists but can't be read, never write over it: saving stays off and the player is told.
 let LOADFAIL=false;
 const BACKUP=KEY+"-backup-before-market";
-function load(){let r=null;try{r=localStorage.getItem(KEY)}catch(e){return}if(!r)return;
+const SVMIRROR="dueck-fx-cache";
+function load(){const g=svzLoad(KEY,SVMIRROR);if(g.none)return;const r=g.raw;if(r){
   // keep a copy of the save exactly as the old version left it, made once, before this version ever writes
   try{if(!localStorage.getItem(BACKUP))localStorage.setItem(BACKUP,r)}catch(e){}
   try{if(!localStorage.getItem(KEY+"-backup-before-casino"))localStorage.setItem(KEY+"-backup-before-casino",r)}catch(e){}
@@ -195,10 +236,11 @@ function load(){let r=null;try{r=localStorage.getItem(KEY)}catch(e){return}if(!r
   try{if(!localStorage.getItem(KEY+"-backup-before-deepsea"))localStorage.setItem(KEY+"-backup-before-deepsea",r)}catch(e){}
   try{if(!localStorage.getItem(KEY+"-backup-before-lameta"))localStorage.setItem(KEY+"-backup-before-lameta",r)}catch(e){}
   try{if(!localStorage.getItem(KEY+"-backup-before-pizzeria"))localStorage.setItem(KEY+"-backup-before-pizzeria",r)}catch(e){}try{if(!localStorage.getItem(KEY+"-backup-before-nightshift"))localStorage.setItem(KEY+"-backup-before-nightshift",r)}catch(e){}try{if(!localStorage.getItem(KEY+"-backup-before-famiglia2"))localStorage.setItem(KEY+"-backup-before-famiglia2",r)}catch(e){}try{if(!localStorage.getItem(KEY+"-backup-before-dueckcraft"))localStorage.setItem(KEY+"-backup-before-dueckcraft",r)}catch(e){}try{if(!localStorage.getItem(KEY+"-backup-before-freeroam"))localStorage.setItem(KEY+"-backup-before-freeroam",r)}catch(e){}
-  try{hydrate(JSON.parse(r))}catch(e){LOADFAIL=true;S=fresh()}}
+  }if(g.bad){LOADFAIL=true;S=fresh();return}
+  try{hydrate(g.o)}catch(e){LOADFAIL=true;S=fresh()}}
 function ser(){return JSON.stringify({...S,up:[...S.up],ach:[...S.ach],hv:[...S.hv],cv:[...S.cv],buffs:[],last:Date.now()})}
 function save(quiet){if(LOADFAIL){if(!quiet)toast(L("Saving is off","Salvataggio disattivato"),L("Your save couldn't be read, so it was left untouched. Nothing will be written over it.","Il salvataggio non è leggibile, quindi non è stato toccato. Non verrà sovrascritto."),8000);return false}
-  try{localStorage.setItem(KEY,ser());if(!quiet)toast(L("Saved","Salvato"),L("Progress saved in this browser.","Progressi salvati in questo browser."));return true}catch(e){if(!quiet)toast(L("Save failed","Salvataggio fallito"),L("This browser blocked storage.","Questo browser ha bloccato il salvataggio."));return false}}
+  try{svzSave(KEY,SVMIRROR,ser());if(!quiet)toast(L("Saved","Salvato"),L("Progress saved in this browser.","Progressi salvati in questo browser."));return true}catch(e){if(!quiet)toast(L("Save failed","Salvataggio fallito"),L("This browser blocked storage.","Questo browser ha bloccato il salvataggio."));return false}}
 
 // ---------- economics ----------
 const has=id=>S.up.has(id), hv=id=>S.hv.has(id), crn=id=>S.cv.has(id);

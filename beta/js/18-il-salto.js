@@ -47,7 +47,7 @@ $("p-dev").addEventListener("click",e=>{const b=e.target.closest("[data-dev]");i
   if(k==="l100")S.halo+=100;if(k==="l10k")S.halo+=1e4;if(k==="l1m")S.halo+=1e6;if(k==="cr10")S.crown+=10;if(k==="rp")addRP(1000);if(k==="tip")maybeTip(true);
   if(k==="bless")H.forEach(h=>S.hv.add(h[0]));
   if(k==="ach")A.forEach((_,i)=>S.ach.add(i));
-  if(k==="reset"){if(b.dataset.arm&&Date.now()-b.dataset.arm<3000){LOADFAIL=true;try{localStorage.removeItem(SAVEKEY)}catch(e){}location.reload();return}b.dataset.arm=Date.now();b.textContent=L("Click again to restart","Clicca ancora");setTimeout(()=>{b.textContent=L("Restart beta","Ricomincia beta")},3000);return}
+  if(k==="reset"){if(b.dataset.arm&&Date.now()-b.dataset.arm<3000){LOADFAIL=true;try{localStorage.removeItem(SAVEKEY);localStorage.removeItem(SVMIRROR)}catch(e){}location.reload();return}b.dataset.arm=Date.now();b.textContent=L("Click again to restart","Clicca ancora");setTimeout(()=>{b.textContent=L("Restart beta","Ricomincia beta")},3000);return}
   lastUKey="";recalc();toast("Beta",b.textContent,1500)});
 
 // ---------- stats / save ----------
