@@ -30,7 +30,7 @@ const ONLINE=(()=>{
   const every=(ms,lowMs,f)=>{const go=()=>setTimeout(()=>{try{f()}catch(e){}go()},LOW?lowMs:ms);go()};
   const api=()=>String((C.lock?"":st.api)||C.api||"").replace(/\/+$/,"");
   // what this browser had saved before the game started (before offline earnings were added)
-  let hadLocal=false,localLast=0,localEver=0;try{const r=localStorage.getItem(SK);if(r){const o=JSON.parse(r);hadLocal=true;localLast=+o.last||0;localEver=+(o.ever!=null?o.ever:o.all)||0}}catch(e){}
+  let hadLocal=false,localLast=0,localEver=0;try{const r=localStorage.getItem(SK);if(r){const g=typeof svzLoad==="function"?svzLoad(SK,SVMIRROR):null,o=g?g.o:JSON.parse(r);hadLocal=true;localLast=+o.last||0;localEver=+(o.ever!=null?o.ever:o.all)||0}}catch(e){}
   let rfBase,rfGo=false;
   let outArm=0,outStep=false,copied=false,acctRedo=false,formErr="",boardErr="",status="",lastSync=0,board="ever",boardData=null,busy=false,showCode=false,synced=false,rev=null,ver=null,choice=null,me=null,live=null;
 
