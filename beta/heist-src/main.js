@@ -17,8 +17,8 @@ import * as TX from './textures.js';
 import { clamp, lerp, rr, pick, angDiff, Kit } from './util.js';
 
 const WEAP = {
-  ar: { name: ['DK-47 "Golden Hour"', 'DK-47 "Ora d\'Oro"'], mag: 30, res: 120, max: 240, rpm: 640, auto: true, dmg: 34, head: 120, hip: 0.03, ads: 0.0025, bloom: 0.011, recoil: 0.0105, reload: 2.1, noise: 38, fov: 50 },
-  pistol: { name: ['P9 Silenced', 'P9 Silenziata'], mag: 12, res: 48, max: 96, rpm: 400, auto: false, dmg: 40, head: 120, hip: 0.02, ads: 0.002, bloom: 0.016, recoil: 0.02, reload: 1.5, noise: 3.5, fov: 60 },
+  ar: { name: ['Tomato Blaster', 'Lanciapomodori'], mag: 30, res: 120, max: 240, rpm: 640, auto: true, dmg: 34, head: 120, hip: 0.03, ads: 0.0025, bloom: 0.011, recoil: 0.0105, reload: 2.1, noise: 38, fov: 50 },
+  pistol: { name: ['Breadstick Pistol · Napkin Suppressor', 'Pistola Grissino · Silenziatore Tovagliolo'], mag: 12, res: 48, max: 96, rpm: 400, auto: false, dmg: 40, head: 120, hip: 0.02, ads: 0.002, bloom: 0.016, recoil: 0.02, reload: 1.5, noise: 3.5, fov: 60 },
 };
 const frame = () => new Promise(r => requestAnimationFrame(() => setTimeout(r, 0)));
 
@@ -101,42 +101,43 @@ export async function boot(host, mount) {
   const vmCam = new THREE.PerspectiveCamera(58, 1, 0.01, 10);
   const vmHemi = new THREE.HemisphereLight('#dfe9ff', '#4a4030', 1.2), vmSun = new THREE.DirectionalLight('#fff0d8', 2.2); vmSun.position.set(-0.6, 1, 0.4);
   vmScene.add(vmHemi, vmSun);
-  const VMat = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.42, metalness: 0.55 });
+  const VMat = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.55, metalness: 0.25 });
   const VSkin = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.75, metalness: 0 });
   function limb(k, a, b, r, col) {          // a capsule between two points, for the arms
     const d = new THREE.Vector3().subVectors(b, a), len = d.length(); const q = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize()); const e = new THREE.Euler().setFromQuaternion(q);
     k.cap(r, len, col, (a.x + b.x) / 2, (a.y + b.y) / 2, (a.z + b.z) / 2, e.x, e.y, e.z);
   }
   const V3 = (x, y, z) => new THREE.Vector3(x, y, z);
+  // The guns look like Call of Dueck's: dark metal, tomato-red parts, a wooden stock and a red-dot sight; the pistol is a breadstick.
+  // (Same parts, colours and hip/aim positions as Call of Dueck's Tomato Blaster and Breadstick Pistol with a napkin suppressor.)
+  const MET = '#2b2b30', DK = '#151518', TOM = '#d8281c', WOOD = '#5a3a1e', BREAD = '#d9ad61', CRUST = '#f2d99a';
   function makeAR() {
-    const g = new THREE.Group(), k = new Kit(), gm = '#2a2c30', bl = '#1b1d20', gold = '#d6a521';
-    k.box(0.07, 0.1, 0.46, gm, 0, 0, -0.08); k.box(0.075, 0.082, 0.3, bl, 0, -0.005, -0.44); k.box(0.077, 0.014, 0.24, gold, 0, 0.022, -0.44); k.box(0.077, 0.014, 0.24, gold, 0, -0.032, -0.44);
-    k.cyl(0.013, 0.013, 0.24, '#111', 0, 0.005, -0.7, 10, Math.PI / 2); k.cyl(0.021, 0.021, 0.075, '#161616', 0, 0.005, -0.83, 10, Math.PI / 2);
-    k.box(0.046, 0.13, 0.06, bl, 0, -0.1, 0.06, -0.35); k.box(0.05, 0.1, 0.24, bl, 0, -0.02, 0.27); k.box(0.055, 0.13, 0.025, '#111', 0, -0.025, 0.4);
-    k.box(0.035, 0.016, 0.12, '#111', 0, 0.057, -0.1); k.box(0.052, 0.008, 0.09, '#141414', 0, 0.117, -0.1);
-    for (const s of [-1, 1]) k.box(0.008, 0.06, 0.09, '#141414', s * 0.022, 0.088, -0.1);
-    k.box(0.06, 0.015, 0.3, '#151515', 0, 0.055, -0.4); k.box(0.012, 0.02, 0.04, '#111', 0.04, 0.02, -0.02);
-    k.sph(0.0035, '#ff1a1a', 0, 0.09, -0.12, 1, 1, 1, 6);
+    const g = new THREE.Group(), k = new Kit(), L = 0.62, T = 0.085, oz = -L * 0.3;
+    k.box(0.068, 0.1, 0.372, MET, 0, 0, -L * 0.32);                  // receiver
+    k.box(0.06, 0.07, 0.1, TOM, 0, 0.005, -L * 0.68);                // red handguard
+    k.cyl(0.014, 0.014, 0.174, DK, 0, 0.01, -L * 0.9, 8, Math.PI / 2); // barrel
+    k.cyl(0.035, 0.035, 0.06, TOM, 0, 0.02, -L * 0.78, 10, Math.PI / 2); // muzzle ring
+    k.box(0.024, 0.036, 0.22, DK, 0, 0.065, -L * 0.3);               // top rail
+    k.box(0.012, 0.04, 0.012, DK, 0, 0.072, -L * 0.62);              // front post
+    k.box(0.052, 0.12, 0.06, DK, 0, -0.08, -L * 0.08, -0.15);        // grip
+    k.box(0.056, 0.09, 0.12, WOOD, 0, -0.025, 0.04);                 // wooden stock
+    k.box(0.032, 0.012, 0.06, DK, 0, T + 0.006, oz);                 // red dot: base and two frames
+    for (const fz of [oz - 0.02, oz + 0.02]) { k.box(0.036, 0.006, 0.008, DK, 0, T + 0.047, fz); for (const sd of [-1, 1]) k.box(0.006, 0.04, 0.008, DK, sd * 0.015, T + 0.03, fz); }   // hollow frames you look through
     const body = k.mesh(VMat); g.add(body);
-    const dot = new THREE.Mesh(new THREE.SphereGeometry(0.0022, 8, 6), new THREE.MeshBasicMaterial({ color: '#ff2a2a' })); dot.position.set(0, 0.09, -0.105); g.add(dot);
-    const mag = new Kit(); mag.box(0.048, 0.2, 0.085, '#232323', 0, -0.1, 0, 0.18); mag.box(0.05, 0.02, 0.09, gold, 0, -0.19, 0.02, 0.18); const magM = mag.mesh(VMat); magM.position.set(0, -0.04, -0.17); g.add(magM);
-    const hands = new Kit(), sleeve = '#24282c', glove = '#1a1a1a';
-    hands.box(0.06, 0.08, 0.1, glove, 0.005, -0.1, 0.06); limb(hands, V3(0.01, -0.13, 0.1), V3(0.16, -0.32, 0.38), 0.045, sleeve);
-    hands.box(0.07, 0.05, 0.12, glove, -0.012, -0.06, -0.47); limb(hands, V3(-0.02, -0.08, -0.43), V3(-0.22, -0.32, -0.12), 0.045, sleeve);
-    g.add(hands.mesh(VSkin));
-    return { g, mag: magM, magHome: magM.position.clone(), muzzle: V3(0, 0.005, -0.87), hip: V3(0.17, -0.2, -0.44), adsP: V3(0, -0.09, -0.33), eject: V3(0.04, 0.02, -0.04) };
+    const dot = new THREE.Mesh(new THREE.SphereGeometry(0.0035, 8, 6), new THREE.MeshBasicMaterial({ color: '#ff2a1a' })); dot.position.set(0, T + 0.03, oz - 0.025); g.add(dot);
+    const mag = new Kit(); mag.box(0.048, 0.14, 0.07, TOM, 0, 0, 0); const magM = mag.mesh(VMat); magM.position.set(0, -0.1, -L * 0.4); g.add(magM);
+    return { g, mag: magM, magHome: magM.position.clone(), muzzle: V3(0, 0.01, -0.66), hip: V3(0.17, -0.175, -0.5), adsP: V3(0, -(T + 0.03), -0.36), eject: V3(0.04, 0.02, -0.12) };
   }
   function makePistol() {
-    const g = new THREE.Group(), k = new Kit(), gm = '#26282b';
-    k.box(0.032, 0.036, 0.19, '#2e3034', 0, 0.022, -0.05); k.box(0.03, 0.028, 0.17, gm, 0, -0.008, -0.04); k.box(0.03, 0.11, 0.05, '#1c1c1c', 0, -0.07, 0.035, -0.22);
-    k.cyl(0.017, 0.017, 0.17, '#141414', 0, 0.022, -0.23, 12, Math.PI / 2); k.box(0.006, 0.012, 0.006, '#ddd', 0, 0.046, -0.13); for (const s of [-1, 1]) k.box(0.006, 0.012, 0.008, '#ddd', s * 0.008, 0.046, 0.03);
-    k.box(0.004, 0.004, 0.004, '#e8c040', 0, 0.053, -0.13);
+    const g = new THREE.Group(), k = new Kit(), L = 0.3;
+    k.box(0.06, 0.08, 0.27, BREAD, 0, 0, -L * 0.4);                  // the breadstick
+    for (let i = 0; i < 5; i++) k.box(0.062, 0.008, 0.024, CRUST, 0, 0.042, -L * 0.1 - i * 0.05);
+    k.box(0.052, 0.14, 0.064, DK, 0, -0.08, -0.02, -0.12);           // grip
+    k.box(0.04, 0.04, 0.05, DK, 0, -0.15, -0.02);                    // mag base
+    k.cyl(0.024, 0.024, 0.15, DK, 0, 0, -L * 0.85 - 0.075, 12, Math.PI / 2); // napkin suppressor
+    k.box(0.006, 0.014, 0.006, '#f4f0e6', 0, 0.052, -L * 0.75); for (const sd of [-1, 1]) k.box(0.006, 0.014, 0.008, '#f4f0e6', sd * 0.01, 0.052, -0.01);
     const body = k.mesh(VMat); g.add(body);
-    const hands = new Kit(), sleeve = '#24282c', glove = '#1a1a1a';
-    hands.box(0.05, 0.08, 0.08, glove, 0.008, -0.075, 0.04); hands.box(0.05, 0.07, 0.07, glove, -0.02, -0.08, 0.03);
-    limb(hands, V3(0.01, -0.1, 0.07), V3(0.15, -0.3, 0.34), 0.042, sleeve); limb(hands, V3(-0.02, -0.1, 0.06), V3(-0.17, -0.31, 0.3), 0.042, sleeve);
-    g.add(hands.mesh(VSkin));
-    return { g, mag: null, muzzle: V3(0, 0.022, -0.32), hip: V3(0.15, -0.16, -0.36), adsP: V3(0, -0.047, -0.3), eject: V3(0.03, 0.03, -0.03) };
+    return { g, mag: null, muzzle: V3(0, 0, -0.41), hip: V3(0.17, -0.175, -0.46), adsP: V3(0, -0.058, -0.36), eject: V3(0.03, 0.03, -0.08) };
   }
   function makeKnife() { const g = new THREE.Group(), k = new Kit(); k.box(0.02, 0.03, 0.11, '#1a1a1a', 0, 0, 0.02); k.box(0.004, 0.035, 0.17, '#d8dde2', 0, 0.006, -0.12); k.box(0.03, 0.012, 0.01, '#555', 0, 0, -0.035); const hk = new Kit(); hk.box(0.05, 0.07, 0.08, '#1a1a1a', 0, -0.01, 0.03); limb(hk, V3(0, -0.03, 0.06), V3(0.12, -0.25, 0.32), 0.042, '#24282c'); g.add(k.mesh(VMat), hk.mesh(VSkin)); g.visible = false; return g; }
   const GUN = { ar: makeAR(), pistol: makePistol() }, knifeVM = makeKnife();
@@ -250,7 +251,7 @@ export async function boot(host, mount) {
     if (st !== 'play' || paused) return; paused = true; lmb = rmb = false; for (const k in K) K[k] = false;
     if (document.pointerLockElement) document.exitPointerLock();
     ui.pause.hidden = false; ui.lock.hidden = true; ui.x.hidden = false;
-    ui.pause.innerHTML = `<h2>${T('PAUSED', 'IN PAUSA')}</h2><button class="gh-go" data-a="resume">${T('RESUME', 'RIPRENDI')}</button>
+    ui.pause.innerHTML = `<h2>${T('Paused', 'In pausa')}</h2><button class="gh-go" data-a="resume">${T('Resume', 'Riprendi')}</button>
       <div class="gh-set">${T('Mouse', 'Mouse')} <input type="range" min="0.3" max="3" step="0.05" value="${save.sens || 1}" data-a="sens"></div>
       <div class="gh-row"><button class="gh-btn" data-a="restart">${T('Restart', 'Ricomincia')}</button><button class="gh-btn" data-a="mute">${save.mute ? T('Sound off', 'Audio off') : T('Sound on', 'Audio on')}</button><button class="gh-btn" data-a="quit">${T('Quit', 'Esci')}</button></div>`;
   }
@@ -260,7 +261,7 @@ export async function boot(host, mount) {
     if (document.pointerLockElement) document.exitPointerLock();
     const best = save.best ? fmtT(save.best) : '—';
     ui.menu.innerHTML = `<div class="gh-stats"><div><small>${T('Heists', 'Colpi')}</small><b>${save.wins || 0}</b></div><div><small>${T('Best time', 'Record')}</small><b>${best}</b></div><div><small>${T('Takedowns', 'Eliminati')}</small><b>${save.kills || 0}</b></div><div><small>${T('Headshots', 'Alla testa')}</small><b>${save.heads || 0}</b></div></div>
-      <button class="gh-go" data-a="play">${T('START THE HEIST', 'INIZIA IL COLPO')}</button>
+      <button class="gh-go" data-a="play">${T('Start the heist', 'Inizia il colpo')}</button>
       <div class="gh-set">${T('Mouse', 'Mouse')} <input type="range" min="0.3" max="3" step="0.05" value="${save.sens || 1}" data-a="sens"></div>
       <div class="gh-row"><button class="gh-btn ${save.gfx !== 'lo' ? 'on' : ''}" data-a="gfx">${save.gfx === 'lo' ? T('Graphics: fast', 'Grafica: veloce') : T('Graphics: high', 'Grafica: alta')}</button><button class="gh-btn" data-a="mute">${save.mute ? T('Sound off', 'Audio off') : T('Sound on', 'Audio on')}</button></div>
       <div class="gh-keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> ${T('move', 'muoviti')} · ${T('mouse', 'mouse')} ${T('look', 'guarda')} · <kbd>click</kbd> ${T('shoot', 'spara')} · <kbd>right-click</kbd>/<kbd>Q</kbd> ${T('aim', 'mira')}<br><kbd>R</kbd> ${T('reload', 'ricarica')} · <kbd>1</kbd><kbd>2</kbd> ${T('rifle / silenced pistol', 'fucile / pistola silenziata')} · <kbd>V</kbd> ${T('knife', 'coltello')} · <kbd>E</kbd> ${T('use', 'usa')}<br><kbd>C</kbd> ${T('crouch', 'accovacciati')} · <kbd>Shift</kbd> ${T('sprint', 'corri')} · <kbd>Space</kbd> ${T('jump', 'salta')} · <kbd>Esc</kbd> ${T('pause', 'pausa')}<br>${T('The rifle is loud and brings everyone running. The pistol is silenced. A knife from behind is silent too.', 'Il fucile è rumoroso e attira tutti. La pistola è silenziata. Anche il coltello alle spalle è silenzioso.')}</div>`;
@@ -279,11 +280,11 @@ export async function boot(host, mount) {
     host.save();
     const acc = R.shots ? Math.round(R.hits / R.shots * 100) : 0;
     ui.hud.hidden = true; ui.root.classList.remove('play'); ui.over.hidden = false; ui.x.hidden = false; ui.lock.hidden = true;
-    ui.over.innerHTML = `<h2 class="${win ? '' : 'bad'}">${win ? T('HEIST COMPLETE', 'COLPO RIUSCITO') : T('BUSTED', 'PRESO')}</h2>
+    ui.over.innerHTML = `<h2 class="${win ? '' : 'bad'}">${win ? T('Heist <i>complete</i>', 'Colpo <i>riuscito</i>') : T('<i>Busted</i>', '<i>Preso</i>')}</h2>
       <p class="sub">${win ? (ghost ? T('In and out without anyone seeing you. A ghost.', 'Dentro e fuori senza farti vedere. Un fantasma.') : T('The Golden Dueck is in the van. Drive!', 'Il Dueck d\'Oro è nel furgone. Vai!')) : T('Security got you. The duck stays in the house.', 'La sicurezza ti ha preso. Il papero resta in casa.')}</p>
       <div class="gh-stats"><div><small>${T('Time', 'Tempo')}</small><b>${fmtT(time)}${nb ? ' ★' : ''}</b></div><div><small>${T('Takedowns', 'Eliminati')}</small><b>${R.kills}</b></div><div><small>${T('Headshots', 'Alla testa')}</small><b>${R.heads}</b></div><div><small>${T('Accuracy', 'Precisione')}</small><b>${acc}%</b></div><div><small>${T('Knife', 'Coltello')}</small><b>${R.knives}</b></div><div><small>${T('Score', 'Punti')}</small><b>${R.score + (win ? 1000 : 0)}</b></div></div>
       ${pay ? `<div class="gh-pay">+ ${esc(host.fmt(pay))} Duecks</div>` : ''}
-      <button class="gh-go" data-a="play">${win ? T('DO IT AGAIN', 'ANCORA') : T('TRY AGAIN', 'RIPROVA')}</button>
+      <button class="gh-go" data-a="play">${win ? T('Do it again', 'Ancora') : T('Try again', 'Riprova')}</button>
       <div class="gh-row"><button class="gh-btn" data-a="menu">${T('Menu', 'Menu')}</button><button class="gh-btn" data-a="quit">${T('Back to the games', 'Torna ai giochi')}</button></div>`;
   }
   ui.root.addEventListener('click', e => {
@@ -303,7 +304,7 @@ export async function boot(host, mount) {
 
   // ---------------- HUD helpers ----------------
   let hmT = 0;
-  function hitMark(kill) { ui.hm.classList.toggle('k', !!kill); ui.hm.style.opacity = 1; hmT = 0.18; }
+  function hitMark(kill, head) { ui.hm.classList.toggle('k', !!kill); ui.hm.classList.toggle('h', !kill && !!head); ui.hm.style.opacity = 1; hmT = 0.18; }
   function feed(text, gold, red) { const d = document.createElement('div'); d.textContent = text; if (gold) d.className = 'h'; if (red) d.style.color = '#ff5a4a'; ui.feed.appendChild(d); setTimeout(() => d.remove(), 1500); while (ui.feed.children.length > 4) ui.feed.firstChild.remove(); }
   function bigMsg(a, b) { ui.msg.querySelector('b').textContent = a; ui.msg.querySelector('span').textContent = b; ui.msg.classList.remove('show'); void ui.msg.offsetWidth; ui.msg.classList.add('show'); }
   function hurt(d, g) {
@@ -362,7 +363,7 @@ export async function boot(host, mount) {
       const hx = o.x + dir.x * gh.t, hy = o.y + dir.y * gh.t, hz = o.z + dir.z * gh.t;
       burst(hx, hy, hz, gh.head ? 14 : 8, ['#8a0a0a', '#b01515', '#5a0505'], 1.6, 0.5, 8, 0.03, -dir.x, -dir.y, -dir.z);
       const killed = G.damage(gh.g, gh.head ? w.head : w.dmg * rr(0.9, 1.1), gh.head, P, 'gun');
-      if (!killed) { hitMark(false); audio && (gh.head ? audio.head() : audio.hit()); R.score += 10; }
+      if (!killed) { hitMark(false, gh.head); audio && (gh.head ? audio.head() : audio.hit()); R.score += 10; }
       else if (gh.head) audio && audio.head();
     } else if (wall) {
       const hx = o.x + dir.x * wt, hy = o.y + dir.y * wt, hz = o.z + dir.z * wt;
@@ -597,6 +598,31 @@ export async function boot(host, mount) {
       wh = `<div class="gh-wp" style="left:${sx | 0}px;top:${sy | 0}px">${Math.round(dist)} m</div>`;
     }
     setT(ui.wps, 'wp', wh);
+    setT(ui.score, 'sc', T(`Kills ${R.kills} · Score ${R.score}`, `Uccisioni ${R.kills} · Punti ${R.score}`));
+    minimap(tg);
+  }
+  // the minimap, like Call of Dueck's: walls around you, turning with you; guards show when they're close or fighting
+  const mmg = ui.mm.getContext('2d');
+  function minimap(tg) {
+    const g = mmg, s = 340, sc = s / 50, c = s / 2;
+    g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, s, s); g.fillStyle = 'rgba(10,14,20,.6)'; g.fillRect(0, 0, s, s);
+    g.save(); g.translate(c, c); g.rotate(P.yaw);
+    const fy = P.y + 1;
+    g.fillStyle = 'rgba(200,190,170,.5)';
+    for (const b of W.boxes) {
+      if (!b.on || !b.P || b.y1 - b.y0 < 1.2 || b.y0 > fy + 0.5 || b.y1 < fy - 0.5) continue;
+      const x = (b.x0 - P.x) * sc, z = (b.z0 - P.z) * sc, w = (b.x1 - b.x0) * sc, h = (b.z1 - b.z0) * sc;
+      if (x > s || z > s || x + w < -s || z + h < -s) continue;
+      g.fillRect(x, z, w, h);
+    }
+    for (const gd of G.list) {
+      if (gd.state === 'dead') continue; const d = Math.hypot(gd.x - P.x, gd.z - P.z);
+      if (gd.state !== 'combat' && d > 10 && !R.alarm) continue;
+      g.fillStyle = '#ff4a3a'; g.beginPath(); g.arc((gd.x - P.x) * sc, (gd.z - P.z) * sc, 6, 0, 7); g.fill();
+    }
+    { let mx = (tg.x - P.x) * sc, mz = (tg.z - P.z) * sc; const l = Math.hypot(mx, mz), k = l > s * 0.45 ? s * 0.45 / l : 1; g.fillStyle = '#ffd84a'; g.fillRect(mx * k - 8, mz * k - 8, 16, 16); }
+    g.restore();
+    g.fillStyle = '#fff'; g.beginPath(); g.moveTo(c, c - 12); g.lineTo(c + 8, c + 8); g.lineTo(c - 8, c + 8); g.fill();
   }
 
   // ---------------- go ----------------

@@ -10,7 +10,7 @@ import * as THREE from 'three';
 import { Kit, worldUV, rng, mergeGeometries, clamp } from './util.js';
 import * as TX from './textures.js';
 
-export const RZ = 5;   // how far the garage wing reaches toward the street (the middle's front is z = 0)
+export const RZ = 8;   // how far the garage wing reaches toward the street (the middle's front is z = 0)
 export const F0 = 0.35, F1 = 3.25;          // ground floor and upstairs floor heights
 const C0 = 3.0;                              // ground-floor ceiling
 export const uTime = { value: 0 };
@@ -256,8 +256,8 @@ export function buildWorld(scene, lowEnd) {
   const rFront = [{ a0: 6.2, a1: 7.3, y0: 0.95, y1: 2.45 }, { a0: 10.7, a1: 11.8, y0: 0.95, y1: 2.45 }];
   extWall('z', RZ, 1, 5, 13, RE, rFront, [{ a0: 5, a1: 13, y0: 0.1, y1: C0, k: 'gwall' }], 'siding', 0);
   win('z', RZ, 1, 6.2, 7.3, 0.95, 2.45, { sh: 1 }); win('z', RZ, 1, 10.7, 11.8, 0.95, 2.45, { sh: 1 });
-  extWall('x', 5, -1, 0, RZ, RE, [{ a0: 2.0, a1: 3.1, y0: 0.95, y1: 2.45 }], [{ a0: 0, a1: RZ, y0: 0.1, y1: C0, k: 'gwall' }], 'siding', 0);
-  win('x', 5, -1, 2.0, 3.1, 0.95, 2.45, { sh: 1 });
+  extWall('x', 5, -1, 0, RZ, RE, [{ a0: 2.0, a1: 3.1, y0: 0.95, y1: 2.45 }, { a0: 5.2, a1: 6.3, y0: 0.95, y1: 2.45 }], [{ a0: 0, a1: RZ, y0: 0.1, y1: C0, k: 'gwall' }], 'siding', 0);
+  win('x', 5, -1, 2.0, 3.1, 0.95, 2.45, { sh: 1 }); win('x', 5, -1, 5.2, 6.3, 0.95, 2.45, { sh: 1 });
   // BACK (z = -10)
   const backHoles = [
     { a0: -8.0, a1: -6.8, y0: 1.3, y1: 2.35 }, { a0: -7.2, a1: -6.2, y0: 3.75, y1: 5.2 },
