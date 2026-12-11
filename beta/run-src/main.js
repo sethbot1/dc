@@ -85,7 +85,7 @@ export async function boot(host, mount) {
     scene.add(mesh); obs.push(o); return o;
   }
   // coins spread out as you speed up, so a line or a jump arc still fits what you can actually reach
-  const spread = () => clamp(R.speed / 15, 1, 3.4);
+  const spread = () => clamp(R.speed / 15, 1, 10);
   function coinLine(lane, d0, n, y = 0.9, step = 2.3 * spread()) { for (let i = 0; i < n; i++) coins.push({ lane, x: LANES[lane], d: d0 + i * step, y, alive: true, mag: false }); }
   function coinArc(lane, dc, top = 1.05) { // over a jumpable obstacle, following the jump
     const sp = 1.9 * spread(); for (let i = -3; i <= 3; i++) { const f = i / 3.4; coins.push({ lane, x: LANES[lane], d: dc + i * sp, y: 0.9 + (top + 0.6) * (1 - f * f), alive: true, mag: false }); }
@@ -183,7 +183,7 @@ export async function boot(host, mount) {
     for (const o of obs) {
       if (o.ramp || o.smashed || o.hit) continue;
       const a = o.d0 - R.dist, b = o.d1 - R.dist;
-      if (a > 0.35 || b < -0.35 || !near(o, pl.x)) continue;
+      if (a > 0.35 || o.d1 - prevDist < -0.35 || !near(o, pl.x)) continue;
       if (pl.y + h <= o.yb + 0.02 || pl.y >= o.yt - 0.02) continue;
       if (o.top && pl.y >= o.yt - 0.6) continue;
       if (R.pw.espresso > 0) { smash(o); continue; }
@@ -232,7 +232,11 @@ export async function boot(host, mount) {
     t += dt;
     if (st === 'play') {
       const prevDist = R.dist;
-      const target = Math.min(52, 15 + R.dist * 0.006);   // up to about 3.5× the starting speed (around 6 km in)
+      // up to about 3.5× the starting speed by ~6 km; past 600k points it keeps climbing, slowly:
+      // 5× (75) at 1 million points, 10× (150) at 5 million
+      let target = Math.min(52, 15 + R.dist * 0.006);
+      if (R.score > 6e5) target = Math.max(target, R.score < 1e6 ? lerp(52, 75, (R.score - 6e5) / 4e5) : Math.min(150, lerp(75, 150, (R.score - 1e6) / 4e6)));
+      for (const [lim, txt] of [[6e5, T('Turbo! Faster and faster!', 'Turbo! Sempre più veloce!')], [1e6, T('1,000,000! Speed ×5', '1.000.000! Velocità ×5')], [5e6, T('5,000,000! Speed ×10!', '5.000.000! Velocità ×10!')]]) if (R.score >= lim && !(R.speedMsg >= lim)) { R.speedMsg = lim; msg(txt, 2.4); }
       R.speed = lerp(R.speed, target, dt * 0.5);
       const spd = R.speed * (R.pw.espresso > 0 ? 1.65 : 1);
       R.dist += spd * dt;
@@ -354,7 +358,7 @@ export async function boot(host, mount) {
     camPos.lerp(camWant, ck); camLook.lerp(lookWant, ck);
     camera.position.copy(camPos); camera.position.x += ui.shakeAmt() * (Math.random() - 0.5); camera.position.y += ui.shakeAmt() * (Math.random() - 0.5);
     camera.lookAt(camLook);
-    const fov = 62 + (st === 'play' ? Math.min(14, (R.speed - 15) * 0.35) + (R.pw.espresso > 0 ? 8 : 0) : 0);
+    const fov = 62 + (st === 'play' ? Math.min(22, (R.speed - 15) * 0.35 - Math.max(0, R.speed - 52) * 0.27) + (R.pw.espresso > 0 ? 8 : 0) : 0);
     if (Math.abs(camera.fov - fov) > 0.05) { camera.fov = lerp(camera.fov, fov, Math.min(1, dt * 4)); camera.updateProjectionMatrix(); }
   }
   function groundAtSafe() { return R && st === 'play' ? groundAt() : (pl.deadG || 0); }

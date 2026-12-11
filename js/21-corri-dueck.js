@@ -4,7 +4,7 @@
 // The best score is S.crd.best (S.run is the clicker's own play-time counter: never store anything there); the server reads it from the save for the "run" leaderboard.
 const MTO=(()=>{
 const PCOK=(()=>{try{const c=document.createElement("canvas");return!!(c.getContext("webgl2")||c.getContext("webgl"))}catch(e){return false}})();
-const VER="2";
+const VER="3";
 const base=()=>Math.max(G.cps||0,(G.click||1)*3,1);
 const num=(v,d=0)=>{v=+v;return isFinite(v)?v:d};
 // ---------- save: kept tidy so a bad or old save can't break the game ----------
