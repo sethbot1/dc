@@ -104,6 +104,17 @@ export function createAudio() {
       } else if (!on && alarmOsc) { try { alarmOsc.stop(); alarmOsc._lfo.stop(); } catch (e) { } alarmOsc = null; }
     },
     engine(dist) { const d = out(Math.max(0.05, Math.min(0.6, 10 / (dist + 5)))); tone(60, 1.6, 'sawtooth', 0.3, 30, 0, d); noise(1.4, 400, 200, 0.3, 'lowpass', 0, d); tone(400, 0.5, 'sine', 0.05, -100, 1.2, d); },
+    // tactical gear
+    clink() { tone(2600 + Math.random() * 800, 0.04, 'triangle', 0.08); },
+    pin() { tone(1800, 0.03, 'square', 0.06); noise(0.06, 3000, 1500, 0.15, 'highpass'); },
+    bang(dist = 3) { const v = Math.max(0.15, Math.min(1, 8 / (dist + 3))), d = out(v, 0, 0.5); noise(0.25, 7000, 400, 1, 'lowpass', 0, d); noise(0.05, 9000, 4000, 0.9, 'highpass', 0, d); tone(70, 0.4, 'sine', 0.8, -40, 0, d); },
+    ring(k = 1) { tone(3600, 2.6 * k, 'sine', 0.09 * k); tone(3720, 2.2 * k, 'sine', 0.05 * k); },
+    hiss() { noise(1.6, 5000, 1800, 0.25, 'highpass', 0, out(0.5, 0, 0.3)); },
+    beep(hi) { tone(hi ? 2400 : 1800, 0.05, 'square', 0.07); },
+    boom(dist = 3) { const v = Math.max(0.2, Math.min(1, 10 / (dist + 3))), d = out(v, 0, 0.6); noise(0.9, 2500, 60, 1, 'lowpass', 0, d); tone(55, 0.8, 'sine', 0.9, -30, 0, d); noise(0.5, 4000, 900, 0.4, 'bandpass', 0.05, d); },
+    whir(k) { tone(220 + k * 160, 0.09, 'sawtooth', 0.025, 40); },
+    ping() { tone(1400, 0.08, 'sine', 0.12); tone(2100, 0.12, 'sine', 0.1, 0, 0.06); },
+    zap() { noise(0.3, 6000, 600, 0.5, 'bandpass', 0, null, 3); tone(300, 0.3, 'square', 0.08, -200); },
     win() { [0, 4, 7, 12, 7, 12, 16, 19].forEach((s, i) => tone(mtof(67 + s), 0.25, 'triangle', 0.14, 0, i * 0.11)); },
     lose() { [12, 7, 3, 0].forEach((s, i) => tone(mtof(57 + s), 0.4, 'sawtooth', 0.08, 0, i * 0.2)); },
     destroy() { clearInterval(musTimer); A.alarm(false); try { hum.stop(); ac.close(); } catch (e) { } },

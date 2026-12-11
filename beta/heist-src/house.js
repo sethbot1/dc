@@ -591,8 +591,9 @@ export function buildWorld(scene, lowEnd) {
     // where the guards start: [x, y, z, facing, patrol waypoints]
     guards: [
       [-5.5, F0, 1.6, 0, [3, 2]], [1.8, 0, -14.5, 3.1, [7, 6]], [16.5, 0, -6.4, 1.6, [10, 11]],
-      [-6.0, F0, -1.8, -1.2, null], [-3.5, F0, -7.6, 2.2, null], [10.2, 0.1, -4.6, 1.2, null], [2.4, F0, -1.4, 0.4, null],
-      [-6.8, F1, -3.2, 0.6, null], [-5.5, F1, -7.8, 1.0, null], [-1.0, F1, -6.6, -0.6, null], [0.6, F1, -2.0, 0.2, null], [4.0, F1, -7.4, -2.6, null],
+      // 'hold' = inside defenders that never leave the house; the rest roam and will come out after you
+      [-6.0, F0, -1.8, -1.2, null, 'hold'], [-3.5, F0, -7.6, 2.2, null], [10.2, 0.1, -4.6, 1.2, null, 'hold'], [2.4, F0, -1.4, 0.4, null],
+      [-6.8, F1, -3.2, 0.6, null, 'hold'], [-5.5, F1, -7.8, 1.0, null, 'hold'], [-1.0, F1, -6.6, -0.6, null, 'hold'], [0.6, F1, -2.0, 0.2, null], [4.0, F1, -7.4, -2.6, null, 'hold'],
     ],
     inside(p) { return p.x > -10 && p.x < 13 && p.z > -10 && p.z < (p.x > 5 ? RZ : 0) && p.y > -0.5; },
     openDoor() { if (W.doorOpen) return; W.doorOpen = true; doorBox.on = false; },

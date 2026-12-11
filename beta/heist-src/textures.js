@@ -218,3 +218,13 @@ export function fire() {
   });
   t.wrapS = t.wrapT = THREE.ClampToEdgeWrapping; return t;
 }
+// a soft, lumpy puff of smoke
+export function smokePuff() {
+  const t = canvasTex(128, 128, (g) => {
+    for (let i = 0; i < 14; i++) {
+      const a = Math.random() * 6.283, r = Math.random() * 26, x = 64 + Math.cos(a) * r, y = 64 + Math.sin(a) * r, s = 22 + Math.random() * 20;
+      const gr = g.createRadialGradient(x, y, 0, x, y, s); gr.addColorStop(0, 'rgba(255,255,255,.35)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = gr; g.fillRect(0, 0, 128, 128);
+    }
+  });
+  t.wrapS = t.wrapT = THREE.ClampToEdgeWrapping; return t;
+}

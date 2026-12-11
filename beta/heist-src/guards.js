@@ -64,17 +64,18 @@ export function createGuards(scene, W, phys, hooks, flashTex) {
   let alarm = false;
   const nav = W.nav;
 
-  function spawn(x, y, z, yaw, patrol, extra = {}) {
+  function spawn(x, y, z, yaw, patrol, role, extra = {}) {
     const m = makeModel();
     const fl = new THREE.Sprite(flashMat); fl.scale.set(0.5, 0.5, 0.5); fl.visible = false; m.muzzle.add(fl);
     scene.add(m.root);
     const g = Object.assign({ m, fl, x, y, z, yaw, vy: 0, hp: 100, state: patrol ? 'patrol' : 'idle', patrol, pi: 0, wait: rr(0, 2), post: { x, y, z, yaw },
       path: null, pathFor: null, repath: 0, target: null, last: null, seen: false, seeT: 0, lostT: 0, detect: 0, fireT: 0, burst: 0, react: 0, strafe: 1, strafeT: 0,
-      ph: Math.random() * 6, spd: 0, check: Math.random() * 0.1, deadT: 0, fall: 0, look: 0, lookT: 0, stuck: 0, sx: x, sz: z, aimPitch: 0, flashT: 0, shoutT: 0, hitT: 0, searchT: 0 }, extra);
+      ph: Math.random() * 6, spd: 0, check: Math.random() * 0.1, deadT: 0, fall: 0, look: 0, lookT: 0, stuck: 0, sx: x, sz: z, aimPitch: 0, flashT: 0, shoutT: 0, hitT: 0, searchT: 0,
+      hold: role === 'hold', stunT: 0, markT: 0, guardT: 0, droneT: 0, droneSee: 0 }, extra);
     list.push(g); place(g); return g;
   }
   function place(g) { g.m.root.position.set(g.x, g.y, g.z); g.m.root.rotation.y = g.yaw; }
-  for (const [x, y, z, yaw, p] of W.guards) spawn(x, y, z, yaw, p);
+  for (const [x, y, z, yaw, p, role] of W.guards) spawn(x, y, z, yaw, p, role);
 
   // ---------- waypoints ----------
   function nearestNode(x, y, z) {
@@ -143,8 +144,15 @@ export function createGuards(scene, W, phys, hooks, flashTex) {
   function alertNear(x, y, z, r, tx, ty, tz, why) {
     for (const g of list) { if (g.state === 'dead' || g.state === 'combat') continue; const d = Math.hypot(g.x - x, (g.y - y) * 2.5, g.z - z); if (d < r) toAlert(g, tx, ty, tz, why); }
   }
+  // inside defenders never leave the house: they dig in at their post, face the trouble and wait for you to come to them
+  function toGuard(g, x, y, z, why) {
+    if (g.state === 'dead' || g.state === 'combat') return;
+    if (g.state !== 'guard') hooks.heard && hooks.heard(g, why);
+    g.state = 'guard'; g.target = { x, y, z }; g.guardT = alarm ? 1e9 : 28; g.detect = Math.max(g.detect, 0.25);
+  }
   function toAlert(g, x, y, z, why) {
     if (g.state === 'dead' || g.state === 'combat') return;
+    if (g.hold) return toGuard(g, x, y, z, why);
     if (g.state !== 'alert') hooks.heard && hooks.heard(g, why);
     g.state = 'alert'; g.target = { x, y, z }; g.repath = 0; g.searchT = 0;
   }
@@ -152,7 +160,7 @@ export function createGuards(scene, W, phys, hooks, flashTex) {
     if (g.state === 'dead') return;
     const was = g.state; g.state = 'combat'; g.react = was === 'alert' ? rr(0.2, 0.4) : rr(0.45, 0.8); g.last = { x: P.x, y: P.y, z: P.z }; g.lostT = 0; g.detect = 1; g.burst = 0; g.fireT = g.react;
     if (g.shoutT <= 0) { g.shoutT = 6; hooks.shout && hooks.shout(g); }
-    alertNear(g.x, g.y, g.z, 16, P.x, P.y, P.z, 'shout');
+    alertNear(g.x, g.y, g.z, 11, P.x, P.y, P.z, 'shout');
     hooks.spotted && hooks.spotted(g, was);
   }
 
@@ -161,7 +169,8 @@ export function createGuards(scene, W, phys, hooks, flashTex) {
   function update(dt, P, t) {
     for (const g of list) {
       if (g.state === 'dead') { animDead(g, dt); continue; }
-      g.shoutT -= dt; g.hitT -= dt;
+      g.shoutT -= dt; g.hitT -= dt; g.markT -= dt;
+      if (g.stunT > 0) { g.stunT -= dt; g.seen = false; g.vx = 0; g.vz = 0; body(g, dt); anim(g, dt, P); if (g.stunT <= 0 && g.state !== 'combat') toAlert(g, P.x, P.y, P.z, 'flash'); continue; }
       const ex = g.x, ey = g.y + 1.62, ez = g.z, dx = P.x - g.x, dz = P.z - g.z, dist = Math.hypot(dx, dz, (P.y - g.y) * 1.5);
       // look (staggered, ten times a second)
       g.check -= dt;
@@ -169,24 +178,50 @@ export function createGuards(scene, W, phys, hooks, flashTex) {
         g.check = 0.1;
         let see = false;
         if (P.alive && dist < 42) {
-          const ang = Math.abs(angDiff(g.yaw, Math.atan2(dx, dz))), fov = g.state === 'combat' ? 1.9 : g.state === 'alert' ? 1.3 : 1.05;
-          if ((ang < fov || dist < 2.2) && phys.clear(ex, ey, ez, P.x, P.y + P.eye, P.z) ) see = true;
-          if (!see && (ang < fov || dist < 2.2) && phys.clear(ex, ey, ez, P.x, P.y + 0.9, P.z)) see = true;
+          const ang = Math.abs(angDiff(g.yaw, Math.atan2(dx, dz))), fov = g.state === 'combat' ? 1.9 : g.state === 'alert' || g.state === 'guard' ? 1.3 : 1.05;
+          const sm = hooks.smoke || (() => false);
+          if ((ang < fov || dist < 2.2) && phys.clear(ex, ey, ez, P.x, P.y + P.eye, P.z) && !sm(ex, ey, ez, P.x, P.y + P.eye, P.z)) see = true;
+          if (!see && (ang < fov || dist < 2.2) && phys.clear(ex, ey, ez, P.x, P.y + 0.9, P.z) && !sm(ex, ey, ez, P.x, P.y + 0.9, P.z)) see = true;
+        }
+        // an enemy drone buzzing around gets shot at
+        const dr = hooks.drone && hooks.drone();
+        g.droneSee = 0;
+        if (dr && !see && g.state !== 'combat') {
+          const ddx = dr.x - g.x, ddz = dr.z - g.z, dd = Math.hypot(ddx, ddz, (dr.y - g.y) * 1.5);
+          if (dd < 9 && (Math.abs(angDiff(g.yaw, Math.atan2(ddx, ddz))) < 1.2 || dd < 2) && phys.clear(ex, ey, ez, dr.x, dr.y, dr.z) && !(hooks.smoke && hooks.smoke(ex, ey, ez, dr.x, dr.y, dr.z))) g.droneSee = dd;
         }
         g.seen = see;
         if (see) {
           g.last = { x: P.x, y: P.y, z: P.z }; g.lostT = 0;
           if (g.state !== 'combat') {
             let rate = dist < 3.5 ? 6 : 10 / (dist + 1.5);
-            if (P.crouch) rate *= 0.5; if (P.speed > 5) rate *= 1.6; if (g.state === 'alert') rate *= 3; if (P.inside === false && dist > 20) rate *= 0.6; if (alarm) rate *= 4;
+            if (P.crouch) rate *= 0.45; if (P.speed > 5) rate *= 1.6; if (g.state === 'alert' || g.state === 'guard') rate *= 3;
+            if (P.inside === false) { if (dist > 12) rate *= 0.45; if (dist > 22) rate *= 0.4; }
+            if (alarm) rate *= 4;
             g.detect += rate * 0.1;
             if (g.detect >= 1) toCombat(g, P);
-            else if (g.detect > 0.35 && g.state !== 'alert') { g.state = 'sus'; g.susT = 2.5; }
+            else if (g.detect > 0.35 && g.state !== 'alert' && g.state !== 'guard') { g.state = 'sus'; g.susT = 2.5; }
           }
         } else if (g.state !== 'combat') g.detect = Math.max(0, g.detect - 0.035);
       }
       g.vx = 0; g.vz = 0;
-      if (g.state === 'idle') {
+      if (g.droneSee && g.state !== 'combat') {
+        const dr = hooks.drone();
+        g.yaw += angDiff(g.yaw, Math.atan2(dr.x - g.x, dr.z - g.z)) * Math.min(1, dt * 6);
+        g.droneT += dt;
+        if (g.droneT > 0.7) { g.fireT -= dt; if (g.fireT <= 0) { g.fireT = rr(0.25, 0.5);
+          g.fl.visible = true; g.fl.material.rotation = Math.random() * 6; g.flashT = 0.05; g.m.muzzle.getWorldPosition(tmp);
+          hooks.shootDrone && hooks.shootDrone(g, Math.random() < 0.45, tmp.clone()); } }
+        body(g, dt); anim(g, dt, P, true); if (g.flashT > 0) { g.flashT -= dt; if (g.flashT <= 0) g.fl.visible = false; }
+        continue;
+      }
+      g.droneT = 0;
+      if (g.state === 'guard') {
+        const tg = g.target || g.post;
+        if (Math.hypot(g.post.x - g.x, g.post.z - g.z) > 0.6) goTo(g, g.post.x, g.post.y, g.post.z, RUN * 0.7, dt);
+        else { g.yaw += angDiff(g.yaw, Math.atan2(tg.x - g.x, tg.z - g.z) + Math.sin(t * 0.5 + g.ph) * 0.35) * Math.min(1, dt * 3); }
+        g.guardT -= dt; if (g.guardT <= 0) g.state = 'idle';
+      } else if (g.state === 'idle') {
         g.lookT -= dt; if (g.lookT <= 0) { g.lookT = rr(2.5, 6); g.look = rr(-0.9, 0.9); }
         const want = g.post.yaw + g.look; g.yaw += angDiff(g.yaw, want) * Math.min(1, dt * 1.5);
         if (Math.hypot(g.post.x - g.x, g.post.z - g.z) > 0.6) goTo(g, g.post.x, g.post.y, g.post.z, WALK, dt);
@@ -197,7 +232,7 @@ export function createGuards(scene, W, phys, hooks, flashTex) {
       } else if (g.state === 'sus') {
         g.yaw += angDiff(g.yaw, Math.atan2(dx, dz)) * Math.min(1, dt * 2.5);
         g.susT -= dt; if (g.susT <= 0 && g.detect < 0.3) g.state = g.patrol ? 'patrol' : 'idle';
-        if (g.detect > 0.6 && g.last) goTo(g, g.last.x, g.last.y, g.last.z, WALK, dt);
+        if (g.detect > 0.6 && g.last && !g.hold) goTo(g, g.last.x, g.last.y, g.last.z, WALK, dt);
       } else if (g.state === 'alert') {
         const tg = g.target || g.last || g.post;
         const left = goTo(g, tg.x, tg.y, tg.z, alarm ? RUN : RUN * 0.8, dt);
@@ -209,14 +244,21 @@ export function createGuards(scene, W, phys, hooks, flashTex) {
           // keep a fighting distance, sidestep while shooting
           g.strafeT -= dt; if (g.strafeT <= 0) { g.strafeT = rr(0.8, 2.0); g.strafe = Math.random() < 0.5 ? -1 : 1; if (Math.random() < 0.25) g.strafe = 0; }
           let mx = 0, mz = 0; const ux = dx / (dist || 1), uz = dz / (dist || 1);
-          if (dist > 15) { mx += ux; mz += uz; } else if (dist < 3.5) { mx -= ux * 0.7; mz -= uz * 0.7; }
+          if (dist > 15 && !g.hold) { mx += ux; mz += uz; } else if (dist < 3.5) { mx -= ux * 0.7; mz -= uz * 0.7; }
           mx += -uz * g.strafe * 0.8; mz += ux * g.strafe * 0.8;
+          // a defender only sidesteps around their post
+          if (g.hold) { const px = g.post.x - g.x, pz = g.post.z - g.z, pd = Math.hypot(px, pz); if (pd > 2.2) { mx = px / pd; mz = pz / pd; } }
           const ml = Math.hypot(mx, mz); if (ml > 0.01) { const sp = dist > 15 ? RUN : 1.7; g.vx = mx / ml * sp; g.vz = mz / ml * sp; }
           shoot(g, P, dt, dist);
         } else {
           g.lostT += dt;
           const lt = g.last || P;
-          if (goTo(g, lt.x, lt.y, lt.z, RUN, dt) < 1 && g.lostT > 5) { g.state = 'alert'; g.target = { x: lt.x, y: lt.y, z: lt.z }; g.searchT = 2; }
+          if (g.hold) {
+            // defenders fall back to their post and hold the angle you were last seen at
+            if (Math.hypot(g.post.x - g.x, g.post.z - g.z) > 0.6) goTo(g, g.post.x, g.post.y, g.post.z, RUN * 0.7, dt);
+            else g.yaw += angDiff(g.yaw, Math.atan2(lt.x - g.x, lt.z - g.z)) * Math.min(1, dt * 4);
+            if (g.lostT > 4) { g.state = 'guard'; g.target = { x: lt.x, y: lt.y, z: lt.z }; g.guardT = alarm ? 1e9 : 30; }
+          } else if (goTo(g, lt.x, lt.y, lt.z, RUN, dt) < 1 && g.lostT > 5) { g.state = 'alert'; g.target = { x: lt.x, y: lt.y, z: lt.z }; g.searchT = 2; }
         }
       }
       body(g, dt);
@@ -236,14 +278,14 @@ export function createGuards(scene, W, phys, hooks, flashTex) {
     g.m.muzzle.getWorldPosition(tmp);
     hooks.shoot(g, Math.random() < p, tmp.clone(), dist);
   }
-  function anim(g, dt, P) {
+  function anim(g, dt, P, aimDrone) {
     const m = g.m, moving = g.spd > 0.2, run = g.spd > 2.5;
     g.ph += dt * (run ? 10 : 6.5) * (moving ? 1 : 0);
     const a = moving ? (run ? 0.75 : 0.45) : 0;
     m.legs[0].rotation.x = Math.sin(g.ph) * a; m.legs[1].rotation.x = -Math.sin(g.ph) * a;
     m.shins[0].rotation.x = Math.max(0, -Math.sin(g.ph - 0.6)) * a * 1.4; m.shins[1].rotation.x = Math.max(0, Math.sin(g.ph - 0.6)) * a * 1.4;
     m.hips.position.y = 0.93 + (moving ? Math.abs(Math.cos(g.ph)) * 0.04 - 0.02 : Math.sin(performance.now() / 900 + g.ph) * 0.005);
-    const aim = g.state === 'combat' || g.state === 'alert';
+    const aim = g.state === 'combat' || g.state === 'alert' || g.state === 'guard' || aimDrone;
     // aim pitch toward the player when fighting
     const pitch = g.state === 'combat' && g.seen ? Math.atan2((P.y + 1.2) - (g.y + 1.4), Math.hypot(P.x - g.x, P.z - g.z)) : 0;
     g.aimPitch += (pitch - g.aimPitch) * Math.min(1, dt * 8);
@@ -253,6 +295,7 @@ export function createGuards(scene, W, phys, hooks, flashTex) {
     if (aim) { Rr.rotation.set(-1.15, 0, -0.25); FR.rotation.set(-0.9, 0, 0); L.rotation.set(-1.25, 0, 0.55); FL.rotation.set(-0.35, 0, 0); m.gun.position.set(0.06, 0.45, 0.32); m.gun.rotation.set(0, 0, 0); }
     else { Rr.rotation.set(-0.55, 0, -0.2); FR.rotation.set(-1.0, 0, 0); L.rotation.set(-0.75, 0, 0.6); FL.rotation.set(-0.9, 0, 0); m.gun.position.set(0.05, 0.3, 0.28); m.gun.rotation.set(0.55, -0.35, 0); }
     if (moving && !aim) { L.rotation.x += Math.sin(g.ph) * 0.15; Rr.rotation.x -= Math.sin(g.ph) * 0.15; }
+    if (g.stunT > 0) { const w = Math.sin(performance.now() / 120 + g.ph) * 0.12; L.rotation.set(-2.4 + w, 0, 0.5); FL.rotation.set(-1.6, 0, 0); Rr.rotation.set(-2.3 - w, 0, -0.5); FR.rotation.set(-1.7, 0, 0); m.torso.rotation.x = 0.35; m.gun.position.set(0.15, 0.1, 0.3); m.gun.rotation.set(1.2, 0, 0.4); }
     m.head.rotation.y = g.state === 'idle' ? Math.sin(performance.now() / 1700 + g.ph) * 0.35 : 0;
     place(g);
   }
@@ -278,7 +321,7 @@ export function createGuards(scene, W, phys, hooks, flashTex) {
       hooks.died(g, head, how);
       return true;
     }
-    if (g.state !== 'combat') { toCombat(g, P); g.react = rr(0.25, 0.5); }
+    if (g.state !== 'combat' && g.stunT <= 0) { toCombat(g, P); g.react = rr(0.25, 0.5); }
     return false;
   }
   // nearest guard a ray hits: {g, t, head}
@@ -300,7 +343,10 @@ export function createGuards(scene, W, phys, hooks, flashTex) {
     list, spawn, update, damage, rayHit, toCombat, toAlert,
     noise(x, y, z, r, why) { alertNear(x, y, z, r, x, y, z, why); },
     setAlarm(on, P) { alarm = on; if (on) for (const g of list) { if (g.state !== 'dead' && g.state !== 'combat') toAlert(g, P.x, P.y, P.z, 'alarm'); } },
-    radio(P) { for (const g of list) if (g.state === 'alert') g.target = { x: P.x, y: P.y, z: P.z }; else if (g.state === 'combat' && !g.seen) g.last = { x: P.x, y: P.y, z: P.z }; },
+    radio(P) { for (const g of list) if (g.state === 'alert') g.target = { x: P.x, y: P.y, z: P.z }; else if (g.state === 'guard') g.target = { x: P.x, y: P.y, z: P.z }; else if (g.state === 'combat' && !g.seen && !g.hold) g.last = { x: P.x, y: P.y, z: P.z }; },
+    // flashbang: stun everyone who has a clear look at the bang
+    flash(x, y, z, r) { const hit = []; for (const g of list) { if (g.state === 'dead') continue; const d = Math.hypot(g.x - x, g.y + 1.5 - y, g.z - z); if (d > r || !phys.clear(g.x, g.y + 1.6, g.z, x, y, z)) continue;
+      const facing = Math.cos(angDiff(g.yaw, Math.atan2(x - g.x, z - g.z))); const s = (d < 2.5 ? 5.5 : 4.5 * (1 - d / r) + 1.5) * (facing > 0 ? 1 : 0.6); g.stunT = Math.max(g.stunT, s); g.seen = false; g.burst = 0; g.fl.visible = false; hit.push(g); } return hit; },
     alive() { return list.filter(g => g.state !== 'dead').length; },
   };
 }

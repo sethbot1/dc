@@ -149,6 +149,27 @@ export function injectCSS() {
 .gh-vig{background:radial-gradient(ellipse at center,transparent 30%,rgba(120,0,0,.85) 100%)}
 .gh-dirs i{border-top:0;border-radius:0;width:0;height:0;left:-28px;top:-140px;border-left:28px solid transparent;border-right:28px solid transparent;border-bottom:22px solid rgba(255,40,30,.8);transform-origin:28px 140px;filter:none}
 .gh-lock{border-radius:12px;border:0;font:700 16px "DM Sans",sans-serif;box-shadow:0 0 0 1px rgba(255,220,140,.25)}
+
+/* tactical gear */
+.gh-gear{position:absolute;right:18px;bottom:118px;display:flex;gap:6px}
+.gh-gear div{position:relative;width:50px;height:54px;border-radius:8px;background:rgba(0,0,0,.45);display:flex;flex-direction:column;align-items:center;justify-content:center;font:800 11px "DM Sans",sans-serif;color:#fff}
+.gh-gear div svg{width:24px;height:24px}
+.gh-gear div kbd{position:absolute;left:4px;top:3px;font:800 10px "DM Sans",sans-serif;color:#ffcf3a;background:none;border:0;padding:0}
+.gh-gear div b{position:absolute;right:5px;top:3px;font:800 12px "DM Sans",sans-serif}
+.gh-gear div.none{opacity:.35}.gh-gear div.on{outline:2px solid #ffcf3a}
+.gh-white{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+.gh-marks{position:absolute;inset:0;pointer-events:none}
+.gh-marks i{position:absolute;width:0;height:0;border-left:9px solid transparent;border-right:9px solid transparent;border-top:13px solid #ff3a2a;margin:-13px 0 0 -9px;filter:drop-shadow(0 0 3px #000)}
+.gh-marks i.c{border-top-color:#ffb02a}
+.gh-marks u{position:absolute;margin:0 0 0 -20px;width:40px;text-align:center;font:700 11px "DM Sans",sans-serif;color:#fff;text-decoration:none;text-shadow:1px 1px 0 #000}
+.gh-drone{position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 1px,transparent 1px 3px),radial-gradient(ellipse at center,transparent 50%,rgba(0,0,0,.7) 100%);box-shadow:inset 0 0 0 2px rgba(255,255,255,.25)}
+.gh-drone .dl{position:absolute;left:50%;top:58px;transform:translateX(-50%);font:800 16px "DM Sans",sans-serif;color:#ff4a3a;letter-spacing:.1em;animation:ghblink 1s steps(2) infinite}
+.gh-drone .db{position:absolute;right:26px;top:24px;width:70px;height:14px;border:2px solid #fff;border-radius:3px}.gh-drone .db i{display:block;height:100%;background:#7ef07a}
+.gh-drone .dr{position:absolute;left:50%;top:50%;width:60px;height:60px;margin:-30px 0 0 -30px;border:2px solid rgba(255,255,255,.7);border-radius:50%}
+.gh-drone .dh{position:absolute;left:50%;bottom:110px;transform:translateX(-50%);font:600 14px "DM Sans",sans-serif;color:#fff;text-shadow:1px 1px 0 #000;white-space:nowrap}
+.gh-drone .dh kbd,.gh-gear kbd{font-family:"DM Sans",sans-serif}
+@keyframes ghblink{50%{opacity:.3}}
+.gh.drone .gh-ch,.gh.drone .gh-ammo,.gh.drone .gh-hp,.gh.drone .gh-gear{display:none}
 `;
   document.head.appendChild(s);
 }
@@ -157,13 +178,15 @@ export function buildDOM(mount, T) {
   const root = document.createElement('div'); root.className = 'gh'; mount.appendChild(root);
   root.innerHTML = `<canvas></canvas>
   <div class="gh-hud" hidden>
-    <div class="gh-vig"></div><div class="gh-flash"></div>
+    <div class="gh-marks"></div><div class="gh-vig"></div><div class="gh-flash"></div><div class="gh-white"></div>
+    <div class="gh-drone" hidden><div class="dl">● ${T('DRONE CAM', 'DRONE')}</div><div class="db"><i></i></div><div class="dr"></div><div class="dh">${T('<kbd>WASD</kbd> drive · <kbd>Space</kbd> hop · <kbd>click</kbd> ping guard · <kbd>X</kbd> back', '<kbd>WASD</kbd> guida · <kbd>Spazio</kbd> salta · <kbd>click</kbd> segnala · <kbd>X</kbd> esci')}</div></div>
     <div class="gh-dirs"></div><div class="gh-dets"></div><div class="gh-wps"></div>
     <div class="gh-ch"><i></i><i></i><i></i><i></i><b></b></div><div class="gh-hm"></div>
     <div class="gh-obj"><small>${T('GOLDEN DUECK HEIST', 'IL COLPO DEL DUECK')}</small><span></span><em></em></div>
     <div class="gh-top"><div class="gh-time">0:00</div><div class="gh-alarm" hidden>${T('ALARM · GET TO THE VAN', 'ALLARME · AL FURGONE')}</div></div>
     <div class="gh-hp"><small>${T('HEALTH', 'SALUTE')}</small><i><b></b></i><div class="gh-carry" hidden>🦆 ${T('GOLDEN DUECK', 'DUECK D\'ORO')}</div></div>
     <div class="gh-ammo"><div class="r"></div><div class="n">30<small>/120</small></div><div class="w"></div></div>
+    <div class="gh-gear"></div>
     <div class="gh-prompt" hidden><span></span><i><b></b></i></div>
     <div class="gh-feed"></div><canvas class="gh-mm" width="340" height="340"></canvas><div class="gh-score"></div>
     <div class="gh-msg"><b></b><span></span></div>
@@ -182,5 +205,6 @@ export function buildDOM(mount, T) {
     obj: $('.gh-obj span'), objSub: $('.gh-obj em'), time: $('.gh-time'), alarm: $('.gh-alarm'), hp: $('.gh-hp i b'), carry: $('.gh-carry'),
     ammoN: $('.gh-ammo .n'), ammoW: $('.gh-ammo .w'), ammoR: $('.gh-ammo .r'), prompt: $('.gh-prompt'), promptT: $('.gh-prompt span'), promptB: $('.gh-prompt i b'), promptBar: $('.gh-prompt i'),
     feed: $('.gh-feed'), msg: $('.gh-msg'), mm: $('.gh-mm'), score: $('.gh-score'),
+    marks: $('.gh-marks'), white: $('.gh-white'), drone: $('.gh-drone'), droneBat: $('.gh-drone .db i'), droneR: $('.gh-drone .dr'), gear: $('.gh-gear'),
   };
 }
