@@ -10,6 +10,7 @@ import * as THREE from 'three';
 import { Kit, worldUV, rng, mergeGeometries, clamp } from './util.js';
 import * as TX from './textures.js';
 
+export const RZ = 5;   // how far the garage wing reaches toward the street (the middle's front is z = 0)
 export const F0 = 0.35, F1 = 3.25;          // ground floor and upstairs floor heights
 const C0 = 3.0;                              // ground-floor ceiling
 export const uTime = { value: 0 };
@@ -228,15 +229,15 @@ export function buildWorld(scene, lowEnd) {
   flat('asph', [[-5.7, 34.6], [-1.1, 34.6], [-0.9, 13], [-0.35, 6], [-0.35, 2.8], [-10.7, 2.8], [-10.9, 5.2], [-6.8, 9.5], [-6.0, 14]], 0.016);
   flat('asph', [[15.1, 34.6], [19.6, 34.6], [19.6, -9.9], [13.05, -9.9], [13.05, -3.0], [15.1, 0.2]], 0.016);
   // the rock bed along the front of the middle and garage, with black edging, and a mulch ring under the willow
-  const bedPts = []; for (let i = 0; i <= 24; i++) { const t = i / 24, x = -0.2 + t * 13.4; bedPts.push([x, 3.2 + Math.sin(t * Math.PI) * 1.6 + (t > 0.85 ? (t - 0.85) * 4 : 0)]); }
-  flat('gravel', [[-0.2, 0.1], ...bedPts, [13.2, 1.1]], 0.03);
+  const bedPts = []; for (let i = 0; i <= 24; i++) { const t = i / 24, x = -0.2 + t * 13.4; bedPts.push([x, x < 5 ? 3.0 + (x + 0.2) / 5.2 * 1.6 + Math.sin(t * 7) * 0.15 : RZ + 1.7 + Math.sin(t * 9) * 0.2]); }
+  flat('gravel', [[-0.2, 0.1], ...bedPts, [13.2, RZ], [5, RZ], [5, 0.1]], 0.03);
   for (let i = 0; i < bedPts.length - 1; i++) { const [xa, za] = bedPts[i], [xb, zb] = bedPts[i + 1], g = new THREE.BoxGeometry(Math.hypot(xb - xa, zb - za) + 0.02, 0.07, 0.04); g.rotateY(-Math.atan2(zb - za, xb - xa)); g.translate((xa + xb) / 2, 0.035, (za + zb) / 2); worldUV(g, 1); put('black', g); }
   { const ring = []; for (let i = 0; i < 24; i++) { const a = i / 24 * Math.PI * 2; ring.push([-14 + Math.cos(a) * 1.6, 6 + Math.sin(a) * 1.6]); } flat('mulch', ring, 0.025); }
   // back patio
   bx('conc', -2.2, 0, -13.6, 5.2, F0 - 0.05, -10, 'PR');
 
   // ===================== HOUSE SHELL =====================
-  // L wing x[-10,-3] two storeys, C middle x[-3,5] storey and a half, R garage x[5,13] reaching to z=1
+  // L wing x[-10,-3] two storeys, C middle x[-3,5] storey and a half, R garage x[5,13] sticking out to z=RZ
   const LE = 5.8, CE = 4.3, RE = 3.6, LR = 8.95, CR = 8.55, RR = 7.2;
   const inL0 = [{ a0: -10, a1: -3, y0: F0, y1: C0, k: 'tan' }];
   // FRONT of L and C (z = 0)
@@ -251,11 +252,12 @@ export function buildWorld(scene, lowEnd) {
   win('z', 0, 1, -7.5, -5.0, 0.95, 2.45, { blind: 0.3, cols: 4 });
   win('z', 0, 1, -8.35, -7.35, 3.75, 5.2, { sh: 1 }); win('z', 0, 1, -5.75, -4.75, 3.75, 5.2, { sh: 1 });
   win('z', 0, 1, 2.1, 3.5, 0.95, 2.45, { sh: 1, cols: 3 });
-  // FRONT of R (z = 1) and its little side return
+  // FRONT of R: the garage wing sticks out past the porch (z = RZ), with a side return facing the maple
   const rFront = [{ a0: 6.2, a1: 7.3, y0: 0.95, y1: 2.45 }, { a0: 10.7, a1: 11.8, y0: 0.95, y1: 2.45 }];
-  extWall('z', 1, 1, 5, 13, RE, rFront, [{ a0: 5, a1: 13, y0: 0.1, y1: C0, k: 'gwall' }], 'siding', 0);
-  win('z', 1, 1, 6.2, 7.3, 0.95, 2.45, { sh: 1 }); win('z', 1, 1, 10.7, 11.8, 0.95, 2.45, { sh: 1 });
-  extWall('x', 5, -1, 0, 1, RE, [], [], 'siding', 0);
+  extWall('z', RZ, 1, 5, 13, RE, rFront, [{ a0: 5, a1: 13, y0: 0.1, y1: C0, k: 'gwall' }], 'siding', 0);
+  win('z', RZ, 1, 6.2, 7.3, 0.95, 2.45, { sh: 1 }); win('z', RZ, 1, 10.7, 11.8, 0.95, 2.45, { sh: 1 });
+  extWall('x', 5, -1, 0, RZ, RE, [{ a0: 2.0, a1: 3.1, y0: 0.95, y1: 2.45 }], [{ a0: 0, a1: RZ, y0: 0.1, y1: C0, k: 'gwall' }], 'siding', 0);
+  win('x', 5, -1, 2.0, 3.1, 0.95, 2.45, { sh: 1 });
   // BACK (z = -10)
   const backHoles = [
     { a0: -8.0, a1: -6.8, y0: 1.3, y1: 2.35 }, { a0: -7.2, a1: -6.2, y0: 3.75, y1: 5.2 },
@@ -273,23 +275,23 @@ export function buildWorld(scene, lowEnd) {
   extWall('x', -10, -1, -10, 0, LE, westHoles, [{ a0: -5, a1: 0, y0: F0, y1: C0, k: 'tan' }, { a0: -10, a1: -5, y0: F0, y1: C0, k: 'burg' }, { a0: -5, a1: 0, y0: F1, y1: 5.75, k: 'blue' }, { a0: -10, a1: -5, y0: F1, y1: 5.75, k: 'sage' }]);
   for (const h of westHoles) win('x', -10, -1, h.a0, h.a1, h.y0, h.y1, { blind: h.y0 < 2 ? 0.3 : 0 });
   // EAST side of R (x = 13): the open garage door
-  extWall('x', 13, 1, -10, 1, RE, [{ a0: -9.2, a1: -3.6, y0: 0.1, y1: 2.4 }], [{ a0: -10, a1: 1, y0: 0.1, y1: C0, k: 'gwall' }], 'siding', 0);
+  extWall('x', 13, 1, -10, RZ, RE, [{ a0: -9.2, a1: -3.6, y0: 0.1, y1: 2.4 }], [{ a0: -10, a1: RZ, y0: 0.1, y1: C0, k: 'gwall' }], 'siding', 0);
   { const F = face('x', 13, 1); F.box('trim', -9.35, -9.2, 0.1, 2.5, -0.2, 0.03); F.box('trim', -3.6, -3.45, 0.1, 2.5, -0.2, 0.03); F.box('trim', -9.35, -3.45, 2.4, 2.55, -0.2, 0.03); }
   bx('gdoor', 10.4, 2.42, -9.15, 12.95, 2.47, -3.65);                     // the door, rolled up under the ceiling
   bx('black', 10.4, 2.47, -6.5, 12.9, 2.52, -6.3);
   // the C gables stand above the lower roofs at both ends; the wing gables face front and back
   gable('z', 0, 1, -10.0, -3.0, LE, LR); gable('z', -10, -1, -10.0, -3.0, LE, LR);
-  gable('z', 1, 1, 5.0, 13.0, RE, RR); gable('z', -10, -1, 5.0, 13.0, RE, RR);
+  gable('z', RZ, 1, 5.0, 13.0, RE, RR); gable('z', -10, -1, 5.0, 13.0, RE, RR);
   gable('x', 5, 1, -10, 0, CE, CR); gable('x', -3, -1, -10, 0, CE, CR);
   win('z', 0, 1, -6.9, -6.1, 7.0, 7.8, { deco: 1, grid: false }); bx('shutter', -6.85, 7.05, 0.02, -6.15, 7.75, 0.06);   // the louvred attic vent
-  win('z', 1, 1, 8.5, 9.5, 4.3, 5.5, { deco: 1 });                                                                       // garage gable window
+  win('z', RZ, 1, 8.5, 9.5, 4.3, 5.5, { deco: 1 });                                                                       // garage gable window
   // roofs
   roofSlab('z', -6.5, 0, LR, 3.5, LE, -1, -10.4, 0.4, 0.4);
   roofSlab('z', -6.5, 0, LR, 3.5, LE, 1, -10.4, 0.4, 0.0);
   roofSlab('x', 0, -5, CR, 5, CE, -1, -3.0, 5.35, 0.4, { under: 'dry' });    // falls to the front (z+)... see below
   roofSlab('x', 0, -5, CR, 5, CE, 1, -3.0, 5.35, 0.4, { under: 'dry' });
-  roofSlab('z', 9, 0, RR, 4, RE, -1, -10.35, 1.35, 0.0);
-  roofSlab('z', 9, 0, RR, 4, RE, 1, -10.35, 1.35, 0.35);
+  roofSlab('z', 9, 0, RR, 4, RE, -1, -10.35, RZ + 0.35, 0.0);
+  roofSlab('z', 9, 0, RR, 4, RE, 1, -10.35, RZ + 0.35, 0.35);
   // dormers on the front slope of the middle, like the photo
   for (const xc of [-0.6, 2.2]) {
     const zf = -0.45, yb = CE + 0.85 * -zf, yt = 6.15, zb = -(yt - CE) / 0.85, hw = 0.62;
@@ -330,11 +332,11 @@ export function buildWorld(scene, lowEnd) {
   bx('carpet', -10, F0 - 0.05, -5, -3, F0, 0);
   bx('wood', -3, F0 - 0.05, -5, 5, F0, 0);
   bx('tile', -10, F0 - 0.05, -10, 5, F0, -5);
-  bx('conc', 5, 0, -10, 13, 0.1, 1, 'PR');
+  bx('conc', 5, 0, -10, 13, 0.1, RZ, 'PR');
   // upstairs floor, with the stairwell hole x[0.4,4.0] z[-4.9,-3.8]
   const slab = (x0, z0, x1, z1, fin) => { bx('dry', x0, C0, z0, x1, F1 - 0.05, z1, 'PR'); bx(fin, x0, F1 - 0.05, z0, x1, F1, z1); };
   slab(-10, -10, -3, 0, 'carpet'); slab(-3, -10, 0.4, 0, 'carpetB'); slab(0.4, -10, 4.0, -4.9, 'carpetB'); slab(0.4, -3.8, 4.0, 0, 'carpetB'); slab(4.0, -10, 5, 0, 'carpetB');
-  bx('dry', 5, C0, -10, 13, 3.08, 1, 'R');                               // garage ceiling
+  bx('dry', 5, C0, -10, 13, 3.08, RZ, 'R');                               // garage ceiling
   bx('dry', -10, 5.75, -10, -3, 5.83, 0, 'R');                            // bedroom ceilings
   bx('dry', -3, 5.75, -8.15, 5, 5.82, -1.85, 'R');                        // bonus room flat ceiling
   bx(null, -3, 4.62, -1.85, 5, 5.8, -0.6, 'R'); bx(null, -3, 4.62, -9.4, 5, 5.8, -8.15, 'R');   // the sloped bits, for sight lines
@@ -529,8 +531,8 @@ export function buildWorld(scene, lowEnd) {
   maple(2.2, 3.3, 0.95, 4, leafTex, 150);
   // shrubs in the rock bed: dark evergreens and red barberries, like the photo
   { const ev = [], red = []; const R = rng(55);
-    for (const [x, z, r] of [[0.8, 1.2, 0.75], [4.0, 1.9, 0.65], [5.4, 2.1, 0.55], [8.0, 2.6, 0.6], [12.4, 2.4, 0.7], [-0.1, 1.9, 0.5]]) ev.push(...shrub(x, z, r, leafTex2, (x * 13) | 0, 1.4));
-    for (const [x, z, r] of [[6.6, 2.4, 0.6], [9.3, 2.8, 0.65], [10.6, 2.5, 0.55], [3.0, 2.6, 0.45]]) red.push(...shrub(x, z, r, redTex, (x * 17) | 0, 1.1));
+    for (const [x, z, r] of [[0.8, 1.2, 0.75], [4.0, 1.9, 0.65], [4.2, 3.9, 0.55], [8.4, RZ + 0.9, 0.6], [12.4, RZ + 0.8, 0.7], [-0.1, 1.9, 0.5]]) ev.push(...shrub(x, z, r, leafTex2, (x * 13) | 0, 1.4));
+    for (const [x, z, r] of [[6.0, RZ + 0.9, 0.6], [9.6, RZ + 1.0, 0.65], [11.1, RZ + 0.8, 0.55], [3.0, 2.6, 0.45]]) red.push(...shrub(x, z, r, redTex, (x * 17) | 0, 1.1));
     cards(leafTex2, ev, 1.0, 0.02); cards(redTex, red, 0.9, 0.02); void R; }
   // trees around the yard and down the street, for the skyline
   const R9 = rng(31);
@@ -592,7 +594,7 @@ export function buildWorld(scene, lowEnd) {
       [-6.0, F0, -1.8, -1.2, null], [-3.5, F0, -7.6, 2.2, null], [10.2, 0.1, -4.6, 1.2, null], [2.4, F0, -1.4, 0.4, null],
       [-6.8, F1, -3.2, 0.6, null], [-5.5, F1, -7.8, 1.0, null], [-1.0, F1, -6.6, -0.6, null], [0.6, F1, -2.0, 0.2, null], [4.0, F1, -7.4, -2.6, null],
     ],
-    inside(p) { return p.x > -10 && p.x < 13 && p.z > -10 && p.z < (p.x > 5 ? 1 : 0) && p.y > -0.5; },
+    inside(p) { return p.x > -10 && p.x < 13 && p.z > -10 && p.z < (p.x > 5 ? RZ : 0) && p.y > -0.5; },
     openDoor() { if (W.doorOpen) return; W.doorOpen = true; doorBox.on = false; },
     update(dt, t) {
       uTime.value = t;
@@ -624,10 +626,10 @@ export function buildGrass(scene, W, count) {
   const mesh = new THREE.InstancedMesh(g, mat, count), m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), e = new THREE.Euler(), c = new THREE.Color();
   const blocked = (x, z) => {
     if (z > 34.3) return true;                                                    // street
-    if (x > -10.6 && x < 13.3 && z > -10.3 && z < 2.9) return true;               // house and porch
+    if (x > -10.6 && x < 13.3 && z > -10.3 && z < (x > 4.8 ? RZ + 0.2 : 2.9)) return true;   // house and porch
     if (z > 2.7 && z < 34.6 && x > -6.2 + (z < 14 ? -(14 - z) * 0.55 : 0) && x < -0.8 + (z < 13 ? 0.5 : 0)) return true;   // driveway (roughly)
     if (x > 15 && x < 19.7 && z < 34.6 && z > -10) return true;                  // side drive
-    if (x > -0.4 && x < 13.3 && z < 4.9 && z > 0) return true;                    // rock bed
+    if (x > -0.4 && x < 13.3 && z < (x < 5 ? 5.0 : RZ + 2.0) && z > 0) return true;   // rock bed
     if (x > -2.3 && x < 5.3 && z < -9.9 && z > -13.7) return true;                // patio
     if (Math.hypot(x + 14, z - 6) < 1.7) return true;
     return false;
