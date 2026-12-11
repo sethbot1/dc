@@ -47,12 +47,17 @@ function placeBet(i,type){if(rState!=="card")return;const amt=betOf("race");if(!
 $("rcard").onclick=e=>{const b=e.target.closest(".ob");if(b)placeBet(+b.dataset.i,b.dataset.t)};
 $("rslip").onclick=e=>{const b=e.target.closest(".x");if(!b||rState!=="card")return;const x=rBets.splice(+b.dataset.k,1)[0];if(x)S.d+=x.amt;SFX.chip();renderRace()};
 $("rGo").onclick=startRace;$("rFast").onclick=()=>{rFast=!rFast;renderRace()};$("rNext").onclick=()=>{$("rres").hidden=true;newRace()};
-function startRace(){if(rState!=="card")return;rState="run";const sim=simRace(RC,mul32(rint(4294967295)),true);
+// rRaf: the one animation loop a race runs on (raceKick restarts it if it ever stopped, so a race can't get stuck)
+let rRaf=0;
+function raceKick(){if(rState!=="run"||!rRace)return;cancelAnimationFrame(rRaf);rRace.last=performance.now();rRaf=requestAnimationFrame(raceFrame)}
+function startRace(){if(rState==="run"){raceKick();return}if(rState!=="card")return;rState="run";const sim=simRace(RC,mul32(rint(4294967295)),true);
   rRace={sim,t:0,last:performance.now(),ph:RC.hs.map(()=>Math.random()*6),cam:0,ppm:0,lead:-1,com:"",comT:0,hoofT:0,cheer:0,fin:[],done:false};
-  $("rres").hidden=true;SFX.bell();setTimeout(()=>SFX.trumpet(),300);comm(L("And they're off!","Partiti!"));renderRace();requestAnimationFrame(raceFrame)}
+  $("rres").hidden=true;SFX.bell();setTimeout(()=>SFX.trumpet(),300);comm(L("And they're off!","Partiti!"));renderRace();cancelAnimationFrame(rRaf);rRaf=requestAnimationFrame(raceFrame)}
 function comm(t){if(rRace){rRace.com=t;$("rcom").textContent=t}}
-function posAt(fr,i){const F=rRace.sim.frames,a=Math.min(F.length-1,Math.floor(fr)),b=Math.min(F.length-1,a+1),k=fr-Math.floor(fr);return F[a][i]*(1-k)+F[b][i]*k}
-function raceFrame(now){const R=rRace;if(!R||rState!=="run")return;const dt=Math.min(.1,(now-R.last)/1000);R.last=now;
+function posAt(fr,i){const F=rRace.sim.frames,a=Math.max(0,Math.min(F.length-1,Math.floor(fr))),b=Math.min(F.length-1,a+1),k=fr-Math.floor(fr);return F[a][i]*(1-k)+F[b][i]*k}
+function raceFrame(now){const R=rRace;if(!R||rState!=="run")return;rRaf=requestAnimationFrame(raceFrame);
+  try{raceStep(R,now)}catch(e){console.error(e);R.t=R.sim.frames.length-1;cancelAnimationFrame(rRaf);try{finishRace()}catch(x){console.error(x);rState="done";renderRace()}}}
+function raceStep(R,now){const dt=Math.max(0,Math.min(.1,(now-R.last)/1000));R.last=now;
   const speed=rFast?14:4.2;R.t+=dt*speed/RDT;const F=R.sim.frames;if(R.t>=F.length-1){R.t=F.length-1}
   const ps=RC.hs.map((_,i)=>posAt(R.t,i));const D=RC.dist;
   RC.hs.forEach((h,i)=>{const sp=posAt(R.t+1,i)-ps[i];R.ph[i]+=dt*(rFast?20:14)*Math.min(1.3,sp/(16.6*RDT))});
@@ -70,8 +75,7 @@ function raceFrame(now){const R=rRace;if(!R||rState!=="run")return;const dt=Math
   if(now-(R.ordT||0)>300){R.ordT=now;$("rord").innerHTML=ord.slice(0,innerWidth<560?3:5).map((i,k)=>`${k+1}. <span style="background:${RC.hs[i].silk[0]}"></span>${RC.hs[i].no} ${RC.hs[i].nm}`).join("<br>");
     $("rinfo").innerHTML=ps[lead]<D?`${Math.max(0,Math.round(D-ps[lead]))} m ${L("to go","alla fine")}`:L("Finished","Arrivati")}
   drawTrack(ps);
-  if(R.t>=F.length-1)return finishRace();
-  requestAnimationFrame(raceFrame)}
+  if(R.t>=F.length-1){cancelAnimationFrame(rRaf);return finishRace()}}
 function finishRace(){rState="done";const o=rRace.sim.order;let stake=0,back=0;
   rBets.forEach(b=>{stake+=b.amt;const p=o.indexOf(b.i),h=RC.hs[b.i],od=b.type==="w"?h.ow:b.type==="p"?h.op:h.os;b.won=b.type==="w"?p===0:b.type==="p"?p<=1:p<=2;if(b.won)back+=b.amt*od});
   let pl=0;if(rBets.length){pl=kPay(stake,back);if(pl>0){SFX.win(2);coinRain(back>stake*5?40:16)}else if(back>0)SFX.coin();else SFX.lose();

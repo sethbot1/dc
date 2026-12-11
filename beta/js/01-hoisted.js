@@ -7,7 +7,7 @@ function coinRain(n){if(PERF)n=Math.min(n,12);const box=$("coins");for(let i=0;i
 // ---- from 03-casino.js
 function slAutoBtns(){$("slAuto10").textContent=slAuto>0?L(`Stop (${slAuto})`,`Ferma (${slAuto})`):L("Auto ×10","Auto ×10");$("slAuto50").hidden=slAuto>0}
 // ---- from 04-horse-racing.js
-function renderRace(){if(!RC)return;const R=RC,open=rState==="card";
+function renderRace(){if(!RC)return;if(rState==="run"&&rRace&&performance.now()-rRace.last>1500)raceKick();const R=RC,open=rState==="card";
   $("rTitle").innerHTML=`${L("Race","Corsa")} ${R.no}<small>${R.dist} m, ${L("going","terreno")}: ${R.going[0].toLowerCase()}</small>`;
   const has=(i,t)=>rBets.some(b=>b.i===i&&b.type===t)?" has":"";
   $("rcard").innerHTML=`<tr><th>#</th><th>${L("Horse","Cavallo")}</th><th class="hide-s">${L("Form","Forma")}</th><th>${L("Win","Vincente")}</th><th>${L("Place","Piazzato")}</th><th>${L("Show","Terzo")}</th></tr>`+
