@@ -4,7 +4,7 @@
 // Everything the game keeps is in S.gdh (never S.run: that is the clicker's play-time counter).
 const GDH=(()=>{
 const PCOK=(()=>{try{if(matchMedia("(pointer:coarse)").matches&&!matchMedia("(any-pointer:fine)").matches)return false;const c=document.createElement("canvas");return!!c.getContext("webgl2")}catch(e){return false}})();
-const VER="1";
+const VER="2";
 const base=()=>Math.max(G.cps||0,(G.click||1)*3,1);
 const num=(v,d=0)=>{v=+v;return isFinite(v)?v:d};
 // ---------- save: kept tidy so a bad or old save can't break the game ----------

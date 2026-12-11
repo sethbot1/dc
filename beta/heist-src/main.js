@@ -1,7 +1,7 @@
 // Golden Dueck Heist: a first-person shooter in a real-looking suburban house.
 // Break in (pick the front door, shoot out the back slider, or walk in through the open garage), fight or sneak past
 // Dueck's private security, take the Golden Dueck from the bonus room upstairs, and get back to the van.
-// WASD move · mouse look · click shoot · right-click aim · R reload · 1/2 or wheel swap · V knife · E use · C crouch · Shift sprint · Space jump
+// WASD move · mouse look · click shoot · right-click or Q aim · R reload · 1/2 or wheel swap · V knife · E use · C crouch · Shift sprint · Space jump
 import * as THREE from 'three';
 import { Sky } from 'three/examples/jsm/objects/Sky.js';
 import { EffectComposer } from 'three/examples/jsm/postprocessing/EffectComposer.js';
@@ -199,7 +199,6 @@ export async function boot(host, mount) {
     if (!down) return;
     if (e.code === 'KeyR') startReload();
     if (e.code === 'Digit1') swapTo('ar'); if (e.code === 'Digit2') swapTo('pistol');
-    if (e.code === 'KeyQ') swapTo(R && R.cur === 'ar' ? 'pistol' : 'ar');
     if (e.code === 'KeyV' || e.code === 'KeyF') melee();
     if (e.code === 'KeyC') toggleCrouch();
     if (e.code === 'KeyP') pauseGame();
@@ -264,7 +263,7 @@ export async function boot(host, mount) {
       <button class="gh-go" data-a="play">${T('START THE HEIST', 'INIZIA IL COLPO')}</button>
       <div class="gh-set">${T('Mouse', 'Mouse')} <input type="range" min="0.3" max="3" step="0.05" value="${save.sens || 1}" data-a="sens"></div>
       <div class="gh-row"><button class="gh-btn ${save.gfx !== 'lo' ? 'on' : ''}" data-a="gfx">${save.gfx === 'lo' ? T('Graphics: fast', 'Grafica: veloce') : T('Graphics: high', 'Grafica: alta')}</button><button class="gh-btn" data-a="mute">${save.mute ? T('Sound off', 'Audio off') : T('Sound on', 'Audio on')}</button></div>
-      <div class="gh-keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> ${T('move', 'muoviti')} · ${T('mouse', 'mouse')} ${T('look', 'guarda')} · <kbd>click</kbd> ${T('shoot', 'spara')} · <kbd>right-click</kbd> ${T('aim', 'mira')}<br><kbd>R</kbd> ${T('reload', 'ricarica')} · <kbd>1</kbd><kbd>2</kbd> ${T('rifle / silenced pistol', 'fucile / pistola silenziata')} · <kbd>V</kbd> ${T('knife', 'coltello')} · <kbd>E</kbd> ${T('use', 'usa')}<br><kbd>C</kbd> ${T('crouch', 'accovacciati')} · <kbd>Shift</kbd> ${T('sprint', 'corri')} · <kbd>Space</kbd> ${T('jump', 'salta')} · <kbd>Esc</kbd> ${T('pause', 'pausa')}<br>${T('The rifle is loud and brings everyone running. The pistol is silenced. A knife from behind is silent too.', 'Il fucile è rumoroso e attira tutti. La pistola è silenziata. Anche il coltello alle spalle è silenzioso.')}</div>`;
+      <div class="gh-keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> ${T('move', 'muoviti')} · ${T('mouse', 'mouse')} ${T('look', 'guarda')} · <kbd>click</kbd> ${T('shoot', 'spara')} · <kbd>right-click</kbd>/<kbd>Q</kbd> ${T('aim', 'mira')}<br><kbd>R</kbd> ${T('reload', 'ricarica')} · <kbd>1</kbd><kbd>2</kbd> ${T('rifle / silenced pistol', 'fucile / pistola silenziata')} · <kbd>V</kbd> ${T('knife', 'coltello')} · <kbd>E</kbd> ${T('use', 'usa')}<br><kbd>C</kbd> ${T('crouch', 'accovacciati')} · <kbd>Shift</kbd> ${T('sprint', 'corri')} · <kbd>Space</kbd> ${T('jump', 'salta')} · <kbd>Esc</kbd> ${T('pause', 'pausa')}<br>${T('The rifle is loud and brings everyone running. The pistol is silenced. A knife from behind is silent too.', 'Il fucile è rumoroso e attira tutti. La pistola è silenziata. Anche il coltello alle spalle è silenzioso.')}</div>`;
   }
   const fmtT = s => { s = Math.round(s); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
   function endRun(win) {
@@ -477,7 +476,7 @@ export async function boot(host, mount) {
     if (R.flashT > 0) { R.flashT -= dt; if (R.flashT <= 0) vmFlash.visible = false; }
     if (R.swap > 0) { R.swap -= dt; GUN.ar.g.visible = R.cur === 'ar' || (R.swap > 0.22 && R.cur !== 'ar'); GUN.pistol.g.visible = !GUN.ar.g.visible; }
     if (R.reload > 0) { R.reload -= dt; if (R.reload <= 0) finishReload(); }
-    const adsWant = rmb && R.reload <= 0 && R.swap <= 0 && !P.sprint && R.knife <= 0 && P.alive;
+    const adsWant = (rmb || K.KeyQ) && R.reload <= 0 && R.swap <= 0 && !P.sprint && R.knife <= 0 && P.alive;
     R.ads += ((adsWant ? 1 : 0) - R.ads) * Math.min(1, dt * 12);
     if (lmb && P.alive && R.fireCD <= 0 && R.reload <= 0 && R.swap <= 0 && R.knife <= 0 && !P.sprint) {
       if (a.mag > 0) { fire(); if (!w.auto) lmb = false; }
