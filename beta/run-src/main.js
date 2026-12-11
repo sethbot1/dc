@@ -84,9 +84,11 @@ export async function boot(host, mount) {
     mesh.traverse(m => { if (m.isMesh) { m.castShadow = !lowEnd; } });
     scene.add(mesh); obs.push(o); return o;
   }
-  function coinLine(lane, d0, n, y = 0.9, step = 2.3) { for (let i = 0; i < n; i++) coins.push({ lane, x: LANES[lane], d: d0 + i * step, y, alive: true, mag: false }); }
+  // coins spread out as you speed up, so a line or a jump arc still fits what you can actually reach
+  const spread = () => clamp(R.speed / 15, 1, 3.4);
+  function coinLine(lane, d0, n, y = 0.9, step = 2.3 * spread()) { for (let i = 0; i < n; i++) coins.push({ lane, x: LANES[lane], d: d0 + i * step, y, alive: true, mag: false }); }
   function coinArc(lane, dc, top = 1.05) { // over a jumpable obstacle, following the jump
-    for (let i = -3; i <= 3; i++) { const f = i / 3.4; coins.push({ lane, x: LANES[lane], d: dc + i * 1.9, y: 0.9 + (top + 0.6) * (1 - f * f), alive: true, mag: false }); }
+    const sp = 1.9 * spread(); for (let i = -3; i <= 3; i++) { const f = i / 3.4; coins.push({ lane, x: LANES[lane], d: dc + i * sp, y: 0.9 + (top + 0.6) * (1 - f * f), alive: true, mag: false }); }
   }
   const SMALL = ['barrier', 'barrels', 'cart', 'arch'];
   function row(d) {
@@ -230,7 +232,7 @@ export async function boot(host, mount) {
     t += dt;
     if (st === 'play') {
       const prevDist = R.dist;
-      const target = Math.min(34, 15 + R.dist * 0.0055);
+      const target = Math.min(52, 15 + R.dist * 0.006);   // up to about 3.5× the starting speed (around 6 km in)
       R.speed = lerp(R.speed, target, dt * 0.5);
       const spd = R.speed * (R.pw.espresso > 0 ? 1.65 : 1);
       R.dist += spd * dt;
@@ -252,7 +254,7 @@ export async function boot(host, mount) {
         if (o.type === 'bus') o.mesh.position.z = z - M.BUS_L / 2; else if (o.ramp) o.mesh.position.z = z - M.RAMP_L / 2; else o.mesh.position.z = R.dist - (o.d0 + o.d1) / 2;
       }
       // the player
-      pl.x = lerp(pl.x, LANES[pl.lane], Math.min(1, dt * 13));
+      pl.x = lerp(pl.x, LANES[pl.lane], Math.min(1, dt * (13 + R.speed * 0.15)));
       if (Math.abs(pl.x - LANES[pl.lane]) < 0.05) pl.prevLane = pl.lane;
       pl.vy -= G * dt * (pl.vy < 0 ? 1.15 : 1); pl.y += pl.vy * dt;
       const g = groundAt();
@@ -268,7 +270,7 @@ export async function boot(host, mount) {
         const ahead = c.d - R.dist;
         if (mag && ahead < 26 && ahead > -1) c.mag = true;
         if (c.mag) { const k = Math.min(1, dt * 9); c.x = lerp(c.x, pl.x, k); c.y = lerp(c.y, pl.y + 0.9, k); c.d = lerp(c.d, R.dist, k); }
-        if (Math.abs(c.x - pl.x) < 0.9 && Math.abs(c.d - R.dist) < 0.9 && Math.abs(c.y - (pl.y + 0.8)) < 1.1) {
+        if (Math.abs(c.x - pl.x) < 0.9 && c.d > prevDist - 0.9 && c.d < R.dist + 0.9 && Math.abs(c.y - (pl.y + 0.8)) < 1.1) {
           c.alive = false; R.coins++; R.score += 10 * R.mult * (R.pw.pizza > 0 ? 2 : 1); R.comboT = 0.5; R.combo++; audio && audio.coin(R.combo); burst(c.x, c.y, R.dist - c.d, 3, ['#ffd23f', '#fff3a0'], 2, 0.35, 0, 0.7);
           coins.splice(i, 1);
         }
@@ -352,7 +354,7 @@ export async function boot(host, mount) {
     camPos.lerp(camWant, ck); camLook.lerp(lookWant, ck);
     camera.position.copy(camPos); camera.position.x += ui.shakeAmt() * (Math.random() - 0.5); camera.position.y += ui.shakeAmt() * (Math.random() - 0.5);
     camera.lookAt(camLook);
-    const fov = 62 + (st === 'play' ? (R.speed - 15) * 0.35 + (R.pw.espresso > 0 ? 8 : 0) : 0);
+    const fov = 62 + (st === 'play' ? Math.min(14, (R.speed - 15) * 0.35) + (R.pw.espresso > 0 ? 8 : 0) : 0);
     if (Math.abs(camera.fov - fov) > 0.05) { camera.fov = lerp(camera.fov, fov, Math.min(1, dt * 4)); camera.updateProjectionMatrix(); }
   }
   function groundAtSafe() { return R && st === 'play' ? groundAt() : (pl.deadG || 0); }

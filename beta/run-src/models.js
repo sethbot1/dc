@@ -366,15 +366,41 @@ export function makeVines(len) {
   for (let r = 0; r < 4; r++) { const x = r * 2.2; k.box(0.5, 1.0, len, '#4a7a30', x, 0.8, 0); for (let z = -len / 2; z <= len / 2; z += 3) k.box(0.07, 1.4, 0.07, '#6b4a2e', x, 0.7, z); for (let i = 0; i < len / 1.5; i++) k.sph(0.09, '#5a2a5a', x + rr(-0.28, 0.28), 0.45, rr(-len / 2, len / 2), 1, 1.3, 1, 5); }
   return k.mesh(MAT.v);
 }
-// a stone farmhouse with a tiled roof and green shutters
+// a farmhouse with a proper pitched tile roof (gable walls closing both ends), chunky trim and green shutters: bright and clean, cartoon style
 export function makeCasale(seed) {
-  const R = rng(seed), k = new Kit(), w = 6 + R() * 4, h = 3.4 + R() * 2.6, d = 5;
-  k.box(d, h, w, '#cdb48a', -d / 2, h / 2, 0);
-  for (let i = 0; i < 14; i++) k.box(0.06, rr(0.2, 0.35), rr(0.3, 0.6), pick(['#b89a70', '#bfa47a', '#d8c098']), 0.01, rr(0.3, h - 0.3), rr(-w / 2 + 0.4, w / 2 - 0.4));   // stones
-  const rh = 1.2; k.box(d / 2 + 0.6, 0.15, w + 0.5, '#b5482a', -d * 0.25 + 0.15, h + rh / 2, 0, 0, 0, 0.45); k.box(d / 2 + 0.6, 0.15, w + 0.5, '#a8402a', -d * 0.75 - 0.15, h + rh / 2, 0, 0, 0, -0.45);
-  k.box(0.08, 2.1, 1.0, '#5a3a22', 0.02, 1.05, 0);
-  for (const z of [-w / 2 + 1.2, w / 2 - 1.2]) for (const y of [1.6, h > 4.5 ? h - 1.1 : -9]) { if (y < 0) continue; k.box(0.06, 0.8, 0.6, '#22303a', 0.02, y, z); k.box(0.08, 0.8, 0.28, '#2e6b3a', 0.06, y, z - 0.45); k.box(0.08, 0.8, 0.28, '#2e6b3a', 0.06, y, z + 0.45); }
-  k.box(0.5, 0.8, 0.5, '#cdb48a', -1, h + 1.1, w / 2 - 1); k.box(0.6, 0.1, 0.6, '#b5482a', -1, h + 1.5, w / 2 - 1);   // chimney
+  const R = rng(seed), k = new Kit(), w = 6.5 + R() * 4, h = 3.6 + R() * 2.4, d = 5.4;
+  const wall = pick(['#ecc690', '#e6b67c', '#f0d2a0', '#e8bf8c']), quoin = '#f7e6c4', base = '#b98a5a', tile = pick(['#d4552e', '#c94c2a', '#dc6436']), tile2 = shade(tile, 0.86), trim = '#f7ecd8';
+  k.box(d, h, w, wall, -d / 2, h / 2, 0);                                                         // the house
+  k.box(d + 0.12, 0.55, w + 0.12, base, -d / 2, 0.27, 0);                                          // stone plinth
+  for (const z of [-w / 2, w / 2]) for (let y = 0.8; y < h - 0.2; y += 0.7) k.box(0.14, 0.32, (y / 0.7 | 0) % 2 ? 0.5 : 0.8, quoin, 0.04, y, z - Math.sign(z) * 0.2);   // corner stones
+  for (let i = 0; i < 8; i++) k.box(0.05, rr(0.2, 0.3), rr(0.35, 0.6), shade(wall, 0.9), 0.01, rr(0.9, h - 0.4), rr(-w / 2 + 0.8, w / 2 - 0.8));   // a few stones showing
+  // the roof: gable walls under two sloping tile slabs meeting at a ridge along the house
+  const rh = 1.5 + R() * 0.5, th = Math.atan2(rh, d / 2), L = Math.hypot(d / 2, rh) + 0.55;
+  const tri = new THREE.Shape(); tri.moveTo(0, 0); tri.lineTo(-d, 0); tri.lineTo(-d / 2, rh); tri.closePath();
+  const gab = new THREE.ExtrudeGeometry(tri, { depth: w, bevelEnabled: false }); gab.translate(0, h, -w / 2); k.add(gab, wall);
+  for (const sd of [1, -1]) {               // sd 1: the slope facing the street, -1: the back
+    const cx = -d / 2 + sd * (d / 4 + 0.12), cy = h + rh / 2 + 0.16;
+    k.box(L, 0.24, w + 0.7, sd > 0 ? tile : tile2, cx, cy, 0, 0, 0, -sd * th);
+    for (let r = 0; r < 5; r++) { const f = (r + 0.5) / 5 - 0.5, x = cx + Math.cos(th) * f * L * sd, y = cy + 0.14 - Math.sin(th) * f * L; k.box(0.08, 0.1, w + 0.7, shade(tile, 0.78), x, y, 0, 0, 0, -sd * th); }   // rows of tiles
+  }
+  k.cyl(0.17, 0.17, w + 0.8, shade(tile, 0.8), -d / 2, h + rh + 0.2, 0, 8, Math.PI / 2);         // ridge tiles
+  k.box(0.22, 0.16, w + 0.1, trim, 0.06, h - 0.05, 0);                                             // eave trim
+  // the door, under a stone arch, with a lamp and two pots
+  const dz = (R() - 0.5) * (w - 3.4);
+  k.box(0.16, 2.5, 1.5, quoin, 0.04, 1.25 + 0.3, dz); k.box(0.1, 2.2, 1.1, '#7a4a26', 0.1, 1.4, dz);
+  for (let i = 0; i < 3; i++) k.box(0.11, 2.1, 0.04, '#5e3818', 0.11, 1.4, dz - 0.33 + i * 0.33);
+  k.box(0.2, 0.25, 0.2, '#2a2a2a', 0.18, 2.95, dz + 0.95); k.box(0.16, 0.16, 0.16, '#ffd98a', 0.24, 2.85, dz + 0.95);
+  for (const pz of [-1, 1]) { k.cyl(0.24, 0.18, 0.4, '#c0603a', 0.45, 0.2, dz + pz * 1.05, 10); k.sph(0.3, '#3f8a3a', 0.45, 0.6, dz + pz * 1.05, 1, 0.9, 1, 8); }
+  // windows: white frames, green shutters, red geraniums in a box under each
+  const winZ = []; for (let z = -w / 2 + 1.3; z < w / 2 - 1.1; z += 2.1) if (Math.abs(z - dz) > 1.5) winZ.push(z);
+  const rows = h > 4.6 ? [1.75, h - 1.15] : [1.9];
+  for (const z of winZ) for (const y of rows) {
+    k.box(0.14, 1.2, 0.95, trim, 0.05, y, z); k.box(0.08, 1.0, 0.75, '#2e4a5e', 0.1, y, z); k.box(0.1, 0.06, 0.75, trim, 0.12, y, z); k.box(0.1, 1.0, 0.05, trim, 0.12, y, z);
+    for (const sd of [-1, 1]) { k.box(0.08, 1.1, 0.42, '#3f8a4a', 0.12, y, z + sd * 0.7); k.box(0.09, 0.05, 0.36, '#347a3e', 0.16, y + 0.3, z + sd * 0.7); k.box(0.09, 0.05, 0.36, '#347a3e', 0.16, y - 0.3, z + sd * 0.7); }
+    k.box(0.3, 0.2, 0.9, '#8a5a32', 0.2, y - 0.7, z); for (let i = 0; i < 4; i++) k.sph(0.12, i % 2 ? '#e8303a' : '#ff6a7a', 0.25, y - 0.52, z - 0.33 + i * 0.22, 1, 0.9, 1, 6);
+  }
+  // the chimney, sitting on the back slope
+  const chz = w / 2 - 1.2, chx = -d * 0.7; k.box(0.6, 1.6, 0.6, wall, chx, h + rh * 0.6 + 0.4, chz); k.box(0.8, 0.14, 0.8, shade(tile, 0.75), chx, h + rh * 0.6 + 1.25, chz);
   return k.mesh(MAT.v);
 }
 

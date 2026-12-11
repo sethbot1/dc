@@ -9,7 +9,7 @@ export const BIOME_LEN = 900;
 export const BIOMES = [
   { id: 'centro', name: 'Il Centro', top: '#2f7fe0', hor: '#c8e4ff', fog: '#d6eafb', near: 70, far: 230, sun: '#fff1d6', sunI: 2.6, hemiS: '#d6ecff', hemiG: '#a8855a', hemiI: 1.15, street: '#ffffff', side: '#e2d2b8', outer: '#b89a72', mtn: '#8aa0b8', sunPos: [0.35, 0.55, -1], town: true },
   { id: 'mercato', name: 'Il Mercato', top: '#3f6fc8', hor: '#ffd49a', fog: '#ffdcb0', near: 65, far: 220, sun: '#ffcf8a', sunI: 2.4, hemiS: '#ffe2bc', hemiG: '#9a6a4a', hemiI: 1.1, street: '#f3e2cc', side: '#e8cca4', outer: '#b08a62', mtn: '#a89aa8', sunPos: [-0.6, 0.35, -1], town: true },
-  { id: 'notte', name: 'Notte in Piazza', top: '#060a24', hor: '#26305a', fog: '#1a2040', near: 40, far: 170, sun: '#a8b4ff', sunI: 0.75, hemiS: '#5a6ab8', hemiG: '#3a3034', hemiI: 0.85, street: '#9a94b0', side: '#857c98', outer: '#2a2830', mtn: '#1a2040', sunPos: [0.4, 0.6, -1], town: true, night: true },
+  { id: 'notte', name: 'Notte in Piazza', top: '#14205a', hor: '#4a5a9a', fog: '#34407a', near: 60, far: 210, sun: '#d4dcff', sunI: 1.7, hemiS: '#9aa8ee', hemiG: '#6a5a60', hemiI: 1.6, street: '#c4bed8', side: '#aca4c0', outer: '#44425a', mtn: '#2a3466', sunPos: [0.4, 0.6, -1], town: true, night: true },
   { id: 'colline', name: 'Le Colline', top: '#3a5aa0', hor: '#ffc27a', fog: '#f8cf9a', near: 70, far: 260, sun: '#ffc070', sunI: 2.3, hemiS: '#ffdcb0', hemiG: '#6a7a3a', hemiI: 1.05, street: '#efe0c0', side: '#d0b88c', outer: '#8fa860', mtn: '#7f9a6a', sunPos: [0.1, 0.2, -1], town: false },
 ];
 export const biomeAt = d => BIOMES[Math.floor(Math.max(0, d) / BIOME_LEN) % BIOMES.length];
