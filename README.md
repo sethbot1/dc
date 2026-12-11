@@ -5,6 +5,7 @@ Plain static site (GitHub Pages, no build step). Every path is relative, so it w
 ```
 index.html        main game          css/  js/        its styles and scripts (loaded in order, see the <script> tags)
 beta/index.html   beta game          beta/css  beta/js
+beta/run-src/     Corri, Dueck! (3D endless runner). Run build.sh there after changing it; it builds beta/js/run.bundle.js
 server/           the Mac mini server (leaderboards, clans, cloud saves, admin page, fake players);
                   inject-client.py copies the online/predict/labs clients into js/
 ```

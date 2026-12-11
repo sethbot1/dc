@@ -1,0 +1,1 @@
+{"name":"carrera-src","private":true,"description":"Source of La Carrera. Run build.sh to bundle it into ../js/run.bundle.js","dependencies":{"three":"0.187.0"},"devDependencies":{"esbuild":"*"}}
