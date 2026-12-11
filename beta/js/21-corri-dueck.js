@@ -1,14 +1,14 @@
 // ===== Corri, Dueck!: an endless 3D runner through an Italian town (WebGL, loaded on demand) =====
 // The game itself lives in run-src/ and is built into js/run.bundle.js (only fetched when you open the game).
 // This file is the small bit that sits in the page: the card's preview, the save, and the bridge to money and the online server.
-// The best score is S.run.best; the server reads it from the save for the "run" leaderboard.
+// The best score is S.crd.best (S.run is the clicker's own play-time counter: never store anything there); the server reads it from the save for the "run" leaderboard.
 const MTO=(()=>{
 const PCOK=(()=>{try{const c=document.createElement("canvas");return!!(c.getContext("webgl2")||c.getContext("webgl"))}catch(e){return false}})();
 const VER="1";
 const base=()=>Math.max(G.cps||0,(G.click||1)*3,1);
 const num=(v,d=0)=>{v=+v;return isFinite(v)?v:d};
 // ---------- save: kept tidy so a bad or old save can't break the game ----------
-function crS(){if(!S.run||typeof S.run!=="object"||Array.isArray(S.run))S.run={};const z=S.run;
+function crS(){if(!S.crd||typeof S.crd!=="object"||Array.isArray(S.crd))S.crd={};const z=S.crd;
   for(const k of["best","runs","coins","earned","far","smashed"])z[k]=Math.max(0,Math.floor(num(z[k])));
   z.mute=!!z.mute;return z}
 const host={data:crS,fmt:n=>fmt(n),it:typeof LANG!=="undefined"&&LANG==="it",

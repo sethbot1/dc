@@ -325,7 +325,7 @@ function stats(save) {
     // mini-game records, read from the save the same way the game shows them
     td: Math.max(0, ...(Array.isArray(o(save.td).best) ? o(save.td).best.map(num) : [0])),
     fish: num(o(save.fish).best), mafia: num(o(save.mafia).jobs), ski: num(o(save.ski).best), foot: num(o(save.foot).titles),
-    pz: num(o(save.pz).bc), pzr: num(o(save.pz).br), ns: num(o(save.ns).wins), nsfr: num(o(o(save.ns).fr).esc), dc: num(o(save.dc).days), cod: num(o(save.cod).best), bb: num(o(save.bb).best), jet: num(o(save.jet).best), drive: num(o(save.drv).pts), run: num(o(save.run).best), kas: num(o(save.kas).best), dark: num(o(save.dark).t),
+    pz: num(o(save.pz).bc), pzr: num(o(save.pz).br), ns: num(o(save.ns).wins), nsfr: num(o(o(save.ns).fr).esc), dc: num(o(save.dc).days), cod: num(o(save.cod).best), bb: num(o(save.bb).best), jet: num(o(save.jet).best), drive: num(o(save.drv).pts), run: Math.max(num(o(save.crd).best), num(o(save.run).best)), kas: num(o(save.kas).best), dark: num(o(save.dark).t),
     kasnet: typeof o(save.kas).net === "number" && isFinite(save.kas.net) ? save.kas.net : 0,
   };
 }
