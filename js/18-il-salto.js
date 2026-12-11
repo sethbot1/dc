@@ -5,7 +5,7 @@ const GM={open:false};
 /* openGames: see 01-hoisted.js */
 /* closeGames: see 01-hoisted.js */
 /* renderGames: see 01-hoisted.js */
-$("gmGrid").onclick=e=>{const c=e.target.closest("[data-game]");if(!c)return;SFX.chip();if(c.dataset.game==="sl")SL.open();else if(c.dataset.game==="td")TD.open();else if(c.dataset.game==="fs")FS.open();else if(c.dataset.game==="mf")(FAM.pcok?FAM:MF).open();else if(c.dataset.game==="sk")SK.open();else if(c.dataset.game==="fb")FB.open();else if(c.dataset.game==="pz")PZ.open();else if(c.dataset.game==="ns")NS.open();else if(c.dataset.game==="nsfr")NS.fr().open("games");else if(c.dataset.game==="dc")DC.open();else if(c.dataset.game==="cod")COD.open();else if(c.dataset.game==="bb")BB.open();else if(c.dataset.game==="jt")JT.open();else if(c.dataset.game==="lo")LO.open();else if(c.dataset.game==="drv")DRV.open();};
+$("gmGrid").onclick=e=>{const c=e.target.closest("[data-game]");if(!c)return;SFX.chip();if(c.dataset.game==="cr")MTO.open();else if(c.dataset.game==="sl")SL.open();else if(c.dataset.game==="td")TD.open();else if(c.dataset.game==="fs")FS.open();else if(c.dataset.game==="mf")(FAM.pcok?FAM:MF).open();else if(c.dataset.game==="sk")SK.open();else if(c.dataset.game==="fb")FB.open();else if(c.dataset.game==="pz")PZ.open();else if(c.dataset.game==="ns")NS.open();else if(c.dataset.game==="nsfr")NS.fr().open("games");else if(c.dataset.game==="dc")DC.open();else if(c.dataset.game==="cod")COD.open();else if(c.dataset.game==="bb")BB.open();else if(c.dataset.game==="jt")JT.open();else if(c.dataset.game==="lo")LO.open();else if(c.dataset.game==="drv")DRV.open();};
 $("gmClose").onclick=closeGames;
 
 // ---------- The Phoenix: a newspaper blows across the table now and then ----------
