@@ -1,0 +1,131 @@
+// The screens over the 3D view: loading, the title menu, the HUD (crosshair, ammo, health, objective, markers), pause and results.
+export const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+export function injectCSS() {
+  if (!document.getElementById('gh-font')) { const l = document.createElement('link'); l.id = 'gh-font'; l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Rajdhani:wght@500;700&display=swap'; document.head.appendChild(l); }
+  if (document.getElementById('gh-css')) return;
+  const s = document.createElement('style'); s.id = 'gh-css';
+  s.textContent = `
+.gh{position:absolute;inset:0;overflow:hidden;background:#0d0f12;color:#fff;font-family:Rajdhani,"Segoe UI",system-ui,sans-serif;user-select:none;-webkit-user-select:none}
+.gh canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.gh.play{cursor:none}
+.gh button{font-family:inherit;cursor:pointer}
+.gh [hidden]{display:none!important}
+.gh-d{font-family:"Black Ops One",Impact,"Arial Black",sans-serif;letter-spacing:.02em}
+.gh-load{position:absolute;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:radial-gradient(circle at 50% 40%,#2a2414,#0b0b0d 70%)}
+.gh-load b{font:34px "Black Ops One",Impact,sans-serif;color:#ffc52e;text-shadow:0 0 24px rgba(255,197,46,.4)}
+.gh-load i{display:block;width:240px;height:4px;border-radius:2px;background:#ffffff1a;overflow:hidden}.gh-load i:after{content:"";display:block;height:100%;width:40%;background:#ffc52e;animation:ghl 1s ease-in-out infinite}
+@keyframes ghl{0%{transform:translateX(-100%)}100%{transform:translateX(260%)}}
+.gh-title{position:absolute;left:5vw;top:7vh;z-index:5;pointer-events:none}
+.gh-title h1{margin:0;font:clamp(44px,7.4vw,96px)/.88 "Black Ops One",Impact,sans-serif;color:#ffc52e;text-shadow:0 3px 0 #7a5200,0 10px 30px rgba(0,0,0,.6);letter-spacing:.01em}
+.gh-title h1 small{display:block;font-size:.42em;color:#fff;letter-spacing:.35em;text-shadow:0 2px 0 #000a,0 8px 20px #0009;margin-bottom:6px}
+.gh-title p{margin:16px 0 0;max-width:min(470px,88vw);font-size:17px;line-height:1.4;font-weight:500;text-shadow:0 2px 8px #000}
+.gh-panel{position:absolute;z-index:6;background:linear-gradient(180deg,rgba(18,20,24,.9),rgba(10,11,14,.92));border:1px solid rgba(255,255,255,.1);border-left:3px solid #ffc52e;box-shadow:0 20px 60px rgba(0,0,0,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:22px}
+.gh-menu{left:5vw;bottom:6vh;width:min(440px,90vw)}
+.gh-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:16px}
+.gh-stats div{background:rgba(255,255,255,.05);padding:8px 6px;text-align:center;border-top:2px solid rgba(255,197,46,.35)}
+.gh-stats small{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#a9a9a9}
+.gh-stats b{font:20px "Black Ops One",Impact,sans-serif;color:#ffc52e}
+.gh-go{width:100%;border:0;padding:15px;font:26px "Black Ops One",Impact,sans-serif;letter-spacing:.06em;color:#1a1200;background:linear-gradient(#ffd75a,#f0a800);clip-path:polygon(0 0,100% 0,100% 70%,96% 100%,0 100%);transition:filter .15s}
+.gh-go:hover{filter:brightness(1.1)}
+.gh-row{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.gh-btn{flex:1;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.06);color:#eee;padding:10px 12px;font:700 15px Rajdhani,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.gh-btn:hover{background:rgba(255,255,255,.14)}
+.gh-btn.on{border-color:#ffc52e;color:#ffc52e}
+.gh-set{display:flex;align-items:center;gap:10px;margin-top:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:13px;color:#bbb}
+.gh-set input{flex:1;accent-color:#ffc52e}
+.gh-keys{margin-top:14px;font-size:14px;line-height:1.75;color:#c9c9c9}
+.gh-keys kbd{display:inline-block;min-width:18px;text-align:center;padding:0 6px;margin-right:2px;border:1px solid #fff4;border-bottom-width:2px;border-radius:4px;font:700 12px Rajdhani,sans-serif;color:#fff;background:#ffffff12}
+.gh-hud{position:absolute;inset:0;z-index:3;pointer-events:none}
+.gh-ch{position:absolute;left:50%;top:50%;width:0;height:0}
+.gh-ch i{position:absolute;background:#fff;box-shadow:0 0 2px #000,0 0 1px #000}
+.gh-ch i:nth-child(1),.gh-ch i:nth-child(2){width:2px;height:9px;left:-1px}
+.gh-ch i:nth-child(3),.gh-ch i:nth-child(4){height:2px;width:9px;top:-1px}
+.gh-ch b{position:absolute;left:-1.5px;top:-1.5px;width:3px;height:3px;border-radius:50%;background:#fff;box-shadow:0 0 2px #000}
+.gh-hm{position:absolute;left:50%;top:50%;width:26px;height:26px;margin:-13px 0 0 -13px;opacity:0;transition:opacity .15s}
+.gh-hm:before,.gh-hm:after{content:"";position:absolute;left:12px;top:0;width:2px;height:26px;background:linear-gradient(#fff 0 35%,transparent 35% 65%,#fff 65%);transform:rotate(45deg)}
+.gh-hm:after{transform:rotate(-45deg)}
+.gh-hm.k:before,.gh-hm.k:after{background:linear-gradient(#ff3030 0 35%,transparent 35% 65%,#ff3030 65%)}
+.gh-obj{position:absolute;left:24px;top:22px;max-width:380px;padding:10px 14px 10px 16px;border-left:3px solid #ffc52e;background:linear-gradient(90deg,rgba(0,0,0,.55),transparent)}
+.gh-obj small{display:block;font:700 12px Rajdhani,sans-serif;letter-spacing:.22em;color:#ffc52e}
+.gh-obj span{font:700 19px/1.25 Rajdhani,sans-serif;text-shadow:0 1px 3px #000}
+.gh-obj em{display:block;font-style:normal;font-size:14px;color:#ddd;font-weight:500;margin-top:2px}
+.gh-top{position:absolute;left:50%;top:16px;transform:translateX(-50%);text-align:center}
+.gh-time{font:24px "Black Ops One",Impact,sans-serif;text-shadow:0 2px 6px #000}
+.gh-alarm{margin-top:6px;padding:4px 16px;font:18px "Black Ops One",Impact,sans-serif;letter-spacing:.12em;color:#fff;background:#c4141480;border:1px solid #ff5050;animation:gha .8s steps(2) infinite}
+@keyframes gha{50%{background:#ff1a1acc}}
+.gh-ammo{position:absolute;right:30px;bottom:26px;text-align:right}
+.gh-ammo .n{font:52px/1 "Black Ops One",Impact,sans-serif;text-shadow:0 2px 8px #000}.gh-ammo .n small{font-size:.45em;color:#bbb;margin-left:6px}
+.gh-ammo .w{font:700 15px Rajdhani,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#ddd}
+.gh-ammo .r{font:700 16px Rajdhani,sans-serif;color:#ffc52e;letter-spacing:.12em;height:20px}
+.gh-ammo .n.low{color:#ff5a4a}
+.gh-hp{position:absolute;left:28px;bottom:30px;width:260px}
+.gh-hp small{font:700 12px Rajdhani,sans-serif;letter-spacing:.22em;color:#ddd}
+.gh-hp i{display:block;height:8px;margin-top:4px;background:rgba(255,255,255,.15);clip-path:polygon(0 0,100% 0,97% 100%,0 100%)}
+.gh-hp i b{display:block;height:100%;background:linear-gradient(90deg,#e8e8e8,#fff);transition:width .15s}
+.gh-hp i b.low{background:linear-gradient(90deg,#c41414,#ff5a4a)}
+.gh-carry{margin-top:10px;display:inline-flex;align-items:center;gap:8px;padding:4px 10px;font:16px "Black Ops One",Impact,sans-serif;color:#ffc52e;background:rgba(0,0,0,.5);border:1px solid #ffc52e80}
+.gh-prompt{position:absolute;left:50%;top:62%;transform:translateX(-50%);text-align:center;font:700 19px Rajdhani,sans-serif;text-shadow:0 1px 4px #000}
+.gh-prompt kbd{display:inline-block;padding:0 8px;margin-right:6px;border:1px solid #fff;border-radius:4px;background:#0008;font:700 16px Rajdhani,sans-serif}
+.gh-prompt i{display:block;width:220px;height:5px;margin:8px auto 0;background:#fff3}.gh-prompt i b{display:block;height:100%;width:0;background:#ffc52e}
+.gh-feed{position:absolute;left:50%;top:58%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:2px}
+.gh-feed div{font:20px "Black Ops One",Impact,sans-serif;color:#fff;text-shadow:0 2px 4px #000;animation:ghf 1.4s forwards}
+.gh-feed div.h{color:#ffc52e}
+@keyframes ghf{0%{transform:scale(1.4);opacity:0}12%{transform:scale(1);opacity:1}75%{opacity:1}100%{opacity:0;transform:translateY(-10px)}}
+.gh-vig{position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 45%,rgba(160,0,0,.75) 100%);opacity:0}
+.gh-flash{position:absolute;inset:0;background:#ff0000;opacity:0}
+.gh-dirs,.gh-dets{position:absolute;left:50%;top:50%;width:0;height:0}
+.gh-dirs i{position:absolute;left:-70px;top:-150px;width:140px;height:40px;border-top:5px solid rgba(255,40,40,.95);border-radius:50% 50% 0 0/100% 100% 0 0;transform-origin:70px 150px;filter:drop-shadow(0 0 6px #f00)}
+.gh-dets i{position:absolute;left:-22px;top:-120px;width:44px;height:14px;border-top:4px solid #fff;border-radius:50% 50% 0 0/100% 100% 0 0;transform-origin:22px 120px;filter:drop-shadow(0 0 3px #000)}
+.gh-wp{position:absolute;left:0;top:0;transform:translate(-50%,-50%);text-align:center;font:700 14px Rajdhani,sans-serif;color:#ffc52e;text-shadow:0 1px 3px #000;white-space:nowrap}
+.gh-wp:before{content:"";display:block;width:16px;height:16px;margin:0 auto 2px;border:2px solid #ffc52e;transform:rotate(45deg);box-shadow:0 0 8px #ffc52e80;background:#ffc52e30}
+.gh-msg{position:absolute;left:0;right:0;top:28%;text-align:center;pointer-events:none}
+.gh-msg b{display:block;font:clamp(28px,4.4vw,54px) "Black Ops One",Impact,sans-serif;color:#ffc52e;text-shadow:0 3px 0 #6a4600,0 10px 30px #000}
+.gh-msg span{font:700 20px Rajdhani,sans-serif;text-shadow:0 2px 6px #000}
+.gh-msg.show{animation:ghm 3.4s forwards}
+@keyframes ghm{0%{opacity:0;transform:scale(1.15)}8%{opacity:1;transform:scale(1)}80%{opacity:1}100%{opacity:0}}
+.gh-pause{left:50%;top:50%;transform:translate(-50%,-50%);width:min(380px,90vw);text-align:center}
+.gh-pause h2,.gh-over h2{margin:0 0 14px;font:38px "Black Ops One",Impact,sans-serif;color:#ffc52e}
+.gh-over{left:50%;top:50%;transform:translate(-50%,-50%);width:min(520px,92vw);text-align:center}
+.gh-over h2.bad{color:#ff5a4a}
+.gh-over .sub{margin:-6px 0 16px;color:#ccc;font-size:17px}
+.gh-over .gh-stats{grid-template-columns:repeat(3,1fr)}
+.gh-pay{margin:4px 0 16px;font:22px "Black Ops One",Impact,sans-serif;color:#9cff7a}
+.gh-x{position:absolute;right:14px;top:12px;z-index:9;width:40px;height:40px;border:1px solid #fff3;background:#0007;color:#fff;font-size:20px}
+.gh-x:hover{background:#c41414}
+.gh-lock{position:absolute;left:50%;bottom:14%;transform:translateX(-50%);z-index:7;padding:10px 18px;background:#000b;border:1px solid #ffc52e;font:700 18px Rajdhani,sans-serif;letter-spacing:.06em}
+`;
+  document.head.appendChild(s);
+}
+
+export function buildDOM(mount, T) {
+  const root = document.createElement('div'); root.className = 'gh'; mount.appendChild(root);
+  root.innerHTML = `<canvas></canvas>
+  <div class="gh-hud" hidden>
+    <div class="gh-vig"></div><div class="gh-flash"></div>
+    <div class="gh-dirs"></div><div class="gh-dets"></div><div class="gh-wps"></div>
+    <div class="gh-ch"><i></i><i></i><i></i><i></i><b></b></div><div class="gh-hm"></div>
+    <div class="gh-obj"><small>${T('OBJECTIVE', 'OBIETTIVO')}</small><span></span><em></em></div>
+    <div class="gh-top"><div class="gh-time">0:00</div><div class="gh-alarm" hidden>${T('ALARM · GET TO THE VAN', 'ALLARME · AL FURGONE')}</div></div>
+    <div class="gh-hp"><small>${T('HEALTH', 'SALUTE')}</small><i><b></b></i><div class="gh-carry" hidden>🦆 ${T('GOLDEN DUECK', 'DUECK D\'ORO')}</div></div>
+    <div class="gh-ammo"><div class="r"></div><div class="n">30<small>/120</small></div><div class="w"></div></div>
+    <div class="gh-prompt" hidden><span></span><i><b></b></i></div>
+    <div class="gh-feed"></div>
+    <div class="gh-msg"><b></b><span></span></div>
+  </div>
+  <div class="gh-title" hidden><h1><small>${T('GOLDEN DUECK', 'IL DUECK D\'ORO')}</small>${T('HEIST', 'COLPO')}</h1><p>${T('A quiet street, a nice house with a porch, and upstairs in the bonus room, the Golden Dueck. Private security is guarding it. Get in, take the duck, get back to the van.', 'Una via tranquilla, una bella casa col portico e, di sopra, il Dueck d\'Oro. La sicurezza privata lo sorveglia. Entra, prendi il papero, torna al furgone.')}</p></div>
+  <div class="gh-panel gh-menu" hidden></div>
+  <div class="gh-panel gh-pause" hidden></div>
+  <div class="gh-panel gh-over" hidden></div>
+  <div class="gh-lock" hidden>${T('Click to play', 'Clicca per giocare')}</div>
+  <button class="gh-x" title="${T('Back to the games', 'Torna ai giochi')}">✕</button>
+  <div class="gh-load"><b>GOLDEN DUECK HEIST</b><i></i><span>${T('Building the house…', 'Costruisco la casa…')}</span></div>`;
+  const $ = s => root.querySelector(s);
+  return {
+    root, canvas: $('canvas'), hud: $('.gh-hud'), title: $('.gh-title'), menu: $('.gh-menu'), pause: $('.gh-pause'), over: $('.gh-over'), load: $('.gh-load'), lock: $('.gh-lock'), x: $('.gh-x'),
+    vig: $('.gh-vig'), flash: $('.gh-flash'), dirs: $('.gh-dirs'), dets: $('.gh-dets'), wps: $('.gh-wps'), ch: $('.gh-ch'), hm: $('.gh-hm'),
+    obj: $('.gh-obj span'), objSub: $('.gh-obj em'), time: $('.gh-time'), alarm: $('.gh-alarm'), hp: $('.gh-hp i b'), carry: $('.gh-carry'),
+    ammoN: $('.gh-ammo .n'), ammoW: $('.gh-ammo .w'), ammoR: $('.gh-ammo .r'), prompt: $('.gh-prompt'), promptT: $('.gh-prompt span'), promptB: $('.gh-prompt i b'), promptBar: $('.gh-prompt i'),
+    feed: $('.gh-feed'), msg: $('.gh-msg'),
+  };
+}

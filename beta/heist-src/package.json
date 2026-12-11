@@ -1,0 +1,1 @@
+{"name":"heist-src","private":true,"description":"Source of Golden Dueck Heist. Run build.sh to bundle it into ../js/heist.bundle.js","dependencies":{"three":"0.187.0"},"devDependencies":{"esbuild":"*"}}

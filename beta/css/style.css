@@ -1242,6 +1242,7 @@ html[data-dir=marmo] .stage{background-color:#ecebe8;background-image:linear-gra
 /* ===== Dueckillion ===== */
 .gmtag.kqtag{color:#0b4a6e;background:#d6f1ff}
 .gmtag.crtag{color:#1a5a24;background:#e2f3dc}
+.gmtag.ghtag{color:#ffd34a;background:#1b1d22}
 .kq .tdside{border-left-color:#123c5a}.kq .tdlogo i{color:#8fd3f0}
 .kq .tdfield{background:#0a5a8a;aspect-ratio:auto;min-height:560px}
 .kq .tdov{background:rgba(2,16,32,.55);backdrop-filter:blur(2px)}
