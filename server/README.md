@@ -64,6 +64,11 @@ Go to `https://seth-macmini51.tail9d6271.ts.net/admin`. Any username works, and 
   nobody is hidden or banned automatically. **Trust** means you checked them, and stops these notes for that player
   (**Untrust** undoes it). These and the sock-account rules below run on main and beta (to try a change on the beta only,
   add `NEW_RULES=beta` to `server.env`).
+- **Graph:** every real player as a dot, time played across and Duecks made up (both in steps of ×10). Click a dot or
+  a name to draw that player's path from their kept saves. It lists **weird jumps** (Duecks made went up ×10 or more between
+  two kept saves, far faster than a typical player grows in that much play time) and players **far above everyone with the
+  same play time**. Red dots are those players. Like the notes, it only shows things; nobody is changed. Offline earnings,
+  casino wins and old saves loaded from a file can all explain a jump, so check the real time next to the play time.
 - **Signing out:** players have to paste their login code back in before they can sign out, so nobody loses their account
   by signing out without it.
 - **Sock accounts:** besides sending at most 200 Bucks a day, a player can only *receive* 200 Bucks of

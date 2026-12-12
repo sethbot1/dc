@@ -1311,6 +1311,118 @@ ${flags.length ? `<div class="notes">${flags.map(f => `<div class="note"><div cl
 <div class="nr">${esc(f.reason)}</div><p>${esc(f.detail)}</p><div class="row">${b("dismiss", f.id, "Looks fine")}${JUMP_REASONS.includes(f.reason) && !f.trusted ? b("trust", f.player_id, "Trust") : ""}${f.tag && f.tag !== CHEAT ? b("untag", f.player_id, "Remove tag") : ""}${f.tag === CHEAT ? "" : b("cheater", f.player_id, "Cheater", "danger")}${f.hidden ? "" : b("hide", f.player_id, "Hide from boards")}<a class="btn small" href="/admin/history?id=${f.player_id}&channel=${ch}">Saves</a></div></div>`).join("")}</div>` : `<div class="card empty">✅ Nothing to review.</div>`}`;
 }
 
+// ---------- Graph: every real player's play time against Duecks made, and the weird jumps ----------
+// Uses the scores table (where each player is now) and save_history (one older save kept about every hour),
+// so each player has a path. Nothing here changes anyone: it only shows things for a person to look at.
+const GRAPH = { minEver: 1e4, minJump: 10, faster: 5, aboveBin: 3, spreads: 5, paths: 400 };
+function graphData(ch) {
+  const pl = q(`SELECT p.id, p.name, p.tag, p.trusted, s.ever, s.play, s.updated FROM scores s JOIN players p ON p.id=s.player_id
+    WHERE s.channel=? AND p.fake IS NULL AND s.ever>0 AND s.play>0`).all(ch);
+  const byId = new Map(pl.map(p => [p.id, { ...p, path: [] }]));
+  for (const h of q("SELECT player_id AS pid, updated, ever, play FROM save_history WHERE channel=? ORDER BY player_id, updated").all(ch)) {
+    const p = byId.get(h.pid); if (p && h.ever > 0) p.path.push([h.updated, h.play, h.ever]);
+  }
+  for (const p of byId.values()) { p.path.push([p.updated, p.play, p.ever]); p.path.sort((a, b) => a[0] - b[0]); }
+  // how fast a typical player grows: orders of magnitude (x10s) of Duecks made per hour of play.
+  // The game is exponential, so growth is measured in x10s, not in Duecks.
+  const steps = [];
+  for (const p of byId.values()) for (let i = 1; i < p.path.length; i++) {
+    const [t0, pl0, e0] = p.path[i - 1], [t1, pl1, e1] = p.path[i];
+    if (e0 < GRAPH.minEver || e1 <= e0) continue;
+    steps.push({ p, t0, t1, e0, e1, dplay: Math.max(0, pl1 - pl0), g: Math.log10(e1 / e0) });
+  }
+  const rates = steps.filter(s => s.dplay >= 900).map(s => s.g / (s.dplay / 3600)).sort((a, b) => a - b);
+  const typical = rates.length >= 5 ? rates[Math.floor(rates.length / 2)] : 1;
+  const jumps = [];
+  for (const s of steps) {
+    const h = Math.max(s.dplay, 60) / 3600, expect = typical * h;
+    if (s.e1 / s.e0 >= GRAPH.minJump && s.g >= GRAPH.faster * expect && s.g - expect >= 1)
+      jumps.push({ id: s.p.id, name: s.p.name, tag: s.p.tag, trusted: s.p.trusted, t0: s.t0, t1: s.t1, e0: s.e0, e1: s.e1, dplay: s.dplay, excess: s.g - expect, faster: s.g / expect });
+  }
+  jumps.sort((a, b) => b.excess - a.excess);
+  // far above everyone with about the same play time: players grouped by play time (half a x10 of hours per group)
+  const bins = new Map(), bin = p => Math.floor(Math.log10(Math.max(p.play, 60) / 3600) * 2);
+  for (const p of byId.values()) { const k = bin(p); if (!bins.has(k)) bins.set(k, []); bins.get(k).push(Math.log10(p.ever)); }
+  // the middle of each group, and how spread out it normally is (the middle distance from that middle), so a group
+  // where honest players are naturally far apart doesn't fill the list
+  const mid = v => v[Math.floor(v.length / 2)], med = new Map(), spread = new Map();
+  for (const [k, v] of bins) if (v.length >= 5) { v.sort((a, b) => a - b); const m = mid(v); med.set(k, m); spread.set(k, mid(v.map(x => Math.abs(x - m)).sort((a, b) => a - b))); }
+  const above = [];
+  for (const p of byId.values()) { const k = bin(p), m = med.get(k); if (m == null) continue; const over = Math.log10(p.ever) - m;
+    if (over >= Math.max(GRAPH.aboveBin, GRAPH.spreads * spread.get(k))) above.push({ ...p, over }); }
+  above.sort((a, b) => b.over - a.over);
+  return { players: [...byId.values()], jumps, above, typical, med };
+}
+function graphHtml(ch) {
+  const d = graphData(ch);
+  const weird = new Set([...d.jumps.map(j => j.id), ...d.above.map(a => a.id)]);
+  // paths are sent for the weird players and the biggest ones, so the page stays small
+  const withPath = new Set([...weird, ...d.players.slice().sort((a, b) => b.ever - a.ever).slice(0, GRAPH.paths).map(p => p.id)]);
+  const data = {
+    ch, typical: d.typical,
+    pts: d.players.map(p => [p.id, p.name, p.play, p.ever, weird.has(p.id) ? 1 : 0, p.tag || "", withPath.has(p.id) ? p.path.map(x => [x[1], x[2], x[0]]) : null]),
+    jumps: d.jumps.slice(0, 200).map(j => [j.id, j.e0, j.e1, j.t0, j.t1]),
+    med: [...d.med].sort((a, b) => a[0] - b[0]),
+  };
+  const who = (id, name, tag, trusted) => `<a href="#" class="gp" data-pid="${id}"><b>${esc(name)}</b></a>${tag ? ui.tag(esc(tag), "bad") : ""}${trusted ? ui.tag("trusted", "ok") : ""}`;
+  const jumpRows = d.jumps.slice(0, 50).map(j => `<tr><td>${who(j.id, j.name, j.tag, j.trusted)}</td><td class="num">${big(j.e0)} → <b>${big(j.e1)}</b></td><td class="num"><b>×${big(j.e1 / j.e0)}</b></td>
+<td class="num">${dur(j.dplay)}</td><td class="num">${dur((j.t1 - j.t0) / 1000)}</td><td class="num">${j.faster >= 1000 ? "1,000+" : Math.round(j.faster)}×</td><td class="muted">${when(j.t1)}</td>
+<td class="acts"><a class="btn small" href="/admin/history?id=${j.id}&channel=${ch}">Saves</a></td></tr>`);
+  const aboveRows = d.above.slice(0, 30).map(a => `<tr><td>${who(a.id, a.name, a.tag, a.trusted)}</td><td class="num"><b>${big(a.ever)}</b></td><td class="num">${dur(a.play)}</td>
+<td class="num">${big(10 ** d.med.get(Math.floor(Math.log10(Math.max(a.play, 60) / 3600) * 2)))}</td><td class="num"><b>×${big(10 ** a.over)}</b></td><td class="acts"><a class="btn small" href="/admin/history?id=${a.id}&channel=${ch}">Saves</a></td></tr>`);
+  return `${ui.head("Graph", `Every real player on <b>${ch}</b>: time played across, Duecks made up. Both go up in steps of ×10, because the game grows that way. <b class="red">Red</b> dots had a weird jump or are far above everyone with the same play time. Click a dot (or a name below) to draw that player's path from their saved history.`)}
+<div class="card gwrap"><div class="row gbar"><input id="gq" class="grow" placeholder="Find a player on the graph…" list="gnames"><datalist id="gnames"></datalist>
+<label class="cb"><input type="checkbox" id="gonly"> Only red dots</label><label class="cb"><input type="checkbox" id="gmed" checked> Typical line</label><span class="muted" id="gsel"></span></div>
+<div id="gbox"><svg id="gsvg" role="img" aria-label="Scatter of play time against Duecks made"></svg><div id="gtip" class="gtip"></div></div>
+<div class="gleg"><span><i class="d"></i>player</span><span><i class="d r"></i>weird (see lists below)</span><span><i class="l"></i>typical for that play time</span><span><i class="l r"></i>selected player's path, weird steps thick</span></div></div>
+<div class="stats">${ui.stat(d.players.length, "real players with a save")}${ui.stat(d.jumps.length, "weird jumps found", "", d.jumps.length ? "accent" : "")}${ui.stat(d.above.length, "far above their play time", "", d.above.length ? "accent" : "")}${ui.stat(`×${big(10 ** d.typical)}`, "a typical player's growth per hour of play")}</div>
+<h3 class="sec">Weird jumps (${d.jumps.length}${d.jumps.length > 50 ? ", the 50 biggest shown" : ""})</h3>
+${ui.table(["Player", "#Duecks made", "#Jump", "#Played in between", "#Real time", "#Faster than typical", "When", ""], jumpRows, "✅ No weird jumps in anyone's saved history.")}
+<p class="hint">A jump is listed when Duecks made went up at least ×${GRAPH.minJump} between two saves, at least ${GRAPH.faster}× faster than a typical player grows in that much play time, and at least ×10 more than expected. <b>Innocent reasons:</b> offline earnings (they count while the game is closed, so play time hardly moves; look for a long real time next to a short play time), a big casino win, playing on another device, or loading an old save. Saves are only kept about once an hour, so a jump can hide a few hours of play.</p>
+<h3 class="sec">Far above everyone with the same play time (${d.above.length})</h3>
+${ui.table(["Player", "#Duecks made", "#Played", "#Typical for that", "#Times more", ""], aboveRows, "✅ Nobody is more than ×1,000 above the typical player with their play time.")}
+<p class="hint">Players are grouped by play time; anyone with over ×1,000 the middle player of their group, and far outside how spread out that group normally is, is listed (only groups of 5 or more). A save imported from before they joined, or a lot of offline time, can explain it.</p>
+<script>window.GDATA=${JSON.stringify(data).replace(/</g, "\\u003c")};</script><script>${GRAPH_JS}</script>`;
+}
+const GRAPH_JS = `(function(){const D=window.GDATA,svg=document.getElementById("gsvg"),tip=document.getElementById("gtip"),box=document.getElementById("gbox");if(!svg)return;
+const NS="http://www.w3.org/2000/svg",L=Math.log10,S=["","K","M","B","T","Qa","Qi","Sx","Sp","Oc","No","Dc"];
+const big=n=>{if(n<1e3)return String(Math.floor(n));const e=Math.floor(L(n)/3);return e<S.length?(+(n/10**(e*3)).toFixed(n/10**(e*3)<10?1:0))+S[e]:"1e"+Math.floor(L(n))};
+const dur=s=>s>=86400?Math.round(s/3600)+"h":s>=3600?Math.floor(s/3600)+"h "+Math.floor(s%3600/60)+"m":Math.max(1,Math.round(s/60))+"m";
+const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const P=D.pts.map(p=>({id:p[0],name:p[1],play:Math.max(p[2],60),ever:p[3],red:p[4],tag:p[5],path:p[6]}));
+const byId=new Map(P.map(p=>[p.id,p]));const J=new Map();for(const j of D.jumps){if(!J.has(j[0]))J.set(j[0],[]);J.get(j[0]).push(j)}
+document.getElementById("gnames").innerHTML=P.slice(0,3000).map(p=>'<option value="'+esc(p.name)+'">').join("");
+let sel=null;const el=(t,a,par)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);(par||svg).appendChild(e);return e};
+function draw(){const W=box.clientWidth,H=Math.max(320,Math.min(560,W*.55)),m={l:64,r:16,t:14,b:40};svg.setAttribute("viewBox","0 0 "+W+" "+H);svg.setAttribute("width",W);svg.setAttribute("height",H);svg.innerHTML="";
+if(!P.length){el("text",{x:W/2,y:H/2,"text-anchor":"middle",class:"gax"}).textContent="No players yet.";return}
+const all=P.flatMap(p=>[[p.play,p.ever],...(p.path||[])]);const xs=all.map(a=>L(Math.max(a[0],60))),ys=all.map(a=>L(Math.max(a[1],1)));
+const x0=Math.floor(Math.min(...xs)),x1=Math.ceil(Math.max(...xs)),y0=Math.floor(Math.min(...ys)),y1=Math.ceil(Math.max(...ys))||1;
+const X=v=>m.l+(L(Math.max(v,60))-x0)/Math.max(1,x1-x0)*(W-m.l-m.r),Y=v=>H-m.b-(L(Math.max(v,1))-y0)/Math.max(1,y1-y0)*(H-m.t-m.b);
+const ys_=Math.max(1,Math.ceil((y1-y0)/8));for(let e=y0;e<=y1;e+=ys_){const y=Y(10**e);el("line",{x1:m.l,x2:W-m.r,y1:y,y2:y,class:"ggrid"});el("text",{x:m.l-8,y:y+4,"text-anchor":"end",class:"gax"}).textContent=big(10**e)}
+const xt=[[60,"1m"],[600,"10m"],[3600,"1h"],[36000,"10h"],[360000,"100h"],[3600000,"1,000h"],[36000000,"10,000h"]];for(const[v,t]of xt){if(L(v)<x0||L(v)>x1)continue;const x=X(v);el("line",{x1:x,x2:x,y1:m.t,y2:H-m.b,class:"ggrid"});el("text",{x:x,y:H-m.b+16,"text-anchor":"middle",class:"gax"}).textContent=t}
+el("text",{x:(W+m.l)/2,y:H-6,"text-anchor":"middle",class:"gax"}).textContent="Time played →";const yl=el("text",{x:14,y:(H-m.b+m.t)/2,"text-anchor":"middle",class:"gax",transform:"rotate(-90 14 "+((H-m.b+m.t)/2)+")"});yl.textContent="Duecks made →";
+if(document.getElementById("gmed").checked&&D.med.length>1)el("polyline",{points:D.med.map(([k,v])=>X(3600*10**((k+.5)/2))+","+Y(10**v)).join(" "),class:"gmed"});
+const only=document.getElementById("gonly").checked;const g=el("g",{});
+for(const p of P.filter(p=>!p.red&&!only))el("circle",{cx:X(p.play),cy:Y(p.ever),r:4,class:"gd","data-id":p.id},g);
+for(const p of P.filter(p=>p.red))el("circle",{cx:X(p.play),cy:Y(p.ever),r:5,class:"gd r","data-id":p.id},g);
+const s=sel&&byId.get(sel);if(s){const path=s.path||[[s.play,s.ever]];
+el("polyline",{points:path.map(a=>X(a[0])+","+Y(a[1])).join(" "),class:"gpath"});
+for(const j of J.get(s.id)||[]){const a=path.find(q=>q[2]===j[3]),b=path.find(q=>q[2]===j[4]);if(a&&b)el("line",{x1:X(a[0]),y1:Y(a[1]),x2:X(b[0]),y2:Y(b[1]),class:"gpath w"})}
+for(const a of path)el("circle",{cx:X(a[0]),cy:Y(a[1]),r:3,class:"gpd"});el("circle",{cx:X(s.play),cy:Y(s.ever),r:7,class:"gd r sel","data-id":s.id});
+document.getElementById("gsel").innerHTML="<b>"+esc(s.name)+"</b> · "+path.length+" saves"+(s.path?"":" (no history kept)")+' · <a href="/admin/history?id='+s.id+'&channel='+D.ch+'">Saves</a> · <a href="#" id="gclr">clear</a>'}
+else document.getElementById("gsel").textContent=""}
+function pick(id){sel=sel===id?null:id;draw();if(sel)box.scrollIntoView({behavior:"smooth",block:"center"})}
+svg.addEventListener("mousemove",e=>{const c=e.target.closest("circle[data-id]");if(!c){tip.style.display="none";return}const p=byId.get(+c.dataset.id),r=box.getBoundingClientRect();
+const js=J.get(p.id)||[];tip.innerHTML="<b>"+esc(p.name)+"</b>"+(p.tag?" · "+esc(p.tag):"")+"<br>"+big(p.ever)+" Duecks made<br>"+dur(p.play)+" played"+(js.length?'<br><span class="red">'+js.length+" weird jump"+(js.length>1?"s":"")+"</span>":p.red?'<br><span class="red">far above their play time</span>':"");
+tip.style.display="block";const x=e.clientX-r.left,y=e.clientY-r.top;tip.style.left=Math.min(x+14,r.width-tip.offsetWidth-4)+"px";tip.style.top=Math.max(0,y-tip.offsetHeight-10)+"px"});
+svg.addEventListener("mouseleave",()=>tip.style.display="none");
+svg.addEventListener("click",e=>{const c=e.target.closest("circle[data-id]");if(c)pick(+c.dataset.id)});
+document.addEventListener("click",e=>{const a=e.target.closest(".gp");if(a){e.preventDefault();sel=null;pick(+a.dataset.pid)}if(e.target.id==="gclr"){e.preventDefault();sel=null;draw()}});
+document.getElementById("gq").addEventListener("change",e=>{const v=e.target.value.toLowerCase();const p=P.find(p=>p.name.toLowerCase()===v)||P.find(p=>p.name.toLowerCase().includes(v));if(p){sel=null;pick(p.id)}});
+document.getElementById("gonly").onchange=draw;document.getElementById("gmed").onchange=draw;
+let rt;addEventListener("resize",()=>{clearTimeout(rt);rt=setTimeout(draw,100)});
+new MutationObserver(()=>{if(document.getElementById("t-graph").classList.contains("on"))draw()}).observe(document.getElementById("t-graph"),{attributes:true});draw()})();`;
+
 // ---------- Fake players ----------
 // where the fakes land on each board right now (same rules as the real leaderboard)
 function fakeRanks(ch) {
@@ -1495,8 +1607,14 @@ details.sub summary{cursor:pointer;font-weight:600;color:var(--mute);padding:2px
 .boards{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px 14px}
 ol.list{margin:0;padding:0;list-style:none}ol.list li{display:flex;align-items:center;gap:6px;padding:6px 0;border-bottom:1px solid var(--line)}ol.list li:last-child{border:0}ol.list li b{margin-left:auto;font-variant-numeric:tabular-nums}
 .rks{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px}.rk{background:var(--soft);border-radius:10px;padding:8px 12px;display:grid;grid-template-columns:1fr auto;gap:0 8px}.rk span{font-weight:600}.rk b{font-size:13px;color:var(--ok)}.rk small{grid-column:1/3;color:var(--mute);font-size:12px}.rk.warn{outline:1px solid var(--warn)}.rk.warn b{color:var(--warn)}
+.gwrap{padding:12px 14px}.gbar{margin-bottom:8px}#gbox{position:relative}#gsvg{display:block;width:100%}
+.ggrid{stroke:var(--line);stroke-width:1}.gax{fill:var(--mute);font-size:11px}.gmed{fill:none;stroke:var(--mute);stroke-width:2;stroke-dasharray:5 4;opacity:.8}
+.gd{fill:color-mix(in srgb,var(--ink) 35%,var(--card));stroke:var(--card);stroke-width:2;cursor:pointer}.gd.r{fill:var(--acc)}.gd.sel{stroke:var(--ink)}.gd:hover{stroke:var(--ink)}
+.gpath{fill:none;stroke:var(--acc);stroke-width:2;stroke-linejoin:round}.gpath.w{stroke-width:5;stroke-linecap:round}.gpd{fill:var(--card);stroke:var(--acc);stroke-width:2;pointer-events:none}
+.gtip{display:none;position:absolute;pointer-events:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 10px;font-size:12.5px;box-shadow:0 6px 20px rgba(0,0,0,.15);white-space:nowrap;z-index:5}
+.gleg{display:flex;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--mute);margin-top:6px}.gleg span{display:inline-flex;align-items:center;gap:6px}.gleg i{display:inline-block}.gleg i.d{width:9px;height:9px;border-radius:50%;background:color-mix(in srgb,var(--ink) 35%,var(--card))}.gleg i.d.r{background:var(--acc)}.gleg i.l{width:18px;border-top:2px dashed var(--mute)}.gleg i.l.r{border-top:2px solid var(--acc)}
 .back{display:inline-block;margin-bottom:14px;font-weight:600;text-decoration:none}`;
-const TABS = [["overview", "Overview"], ["players", "Players"], ["anticheat", "Anti-cheat"], ["fakes", "Fake players"], ["community", "Community"], ["predict", "Predict"], ["usage", "Usage"]];
+const TABS = [["overview", "Overview"], ["players", "Players"], ["anticheat", "Anti-cheat"], ["graph", "Graph"], ["fakes", "Fake players"], ["community", "Community"], ["predict", "Predict"], ["usage", "Usage"]];
 function page(title, inner, o = {}) {
   const ch = o.ch || "beta";
   const nav = o.tabs ? `<nav class="tabs">${TABS.map(([k, n]) => `<a href="#${k}" data-go="${k}">${n}${o.badges && o.badges[k] ? `<span class="badge">${o.badges[k]}</span>` : ""}</a>`).join("")}</nav>` : "";
@@ -1549,7 +1667,7 @@ function adminPage(url) {
   const pane = (k, html) => `<section class="pane" id="t-${k}">${html}</section>`;
   const safe = (k, f) => { try { return f(); } catch (e) { console.error("admin " + k + ":", e); return `<div class="card warn">This part of the page failed to load: ${esc(e.message)}</div>`; } };
   return page("Dueck Clicker admin", [
-    pane("overview", safe("overview", () => overviewHtml(ch, n))), pane("players", safe("players", () => playersHtml(ch, url))), pane("anticheat", safe("anticheat", () => antiCheatHtml(ch))),
+    pane("overview", safe("overview", () => overviewHtml(ch, n))), pane("players", safe("players", () => playersHtml(ch, url))), pane("anticheat", safe("anticheat", () => antiCheatHtml(ch))), pane("graph", safe("graph", () => graphHtml(ch))),
     pane("fakes", safe("fakes", () => fakesHtml(ch))), pane("community", safe("community", () => communityHtml(ch))), pane("predict", safe("predict", () => pmHtml(ch))), pane("usage", safe("usage", () => usageHtml(ch))),
   ].join("\n"), { ch, tabs: true, badges: { anticheat: n.flags, community: n.fb, predict: n.pm } });
 }
