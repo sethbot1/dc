@@ -66,6 +66,11 @@ const MOTTOS = ["we click so you dont have to", "pizza first, questions later", 
 
 module.exports = function makeFakes(ctx) {
   const { db, q, now, day, sha, crypto, cleanName, cleanText, writeScores, MINI, CHANNELS, notCheat, leaveClan } = ctx;
+  // seasons: after a reset each fake starts fresh, as if it began playing when the new season began, and is measured
+  // against this season's real players only (on a server without seasons these do nothing)
+  const curSeason = ctx.curSeason || (() => 1), seasonStart = ctx.seasonStart || (() => 0), keepSeason1All = ctx.keepSeason1All || (() => {});
+  const sw = ch => curSeason(ch) > 1 ? `s.season=${curSeason(ch)} AND ` : "";
+  const began = (f, ch) => Math.max(f.p.joined, seasonStart(ch));
   db.exec("CREATE TABLE IF NOT EXISTS fake_players(player_id INTEGER PRIMARY KEY, persona TEXT NOT NULL)");
 
   // ---------- deterministic randomness: the same persona always gives the same life ----------
@@ -139,9 +144,9 @@ module.exports = function makeFakes(ctx) {
   // ---------- how good the real players are, per board (fitted every 10 minutes) ----------
   const calCache = new Map();
   function calib(ch) {
-    const c = calCache.get(ch); if (c && now() - c.at < 600e3) return c;
-    const rows = q(`SELECT s.* FROM scores s JOIN players p ON p.id=s.player_id WHERE s.channel=? AND p.fake IS NULL AND s.cheat=0 AND p.banned=0 AND p.hidden=0 AND ${notCheat}`).all(ch);
-    const act = rows.filter(r => r.play >= 120), out = { at: now(), n: act.length, b: {} };
+    const c = calCache.get(ch); if (c && now() - c.at < (c.real ? 600e3 : 60e3)) return c;
+    const rows = q(`SELECT s.* FROM scores s JOIN players p ON p.id=s.player_id WHERE ${sw(ch)}s.channel=? AND p.fake IS NULL AND s.cheat=0 AND p.banned=0 AND p.hidden=0 AND ${notCheat}`).all(ch);
+    const act = rows.filter(r => r.play >= 120), out = { at: now(), n: act.length, real: rows.length, b: {} };
     const xOf = r => Math.log10(r.play / 3600 + 0.05);
     for (const k of Object.keys(PRIOR)) {
       const [pa, pb, psd, ppart, blo = -0.2, bhi = 1] = PRIOR[k];
@@ -169,7 +174,7 @@ module.exports = function makeFakes(ctx) {
     out.kasMax = { won: rows.reduce((m, r) => Math.max(m, r.kasnet || 0), 0), lost: rows.reduce((m, r) => Math.max(m, -(r.kasnet || 0)), 0) };
     // the most a real player made over the last 7 and 30 days, so fakes stay under it on those boards too
     const gain = days => q(`SELECT COALESCE(MAX(y.g),0) AS m FROM (SELECT player_id, MAX(cur)-MIN(start) AS g FROM periods WHERE channel=? AND period LIKE 'd%' AND period>=? GROUP BY player_id) y
-      JOIN players p ON p.id=y.player_id JOIN scores s ON s.player_id=p.id AND s.channel=? WHERE p.fake IS NULL AND s.cheat=0 AND p.banned=0 AND p.hidden=0 AND ${notCheat}`).get(ch, "d" + day(now() - (days - 1) * DAY), ch).m;
+      JOIN players p ON p.id=y.player_id JOIN scores s ON s.player_id=p.id AND s.channel=? WHERE ${sw(ch)}p.fake IS NULL AND s.cheat=0 AND p.banned=0 AND p.hidden=0 AND ${notCheat}`).get(ch, "d" + day(now() - (days - 1) * DAY), ch).m;
     out.g7 = gain(7); out.g30 = gain(30);
     calCache.set(ch, out);
     return out;
@@ -177,12 +182,12 @@ module.exports = function makeFakes(ctx) {
 
   // ---------- when they play ----------
   const tzOff = () => new Date().getTimezoneOffset() * 60e3; // local midnight, so "after school" means after school on the Mac mini's clock
-  function life(f, ch, cfg, t) {
+  function life(f, ch, cfg, t, whole) {   // whole: since they first joined (their Dueck Bucks don't reset with a season)
     const P = f.p, A = cfg.activity / 100, ov = P.act && ACTS[P.act];
     const pDay = ov ? ov[0] : clamp((0.12 + 0.68 * A) * Math.exp(0.45 * P.ga), 0.03, 0.97);
     const mins = ov ? ov[1] : (8 + 80 * A) * Math.exp(0.5 * P.gm);
-    const off = tzOff(), k0 = Math.floor((P.joined - off) / DAY), k1 = Math.floor((t - off) / DAY);
-    let play = 0, online = false, last = P.joined, bucks = 500, days = 0;
+    const J = whole ? P.joined : began(f, ch), off = tzOff(), k0 = Math.floor((J - off) / DAY), k1 = Math.floor((t - off) / DAY);
+    let play = 0, online = false, last = J, bucks = 500, days = 0;
     for (let k = k0; k <= k1; k++) {
       const age = k - k0, wd = ((k % 7) + 11) % 7, wk = wd === 0 || wd === 6; // 0 = Sunday
       const brk = age > 3 && h01(P.seed, ch, "brk", Math.floor(k / 9)) < 0.12; // a week or so off now and then
@@ -190,7 +195,7 @@ module.exports = function makeFakes(ctx) {
       if (h01(P.seed, ch, "d", k) >= p) continue;
       const len = clamp(mins * Math.exp(0.6 * gaussH(P.seed, ch, "m", k)) * (wk ? 1.4 : 1), 3, 360) * 60e3;
       let st = k * DAY + off + (P.hour + (wk ? -3 : 0) + (h01(P.seed, ch, "h", k) - 0.5) * 3) * 3600e3;
-      if (age === 0) st = Math.max(st, P.joined);
+      if (age === 0) st = Math.max(st, J);
       if (st >= t) break;
       const done = Math.min(len, t - st);
       play += done / 1000; days++;
@@ -250,16 +255,18 @@ module.exports = function makeFakes(ctx) {
   const NUMS = ["ever", "best", "clicks", "play", "ach", ...MINI];
   function apply(f, ch, cfg, t, fresh) {
     const cal = calib(ch), { st, L } = statsAt(f, ch, cfg, cal, t);
+    st.season = curSeason(ch);
     const old = q("SELECT * FROM scores WHERE player_id=? AND channel=?").get(f.id, ch);
-    if (!fresh && old) for (const k of NUMS) if (st[k] > 0 && old[k] > st[k] && old[k] < st[k] * 1.25) st[k] = old[k]; // records never go down (small wobbles from refitting)
-    if (L.play < 30) { if (old) q("DELETE FROM scores WHERE player_id=? AND channel=?").run(f.id, ch); return null; } // hasn't started yet
+    if (!fresh && old && (old.season || 1) === st.season) for (const k of NUMS) if (st[k] > 0 && old[k] > st[k] && old[k] < st[k] * 1.25) st[k] = old[k]; // records never go down (small wobbles from refitting)
+    // a new season with no real player on its boards yet: they wait, so they never lead an empty board
+    if (L.play < 30 || (curSeason(ch) > 1 && !cal.real)) { if (old) q("DELETE FROM scores WHERE player_id=? AND channel=?").run(f.id, ch); return null; } // hasn't started yet
     writeScores(f.id, ch, st, L.online ? t : L.last);
     q("UPDATE players SET last_seen=MAX(last_seen,?) WHERE id=?").run(L.online ? t : L.last, f.id);
     // the 7- and 30-day boards: today's row (and, when fresh, the last 30 days)
     if (cfg.boards.ever !== false) {
       for (let i = fresh ? 30 : 0; i >= 0; i--) {
         const d0 = Date.parse(day(t - i * DAY)); // the boards' days start at midnight UTC
-        const start = d0 <= f.p.joined ? 0 : statsAt(f, ch, cfg, cal, d0).st.ever, cur = i === 0 ? st.ever : statsAt(f, ch, cfg, cal, Math.min(t, d0 + DAY)).st.ever;
+        const start = d0 <= began(f, ch) ? 0 : statsAt(f, ch, cfg, cal, d0).st.ever, cur = i === 0 ? st.ever : statsAt(f, ch, cfg, cal, Math.min(t, d0 + DAY)).st.ever;
         if (cur > start) q(`INSERT INTO periods(player_id,channel,period,start,cur) VALUES(?,?,?,?,?) ON CONFLICT(player_id,channel,period) DO UPDATE SET cur=excluded.cur, start=excluded.start`).run(f.id, ch, "d" + day(d0), start, cur);
       }
       // the boards count MAX(cur) - MIN(start) over the window, so raising the starts keeps a fake's 7- and 30-day total under the real best
@@ -267,7 +274,7 @@ module.exports = function makeFakes(ctx) {
         q("UPDATE periods SET start=MAX(start, ?) WHERE player_id=? AND channel=? AND period>=?").run(st.ever - g * (0.5 + 0.45 * h01(f.p.seed, ch, "g", days)), f.id, ch, "d" + day(t - (days - 1) * DAY));
     }
     if (cfg.boards.bucks !== false && t - f.p.joined > DAY) {
-      q(`INSERT INTO pm_wallets(player_id,channel,bal,created) VALUES(?,?,?,?) ON CONFLICT(player_id,channel) DO UPDATE SET bal=excluded.bal`).run(f.id, ch, L.bucks, f.p.joined);
+      q(`INSERT INTO pm_wallets(player_id,channel,bal,created) VALUES(?,?,?,?) ON CONFLICT(player_id,channel) DO UPDATE SET bal=excluded.bal`).run(f.id, ch, began(f, ch) > f.p.joined ? life(f, ch, cfg, t, true).bucks : L.bucks, f.p.joined);
     } else q("DELETE FROM pm_wallets WHERE player_id=? AND channel=?").run(f.id, ch);
     return { st, L };
   }
@@ -323,6 +330,7 @@ module.exports = function makeFakes(ctx) {
   // ---------- keeping everything in line with the settings ----------
   function sync(opts = {}) {
     const cfg = getCfg();
+    keepSeason1All();   // at a reset, their Season 1 numbers are kept before they start fresh
     db.exec("BEGIN");
     try {
       let list = simList();
@@ -368,6 +376,7 @@ module.exports = function makeFakes(ctx) {
   // every minute: whoever is "playing" right now moves up
   function tick() {
     const cfg = getCfg(); if (!cfg.on) return;
+    keepSeason1All();
     const list = simList(), t = now();
     db.exec("BEGIN");
     try { for (const f of list) for (const ch of cfg.channels) apply(f, ch, cfg, t, false); db.exec("COMMIT"); }

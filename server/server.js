@@ -697,13 +697,16 @@ function pmSettle(id, win) {
 // ---------- fake players (made on the admin page) ----------
 // They're ordinary leaderboard rows with no way to log in (their login code is random and thrown away).
 // One can have a fixed Duecks score, or stay a set multiple of the best real player (checked every minute).
+const seasonSql = ch => curSeason(ch) > 1 ? `s.season=${curSeason(ch)} AND ` : "";   // after a reset, only this season's rows
 const realTop = ch => q(`SELECT COALESCE(MAX(s.ever),0) AS v FROM scores s JOIN players p ON p.id=s.player_id
-  WHERE s.channel=? AND p.fake IS NULL AND s.cheat=0 AND p.banned=0 AND p.hidden=0 AND ${notCheat}`).get(ch).v;
+  WHERE ${seasonSql(ch)}s.channel=? AND p.fake IS NULL AND s.cheat=0 AND p.banned=0 AND p.hidden=0 AND ${notCheat}`).get(ch).v;
 function fakeScores() {
   const tops = {};
-  for (const f of q("SELECT p.id, p.fake, s.channel, s.ever FROM players p JOIN scores s ON s.player_id=p.id WHERE p.fake IS NOT NULL AND p.fake<>0").all()) { // (fake = 0 are the simulated ones in fakes.js)
+  keepSeason1All();   // a reset keeps their Season 1 numbers first, then they move to this season
+  for (const f of q("SELECT p.id, p.fake, s.channel, s.ever, s.season FROM players p JOIN scores s ON s.player_id=p.id WHERE p.fake IS NOT NULL AND p.fake<>0").all()) { // (fake = 0 are the simulated ones in fakes.js)
     const v = f.fake > 0 ? Math.round((tops[f.channel] ??= realTop(f.channel)) * f.fake) : -f.fake;
-    if (v !== f.ever) q("UPDATE scores SET ever=? WHERE player_id=? AND channel=?").run(v, f.id, f.channel);
+    const sn = curSeason(f.channel);
+    if (v !== f.ever || sn !== f.season) q("UPDATE scores SET ever=?, season=? WHERE player_id=? AND channel=?").run(v, sn, f.id, f.channel);
   }
 }
 function addFake(name, chs, fake) {
@@ -711,13 +714,14 @@ function addFake(name, chs, fake) {
   const nm = c.name || String(name).trim();
   if (q("SELECT 1 FROM players WHERE name=?").get(nm)) return "That name is taken.";
   const r = q("INSERT INTO players(name,token_hash,created,last_seen,fake) VALUES(?,?,?,?,?)").run(nm, sha(crypto.randomBytes(32).toString("hex")), now(), now(), fake);
-  for (const ch of chs) writeScores(r.lastInsertRowid, ch, { ever: 0, best: 0, clicks: 0, play: 0, asc: 0, crown: 0, ach: 0, cheat: 0, ...Object.fromEntries(MINI.map(m => [m, 0])), kasnet: 0 }, now());
+  for (const ch of chs) writeScores(r.lastInsertRowid, ch, { season: curSeason(ch), ever: 0, best: 0, clicks: 0, play: 0, asc: 0, crown: 0, ach: 0, cheat: 0, ...Object.fromEntries(MINI.map(m => [m, 0])), kasnet: 0 }, now());
   fakeScores();
   return null;
 }
 const delFake = id => fakes.remove(id);
 // simulated fake players on every board (settings on the admin page); see fakes.js
-const fakes = require("./fakes.js")({ db, q, now, day, sha, crypto, cleanName, cleanText, writeScores, MINI, CHANNELS, notCheat, leaveClan });
+const fakes = require("./fakes.js")({ db, q, now, day, sha, crypto, cleanName, cleanText, writeScores, MINI, CHANNELS, notCheat, leaveClan,
+  curSeason, seasonStart: ch => curSeason(ch) > 1 ? S1_END : 0, keepSeason1All });
 setTimeout(() => { try { fakes.sync(); } catch (e) { console.error("fake players:", e.message); } }, 2e3).unref();
 setInterval(() => { try { fakes.tick(); } catch (e) { console.error("fake players:", e.message); } }, 60e3).unref();
 // "daddy puff" on the main game, 20 times the top real player (made once; remove it on the admin page)
@@ -811,6 +815,8 @@ const routes = {
       q("INSERT INTO saves(player_id,channel,data,updated,ver,usid) VALUES(?,?,?,?,1,?) ON CONFLICT(player_id,channel) DO UPDATE SET data=excluded.data, updated=excluded.updated, ver=ver+1, usid=excluded.usid").run(p.id, ch, b.save, t, isId(b.usid) ? b.usid : null);
       writeScores(p.id, ch, st, t);
       trackPeriods(p.id, ch, st.ever);
+      // Season 2 starts from zero, so its first save counts in full on the 7- and 30-day boards
+      if (prev && st.season === 2 && (prev.season || 1) === 1) q("UPDATE periods SET start=0 WHERE player_id=? AND channel=? AND period=?").run(p.id, ch, "d" + day(t));
       db.exec("COMMIT");
     } catch (e) { db.exec("ROLLBACK"); throw e; }
     return { ok: true, savedAt: t, cheat: !!st.cheat, rev: old ? old.rev : 0, ver: old ? old.ver + 1 : 1 };
