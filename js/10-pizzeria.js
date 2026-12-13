@@ -5,7 +5,7 @@
 // Classic: drop three and you're out. Rush: 60 seconds, as many points as you can. Points pay Duecks; better knives pay more.
 const PZ=(()=>{
 const rr=(a,b)=>a+Math.random()*(b-a),cl=(v,a,b)=>Math.max(a,Math.min(b,v)),pick=a=>a[Math.random()*a.length|0],TAU=Math.PI*2;
-const base=()=>Math.max(G.cps||0,(G.click||1)*3,1),priceOf=c=>Math.round(Math.max(c[0],base()*c[1]));
+const base=()=>Math.max(G.cps||0,(G.click||1)*3,1),priceOf=c=>stablePrice(c);
 const nf=n=>Math.round(n).toLocaleString(LANG==="it"?"it-IT":"en-US"),N=a=>L(a[0],a[1]);
 const sr=(s,i)=>{const v=Math.sin(s*12.9898+i*78.233)*43758.5453;return v-Math.floor(v)};
 const KN=[
@@ -183,7 +183,7 @@ function pineapple(o){R.pines++;shake=.5;flash=1;SFX.hiss(.7,260,.6,.35,0,"lowpa
   for(let i=0;i<(PERF?14:30);i++){const a=rr(0,TAU),v=rr(150,520)*U;parts.push({x:o.x,y:o.y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,r:rr(3,7)*U,c:pick(["#f0c040","#3e8f2f","#ff7a1a","#fff"]),life:rr(.5,1.2)})}
   if(mode==="rush"){R.score=Math.max(0,R.score-10);pops.push({x:o.x,y:o.y,txt:L("Pineapple! −10","Ananas! −10"),c:"#ff6a5a",life:1.3,big:1})}
   else{pops.push({x:o.x,y:o.y,txt:L("PINEAPPLE ON PIZZA?!","ANANAS SULLA PIZZA?!"),c:"#ff6a5a",life:2,big:1});endRound(L("You sliced a pineapple. Not in this pizzeria!","Hai tagliato un ananas. Non in questa pizzeria!"))}}
-function payOut(v){if(!(v>0))return;earn(v);pzS().earned+=v;R.paid+=v}
+function payOut(v){if(!(v>0))return;mgEarn(v);pzS().earned+=v;R.paid+=v}
 function endRound(why){if(st!=="play")return;flushCombo();st="end";R.why=why;R.end=1.3;ptr=null;trail=[]}
 function finish(){const z=pzS(),k=KN[z.kn],v=Math.round(R.score*base()*.25*k.m),rush=mode==="rush",prev=rush?z.br:z.bc;payOut(v);
   z.rounds++;z.sliced+=R.cut;z.pines+=R.pines;z.combo=Math.max(z.combo,R.best);const nb=R.score>prev&&R.score>0;if(rush)z.br=Math.max(z.br,R.score);else z.bc=Math.max(z.bc,R.score);

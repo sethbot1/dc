@@ -678,7 +678,7 @@ function breakAt(x,y,z,quiet){const id=gB(x,y,z);if(!id||id===5)return;const ok=
   if(id===39||id===40)setB(x,y+1,z,0,true);if(id===59||id===60)setB(x,y-1,z,0,true);
   setB(x,y,z,0);if(ok&&!P.creative)for(const[d,c]of dropsOf(id))dropItem(x+.5,y+.4,z+.5,d,c);
   for(let i=0;i<(quiet?5:14);i++)PART.push({x:x+.5+(Math.random()-.5)*.8,y:y+.5+(Math.random()-.5)*.8,z:z+.5+(Math.random()-.5)*.8,vx:(Math.random()-.5)*4,vy:Math.random()*4,vz:(Math.random()-.5)*4,life:.5+Math.random()*.5,tex:BD[id].tl?BD[id].tl[2]:0,u:Math.random()*.75,v:Math.random()*.75,sz:.12,g:16});
-  if(!quiet){snd.brk(id);ST.mined[id]=(ST.mined[id]||0)+1;if(id===15&&!P.creative){const p=payOf(120,15);earn(p);dcS().earned+=p;say("⛏ "+L("Dueck Ore! +","Minerale di Dueck! +")+fmt(p)+" Duecks")}}}
+  if(!quiet){snd.brk(id);ST.mined[id]=(ST.mined[id]||0)+1;if(id===15&&!P.creative){const p=payOf(120,15);mgEarn(p);dcS().earned+=p;say("⛏ "+L("Dueck Ore! +","Minerale di Dueck! +")+fmt(p)+" Duecks")}}}
 function tryPlace(t){const h=held();if(!h)return false;let id=h.id;const it=IT_[id];if(it&&it.plant)id=it.plant;if(id>=256)return false;
   const x=t.x+t.nx,y=t.y+t.ny,z=t.z+t.nz,cur=gB(x,y,z);if(!inW(x,y,z)||!(cur===0||cur===7||cur===28))return false;const d=BD[id];
   const below=gB(x,y-1,z);
@@ -730,7 +730,7 @@ function killMob(m){MOBS.splice(MOBS.indexOf(m),1);const x=m.x,y=m.y+.5,z=m.z,r=
   if(m.t==="pineapple")dropItem(x,y,z,297,1+(r<.4?1:0));if(m.t==="pet")dropItem(x,y,z,299,1+(r<.5?1:0));if(m.t==="cow"){dropItem(x,y,z,291,1+Math.floor(r*3))}
   if(m.t==="pigeon"){dropItem(x,y,z,298,1+(r<.5?1:0));for(const s of m.stole||[])dropItem(x,y,z,s.id,s.c,s.d);if(m.stole&&m.stole.length)say(L("You got your stuff back!","Hai ripreso la tua roba!"))}
   if(m.t==="king"||m.t==="golem"){const k=m.t==="king",first=k?!ST.king:!ST.golem;if(k)ST.king=(ST.king||0)+1;else ST.golem=(ST.golem||0)+1;dropItem(x,y,z,k?295:296,1);dropItem(x,y,z,260,k?4:6);
-    const p=P.creative?0:payOf(first?(k?6000:8000):(k?1500:2000),first?(k?900:1200):(k?200:260));earn(p);dcS().earned+=p;typeof coinRain==="function"&&coinRain(30);BOSS=null;say("👑 "+(k?L("Il Re Ananas is defeated!","Il Re Ananas è sconfitto!"):L("The Pizza Golem crumbles!","Il Golem della Pizza crolla!"))+" +"+fmt(p)+" Duecks",6);SFX.trumpet&&SFX.trumpet();for(let i=0;i<60;i++)sparks(x,y+2,z)}}
+    const p=P.creative?0:payOf(first?(k?6000:8000):(k?1500:2000),first?(k?900:1200):(k?200:260));mgEarn(p);dcS().earned+=p;typeof coinRain==="function"&&coinRain(30);BOSS=null;say("👑 "+(k?L("Il Re Ananas is defeated!","Il Re Ananas è sconfitto!"):L("The Pizza Golem crumbles!","Il Golem della Pizza crolla!"))+" +"+fmt(p)+" Duecks",6);SFX.trumpet&&SFX.trumpet();for(let i=0;i<60;i++)sparks(x,y+2,z)}}
 function sparks(x,y,z,col){const C_=["spark_r","spark_g","spark_b","spark_y","spark_w","spark_o"],t=TL[col||C_[Math.floor(Math.random()*6)]];const a=Math.random()*TAU,b=Math.random()*2-1,s=4+Math.random()*6,q=Math.sqrt(1-b*b);
   PART.push({x,y,z,vx:Math.cos(a)*q*s,vy:b*s,vz:Math.sin(a)*q*s,life:1+Math.random()*.8,tex:t,u:0,v:0,sz:.14,g:3,full:1,glow:1,drag:1.6})}
 function explode(x,y,z,r,dmg,grief){snd.boom();for(let i=0;i<40;i++)PART.push({x:x+(Math.random()-.5)*r,y:y+(Math.random()-.5)*r,z:z+(Math.random()-.5)*r,vx:(Math.random()-.5)*6,vy:Math.random()*5,vz:(Math.random()-.5)*6,life:.8+Math.random(),tex:Math.random()<.5?TL.smoke:TL.spark_o,u:0,v:0,sz:.4,g:-2,full:1,glow:1});
@@ -867,7 +867,7 @@ const QD=[
  {n:["Defeat the Pizza Golem","Sconfiggi il Golem della Pizza"],d:["Something sleeps in a buried hall under the Alps. Dig down to it.","Qualcosa dorme in una sala sepolta sotto le Alpi. Scava fino a lì."],v:()=>ST.golem?1:0,g:1,p:[4000,800],at:()=>GOL},
  {n:["Celebrate!","Festeggia!"],d:["Launch 3 fireworks over your island. Right-click while holding them.","Lancia 3 fuochi d'artificio sopra la tua isola. Clic destro tenendoli in mano."],v:()=>ST.fw||0,g:3,p:[1500,300]}];
 let qT=0;
-function quests(dt){qT-=dt;if(qT>0||P.creative)return;qT=.5;const q=QD[Q_];if(!q)return;if(q.v()>=q.g){const p=payOf(q.p[0],q.p[1]);earn(p);const z=dcS();z.earned+=p;z.q=Math.max(z.q,Q_+1);Q_++;
+function quests(dt){qT-=dt;if(qT>0||P.creative)return;qT=.5;const q=QD[Q_];if(!q)return;if(q.v()>=q.g){const p=payOf(q.p[0],q.p[1]);mgEarn(p);const z=dcS();z.earned+=p;z.q=Math.max(z.q,Q_+1);Q_++;
   say("✅ "+L("Quest done: ","Missione compiuta: ")+N(q.n)+"  +"+fmt(p)+" Duecks",5);SFX.win&&SFX.win();typeof coinRain==="function"&&coinRain(14);hudDirty=1;if(!QD[Q_]){say("🏆 "+L("Every quest done. The island is yours!","Tutte le missioni fatte. L'isola è tua!"),7)}}}
 // ---------- geometry for entities, items, particles ----------
 function emitBox(B,pt,lay,s,b,fl,shm=1){B.grow(24);for(let f=0;f<6;f++){const cs=FC[f],L_=lay(f),sh=Math.min(255,FSH[f]*255*shm);for(let c=0;c<4;c++){const p=cs[c],q=pt(p[0],p[1],p[2]);B.v(q[0],q[1],q[2],FUV[c][0],FUV[c][1],L_,s,b,sh,fl)}}}

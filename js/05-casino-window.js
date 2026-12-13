@@ -166,10 +166,10 @@ function step(dt){st.t+=dt;if(st.shake>0)st.shake-=dt;
   for(const f of st.fx)f.t-=dt;st.fx=st.fx.filter(f=>f.t>0);
   if(!st.q.length&&!st.en.length&&st.cleared<st.wave){for(let w=st.cleared+1;w<=st.wave;w++)waveDone(w);st.cleared=st.wave;
     if(st.wave>=ROUNDS&&!st.won){win();autosave();return}autosave();if(st.auto&&!st.over)setTimeout(()=>{if(st&&st.auto&&!st.q.length&&!st.en.length&&!st.over&&!(st.won&&!st.endless))callWave()},1200)}}
-function waveDone(w){let g=25+w*5;for(const t of st.towers)if(t.T.inc)g+=t.T.inc[t.lv];st.gold+=g;const dk=duecksFor(w);earn(dk);st.earned+=dk;totEarned+=dk;
+function waveDone(w){let g=25+w*5;for(const t of st.towers)if(t.T.inc)g+=t.T.inc[t.lv];st.gold+=g;const dk=duecksFor(w);mgEarn(dk);st.earned+=dk;totEarned+=dk;
   tdS().best[st.mi]=Math.max(tdS().best[st.mi],w);tdS();S.td.waves++;S.td.earned+=dk;
   msg(L(`Wave ${w} cleared · +${g} gold · +${fmt(dk)} Duecks`,`Ondata ${w} superata · +${g} oro · +${fmt(dk)} Dueck`),3);SFX.coin()}
-function win(){st.won=true;const dk=Math.max(5000,Math.max(G.cps||0,1)*1800)*st.D.r*(st.M.hp||1);earn(dk);st.earned+=dk;totEarned+=dk;tdS();S.td.wins++;
+function win(){st.won=true;const dk=Math.max(5000,Math.max(G.cps||0,1)*1800)*st.D.r*(st.M.hp||1);mgEarn(dk);st.earned+=dk;totEarned+=dk;tdS();S.td.wins++;
   SFX.big();coinRain(50);showEnd(true,dk)}
 function gameOver(){st.over=true;clearSlot(slot);SFX.lose();showEnd(false)}
 // ---------- effects ----------

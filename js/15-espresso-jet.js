@@ -6,7 +6,7 @@
 // Better jetpacks hold more espresso and push harder, so they fly farther. Distance and coins pay Duecks.
 const JT=(()=>{
 const rr=(a,b)=>a+Math.random()*(b-a),cl=(v,a,b)=>Math.max(a,Math.min(b,v)),pick=a=>a[Math.random()*a.length|0],TAU=Math.PI*2,lerp=(a,b,k)=>a+(b-a)*k;
-const base=()=>Math.max(G.cps||0,(G.click||1)*3,1),priceOf=c=>Math.round(Math.max(c[0],base()*c[1]));
+const base=()=>Math.max(G.cps||0,(G.click||1)*3,1),priceOf=c=>stablePrice(c);
 const nf=n=>Math.round(n).toLocaleString(LANG==="it"?"it-IT":"en-US"),N=a=>L(a[0],a[1]);
 const sr=(s,i)=>{const v=Math.sin(s*12.9898+i*78.233)*43758.5453;return v-Math.floor(v)};
 const VH=12,TOP=10.2,PH=1.5,PR=.42,GRAV=31,PAYM=.05,PAYC=.12;
@@ -120,7 +120,7 @@ function step(dt){t+=dt;shake=Math.max(0,shake-dt*1.8);flash=Math.max(0,flash-dt
   const b=bioAt(R.dist);if(b!==R.bio){R.bio=b;msg("📍 "+N(BIO[b].n),2.4);SFX.bell();z.bio=Math.max(z.bio,b)}
   if(!R.beat&&R.best>50&&R.dist>R.best){R.beat=1;msg(L("New record! Keep going!","Nuovo record! Continua!"),2);SFX.win()}}
 function turbo(){if(st!=="play"||paused||R.tb<=0||R.turbo>0)return;R.tb--;R.turbo=2.4;shake=.2;SFX.hiss(.9,1200,.5,.18,0,"bandpass",.02);SFX.tone(220,.6,"sawtooth",.05,0,660);msg(L("TURBO!","TURBO!"),1)}
-function payOut(v){if(!(v>0))return;earn(v);jtS().earned+=v;R.paid+=v}
+function payOut(v){if(!(v>0))return;mgEarn(v);jtS().earned+=v;R.paid+=v}
 function finish(){if(st==="over")return;const z=jtS(),m=PK[z.pk].m,d=Math.floor(R.dist),v=Math.round((d*PAYM+R.coins*PAYC)*base()*m);payOut(v);z.runs++;z.coins+=R.coins;z.far+=d;z.zaps+=R.zaps;
   const nb=d>z.best&&d>0;z.best=Math.max(z.best,d);st="over";R.d=d;R.nb=nb;if(nb){SFX.big();coinRain(24)}else if(v>0){SFX.win();coinRain(10)}else SFX.lose(1);card();ui(true);if(typeof save==="function")save(true)}
 // ---------- scenery: each place is three painted strips that scroll at different speeds ----------

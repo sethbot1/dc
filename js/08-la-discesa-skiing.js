@@ -9,7 +9,7 @@ const SK=(()=>{
 const N=a=>L(a[0],a[1]);const rr=(a,b)=>a+Math.random()*(b-a);const cl=(v,a,b)=>Math.max(a,Math.min(b,v));const lerp=(a,b,k)=>a+(b-a)*k;
 const TAU=Math.PI*2,wrap=a=>{a=(a+Math.PI)%TAU;if(a<0)a+=TAU;return a-Math.PI};
 const GRAV=1150,DX=16,MPX=20;
-const base=()=>Math.max(G.cps||0,(G.click||1)*3,1);const priceOf=c=>Math.round(Math.max(c[0],base()*c[1]));
+const base=()=>Math.max(G.cps||0,(G.click||1)*3,1);const priceOf=c=>stablePrice(c);
 const nf=n=>Math.round(n).toLocaleString(LANG==="it"?"it-IT":"en-US");
 const skS=()=>{if(!S.ski||typeof S.ski!=="object")S.ski={runs:0,earned:0,best:0,far:0,ski:0,gd:[],combo:0};const k=S.ski;if(!Array.isArray(k.gd))k.gd=[];k.ski=cl(k.ski|0,0,3);return k};
 // skis: rs spin speed, lt landing tolerance (radians), sp top speed, mg coin magnet radius
@@ -97,7 +97,7 @@ function flipName(n,back){const b=back?["Backflip","Salto indietro"]:["Frontflip
 // ---------- goals ----------
 function goalVal(g){return g.f==="score"?R.score:g.f==="dist"?R.dist:R[g.f]||0}
 function openGoals(){const d=new Set(skS().gd);return GOALS.filter(g=>!d.has(g.id)).slice(0,3)}
-function goals(){if(!R||st==="ready")return;for(const g of openGoals())if(goalVal(g)>=g.v){const s=skS();s.gd.push(g.id);const pay=Math.round(base()*g.p);earn(pay);s.earned+=pay;R.goalPay+=pay;
+function goals(){if(!R||st==="ready")return;for(const g of openGoals())if(goalVal(g)>=g.v){const s=skS();s.gd.push(g.id);const pay=Math.round(base()*g.p);mgEarn(pay);s.earned+=pay;R.goalPay+=pay;
   msg(L(`Goal done: ${N(g.n)} · +${fmt(pay)} Duecks`,`Obiettivo: ${N(g.n)} · +${fmt(pay)} Dueck`),3.5);SFX.bell();for(let i=0;i<(PERF?14:40);i++)parts.push({k:"conf",x:P.x+rr(-60,60),y:P.y-rr(40,140),vx:rr(-200,200)+P.vx,vy:rr(-380,-80),life:rr(1,1.8),max:1.8,r:rr(3,6),col:["#2f8f4e","#ffffff","#c9252b","#f0c040"][i%4],a:Math.random()*6,va:rr(-12,12)});ui(true)}}
 // ---------- input ----------
 const kBack=()=>keys.ArrowLeft||keys.a||keys.A,kFront=()=>keys.ArrowRight||keys.d||keys.D||keys.front,kTuck=()=>keys.ArrowDown||keys.s||keys.S;
@@ -195,7 +195,7 @@ function rag(dt){P.crT+=dt;const g=P.rag;g.vy+=GRAV*dt;P.x+=g.vx*dt;P.y+=g.vy*dt
   for(const s of P.skis){s.vy+=GRAV*dt;s.x+=s.vx*dt;s.y+=s.vy*dt;s.a+=s.va*dt;const y=h(s.x);if(s.y>y){s.y=y;s.vy*=-.3;s.vx*=.7;s.va*=.6}}
   if(P.crT>2.1)finish()}
 function finish(silent){if(st!=="run"&&st!=="crash")return;bank();const s=skS(),pay=Math.round(base()*(R.score/250+R.coins*.4));st="done";
-  if(pay>0){earn(pay);s.earned+=pay}s.runs++;const best=R.score>s.best&&R.score>0;s.best=Math.max(s.best,R.score);s.far=Math.max(s.far,Math.round(R.dist));s.combo=Math.max(s.combo,R.combo);
+  if(pay>0){mgEarn(pay);s.earned+=pay}s.runs++;const best=R.score>s.best&&R.score>0;s.best=Math.max(s.best,R.score);s.far=Math.max(s.far,Math.round(R.dist));s.combo=Math.max(s.combo,R.combo);
   if(silent)return;showResult(pay,best);if(best){SFX.win(2);coinRain(PERF?8:24)}ui(true)}
 // ---------- drawing ----------
 function mixC(a,b,k){const p=s=>[1,3,5].map(i=>parseInt(s.slice(i,i+2),16)),x=p(a),y=p(b);return"rgb("+x.map((v,i)=>Math.round(v+(y[i]-v)*k)).join(",")+")"}

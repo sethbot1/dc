@@ -875,7 +875,7 @@ button.gmcard:hover .gmplay{background:#238a56}
 .jt .tdfield{background:#1d1840;cursor:pointer;touch-action:none;user-select:none;-webkit-user-select:none}.jt .tdlogo i{color:#c98a4a}.bbcard h2 i{color:#e0412f}.jtcard h2 i{color:#a8602a}
 .bbone{grid-template-columns:1fr!important}.bbdemo{margin:12px auto 0;max-width:420px}.bbdemo canvas{width:100%;height:auto;display:block}.bbsw{display:inline-block;width:20px;height:20px;margin-right:7px;vertical-align:-4px}.bbsw canvas{width:20px;height:20px;display:block}
 .jtleg li b:first-child{font-size:20px;width:26px;text-align:center;flex:none}.jtleg li:first-child{background:rgba(160,90,40,.12)}
-.gmtag.blast{color:#a3301f;background:#ffe8c8}.gmtag.jet{color:#2a4a8a;background:#dfe8fb}
+.gmtag.blast{color:#a3301f;background:#ffe8c8}.gmtag.crtag{color:#1a5a24;background:#e2f3dc}.gmtag.jet{color:#2a4a8a;background:#dfe8fb}
 .pzsw{display:inline-block;width:18px;height:6px;border-radius:3px;margin-right:7px;vertical-align:middle;background:var(--a);box-shadow:0 0 6px 1px var(--b)}
 .gmtag.pza{color:#a3301f;background:#fbe3d8}
 @media (max-width:900px){.pz .tdfield{aspect-ratio:4/3}}

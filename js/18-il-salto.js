@@ -120,7 +120,7 @@ load();
 if(S.perf)PERF=true;
 $("muteBtn").textContent=muteTxt();
 recalc();
-{const away=(Date.now()-(S.last||Date.now()))/1000;if(away>60&&G.base>0){const rate=hv("h5")?.75:hv("h0")?.3:.1;const v=G.base*Math.min(away,7*86400)*rate;earn(v);
+{const away=(Date.now()-(S.last||Date.now()))/1000;if(away>60&&G.base>0){const rate=S.s2?s2OffRate():hv("h5")?.75:hv("h0")?.3:.1;const v=G.base*Math.min(away,S.s2?s2OffCap():7*86400)*rate;earn(v);
   setTimeout(()=>toast(L("Welcome back!","Bentornato!"),L(`You were away ${time(away)}. Your shops made ${fmt(v)} Duecks.`,`Sei stato via ${time(away)}. I tuoi negozi hanno prodotto ${fmt(v)} Dueck.`),6000),400)}}
 if(LOADFAIL)setTimeout(()=>save(),600);
 place();resize();setPerf(PERF);draw();news(true);

@@ -1,2 +1,16 @@
 tools/wikidata-cache/
 node_modules/
+# local-only stuff
+_backup/
+_oldtest/
+_shots/
+side-by-side.png
+.claude/settings.local.json
+__pycache__/
+*.blend1
+
+# mocap studio: local only, not part of the game
+/mocap/
+tools/mocap/
+world/mocap/
+world/mocap.js

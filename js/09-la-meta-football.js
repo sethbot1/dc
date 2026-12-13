@@ -10,7 +10,7 @@ const N=a=>L(a[0],a[1]);const rr=(a,b)=>a+Math.random()*(b-a);const cl=(v,a,b)=>
 const pick=a=>a[Math.random()*a.length|0],shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const gs=()=>{let u=0;while(!u)u=Math.random();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*Math.random())};
 const dst=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y);
-const base=()=>Math.max(G.cps||0,(G.click||1)*3,1);const priceOf=c=>Math.round(Math.max(c[0],base()*c[1]));
+const base=()=>Math.max(G.cps||0,(G.click||1)*3,1);const priceOf=c=>stablePrice(c);
 const nf=n=>Math.round(n).toLocaleString(LANG==="it"?"it-IT":"en-US");
 const FW=53.33,MID=FW/2,SQ=.6,QLEN=300,ME="DUK",MAXLV=8;
 const TEAMS={
@@ -270,7 +270,7 @@ function resolve(r){const g=Gm;
   else{g.down++;g.togo=g.fdl-ns;g.los=ns;if(g.down>4){msg(L("Turnover on downs","Palla persa sui down"),2);return endOurDrive(cl(Math.round(100-ns),1,99))}}
   if(g.flag)return endOurDrive(25);
   if(r.k!=="inc")g.by=cl(r.y,23.6,29.7);snap_();toPre()}
-function payOut(v){earn(v);const f=fbS();f.earned+=v;Gm.pay+=v}
+function payOut(v){mgEarn(v);const f=fbS();f.earned+=v;Gm.pay+=v}
 function newDrive(start){const g=Gm;g.los=cl(start,1,99);g.down=1;g.togo=Math.min(10,100-g.los);g.fdl=g.los+g.togo;g.by=MID;g.xp=false;snap_();toPre()}
 function afterScore(){snap_();endOurDrive(Math.round(rr(20,30)))}
 function endOurDrive(theirStart){const g=Gm;snap_();if(g.ot)return oppDrive(75,L("Overtime","Supplementari"));if(g.flag==="half")return halftime();if(g.flag==="end")return regEnd();oppDrive(theirStart,"")}

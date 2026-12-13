@@ -89,7 +89,7 @@ const BAIT=[{n:["Worms","Lombrichi"],b:1,ra:1,col:"#d9737c",lamp:120,c:[0,0]},{n
   {n:["Baby squid","Calamaretti"],b:1.8,ra:2.4,col:"#efe2d6",lamp:140,c:[3000,300]},{n:["Glow lure","Esca luminosa"],b:2.05,ra:3,col:"#7fe8ff",lamp:210,glow:1,c:[30000,1200]},
   {n:["Golden lure","Esca d'oro"],b:2.4,ra:3.8,col:"#ffd54a",lamp:230,glow:1,c:[300000,5000]}];
 const base=()=>Math.max(G.cps||0,(G.click||1)*3,1);
-const priceOf=c=>Math.round(Math.max(c[0],base()*c[1]));
+const priceOf=c=>stablePrice(c);
 const valOf=(v,wk)=>Math.max(v*6,base()*v)*(.8+.5*wk);
 const RAR=v=>v<10?[L("Common","Comune"),"#7b8a95"]:v<30?[L("Uncommon","Non comune"),"#2f8a57"]:v<100?[L("Rare","Raro"),"#2f6fc0"]:v<500?[L("Epic","Epico"),"#8a3fc0"]:v<2000?[L("Legendary","Leggendario"),"#d08a00"]:[L("Mythic","Mitico"),"#c0306a"];
 // saves from before the deep sea had 4 rods and 4 baits: the top ones map onto the new ladder
@@ -171,7 +171,7 @@ function land(){const f=F.f,J=F.j,s=fsS();let rec;const fromM=Math.round(dep(F.s
   if(J){const k=JK[J.k],v=valOf(k.v,Math.random());rec={junk:J.k,name:N(k.n),e:k.e,v,tr:k.tr};if(k.tr){s.sp[J.k]=s.sp[J.k]||{n:0,b:0};s.sp[J.k].n++;rec.isNew=s.sp[J.k].n===1}}
   else{const S=f.S,wk=Math.pow(Math.random(),1.6),kg=S.w[0]+(S.w[1]-S.w[0])*wk,v=valOf(S.v,wk),e=s.sp[S.id]||(s.sp[S.id]={n:0,b:0});e.n++;
     rec={S,name:N(S.n),kg,v,isNew:e.n===1,isRec:e.n>1&&kg>e.b};e.b=Math.max(e.b,kg);fish=fish.filter(x=>x!==f)}
-  rec.m=fromM;earn(rec.v);s.n++;s.earned+=rec.v;s.best=Math.max(s.best||0,rec.v);s.deep=Math.max(s.deep||0,fromM);sess.n++;sess.earned+=rec.v;F=null;eng=null;mode="catch";showCard(rec);
+  rec.m=fromM;mgEarn(rec.v);s.n++;s.earned+=rec.v;s.best=Math.max(s.best||0,rec.v);s.deep=Math.max(s.deep||0,fromM);sess.n++;sess.earned+=rec.v;F=null;eng=null;mode="catch";showCard(rec);
   if(rec.S&&rec.S.gold){SFX.big();coinRain(40)}else if(rec.isNew){SFX.bell()}else if(rec.v>base()*30)SFX.win(2);else SFX.coin();ui(true)}
 // ---------- the loop ----------
 function step(dt){t+=dt;tod=(tod+dt/DAY)%1;

@@ -718,7 +718,7 @@ function readInput(){const gp=readPad();const l=K.ArrowLeft||K.KeyA||TB.l||gp.l,
 function burst(x,y,z,n,cols,sp=5,life=.6,s=.25,g=-6,add=1){for(let i=0;i<n;i++){const a=rr(0,TAU),b=rr(-1,1),v=rr(sp*.3,sp);PARTS.push({x,y,z,vx:Math.cos(a)*v,vy:Math.sin(a)*v,vz:b*v*.5,life:rr(life*.6,life),max:life,c:C(pick(cols)),s:s*rr(.6,1.3),g})}}
 function dust(x,y,n=4){for(let i=0;i<n;i++)PARTS.push({x:x+rr(-.3,.3),y:y+.1,z:rr(-.3,.3),vx:rr(-1.5,1.5),vy:rr(.5,1.8),vz:rr(-.5,.5),life:.45,max:.45,c:[.7,.65,.6],s:.45,g:1,soft:1})}
 function popT(x,y,txt,c="#ffffff"){POPS.push({x,y,txt,c,t:1})}
-function addCoin(x,y,silent){R.coins++;S_add("coins",1);R.score+=200;if(!silent)SND.coin();const pay=payOf(6,.08);earn(pay);R.paid+=pay;slS().earned+=pay;
+function addCoin(x,y,silent){R.coins++;S_add("coins",1);R.score+=200;if(!silent)SND.coin();const pay=payOf(6,.08);mgEarn(pay);R.paid+=pay;slS().earned+=pay;
   burst(x,y,.4,6,["#fff6a0","#ffd84a"],3.5,.4,.22,0);if(R.coins%100===0){LIVES++;SND.up();popT(x,y+1,"1UP","#7aff8a")}}
 function S_add(k,v){const z=slS();z[k]=(z[k]||0)+v}
 // ---------- blocks ----------
@@ -896,7 +896,7 @@ function step(dt){if(HITSTOP>0){HITSTOP-=dt;stepFx(dt*.3);return}R.swT=Math.max(
 function afterDeath(){LIVES--;if(LIVES<=0){LIVES=5;R=null;P=null;st="over";gameOverUI();return}const cp=R.cpHit;startLevel(R.i,cp)}
 function finish(win){if(R.end)return;R.end=1;const z=slS(),i=R.i,first=!z.lv[i];const prev=z.lv[i]||{t:0,p:[0,0,0],c:0};
   const tUsed=300-R.time,pay=Math.round(payOf(2200*(i+1),260*(i+1))*(first?1:.35)),pzPay=R.pz.reduce((a,b,k)=>a+(b&&!prev.p[k]?payOf(1500,120):0),0);
-  earn(pay+pzPay);R.paid+=pay+pzPay;z.earned+=pay+pzPay;z.clears++;
+  mgEarn(pay+pzPay);R.paid+=pay+pzPay;z.earned+=pay+pzPay;z.clears++;
   z.lv[i]={t:prev.t?Math.min(prev.t,R.tUsed||tUsed):(R.tUsed||tUsed),p:prev.p.map((v,k)=>v||R.pz[k]?1:0),c:Math.max(prev.c,R.coins)};z.un=Math.max(z.un,Math.min(6,i+2));
   R.formKeep=P.form;if(typeof save==="function")save(true);
   setTimeout(()=>{if(st==="play"&&R&&R.end)clearUI(pay,pzPay,first)},i===5?2200:400)}

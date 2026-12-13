@@ -1364,14 +1364,14 @@ function retry(){// back to the start of the current step, with what you had the
   for(const e of ENTS)if(e.k==="luca"||e.k==="sofia"){e.hp=e.max}
   R.si--;st="play";hideUI();lock();nextStep()}
 function missionDone(){const z=codS(),i=R.mi,first=!z.done[i],m=R.m;st="won";unlock();engine(null);
-  const pay=Math.round(payOf(3000*(i+1),700*(i+1))*(first?1:.35)+R.kills*payOf(40,2));earn(pay);z.earned+=pay;z.done[i]=1;z.un=Math.max(z.un,Math.min(11,i+2));if(typeof save==="function")save(true);
+  const pay=Math.round(payOf(3000*(i+1),700*(i+1))*(first?1:.35)+R.kills*payOf(40,2));mgEarn(pay);z.earned+=pay;z.done[i]=1;z.un=Math.max(z.un,Math.min(11,i+2));if(typeof save==="function")save(true);
   const show=()=>doneScreen(pay,first);if(m.post)playCut(m.post,()=>{if(m.post2)playCut(m.post2,show);else show()});else show()}
 // ---------- survival ----------
 function survStep(dt){if(R.mode!=="surv"||P.dead)return;const left=enemiesLeft();
   if(R.inWave){R.spT=(R.spT||0)-dt;if(R.toSpawn>0&&R.spT<=0&&left<Math.min(16,6+R.wave)){R.spT=Math.max(.5,2-R.wave*.08);R.toSpawn--;const w=R.wave,types=[["bot",6],["rusher",w>=3?3:0],["heavy",w>=4?2:0],["sniper",w>=5?2:0],["suit",w>=6?3:0]].filter(x=>x[1]>0);
       const[k]=pickW(types),p=pick(spawnPts("e"));const e=spawnE(k,p[0],p[1],"en");e.hp=e.max=e.max*(1+w*.06)}
     if(R.wave%5===0&&!R.bossSp&&R.toSpawn<=2){R.bossSp=1;const p=pick(spawnPts("e"));const b=spawnE("glad",p[0],p[1],"en");b.hp=b.max=1600+R.wave*120}
-    if(R.toSpawn<=0&&left===0){R.inWave=0;R.waveT=9;const z=codS(),pay=payOf(400*R.wave,30*R.wave);earn(pay);z.earned+=pay;z.waves++;if(R.wave>z.best)z.best=R.wave;R.paid=(R.paid||0)+pay;
+    if(R.toSpawn<=0&&left===0){R.inWave=0;R.waveT=9;const z=codS(),pay=payOf(400*R.wave,30*R.wave);mgEarn(pay);z.earned+=pay;z.waves++;if(R.wave>z.best)z.best=R.wave;R.paid=(R.paid||0)+pay;
       say(null,L(`Wave ${R.wave} cleared! +${fmt(pay)} Duecks`,`Ondata ${R.wave} superata! +${fmt(pay)} Dueck`),3,1);for(const w of P.w)P.am[w].res=Math.max(P.am[w].res,ws(w).res);P.gren=Math.max(P.gren,2)}}
   else{R.waveT-=dt;R.obj=L(`Wave ${R.wave+1} in ${Math.ceil(R.waveT)}`,`Ondata ${R.wave+1} tra ${Math.ceil(R.waveT)}`);if(R.waveT<=0){R.wave++;R.inWave=1;R.toSpawn=5+R.wave*3;R.bossSp=0;R.obj=L(`Wave ${R.wave}`,`Ondata ${R.wave}`)}}}
 function startSurv(){newRun("surv");R.wave=0;R.waveT=4;R.inWave=0;st="play";lock()}

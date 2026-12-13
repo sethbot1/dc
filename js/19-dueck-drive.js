@@ -4,7 +4,7 @@
 const DRV=(()=>{
 const PCOK=(()=>{try{return!!document.createElement("canvas").getContext("webgl2")&&!matchMedia("(pointer:coarse)").matches}catch(e){return false}})();
 const VER="15";
-const cl=(v,a,b)=>v<a?a:v>b?b:v,base=()=>Math.max(G.cps||0,(G.click||1)*3,1),payOf=(a,m)=>Math.round(Math.max(a,base()*m)),priceOf=c=>Math.round(Math.max(c[0],base()*c[1]));
+const cl=(v,a,b)=>v<a?a:v>b?b:v,base=()=>Math.max(G.cps||0,(G.click||1)*3,1),payOf=(a,m)=>Math.round(Math.max(a,base()*m)),priceOf=c=>stablePrice(c);
 const num=(v,d=0)=>{v=+v;return isFinite(v)?v:d},obj=v=>v&&typeof v==="object"&&!Array.isArray(v)?v:{};
 const CARS=["pico","vento","drago","fulmine","spettro"];
 // ---------- save: kept tidy so a bad or old save can't break the game ----------

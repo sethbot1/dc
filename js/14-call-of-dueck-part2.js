@@ -6,7 +6,7 @@
 // When none of the three fits anywhere, the game is over. Every point pays Duecks; fancier tiles pay more.
 const BB=(()=>{
 const rr=(a,b)=>a+Math.random()*(b-a),cl=(v,a,b)=>Math.max(a,Math.min(b,v)),TAU=Math.PI*2;
-const base=()=>Math.max(G.cps||0,(G.click||1)*3,1),priceOf=c=>Math.round(Math.max(c[0],base()*c[1]));
+const base=()=>Math.max(G.cps||0,(G.click||1)*3,1),priceOf=c=>stablePrice(c);
 const nf=n=>Math.round(n).toLocaleString(LANG==="it"?"it-IT":"en-US"),N=a=>L(a[0],a[1]);
 const sr=(s,i)=>{const v=Math.sin(s*12.9898+i*78.233)*43758.5453;return v-Math.floor(v)};
 const GN=8,PAY=.04;
@@ -92,7 +92,7 @@ function checkStuck(){if(st!=="play")return;const left=tray.filter(q=>!q.used);i
   endGame(L("No piece fits anywhere. The board is full!","Nessun pezzo entra. La tavola è piena!"))}
 function shuffle(){if(st!=="play"||R.rr<=0)return;R.rr--;R.stuck=0;const used=tray.map(q=>q.used);deal();tray.forEach((q,i)=>{if(used[i]&&tray.some(p=>!p.used))q.used=0});SFX.shuffle();checkStuck();snap()}
 function endGame(why){if(st!=="play")return;st="end";R.why=why;R.end=1.5;drag=null;SFX.lose()}
-function payOut(v){if(!(v>0))return;earn(v);bbS().earned+=v;R.paid+=v}
+function payOut(v){if(!(v>0))return;mgEarn(v);bbS().earned+=v;R.paid+=v}
 function finish(){const z=bbS();delete z.run;const v=Math.round(R.score*base()*PAY*SKN[z.sk].m);payOut(v);z.games++;z.lines+=R.lines;z.clears+=R.clears;z.combo=Math.max(z.combo,R.best);
   const nb=R.score>z.best&&R.score>0;z.best=Math.max(z.best,R.score);if(nb){SFX.big();coinRain(24)}else if(v>0){SFX.win();coinRain(10)}st="over";R.nb=nb;card();ui(true);if(typeof save==="function")save(true)}
 // ---------- tiles: drawn once per colour and per skin, then stamped ----------

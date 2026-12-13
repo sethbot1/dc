@@ -12,7 +12,7 @@ const N=a=>L(a[0],a[1]),rr=(a,b)=>a+Math.random()*(b-a),cl=(v,a,b)=>Math.max(a,M
 const rrp=(g,x,y,w,h,r)=>{r=Math.min(r,w/2,h/2);g.beginPath();g.moveTo(x+r,y);g.arcTo(x+w,y,x+w,y+h,r);g.arcTo(x+w,y+h,x,y+h,r);g.arcTo(x,y+h,x,y,r);g.arcTo(x,y,x+w,y,r);g.closePath()};
 let sd=4242;const R=()=>(sd=(sd*16807)%2147483647)/2147483647,RP=a=>a[Math.floor(R()*a.length)];
 const DIRS=[[1,0],[0,1],[-1,0],[0,-1]],nodeP=(i,j)=>({x:(i*BK+.5)*T,y:(j*BK+.5)*T}),near=(a,b)=>hyp(a.x-b.x,a.y-b.y);
-const base=()=>Math.max(G.cps||0,(G.click||1)*3,1),priceOf=c=>Math.round(Math.max(c[0],base()*c[1]));
+const base=()=>Math.max(G.cps||0,(G.click||1)*3,1),priceOf=c=>stablePrice(c);
 // ---------- districts ----------
 const DN={old:["Old Town","Centro storico"],down:["Downtown","Città nuova"],hills:["The Hills","Le Colline"],ind:["Industrial Zone","Zona industriale"],port:["The Port","Il Porto"],beach:["Spiaggia d'Oro","Spiaggia d'Oro"]};
 const DCOL={old:"#b8553a",down:"#7d8794",hills:"#5d8a3a",ind:"#8a7a5a",port:"#4f6f86",beach:"#e8d49a"};
@@ -261,7 +261,7 @@ function misStep(dt,spd){const s=curStep();if(!s||s.t==="plan")return;if(s.time)
     case"wreck":if(!mis.foes.some(c=>!(c.wreck>0)&&c.burnt===undefined))nextStep();break}}
 function clearMisCars(){if(!mis)return;cars=cars.filter(c=>!(mis.foes.includes(c)||c===mis.tgt||(c===mis.car&&c!==P)));}
 function misDone(){const m=mfS(),M=mis.M,r0=rankI();let pay=storyPay(M),cut=0;if(M.heist&&mis.crew){CREW.forEach(q=>cut+=q.o[mis.crew[q.k]].cut);pay=Math.round(pay*(1-cut));m.heist=Math.max(m.heist,pay);if(m.rep<70)m.rep=70}
-  m.st=Math.max(m.st,mis.i+1);m.miss++;m.rep+=M.rep;m.earned+=pay;m.best=Math.max(m.best,pay);earn(pay);sess.jobs++;sess.earned+=pay;clearMisCars();const done=mis;mis=null;
+  m.st=Math.max(m.st,mis.i+1);m.miss++;m.rep+=M.rep;m.earned+=pay;m.best=Math.max(m.best,pay);mgEarn(pay);sess.jobs++;sess.earned+=pay;clearMisCars();const done=mis;mis=null;
   if(M.heist){wanted=0;cars=cars.filter(c=>c.kind!=="pol");heli=null;if(P){P.vx=P.vy=0}}
   SFX.win(2);coinRain(PERF?8:30);const r1=rankI(),last=done.i===MIS.length-1;
   card(`<h2>${last?L("The new <i>Don</i>","Il nuovo <i>Don</i>"):L("Mission <i>passed</i>","Missione <i>compiuta</i>")}</h2><p>${N(M.n)}${last?" · "+L("You got away by sea with the whole vault. The island is yours.","Sei scappato via mare con tutto il caveau. L'isola è tua."):""}</p>
@@ -298,7 +298,7 @@ function target(){if(mis){const s=curStep();if(!s)return null;if(s.t==="steal"||
   if(!job)return VILLA;if(job.ty==="col")return job.left.reduce((a,s)=>!a||near(me(),s)<near(me(),a)?s:a,null);if(job.ty==="race")return job.pts[0];if(job.ty==="taxi")return P!==job.car?job.car:job.stage?job.to:job.from;
   if(job.ty==="exp")return P&&P.vt===job.vt&&!P.tank?LOC.dock:job.tgt&&!(job.tgt.wreck>0)&&job.tgt.burnt===undefined?job.tgt:null;return job.pts[job.stage]}
 function failJob(why){clearJob();msg(why,3.5);SFX.lose();ui(true)}
-function doneJob(){const m=mfS(),j=job;let pay=j.pay;if(j.ty==="taxi")pay=Math.round(j.pay*(j.fares/3));earn(pay);m.jobs++;m.earned+=pay;m.best=Math.max(m.best,pay);const r0=rankI();m.rep+=j.rep;sess.jobs++;sess.earned+=pay;clearJob();
+function doneJob(){const m=mfS(),j=job;let pay=j.pay;if(j.ty==="taxi")pay=Math.round(j.pay*(j.fares/3));mgEarn(pay);m.jobs++;m.earned+=pay;m.best=Math.max(m.best,pay);const r0=rankI();m.rep+=j.rep;sess.jobs++;sess.earned+=pay;clearJob();
   SFX.win(2);coinRain(PERF?8:24);const r1=rankI();card(`<h2>${L("Bravo! <i>Job done</i>","Bravo! <i>Lavoro fatto</i>")}</h2><p>${N(JOBN[j.ty])}</p>
     <dl class="tdres"><dt>${L("The Don pays","Il Don paga")}</dt><dd>+${fmt(pay)}</dd><dt>${L("Respect","Rispetto")}</dt><dd>+${j.rep}</dd><dt>${L("Rank","Grado")}</dt><dd>${N(RANKS[r1][0])}</dd></dl>
     ${r1>r0?`<p class="mfup">${L(`Promoted to ${N(RANKS[r1][0])}!`,`Promosso a ${N(RANKS[r1][0])}!`)}</p>`:""}<button class="tdbig" data-x>${L("Back to the streets","Torna in strada")}</button>`);if(r1>r0)SFX.big();ui(true)}
@@ -407,8 +407,8 @@ function step(dt){t+=dt;hitCD-=dt;fireCD-=dt;shake=Math.max(0,shake-dt*2);const 
   const slow=onFoot||spd<90;let at=null;for(const d of DOORS)if(near(ref,d)<(onFoot?30:46)){at=d;break}
   if(at&&slow&&doorLock!==at.id&&!(P&&(P.tank||P.jet))){doorLock=at.id;openDoor(at)}else if(!at)doorLock=null;
   // golden cannoli
-  for(let i=0;i<CANNOLI.length;i++){if(m.cn.includes(i))continue;const c=CANNOLI[i];if(near(ref,c)<28){m.cn.push(i);const v=Math.round(Math.max(500,base()*20));earn(v);m.earned+=v;SFX.coin();SFX.tone(1320,.2,"triangle",.05,.1);
-    fxT(c.x,c.y-20,`+${fmt(v)}`,"#ffd34d");if(m.cn.length===CANNOLI.length){const b=Math.round(Math.max(100000,base()*2000));earn(b);m.earned+=b;SFX.big();msg(L(`All 30 golden cannoli! +${fmt(b)} Duecks`,`Tutti i 30 cannoli d'oro! +${fmt(b)} Dueck`),5)}else msg(L(`Golden cannolo ${m.cn.length}/30`,`Cannolo d'oro ${m.cn.length}/30`),2)}}
+  for(let i=0;i<CANNOLI.length;i++){if(m.cn.includes(i))continue;const c=CANNOLI[i];if(near(ref,c)<28){m.cn.push(i);const v=Math.round(Math.max(500,base()*20));mgEarn(v);m.earned+=v;SFX.coin();SFX.tone(1320,.2,"triangle",.05,.1);
+    fxT(c.x,c.y-20,`+${fmt(v)}`,"#ffd34d");if(m.cn.length===CANNOLI.length){const b=Math.round(Math.max(100000,base()*2000));mgEarn(b);m.earned+=b;SFX.big();msg(L(`All 30 golden cannoli! +${fmt(b)} Duecks`,`Tutti i 30 cannoli d'oro! +${fmt(b)} Dueck`),5)}else msg(L(`Golden cannolo ${m.cn.length}/30`,`Cannolo d'oro ${m.cn.length}/30`),2)}}
   if(mis)misStep(dt,spd);else if(job)jobStep(dt,spd)}
 function policeStep(dt,ref,spd,ov){
   if(callT>0){callT-=dt;if(callT<=0&&!wanted)addWanted(1,L("Someone called the police!","Qualcuno ha chiamato la polizia!"))}

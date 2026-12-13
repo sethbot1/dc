@@ -6,7 +6,7 @@ const PCOK=(()=>{try{return!!document.createElement("canvas").getContext("webgl2
 const N=a=>L(a[0],a[1]),TAU=Math.PI*2,cl=(v,a,b)=>v<a?a:v>b?b:v,rr=(a,b)=>a+Math.random()*(b-a),lerp=(a,b,t)=>a+(b-a)*t,hyp=Math.hypot;
 const angD=(a,b)=>{let d=(b-a)%TAU;if(d>Math.PI)d-=TAU;if(d<-Math.PI)d+=TAU;return d};
 const pick=a=>a[Math.floor(Math.random()*a.length)];
-const base=()=>Math.max(G.cps||0,(G.click||1)*3,1),payOf=(a,m)=>Math.round(Math.max(a,base()*m)),priceOf=c=>Math.round(Math.max(c[0],base()*c[1]));
+const base=()=>Math.max(G.cps||0,(G.click||1)*3,1),payOf=(a,m)=>Math.round(Math.max(a,base()*m)),priceOf=c=>stablePrice(c);
 // ---------- weapons (the same kitchen arsenal as Call of Dueck, plus your fists) ----------
 // dmg per bullet, rpm, mag, reserve, hip spread, aim spread, recoil, reload s, fov when aiming, pellets, auto
 const WP={
@@ -51,7 +51,7 @@ const famS=()=>{if(!S.fam||typeof S.fam!=="object"||Array.isArray(S.fam))S.fam={
   if(!Array.isArray(z.stunts))z.stunts=[];z.stunts=[...new Set(z.stunts.filter(i=>Number.isInteger(i)&&i>=0&&i<16))];if(!Array.isArray(z.ramp))z.ramp=[];z.ramp=[...new Set(z.ramp.filter(i=>Number.isInteger(i)&&i>=0&&i<8))];
   if(!z.race||typeof z.race!=="object"||Array.isArray(z.race))z.race={};for(const k of Object.keys(z.race)){const v=+z.race[k];if(!(v>0)||!/^[0-9]$/.test(k))delete z.race[k];else z.race[k]=v}if(!Array.isArray(z.dogs))z.dogs=[];z.dogs=z.dogs.filter(d=>d&&typeof d==='object'&&Number.isInteger(d.b)&&d.b>=0&&d.b<8&&typeof d.n==='string'&&typeof d.k==='string').slice(0,8).map(d=>({k:d.k.slice(0,16),n:d.n.slice(0,16),b:d.b}));z.st=Math.min(z.st,MIS.length);return z};
 // pay real Duecks, and count it for the family's leaderboard too
-function payOut(v,job){v=Math.max(0,Math.round(v));if(!v)return 0;earn(v);const z=famS();z.earned+=v;if(job){z.jobs++;try{const m=MF.stats();m.jobs++;m.earned+=v}catch(e){}}return v}
+function payOut(v,job){v=Math.max(0,Math.round(v));if(!v)return 0;mgEarn(v);const z=famS();z.earned+=v;if(job){z.jobs++;try{const m=MF.stats();m.jobs++;m.earned+=v}catch(e){}}return v}
 function spend(v){if(S.d<v)return false;S.d-=v;famS().spent+=v;return true}
 // ---------- sound (all made here, nothing loaded) ----------
 let AC=null,NB=null,MG=null;

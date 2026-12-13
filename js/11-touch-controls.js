@@ -426,8 +426,8 @@ function move(k){const a=R.A[k],opts=NEXT[k][a.at];if(!opts)return;const to=opts
   if(to===SPOTAT[k])a.wait=Math.max(1.8,rr(4.2,6.6)-a.lv*.15),snd.near(k);else if(to==="lhall"||to==="rhall")snd.step(.5);else if(to==="vent")snd.rattle(.55);else if(to==="kitchen")snd.pots()}
 function powerOut(){R.pow=0;R.pout=1;R.LD=R.RD=R.VD=false;R.light=null;R.torch=false;R.fan=false;R.wind=false;R.cam=false;R.po={ph:0,t:rr(5,14)};snd.out();snd.door();syncKey="";msg(L("The power's out...","È saltata la corrente..."),3)}
 function kill(k,po){if(st!=="play")return;const z=nsS();st="scare";R.cam=false;R.camT=0;R.kill={who:k,t:0,po:!!po};snd.scare();z.deaths++;z.by[po?"pout":k]++;
-  R.pay=Math.round(payFor(R.n)*R.hr/6*.15);if(R.pay>0){earn(R.pay);z.earned+=R.pay}syncKey="";$("nsMsg").classList.add("fade")}
-function win(){const z=nsS(),n=R.n,first=n>z.best;st="win";R.wt=0;R.cam=false;R.camT=0;R.light=null;R.torch=false;R.pay=payFor(n)*(first?2:1);R.first=first;earn(R.pay);z.earned+=R.pay;z.wins++;
+  R.pay=Math.round(payFor(R.n)*R.hr/6*.15);if(R.pay>0){mgEarn(R.pay);z.earned+=R.pay}syncKey="";$("nsMsg").classList.add("fade")}
+function win(){const z=nsS(),n=R.n,first=n>z.best;st="win";R.wt=0;R.cam=false;R.camT=0;R.light=null;R.torch=false;R.pay=payFor(n)*(first?2:1);R.first=first;mgEarn(R.pay);z.earned+=R.pay;z.wins++;
   if(n===6)z.n6++;z.best=Math.max(z.best,n);if(n>=z.un&&n<6)z.un=n+1;snd.chime();setTimeout(()=>{if(open)SFX.win()},2600);syncKey="";$("nsMsg").classList.add("fade")}
 function msg(s,sec){const m=$("nsMsg");m.textContent=s;m.classList.remove("fade");clearTimeout(msg.tm);msg.tm=setTimeout(()=>m.classList.add("fade"),sec*1000)}
 // ---------- controls ----------
@@ -480,7 +480,7 @@ function ui(){const z=nsS();$("nsCash").textContent=fmt(S.d);$("nsBest").textCon
 // ---------- window and input ----------
 function openNS(){closeAllWins();open=true;$("nsw").hidden=false;hideTip();cv=$("nscv");buildControls();syncKey="";whoKey="";if(st!=="play")card();
   requestAnimationFrame(()=>{layout();lastF=0;if(!raf)raf=requestAnimationFrame(frame)});ui()}
-function closeNS(){if(R&&st==="play"){const z=nsS();R.pay=Math.round(payFor(R.n)*R.hr/6*.15);if(R.pay>0){earn(R.pay);z.earned+=R.pay}}open=false;$("nsw").hidden=true;ov().innerHTML="";st="menu";R=null}
+function closeNS(){if(R&&st==="play"){const z=nsS();R.pay=Math.round(payFor(R.n)*R.hr/6*.15);if(R.pay>0){mgEarn(R.pay);z.earned+=R.pay}}open=false;$("nsw").hidden=true;ov().innerHTML="";st="menu";R=null}
 const off=$("nsOff"),held=new Map();
 off.addEventListener("pointerdown",e=>{const b=e.target.closest("[data-a]");if(!b||b.disabled)return;e.preventDefault();const a=b.dataset.a;
   if(a.length===2)return setGate(a);try{b.setPointerCapture(e.pointerId)}catch(_){}held.set(e.pointerId,a);if(a==="T")setTorch(true);else if(a==="G")setFan(true);else setLight(a,true)});
@@ -1075,11 +1075,11 @@ const TIP3={pom:["If he sees you, run, break his line of sight and hide. Your fl
   gno:["When a vent rattles right above you, move away. If Gnocchi drops out, burn him with your flashlight until he flees.","Quando un condotto sferraglia sopra di te, spostati. Se Gnocchi cade giù, bruciagli addosso la torcia finché scappa."],ana:["L'Ananas only moves while nobody is looking at it. Keep it in your light and back away. Watching it on a camera works too.","L'Ananas si muove solo quando nessuno lo guarda. Tienilo nella luce e indietreggia. Anche guardarlo in telecamera funziona."],
   fat:["Listen for the scooter. When the engine gets loud, get out of the hallway and into a room.","Ascolta il motorino. Quando il motore si fa forte, esci dal corridoio ed entra in una stanza."],non:["Rewind Nonna's tape at her VCR (hold E) before it runs out. Check the meter on your tablet.","Riavvolgi la cassetta della Nonna (tieni E al videoregistratore) prima che finisca. Controlla il livello sul tablet."],
   gel:["Don't stand still for too long. When frost creeps in, turn around and melt Gelato with your flashlight.","Non stare fermo troppo a lungo. Quando arriva il gelo, girati e sciogli Gelato con la torcia."]};
-function dead(){const f=frS(),p=pay(),got=Math.round(NT.brk.reduce((a,c)=>a+c,0)*payFor(1)*.1+NT.coins*p.coin);if(got>0){earn(got);f.earned+=got}f.deaths++;f.coins+=NT.coins;unlock();
+function dead(){const f=frS(),p=pay(),got=Math.round(NT.brk.reduce((a,c)=>a+c,0)*payFor(1)*.1+NT.coins*p.coin);if(got>0){mgEarn(got);f.earned+=got}f.deaths++;f.coins+=NT.coins;unlock();
   const tip=J.how==="hide"?L("They saw you climb in, or heard you breathing. Hold your breath (Space) the moment they're outside.","Ti hanno visto entrare, o ti hanno sentito respirare. Trattieni il fiato (Spazio) appena sono fuori."):N(TIP3[J.k]);
   ui(`<div class="dcp menu"><h2>${L("Caught!","Preso!")}</h2><p>${L(`${N(WHO[J.k].n)} got you at ${NT.hr||12} AM.`,`${N(WHO[J.k].n)} ti ha preso alle ${NT.hr||12}.`)}</p><p class="nstip">${tip}</p><p>${L("Duecks for your trouble","Dueck per il disturbo")}: <b>+${fmt(got)}</b></p>
     <div class="dcbtns"><button class="big" data-act="restart" data-go=1>${L("Try again","Riprova")}</button><button data-act="menu">${L("All nights","Tutte le notti")}</button></div></div>`)}
-function win(how){if(st!=="play")return;const f=frS(),p=pay(),lv=NT.lv,first=lv>f.best;st="won";stopLoops();const g=Math.round(p.base*(how==="escape"?1.5:.8)*(first?2:1)+NT.coins*p.coin);earn(g);f.earned+=g;f.best=Math.max(f.best,lv);f.un=Math.min(3,Math.max(f.un,lv+1));f.coins+=NT.coins;if(how==="escape")f.esc++;
+function win(how){if(st!=="play")return;const f=frS(),p=pay(),lv=NT.lv,first=lv>f.best;st="won";stopLoops();const g=Math.round(p.base*(how==="escape"?1.5:.8)*(first?2:1)+NT.coins*p.coin);mgEarn(g);f.earned+=g;f.best=Math.max(f.best,lv);f.un=Math.min(3,Math.max(f.un,lv+1));f.coins+=NT.coins;if(how==="escape")f.esc++;
   unlock();snd.chime();if(typeof coinRain==="function")try{coinRain()}catch(e){}
   ui(`<div class="dcp menu"><h2>${how==="escape"?L("You got out!","Sei uscito!"):"6 AM"}</h2><p>${how==="escape"?L("The front doors slam shut behind you. Something presses its face against the glass.","Le porte si chiudono di colpo alle tue spalle. Qualcosa preme la faccia contro il vetro."):L("The morning shift unlocks the doors. They've all gone back to the stage... for now.","Il turno del mattino apre le porte. Sono tornati tutti sul palco... per ora.")}${first?" "+L("First time: double pay!","Prima volta: paga doppia!"):""}</p>
     <div class="pzbig">+${fmt(g)}<small>Duecks</small></div>${NT.coins?`<p>🪙 ${L(`Golden Duecks found: ${NT.coins}`,`Dueck d'oro trovati: ${NT.coins}`)}</p>`:""}

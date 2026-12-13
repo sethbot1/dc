@@ -94,7 +94,7 @@ if(LANG==="it")document.querySelectorAll("[data-i]").forEach(el=>{if(IT[el.datas
 $("saveTxt").placeholder=L("Export shows your save here. Paste a save here and press Import.","Esporta mostra qui il salvataggio. Incolla un salvataggio e premi Importa.");
 $("langBtn").textContent=L("Italiano","English");
 
-const SUF=["","K","M","B","T","Qa","Qi","Sx","Sp","Oc","No","Dc","UDc","DDc","TDc","QaDc","QiDc","SxDc","SpDc","OcDc","NoDc","Vg"];
+const SUF=["","K","M","B","T","Qa","Qi","Sx","Sp","Oc","No","Dc","UDc","DDc","TDc","QaDc","QiDc","SxDc","SpDc","OcDc","NoDc","Vg","UVg","DVg","TVg","QaVg","QiVg","SxVg","SpVg","OcVg","NoVg","Tg","UTg","DTg","TTg","QaTg","QiTg","SxTg","SpTg","OcTg","NoTg","Qd","UQd","DQd","TQd","QaQd","QiQd","SxQd","SpQd","OcQd","NoQd","Qq"];
 function fmt(n){if(!isFinite(n))return"∞";if(n<1000)return n<10&&n%1?n.toFixed(1):Math.floor(n).toString();
   const e=Math.floor(Math.log10(n)/3);if(e>=SUF.length)return n.toExponential(2);const v=n/Math.pow(1000,e);
   return(v<10?v.toFixed(2):v<100?v.toFixed(1):Math.floor(v))+" "+SUF[e];}
@@ -136,6 +136,17 @@ const B=[
  ["Principal's Office","Principal's Offices","You're not in trouble. You're being promoted.","Ufficio del Preside","Uffici del Preside","Non sei nei guai. Sei promosso.",1e31,2.1e21,330],
  ["Dueck University","Dueck Universities","Four years, one major: Dueck.","Università Dueck","Università Dueck","Quattro anni, un solo indirizzo: Dueck.",1.5e32,1.5e22,50],
 ].map(([en,enp,end,it,itp,itd,cost,cps,hue,img],i)=>({i,name:L(en,it),pl:L(enp,itp),desc:L(end,itd),cost,cps,hue,img}));
+// Season 2 "Le Stelle": 80 more shops after the school ones. Each costs ×18 and makes ×7 the one before.
+// They only open in Season 2 (S.s2, see 19-season2.js); in Season 1 they stay hidden and are never owned.
+const S2_SHOP0=B.length;
+{const C_EN=["Orion","Andromeda","Cassiopeia","Pegasus","Lyra","Cygnus","Aquila","Draco","Phoenix","Perseus","Hercules","Centaurus","Hydra","Virgo","Leo","Scorpius","Sagittarius","Gemini","Taurus","Aries"],
+  C_IT=["Orione","Andromeda","Cassiopea","Pegaso","Lira","Cigno","Aquila","Drago","Fenice","Perseo","Ercole","Centauro","Idra","Vergine","Leone","Scorpione","Sagittario","Gemelli","Toro","Ariete"],
+  K=[["Outpost","Outposts","Avamposto","Avamposti","A Dueck stand among the stars. Espresso in zero gravity.","Un chiosco di Dueck tra le stelle. Espresso a gravità zero."],
+     ["Observatory","Observatories","Osservatorio","Osservatori","Looks for Duecks in deep space. Always finds them.","Cerca Dueck nello spazio profondo. Li trova sempre."],
+     ["Colony","Colonies","Colonia","Colonie","A whole world of Nonnas, cooking for the galaxy.","Un mondo intero di Nonne che cucinano per la galassia."],
+     ["Empire","Empires","Impero","Imperi","Every star in it makes Duecks. Every planet has a pizzeria.","Ogni stella produce Dueck. Ogni pianeta ha una pizzeria."]];
+ for(let k=0;k<80;k++){const pv=B[B.length-1],c=k%20,t=Math.floor(k/20),[en,enp,it,itp,den,dit]=K[t];
+  B.push({i:B.length,name:L(`${C_EN[c]} ${en}`,`${it} di ${C_IT[c]}`),pl:L(`${C_EN[c]} ${enp}`,`${itp} di ${C_IT[c]}`),desc:L(den,dit),cost:pv.cost*18,cps:pv.cps*7,hue:(k*47)%360,s2:1})}}
 
 const TIER_AT=[1,5,25,50,100,150,200,250,300,350,400];
 const TIER_CM=[10,50,500,5e4,5e6,5e8,5e10,5e13,5e16,5e19,5e22];
@@ -158,6 +169,9 @@ const CLICK_IT=["Pizzico Deciso","Bacio dello Chef","Doppio Pizzico","Bravo!","B
 CLICK_EN.forEach((n,k)=>U.push({id:"c"+k,name:L(n,CLICK_IT[k]),desc:L("Clicking gains <b>+1%</b> of your Duecks per second.","Ogni clic guadagna <b>+1%</b> dei tuoi Dueck al secondo."),cost:5e4*Math.pow(100,k),kind:"c",hue:300,tier:k,unlock:()=>S.hand>=1e3*Math.pow(100,k)}));
 const GN_EN=["Extra Virgin Olive Oil","Fresh Basil","San Marzano Tomatoes","Buffalo Mozzarella","Parmigiano Reggiano","Prosciutto di Parma","Balsamic of Modena","Bronze-Cut Pasta","Al Dente","Wood-Fired Oven","Sunday Ragù","White Truffle","Tiramisù","Cannoli","Limoncello","Aperitivo Hour","Nonna's Secret Sauce","The Perfect Recipe","Sharpened Pencils","Fresh Notebook","Gold Star Sticker","Hall Pass","Honor Roll","Perfect Attendance","Straight A's","Valedictorian"];
 const GN_IT=["Olio Extravergine","Basilico Fresco","Pomodori San Marzano","Mozzarella di Bufala","Parmigiano Reggiano","Prosciutto di Parma","Aceto Balsamico di Modena","Pasta Trafilata al Bronzo","Al Dente","Forno a Legna","Ragù della Domenica","Tartufo Bianco","Tiramisù","Cannoli","Limoncello","L'Ora dell'Aperitivo","Il Sugo Segreto della Nonna","La Ricetta Perfetta","Matite Temperate","Quaderno Nuovo","Stellina d'Oro","Permesso di Uscita","Albo d'Onore","Presenza Perfetta","Tutti Dieci","Primo della Classe"];
+// Season 2: 24 more ingredients, +10% each, about 300 times apart in cost (only in Season 2)
+{const N2=[["Black Truffle","Tartufo Nero"],["White Truffle","Tartufo Bianco"],["Saffron of L'Aquila","Zafferano dell'Aquila"],["Bronte Pistachio","Pistacchio di Bronte"],["Amalfi Lemons","Limoni di Amalfi"],["Balsamic of Modena","Aceto Balsamico di Modena"],["Culatello di Zibello","Culatello di Zibello"],["Burrata","Burrata"],["Bottarga","Bottarga"],["Colatura di Alici","Colatura di Alici"],["Tropea Onions","Cipolle di Tropea"],["Pecorino Romano","Pecorino Romano"],["Gorgonzola","Gorgonzola"],["Nduja","'Nduja"],["Capers of Pantelleria","Capperi di Pantelleria"],["Taggiasca Olives","Olive Taggiasche"],["Piennolo Tomatoes","Pomodorini del Piennolo"],["Carnaroli Rice","Riso Carnaroli"],["Lardo di Colonnata","Lardo di Colonnata"],["Sicilian Blood Oranges","Arance Rosse di Sicilia"],["Starlight Basil","Basilico Stellare"],["Comet Mozzarella","Mozzarella Cometa"],["Moon Parmigiano","Parmigiano Lunare"],["Nonna's Secret","Il Segreto della Nonna"]];
+ N2.forEach(([en,it],k)=>{const cost=1e5*Math.pow(10,25*1.1+(k+1)*2.5);U.push({id:"s2g"+k,name:L(en,it),desc:L("All production <b>+10%</b>.","Tutta la produzione <b>+10%</b>."),pct:10,cost,kind:"g",hue:(200+k*23)%360,tier:26+k,unlock:()=>!!S.s2&&S.total>=cost/3})})}
 GN_EN.forEach((n,k)=>{const pct=5+k*2;U.push({id:"g"+k,name:L(n,GN_IT[k]),desc:L(`All production <b>+${pct}%</b>.`,`Tutta la produzione <b>+${pct}%</b>.`),pct,cost:1e5*Math.pow(10,k*1.1),kind:"g",hue:20+k*20,tier:k,unlock:()=>S.total>=1e5*Math.pow(10,k*1.1)/3});});
 const JOYAT=[10,25,50,80,110,140];
 JOYAT.forEach((at,k)=>{const f=0.5+0.25*k;U.push({id:"j"+k,name:L("Love ","Amore ")+ROM[k],desc:L(`Each trophy boosts production by a further <b>+${f.toFixed(2)}%</b>.`,`Ogni trofeo aumenta la produzione di un ulteriore <b>+${f.toFixed(2)}%</b>.`),f,cost:1e6*Math.pow(1000,k),kind:"j",hue:160,tier:k,unlock:()=>S.ach.size>=at})});
@@ -213,15 +227,24 @@ B.slice(14,21).forEach(b=>[1,50,100,200,300].forEach(v=>A.push({n:`${b.name} ${v
 [1e6,1e15].forEach((v,k)=>A.push({n:L(["Passive Income","Dividend King"][k],["Rendita","Re dei Dividendi"][k]),d:L(`Earn ${fmt(v)} from dividends.`,`Guadagna ${fmt(v)} dai dividendi.`),c:()=>S.divs>=v}));
 [1,10,100].forEach((v,k)=>A.push({n:L(["Ascended","Royalty","Emperor"][k],["Asceso","Reale","Imperatore"][k]),d:L(`Own ${v} Crown${v>1?"s":""}.`,`Possiedi ${v} Coron${v>1?"e":"a"}.`),c:()=>S.crown>=v}));
 // school shops (ids 21+): their trophies go last so older trophies keep their numbers
-B.slice(21).forEach(b=>[1,50,100,200,300].forEach(v=>A.push({n:`${b.name} ${v}`,d:L(`Own ${v} ${v>1?b.pl:b.name}.`,`Possiedi ${v} ${v>1?b.pl:b.name}.`),c:()=>S.own[b.i]>=v})));
+B.slice(21,S2_SHOP0).forEach(b=>[1,50,100,200,300].forEach(v=>A.push({n:`${b.name} ${v}`,d:L(`Own ${v} ${v>1?b.pl:b.name}.`,`Possiedi ${v} ${v>1?b.pl:b.name}.`),c:()=>S.own[b.i]>=v})));
 // big Crown goals, up to a million (appended so older trophies keep their numbers)
 [1e3,1e4,1e5,1e6].forEach((v,k)=>A.push({n:L(["King of Kings","Holy Roman Emperor","Ruler of the Multiverse","The Millionth Crown"][k],["Re dei Re","Sacro Romano Imperatore","Sovrano del Multiverso","La Milionesima Corona"][k]),d:L(`Own ${fmt(v)} Crowns.`,`Possiedi ${fmt(v)} Corone.`),c:()=>S.crown>=v}));
+// Le Stelle shops (Season 2): appended last so older trophies keep their numbers; hidden and unwinnable outside Season 2
+B.slice(S2_SHOP0).forEach(b=>[1,50,100,200,300].forEach(v=>A.push({n:`${b.name} ${v}`,d:L(`Own ${v} ${v>1?b.pl:b.name}.`,`Possiedi ${v} ${v>1?b.pl:b.name}.`),c:()=>!!S.s2&&S.own[b.i]>=v,s2:1})));
 
 // ---------- state ----------
 function fresh(){return{d:0,total:0,all:0,hand:0,clicks:0,own:B.map(()=>0),up:new Set(),ach:new Set(),halo:0,spent:0,hv:new Set(),asc:0,gold:0,play:0,run:0,last:Date.now(),buffs:[],brand:0,mute:false,lang:LANG,pf:{},ord:{},lim:{},shs:{},trades:0,profit:0,best:0,rp:0,divs:0,divEp:null,tips:[],combo:0,crown:0,cspent:0,cv:new Set(),ever:0,ascn:0,mchk:0,cx:{},ctr:0,cprof:0,kas:{net:0,played:0,best:0,spins:0,hands:0,races:0,rl:0},td:{waves:0,earned:0,wins:0,best:[0,0,0]},fish:{n:0,earned:0,sp:{},rod:0,bait:0,best:0},mafia:{jobs:0,earned:0,rep:0,car:0,best:0},ski:{runs:0,earned:0,best:0,far:0,ski:0,gd:[],combo:0},foot:null,pz:null,ns:null,dc:null,ac:{lv:0,on:true}}}
 let S=fresh();
 const G={cps:0,click:0,nb:0,mult:1,base:0};
-function hydrate(o){if(!o||typeof o!=="object"||Array.isArray(o))throw new Error("bad save");const f=fresh();S=Object.assign(f,o);S.up=new Set(o.up||[]);S.ach=new Set(o.ach||[]);S.hv=new Set(o.hv||[]);S.cv=new Set(o.cv||[]);S.own=B.map((_,i)=>(o.own||[])[i]||0);
+// Saves carry a signature (sg = "<the save's last-played time>:<hash>"), so a save edited by hand gets noticed.
+// No false alarms: an older copy of the game (a tab left open from before an update, another device) writes a new
+// last-played time without re-signing, so its saves count as unsigned, and unsigned saves are never marked.
+// Only a save whose signature belongs to that exact save, but whose contents were changed afterwards, gets marked.
+// Even then it still loads and nothing is reset: it is only marked (S.tm) for a moderator to look at.
+const SGK="dk7"+"Rq!m"+"2Vz#";function sgOf(j){let h1=0xdeadbeef^j.length,h2=0x41c6ce57;const s=SGK+j;for(let i=0;i<s.length;i++){const c=s.charCodeAt(i);h1=Math.imul(h1^c,2654435761);h2=Math.imul(h2^c,1597334677)}h1=Math.imul(h1^(h1>>>16),2246822507)^Math.imul(h2^(h2>>>13),3266489909);h2=Math.imul(h2^(h2>>>16),2246822507)^Math.imul(h1^(h1>>>13),3266489909);return(h2>>>0).toString(36)+"."+(h1>>>0).toString(36)}
+function sgCheck(o){if(!("sg"in o))return;const sg=o.sg;delete o.sg;if(typeof sg!=="string")return;const i=sg.indexOf(":");if(i<0||sg.slice(0,i)!==String(o.last))return;if(sgOf(JSON.stringify(o))!==sg.slice(i+1))o.tm=(o.tm|0)+1}
+function hydrate(o){if(!o||typeof o!=="object"||Array.isArray(o))throw new Error("bad save");sgCheck(o);const f=fresh();S=Object.assign(f,o);S.up=new Set(o.up||[]);S.ach=new Set(o.ach||[]);S.hv=new Set(o.hv||[]);S.cv=new Set(o.cv||[]);S.own=B.map((_,i)=>(o.own||[])[i]||0);
   ["pf","ord","lim","shs"].forEach(k=>{if(!S[k]||typeof S[k]!=="object"||Array.isArray(S[k]))S[k]={}});if(!Array.isArray(S.tips))S.tips=[];
   // crypto and casino data: older saves do not have it, and anything broken is replaced with safe defaults
   if(!S.cx||typeof S.cx!=="object"||Array.isArray(S.cx))S.cx={};S.kas=Object.assign(fresh().kas,S.kas&&typeof S.kas==="object"&&!Array.isArray(S.kas)?S.kas:{});S.td=Object.assign(fresh().td,S.td&&typeof S.td==="object"&&!Array.isArray(S.td)?S.td:{});if(!Array.isArray(S.td.best))S.td.best=[0,0,0];S.fish=Object.assign(fresh().fish,S.fish&&typeof S.fish==="object"&&!Array.isArray(S.fish)?S.fish:{});if(!S.fish.sp||typeof S.fish.sp!=="object"||Array.isArray(S.fish.sp))S.fish.sp={};["n","earned","best"].forEach(k=>{if(typeof S.fish[k]!=="number"||!isFinite(S.fish[k]))S.fish[k]=0});S.fish.rod=Math.min(5,Math.max(0,S.fish.rod|0));S.fish.bait=Math.min(4,Math.max(0,S.fish.bait|0));if(typeof S.fish.deep!=="number"||!isFinite(S.fish.deep)||S.fish.deep<0)S.fish.deep=0;S.ski=Object.assign(fresh().ski,S.ski&&typeof S.ski==="object"&&!Array.isArray(S.ski)?S.ski:{});["runs","earned","best","far","combo"].forEach(k=>{if(typeof S.ski[k]!=="number"||!isFinite(S.ski[k])||S.ski[k]<0)S.ski[k]=0});if(!Array.isArray(S.ski.gd))S.ski.gd=[];S.ski.gd=S.ski.gd.filter(x=>typeof x==="string");S.ski.ski=Math.min(3,Math.max(0,S.ski.ski|0));if(!S.foot||typeof S.foot!=="object"||Array.isArray(S.foot))S.foot=null;if(!S.pz||typeof S.pz!=="object"||Array.isArray(S.pz))S.pz=null;if(!S.ns||typeof S.ns!=="object"||Array.isArray(S.ns))S.ns=null;S.mafia=Object.assign(fresh().mafia,S.mafia&&typeof S.mafia==="object"&&!Array.isArray(S.mafia)?S.mafia:{});["jobs","earned","rep","best"].forEach(k=>{if(typeof S.mafia[k]!=="number"||!isFinite(S.mafia[k])||S.mafia[k]<0)S.mafia[k]=0});S.mafia.car=Math.min(3,Math.max(0,S.mafia.car|0));["ctr","cprof"].forEach(k=>{if(typeof S[k]!=="number"||!isFinite(S[k]))S[k]=0});
@@ -255,16 +278,17 @@ function save(quiet){if(LOADFAIL){if(!quiet)toast(L("Saving is off","Salvataggio
 
 // ---------- economics ----------
 const has=id=>S.up.has(id), hv=id=>S.hv.has(id), crn=id=>S.cv.has(id);
-function costOf(b,n){const base=B[b].cost*Math.pow(1.15,S.own[b]);return base*(Math.pow(1.15,n)-1)/.15}
-function maxBuy(b){const base=B[b].cost*Math.pow(1.15,S.own[b]);return Math.max(0,Math.floor(Math.log(S.d*.15/base+1)/Math.log(1.15)))}
+function costOf(b,n){const base=B[b].cost*Math.pow(1.15,S.own[b])*(S.s2?s2Disc():1);return base*(Math.pow(1.15,n)-1)/.15}
+function maxBuy(b){const base=B[b].cost*Math.pow(1.15,S.own[b])*(S.s2?s2Disc():1);return Math.max(0,Math.floor(Math.log(S.d*.15/base+1)/Math.log(1.15)))}
 function buffMult(k){return S.buffs.reduce((m,x)=>m*(x[k]||1),1)}
 function recalc(){
-  let m=1;U.forEach(u=>{if(u.kind==="g"&&has(u.id))m*=1+u.pct/100});
+  let m=1;const ing=S.s2?s2IngMul():1;U.forEach(u=>{if(u.kind==="g"&&has(u.id))m*=1+u.pct/100*ing});
   let joy=1;U.forEach(u=>{if(u.kind==="j"&&has(u.id))joy+=u.f});
   m*=1+S.ach.size*0.01*joy;
-  m*=1+S.halo*(hv("h14")?.05:hv("h7")?.03:.02);
+  if(S.s2)m*=s2Mult();   // Season 2: Laurels, Blessings, Crowns, Stamps, Nonna and the skill tree (19-season2.js)
+  else{m*=1+S.halo*(hv("h14")?.05:hv("h7")?.03:.02);
   if(hv("h3"))m*=1.15;if(hv("h6"))m*=1.4;if(hv("h9"))m*=2;if(hv("h13"))m*=3;if(hv("h16"))m*=5;if(hv("h18"))m*=10;if(hv("h19"))m*=20;if(hv("h20"))m*=50;
-  m*=1+S.crown*.1;if(crn("c7"))m*=5;if(crn("c8"))m*=10;if(crn("c11"))m*=100;if(crn("c13"))m*=1000;
+  m*=1+S.crown*.1}if(crn("c7"))m*=5;if(crn("c8"))m*=10;if(crn("c11"))m*=100;if(crn("c13"))m*=1000;
   G.mult=m;
   const nb=S.own.reduce((a,b)=>a+b,0);G.nb=nb;const nonF=nb-S.own[0];
   let fd=0,fb=0;for(let t=0;t<TIER_AT.length;t++)if(has("b0_"+t)){if(t<3)fd++;else if(t===3)fb=.1;else fb*=[5,10,20,20,20,20,20][t-4]}
@@ -272,10 +296,17 @@ function recalc(){
   B.forEach(b=>{let per;if(b.i===0)per=.1*Math.pow(2,fd)+fb*nonF;else{let d=0;for(let t=0;t<TIER_AT.length;t++)if(has(`b${b.i}_${t}`))d++;per=b.cps*Math.pow(2,d)}
     b.per=per*m;cps+=S.own[b.i]*per});
   G.base=cps*m;G.cps=G.base*buffMult("cm");
-  let cp=hv("h15")?.05:0;U.forEach(u=>{if(u.kind==="c"&&has(u.id))cp+=.01});
-  G.click=((Math.pow(2,fd)+fb*nonF)*m+G.cps*cp)*buffMult("km");
+  let cp=hv("h15")?.05:0;U.forEach(u=>{if(u.kind==="c"&&has(u.id))cp+=.01});if(S.s2)cp+=s2ClickCps();
+  G.click=((Math.pow(2,fd)+fb*nonF)*m+G.cps*cp)*buffMult("km")*(S.s2?s2ClickMul():1);
 }
-function earn(v){S.d+=v;S.total+=v;S.all+=v;S.ever+=v}
+function earn(v){S.d+=v;S.total+=v;S.all+=v;S.ever+=v;if(S.s2)S.s2.made+=v}
+// Mini-game prices (every game's priceOf: [lowest price, seconds of production]) follow your production, so they never
+// get trivially cheap. In Season 2 a price is locked the first time the game shows it, so it doesn't creep up while you
+// save for it. It only gets a new price once your production is 10 times higher (or lower) than when it was locked.
+// Season 1 keeps the old prices that follow production smoothly.
+function stablePrice(c){const b=Math.max(G.cps||0,(G.click||1)*3,1);let v=b;
+  if(S.s2){const q=S.s2.pq&&typeof S.s2.pq==="object"?S.s2.pq:(S.s2.pq={}),k=c[0]+"|"+c[1];v=+q[k];if(!(v>0&&isFinite(v)&&b<=v*10&&b>=v/10))v=q[k]=b}
+  return Math.round(Math.max(c[0],v*c[1]))}
 function cpsBest(){if(G.cps>S.best)S.best=G.cps}
 
 // ---------- audio ----------
@@ -328,11 +359,11 @@ function popText(x,y,txt){if(PERF){const n=performance.now();if(n-lastPop<200)re
 // ---------- click ----------
 const face=$("face");face.style.backgroundImage=`url(${FACE})`;
 // click combo: clicks less than 0.9s apart build a streak, up to x2 (x3 with the Combo Master crown perk)
-let combo=0,lastClickT=0;const comboCap=()=>crn("c1")?200:100;
+let combo=0,lastClickT=0;const comboCap=()=>(crn("c1")?200:100)+(S.s2?s2ComboPlus():0);
 function showCombo(cm){const el=$("combo");if(combo<5){el.hidden=true;return}el.hidden=false;el.classList.toggle("max",combo>=comboCap());el.innerHTML=`${L("Combo","Combo")} <b>×${cm.toFixed(2)}</b> · ${combo}`}
 face.addEventListener("pointerdown",e=>{
   recalc();const nowC=performance.now();combo=nowC-lastClickT<900?combo+1:1;lastClickT=nowC;if(combo>S.combo)S.combo=combo;
-  const cm=1+Math.min(combo,comboCap())/100;const v=G.click*cm;earn(v);S.hand+=v;S.clicks++;showCombo(cm);
+  const cm=1+Math.min(combo,comboCap())/100;const v=G.click*cm*(S.s2?s2ClickHit():1);earn(v);S.hand+=v;S.clicks++;showCombo(cm);
   const sr=$("stage").getBoundingClientRect();const x=e.clientX-sr.left,y=e.clientY-sr.top;
   popText(x,y,"+"+fmt(v));burst(x,y,6);face.classList.add("hit");setTimeout(()=>face.classList.remove("hit"),80);
   blip(420+Math.random()*200);
@@ -360,17 +391,19 @@ setInterval(renderAC,250);
 // ---------- golden ----------
 let nextGold=Date.now()+rnd(90,240)*1000;
 function rnd(a,b){return a+Math.random()*(b-a)}
-function goldFreq(){let f=1;if(has("l0"))f*=2;if(has("l1"))f*=2;if(hv("h1"))f*=1.25;if(hv("h11"))f*=2;return f}
-function durMult(){let d=1;if(has("l2"))d*=2;if(hv("h4"))d*=1.25;return d}
+function goldFreq(){let f=1;if(has("l0"))f*=2;if(has("l1"))f*=2;if(hv("h1"))f*=1.25;if(hv("h11"))f*=2;if(S.s2)f*=s2GoldFreq();return f}
+function durMult(){let d=1;if(has("l2"))d*=2;if(hv("h4"))d*=1.25;if(S.s2)d*=s2GoldDur();return d}
 function spawnGold(){const g=document.createElement("button");g.className="golden";g.setAttribute("aria-label",L("Golden Dueck","Dueck d'Oro"));g.style.backgroundImage=`url(${FACE})`;
   g.style.left=rnd(5,85)+"vw";g.style.top=rnd(10,80)+"vh";document.body.appendChild(g);
   const kill=setTimeout(()=>g.remove(),13000);
   g.onclick=()=>{clearTimeout(kill);g.remove();S.gold++;goldEffect();blip(880,.12,"sine",.12);blip(1320,.15,"sine",.08)};
-  if(crn("c2"))setTimeout(()=>{if(g.isConnected)g.onclick()},2000);}
+  if(crn("c2"))setTimeout(()=>{if(g.isConnected)g.onclick()},2000);
+  if(S.s2&&!spawnGold.pair&&s2GoldPair()){spawnGold.pair=1;setTimeout(()=>{spawnGold();spawnGold.pair=0},700)}}
 function addBuff(name,secs,o){secs*=durMult();S.buffs=S.buffs.filter(b=>b.name!==name);S.buffs.push({name,end:Date.now()+secs*1000,...o})}
 function goldEffect(){recalc();const r=Math.random();
-  if(r<.42){const s=Math.round(77*durMult());addBuff("Mamma Mia!",77,{cm:7});toast("Mamma Mia!",L(`Production ×7 for ${s} seconds.`,`Produzione ×7 per ${s} secondi.`))}
-  else if(r<.75){const v=Math.min(S.d*.15,G.base*900)+13;earn(v);toast(L("Lucky!","Fortuna!"),"+"+fmt(v)+" Dueck"+L("s.","."))}
+  const gx=S.s2?s2GoldEffect():1,cm7=Math.round(7*gx*10)/10;
+  if(r<.42){const s=Math.round(77*durMult());addBuff("Mamma Mia!",77,{cm:cm7});toast("Mamma Mia!",L(`Production ×${cm7} for ${s} seconds.`,`Produzione ×${cm7} per ${s} secondi.`))}
+  else if(r<.75){const v=(Math.min(S.d*.15,G.base*900)+13)*gx*(S.s2?s2Lucky():1);earn(v);toast(L("Lucky!","Fortuna!"),"+"+fmt(v)+" Dueck"+L("s.","."))}
   else if(r<.88){const s=Math.round(13*durMult());addBuff("Espresso Rush",13,{km:777});toast("Espresso Rush",L(`Clicks ×777 for ${s} seconds. Go, go, go!`,`Clic ×777 per ${s} secondi. Presto, presto!`))}
   else{grinStorm();toast(L("Dueck Storm","Pioggia di Dueck"),L("It's raining faces. Click them.","Piovono facce. Cliccale."))}
   recalc();maybeTip();}
@@ -388,8 +421,8 @@ const rows=B.map(b=>{const el=document.createElement("button");el.className="bld
   $("slist").appendChild(el);return el});
 function nAmt(i){return amt<0?maxBuy(i):amt}
 function buyB(i){const n=nAmt(i);if(n<1)return;const c=costOf(i,n);if(c>S.d)return;S.d-=c;S.own[i]+=n;recalc();blip(300,.05,"square",.04)}
-function isOpen(i){return i===0||S.own[i]>0||S.all>=B[i].cost*.4||S.own[i-1]>0}
-function renderStore(){B.forEach((b,i)=>{const el=rows[i];const unlocked=isOpen(i);const teaser=!unlocked&&isOpen(i-1);el.hidden=!unlocked&&!teaser;
+function isOpen(i){if(B[i]&&B[i].s2&&!S.s2)return false;return i===0||S.own[i]>0||S.all>=B[i].cost*.4||S.own[i-1]>0}
+function renderStore(){B.forEach((b,i)=>{const el=rows[i];if(b.s2&&!S.s2){el.hidden=true;return}const unlocked=isOpen(i);const teaser=!unlocked&&isOpen(i-1);el.hidden=!unlocked&&!teaser;
   if(teaser){el.classList.add("lock");el.classList.remove("ok","no","has");el.style.setProperty("--p",0);el.querySelector(".nm").textContent="???";el.querySelector(".cs").textContent=fmt(b.cost);el.querySelector(".ow").textContent="";return}
   el.classList.remove("lock");const n=nAmt(i),c=costOf(i,Math.max(1,n));
   el.querySelector(".nm").textContent=b.name;el.querySelector(".cs").textContent=fmt(c)+(n>1?`  (×${n})`:"");el.querySelector(".ow").textContent=S.own[i]||"";
@@ -425,8 +458,8 @@ function renderUpg(av){const key=av.map(u=>u.id).join()+"|"+S.up.size;
 const atiles=A.map((a,i)=>{const el=document.createElement("div");el.className="ach";el.textContent=i+1;
   tipOn(el,()=>S.ach.has(i)?`<b>${a.n}</b>${a.d}<div class="q">${L("Won · +1% production","Vinto · +1% di produzione")}</div>`:`<b>${a.secret?"???":a.n}</b>${a.secret?L("A secret. Hint: the name at the top of the page likes attention. Lots of it.","Un segreto. Indizio: il nome in cima alla pagina vuole attenzioni. Tante."):a.d}<div class="q">${L("Not yet","Non ancora")}</div>`);$("agrid").appendChild(el);return el});
 function checkAch(){A.forEach((a,i)=>{if(!S.ach.has(i)&&a.c()){S.ach.add(i);toast(L("Trophy!","Trofeo!"),a.n);blip(990,.1,"sine",.08);recalc()}})}
-function renderAch(){atiles.forEach((el,i)=>el.classList.toggle("got",S.ach.has(i)));
-  $("achInfo").innerHTML=L(`<b>${S.ach.size}</b> of ${A.length} trophies. Each one adds +1% production, more with Love upgrades.`,`<b>${S.ach.size}</b> di ${A.length} trofei. Ognuno aggiunge +1% di produzione, di più con gli ingredienti Amore.`)}
+function renderAch(){atiles.forEach((el,i)=>{el.classList.toggle("got",S.ach.has(i));el.hidden=!!A[i].s2&&!S.s2});const AN=S.s2?A.length:A.filter(a=>!a.s2).length;
+  $("achInfo").innerHTML=L(`<b>${S.ach.size}</b> of ${AN} trophies. Each one adds +1% production, more with Love upgrades.`,`<b>${S.ach.size}</b> di ${AN} trofei. Ognuno aggiunge +1% di produzione, di più con gli ingredienti Amore.`)}
 
 // ---------- rebirth ----------
 // Laurels grow slowly: (all-time / 1 T) ^ 0.26. 1 T gives 1, 500 T gives 5. Rebirth opens at 1 T.
@@ -550,7 +583,7 @@ const RUN=[L("Stop-loss and take-profit, 0.25% fee","Stop-loss e take-profit, co
 function rankOf(){let r=0;for(let i=0;i<RANKS.length;i++)if(S.rp>=RANKS[i][0])r=i;return r}
 const rkName=i=>L(RANKS[i][1],RANKS[i][2]);
 function addRP(n){const r0=rankOf();S.rp+=n;const r1=rankOf();if(r1>r0){toast(L("Promoted!","Promosso!"),`${rkName(r1)}: ${RUN[r1]}`,8000);blip(990,.3,"sine",.12);blip(1320,.3,"sine",.08)}}
-const fee=()=>hv("h10")?0:RANKS[rankOf()][3];
+const fee=()=>hv("h10")||(S.s2&&s2r("l5"))?0:RANKS[rankOf()][3];   // Insider Cousin (Season 2 skill): no fees
 const locked=st=>st.rank>rankOf();
 const DIVP=300;
 function hold(k){return S.pf[k]||(S.pf[k]={sh:0,cost:0})}
