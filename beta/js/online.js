@@ -30,7 +30,7 @@ const ONLINE=(()=>{
   const every=(ms,lowMs,f)=>{const go=()=>setTimeout(()=>{try{f()}catch(e){}go()},LOW?lowMs:ms);go()};
   const api=()=>String((C.lock?"":st.api)||C.api||"").replace(/\/+$/,"");
   // what this browser had saved before the game started (before offline earnings were added)
-  let hadLocal=false,localLast=0,localEver=0;try{const r=localStorage.getItem(SK);if(r){const g=typeof svzLoad==="function"?svzLoad(SK,SVMIRROR):null,o=g?g.o:JSON.parse(r);hadLocal=true;localLast=+o.last||0;localEver=+(o.ever!=null?o.ever:o.all)||0}}catch(e){}
+  let hadLocal=false,localLast=0,localEver=0,localS2=false;try{const r=localStorage.getItem(SK);if(r){const g=typeof svzLoad==="function"?svzLoad(SK,SVMIRROR):null,o=g?g.o:JSON.parse(r);hadLocal=true;localLast=+o.last||0;localEver=+(o.ever!=null?o.ever:o.all)||0;localS2=!!o.s2}}catch(e){}
   let rfBase,rfGo=false;
   let outArm=0,outStep=false,copied=false,acctRedo=false,formErr="",boardErr="",status="",lastSync=0,board="ever",boardData=null,busy=false,showCode=false,synced=false,rev=null,ver=null,choice=null,me=null,live=null;
 
@@ -88,11 +88,22 @@ const ONLINE=(()=>{
     offline(Math.max(0,(j.time-j.savedAt)/1000));recalc();save(true);synced=true;choice=null;synced_(j.ver||0)}
   function ask(j){choice=j;synced=false;rev=j.rev||0;
     toast(L("Pick a save","Scegli un salvataggio"),L("This device and the server have different games. Choose which to keep in the Leaderboard tab.","Questo dispositivo e il server hanno partite diverse. Scegli quale tenere nella scheda Classifica."),9000);if(tab==="lb")render()}
+  // Season 2: a Season 1 game and a Season 2 game of the same account are never traded for each other. The server only
+  // takes Season 2 saves once Season 2 has started, so a Season 2 cloud save always wins over a Season 1 game here (that
+  // one is kept sealed in this browser first), and a Season 2 game here is never replaced by a Season 1 cloud save (the
+  // server keeps that one). The beta site has no Season 2, so none of this does anything there.
+  const isS2=raw=>{try{const o=JSON.parse(raw);return!!(o&&o.s2)}catch(e){return false}};
+  const keepOld=()=>{if(typeof s2KeepOld==="function")s2KeepOld()};
+  const s2Told=()=>toast(L("Season 2 is on","La Stagione 2 è iniziata"),L("Your Season 2 game stays. The old Season 1 game is kept safe on the server.","La partita della Stagione 2 resta. La vecchia partita della Stagione 1 è al sicuro sul server."),8000);
   const loaded=()=>toast(L("Loaded from server","Caricato dal server"),L("Your saved game came from the server.","La partita salvata arriva dal server."));
   async function pull(mode){
     const j=await call("GET","/api/save?channel="+CH);rev=j.rev||0;
     if(!j.save){synced=true;ver=0;return"none"}
     if(mode==="force"){adopt(j);return"loaded"}
+    if(mode!=="signin"){const cs=isS2(j.save),ls=!!S.s2;
+      // a Season 2 cloud save also wins over a Season 2 game that only began on this page, from this device's Season 1 save
+      if(cs&&(!ls||(mode==="boot"&&!localS2))){if(hadLocal)keepOld();adopt(j);loaded();return"loaded"}
+      if(ls&&!cs){synced=true;ver=j.ver;return"kept"}}
     const ce=everOf(j.save);
     if(mode==="signin"){if((S.ever||0)<=ce*1.0001||(S.ever||0)<1000){adopt(j);loaded();return"loaded"}ask(j);return"choice"}
     if(mode==="conflict"){ask(j);return"choice"}
@@ -117,7 +128,7 @@ const ONLINE=(()=>{
     try{const j=await call("PUT","/api/save",{channel:CH,save:data,rev,ver,usid},{keepalive,gz:true});lastSync=Date.now();status=j.cheat?"cheat":"";rev=j.rev;synced_(j.ver)}
     catch(e){pushing=false;
       if(e.status===409&&e.body&&e.body.restored){try{await pull("force");toast(L("Save restored","Salvataggio ripristinato"),L("A moderator restored your save, so it was loaded.","Un moderatore ha ripristinato il tuo salvataggio, ed è stato caricato."),8000)}catch(_){}}
-      else if(e.status===409){try{await pull("conflict")}catch(_){}}
+      else if(e.status===409||e.status===410){try{await pull("conflict")}catch(_){}}
       else if(e.status===401){status=L("Your login code stopped working. Sign in again.","Il codice di accesso non funziona più. Accedi di nuovo.");st.token=null;st.name=null;keep()}else status=e.message}
     finally{pushing=false;if(tab==="lb")render()}}
   every(60000,180000,()=>{if(!document.hidden)push()});
@@ -239,8 +250,9 @@ const ONLINE=(()=>{
     on("lbUse",()=>{const c=$("lbCode").value;if(c.trim())useCode(c)});
     on("lbRename",()=>{const n=$("lbNew").value;if(n.trim())rename(n)});
     on("lbRen2",()=>{const n=$("lbNew2").value;if(n.trim())rename(n)});
-    on("lbKeepHere",()=>{ver=choice.ver||0;rev=choice.rev||0;choice=null;synced=true;push().then(()=>toast(L("Kept","Tenuta"),L("This device's game is now saved on the server too.","La partita di questo dispositivo ora è salvata anche sul server.")));render()});
-    on("lbTakeCloud",()=>{const j=choice;if(!j)return;adopt(j);toast(L("Loaded from server","Caricato dal server"),L("This device's old game is kept as a backup in this browser.","La vecchia partita di questo dispositivo resta come copia in questo browser."));render()});
+    on("lbKeepHere",()=>{if(choice&&isS2(choice.save)&&!S.s2){const j=choice;keepOld();adopt(j);s2Told();render();return}
+      ver=choice.ver||0;rev=choice.rev||0;choice=null;synced=true;push().then(()=>toast(L("Kept","Tenuta"),L("This device's game is now saved on the server too.","La partita di questo dispositivo ora è salvata anche sul server.")));render()});
+    on("lbTakeCloud",()=>{const j=choice;if(!j)return;if(S.s2&&!isS2(j.save)){ver=j.ver||0;rev=j.rev||0;choice=null;synced=true;push();s2Told();render();return}adopt(j);toast(L("Loaded from server","Caricato dal server"),L("This device's old game is kept as a backup in this browser.","La vecchia partita di questo dispositivo resta come copia in questo browser."));render()});
     on("lbSync",()=>{if(!synced){toast(L("Not yet","Non ancora"),L("Choose which game to keep first.","Prima scegli quale partita tenere."));return}push().then(()=>{if(!status||status==="cheat")toast(L("Saved","Salvato"),L("Your game is saved on the server.","La partita è salvata sul server."))});loadBoard()});
     on("lbShow",()=>{showCode=!showCode;acctRedo=true;render()});
     if(C.strictOut){

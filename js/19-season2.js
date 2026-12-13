@@ -359,9 +359,12 @@ s2Box.querySelectorAll("[data-sk]").forEach(el=>el.onclick=()=>s2Buy(el.dataset.
 // Season 2 starts fresh: keep a sealed copy of the Season 1 save in this browser (the one with the most progress, if
 // this happens more than once), then a brand new save. Everything resets (trophies, stats, Crowns, the lot) except the
 // mini-game scores and your settings. The server also keeps the old cloud save in the player's save history.
-function s2Begin(){if(S.s2||LOADFAIL)return false;
+// s2KeepOld seals this browser's Season 1 save as that copy; it is also used when a Season 2 cloud save is loaded over it
+function s2KeepOld(){if(S.s2)return true;
   try{let old=null;try{const p=SVZ.open(localStorage.getItem(S2_BACKUP));old=p&&JSON.parse(p)}catch(_){}
-    if(!old||(+old.ever||0)<=(S.ever||0))localStorage.setItem(S2_BACKUP,SVZ.seal(ser()))}catch(e){toast(L("Can't start","Impossibile"),L("This browser blocked storage, so your Season 1 save couldn't be kept.","Questo browser ha bloccato il salvataggio, quindi la Stagione 1 non può essere conservata."));return false}
+    if(!old||(+old.ever||0)<=(S.ever||0))localStorage.setItem(S2_BACKUP,SVZ.seal(ser()));return true}catch(e){return false}}
+function s2Begin(){if(S.s2||LOADFAIL)return false;
+  if(!s2KeepOld()){toast(L("Can't start","Impossibile"),L("This browser blocked storage, so your Season 1 save couldn't be kept.","Questo browser ha bloccato il salvataggio, quindi la Stagione 1 non può essere conservata."));return false}
   const keep={mute:S.mute,perf:S.perf,kas:S.kas,td:S.td,fish:S.fish,mafia:S.mafia,ski:S.ski,foot:S.foot,pz:S.pz,ns:S.ns,dc:S.dc};
   s2Chain=null;S=Object.assign(fresh(),keep);S.s2=s2New();lastUKey="";s2Key="";recalc();save(true);return true}
 

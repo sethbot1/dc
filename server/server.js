@@ -154,11 +154,14 @@ addCol("scores", "kasnet", "REAL NOT NULL DEFAULT 0");
 // final numbers are kept in season_scores, so they can still be shown after the reset.
 const S1_END = Date.UTC(2026, 11, 14, 17, 40, 0) + 538e3, SEASON_CH = new Set(["main"]);
 const L_S2_SOON = "Season 2 is starting. Your game will be saved in a moment.";
+const L_S2_ON = "Season 2 has started, so this Season 1 game can't replace your Season 2 game. Reload the page to play Season 2.";
 const curSeason = ch => SEASON_CH.has(ch) && now() >= S1_END ? 2 : 1;
 addCol("scores", "season", "INTEGER NOT NULL DEFAULT 1");
 db.exec(`CREATE TABLE IF NOT EXISTS meta(key TEXT PRIMARY KEY, value TEXT NOT NULL);`);
 // the same columns as scores, plus the season they were kept for
 const SCORE_COLS = db.prepare("PRAGMA table_info(scores)").all().map(c => c.name).filter(c => c !== "season");
+// each player's last Season 1 cloud save, kept for good (save history only keeps the newest 48 copies)
+db.exec(`CREATE TABLE IF NOT EXISTS season_saves(player_id INTEGER NOT NULL, channel TEXT NOT NULL, season INTEGER NOT NULL, data TEXT NOT NULL, updated INTEGER NOT NULL, PRIMARY KEY(player_id, channel, season));`);
 db.exec(`CREATE TABLE IF NOT EXISTS season_scores(season INTEGER NOT NULL, ${SCORE_COLS.map(c => `${c} ${["player_id", "updated", "asc", "ach", "cheat"].includes(c) ? "INTEGER" : c === "channel" ? "TEXT" : "REAL"} NOT NULL DEFAULT 0`).join(", ")},
   PRIMARY KEY(season, player_id, channel));`);
 for (const c of SCORE_COLS) addCol("season_scores", c, c === "channel" ? "TEXT NOT NULL DEFAULT ''" : "REAL NOT NULL DEFAULT 0");
@@ -447,6 +450,9 @@ function writeHistory(h, newEver) {
 // Season 1's final numbers: every row once when Season 1 ends (keepSeason1All), and each player's own row again
 // right before their first Season 2 save replaces it, so progress made in the last minutes still counts.
 function keepSeason1(pid, ch, replace) {
+  q(`INSERT OR ${replace ? "REPLACE" : "IGNORE"} INTO season_saves(player_id, channel, season, data, updated)
+     SELECT v.player_id, v.channel, 1, v.data, v.updated FROM saves v JOIN scores s ON s.player_id=v.player_id AND s.channel=v.channel
+     WHERE v.player_id=? AND v.channel=? AND s.season=1`).run(pid, ch);
   q(`INSERT OR ${replace ? "REPLACE" : "IGNORE"} INTO season_scores(season, ${SCORE_COLS.join(",")})
      SELECT 1, ${SCORE_COLS.join(",")} FROM scores WHERE player_id=? AND channel=? AND season=1`).run(pid, ch);
 }
@@ -456,6 +462,8 @@ function keepSeason1All() {
   try {
     const ch = [...SEASON_CH].map(c => `'${c}'`).join(",");
     const n = q(`INSERT OR IGNORE INTO season_scores(season, ${SCORE_COLS.join(",")}) SELECT 1, ${SCORE_COLS.join(",")} FROM scores WHERE season=1 AND channel IN (${ch})`).run().changes;
+    q(`INSERT OR IGNORE INTO season_saves(player_id, channel, season, data, updated) SELECT v.player_id, v.channel, 1, v.data, v.updated
+       FROM saves v JOIN scores s ON s.player_id=v.player_id AND s.channel=v.channel WHERE s.season=1 AND v.channel IN (${ch})`).run();
     q("INSERT INTO meta(key,value) VALUES('season1_kept',?)").run(String(now()));
     db.exec("COMMIT");
     console.log(`Season 1 leaderboard kept: ${n} rows.`);
@@ -780,6 +788,10 @@ const routes = {
     const st = stats(save), t = now();
     // a Season 2 save before Season 2 has started here (a few seconds of clock difference): the game tries again soon
     if (st.season > curSeason(ch)) return [425, { error: L_S2_SOON }];
+    // once Season 2 has started, a Season 1 save (an old tab, another device) never replaces a Season 2 game; the game
+    // shows the message, and a Season 2 copy of the game loads the Season 2 save instead
+    if (st.season === 1 && curSeason(ch) === 2 && (q("SELECT season FROM scores WHERE player_id=? AND channel=?").get(p.id, ch) || {}).season === 2)
+      return [410, { error: L_S2_ON, season: 2 }];
     const old = q("SELECT data, updated, rev, ver FROM saves WHERE player_id=? AND channel=?").get(p.id, ch);
     // Never let a device save over a newer save it hasn't seen (from another device, or a moderator's restore).
     // It's told to load the newer one first, and the player picks if both have new progress.
@@ -794,8 +806,9 @@ const routes = {
     db.exec("BEGIN");
     try {
       writeHistory(hist, st.ever);
-      q("INSERT INTO saves(player_id,channel,data,updated,ver,usid) VALUES(?,?,?,?,1,?) ON CONFLICT(player_id,channel) DO UPDATE SET data=excluded.data, updated=excluded.updated, ver=ver+1, usid=excluded.usid").run(p.id, ch, b.save, t, isId(b.usid) ? b.usid : null);
+      // first Season 2 save: keep this player's last Season 1 numbers and save before they're replaced
       if (prev && st.season === 2 && (prev.season || 1) === 1) keepSeason1(p.id, ch, true);
+      q("INSERT INTO saves(player_id,channel,data,updated,ver,usid) VALUES(?,?,?,?,1,?) ON CONFLICT(player_id,channel) DO UPDATE SET data=excluded.data, updated=excluded.updated, ver=ver+1, usid=excluded.usid").run(p.id, ch, b.save, t, isId(b.usid) ? b.usid : null);
       writeScores(p.id, ch, st, t);
       trackPeriods(p.id, ch, st.ever);
       db.exec("COMMIT");
