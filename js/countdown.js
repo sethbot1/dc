@@ -11,7 +11,12 @@
   const anchor=tabs.querySelector('.tab[data-g="multi"]')||tabs.querySelector('.tab[data-t="clan"]');
   if(anchor)anchor.after(tab);else tabs.appendChild(tab);
   const big=pane.firstChild,p=n=>String(n).padStart(2,"0");
-  function tick(){const s=Math.floor((T-now())/1000);if(s<=0){tab.remove();pane.remove();clearInterval(iv);return}
+  // 3 minutes before the end: if a newer build of the site is up, save and reload so everyone is on it in time.
+  // It only compares the page's list of game files with the one on the server; it holds no event code.
+  let rq=0;const el=document.querySelector("script[data-files]"),cur=el?el.getAttribute("data-files"):"";
+  function check(){if(T-now()<=0)return;fetch(location.pathname+"?rv="+Date.now(),{cache:"no-store"}).then(r=>r.text()).then(h=>{const m=h.match(/<script[^>]*\sdata-files="([^"]*)"/);
+    if(m&&cur&&m[1]!==cur){let ok=1;try{ok=!(+sessionStorage.cdrl>Date.now()-60000);sessionStorage.cdrl=Date.now()}catch(e){}if(ok){try{if(typeof save==="function")save(true)}catch(e){}location.reload();return}}setTimeout(check,15000)}).catch(()=>setTimeout(check,15000))}
+  function tick(){const s=Math.floor((T-now())/1000);if(s<=180&&!rq){rq=1;check()}if(s<=0){tab.remove();pane.remove();clearInterval(iv);return}
     const d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),c=s%60;
         big.innerHTML=[[d,"DAYS"],[p(h),"HRS"],[p(m),"MINS"],[p(c),"SECS"]].map(([v,l])=>`<div><b>${v}</b><small>${l}</small></div>`).join("")}
   // sync to the server's clock (same-origin request, the Date header), and again every 10 minutes
