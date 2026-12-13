@@ -174,8 +174,9 @@ const ONLINE=(()=>{
   const PZR=["pzr",L("Pizzeria","Pizzeria"),L("Best score, Rush","Record, Rush"),()=>(S.pz||{}).br||0];
   const GBOARD={};for(const g of Object.values(GAMES)){GBOARD[g[0]]=g;if(g[0]==="pz")GBOARD.pzr=PZR}
   GBOARD.kas=["kas",L("Casino","Casinò"),L("Biggest win","Vincita più grande"),()=>(S.kas||{}).best||0];
-  let metric="duecks",range="ever",gameB="td";
-  const boardKey=()=>metric==="duecks"?range:metric==="games"?gameB:metric;
+  let metric="duecks",range="ever",gameB="td",season=0,seasons=1;
+  // season 0 is the season being played now; an older season only has all-time boards
+  const boardKey=()=>metric==="duecks"?(season?"ever":range):metric==="games"?gameB:metric;
   const COUNT=new Set(["ach","td","mafia","foot","ns","nsfr","dc","pz","pzr","ski","cod","bb","jet","drive","run"]);
   const fmtB=(b,v)=>b==="play"||b==="dark"?time(v):COUNT.has(b)?Math.floor(v).toLocaleString():fmt(v);
   const tg=t=>t==="Cheater"?` <span class="lbtag" style="color:#fff;background:#d8262b;border-radius:6px;padding:1px 6px;font-weight:800;font-size:11px;letter-spacing:.04em">🚨 ${L("CHEATER","IMBROGLIONE")}</span>`:t?` <span class="lbtag">(${esc(t)})</span>`:"";
@@ -183,7 +184,7 @@ const ONLINE=(()=>{
   const rowsHtml=(d,b)=>{const m=d.me;let h=d.rows.length?`<table class="lbt"><tbody>${d.rows.map(r=>`<tr class="${r.rank<=3?"lbtop":""}${m&&r.name===m.name?" me":""}"><td>${MED[r.rank-1]||r.rank}</td><td>${esc(r.name)}${tg(r.tag)}</td><td>${fmtB(b,r.v)}</td></tr>`).join("")}</tbody></table>`:`<p class="lbsub">${L("Nobody here yet. Be the first!","Ancora nessuno. Sii il primo!")}</p>`;
     if(m&&m.rank&&m.rank>d.rows.length)h+=`<table class="lbt"><tbody><tr class="me"><td>${m.rank}</td><td>${esc(m.name)}${tg(m.tag)}</td><td>${fmtB(b,m.v)}</td></tr></tbody></table>`;return h};
   async function loadBoard(){if(!api()){render();return}
-    const b=boardKey();try{const d=await call("GET",`/api/leaderboard?channel=${CH}&board=${b}&limit=50`);if(b!==boardKey())return;boardData=d;boardErr=""}catch(e){boardData=null;boardErr=e.message}render()}
+    const b=boardKey(),sn=season;try{const d=await call("GET",`/api/leaderboard?channel=${CH}&board=${b}&limit=50${sn?"&season="+sn:""}`);if(b!==boardKey()||sn!==season)return;boardData=d;seasons=d.seasons||1;if(season&&season>=seasons)season=0;boardErr=""}catch(e){boardData=null;boardErr=e.message}render()}
   function render(){const p=$("p-lb");if(!p)return;
     // keep whatever is half-typed in the boxes when the pane redraws
     const kept={},fid=document.activeElement&&document.activeElement.id;["lbName","lbCode","lbApi","lbNew","lbNew2"].forEach(id=>{const e=$(id);if(e)kept[id]=e.value});
@@ -222,11 +223,13 @@ const ONLINE=(()=>{
         ${showCode?`<p class="lbsub">${L("Use this code to play on another device. Keep it secret: anyone with it can play as you.","Usa questo codice per giocare su un altro dispositivo. Tienilo segreto: chi lo ha può giocare al posto tuo.")}</p><textarea readonly id="lbCodeOut" aria-label="${L("Login code","Codice di accesso")}">${esc(st.token)}</textarea>`:""}</details>`}
     let board="";
     if(api()){const ri=RANGES.findIndex(r=>r[0]===range);
-      board=`<div class="lbpills" role="tablist">${METRICS.map(([k,n])=>`<button class="lbpill${k===metric?" on":""}" data-m="${k}" role="tab" aria-selected="${k===metric}">${n}</button>`).join("")}</div>`;
-      if(metric==="duecks")board+=`<div class="lbseg" id="lbSeg" style="--i:${ri}"><i></i>${RANGES.map(([k,n])=>`<button class="${k===range?"on":""}" data-r="${k}">${n}</button>`).join("")}</div>`;
+      if(seasons>=2)board+=`<select id="lbSeason" class="lbsel" aria-label="${L("Season","Stagione")}">${Array.from({length:seasons},(_,i)=>seasons-i).map(n=>`<option value="${n===seasons?0:n}"${(n===seasons?0:n)===season?" selected":""}>${L("Season","Stagione")} ${n}${n===seasons?" · "+L("now","in corso"):""}</option>`).join("")}</select>`;
+      board+=`<div class="lbpills" role="tablist">${METRICS.map(([k,n])=>`<button class="lbpill${k===metric?" on":""}" data-m="${k}" role="tab" aria-selected="${k===metric}">${n}</button>`).join("")}</div>`;
+      if(metric==="duecks"&&!season)board+=`<div class="lbseg" id="lbSeg" style="--i:${ri}"><i></i>${RANGES.map(([k,n])=>`<button class="${k===range?"on":""}" data-r="${k}">${n}</button>`).join("")}</div>`;
       if(metric==="games")board+=`<select id="lbGame" class="lbsel" aria-label="${L("Game","Gioco")}">${Object.values(GBOARD).map(g=>`<option value="${g[0]}"${g[0]===gameB?" selected":""}>${esc(g[1])}: ${esc(g[2])}</option>`).join("")}</select>`;
-      board+=boardData&&boardData.board===b?rowsHtml(boardData,b):`<p class="lbsub">${L("Loading…","Caricamento…")}</p>`;
-      if(metric==="duecks"&&range!=="ever")board+=`<p class="lbsub">${range==="d7"?L("Duecks made over the last 7 days.","Dueck prodotti negli ultimi 7 giorni."):L("Duecks made over the last 30 days.","Dueck prodotti negli ultimi 30 giorni.")}</p>`}
+      board+=boardData&&boardData.board===b&&(season?boardData.season===season:boardData.season==null||boardData.season===seasons)?rowsHtml(boardData,b):`<p class="lbsub">${L("Loading…","Caricamento…")}</p>`;
+      if(season)board+=`<p class="lbsub">${L(`Final scores from Season ${season}.`,`Punteggi finali della Stagione ${season}.`)}</p>`;
+      else if(metric==="duecks"&&range!=="ever")board+=`<p class="lbsub">${range==="d7"?L("Duecks made over the last 7 days.","Dueck prodotti negli ultimi 7 giorni."):L("Duecks made over the last 30 days.","Dueck prodotti negli ultimi 30 giorni.")}</p>`}
     p.innerHTML=`<h3>${L("Leaderboard","Classifica")}</h3>${top}${notes.join("")}${board}${acct}
       ${C.lock?"":`<details class="lbmore"><summary>${L("Server settings","Impostazioni server")}</summary><div class="lbrow"><input id="lbApi" value="${esc(st.api||"")}" placeholder="${esc(C.api||"https://…")}" aria-label="${L("Server address","Indirizzo del server")}"><button class="btn" id="lbApiSet">${L("Use","Usa")}</button></div></details>`}`;
     if(oldAcct){const n=$("lbAcct");if(n)n.replaceWith(oldAcct)}
@@ -256,6 +259,7 @@ const ONLINE=(()=>{
     const seg=$("lbSeg");if(seg)seg.querySelectorAll("[data-r]").forEach((x,i)=>x.onclick=()=>{if(range===x.dataset.r)return;range=x.dataset.r;
       // slide the highlight first, then load the new board
       seg.style.setProperty("--i",i);seg.querySelectorAll("button").forEach(y=>y.classList.toggle("on",y===x));setTimeout(loadBoard,180)});
+    const ss=$("lbSeason");if(ss)ss.onchange=()=>{season=+ss.value;boardData=null;loadBoard();render()};
     const gs=$("lbGame");if(gs)gs.onchange=()=>{gameB=gs.value;loadBoard();render()};
   }
   every(30000,120000,()=>{if(tab==="lb"&&!document.hidden)loadBoard()});

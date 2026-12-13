@@ -148,6 +148,20 @@ CREATE TABLE IF NOT EXISTS mkt(
   PRIMARY KEY(channel, player_id, sym));
 `);
 addCol("scores", "kasnet", "REAL NOT NULL DEFAULT 0");
+// ---------- seasons ----------
+// Season 2 starts on the main channel right after the live show (11:40 AM Central on 14 Dec 2026, about 9 minutes long;
+// same moment as S2_END in js/19-season2.js). Each scores row says which season its numbers are from. Season 1's
+// final numbers are kept in season_scores, so they can still be shown after the reset.
+const S1_END = Date.UTC(2026, 11, 14, 17, 40, 0) + 538e3, SEASON_CH = new Set(["main"]);
+const L_S2_SOON = "Season 2 is starting. Your game will be saved in a moment.";
+const curSeason = ch => SEASON_CH.has(ch) && now() >= S1_END ? 2 : 1;
+addCol("scores", "season", "INTEGER NOT NULL DEFAULT 1");
+db.exec(`CREATE TABLE IF NOT EXISTS meta(key TEXT PRIMARY KEY, value TEXT NOT NULL);`);
+// the same columns as scores, plus the season they were kept for
+const SCORE_COLS = db.prepare("PRAGMA table_info(scores)").all().map(c => c.name).filter(c => c !== "season");
+db.exec(`CREATE TABLE IF NOT EXISTS season_scores(season INTEGER NOT NULL, ${SCORE_COLS.map(c => `${c} ${["player_id", "updated", "asc", "ach", "cheat"].includes(c) ? "INTEGER" : c === "channel" ? "TEXT" : "REAL"} NOT NULL DEFAULT 0`).join(", ")},
+  PRIMARY KEY(season, player_id, channel));`);
+for (const c of SCORE_COLS) addCol("season_scores", c, c === "channel" ? "TEXT NOT NULL DEFAULT ''" : "REAL NOT NULL DEFAULT 0");
 addCol("clans", "pass_hash", "TEXT"); // joining a clan needs its password; clans without one can't take new members
 // prediction market: play-money Dueck Bucks live here on the server, never in a save, so betting can't touch game progress
 db.exec(`
@@ -327,6 +341,7 @@ function stats(save) {
     fish: num(o(save.fish).best), mafia: num(o(save.mafia).jobs), ski: num(o(save.ski).best), foot: num(o(save.foot).titles),
     pz: num(o(save.pz).bc), pzr: num(o(save.pz).br), ns: num(o(save.ns).wins), nsfr: num(o(o(save.ns).fr).esc), dc: num(o(save.dc).days), cod: num(o(save.cod).best), bb: num(o(save.bb).best), jet: num(o(save.jet).best), drive: num(o(save.drv).pts), run: Math.max(num(o(save.crd).best), num(o(save.run).best)), kas: num(o(save.kas).best), dark: num(o(save.dark).t),
     kasnet: typeof o(save.kas).net === "number" && isFinite(save.kas.net) ? save.kas.net : 0,
+    season: save.s2 && typeof save.s2 === "object" && !Array.isArray(save.s2) ? 2 : 1,
   };
 }
 const o = v => (v && typeof v === "object" && !Array.isArray(v) ? v : {});
@@ -429,8 +444,26 @@ function writeHistory(h, newEver) {
   q(`DELETE FROM save_history WHERE player_id=? AND channel=? AND id NOT IN
      (SELECT id FROM save_history WHERE player_id=? AND channel=? ORDER BY id DESC LIMIT 48)`).run(h.pid, h.ch, h.pid, h.ch);
 }
+// Season 1's final numbers: every row once when Season 1 ends (keepSeason1All), and each player's own row again
+// right before their first Season 2 save replaces it, so progress made in the last minutes still counts.
+function keepSeason1(pid, ch, replace) {
+  q(`INSERT OR ${replace ? "REPLACE" : "IGNORE"} INTO season_scores(season, ${SCORE_COLS.join(",")})
+     SELECT 1, ${SCORE_COLS.join(",")} FROM scores WHERE player_id=? AND channel=? AND season=1`).run(pid, ch);
+}
+function keepSeason1All() {
+  if (now() < S1_END || q("SELECT 1 FROM meta WHERE key='season1_kept'").get()) return;
+  db.exec("BEGIN");
+  try {
+    const ch = [...SEASON_CH].map(c => `'${c}'`).join(",");
+    const n = q(`INSERT OR IGNORE INTO season_scores(season, ${SCORE_COLS.join(",")}) SELECT 1, ${SCORE_COLS.join(",")} FROM scores WHERE season=1 AND channel IN (${ch})`).run().changes;
+    q("INSERT INTO meta(key,value) VALUES('season1_kept',?)").run(String(now()));
+    db.exec("COMMIT");
+    console.log(`Season 1 leaderboard kept: ${n} rows.`);
+  } catch (e) { db.exec("ROLLBACK"); throw e; }
+}
 function writeScores(pid, ch, st, t) {
-  const cols = ["ever", "best", "clicks", "play", "asc", "crown", "ach", "cheat", ...MINI, "kasnet"];
+  const cols = ["ever", "best", "clicks", "play", "asc", "crown", "ach", "cheat", ...MINI, "kasnet", "season"];
+  st = { ...st, season: st.season === 2 ? 2 : 1 };
   q(`INSERT INTO scores(player_id,channel,${cols.join(",")},updated) VALUES(?,?,${cols.map(() => "?").join(",")},?)
      ON CONFLICT(player_id,channel) DO UPDATE SET ${cols.map(c => `${c}=excluded.${c}`).join(",")},updated=excluded.updated`)
     .run(pid, ch, ...cols.map(c => st[c]), t);
@@ -745,6 +778,8 @@ const routes = {
     try { save = JSON.parse(b.save); } catch { return [400, { error: "That save isn't readable." }]; }
     if (!save || typeof save !== "object" || Array.isArray(save)) return [400, { error: "That save isn't readable." }];
     const st = stats(save), t = now();
+    // a Season 2 save before Season 2 has started here (a few seconds of clock difference): the game tries again soon
+    if (st.season > curSeason(ch)) return [425, { error: L_S2_SOON }];
     const old = q("SELECT data, updated, rev, ver FROM saves WHERE player_id=? AND channel=?").get(p.id, ch);
     // Never let a device save over a newer save it hasn't seen (from another device, or a moderator's restore).
     // It's told to load the newer one first, and the player picks if both have new progress.
@@ -760,6 +795,7 @@ const routes = {
     try {
       writeHistory(hist, st.ever);
       q("INSERT INTO saves(player_id,channel,data,updated,ver,usid) VALUES(?,?,?,?,1,?) ON CONFLICT(player_id,channel) DO UPDATE SET data=excluded.data, updated=excluded.updated, ver=ver+1, usid=excluded.usid").run(p.id, ch, b.save, t, isId(b.usid) ? b.usid : null);
+      if (prev && st.season === 2 && (prev.season || 1) === 1) keepSeason1(p.id, ch, true);
       writeScores(p.id, ch, st, t);
       trackPeriods(p.id, ch, st.ever);
       db.exec("COMMIT");
@@ -835,15 +871,22 @@ const routes = {
     if (limited("board", clientIp(req))) return [429, { error: "Slow down." }];
     const ch = url.searchParams.get("channel"), board = url.searchParams.get("board") || "ever";
     if (!CHANNELS.has(ch) || !BOARDS.includes(board)) return [400, { error: "Bad board." }];
+    const cur = curSeason(ch), season = url.searchParams.has("season") ? Math.floor(+url.searchParams.get("season")) : cur;
+    if (!(season >= 1 && season <= cur)) return [400, { error: "Bad season." }];
+    const past = season < cur;   // a season that's over: its final numbers, from season_scores
     const limit = Math.min(LOW_USAGE ? 25 : 100, Math.max(1, +url.searchParams.get("limit") || 50));
     // "week" and "month" were the old names of the 7- and 30-day boards
     const days = { d7: 7, week: 7, d30: 30, month: 30 }[board];
+    if (days && past) return [400, { error: "Past seasons only have all-time boards." }];
+    const tbl = past ? "season_scores" : "scores";
+    const sw = past ? `season=${season} AND ` : cur > 1 ? `season=${cur} AND ` : "";   // after a reset, only this season's rows
     // src gives one number (v) per player for this board
+    const from0 = days ? Math.max(now() - (days - 1) * 86400e3, cur > 1 ? S1_END : 0) : 0;   // the 7/30-day boards start at the reset
     const src = days
       ? `(SELECT player_id AS pid, MAX(cur)-MIN(start) AS v FROM periods WHERE channel=? AND period LIKE 'd%' AND period>=? GROUP BY player_id)`
-      : `(SELECT player_id AS pid, ${{ kaswon: "kasnet", kaslost: "-kasnet" }[board] || board} AS v FROM scores WHERE channel=?)`;
-    const sargs = days ? [ch, "d" + day(now() - (days - 1) * 86400e3)] : [ch];
-    const from = `FROM ${src} x JOIN scores s ON s.player_id=x.pid AND s.channel=? JOIN players p ON p.id=x.pid`;
+      : `(SELECT player_id AS pid, ${{ kaswon: "kasnet", kaslost: "-kasnet" }[board] || board} AS v FROM ${tbl} WHERE ${sw}channel=?)`;
+    const sargs = days ? [ch, "d" + day(from0)] : [ch];
+    const from = `FROM ${src} x JOIN ${tbl} s ON s.player_id=x.pid AND s.channel=?${sw ? ` AND s.${sw.slice(0, -5)}` : ""} JOIN players p ON p.id=x.pid`;
     const ok = `s.cheat=0 AND p.banned=0 AND p.hidden=0 AND x.v>0 AND ${notCheat}`;
     const rows = q(`SELECT p.name, p.tag, x.v ${from} WHERE ${ok} ORDER BY x.v DESC, s.updated ASC LIMIT ?`).all(...sargs, ch, limit);
     // cheaters are left off the boards entirely
@@ -860,7 +903,7 @@ const routes = {
     }
     const prev = null, ends = null;
     const list = rows.map((r, i) => ({ rank: i + 1, name: r.name, tag: pubTag(r.tag), v: r.v }));
-    return { board, rows: list, me, prev, ends, time: now() };
+    return { board, season, seasons: cur, rows: list, me, prev, ends, time: now() };
   },
 
   // ---------- feedback ----------
@@ -1855,6 +1898,8 @@ setTimeout(upkeep, 10e3).unref();
 setTimeout(() => syncSports().catch(e => console.error("sports sync failed:", e.message)), 15e3).unref();
 setInterval(() => { syncSports().catch(e => console.error("sports sync failed:", e.message)); try { houseTick(); } catch (e) { console.error(e); } }, +process.env.PM_TICK_MS || 3 * 60e3).unref();
 setInterval(upkeep, 6 * 3600e3).unref();
+const season1Check = () => { try { keepSeason1All(); } catch (e) { console.error("keeping Season 1 scores failed:", e.message); } };
+season1Check(); setInterval(season1Check, 15e3).unref();
 
 server.listen(PORT, HOST, () => console.log(`Dueck server listening on http://${HOST}:${PORT}  (allowed sites: ${ORIGINS.join(", ")})`));
 for (const sig of ["SIGINT", "SIGTERM"]) process.on(sig, () => { server.close(); try { flushUse(); } catch {} db.close(); process.exit(0); });
