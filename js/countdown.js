@@ -55,12 +55,13 @@
     + ".qqend{display:none;container-type:inline-size;text-align:center;border-radius:4px;padding:clamp(22px,6cqi,48px) 14px;color:#fff;background:radial-gradient(42% 60% at 50% 48%,rgba(10,40,90,.85) 0%,rgba(20,70,130,.55) 45%,rgba(60,150,200,0) 100%),linear-gradient(180deg,#5fc4ea 0%,#4bb3e0 55%,#3a9fd0 100%)}.qqend.on{display:block}"
     + ".qqend h3{margin:0 0 6px;color:#fff;font:900 clamp(20px,10cqi,52px)/1 'Arial Black',Impact,sans-serif;letter-spacing:.06em;text-shadow:0 3px 14px rgba(0,0,0,.35)}.qqend p{margin:0 auto 16px;max-width:34em;font:600 clamp(13px,3.6cqi,16px)/1.4 inherit;opacity:.95}"
     + ".qqend button{font:900 clamp(14px,4.6cqi,24px) 'Arial Black',Impact,sans-serif;letter-spacing:.05em;border:0;border-radius:14px;padding:12px 22px;color:#fff;background:linear-gradient(90deg,#ff2d78,#7a3cff);cursor:pointer;box-shadow:0 8px 30px rgba(255,45,120,.45);max-width:100%;white-space:nowrap}"
-    + ".qqbar button{max-width:100%;white-space:normal}";
+    + ".qqbar button{max-width:100%;white-space:normal}"
+    + ".qqhead{text-align:center;padding:0 0 10px}.qqhead[hidden]{display:none}.qqtag{display:inline-flex;align-items:center;gap:7px;padding:6px 16px;border-radius:999px;background:#d62828;color:#fff;font:900 15px/1 'Arial Black',Impact,sans-serif;letter-spacing:.08em;font-style:normal;white-space:nowrap}.qqtag:before{content:'';width:8px;height:8px;border-radius:50%;background:#fff;animation:qqblink 1.2s infinite}@keyframes qqblink{50%{opacity:.25}}";
   document.head.appendChild(css);
 
   const boxHTML = () => `<div class="qqbox">${U.map(([k, n]) => `<div class="qqu" data-u="${k}"><b>00</b><small>${n}</small></div>`).join('<span class="qqc"><i></i><i></i></span>')}</div>`;
   const pane = document.createElement('div'); pane.className = 'pane'; pane.id = 'p-qq'; pane.hidden = true;
-  pane.innerHTML = boxHTML() + `<div class="qqlive"><button type="button">🔴 LIVE NOW · ENTER THE WORLD</button></div>`
+  pane.innerHTML = '<div class="qqhead"><i class="qqtag">LIVE EVENT</i></div>' + boxHTML() + `<div class="qqlive"><button type="button">🔴 LIVE NOW · ENTER THE WORLD</button></div>`
     + `<div class="qqend"><h3>ASTRO-DUECK</h3><p>The live event is over. Watch the whole show again whenever you like.</p><button type="button">▶ WATCH THE REPLAY</button></div>`
     + `<div class="qqbar"><button type="button" class="qqnote">🔔 Notify me 10 seconds before</button><span class="qqwait"></span></div>`;
   (document.getElementById('p-cred') || document.getElementById('p-play') || document.querySelector('.pane:last-of-type')).after(pane);
@@ -75,6 +76,7 @@
   const pill = document.createElement('button'); pill.id = 'dcpill'; pill.type = 'button'; pill.textContent = '🔴 LIVE · ENTER THE WORLD';
   document.body.appendChild(pill);
   const els = [pane, over].map(root => { const o = {}; root.querySelectorAll('.qqu').forEach(e => o[e.dataset.u] = e.firstChild); return o; });
+  const headEl = pane.querySelector('.qqhead');
   const endBox = pane.querySelector('.qqend'), noteBar = pane.querySelector('.qqbar'),
     liveBox = pane.querySelector('.qqlive'), overLive = over.querySelector('.qqlive'), overH = over.querySelector('h2'), pad = n => String(n).padStart(2, '0');
   let dismissed = false, world = null, launching = false, preloaded = null, sawCountdown = false, endFired = false;
@@ -150,12 +152,13 @@
 
   function tick() {
     if (isOver()) {
+      headEl.hidden = true;
       pane.querySelector('.qqbox').style.display = 'none'; liveBox.classList.remove('on'); endBox.classList.add('on'); noteBar.hidden = true; waitEl.textContent = '';
       tabBtn.firstChild.textContent = 'Live Event'; over.classList.remove('on'); pill.classList.remove('on');
       if (!endFired) { endFired = true; dispatchEvent(new CustomEvent('dc-show-ended', { detail: { key: String(T0) } })); }
       return;
     }
-    endBox.classList.remove('on'); noteBar.hidden = false;
+    endBox.classList.remove('on'); noteBar.hidden = false; headEl.hidden = false;
     const ms = T0 - now(), s = Math.max(0, Math.floor(ms / 1000));
     const v = { d: Math.floor(s / 86400), h: Math.floor(s / 3600) % 24, m: Math.floor(s / 60) % 60, s: s % 60 };
     for (const o of els) for (const k in v) o[k].textContent = pad(v[k]);
