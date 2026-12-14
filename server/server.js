@@ -115,7 +115,8 @@ const MINI = ["td", "fish", "mafia", "ski", "foot", "pz", "pzr", "ns", "nsfr", "
 function addCol(table, col, def) { if (!db.prepare(`PRAGMA table_info(${table})`).all().some(c => c.name === col)) db.exec(`ALTER TABLE ${table} ADD COLUMN ${col} ${def}`); }
 addCol("players", "tag", "TEXT");
 addCol("players", "can_rename", "INTEGER NOT NULL DEFAULT 0");
-addCol("players", "vid", "TEXT"); // the anonymous device id it was made on: up to 3 accounts per device
+addCol("players", "vid", "TEXT");
+addCol("players", "play_from", "REAL"); // set when an admin resets their save: play time counts from here // the anonymous device id it was made on: up to 3 accounts per device
 addCol("players", "name_changed", "INTEGER NOT NULL DEFAULT 0"); // when the player last changed their own name
 addCol("saves", "rev", "INTEGER NOT NULL DEFAULT 0"); // goes up when a moderator restores a save
 addCol("saves", "ver", "INTEGER NOT NULL DEFAULT 0"); // goes up on every save
@@ -796,6 +797,17 @@ const routes = {
     // shows the message, and a Season 2 copy of the game loads the Season 2 save instead
     if (st.season === 1 && curSeason(ch) === 2 && (q("SELECT season FROM scores WHERE player_id=? AND channel=?").get(p.id, ch) || {}).season === 2)
       return [410, { error: L_S2_ON, season: 2 }];
+    // Play time only counts while the game is open, so a Season 2 save can't have more of it than time has passed since
+    // Season 2 began (or since an admin reset this player). A save that does is an old Season 1 save sent as Season 2, or
+    // a reset player's old game: the game is told to load the save on the server instead, and the admin page gets a note.
+    if (st.season === 2 && curSeason(ch) === 2) {
+      const pf = (q("SELECT play_from FROM players WHERE id=?").get(p.id) || {}).play_from || 0;
+      const allowed = (t - Math.max(S1_END, pf)) / 1000 + 300;
+      if (st.play > allowed) {
+        addFlag(p.id, ch, "too much play time", `Their save says ${dur(st.play)} played and ${big(st.ever)} Duecks made, but Season 2${pf > S1_END ? " (or their reset)" : ""} only started ${dur(allowed - 300)} ago. The save was turned away and their game was told to load the save on the server.`);
+        return [409, { error: "Your save was restored. Loading it now.", restored: true }];
+      }
+    }
     const old = q("SELECT data, updated, rev, ver FROM saves WHERE player_id=? AND channel=?").get(p.id, ch);
     // Never let a device save over a newer save it hasn't seen (from another device, or a moderator's restore).
     // It's told to load the newer one first, and the player picks if both have new progress.
@@ -1613,6 +1625,7 @@ function usageHtml(ch) {
   const opens = q(`SELECT name, COUNT(*) AS n, COUNT(DISTINCT vid) AS people FROM events WHERE channel=? AND type='open' AND day>=? GROUP BY name ORDER BY n DESC LIMIT 25`).all(ch, day(t - 7 * 86400e3));
   const short = v => v ? mb(v).replace(" ", "") : "";
   return `${ui.head("Usage", "How much internet the Mac mini uses (main and beta together), and what people open in the game.")}
+${ui.card("Export everything", `<a class="btn primary" href="/admin/export" download>Download everything (.db file)</a>`, "Every player, save, score, season table, flag and setting in one SQLite file, the same as the server's own database. Login codes are left out, so the file can't be used to sign in as anyone. It can be large, and it's private: share it only with people you trust.")}
 ${ui.card("", `<form method="post" action="/admin/lowusage?channel=${ch}" class="row"><div class="grow"><b class="lg">Low usage mode is ${LOW_USAGE ? '<span class="red">ON</span>' : "off"}</b></div><input type="hidden" name="on" value="${LOW_USAGE ? "" : "1"}"><button class="btn${LOW_USAGE ? "" : " primary"}">${LOW_USAGE ? "Turn it off" : "Turn low usage mode on"}</button></form>`,
     "When it's on, open games check the server about 3 to 4 times less often: saves every 3 minutes instead of every minute, leaderboards, the stock market and clans every 2 minutes, clan chat every 15 seconds, Predict every minute. Leaderboards show the top 25 and price charts have fewer points. Sports scores are downloaded half as often. Nothing is lost; things just update more slowly. Games pick it up within 2 minutes.", LOW_USAGE ? "hot" : "")}
 <div class="stats">${tiles}</div>
@@ -1716,8 +1729,30 @@ function historyPage(url) {
   const rows = q("SELECT id, updated, ever, play FROM save_history WHERE player_id=? AND channel=? ORDER BY id DESC").all(id, ch);
   return page(`Saves for ${p.name}`, `<a class="back" href="/admin?channel=${ch}" data-keep-tab>← Back to admin</a>
 ${ui.head(`Saves for ${esc(p.name)}`, `On <b>${ch}</b>. Current save: ${sc && cur ? `${big(sc.ever)} Duecks made, ${dur(sc.play)} played, saved ${when(cur.updated)}` : "none"}.`)}
+${ui.card("Reset to 0", `Replaces ${esc(p.name)}'s save on <b>${ch}</b> with a brand-new game: 0 Duecks, no shops, no trophies, no mini-game scores. The current save goes into the list below first, so "Restore this" undoes it. If they have the game open, it loads the new save within a minute.${ui.btn(ch, "reset", id, "Reset this save to 0", "danger", `Reset ${p.name}'s save on ${ch} to 0? You can undo it from this page.`, `<input type="hidden" name="ch" value="${ch}">`)}`)}
 ${ui.card("", `Restoring swaps in an older save. The current one is kept in this list too, so a restore can be undone. If the player has the game open, it loads the restored save within a minute.`, "", "")}
 ${ui.table(["Saved", "#Duecks made", "#Played", ""], rows.map(r => `<tr><td>${when(r.updated)} <span class="muted">(${ago(r.updated)})</span></td><td class="num">${big(r.ever)}</td><td class="num">${dur(r.play)}</td><td class="acts">${ui.btn(ch, "restore", r.id, "Restore this", "small primary", "Restore this older save? The current one is kept in the list.")}</td></tr>`), "No older saves yet. One is kept each hour.")}`, { ch });
+}
+// One file with everything the server has: a copy of the database, made with VACUUM INTO so it's consistent while the
+// server keeps running. Login code hashes and clan password hashes are blanked in the copy, so the file can't be used to sign in as anyone.
+function exportDb(res) {
+  const tmp = path.join(path.dirname(DB_PATH), `export-${Date.now()}-${crypto.randomBytes(4).toString("hex")}.db`);
+  try {
+    db.exec(`VACUUM INTO '${tmp.replace(/'/g, "''")}'`);
+    const c = new DatabaseSync(tmp);
+    c.exec("UPDATE players SET token_hash='removed-' || id; UPDATE clans SET pass_hash='removed' WHERE pass_hash IS NOT NULL; UPDATE saves SET usid=NULL");
+    c.exec("VACUUM");
+    c.close();
+    const size = fs.statSync(tmp).size, name = `dueck-export-${new Date(now()).toISOString().slice(0, 16).replace(/[:T]/g, "-")}.db`;
+    res.writeHead(200, { "Content-Type": "application/vnd.sqlite3", "Content-Length": size, "Content-Disposition": `attachment; filename="${name}"`, "Cache-Control": "no-store" });
+    const rs = fs.createReadStream(tmp);
+    const done = () => fs.rm(tmp, { force: true }, () => {});
+    rs.on("close", done); rs.on("error", done); res.on("close", () => { rs.destroy(); });
+    rs.pipe(res);
+  } catch (e) {
+    fs.rm(tmp, { force: true }, () => {});
+    throw e;
+  }
 }
 function adminPage(url) {
   const ch = CHANNELS.has(url.searchParams.get("channel")) ? url.searchParams.get("channel") : "beta";
@@ -1814,9 +1849,34 @@ async function adminAction(req, res, url, act) {
         q("UPDATE saves SET data=?, updated=?, rev=rev+1, ver=ver+1, usid=NULL WHERE player_id=? AND channel=?").run(h.data, now(), h.player_id, h.channel);
         let st = null; try { st = stats(JSON.parse(h.data)); } catch {}
         if (st) writeScores(h.player_id, h.channel, st, now());
+        // a restored save keeps the play time it had, so the play-time check goes back to counting from Season 2's start
+        q("UPDATE players SET play_from=NULL WHERE id=?").run(h.player_id);
         db.exec("COMMIT");
       } catch (e) { db.exec("ROLLBACK"); throw e; }
       res.writeHead(303, { Location: `/admin/history?id=${h.player_id}&channel=${h.channel}` });
+      return res.end();
+    }
+  }
+  // reset a player's save on one channel to a brand-new game (0 on everything); the old save goes into their save
+  // history first, so "Restore this" on the Saves page undoes it
+  if (act === "reset" && id > 0) {
+    const rch = CHANNELS.has(f.get("ch")) ? f.get("ch") : pch;
+    const p = q("SELECT id FROM players WHERE id=? AND fake IS NULL").get(id);
+    if (p) {
+      const cur = q("SELECT data, updated FROM saves WHERE player_id=? AND channel=?").get(id, rch);
+      const sc = q("SELECT ever, play FROM scores WHERE player_id=? AND channel=?").get(id, rch) || { ever: 0, play: 0 };
+      const blank = curSeason(rch) === 2 ? '{"s2":{}}' : "{}", t = now();
+      db.exec("BEGIN");
+      try {
+        if (cur) q("INSERT INTO save_history(player_id,channel,data,updated,ever,play) VALUES(?,?,?,?,?,?)").run(id, rch, cur.data, cur.updated, sc.ever, sc.play);
+        if (cur) q("UPDATE saves SET data=?, updated=?, rev=rev+1, ver=ver+1, usid=NULL WHERE player_id=? AND channel=?").run(blank, t, id, rch);
+        else q("INSERT INTO saves(player_id,channel,data,updated,ver,rev) VALUES(?,?,?,?,1,1)").run(id, rch, blank, t);
+        writeScores(id, rch, stats(JSON.parse(blank)), t);
+        trackPeriods(id, rch, 0);
+        q("UPDATE players SET play_from=? WHERE id=?").run(t, id);
+        db.exec("COMMIT");
+      } catch (e) { db.exec("ROLLBACK"); throw e; }
+      res.writeHead(303, { Location: `/admin/history?id=${id}&channel=${rch}` });
       return res.end();
     }
   }
@@ -1865,6 +1925,7 @@ const server = http.createServer(async (req, res) => {
       }
       if (req.method === "POST" && url.pathname.startsWith("/admin/")) return adminAction(req, res, url, url.pathname.slice(7));
       if (url.pathname === "/admin/history") return send(res, 200, historyPage(url));
+      if (url.pathname === "/admin/export") return exportDb(res);
       if (url.pathname === "/admin/online") { const ch = CHANNELS.has(url.searchParams.get("channel")) ? url.searchParams.get("channel") : "beta"; return send(res, 200, { n: onlineNow(ch), other: onlineNow(ch === "beta" ? "main" : "beta"), who: playingNow(ch) }); }
       return send(res, 200, adminPage(url));
     }
