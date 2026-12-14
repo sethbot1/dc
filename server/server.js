@@ -1625,6 +1625,7 @@ function usageHtml(ch) {
   const opens = q(`SELECT name, COUNT(*) AS n, COUNT(DISTINCT vid) AS people FROM events WHERE channel=? AND type='open' AND day>=? GROUP BY name ORDER BY n DESC LIMIT 25`).all(ch, day(t - 7 * 86400e3));
   const short = v => v ? mb(v).replace(" ", "") : "";
   return `${ui.head("Usage", "How much internet the Mac mini uses (main and beta together), and what people open in the game.")}
+${ui.card("Too much play time", `<a class="btn" href="/admin/overplay?channel=${ch}">See who and reset them</a>`, "Season 2 saves with more play time than is possible since Season 2 began.")}
 ${ui.card("Export everything", `<a class="btn primary" href="/admin/export" download>Download everything (.db file)</a>`, "Every player, save, score, season table, flag and setting in one SQLite file, the same as the server's own database. Login codes are left out, so the file can't be used to sign in as anyone. It can be large, and it's private: share it only with people you trust.")}
 ${ui.card("", `<form method="post" action="/admin/lowusage?channel=${ch}" class="row"><div class="grow"><b class="lg">Low usage mode is ${LOW_USAGE ? '<span class="red">ON</span>' : "off"}</b></div><input type="hidden" name="on" value="${LOW_USAGE ? "" : "1"}"><button class="btn${LOW_USAGE ? "" : " primary"}">${LOW_USAGE ? "Turn it off" : "Turn low usage mode on"}</button></form>`,
     "When it's on, open games check the server about 3 to 4 times less often: saves every 3 minutes instead of every minute, leaderboards, the stock market and clans every 2 minutes, clan chat every 15 seconds, Predict every minute. Leaderboards show the top 25 and price charts have fewer points. Sports scores are downloaded half as often. Nothing is lost; things just update more slowly. Games pick it up within 2 minutes.", LOW_USAGE ? "hot" : "")}
@@ -1732,6 +1733,47 @@ ${ui.head(`Saves for ${esc(p.name)}`, `On <b>${ch}</b>. Current save: ${sc && cu
 ${ui.card("Reset to 0", `Replaces ${esc(p.name)}'s save on <b>${ch}</b> with a brand-new game: 0 Duecks, no shops, no trophies, no mini-game scores. The current save goes into the list below first, so "Restore this" undoes it. If they have the game open, it loads the new save within a minute.${ui.btn(ch, "reset", id, "Reset this save to 0", "danger", `Reset ${p.name}'s save on ${ch} to 0? You can undo it from this page.`, `<input type="hidden" name="ch" value="${ch}">`)}`)}
 ${ui.card("", `Restoring swaps in an older save. The current one is kept in this list too, so a restore can be undone. If the player has the game open, it loads the restored save within a minute.`, "", "")}
 ${ui.table(["Saved", "#Duecks made", "#Played", ""], rows.map(r => `<tr><td>${when(r.updated)} <span class="muted">(${ago(r.updated)})</span></td><td class="num">${big(r.ever)}</td><td class="num">${dur(r.play)}</td><td class="acts">${ui.btn(ch, "restore", r.id, "Restore this", "small primary", "Restore this older save? The current one is kept in the list.")}</td></tr>`), "No older saves yet. One is kept each hour.")}`, { ch });
+}
+// Reset a real player's save on one channel to a brand-new game (0 on everything). The old save goes into their save
+// history first, so "Restore this" on the Saves page undoes it. Returns false for a fake or unknown player.
+function resetSave(id, rch) {
+  if (!q("SELECT id FROM players WHERE id=? AND fake IS NULL").get(id)) return false;
+  const cur = q("SELECT data, updated FROM saves WHERE player_id=? AND channel=?").get(id, rch);
+  const sc = q("SELECT ever, play FROM scores WHERE player_id=? AND channel=?").get(id, rch) || { ever: 0, play: 0 };
+  const blank = curSeason(rch) === 2 ? '{"s2":{}}' : "{}", t = now();
+  db.exec("BEGIN");
+  try {
+    if (cur) q("INSERT INTO save_history(player_id,channel,data,updated,ever,play) VALUES(?,?,?,?,?,?)").run(id, rch, cur.data, cur.updated, sc.ever, sc.play);
+    if (cur) q("UPDATE saves SET data=?, updated=?, rev=rev+1, ver=ver+1, usid=NULL WHERE player_id=? AND channel=?").run(blank, t, id, rch);
+    else q("INSERT INTO saves(player_id,channel,data,updated,ver,rev) VALUES(?,?,?,?,1,1)").run(id, rch, blank, t);
+    writeScores(id, rch, stats(JSON.parse(blank)), t);
+    trackPeriods(id, rch, 0);
+    q("UPDATE players SET play_from=? WHERE id=?").run(t, id);
+    db.exec("COMMIT");
+  } catch (e) { db.exec("ROLLBACK"); throw e; }
+  return true;
+}
+// Real players whose Season 2 save on the server says more play time than can have passed since Season 2 began (or
+// since their own reset), with the same 5 minutes to spare as the save check. Play time only counts while the game is
+// open, so an honest save is never on this list.
+function overPlay(ch) {
+  if (curSeason(ch) !== 2) return [];
+  const t = now(), out = [];
+  for (const r of q("SELECT s.player_id id, s.data, s.updated, p.name, p.play_from FROM saves s JOIN players p ON p.id=s.player_id WHERE s.channel=? AND p.fake IS NULL").all(ch)) {
+    let st; try { st = stats(JSON.parse(r.data)); } catch { continue; }
+    if (st.season !== 2) continue;
+    const allowed = (t - Math.max(S1_END, r.play_from || 0)) / 1000 + 300;
+    if (st.play > allowed) out.push({ id: r.id, name: r.name, play: st.play, allowed: allowed - 300, ever: st.ever, updated: r.updated });
+  }
+  return out.sort((a, b) => b.ever - a.ever);
+}
+function overPage(url) {
+  const ch = CHANNELS.has(url.searchParams.get("channel")) ? url.searchParams.get("channel") : "main";
+  const rows = overPlay(ch), done = url.searchParams.get("done");
+  return page("Too much play time", `<a class="back" href="/admin?channel=${ch}" data-keep-tab>← Back to admin</a>
+${ui.head("Too much play time", `Players on <b>${ch}</b> whose Season 2 save has more play time than is possible since Season 2 began (or since their reset). Play time only counts while the game is open, so honest players never show up here.${done != null ? ` <b>Just reset ${+done || 0}.</b>` : ""}`)}
+${rows.length ? ui.card(`Reset all ${rows.length}`, `Each save goes into that player's save history first, so "Restore this" on their Saves page undoes it. Fake players are never included.${ui.btn(ch, "resetover", null, `Reset all ${rows.length} to 0`, "danger", `Reset all ${rows.length} of these players to 0 on ${ch}? Each one can be undone from their Saves page.`)}`) : ui.card("", "Nobody on this channel has more play time than is possible.", "", "")}
+${ui.table(["Player", "#Duecks made", "#Played", "#Possible", ""], rows.map(r => `<tr><td>${esc(r.name)}</td><td class="num">${big(r.ever)}</td><td class="num">${dur(r.play)}</td><td class="num">${dur(r.allowed)}</td><td class="acts"><a class="btn small" href="/admin/history?id=${r.id}&channel=${ch}">Saves</a></td></tr>`))}`, { ch });
 }
 // One file with everything the server has: a copy of the database, made with VACUUM INTO so it's consistent while the
 // server keeps running. Login code hashes and clan password hashes are blanked in the copy, so the file can't be used to sign in as anyone.
@@ -1861,24 +1903,16 @@ async function adminAction(req, res, url, act) {
   // history first, so "Restore this" on the Saves page undoes it
   if (act === "reset" && id > 0) {
     const rch = CHANNELS.has(f.get("ch")) ? f.get("ch") : pch;
-    const p = q("SELECT id FROM players WHERE id=? AND fake IS NULL").get(id);
-    if (p) {
-      const cur = q("SELECT data, updated FROM saves WHERE player_id=? AND channel=?").get(id, rch);
-      const sc = q("SELECT ever, play FROM scores WHERE player_id=? AND channel=?").get(id, rch) || { ever: 0, play: 0 };
-      const blank = curSeason(rch) === 2 ? '{"s2":{}}' : "{}", t = now();
-      db.exec("BEGIN");
-      try {
-        if (cur) q("INSERT INTO save_history(player_id,channel,data,updated,ever,play) VALUES(?,?,?,?,?,?)").run(id, rch, cur.data, cur.updated, sc.ever, sc.play);
-        if (cur) q("UPDATE saves SET data=?, updated=?, rev=rev+1, ver=ver+1, usid=NULL WHERE player_id=? AND channel=?").run(blank, t, id, rch);
-        else q("INSERT INTO saves(player_id,channel,data,updated,ver,rev) VALUES(?,?,?,?,1,1)").run(id, rch, blank, t);
-        writeScores(id, rch, stats(JSON.parse(blank)), t);
-        trackPeriods(id, rch, 0);
-        q("UPDATE players SET play_from=? WHERE id=?").run(t, id);
-        db.exec("COMMIT");
-      } catch (e) { db.exec("ROLLBACK"); throw e; }
+    if (resetSave(id, rch)) {
       res.writeHead(303, { Location: `/admin/history?id=${id}&channel=${rch}` });
       return res.end();
     }
+  }
+  // reset everyone the Over-limit page lists; the list is worked out again here, so it's the same rule at this moment
+  if (act === "resetover") {
+    const n = overPlay(pch).filter(r => resetSave(r.id, pch)).length;
+    res.writeHead(303, { Location: `/admin/overplay?channel=${pch}&done=${n}` });
+    return res.end();
   }
   // a lost login code: make a new one (only its hash is stored, like every code) and show it once
   if (act === "newcode") {
@@ -1926,6 +1960,7 @@ const server = http.createServer(async (req, res) => {
       if (req.method === "POST" && url.pathname.startsWith("/admin/")) return adminAction(req, res, url, url.pathname.slice(7));
       if (url.pathname === "/admin/history") return send(res, 200, historyPage(url));
       if (url.pathname === "/admin/export") return exportDb(res);
+      if (url.pathname === "/admin/overplay") return send(res, 200, overPage(url));
       if (url.pathname === "/admin/online") { const ch = CHANNELS.has(url.searchParams.get("channel")) ? url.searchParams.get("channel") : "beta"; return send(res, 200, { n: onlineNow(ch), other: onlineNow(ch === "beta" ? "main" : "beta"), who: playingNow(ch) }); }
       return send(res, 200, adminPage(url));
     }
