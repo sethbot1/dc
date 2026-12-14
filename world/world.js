@@ -159,10 +159,11 @@ export async function startWorld(opts) {
   const tap = root.querySelector('.tap');
   let muted = false;
   const tryAudio = async () => { const ok = await music.start(); tap.classList.toggle('on', !ok); return ok; };
-  tap.onclick = async () => { await music.resume(); tap.classList.toggle('on', music.state !== 'running'); };
+  tap.onclick = async () => { await tryAudio(); };
   let cine = opts.cinematic ?? true, cineAuto = showTime() < 14;
   const onKey = e => {
     const k = e.key.toLowerCase();
+    if (music.state !== 'running' && k !== 'm') tryAudio();   // any key also turns the sound on
     if (k === 'c') { cine = !cine; cineAuto = false; }
     if (k === 'm' && !e.repeat) { muted = !muted; music.setMuted(muted); }
     if (e.key === 'Escape') exit();
@@ -297,11 +298,15 @@ export async function startWorld(opts) {
   player.cameraTarget(camPos); look.set(player.pos.x, player.y + 1.4, player.pos.z);
   raf = requestAnimationFrame(frame);
   tryAudio();
-  addEventListener('pointerdown', () => { if (music.state !== 'running') tryAudio(); }, { once: true });
+  // browsers only start sound after a tap, click or key on the page (the refresh before the show counts as a new page):
+  // every one of them tries again until the sound is on, and the "Tap to turn the sound on" card stays up until then
+  const unlock = () => { if (!dead && music.state !== 'running') tryAudio(); };
+  for (const n of ['pointerdown', 'touchend', 'click']) addEventListener(n, unlock, true);
 
   function exit(ended = false) {
     if (dead) return; dead = true; cancelAnimationFrame(raf);
     removeEventListener('resize', resize); removeEventListener('keydown', onKey, true);
+    for (const n of ['pointerdown', 'touchend', 'click']) removeEventListener(n, unlock, true);
     ['keydown', 'keyup', 'keypress'].forEach(n => removeEventListener(n, block, true));
     music.stop(); player.dispose(); composer.dispose?.();
     renderer.dispose(); renderer.forceContextLoss?.();

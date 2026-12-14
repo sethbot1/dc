@@ -17,6 +17,9 @@ export class Music {
   get state() { return this.ctx ? this.ctx.state : 'none'; }
 
   async start() {
+    // the show's sound never follows the game's own sound setting. On iPhone and iPad this also lets it play with the
+    // silent switch on, like a video does (where the browser supports it)
+    try { if (navigator.audioSession && navigator.audioSession.type !== 'playback') navigator.audioSession.type = 'playback'; } catch (e) { /* */ }
     if (!this.ctx) this.build();
     try { await this.ctx.resume(); } catch (e) { /* needs a tap first */ }
     this.running = true;
