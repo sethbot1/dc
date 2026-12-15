@@ -201,7 +201,11 @@ function posTip(e){if(tip.hidden)return;const w=tip.offsetWidth,h=tip.offsetHeig
 // ---- from 18-il-salto.js
 function hideTip(){tip.hidden=true;tipFn=null}
 // ---- from 18-il-salto.js
-function toast(t,m,ms=3500){const e=document.createElement("div");e.className="toast";e.innerHTML=`<b>${t}</b>${m}`;$("toasts").appendChild(e);setTimeout(()=>e.remove(),ms);while($("toasts").children.length>4)$("toasts").firstChild.remove()}
+// Players can turn the corner pop-ups off (a device setting kept in this browser). Warnings, errors and the Save buttons still show.
+let NOTIF_OFF=null;function notifOff(){if(NOTIF_OFF===null){try{NOTIF_OFF=localStorage.getItem("dueck-notifs")==="off"}catch(e){NOTIF_OFF=false}}return NOTIF_OFF}
+function toastAlways(t,m,ms=3500){toast(t,m,ms,true)}
+// ---- from 18-il-salto.js
+function toast(t,m,ms=3500,must){if(!must&&notifOff())return;const e=document.createElement("div");e.className="toast";e.innerHTML=`<b>${t}</b>${m}`;$("toasts").appendChild(e);setTimeout(()=>e.remove(),ms);while($("toasts").children.length>4)$("toasts").firstChild.remove()}
 // ---- from 18-il-salto.js
 function setPerf(on){PERF=on;S.perf=on;document.body.classList.toggle("perf",on);$("perfBtn").classList.toggle("on",on);$("perfBtn").textContent=on?L("Smooth: on","Fluida: sì"):L("Smooth mode","Modalità fluida");chartCache=null;if(mOpen)renderMkt(true)}
 // ---- from 18-il-salto.js

@@ -273,8 +273,8 @@ function load(){const g=svzLoad(KEY,SVMIRROR);if(g.none)return;const r=g.raw;if(
   }if(g.bad){LOADFAIL=true;S=fresh();return}
   try{hydrate(g.o)}catch(e){LOADFAIL=true;S=fresh()}}
 function ser(){return JSON.stringify({...S,up:[...S.up],ach:[...S.ach],hv:[...S.hv],cv:[...S.cv],buffs:[],last:Date.now()})}
-function save(quiet){if(LOADFAIL){if(!quiet)toast(L("Saving is off","Salvataggio disattivato"),L("Your save couldn't be read, so it was left untouched. Nothing will be written over it.","Il salvataggio non è leggibile, quindi non è stato toccato. Non verrà sovrascritto."),8000);return false}
-  try{svzSave(KEY,SVMIRROR,ser());if(!quiet)toast(L("Saved","Salvato"),L("Progress saved in this browser.","Progressi salvati in questo browser."));return true}catch(e){if(!quiet)toast(L("Save failed","Salvataggio fallito"),L("This browser blocked storage.","Questo browser ha bloccato il salvataggio."));return false}}
+function save(quiet){if(LOADFAIL){if(!quiet)toastAlways(L("Saving is off","Salvataggio disattivato"),L("Your save couldn't be read, so it was left untouched. Nothing will be written over it.","Il salvataggio non è leggibile, quindi non è stato toccato. Non verrà sovrascritto."),8000);return false}
+  try{svzSave(KEY,SVMIRROR,ser());if(!quiet)toastAlways(L("Saved","Salvato"),L("Progress saved in this browser.","Progressi salvati in questo browser."));return true}catch(e){if(!quiet)toastAlways(L("Save failed","Salvataggio fallito"),L("This browser blocked storage.","Questo browser ha bloccato il salvataggio."));return false}}
 
 // ---------- economics ----------
 const has=id=>S.up.has(id), hv=id=>S.hv.has(id), crn=id=>S.cv.has(id);
@@ -388,7 +388,7 @@ function renderAC(){const a=S.ac,lv=a.lv,max=lv>=AC_MAX,c=max?0:acCost(lv),ok=!m
   $("acS").textContent=lv?(a.on?L(`${acCps(lv)} clicks/s · +${fmt(G.click*acCps(lv))}/s`,`${acCps(lv)} clic/s · +${fmt(G.click*acCps(lv))}/s`):L(`Paused · ${acCps(lv)} clicks/s`,`In pausa · ${acCps(lv)} clic/s`)):L("Not bought yet · 5 clicks a second to start","Non ancora comprato · 5 clic al secondo per iniziare");
   const b=$("acBuy");b.disabled=max;b.classList.toggle("no",!ok&&!max);b.classList.toggle("ok",ok);b.innerHTML=max?L("MAX","MAX"):`<span>${lv?L("Upgrade","Potenzia")+" → "+acCps(lv+1)+"/s":L("Buy","Compra")}</span><b><svg class="aclf" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13.5C6 10 9 6.5 13.5 2.5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><g fill="currentColor"><ellipse cx="6" cy="8.2" rx="1.2" ry="2.6" transform="rotate(-35 6 8.2)"/><ellipse cx="9.2" cy="4.9" rx="1.1" ry="2.4" transform="rotate(-35 9.2 4.9)"/><ellipse cx="8" cy="11.3" rx="1.2" ry="2.6" transform="rotate(55 8 11.3)"/><ellipse cx="11.3" cy="7.9" rx="1.1" ry="2.4" transform="rotate(55 11.3 7.9)"/></g></svg>${fmt(c)}</b>`;
   const t=$("acTg");t.hidden=lv<1;t.classList.toggle("on",a.on);t.setAttribute("aria-checked",a.on?"true":"false");t.title=a.on?L("Turn the auto clicker off","Spegni l'auto clicker"):L("Turn the auto clicker on","Accendi l'auto clicker")}
-$("acBuy").onclick=()=>{const a=S.ac;if(a.lv>=AC_MAX)return;const c=acCost(a.lv);if(lFree()<c){toast(L("Auto Clicker","Auto Clicker"),L(`You need ${fmt(c)} unspent Laurels.`,`Ti servono ${fmt(c)} Allori liberi.`),2200);return}S.spent+=c;a.lv++;a.on=true;blip(660,.1,"sine",.1);toast(L("Auto Clicker","Auto Clicker"),L(`Now clicking ${acCps(a.lv)} times a second.`,`Ora clicca ${acCps(a.lv)} volte al secondo.`),2200);renderAC()};
+$("acBuy").onclick=()=>{const a=S.ac;if(a.lv>=AC_MAX)return;const c=acCost(a.lv);if(lFree()<c){toastAlways(L("Auto Clicker","Auto Clicker"),L(`You need ${fmt(c)} unspent Laurels.`,`Ti servono ${fmt(c)} Allori liberi.`),2200);return}S.spent+=c;a.lv++;a.on=true;blip(660,.1,"sine",.1);toast(L("Auto Clicker","Auto Clicker"),L(`Now clicking ${acCps(a.lv)} times a second.`,`Ora clicca ${acCps(a.lv)} volte al secondo.`),2200);renderAC()};
 $("acTg").onclick=()=>{S.ac.on=!S.ac.on;blip(S.ac.on?560:340,.06);renderAC()};
 setInterval(()=>{if(tab==="asc"&&!document.hidden)renderAC()},250);
 
@@ -604,10 +604,10 @@ function mSell(f,k=sel,why){const st=STK[k],h=hold(st.k);if(h.sh<=0)return;const
   toast(why||(pl>=0?L("Sold for a profit","Venduto in guadagno"):L("Sold at a loss","Venduto in perdita")),`${st.sy} @ ${pfmt(p)}: ${pl>=0?"+":"-"}${fmt(Math.abs(pl))}`,why?5000:2200)}
 // stop-loss / take-profit: checked every second, even with the market window closed
 function setOrd(kind,price){const st=STK[sel],h=S.pf[st.k],p=pxAt(st,nowS());
-  if(!h||h.sh<=0){toast(L("No shares","Nessuna azione"),L(`Buy some ${st.sy} first, then set an auto-sell.`,`Compra prima qualche azione ${st.sy}.`));return}
-  if(!(price>0)){toast(L("Bad price","Prezzo non valido"),L("Type a price like 95.50.","Scrivi un prezzo come 95,50."));return}
-  if(kind==="sl"&&price>=p){toast("Stop-loss",L(`Must be below the current price (${pfmt(p)}).`,`Deve essere sotto il prezzo attuale (${pfmt(p)}).`));return}
-  if(kind==="tp"&&price<=p){toast("Take-profit",L(`Must be above the current price (${pfmt(p)}).`,`Deve essere sopra il prezzo attuale (${pfmt(p)}).`));return}
+  if(!h||h.sh<=0){toastAlways(L("No shares","Nessuna azione"),L(`Buy some ${st.sy} first, then set an auto-sell.`,`Compra prima qualche azione ${st.sy}.`));return}
+  if(!(price>0)){toastAlways(L("Bad price","Prezzo non valido"),L("Type a price like 95.50.","Scrivi un prezzo come 95,50."));return}
+  if(kind==="sl"&&price>=p){toastAlways("Stop-loss",L(`Must be below the current price (${pfmt(p)}).`,`Deve essere sotto il prezzo attuale (${pfmt(p)}).`));return}
+  if(kind==="tp"&&price<=p){toastAlways("Take-profit",L(`Must be above the current price (${pfmt(p)}).`,`Deve essere sopra il prezzo attuale (${pfmt(p)}).`));return}
   const o=S.ord[st.k]||(S.ord[st.k]={});o[kind]=price;$(kind+"In").value="";blip(600,.05,"sine",.06);
   toast(kind==="sl"?"Stop-loss":"Take-profit",L(`Sell all ${st.sy} if it ${kind==="sl"?"falls":"rises"} to ${pfmt(price)}.`,`Vendi tutto ${st.sy} se ${kind==="sl"?"scende":"sale"} a ${pfmt(price)}.`),2500);renderMkt(true)}
 function checkOrders(){const now=nowS();
@@ -646,11 +646,11 @@ function cover(f,k=sel,why){const st=STK[k],x=S.shs[k];if(!x||x.sh<=0)return;con
   x.sh-=x.sh*f;x.coll-=coll;if(f>=1)delete S.shs[k];S.d+=back;mktTell(st,1,back/Math.max(S.d,back));const pl=back-coll;S.profit+=pl;if(pl>0){S.total+=pl;S.all+=pl;S.ever+=pl}S.trades++;
   addRP(1+(pl>0&&coll>0?Math.min(200,pl/coll*1000):0));blip(pl>=0?780:260,.08,"square",.05);
   toast(why||(pl>=0?L("Short closed in profit","Scoperto chiuso in guadagno"):L("Short closed at a loss","Scoperto chiuso in perdita")),`${st.sy} @ ${pfmt(p)}: ${pl>=0?"+":"-"}${fmt(Math.abs(pl))}`,why?6000:2500)}
-function setTrail(pc){const st=STK[sel],h=S.pf[st.k];if(rankOf()<2)return;if(!h||h.sh<=0){toast(L("No shares","Nessuna azione"),L(`Buy some ${st.sy} first.`,`Compra prima qualche azione ${st.sy}.`));return}
+function setTrail(pc){const st=STK[sel],h=S.pf[st.k];if(rankOf()<2)return;if(!h||h.sh<=0){toastAlways(L("No shares","Nessuna azione"),L(`Buy some ${st.sy} first.`,`Compra prima qualche azione ${st.sy}.`));return}
   const p=pxAt(st,nowS()),o=S.ord[st.k]||(S.ord[st.k]={});o.tr=pc;o.pk=p;blip(600,.05,"sine",.06);toast("Trailing stop",L(`Sells all ${st.sy} if it falls ${pc*100}% from its highest point (now ${pfmt(p*(1-pc))}).`,`Vende tutto ${st.sy} se scende del ${pc*100}% dal massimo (ora ${pfmt(p*(1-pc))}).`),3500);renderMkt(true)}
 function setLim(price,f){const st=STK[sel];if(rankOf()<1||locked(st))return;const p=pxAt(st,nowS());
-  if(!(price>0)){toast(L("Bad price","Prezzo non valido"),L("Type a price below the current one.","Scrivi un prezzo sotto quello attuale."));return}
-  if(price>=p){toast(L("Limit buy","Acquisto limite"),L(`Must be below the current price (${pfmt(p)}).`,`Deve essere sotto il prezzo attuale (${pfmt(p)}).`));return}
+  if(!(price>0)){toastAlways(L("Bad price","Prezzo non valido"),L("Type a price below the current one.","Scrivi un prezzo sotto quello attuale."));return}
+  if(price>=p){toastAlways(L("Limit buy","Acquisto limite"),L(`Must be below the current price (${pfmt(p)}).`,`Deve essere sotto il prezzo attuale (${pfmt(p)}).`));return}
   const old=S.lim[st.k];if(old)S.d+=old.cash;const cash=S.d*f;if(cash<=0)return;S.d-=cash;S.lim[st.k]={px:price,cash};$("lbIn").value="";blip(600,.05,"sine",.06);
   toast(L("Limit buy set","Acquisto limite impostato"),L(`Buys ${st.sy} with ${fmt(cash)} if it drops to ${pfmt(price)}.`,`Compra ${st.sy} con ${fmt(cash)} se scende a ${pfmt(price)}.`),3500);renderMkt(true)}
 // insider tips: prices are worked out ahead of time, so a tip can tell you what's really coming
@@ -694,7 +694,7 @@ function pct(a,b){const c=(a/b-1)*100;return`<span class="${c>=0?"up":"dn"} chg2
 const srows=STK.map(st=>{const el=document.createElement("button");el.className="srow";
   const tag=st.idx?`<span class="stag ix">INDEX</span>`:st.penny?`<span class="stag pn">PENNY</span>`:"";const dv=st.div?`<span class="stag dv">DIV ${st.div}%/h</span>`:"";
   el.innerHTML=`<span class="sy">${st.sy}</span><span class="nm2">${st.name} ${tag}${dv}</span><canvas width="140" height="44"></canvas><span class="pr"></span><span class="own" hidden></span>`;
-  el.onclick=()=>{if(locked(st)){toast(L("Locked","Bloccato"),L(`${st.sy} unlocks at trader rank ${rkName(st.rank)}.`,`${st.sy} si sblocca al grado ${rkName(st.rank)}.`));return}sel=st.k;chartCache=null;renderMkt(true)};$("slst").appendChild(el);return el});
+  el.onclick=()=>{if(locked(st)){toastAlways(L("Locked","Bloccato"),L(`${st.sy} unlocks at trader rank ${rkName(st.rank)}.`,`${st.sy} si sblocca al grado ${rkName(st.rank)}.`));return}sel=st.k;chartCache=null;renderMkt(true)};$("slst").appendChild(el);return el});
 // price series over a span, smoothed for long spans, and eased into the exact live price at the end (no jump on the last point)
 function series(st,t,span,N){const step=span/N,pts=[];for(let i=0;i<=N;i++)pts.push(pxAt(st,t-span+i*step,step));const r=pxAt(st,t)/pts[N];
   if(r!==1)for(let i=0;i<=N;i++)pts[i]*=Math.pow(r,Math.pow(i/N,3));return pts}

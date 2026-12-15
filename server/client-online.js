@@ -58,8 +58,8 @@ const ONLINE=(()=>{
   let cheatNews=[];
   async function pollLive(){if(!api())return;let j;try{j=await call("GET","/api/live?channel="+CH,null,{anon:true})}catch(e){return}live=j;LOW=!!j.low;GZ=!!j.gz;
     // the admin's "Force a refresh" button: warn, send the save, then reload (once per press). The first poll of a page just notes the current press.
-    {const rf=j.refresh?j.refresh.id:null;if(rfBase===undefined)rfBase=rf;else if(rf&&rf!==rfBase&&!rfGo){rfGo=true;try{save(true)}catch(e){}push().catch(()=>{});toast(L("Update!","Aggiornamento!"),L("The game is about to refresh with an important update. Your progress is being saved.","Il gioco si aggiorna tra poco con un aggiornamento importante. I tuoi progressi vengono salvati."),9000);setTimeout(()=>location.reload(),7000)}}
-    const a=j.announce;if(a&&a.id!==st.seenAnn){st.seenAnn=a.id;keep();toast(L("Announcement","Annuncio"),esc(a.text),12000);const n=$("news");if(n){n.textContent=a.text;n.style.animation="none";void n.offsetWidth;n.style.animation=""}}
+    {const rf=j.refresh?j.refresh.id:null;if(rfBase===undefined)rfBase=rf;else if(rf&&rf!==rfBase&&!rfGo){rfGo=true;try{save(true)}catch(e){}push().catch(()=>{});toastAlways(L("Update!","Aggiornamento!"),L("The game is about to refresh with an important update. Your progress is being saved.","Il gioco si aggiorna tra poco con un aggiornamento importante. I tuoi progressi vengono salvati."),9000);setTimeout(()=>location.reload(),7000)}}
+    const a=j.announce;if(a&&a.id!==st.seenAnn){st.seenAnn=a.id;keep();toastAlways(L("Announcement","Annuncio"),esc(a.text),12000);const n=$("news");if(n){n.textContent=a.text;n.style.animation="none";void n.offsetWidth;n.style.animation=""}}
     // cheaters are not named in the game any more; take out any ticker lines from before
     if(typeof NEWS!=="undefined"&&cheatNews.length){cheatNews.forEach(f=>{const i=NEWS.indexOf(f);if(i>=0)NEWS.splice(i,1)});cheatNews=[]}
     const e=j.event;S.buffs=S.buffs.filter(b=>!b.ev||(e&&b.ev===e.id));
@@ -85,7 +85,7 @@ const ONLINE=(()=>{
     // time away is measured with the server's clock, so changing the computer's clock doesn't change it
     offline(Math.max(0,(j.time-j.savedAt)/1000));recalc();save(true);synced=true;choice=null;synced_(j.ver||0)}
   function ask(j){choice=j;synced=false;rev=j.rev||0;
-    toast(L("Pick a save","Scegli un salvataggio"),L("This device and the server have different games. Choose which to keep in the Leaderboard tab.","Questo dispositivo e il server hanno partite diverse. Scegli quale tenere nella scheda Classifica."),9000);if(tab==="lb")render()}
+    toastAlways(L("Pick a save","Scegli un salvataggio"),L("This device and the server have different games. Choose which to keep in the Leaderboard tab.","Questo dispositivo e il server hanno partite diverse. Scegli quale tenere nella scheda Classifica."),9000);if(tab==="lb")render()}
   // Season 2: a Season 1 game and a Season 2 game of the same account are never traded for each other. The server only
   // takes Season 2 saves once Season 2 has started, so a Season 2 cloud save always wins over a Season 1 game here (that
   // one is kept sealed in this browser first), and a Season 2 game here is never replaced by a Season 1 cloud save (the
@@ -251,7 +251,7 @@ const ONLINE=(()=>{
     on("lbKeepHere",()=>{if(choice&&isS2(choice.save)&&!S.s2){const j=choice;keepOld();adopt(j);s2Told();render();return}
       ver=choice.ver||0;rev=choice.rev||0;choice=null;synced=true;push().then(()=>toast(L("Kept","Tenuta"),L("This device's game is now saved on the server too.","La partita di questo dispositivo ora è salvata anche sul server.")));render()});
     on("lbTakeCloud",()=>{const j=choice;if(!j)return;if(S.s2&&!isS2(j.save)){ver=j.ver||0;rev=j.rev||0;choice=null;synced=true;push();s2Told();render();return}adopt(j);toast(L("Loaded from server","Caricato dal server"),L("This device's old game is kept as a backup in this browser.","La vecchia partita di questo dispositivo resta come copia in questo browser."));render()});
-    on("lbSync",()=>{if(!synced){toast(L("Not yet","Non ancora"),L("Choose which game to keep first.","Prima scegli quale partita tenere."));return}push().then(()=>{if(!status||status==="cheat")toast(L("Saved","Salvato"),L("Your game is saved on the server.","La partita è salvata sul server."))});loadBoard()});
+    on("lbSync",()=>{if(!synced){toastAlways(L("Not yet","Non ancora"),L("Choose which game to keep first.","Prima scegli quale partita tenere."));return}push().then(()=>{if(!status||status==="cheat")toast(L("Saved","Salvato"),L("Your game is saved on the server.","La partita è salvata sul server."))});loadBoard()});
     on("lbShow",()=>{showCode=!showCode;acctRedo=true;render()});
     if(C.strictOut){
       // signing out needs the login code pasted back in, so nobody signs out without having it saved
@@ -392,7 +392,7 @@ const ONLINE=(()=>{
     const on=(id,f)=>{const e=$(id);if(e)e.onclick=f};
     on("clGoLb",()=>{const b=document.querySelector('#tabs .tab[data-t="lb"]');if(b)b.click()});
     on("clMake",()=>clanDo("/api/clans/create",{name:$("clName").value,tag:$("clTag").value,motto:$("clMotto").value,password:$("clPass").value},[L("Clan started!","Clan fondato!"),L("Invite friends to join it from the Clans tab.","Invita gli amici a entrare dalla scheda Clan.")]));
-    const send=async()=>{const i=$("clSay"),t=i.value.trim();if(!t)return;i.value="";try{const r=await call("POST","/api/clans/chat",{channel:CH,text:t});if(r.filtered)toast(L("Link hidden","Link nascosto"),L("Links aren't allowed in clan chat.","I link non sono permessi nella chat del clan."),2500);await loadChat()}catch(e){clanErr=e.message;renderClan()}};
+    const send=async()=>{const i=$("clSay"),t=i.value.trim();if(!t)return;i.value="";try{const r=await call("POST","/api/clans/chat",{channel:CH,text:t});if(r.filtered)toastAlways(L("Link hidden","Link nascosto"),L("Links aren't allowed in clan chat.","I link non sono permessi nella chat del clan."),2500);await loadChat()}catch(e){clanErr=e.message;renderClan()}};
     on("clSend",send);const si=$("clSay");if(si)si.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();send()}};
     on("clLeave",()=>{if(leaveArm&&Date.now()-leaveArm<5000){leaveArm=0;clanDo("/api/clans/leave",{},[L("You left the clan","Sei uscito dal clan"),""]);return}leaveArm=Date.now();renderClan();setTimeout(()=>{if(leaveArm&&Date.now()-leaveArm>=5000){leaveArm=0;renderClan()}},5100)});
     p.querySelectorAll("[data-join]").forEach(b=>b.onclick=()=>{joinPick=+b.dataset.join;clanErr="";renderClan();const i=$("clPw");if(i)i.focus()});

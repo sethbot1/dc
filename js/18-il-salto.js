@@ -41,11 +41,11 @@ setInterval(()=>{if(document.hidden)return;if(Date.now()>nextPaper){spawnPaper()
 /* renderStats: see 01-hoisted.js */
 $("saveBtn").onclick=()=>save();
 $("expBtn").onclick=()=>{const t=btoa(unescape(encodeURIComponent(ser())));$("saveTxt").value=t;$("saveTxt").select();
-  navigator.clipboard?.writeText(t).then(()=>toast(L("Exported","Esportato"),L("Save copied to clipboard.","Salvataggio copiato negli appunti.")),()=>toast(L("Exported","Esportato"),L("Copy the text in the box.","Copia il testo nel riquadro.")))};
-$("impBtn").onclick=()=>{try{hydrate(JSON.parse(decodeURIComponent(escape(atob($("saveTxt").value.trim())))));LOADFAIL=false;lastUKey="";recalc();save(true);toast(L("Imported","Importato"),L("Save loaded.","Salvataggio caricato."))}catch(e){toast(L("Import failed","Importazione fallita"),L("That text isn't a Dueck Clicker save.","Quel testo non è un salvataggio di Dueck Clicker."))}};
+  navigator.clipboard?.writeText(t).then(()=>toastAlways(L("Exported","Esportato"),L("Save copied to clipboard.","Salvataggio copiato negli appunti.")),()=>toastAlways(L("Exported","Esportato"),L("Copy the text in the box.","Copia il testo nel riquadro.")))};
+$("impBtn").onclick=()=>{try{hydrate(JSON.parse(decodeURIComponent(escape(atob($("saveTxt").value.trim())))));LOADFAIL=false;lastUKey="";recalc();save(true);toastAlways(L("Imported","Importato"),L("Save loaded.","Salvataggio caricato."))}catch(e){toastAlways(L("Import failed","Importazione fallita"),L("That text isn't a Dueck Clicker save.","Quel testo non è un salvataggio di Dueck Clicker."))}};
 const WIPE=L("Wipe save","Cancella tutto");$("wipeBtn").textContent=WIPE;
 let wipeArm=0;$("wipeBtn").onclick=()=>{if(Date.now()-wipeArm>3000){wipeArm=Date.now();$("wipeBtn").textContent=L("Click again to wipe everything","Clicca ancora per cancellare tutto");setTimeout(()=>$("wipeBtn").textContent=WIPE,3000);return}
-  wipeArm=0;const mute=S.mute;S=fresh();S.mute=mute;lastUKey="";recalc();save(true);toast(L("Wiped","Cancellato"),L("Fresh start.","Si ricomincia."))};
+  wipeArm=0;const mute=S.mute;S=fresh();S.mute=mute;lastUKey="";recalc();save(true);toastAlways(L("Wiped","Cancellato"),L("Fresh start.","Si ricomincia."))};
 
 // ---------- tabs / layout ----------
 let tab="upg";
@@ -84,8 +84,11 @@ $("brand").onclick=()=>{S.brand++};
 tipOn($("seal"),()=>"<b>Signore Approved</b>");$("seal").onclick=()=>toast("✓","Signore Approved",2000);
 const muteTxt=()=>S.mute?L("Sound off","Audio spento"):L("Sound on","Audio acceso");
 $("muteBtn").onclick=()=>{S.mute=!S.mute;$("muteBtn").textContent=muteTxt()};
+const notifTxt=()=>notifOff()?L("Pop-ups off","Avvisi spenti"):L("Pop-ups on","Avvisi accesi");
+function syncNotifBtn(){const b=$("notifBtn");if(!b)return;b.textContent=notifTxt();b.setAttribute("aria-pressed",notifOff()?"true":"false");b.title=notifOff()?L("Pop-ups are off. Warnings and errors still show. Click to turn them back on.","Avvisi spenti. Avvertenze ed errori si vedono ancora. Clicca per riaccenderli."):L("Turns the pop-up messages in the bottom right corner off","Spegne i messaggi in basso a destra")}
+if($("notifBtn"))$("notifBtn").onclick=()=>{NOTIF_OFF=!notifOff();try{localStorage.setItem("dueck-notifs",NOTIF_OFF?"off":"on")}catch(e){}if(NOTIF_OFF)$("toasts").replaceChildren();syncNotifBtn();toastAlways(NOTIF_OFF?L("Pop-ups off","Avvisi spenti"):L("Pop-ups on","Avvisi accesi"),NOTIF_OFF?L("You'll only see warnings and errors here now.","Ora qui vedrai solo avvertenze ed errori."):L("Pop-ups will show here again.","I messaggi torneranno a comparire qui."),2500)};
 $("langBtn").onclick=()=>{S.lang=LANG=LANG==="it"?"en":"it";
-  if(save(true))location.reload();else toast("Language","This browser blocked storage, so the language can't be changed here.")};
+  if(save(true))location.reload();else toastAlways("Language","This browser blocked storage, so the language can't be changed here.")};
 
 // ---------- loop ----------
 const PS=L(" per second"," al secondo");
@@ -118,7 +121,7 @@ addEventListener("pagehide",()=>save(true));
 // ---------- boot ----------
 load();
 if(S.perf)PERF=true;
-$("muteBtn").textContent=muteTxt();
+$("muteBtn").textContent=muteTxt();syncNotifBtn();
 recalc();
 {const away=(Date.now()-(S.last||Date.now()))/1000;if(away>60&&G.base>0){const rate=S.s2?s2OffRate():hv("h5")?.75:hv("h0")?.3:.1;const v=G.base*Math.min(away,S.s2?s2OffCap():7*86400)*rate;earn(v);
   setTimeout(()=>toast(L("Welcome back!","Bentornato!"),L(`You were away ${time(away)}. Your shops made ${fmt(v)} Duecks.`,`Sei stato via ${time(away)}. I tuoi negozi hanno prodotto ${fmt(v)} Dueck.`),6000),400)}}

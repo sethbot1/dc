@@ -27,8 +27,8 @@ const SFX=(()=>{function ctx(){if(S.mute)return null;try{AC=AC||new(window.Audio
 // money in and out of the casino. A bet leaves your cash when placed; what it pays comes back.
 // Net winnings count as Duecks made (like market profit), so they move Laurels too.
 /* kPay: see 01-hoisted.js */
-function kTake(v){if(!(v>0)){toast(L("No bet","Nessuna puntata"),L("Pick a bet size first.","Scegli prima quanto puntare."));return false}
-  if(v>S.d+1e-9){toast(L("Not enough Duecks","Dueck insufficienti"),L(`You have ${fmt(S.d)}.`,`Hai ${fmt(S.d)}.`));return false}S.d=Math.max(0,S.d-v);return true}
+function kTake(v){if(!(v>0)){toastAlways(L("No bet","Nessuna puntata"),L("Pick a bet size first.","Scegli prima quanto puntare."));return false}
+  if(v>S.d+1e-9){toastAlways(L("Not enough Duecks","Dueck insufficienti"),L(`You have ${fmt(S.d)}.`,`Hai ${fmt(S.d)}.`));return false}S.d=Math.max(0,S.d-v);return true}
 // bet sizes: typed (5000, 2.5M, 1e12, 3 T) or quick buttons
 const SUFL={};SUF.forEach((s,i)=>{if(s)SUFL[s.toLowerCase()]=Math.pow(1000,i)});
 function parseAmt(s){s=String(s).trim().replace(/,/g,"").replace(/\s+/g,"");const m=s.match(/^(\d*\.?\d+(?:e[+-]?\d+)?)([a-z]*)$/i);if(!m)return NaN;const k=m[2].toLowerCase();if(k&&!SUFL[k])return NaN;return Number(m[1])*(k?SUFL[k]:1)}
@@ -39,7 +39,7 @@ document.querySelectorAll(".bet[data-bet]").forEach(box=>{const g=box.dataset.be
   box.innerHTML=`<span class="lbl">${L("Your bet","La tua puntata")}</span><div class="bin"><input inputmode="decimal" aria-label="${L("Bet amount","Puntata")}"></div>
     <div class="bq"><button data-q="min">Min</button><button data-q=".01">1%</button><button data-q=".1">10%</button><button data-q=".25">25%</button><button data-q="h">½</button><button data-q="d">×2</button><button data-q="1">${L("All in","Tutto")}</button></div>`;
   const inp=box.querySelector("input");
-  inp.addEventListener("change",()=>{const v=parseAmt(inp.value);if(isFinite(v)&&v>0)BET[g]=v;else toast(L("Bet","Puntata"),L("Type an amount like 5000, 2.5M or 1e12.","Scrivi un importo come 5000, 2.5M o 1e12."));syncBets()});
+  inp.addEventListener("change",()=>{const v=parseAmt(inp.value);if(isFinite(v)&&v>0)BET[g]=v;else toastAlways(L("Bet","Puntata"),L("Type an amount like 5000, 2.5M or 1e12.","Scrivi un importo come 5000, 2.5M o 1e12."));syncBets()});
   inp.addEventListener("keydown",e=>{if(e.key==="Enter")inp.blur()});
   box.querySelector(".bq").onclick=e=>{const b=e.target.closest("button");if(!b)return;const q=b.dataset.q,cur=betOf(g);
     BET[g]=q==="min"?1:q==="h"?Math.max(1,cur/2):q==="d"?cur*2:q==="1"?Math.max(1,S.d):nice(Math.max(1,S.d*+q));SFX.chip();syncBets()}});

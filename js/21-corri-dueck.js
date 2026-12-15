@@ -17,11 +17,11 @@ const host={data:crS,fmt:n=>fmt(n),it:typeof LANG!=="undefined"&&LANG==="it",
   net:{ready:()=>typeof ONLINE!=="undefined"&&ONLINE.signedIn(),call:(m,p,b)=>{const ch=ONLINE_CFG.ch;if(m==="GET")return ONLINE.call("GET",p+(p.includes("?")?"&":"?")+"channel="+ch);return ONLINE.call(m,p,Object.assign({channel:ch},b))}},
   close:()=>close()};
 let isOpen=false,root=null,inst=null,busy=false;
-async function open(){if(busy||isOpen)return;if(!PCOK){try{toast("Corri, Dueck!",L("This game needs WebGL, which this browser doesn't have.","Questo gioco richiede WebGL, che questo browser non ha."))}catch(e){}return}
+async function open(){if(busy||isOpen)return;if(!PCOK){try{toastAlways("Corri, Dueck!",L("This game needs WebGL, which this browser doesn't have.","Questo gioco richiede WebGL, che questo browser non ha."))}catch(e){}return}
   closeAllWins();hideTip();crS();isOpen=true;busy=true;
   root=document.createElement("div");root.style.cssText="position:fixed;inset:0;z-index:2147483000";document.body.appendChild(root);
   try{const url=new URL("js/run.bundle.js?v="+VER,document.baseURI).href,m=await import(url);if(!isOpen)return;inst=await m.boot(host,root)}
-  catch(e){console.error(e);try{toast("Corri, Dueck!",L("Couldn't start the game. Try again.","Impossibile avviare il gioco."))}catch(x){}teardown()}
+  catch(e){console.error(e);try{toastAlways("Corri, Dueck!",L("Couldn't start the game. Try again.","Impossibile avviare il gioco."))}catch(x){}teardown()}
   finally{busy=false}}
 function teardown(){isOpen=false;if(inst){try{inst.destroy()}catch(e){}inst=null}if(root){root.remove();root=null}}
 function close(){if(!isOpen&&!inst)return;teardown();if(typeof save==="function")save(true);if(typeof openGames==="function")openGames()}
