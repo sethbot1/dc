@@ -217,8 +217,9 @@ function step(){const now=performance.now();let dt=Math.min(1,(now-last)/1000);l
   S.buffs=S.buffs.filter(b=>b.end>Date.now());recalc();earn(G.cps*dt);S.play+=dt;S.run+=dt;
   if(Date.now()>nextGold){spawnGold();nextGold=Date.now()+rnd(120,360)*1000/goldFreq()}
   ui+=dt;if(combo&&performance.now()-lastClickT>900){combo=0;$("combo").hidden=true}
-  if(ui>(PERF?.25:.1)){ui=0;
-    $("cnt").textContent=fmt(S.d);$("cps").textContent=fmt(G.cps)+PS;document.title=fmt(S.d)+" Duecks | Dueck Clicker BETA";
+  if(ui>(PERF?.25:.1)&&document.hidden){ui=0;checkAch();cpsBest()}
+  else if(ui>(PERF?.25:.1)){ui=0;
+    setT($("cnt"),fmt(S.d));setT($("cps"),fmt(G.cps)+PS);const ti=fmt(S.d)+" Duecks | Dueck Clicker BETA";if(document.title!==ti)document.title=ti;
     {const bh=S.buffs.map(b=>`<div class="buff">${b.name} · ${Math.ceil((b.end-Date.now())/1000)}s</div>`).join("");if(bh!==lastBuffs){lastBuffs=bh;$("buffs").innerHTML=bh}}
     const av=avail();renderStore();renderUpg(av);renderGoal(av);checkAch();
     if(tab==="ach")renderAch();if(tab==="asc")renderAsc();if(tab==="stat")renderStats();cpsBest();

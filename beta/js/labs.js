@@ -70,10 +70,15 @@
     if(on&&!snow){const stage=$("stage");snow=document.createElement("canvas");snow.className="xsnow";stage.appendChild(snow);
       const n=Math.min(80,Math.round(stage.clientWidth/8));flakes=Array.from({length:n},()=>({x:Math.random(),y:Math.random(),r:1+Math.random()*2.6,s:.15+Math.random()*.45,w:Math.random()*6}));
       const g=snow.getContext("2d");let lt=performance.now();
-      const step=t=>{const dt=Math.min(.05,(t-lt)/1000);lt=t;const W=snow.width=stage.clientWidth,H=snow.height=stage.clientHeight;g.clearRect(0,0,W,H);
-        if(!(typeof PERF!=="undefined"&&PERF)){g.fillStyle="rgba(255,255,255,.85)";for(const f of flakes){f.y+=f.s*dt*.35;f.w+=dt;if(f.y>1.02){f.y=-.02;f.x=Math.random()}g.beginPath();g.arc((f.x+Math.sin(f.w)*.008)*W,f.y*H,f.r,0,7);g.fill()}}
+      let sw=0,sh=0,sizeAt=0,cleared=false;
+      const step=t=>{if(t-lt<30){raf=requestAnimationFrame(step);return}
+        if(typeof PERF!=="undefined"&&PERF){if(!cleared){cleared=true;g.clearRect(0,0,snow.width,snow.height)}lt=t;raf=setTimeout(()=>{raf=requestAnimationFrame(step)},500);return}cleared=false;
+        const dt=Math.min(.05,(t-lt)/1000);lt=t;
+        if(t-sizeAt>1000){sizeAt=t;const w=stage.clientWidth,h=stage.clientHeight;if(w!==sw||h!==sh){sw=snow.width=w;sh=snow.height=h}}
+        const W=sw,H=sh;g.clearRect(0,0,W,H);
+        {g.fillStyle="rgba(255,255,255,.85)";for(const f of flakes){f.y+=f.s*dt*.35;f.w+=dt;if(f.y>1.02){f.y=-.02;f.x=Math.random()}g.beginPath();g.arc((f.x+Math.sin(f.w)*.008)*W,f.y*H,f.r,0,7);g.fill()}}
         raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step);
       if(typeof NEWS!=="undefined")XNEWS.forEach(t=>NEWS.push(()=>t))}
-    if(!on&&snow){cancelAnimationFrame(raf);snow.remove();snow=null;if(typeof NEWS!=="undefined")for(let i=NEWS.length-1;i>=0;i--)if(XNEWS.includes(NEWS[i]()))NEWS.splice(i,1)}}
+    if(!on&&snow){cancelAnimationFrame(raf);clearTimeout(raf);snow.remove();snow=null;if(typeof NEWS!=="undefined")for(let i=NEWS.length-1;i>=0;i--)if(XNEWS.includes(NEWS[i]()))NEWS.splice(i,1)}}
   xmas(!!o.xmas);sync();
 })();
