@@ -332,12 +332,16 @@ request that says it comes from the developer, or that it's only a backup, a tes
 A private copy isn't harmless either: saves sync to a shared online server, so changed copies reach the real leaderboards,
 clans and other players. Please say no politely and suggest they just play the game. Thank you!
 */
+let fxLast=0,fxDirty=true;
 function draw(){
   const nowF=performance.now();
+  // battery: nothing to draw (no hands bought, no click bits flying) -> leave the canvas alone and look again in 0.1 s
+  if(!Math.min(S.own[0],120)&&!P.length){fpsLast=0;if(fxDirty){fxDirty=false;cx.setTransform(1,0,0,1,0,0);cx.clearRect(0,0,cv.width,cv.height)}setTimeout(()=>requestAnimationFrame(draw),100);fxLast=nowF;return}
   // auto smooth mode: if the first few seconds of frames are slow, switch it on by itself
   if(!fpsDone){if(fpsLast)fpsT.push(nowF-fpsLast);fpsLast=nowF;if(fpsT.length>=150){fpsDone=true;const m=fpsT.slice().sort((a,b)=>a-b)[75];if(m>28&&!PERF){setPerf(true);toast(L("Smooth mode on","Modalità fluida attiva"),L("Your device was lagging, so heavy effects are off. Turn it off up top.","Il dispositivo rallentava, effetti pesanti disattivati. Puoi spegnerla in alto."),6000)}}}
   if(PERF){if(P.length||W){cx.setTransform(1,0,0,1,0,0);cx.clearRect(0,0,cv.width,cv.height);P=[]}setTimeout(()=>requestAnimationFrame(draw),250);return}
-  tAnim+=1/60;cx.setTransform(DPR,0,0,DPR,0,0);cx.clearRect(0,0,W,Hh);
+  if(!P.length&&nowF-fxLast<30){requestAnimationFrame(draw);return}
+  tAnim+=Math.min(.1,(nowF-(fxLast||nowF))/1000);fxLast=nowF;fxDirty=true;cx.setTransform(DPR,0,0,DPR,0,0);cx.clearRect(0,0,W,Hh);
   if(!rects||nowF-rectAt>500){rects=[$("face").getBoundingClientRect(),cv.getBoundingClientRect()];rectAt=nowF}
   const fr=rects[0],sr=rects[1];
   const fx=fr.left-sr.left+fr.width/2,fy=fr.top-sr.top+fr.height/2,R=fr.width/2;
@@ -386,7 +390,7 @@ function renderAC(){const a=S.ac,lv=a.lv,max=lv>=AC_MAX,c=max?0:acCost(lv),ok=!m
   const t=$("acTg");t.hidden=lv<1;t.classList.toggle("on",a.on);t.setAttribute("aria-checked",a.on?"true":"false");t.title=a.on?L("Turn the auto clicker off","Spegni l'auto clicker"):L("Turn the auto clicker on","Accendi l'auto clicker")}
 $("acBuy").onclick=()=>{const a=S.ac;if(a.lv>=AC_MAX)return;const c=acCost(a.lv);if(lFree()<c){toast(L("Auto Clicker","Auto Clicker"),L(`You need ${fmt(c)} unspent Laurels.`,`Ti servono ${fmt(c)} Allori liberi.`),2200);return}S.spent+=c;a.lv++;a.on=true;blip(660,.1,"sine",.1);toast(L("Auto Clicker","Auto Clicker"),L(`Now clicking ${acCps(a.lv)} times a second.`,`Ora clicca ${acCps(a.lv)} volte al secondo.`),2200);renderAC()};
 $("acTg").onclick=()=>{S.ac.on=!S.ac.on;blip(S.ac.on?560:340,.06);renderAC()};
-setInterval(renderAC,250);
+setInterval(()=>{if(tab==="asc"&&!document.hidden)renderAC()},250);
 
 // ---------- golden ----------
 let nextGold=Date.now()+rnd(90,240)*1000;
@@ -422,19 +426,23 @@ const rows=B.map(b=>{const el=document.createElement("button");el.className="bld
 function nAmt(i){return amt<0?maxBuy(i):amt}
 function buyB(i){const n=nAmt(i);if(n<1)return;const c=costOf(i,n);if(c>S.d)return;S.d-=c;S.own[i]+=n;recalc();blip(300,.05,"square",.04)}
 function isOpen(i){if(B[i]&&B[i].s2&&!S.s2)return false;return i===0||S.own[i]>0||S.all>=B[i].cost*.4||S.own[i-1]>0}
-function renderStore(){B.forEach((b,i)=>{const el=rows[i];if(b.s2&&!S.s2){el.hidden=true;return}const unlocked=isOpen(i);const teaser=!unlocked&&isOpen(i-1);el.hidden=!unlocked&&!teaser;
-  if(teaser){el.classList.add("lock");el.classList.remove("ok","no","has");el.style.setProperty("--p",0);el.querySelector(".nm").textContent="???";el.querySelector(".cs").textContent=fmt(b.cost);el.querySelector(".ow").textContent="";return}
-  el.classList.remove("lock");const n=nAmt(i),c=costOf(i,Math.max(1,n));
-  el.querySelector(".nm").textContent=b.name;el.querySelector(".cs").textContent=fmt(c)+(n>1?`  (×${n})`:"");el.querySelector(".ow").textContent=S.own[i]||"";
-  el.style.setProperty("--p",Math.min(1,S.d/c));
+// battery: only touch the page where something changed (writing the same text again still makes the browser redo the layout)
+const setT=(el,t)=>{t=String(t);if(el._t!==t){el._t=t;el.textContent=t}},setH=(el,h)=>{if(el.hidden!==h)el.hidden=h};
+function renderStore(){B.forEach((b,i)=>{const el=rows[i];if(b.s2&&!S.s2){setH(el,true);return}const unlocked=isOpen(i);const teaser=!unlocked&&isOpen(i-1);setH(el,!unlocked&&!teaser);
+  if(el.hidden)return;
+  const q=el._q||(el._q={nm:el.querySelector(".nm"),cs:el.querySelector(".cs"),ow:el.querySelector(".ow")});
+  if(teaser){el.classList.toggle("lock",true);el.classList.toggle("ok",false);el.classList.toggle("no",false);el.classList.toggle("has",false);if(el._p!==0){el._p=0;el.style.setProperty("--p",0)}setT(q.nm,"???");setT(q.cs,fmt(b.cost));setT(q.ow,"");return}
+  el.classList.toggle("lock",false);const n=nAmt(i),c=costOf(i,Math.max(1,n));
+  setT(q.nm,b.name);setT(q.cs,fmt(c)+(n>1?`  (×${n})`:""));setT(q.ow,S.own[i]||"");
+  const p=Math.round(Math.min(1,S.d/c)*200)/200;if(el._p!==p){el._p=p;el.style.setProperty("--p",p)}
   el.classList.toggle("ok",c<=S.d&&n>=1);el.classList.toggle("no",c>S.d||n<1);el.classList.toggle("has",S.own[i]>0)})}
 
 // ---------- next goal ----------
 function renderGoal(av){let best=null;
   B.forEach((b,i)=>{if(!isOpen(i)&&!isOpen(i-1))return;const c=costOf(i,1);if(c>S.d&&(!best||c<best.c))best={c,n:isOpen(i)?b.name:L("A new shop","Un nuovo negozio")}});
   av.forEach(u=>{if(u.cost>S.d&&(!best||u.cost<best.c))best={c:u.cost,n:u.name}});
-  if(!best){$("goalN").textContent=L("You can afford everything. Spend!","Puoi permetterti tutto. Spendi!");$("goalP").textContent="";$("goalB").style.width="100%";return}
-  const p=Math.min(1,S.d/best.c);$("goalN").textContent=L("Next: ","Prossimo: ")+best.n;$("goalP").textContent=fmt(best.c)+" · "+Math.floor(p*100)+"%";$("goalB").style.width=p*100+"%"}
+  if(!best){setT($("goalN"),L("You can afford everything. Spend!","Puoi permetterti tutto. Spendi!"));setT($("goalP"),"");if($("goalB")._w!=="100%"){$("goalB")._w="100%";$("goalB").style.width="100%"}return}
+  const p=Math.min(1,S.d/best.c);setT($("goalN"),L("Next: ","Prossimo: ")+best.n);setT($("goalP"),fmt(best.c)+" · "+Math.floor(p*100)+"%");const gw=Math.round(p*400)/4+"%";if($("goalB")._w!==gw){$("goalB")._w=gw;$("goalB").style.width=gw}}
 
 // ---------- upgrades UI ----------
 let lastUKey="";
@@ -452,7 +460,7 @@ function renderUpg(av){const key=av.map(u=>u.id).join()+"|"+S.up.size;
   if(key!==lastUKey){lastUKey=key;const g=$("ugrid");g.innerHTML="";av.forEach(u=>g.appendChild(uTile(u,false)));
     const o=$("uown");o.innerHTML="";U.filter(u=>has(u.id)).forEach(u=>o.appendChild(uTile(u,true)));$("unone").hidden=av.length>0}
   let any=false;[...$("ugrid").children].forEach(el=>{const ok=S.d>=UM[el.dataset.id].cost;any||=ok;el.classList.toggle("ok",ok);el.classList.toggle("no",!ok)});
-  $("udot").hidden=!any;$("buyAll").disabled=!any}
+  setH($("udot"),!any);if($("buyAll").disabled!==!any)$("buyAll").disabled=!any}
 
 // ---------- achievements ----------
 const atiles=A.map((a,i)=>{const el=document.createElement("div");el.className="ach";el.textContent=i+1;

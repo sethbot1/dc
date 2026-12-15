@@ -33,7 +33,7 @@
       armNotify();
     }).catch(() => {});
   }
-  setInterval(syncClock, 120000);
+  const syncT = setInterval(() => { if (!document.hidden && !isOver()) syncClock(); }, 120000);
   setInterval(() => { if (!synced) syncClock(); }, 10000);      // keep trying until the first check works
   document.addEventListener('visibilitychange', () => { if (!document.hidden) syncClock(); armNotify(); });
 
@@ -179,5 +179,5 @@
     if (!notified && ms <= 10500 && ms > -60000 && !document.hidden && document.hasFocus()) notified = true;   // you're watching already
     if (!notified && ms <= 10000 && ms > -60000) fireNotify();
   }
-  setInterval(tick, 250); tick();
+  const tickT = setInterval(() => { tick(); if (endFired) clearInterval(tickT); }, 250); tick();
 })();
