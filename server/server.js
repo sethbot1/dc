@@ -871,7 +871,7 @@ const routes = {
   async "POST /api/dq/answer"(req) {
     const d = await readBody(req, 1024);
     const ch = d.channel, qid = String(d.q || ""), a = String(d.a || "");
-    if (!CHANNELS.has(ch) || !/^[a-z0-9_]{1,24}(:[a-z]|:n\d{1,2})?$/.test(qid) || !/^[a-z0-9]{1,40}$/.test(a)) return [400, { error: "Bad answer." }];
+    if (!CHANNELS.has(ch) || !/^([a-z0-9_]{1,24}(:[a-z]|:n\d{1,2})?|[ckpux](\.[a-z0-9_]{1,24}){1,2})$/.test(qid) || !/^[a-z0-9]{1,40}$/.test(a)) return [400, { error: "Bad answer." }];
     if (limited("dq", clientIp(req))) return [429, { error: "Slow down." }];
     if (!DQ.valid(ch, qid, a)) return [404, { error: "Not on the list." }];
     q("INSERT INTO dq_answers(channel,q,a,n) VALUES(?,?,?,1) ON CONFLICT(channel,q,a) DO UPDATE SET n=n+1").run(ch, qid, a);

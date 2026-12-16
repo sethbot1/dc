@@ -3,11 +3,15 @@
 // file decides whether that answer is valid for that prompt before the crowd counts are touched.
 // It reads data/dueckillion.txt (main) and beta/data/dueckillion.txt (beta) from the repository checkout,
 // and reloads one when it changes, so new questions don't need a server restart.
+// Beta (version 2) builds its prompts from two files with the game's own code, beta/js/dq-core.js, so the prompt ids
+// ("p.stripes", "k.red.fruit", "x.round.sweet") and their answers are exactly the game's.
 "use strict";
 const fs = require("node:fs");
 const path = require("node:path");
 
 const FILES = { main: path.join(__dirname, "..", "data", "dueckillion.txt"), beta: path.join(__dirname, "..", "beta", "data", "dueckillion.txt") };
+const PROPS = { beta: path.join(__dirname, "..", "beta", "data", "dueckillion-props.txt") };
+const CORE = path.join(__dirname, "..", "beta", "js", "dq-core.js");
 const cache = {}; // channel -> { mtime, checked, qs: Map(qid -> Set(answer key)) }
 
 // must match norm() in the game (js/20-dueckillion.js)
@@ -49,19 +53,30 @@ function parse(txt) {
   return qs;
 }
 
+// version 2 (beta): the game's own prompt maker; a prompt's answers are answer keys (main spelling, max 40 letters)
+function parse2(bankTxt, propsTxt) {
+  delete require.cache[require.resolve(CORE)];
+  const db = require(CORE).build(bankTxt, propsTxt), qs = new Map();
+  for (const q of db.qs) qs.set(q.id, { all: q.all, keys: null });
+  return { db, qs };
+}
 function bank(ch) {
   const f = FILES[ch]; if (!f) return null;
   let c = cache[ch]; const t = Date.now();
   if (c && t - c.checked < 60e3) return c.qs;
   try {
-    const m = fs.statSync(f).mtimeMs;
-    if (!c || c.mtime !== m) c = cache[ch] = { mtime: m, checked: t, qs: parse(fs.readFileSync(f, "utf8")) };
+    const p = PROPS[ch], m = fs.statSync(f).mtimeMs + (p ? fs.statSync(p).mtimeMs + fs.statSync(CORE).mtimeMs : 0);
+    if (!c || c.mtime !== m) c = cache[ch] = { mtime: m, checked: t, qs: p ? parse2(fs.readFileSync(f, "utf8"), fs.readFileSync(p, "utf8")) : parse(fs.readFileSync(f, "utf8")) };
     else c.checked = t;
     return c.qs;
   } catch { cache[ch] = { mtime: 0, checked: t, qs: null }; return null; }
 }
 
 // is `a` (an answer key the game sent) a right answer to prompt `q`?
-function valid(ch, q, a) { const b = bank(ch); const s = b && b.get(q); return !!(s && s.has(a)); }
+function valid(ch, q, a) {
+  const b = bank(ch); if (!b) return false;
+  if (b.db) { const x = b.qs.get(q); if (!x) return false; if (!x.keys) x.keys = new Set(x.all.map(i => b.db.E[i].k0.slice(0, 40))); return x.keys.has(a); }
+  const s = b.get(q); return !!(s && s.has(a));
+}
 
 module.exports = { valid, norm, parse };
