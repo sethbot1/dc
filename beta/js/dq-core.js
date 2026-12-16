@@ -86,10 +86,13 @@ function build(bankTxt,propsTxt){
       // under an umbrella section ("animals:"), its own lists too: "Name a bird that is red", "Name an insect that can fly"
       const u=umb.get(s.kind);if(u)for(const m of u.members)if(catById.has(m)&&SUB.has(m))sub.add(m)}
     // the tag has to come from a line about this kind: Princess Daisy is orange, the daisy flower isn't
+    const NAMEY=new Set(["brand","car","fastfood","app","band"]);for(const u of["people","chars","shows","games"])if(umb.has(u)){NAMEY.add(u);for(const m of umb.get(u).members)NAMEY.add(m)}
+    const namey=k=>NAMEY.has(k);
     const rel=(sk,k)=>sk===""||sk===k||(umb.has(k)&&umb.get(k).members.has(sk))||(umb.has(sk)&&umb.get(sk).members.has(k));
     for(const k of[...ks,...sub]){const kn=kindName(k);if(!kn)continue;const set=base.filter(i=>{if(!inKind(E[i],k))return false;const sks=E[i].props.get(p.id);
         // a line with no kind counts only for answers no kind line speaks about (Ladybug is red as an animal, not as a hero)
-        return[...sks].some(sk=>sk?rel(sk,k):sks.size===1)});if(set.length===base.length)continue;
+        // and never for a name (a brand, a person, a character) when the same word is also a thing: the green apple isn't a green brand
+        return[...sks].some(sk=>sk?rel(sk,k):sks.size===1&&!(namey(k)&&[...E[i].kinds].some(x=>!namey(x))))});if(set.length===base.length)continue;
       if(sub.has(k)&&!ks.has(k)&&set.length<MIN+4)continue;
       if(SKIP.has(p.id+":"+k))continue;
       push({id:"k."+p.id+"."+k,cls:"kt",en:"Name "+kn.en+" "+p.en,it:"Nomina "+kn.it+" "+(/^un[a']/.test(kn.it)?fem(p.it):p.it),ctx:["p:"+p.id+":"+k,...kindLists(k),...plists(p)],kinds:[k],tags:[p.id]},set)}}

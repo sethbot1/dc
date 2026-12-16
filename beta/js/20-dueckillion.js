@@ -36,7 +36,7 @@ const dayLabel=k=>new Date(Date.UTC(+k.slice(0,4),+k.slice(5,7)-1,+k.slice(8,10)
 let DB=null,loading=null,loadErr="";
 function load(){if(DB)return Promise.resolve(DB);if(loading)return loading;loadErr="";
   const get=f=>fetch(f).then(r=>{if(!r.ok)throw new Error(f+" "+r.status);return r.text()});
-  loading=Promise.all([get("data/dueckillion.txt?v=3"),get("data/dueckillion-props.txt?v=1")]).then(([a,b])=>{DB=DQC.build(a,b);loading=null;return DB})
+  loading=Promise.all([get("data/dueckillion.txt?v=4"),get("data/dueckillion-props.txt?v=2")]).then(([a,b])=>{DB=DQC.build(a,b);loading=null;return DB})
     .catch(e=>{loading=null;loadErr=L("The questions couldn't load. Check your connection and try again.","Le domande non si sono caricate. Controlla la connessione e riprova.");throw e});
   return loading}
 const SEED={num:g=>0xD0EC1+g*7919,daily:k=>0xDA11+dayNum(k)*104729};
@@ -92,7 +92,8 @@ function newGame(mode,g){const z=kS();let seed,first;
   R={mode,g,qs:DQC.deal(DB,seed,QN).map(i=>DB.qs[i]),i:0,res:[],depth:0,left:TIME,first,paid:0,tries:0};
   st="q";ov().innerHTML="";SFX.tone(220,.5,"sine",.06,0,110);SFX.hiss(.6,700,.6,.05);startQ()}
 const gameName=()=>R.mode==="daily"?L("Daily Dive","Immersione del giorno")+" · "+dayLabel(R.g):R.mode==="rand"?L("Random dive","Immersione a caso"):L("Dive","Immersione")+" #"+R.g;
-function startQ(){R.left=TIME;R.tries=0;R.fb="";st="q";drawQ();SFX.tone(520,.08,"triangle",.05);setTimeout(()=>{const i=$("kqIn");if(i&&open)i.focus()},40)}
+// the clock runs on real time, so it keeps going while you're on another tab (the page stops drawing there, the timer doesn't)
+function startQ(){R.left=TIME;R.end=Date.now()+TIME*1000;const me=R,qi=R.i;clearTimeout(R.tmr);R.tmr=setTimeout(()=>{if(R===me&&R.i===qi&&st==="q")timeUp()},TIME*1000+30);R.tries=0;R.fb="";st="q";drawQ();SFX.tone(520,.08,"triangle",.05);setTimeout(()=>{const i=$("kqIn");if(i&&open)i.focus()},40)}
 function submit(){if(st!=="q")return;const inp=$("kqIn");if(!inp)return;const v=inp.value;const m=check(R.qs[R.i],v);
   if(m.blank){nudge();return}
   if(m.item){accept(m.item,m.fix?v:"");return}
@@ -236,7 +237,7 @@ function step(dt){t+=dt;const tgt=R&&st!=="menu"?R.depth:0;depthV+=(tgt-depthV)*
   for(const b of bubbles){b.y-=b.v*dt;b.x+=Math.sin(t*2+b.w)*.0006}for(let i=bubbles.length-1;i>=0;i--)if(bubbles[i].y<-.05)bubbles.splice(i,1);
   if(Math.random()<dt*(PERF?.6:1.4))bubbles.push({x:rr(.05,.95),y:1.05,r:rr(1.5,4),v:rr(.05,.12),w:rr(0,TAU)});
   for(const b of beasts){b.x+=b.v*dt;b.t+=dt}beasts=beasts.filter(b=>b.x>-.3&&b.x<1.3);
-  if(st==="q"&&open){R.left-=dt;const e=$("kqTime"),s=$("kqSec");if(e){e.firstChild.style.width=cl(R.left/TIME*100,0,100)+"%";e.classList.toggle("low",R.left<6)}
+  if(st==="q"&&open){R.left=(R.end-Date.now())/1000;const e=$("kqTime"),s=$("kqSec");if(e){e.firstChild.style.width=cl(R.left/TIME*100,0,100)+"%";e.classList.toggle("low",R.left<6)}
     if(s){const v=Math.max(0,Math.ceil(R.left));if(s.textContent!==String(v)){s.textContent=v;if(v<=5&&v>0)SFX.tick?SFX.tick():SFX.tone(880,.04,"square",.03)}}
     if(R.left<=0)timeUp()}}
 function layout(){const f=$("kqField"),r=f.getBoundingClientRect(),dpr=Math.min(2,devicePixelRatio||1);lay={W:r.width,H:r.height,dpr};cv.width=Math.round(r.width*dpr);cv.height=Math.round(r.height*dpr)}
