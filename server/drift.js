@@ -62,7 +62,7 @@ function attach(server, X) {
   // ---------- what people can ask for ----------
   const act = {
     ping: (u, b) => say(u, { t: "pong", n: num(b.n, 1e9) }), car: (u, b) => { drive(u, b); if (u.room) roomOut(u.room); },
-    quick: (u, b) => { if (u.race || u.room) return; const r = [...rooms.values()].filter(r => r.ch === u.ch && !r.priv && r.ppl.length < MAX_ROOM).sort((a, b) => !!a.race - !!b.race || b.ppl.length - a.ppl.length)[0]; r ? enter(r, u) : make(u, { map: Math.random() * MAPS | 0, time: Math.random() * 3 | 0 }); },
+    quick: (u, b) => { if (u.race || u.room) return; const r = [...rooms.values()].filter(r => r.ch === u.ch && !r.priv && r.ppl.length < MAX_ROOM && r.ppl.some(x => x.c)).sort((a, b) => !!a.race - !!b.race || b.ppl.length - a.ppl.length)[0]; r ? enter(r, u) : make(u, { map: Math.random() * MAPS | 0, time: Math.random() * 3 | 0 }); },
     make: (u, b) => { if (!u.race) make(u, b); },
     join: (u, b) => { // everyone sees every room, but a private one only opens with its code; ten wrong codes a minute at most
       if (u.race) return; const no = why => say(u, { t: "err", why }), code = typeof b.code === "string" ? b.code.trim().toUpperCase() : "", t = Date.now(); if (code) { u.miss = u.miss.filter(x => t - x < 60e3); if (u.miss.length >= 10) return no("slow"); }
