@@ -1,0 +1,134 @@
+Wheel	wheels
+Engine
+Steering wheel
+Door	doors
+Tyre	tire|tyres|tires
+Brake	brakes|brake pedal
+Window	windows
+Seat	seats
+Windscreen	windshield
+Headlight	headlights
+Boot	trunk
+Bonnet	hood
+Bumper
+Seat belt	seatbelt
+Mirror	wing mirror|side mirror|rear-view mirror|rear view mirror
+Exhaust	exhaust pipe|tailpipe|muffler
+Battery
+Horn
+Clutch
+Gearbox	transmission
+Gear stick	gear shift|gear lever
+Accelerator	gas pedal
+Radio	stereo
+Windscreen wipers	windshield wipers|wipers
+Handbrake	parking brake|emergency brake
+Radiator
+Dashboard
+Airbag	airbags
+Roof
+License plate	number plate
+Indicators	indicator|turn signal|blinker
+Fuel tank	petrol tank|gas tank
+Axle
+Spark plug	spark plugs
+Sunroof
+Glove box	glove compartment
+Speedometer
+Brake light	brake lights|tail light|taillight
+Suspension
+Chassis
+Fan belt	drive belt
+Oil filter
+Air filter
+Hubcap	hubcaps
+Carburettor	carburetor
+Piston	pistons
+Cylinder
+Crankshaft
+Camshaft
+Alternator
+Starter motor
+Ignition
+Key	keys
+Disc brake	brake disc|brake disk|brake rotor
+Brake pads	brake pad
+Brake caliper	caliper
+Shock absorber	shock absorbers
+Spring	springs
+Wing	fender
+Spoiler
+Grille
+Air conditioning	ac
+Heater
+Sat nav	gps
+Cup holder
+Headrest
+Ashtray
+Cigarette lighter
+Sun visor
+Door handle
+Lock	locks
+Fuel cap	gas cap
+Catalytic converter
+Turbo	turbocharger
+Supercharger
+Intercooler
+Differential
+Driveshaft	drive shaft
+Wheel arch
+Alloy wheels	alloys|rims|rim
+Lug nut	wheel nut|lug nuts
+Spare tyre	spare tire
+Jack
+Tow bar	tow hitch
+Roof rack
+Fog lights	fog light
+Reversing camera	backup camera
+Parking sensors	parking sensor
+Cruise control
+Odometer
+Rev counter	tachometer
+Oil
+Coolant
+Brake fluid
+Fuse	fuses
+Fuse box
+Head gasket	gasket
+Timing belt	cambelt|timing chain
+Cylinder head
+Engine block
+Valve	valves
+Fuel injector	fuel injectors
+Fuel pump
+Water pump
+Oil pump
+Thermostat
+Distributor
+Ignition coil
+Flywheel
+Torque converter
+Cv joint
+Ball joint
+Tie rod	track rod
+Control arm	wishbone
+Anti-roll bar	sway bar
+Steering column
+Power steering
+Rack and pinion
+Master cylinder
+Abs
+Ecu
+Oxygen sensor	lambda sensor
+Dipstick
+Sump	oil pan
+Manifold	exhaust manifold
+Egr valve
+Mud flap	mud flaps
+Floor mat	floor mats
+Door panel
+Pillar	a-pillar|b-pillar
+Antenna	aerial
+Car seat
+Electric motor	motor
+Charging port

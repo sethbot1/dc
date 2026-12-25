@@ -1,0 +1,23 @@
+United States	usa|america|us|united states of america
+Canada
+Mexico
+Cuba
+Jamaica
+Costa Rica
+Panama
+Guatemala
+Haiti
+Dominican Republic
+Honduras
+El Salvador
+Nicaragua
+Bahamas
+Barbados
+Belize
+Trinidad and Tobago	trinidad
+Grenada
+Dominica
+Saint Lucia	st lucia
+Antigua and Barbuda	antigua
+Saint Kitts and Nevis	st kitts and nevis|st kitts
+Saint Vincent and the Grenadines	st vincent

@@ -1,0 +1,135 @@
+Elevator	lift
+Seesaw	see-saw
+Yo-yo
+Escalator
+Temperature
+Trampoline
+Stairs
+Roller coaster	rollercoaster
+Ball	bouncing ball
+Plane	airplane
+Stock market	stocks|shares|share prices
+Mood	emotions
+Tide	tides|waves
+Bird
+Swing
+Sun
+Jumping	jumper
+Kangaroo
+Rocket
+Price	prices|petrol prices|gas prices
+Weight
+Balloon	hot air balloon
+Pogo stick
+Helicopter
+Zip	zipper|fly
+Window	car window
+Blinds	blind|curtain
+Ladder
+Chest	lungs|breathing
+Volume
+Seat	toilet seat
+Umbrella
+Crane
+Jack	car jack
+Garage door
+Drawbridge	bridge
+Flag
+Submarine
+Whale	dolphin
+Fish
+Blood pressure
+Heartbeat	heart rate
+Bitcoin	cryptocurrency
+Interest rates	interest rate
+Bank balance	bank account
+Inflation
+Unemployment
+Population
+Score	league table|football team
+Ferris wheel
+Merry-go-round horse	carousel|carousel horse
+Drop tower	bungee jumper|bungee jump
+Skydiver
+Ski lift	cable car|gondola
+Skier
+Climber	mountain climber
+Diver
+Basketball
+Shuttlecock
+Tennis ball
+Juggling balls
+Frog
+Rabbit
+Flea
+Grasshopper
+Eyebrows	eyebrow
+Eyelids
+Eyelashes
+Arms	hand|hands
+Legs	knees
+Jaw
+Adam's apple
+Shoulders
+Head	nodding head
+Piston	pistons
+Needle	sewing machine|sewing machine needle
+Piano keys
+Lever
+Light switch
+Pump	bicycle pump
+Plunger
+Jackhammer
+Hammer
+Axe
+Saw
+Guillotine
+Paintbrush	paint roller
+Barbell	weights|squats|push-ups|press-ups|pull-ups
+Bench press
+Moon
+Mercury	thermometer|barometer
+Elevation	hills|hill|road
+Signal	wifi signal
+Audio waveform	sine wave|graph
+Suspension	lowrider
+Hovercraft
+Boat
+Duck
+Puppet
+Jack in the box
+Spider
+Monkey
+Squirrel
+Worm
+Mole	whack-a-mole|whac-a-mole
+Mario
+Flappy bird
+Tetris pieces
+Tennis racket
+Socks
+Skirt
+Trousers	pants
+Hem line	hemlines
+Grand old duke of york	the grand old duke of york
+Jack and jill
+Itsy bitsy spider	incy wincy spider
+Smoke
+Sea level
+Oxygen level
+Fuel gauge
+Battery level	battery percentage
+Bread	toast
+Toaster lever
+Submarine periscope	periscope
+Stage curtain
+Portcullis
+Crossing barrier	railway barrier
+Geyser
+Fountain
+Volcano
+Cat
+Desk	standing desk
+Dumb waiter
+Scissor lift
+Forklift

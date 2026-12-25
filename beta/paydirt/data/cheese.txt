@@ -1,0 +1,249 @@
+Cheddar
+Mozzarella	Cookbook:Mozzarella Cheese|mozzarella cheese	1
+Parmesan	parmigiano-reggiano|Parmesan cheese|Parmigiano|Parmigiano Reggiano	1
+Brie
+Swiss
+Blue cheese
+Feta
+Gouda
+American cheese
+Cream cheese
+Camembert
+Goat cheese
+Cottage cheese
+Edam
+Ricotta
+Halloumi
+Provolone
+Gorgonzola
+Stilton
+Pepper jack
+Monterey jack
+Colby
+Red leicester
+Wensleydale
+Emmental
+Gruyère
+Manchego
+Mascarpone
+Roquefort	Roquefort cheese	2
+Havarti
+Paneer
+String cheese	cheestrings
+Philadelphia
+Babybel
+Laughing cow	la vache qui rit
+Dairylea
+Velveeta
+Kraft singles
+Double gloucester
+Lancashire
+Cheshire
+Caerphilly
+Boursin
+Port salut
+Jarlsberg
+Pecorino		1
+Asiago
+Burrata
+Fontina	Fontina PDO	1
+Taleggio
+Grana padano	Grana Padano cheese|Grana Padano PDO	1
+Scamorza
+Caciocavallo
+Queso fresco
+Queso blanco
+Oaxaca
+Cotija
+Muenster	munster
+Limburger
+Raclette
+Comté
+Reblochon		2
+Époisses	Epoisses de Bourgogne	2
+Morbier
+Cantal
+Mimolette
+Saint-nectaire		2
+Saint agur
+Brillat-savarin
+Chaource
+Livarot
+Pont-l'évêque
+Vacherin
+Tête de moine
+Appenzeller
+Sbrinz
+Tilsit
+Quark
+Cambozola
+Leerdammer
+Maasdam
+Leyden
+Danish blue	danablu
+Brunost
+Cornish yarg
+Shropshire blue
+Stinking bishop
+Derby	sage derby
+Red windsor
+Dubliner
+Cashel blue
+Cabrales
+Idiazabal
+Mahón
+Tetilla
+Casu marzu
+Stracchino
+Robiola
+Cheese curds
+Cheese whiz	cheez whiz
+Colby jack
+Brick
+Farmer cheese
+Labneh
+Akkawi
+Nabulsi
+Kashkaval
+Sirene
+Kefalotyri
+Graviera
+Mizithra
+Bryndza
+Oscypek
+Twaróg
+Chhurpi
+Wagasi	wagashi
+Rubing
+Smoked cheese
+Vegan cheese
+Pule
+Moose cheese
+Munster cheese	Minschterkaas|münster|Munster-géromé	2
+Comté cheese	Comté	2
+Pecorino romano	Pecorino Romano PDO	1
+Beaufort cheese	beaufort	2
+Neufchâtel cheese	neufchatel	2
+Abondance cheese	abondance	2
+Morbier cheese	morbier	2
+Asiago cheese	Asiago PDO|Asiago	1
+Sulguni
+Pont-l'Évêque cheese	Pont-l'Évêque	2
+Taleggio cheese	Taleggio PDO|Taleggio	1
+Bleu de Gex	Septmoncel blue cheese|Bleu de Septmoncel|Bleu du Haut-Jura|Jura blue cheese	2
+Langres cheese	Langres	2
+Fourme d'Ambert		2
+Ossau-Iraty		2
+Brocciu
+Chaource cheese	chaource	2
+Jāņi cheese	caraway cheese|Jāņi
+Laguiole cheese	laguiole	2
+Maroilles cheese	Marolles cheese|Maroilles	2
+Fourme de Montbrison		2
+Bleu des Causses		2
+Salers cheese	salers	2
+Buffalo mozzarella	Mozzarella di Bufala Campana PDO|Mozzarella di Bufala Campana	1
+Banon cheese	Banon|Banon à la feuille	2
+Vacherin Mont d'Or		2
+Crottin de Chavignol		2
+Pouligny-Saint-Pierre cheese	Pouligny-Saint-Pierre	2
+Brillat-Savarin cheese	Brillat-Savarin	2
+Brie de Meaux		2
+Bleu du Vercors-Sassenage	bleu de Sassenage|bleu du Vercors	2
+Moretum
+Nabulsi cheese	Nabulsi
+Pecorino sardo	Pecorino Sardo PDO	1
+Selles-sur-Cher cheese	Selles-sur-Cher	2
+Valençay cheese	Valençay	2
+Raschera	Raschera PDO	1
+Pélardon		2
+Sainte-Maure de Touraine		2
+Colby cheese	Colby
+Bra cheese	Bra PDO|Bra	1
+Castelmagno cheese	Castelmagno PDO|Castelmagno	1
+Tome des Bauges		2
+Milbenkäse
+Abbaye de Tamié		2
+Saint Agur Blue		2
+Chevrotin		2
+Kefalograviera
+Queijo de Azeitão
+Queijo de Nisa	Nisa cheese
+Rigotte de Condrieu		2
+Valtellina Casera	Valtellina Casera PDO	1
+Monte Veronese	Monte Veronese PDO	1
+Domiati
+Piave cheese	Piave PDO|Piave	1
+L'Etivaz	Étivaz
+Silter	Silter PDO	1
+Tomme des Pyrénées		2
+Ragusano cheese	Ragusano PDO|Ragusano	1
+Quartirolo lombardo	Quartirolo Lombardo PDO	1
+Pecorino toscano	Pecorino Toscano PDO	1
+Vlašić cheese	Travnik cheese|Vlašić
+Paraguay cheese	kesu Paraguái|Paraguayan cheese|queso Paraguay|Paraguay
+Motal
+Arzúa-Ulloa cheese	Arzúa-Ulloa
+Lighvan cheese	Lighvan
+Majorero	Majorero DOP|Queso Majorero DOP|Majorero cheese PDO|Queso Majorero
+Brie de Melun		2
+San Simón da Costa
+Dambalkhacho
+Queijo de Cabra Transmontano	Transmontano goat cheese
+Pule cheese	donkey cheese|Pule
+Pecorino di Filiano	Pecorino di Filiano PDO	1
+Spressa delle Giudicarie	Spressa delle Giudicarie PDO	1
+Valle d'Aosta Fromadzo	Vallée d'Aoste Fromadzo|Valle d'Aosta Fromadzo PDO	1
+Sardo	Sardo o Quesardo
+Formai de Mut dell'Alta Valle Brembana	Formai de Mut dell'Alta Valle Brembana PDO	1
+Tupí
+Rosa Camuna		1
+Egyptian cheese	Egyptian
+Caciotta		1
+Casciotta d'Urbino	Casciotta d'Urbino PDO	1
+Bleu Bénédictin
+Snøfrisk
+Rushan cheese	Rushan
+Kars gravyer cheese	Kars gravyer
+Reggianito
+Brousse du Rove		2
+Bagòss		1
+Balkánský sýr
+Rigouta
+Tome fraîche	fresh Tomme	2
+Puzzone di Moena		1
+Ossetian cheese	Ossetian
+Caș
+Nøkkelost
+Charolais cheese	charolais	2
+Criollo cheese	Criollo
+Katiki Domokou
+Chura kampo
+Chura loenpa
+Basa
+Government cheese	Government
+Imokilly Regato	Reigeató Uí Mhic Coille
+Parrano cheese	Parrano
+Pepper jack cheese	Pepper jack
+Manufacture of cheddar cheese	Cheddaring|Manufacture of cheddar
+Provatura	provatura romana
+Chällerhocker
+Bucheron		2
+Pecorino di Carmasciano	Carmasciano|Pecorino di Carmasciano PAT	1
+Cooleeney Farmhouse Cheese	Cooleeney Farmhouse
+Cremoso cheese	Cremoso
+Pikauba	Pikauba (cheese)
+Bleu d'Élizabeth
+Vezzena		1
+Argentine cheese	Cheese in Argentina|Cheeses from Argentina|Cheeses of Argentina|Argentine
+Rauchkäse
+Bela Badia	formaggio da taglio Bela Badia|Schnittkäse Bela Badia PAT	1
+Palmito cheese	Palmito
+Oltermanni
+Sottocenere al tartufo		1
+Scharfe Maxx
+Cazelle de Saint Affrique		2
+Brânză de vaci
+Cougar Gold	Cougar Gold cheese
+Casàda	Colostra|Casàda PAT	1
+Moliterno	pecorino di Moliterno|pecorino Moliterno

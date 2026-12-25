@@ -1,0 +1,136 @@
+Doctor
+Nurse
+Bed
+Patient
+Needle	syringe
+Medicine
+Surgeon
+Wheelchair
+Ambulance
+Stethoscope
+Bandage
+X-ray	x-ray machine
+Blood
+Mask
+Gloves
+Waiting room
+Scalpel
+Iv	drip
+Operating room	operating theatre
+Equipment
+Visitors
+Mri	mri machine
+Gown
+Heart monitor
+Flowers
+Emergency room	a&e
+Receptionist
+Crutches
+Pills
+Babies
+Hand sanitizer
+Curtain
+Thermometer
+Defibrillator
+Stretcher	gurney
+Oxygen tank
+Oxygen mask
+Ventilator
+Ct scanner
+Ultrasound
+Incubator
+Maternity ward
+Scrubs
+Clipboard
+Chart
+Cafeteria
+Vending machine
+Gift shop
+Elevator	lift
+Chapel
+Morgue
+Bedpan
+Catheter
+Cast	plaster cast
+Sling
+Blood pressure cuff	sphygmomanometer
+Pharmacist	pharmacy
+Paramedic
+Porter
+Janitor	cleaner
+Midwife
+Anaesthetist	anesthesiologist
+Radiologist
+Pediatrician
+Intern
+Cardiologist
+Psychiatrist
+Physiotherapist
+Security guard
+Volunteer
+Chaplain	priest
+Helipad	helicopter
+Dialysis machine
+Blood bank
+Organs
+Laboratory
+Microscope
+Test tubes
+Urine sample
+Swab
+Tongue depressor
+Otoscope
+Ophthalmoscope
+Reflex hammer
+Forceps
+Retractor
+Sutures	stitches
+Clamp
+Surgical saw	bone saw
+Surgical light
+Surgical tray
+Autoclave
+Sharps bin
+Biohazard bag
+Disinfectant
+Soap
+TV
+Magazines
+Jelly	jello
+Get well card
+Balloons
+Teddy bear
+Fruit basket	grapes
+Call button
+Wristband
+Walking frame	walker
+Cane
+Prosthetic
+Commode
+Adjustable bed
+Pillow
+Blanket
+Germs	bacteria
+Superbug	mrsa
+Virus
+Death
+Newborn
+Grandparents
+Crash cart
+Pulse oximeter
+Ecg machine
+Endoscope
+Laparoscope
+Pacemaker
+Stent
+Robot	surgical robot
+Hyperbaric chamber
+Iron lung
+Skeleton
+Eye chart
+Scales
+Leeches
+Maggots
+Bills
+Insurance forms
+Parking meter

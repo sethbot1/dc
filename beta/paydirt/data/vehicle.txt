@@ -1,0 +1,164 @@
+Car
+Bus
+Train
+Bike	bicycle
+Truck	lorry
+Plane	airplane
+Motorcycle	motorbike
+Boat
+Van
+Helicopter
+Scooter
+Taxi	cab
+Ship
+Skateboard
+Tractor
+Ambulance
+Fire engine	fire truck
+Police car
+Submarine
+Tram
+Subway	underground|metro
+Ferry
+Yacht
+Canoe
+Kayak
+Jet ski
+Limousine	limo
+Minivan
+Suv
+Pickup truck
+Rocket
+Hot air balloon
+Tricycle
+Unicycle
+Quad bike	atv
+Golf cart
+Go-kart
+Roller skates
+Rollerblades
+Electric scooter
+Moped
+Segway
+Hoverboard
+Wheelchair
+Horse
+Horse and carriage	carriage
+Cart
+Wagon
+Sled	sleigh
+Snowmobile
+Skis
+Snowboard
+Tank
+Bulldozer
+Digger	excavator
+Forklift
+Crane
+Dump truck
+Cement mixer
+Garbage truck
+Ice cream van
+Campervan	rv|motorhome
+Caravan
+Convertible
+Sports car
+Race car
+Monster truck
+Hovercraft
+Speedboat
+Sailboat
+Rowing boat	rowboat
+Raft
+Gondola
+Barge
+Cruise ship
+Catamaran
+Dinghy
+Paddleboard
+Surfboard
+Cable car
+Ski lift	chairlift
+Funicular
+Monorail
+Maglev
+Bullet train
+Steam train	steam engine
+Rickshaw
+Tuk-tuk
+Pedicab
+Penny-farthing
+Tandem
+Recumbent bike
+Cargo bike
+Dune buggy
+Combine harvester
+Steamroller
+Snowplough	snowplow
+Semi-truck	articulated lorry
+Hearse
+Double-decker bus
+Trolleybus
+Minibus
+Coach
+School bus
+Food truck
+Jeep
+Hatchback
+Saloon	sedan
+Estate	station wagon
+Coupe
+Airship	blimp|zeppelin
+Glider
+Hang glider
+Paraglider
+Parachute
+Jetpack
+Seaplane
+Biplane
+Jet
+Private jet
+Concorde
+Space shuttle
+Lunar rover
+Drone
+Walking	feet
+Camel
+Donkey
+Elephant
+Dog sled
+Pogo stick
+Zip line
+Escalator
+Elevator	lift
+Travelator
+Litter	palanquin|sedan chair
+Chariot
+Stagecoach
+Hansom cab
+Handcar
+Longboat
+Junk
+Dhow
+Felucca
+Trireme
+Galleon
+Hydrofoil
+Icebreaker
+Tugboat
+Pedalo
+Banana boat
+Bathyscaphe
+Ekranoplan
+Autogyro
+Tiltrotor
+Amphicar
+Half-track
+Velomobile
+Sinclair c5
+Onewheel
+Heelys
+Magic carpet
+Broomstick
+Tardis
+Delorean

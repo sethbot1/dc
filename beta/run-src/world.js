@@ -7,10 +7,10 @@ import * as M from './models.js';
 // The four places the run goes through, over and over
 export const BIOME_LEN = 900;
 export const BIOMES = [
-  { id: 'centro', name: 'Il Centro', top: '#2f7fe0', hor: '#c8e4ff', fog: '#d6eafb', near: 70, far: 230, sun: '#fff1d6', sunI: 2.6, hemiS: '#d6ecff', hemiG: '#a8855a', hemiI: 1.15, street: '#ffffff', side: '#e2d2b8', outer: '#b89a72', mtn: '#8aa0b8', sunPos: [0.35, 0.55, -1], town: true },
-  { id: 'mercato', name: 'Il Mercato', top: '#3f6fc8', hor: '#ffd49a', fog: '#ffdcb0', near: 65, far: 220, sun: '#ffcf8a', sunI: 2.4, hemiS: '#ffe2bc', hemiG: '#9a6a4a', hemiI: 1.1, street: '#f3e2cc', side: '#e8cca4', outer: '#b08a62', mtn: '#a89aa8', sunPos: [-0.6, 0.35, -1], town: true },
-  { id: 'notte', name: 'Notte in Piazza', top: '#14205a', hor: '#4a5a9a', fog: '#34407a', near: 60, far: 210, sun: '#d4dcff', sunI: 1.7, hemiS: '#9aa8ee', hemiG: '#6a5a60', hemiI: 1.6, street: '#c4bed8', side: '#aca4c0', outer: '#44425a', mtn: '#2a3466', sunPos: [0.4, 0.6, -1], town: true, night: true },
-  { id: 'colline', name: 'Le Colline', top: '#3a5aa0', hor: '#ffc27a', fog: '#f8cf9a', near: 70, far: 260, sun: '#ffc070', sunI: 2.3, hemiS: '#ffdcb0', hemiG: '#6a7a3a', hemiI: 1.05, street: '#efe0c0', side: '#d0b88c', outer: '#8fa860', mtn: '#7f9a6a', sunPos: [0.1, 0.2, -1], town: false },
+  { id: 'centro', name: 'Il Centro', top: '#1f8cff', hor: '#a8e6ff', fog: '#b4e4ff', near: 80, far: 235, sun: '#fff3d8', sunI: 2.5, hemiS: '#e4f4ff', hemiG: '#d8b48a', hemiI: 1.75, street: '#ffffff', side: '#ffeccc', outer: '#8ad05a', mtn: '#5cc06a', sunPos: [0.35, 0.55, -1], town: true },
+  { id: 'mercato', name: 'Il Mercato', top: '#4a8cff', hor: '#ffd9a0', fog: '#ffe2b8', near: 75, far: 225, sun: '#ffe9c4', sunI: 2.5, hemiS: '#fff2e4', hemiG: '#e0b090', hemiI: 1.8, street: '#fff8ee', side: '#ffdfae', outer: '#d8b860', mtn: '#e8a878', sunPos: [-0.6, 0.35, -1], town: true },
+  { id: 'notte', name: 'Notte in Piazza', top: '#1a1a6e', hor: '#7a4ae0', fog: '#4a3cb0', near: 70, far: 215, sun: '#c8d4ff', sunI: 1.9, hemiS: '#b0b4ff', hemiG: '#a070c0', hemiI: 1.75, street: '#c6c0f4', side: '#b4a8ee', outer: '#3a3a90', mtn: '#4438a8', sunPos: [0.4, 0.6, -1], town: true, night: true },
+  { id: 'colline', name: 'Le Colline', top: '#2a9aff', hor: '#fff0b0', fog: '#e8f2c0', near: 80, far: 255, sun: '#ffe8b0', sunI: 2.5, hemiS: '#f0f8e0', hemiG: '#a0c060', hemiI: 1.6, street: '#fff6e0', side: '#e8dc9a', outer: '#92d84e', mtn: '#5cb85a', sunPos: [0.1, 0.3, -1], town: false },
 ];
 export const biomeAt = d => BIOMES[Math.floor(Math.max(0, d) / BIOME_LEN) % BIOMES.length];
 
@@ -25,74 +25,67 @@ export function createWorld(scene, renderer, lowEnd) {
     vertexShader: 'varying vec3 vp;void main(){vp=normalize(position);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0);}',
     fragmentShader: `uniform vec3 top,hor,bot,sunCol,sunDir;uniform float night;varying vec3 vp;
       float h21(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
-      void main(){float y=vp.y;vec3 c=y>0.0?mix(hor,top,pow(clamp(y*1.6,0.0,1.0),0.7)):mix(hor,bot,clamp(-y*4.0,0.0,1.0));
-      float s=max(dot(vp,normalize(sunDir)),0.0);c+=sunCol*(pow(s,900.0)*2.5+pow(s,24.0)*0.35);
+      void main(){float y=vp.y;vec3 c=y>0.0?mix(hor,top,pow(clamp(y*1.9,0.0,1.0),0.8)):mix(hor,bot,clamp(-y*4.0,0.0,1.0));
+      float s=max(dot(vp,normalize(sunDir)),0.0);c+=sunCol*(smoothstep(.9975,.9982,s)*.7+pow(s,60.0)*0.28);
       if(night>0.0&&y>0.05){vec2 g=floor(vp.xz/max(y,0.2)*160.0);float st=step(0.9965,h21(g));c+=vec3(st)*night*smoothstep(0.05,0.4,y);}
       gl_FragColor=vec4(c,1.0);}`,
   }));
   sky.renderOrder = -10; scene.add(sky); W.sky = sky;
   // ---- mountains far away (two layers) ----
   const mtns = [];
-  for (const [r, hMin, hMax, k] of [[420, 30, 80, 0.75], [360, 15, 45, 1]]) {
-    const n = 90, pos = [], R = rng(r);
-    let prev = rr(hMin, hMax);
+  for (const [r, hMin, hMax, k] of [[420, 26, 66, 0.62], [350, 10, 34, 1]]) {
+    const n = 220, pos = [], hh = a => hMin + (hMax - hMin) * Math.pow(Math.abs(Math.sin(a * 5 + r) * 0.6 + Math.sin(a * 11 + r * 2) * 0.4), 0.7);
     for (let i = 0; i < n; i++) {
-      const a0 = -Math.PI * 0.95 + (i / n) * Math.PI * 1.9, a1 = -Math.PI * 0.95 + ((i + 1) / n) * Math.PI * 1.9;
-      const h0 = prev, h1 = (prev = clamp(prev + (R() - 0.5) * (hMax - hMin) * 0.6, hMin, hMax));
-      const p = a => [Math.sin(a) * r, 0, -Math.cos(a) * r];
-      const [x0, , z0] = p(a0), [x1, , z1] = p(a1);
-      pos.push(x0, -20, z0, x1, -20, z1, x1, h1, z1, x0, -20, z0, x1, h1, z1, x0, h0, z0);
+      const a0 = -Math.PI + (i / n) * Math.PI * 2, a1 = -Math.PI + ((i + 1) / n) * Math.PI * 2, h0 = hh(a0), h1 = hh(a1);
+      const p = a => [Math.sin(a) * r, 0, -Math.cos(a) * r], [x0, , z0] = p(a0), [x1, , z1] = p(a1);
+      pos.push(x0, -120, z0, x1, -120, z1, x1, h1, z1, x0, -120, z0, x1, h1, z1, x0, h0, z0);
     }
     const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
-    const m = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ color: 0xffffff, fog: false, side: THREE.DoubleSide })); m.userData.k = k; scene.add(m); mtns.push(m);
+    const mm = new THREE.MeshBasicMaterial({ color: 0xffffff, fog: false, side: THREE.DoubleSide }); mm.defines = { FLAT_WORLD: '' };
+    const m = new THREE.Mesh(g, mm); m.userData.k = k; scene.add(m); mtns.push(m);
   }
   // ---- light ----
   const hemi = new THREE.HemisphereLight(0xffffff, 0x886644, 1); scene.add(hemi);
   const sun = new THREE.DirectionalLight(0xffffff, 2.5); scene.add(sun); scene.add(sun.target);
-  if (!lowEnd) { sun.castShadow = true; sun.shadow.mapSize.set(1024, 1024); const c = sun.shadow.camera; c.left = -9; c.right = 9; c.top = 16; c.bottom = -14; c.near = 1; c.far = 60; sun.shadow.bias = -0.0006; sun.shadow.normalBias = 0.02; }
+  if (!lowEnd) { sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); const c = sun.shadow.camera; c.left = -9; c.right = 9; c.top = 16; c.bottom = -14; c.near = 1; c.far = 60; sun.shadow.bias = -0.0006; sun.shadow.normalBias = 0.02; }
   scene.fog = new THREE.Fog(0xffffff, 60, 220);
   W.sun = sun; W.hemi = hemi;
 
   // ---- the street, sidewalks and the land beyond ----
-  const cobble = canvasTex(512, 512, (g, w, h) => {
-    g.fillStyle = '#6f6a66'; g.fillRect(0, 0, w, h);
-    const R = rng(7);
-    const cols = ['#9a928a', '#8d857e', '#a59d94', '#857d76', '#968c82', '#a8a097'];
-    // three lanes of cobbles, with a smooth stone gutter between them
-    const laneW = w / 3.75, edge = (w - laneW * 3) / 2;
-    for (let row = 0; row < 16; row++) {
-      const y = row * h / 16, off = row % 2 ? 0 : 0.5;
-      for (let i = -1; i < 22; i++) {
-        const x = edge + (i + off) * (laneW * 3) / 20, cw = (laneW * 3) / 20 - 3, chh = h / 16 - 3;
-        g.fillStyle = cols[Math.floor(R() * cols.length)]; g.beginPath(); g.roundRect ? g.roundRect(x + 1.5, y + 1.5, cw, chh, 6) : g.rect(x + 1.5, y + 1.5, cw, chh); g.fill();
-        g.fillStyle = 'rgba(255,255,255,0.08)'; g.fillRect(x + 4, y + 3, cw - 8, 3);
-      }
+  const cobble = canvasTex(1024, 1024, (g, w, h) => {
+    const R = rng(7), u = w / STREET_W, X = x => (x + STREET_W / 2) * u;
+    g.fillStyle = '#e9d3ac'; g.fillRect(0, 0, w, h);
+    for (let y = 0; y < 12; y++) { g.fillStyle = y % 2 ? 'rgba(255,255,255,.16)' : 'rgba(160,110,60,.08)'; g.fillRect(0, y * h / 12, w, h / 12 - 4); }
+    for (const l of [-2.4, 0, 2.4]) {
+      g.fillStyle = '#c9a878'; g.beginPath(); g.rect(X(l - 1.08), 0, 2.16 * u, h); g.fill();
+      g.fillStyle = '#b08c62'; g.fillRect(X(l - 1.0), 0, 2 * u, h);
+      for (let i = 0; i < 620; i++) { g.fillStyle = ['#c09c70', '#9c7a54', '#d0b084', '#a88660'][i % 4]; g.beginPath(); g.ellipse(X(l - 0.96 + R() * 1.92), R() * h, 5 + R() * 6, 4 + R() * 4, R() * 3, 0, 7); g.fill(); }
+      for (let s = 0; s < 8; s++) { const y = s * h / 8 + 24; g.fillStyle = 'rgba(70,35,15,.35)'; g.beginPath(); g.roundRect(X(l - 0.88), y + 9, 1.76 * u, 62, 12); g.fill(); g.fillStyle = '#8a5434'; g.beginPath(); g.roundRect(X(l - 0.88), y, 1.76 * u, 60, 12); g.fill(); g.fillStyle = '#a76a44'; g.beginPath(); g.roundRect(X(l - 0.88), y, 1.76 * u, 22, 11); g.fill(); }
     }
-    g.fillStyle = '#c8bfb2'; g.fillRect(0, 0, edge, h); g.fillRect(w - edge, 0, edge, h);
-    for (const lx of [edge + laneW - 5, edge + laneW * 2 - 5]) { g.fillStyle = '#c8bfb2'; g.fillRect(lx, 0, 10, h); g.fillStyle = 'rgba(0,0,0,0.15)'; g.fillRect(lx + 9, 0, 2, h); }
-    g.fillStyle = 'rgba(0,0,0,0.25)'; for (let y = 0; y < h; y += 32) { g.fillRect(0, y, edge, 2); g.fillRect(w - edge, y, edge, 2); }
-  }, { repeat: true });
+  }, { repeat: true }); cobble.anisotropy = 12;
   cobble.repeat.set(1, LEN / 9);
-  const street = new THREE.Mesh(new THREE.PlaneGeometry(STREET_W, LEN), new THREE.MeshLambertMaterial({ map: cobble }));
+  const street = new THREE.Mesh(new THREE.PlaneGeometry(STREET_W, LEN, 1, 140), new THREE.MeshLambertMaterial({ map: cobble }));
   street.rotation.x = -Math.PI / 2; street.position.z = -LEN / 2 + 20; street.receiveShadow = true; scene.add(street);
+  { const rm = new THREE.MeshStandardMaterial({ color: 0xdfe6f2, roughness: 0.3, metalness: 0.25 }), rs = new THREE.MeshLambertMaterial({ color: 0x7a5a48 });
+    for (const l of [-2.4, 0, 2.4]) for (const s of [-0.62, 0.62]) { const a = new THREE.Mesh(new THREE.BoxGeometry(0.1, 0.05, LEN, 1, 1, 140), rm); a.position.set(l + s, 0.115, -LEN / 2 + 20); const b = new THREE.Mesh(new THREE.BoxGeometry(0.17, 0.09, LEN, 1, 1, 140), rs); b.position.set(l + s, 0.045, -LEN / 2 + 20); a.receiveShadow = b.receiveShadow = true; scene.add(a, b); } }
   const tiles = canvasTex(256, 256, (g, w, h) => {
     g.fillStyle = '#c9c2b8'; g.fillRect(0, 0, w, h);
     for (let y = 0; y < 4; y++) for (let x = 0; x < 4; x++) { g.fillStyle = (x + y) % 2 ? '#f2ece4' : '#e6dfd5'; g.fillRect(x * 64 + 2, y * 64 + 2, 60, 60); g.fillStyle = 'rgba(255,255,255,.55)'; g.beginPath(); g.arc(x * 64 + 32, y * 64 + 32, 8, 0, 7); g.fill(); }
   }, { repeat: true });
   tiles.repeat.set(1, LEN / 3);
-  const sideMat = new THREE.MeshLambertMaterial({ map: tiles }), curbMat = new THREE.MeshLambertMaterial({ color: 0xd8d0c4 });
+  const sideMat = new THREE.MeshLambertMaterial({ map: tiles }), curbMat = new THREE.MeshLambertMaterial({ color: 0xfff6e2 });
   const sides = [];
   for (const s of [-1, 1]) {
-    const p = new THREE.Mesh(new THREE.PlaneGeometry(SIDE_W, LEN), sideMat); p.rotation.x = -Math.PI / 2; p.position.set(s * (STREET_W / 2 + SIDE_W / 2), 0.16, -LEN / 2 + 20); p.receiveShadow = true; scene.add(p); sides.push(p);
-    const c = new THREE.Mesh(new THREE.BoxGeometry(0.25, 0.16, LEN), curbMat); c.position.set(s * (STREET_W / 2 + 0.1), 0.08, -LEN / 2 + 20); scene.add(c);
+    const p = new THREE.Mesh(new THREE.PlaneGeometry(SIDE_W, LEN, 1, 140), sideMat); p.rotation.x = -Math.PI / 2; p.position.set(s * (STREET_W / 2 + SIDE_W / 2), 0.16, -LEN / 2 + 20); p.receiveShadow = true; scene.add(p); sides.push(p);
+    const c = new THREE.Mesh(new THREE.BoxGeometry(0.3, 0.2, LEN, 1, 1, 140), curbMat); c.position.set(s * (STREET_W / 2 + 0.1), 0.08, -LEN / 2 + 20); scene.add(c);
   }
-  const outer = new THREE.Mesh(new THREE.PlaneGeometry(900, LEN + 200), new THREE.MeshLambertMaterial({ color: 0xc8a070 })); outer.rotation.x = -Math.PI / 2; outer.position.set(0, -0.02, -LEN / 2 - 60); scene.add(outer);
+  const outer = new THREE.Mesh(new THREE.PlaneGeometry(900, LEN + 200, 1, 160), new THREE.MeshLambertMaterial({ color: 0xc8a070 })); outer.rotation.x = -Math.PI / 2; outer.position.set(0, -0.02, -LEN / 2 - 60); scene.add(outer);
   W.streetMat = street.material; W.sideMat = sideMat; W.outerMat = outer.material;
 
   // ---- clouds ----
-  const cloudTex = canvasTex(256, 128, (g, w, h) => { const R = rng(3); for (let i = 0; i < 14; i++) { const x = 40 + R() * 176, y = 60 + (R() - 0.5) * 30, r = 18 + R() * 26; const gr = g.createRadialGradient(x, y, 0, x, y, r); gr.addColorStop(0, 'rgba(255,255,255,.95)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = gr; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); } });
+  const cloudTex = canvasTex(512, 256, (g, w, h) => { const C = [[110, 170, 52], [180, 125, 72], [275, 105, 88], [365, 140, 66], [425, 175, 44], [250, 175, 60]]; const p = (dy, c) => { g.fillStyle = c; g.beginPath(); for (const [x, y, r] of C) { g.moveTo(x + r, y + dy); g.arc(x, y + dy, r, 0, 7); } g.roundRect(90, 150 + dy, 350, 66, 33); g.fill(); }; p(0, '#d3e6fb'); g.save(); g.globalCompositeOperation = 'source-atop'; p(-16, '#ffffff'); g.restore(); });
   const clouds = [];
-  for (let i = 0; i < 9; i++) { const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: cloudTex, fog: false, transparent: true, opacity: 0.85, depthWrite: false })); sp.scale.set(rr(60, 110), rr(25, 40), 1); sp.position.set(rr(-260, 260), rr(60, 120), rr(-420, -300)); sp.renderOrder = -5; scene.add(sp); clouds.push(sp); }
+  for (let i = 0; i < 9; i++) { const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: cloudTex, fog: false, transparent: true, opacity: 0.95, depthWrite: false })); sp.scale.set(rr(60, 110), rr(25, 40), 1); sp.position.set(rr(-260, 260), rr(60, 120), rr(-420, -300)); sp.renderOrder = -5; scene.add(sp); clouds.push(sp); }
 
   // ---- the town streaming past ----
   const root = new THREE.Group(); scene.add(root);
@@ -143,8 +136,9 @@ export function createWorld(scene, renderer, lowEnd) {
     if (b.town) { const kind = b.id === 'notte' ? 'luci' : b.id === 'mercato' ? (chance(0.6) ? 'bandiere' : 'panni') : chance(0.6) ? 'panni' : chance(0.5) ? 'bandiere' : 'luci'; place(M.makeBanner(kind, STREET_W + SIDE_W * 2 - 0.4), d, 0, 0); cur.banner = d + rr(8, 13); }
     else cur.banner = d + 20;
   }
+  let reach = 0;
   function stream() {
-    const end = W.dist + FAR;
+    reach = Math.min(FAR, reach + 0.5); const end = W.dist + reach;
     while (cur.L < end) fillSide('L', -1);
     while (cur.R < end) fillSide('R', 1);
     while (cur.prop.L < end) fillProp('L', -1);
@@ -152,9 +146,9 @@ export function createWorld(scene, renderer, lowEnd) {
     while (cur.lamp < end) fillLamp();
     while (cur.banner < end) fillBanner();
   }
-  W.reset = () => {
+  W.reset = (d = 0, far = FAR) => {
     for (const o of W.items) { root.remove(o); dispose(o); } W.items.length = 0;
-    W.dist = 0; cur.L = -12; cur.R = -12; cur.prop.L = -8; cur.prop.R = -6; cur.lamp = -6; cur.banner = 6; stream();
+    W.dist = d; cur.L = d - 12; cur.R = d - 12; cur.prop.L = d - 8; cur.prop.R = d - 6; cur.lamp = d - 6; cur.banner = d + 6; reach = far; stream(); look(d);
   };
   // ---- the colours of the current place, blended into the next ----
   const cA = new THREE.Color(), cB = new THREE.Color();
@@ -172,7 +166,7 @@ export function createWorld(scene, renderer, lowEnd) {
     mix(A.sun, B.sun, s, sun.color); sun.intensity = lerp(A.sunI, B.sunI, s);
     mix(A.hemiS, B.hemiS, s, hemi.color); mix(A.hemiG, B.hemiG, s, hemi.groundColor); hemi.intensity = lerp(A.hemiI, B.hemiI, s);
     mix(A.street, B.street, s, W.streetMat.color); mix(A.side, B.side, s, W.sideMat.color); mix(A.outer, B.outer, s, W.outerMat.color);
-    for (const m of mtns) mix(A.mtn, B.mtn, s, m.material.color).lerp(scene.fog.color, 1 - m.userData.k * 0.85);
+    for (const m of mtns) mix(A.mtn, B.mtn, s, m.material.color).lerp(scene.fog.color, 1 - m.userData.k * 0.8);
     W.blend.b = s < 0.5 ? A : B;
     cloudCol.copy(skyU.hor.value).lerp(cB.set('#ffffff'), 0.55).multiplyScalar(1 - W.blend.night * 0.7); for (const c of clouds) c.material.color.copy(cloudCol);
   }

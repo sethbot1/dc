@@ -1,0 +1,1695 @@
+Balkans	Balkan|Balcans|Balkan countries|Balkan Peninisula|Balkan peninsula|Balkan penninsula|Balkan Pennisula|Balkan States|Balkanoid
+Crimea	Cimmeria|Taurica|Qırım|Kimmeria|Kirim|Crim.|Crimean P.|Crimean Peninsula|Taurike	1
+Anatolia	Asia Minor|Anadolu|Anatolian Peninsula|Asian Turkey|Asiatic Turkey|Turkey in Asia|Natolia	9
+Iberian Peninsula	Iberia|Iberian	12
+Calabria	Calabria region
+Arabian Peninsula	Arabia|Arabian
+Sinai Peninsula	Sinai
+Kamchatka Peninsula	Kamchatka	1
+Horn of Africa	HOA|The Horn|Punt Peninsula
+Peloponnese	Peloponnesus	6
+Jutland	Jylland|Jutland Peninsula	11,16
+Mainland Southeast Asia	Southeast Asia|SE Asia|Further India|MSEA|Indochinese Peninsula|Continental Southeast Asia|Indochina
+Yucatán Peninsula	Yucatan
+Italian Peninsula	Italy|Apennine Peninsula|Italic Peninsula|lo Stivale|península Itálica|Italian
+Kola Peninsula	Kola	1
+Malay Peninsula	Kra Peninsula|Malacca Peninsula|Malay
+Antarctic Peninsula	Graham Land|O'Higgins Land|Palmer Peninsula|Antarctic
+Scandinavian Peninsula	Scandinavia|Scandinavian	8,19
+Taymyr Peninsula	Taymyr	1
+Chukchi Peninsula	Chukotka|Chukchi	1
+Baja California peninsula	Baja|Lower California|Baja California|Baja peninsula|Lower California peninsula|বাহা কালিফোর্নিয়া উপদ্বীপ
+Istria
+Labrador Peninsula	Quebec-Labrador Peninsula|Labrador	4
+Westfjords	West Fjords|Vestfirdir|Vestfirðir	10
+Fife	Fifeshire|Fiobha|GB-FIF	3
+Cape York Peninsula	Cape York	7
+Gallipoli	Thracian Chersonnese|Gelibolu Yarimadasi	9
+Alaska Peninsula	Alaskan Peninsula|Alaska	2
+Korean Peninsula	Korea|Korean
+Chalkidiki	Chalcidice|Halkidiki	6
+Valdés Peninsula	Valdés
+Yamal Peninsula	Yamal	1
+Taman Peninsula	peninsula of the Sindi|Sindikè chersònesus|Taman	1
+Liaodong Peninsula	Liao-tung Peninsula|Liaodong Bandao|Liaodong	13
+Salento
+Absheron Peninsula	Apsheron|Absheron
+Cape Cod	Cap Cod|Cape Malabar|Cap Codd|Cape Cod (Mass.)|Cape Cod, MA|Cape Cod, Massachusetts|Cape Codd|Cape Iames|Capo Cod	2
+Peñón de Vélez de la Gomera	Badis|Rock of Badis|Vélez de la Gomera
+Cotentin Peninsula	Cotentin	12
+Cap-Vert	Cabo Verde Peninsula|Cape Verde Peninsula
+Hel Peninsula	Hel
+Shandong Peninsula	Shandong Bandao|Shan-tung Pantao|Shandong Bando|Shandong	13
+Bird's Head Peninsula	The Bird's Head Peninsula Indonesia|Bird's Head
+Kerch Peninsula	Kerch	1
+Kathiawar	Kathiawad|Kathiawar Peninsula|Kattywar
+Kenai Peninsula	Kenai	2
+Isle of Lewis	Lewis|Leodhas	3
+Gargano
+Dejima	Disma|Decima|Deshima|Desjima|Dezima|Disima	5
+Kanin Peninsula	Kanin (Rusko : poloostrov)|Kanin	1
+Sorrento Peninsula	Sorrento
+Snæfellsnes		10
+Delmarva Peninsula	Chesapeake and Delaware Peninsula|Chesapeake Peninsula|Delmarva	2
+Izu Peninsula	Izu	5
+Karpas Peninsula	Karpaz Peninsula|Karpas
+Walcheren
+Mani Peninsula	Mani	6
+Cape Peninsula	Cape
+Sithonia	Peninsula of Sithonia|Sithonia Peninsula	6
+Vistula Spit	Mierzeja Wiślana|Vistula Peninsula|Vistula Spit (Poland)|Baltic Spit	1
+Le Morne Brabant
+Pelješac
+Mangyshlak Peninsula	Mangyshlak
+Avalon Peninsula	Avalon	4
+Gyda Peninsula	Gydan Peninsula|Gyda	1
+Leizhou Peninsula	Lei-chou Pan-tao|Lei-chou Peninsula|Luichow Peninsula|Leizhou	13
+Vozrozhdeniye Island	Vozrojdeniya Orol|Vozrozhdeniye Araly|Vozrozhdeniya island
+Westerplatte
+Reykjanes peninsula	Reykjanes	10
+Kintyre	Kintyre Peninsula	3
+Angeln		11
+Noto Peninsula	Noto	5
+Eyre Peninsula	Eyre	7
+Gaspé Peninsula	Gaspesia|Gaspé	4
+Musandam Peninsula	Musandam|Ras Musandam
+Olympic Peninsula	Olympic	2
+Bakassi
+Guajira Peninsula	Guajira
+King Edward VII Land	Edward VII Peninsula|King Edward VII Peninsula
+Kii Peninsula	Kii	5
+Faddeyevsky Peninsula	Faddeyevsky	1
+Boothia Peninsula	Boothia	4
+Kowloon Peninsula	Kowloon	13
+Isle of Dogs		3
+Marken
+Sambia Peninsula	Samland|Abalus|Kaliningrad Peninsula|Sambia	1
+Seward Peninsula	Seward	2
+Harris, Outer Hebrides	Harris	3
+Trinity Peninsula	Trinidad|Trinity
+Coromandel Peninsula	Coromandel	15
+Rybachy Peninsula	Rybachy	1
+Gower Peninsula	Gower|Gŵyr|penrhyn Gŵyr	3
+Macau Peninsula	Macao|Macau	13
+San Francisco Peninsula	San Francisco	2
+Melville Peninsula	Melvillův poloostrov (Nunavut)|Melville	4
+Yorke Peninsula	Yorke	7
+Barsa-Kelmes
+Shiretoko Peninsula	Shiretoko-hantō|Shiretoko	5
+Morea		6
+Dingle Peninsula	Dingle	14
+Ungava Peninsula	Ungava	4
+Fleurieu Peninsula	Fleurieu	7
+Nicoya Peninsula	Nicoya
+Upper Peninsula of Michigan	Upper Michigan|Upper Peninsula	2
+Banks Peninsula	Banks	4,15
+Bōsō Peninsula	Bōsō	5
+Porkkalanniemi	Porkala|Porkala udd|Porkkala
+Paraguaná Peninsula	Paraguana
+Tarkhankut Peninsula	Tarkhankut	1
+Peary Land		18
+Brunswick Peninsula	Brunswick
+Cabo Gracias a Dios
+Varanger Peninsula	Várnjárga|Varanki|Varangerhalvøya|Varangi|Varenkinniemi|Varanger	8
+Inishowen	Inis Eoghain	14
+Ras Nouadhibou	Cabo Blanco|White Headland|Cape Blanco|Cap Blanc
+Hanko Peninsula	Hangö udd|Hangöudd|Hankoniemi|Hanko
+Ada Ciganlija
+Bygdøy		8
+Tinganes
+Wirral Peninsula	Wirral	3
+Indian peninsula	Deccan Peninsula|Peninsular India
+Médoc		12
+Tasman Peninsula	Tasman	7
+Iveragh Peninsula	Iveragh	14
+Taitao Peninsula	Taitao
+Prevlaka
+Karaburun Peninsula, Albania
+Kinburn Peninsula	Kinburn	1
+Minahasa Peninsula	Minahasa, Minhasa region|Minahasa
+Cheleken Peninsula	Çeleken|Cheleken
+Azuero Peninsula	Azuero
+Lower Peninsula of Michigan	Lower Michigan|Lower Peninsula	2
+Wagria		11
+Huon Peninsula	Huon
+Cape Evans	Evans
+Sõrve Peninsula	Sõrve	17
+Cape Columbia		4
+Florida Peninsula	Florida	2
+Zuid-Beveland
+Agrakhan Peninsula	Agrakhan	1
+Nusa Dua
+The Lizard	Lizard Peninsula	3
+Bruce Peninsula	Bruce	4
+Miura Peninsula	Miura	5
+Ardnamurchan		3
+Dunnet Head		3
+Great Neck, New York	Madnan's Neck|West Egg|Great Neck, Long Island|Great Neck Peninsula	2
+Llŷn Peninsula	Lleyn Peninsula|Llŷn	3
+Cape Crozier
+Shimabara Peninsula	Shimabara	5
+Ōsumi Peninsula	Ōsumi-hantō|Ōsumi	5
+Shimokita Peninsula	Shimokita	5
+Oshima Peninsula	Oshima	5
+Hut Point Peninsula	Hut Point
+Muravyov-Amursky Peninsula	Muravyov-Amursky	1
+Osa Peninsula	Osa
+Jaffna Peninsula	Jaffna
+Pallene	Kassandra Peninsula	6
+Otago Peninsula	Otago	15
+Eiderstedt		11
+Fischland-Darß-Zingst		11
+Yugorsky Peninsula	Yugorsky	1
+Kokaral
+Paria Peninsula	Paria
+Nova Scotia peninsula		4
+Asia Minor	Anatolian Peninsula|Asian Turkey|Asiatic Turkey|Anatolia|Anatole	9
+Virginia Peninsula	Virginia	2
+Pakri Peninsula	Pakri	17
+Dyrhólaey	Cape Portland|Portland, Iceland	10
+Cape Spear		4
+Nordkinnhalvøya	Čorgašnjárga|Nordkyn|Nordkynhalvøya	8
+Niagara Peninsula	Niagara	4
+Zapata Peninsula	Zapata
+Wilsons Promontory	Cape Wilson|Wilson's Prom|Wilsons Promonotory|Wilsons Promontory, Victoria|Wilsons Promontory, Victoria, Australia	7
+Oshika Peninsula	Oshika	5
+Guanahacabibes Peninsula	Península de Guanahacabibes|Guanahacabibes Peninsula National Park|Guanahacabibes
+Buzachi Peninsula	Buzachi
+Pharos	Faros
+Paracas Peninsula	Paracas
+Al-Faw peninsula
+Bomberai Peninsula	Bomberai|Semenanjung Bomberai
+Akrotiri, Crete	Akrotiri	6
+Murchison Promontory		4
+Stad		8
+Dilek Peninsula-Büyük Menderes Delta National Park	Dilek Peninsula-Büyük Menderes Delta	9
+Nuussuaq Peninsula	Nuussuaq	18
+Byriuchyi Island	Biryuchyi Island
+Isle of Purbeck		3
+Jasmund		11
+Nemuro Peninsula	Nemuro	5
+Chita Peninsula	Chita	5
+Onega Peninsula	Onega	1
+Satsuma Peninsula	Satsuma	5
+North West Cape		7
+Nordostrundingen	Northeast Foreland	18
+Södertörn		19
+Northland Peninsula	North Auckland Peninsula|Northland	15
+Juminda Peninsula	Juminda	17
+Haugaland	Haugesund peninsula	8
+Miankaleh peninsula	miankale|miyan kaleh|Miyankale|miyankaleh|Miankaleh
+Soikinsky Peninsula	Soikinsky	1
+Viimsi Peninsula	Viimsi	17
+Isla de Las Palomas	Isla de Tarifa
+Kurgalsky Peninsula	Kurgalsky	1
+Kitsap Peninsula	Great Peninsula|Kitsap	2
+Beara Peninsula	Bearra Peninsula|Beara	14
+Lafonia		3
+Isle of Thanet	Thanet	3
+Salamaua
+Sandy Hook		2
+Tiburon Peninsula	Tiburon|Xaragua Peninsula	2
+Cap de la Hague	La Hague	12
+Kepi i Rodonit	Cape of Rodon
+Tsugaru Peninsula	Tsugaru	5
+Furness		3
+Palos Verdes Peninsula	Palos Verdes|Palos Verdes Peninsula, California	2
+Langlade	Langlade Island	12
+Magdalena Peninsula	Magdalena
+Burrup Peninsula	Dampier Island|Murujuga|Burrup	7
+Atsumi Peninsula	Atsumi	5
+Aupōuri Peninsula	Aupōuri	15
+Burin Peninsula	Burin	4
+Djursland		16
+Tröllaskagi		10
+Prasonisi		6
+Luštica
+Ponta de São Lourenço
+Langanes		10
+Kiillinnguyaq	Kent Peninsula	4
+Chushka Spit		1
+Vatnsnes		10
+Cape Hallett	Hallett
+Bicol Peninsula	Bicol
+Samaná Peninsula	Samaná
+Ards Peninsula	Ards	3
+Kocaeli Peninsula	Mesothynia|Kocaeli	9
+Adelaide Peninsula	Adelaide	4
+Sevan Island	Sevan Peninsula
+La Almina Peninsula	Almina|Peninsula de Almina|La Almina
+Schmidt Peninsula	Schmidt	1
+Chonhar Peninsula	Chonhar
+Point Reyes		2
+Manora, Karachi	Manora|Manora Island
+Farewell Spit		15
+Black Isle		3
+Applecross	Applecross peninsula	3
+St. Peter's Island	St. Petersinsel
+Fosen		8
+Foxe Peninsula	Foxe	4
+Olav V Land		8
+Võilaid		17
+Akrotiri Peninsula	Akrotiri	3
+Beethoven Peninsula	Peninsula Beethoven|Peninsula Carvajal|Beethoven
+Sredny Peninsula	Sredny	1
+Jandía
+Araya Peninsula	Araya
+Riiser-Larsen Peninsula	Riiser-Larsenhalvøya|Riiser-Larsen
+Bataan Peninsula	Bataan
+Île Longue		12
+Karaburun Peninsula, Turkey	Karaburun Peninsula	9
+Papuan Peninsula	Papuan
+Datça Peninsula	Dorian Peninsula|Dorian Promontory|Reşadiye Peninsula|Datca Yarimadasi|Datça	9
+Keweenaw Peninsula	Keweenaw	2
+Sadamisaki Peninsula	Misaki|Sadamisaki-hantō|Sadamisaki	5
+Cowal	Cowal peninsula|Cowall|Cowall peninsula|Comhghall	3
+Brodeur Peninsula	Brodeur	4
+Svyatoy Nos Peninsula, Buryatia	Sviatoy Nos	1
+Martin Peninsula	Martin
+Nishisonogi Peninsula	Nishi-Sonogi Peninsula|Seihi Peninsula|Nishisonogi	5
+Klek
+Ny-Friesland		8
+Rockaway, Queens	Rockaway , Long Island|Rockaway , New York|Rockaway Peninsula|Rockaways|Rockaway	2
+Soma Bay	Ra's Abū Sawmah
+Sleat	Sleat peninsula	3
+Vrmac
+Rhins of Galloway	The Rhinns|Rinns of Galloway	3
+Olyutor Peninsula	Olyutorsky Peninsula|Olyutor	1
+Jason Peninsula	Peninsula Jason|Jason
+Port au Port Peninsula	Port au Port	4
+Cumberland Peninsula	Cumberland	4
+Jameson Land		18
+Burica Peninsula	Peninsula Burica|Burica
+Loop Head		14
+Howth Head		14
+Wittow		11
+Mussulo	Mussulo Island
+Greenwich Peninsula	Greenwich	3
+Freycinet Peninsula	Freycinet	7
+Schwansen	Swania	11
+Bukit Peninsula	Bukit
+Cobourg Peninsula	Cobourg Peninsula / Gurig National Park|Cobourg	7
+Oga Peninsula	Oga Hantō|Oga	5
+Harilaid		17
+Mullet Peninsula	An Muirthead|Mullet	14
+Noktundo		1
+Mornington Peninsula	Mornington	7
+Salling		16
+Tjörnes		10
+Barry Island		3
+Hicacos Peninsula	Hicacos
+Cape Gloucester
+Himmerland		16
+Methana peninsula		6
+Tuzla Spit		1
+Dapeng Peninsula	Dapeng	13
+Mikhailov Peninsula	Mikhailov	1
+Adare Peninsula	Cape Adare Peninsula|Adare
+Mawson Peninsula	Mawson
+Arctowski Peninsula	Arctowski
+Krossneset		8
+Çatalca Peninsula	Çatalca	9
+Patience Peninsula	Patience	1
+Siccar Point		3
+Cap Ferrat		12
+Rhuys Peninsula	Rhuys	12
+Acadian Peninsula	Acadian	4
+Cape Waite	Waite
+Point Alden
+Kaikōura Peninsula	Kaikōura	15
+Cape Bellue	Bellue
+Albert I Land		8
+Snarøya		8
+Minna Bluff	The Bluff
+Shakotan Peninsula	Shakotan	5
+Blasieholmen		19
+Sint Philipsland
+Great Northern Peninsula	Northern Peninsula|Great Northern	4
+Pärispea Peninsula	Pärispea	17
+Langness Peninsula	Langness
+Rydberg Peninsula	Rydberg
+Sakellari Peninsula	Sakellari
+Chavdar Peninsula	Chavdar
+Stokksnes	Storksnaes	10
+Sơn Trà Mountain	Sơn Trà
+Courland Peninsula	Courland
+Gove Peninsula	Gove, Northern Territory|Gove	7
+Langue de Barbarie
+Obytichna Spit		1
+Skagi	Skagi (Iceland)|Skagi (peninsula)	10
+King Peninsula	King
+Ogden Point		4
+Lisan Peninsula	Lisan
+Pigeon Island
+Cape Ray		4
+Baldwin Peninsula	Baldwin	2
+East Frisia	East Frisian peninsula|Ost-Friesland	11
+Dänischer Wohld	Danish Wahld	11
+Gazelle Peninsula	Gazelle
+Ankify
+Cape Gray
+Dampier Peninsula	Dampier Peninsula, Western Australia|Dampier Peninsula, Western Australia, Australia|Dampier	7
+Cape Sterneck	Sterneck
+Cape Kater	Cabo Kater
+Cape Fairweather
+Isle of Grain		3
+Pointe des Châteaux	Point of Castles	12
+Dickson Land		8
+Door Peninsula	Long Point|Vermilion Point|Cape Townsend|Door	2
+Renier Point
+Nordnes		8
+Hotellneset		8
+Point Rosee	Stormy Point	4
+Andrée Land		8,18
+Muñoz Gamero Peninsula	Muñoz Gamero
+Cape Jason		9
+Tróia Peninsula	Peninsula of Troia|Tróia
+Cape Herlacher
+Spinalonga Peninsula	Spinalonga	6
+Cape Adams	Cabo Adams
+Cape Armitage
+Monteverdi Peninsula	Monteverdi
+Guest Peninsula	Guest
+Yana Point
+Tigné Point
+Nomo Peninsula	Nagasaki Peninsula|Nomo	5
+Kõpu Peninsula	Kõpu	17
+Meta Incognita Peninsula	Meta Incognita	4
+The Fylde		3
+Markeli Point
+Rosguill	Ros Goill	14
+Teke Peninsula	Teke	9
+Marble Point
+Brevikshalvön		19
+Cape Filchner	Filchner
+Clark Peninsula	Clark
+Trotternish	Tròndairnis|Trotternish - Tròndairnis	3
+Varna Peninsula	Varna
+Bear Peninsula	Bear
+Knoydart	Cnòideart|Knoydart - Cnòideart	3
+Refshaleøen, Copenhagen	Refshaleøen	16
+Borden Peninsula	Borden	4
+Ioannes Paulus II Peninsula	Ioannes Paulus II
+Burgas Peninsula	Burgas
+Byers Peninsula	ASPA-126|Peninsula Byers|Byers
+Changxing Island, Dalian	Changxing Island	13
+Lions Rump	Anca de Leon|Cabo Anca de León
+Sundeved		16
+Plaza Point	Punta La Plaza
+Burrard Peninsula	Burrard	4
+Bünsow Land		8
+Cape Vilan	Cabo Vilan|Cape Villano
+Thatcher Peninsula	Thatcher	3
+Yovkov Point	Йордан Йовков
+Bondoc Peninsula	Bondoc
+Cape Evensen	Cabo Evensen
+Cape Northrop
+Cape Alexander	Cabo Suecia
+Cooley Peninsula	Cooley	14
+Paliki		6
+Barnard Point	Punta Barnard
+Granville Island		4
+Rila Point
+Kunisaki Peninsula	Kunisaki	5
+Lokhaniemi		1
+Hornsherred		16
+Berlioz Point
+Cape Walcott	Walcott
+Arrowsmith Peninsula	Peninsula Arrowsmith|Arrowsmith
+Edward VIII Plateau	Gulfplataet|King Edward Plateau
+Reykjanes	Reykjanes volcano	10
+Bailey Peninsula	Bailey
+Negra Point	Negra, Punta
+Cape Smith	Cabo Smith
+Cheikh Saïd
+Pasteur Peninsula	Pasteur
+Tabarin Peninsula	Tabarin
+Churchill Peninsula	Churchill
+Krylov Peninsula	Krylov
+Albena Peninsula	Albena
+Dupnitsa Point
+Kokalyane Point
+Sadala Point
+Ivan Asen Point
+Somovit Point
+Garmen Point
+Karposh Point
+Sindel Point
+Lavrenov Point
+Smirnenski Point
+Irnik Point
+Elin Pelin Point
+Gregory Point	Cabo Gregory
+South West Peninsula	South West	3
+Rifstangi		10
+Doles sala
+Krasnovodsk Peninsula	Krasnovodsk
+Harmony Point	ASPA-133|Punta Armonia
+Fort William	Fort William Point
+Cape Vidio	Cabo Vidio
+Cape Roberts
+Potter Peninsula	ASPA-132|Potter
+Cape Morse
+Deke Sokehs	Sokehs Island|Sokehs Peninsula
+Rybalskyi Peninsula	Rybalskyi
+Rozhen Peninsula	Rozhen
+Fletcher Peninsula	Fletcher
+Coppermine Peninsula	ASPA-112|Coppermine
+Shostakovich Peninsula	Shostakovich
+Williams Point	Williams
+Sara Peninsula	Sara Island|Sarı Yarımadası|Sara
+Turiy Peninsula	Turiy	1
+Motobu Peninsula	Motobu	5
+Cape Bonavista		4
+Evans Peninsula	Evans
+Canisteo Peninsula	Canisteo
+Lista Point	Cabo Lista|Cape Lista
+Ross of Mull		3
+Cape Ellsworth
+Martins Head	Martins
+Turret Point	Turret Point, King George Island
+Winship Point	Punta Winship
+Point Thomas	Punta Thomas
+Cape Lancaster	Cabo Lancaster|Cap Albert Lancaster
+Cape Wiman	Cabo Gorrochategui
+False Island Point	Falsa Isla
+Kaspichan Point
+Māhia Peninsula	Te Māhia-mai-Tawhiti|Māhia	15
+Stevns Peninsula	Stevns	16
+Cape Obelisk
+Cape Bage
+Cape LeBlanc
+Sai Kung Peninsula	Sai Kung	13
+Cape Betbeder	Punta Castro|Kap Betbeder
+Tashtego Point	Tashtego
+Cape Sobral
+Cape Murray	Murray, Cape
+Horn Head		14
+Long Beach Peninsula	North Peninsula|North Beach Peninsula|Long Beach	2
+Samuel Point
+Nikopol Point
+Karavelova Point
+Rish Point
+Ficheto Point
+Kotis Point
+Willaumez Peninsula	Willaumez
+Holderness		3
+The Oa	The Oa RSPB Nature Reserve|An Obha	3
+Isbul Point
+Monterey Peninsula	Monterey	2
+Ytraberget		8
+Sværholt Peninsula	Sværholthalvøya|Sværholt	8
+Helnæs		16
+Cape Byrd	Cabo Byrd
+Cape Waldron
+Cape Burks	Burks
+Cape Kinsey
+Rossini Point	Gumercindo
+Harris Peninsula	Harris
+Eroica Peninsula	Eroica
+Puhtu	Puhtulaid	17
+Cape James	James Cape
+Cape Archer	Archer
+Cape Bernacchi
+Barton Peninsula	Barton
+Anderson Peninsula	Anderson
+Mitchell Peninsula	Mitchell
+Brown Peninsula	Brown Island|Brown
+Smith Peninsula	Smith|Cape Smith
+Joerg Peninsula	Peninsula Joerg|Joerg
+Pefaur Peninsula	Ventimiglia Peninsula|Pefaur
+Derocher Peninsula	Derocher
+Hallett Peninsula	Hallett
+Daniell Peninsula	Daniell
+Stornes Peninsula	Stornes
+Pesce Peninsula	Pesce
+Kyiv Peninsula	Kiev Peninsula|Kyiv
+Bermel Peninsula	Bermel
+Nicholson Peninsula	Nicholson
+Merz Peninsula	Peninsula Merz|Merz
+Veier Head	Veier
+Bjerkø Peninsula	Bjerkø
+Reclus Peninsula	Reclus
+Fildes Peninsula	ASPA-125|Fildes
+Lapad
+Whangaparāoa Peninsula	Whangaparāoa	15
+Radev Point
+Sevar Point	Sevar
+Ivan Vladislav Point
+Vokil Point
+Ugain Point
+Solnik Point
+Ivan Alexander Point
+Río de Oro Peninsula	Peninsula de Rio de Oro|Río de Oro
+Villagra Point	Cabo Villagra
+Natsudomari Peninsula	Natsudomari hantō|Natsudomari	5
+Lindesnes		8
+Edwards Point	Punta Edwards
+Catharina Point	Punta Varoli
+Skagen Odde	The Skaw	16
+Älgö		19
+Takanawa Peninsula	Takanawa	5
+Eastport Peninsula	Eastport	4
+Barr al-Hikman
+Santa Elena Peninsula	Santa Elena Ecuador|Península de Santa Elena|Santa Elena Santa Elena|Santa Elena
+Robert Point
+Punta Mita	Punta Mita, Mexico
+Ras Siyyan	Deire
+Bonavista Peninsula	Bonavista	4
+Vund Point
+Suhindol Point
+Mezdra Point
+Gostun Point
+Bellarine Peninsula	Bellarine	7
+Odsherred		16
+Hammer Point	Punta Clothier
+Fosheim Peninsula	Fosheim	4
+Orote Peninsula	Orote	2
+Kitamatsuura Peninsula	Kita-Matsuura Peninsula|Kitamasuura|Kitamatsuura	5
+Inott Point
+Point Wild	Punta Wild
+Kermen Peninsula	Kermen
+Hurd Peninsula	Peninsula Hurd|Hurd
+Hollick-Kenyon Peninsula	Hollick-Kenyon
+Herring Point
+Koni Peninsula	Koni	1
+Nemetsky Peninsula	Nemetsky	1
+Lisyansky Peninsula	Lisyansky	1
+Staritsky Peninsula	Staritsky	1
+Porsanger Peninsula	Porsanger	8
+Barff Peninsula	Barff	3
+Mönchgut		11
+Kitchen Point	Punta Cocina|Punta Labbe
+Jones Peninsula	Jones
+Hughes Peninsula	Hughes
+Archar Peninsula	Archar
+Allison Peninsula	Allison
+Noville Peninsula	Noville
+Alfatar Peninsula	Alfatar
+Kearns Peninsula	Kearns
+Williamson Peninsula	Williamson
+Wirth Peninsula	Wirth
+Machars		3
+Sparadok Point
+Stranger Point
+Crépin Point
+Demay Point
+Rakusa Point
+Fraser Point	Fraser
+Morrell Point		3
+Drying Point
+Boy Point
+Telefon Point
+Mirounga Point
+Gam Point	Punta Gam
+Stigant Point
+Farther India
+Agger Tange		16
+Volunteer Point		3
+Ferrer Point	Punta Ferrer
+Three Sisters Point	Tres Hermanas
+Lenton Point
+Cape Sørlle	Sørlle
+Meier Point	Cabo Meier
+Pageant Point
+Fierro Point	Punta Fierro
+Ortiz Point	Punta Ortiz
+Serrano Point	Punta Serrano
+Orión Point	Punta Orion
+Sigritsa Point
+Pavlikeni Point
+Riquelme Point
+Cape Vik	Vik
+Cape Cornish
+Shawmut Peninsula	Shawmut	2
+Ferin Head	Cabo Ferin
+Saltholmen, Gothenburg	Saltholmen	19
+Cape Legoupil	Cabo Legoupil
+Sjællands Odde		16
+Cape Brett Peninsula	Cape Brett|Rākaumangamanga	15
+Mols		16
+Cape Walker
+Jefford Point	Punta Jefford
+Von der Wall Point
+Cape Braathen
+Cape De la Motte
+Shelton Head
+Cape Well-met	Cabo Feliz Encuentro
+Seal Point	Punta Foca|Punta Seal
+Moody Point
+Ash Point
+Cape Cockburn	Cabo Cockburn
+Turnbull Point	Turnbull
+Népsziget
+Ula Point	Ula
+Spallanzani Point	Spallanzani
+Knobble Head
+Neyt Point
+Cape Lázara	Cabo Costa Lazara
+Madell Point	Punta Madell
+Seaplane Point
+Cape Framnes	Framnes
+Red Rock Ridge	Promontorio Roca Roja|Roca Roja
+Hannah Point	Punta Hannah
+Garnet Point
+Gela Point
+Sandanski Point
+Essex Point	Punta Essex
+Rowe Point	Punta Rowe
+Cape Danger
+M'Kean Point
+Rapa Nui Point	Punta Rapa Nui
+Laager Point
+Lair Point	Punta Lair
+Black Point	Negra, Punta
+Kuklen Point	Farmer Point
+Kardzhali Point
+Elemag Reef	Elemag Point
+Pomorie Point
+Iratais Point
+Cape Webb
+Shima Peninsula	Shima	5
+Cape Lamas	Cabo Bello|Cabo Lamas
+Cape Lamb	Cabo Lamb
+Cape Purvis
+Eastern Shore of Virginia		2
+Cape Willems
+Holdfast Point	Holdfast
+Phantom Point	Punta Fantasma
+Tutton Point	Tutton
+Shiver Point
+Cape Robinson
+Foyn Point
+Cape Saenz	Cabo Sáenz Peña
+Melta Point
+Cape Monaco	Cabo Monaco
+Peron Peninsula	Peron	7
+Rubha an Dùnain	Rubh' an Dunain|Rudh' an Dùnain	3
+Ross Point	Punta Ross
+Redcliffe Peninsula	Redcliffe City, Queensland|Redcliffe	7
+Stone Point, Antarctica	Punta de las Rocas|Stone Point
+Cape Ryugu	Ryugu Misaki
+Rame Peninsula	Rame	3
+Hjelmkalven Point	Hjelmkalven
+Cape Christie	Christie
+Cape MacKay
+Spring Point, Antarctica	Spring Point
+Mule Peninsula	Mule
+Innhovde Point	Innhovde
+Inca Point	Inca
+Cape Spencer-Smith
+Milkov Point
+Tarakchiev Point
+Point Retreat
+Pakulaid		17
+Purerua Peninsula	Purerua	15
+Tashi Dor		13
+Melville Island		4
+Rinns of Islay	Na Roinn Ìleach|Rhinns of Islay|Roinn Ìle	3
+Forestier Peninsula	Forestier	7
+Faraid Head	An Fharaid|Rubha na Faraid	3
+Ninety Mile Beach, Victoria	Ninety Mile Beach	7
+Getterön		19
+Cape Jones	Jones, Cape
+Cape Gerlache
+Cape Charcot
+Cape Johnson
+Varadero Point	Punta Varadero
+The Toe
+Hurumlandet		8
+Balija Point	Punta Balija
+Cape Phillips
+Kraków Peninsula	Kraków
+Cape Irwyn	Cape Smith
+Cape Reynolds
+Cape Selborne
+Lapidary Point
+Cape Bowles	Cabo Bowles
+Cape Wilson
+Snowy Point
+Watson Peninsula	Watson
+Stinker Point	Punta Hedionda
+Cape Goldie
+Cape Philippi
+Cape Kerr
+Cape Cesney
+Ferguslie Peninsula	Peninsula Ferguslie|Ferguslie
+Rancho Point
+Cape North		4
+Linsley Peninsula	Linsley
+Tahkuna Peninsula	Tahkuna	17
+Rallier du Baty Peninsula	Peninsule Rallier du Baty|Rallier du Baty	12
+Esha Ness	Eshaness	3
+Cape Davidson	Cabo Davidson
+Yahorlyk Kut
+Au Peninsula
+Conception Point	Punta Concepción
+Corral Point
+Foster Peninsula	Foster
+Thompson Peninsula	Thompson
+Cole Peninsula	Cole
+Reeves Peninsula	Reeves
+Jetty Peninsula	Jetty
+Eielson Peninsula	Eielson
+Snyder Peninsula	Snyder
+Austnes Peninsula	Austnes
+Whitmer Peninsula	Whitmer
+Gurnon Peninsula	Gurnon
+Belitsa Peninsula	Belitsa
+Spath Peninsula	Spath
+Nushagak Peninsula	Nushagak	2
+Monroe Point	Monroe Point, South Shetland Islands
+Barison Peninsula	Peninsula Ruiz Huidobro|Barison
+Browning Peninsula	Browning
+Breidnes Peninsula	Breidnes
+Condor Peninsula	Condor
+Cockerell Peninsula	Cockerell
+Spanish Point
+Newell Point
+Benson Point	Punta Benson
+Braillard Point
+Thyholm Peninsula	Thyholm	16
+Byewater Point	Byewater
+Macaroni Point	Froilán Point
+Scott Peninsula	Scott
+Davis Peninsula	Davis
+Melba Peninsula	Melba
+Whittle Peninsula	Whittle
+Imshaug Peninsula	Imshaug
+Sobral Peninsula	Isla Chandler|Sobral
+Bowman Peninsula	Bowman
+Kvinge Peninsula	Kvinge
+Coughtrey Peninsula	Aldunate Península|Coughtrey
+Northerly Island		2
+Cape Découverte	Cap Decouverte
+Baie Verte Peninsula	Baie Verte	4
+Mitre Peninsula	Mitre
+Gustav V Land		8
+Bergen Peninsula	Bergen	8
+Hook Peninsula	Hook	14
+Cape Westbrook
+Cape Hinks
+Cape Mayo
+Brockton Point		4
+Kegnæs		16
+Hall Peninsula	Hall	4
+Esteverena Point
+Fletcher Ice Rise	Fletcher Promontory
+Germania Land	Germanialand	18
+Hardy Peninsula	Hardy
+Nathorst Land		8
+Edwards Peninsula	Edwards
+Tinglof Peninsula	Tinglof
+Ball Peninsula	Ball
+Guesalaga Peninsula	Guesalaga
+Starr Peninsula	Starr
+Tierney Peninsula	Tierney
+Lofgren Peninsula	Lofgren
+Point Grey		4
+Voyteh Point
+Rebrovo Point
+Remetalk Point
+Smolyan Point
+Rongel Point
+Kurilo Point
+Munsö		19
+Cape Vostok	Mys Vostok
+Cape Boggs	Cabo Boggs
+Cape Zumberge	Zumberge
+Cape Brown	Cabo Nicolas	18
+Tres Montes Peninsula	Tres Montes
+Cape Bridgman	Kap Bridgman	18
+Deerness		3
+Cape Pépin	Pépin
+Cape Torson
+Cape Yelcho	Cabo Yelcho
+Cape Davis
+Gusinaya Zemlya		1
+Cape Gates
+Point, Lewis	Point|An Rubha|Point, Outer Hebrides|Eye Peninsula	3
+Bache Peninsula	Bache	4
+Kyttyk Peninsula	Kyttyk	1
+Heracles Peninsula	Heracles	1
+Cape Hudson	Mys Voronina
+Craignish		3
+Cape Brewster	Kangikajik|Kap Brewster	18
+Simitli Point
+Vazov Point
+Ogosta Point
+Pazardzhik Point
+Crown Prince Christian Land	Nuna Kunngi Christian|Kronprins Christian Land	18
+Katsuren Peninsula	Yokatsu Peninsula|Katsuren	5
+Notsuke Peninsula	Notsuke	5
+Fyns Hoved		16
+Glass Point
+Round Point	Punta Redonda
+Eddy Point
+Nebles Point
+Halfthree Point
+Suffield Point	Punta Suffield
+Rhyolite Head
+Cleft Point	Islote Grieta
+Cape Dundas
+Foca Point
+Cheal Point
+Berntsen Point	Berntsen
+Cape Barlas	Cabo Barlas
+Cape Anderson	Cabo Anderson
+Point Davis	Punta Davis
+Taylor Point	Taylor
+Bell Point
+Davey Point	Punta Agnese
+Pottinger Point
+False Round Point	Falsa Punta Redonda
+Mansfield Point	Punta Mansfield
+Mooring Point
+Moyes Point
+Veitch Point
+Richard Point
+Cape Hansen	Cabo Hansen
+Thomson Point	Thomson
+Triangle Point	Triángulo
+Cape Smyth	Smyth
+Pantomime Point
+Sotos Point	Punta Sotos
+Cape Valavielle	Valavielle
+Moreton Point	Punta Moreton
+Agüedo Point
+Lovegrove Point
+Rootes Point
+Stene Point	Stene
+Spit Point	Punta Lengua
+Gourlay Point	Punta Gourlay
+Pandemonium Point
+Schist Point
+Cape Mabel	Punta Mabel
+Point Moreno	Moreno, punta
+Route Point	Punta Rumbo
+Point Rae	Punta Rae
+Spaull Point
+Tickell Head	Tickell
+Porteous Point	Punta Porteous
+Point Lola	Punta Lola
+Labbé Point
+Cape Robertson
+Jebsen Point
+Rethval Point
+Purdy Point	Punta Purdy
+Polynesia Point	Punta Polinesia
+Cape Hartree	Hartree
+Cape Frances	Frances
+Evans Point
+Machangulo
+Redshaw Point
+Hervéou Point	Punta Herveou
+Paumelle Point	Punta Paumelle
+Cape Green	Cabo Green
+Ryan Point
+Dyer Point
+Cape Gage	Cabo Gage
+Flatcap Point
+Lagrelius Point	Cabo Lagrelius
+Cape Foster
+Cape Hurley	Hurley
+Cape Kolosov
+Cape Markov	Mys Markova
+Rabot Point	Rabot
+Cape Freshfield
+Cape Borley
+Cape Lachman
+Cape Menzel
+Cape Streten
+Cape Annawan
+Kotick Point	Punta Kotick
+Rink Point
+Finger Point	Dedo, punta
+Bahamonde Point	Punta Bahamonde
+Elizabeth Island	Alžbetin Ostrov|Elizabeth Island in Komárno
+Knife Point
+Rayner Point	Punta Rayner
+Gallows Point	Punta Gallows
+Return Point
+King Point	Cabo Rey
+Cape Murdoch	Cabo Murdoch	18
+Thulla Point
+Point Martin	Punta Martin
+Correa Point
+Prong Point
+Olivine Point
+Sartorius Point	Punta Sartorio
+San Carlos Point
+Bills Point	Bills
+Cape Wollaston	Cabo Wollaston
+Cape Neumayer	Neumayer
+Skep Point	Skep
+Cape Gordon
+Ryswyck Point	Van Rijswijck Point
+Stoneley Point	Stoneley
+Strath Point
+Bay Point
+Cape Kemp	Cabo Kemp
+Cape Kaiser	Kaiser
+Cape Scrymgeour	Cabo Scrymgeour
+Cape Juncal
+Cape Astrup	Cabo Astrup|Cap Eivind Astrup
+Cape Kinnes	Cabo Kinnes
+Devils Point	Punta del Diablo
+Hamilton Point	Cape Hamilton|Cabo Hamilton
+Southard Promontory
+Longridge Head
+Cape Casey	Cabo Casey
+Hodges Point
+Cape Anna	Cap Anna
+Cape Worsley	Worsley
+Hooke Point	Hooke
+Haulaway Point	Desembarco
+Thorne Point	Thorne
+Boulder Point
+Cape Page
+Cape Freeman	Cabo Freeman
+McCall Point	Punta McCall
+Bond Point	Punta Bond
+Cape Hunter
+Stark Point
+Agüero Point	Cabo Arroyo
+Ocoa Point
+Hespérides Point	Hesperides Punta
+Miers Bluff
+Organpipe Point
+Ereby Point
+Scesa Point	Cabo Scesa
+Cape Monakov	Mys Monakova
+Nygren Point	Nygren
+Matkah Point	Punta Matkah
+Cape Pollock
+Landauer Point
+Cape Wild
+Cape Walden
+Cape Garcia	Cabo Garcia
+Monnier Point	Punta Monnier
+Bachstrom Point	Punta Bachstrom
+Rock Pile Point	Periferia
+Vesconte Point
+Shanty Point
+Karpf Point	Punta Karpf
+Mamelon Point	Punta Mamelon
+Spur Point
+Cape Rey	Cabo Rey
+O'Neill Point
+Cape Bienvenue	Cap Bienvenue
+Shmidt Point	Punta Shmidt
+Pylon Point
+Havilland Point
+Wennersgaard Point	Wennersgaard
+Cape Church
+Bonnier Point	Bonnier
+Saint Rita Point	St. Rita Point
+San Ildefonso Peninsula	San Ildefonso
+Southeast Peninsula, Sulawesi	South-east Peninsula, Sulawesi
+Southeast Peninsula	Southeast
+Start Point	Punta Partida
+Herøya		8
+Närsholmen		19
+Ulvshale		16
+Cape Anne
+Wedel Jarlsberg Land		8
+Langhovde-kita Point	Langhovde-kita Misaki
+Cape Confusion
+Cape Krasinskiy	Mys Krasinskogo
+Cape Cornely	Cornely
+Insteodden Point	Insteodden
+Trollkjelneset Headland	Trollkjelneset
+Cape Crossfire
+Vesthovde Headland	Vesthovde
+Cape Murmanskiy	Mys Murmanskij
+Cape Day	Day
+Simpson Peninsula	Simpson	4
+Slab Point
+Younghusband Peninsula	Younghusband	7
+Parry Peninsula	Parry	4
+Hindsholm		16
+Felipe Solo (Obligado) Peninsula	Obligado Peninsula|Felipe Solo Peninsula|Felipe Solo (Obligado)
+Jones Bluffs
+Cape Daniell
+Cape Tennyson	Cape Campbell
+Collins Point	Punta Fontana
+Hospital Point
+Cape Russell
+Cape Garry	Cabo Garry
+Karamete Point	Karamete Misaki
+Cape Hoadley
+Utrinden Point	Utrinden
+Cape Harrisson
+Cape Irizar
+Sandneset Point	Sandneset
+Austhovde Headland	Austhovde
+Cape Surprise
+Cape Moore
+Mossman Peninsula	Peninsula Mossman|Mossman
+Cape Blake
+Cape Main
+Cape Laird	Laird
+President Head
+Cape Lewis
+Cape Plenty
+Pirie Peninsula	Pirie
+The Divide
+Penguin Point
+Tengako
+Travers Island, New York	Travers Island	2
+Helgenæs		16
+Villard Point
+Wan Tsai		13
+Cape King
+Cape Henderson
+Botnneset Peninsula	Botnneset
+Cape Vestkapp	Vestkapp
+Cape Moyes
+Cape Dunlop
+Cape Akarui	Akarui Misaki|Bjartodden
+Uragannyy Point	Mys Uragannyj
+Kado Point	Kado Misaki
+Cape Sedov	Sedovodden
+Cape Scott
+Magilligan		3
+Narębski Point
+Cape Douglas
+Rip Point
+Thumb Point
+Cape Fullerton	Qatiktalik	4
+Cape Valentine	Cabo Valentin
+Cape Yevgenov
+Hull Point
+Cape Wadworth
+Cape Folger
+Cape Keltie	Keltie
+Cape Lloyd	Lloyd|Lloyd's Promontory
+Cape Wallace	Wallace
+Escarpada Point	Punta Escarpada
+Ferrier Peninsula	Peninsula Ferrier|Ferrier
+Cape Parr
+Cape Wood
+Gourlay Peninsula	Peninsula Gourlay|Gourlay
+Duthoit Point	Duthoit
+Fildes Point	Punta Balcarce
+Jameson Point	Jameson
+Cape Hooker
+Swyers Point
+Gdynia Point
+Cape Huinga
+Cape Belsham	Belsham
+Penfold Point
+Flat Top Peninsula	Peninsula Morro Chato|Flat Top
+Cape Polar Sea	Polar Sea Cape
+Byrd Head
+Exotic Point	Cabo Eusebio|Cabo Sarratea
+Morvern	Morven	3
+Yampupata Peninsula	Yampupata
+Oscar Point	Oscar Island
+Moonlight Point
+Entrance Point	Punta Entrada
+Cape Hodgson
+Cape Ross	Ross
+Cape Allen	Allen
+Mackenzie Peninsula	Peninsula Mackenzie|Mackenzie
+Cape Lookout	Lookout|Cabo Fossatti|Cabo Vigia
+Jasper Point
+Spike Cape
+Humble Point	Punta Baja
+Cape Sastrugi
+Cape Elliott
+Rhodes Head
+Stórhöfði		10
+Cabo Manglares
+Prehn Peninsula	Prehn
+Velingrad Peninsula	Velingrad
+Foul Point	Punta Peligrosa
+Crown Head
+Findlay Point	Punta Findlay
+Cape Faraday	Cabo Faraday
+Abrau Peninsula	Abrau	1
+Sjursøya		8
+Buchanan Point
+Cape Bennett	Cabo Bennett
+Deschampsia Point
+Amphibolite Point	Punta Anfibolita
+Conroy Point
+Balin Point
+Hunter Island	Hunter's Island	2
+Lyngenhalvøya		8
+Juksirahu		17
+Armour Peninsula	Armour
+Hulot Peninsula	Hulot
+Ulu Peninsula	Ulu
+Dodson Peninsula	Dodson
+Briggs Peninsula	Briggs
+Buell Peninsula	Buell
+Shults Peninsula	Shults
+Spaulding Peninsula	Spaulding
+Kemp Peninsula	Kemp
+Jacobs Peninsula	Jacobs
+Cape Conway
+Cape Margerie	Cap Margerie
+Cape May
+Aughinish, County Limerick	Aughinish Island|Aughinish	14
+Piggott Peninsula	Piggott
+Courbet Peninsula	Courbet	12
+Magnier Peninsula	Peninsula Magnier|Magnier
+Islandmagee		3
+O'Cain Point
+Tingitan Peninsula	Tangier Peninsula|Tingitana Peninsula|Tingitan
+Cape Anguille		4
+Broager Peninsula	Broagerland|Broager	16
+Suurupi Peninsula	Suurupi	17
+Romsdalshalvøya	Romsdal Peninsula	8
+Duncan Peninsula	Duncan
+Wright Peninsula	Wright
+Slichter Foreland
+Langnes Peninsula	Langnes
+Countess Peninsula	Countess
+Murray Foreland
+Booth Peninsula	Booth
+Stansbury Peninsula	Stansbury
+Hanessian Foreland
+Mersey Spit	Punta Mersey
+Middle Peninsula	Middle	2
+North Cape		4
+North Fork		2
+Urla-Karaburun-Çeşme Peninsula	Erythrae Peninsula|Urla Peninsula|Urla-Karaburun-Çeşme	9
+Blambangan Peninsula	Blambangan
+Wade Point
+Cape Cox
+Cape Schlossbach
+Cape Christmas
+Cape Darlington	Cabo Darlington
+Cape Collier	Cabo Collier
+Cape Andreyev	Mys Andreyeva
+Cape Fiske	Cabo Fiske
+Steeple Point
+Cape Enrage		4
+Cape Split		4
+Funzi Island
+Gufunes		10
+Hall Peninsula, Snow Island	Hall Peninsula
+Tsimpsean Peninsula	Tsimpsean	4
+Delimara peninsula
+Cape Little
+Casey Point
+Cape Deacon	Cabo Deacon
+Cape Healy	Cabo Healy
+Cape MacDonald
+Cape Brooks
+Cape Wheeler
+Tautuku Peninsula	Tautuku	15
+Loranchet Peninsula	Peninsule Loranchet|Loranchet	12
+Cape Pembroke		3
+Cape Robert	Cap Robert
+Cape Southard	Southard
+Cape Timblón	Timblon
+Chanonry Point	Chanonry	3
+Dinas Island		3
+Djupvikneset Peninsula	Djupvikneset
+Cape Daly
+Tucker Point
+McCarthy Point
+Cape Simpson		18
+Point Williams
+Ramage Point
+Point Appleby	Appleby
+Cape Whitson	Punta Whitson
+Trenholm Point
+Cape Rouse
+Cape Fletcher
+Verleger Point
+Worley Point
+Cape Dalton
+Cape Felt	Felt
+Roper Point
+Weaver Peninsula	Weaver
+Gourdon Peninsula	Gourdon
+Sørkapp Land		8
+Fan Lau		13
+Dragon's Tail	Tiger's Tail
+Sideros		6
+Cape Howard	Howard Peninsula|Cabo Howard
+Thracian Chersonese		9
+Coigach		3
+L'Isuledda	Isola dei Gabbiani
+Triangolo lariano	Lake Como Peninsula
+Eastern Peninsula	East Peninsula|Eastern
+Zaonezhye		1
+Kiperort Peninsula	Kiperort	1
+Bozburun Peninsula	Bozburun	9
+Lithuanian Peninsula	Chuvash Peninsula|Lithuanian
+Northern Neck		2
+Strömparterren		19
+Kvingra	Kvingla	8
+Gega Point
+Low Head	Promontorio Bajo
+Beecroft Peninsula	Beecroft Peninsula, New South Wales|Beecroft Peninsula, New South Wales, Australia|Beecroft	7
+Barrenjoey, New South Wales	Barrenjoey Head	7
+The Turret	Turret, The
+Navy Point	Marina, punta
+Aspotogan Peninsula	Aspotogan	4
+Besnard Point	Punta Besnard
+Lécuyer Point	Punta Lecuyer
+Tay Head	Castex, cabo
+Chilkat Peninsula	Chilkat	2
+Platt Point
+Clear Water Bay Peninsula	Clear Water Bay	13
+Terror Point
+Blakeney Point
+Cape Possession
+Cape Roux	Roux
+Rymer Point		4
+Saanich Peninsula	Saanich	4
+Mochras	Mochras Point|Shell Island, Gwynedd|Shell Island, Gwynedd, Wales|Shell Island, Wales|Shell Island	3
+Svendsen Peninsula	Svendsen	4
+Brøggerhalvøya		8
+Dunnose Head, West Falkland	Dunnose Head	3
+Hoo Peninsula	Hoo	3
+Großer Werder		11
+Ropsten		19
+Stanley Peninsula	Stanley	13
+Wollaston Foreland	Wollaston Forland|Wollaston Vorland|Wollastone Forland	18
+Yuantouzhu	Turtle Head Isle	13
+Zamboanga Peninsula	Zamboanga
+Cape Scoresby
+Mare Island		2
+Stresher Peninsula	Stresher
+Lizard Point, Antarctica	Lizard Point
+Cape Hinode	Hinode Misaki
+Porsön		19
+Provadiya Hook
+Tāwharanui Peninsula	Takatau Peninsula|Tāwharanui	15
+Tiirloo	Tiirlood	17
+Tipperne	Værneengene	16
+Turner's Peninsula	Turner's
+Wilcox Head		18
+Lisburne Peninsula	Lisburne	2
+The Flatiron
+Karikari Peninsula	Karikari	15
+Muskeg Gap
+South East Point	Punta Sudeste
+Heaven Island	Paradise Island|Nimara Peninsula	9
+Taraco
+Point Wolfe		4
+Sciberras Peninsula	Sciberras
+Sherrell Point
+Papagayo Peninsula	Papagayo
+Hopewell Cape, New Brunswick	Hopewell Cape	4
+Key Peninsula	Long Branch Peninsula|Lower Kitsap Peninsula|Key	2
+Klutschak Peninsula	Klutschak	4
+Dilek Peninsula	Dilek Yarimadasi|Dilek	9
+Laurens Peninsula	Laurens	7
+Cape Cope	Cabo Cope
+Cape Dolphin		3
+Cape Jourimain	Cape Jourimain, New Brunswick	4
+Cape La Hune		4
+Cape Meredith		3
+Näsudden		19
+Milosz Point
+North Foreland
+Nunavik Peninsula	Nunavik	18
+Cierva Point	Tisné
+Cape Bathurst		4
+Østerøya		8
+Vesterøya		8
+Bell Peninsula	Bell	4
+Bay de Verde Peninsula	Bay de Verde	4
+Buri Peninsula	Buri
+Cape Atholl		18
+Cape Bauld		4
+Cabo Corrientes, Chocó	Cabo Corrientes
+Nes, Innlandet	Nes	8
+Mågerø		8
+Onsøy		8
+Lindenberg Peninsula	Lindenberg	2
+Pernik Peninsula	Pernik
+Liverpool Land		18
+Malaspina Peninsula	Malaspina	4
+Pic de l'Aurore		4
+Wulff Land		18
+Cape Blomidon		4
+Cap LeMoine, Nova Scotia	Cap Le Moine, Nova Scotia|Cap Lemoyne|Cap LeMoine	4
+Hut Point
+Roseland Peninsula	Roseland	3
+Remote Peninsula	Remote	4
+Frænkel Land	Frænkel Peninsula|Fränkels Land	18
+Grinnell Peninsula	Grinnell	4
+Raduil Point
+Zudar		11
+Kvarnholmen	Hästholmen	19
+Fridtjof Nansen Peninsula	Fridtjof Nansen	18
+Cape Sabine		4
+Cape St. Francis		4
+Cape Stallworthy		4
+Cavite Peninsula	Cavite
+Inuksuk Point	Enukso Point	4
+Creuddyn Peninsula	Creuddyn	3
+Corraun Peninsula	Currane Peninsula|Corraun	14
+Zege Peninsula	Zeghie|Zege
+Isle of Doagh	Doagh Isle	14
+Wandammen Peninsula	Mandama Peninsula|Wandamen Peninsula|Wondiwoi Peninsula|Wondiboy Peninsula|Wandammen
+Balboa Peninsula, Newport Beach	Balboa Peninsula	2
+Bang Kachao	Bang Kachao peninsula
+Gramvousa Peninsula	Gramvousa	6
+Marina Point	Marina, punta
+Holm Land		18
+Boztepe Peninsula	Boztepe	9
+Eilean Glas, Scalpay	Eilean Glas	3
+Bernacchi Head
+Biga Peninsula	Biga	9
+Lodochnyy Island	Lodochny Peninsula	1
+Charcot Land		18
+Illescas Peninsula	Illescas
+Hengchun Peninsula	Hengchun
+Iso-Urtti
+Reinsdyrflya		8
+Cariz Point	Cariz|Agrelo Point
+Panorama Point
+Teerhof		11
+Bodanrück		11
+Reddevitz Höft	Reddevitzer Höft	11
+Berry Head	Berry Head (Antarctica)
+Rose Point
+The Spit
+Cape Spencer
+Bug		11
+Gellen		11
+Traverso Point	Traverso
+Escalonado Point	Escalonado
+Schoodic Peninsula	Schoodic Peninsula Historic District|Schoodic	2
+Sechelt Peninsula	Sechelt	4
+Reigilaid		17
+Sandbanks		3
+Southwest Head		4
+Österskär		19
+Setúbal Peninsula	Setúbal
+Strathaird	Àird an t-Sratha|Strathaird - Àird an t-Sratha	3
+South Peninsula	South Peninsula, Celebes|South
+Wollaston Peninsula	Wollaston	4
+World's End		2
+Ōnawe Peninsula	Onawe	15
+Blockhusudden		19
+Bogesundslandet	Bogesundlandet	19
+Itapagipe Peninsula	Itapagipe
+Mylius-Erichsen Land		18
+Akra Peninsula	Akra
+Cape Breton		4
+Heros Peninsula	Heros
+Limets Peninsula	Limets
+Wood Point
+Vidaurre Point	Vidaurre
+Minna Hook
+Kennicutt Point
+Quetin Head
+Dennes Point
+Eskimo Point
+Point Aconi, Nova Scotia	Rudha Aconi|Point Aconi	4
+Shezi, Taiwan	Shezi|Siā-á|Siā-á-tó|Siā-á-tóo|Shezidao
+Judge Daly Promontory		4
+Princes' Island	Prinzen-Insel	11
+Quonset Point		2
+Relyovo Peninsula	Relyovo
+Kran Peninsula	Kran
+Höri		11
+Gelgjutangi		10
+Mengeary Point		3
+Péninsule Jeanne d'Arc		12
+Whitefish Point		2
+Illulissuaq Peninsula	Illulissuaq	18
+Iorras Aithneach		14
+Arauco Peninsula	Arauco
+German Peninsula	German
+Henryk Peak
+Cape Bryant		18
+Cape Roca	Cabo Roca
+Cape Carysfort		3
+Cape Chignecto		4
+Cape Desolation	Kap Desolation	18
+Cape Jackson, New Zealand	Cape Jackson	15
+Church Point, Antarctica	Church Point
+Ness of Burgi		3
+Native Point		4
+Nelson Head		4
+Ronarc'h Peninsula	Presqu'île Ronarch|Ronarc'h	12
+Muckross Head
+Navy Island		4
+Kìwekì Point		4
+Cape Bougainville		3
+Bjorne Peninsula	Bjorne	4
+Blagoevgrad Peninsula	Blagoevgrad
+Blunt Peninsula	Blunt	4
+Cabot Head		4
+Cape Baring		4
+Cape Barrow		4
+Cape Bexley		4
+Cape Canso		4
+Huequi Peninsula	Comau|Ayacara Peninsula|Península de Huequi|Huequi
+Leelanau Peninsula	Leelanau	2
+Lindstrom Peninsula	Lindstrom	4
+Lunna Ness		3
+MacBride Head		3
+North Point, Signy Island	North Point
+Point Lepreau		4
+Prince de Galles Peninsula	presque'île du Prince de Galles|Prince de Galles	12
+Kingston Peninsula	Kingston	4
+South Fork		2
+Cape Caution		4
+Sekotong
+Cap Gaspé	Cape Gaspé	4
+Heirisson Prong		7
+Mettnau		11
+Gauss Peninsula	Gauss Halbinsel|Gauss Halvø|Gauss Halvöya|Gaußhalbinsel|Gauss	18
+Harbor Island, San Diego	Harbor Island	2
+Glenhalvøya		8
+Scaniahalvøya		8
+Sir Richard Peninsula	Sir Richard	7
+West Point, Prince Edward Island	West Point	4
+Lista		8
+Stoneiland	Ston Island
+Karlsudd		19
+The Thumb	Blue Water Area	2
+Kapıdağ Peninsula	Kapıdağ	9
+Cape Harald Moltke	Kap Harald Moltke	18
+Cape Cannon	Kap Cannon	18
+Cape Peary	Kap Peary	18
+Cape St. John		4
+Cape Thomas Hubbard		4
+Chebucto Head		4
+Chebucto Peninsula	Chebucto	4
+Digby Neck		4
+Don Peninsula	Don	4
+Duirinish, Skye	Duirinish|Diùranais|Duirinish peninsula	3
+GAARlandia
+Thorland		18
+Hen of Gairsay		3
+Barmore Island		3
+Abbate Point		4
+Cape Auguet		4
+Black Head	Cabo Black|Cabo Morro Negro
+Cape Andreas
+Sustipan
+Salinõmme Peninsula	Salinõmme	17
+Çukurbağ Peninsula	Çukurbağ	9
+Cape St. Marys, Nova Scotia	Cape St. Marys	4
+Cape Beale
+La Mola
+Waternish	Vaternish|Vaternish Peninsula|Waternish Peninsula	3
+Mast Point
+Marks Point
+Longing Peninsula	Longing
+Tuttell Point
+Cape Cort Adelaer		18
+Cape Biot		18
+Suess Land	Suessland	18
+Laponiahalvøya		8
+Rattlesnake Point		4
+Kojima Peninsula	Kojima	5
+Uto Peninsula	Uto	5
+Manazuru Peninsula	Manazuru Hantō|Manazuru	5
+Flat Point	Flat Point Peninsula
+Grim Ness		3
+Peña Point	Peña
+Zingst		11
+Cartmel Peninsula	Cartmel	3
+Second Peninsula, Nova Scotia	Second Peninsula	4
+Rubha Mòr	Rudha Mor	3
+Qassersuaq Peninsula	Qassersuaq	18
+Raanes Peninsula	Raanes	4
+Rapperswil Peninsula	Rapperswil
+Raven Peninsula	Raven
+Sibley Peninsula	Sibley	4
+Skrugar Point		4
+Spanish Point, Bermuda	Spanish Point
+Southern Maryland		2
+Siuraarjuk	Siorarsuk Peninsula	4
+Becher Peninsula	Becher	4
+Kleybolte Peninsula	Kleybolte	4
+Chorul Peninsula	Chorul
+Cruquiuseiland
+Eurydice Peninsula	Eurydice
+Pointe aux Pins		4
+Point Clark		4
+Princess Point		4
+Pinellas		2
+Pennant Point, Nova Scotia	Pennant Point	4
+Pork Peninsula	Pork	4
+Pouto Peninsula	Pouto	15
+Prince Albert Peninsula	Prince Albert	4
+Tjuvholmen, Hedmark	Tjuvholmen	8
+Ulkkari		17
+Upper Small Point		4
+Whiskey Island	Whisky Island	2
+Table Head		4
+Watts Point		4
+Cape George, Richmond County, Nova Scotia	Cape George	4
+Cape Prescott		4
+Cape Sutil		4
+Cape Uivak		4
+Angle Peninsula Coast		3
+Jorkins Point		4
+Red Point		4
+Sladun Peninsula	Sladun
+Goten Peninsula	Goten
+Obitel Peninsula	Obitel
+Visserseiland
+Hesquiat Peninsula	Hesquiat	4
+Puise Peninsula	Puise poolsaar|Puise	17
+Rosneath Peninsula	Roseneath|Rosneath|Roseneath peninsula|Ros Neimhidh|Rubha Ros Neimhidh	3
+Botniahalvøya		8
+Punta Totoralillo
+Wishart Peninsula	Wishart	4
+Mejillones Peninsula	Mejillones
+Johan Peninsula	Johan	4
+Kap Dalton		18
+Knud Peninsula	Knud	4
+Lady Franklin Point		4
+Cape Liddon		4
+Cape Flinders		4
+Cape Christian		4
+Niaqurnaaluk	Cape Eglinton	4
+Tasiilap Karra	Kap Gustav Holm|Cape Gustav Holm	18
+Cape Hoppner		4
+Cape Levvel		4
+Cape Lyon		4
+Cape Ludwig		4
+Cape Maundy Thursday		4
+Miller Peninsula	Miller	2
+The Naze	The Nase	3
+Militia Point, Nova Scotia	Militia Point	4
+Minginish	Minginis|Minginish - Minginis	3
+Nuussuup Nuua		18
+Nyhamna		8
+Alder Point	Alder Point, Nova Scotia	4
+Amherst Point		4
+Acton Peninsula	Acton	7
+Akuliaruseq Peninsula	Akuliaruseq	18
+Apsey Point		4
+Back Peninsula	Back	4
+Baird Peninsula	Baird	4
+Barrow Peninsula	Barrow	4
+Basin Head, Prince Edward Island	Basin Head	4
+Bay Farm Island, Alameda, California	Bay Farm Island, Alameda|Bay Farm Island	2
+Beekman Peninsula	Beekman	4
+Black Bay Peninsula	Black Bay	4
+Blue Man Cape		4
+Burntcoat, Nova Scotia	Burntcoat Head	4
+Cable Head, Prince Edward Island	Cable Head	4
+Cape Aston		4
+Cape Cairo		4
+McLean Peninsula	McLean	4
+Skriverøya		8
+Lefevre Peninsula	Lefevre	7
+Joffre Peninsula	Bismarck Peninsula|Presqu'île Joffre|Joffre	12
+Société de Géographie Peninsula	Presqu'île de la Société de Géographie|Société de Géographie	12
+Cape Farrar		4
+Cape Bismarck	Kap Bismarck	18
+Cape Walløe		18
+Cape Washington, Greenland	Kap Washington	18
+Cape Steen Bille	Kap Steen Bille	18
+Teufelkap		18
+Cap Trinité		4
+Cap Éternité		4
+Traad		3
+Pearse Peninsula	Pearse	4
+Prospect Point		4
+Trivett Point		4
+Engø		8
+Fiborgtangen		8
+First Peninsula, Nova Scotia	First Peninsula	4
+Heim Peninsula	Heim	4
+Henry Kater Peninsula	Henry Kater	4
+Point Lowly	Point Lowly, South Australia|Point Lowly, South Australia, Australia	7
+Esowista Peninsula	Esowista	4
+Lomfjordhalvøya		8
+Storsteinhalvøya		8
+Vasahalvøya		8
+Pak Sha Wan Peninsula	Ma Nam Wat Peninsula|Pak Sha Wan	13
+Compton Point		4
+Coode Peninsula	Coode	4
+Cape Lazo		4
+High Rocky Point		7
+Gifford Peninsula	Gifford	4
+Kingcome Point		4
+McAllister Point		4
+South Kaipara Head	South Head|South Kaipara Peninsula|Te Korowai-o-Te-Tonga Peninsula	15
+Swan Island		2
+Mullaghmore Peninsula	Mullaghmore
+Resurrection Peninsula	Resurrection
+Nansen Land		18
+Peninsula of La Punta
+Cape Hope	Kap Hope	18
+Cape Nansen		18
+Cape Moltke	Kap Moltke	18
+Cape Møsting		18
+Cape Gray, Greenland	Cape Gray	18
+Cape Clarence Wyckoff	Kap Clarence Wyckoff	18
+Cape Cleveland, Lincoln Sea		18
+Cape Discord	Kap Discord	18
+Cape Cleveland, Avannaata		18
+Cape Melville	Kap Melville	18
+Cape Robertson, Greenland	Kap Robertson	18
+Presqu'île de l'Ilal
+Copper Island		2
+Cape Shackleton		18
+Cook Peninsula	Cook	4
+Cape Roger		4
+Nuvuttiq	Cape Searle	4
+Cape Southwest		4
+Cape Sverre		4
+Cape Vera		4
+Chebogue Point, Nova Scotia	Chebogue Point	4
+Colin Archer Peninsula	Colin Archer	4
+Collinson Peninsula	Collinson	4
+Connaigre Peninsula	Connaigre	4
+Darling Peninsula	Darling	4
+Dengie Peninsula	Dengie	3
+Cape Morton		18
+Steward Island		18
+Priwall Peninsula	Priwall	11
+Cape J. A. D. Jensen	Cape J.A.D. Jensen	18
+Cape Thorvaldsen		18
+El Mogote
+Paseo de Susana		2
+Coffin Bay Peninsula	Coffin Bay	7
+The Udal	Coileagan an Udal	3
+Adolf S. Jensen Land	Ad. S. Jensen Land	18
+Queen Margrethe II Land	Dronning Margrethe II Land	18
+Amdrup Land	Amdrups Land	18
+South Arm Peninsula	South Arm	7
+Matagorda Peninsula	Matagorda	2
+Little Sark
+Ōkahukura Peninsula	Ōkahukura	15
+Odinland		18
+Poolbeg	Pigeon House peninsula|Poolbeg Peninsula	14
+Renland		18
+Cape Taputapu		2
+Eggøya		8
+Macanao Peninsula	Macanao
+D'Aguilar Peninsula	Hok Tsui Peninsula|D'Aguilar	13
+Hoelhalvøya		8
+Mosselhalvøya		8
+Reuschhalvøya		8
+Tollerodden		8

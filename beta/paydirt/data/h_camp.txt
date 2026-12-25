@@ -1,0 +1,138 @@
+Tent
+Sleeping bag
+Food
+Water
+Torch	flashlight
+Fire	matches|lighter
+Marshmallows
+Backpack
+Blanket
+Pillow
+Clothes
+Firewood
+Chair	camping chair
+Cooler
+Stove	camping stove
+Bug spray	insect repellent
+First aid kit
+Knife	swiss army knife
+Rope
+Map
+Compass
+Lantern
+Hiking boots	boots
+Sunscreen
+Toilet paper
+Toothbrush
+Friends
+Phone
+Power bank
+Raincoat
+Hat
+Socks
+Gloves
+Jacket
+Axe	hatchet
+Saw
+Shovel	trowel
+Fishing rod
+Canoe	kayak
+Camper van	rv|caravan
+Tarp
+Tent pegs	stakes
+Mallet
+Air mattress	airbed
+Sleeping mat	sleeping pad
+Hammock
+Air pump
+Hot dogs
+S'mores
+Chocolate
+Graham crackers
+Baked beans
+Sausages
+Burgers
+Snacks
+Trail mix
+Beef jerky
+Granola bars
+Crisps	chips
+Coffee
+Hot chocolate
+Marshmallow stick	skewer
+Pots and pans	pan
+Plates
+Cutlery	spork
+Mug
+Can opener
+Bottle opener
+Kettle
+Gas canister
+Firelighter	fire starter
+Flint	flint and steel
+Water filter	water purification tablets
+Water bottle
+Bin bags	trash bags
+Soap
+Towel
+Wet wipes
+Hand sanitizer
+Deodorant
+Medicine
+Plasters	band-aids
+Tick remover
+Bear spray
+Bear canister
+Whistle
+Binoculars
+Camera
+Guitar
+Book
+Cards	playing cards
+Board game
+Football
+Frisbee
+Ghost stories	scary stories
+Speaker
+Radio
+Walkie-talkie
+Headlamp	head torch
+Batteries
+Glow sticks
+Solar charger
+Gps
+Satellite phone
+Flare
+Duct tape
+Carabiner
+Paracord
+Bungee cord
+Clothesline
+Sewing kit
+Multitool
+Machete
+Umbrella
+Gazebo
+Rug
+Table
+Dog
+Sunglasses
+Swimsuit
+Flip flops
+Wellies
+Thermal underwear	long johns
+Pyjamas
+Earplugs
+Portable toilet
+Mosquito net
+Citronella candle
+Emergency blanket	space blanket
+Signal mirror
+Waders
+Ice pack
+Dutch oven
+Mess kit
+Notebook
+Field guide
+Metal detector
+Permit

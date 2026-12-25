@@ -1,0 +1,900 @@
+McDonald's	McDonald|Macca's|McDonald's Restaurant|Mickey D's|McD|McDonald's Corporation|Mc Donalds|Макдоналдс|McDo	1
+Burger King	Burger King Corporation|Insta-Burger King	1
+KFC	KFC Restaurant|KFC Corporation|Kentucky Fried Chicken	1
+Pizza Hut	Pizza Hut Express|Pizza Hut, Inc.|Pizza Hut mobile app
+Baskin-Robbins	Burton's Ice Cream Shop	1
+Jollibee	Jolibe|Jolibee	6
+Jack in the Box	JITB	1
+Carl's Jr.	Carl's Junior	1
+Subway	Subway (restaurant)|Subway IP LLC	1
+Domino's	Domino's Pizza, Inc.|Domino's Pizza	1
+Dunkin' Donuts	Dunkin D|Dunkin Donuts Coffee|Dunkin'	1
+A&W Restaurants	A&w all-american food|A&w all-american food restaurant|A&W Restaurant|A&W Restaurants Inc.|Allen and Wright|Baby Burger|Mama Burger|Teen Burger	1
+Taco Bell		1
+Wendy's		1
+Whataburger		1
+In-N-Out Burger	In and Out burger|In-N-Out	1
+Chick-fil-A		1
+Wienerschnitzel		1
+Ben & Jerry's	Ben and Jerry|Ben and Jerry’s Ice Cream	1
+Popeyes	Popeyes Louisiana Kitchen|Popeye's Chicken & Biscuits|Popeyes Famous Fried Chicken|Popeyes Famous Fried Chicken & Biscuits|Popeyes Louisiana Kitchen, Inc.	1
+Hard Rock Cafe		1
+Häagen-Dazs		1
+Tim Hortons	Tim Hortons Inc.	3
+Smashburger	Smash Burger	1
+Dairy Queen		1
+Five Guys	Five Guys Burgers & Fries	1
+Krispy Kreme	Krispy Kreme Doughnuts, Inc.	1
+Vkusno i Tochka	Delicious, full stop|Tasty - period|Tasty and dot|Tasty and that's it|Tasty Russia|Vkusno & tochka	7
+Papa John's	Papa John's Pizza	1
+Arby's		1
+Hooters	Hooters of America LLC|Hooters of America, Inc.|Hooters, Inc.	1
+Hesburger		10
+Mixue Ice Cream & Tea	Mixue|Mixue Bingcheng	5
+Nando's	Nando|Nando's Chicken|Nando's Ltd
+Cinnabon
+Panda Express	Panda Express Chinese Kitchen	1
+White Castle		1
+Little Caesars	Little Caesar Enterprises Inc.|Little Caesars International	1
+Yoshinoya		2
+Chuck E. Cheese	Chuck E. Cheese's|Chuck E. Cheese's Pizza|Chuck E. Cheese's Pizza Time Theatre	1
+MOS Burger	MOS Food Services	2
+Big Boy Restaurants	Big Boy Restaurant Group	1
+Chipotle Mexican Grill	Chipotle	1
+Checkers and Rally's	Checkers|Checkers Drive-In Restaurants|Checkers Drive-In Restaurants, Inc.|Rally's	1
+Sbarro		1
+Long John Silver's		1
+TGI Fridays		1
+Applebee's		1
+Lotteria	LOTTERIA Co., Ltd.|ロッテリア|롯데리아	2
+Pret a Manger	Pret	4
+Olive Garden		1
+Jamba Juice	Jamba	1
+The Cheesecake Factory		1
+IHOP	International House of Pancakes|IHOB	1
+MrBeast Burger	Beast Burger	1
+Sukiya		2
+Nordsee
+Quick
+Waffle House
+Denny's	Danny's Coffee Shops|Danny's Donuts|Denny's Coffee Shops|Denny's Diner	1
+Haidilao	Hai Di Lao|Haidilao Group	1,3,5
+Max Hamburgers	MAX
+Mister Donut		2
+Sonic Drive-In	Sonic|Sonic Corporation
+Quiznos	Quizno's Corporation|Quiznos Sub	1
+Wimpy	WimpyUK	4
+Church's Texas Chicken		1
+Buffalo Wild Wings	BW3|B-Dubs|Buffalo Wild Wings & Weck	1
+Wagamama		4
+Red Lobster	Red Lobster Hospitality LLC	1
+Din Tai Fung	Din Tai Fung Co., Ltd.	1,2,5,8,9
+Nathan's Famous	Nathan's Famous, Inc.	1
+Cold Stone Creamery		1
+Burgeranch
+Indian Coffee House
+Cracker Barrel	Cracker Barrel Old Country Store, Inc.	1
+Chili's	Chili's Grill & Bar|It's Just Wings	1
+Hungry Jack's	Burger King|HJ’s|Hungry Jack's Pty Ltd	8
+Telepizza	FOOD DELIVERY BRANDS SA
+Planet Hollywood		1
+Johnny Rockets		1
+Saizeriya	Saizeriya Co,. Ltd.	2
+Gong Cha		9
+Dodo Pizza		7
+Pizza Pizza
+Rainforest Cafe		1
+Dinner in the Sky
+Panera Bread	Saint Louis Bread Company	1
+Texas Roadhouse	Texas Road House	1
+PizzaExpress	Pizza Express	4
+Greenwich Pizza		6
+Del Taco		1
+Bojangles	Bojangles' Famous Chicken 'n Biscuits	1
+Jimmy John's	Jimmy John's Franchise|Jimmy John's Franchise, LLC|Jimmy John's Gourmet Sandwiches|Jimmy John's Sandwiches	1
+Modern Toilet Restaurant	Modern Toilet
+Orange Julius		1
+House of Blues		1
+Pepper Lunch		2
+Outback Steakhouse
+Chowking		6
+Culver's	Culver Franchising System, Inc.
+Vapiano	VAP Marketing GmbH|Vapiano SE
+Fuddruckers
+Pyongyang
+Red Robin		1
+Wingstop	Wing Stop|Wingstop Restaurants, Inc.	1
+Krystal		1
+Raising Cane's Chicken Fingers	Raising Cane's|Raising Cane's Chicken	1
+Paris Baguette	Paris Croissant
+Boston Pizza		3
+Sizzler		1
+Benihana	Benihana's|Benihana's Steakhouse	1
+Ajisen Ramen		2
+Auntie Anne's		1
+Fatburger		1
+Ichibanya	CoCo Ichibanya|CoCoICHI|ICHIBANYA CO., LTD.	2
+P. F. Chang's	P. F. Chang's China Bistro	1
+Steak 'n Shake		1
+Red Rooster		8
+Captain D's	Mr. D's Seafood and Hamburgers	1
+Kotipizza		10
+Peppes Pizza	Peppes
+Pinkberry		1
+California Pizza Kitchen		1,6
+Saravanaa Bhavan	Hotel Saravana Bhavan
+Kofe Khauz	Coffee House	7
+Braum's	Braum's Ice Cream and Dairy Store	1
+Highlands Coffee
+Einstein Bros. Bagels		1
+Crumbl	Crumbl Cookies	1
+Ichiran		2
+The Halal Guys		1
+Tim Ho Wan		5
+Oporto		8
+Fazoli's		1
+Harvey's		3
+The Pizza Company
+Coppelia
+Loving Hut		1
+Sweetgreen	Sweetgreen, Inc.	1
+Genki Sushi	Uobei|Genki Global Dining Concepts	2
+Kura Sushi	Kura|KURA Corporation|KURA SUSHI, INC.	2
+Ruby Tuesday		1
+Sarku Japan
+Gyoza no Ohsho		2
+Cook Out	Cook Out Restaurants
+Freshness Burger		2
+Shakey's Pizza	Shakey's|Shakey's Super Delivery|Shakey's Pizza Parlor|Shakey's Pizza Restaurant	6
+Lee's Sandwiches	Lee's Sandwiches International|Saigon Gourmet	1
+Potbelly Sandwich Shop	Potbelly Corporation|Potbelly Sandwich Works	1
+Pollo Tropical		1
+El Pollo Loco	Pollo Loco|The Crazy Chicken	1
+Back Yard Burgers		1
+Randy's Donuts		1
+Schlotzsky's
+Habib's
+A&W	A&W Canada|A&W Food Services of Canada|A&W Food Services of Canada, Inc.	3
+ShowBiz Pizza Place		1
+Yellow Cab Pizza	Yellow Cab Pizza Co.	6
+Pizza Inn
+Carvel		1
+YO! Sushi		4
+Little Sheep Group	Xiao fei yang|Xiaofeiyang|LITTLE SHEEP	5
+Jersey Mike's Subs	Jersey Mike|Jersey Mike Subs|Jersey Mikes
+Corner Bakery Cafe		1
+Fairwood	Fairwood Holdings Limited
+Wetzel's Pretzels		1
+Zaxby's	Zaxby's Chicken Fingers & Buffalo Wings	1
+Hotto Motto		2
+Dom Dom	Dom Dom Hamburger	2
+Donut King		8
+Freddy's Frozen Custard & Steakburgers	Freddy's|Freddy's LLC	1
+Roy Rogers Restaurants	Roy Rogers|Roy Rogers Franchise Company, L.L.C.	1
+Penn Station	Penn Station East Coast Subs	1
+Mang Inasal		6
+Rostic's		7
+Al Tazaj
+BurgerFi	BurgerFi International, LLC	1
+Guzman y Gomez	GYG	8
+Wasabi		4
+Nene Chicken
+Taco Cabana		1
+Cicis Pizza	Cici's	1
+Skyline Chili	Skyline Chili LLC	1
+Block House	Block House Restaurantbetriebe AG
+WingStreet		1
+Tony Roma's
+Swiss Chalet		3
+Bruster's Ice Cream	Bruster's Ice Cream, Inc.|Bruster's Real Ice Cream	1
+Pizza-La		2
+Hungry Howie's Pizza	Hungry Howie's	1
+LongHorn Steakhouse		1,6
+Teremok		7
+Yar		7
+Jensen's Bøfhus
+Little Chef		4
+Sibylla
+Qdoba	Qdoba Grill|Qdoba Mexican Grill|Qdoba Mexican Eats	1
+Foster's Hollywood
+Hui Lau Shan
+Ippudo	Hakata Ippūdō	2
+Dave & Buster's	D&B	1
+Bafang Dumpling		9
+Cộng Cà Phê	Cong
+New York Pizza		7
+Club 33		1
+Manchu Wok		3
+Noodles & Company	Noodles World Kitchen	1
+Kani Dōraku		2
+Lucky Pierrot		2
+Insomnia Cookies
+Wayback Burgers		1
+Twin Peaks		1
+Which Wich?
+Strawberry	Choice Hotels Scandinavia|Nordic Choice Hotels	10
+Mie Gacoan	Gacoan
+German Doner Kebab	GDK	4
+Salad and Go		1
+Cousins Subs		1
+Dixy Chicken		4
+First Kitchen	First Kitchen Co.,Ltd	2
+Taco John's	Taco John's International	1
+TacoTime	Taco Time	1
+Winchell's Donuts	Winchell's Donut House	1
+Mr. Sub
+Ringer Hut		2
+Portillo's Restaurants	Portillo's|Portillo's Hot Dogs
+TOGO'S	Togo's Sandwiches	1
+Blimpie	Blimpie International|Blimpie International, Inc.|Blimpie Restaurants|Blimpie Subs & Salads
+Eggslut
+Sunset Boulevard	Sunset
+Chicken Republic
+Grimaldi's Pizzeria		1
+Baja Fresh		1
+White Tower Hamburgers		1
+Food Republic
+Mr. Pizza	Mr. Pizza Co., Ltd.
+Emack & Bolio's		1
+Gourmet Foods
+Graeter's	Graeter's Ice Cream	1
+Blue Seal		2
+Marco's Pizza	Marco's Franchising, LLC	1
+Pizza Patrón		1
+Prezzo		4
+Marble Slab Creamery		1
+Korchma Taras Bulba		7
+Ashton		3
+Tai Ping Koon Restaurant		5
+Hamburguesas El Corral	El Corral
+Bruegger's	Bruegger's Bagels|Bruegger's Enterprises|Bruegger's Enterprises, Inc.|Michel's Bakery Café	1
+Cactus Club Cafe		3
+Claim Jumper	Claim Jumper Restaurant and Saloon	1
+Egon	Egon Restaurant
+Buffalo Grill		11
+Hakkasan		4
+Howard Johnson's	Howard Johnson	1
+Italian Tomato		2
+Chicken Salad Chick		1
+Shaxian delicacies	Shaxian xiaochi	5
+East Side Mario's		3
+Così		1
+Dick's Last Resort		1
+Fogo de Chão	FDC Participações Ltda
+Famous Dave's		1
+Fred Harvey Company	Harvey House|Fred Harvey	1
+Gyu-Kaku	Gyu-Kaku Japanese BBQ|Gyukaku|Gyu-kaku Restaurants	1,2,3,5,6,9
+Karen's Diner		8
+Big Mamma		11
+Phở Hòa		1
+Medieval Times
+Swensen's		1
+Logan's Roadhouse		1
+Romano's Macaroni Grill
+Rubio's Coastal Grill	Rubio's Fresh Mexican Grill	1
+Shoney's		1
+The Keg	The Keg Steakhouse and Bar
+Ramen Jiro		2
+Torikizoku		2
+Sushi Express		9
+Wing Wah	Wing Wah Cake Shop	5
+Yogen Früz		3
+Tropical Smoothie Cafe	Tropical Smoothie	1
+Zizzi		4
+Bageterie Boulevard
+Friends & Brgrs		10
+Extreme Pita		3
+Fosters Freeze		1
+Harry Ramsden's	Harry Ramsden	4
+Hot Dog on a Stick		1
+Spangles		1
+Mary Brown's		3
+New York Fries		3
+Maxim's MX		5
+Rax Roast Beef	Rax	1
+McDonald's Ukraine	McDonald's|McDonald's restaurants in Ukraine|McDonald's (UA)
+BurgerFuel	Burger Fuel
+Chicken Express		1
+Dixie Lee Fried Chicken		3
+Pomme de pain		11
+Burgerim		1
+Richeese Factory
+O'Tacos		11
+Big Smoke Burger		3
+Restoran Sederhana
+Burger Club
+Mostaza	Mostaza Argentina
+Donatos Pizza	Donatos	1
+EXKi
+Millie's Cookies	Millie's	4,11
+La Place
+Billy Goat Tavern		1
+Aoki's Pizza	AOKI'S|AOKI'S Corporation	2
+United Dairy Farmers	UDF	1
+Uno Pizzeria & Grill	Uno Chicago Grill	1
+Blaze Pizza	Blaze Pizza - Fast Fire'd Pizzas	1
+Domino's Pizza Enterprises	DOMINO'S PIZZA ENTERPRISES LIMITED|Domino’s Australia
+Godfather's Pizza
+Hunt Brothers Pizza
+Round Table Pizza		1
+MaggieMoo's Ice Cream and Treatery
+Rossopomodoro	Rossopomodoro Pizza	4
+Pizza Capers		8
+Golden Chick		1
+40/40 Club		1
+Burgerville	Burgerville, USA	1
+Bahama Breeze		1
+Bâton Rouge	Bâton Rouge Restaurant|Baton Rouge Steakhouse & Bar	3
+Beefeater	Beefeater Grill	4
+Black Bear Diner		1
+Blake's Lotaburger	Blake's|Blake's Burger|Blakes Lotta Burger|Lota Burger|Lotaburger|REALBlakesLota	1
+Booster Juice		3
+Capriotti's Sandwich Shop	Capriotti's	1
+Cabo Wabo	Cabo Wabo Cantina	12
+Jack's	Jack's Family Restaurant	1
+Hero Certified Burgers		3
+Honey Dew Donuts		1
+L'Osteria
+Léon de Bruxelles	Leon De Bruxelles Restaurant|Léon	4
+Souplantation and Sweet Tomatoes	Sweet Tomatos|Souplantation	1
+Karim's	Karim Hotel|Karim Jama Masjid|Karim's Hotel Pvt. Ltd|Karim’s Hotel|Karim’s Restaurant
+Fleming's Prime Steakhouse & Wine Bar		1
+Frankie & Benny's	Frankie 'n' Benny's	4
+Freshii		3
+Tad's Steaks	tad's steakhouse
+Tam Jai Noodle	Tam Jai|TamJai|TamJai Yunnan Mixian
+Slim Chickens		1
+Mission BBQ
+Salsarita's Fresh Mexican Grill	Salsarita's	1
+Bakmi GM
+Daikiya	Daikiya Japanese Restaurant	5
+Moe's Southwest Grill
+Nestlé Toll House Café		1,3
+Joe's Crab Shack		1
+Kona Grill		1
+Kruzhka		7
+Mandarin Restaurant		3
+Mr. Lee
+On the Border Mexican Grill & Cantina
+Pick Up Stix		1
+Planet Smoothie		1
+Shari's Cafe & Pies	Shari's Restaurants	1
+The Original Pancake House	TOPH	1
+Tijuana Flats		1
+Tilted Kilt Pub & Eatery	Tilted Kilt	1
+Roadhouse Grill	Roadhouse	1
+Tenkaippin		2
+Country Style Cooking	CSC	5
+VIPS		12
+McAlister's Deli		1
+Robeks		1
+Tsui Wah Restaurant	Tsui Wah Holdings Limited
+Tudor's Biscuit World		1
+Zankou Chicken		1
+Bennigan's		1
+Meet Fresh		9
+No Brand Burger
+Lord of the Fries		8
+Betty's Burgers		8
+Fuzzy's Taco Shop		1
+Geprek Bensu
+Es Teler 77
+Frostop		1
+Harold's Chicken Shack	Harold's|Harold's Chicken|The Fried Chicken King	1
+Hokka Hokka Tei		2
+Yum-Yum Donuts		1
+Pizza California		2
+Spizzico
+Hell Pizza
+Pizza Delight		3
+Mazzio's		1
+241 Pizza		3
+Benedetti's Pizza		12
+Blackjack Pizza	Blackjack Pizza & Salads	1
+Domino's Pizza Group	Domino's Pizza United Kingdom|Domino's Pizza Group plc	4
+Mikes		3
+Freshslice Pizza	Freshslice	3
+Mr. Gatti's Pizza	Gatti's Pizza	1
+Happy's Pizza		1
+Happy Joe's		1
+Ledo Pizza		1
+Papa Gino's		1
+Papa Murphy's		1
+Peter Piper Pizza
+Pizza Nova
+Pizza Ranch
+Skippers Seafood & Chowder House		1
+Smithfield's Chicken 'N Bar-B-Q		1
+Southern Fried Chicken	SFC|SFC Plus	4
+Spoleto
+Tubby's		1
+Apache Pizza
+Twisters
+Grill'd		8
+China in Box
+Mochinut		1
+Pizzaiolo	Pizzaiolo (restaurant chain)	3
+Itsu		4
+Home Original Chicken		5
+Juice It Up!		1
+King Taco
+Larry's Giant Subs		1
+Leon Restaurants	Leon|Feed NHS	4
+McDonald's Israel
+Pizza Celentano
+Menchie's Frozen Yogurt	Menchie's	1
+Fafa's		10
+Tortilla		4
+Noodle Box		8
+Pretzelmaker
+Mel's Drive-In		1
+Wahlburgers		1
+Panago		3
+Dominó
+Vocelli Pizza		1
+Čili
+Comebuytea	COMEBUY	9
+Salt & Straw		1
+Fizza		10
+Van Leeuwen Ice Cream		1
+Pizza Haven		8
+Laya Burger		9
+Cava Group	CAVA|Cava Grill	1
+Henry's Tavern		1
+Islands	Islands Fine Burgers & Drinks	1
+Azzip Pizza		1
+Jack Astor's Bar and Grill
+Sausalitos
+Jimmy Buffett's Margaritaville
+Kitcho		2
+Lawry's The Prime Rib	Lawry's	1
+Maggiano's Little Italy	Maggiano's	1
+PappaRich
+Halo Top Creamery	Halo Top	1
+&pizza		1
+Uncle Maddio's Pizza Joint
+Dolly Parton's Stampede	Dolly Parton's Dixie Stampede	1
+BJ's Restaurants	BJ's Restaurant & Brewery|BJ's Brewhouse|BJ's Restaurant & Brewhouse|BJ's Restaurant	1
+Bakers Square	Bakers Square Restaurant & Pies	1
+Hwy 55 Burgers Shakes & Fries	Hwy 55|Hwy55	1
+Hawksmoor		4
+Juewei Duck Neck		5
+Master Kong Chef's Table
+Pancho Villa		10
+Wagas		5
+ChicKing
+Nicholas Restaurant		1
+Afuri		2
+Trump Burger		1
+Sede Café		12
+Chooks-to-Go		6
+Zaatar w Zeit
+Toks	Tok's Restaurantes	12
+Straw Hat Pizza		1
+The Varsity		1
+St-Hubert		3
+Hamburger Mary's		1
+Golden Spoon		1
+Gourmet Burger Kitchen	GBK	4
+Guthrie's		1
+Harvester	Harvester Restaurant|Harvester UK|Harvester Restaurants	4
+Primo Hoagies	PrimoHoagies	1
+Huddle House
+Mauds Ice Creams	Mauds Ice Cream	4
+Rita's Italian Ice
+Chester's	チェスターズ|Chester's International	1
+Abrakebabra
+Amato's		1
+Brown's Chicken & Pasta		1
+Chicken Treat		8
+Cluck-U Chicken	Cluck University	1
+Atlanta Bread Company		1
+Franco Manca
+Carluccio's	Carluccio's Ltd	4
+Quickly		1
+Old Wild West
+Thai Express		3
+The Melting Pot		1
+Voodoo Doughnut		1
+Weathervane Seafood Restaurants	Weathervane|Weathervane Restaurant	1
+Wild Wing Restaurants		3
+Wing Zone		1
+Yogurtland		1
+Zesto Drive-In	Zesto
+La Cage – Brasserie sportive	La Cage
+Mister York
+Kappa Sushi		2
+White Spot		3
+Cora		3
+Perkins Restaurant & Bakery		1
+Piccadilly Restaurants	Piccadilly	1
+Lafleur Restaurants		3
+Quaker Steak & Lube	the Lube	1
+Blue Frog Bar and Grill		5
+La Casa de Toño		12
+We, the Pizza
+Tastien	TASITING|Tastien Burger	5
+Bambu
+Paseo		1
+Ruby's Diner		1
+Rudy's Country Store and Bar-B-Q		1
+Ruth's Chris Steak House
+Saladworks		1
+Saltgrass Steak House		1
+Smokey Bones		1
+Souper Salad
+Spudulike	spud u like	4
+Buca di Beppo		1
+Buffalo Wings & Rings		1
+Bob Evans Restaurants		1
+Bonefish Grill
+Café Rouge	Cafe Rouge AA	4
+Carlos'n Charlie's		12
+Carrabba's Italian Grill		1
+Cheeburger Cheeburger		1
+Chuy's		1
+Crepes & Waffles
+Crown Burgers		1
+Dinosaur Bar-B-Que	Dinosaur Barbecue|Dinosaur Barbeque|Dinosaur BBQ	1
+Dans le Noir?		11
+Max & Erma's		1
+Spaghetti Warehouse		1
+Miami Grill	Miami Subs Pizza and Grill	1
+Moby Dick	Moby Dick House of Kabob
+Señor Frog's		12
+Moxies	Moxie's Grill & Bar	3
+Moo Moo Restaurant		7
+Mooyah		1
+Mugg & Bean
+Pancheros Mexican Grill		1
+Pancho's Mexican Buffet
+Bikinis Sports Bar & Grill		1
+Aminia
+Joyfull		2
+Jonathan's		2
+Milk Bar	Momofuku Milk Bar	1
+Dickey's Barbecue Pit	Wing Boss	1
+Hodad's	Hodadies	1
+Rosso		10
+Výtopna
+A Hereford Beefstouw
+Byron Hamburgers	Byron|Byron Burgers|Byron Hamburgers Limited	4
+Harald		10
+Origus	Beijing Origus Food & Beverage Ltd.|Origus Food & Beverage Ltd.|Origus Pizza Buffet	5
+J. Alexander's		1
+Jason's Deli		1
+Sofra	Sofra Restaurant	4
+Morton's The Steakhouse	Morton's
+El Jannah		8
+Pakistānas kebabs
+Roberto's Taco Shop		1
+Çiğköftem
+DiBella's	DiBella's Old Fashioned Submarines|DiBella's Subs	1
+Doggie Diner	Doggie Diner Heads	1
+Eegee's		1
+Farmer Boys		1
+Golden Krust	Golden Krust Caribbean Bakery & Grill	1
+Great Wraps		1
+Green Burrito	Red Burrito
+H. Salt Esq. Fish & Chips	H. Salt Esquire	1
+The Honey Baked Ham Company	Honey Baked Ham|HoneyBaked|HoneyBaked Ham|The Honey Baked Ham Co.|The Honey Baked Ham Company, LLC|The HoneyBaked Ham Company	1
+Jeno's Pizza
+Bertucci's		1
+Bullwinkle's Entertainment	Bullwinkle's Restaurant
+Uptown Espresso
+Taqueria El Farolito		1
+Eb & Bean
+Noho's Hawaiian Cafe
+Gabriel Pizza		3
+Gino's East		1
+Giordano's	Giordano's Pizzeria
+Greco Pizza	Greco Pizza Restaurant	3
+Imo's Pizza		1
+Jerry's Subs & Pizza		1
+John's Incredible Pizza Company	John's Incredible Pizza	1
+King of Donair		3
+LaRosa's Pizzeria	LaRosa's|LaRosa's Family Pizzeria	1
+Lou Malnati's Pizzeria		1
+Marion's Piazza
+Mountain Mike's Pizza	Mountain Mike's	1
+Noble Roman's
+Patxi's Chicago Pizza		1
+Pie Five
+Pizza My Heart		1
+Pizza Schmizza		1
+Pizzaland
+Regina Pizzeria	Pizzeria Regina|Regina Pizza	1
+La Lucha	La Lucha Sangucheria Criolla
+West Cornwall Pasty Company	West Cornwall Pasty|West Cornwall Pasty Co	4
+Pepe's Piri Piri		4
+Parsa's
+Upper Crust		4
+Xi'an Famous Foods		1
+Schnitz		8
+Hey Chicken!
+Napoli Pizza and Fried Chicken	Napoli|Napoli Fried Chicken|Napoli Pizza	9
+Lviv Croissants		1,11
+Zambrero		8
+Bored & Hungry		1
+WaBa Grill		1
+Burger Urge		8
+Burgers Bar
+Chick'nCone		1
+Big Bite Submarines	Big Bite Subs|Big Bite
+Roll'd Vietnamese	Roll'd	8
+Café de Coral
+Taco Bus
+Taco Bueno		1
+Little Tavern		1
+Mighty Taco		1
+Milo's Hamburgers		1
+The Good Burger
+Wahaca
+Umami Burger		1
+Pudgie's	Pudgie's Famous Chicken	1
+Aladin Foods
+Kro's Nest	Beijing Kro’s Nest F&B Management	5
+Wendy's Milk Bar	Wendy's Supa Sundaes	8
+Tucker's Marketplace
+Purezza		4
+Full Tilt Ice Cream
+Mashti Malone's	Mashti Malone's Ice Cream	1
+SliceWorks
+Oven and Shaker		1
+L'Atelier de Joël Robuchon		11
+Antone's Famous Po' Boys		1
+Thrifty Ice Cream	Thrifty	1
+Grassa		1
+Holey Moley		8
+Isaly's
+Kline's Dairy Bar		1
+James Coney Island		1
+Pizza Boli's
+Jumbo Seafood
+Taco Mayo		1
+Kim Sơn		1
+Killer Burger
+La Madeleine	La Madeleine de Corps, Inc.|La Madeleine French Bakery and Cafe
+Boxer Ramen		1
+Legal Sea Foods		1
+Loch Fyne Restaurants	Loch Fyne Restaurant|loch fyne|Loch Fyne Seafood & Grill	4
+Long Beach Seafood Restaurant
+Lum's
+Two Boots
+Rosati's	Rosati's Authentic Chicago Pizza	1
+Jet's Pizza		1
+Mellow Mushroom		1
+Pizza Studio		1
+Gelateria Italiana
+Aladdin's Eatery		1
+Anjappar Chettinad Restaurant
+ASK Italian	ASKItalian|ASK	4
+Cup & Saucer Cafe		1
+Tilt		1
+Chopt		1
+La Bonita		1
+Belushi's	Belushi's Bars	4
+Orange Leaf Frozen Yogurt	Orange Leaf	1
+Sadie's
+Koi Fusion
+Tutta Bella Neapolitan Pizzeria		1
+Bobby's Burgers	Bobby's Burger Palace	1
+Mike's Drive-In		1
+Sushisamba	Sushi Samba	1,4
+Avecra	Avecra Oy|Liikenneravintolat|Liikenneravintolat Oy|VR Restaurant Services Ltd|VR Restaurant Services	10
+Mowgli Street Food		4
+Bunk Sandwiches		1
+Taco Bill		8
+SuperDeluxe		1
+Yo-Chi		8
+Katz's Deli		1
+Urban Farmer		1
+Rodney Scott's Whole Hog BBQ	Rodney Scott’s BBQ	1
+Hanko Sushi	Hanko Aasia	10
+Lardo		1
+E-san Thai Cuisine
+Pho	Pho Cafe
+Dough Zone		1
+Salty's
+Atlas Pizza		1
+La Once Mil		12
+Mendocino Farms	Mendocino Farms Sandwich Market	1
+Vic & Anthony's Steakhouse		1
+Top Burmese		1
+Morton	Morton (restaurant)	10
+St Pierre's Sushi	St Pierre's|St Pierre's presents Sushi of Japan
+206 Burger Company
+Spaghetti House		4
+Nation's Giant Hamburgers		1
+Scores		3
+Smokin' Joe's
+Snappy Tomato Pizza	Snappy Tomato
+Pitcher & Piano		4
+Toppers Pizza		1
+Mon Ami Gabi		1
+Hattie B's Hot Chicken		1
+La Salsa		1
+Dishoom		4
+Côte	Cote Brasserie|Cote Brasseries|Cote Restaurants	4
+Cabalen		6
+Café Yumm!		1
+Angus Steakhouse	Aberdeen Angus Steak Houses|Aberdeen Steak Houses|Angus Steak Houses	4
+Za Za Bazaar		4
+Big Gay Ice Cream	BGIC|ビッグゲイアイスクリームトラック	1
+Gott's Roadside	Taylor's Automatic Refresher	1
+Grandy's		1
+Ojos Locos	Ojos Locos Sports Cantina	1
+Little Big Burger		1
+Churrería El Moro		12
+Hot Doug's		1
+Houlihan's		1
+The Rec Room		3
+Hurricane Grill & Wings
+Black Bar 'n' Burger	Black Burger|Black Bar Burger
+Red Arrow Diner		1
+California Fish Grill		1
+Bill's	Bill's Restaurants
+Margie's Candies		1
+Sweet Republic		1
+Miznon
+Redneck Heaven
+Bollywood Theater		1
+Penang
+Eerikin Pippuri		10
+Pizzeria Dennis		10
+Social Burgerjoint
+Wetherby Whaler		4
+Papa's Fish and Chips	Papa's	4
+District Taco		1
+Bill Gray's		1
+Biscuitville		1
+Burger Machine	Burger Machine Holdings Corporation
+Carrows
+Founding Farmers	Founding Famers
+Caffè Concerto		4
+Zip's Drive-in		1
+Sushirrito		1
+Ivar's		1
+Roscoe's House of Chicken 'N Waffles	Roscoe's House of Chicken and Waffles	1
+Toby Carvery
+Texas de Brazil		1
+The Ashvale		4
+The Counter		1
+The Old Spaghetti Factory
+The Training Table		1
+Valentino's		1
+Victoria Station		1
+Wahoo's Fish Taco	Wahoo's	1
+Western Sizzlin'		1
+Wetson's
+Zippy's		1
+Zuma		4
+Royal Castle		1
+Lupe Tortilla
+First Watch	First Watch Restaurants, Inc.	1
+Frisch's	Frisch's Big Boy	1
+George Webb Restaurants
+Gerry's Grill
+Giraffe World Kitchen	Giraffe|Giraffe Restaurants	4
+Pizzaman-Chickenman
+Belchicken	Chitir Chicken
+The Capital Grille		1
+Bel Canto		11
+Pho 75
+California Burrito
+Primanti Bros.	Primanti Brothers	1
+Ray's Pizza		1
+Red Mill Burgers		1
+Poivre Rouge	Restaumarche	11
+Classic Savory		6
+The Matador		1
+Big Chicken		1
+Tao Asian Bistro
+Gringo		6
+Just Wingin' it
+Element Fresh		5
+Pho Van
+Mt. Joy		1
+Poodle Dog Restaurants	Old Poodle Dog|Poodle Dog Restaurant	1
+Cactus
+Rocklands Barbeque and Grilling Company
+Maryland Fried Chicken	MFC|Maryland Chicken	1
+Knead	Knead (South Africa)
+Sushi Zo		1
+Pickl
+Ramen Danbo	Danbo	2
+Saemaeul Restaurant
+Cocina de Autor		12
+Smokey Mo's BBQ
+Tight Tacos
+La Tagliatella
+True Food Kitchen		1
+Swagat		1
+Bisquets Obregón		12
+Zaytoon
+The Whole Bowl
+Lil Woody's
+Rocket Taco
+Cafecito		1
+Ramen Ryoma		1
+Call Your Mother		1
+Katsu Burger		1
+Tacos Chukis		1
+Rancho Bravo Tacos
+El Borracho		1
+Biscuit Bitch		1
+Ma Ji Yong
+Stonefire Grill
+S&W Cafeteria		1
+Sam Woo Restaurant		1
+Sate Kajang Haji Samuri
+Seasons 52		1
+Sonny's BBQ		1
+Soul Daddy
+Spudnut Shops
+Submarina
+T.J. Cinnamons
+Tahoe Joe's		1
+Bella Italia	Bella Pasta	4
+Chef & Brewer	Chef Brewer	4
+Barney's Beanery		1
+Battle of the Dance		1
+Becks Prime		1
+Beef O'Brady's		1
+Bill Miller Bar-B-Q Enterprises	Bill Miller Bar-B-Q	1
+Browns Restaurants	Browns Brasserie|Browns Brasserie & Bar	4
+BurritoVille		1
+Bush's Chicken		1
+Cheeseburger in Paradise		1
+Chi-Chi's Europe
+Chico's Tacos		1
+Chiquito		4
+Chuck-A-Rama
+Doe's Eat Place		1
+Druther's
+Du-par's		1
+Dubrow's Cafeteria		1
+Earls
+Eat'n Park		1
+Eddie V's Prime Seafood	Eddie V's	1
+Elephant Bar		1
+Elephant & Castle	E&C|Elephant & Castle Pub and Restaurant	3
+Strada
+Sambo's	No Place Like Sam's|Season's Friendly Eating	1
+The Magic Pan		1
+Maid-Rite		1
+Marie Callender's	Perkins & Marie Callender's|PMCI	1
+Milestones Grill and Bar	Milestones Restaurants Inc.	3
+Miller's Ale House		1
+Moe's Italian Sandwiches		1
+Molina's Cantina
+Ninfa's		1
+Norms Restaurants		1
+O'Briens Irish Sandwich Bars	O'Briens|O'Briens Cafe	5,8
+O'Charley's		1
+OK Diner
+D.P. Dough		1
+Garfunkel's	Garfunkel's Restaurant	4
+Newport Creamery		1
+Buona	Buona Beef|Chicago's Original Beef|Chicago's Better Beef	1
+Sakae Sushi
+Elevation Burger
+Joey
+Mash	Modern American Steak House
+Kaspa's	Kaspa's Desserts
+Chicken in the Rough	Beverly's Chicken in the Rough	1
+La Tasca	La Tasca Kitchens|La Tasca Spanish Tapas Bar & Restaurant
+Wimpy's Diner		3
+Abokado		4
+Ed's Easy Diner
+Morley's	Morley's Chicken	4
+Yard House	Yardhouse	1
+Vivenda do Camarão	Shrimp House
+Ted's Montana Grill		1
+Hash House a go go		1
+California Tortilla		1
+Feng Sushi		4
+Jimmy's Restaurants	Jimmy’s World|Jimmy Spices|Jimmy's World Grill & Bar|Jimmy’s Bar|Jimmy’s World Kitchen	4
+Mitchell's Fish Market		1
+Mo's Restaurants		1
+Ben & Florentine

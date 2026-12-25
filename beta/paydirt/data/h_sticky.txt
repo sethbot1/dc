@@ -1,0 +1,107 @@
+Glue
+Honey
+Tape	sellotape|duct tape|scotch tape
+Syrup	maple syrup|golden syrup
+Jam	jelly
+Gum	chewing gum|bubble gum
+Sticker	stickers
+Post-it note	post-it notes|sticky note|sticky notes
+Toffee
+Caramel
+Candy	sweets|lollipop
+Tree sap	sap
+Cotton candy	candy floss
+Superglue	super glue
+Treacle	molasses
+Velcro
+Marshmallow	melted marshmallow
+Mud
+Paint	wet paint
+Slime
+Tar
+Blu tack	blu-tack
+Sweat	sweaty skin
+Cinnamon roll	cinnamon bun|sticky bun
+Nutella	chocolate spread
+Peanut butter
+Flypaper	fly paper
+Spider web	cobweb|web
+Gecko	gecko feet
+Frog tongue	frog
+Snail	slug|snail trail
+Rice	sticky rice
+Dough	bread dough
+Plaster	band-aid
+Stamp	stamps|envelope
+Magnet
+Melted chocolate	chocolate
+Ice cream	melted ice cream
+Soda	spilled soda|coke
+Barbecue sauce	bbq sauce|ribs
+Cinema floor	pub floor|floor
+Child's hands	kids|toddler's hands|children
+Resin
+Wax	hair wax|wax strip
+Hair gel
+Hairspray
+Blood
+Mucus	snot|bogeys|boogers
+Putty
+Plasticine	play-doh
+Icing	frosting
+Donut	doughnut
+Baklava
+Mochi
+Sticky toffee pudding
+Turkish delight
+Nougat
+Fudge
+Gelatin	jello
+Agave	agave nectar
+Condensed milk
+Pancake	pancakes
+Oats	porridge
+Mashed banana	banana
+Dates	date
+Mango
+Pineapple	pineapple juice
+Orange juice	juice
+Sugar	wet sugar
+Wallpaper paste
+Cement	mortar
+Sealant	caulk|silicone
+Epoxy	epoxy resin
+Nail polish
+Lip gloss
+False eyelashes	eyelash glue
+Denture cream	denture fixative
+Label	price tag|price sticker
+Burr	burrs
+Venus flytrap	sundew
+Octopus tentacle	suction cup
+Barnacle
+Spider-man	spiderman's hands
+Situation	sticky situation
+Wicket	sticky wicket
+Fingers	fingers after chips
+Pva
+Pritt stick	glue stick
+Contact paper
+Electrical tape
+Mouse trap	glue trap
+Chewed toffee apple	toffee apple|candy apple
+Rice krispies treat	rice krispie treats
+Phlegm
+Earwax
+Petrol	crude oil
+Ointment
+Deodorant
+Sun cream	sunscreen
+Pollen
+Pine cone
+Dragon fruit
+Okra
+Natto
+Mozzarella
+Melted cheese	cheese
+Egg white	raw egg

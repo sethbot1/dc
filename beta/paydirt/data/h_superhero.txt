@@ -1,0 +1,169 @@
+Superman
+Batman
+Spider-man	spiderman
+Iron man
+Wonder woman
+Captain america
+Hulk	the hulk|incredible hulk
+Thor
+Black panther
+Wolverine
+Flash	the flash
+Black widow
+Aquaman
+Captain marvel
+Deadpool
+Doctor strange
+Robin
+Ant-man	ant man
+Green lantern
+Supergirl
+Batgirl
+Hawkeye
+Scarlet witch
+Professor x
+Storm
+Cyclops
+Daredevil
+Green arrow
+Mr. incredible	mr incredible
+Elastigirl
+Frozone
+Star-lord
+Groot
+Rocket raccoon	rocket
+Gamora
+Drax
+Shazam
+Cyborg
+Vision
+Falcon
+The wasp	wasp
+Winter soldier	bucky barnes
+Black canary
+Jean grey	phoenix
+Rogue
+Beast
+Nightcrawler
+Silver surfer
+Human torch
+The thing
+Invisible woman
+Mister fantastic	mr fantastic
+Ghost rider
+Punisher	the punisher
+Luke cage
+Jessica jones
+Iron fist
+Blade
+Hellboy
+Spawn
+Nightwing
+Catwoman
+Batwoman
+Martian manhunter
+Hawkman
+Hawkgirl
+Blue beetle
+Booster gold
+Starfire
+Raven
+Beast boy
+Kick-ass
+Hit-girl
+The tick
+Captain underpants
+The mask
+Megamind
+Big hero 6	hiro hamada
+Baymax
+Violet parr	violet
+Dash parr	dash
+Jack-jack
+Ms. marvel	kamala khan
+Miles morales
+Spider-gwen	ghost-spider
+Moon knight
+Shang-chi
+Eternals
+Sersi
+Ikaris
+She-hulk
+War machine
+Nick fury
+Quicksilver
+Gambit
+Colossus
+Iceman
+Angel
+Kitty pryde	shadowcat
+Psylocke
+Jubilee
+Cable
+Bishop
+Domino
+Havok
+Namor
+Adam warlock
+Nova
+Mantis
+Nebula
+Yondu
+Valkyrie
+Wong
+Elektra
+Cloak
+Dagger
+Squirrel girl
+Ironheart
+Hancock
+Darkwing duck
+Mighty mouse
+Underdog
+Bananaman
+Superted
+He-man
+She-ra
+The powerpuff girls	blossom|bubbles|buttercup
+Teenage mutant ninja turtles	leonardo|raphael|donatello|michelangelo
+Power rangers
+One punch man	saitama
+All might
+Deku	izuku midoriya
+Sailor moon
+Ladybug
+Cat noir
+Invincible
+Omni-man
+Starlight
+Homelander
+Queen maeve
+A-train
+The deep
+Judge dredd
+The crow
+The rocketeer
+The phantom
+The green hornet	green hornet
+Kato
+Zorro
+Plastic man
+Firestorm
+Static shock	static
+Black lightning
+Vixen
+Zatanna
+John constantine	constantine
+Swamp thing
+Red hood
+Huntress
+Rorschach
+Doctor manhattan
+Ozymandias
+Nite owl
+Silk spectre
+The comedian
+Bouncing boy
+Matter-eater lad
+Howard the duck
+Man-thing

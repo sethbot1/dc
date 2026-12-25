@@ -1,0 +1,191 @@
+Witch
+Ghost
+Vampire	dracula
+Zombie
+Pumpkin
+Skeleton
+Superhero
+Pirate
+Princess
+Cat	black cat
+Werewolf
+Mummy
+Clown
+Batman
+Spiderman	spider-man
+Superman
+Devil
+Angel
+Nurse
+Doctor
+Police officer
+Firefighter
+Cowboy
+Ninja
+Fairy
+Mermaid
+Frankenstein	frankenstein's monster
+Wizard
+Harry potter
+Elsa
+Joker
+Harley quinn
+Wonder woman
+Iron man
+Captain america
+Hulk
+Thor
+Black panther
+Deadpool
+Darth vader
+Princess leia
+Yoda
+Stormtrooper
+Mario
+Luigi
+Princess peach
+Pikachu
+Minion
+Barbie
+Ken
+Wednesday addams
+Ghostface	scream
+Michael myers
+Jason voorhees	jason
+Freddy krueger
+Pennywise
+Chucky
+Annabelle
+Grim reaper
+Scarecrow
+Bat
+Spider
+Unicorn
+Dinosaur
+Banana
+Hot dog
+Taco
+Astronaut
+Alien
+Robot
+Knight
+Viking
+Gladiator
+Roman
+Greek god
+Cleopatra
+Pharaoh
+Prisoner
+Nun
+Priest
+Chef
+Farmer
+Soldier
+Pilot
+Flight attendant
+Cheerleader
+Football player
+Referee
+Hippie
+Disco dancer
+Rock star
+Elvis
+Michael jackson
+Marilyn monroe
+Taylor swift
+Willy wonka
+Oompa loompa
+Alice in wonderland
+Mad hatter
+Dorothy
+Tin man
+Red riding hood
+Big bad wolf
+Snow white
+Cinderella
+Belle
+Ariel
+Jasmine
+Tinker bell
+Peter pan
+Captain hook
+Buzz lightyear
+Woody
+Shrek
+Scooby doo
+Velma
+Bee
+Ladybug
+Butterfly
+Lion
+Rabbit	bunny
+Cow
+Shark
+Chicken
+Bear
+Crayon
+M&m
+Ketchup
+Mustard
+Salt and pepper
+Bacon
+Egg
+Avocado
+Pineapple
+Ghostbuster
+Where's wally	where's waldo
+Mime
+Scientist	mad scientist
+Plague doctor
+Medusa
+Beetlejuice
+Edward scissorhands
+Jack skellington
+Sally
+Squid game guard
+Money heist
+Minecraft steve	creeper
+Sonic
+Link
+Master chief
+Santa
+Elf
+Easter bunny
+Cupid
+Tooth fairy
+Genie
+Gypsy	fortune teller
+Geisha
+Samurai
+Ringmaster
+Sheet ghost
+Static cling
+Toilet
+Inflatable
+Sumo wrestler
+The president
+Napoleon
+Mona lisa
+Bob ross
+Einstein
+Ruth bader ginsburg
+Frida kahlo
+Amelia earhart
+Rosie the riveter
+Katniss
+Gandalf
+Gollum
+Legolas
+Jack sparrow
+Maleficent
+Cruella de vil
+Ursula
+Poison ivy
+Catwoman
+Penguin
+Riddler
+Black widow
+Loki
+Groot
+Wolverine
+Venom

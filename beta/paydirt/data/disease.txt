@@ -1,0 +1,1079 @@
+Attention deficit hyperactivity disorder	A.D.H.D|AD/HD|attention deficit disorder with hyperactivity|attention deficit hyperactivity syndrome|ADD|attention deficit disorder|ADDH	2,6
+HIV/AIDS	AIDS|acquired immune deficiency syndrome|acquired immunodeficiency syndrome|Immune virus/deficiency	7
+Measles	Rubeola|measles virus infectious disease|measles, rubeola|morbilli|obsolete Measles virus infectious disease|Rubeola Infection	7
+Parkinson's disease	paralysis agitans|Parkinson disease|parkinsonismus idiopathicus|Parkinson	1
+ALS	Amyotrophic lateral sclerosis|Charcot disease|Lou Gehrig disease|Lou Gehrig's disease|motor neuron disease, bulbar	1
+Cancer	malignant neoplasm|malignant tumor|primary cancer	10
+Obsessive–compulsive disorder	OCD|obsessive compulsive disorder|anancastic neurosis	2,4
+Sepsis	blood-poisoning|septicemia	7
+Multiple sclerosis	disseminated sclerosis|encephalomyelitis disseminata|generalized multiple sclerosis|insular sclerosis	1
+Spanish flu	1918 flu pandemic|1918 flu pandemic spread|1918 influenza pandemic|1918 Spanish flu pandemic|1918-1920 flu pandemic|Flu Epidemic of 1918|influenza pandemic of 1918–19|influenza pandemic of 1918–1919|Influenza Pandemic, 1918-1919
+Stroke	cerebral hemorrhage|apoplexy|ictus|CVI|CVA|embolic stroke|cerebrovascular disorder|brain attack|cerebral vascular accident	1
+Albinism	achromasia|achromatosis|achromia|albinismus|albínky|albino|albinos	3
+Headache	cephalalgia|Cephalgia Syndrome|Cephalgia Syndromes|Chronic Daily Headache|Chronic Daily Headaches|Chronic Headache|Chronic Headaches|Daily Headache, Chronic|Daily Headaches, Chronic	1
+Insanity	insano|louco|loucura
+Melancholia	melancholy|melancolia
+Haemophilia	hemophiliac|Hemophilia (disorder)|Hemophilia NOS|obsolete hemophilia|hemophilia	8
+Lupus	systemic lupus erythematosus|SLE|disseminated lupus erythematosus|Lupus Erythematosus, systemic|SLE - Lupus Erythematosus, systemic	9,11,13
+Shock	circulatory shock
+Melanoma	malignant melanoma|naevocarcinom|naevocarcinoma	10
+Dwarfism		5
+Rickets	rachitis|active rickets|vitamin D hydroxylation-deficient rickets|vitamin D-dependent rickets	3
+Crohn's disease	Crohn|Crohn disease|Crohn's disease of colon|Crohn's disease of colon (disorder)|Crohn's disease of large bowel|Granulomatous Colitis|regional colitis|regional enteritis|regional enteritis of the large bowel	14
+Apathy	insensibility|listlessness
+Acromegaly	Acromegalia|Acromegalic|Gigacromegaly|Growth hormone excess|Growth hormone-secreting pituitary adenoma|Pseudoacromegaly	3
+Hysteria		2,4
+Agoraphobia	fear of crowds|fear of going outside|fear of open spaces|fear of outside	2
+Yawn	yawning
+Delusion	delusions|delusional idea	2,4
+Psychopathy		4
+Intellectual disability	slowness|IDD|general learning disability|intellectual developmental disability|Intellectual Disabilities|intelligence quotient under 70|IQ under 70|mental retardation|rare intellectual disability	1,2,4
+Hypothermia	freezing|low body temperature
+Cystic fibrosis	mucoviscidosis|CYSTIC FIBROSIS; CF	5,6
+Rheumatoid arthritis	malignant rheumatoid arthritis|arthritis or polyarthritis, rheumatic|arthritis, rheumatoid|atrophic arthritis|rheumatoid arthritis with vasculitis	9,11
+Sickle cell disease	sickle cell|sickle cell disorder|SCA|SCD|Anemia, Sickle Cell|Sickle cell anemia	8
+Hypoxia	hypoxemia|Hypoxiation|oxygen starvation
+Huntington's disease	Huntington Chorea|Huntington's chorea	1
+Sleep paralysis
+Tourette syndrome	GTS|Gilles de la Tourette syndrome|Guinon's disease|motor-verbal tic disorder|psychogenic tics|Tourette Disorder|Tourette's syndrome	1
+Guillain–Barré syndrome	Guillain-Barré syndrome|GBS|acute inf. polyneuritis|acute infective polyneuritis|acute infective polyneuritis (disorder)|acute infective polyneuritis NOS (disorder)|acute postinfectious polyneuropathy|AIDP|Guillain-Barré	1
+Mania	manic|acute mania|manic syndrome	2
+Pre-eclampsia	preeclampsia|gestational hypertension|hypertension induced by pregnancy|pregnancy associated hypertension|pregnancy toxemia|Pre-eclampsia, preeclampsia|pre-eclamptic toxaemia|preeclampsia/eclampsia|proteinuric hypertension of pregnancy
+Myasthenia gravis	Acquired myasthenia|Autoimmune myasthenia gravis|MYASTHENIA GRAVIS; MG	1
+Metastasis	Metastatic Disease|metastatic neoplasm|Metastatic Tumor|neoplasm metastasis	10
+Pancreatitis	pancreas inflammation|pancreasitis	14
+Autism spectrum	autistic spectrum disorder|ASC|ASD|ASDs|autism spectrum condition|autism spectrum disorders|autism spectrum disorder	4
+Addison's disease	Addison|primary adrenal insufficiency|Addison disease|Addison disease, chronic adrenal insufficiency|Adrenal aplasia|Adrenal gland hypofunction|adrenal hypoplasia|primary adrenocortical insufficiency|Primary chronic adrenocortical insufficiency	3
+Frostbite	Frostnip
+Creutzfeldt–Jakob disease	CJD (Creutzfeldt Jakob disease)|Classic Creutzfeldt-Jakob Disease|Creutzfeldt Jacob syndrome|Creutzfeldt Jakob disease|Creutzfeldt-Jacob disease|Jakob-Creutzfeldt disease|Subacute spongiform encephalopathy|Transmissible virus dementia|Transmissible virus dementia (disorder)	1,7
+Marfan syndrome	MFS|Marfan's syndrome	5
+Phenylketonuria	PKU|Følling's disease|phenylalaninemia|phenylketonurias	3
+Sarcoidosis	benign lymphogranulomatosis|Besnier-Boeck-Schaumann disease|Boeck sarcoid|lymphogranulomatosis	8,13
+Inferiority complex
+Sjögren's disease	SjS|Sicca syndrome|Sjogren syndrome|Sjogren's syndrome|Syndrome, Sjogren's|xerodermosteosis|Sjögren disease	9,11
+Heat stroke	insolation|sunstroke|heatstroke|heliosis|siriasis|sun-stroke
+Evil eye
+Triskaidekaphobia	fear of the number thirteen|fear of #13|fear of number 13|fear of thirteen|irrational fear of thirteen|scared of 13
+Acrophobia	fear of height	2
+Hydrocephalus	hydrocephalus, X-linked|Meningoencephalocele	1,5
+Cushing's syndrome	suprarenogenic syndrome|Cushing|Cushing disease|Cushing syndrome|obsolete Cushing's syndrome|pituitary basophilism	3
+Wilson's disease	Cerebral pseudosclerosis|Cerebral pseudosclerosis (disorder)|hepatolenticular degeneration|Westphal pseudosclerosis|Westphal-Strumpell syndrome|Westphal-Strumpell syndrome (disorder)|Wilson Disease|Wnd	3
+Sciatica	Bilateral Sciatica|Bilateral Sciaticas|Neuralgia, Sciatic|Neuralgias, Sciatic|sciatic neuralgia|Sciatic Neuralgias|Sciatica, Bilateral	1
+Narcissistic personality disorder	NPD|megalomania	2
+Progeria	HGPS|Accelerated aging disease|Hutchinson Gilford progeria syndrome|Hutchinson Gilford syndrome|Hutchinson-Gilford disease|HUTCHINSON-GILFORD PROGERIA SYNDROME; HGPS|Premature Senility Syndrome|Progeria (disorder)|Progeria syndrome	3
+Ankylosing spondylitis	ankylosing spondylarthritides|ankylosing spondylarthritis|Bechterew's disease|Bekhterev syndrome|Bekhterev's disease|Marie-Strumpell disease|Spondylarthritis ankylopoietica|Spondylitis, Ankylosing	9
+Psychological trauma	trauma|emotional scar|mental injury|psychic trauma
+Altitude sickness	mountain sickness|AMS|soroche|altitude bends|altitude illness|High-altitude sickness|hypobaropathy
+Porphyria	porphyrias|disorder of porphyrin and hem metabolism|disorder of porphyrin and heme metabolism|disorder of porphyrin metabolism|hematoporphyria|porphyrinopathy	1,8,13
+Ulcerative colitis	Colitis Ulcerative|left-sided ulcerative colitis	14
+Atrial fibrillation	A-fib|AFib	12
+Hyperthyroidism	overactive thyroid|hyperthyreosis	3
+Pneumothorax	collapsed lung
+Arachnophobia	spider fear
+Premenstrual syndrome	PMS|premenstrual tension
+Diabetes insipidus	ADH disorder|Arginine vasopressin disorder|AVP disorder|diabetes insipidus syndrome|insipidus diabetes	3,5
+Carpal tunnel syndrome	CTS|carpal tunnel median neuropathy|Carpal tunnel syndrome (disorder)|Holy Bass Disease|Median nerve entrapment|Median nerve entrapment (disorder)	1
+Achondroplasia	achondroplastic dwarfism|achondroplastic physique|Chondrodystrophia|osteosclerosis congenita	5
+Ehlers–Danlos syndrome	EDS|Cutis hyperelastica|Ehlers-Danlos Syndrome|Ehlers-Danlos syndromes	5
+Cleft lip and cleft palate	cheilopalatoschisis|obsolete cheilopalatoschisis|orofacial cleft|Unilateral complete cleft palate with cleft lip	5
+Occupational burnout	burnout|worn out|burn out|burned out|burning out|burnt out|occupational burn-out|professional burnout|professional burn-out	4
+Hypersexuality	nymphomania	2
+Coprophagia	coprophagy|faeces eating|feces eating
+Cyst	cysts
+Embolism
+Hashimoto's thyroiditis	chronic lymphocytic thyroiditis|Hashimoto disease|Hashimoto's disease|autoimmune thyroiditis|struma lymphomatosa|chronic thyroiditis	3
+Atrophy
+Plague of Justinian	Justinianic plague|Justinian's Plague
+Near-death experience	NDE
+Pareidolia
+Combined malonic and methylmalonic aciduria	CMAMMA|combined malonic and methylmalonic acidemia	3,5
+Nephrotic syndrome	nephrosis|nefrotický syndrom|nephrotic syndromes
+Buffalo buffalo Buffalo buffalo buffalo buffalo Buffalo buffalo	Buffalo buffalo|Buffalo buffalo buffalo|Buffalo sentence
+Williams syndrome	WBS|Fanconi Schlesinger syndrome|deletion 7q11.23|monosomy 7q11.23|Williams-Beuren syndrome	5,6
+Congenital heart defect	CHD|Congenital anomaly of heart|congenital heart anomaly|Congenital Heart Defects|congenital heart malformation|Congenital non-syndromic heart malformation|disorder of heart development|heart defect|Heart Defects, Congenital	12
+Fistula
+Duchenne muscular dystrophy	DMD|Duchenne-type muscular dystrophy|severe dystrophinopathy	1
+Bronchiectasis
+Tetraphobia	fear of #4|fear of four|fear of number 4|fear of the number four|scared of 4
+Dancing plague of 1518	Dance Epidemic of 1518
+Asthenia	weakness|asthenic syndrome
+Polydactyly	postaxial polydactyly|isolated polydactyly|nonsyndromic polydactyly|nonsyndromic polydactyly (disease)|supernumerary digit|extra finger|Hyperdactyly|polydactylism|sixth finger	5
+Savant syndrome	Autistic savant|savant syndrome (historical)	2
+Hypertrophy
+Muscular dystrophy	Muscular dystrophy, MD|Muscle dysfunction	1,5,6
+Rett syndrome	RTT|atypical Rett syndrome|cerebroatrophic hyperammonemia|Rett's disorder|Rett's syndrome	1,2,6
+Adobe Premiere Pro	Adobe Premiere|Premiere Pro
+Angelman syndrome	Angelman Syndrome Chromosome Region|happy puppet syndrome|Happy Puppet Syndrome, Formerly|puppetlike syndrome	1,5
+Angioedema	Angioedemas|angioneurotic edema|Angioneurotic Edemas|Angioneurotic oedema|Edema, Angioneurotic|Edema, Quincke's|Edemas, Angioneurotic|giant urticaria|Giant Urticarias
+Osteogenesis imperfecta	brittle bone disease|fragilitas ossium|Lobstein's syndrome|osteopsathyrosis|osteopsathyrosis idiopathica|Vrolik's disease	5
+Prader–Willi syndrome	PWS|Prader Willi syndrome|Prader–Labhart–Willi-Fanconi syndrome	1,5,6
+Clubfoot	club foot|CCF|Club foot, talipes equinovarus|clubbed foot|clubed foot|congenital clubfoot|Congenital equinovarus|congenital talipes equinovarus|Equinovarus deformity of foot	5
+Stendhal syndrome	Florence syndrome|hyperkulturemia|Stendhal's syndrome
+Minamata disease
+Microcephaly	Microcephalus|microencephaly	5
+Tay–Sachs disease	B variant GM2 gangliosidosis|disease, Tay-Sachs|Gangliosidosis GM2 , type 1|GM2 gangliosidosis, B, B1 variant|GM2 gangliosidosis, type 1|Gm2-Gangliosidosis, Adult Chronic Type|Gm2-Gangliosidosis, Variant B1|Hexa Deficiency|hexosaminidase A deficiency	1,5,6
+Colic	cholic	14
+Anhedonia		2
+Pneumonoultramicroscopicsilicovolcanoconiosis	Pneumoconiosis|pneumonoultramicroscopicsilicovolcanokoniosis
+Thrombocytopenia	low platelet count|thrombopenia	8
+Chroma key	blue screen|chroma key compositing|chroma keying|colour keying|colour-separation overlay|green screen
+Webb's First Deep Field	James Webb Space Telescope first image
+Cri du chat syndrome	5p deletion syndrome|5p partial monosomy syndrome|5p partial monosomy syndrome (disorder)|5p-syndrome|cat cry syndrome|cat's cry syndrome|CdCS|chromosome 5 short arm deletion syndrome|chromosome 5p deletion syndrome	5
+Schizotypal personality disorder	STD|SPD|Schizotypal disorder|StPD	2,4
+Antonine Plague	Plague of Galen
+Neurofibromatosis	Neurofibromatosis 1|neurofibromatosis type 4|neurofibromatosis type IV|Neurofibromatosis, Atypical|Neurofibromatosis, NF|NEUROFIBROMATOSIS, TYPE IV, OF RICCARDI|NEUROFIBROMATOSIS, TYPE IV, OF RICCARDI; NF4|Neurofibromatosis, Variant Form(S) of|Nf 4	1,5
+Treacher Collins syndrome	TCS|mandibulofacial dysostosis|Franceschetti syndrome|Franceschetti-Klein syndrome|Franceschetti-Zwalen-Klein syndrome|Treacher Collins–Franceschetti syndrome	5
+Catatonia	catatonic syndrome	2
+Dysgraphia		1
+Pheochromocytoma	paraganglioma|PCC|adrenal gland pheochromocytoma|Pheochromocytoma, Susceptibility to|adrenal medullary tumor|chromaffin cell tumors|phaeochromocytoma	3,10
+Dyspareunia
+DiGeorge syndrome	DGS|CATCH22|Takao syndrome|VCFS|Shprintzen syndrome|velocardiofacial syndrome|22q11.2 deletion syndrome|DiGeorge sequence|DiGeorge sequence (disorder)	5
+Spinal muscular atrophy	SMA|spinal muscular atrophies of childhood|survival motor neuron spinal muscular atrophy|spinal muscle atrophy|5q SMA	1
+Fear of the dark	lygophobia|achluophobia|scotophobia
+Dissociation		2,4
+Metabolic syndrome	abdominal obesity-metabolic syndrome 1|American syndrome|cardiometabolic syndrome|dysmetabolic syndrome|dysmetabolic syndrome X|insulin resistance syndrome|metabolic syndrome X|Reaven syndrome|Reaven's syndrome	3
+Keratoconus	KTCN|KCN|conical cornea|keratokonus
+Fragile X syndrome	Fragile X chromosome|Fragile X mental retardation syndrome|FXS|Marker X syndrome|Martin-Bell syndrome|Escalante syndrome	1,5,6
+Aplastic anemia		8
+Retinitis pigmentosa	retinal degeneration|pericentral pigmentary retinopathy|pigmentary degeneration of the retina|retinal pigment degeneration
+Tetralogy of Fallot	Fallot tetralogy|TETRALOGY OF FALLOT; TOF|TOF	6
+Depersonalization		2,4
+Astraphobia	Brontophobia|Keraunophobia|אסטרפופוביה|ברונטופוביה|טוניטרופוביה|קרונופוביה
+Technophobia
+Havana syndrome	AHI|anomalous health incidents|sonic attack
+Aortic stenosis	AOVD2|aortic valve disease 2|aortic valve disease type 2|congenital aortic valve stenosis|rheumatic aortic stenosis|rheumatic aortic valve stenosis|aortic valve stenosis	12
+Brugada syndrome	Bangungut|Dream disease|Pokkuri death syndrome|sudden unexplained nocturnal death syndrome|SUNDS	12
+Seizure	fit|convulsions|epileptic fit|epileptic seizure	1
+Hypertrophic cardiomyopathy	HCM|Cardiomyopathy, Hypertrophic|familial hypertrophic cardiomyopathy|hypertrophic heart disease|hypertrophic obstructive cardiomyopathy|HOCM	12
+Catalepsy		2
+Retinoblastoma	neuroblastoma of Retina|Neuroblastoma of the Retina|RB - Retinoblastoma|retina neuroblastoma|retinal neuroblastoma	10
+Erotomania	Clerambault's syndrome|de Clérambault's syndrome|erotomanic delusion	2
+Paris syndrome		2
+Jerusalem syndrome
+Tuberous sclerosis	TSC|adenoma sebaceum syndrome|Bourneville's disease|cerebral sclerosis|epiloia|ts - tuberous sclerosis|tuberose sclerosis|tuberous sclerosis complex|tuberous sclerosis syndrome	1,5
+Behçet's disease	Adamantiades-Behcet disease|Bechet syndrome|Behcet disease|Behcet syndrome|Behçet-Adamantiades Syndrome|Behçet's disease, Behçet's syndrome|Behcet's syndrome|Morbus Behcet|Morbus Behçet's Syndrome	9,11
+Immune thrombocytopenic purpura	ITP|Autoimmune thrombocytopenic purpura|Ideopath thrombocytopenic pur|Idiopathic purpura|idiopathic thrombocytopenic purpura|Immune thrombocytopenic purpura (disorder)|primary thrombocytopenic purpura|Purpura, Thrombocytopenic, Idiopathic|Werlhof's disease	8
+Morning sickness	NVP|emesis gravidarum|nausea and vomiting of pregnancy
+Obsessive–compulsive personality disorder	anankastic personality|anankastic personality disorder|compulsive personality|compulsive personality disorder|obsessional personality|obsessional personality disorder|obsessive-compulsive personality|OCPD|overly conscientious personality disorde	2,4
+Blood phobia	hemophobia|haemophobia
+Ewing sarcoma	EFTs|Ewing Family of Tumors|Ewing sarcoma family of tumors|Ewing sarcoma/Peripheral PNET|Ewing's family localized tumor|Ewing's Family of Tumors|Ewing's Family of Tumours|Ewing's sarcoma|Ewing's tumor	10
+Internet addiction disorder	PIU|CIU|IAD|compulsive Internet use|internet addiction|Internet overuse|pathological computer use|problematic computer use|problematic Internet use	2,4
+Footjob
+Postural orthostatic tachycardia syndrome	neurocirculatory asthenia|POTS|soldiers heart|irritable heart|mitral valve prolapse syndrome|orthostatic intolerance due to NET deficiency	1,12
+Orthorexia nervosa	orthorexia
+Hirschsprung's disease	aganglionic megacolon|aganglionosis|congenital megacolon|Hirschsprung disease|HSCR|macrocolon|pelvirectal achalasia|syndromic Hirschsprung disease|total intestinal aganglionosis	6,14
+Charcot–Marie–Tooth disease	Charcot Marie Tooth muscular atrophy|Charcot-Marie-Tooth|Charcot-Marie-Tooth disease|Charcot-Marie-Tooth disease、C-M-T|Charcot-Marie-Tooth neuropathies|CMT - Charcot-Marie-Tooth disease|Peroneal muscular atrophy	1
+Dermatomyositis	dermatopolymyositis|Dermatopolymyositis, unspecified|Polymyositis with skin involvement|Amyopathic dermatomyositis	1,9,11,13
+Tension headache	tension-type headache	1
+Fibrodysplasia ossificans progressiva	FOP|Münchmeyer disease|myositis ossificans progressiva|progressive myositis ossificans|progressive ossifying myositis|stone man syndrome	9
+Stiff-person syndrome	SMS|SPS|Moersch-Woltman disorder|Moersch-Woltman syndrome|stiff man syndrome	1
+Wolff–Parkinson–White syndrome	WPWS|WPW|Accessory Atrioventricular Pathways|Anomalous A-V excitation|anomalous atrioventricular excitation|Preexcitation Syndrome|Wolff-Parkinson-White pattern|Wolff-Parkinson-White pattern (finding)|WPW syndrome	12
+Wilms' tumor	adult nephroblastoma|adult renal Wilms' tumor|childhood renal Wilms tumor|childhood renal Wilms' cancer|renal Wilms tumor|Wilm's tumour|nephroblastoma	10
+Lethargy		1
+Overweight	over-weight|fat	3
+Stenosis	Constriction, Pathologic
+Epidermolysis bullosa	acantholysis bullosa|butterfly disease|epidermolysis bullosa (disorder)|Butterfly children	5
+Stevens–Johnson syndrome	mucocutaneous ocular syndrome|SJS|Stevens-Johnson syndrome	13
+Mysophobia	bacillophobia|bacteriophobia|germaphobia|germophobia|verminophobia	2
+Gaucher's disease	lipoid histiocytosis|acid beta-glucosidase deficiency|Gaucher disease|glocucerebrosidase deficiency|Glucocerebrosidase deficiency|glucosylceramide beta-glucosidase deficiency|kerasin thesaurismosis|lipoid histiocytosis (kerasin type)	1,3
+Corn	callus tylosis
+Nomophobia	No-Mobile-Phone Phobia
+Aquaphobia	waterfright
+Chiari malformation	(Arnold) Chiari Malformation|Arnold-Chiari malformation type 2|Arnold-Chiari malformation type II|Chiari malformation type 2|CHIARI MALFORMATION TYPE II|Cm2	1
+Ichthyosis	ichthyoses|ichthyosis follicularis|ichthyotic scaling|non-syndromic ichthyosis	5
+Wilhelm scream
+Goodpasture syndrome	GPS|anti-GBM disease|Anti-GBM syndrome|anti-glomerular basement membrane disease|anti–glomerular basement membrane disease|Glomerulonephritis - pulmonary hemorrhage|Pulmonary renal syndrome	11
+Syringomyelia		1
+Transmissible spongiform encephalopathy	TSE|Prion disease pathway|human prion disease|Prion disease|prion diseases|prion induced disorder|Prion protein disease|Spongiform Encephalopathy	7
+Spinal stenosis	cervical spinal stenosis|Extensive spinal canal stenosis|lumbar spinal stenosis|Spinal stenosis of lumbar region
+Stage fright	stagefright
+Chang and Eng Bunker	Siamese Twins|Chang Bunker
+Chorea	Bch|Benign familial chorea|BHC|hereditary benign chorea|hereditary chorea|Hereditary Progressive Chorea Without Dementia|choreatic disease	1
+Febrile seizure	febrile convulsion|fever fit	1,6
+Xeroderma pigmentosum	Angioma Pigmentosum Atrophicum|Atrophoderma Pigmentosum|Kaposi Dermatosis|Kaposi Disease|Melanosis Lenticularis Progressiva|Pigmented Epitheliomatosis|Xeroderma of Kaposi|Xeroderma pigmentosa|Xeroderma Pigmentosum Syndrome	5
+Giant cell arteritis	GCA|Cranial Arteritis|Giant cell arteritis (disorder)|Giant cell arteritis NOS (disorder)|Horton disease|Horton's disease|Temporal arteritis|Temporal arteritis (disorder)	9,11
+Ventricular septal defect	VSD|interventricular communication|Interventricular septal defect|Ventricular septal abnormality	5
+Molar pregnancy	hydatidiform mole
+Algophobia	Odynophobia
+Burkitt lymphoma	Burkitt lymphoma/leukaemia|Burkitt's Lymphoma|Burkitt's tumor|Burkitt's tumor or lymphoma|malignant lymphoma, Burkitt's type|small Non-Cleaved cell Lymphoma, Burkitt's type	8
+COVID-19 pandemic in Sweden	2020 Sweden COVID-19 pandemic|COVID pandemic in Sweden|COVID-19 outbreak in Sweden|Sweden COVID-19 pandemic|Swedish 2019–20 coronavirus outbreak|Swedish COVID-19 outbreak
+Hyperparathyroidism	hyperparathyreosis	3
+Congenital adrenal hyperplasia	CAH|Adrenal gland hyperplasia|adrenal hyperplasia|adrenal hyperplasia 1|Adrenal Hyperplasia, Congenital|Adrenal hypertrophy or hyperplasia (disorder)|Congenial adrenal cortex enzyme deficiency|Congenital adrenal enzyme deficiency|Congenital adrenal hyperplasia (disorder)	3
+Alport syndrome	Alport's syndrome|familial nephritis|hereditary nephritis|nephritis, familial	5
+Lymphedema	Milroy's disease|Nonne-Milroy lymphedema|lymphatic edema|Lymphatic edema (morphologic abnormality)|lymphoedema|Lymphoedema NOS	5
+Galactosemia	galactosaemia|galactose intolerance|galactosemias	3
+Anti-Catholicism	anticatholicism|Catholiphobia
+Ailurophobia	cat phobia|elurophobia|felinophobia|gatophobia
+Ophidiophobia	ophiophobia
+Cynophobia	Canophobie|dog phobia|zoophobia that fear of dogs
+Electromagnetic hypersensitivity	EHS|electrical hypersensitivity|electrical sensitivity|microwave syndrome|telegraph disease
+Dilated cardiomyopathy	DCM|Congestive cardiomyopathy|Familial dilated cardiomyopathy|Idiopathic dilation cardiomyopathy|primary dilated cardiomyopathy|Cardiomyopathy, Dilated	12
+James while John had had had had had had had had had had had a better effect on the teacher
+Sweating sickness	English sweat|English sweating sickness|the sweats	7
+Granulomatosis with polyangiitis	GPA|ANCA-associated vasculitis|Granulomatosis - Wegener's|Granulomatosis with polyangiitis; GPA|Granulomatosis with polyangiits; GPA|Multiple vasculitis granulomatous disease|Necrotizing respiratory granulomatosis|Wegener granulomatosis|Wegener granulomatosis, formerly	11
+Fanconi anemia	Fanconi pancytopenia|Fanconi panmyelopathy|Fanconi's anemia	8
+Antiphospholipid syndrome	APS|antiphospholipid antibody syndrome|Antiphospholipid syndrome (disorder)|Primary antiphospholipid antibody syndrome|Sticky Blood Syndrome|Hughes syndrome	8
+Noonan syndrome	Noonan's syndrome|Turner's phenotype, karyotype normal|Turner's phenotype, karyotype normal (disorder)|Male Turner syndrome|Noonan–Ehmke syndrome	5
+Hypoparathyroidism	Accessory thyroid hypergasia disease|Hypoparathyroidism, idiopathic (subtype)|Parathyroid, underactivity of	3
+Polycystic kidney disease	Congenital biliary ectasias|PCK - Polycystic kidney disease|Polycystic kidney|POLYCYSTIC KIDNEY AND HEPATIC DISEASE 1|Polycystic kidney disease NOS|Polycystic kidney disease NOS (disorder)|Polycystic kidney, unspecified type|autosomal dominant polycystic kidney disease	5
+Hemolytic anemia	ANEMIA HEMOLYTIC|haemolytic anaemia|secondary anemia from hemolysis	8
+Thalassophobia
+Neurodevelopmental disorder	neurodevelopmental disorders	1
+Müllerian agenesis	Mayer-Rokitansky-Kuster-Hauser syndrome|Mayerův-Rokitanského-Küsterův-Hauserův syndrom|MRKH|MRKH syndrome|MULLERIAN APLASIA AND HYPERANDROGENISM|Mullerian duct failure and hyperandrogenism|Rokitansky syndrome|WNT4 deficiency	5
+Poisoning of Sergei and Yulia Skripal	poisoning of Sergei Skripal|poisoning of Skripal|Skripal poisoning
+Moon illusion
+Frontotemporal dementia	FTD|frontotemporal lobar degeneration|frontotemporal degeneration disease|frontotemporal neurocognitive disorder|pallidopontonigral degeneration|Wilhemsen-Lynch disease
+Long QT syndrome	LQT|long Q-T syndrome|long QT interval syndrome|LQTS|prolonged QT-interval on the electrocardiogram	12
+Harlequin-type ichthyosis	ARCI4B|'Harlequin Fetus'|autosomal recessive congenital ichthyosis 4B|harlequin ichthyosis|harlequin type ichthyosis congenita|harlequin type ichthyosis fetalis|Ichthyosis Congenita, Harlequin Fetus Type|Ichthyosis congenita, Harlequin type|Ichthyosis fetalis, Harlequin type	5
+Fabry disease	alpha galactosidase deficiency|alpha-galactosidase A deficiency|Anderson-Fabry disease|angiokeratoma corporis diffusum|deficiency of melibiase|Fabry's angiokeratosis|Fabry's disease|ceramide trihexosidase deficiency|diffuse angiokeratoma	3,12,13
+Alice in Wonderland syndrome	dysmetropsia|AiWS|lilliputian hallucinations|Todd's syndrome	1
+Premenstrual dysphoric disorder	PMDD|Late luteal phase dysphoric disorder	2
+Stupor	stuporous state	1,2
+Adrenoleukodystrophy	ALD|Encephalitis periaxialis concentrica|Schilder's disease|SUDANOPHILIC CEREBRAL SCLEROSIS|adrenoleukodystrophy, X-linked|Bronze Schilder disease|diffuse cerebral sclerosis of Schilder|diffuse sclerosis|Encephalitis periaxialis, Schilder's	3
+Acute abdomen	acute abdominal pain	14
+Takayasu's arteritis	aortic arch arteritis|aortic arch syndrome|aortitis syndrome|idiopathic aortitis|Idiopathic aortitis (disorder)|nonspecific aortoarteritis|pharyngeal arch artery syndromic disease|pulseless disease|Takayasu arteritis	9,11
+Calculus	stone|stones|calculi
+Thromboangiitis obliterans	Buerger disease|Buerger's disease|Presenile gangrene|Presenile gangrene (disorder)|Thromboangiitis obliterans (disorder)|Thromboangiitis obliterans [Buerger's disease]|Thromboangiitis obliterans NOS (disorder)	9,12
+Progressive supranuclear palsy	PSP|progressive supranuclear ophthalmoplegia|Progressive supranuclear palsy: PSP|PSP syndrome|Steele-Richardson-Olszewski syndrome	1
+Diverticulum		14
+Pemphigus		13
+Arteriovenous malformation	Arteriovenous hemangioma|Arteriovenous hemangioma (disorder)|arteriovenous malformations|AVM|Cirsoid aneurysm|Racemose aneurysm|Racemose aneurysm (morphologic abnormality)|Racemose Angioma|Racemose hemangioma	5
+Periorbital dark circles	eyebags
+Myotonic dystrophy	MD1|DM1|congenital myotonic dystrophy|Dystrophia myotonica|Dystrophia Myotonica 1|MYOTONIC DYSTROPHY 1|MYOTONIC DYSTROPHY 1; DM1|myotonic dystrophy of Steinert|Myotonic dystrophy type 1	1
+Magical thinking	superstitious thinking
+Derealization		2,4
+Myopathy	muscular disorder|muscular diseases|muscular disease	1,9
+Chilblains	pernio|perniosis
+Delusional disorder		2
+IgA nephropathy	Berger's Disease|Berger's IgA or IgG nephropathy|Berger's IgA or IgG nephropathy (disorder)|Focal Glomerulonephritis|IGA glomerulonephritis|IgA nephropathy (disorder)|primary IgA nephropathy|primary IgA nephropathy (disorder)|segmental glomerulonephritis	9
+Hexakosioihexekontahexaphobia	666 phobia
+Death anxiety	fear of death|thanatophobia|fear of dying
+High-functioning autism	HFA|low-needs autism|high-functioning autism spectrum disorder|high-functioning ASD	2
+Glycogen storage disease type II	acid maltase deficiency|Alpha-1,4-glucosidase acid deficiency|Alpha-1,4-Glucosidase Deficiency|Cardiomegalia Glycogenica Diffusa|deficiency of glucoamylase|deficiency of maltase|Gaa Deficiency|Generalized glycogenosis|Generalized glycogenosis (disorder)	3
+Situs inversus	Complete transposition|Laterality sequence|laterality sequence (disorder)|situs inversus viscerum|situs inversus viscerum (disorder)|situs oppositus|situs transversus	5
+Legg–Calvé–Perthes disease	Calve - Perthes' disease|Coxa plana|juvenile osteochond-hip/pelvis|juvenile osteochondrosis of hip and pelvis|juvenile osteochondrosis of hip and/or pelvis|Lcp|LCPD|Legg-Calve-Perthes disease|Legg-Calve-Perthes symptom	9
+Drapetomania
+Tonsillectomy
+Hidradenitis suppurativa	Acne inversa, familial|Hidradenitis suppurativa (disorder)|Verneuil's disease|apocrine acne|Velpeau's disease|Acne inversa	13
+Excoriation disorder	PSP|CSP|neurotic excoriation|compulsive skin picking|dermatillomania|pathologic skin picking|psychogenic excoriation|skin-picking disorder	2,13
+Primary sclerosing cholangitis	PSC|CHOLANGITIS, PRIMARY SCLEROSING|CHOLANGITIS, PRIMARY SCLEROSING; PSC|PSC; primary sclerosing cholangitis	14
+Alpha-1 antitrypsin deficiency	A-1ATD|A1AD|A1AT deficiency|AAT deficiency|AATD|Deficiency in Alpa-1-proteinase inhibitor	3
+Familial hypercholesterolemia	familial hyperbetalipoproteinaemia|familial hypercholesteremia|Fredrickson type IIa hyperlipoproteinemia|Fredrickson type IIa lipidaemia|hyperbetalipoproteinemia|Hyperlipoproteinemia Type II|type II hyperlipidemia	3
+Supraventricular tachycardia	SVT|paroxysmal supraventricular tachycardia|PSVT|Tachycardia, Supraventricular|Supraventricular arrhythmia	12
+Sirenomelia	Mermaid syndrome|symmelia	5
+Itai-itai disease
+Megaloblastic anemia	IGS|Anaemia megaloblastic|Anemia, Megaloblastic|Grasbeck-Imerslund syndrome|Imerslund-Grasbeck syndrome|megaloblastic anaemia|MGA1 Norwegian type|recessive hereditary megaloblastic anemia 1|RH-MGA1	8
+Ciguatera fish poisoning	ciguatera poisoning|ciguatera
+Amok syndrome	amuk|desaparegut amok|running amok|amok
+Paget's disease of bone	Familial Paget's disease of bone|osseous Paget's disease|osteitis deformans|Paget disease of bone|Paget's bone disease	3
+Von Hippel–Lindau disease	VHL|Cerebroretinal Angiomatosis|Familial cerebello retinal angiomatosis|Familial cerebelloretinal angiomatosis|Hippel Lindau syndrome|Lindau disease|VHL syndrome|Von Hippel Lindau disease|von Hippel-Lindau syndrome	1,5
+Peter Pan syndrome	Wicked queen syndrome
+Lion-Eating Poet in the Stone Den	Shi shi shi shi shi|施氏食獅史
+Disorganized schizophrenia	hebephrenia|hebephrenic schizophrenia|hebephrenic type schizophrenia	2
+Eosinophilic granulomatosis with polyangiitis	EGPA|Allergic Angiitides|Allergic Angiitides, Granulomatous|Allergic Angiitis|Allergic Angiitis and Granulomatosis|Allergic Angiitis, Granulomatous|Allergic Granulomatoses|Allergic Granulomatosis|Allergic granulomatosis angiitis	9,11
+Familial Mediterranean fever	benign paroxysmal peritonitis|FAMILIAL MEDITERRANEAN FEVER; FMF|FMF|Polyserositis, Familial Paroxysmal|Polyserositis, Recurrent	9
+Neuromyelitis optica spectrum disorder	NMO|Devic disease|Devic syndrome|Devic's disease|Devic's neuromyelitis optica|Devic's syndrome|Neuromyelitis optica|Neuromyelitis optica (disorder)|NMO spectrum disorder	1
+Moebius syndrome	MBS|Congenital facial diplegia|Mobius Syndrome|Moebius congenital oculofacial paralysis|Moebius Sequence|MOEBIUS SYNDROME; MBS|Oromandibular-limb hypogenesis spectrum	5
+Waardenburg syndrome	van der Hoeve Halbertsona Waardenburg syndrome|Waardenburg Shah syndrome|Waardenburg-Klein syndrome|Waardenburg, types I and/or II|Klein–Waardenburg syndrome (type 3)|Shah–Waardenburg syndrome (type 4)|Waardenburg's syndrome	5
+Aporophobia	hatred to poor people|fear of pauper|fear of poor people|hatred to pauper|disgust of pauper|disgust of poor people|hostility towards pauper|hostility towards poor people|prejudice against pauper
+Retinopathy of prematurity	ROP|premature retinopathy|Retinopathy of prematurity (disorder)|Retinopathy of prematurity, ROP|Retrolental Fibroplasia|Retrolental fibroplasia (disorder)|Terry Syndrome
+Hyperprolactinaemia	Chiari-Frommel syndrome|Familial isolated prolactin receptor deficiency|hereditary hyperprolactinemia (disease)|HPRL|HYPERPROLACTINEMIA|HYPERPROLACTINEMIA; HPRL|Pregnancy-related A-G syndrome|Pregnancy-related A-G syndrome (disorder)	3
+Coloboma	coloboma of eye|coloboma of macula|Coloboma of the Eye|congenital ocular coloboma|ocular coloboma	5
+Amyloid	amyloid plaque
+Malignant hyperthermia	anesthesia related hyperthermia|Hyperthermia of anesthesia|Malignant Hyperpyrexia|malignant hyperpyrexia due to anesthesia|Malignant Hyperthermia Syndrome	1
+Phi phenomenon
+Becker muscular dystrophy	BMD|Becker's muscular dystrophy|benign congenital myopathy|Benign pseudohypertrophic muscular dystrophy	1
+Sensory processing sensitivity	hypersensitivity|SPS|HSP|highly sensitive person
+Aphakia		5
+Folie à deux	SDD|induced psychotic disorder|obsolete shared paranoid disease|shared paranoid disease|shared paranoid diseases|shared paranoid disorder|shared paranoid disorders|shared psychotic disorder|induced delusional disorder	2
+Anoxemia	anoxaemia|anoxhemia|anoxia
+Maple syrup urine disease	MSUD|branched chain ketoaciduria|dihydrolipoamide dehydrogenase deficiency|Maple Syrup Urine Disease; MSUD|ketoacidaemia	3
+Dravet syndrome	Borderland SMEI|Borderline SMEI|Dorabe syndrome|early infantile epileptic encephalopathy 6|ICEGTCS|obsolete Dravet syndrome|Severe myoclonic epilepsy in infancy|Severe polymorphic epilepsy of infancy|SMEI	1
+Polyarteritis nodosa	PAN|Classic Polyarteritis Nodosa|Classical Polyarteritis Nodosa|KC<ssmaul-Maier disease|Küssmaul-Maier disease|Panarteritis Nodosa|Periarteritis Nodosa	9,11
+Thrombotic thrombocytopenic purpura	TTP|Moschcowitz disease|Moschcowitz syndrome|Moschcowitz's syndrome|Moschowitz Disease|Purpura, Thrombotic Thrombocytopenic	8
+Toxic epidermal necrolysis	TEN|Lyell's Syndrome|SJS-TEN|TENs|toxic epidermal necrosis|Toxic epidermolysis|Lyell syndrome	13
+Eosinophilic esophagitis	EoE|Allergic oesophagitis	14
+Syndrome of inappropriate antidiuretic hormone secretion	SIAD|SIADH|ectopic ADH secretion|inappropriate ADH secretion|inappropriate ADH syndrome|inappropriate antidiuretic hormone secretion|inappropriate arginine vasopressin secretion|Schwartz-Bartter syndrome|syndrome of inappropriate ADH	3
+Canavan disease	Acy2 Deficiency|Aminoacylase 2 deficiency|Asp Deficiency|Aspa Deficiency|Aspartoacylase Deficiency|Canavan-Van Bogaert-Bertrand disease|Spongy degeneration of central nervous system|Spongy degeneration of the brain|Von Bogaert-Bertrand disease	1,3
+Subacute sclerosing panencephalitis	Dawson disease|Dawson Encephalitis|Dawson's encephalitis|Immunosuppressive measles encephalitis|PANENCEPHALITIS, SUBACUTE SCLEROSING|SSPE|Subacute inclusion body encephalitis|Subacute sclerosing leukoencephalitis|subacute sclerosing leukoencephalopathy	7
+Logorrhea	logorrhoea|verbal diarrhea	4
+Fear of needles	belonephobia|needle phobia|trypanophobia
+Melasma	chloasma	13
+Autophobia	eremophobia|isolophobia|monophobia
+Glossophobia	public speaking anxiety|speech anxiety	4
+Homocystinuria	CBS deficiency|cystathionine beta synthase deficiency|cystathionine synthase deficiency|Homocystinuria (disorder)	3,5
+Psychomotor agitation	agitation|excitation|excitement|pacing|combative agitation|obsolete predominant psychomotor disturbance|predominant psychomotor disturbance	2
+Earworm	brainworm|INMI|involuntary musical imagery|sticky music|stuck song syndrome
+Syndactyly	chromosome 2q35 duplication syndrome|Mitten hand|symphalangism|symphalangy|symphalangy (disorder)|Syndactyly, mitten type|Unilateral syndactyly of digits 2-5|webbing of digits	5
+Mastocytosis	mast cell hyperplasia	10
+Pentasomy X	49, XXXXX syndrome|penta X syndrome|penta-X|pentasomy type X|poly-X|XXXXX syndrome	5
+Diogenes syndrome	hoarding|senile squalor syndrome|self-neglect	2,4
+Alkaptonuria	AKU|alcaptonuria|Alkaptonuric ochronosis|deficiency of homogentisicase|hereditary ochronosis|Homogentisate 1,2-dioxygenase deficiency|Homogentisic Acid Oxidase Deficiency|homogentisic acidura|ochronosis, hereditary	3
+Noble rot
+Reactive attachment disorder	RAD	4
+Geophagia	geophagy
+Maladaptive daydreaming	excessive daydreaming|maladaptive daydreaming disorder
+Budd–Chiari syndrome	Budd-Chiari syndrome|hepatic vein thrombosis
+Aniridia	aplasia of iris	5
+Werner syndrome	adult premature ageing syndrome|adult progeria|WERNER SYNDROME; WRN|Werner's syndrome|WRN	3
+Hereditary hemorrhagic telangiectasia	HHT|Orw Disease|Osler disease|Osler hemorrhagic telangiectasia syndrome|Osler-Rendu-Weber Disease|Osler-Weber-Rendu diease|Osler-Weber-Rendu disease|Rendu-Osler-Weber disease|Telangiectasia, Hereditary Hemorrhagic	5
+Spinocerebellar ataxia	ADCA|autosomal dominant cerebellar ataxia|Autosomal dominant spinocerebellar ataxia|cerebellar ataxia, autosomal dominant|spinocerebellar ataxias	1
+Usher syndrome	dystrophia retinae dysacusis syndrome|Hallgren syndrome|retinitis pigmentosa-dysacusis syndrome|Usher syndromes|Usher-Hallgren syndrome
+Bronchiolitis obliterans	Obliterative bronchiolitis|Bronchiolitis exudativa|Bronchiolitis fibrosa obliterans|Bronchiolitis fibrosa obliterans (disorder)|constrictive bronchiolitis|Obliterating bronchiolitis|popcorn lung
+Paroxysmal nocturnal hemoglobinuria	PNH|Marchiafava-Micheli anemia|Marchiafava-Micheli disease|Marchiafava-Micheli syndrome|Paroxysmal Hemoglobinuria	8
+Multiple system atrophy	MSA|Autonomic Failure, Pure|Hypotension, Orthostatic|MSA1|Msa1, Susceptibility to|Multiple system atrophy (disorder)|MULTIPLE SYSTEM ATROPHY 1, SUSCEPTIBILITY TO|Multiple system atrophy; MSA|Multisystem atrophy	1
+Interstitial cystitis	Cystitis, Interstitial|ulcerative cystitis|ulcerative cystitis (disorder)
+Prolactinoma	familial prolactinoma|Lactotroph Adenoma|PITUITARY ADENOMA, PROLACTIN-SECRETING|Pituitary Gland Prolactinoma|Pituitary lactotrophic adenoma|Pituitary PRL secretion hyperthyroidism|Pituitary Prolactinoma|PRL Producing Pituitary Gland Adenoma|PRL-secreting pituitary adenoma	1,3,10
+Gynophobia	gynaecophobia|gynaephobia|gynecophobia|gynephobia|fear of women
+Entomophobia	insectophobia
+Emetophobia		2
+Wiskott–Aldrich syndrome	WAS|Aldrich Syndrome|IMD 2|Immunodeficiency 2|Wiskott Aldrich syndrome|Wiskott syndrome|Wiskott-Aldrich Syndrome 1|WISKOTT-ALDRICH SYNDROME; WAS	11
+Obsessive thought	obsessional thinking|obsessional thought|obsession
+Medulloblastoma	PNET|brain medulloblastoma|CNS PNET|CPNET|infratentorial primitive neuroectodermal tumor|localized primitive neuroectodermal tumor|Neuroectodermal Neoplasm|Neuroectodermal Tumor|Neuroepithelioma	10
+Neurosyphilis		7
+Rumination	cognitive rumination|rumination, cognitive
+McGurk effect	McGurk illusion
+Ganser syndrome	balderdash syndrome|hysterical pseudodementia|nonsense syndrome|prison psychosis|syndrome of approximate answers|Ganser's syndrome	2,4
+Trimethylaminuria	TMAU|fish odor syndrome|TRIMETHYLAMINURIA; TMAU	3
+Hh blood group	Bombay phenotype|Hh/Bombay antigen system
+Primary ovarian insufficiency	premature menopause|hypergonadotropic hypogonadism|premature ovarian insufficiency|premature ovarian failure	3
+Intermittent explosive disorder	IED|explosive personal disorder|explosive personality disorder	2,4
+Muscle dysmorphia	bigorexia|megarexia|reverse anorexia|muscle dysmorphic disorder|vigorexia	2
+Avoidant/restrictive food intake disorder	ARFID|selective eating disorder	2
+Hamartoma	hamartoma (disorder)|hamartoma (morphologic abnormality)|hamartomatous polyp|hamartomatous polyp (morphologic abnormality)	5
+Hypopituitarism	pituitary hormone deficiency|Pituitary hypofunction|Pituitary insufficiency|Pituitary insufficiency NOS	3
+Primary biliary cholangitis	biliary liver cirrhosis|bpc|cholestatic cirrhosis|chronic nonsuppurative destructive cholangitis|Liver Cirrhosis, Biliary|PBC|primary biliary cirrhosis	14
+Progressive multifocal leukoencephalopathy	PML|progressive multifocal leukoencephalitis	1
+Moyamoya disease	progressive intracranial arterial occlusion|moya moya disease	1
+Compulsive behavior	compulsion|addictive behavior	2,4
+Fanconi syndrome	adult Fanconi Anemia|adult Fanconi syndrome|Congenital Fanconi syndrome|Congenital Fanconi syndrome (disorder)|De Toni-Debre-Fanconi Syndrome|De Toni-Fanconi syndrome|deToni Fanconi syndrome|Fanconi renotubular syndrome|Fanconi-de Toni syndrome	3
+Diphallia	diphallasparatus|diphallic terata|Diphallus|penile duplication
+Abby and Brittany Hensel	Abby & Brittany|Abby Hensel|Abigail and Brittany Hensel|Abigail and Brittany Lee Hensel|Abigail Loraine Abby Hensel|Abigail Loraine Hensel|Brittany Hensel|Brittany Lee Hensel
+Papule		13
+Necrophobia
+Phonophobia	acousticophobia|sonophobia
+Cornelia de Lange syndrome	Brachmann de Lange syndrome|CdLS|De Lange syndrome|DeLange syndrome	5
+Dysautonomia	autonomic dysfunction|autonomic failure|disorders of autonomic nervous system	1
+Focal segmental glomerulosclerosis	FGS|FGS (focal glomerular sclerosis)|focal glomerular sclerosis|focal glomerulosclerosis|Focal glomerulosclerosis; FGS|focal nodular glomerulosclerosis|FSGS|Glomerulosclerosis, Focal Segmental
+Frequency illusion	Baader-Meinhof effect|Baader-Meinhof phenomenon|Baader–Meinhof effect
+Peutz–Jeghers syndrome	Colonic hamartomatous polyp|gastric Peutz-Jeghers polyp|Peutz Jeghers colon polyp|Peutz Jeghers polyp|Peutz-Jeghers polyp of small Intestine|peutz-jeghers small bowel hamartoma|Peutz-Jeghers syndrome	5
+Thrombophilia	THPH1|Excessive Blood Clotting|Hypercoagulability|hypercoagulability state|Hypercoagulable|prothrombotic state|Thrombophilia (disorder)|Thrombophilia Due to Factor 2 Defect|THROMBOPHILIA DUE TO THROMBIN DEFECT	8
+Pick's disease	Dementia in Pick's disease|Dementia in Pick's disease (disorder)|lobar atrophy of brain|pick disease of brain|Pick Disease of the Brain|Pick's disease，PiD|Behavioral variant frontotemporal dementia|BvFTD|Pick disease	1
+Xylophagy
+Gynandromorphism	gynandromorph
+Krabbe disease	beta galactocerebrosidase deficiency|diffuse globoid body sclerosis|Galactocerebrosidase deficiency|Galactosylceramidase deficiency|Galactosylceramide Lipidosis|Galc Deficiency|globoid cell leukodystrophy|globoid cell leukoencephalopathy|Krabbe's disease
+Body integrity dysphoria	body integrity disorder|BIID|BID|amputee identity disorder|apotemnophilia|xenomelia|transabled|body integrity identity disorder	2,4
+Autoimmune hepatitis	AIH|Autoimmune chronic active hepatitis|Autoimmune hepatitis (disorder)|Chronic autoimmune hepatitis|Hepatitis, Autoimmune	14
+Mitochondrial disease	mitochondrial metabolism disease|mitochondrial diseases|Mitochondrial genetic disorders	3
+Fecal incontinence	incontinence	14
+Menkes disease	MNK|COPPER TRANSPORT DISEASE|Kinky Hair Disease|Kinky hair syndrome|Menkea syndrome|Menkes Kinky Hair Syndrome|Menkes kinky-hair syndrome (disorder)|Menkes syndrome|Steely Hair Disease	3
+Alagille syndrome	Alagille-Watson syndrome|Arteriohepatic dysplasia|Arteriohepatic dysplasia (disorder)|Syndromic bile duct paucity	5,6,12
+Lennox–Gastaut syndrome	LGS|Síndrome de Lennox-Gastaut|síndrome de lenox|Lennox-Gastaut sindrome	1
+Clinical lycanthropy	lycomania
+Paruresis	shy bladder syndrome
+Specific language impairment	dysphasia|Specific Language Disorder
+Cleidocranial dysostosis	Marie-Sainton Disease|cleidocranial dysplasia	5
+Metachromatic leukodystrophy	arylsulfatase A deficiency|deficiency of cerebroside-sulfatase|MLD|Scholz cerebral sclerosis|sulfatide lipoidosis	1,3
+Renal tubular acidosis	acidosis, renal tubular
+Hunter syndrome	MPS2|deficiency of iduronate-2-sulphatase|Hunter's syndrome|Ids Deficiency|Iduronate 2-Sulfatase Deficiency|Mps 2|MPS II|MPS II - Hunter syndrome|MPSII	3
+Keratosis pilaris	follicular keratosis|lichen pilaris|chicken skin	13
+Checker shadow illusion
+Tanganyika laughter epidemic
+Ebbinghaus illusion
+Lesch–Nyhan syndrome	LNS|deficiency of IMP pyrophosphorylase|HG-PRT deficiency|Lesch - Nyhan syndrome|Lesch-Nyhan Disease|Lesch-Nyhan syndrome (disorder)|Lesch-Nyhan syndrome, LNS|X-linked hyperuricemia|X-linked hyperuricemia (disorder) [Ambiguous]	3
+Pallor mortis
+Parental alienation syndrome	SAP|PAS|PAD|Parental Alienation Disorder
+Precocious puberty	Familial precocious puberty|obsolete precocious puberty|Precocious puberty (disorder)|Precocious true puberty|Premature puberty|Puberty, Precocious	3
+Growth hormone deficiency	hypopituitary dwarfism|Lorain - Levi dwarfism|obsolete pituitary dwarfism|pituitary dwarfism	3
+Gerstmann–Sträussler–Scheinker syndrome	GSD|Cerebral Amyloid Angiopathy, Prnp-Related|GERSTMANN-STRAUSSLER DISEASE|GERSTMANN-STRAUSSLER DISEASE; GSD|Gerstmann-Straussler-Scheinker disease|Gerstmann-Sträussler-Scheinker syndrome|PRION DEMENTIA	1
+Achromatopsia	Pingelapese blindness|ACHM|complete achromatopsia|complete color blindness|Complete or incomplete color blindness|monochromacy|monochromatism|rod monochromacy|rod monochromatism
+Apert syndrome	type I acrocephalosyndactyly	5
+Bump mapping
+Bullet time	dead time|flow motion|frozen moment|the big freeze|time slice
+Ebstein's anomaly	Ebstein's anomaly of tricuspid valve|Ebstein's anomaly of tricuspid valve (disorder)|Epstein disease|EBSTEIN ANOMALY|Ebstein anomaly of the tricuspid valve|Ebstein disease|Ebstein malformation|Ebstein's anomaly (disorder) [Ambiguous]
+Hemiplegia	Epilepsy syndrome|Hemiconvulsion hemiplegia epilepsy syndrome|Infantile hemiplegia|Infantile hemiplegia (disorder)|Infantile hemiplegia [Ambiguous]|Infantile hemiplegia NOS|Infantile hemiplegia NOS (disorder)|One side convulsions|Postnatal infantile hemiplegia	1
+Crouzon syndrome	CFD1|Craniofacial Dysostosis|Craniofacial dysostosis type 1|Crouzon craniofacial dysostosis|Crouzon disease|Crouzon's disease	5
+Lysosomal storage disease	LSD|disorder of lysosomal enzyme|disorder of lysosomal enzyme (disorder)|Disorder of Lysosomal Enzymes|inborn lysosomal enzyme disorder|LSDs|lysosomal disease|Lysosomal Storage Disorder|lysosomal storage metabolism disorder	3
+Alexander disease	ALXDRD|ALEXANDER DISEASE; ALXDRD|Alexander's disease|Alexander's disease (disorder)|Alexanders leukodystrophy|AxD	1,3
+Rubinstein–Taybi syndrome	Broad Thumb-Hallux syndrome|Broad thumbs-halluces syndrome|proximal chromosome 16p13.3 deletion syndrome|Rubinstein syndrome|Rubinstein-Taybi Syndrome	5
+Parkinsonism	Parkinson-like syndrome|Parkinson's syndrome|parkinsonian disorders|rare hypokinetic movement disorder|parkinsonian syndrome	1
+Sturge–Weber syndrome	SWS|Encephalofacial angiomatosis|encephalotrigeminal angiomatosis|Encephalotrigeminal Syndrome|Fourth phacomatosis|Leptomeningeal angiomatosis|Meningeal capillary angiomatosis|Sturge Weber syndrome|Sturge-Weber Disease	5
+Cystinosis	Cystine diathesis|Cystine disease|Cystine storage disease|Cystinoses|Cystinosis (disorder)|Cystinosis (disorder) [Ambiguous]|Cystinosis [dup] (disorder)|Protein defect of cystin transport	3
+Oculocerebrorenal syndrome	OCR|Lowe disease|Lowe oculo-cerebro-renal syndrome|LOWE OCULOCEREBRORENAL SYNDROME|LOWE OCULOCEREBRORENAL SYNDROME; OCRL|Lowe syndrome|Lowe syndrome (disorder)|OCRL|Ocrl1	1,3,5
+Stargardt disease	Early-onset severe retinal dystrophy|EOSRD|Fundus Flavimaculatus|Macular Degeneration, Juvenile|Macular Dystrophy With Flecks, Type 1|Retinal Dystrophy, Early-Onset Severe|SECORD|STARGARDT DISEASE 1|STARGARDT DISEASE 1; STGD1
+Bartter syndrome	Bartter's syndrome|Bartter disease	3
+Coulrophobia	fear of clowns
+Social stigma of obesity	weight-based discrimination|obesity bias|weightism|anti-fat bias|fat shaming|fatbodia|fatism|fatmisia|fatphobia
+Chondrosarcoma	Cartilaginous cancer|chondrosarcoma of bone|primary chondrosarcoma of the bone	10
+Crigler–Najjar syndrome	Bilirubin UDP glucuronyl transferase deficiency|Crigler Najjar syndrome|Crigler-Najjar syndrome, type I|Crigler-Najjar syndrome, type I (disorder)|Criglerův-Najjarův syndrom	6
+Boiling frog
+Familial adenomatous polyposis	FAP|Adenomatous Polyposis Coli|adenomatous polyposis of the colon|APC - Adenomatous Polyposis Coli|classic FAP|Colorectal adenomatous polyposis|Familial Adenomatous Polyposis Coli|Familial Adenomatous Polyposis Syndrome|familial polyposis	10,14
+Uterine atony	atony of uterus
+Hyperaldosteronism	primary hyperaldosteronism	3
+Thatcher effect	Eyesmouth-Wrongway|Thatcher illusion
+Tumor lysis syndrome	tumor breakdown syndrome	8,10
+Morquio syndrome	mucopolysaccharidosis type IVA|osteochondrodystrophy|MPS IV - Morquio syndrome A|MPS IV - Morquio syndrome B|mucopolysaccharidosis IV|chondroosteodystrophy|deficiency of chondroitinsulphatase|GALACTOSAMINE-6-SULFATASE DEFICIENCY|MORQUIO A DISEASE	3
+XY gonadal dysgenesis	46 XY gonadal dysgenesis|Gonadal Dysgenesis, 46,XY|Pure gonadal dysgenesis 46,XY|Pure gonadal dysgenesis 46,XY (disorder)|Swyer syndrome	5
+Combat stress reaction	combat disorder|trench neurosis|war neurosis|combat neuroses|combat neurosis|combat stress disorder|combat stress disorders|war neuroses|battle fatigue	2
+Intrusive thought	intrusion|obsession|fear of losing control|impulsion-phobias|morbid impulse|phobia of impulsive acts	2
+Dubin–Johnson syndrome	DJS|chronic idiopathic jaundice|Dubin Johnson syndrome|DUBIN-JOHNSON SYNDROME; DJS|Dubin-Sprinz disease|Hyperbilirubinemia 2|Hyperbilirubinemia type 2|Hyperbilirubinemia, Dubin-Johnson Type|Sprinz-Nelson syndrome	6
+Pfeiffer syndrome	acrocephalosyndactylia type V	9
+Morgellons	Skin fiber disease	2,13
+Interstitial lung disease	ILD|interstitial pneumonitis|interstitial pulmonary disease|Lung Diseases, Interstitial
+Zellweger syndrome	cerebrohepatorenal syndrome|congenital iron overload|peroxisome biogenesis disorder	5
+Eco-anxiety	eco-distress|climate anxiety|ecological anxiety|climate-related emotions|green emotions|eco-emotions
+Leber's hereditary optic neuropathy	Laber'shereditary optic neuropathy|Leber Hereditary Optic Neuropathy|Leber optic atrophy|Leber's optic atrophy|Leber's optic atrophy (disorder)|LHON|Optic Atrophy, Hereditary, Leber|optic atrophy, Leber's
+Osteopetrosis	Albers-Schonberg disease|marble bone|marble bone disease	5
+Transposition of the great vessels	TGA|TGV|Complete transposition|Great Vessels Transposition|transposition of great arteries|TRANSPOSITION OF GREAT VESSELS	5
+Hyperactivity	hyperactive
+Physical dependence	physical dependence syndrome
+Cytokine release syndrome	CRS|CSS|cytokine storm syndrome	11
+Ablutophobia	Fear of Bathing
+Systemic scleroderma	PSS|Diffuse Scleroderma|Diffuse Sclerosis|progressive systemic sclerosis|PSS (progressive systemic sclerosis)|Scleroderma (& [systemic sclerosis])|Scleroderma, Diffuse|scleroderma, systemic|SSc	9
+Neophobia	metathesiophobia
+Taphophobia	fear of being buried alive|taphephobia
+Tokophobia	FOC|fear of childbirth
+Haphephobia	aphephobia|haphophobia|hapnophobia|haptephobia|haptophobia|thixophobia
+Fear of children	fear of childhood|fear of infants|paedophobia|pediaphobia|pedophobia
+Persistence of vision	optical illusion|light effect|light illusion
+Aichmophobia
+Shepard tone
+Sanfilippo syndrome	mucopolysaccharidosis type IIIA|mucopolysaccharidosis type IIIB|HEPARAN SULFATE SULFATASE DEFICIENCY|MPS III|MPS IIIA - Sanfilippo syndrome A|MPS IIIB - Sanfilippo syndrome B|MPS IIIC - Sanfilippo syndrome C|MPS IIID - Sanfilippo syndrome D|MPS3	5
+Aarskog–Scott syndrome	Aarskog syndrome|AAS|FGD|Aarskog|Faciogenital dysplasia|Aarskog Scott Syndrome|Aarskog syndrome (disorder)|Aarskog syndrome [dup] (disorder)|Aarskog Syndrome, X-Linked	5
+Ponzo illusion
+Glycogen storage disease type I	glycogen storage disease I|deficiency of glucose-6-phosphatase|Glycogen storage disease, type I (disorder)|glycogenosis type I|von Gierke disease|von Gierke's disease	3,8,11
+Laron syndrome	Complete growth hormone insensitivity|GH receptor deficiency|Growth Hormone Insensitivity Syndrome|Growth Hormone Receptor Deficiency|Laron-type dwarfism|Laron-type isolated somatotropin defect|Pituitary Dwarfism 2|Primary GH insensitivity|Primary GH resistance	3
+Central hypoventilation syndrome	CCHS|primary alveolar hypoventilation|central congenital hypoventilation syndrome|congenital central hypoventilation|Ondine curse|Ondine syndrome|congenital central hypoventilation syndrome	1
+The Truman Show delusion	Truman delusion|Truman syndrome
+Cyberchondria	compucondria|cyberchondriasis|IDIOT Syndrome
+Ototoxicity
+Jarisch–Herxheimer reaction	Jarisch-Herxheimer reaction	7
+Osteochondritis dissecans	OCD
+Antidepressant discontinuation syndrome	Antidepressant withdrawal syndrome|SSRI discontinuation syndrome	2
+Bloom syndrome	BLM|BLS|Bloom-Torre-Machacek syndrome|Bloom–Torre–Machacekoom-Torre-Machacek syndrome|BSyn|Congenital Telangiectatic Erythema|Congenital Telangiectatic Erythema syndrome	5
+Infectious bursal disease	IBD|disease|infectious avian nephrosis|infectious bursitis
+Lissencephaly	Nerve cell migration disorder|Neuronal migration defect	1,5
+Bardet–Biedl syndrome	Bardet-Biedl syndrome	5
+Dental fear	Dental Anxiety
+Vesicoureteral reflux	VUR|vesico-ureteral reflux
+Hypoplastic left heart syndrome	HLHS	12
+Philophobia
+Sotos syndrome	cerebral gigantism|Chromosome 5Q35 Deletion Syndrome|SOTOS SYNDROME 1|SOTOS SYNDROME 1; SOTOS1|Sotos Syndrome type 1|SOTOS1	5
+Biliary atresia	Atresia of bile duct|Atresia of bile ducts|BA; biliary atresia|biliary atresia, congenital|BILIARY ATRESIA, EXTRAHEPATIC|BILIARY ATRESIA, EXTRAHEPATIC; EHBA|Congenital biliary atresia|Congenital biliary atresia (disorder)|EHBA
+Perforated eardrum	eardrum perforation|Traumatic tympanic membrane perforations
+Emetophilia	vomit fetish|Roman shower
+School refusal	school phobia
+Müller-Lyer illusion
+Perseveration
+Foreshortening
+Li–Fraumeni syndrome	Li-Fraumeni syndrome|Li-Fraumeni|SBLA syndrome	1,5,10
+X-linked agammaglobulinemia	Bruton-type agammaglobulinemia|XLA|AGAMMAGLOBULINEMIA, X-LINKED|Agammaglobulinemia, X-Linked, Type 1|AGAMMAGLOBULINEMIA, X-LINKED; XLA|Bruton's agammaglobulinaemia|Bruton's syndrome|Bruton's type agammaglobulinemia|Bruton's X-Linked Agammaglobulinemia	11
+Lethal allele	lethal gene|lethal genes
+Ataxia–telangiectasia	A–T|At, Complementation Group a|At, Complementation Group C|At, Complementation Group D|At, Complementation Group E|At1|Ataxia Telangiectasia|ataxia telangiectasia syndrome|Ataxia-Telangiectasia Variant	1,5
+Anti-NMDA receptor encephalitis	Anti-N-Methyl-D-Aspartate Receptor Encephalitis|NMDA receptor antibody encephalitis	1
+Ectrodactyly	SHFM6|split hand-foot malformation|SHFM|split hand-foot malformation 6	5
+Arthrogryposis	AMC|AMCN|arthrogryposis multiplex congenita|AMC neurogenic type|Guerin-Stern syndrome|neurogenic arthrogryposis multiplex congenita	5
+Delusional parasitosis	delusional infestation|parasitophobia|Ekbom syndrome|delusional ectoparasitosis|delusory parasitosis|psychogenic parasitosis	2,7,13
+Duane syndrome	Duane's syndrome|Stilling-Turk-Duane syndrome|Duane retraction syndrome
+Infantile epileptic spasms syndrome	electroclinical epileptic syndrome|Epileptic spasms|Generalized flexion epilepsy|Infantile epileptic encephalopathy|Infantile myoclonic encephalopathy|Infantile spasm|infantile spasms|Infantile spasms syndrome|jackknife convulsions	1
+Sociopathy		4
+Psychogenic non-epileptic seizure	PNES|dissociative convulsions|functional seizures|hysterical seizures|hysteroepilepsy|non-epileptic attack disorder|pseudoseizures|psychogenic nonepileptic seizure|psychogenic nonepileptic seizures	2,4
+Lipodystrophy	lipodsystrophic syndrome|lipodsystrophic syndromes	3
+Kabuki syndrome	KMS|Kabuki make up syndrome|Niikawa-Kuroki syndrome	5
+Microphthalmia	nanophthalmos|microphthalmos|nanophthalmia|simple microphthalmos	5
+Congenital insensitivity to pain with anhidrosis	hereditary sensory neuropathy type 4|hereditary sensory neuropathy type IV|HSAN IV|HSAN Type IV|CIPA
+Anthropophobia	anthrophobia	2
+Ovarian hyperstimulation syndrome	OHSS|secondary Meig's syndrome
+Genophobia	coitophobia
+Daisy and Violet Hilton	The Hilton Sisters|The Hilton Twins
+Hyperammonemia		3
+Loeys–Dietz syndrome	LDS|Loeys-Dietz syndrome	5,9,12
+Poisoning of Alexei Navalny	Navalny poisoning|poisoning of Navalny
+Stroboscopic effect	strobe effect
+Stickler syndrome	Hereditary progressive arthroophthalmopathy	5
+Jastrow illusion
+Temporal lobe epilepsy	epilepsy, temporal lobe	1
+Mitral valve prolapse	Barlow's syndrome|floppy mitral valve|mitral leaflet syndrome|myxomatous mitral valve prolapse|Prolapse, Mitral Valve|systolic click-murmur syndrome|Valve, Prolapse Of Mitral	12
+Tunnel vision	loss of peripheral vision|peripheral vision loss
+Joubert syndrome	cerebellooculorenal syndrome|Cerebelloparenchymal disorder IV|Classic Joubert syndrome|CPD IV|JBTS|Joubert syndrome type A|Joubert-Boltshauser syndrome|Pure Joubert syndrome	5
+Cockayne syndrome	HGPS|Cockayne's syndrome|Hutchinson–Gilford progeria syndrome|Neill-Dingwall syndrome|Neill-Dingwall syndrome, Kenny Syndrome	1,5,13
+Smith–Lemli–Opitz syndrome	Smith-Lemli-Opitz syndrome|SLOS|7-dehydrocholesterol reductase deficiency|Lethal Acrodysgenital Syndrome|Rsh Syndrome|Slo Syndrome|SMITH-LEMLI-OPITZ SYNDROME; SLOS|Smith-Opitz-Inborn syndrome	5
+Anasarca	anasarka
+Hallucinogen persisting perception disorder	HPPD|posthallucinogen perception disorder	2
+CADASIL	Autosomal dominant cerebral artery disease|CADASIL Syndrome|Casil|Dementia, Hereditary Multi-Infarct Type|hereditary multi-infarct dementia	1,5,12
+Monomania		2
+Intrauterine growth restriction	FGR|fetal growth restriction|fetal growth retardation|Fetal SGA|Fetal Small for Gestational Age|Fetus Small for Gestational Age|intrauterine growth retardation|IUGR|IUGR (intrauterine growth restriction)	6
+Cerebral hypoxia	brain hypoxia|hypoxia, brain|hypoxic ischemic encephalopathy|Anoxic brain injury|hypoxic brain injury
+Wolfram syndrome	DIDMOAD|DIDMOAD syndrome|WFS	1,3,5
+Empty sella syndrome	Empty Sella|Empty sella syndrome (disorder)|Empty sella turcica	3
+Autoimmune hemolytic anemia	AHA|AIHA|ANEMIA, AUTOIMMUNE HEMOLYTIC|Autoimmune haemolytic anaemia|Autoimmune hemolytic anemia NOS (disorder)	8
+COVID-19 pandemic in Paraguay	2020 COVID pandemic in Paraguay|2020 Paraguay COVID-19 pandemic|Paraguay COVID-19 pandemic
+Pantothenate kinase-associated neurodegeneration	brain Iron Accumulation type I syndrome|Hallervorden-Spatz disease|Hallervorden-Spatz syndrome|NBIA1|Pigmentary pallidal degeneration|pigmentary pallidal degeneration (disorder)|PKAN|Pkan Neuroaxonal Dystrophy, Juvenile-Onset	1
+Rotor syndrome	HBLRR|Hyperbilirubinemia, Rotor type|HYPERBILIRUBINEMIA, ROTOR TYPE; HBLRR|Rotor-type hyperbilirubinemia	6
+Rapidly progressive glomerulonephritis
+Batten disease	JNCL|Batten-Mayou disease|Juvenile NCL|obsolete CLN3 disease|Spielmeyer-Vogt disease|Spielmeyer-Vogt-Sjögren-Batten disease|Vogt-Spielmeyer disease|juvenile neuronal ceroid lipofuscinosis	3
+Corticobasal degeneration	CBGD|cortical basal ganglionic degeneration|Cortico-Basal Ganglionic Degeneration (CBGD)|corticobasal degeneration disorder|Corticobasal syndrome
+Sick sinus syndrome	SSS|sinoatrial node disease|sinus dysfunction|sinus node infection	12
+Restrictive cardiomyopathy	Cardiomyopathy, constrictive|Constrictive cardiomyopathy|Familial restrictive cardiomyopathy|primary restrictive cardiomyopathy|primary restrictive cardiomyopathy (disorder)|Restricted cardiomyopathy|Restrictive cardiomyopathy (disorder)|Restrictive cardiomyopathy, RCM	12
+Bibliophobia
+Fetus in fetu
+Culture-bound syndrome	cultural syndrome|culture specific syndrome|culture-specific disorder|folk illness
+Microscopic polyangiitis	MPA|Micropolyangiitis|Microscopic polyarteritis	9,11
+Klippel–Feil syndrome	autosomal dominant Klippel-Feil syndrome|Cervical vertebral fusion|congenital dystrophia brevicollis|congenital synostosis of cervical vertebrae|Klippel Feil syndrome|Klippel-Feil and Turner syndrome	5
+Leber congenital amaurosis	LCA|AMAUROSIS CONGENITA OF LEBER I|Leber congenital amaurosis type 13|Leber congenital amaurosis type 14|Leber's amaurosis|Leber's amaurosis (disorder)|Leber's congenital amaurosis|Leber's disease
+Leigh syndrome	Leigh disease|Infantile necrotizing encephalomyelopathy|Leigh's disease (disorder)|subacute necrotizing encephalomyelopathy	1
+Smith–Magenis syndrome	SMS|17p11.2 microdeletion syndrome|chromosome 17p11.2 deletion syndrome|Smith Magenis syndrome|Smith-Magenis Chromosome Region|SMITH-MAGENIS SYNDROME; SMS	1,5
+Atypical hemolytic uremic syndrome		8
+Ornithophobia
+Primary immunodeficiency	immunodeficiency|Antibody Deficiency Syndrome|Antibody Deficiency Syndromes|Deficiency Syndrome, Antibody|Deficiency Syndrome, Immunologic|Deficiency Syndrome, Immunological|Deficiency Syndromes, Antibody|Deficiency Syndromes, Immunologic|Deficiency Syndromes, Immunological	11
+Poisoning of Alexander Litvinenko
+Mach bands
+Herpetophobia
+Binaural beats	binaural sounds
+HIV/AIDS in Africa	Africa AIDS epidemic|Africa HIV/AIDS epidemic|AIDS epidemic in Africa|AIDS in Africa|HIV & AIDS in Africa|HIV in Africa
+Alogia	poverty of speech
+Refsum disease	Classic Refsum disease|Doc 11 (phytanic acid type)|Hereditary Motor and Sensory Neuropathy 4|Hereditary motor and sensory neuropathy type 4|Hereditary sensory and motor neuropathy type 4|Heredopathia atactica polyneuritiformis|adult Refsum disease|HMSN 4|HMSN type IV	1
+Tetra-amelia syndrome	Tetra-amelia|total amelia|Zimmer phocomelia
+Congenital insensitivity to pain		1
+Mood swing	emotional lability|labile affect|affective lability|mood swings
+Silver–Russell syndrome	SRS|Russel-Silver syndrome|Russell-Silver Dwarfism|Russell-Silver Syndrome|Russell–Silver syndrome|Silver Russell Dwarfism|SILVER-RUSSELL SYNDROME|SILVER-RUSSELL SYNDROME; SRS|Silver–Russell dwarfism	5
+Chronic granulomatous disease	Bridges-Good syndrome|Chronic septic granulomatosis|Congenital dysphagocytosis|Granulomatous disease, chronic|Quie syndrome|CGD	11
+Letterboxing	letter box|letterbox
+Pro-ana	mia|proana|promia|thinspiration|pro mia|promation of bulimia|promotion of anorexia
+Alström syndrome	ALMS|Alstrom–Halgren syndrome	1,5
+Acute prostatitis	Acute Bacterial Prostatitis
+Chondrocalcinosis	calcium pyrophosphate deposition disease|pseudogout|pseduogout	9
+Paraganglioma	chemodectoma|glomus body tumor|Neoplasm of Paraganglion|Neoplasm of the Paraganglion|Paraganglion Neoplasm|Paraganglion Tumor|Paraganglionic Neoplasm|Paraganglionic Tumor|Tumor of Paraganglion	10
+Macrocephaly	Benign familial macrocephaly|Benign familial megalencephaly|Cole-Hughes syndrome|macrocephalia|Macrocephaly (disorder)|MACROCEPHALY, benign familial|megacephaly|obsolete macrocephaly	5
+Escherichia coli O104:H4
+Barth syndrome	BTHS|MGA2|3-methylglutaconic aciduria type 2|3-methylglutaconic aciduria type II|3-methylglutaconicaciduria type 2|3-methylglutaconicaciduria type II|BARTH SYNDROME; BTHS|Cardioskeletal myopathy-neutropenia syndrome|MGA Type 2	3
+Arithmomania
+Breakthrough infection	breakthrough infections
+Trichophagia		2,4
+Fibrillation
+Essential thrombocythemia	essential thrombocytosis|essential thrombocytemia|Essential thrombocythaemia|familial thrombocytosis|hemorrhagic thrombocythemia|hereditary thrombocythemia|Idiopathic thrombocythemia|Primary Thrombocythemia|primary Thrombocytosis	8
+Adult-onset Still's disease	Adult still disease|adult-onset Still disease|Still's Disease, Adult-Onset	9
+Tangier disease	TGD|Analphalipoproteinemia|ATP-binding cassette transporter A1 deficiency|familial alpha-lipoprotein deficiency|familial high density lipoprotein deficiency|familial hypoalphalipoproteinemia|High Density Lipoprotein Deficiency, Type 1|TANGIER DISEASE; TGD	3
+Abetalipoproteinemia	abetalipoproteinaemia|ABL|ABETALIPOPROTEINEMIA; ABL|Acanthocytosis|Bassen-Kornzweig disease|Bassen-Kornzweig Syndrome|familial hypobetalipoproteinemia|Homozygous familial hypobetalipoproteinemia|Mtp Deficiency	3
+Castleman disease	AFLH|Angiofollicular ganglionic hyperplasia|angiofollicular lymph hyperplasia|angiofollicular lymph node hyperplasia|Angiofollicular Lymphoid Hyperplasia|Castleman's Disease|Castleman's Tumor|giant lymph node hyperplasia|GLNH	11
+Primary familial brain calcification	IBGC1|Basal Ganglia Calcification, Idiopathic, 3|Chavany-Brunhes syndrome|Fahr disease|Fahr Disease, Familial|Fahr Disease, Familial, Formerly|Fahr's disease|Familial idiopathic basal ganglia calcification|Ferrocalcinosis, Cerebrovascular	1
+Contracture		9
+Trisomy 8	Warkany syndrome|trisomy of chromosome 8|Warkany syndrome 2	5
+Pulmonary alveolar proteinosis	PAP|Hereditary pulmonary alveolar proteinosis
+Telephone phobia	phone phobia|telephobia|telephonophobia
+Sideroblastic anemia	ANEMIA SIDEROBLASTIC|anemia, hypochromic with iron loading|sideroachrestic anemia|sideroblastic anaemia P	8
+Osmophobia	olfactophobia
+Gymnophobia	nudophobia	2
+Hypnophobia	clinophobia|somniphobia
+Myotonia		1,5
+Panphobia	omniphobia|panophobia|pantophobia	4
+Neurogenic shock		1
+Classic autism	autistic syndrome|child autism|childhood autism|infant autism|Kanner autism|Kanner's Syndrome|infantile psychosis|autistic disorder|infantile autism
+Forced perspective
+Compensation
+Underwear fetishism
+Oikophobia	domatophobia|ecophobia
+Liddle's syndrome	Liddle syndrome|LIDDLE SYNDROME; LIDLS|LIDLS|Pseudoaldosteronism|Pseudohyperaldosteronism type 1
+Ectopia lentis		5
+Beta thalassemia	thalassemia beta	8
+Hereditary haemochromatosis	hemochromatosis|Celtic curse|diabetes bronze|Haemochromatosis|Hemochromatosis, Hereditary|HFE hereditary hemochromatosis|iron storage disorder	3
+Microcytic anemia	Iron-Refractory Iron Deficiency Anemia	8
+Aphallia	aphallus|penile agenesis
+Carcinoid syndrome	Carcinoid tumor syndrome|CARCINOID TUMORS, INTESTINAL|Excessive serotonin secretion|Hormonal tumour|Hormone secretion by carcinoid tumors|Malignant carcinoid syndrome|obsolete carcinoid syndrome	3
+Amelogenesis imperfecta
+Man in the Moon
+Haidinger's brush	Haidinger's brushes
+Polyarthritis	polyarticular arthritis	9
+Renal agenesis	renal adysplasia|hereditary renal aplasia|hereditary urogenital adysplasia|renal aplasia	5
+Normal mapping
+Glycogen storage disease type V	GSD5|Glycogen Storage Disease type 5|GLYCOGEN STORAGE DISEASE V|GLYCOGEN STORAGE DISEASE V; GSD5|glycogen storage disease, type V (disorder)|Glycogenosis type 5|Glycogenosis type V|Gsd 5|GSD type 5	3
+CHARGE syndrome	CHARGE association|Hall-Hittner syndrome	5
+Gitelman syndrome	Familial hypokalemia-hypomagnesemia|Gitelman's syndrome|Potassium and Magnesium Depletion
+Prolapse	prolaps
+Paraphrenia	obsolete paraphrenia|paraphrenia (disorder)|paraphrenic syndrome	2
+Female hysteria	hysteria	2
+Pitt–Hopkins syndrome	Pitt Hopkins syndrome|PITT-HOPKINS SYNDROME; PTHS	2
+Diamond–Blackfan anemia	Anemia, Diamond-Blackfan|Blackfan - Diamond syndrome|chronic constitutional pure red cell anaemia|Diamond-Blackfan anemia	8
+Brief psychotic disorder	acute and transient psychotic disorders	2
+Farber disease	Farber lipogranulomatosis|Acid Ceramidase Deficiency|FRBRL|N-LAURYLSPHINGOSINE DEACYLASE DEFICIENCY	3
+Relapsing polychondritis	atrophic polychondritis|chondromalacia, systemic|chronic atrophic polychondritis|generalized chondromalacia|Meyenburg-Altherr-Uehlinger syndrome|recurrent polychondritis|relapsing polychondritis: RP|systemic chondromalacia	9
+VACTERL association	VACTERL/VATER association|vater ASSOCIATION|vater association (disorder)|vater association [dup] (disorder)|VATER syndrome|VATER/VACTERL ASSOCIATION	5
+Clinical vampirism	Renfield syndrome|Renfield's syndrome
+Congenital diaphragmatic hernia	congenital diaphragmatic hernias|DIAPHRAGMATIC HERNIA 2|DIAPHRAGMATIC HERNIA 2; DIH2|Hernias, Diaphragmatic, Congenital	5,6
+Affluenza
+Landau–Kleffner syndrome	Acquired aphasia with convulsive disorder|acquired epileptic aphasia|aphasia with convulsive disorder|infantile acquired aphasia|Landau-Kleffner syndrome|progressive epileptic aphasia	1,2
+Jacobsen syndrome	JBS|11q Terminal Deletion Disorder|Chromosome 11Q Deletion Syndrome|Del(11)(q23.3)|Del(11)(qter)|Distal deletion 11q|Distal monosomy 11q|Jacobsen Distal 11q Deletion Syndrome|JACOBSEN SYNDROME; JBS	5
+Klippel–Trénaunay syndrome	angioosteohypertrophy syndrome|Haemangiectatic hypertrophy|Klippel-Trenaunay syndrome|Klippel-Trenaunay-Weber syndrome|Klippel–Trénaunay–Weber syndrome	5
+Aicardi syndrome	AIC|AICARDI SYNDROME; AIC	1,5
+Cassandra	dilemma|phenomenon|Cassandra complex|Cassandra curse|Cassandra metaphor|Cassandra paradox|Cassandra phenomenon|Cassandra predicament|Cassandra syndrome
+Phobophobia	fear of fear
+Fear of bees	apiphobia|melissophobia
+Psychological dependence
+Zöllner illusion
+Gerontophobia
+Erotophobia
+Pyrophobia	fear of fire
+Cyclic vomiting syndrome	CVS|Cvs-Plus|Cyclic Vomiting Syndrome-Plus|CYCLIC VOMITING SYNDROME; CVS|cyclical vomiting syndrome	14
+Urbach–Wiethe disease	Hyalinosis Cutis Et Mucosae|lipid proteinosis|Lipoid Proteinosis of Urbach and Wiethe|LIPOPROTEINOSIS|lipoid proteinosis	3
+Autosomal dominant polycystic kidney disease	ADPKD|adult-onset PKD|autosomal dominant PKD|obsolete autosomal dominant polycystic kidney|Polycystic kidney, autosomal dominant|autosomal dominant polycystic kidney	5
+Ciliopathy	ciliopathies	5
+Blast injury	blast Injuries|explosion injuries|explosion injury
+Café wall illusion
+Trisomy 16	Mosaic trisomy chromosome 16|Mosaic trisomy type 16|Trisomy 16 mosaicism|trisomy of chromosome 16
+Erythromelalgia		12
+Uncombable hair syndrome	UHS|cheveux incoiffables|pili trianguli et canaliculi|spun glass hair|unmanageable hair syndrome	5
+Darier's disease	Darier-white disease|Keratosis follicularis|Keratosis follicularis (disorder)	5
+Hypokalemic periodic paralysis	HOKPP|familial hypokalemic periodic paralysis|familial periodic paralysis|familial periodic paralysis (& [hypokalaemic])|Hypokalemic familial periodic paralysis|Hypokalemic periodic paralysis (disorder)|periodic hypokalemic paralysis|Periodic paralysis I|Westphal disease	1
+Hereditary spastic paraplegia	SPG|HSP|FSP|Familial spastic paraparesis|familial spastic paraplegia|French settlement disease|hereditary spastic paraparesis|HSMN V|StrC<mpell-Lorrain disease	1
+McCune–Albright syndrome		5
+Parallax mapping
+Andersen–Tawil syndrome	ATS|LQT7|ANDERSEN CARDIODYSRHYTHMIC PERIODIC PARALYSIS|Andersen syndrome|Andersen-Tawil Syndrome|Long QT syndrome 7|Long QT syndrome type 7|Potassium-Sensitive Cardiodysrhythmic Type	12
+Sensorineural hearing loss	high-frequency hearing loss|High frequency deafness|Perceptive deafness|Perceptive deafness [diagnos]|Perceptive hearing loss|Perceptive hearing loss or deafness|Sensorineural Deafness|Sensory hearing loss
+Muselmann	hunger disease|marasmus malnutritionis
+Caroli disease		5,14
+Rapunzel syndrome
+Fever of unknown origin	FUO|FWS|fever without source
+Sadistic personality disorder	SPD	2,4
+Atony
+Nodding disease	Nodding syndrome	1
+Hypophosphatasia	HPP|childhood hypophosphatasia|childhood hypophosphatasia (disorder)|deficiency of alkaline phosphatase|deficiency of alkaline phosphatase (disorder)|hypophospatasia, childhood|Phosphoethanolaminuria|Rathburn disease	3
+Chronic inflammatory demyelinating polyneuropathy	chronic inflammatory demyelinating polyneuritis|chronic relapsing polyneuropathy|CIDP	1
+Gender dysphoria in children	adolescent gender dysphoria|childhood gender dysphoria|gender dysphoria in childhood|gender identity disorder in children|gender identity disorder of childhood|obsolete gender identity disorder in children	2,4
+Hypopnea
+Tricuspid atresia	Congenital Atresia of Tricuspid Valve|tricuspid valve atresia	5
+Hypodontia	familial tooth agenesis|oligodontia|selective tooth agenesis|tooth agenesis
+Rothmund–Thomson syndrome	RTS|Congenital poikiloderma|Poikiloderma Atrophicans and Cataract|Poikiloderma of Rothmund-Thomson|ROTHMUND-THOMSON SYNDROME|Rothmund-Thomson syndrome (disorder)|ROTHMUND-THOMSON SYNDROME; RTS	5
+Pendred syndrome	PDS|TDH2B|deafness with goiter|genetic defect in thyroid hormonogenesis 2B|goiter-deafness syndrome|PENDRED SYNDROME; PDS|thyroid dyshormonogenesis 2B|Thyroid Hormonogenesis, Genetic Defect In, 2B	3
+Lymphangioleiomyomatosis	LAM|lung lymphangioleiomyomatosis|Lung Lymphangiomyomatosis|Lymphangio-myomatosis|Lymphangioleiomyomatosis; LAM|lymphangiomyomatosis|Lymphangiomyomatosis (morphologic abnormality)|pulmonary lymphangioleiomyomatosis|pulmonary lymphangioleiomyomatosis (disorder)
+Neurofibromatosis type II	ACN|BANF|neurofibromatosis 2|NF2|bilateral acoustic neurinoma|bilateral acoustic neurofibromatosis|bilateral acoustic schwannomas|central neurofibromatosis|familial acoustic neuromas	1,5
+Aversion to happiness	cherophobia|fear of happiness
+Rasmussen syndrome	CFE|chronic focal encephalitis|Rasmussen Encephalitis|Rasmussen subacute encephalitis|Rasmussen's encephalitis	1
+Phantom vibration syndrome	fauxcellarm|ghost cell phone vibration|ghost cell phone vibrations|ghost cellphone vibration|ghost cellphone vibrations|ghost mobile device vibration|ghost mobile device vibrations|ghost mobile vibration|ghost mobile vibrations
+1p36 deletion syndrome	CHROMOSOME 1p36 DELETION SYNDROME|Del(1)(p36)|deletion 1p36|Deletion 1pter|monosomy 1p36|Monosomy 1P36 Syndrome|Monosomy 1pter|subtelomeric 1p36 deletion
+22q13 deletion syndrome	22q13 deletion|22q13.3 deletion syndrome|Chromosome 22Q13.3 Deletion Syndrome|monosomy 22q13 syndrome|Monosomy type 22q13|Phelan-McDermid syndrome|PHELAN-MCDERMID SYNDROME; PHMDS|PHMDS|Telomeric 22Q13 Monosomy Syndrome
+Fear of mice and rats	murophobia|musophobia|suriphobia|fear of mice
+Scopophobia	ophthalmophobia|scoptophobia
+Fear of fish	ichthyophobia
+Food play	sitophilia
+Pelizaeus–Merzbacher disease	PMD|HLD1|diffuse familial brain sclerosis|hypomyelinating leukodystrophy 1|Leukodystrophy, Hypomyelinating, 1|Leukodystrophy, sudanophilic|Pelizaeus Merzbacher brain sclerosis|Pelizaeus Merzbacher disease|Pelizaeus-Merzbacher disease (disorder)	1
+Wundt illusion
+Arrhythmogenic cardiomyopathy	ARVD|arrhythmogenic right ventricular dysplasia|Arrhythmogenic RVD|ARVC|ARVC cardiomyopathy|Right Ventricular Dysplasia|arrhythmogenic right ventricular cardiomyopathy	12
+Tetrasomy X	48 XXXX|48 XXXX syndrome|quadruple X|XXXX syndrome|tetra X|tetrasomy type X	5
+Holt–Oram syndrome	Holt-Oram syndrome|HOS|atriodigital dysplasia|atrio-digital syndrome|atrio-digital syndrome type 1|atriodigital dysplasia type 1|heart-hand syndrome|Heart-hand syndrome type 1|HOLT-ORAM SYNDROME; HOS	5
+Hartnup disease	HND|Aminoaciduria, Hartnup type|deficiency of tryptophan oxygenase|Hartnup disorder|HARTNUP DISORDER; HND|Neutral 1 amino acid transport defect|neutral amino acid transport defect	3
+Coenurosis	sturdy|gid|caenurosis	7
+Micromastia	BNAH2|cup size A	5
+Shwachman–Diamond syndrome	SDS|Congenital lipomatosis of pancreas|Lipomatosis of Pancreas, Congenital|Schwachman Diamond type metaphyseal dysplasia|Schwachmann-Diamond Syndrome|Shwachman syndrome|Shwachman-Bodian Syndrome|Shwachman-Bodian-Diamond syndrome|SHWACHMAN-DIAMOND SYNDROME	5
+Clubroot
+Membranoproliferative glomerulonephritis	chronic glomerulonephritis, lobular|Lobular glomerulonephritis|Membranoproliferative glomerulonephritis NOS|MPGN
+Dysorthography
+Digital rain	Matrix code|Matrix digital rain
+Spanish methanol poisonings	Caso del metílico
+Alcohol in Russia	Alcohol consumption in Russia|Alcoholism in Russia
+Dental abrasion
+Trump derangement syndrome	TDS
+Nonverbal learning disorder	non-verbal learning disability|non-verbal learning disorder|NVLD	2
+Hering illusion
+Cherubism	Crbm|Familial Fibrous Dysplasia of the Jaws	5,9
+Seckel syndrome	microcephalic primordial dwarfism|bird-headed dwarf of Seckel|bird-headed dwarfism|Harper's syndrome|Virchow-Seckel dwarfism|Virchow-Seckel syndrome|Virchow–Seckel dwarfism	5
+Maroteaux–Lamy syndrome	MPS VI - Maroteaux-Lamy syndrome|ARSB deficiency|arylsulfatase B deficiency|ASB deficiency|deficiency of N-acetylgalactosamine-4-sulfatase|Maroteaux - Lamy syndrome|Maroteaux-Lamy disease|Mps 6|MPS VI	3
+Heberden's node	Dipoa|Hand Osteoarthritis|Heberden Nodes|Oadip|OS2|Osteoarthritis of Distal Interphalangeal Joints|OSTEOARTHRITIS SUSCEPTIBILITY 2|OSTEOARTHRITIS SUSCEPTIBILITY 2; OS2|Osteoarthritis Susceptibility type 2	9
+Tarantism	Tarantolism|Tarentism
+Balvano train disaster
+Dermatophagia	dermatodaxia
+Pycnodysostosis	PKND|Pycd|pyknodysostosis	3,5,9
+Glycogen storage disease type IV	GSD4|Amylopectinosis|brancher deficiency glycogenosis|Branching-transferase deficiency glycogenosis|deficiency of 1,4-alpha-glucan branching enzyme|Glycogen storage disease, type IV (disorder)|glycogen storage disease IV	3,5
+Erythroderma	dermatitis exfoliativa|exfoliative dermatitis	13
+Childhood schizophrenia	childhood schizophrenia NOS|childhood type schizophrenia|childhood-onset schizophrenia|obsolete childhood schizophrenia|pediatric schizophrenia|schizophrenic syndrome of childhood NOS|very early-onset schizophrenia
+Incontinentia pigmenti	Incontinentia pigmenti (disorder)|Incontinentia pigmenti syndrome|Incontinentia pigmenti syndrome (disorder)|Bloch-Sulzberger syndrome	5
+Gender identity disorder	gender dysphoria
+Löffler's syndrome	IAEP|Loeffler's pneumonia|Loeffler's syndrome|Loffler syndrome|Loeffler syndrome
+Ectodermal dysplasia	Congenital ectodermal defect|Congenital ectodermal defect (disorder)|Congenital ectodermal dysplasia|Ectodermal dysplasia (disorder)	5
+False memory syndrome	FMS
+Leaky gut syndrome
+Short QT syndrome	Familial short QT syndrome	5,12
+Nail–patella syndrome	NPS|Arthro-Onychodysplasia|Fong disease|hereditary onychoostedysplasia|Hereditary Osteo-Onychodysplasia|iliac horn syndrome|LMX1B-associated nephropathy|nail patella syndrome|NAIL-PATELLA SYNDROME; NPS	5
+TORCH syndrome	TORCH complex
+Hereditary fructose intolerance	Aldob Deficiency|Aldolase B Deficiency|Fructosaemia|Fructose Intolerance|FRUCTOSE INTOLERANCE, HEREDITARY|Fructose-1-Phosphate Aldolase Deficiency|Fructose-1,6-bisphosphate aldolase B deficiency|Fructosemia|Hereditary fructosemia	3
+Mixed connective tissue disease	Connective tissue disease overlap syndrome|MCTD|mixed collagen vascular disease|mixed collagen vascular disease (disorder)|Rupus|Sharp syndrome	9,11
+Trigonocephaly	Craniosynostosis, Metopic|Trigono 2|Trigono2|trigonocephalia|trigonocephalus|Trigonocephaly 2|Trigonocephaly type 2	5
+Noonan syndrome with multiple lentigines	LEOPARD syndrome|Cardiocutaneous syndrome|Generalized lentiginosis|Generalized lentiginosis (disorder)|Gorlin syndrome II|Lentiginosis profusa syndrome|Moynahan syndrome|Multiple lentigines syndrome|Multiple lentigines syndrome (disorder)	9,12,13
+Cerebrotendinous xanthomatosis	CTX|Sterol 27-hydroxylase deficiency|Van Bogaert–Scherer–Epstein syndrome|Xanthomatosis, Cerebrotendinous|cerebral cholesterosis|cerebral cholesterinosis|cholestanol storage disease	3,5
+Gelotophobia
+Late talker	Einstein syndrome
+Propionic acidemia	PROP|glycinemia, ketotic|ketotic glycinemia|ketotic hyperglycinemia|ketotic II glycinemia|Pcc Deficiency|propionic aciduria|Propionicacidemia|propionyl-CoA carboxylase deficiency	3
+Cushing's disease		3
+Nyctophobia	fear of the dark
+Ergophobia	ergasiophobia|ponophobia
+Driving phobia	fear of driving|vehophobia|DRF|driving anxiety|driving-related fear|amaxophobia
+Chronostasis	stopped clock illusion
+Ladan and Laleh Bijani	Bijani sisters|Bijani twins
+Troxler's fading	Troxler effect|Troxler fading
+Hypervigilance
+Meckel–Gruber syndrome	Dysencephalia Splanchnocystica|Gruber Syndrome|Meckel-Gruber syndrome|Meckel's syndrome|Meckel syndrome	5
+Hermann grid illusion	grid illusion
+Larsen syndrome	LRS|Autosomal dominant Larsen syndrome|dominant larsen syndrome|LARSEN SYNDROME; LRS
+Birt–Hogg–Dubé syndrome	BHD|Birt-Hogg-Dube Syndrome|BIRT-HOGG-DUBE SYNDROME; BHD|Hornstein-Knickenberg Syndrome	5
+Cutis laxa	Cutis laxa (disorder)|dermatolysis|Elastolysis|generalized elastolysis|generalized elastorrhexis|loose skin|pachydermatocele	5
+Acute fatty liver of pregnancy	AFLP|Acute fatty liver, gestational|acute yellow atrophy of the liver|acute yellow liver atrophy
+Verticillium wilt
+Carpenter syndrome	ACPS2|Acrocephalopolysyndactyly type 2|acrocephalopolysyndactyly type II	5
+Sjögren–Larsson syndrome	SLS|FADH deficiency|Faldh Deficiency|FAO deficiency|Fatty acid alcohol oxidoreductase deficiency|Fatty Alcohol:Nad+ Oxidoreductase Deficiency|Fatty Aldehyde Dehydrogenase Deficiency|Sjogren Larsson syndrome|Sjogren-Larsson syndrome (disorder)	5
+Asthenozoospermia	asthenospermia|Asthenozoospermia, asthenospermia|Asthenozoospermia、asthenospermia
+Beta movement
+Adermatoglyphia	ADERM|ADERMATOGLYPHIA; ADERM|Congenital absence of fingerprints|Fingerprints, Absence of|Immigration delay disease
+Atrioventricular septal defect	ECD|AVCD|AVSD|atrioventricular canal defect|endocardial cushion defect|Endocardial cushion defect, ECD	5
+Acute interstitial pneumonitis	AIP|accelerated interstitial pneumonia|acute interstitial pneumonia|acute interstitial pneumonitis, NOS|Hamman-Rich disease|Hamman-Rich syndrome|Idiopathic pulmonary fibrosis, acute fatal form
+Glycogen storage disease type III	amylo 1,6 glucosidase deficiency|deficiency of debranching enzyme|deficiency of dextrin|Glycogen storage disease, type III (disorder)|GSD3|glycogen storage disease III	3
+Mathematical anxiety	mathematics anxiety|math anxiety|maths anxiety
+Myotonia congenita	Thomsen disease|Thomsen's disease|ataxia muscularis	1
+1858 Bradford sweets poisoning
+Prolonged grief disorder	PGD|complicated grief|chronic grief|complex grief|persistent complex bereavement disorder|prolonged grief|traumatic grief	2
+Cohen syndrome	Chs1|Chs1, Formerly|Coh|COH1|COHEN SYNDROME; COH1|Hypotonia, Obesity, and Prominent Incisors|Pepper Syndrome
+Yips
+Sandhoff disease	GM2 gangliosidosis 0 variant|Gm2-Gangliosidosis, Type 2|Hexosaminidases a and B Deficiency|Sandhoff disease (disorder)|Sandhoff Disease, Adult Type|Sandhoff Disease, Infantile Type|Sandhoff Disease, Juvenile Type|Sandhoff Jatzkewitz disease	3
+Adrenocortical carcinoma	adrenal cortex carcinoma|Adrenal cortical carcinoma|carcinoma of the Adrenal cortex	10
+McLeod syndrome	MLS|MCLDS|McLeod neuroacanthocytosis syndrome|Mcleod Phenotype|MCLEOD SYNDROME; MCLDS|Neuroacanthocytosis, Mcleod Type|X-linked McLeod syndrome
+Pseudohypoparathyroidism		3
+Pseudoxanthoma elasticum	Gronblad Strandberg syndrome|Gronblad-Strandberg-Touraine syndrome|Pseudoxanthoma elasticum, PXE|PXE|Pxe, Modifier of Severity of|inherited pseudoxanthoma elasticum	5
+Caudal regression syndrome	Caudal dysplasia|hypoplasia of the sacrum|sacral agenesis|Sacral agenesis syndrome|Sacral regression syndrome	5
+Costello syndrome	COSTELLO SYNDROME; CSTLO|CSTLO|Faciocutaneoskeletal Syndrome|FCS SYNDROME	5
+Shy-drager syndrome		1,12
+Dysaesthesia aethiopica	dysaethesia aethiopica
+Lunatic	Mad|Mad, Lunatic
+Citrullinemia	ASS deficiency|deficiency of citrulline-aspartate ligase	3
+5α-Reductase 2 deficiency	5 alpha steroid reductase 2 deficiency|5 alpha steroid reductase type 2 deficiency|5-ARD|5-alpha-reductase deficiency	5
+Renal glycosuria	Familial renal glucosuria|Glycosuria, Renal|GLYS|Glys1|renal diabetes|Renal glucosuria|RENAL GLUCOSURIA; GLYS|SGLT2 deficiency|Diabetes Renal	3
+Chronic cerebrospinal venous insufficiency controversy	CCSVI|chronic cerebrospinal venous insufficiency	12
+Emery–Dreifuss muscular dystrophy	EDMD|Muscular Dystrophy, Emery-Dreifuss|Emery-Dreifuss muscular dystrophy	1
+Common variable immunodeficiency	acquired agammaglobulinemia|acquired hypogammaglobulinemia|common variable agammaglobulinemia|CVID|sporadic hypogammaglobulinemia	11
+Malignant narcissism
+Tropical spastic paraparesis	TSP|HTLV-1|Familial Spastic Paraparesis, Htlv-1-Associated|HAM/TSP|HTLV-1-associated Myelopathy|HTLV-associated myelopathy|MYELOPATHY, HTLV-1-ASSOCIATED|MYELOPATHY, HTLV-1-ASSOCIATED; HAM|Paraparesis, Tropical Spastic	1
+Inclusion body myositis	IBM|IBM2|Distal Myopathy with Rimmed Vacuoles|Distal Myopathy with Rimmed Vacuoles (DMRV)|Distal myopathy, Nonaka type|hereditary Inclusion Body Myopathy|hIBM|IBM-3|inclusion body myopathy 2	1,9
+Roemheld syndrome
+Cognitive disengagement syndrome	CDD|CDS|SCT|sluggish cognitive tempo|concentration deficit disorder	2
+Weaver syndrome	WVS|Weaver-Like syndrome|Weaver-Smith Syndrome|Weaver-Williams syndrome	5
+Influenza-like illness	ILI|flu-like illness|flu-like symptoms|flu-like syndrome
+Medical students' disease
+Pseudohallucination
+Methylmalonic acidemias	methylmalonic acidemia|methylmalonic aciduria cblB type|methylmalonic aciduria mut type|METHYLMALONIC ACIDEMIA, cblA TYPE|METHYLMALONIC ACIDEMIA, cblB TYPE|methylmalonic aciduria|methylmalonic aciduria type cblA|methylmalonic aciduria type cblB	3
+Cancer Alley	Death Alley|Chemical Corridor
+Heliophobia
+Gephyrophobia
+Fear of frogs	batrachophobia|fear of frogs and toads|frog phobia|ranidaphobia
+Eskimo words for snow
+Latah
+Adult attention deficit hyperactivity disorder	adult ADHD	2
+Multiple endocrine neoplasia type 1	MEN1|Multiple Endocrine Adenomatosis|Endocrine adenomatosis multiple|Mea 1|MEA Type 1|MEA Type I|Men 1|MEN Type 1|MEN type I	10
+Choroideremia	CHM|progressive Choroidal Atrophy
+Familial amyloid polyneuropathy	Amyloid Cardiomyopathy, Transthyretin-Related|Amyloid Polyneuropathy, Familial|Amyloidosis, hereditary, transthyretin-related|ATTRV30M amyloidosis|ATTRV30M-related amyloidosis|Corino de Andrade's disease|Familial amyloid polyneuropathy type I|Familial transthyretin amyloidosis|Hereditary Amyloidosis, Transthyretin-Related	1
+Spontaneous coronary artery dissection	SCAD|coronary artery dissection	12
+Parasitic twin	asymmetrical twin|autosite|unequal conjoined twin
+Scheie syndrome	MPS I-S|MPS IS|mucopolysaccharidosis type 1S|mucopolysaccharidosis type IS|mucopolysaccharidosis type V
+Curse and mark of Cain	Cain's curse|curse of Cain|mark of Cain
+Inflammatory breast cancer	IBC|inflammatory breast neoplasm|inflammatory breast neoplasms	10,13
+Wheat leaf rust	Puccinia triticina
+Pityriasis		13
+Glutaric aciduria type 1	GA1|Ga 1|GCDHD|glutaric academia type 1|glutaric acidemia I|glutaric acidemia type 1|glutaric aciduria 1|glutaric aciduria type I|glutaryl-coA dehydrogenase deficiency	3
+Sander illusion	Sander's parallelogram
+Attention seeking
+Pillarbox
+Low milk supply	decreased lactation|decreased milk production|hypogalactia|poor lactation
+Acute intermittent porphyria	AIP|AIP - acute intermittent porphyria|porphyria intermittent acute|pyrroloporphyria	1,8
+That that is is that that is not is not is that it it is
+Aicardi–Goutières syndrome	Aicardi-Goutieres syndrome|Ags|AGS1|AICARDI-GOUTIERES SYNDROME 1|AICARDI-GOUTIERES SYNDROME 1; AGS1|Aicardi-Goutieres Syndrome type 1|Cree encephalitis|Pseudotoxoplasmosis Syndrome	1,5
+Kashin–Beck disease	KBD|Kashin-Beck Disease	9
+Chronic bacterial prostatitis
+Poggendorff illusion
+Dentinogenesis imperfecta
+Asplenia		5
+Metaballs
+1951 Pont-Saint-Esprit mass poisoning
+Glass delusion
+Cabin fever
+Degos disease	MAP|Köhlmeier-Degos disease|malignant atrophic papulosis	12,13
+Vitelliform macular dystrophy	Best disease|Best macular dystrophy|juvenile-onset vitelliform macular dystrophy	5
+Carney complex	Carney complex variant|Carney Complex, Type 1|CARNEY COMPLEX, TYPE 1; CNC1|Carney Complex, Type 2|Carney Myxoma-Endocrine Complex|Carney Syndrome|CNC1|LAMB Syndrome|NAME Syndrome	3,10,12
+Kikuchi disease	histiocytic necrotising lymphadenitis|histiocytic necrotizing lymphadenitis|Kikuchi's disease|Mcfly Syndrome
+Fat necrosis	steatonecrosis
+Bicuspid aortic valve	Bicuspid aortic valve (BAV)	12
+Hailey–Hailey disease	BENIGN CHRONIC PEMPHIGUS|Pemphigus, Benign Familial|Hailey-Hailey disease	5
+Problematic smartphone use	smartphone addiction|smartphone overuse	2
+Medullary sponge kidney	MSK|Cacchi Ricci disease|Cacchi-Ricci syndrome|Cystic dilatation of renal collecting tubes|Medullary sponge kidney (disorder)|obsolete medullary sponge kidney|Precalicial canalicular ectasia|Precalyceal canalicular ectasia|Sponge kidney	5
+Dermatochalasis		5
+Fibromatosis		9
+Frontotemporal lobar degeneration	FTLD	1,3
+Multiple epiphyseal dysplasia	MED|Fairbank's disease|polyepiphyseal dysplasia	5
+Nemaline myopathy	NEM|nemaline body disease|nemaline rod myopathy|rod myopathy	1
+Spinal and bulbar muscular atrophy	Kennedy disease|SBMA|SMAX1|Bulbospinal Muscular Atrophy, X-Linked|Bulbospinal Neuronopathy, X-Linked Recessive|Kennedy Spinal and Bulbar Muscular Atrophy|Kennedy's disease|SPINAL AND BULBAR MUSCULAR ATROPHY, X-LINKED 1|spinal bulbar muscular atrophy	1
+Tarlov cyst	Nerve Root Cyst|Perineural cyst|Tarlov cysts	1,10
+Neuromyotonia	Isaacs syndrome|Acquired neuromyotonia|Continuous muscle fiber activity syndrome|Isaac-Mertens syndrome|Peripheral nerve hyperexcitability|Quantal squander syndrome	1
+Paralytic shellfish poisoning	PSP
+Ochlophobia	demophobia
+Mowat–Wilson syndrome	MOWAT-WILSON SYNDROME|MOWAT-WILSON SYNDROME; MOWS|MOWS
+Persistent truncus arteriosus	TAC|PTA|common aorticopulmonary trunk|common arterial trunk|common truncus|common truncus arteriosus|truncus arteriosus	5
+Ophthalmia	ophthalmitis
+Neuroacanthocytosis		1,5
+Ephebiphobia
+Barberpole illusion	barber-pole illusion
+Hypomimia
+Klumpke paralysis	Dejerine–Klumpke palsy|Klumpke's palsy	6
+Amotivational syndrome	amotivation
+Hippopotomonstrosesquippedaliophobia	sesquipedaliophobia|hippopotomonstrosesquipedaliophobia
+Gerascophobia	agephobia|fear of age
+Biddenden Maids	Mary and Eliza Chalkhurst|Mary and Eliza Chulkhurst
+Bezold effect
+Saethre–Chotzen syndrome	Saethre-Chotzen syndrome|SCS|acrocephalosyndactyly type III	9
+Thoracic aortic aneurysm	Aortic Aneurysm, Thoracic	12
+Hypereosinophilic syndrome		8
+Turricephaly	acrocephaly|high-head syndrome|hypsicephaly|hypsocephaly|oxycephalia|pyrgocephaly|steeple head|tower head|tower skull	5
+Intestinal pseudo-obstruction	intestine pseudoobstruction|obsolete intestinal pseudo-obstruction|Ogilvie Syndrome|Pseudo-obstruction of intestine|Pseudo-obstruction of intestine (disorder)	14
+Dent's disease	Dent disease 1|Dent disease 2|Dent Disease type 2|Nephrolithiasis type 2|X-linked recessive nephrolithiasis|Dent disease
+Brunner syndrome	Brunner综合征|monoamine oxidase A deficiency|单胺氧化酶A缺乏症
+Deathbed phenomena
+Common scab	potato scab
+Hereditary multiple exostoses	HMO|Bessel-Hagen disease|exostoses, multiple|hereditary multiple exostoses 1|hereditary multiple exostoses 2|hereditary multiple exostoses 3|Hereditary multiple exostosis|Multiple cartilaginous exostoses|Multiple congenital exostosis	5
+Alpers' disease	Alper's syndrome|Alpers progressive infantile poliodystrophy|Alpers-Huttenlocher syndrome|Alpers' disease or gray-matter degeneration|mitochondrial DNA depletion syndrome 4a|obsolete Alpers syndrome|progressive sclerosing poliodystrophy	1
+Avoidance coping	avoidance behaviour|avoidance reaction|avoidance strategy|escape coping
+Orbison illusion	Orbison's illusion
+Prune belly syndrome	PBS|abdominal muscle deficiency syndrome|Eagle-Barret syndrome|Eagle-Barrett Syndrome|Obrinsky syndrome|Obrisnksy syndrome|Syndrome of Agenesis of Abdominal Muscles|Triad syndrome	5
+2016 Irkutsk mass methanol poisoning
+Photoinhibition
+Xanthochromism	xanthism|xanthochroism
+Simpson–Golabi–Behmel syndrome	DGSX|SDYS|SGBS|SGBS1|bulldog syndrome|DGSX Golabi-Rosen syndrome|Dysplasia Gigantism Syndrome, X-Linked|Golabi-Rosen syndrome|Sara Angers syndrome	5
+Plague of Sheroe
+Badlands Guardian
+Juvenile polyposis syndrome	JPS|JIP|Juvenile gastrointestinal polyposis|Juvenile intestinal polyposis|Juvenile Multiple Polyps Syndrome|juvenile polyp|Juvenile Polyposis|Juvenile Polyposis Coli|Juvenile Polyposis of Stomach
+Cardiofaciocutaneous syndrome	CFC|cardio-facial-cutaneous syndrome|Cardio-facio-cutaneous syndrome|CARDIOFACIOCUTANEOUS SYNDROME 1|CARDIOFACIOCUTANEOUS SYNDROME 1; CFC1|Cardiofaciocutaneous Syndrome type 1|CFC syndrome|CFC1|Cfcs	5
+Coffin–Lowry syndrome	CLS|Coffin syndrome|Coffin syndrome 1|COFFIN-LOWRY SYNDROME|Coffin-Lowry syndrome (disorder)|COFFIN-LOWRY SYNDROME; CLS|Dwarfism, lean spastic type|Lean spastic dwarfism	5
+Hypohidrotic ectodermal dysplasia	Christ-Siemens-Touraine Syndrome|Ectodermal Dysplasia 1, Anhidrotic|Ectodermal Dysplasia 1, Anhydrotic|Hypohidrotic X-linked ectodermal dysplasia	5
+Cancer of unknown primary origin	neoplasm, unknown primary|neoplasms, unknown primary	10
+Disruptive mood dysregulation disorder	DMDD	2
+Hypochondroplasia		5
+Craniopagus parasiticus
+Attachment disorder		4
+Pemphigoid	disease with subepidermal blistering|pemphigoid group	13
+Nociplastic pain	central nervous system sensitization|central sensitisation|central sensitivity syndrome|central sensitization syndrome|central sensitization
+Phosphofructokinase deficiency	Glycogen storage disease type 7|glycogen storage disease type VII|glycogen storage disease VII|GLYCOGEN STORAGE DISEASE VII; GSD7|Glycogen storage disease, type VII (disorder)|Glycogenosis type 7|Glycogenosis type VII|Gsd 7|GSD type 7	3
+Galactosialidosis	GSL|Cathepsin a Deficiency|Cathepsin A deficiency of|GALACTOSIALIDOSIS; GSL|Goldberg Syndrome|Lysosomal Protective Protein Deficiency|Lysosomal protective protein deficiency of|Neuraminidase/Beta-Galactosidase Expression|Ppca Deficiency	3
+Hermansky–Pudlak syndrome	HPS|HPS (Hermansky Pudlak syndrome)|Hermansky-Pudlak syndrome	3
+Piebaldism	PBT|Partial albinism|Partial albinism (disorder)|PIEBALD TRAIT|PIEBALD TRAIT; PBT	3,13
+Muckle–Wells syndrome	MWS|Cryopyrin-Associated Periodic Syndrome 2|MUCKLE-WELLS SYNDROME|MUCKLE-WELLS SYNDROME; MWS|Neutrophilic urticaria|Uda Syndrome|Urticaria-Deafness-Amyloidosis Syndrome	13
+GLUT1 deficiency	De Vivo disease|Encephalopathy Due To Glut1 Deficiency|G1D|Glucose transport defect, blood-brain barrier|Glucose transporter protein syndrome|Glucose transporter type 1 deficiency|Glucose Transporter Type 1 Deficiency Syndrome|Glucose transporter type1 (GLUT-1) deficiency|Glut-1 deficiency Syndrome	5
+Idée fixe	fixed belief|fixed idea	2
+Johanson–Blizzard syndrome	Johanson-Blizzard syndrome|JBS|Johanson-Blizzard syndrome (disorder)	5
+Pilomatricoma	pilomatrixoma|PTR|Benign Hair Follicle Neoplasm|benign pilomatricoma|Benign Pilomatrixoma|Calcifying epithelioma of Malherbe|Calcifying Epitherlioma of Malherbe|Epithelioma Calcificans of Malherbe|Pilomatrixoma (disorder)	10
+Thanatophoric dysplasia	thanatophoric dwarfism	5
+Food contaminant
+Catecholaminergic polymorphic ventricular tachycardia	CPVT|FPVT	12
+Pseudoaneurysm	Aneurysm, False|false aneurysm	12
+Hijabophobia	discrimination based on wearing hijab|discrimination based on fact of wearing hijab|hatred to Islamic women who wears hijab|hatred to Muslim women who wears hijab|burqaphobia|chadorophobia|chadorphobia|discrimination based on fact of wearing chador|discrimination based on fact of wearing niqāb
+Blau syndrome	ACUG|BLAUS|ARTHROCUTANEOUVEAL GRANULOMATOSIS|BLAU SYNDROME; BLAUS|Granulomatosis, Familial Juvenile Systemic|Granulomatosis, Familial, Blau Type|Granulomatous arthritis of childhood|Jabs syndrome|Pediatric Granulomatous Arthritis	13
+POEMS syndrome	POEMS|Crow-Fukase syndrome|Osteosclerotic Multiple Myeloma|osteosclerotic myeloma|Osteosclerotic Plasma Cell Myeloma|PEP syndrome|Takatsuki disease|กิ๊ฟ	10
+ATR-X syndrome	ATRX|ATR, nondeletion type|ATRX syndrome|XLMR hypotonic face syndrome|Alpha-thalassemia mental retardation syndrome
+Marinesco–Sjögren syndrome	MARINESCO-SJOGREN SYNDROME; MSS|Oligophrenic cerebellolenticular degeneration|Marinesco-Sjogren syndrome|MSS|Garland-Moorhouse syndrome|Marinesco-Garland syndrome	1,5
+Schwartz–Jampel syndrome	SJS|SJS1|Aberfeld syndrome|Burton skeletal dysplasia|Burton syndrome|Catel-Hempel syndrome|Chondrodystrophic Myotonia|myotonic chondrodystrophy|osteochondromuscular dystrophy	1
+Celebrity worship syndrome
+Multifocal motor neuropathy	MMN|MMNCB	1
+Antley–Bixler syndrome	ABS2|Antley Bixler syndrome|Osteodysgenesis, multisynostotic with fractures|Trapezoidocephaly synostosis syndrome	5
+Septo-optic dysplasia	SOD|De Morsier syndrome|septooptic dysplasia	5
+Isovaleric acidemia	IVA|isovaleric acid CoA dehydrogenase deficiency|ISOVALERIC ACIDEMIA; IVA|isovaleric aciduria|Isovalericacidemia|Isovaleryl CoA carboxylase deficiency|Isovaleryl-CoA dehydrogenase deficiency|Ivd Deficiency	3
+Endemic COVID-19	Endemic phase of COVID-19
+Nitrogen deficiency	plants nitrogen deficiency
+Spectrophobia	catoptrophobia
+Fear of crossing streets	agyrophobia|dromophobia
+Geschwind syndrome	Gastaut-Geschwind syndrome
+Waxy flexibility		2
+Boron deficiency	plants boron deficiency
+Missing fundamental
+Equinophobia	hippophobia	2
+Autokinetic effect
+Chromophobia	chrematophobia|chromatophobia
+Fraser spiral illusion	false spiral|twisted cord illusion
+HIV/AIDS in China	AIDS epidemic in China|AIDS in China|China AIDS epidemic|China HIV/AIDS epidemic|HIV & AIDS in China|HIV in China
+Ablepharon macrostomia syndrome	AMS|ABLEPHARON-MACROSTOMIA SYNDROME; AMS|poikiloderma with neutropenia, Clericuzio type
+McKusick–Kaufman syndrome	HMCS|McKusick-Kaufman syndrome|MKKS|hydrometrocolpos syndrome|hydrometrocolpos-postaxial polydactyly syndrome|Kaufman McKusick syndrome|MCKUSICK-KAUFMAN SYNDROME; MKKS
+Muenke syndrome	FGFR3-related craniosynostosis|MNKES|Muenke Nonsyndromic Coronal Craniosynostosis|MUENKE SYNDROME; MNKES|Syndrome of coronal craniosynostosis	5
+Timothy syndrome	LQT8|long QT syndrome 8|Long QT syndrome type 8|Long Qt Syndrome With Syndactyly|Long QT syndrome-syndactyly syndrome|obsolete Timothy syndrome|TIMOTHY SYNDROME; TS	1
+Orofaciodigital syndrome 1	OFD1|orofaciodigital syndrome type I|Papillon-Leage-Psaume syndrome|orofaciodigital syndrome I	5
+Unverricht–Lundborg disease	myoclonic epilepsy of Unverricht and Lundborg|Unverricht - Lundborg disease|Unverricht's disease|Unverricht-Lundborg syndrome	1
+Donohue syndrome	LEPRCH|Leprechaunism	3,5,9
+Nephrogenic diabetes insipidus	NDI|ADH resistance|ADH-R|adiuretin-resistant diabetes insipidus|arginine vasopressin resistance|AVP resistance|AVP-R|nephrogenic DI|renal DI	3,5
+Machado–Joseph disease	MJD|SCA3|Autosomal dominant striatonigral degeneration|Azorean disease|Azorean disease (disorder)|Azorean disease of the nervous system|Azorean Neurologic Disease|Machado disease|MACHADO-JOSEPH DISEASE	1
+Acatalasia	Acatalasemia|ACATLAS|deficiency of catalase|deficiency of catalase (disorder)|Takahara disease	3
+Aspartylglucosaminuria	AGU|Aga Deficiency|ASPARTYLGLUCOSAMINIDASE DEFICIENCY|ASPARTYLGLUCOSAMINURIA; AGU|aspartylglycosaminuria|Glycoasparaginase|GLYCOSYLASPARAGINASE DEFICIENCY	3,5
+Kleefstra syndrome	9q subtelomeric deletion syndrome|9Q- Syndrome|9q34 deletion syndrome|9q34.3 microdeletion syndrome|Chromosome 9q deletion syndrome|chromosome 9q34.3 deletion syndrome|obsolete Kleefstra Syndrome	5
+Adrenal tumor	Adrenal cancer|adrenal gland neoplasm (disease)|adrenal gland neoplasms|adrenal gland tumor|adrenal mass|Adrenal Neoplasms|Neoplasm of Adrenal Gland|Neoplasm of the Adrenal Gland|Tumor of Adrenal Gland	10
+Hereditary elliptocytosis	Congenital elliptocytosis|ovalocytosis	8
+Hyperimmunoglobulin E syndrome	hyper IgE recurrent infection syndrome 1|hyper IgE syndrome|hyper IgE syndrome autosomal dominant|Job syndrome|Job's syndrome	11
+Coffin–Siris syndrome	Dwarfism-Onychodysplasia|Fifth Digit Syndrome|Short Stature-Onychodysplasia.|Coffin-Siris syndrome
+Aceruloplasminemia	Ceruloplasmin Deficiency|Familial apoceruloplasmin deficiency|Hereditary ceruloplasmin deficiency|Hypoceruloplasminemia	3
+Skeletal fluorosis		9
+Ampo	ampo snack
+Multiple endocrine neoplasia type 2	MEN2A|MEA Type 2a|MEA Type II|MEN 2A|MEN Type 2a|MEN Type II|MEN-2A syndrome|Multiple Endocrine Adenomatosis Type 2a|Multiple Endocrine Adenomatosis Type II	10
+Roberts syndrome	SC PSEUDOTHALIDOMIDE SYNDROME	5
+Atypical teratoid rhabdoid tumor	Atypical Teratoid/Rhabdoid Tumor (WHO Grade IV)|Central Nervous System Rhabdoid Neoplasm|central nervous system rhabdoid tumor|CNS Rhabdoid Neoplasm|CNS Rhabdoid Tumor|Malignant Brain Rhabdoid Neoplasm|Malignant Brain Rhabdoid Tumor|Malignant Rhabdoid Neoplasm of Brain|Malignant Rhabdoid Neoplasm of the Brain	10
+Hajdu–Cheney syndrome	Hajdu-Cheney syndrome	5,9
+Lujan–Fryns syndrome	LFS	2
+TAR syndrome	TAR|chromosome 1q21.1 deletion syndrome|Radial aplasia-thrombocytopenia syndrome|thrombocytopenia-absent radius syndrome	5
+Diabulimia	eating disorder-diabetes mellitus type 1|ED-DMT1|type 1 eating disorder	2,3
+Denys–Drash syndrome	DDS|Denys Drash Syndrome|DENYS-DRASH SYNDROME; DDS|Drash Syndrome|Nephrotic Syndrome Type 4|Wilms Tumor and Pseudo- or True Hermaphroditism|Wilms tumor and pseudohermaphroditism	3,5,10
+Advanced sleep phase disorder	Advanced sleep phase syndrome|ASPS|familial advanced sleep phase syndrome	1
+Osteitis fibrosa cystica	hyperparathyroid bone disease|osteitis fibrosa|Osteitis fibrosa cystica generalisata|Von Recklinghausen's bone disease	3
+Muir–Torre syndrome	MRTES|Muir-Torre Syndrome|MUIR-TORRE SYNDROME; MRTES|Multiple keratoacanthoma, Muir-Torre type|Muir-Torre	5,10,13
+Campomelic dysplasia	Acampomelic Campomelic Dysplasia	5
+Hypogammaglobulinemia	IGHM|mu heavy chain deficiency|agammaglobulinemia	8
+Adenosine deaminase deficiency	ADA	11
+Balance disorder	Balance impairment|Balance Problems|Equilibration disorder|Imbalance Problem|loss of balance|سببل
+Antenatal depression	prenatal depression|prepartum depression
+Schwannomatosis	neurilemmomatosis	10
+Aplasia cutis congenita	ACC|APLASIA CUTIS CONGENITA, NONSYNDROMIC|APLASIA CUTIS CONGENITA, NONSYNDROMIC; ACC|Congenital Defect of Skull and Scalp|Scalp Defect, Congenital	5
+Pallister–Killian syndrome	PKS|Hexasomy 12P, Mosaic|Isochromosome 12p mosaicism|Isochromosome 12p syndrome|Pallister mosaic aneuploidy syndrome|Pallister-Killian syndrome|PALLISTER-KILLIAN SYNDROME; PKS|tetrasomy 12p mosaicism|Tetrasomy 12P, Mosaic	5
+Childbirth-related post-traumatic stress disorder	PTSD-FC|childbirth-related PTSD	2
+Olfactory reference syndrome	ORS|bromidrophobia|Bromidrosiphobia
+Dermatofibrosarcoma protuberans	Dermatofibrosarcoma|DERMATOFIBROSARCOMA PROTUBERANS; DFSP|DFSP|Giant Cell Fibroblastoma	10
+Body-focused repetitive behavior	BFRB|BFRBs|body-focused repetitive behaviour disorders|BFRBD|BFRBDs|body-focused repetitive behavior disorders
+Nijmegen breakage syndrome	NBS|AT V1|ataxia telangiectasia variant 1 (AT-V1)|Ataxia-Telangiectasia Variant V1|Ataxia-Telangiectasia Variant V2|Ataxia-telangiectasia, variant 1|Berlin breakage syndrome|Microcephaly immunodeficiency lymphoreticuloma|Seemanova syndrome	3
+Primitive neuroectodermal tumor	Neuroectodermal Tumors, Primitive	10
+Sitosterolemia	phytosterolemia|Plant sterol storage disease|Stsl	3
+Severe congenital neutropenia	Kostmann syndrome	8
+Robinow syndrome	fetal face syndrome|Robinow dwarfism	5
+Gorham's disease	disappearing bone disease|essential osteolyses|essential osteolysis|Gorham disease|Gorham vanishing bone disease|Gorham-Stout disease|Gorham-Stout Syndrome|massive osteolysis|Osteolysis, Essential	9
+Cribbing	crib biting
+Yushō disease
+Chronic thromboembolic pulmonary hypertension	CTEPH|Cteph, Dvt-Negative, Susceptibility to
+Gunther disease	CEP|Congenital erythropoietic porphyria|cutaneous porphyria|cutaneous porphyrias|Erythropoietic porphyria|Erythropoietic porphyria (disorder)|GC<nther disease|Gunther's disease|PORPHYRIA, CONGENITAL ERYTHROPOIETIC	8,13
+Erythropoietic protoporphyria	EPP|EPP (erythropoietic protoporphyria porphyria)|Erythrohepatic Protoporphyria|Erythropoietic protoporphyria (disorder)|Ferrochelatase Deficiency|Heme Synthetase Deficiency|Protoporphyria|PROTOPORPHYRIA, ERYTHROPOIETIC|PROTOPORPHYRIA, ERYTHROPOIETIC; EPP	3,13
+Idiopathic interstitial pneumonia	IPF|IIP|Diffuse idiopathic pulmonary fibrosis|Idiopathic fibrosing alveolitis|idiopathic interstitial pneumonias|noninfectious pneumonia
+Branchial cleft cyst	branchioma	5
+Discrimination against gay men	crimes against gay men|gay misandry|gaymisia|gaymisiac|gaymisic|gayphobe|gayphobiac|gayphobic|hatred of gay men
+Hyperekplexia	congenital stiff man syndrome|familial startle disease|hereditary hyperekplexia|Kok disease|startle disease	1
+Branchio-oto-renal syndrome	BOR syndrome|Branchio-otorenal dysplasia|branchiootorenal dysplasia|Branchiootorenal syndrome|Melnick-Fraser syndrome|Melnick-Fraser syndrome (disorder)	5
+Systemic-onset juvenile idiopathic arthritis	SoJIA|Still disease|Still's disease|Still's disease (formerly)|systemic juvenile idiopathic arthritis|systemic onset juvenile rheumatoid arthritis|Systemic polyarthritis|Systemic-onset JIA	6,9
+Ohtahara syndrome	early infantile epileptic encephalopathy|Epileptic Encephalopathy, Early Infantile	1
+Amnesic shellfish poisoning	ASP
+Leser–Trélat sign
+Primary lateral sclerosis	PLS|Adult-onset PLS|adult-onset primary lateral sclerosis|lateral sclerosis	1
+Glycogen storage disease type VI	Glycogen storage disease, type VI (disorder)|Glycogenosis type 6|Glycogenosis type VI|Gsd 6|GSD type 6|GSD type VI|hepatic glycogen phosphorylase deficiency|Hepatic phosphorylase deficiency|hepatophosphorylase deficiency glycogenosis	3
+Lunar X	X de Werner
+Pure red cell aplasia	PRCA|primary red cell aplasia|Pure red cell aplasia (disorder)|Pure red cell aplasia; PRCA|Red cell hypoplasia|Red-Cell Aplasia, Pure	8
+Van Gogh syndrome
+Iatrophobia
+Catathrenia	sleep-related groaning
+Spondyloepiphyseal dysplasia congenita	SEDC|Congenital spondyloepiphyseal dysplasia|Late Spondyloepiphyseal Dysplasia|Sed Congenita|SPONDYLOEPIPHYSEAL DYSPLASIA CONGENITA; SEDC|Spondyloepiphyseal Dysplasia, Congenital Type|Spranger-Wiedemann disease	5
+Chronophobia	cabin fever|stir crazy
+Lazarus and Joannes Baptista Colloredo
+Irradiation illusion
+Wetlook
+Benham's top	Benham's disc|Benham's disk
+RAPADILINO syndrome	Radial and patellar aplasia|Radial and patellar hypoplasia	5
+Congenital contractural arachnodactyly	CCA|arachnodactyly, contractural Beals type|Beals syndrome|Beals-Hecht syndrome|contractures, multiple with arachnodactyly|distal arthrogryposis type 9
+Epidermolysis bullosa dystrophica	DEB|dermolytic epidermolysis bullosa|dystrophic epidermolysis bullosa|dystrophic epidermolysis bullosa (disorder)	5
+Cone dystrophy	Cone Dystrophy, Autosomal Dominant|RCD1|Retinal Cone Degeneration|retinal cone dystrophy|RETINAL CONE DYSTROPHY 1|RETINAL CONE DYSTROPHY 1; RCD1
+Fucosidosis	A-fucosidase deficiency|alpha fucosidase deficiency|Alpha-L-Fucosidase deficiency|Fucosidosis (disorder)	3
+Alternating hemiplegia of childhood	AHC|AHC1|ALTERNATING HEMIPLEGIA OF CHILDHOOD 1|ALTERNATING HEMIPLEGIA OF CHILDHOOD 1; AHC1|Alternating Hemiplegia of Childhood type 1	1
+Lori and George Schappell	Lori and Dori Schappell
+Micronutrient deficiency	plants micronutrient deficiency
+Ornithine transcarbamylase deficiency	deficiency of citrulline phosphorylase|OCT deficiency|Ornithine Carbamoyltransferase Deficiency|Otc Deficiency|Valproate Sensitivity
+MOMO syndrome
+Multiple sulfatase deficiency	MSD|Austin disease|Juvenile sulfatidosis, Austin type|Mucosulfatidosis|multiple sulfatase deficiency disease|MULTIPLE SULFATASE DEFICIENCY; MSD|Sulfatidosis, Juvenile, Austin Type	3
+Infantile cortical hyperostosis	CAFFEY DISEASE|cortical congenital hyperostosis	9
+Laurence–Moon syndrome	LNMS|LAURENCE-MOON SYNDROME|LAURENCE-MOON SYNDROME; LNMS|Laurence-Moon-Biedl syndrome	5
+Weill–Marchesani syndrome	WMS1|congenital mesodermal dystrophy|GEMSS syndrome|Marchesani syndrome|Marchesani-Weill Syndrome|Mesodermal Dysmorphodystrophy, Congenital|Spherophakia Brachymorphia Syndrome|WEILL-MARCHESANI SYNDROME 1|WEILL-MARCHESANI SYNDROME 1; WMS1	5,9
+Abdallat–Davis–Farrage syndrome	SPG23|Autosomal recessive spastic paraplegia type 23|hereditary spastic paraplegia type 23|Lison syndrome|spastic paraplegia 23|SPASTIC PARAPLEGIA 23; SPG23|spastic paraplegia type 23|hereditary spastic paraplegia 23	1
+Alopecia universalis	ALOPECIA UNIVERSALIS CONGENITA	13
+Currarino syndrome	Currarino Triad|Sacral Agenesis Syndrome|Scra1
+Wagon-wheel effect	stroboscopic effect|reverse rotation effect|stagecoach-wheel effect
+Entitlement
+Common bunt
+Mucolipidosis	mucolipidoses	3
+Persistent Müllerian duct syndrome	Hernia Uteri Inguinale|persistent Muellerian duct syndrome|Persistent Mullerian derivatives|Persistent Oviduct Syndrome|PMDS|Pseudohermaphroditism, Male Internal	5
+Ronnie and Donnie Galyon
+Barakat syndrome	HDR|HDR syndrome	5
+Van der Woude syndrome	VAN DER WOUDE SYNDROME 1; VWS1|Van Der Woude Syndrome type 1|Vdws|VWS1|lip-pit syndrome|VAN DER WOUDE SYNDROME 1	5
+Carnitine palmitoyltransferase II deficiency	CPT-II	3
+Aspirin-exacerbated respiratory disease	Asa Triad|aspirin-induced asthma|Asthma and Nasal Polyps|Asthma, Aspirin-Induced, Susceptibility to|asthma, nasal polyps, and aspirin intolerance|Samter’s triad
+Teratospermia	teratozoospermia
+Primordial dwarfism		5
+Hyperkalemic periodic paralysis	familial hyperkalemic periodic paralysis|hyperkalemic periodic paralysis (disorder)	1
+Alpha-thalassemia	Alpha thalassaemia|Hemoglobin H disease|thalassemia alpha	8
+1772–1773 Persian Plague	Persian plague of 1772–1773
+Trisomy 9	trisomy of chromosome 9	5
+Slipped capital femoral epiphysis	Epiphysiolysis Capitis Femoris|epiphysiolysis of the hip|Epiphysiolysis of the upper femur|Femoral head epiphysiolysis|SCFE|Slipped Capital Femoral Epiphyses|SLIPPED FEMORAL CAPITAL EPIPHYSES|Slipped upper femoral epiphysis|SUFE
+Porencephaly		1,5
+Pseudoachondroplasia	PSACH|PSEUDOACHONDROPLASIA; PSACH|pseudoachondroplastic dysplasia	5
+Treatment-resistant depression	TRD|treatment-refractory depression
+Hero syndrome
+Primarily obsessional obsessive–compulsive disorder	primarily obsessional OCD|pure O|pure O OCD|purely obsessional OCD
+Primary polydipsia	compulsive water drinking|dipsogenic polydipsia|polydipsia, primary|polydipsia, psychogenic|psychogenic polydipsia|violation of the thirst center	2,3
+Hereditary coproporphyria	Coproporphyrinogen oxidase deficiency|Hereditary coproporphyria (disorder)|hereditary coproporphyria porphyria	3
+Moral insanity
+Dyscrasia	dyskrasia
+Drusen	Basal laminar drusen|retinal drusen
+Fluoride toxicity	fluoride poisoning
+Reduplicative paramnesia
+Puppy pregnancy syndrome	PPS
+Trisomy 22	Chromosome 22 trisomy|trisomy of chromosome 22	5
+Disinhibited social engagement disorder	DSED|disinhibited attachment disorder	2,4
+Somatoparaphrenia
+Schizotypy		4
+Haemophilia C	Congenital factor XI deficiency|F11 Deficiency|factor XI deficiency|Hereditary Factor XI Deficiency|Hereditary factor XI deficiency disease|plasma thromboplastin antecedent deficiency|Pta Deficiency|Rosenthal factor deficiency|Rosenthal Syndrome	8
+Monilethrix	Beaded hair|MNLIX|MONILETHRIX; MNLIX|Moniliform hair syndrome|Nodose hair	5
+Adrenal fatigue	hypoadrenia
+Madelung's deformity	Madelung deformity	5
+Inclusion-cell disease	I-cell disease|mcolipidosis II alpha/beta|Ml 2 Alpha/Beta|ML II|Mucolipidosis 2|mucolipidosis II|MUCOLIPIDOSIS II ALPHA/BETA|Mucolipidosis Type II	3
+Cronkhite–Canada syndrome	Cronkhite-Canada disease|Cronkhite-Canada Syndrome|gastric Cronkhite Canada polyposis	14
+Noncompaction cardiomyopathy	left ventricular hypertrabeculation|Left ventricular non-compaction cardiomyopathy|LEFT VENTRICULAR NONCOMPACTION 1|LEFT VENTRICULAR NONCOMPACTION 1; LVNC1|Left Ventricular Noncompaction type 1|LVNC1|left ventricular noncompaction	12
+Periodic paralysis	Familial Periodic Paralyses|Familial Periodic Paralysis|Genetic periodic paralysis|Hereditary periodic paralysis|hereditary periodic paralysis (disease)|Normokalemic Periodic Paralyses|Normokalemic Periodic Paralysis|Paralyses, Familial Periodic|Paralyses, Normokalemic Periodic	1
+Hyper IgM syndrome	class switch recombination defect|immunodeficiency with hyper-IgM|immunodeficiency with increased IgM|obsolete immunodeficiency with increased IgM	11
+Argininosuccinic aciduria	ASA|Arginino succinase deficiency|Argininosuccinase deficiency|Argininosuccinate acidemia|Argininosuccinate lyase deficiency|Argininosuccinate lyase deficiency (disorder)|Argininosuccinatelyase deficiency|Argininosuccinic acid lyase deficiency|argininosuccinic acidemia	3
+Balloon phobia	globophobia
+X-linked hypophosphatemia	Hyp|XLH|Familial Hypophosphatemic Rickets|hereditary hypophosphatemic rickets, X-linked|Hypophosphatemia, Vitamin D-Resistant Rickets|Hypophosphatemia, X-Linked|hypophosphatemic rickets X-linked dominant|hypophosphatemic rickets, X-linked|Hypophosphatemic Vitamin D-Resistant Rickets	3,6
+Eosinophilic gastroenteritis	Eosinophilic gastroenteritis (disorder)	14
+Fear of ghosts	phasmophobia
+PAPA syndrome	Pyoderma gangrenosum|FRA|Acne syndrome|Familial Recurrent Arthritis|Pyogenic arthritis
+Coprophobia
+Self-neglect
+Heptadecaphobia	fear of #17|fear of number 17|fear of seventeen|fear of the number seventeen|Heptadekaphobia|heptakaidekaphobia|scared of 17
+Phagophobia	choking phobia	4
+Iron deficiency
+Netherton syndrome	Comèl-Netherton syndrome|NETH|Netherton Disease|NETHERTON SYNDROME; NETH|Bamboo hair syndrome|ComC(l-Netherton syndrome	5
+Delboeuf illusion
+Medication phobia	pharmacophobia
+Makyō
+Attention deficit hyperactivity disorder predominantly inattentive	ADD|attention deficit disorder|ADHD-PI|Distractible type ADHD|Inattentive type ADHD	2
+Nager acrofacial dysostosis	AFD|acrofacial dysostosis|acrofacial dysostosis 1, Nager type|ACROFACIAL DYSOSTOSIS 1, NAGER TYPE; AFD1|Afd, Nager Type|AFD1|NAFD|Nager acrofacial dysostosis syndrome|Nager syndrome
+Pachyonychia congenita	congenital pachyonychia|Jackson-Lawler syndrome|Jackson-Lawler type pachyonychia congenita|Jadassohn-Lewandowsky syndrome|Pachyonychia congenita syndrome|Pachyonychia congenita type 1	5
+Greig cephalopolysyndactyly syndrome	GCPS|GREIG CEPHALOPOLYSYNDACTYLY SYNDROME; GCPS|Greig Cephalosyndactyly Syndrome|Greig syndrome|Polysyndactyly With Peculiar Skull Shape|polysyndactyly with peculiars skull shape
+Endodermal sinus tumor	Endodermal Sinus Neoplasm|Endodermal sinus tumor, EST|Hepatoid yolk sac tumour|infantile embryonal carcinoma|Yolk Sac neoplasm|Yolk sac tumor|Yolk sac tumor (disorder)|Yolk Sac Tumor Site Unspecified|YOLK SAC TUMOR, MALIGNANT	10
+HIV/AIDS in South Africa	AIDS epidemic in South Africa|AIDS in South Africa|HIV & AIDS in South Africa|HIV in South Africa|South Africa AIDS epidemic|South Africa HIV/AIDS epidemic
+Ichthyosis vulgaris	Common ichthyosis|Dominant congenital ichthyosiform erythroderma|Fish scale disease|Ichthyosis Simplex	5
+Mermaiding	mermaid swimming
+Cartilage–hair hypoplasia	CHH|Cartilage Hair Hypoplasia|Cartilage hair hypoplasia like syndrome|CARTILAGE-HAIR HYPOPLASIA; CHH|McKusick type metaphyseal chondrodysplasia|Metaphyseal chondrodysplasia McKusick type|obsolete McKusick type metaphyseal dysplasia|McKusick type metaphyseal dysplasia
+Dyskeratosis congenita		5
+Zygomycosis	zygomycoses	7
+Pallister–Hall syndrome	PHS|Ano-cerebro-digital Syndrome|Hypothalamic hamartoblastoma syndrome|Pallister Hall syndrome|Pallister-Hall syndrome (disorder)|PALLISTER-HALL SYNDROME; PHS	5
+3-M syndrome	dolichospondylic dysplasia|gloomy face syndrome|Le Merrer syndrome|Miller-McKusick-Malvaux syndrome|three M syndrome|Yakut short stature syndrome	5
+Diastrophic dysplasia	DTD|Diastrophic dwarfism|DIASTROPHIC DYSPLASIA; DTD	5
+Sensenbrenner syndrome	CED2|cranioectodermal dysplasia|CRANIOECTODERMAL DYSPLASIA 2|CRANIOECTODERMAL DYSPLASIA 2; CED2|Cranioectodermal Dysplasia type 2|Levin syndrome	5
+Megalocornea	anterior megalophthalmos|congenital anterior megalophthalmia
+GRACILE syndrome	Fellman disease|Fellman Syndrome|Finnish Lethal Neonatal Metabolic Syndrome
+Marshall syndrome	MARSHALL SYNDROME; MRSHS|MRSHS
+Fear of negative evaluation	fear of failure
+Marshall–Smith syndrome	MRSHSS|Marshall-Smith syndrome|MARSHALL-SMITH SYNDROME; MRSHSS
+Congenital generalized lipodystrophy	Beradinelli-Seip syndrome|familial generalized lipodystrophy	3
+Alpha-mannosidosis	MANSA|Alpha mannosidase B deficiency|Alpha-D-mannosidosis|alpha-mannosidase deficiency|deficiency of alpha-mannosidase|deficiency of alpha-mannosidase (disorder)|Lysosomal Alpha-D-Mannosidase Deficiency|Mannosidosis, alpha B lysosomal|MANNOSIDOSIS, ALPHA B, LYSOSOMAL; MANSA	3
+Adams–Oliver syndrome	Adams-Oliver syndrome|AOS|Limb scalp and skull defects	6,13
+Match moving	Match Move
+2012 Czech Republic methanol poisonings
+Peri-implantitis
+Bannayan–Riley–Ruvalcaba syndrome	RMSS|BZS|Bannayan syndrome|Bannayan-Riley-Ruvalcaba Syndrome|BANNAYAN-RILEY-RUVALCABA SYNDROME; BRRS|Bannayan-Zonana syndrome|BRRS|Macrocephaly multiple lipomas and hemangiomata|Myhre-Riley-Smith syndrome	5,10
+Paramyotonia congenita	PMC|Eulenburg disease|Paralysis Periodica Paramyotonica|paramyotonia congenita of von Eulenburg|Paramyotonia Congenita Without Cold Paralysis	1
+Camurati–Engelmann disease	Ced|CAEND|CAMURATI-ENGELMANN DISEASE|CAMURATI-ENGELMANN DISEASE; CAEND|Camurati-Engelmann Syndrome|Camurati-Englemann Disease|Diaphyseal dysplasia|Diaphyseal Dysplasia 1, Progressive|Engelman's disease	5
+Dominant white
+FG syndrome	Fg Syndrome 1|FG syndrome type 1|Keller syndrome|Opitz-Kaveggia syndrome|OPITZ-KAVEGGIA SYNDROME; OKS|Opitz–Kaveggia syndrome|OKS
+Central core disease	CCD|central core disease (disorder)|Central core disease of muscle|central core myopathy	1
+Torsion dystonia	dystonia musculorum deformans|DYT-1 dystonia|DYT1 dystonia|Early onset torsion dystonia|Oppenheim's dystonia|DYT-TOR1A	1
+Dopamine-responsive dystonia	Dopa-responsive dystonia|DYT5 Dystonia|HPD with diurnal fluctuation|Segawa syndrome|Segawa's Disease|Segawa's dystonia	1
+Medium-chain acyl-coenzyme A dehydrogenase deficiency	medium chain acyl-CoA dehydrogenase deficiency|MCAD|Acadm Deficiency|ACADMD|Acyl-CoA Dehydrogenase, Medium-Chain Deficiency|MCAD deficiency|MCADD|Mcadh Deficiency	3
+Bloom	glow|light bloom

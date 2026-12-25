@@ -1,0 +1,2473 @@
+Bay of Bengal	Bengal
+Sea of Azov	Azov Sea|Meotida|Sea of Azoff|Lake Maeotis|Lake of Maeotis|Maeotian Sea|Maeotian Swamp|Maeotis Sea|Sea of Asof	1,8
+Bay of Biscay	Biscay	12,14
+Hạ Long Bay	Hạ Long
+Gulf of Carpentaria	Carpentaria	3
+Bay of Fundy	Fundy Bay|Baie de Fundy|Fundy	4
+Great Australian Bight		3
+Gulf of Bothnia	Pohjanlahti|Bothnia|Bottniska viken	19
+San Francisco Bay	San Francisco Bay, CA|San Francisco Bay, California|San Francisco	2
+Guantánamo Bay	Bahia de Guantanamo|Guantánamo
+Chesapeake Bay	Chesapeake	2
+Gulf of Sidra	Great Sirte|Greater Syrtis|Gulf of Sirte|Syrtis Major|Sidra
+Tokyo Bay	Tokyo	7
+Gdańsk Bay	Bay of Gdańsk|Gulf of Gdańsk|Gdańsk	1
+Korea Bay	West Korea Bay|Korea	9
+Venetian Lagoon	Laguna Veneta|Lagoon of Venice|Laguna di Venezia|Veneta Lagoon	25
+Syvash	Sivash|Syvash Bay	1,8
+James Bay	Baie James|James	4
+Guanabara Bay	Bay of Rio|Guanabara
+Garabogazköl	Kara-Bogaz-Gol|Karabugaz|Garabogaz Bay|Garabogaz Lake|Gulf of Garabogaz
+Shark Bay	Shark Bay, W.A.|Shark Bay, Western Australia|Shark	3
+Bay of Pigs	Pigs
+Kvarner Gulf	Kvarner
+Bight of Biafra	Bight of Bonny
+Oslofjord	Oslofjorden|The Oslo Fjord	20
+Curonian Lagoon	Courland Lagoon	1
+Gulf of Panama	Panama Bight|Panama
+Botany Bay	Kamay|Botany Bay, New South Wales|Botany	3
+Bay of Campeche	Campeche
+Vistula Lagoon	Aīstinmari|Aistmarės	1
+Gulf of Maine	Maine	2,4
+Port Jackson	Sydney Harbour	3
+Bothnian Sea	Bottenhavet|Selkämeri|Raumanmeri	19
+Manila Bay	Manila	15
+Scapa Flow		6
+Marina Bay, Singapore	Marina Bay
+Osaka Bay	Osaka	7
+Gulf of Salerno	Salerno	25
+Kandalaksha Gulf	Kandalaksha	1
+Disko Bay	Disko	16
+Solway Firth	Linne Shalmhaigh	6
+Bay of Mecklenburg	Mecklenburg Bight|Mecklenburger Bucht|Mecklenburg	5,22
+Scoresby Sound	Scoresby Sund	16
+Galway Bay	Loch Lurgan|Cuan na Gaillimhe|Galway	10
+Delaware Bay	Godyns Bay|Saint Christopher's Bay|De La Warr's Bay|Poutaxat|Delaware	2
+Abu Qir Bay	Aboukir Bay|Abu Qir
+Prince William Sound		2
+Bay of Kiel	Kiel Bay|Kiel Bight|Kiel	5,22
+Schlei		5
+German Bight	Deutsche Bucht	5,22
+Cenderawasih Bay	Geelvink Bay|Sarera Bay|Teluk Cenderawasih|Teluk Sarera|Cenderawasih	21
+Onega Bay	Onega	1
+Maputo Bay	Delagoa Bay|Maputo
+The Wash		6
+Kola Bay	Kolsky Bay|Murmansk Fjord|Kola	1
+Taganrog Bay	Tahanrih Bay|Tahanrizka zatoka|Taganrog	1
+Hangzhou Bay	Hangzhou Wan|Bay of Hangchow|Bay of Hangzhou|Hangchow Bay|Hangchow Wan|Hangzhou	9
+Peter the Great Gulf	Victoria Bay|Bay of Peter the Great|Peter the Great Bay|Zaliv Petra Velikogo|Peter the Great	1
+Liaodong Bay	Liaodong	9
+Hardangerfjord	Hardangerfjorden	20
+Massachusetts Bay	Massachusetts	2
+Cook Inlet	Danse|Baie de Cook|Baie Kenaiskaia|Cook's Arm|Cook's Inlet|Cooks River|Groosgincloose|Kenai Bay|Kenaiaskoi Golfe	2
+New York Harbor		2
+Heligoland Bight		5
+Bay of Pomerania	Pomeranian Bight|Pomerania	5
+Tampa Bay	Tampa	2
+Bristol Bay	Bristol	2
+Avacha Bay	Avacha	1
+Tallinn Bay	Tallinn	18
+Phang Nga Bay	Ao Phangnga|Phang Nga
+Faxaflói	Faxe Bay|Faxa Bay|Faxi Bay	24
+Gulf of Antalya	Antalya Körfezi|Antalya	13
+Sagami Bay	Sagami-wan|Sagami	7
+Table Bay	Table
+Argolic Gulf	Argolikós Kólpos|Gulf of Argolis|Argolic	11
+Dollart	Dollart Zee	5
+Narva Bay	Narva	1,18
+Georgian Bay	Georgian	4
+Port Phillip	The Bay|Port Phillip Bay	3
+Dublin Bay	Dublin	10
+Jade Bight	Jade Busen	5
+Monterey Bay	Monterey	2
+Neva Bay	Neva	1
+Bay of Gibraltar	bahía de Algeciras|Bay of Algeciras|Gibraltar	6,14
+Mezen Bay	Mezen	1
+Cardigan Bay	Cardigan	6
+Dvina Bay	Dvina	1
+East Korea Bay	Donghanman|East Korea
+Amur Bay	Amur	1
+Upper New York Bay	Bay of Saint Marguerite|Kanoono|Upper Bay|Upper Bay at New York Harbor|Upper New York	2
+Ungava Bay	Ungava	4
+Bay of All Saints	Bahia|All Saints Bay|Baia de Todos os Santos|Todos os Santos Bay|All Saints
+Subic Bay	Subic	15
+Bay of Vlorë	Vaona Bay|Vlorë
+Narragansett Bay	Narragansett	2
+Dubai Creek
+Gulf of Porto	Porto	12
+Baydaratskaya Bay	Baydaratskaya	1
+Gulf of İzmit	Gulf of Astacus|Gulf of Nicomedia|İzmit Körfezi|Astacene Gulf|İzmit	13
+Karkinit Bay	Karkinit	1,8
+Donuzlav		1,8
+Bay of Plenty	Plenty	17
+Zolotoy Rog		1
+Bay of Lübeck	Lübecker Bucht|Lübeck	5
+Pärnu Bay	Pärnu	18
+Vyborg Bay	Vyborg	1
+Eastern Scheldt	Oosterschelde
+Gulf of İzmir	Bay of Izmir|Bay of Smyrna|Gulf of Smyrna|Izmir Bay|Izmir Gulf|Smyrna Bay|Smyrna Gulf|Izmir Korfezi|Meletos gulf	13
+Loch Linnhe	An Linne Sheileach|outer Loch Linnhe|Loch Linnhe - An Linne Sheileach	6
+Laconian Gulf	Gulf of Laconia|Lakonikos Kolpos|Laconian	11
+Chaunskaya Bay	B. of Chaun.|B. of Tchaun|Bay of Chaunskaya|Bay of Tchaun|Chaun Bay|Chaunskaya|Chaunskaya B.|Tchaun Bay|Tchaunskaya Bay	1
+Gulf of Saros	Saros Bay|Saros	13
+False Bay	False
+Gydan Bay	Gydansky Bay|Gyda Gulf|Gydanskaya Bay|Gydan	1
+Ariake Sea	Ariake-kai	7
+Penzhina Bay	Penzhinskaya Guba|Penzhina	1
+Malian Gulf	Maliac Gulf|Malian	11
+Frobisher Bay	Frobisher	4
+Mobile Bay	Mobile	2,4
+Bay of Bangkok	Bangkok
+Strymonian Gulf	Orfano gulf|Strymonian	11
+Kane Basin		4,16
+Brunei Bay	Brunei
+Prydz Bay	Prydz
+Marguerite Bay	Margaret Bay|Marguerite
+Ussuri Bay	Ussuriyskiy Zaliv|Ussuri	1
+Kotzebue Sound		2
+Chosha Bay	Chëshskaya Guba|Chyosha Bay|Chosha	1
+Húnaflói		24
+Suruga Bay	Suruga	7
+Bay of Puck	Puck Bay|Zatoka Pucka|Puck
+Mirabello Bay	Mirabella Bay|Mirabello	11
+Famagusta Bay	Ammochostos Bay|Famagusta
+Lough Swilly		10
+Bay of Cádiz	Cádiz	14
+Aniva Bay	Zaliv Aniva|Aniva	1
+Jakarta Bay	Bay of Batavia|Teluk Jakarta|Jakarta	21
+Anabar Bay	Anabar	1
+Jiaozhou Bay	Chiao-chou Bay|Chiao-chou Wan|Jiaozhou Wan|Kiaochow Bay|Kiaochow Wan|Kiautschou Bay|Jiaozhou	9
+Bohai Bay	Bohai	9
+Lituya Bay	Lituya	2
+Dnieper–Bug estuary	Dnipro-Buh Estuary|Dnieper-Bug Estuary	8
+Uda Bay	Uda	1
+Ise Bay	Ise No Umi|Ise Wan|Ise	7
+Belfast Lough		6
+Bantry Bay	Bantry	10
+Karaginsky Gulf	Karaginsky zaliv|Karaginsky	1
+Luga Bay	Luga	1
+Amatique Bay	Bahía de Amatique|Amatique
+Anibare Bay	Anibare
+Haifa Bay	Haifa
+Vahsel Bay	Vahselbucht|Vahsel
+Antongil Bay	Antongil
+Chetumal Bay	Chetumal
+Bay of Arabat	Arabat	1,8
+Koporye Bay	Zaliv Koporskiy|Koporye	1
+Souda Bay	Órmos Soúdas|Órmos Soúdhas|Suda Bay|Souda	11
+Ao Phang Nga National Park
+Donegal Bay	Donegal	10
+Kolyuchin Bay	Kolyuchin	1
+Algoa Bay	Algoa
+Gizhigin Bay	Gizhiginskaya Guba|Gizhigin	1
+Yana Bay	Yana	1
+Türkmenbaşy Gulf	Türkmenbaşy
+Van Diemen Gulf	Northern Territory, Australia|Van Diemen Gulf, Northern Territory|Van Diemen	3
+Hope Bay, Antarctica	Hope Bay
+Kolyma Gulf	Kolyma	1
+Morphou Bay	Morphou
+Muni River	Estuaire du Mouni|Muni
+Morecambe Bay	Morikambé|Morecambe	6
+Bay of Baku	Bakı Buxtası|Baku
+Melville Bay	Melville Bugt|Melville	16
+Akrotiri Bay	Akrotiri
+Skjálfandi	Skjálfandaflói	24
+Laizhou Bay	Lai Chau Bay|Laizhou Wan|Laizhou	9
+Gulf of Guacanayabo	Guacanayabo
+Posyet Bay	Posyet	1
+Bounty Bay	Bounty
+Galveston Bay	Galveston Bay, TX|Galveston	2
+Queen Charlotte Sound		4
+Adventfjorden		20
+Kresta Bay	Kresta	1
+Robin Hood's Bay	Robin Hood's	6
+Mikawa Bay	Mikawa	7
+Lüderitz Bay	Angra Pequena|Lüderitz
+Elliott Bay	Duwamish Bay|Dwamish Bay|Elliott's Bay|Elliott	2
+Hall Basin		4,16
+Dingle Bay	Dingle	10
+Bay of San Miguel	San Miguel
+Cam Ranh Bay	Kam-ranh Bay|Vinh Cam Ranh|Cam Ranh
+Sulzberger Bay	Sulzberger
+Lützow-Holm Bay	Lützow-Holm
+Bay of Wismar	Wismarbucht|Wismar	5
+Bay of Greifswald	Greifswald	5
+Terra Nova Bay	Terra Nova
+Mutsu Bay	Mutsu	7
+Jamaica Bay	Jamaica	2
+Taui Bay	Taui	1
+Gelendzhik Bay	Gelendzhik	1
+Uchiura Bay	Eruption Bay|Funka Bay|Iburi Bay|Iburi Wan|Uchiuri Wan|Volcano Bay|Uchiura	7
+Milne Bay	Milne
+Sevastopol Bay	Sevastopol	1,8
+New York Bay	New York	2
+Matsalu Bay	Matsalu	18
+Moreton Bay	Moreton	3
+Pechenga Bay	Pechenga	1
+Tiksi Bay	Tiksi	1
+Golden Bay / Mohua	Golden|Mohua|Assassin Bay|Assassination Bay|Assassins Bay|Bay of the Assassins|Massacre Bay|Murderer's Bay|Golden Bay	17
+Suisun Bay	Suisun	2
+Jervis Bay	Jervis	3
+Buzzards Bay	Buzzards	2
+Chaleur Bay	Baie des Chaleurs|Bay of Chaleur|Chaleur	4
+Mont-Saint-Michel Bay	Mont-Saint-Michel	12
+Ballito	Ballito Bay
+Saldanha Bay	Saldanha
+Køge Bay	Køge Bugt|Køge	22
+Taman Bay	Taman	1
+Khaypudyr Bay	Khaypudyr	1
+Caswell Bay	Caswell	6
+San Pablo Bay	San Pablo	2
+Baie de Baly National Park	Parc national de la Baie de Baly
+Pamlico Sound		2
+Episkopi Bay	Episkopi
+Gulf of Tolo	Teluk Tolo|Tolo	21
+Toronean Gulf	Gulf of Toroneos|Toronaic Gulf|Toronean	11
+Gulf of Saint-Malo	Bay of Saint Malo|Normandy-Breton Gulf|Normano-Breton Gulf|Saint-Malo	6,12
+Placentia Bay	Placentia	4
+Commonwealth Bay	Commonwealth
+Amundsen Bay	Amundsen
+Gulf of Manfredonia	Golfo di Manfredonia|Manfredonia	25
+Toyama Bay	Toyama-wan|Toyama	7
+Clew Bay	Clew	10
+Arcachon Bay	Arcachon	12
+Green Bay	Bay of Green Bay|Green Bay (Lake Michigan)|Green	2
+Biscayne Bay	Santa Marta|Biscayne	2
+Hanauma Bay	Hanauma	2
+Killary Harbour		10
+Florida Bay	Florida	2
+Bombetoka Bay	Bombetoka
+Korfa Bay	Korfa	1
+Peggys Cove, Nova Scotia	Peggy's Cove	4
+Golfo di Cagliari	Golfo degli Angeli|Gulf of Cagliari|Gulf of the Angels	25
+Lower New York Bay	Lower Bay|Coenraets Bay|Godyns Bay|Lower Bay (NY and NJ)|Lower New York Bay (NY and NJ)|Lower-Bai|Port May|Lower New York	2
+Gulf of Kuşadası	Kousantasi Kioferzi|Gulf of Ephesus|Gulf of the Cayster|Kuşadası	11,13
+Norwegian Bay	Norske Bay|Norwegian	4
+Samaná Bay	Samaná
+Bay of Palma	Palma	14
+Loch Ewe		6
+Middendorff Bay	Middendorff	1
+Amur Liman	Amurskiy Liman	1
+Nordvik Bay	Bukhta Nordvik|Nordvik	1
+Golfo Nuevo	New Bay|Bay Sans Fond|Bay Sansfond|San Matias|San Matias Bay|St Matthew Bay
+Gulf of Gorgan	Gorgan Bay|Gorgan
+Swansea Bay	Swansea	6
+Saltsjön		19
+Hawke Bay	Hawke's Bay|Hawke	17
+Paradise Harbour	Paradise Bay|Paradise Harbor
+Hiroshima Bay	Hiroshima Wan|Hiroshima	7
+Wilhelmina Bay	Wilhelmina
+Admiralty Bay	Lasserre Bay|Admiralty	17
+Boston Harbor		2
+Ramla Bay	Ramla
+Cumberland Sound		4
+Temryuk Bay	Temryuk	1
+Bay of Bakar	Bakarski Zaljev|Bakar
+Matagorda Bay	Matagorda	2
+Newark Bay	Newark	2,6
+Nakhodka Bay	Zaliv Nakhodka|Gulf of America|Amerika Bay|Gulf of Amerika|Gulf of Nakhodka|Nakhodka	1
+Lammefjorden	Lammefjord	22
+Santa Monica Bay	Santa Monica	2
+Gulf of Çandarlı	Çandarlı	13
+Cromarty Firth	Caolas Chromba	6
+Kagoshima Bay	Kago-sima Bay|Kinkō Bay|Kagoshima	7
+Baía de São Marcos
+Tugur Bay	Tugurskiy Bay|Tugur	1
+Curio Bay	Curio	17
+Ambarchik Bay	Ambarchik	1
+Reloncaví Sound	Seno de Reloncaví	23
+Corral Bay	Corral	23
+Kuwait Bay	Kuwait
+Bay of Santander	Santander	14
+English Bay, Vancouver	English Bay	4
+Loch Broom		6
+Nagaev Bay	Bukhta Nagayeva|Nagayev Bay|Nagayeva Bay|Nagaev	1
+Wakasa Bay	Wakasa	7
+Novigrad Sea	Novigradsko More
+Vincennes Bay	Vincennes
+Cape Cod Bay	Cape Cod	2
+Dalian Bay	Talien-wan|Dalian	9
+Virgohamna		20
+Dallmann Bay	Dallmann
+Ōmura Bay	Ōmura	7
+Tralee Bay	Tralee	10
+Lake St. Lucia	Saint Lucia Bay
+Quiberon Bay	Baie de Quiberon|Quiberon	12
+Khroma Bay	Khromskaya Bay|Khroma	1
+Lazurnaya Bay	Shamora|Feldhausen Bay|Lazurnaya	1
+King Haakon Bay	King Haakon	6
+Myrtos Beach	Myrtos	11
+Ormoc Bay	Ormoc	15
+Dead Kultuk	Komsomolets Shyghanaghy (obsolete)
+Erebus Bay	Erebus
+Bay of Tangier	Tangier
+Conception Bay	Conception	4
+Anadyrsky Liman	Anadyrskiy Liman	1
+Suvla	Anafartlar Koyu|Suvla Bay	13
+Makadi Bay	Madinat Makadi|Makadi
+Hakata Bay	Hakata Wan|Hakata	7
+Berezan Estuary	Berezan Liman|Berezans’kyy Lyman|Berezanskyi Liman	8
+Providence Bay	Plover Bay|Providenii͡a Bay|Provideniya Bay|Providence	1
+Cardiff Bay	Cardiff	6
+Liverpool Bay	Liverpool	6
+Kolyma Bay	Kolyma	1
+Astrolabe Bay	Astrolabe
+Flandres Bay	Flandres
+Hughes Bay	Hughes
+Edward VIII Bay	Edward VIII
+Charcot Bay	Charcot
+Killala Bay	Killala	10
+Possession Bay	Possession	6
+Yuratski Bay	Yuratsky Lip|Yuratski	1
+Alofi Bay	Alofi
+Carmarthen Bay	Carmarthen	6
+Omulyakh Bay	Omulyakhskaya Bay|Omulyakh	1
+Corio Bay	Corio	3
+Djurgårdsbrunnsviken		19
+Gulf of Gemlik	Gulf of Moudania|Gemlik	13
+Yahorlyk Bay	Yagorlitskiy Bay|Yahorlyk	8
+Academy Bay	Akademii Bay|Academy	1
+Kizlyar Bay	Kizlyar	1
+Princess Charlotte Bay	Princess Charlotte	3
+Junk Bay	TKO|Junk Bay / Tseung Kwan O|Tseung Kwan O|Junk	9
+Lyme Bay	Lyme	6
+Saint George Bay	Saint George
+Godthul		6
+Robertson Bay	Robertson
+Yakutat Bay	Yakutat	2
+Geographe Bay	Geographe	3
+Yos Sudarso Bay	Yos Sudarso	21
+San Diego Bay	San Diego	2
+Batumi Bay	Batum Bay|Batumi
+Port Foster	ASPA-145
+Naama Bay	Naama
+Bay of Kaštela	Kastela Bay|Kaštela
+Gwatar Bay	Gwadar Bay|Gwatar
+Tacoma Narrows	The Narrows	2
+Walker Bay	Walker	4
+Gould Bay	Gould
+Atka Iceport
+Casey Bay	Casey
+Blacksod Bay	Blacksod	10
+Empress Augusta Bay	Empress Augusta
+Bay of Mali Ston	Mali Ston
+Penobscot Bay	Penobscot	2
+Andvord Bay	Andvord
+Bourgeois Fjord
+Erebus and Terror Gulf	Erebus and Terror
+Bandon Bay	Ao Ban Don|Bandon
+Héraðsflói	Heradsfloi	24
+Middelzee	Frisian Middelzee
+Queen Charlotte Sound / Tōtaranui	Tōtaranui|Queen Charlotte Sound	17
+Broken Bay	Broken	3
+Nipe Bay	Bahia de nipe|Nipe
+Baie des Anges		12
+Lamon Bay	Lamon	15
+Humboldt Bay	Humboldt	2
+Howe Sound		4
+Olga Bay	Olga	1
+Samborombón Bay	Samborombón
+Sarangani Bay	Sarangani	15
+Gulf of Salwah	Salwah
+La Concha Bay	bay of La Concha|La Concha	14
+Daya Bay	Bias Bay|Daya Wan|Daya	9
+Kaydak Inlet	Sor Kaydak
+Feodosia Gulf	Feodosia Bay|Feodosia	1,8
+Antsiranana Bay	Bay of Diego Suarez|Antsiranana
+Kealakekua Bay	Kealakekua	2
+Birchy Bay	Birchy	4
+Lisan Peninsula
+Ghoubbet-el-Kharab
+Encounter Bay	Encounter	3
+San Miguel Bay	San Miguel	15
+Plymouth Sound	The Sound	6
+Sint Anna Bay	Sint Anna Baai|Sint Anna
+Trinity Bay	Trinity	2,3,4
+Neko Harbour
+Tubli Bay	Tubli
+Kolga Bay	Kolga	18
+Doha Bay	Doha
+Foul Bay	Foul
+Block Bay	Block
+McDonald Bay	McDonald
+William Scoresby Bay	William Scoresby
+King George Sound	King George the Third's Sound|Menang Koort	3
+Beascochea Bay	Beascochea
+Port Charcot
+Laubeuf Fjord
+Moon Bay	Moon
+Poverty Bay	Tūranganui-a-Kiwa|Tūranganui-a-Kiwa / Poverty Bay|Poverty	17
+Repulse Bay	Repulse	9
+Royal Bay	Royal	6
+Bråviken		19
+Iligan Bay	Iligan	15
+Illana Bay	Illana	15
+Bay of Cárdenas	Bay of Jorge Cárdenas|Cárdenas
+Matavai Bay	Baie de Matavai|Matavai	12
+Pronchishcheva Bay	Bukhta Pronchishchevoy|Maria Pronchishcheva Bay|Pronchishcheva	1
+Baie de Somme	Bay of the Somme|Somme Bay	12
+Avatele Bay	Avatele
+Winter Quarters Bay	Winter Quarters
+Ebelyakh Bay	Ebelyakh	1
+Bakkaflói		24
+Ambas Bay	Ambas
+Bay of Ceuta	Ceuta	14
+Baía de São José
+Beppu Bay	Beppu	7
+Pegasus Bay	Pegasus	17
+Frigate Bay	Frigate
+Nemuro Bay	Nemuro	7
+Cumberland Bay	Cumberland	6
+Granite Harbour
+Gulf of Chania	Chania	11
+Deep Water Bay	Deep Water	9
+Mount's Bay	Mount's	6
+Glacier Bay Basin	Glacier Bay	2
+San Pedro Bay	San Pedro	2,15,23
+Kabira Bay	Kabira	7
+Ago Bay	Ago	7
+Bay of Bourgneuf	Bourgneuf	12
+Baie de Seine	Baie de la Seine	12
+Tendrivska Bay	Gulf of Tendra|Tendrivska	8
+Stromness Bay	Stromness	6
+Firth of Thames		17
+St Brides Bay	St Brides	6
+Diomede Bay	Diomede	1
+Tosa Bay	Tosa Gulf|Tosa	7
+Aomori Bay	Aomori	7
+Hara Bay	Hara	18
+Dundalk Bay	Cuan Dhun Dealgan|Dundalk	10
+North Star Bay	Bylot Sound|Thule Harbor|North Star	16
+Porto Grande Bay	Porto Grande|Mindelo Bay|Porto Grande, Cape Verde
+Palk Bay	Palk
+Hull Bay	Hull
+Lazarev Bay	Lazarev
+Wood Bay	Wood
+Okuma Bay	Okuma
+Three Saints Bay	Three Saints	2
+Bay of Fires	Bay of Fires, Tasmania|larapuna|Fires	3
+Inútil Bay	Inútil	23
+Darbel Bay	Darbel
+Telefon Bay	Telefon
+Neny Fjord
+Bay of Aarhus	Aarhus	22
+Rameau Inlet
+Ezcurra Inlet
+Cabinet Inlet
+St Austell Bay	Saint Austell Bay|St Austell Bay, Cornwall|St Austell	6
+Holme Bay	Holme
+Baie des Trépassés		12
+Brunnsviken		19
+Batangas Bay	Batangas	15
+Mirs Bay	Dapeng Wan|Mirs	9
+Nowe Warpno Lake	Neuwarper See	5
+Nushagak Bay	Nushagak	2
+Queen Maud Bay	Queen Maud	6
+Manza Bay	Manza
+Wager Bay	Wager	4
+Cumberland East Bay	Cumberland East	6
+Colesbukta	Coles Bay	20
+Drakes Bay	Drakes	2
+Ana Chaves Bay	Baía de Ana Chaves|Ana Chaves
+Bay of Concepción	Concepción	23
+Bay of Montevideo	Bahía de Montevideo|Montevideo Bay|Montevideo
+Saint Lawrence Bay, Chukotka	Zaliv Lavrentiya|Saint Lawrence Bay	1
+Tayabas Bay	Tayabas	15
+Deep Bay, China	Shenzhen Bay|Hau Hoi Wan|Deep Bay	9
+Bay of Skaill	Skaill	6
+Kuskokwim Bay	Kuskokwim	2
+Sibuguey Bay	Sibuguey	15
+Apalachee Bay	Apalachee	2
+Bay of Santa Clara	Bahía de Santa Clara|Santa Clara
+Golfo de los Mosquitos	Bay of Mosquitia|Mosquito Gulf|Bahía de Mosquítia
+Fortuna Bay	Fortuna	6
+Dunmanus Bay	Dunmanus	10
+Weymouth Bay	Weymouth	6
+Bay of Porto Palermo	Gjiri i Palermos|Porto Palermo
+Kerch Bay	Kerch	1,8
+Passamaquoddy Bay	Passamaquoddy	2,4
+Gold Harbour		6
+Neptune's Bellows
+Fortune Bay	Fortune	4
+Lady Franklin Bay	Lady Franklin	4
+Baie de Douarnenez		12
+St Andrews Bay, South Georgia	St Andrews Bay	6
+Aransas Bay	Aransas	2
+Penkigney Bay	Bukhta Penkigney|Konyam Bay|Penkegnei|Penkegnei Bay|Penkegney|Penkegney Bay|Penkigney	1
+Homebush Bay	Homebush	3
+Grays Harbor	Bullfinch's Harbor|Puerto Grek|Whitbey Harbour	2
+Loch a' Chàirn Bhàin	Loch Cairnbawn	6
+Liscannor Bay	Liscannor	10
+Vostok Bay	Vostok	1
+Tanahmerah Bay	Tanahmerah	21
+Salamis Bay	Salamis	11
+Tagalaht		18
+Sonmiani Bay	Sonmiani
+St. Margarets Bay, Nova Scotia	St. Margaret Bay|St. Margaret’s Bay	4
+Sligo Bay	Sligo	10
+Yevpatoria Bay	Yevpatoria	1,8
+Yalong Bay	Gallong Bay|Gelang Bay|Yalong Bay National Resort|Yalong Wan|Yalong	9
+Ġnejna Bay	Ġnejna
+Beşik Bay, Çanakkale	Besika Bay|Beşik Bay	13
+Muuga Bay	Muuga	18
+Whalers Bay	Whalers
+Stockholms ström	Strömmen	19
+St Ives Bay	St Ives	6
+Oro Bay	Oro
+Rennick Bay	Rennick
+Davies Bay	Davies
+Eltanin Bay	Eltanin
+Schokalsky Bay	Schokalsky
+Ronne Entrance
+Posadowsky Bay	Posadowsky
+Barrier Bay	Barrier
+Röhss Bay	Röhss
+Iris Bay	Iris	6
+Ob' Bay	Ob'
+Amanda Bay	ASPA-169|Hovde Cove|Amanda
+Mikkelsen Bay	Mikkelsen
+Discovery Bay	ASPA-144|Bahia Chile|Chile Bay|Discovery	3
+Bigourdan Fjord
+Gardner Inlet
+Peale Inlet
+Scar Inlet
+Casey Inlet
+King George Bay	King George	6
+Lady Newnes Bay	Lady Newnes
+Mahim Bay	Mahim
+Kayak Bay	Kayak
+Biscoe Bay	Biscoe
+Eyrie Bay	Eyrie
+Galápagos Cove
+Cabut Cove
+Newcomb Bay	Newcomb
+Norvegia Bay	Norvegia
+Butuan Bay	Butuan	15
+Achterwasser		5
+Kimbe Bay	Kimbe
+Resolute Bay	Resolute	4
+Broadhaven Bay	Broadhaven	10
+Magdalena Bay	Magdalena
+Aðalvík		24
+Balayan Bay	Balayan	15
+Leybucht		5
+Spirits Bay	Piwhane|Piwhane Bay|Spirits Bay (Piwhane Bay)|Piwhane / Spirits Bay|Spirits	17
+Cleveland Bay	Cleveland	3
+Resurrection Bay	Resurrection	2
+Great Sound		6
+Western Port	Western Port Bay|Westernport|Westernport Bay	3
+Faddey Bay	Faddey	1
+Brouton Bay	Brouton	1
+Falmouth Harbour
+Simsa Bay	Simsa	1
+Kozhevnikova Bay	Kozhevnikova	1
+Asō Bay	Asō Wan|あそうわん|浅茅湾|Asō	7
+Bracklesham Bay	Bracklesham	6
+Laholm Bay	Laholm Gulf|Laholm	19
+Lopphavet		20
+Casco Bay	Casco	2
+Eddrachillis Bay	Eddrachillis	6
+Tjuvfjorden		20
+Mġarr ix-Xini
+Disenchantment Bay	Disenchantment	2
+Mulroy Bay	Mulroy	10
+Loch Kishorn		6
+Macquarie Harbour	Macquarie Harbour, Tasmania	3
+Sukhyi Estuary	Sukhyi lyman	8
+Great Adzhalyk Estuary	Dofinivka Estuary	8
+Ojo de Liebre Lagoon	Laguna Ojo de Liebre
+Rhode Island Sound		2
+Dove Bay	Dove Bugt|Dove	16
+Storm Bay	Storm	3
+Marajó Bay	Baia Marajo|Marajó
+Brittas Bay	Brittas	10
+Sheephaven Bay	Sheep Haven|Sheephaven	10
+Mackenzie Bay, Canada	Mackenzie Bay	4
+Onemen Bay	Zaliv Onemen|Onemen	1
+Trunk Bay	Trunk	2
+Sudak Bay	Sudak	1,8
+Elsehul		6
+Cala Llombards	Playa Llombards	14
+Hilo Bay	Hilo	2
+Panama Bay	Bahía de Panamá|Panama
+Bonne Bay	Bonne	4
+Bay of Quinte	Quinte	4
+Grama Bay	Grama
+Panguil Bay	Panguil	15
+Bute Inlet		4
+Chequamegon Bay	Chequamegon	2
+Caernarfon Bay	Caernarfon	6
+Bay of Txingudi	Txingudi	12,14
+Menai Bay	Menai
+Limon Bay	Bahía Limón|Limon
+Kachemak Bay	Kachemak	2
+Saginaw Bay	Saginaw	2
+South Taranaki Bight		17
+Toetoes Bay	Toetoes	17
+Tremadog Bay	Bae Tremadog|Tremadoc Bay|Tremadog	6
+Pegwell Bay	Pegwell	6
+Berkeley Sound		6
+Belcher Bay	Belcher	9
+Bay of Arguin	Baie d'Arguin|Arguin
+Tung Chung Bay	Tung Chung	9
+Balaklava Bay	Balaklava	1,8
+Hound Bay	Hound	6
+Maxwell Bay	Maxwell	4
+Ishikari Bay	Ishikari	7
+Ålbæk Bugt		22
+Saleh Bay	Saleh	21
+Thunder Bay	Thunder	2,4
+Marigot Bay	Marigot
+Sendai Bay	Sendai	7
+Rodney Bay	Rodney
+Bahía Lomas	Lomas Bay	23
+Moubray Bay	Moubray
+Rosita Harbour		6
+Indian Arm		4
+Notre Dame Bay	Notre Dame	4
+Horseshoe Bay, West Vancouver	Horseshoe Bay, British Columbia|Horseshoe Bay	4
+Phaleron Bay	Phaleron	11
+Portage Bay	Portage	2
+Porpoise Bay, Antarctica	Porpoise Bay
+Odyan Bay	Zaliv Odyan|Odyan	1
+Morgan Inlet
+Violante Inlet
+Larsen Inlet
+Waddington Bay	Waddington
+Duse Bay	Duse
+Fossil Bight
+Hidden Bay	Hidden
+Hill Bay	Hill
+Auvert Bay	Auvert
+Chiriguano Bay	Chiriguano
+Curtiss Bay	Curtiss
+Bouquet Bay	Bouquet
+Breid Bay	Breidvika|Breid
+Iceberg Bay	Iceberg
+Murphy Inlet
+Mill Inlet
+Mackellar Inlet
+Martel Inlet
+Whirlwind Inlet	Whirlwind Inlet, Antarctica
+Ferrero Bay	Ferrero
+Carlota Cove
+Vestvika Bay	Vestvika
+Dorian Bay	Dorian
+Rymill Bay	Rymill
+Girard Bay	Girard
+Stack Bay	Stack
+Duperré Bay	Duperré
+Guyou Bay	Guyou
+Baba Tonka Cove
+Bruix Cove
+Micalvi Cove	Caleta Beltran|Ensenada Micalvi
+Wise Bay	Wise
+Osogovo Bay	Osogovo
+Collins Harbour
+Hero Bay	Hero
+Penney Bay	Penney
+Paulding Bay	Paulding
+Land Bay	Land
+Eyres Bay	Eyres
+Seraph Bay	Seraph
+Colvocoresses Bay	Colvocoresses
+Sandy Bay, Gibraltar	Sandy Bay
+Ainsworth Bay, Antarctica	Ainsworth Bay
+Adams Fjord	Bukhta Semerka|Bukhta Semyorka|Seven Bay
+Langnes Fjord
+Guajará Bay	Baía do Guajará|Guajará
+Victor Bay	Victor
+Buls Bay	Buls
+Doolette Bay	Doolette
+Murphy Bay	Murphy
+Sandefjord Cove
+Leroux Bay	Leroux
+Ryder Bay Islands Important Bird Area	Ryder Bay
+Bay of Winds	Winds
+Seal Bay	Seal	23
+Suncheon Bay	Suncheon Bay Nature Reserve|Suncheon
+Vedena Cove
+Evans Cove
+MacKenzie Bay	MacKenzie	16
+Sandwood Bay	Sandwood	6
+Chignecto Bay	Chignecto	4
+Honeymoon Bay, Yilan	Honeymoon Bay
+Gaspé Bay	Baie de Gaspé|Gaspé	4
+South Bay	ASPA-146|South Bay, Doumer Island, Palmer Archipelago|South	2,4
+Oviedo Cove
+Grand Traverse Bay	Grand Traverse	2
+Sandusky Bay	Sandusky	2
+Gulf of Argostoli	Gulf of Argostolion|Argostoli	11
+Hare Bay	Hare	4
+Icy Bay	Icy	2
+Mercury Bay	Mercury	17
+Porto Conte		25
+Raritan Bay	Raritan	2
+Copano Bay	Copano	2
+Loch Gilp		6
+Hammarby Sjö		19
+Red Wharf Bay	Traeth Coch|Red Wharf	6
+Bernacchi Bay	Bernacchi
+Bay of Buena Vista	Buena Vista
+East Loch Tarbert		6
+Admiralty Inlet	Admiralty Sound|Ensenada de Caamano	2,4
+Hercules Bay	Hercules	6
+Aspy Bay	Aspy	4
+Dapeng Bay	Dapeng Wan|Toko Bay|Dapeng
+Tide Cove	Sha Tin Hoi	9
+Lampung Bay	Teluk Lampung|Lampung	21
+Loch Seaforth		6
+Hung Hom Bay	Hung Hom	9
+West Loch Tarbert	West Loch Tarbert, Outer Hebrides	6
+Trygghamna		20
+Ho Bay	Ho Bugt	22
+College Fjord	College Fiord	2
+Roebuck Bay	Roebuck	3
+Carlisle Bay, Barbados	Carlisle Bay
+Barataria Bay	Barataria	2
+Lewis Bay	Lewis
+Bahia Honda
+Bahia Portete	Bahia Portete (La Guajira, Colombia)
+Bellingham Bay	Bahia de Gaston|Ballsom Bay|Bellingham	2
+Chedabucto Bay	Chedabucto	4
+New Harbour
+Palliser Bay	Palliser	17
+Boundary Bay	Mud Bay|Boca de Bodega|Boca de Florida Blanca|Ensenada del Engano|Boundary	2,4
+Bottom Bay	Bottom
+Bonavista Bay	Bonavista	4
+Bullenbaai
+Waimea Bay	Waimea Bay, Hawaii|Waimea Bay, Oahu|Waimea	2
+Cawsand Bay	Cawsand	6
+Castle Peak Bay	Tsing Shan Wan|Castle Peak	9
+Blanca Bay	Bahía Blanca|Blanca
+Barguzinsky Bay	Barguzinskiy Zaliv|Barguzinsky	1
+Bolshaya Volokovaya	Guba Bol'shaya Volokovaya	1
+Bluff Cove	Fitzroy Basin|Port Pleasant	6
+Recherche Bay	Recherche	3
+Worbarrow Bay	Worbarrow	6
+Gare Loch		6
+Ancón de Sardinas
+Whitsand Bay	Whitsand	6
+Undine South Harbour		6
+Wilson Harbour		6
+Hoi Ha Wan		9
+Baie de Bouéni		12
+Three Cliffs Bay	Three Cliff Bay|Three Cliffs	6
+Cumberland West Bay	Cumberland West	6
+Dickenson Bay	Dickenson
+Miyako Bay	Miyako	7
+Obama Bay	Obama	7
+Dōkai Bay	Dōkai Wan|どうかいわん|洞海湾|Dōkai	7
+Esbensen Bay	Esbensen	6
+Farm Cove, New South Wales	Woccanmagully|Farm Cove	3
+Matilda Bay	Crawley Bay|Currie's Bay|Sutherland's Bay|Matilda	3
+Wallabout Bay	Wallabout	2
+Banten Bay	Bantam Bay|Banten	21
+Nestucca Bay	Nestucca	2
+Small Adzhalyk Estuary	Hryhorivsky Estuary	8
+Crater Bay	Crater	1
+Store Lungegårdsvannet		20
+Corozal Bay	Corozal
+St Justinian	Porth Stinan|Porthstinian|St Justinian's	6
+Ulban Bay	Ul'banskiy Bay|Ulban	1
+Phyllis Bay	Phyllis	6
+Shchastya Bay	Shchastya	1
+Zashchitnaya Bay	Zashchitnaya	1
+Hohwacht Bay	Hohwacht	5
+Pipervika		20
+Sibolga Bay	Teluk Sibolga|Sibolga	21
+Poole Bay	Bournemouth Bay|Poole	6
+Mercy Bay	Mercy	4
+Eru Bay	Eru	18
+Käsmu Bay	Käsmu	18
+Palu Bay	Teluk Palu|Palu	21
+Semangka Bay	Teluk Semangka|Keyser's Bay|Semanko|Semangka	21
+Cordelia Bay	Cordelia	6
+Leningradskiy Bay	Leningradskiy
+Gusinaya Bay	Gusinaya	1
+Prestrud Inlet
+Engelskbukta		20
+Cockburn Sound		3
+Darvel Bay	Darvel
+Deception Pass		2
+Jiquilisco Bay	Jiquilisco
+Joss House Bay	Tai Miu Wan|Joss House	9
+Kasatka Bay	Hitokappu Bay|Kasatka	1
+Cala Vadella	Platja de Vedella	14
+Plymouth Bay	Plymouth	2
+Cloudy Bay	Te Koko-o-Kupe / Cloudy Bay|Cloudy	3,17
+Kazakh Bay	Kazakh
+Allen Bay	Allen	6
+Keem Bay	Keem	10
+Sanya Bay	Sanya	9
+Schlieper Bay	Schlieper	6
+Sebakor Bay	Sebakor	21
+Macajalar Bay	Macajalar	15
+Miyazu Bay	Miyazu	7
+San Carlos Water		6
+Babushkin Bay	Babushkin	1
+Stanley Bay, Hong Kong	Stanley Bay	9
+Kyle of Durness	Caolas Dhiùranais	6
+Pendulum Cove
+Sellyakh Bay	Sellyakhskaya Guba|Sellyakh	1
+Mahone Bay	Mahone	4
+Honda Bay	Honda	15
+Queen Charlotte Bay	Queen Charlotte	6
+Prince Albert Sound	Kangiryuaq	4
+Ranvik Bay	Ranvik
+Tomales Bay	Tomales	2
+Tow Bay	Tow	6
+Antarctic Bay	Antarctic	6,16
+Anchorage Bay	Anchorage	6
+Assistance Bay	Assistance	6
+Bay of Anfile	Amphila Bay|Anfile
+Ample Bay	Ample	6
+Arthur Harbour
+Katastrophenbucht
+Bahía Drake
+Backdoor Bay	Backdoor
+Bacoor Bay	Bacoor	15
+Baler Bay	Baler	15
+Balluta Bay	Balluta
+Bay of Islands, Newfoundland and Labrador	Bay of Islands|Islands, Newfoundland and Labrador	4
+Bay of Kompong Som	Baie  de  Kampong  Som|Chhak  Kampong  Saom|Kompong Som
+Edsviken	Edsviken coastal water body	19
+Philbin Inlet
+Cadwalader Inlet
+Sweeny Inlet
+Schott Inlet
+Trail Inlet
+Charlotte Bay	Charlotte
+Corinthian Bay	Corinthian	3
+Wright Inlet
+Deloncle Bay	Deloncle
+Hanusse Bay	Hanusse
+Börgen Bay	Börgen
+Barilari Bay	Barilari
+Calmette Bay	Calmette
+Lanchester Bay	Lanchester
+Stonehouse Bay	Stonehouse
+Collins Bay	Collins
+Bancroft Bay	Bancroft
+Avicenna Bay	Avicenna
+Carlsson Bay	Carlsson
+Khmara Bay	Khmara
+Wheeler Bay	Wheeler
+Henry Inlet
+Lamplugh Inlet
+Koether Inlet
+Kirwan Inlet
+Skelton Inlet
+Howkins Inlet
+Constellation Inlet
+Hilton Inlet
+Hercules Inlet
+Odom Inlet
+Couzens Bay	Couzens
+Mitchell Cove
+Haskovo Cove
+Aitken Cove
+Iquique Cove	Caleta Iquique
+Marian Cove
+Eagle Cove
+Gin Cove
+Lanusse Bay	Lanusse
+Stefansson Bay	Stefansson
+Taynaya Bay	Taynaya
+Byvågen Bay	Byvågen
+Tangekilen Bay	Tangekilen
+Rundvåg Bay	Rundvåg
+Djupvika Bay	Djupvika
+Lednikov Bay	Lednikov
+South West Bay	South West	3
+Fournier Bay	Fournier
+Penguin Bight
+Spit Bay	Spit	3
+Holtedahl Bay	Holtedahl
+Jordanoff Bay	Jordanoff
+Suspiros Bay	Suspiros
+Mikkelsen Harbour	Mikkelsen Harbor
+Barclay Bay	Barclay
+Guayaquil Bay	Guayaquil
+Fumarole Bay	Primero de Mayo Bay|Fumarole
+Legru Bay	Legru
+New Plymouth
+Henry Bay	Henry
+Glade Bay	Glade
+O'Brien Bay	O'Brien
+Fladerer Bay	Fladerer
+Couperin Bay	Couperin
+Harald Bay	Harald
+Salmon Bay	Davis Bay|Salmon	2
+Sparkes Bay	Sparkes
+Harmon Bay	Harmon
+Maury Bay	Maury
+Edgell Bay	Edgell
+Cranton Bay	Cranton
+Alasheyev Bight
+Bay of Meldorf	Meldorf Bay|Meldorf	5
+Shingle Cove
+Stevenson Cove
+Ardley Cove
+Magnet Bay	Magnet
+Watt Bay	Watt
+Ravin Bay	Ravin
+Sentry Cove
+Bertodano Bay	Bertodano
+Årstaviken		19
+Wagoner Inlet
+Wüst Inlet
+Lehrke Inlet
+Bowman Inlet
+Mundraga Bay	Rott Inlet|Mundraga
+Security Bay	Security
+Bigo Bay	Bigo
+Lafond Bay	Lafond
+Brekilen Bay	Brekilen
+Farr Bay	Farr
+Hamna Bay	Hamna
+Oom Bay	Oom
+Breidvåg Bight
+Harmony Cove
+Bogomil Cove
+Varvara Cove
+Mutton Cove, Biscoe Islands
+Recess Cove
+Neupokoyev Bight
+Milford Haven Waterway	Milford Haven	6
+Zavratnica
+Asan Bay	Asan-man|Asan
+Gander Bay	Gander	4
+Frida Hole		6
+Piccard Cove
+Torinosu Cove
+Shumskiy Cove
+Drew Cove
+Hamilton Bay	Hamilton	6
+Sorsogon Bay	Sorsogon	15
+Gruinard Bay	Camas Ghruinneard|Gruinard	6
+Haitang Bay	Haitang Wan|Haitang	9
+Half Moon Bay, Saudi Arabia	Half Moon Bay
+Malpeque Bay	Malpeque	4
+Petre Bay	Petre	17
+Esperance Bay	Esperance	3
+Port Joli, Nova Scotia	Port Joli	4
+Acul Bay	Acul
+Armier Bay	Armier
+San Julian Bay	San Julian	14
+San Sebastián Bay	Bahía San Sebastián|San Sebastián
+Bedford Basin		4
+Aberlady Bay	Aberlady	6
+Charleston Harbor		2
+Bonne Nuit
+Dulas Bay	Dulas	6
+Conwy Bay	Conway Bay|Conwy	6
+Woodbridge Bay	Woodbridge
+Half Moon Bay	Half Moon	2,4
+Horseshoe Harbour	Horseshoe Harbor
+Rupert Bay	Baie de Rupert|Rupert	4
+Paardenbaai	Horse Bay
+Tripp Bay	Tripp
+Pine Island Bay	Pine Island
+Terror Bay	Terror	4
+Colwell Bay	Colwell	6
+Committee Bay	Committee	4
+Twofold Bay	Twofold	3
+Trepassey Bay	Trepassey	4
+Kamishak Bay	Kamishak	2
+Baie Norvégienne		12
+St. Marys Bay, Nova Scotia	St. Mary Bay|St. Mary’s Bay	4
+Wohlschlag Bay	Wohlschlag
+Barnegat Bay	Barnegat	2
+Camaret Bay	Camaret	12
+Choiseul Bay	Choiseul
+Corpus Christi Bay	Corpus Christi	2
+Kangerluarsunnguaq Bay	Kangerluarsunnguaq	16
+Bridgwater Bay	Bridgwater	6
+Bucareli Bay	Bucareli	2
+Buckley Bay	Buckley	4
+Buyat Bay	Teluk Buyat|Buyat	21
+Dikili Gulf	Gulf of Dikili|Dikili	13
+Camp Bay	Camp	6
+Willapa Bay	South Bay|Shoalwater Bay|Whitby Harbor|Ats-mitl|Ensenada de Mal Arrimo|Showalter Bay|Willapah Bay|Willapa	2
+Chi Ma Wan		9
+Church Bay, South Georgia	Church Bay	6
+Voryema Bay	Finnbukta|Voryema	1,20
+Malaya Volokovaya	Malaya Volokovaya Guba	1
+Pampa Passage	Freud Passage
+Tsam Chuk Wan		9
+Vũng Rô Bay	Port Ongro|Vũng Rô
+Walcott Bay	Walcott
+White Bay	White	3,4
+Windless Bight
+Bai Tu Long Bay	Bai Tu Long
+Da Nang Bay	Baie de Tourane|Tourane Bay|Da Nang
+South Bay, Hong Kong	South Bay	9
+Tai Tam Bay	Tai Tam	9
+Long Ke Wan		9
+Palanderbukta		20
+Daimari
+Windy Cove		6
+Whitesand Bay	Whitesand	6
+Xiamen Bay	Xiamen	9
+Taiya Inlet		2
+Te Waewae Bay	Te Waewae	17
+Vågen, Bergen		20
+Yule Bay	Yule
+Étienne Fjord
+Käina Bay	Käina	18
+Doubtful Bay	Doubtful	6
+Conset Bay	Conset
+Cook Bay	Cook	6
+Coral Bay, Cyprus	Coral Bay
+Discovery Bay, Washington	Discovery Bay|Discovery Bay, WA	2
+Ard na Caithne	Smerwick	10
+Franklin Bay	Franklin	4
+Ellefsen Harbour	Ellefsen Harbor
+Enten Bay	Enten	6
+Fomm ir-Riħ
+Foul Bay, Barbados	Foul Bay
+Bay of Saint-Augustin	Saint-Augustin
+Kalø Vig		22
+Wide Bay, Papua New Guinea	Wide Bay
+Shirleys Bay	Shirleys	4
+Marudu Bay	Teluk Marudu|Marudu
+Grankullaviken		19
+Runswick Bay	Runswick	6
+Oxwich Bay	Oxwich	6
+Pelly Bay	Pelly	4
+Novosilski Bay	Novosilski	6
+Opunohu Bay	Opunohu	12
+Paracas Bay	Paracas
+Paynes Bay, Barbados	Paynes Bay
+Seno Otway	Otway Sound	23
+Zubovskaya Bay	Zubovskaya Lip|Zubovskaya	1
+Baie de Sangareya
+Palabuhanratu Bay	Wine-Coopers Bay|Pelabuhanratu Bay|Palabuhanratu	21
+Fishguard Bay	Fishguard	6
+Porth Neigwl	Hell's Mouth	6
+Stomoplo
+Mercers Creek Bay	Mercers Creek
+Nakagusuku Bay	Buckner Bay|Nakagusuku-wan|Nakagusuku	7
+Negishi Bay	Mississippi Bay|Isogo Bay|Negishi	7
+Nim Shue Wan		9
+Jacobsen Bight		6
+Kāneʻohe Bay	Kāneʻohe	2
+Ladder Bay	Ladder Bay, Saba|Ladder
+Bay of Linton	Linton Bay|Linton	6
+Porlock Bay	Porlock	6
+Pressure Bay	Pressure
+San Juan Bay	Bahía de San Juan|San Juan Bay (Puerto Rico)|San Juan	2
+Tumon Bay	Tumon	2
+Coronado Bay	Coronado
+Kondopoga Bay	Kondopoga	1
+Cala Mitjana		14
+Chantrey Inlet		4
+Claggain Bay	Claggain	6
+Umivik Bay	Umivik	16
+Agat Bay	Agat	2
+Lighthouse Bay	Lighthouse	6
+Kainan Bay	Kainan
+Musa Bay	Khor Musa|Khowr-e Mūsá|Khoor Moosa|Ḵowr-e Musā|Ḵor-e Musā|Musa
+Bideford Bay	Barnstaple Bay|Bideford	6
+Big Wave Bay, Hong Kong Island		9
+Bjornstadt Bay	Bjornstadt	6
+Rogged Bay	Rogged	6
+Sandy Bay, Hong Kong	Sandy Bay	9
+Middle Bay	Chung Wan|Middle
+Allia Bay	Allia
+Sitka Bay	Sitka	6
+Mikoyan Bay	Zaliv Mikoyana|Mikoyan	1
+Luzhin Bay	Bukhta Luzhina|Luzhin	1
+Yawri Bay	Yawri
+Scotia Bay	Scotia
+San Antonio Bay	San Antonio	2
+Right Whale Bay	Right Whale	6
+Tanga Bay	Tanga
+Shilshole Bay	Salmon Bay|Shilshole	2
+Smith Inlet
+Humber Bay	Humber	4
+Nottawasaga Bay	Nottawasaga	4
+St Magnus Bay	Saint Magnus Bay|St Magnus	6
+Cook's Bay	Baie de Cook|Cook's Bay (French Polynesia)|Cook's	4,12
+Cetti Bay	Cetti	2
+Huon Bay	Huon
+Olenya Bay	Olenya Guba|Olenya	1
+Shoalwater Bay	Shoalwater	3
+Sok Kwu Wan		9
+Mallows Bay	Mallows	2
+Markham Bay	Markham
+Maunalua Bay	Maunalua	2
+Mechanics Bay	Mechanics	3
+South Friar's Bay	South Friar's
+Sruwaddacon Bay	Sruwaddacon	10
+Starling Inlet	Sha Tau Kok Hoi	9
+Start Bay	Start	6
+Gulf of Mersin	Mersin Bay|Mersin	13
+Chiaia di Luna		25
+Bahía Cook		23
+Bay of Exploits	Exploits	4
+Cala Burantino		25
+Armour Inlet
+Seligman Inlet
+Kerr Inlet
+Hamburg Bay	Hamburghafen|Hamburg
+Protection Cove
+Square Bay	Square
+Patagonia Bay	Patagonia
+Kvarsnes Bay	Kvarsnes
+Whistling Bay	Whistling
+Perrier Bay	Perrier
+Lystad Bay	Lystad
+Krivina Bay	Krivina
+Andersen Harbor
+Fliess Bay	Fliess
+Dalgliesh Bay	Dalgliesh
+Sheila Cove
+Whisky Bay	Whisky
+Taniwha Cove
+Willett Cove
+Hydrographers Cove
+Piner Bay	Piner
+Paz Cove
+Shirreff Cove
+Perry Bay	Perry
+Hardy Cove
+Mackintosh Cove
+Methuen Cove
+Cardozo Cove
+Lussich Cove
+Goulden Cove
+Johnsons Dock
+Mill Cove, Antarctica	Mill Cove
+Jambelí Cove
+Monsimet Cove
+Nordbukta
+Galata Cove
+Hackapike Bay	Hackapike
+Holluschickie Bay	Holluschickie
+Malmgren Bay	Malmgren
+Roland Bay	Roland
+Glaciologist Bay	Glaciologist
+Doggers Bay	Doggers
+Nilsen Bay	Nilsen
+Krylvika Bight
+Skallevika
+Golubaya Bay	Golubaya
+Proshchaniya Bay	Proshchaniya
+Hovde Bay	Lützow-Holm Bay|Hovde
+Kjukevåg Bay	Kjukevåg
+Fishtrap Cove
+Hugershoff Cove
+Cangrejo Cove
+Killermet Cove
+Giffard Cove
+Libois Bay	Libois
+Lauzanne Cove
+Lagarrigue Cove
+Lester Cove
+Rund Bay	Rund
+Inverleith Harbour
+Pastorizo Bay	Pastorizo
+Belimel Bay	Belimel
+Wylie Bay	Wylie
+Salpêtrière Bay	Salpêtrière
+Haddon Bay	Haddon
+Harmanli Cove
+Neny Bay	Neny
+Zubov Bay	Zubov
+Cummings Cove
+Emerald Cove
+Inepta Cove
+Port Jebsen
+Hersilia Cove
+Sherratt Bay	Sherratt
+Bothy Bay	Bothy
+Blythe Bay	Blythe
+Brunow Bay	Brunow
+Vasilev Bay	Vasilev
+Glacier Bight
+Spooner Bay	Spooner
+Davis Anchorage
+Cemetery Bay	Cemetery
+Freeth Bay	Freeth
+Pankratz Bay	Pankratz
+Ledda Bay	Ledda
+Siniff Bay	Siniff
+Lauritzen Bay	Lauritzen
+Larvik Harbour
+Emperor Bay	Emperor
+Darwin Harbour		3
+Powell Cove
+Ramsey Bay	Ramsey
+Saint Martha Cove
+Dokkene Coves
+Odrin Bay	Odrin
+Foca Cove
+Parasite Bay	Parasite
+Ionosphere Bay	Ionosphere
+Hurst Bay	Hurst
+Rodman Cove	Emma Cove
+Croft Bay	Croft
+McGrady Cove
+Deakin Bay	Deakin
+Emona Anchorage
+Fljótavík		24
+Camas Uig		6
+Hero Inlet
+Cacapon Inlet
+Bahia Adair	Adair Bay|Bahía de Adair
+Mansa Cove
+Rockingham Bay	Rockingham	3
+Rocky Cove
+Ranvika
+Milburn Bay	Milburn
+Rockpepper Bay	Rockpepper
+Lapeyrère Bay	Lapeyrere-Bucht|Lapeyrère
+Noonan Cove
+Norma Cove
+Brandy Bay	Brandy
+Aogōri Bay	Aogōri
+Fletta Bay	Fletta
+Dublitskiy Bay	Dublitskiy
+Allison Bay	Allison
+Pryamougol'naya Bay	Pryamougol'naya
+Wright Bay	Wright
+Heidemann Bay	Heidemann
+Sebastián Vizcaíno Bay	Sebastián Vizcaíno
+Alum Bay	Alum	6
+Nishava Cove
+Crane Cove
+Caliper Cove
+Mizukuguri Cove
+Langpollen Cove
+Akkuratnaya Cove
+Cave Bay	Cave	3
+Bainmedart Cove
+Bleue Cove
+Mascías Cove
+Karelin Bay	Karelin
+Frederick Henry Bay	Frederick Henry	3
+Gaul Cove
+Français Cove
+Henri Freycinet Harbour	Freycinet Estuary	3
+Fulmar Bay	Fulmar
+Gibbon Bay	Gibbon
+Gills Bay	Gills	6
+Atlas Cove		3
+Salvesen Cove
+Caloplaca Cove
+Bednarz Cove
+Geographers Cove
+Scree Cove
+Oscar Cove
+Sally Cove
+Chinstrap Cove
+Ozhidaniya Cove
+Halifax Bay	Halifax	3
+Gouvernøren Harbor
+Gravenor Bay	Gravenor
+Gåshamna		20
+Hagushi		7
+Harpon Bay	Harpon	6
+Ngaliema Bay	Baie de Galiema|Ngaliema
+Port-au-Prince Bay	Port-au-Prince
+Pensacola Bay	Pensacola	2
+Waquoit Bay	Waquoit	2
+Flemingsbergsviken		19
+Rivoli Bay	Rivoli	3
+Batchawana Bay	Batchawana	4
+Yendegaia Bay	Yendegaia	23
+Commencement Bay	Commencement	2
+Cumberland Basin		4
+Whitewater Bay	Whitewater	2
+Frenchman Bay	Frenchman	2
+Tahvonlahti
+Clarach Bay	Clarach	6
+Halfmoon Bay	Half Moon Bay|Kairākau|Halfmoon	17
+Cleggan Bay	Cleggan	10
+Camas Tuath		6
+Hillsborough Bay	Hillsborough	4
+Plover Cove		9
+Hochstetter Bay	Hochstetters Bugt|Hochstetterbugten|Hochstetter	16
+Loch Crinan	Crinan Bay	6
+Somes Sound		2
+Mission Bay	Mission Bay, San Diego|Mission	2
+Trilling Bay	Trilling
+Great Oyster Bay	Great Oyster	3
+Clowes Bay	Clowes
+Colbeck Bay	Colbeck
+Coldingham Bay	Coldingham	6
+Skälder Bay	Skälder	19
+L'Haridon Bight		3
+Missisquoi Bay	Missisquoi	2,4
+Ponce de Leon Bay	Ponce de Leon	2
+St. Mary's Bay, Newfoundland and Labrador	St. Mary's Bay	4
+Timbalier Bay	Timbalier	2
+Vermilion Bay	Vermilion	2
+Pikiulleq		16
+Buchan Bay	Buchan
+Blind Bay	Blind
+Bolle Bay	Bolle	20
+Bonney Bowl
+Booby's Bay	Booby's	6
+Borge Bay	Borge
+Bracelet Bay	Bracelet	6
+Bridger Bay	Bridger
+Briand Fjord
+Browns Bay	Browns
+Bull Arm		4
+Callander Bay	Callander	4
+Herdísarvík		24
+Indian Bay	Indian	4
+Hamsilos Bay	Hamsilos Nature Park|Hamsilos	13
+Iron Cove		3
+Foryd Bay	Foryd	6
+Carlson Inlet
+Carlita Bay	Carlita	6
+Cascumpec Bay	Cascumpec	4
+Castel Bay	Castel	4
+Jacquinot Bay	Jacquinot
+Jason Harbour		6
+Nickol Bay	Nicol Bay|Nichol Bay|Nickol	3
+Scottish Bay	Bahia Escocesa|Scottish
+Charco Azul	Bahía de Charco Azul
+Cheung Sha Wan		9
+Cañacao Bay	Cañacao	15
+Cheapman Bay	Cheapman	6
+Cinnamon Bay	Cinnamon	2
+Clear Water Bay	Clear Water	9
+Paterson Inlet	Paterson Inlet/Whaka a Te Wera|Te Whaka-a-Te-Wera|Whaka a Te Wera	17
+Bodega Bay	Bodega	2
+Buca Bay	Buca
+Caledon Bay	Caledon	3
+Tryne Bay	Tryne
+Turks Head Bay	Turks Head
+Union Bay	Union	2
+Utstikkar Bay	Utstikkar
+Weston Bay	Weston	6
+Whitesands Bay	Whitesand Bay|Whitesands	6
+Willoughby Bay	Willoughby
+Wilton Bay	Wilton
+Liljeholmsviken		19
+Possession Sound		2
+Straumsvík		24
+Watergate Bay	Watergate	6
+Yankee Harbour
+Cordova Bay	Cordova	2
+Sham Wan		9
+Coos Bay	Coos	2
+Covadonga Harbor
+Daħlet Qorrot	Dahlet Qorrot
+Daymer Bay	Daymer	6
+Dogs Leg Fjord
+Druridge Bay	Druridge	6
+Durrance Inlet
+East Loch Tarbert, Argyll	East Loch Tarbert	6
+Luanda Bay	Luanda
+Dadonghai		9
+Isahaya Bay	Isahaya	7
+Charlotte Harbor		2
+Åkersvika	Åkervika	20
+Faslane Bay	Faslane	6
+Fitchie Bay	Fitchie
+Fog Bay, Antarctica	Fog Bay
+Fort-de-France Bay	Fort-de-France	12
+Dorchester Bay	Dorchester	2,4
+Baird Bay	Baird Bay, South Australia|Baird Bay, South Australia, Australia|Baird	3
+Voisey's Bay	Voisey's	4
+Bay of Neustadt	Neustädter Bucht|Neustadt	5
+Lupche Bay	Lupche	1
+Daaibooi
+Hornvík		24
+Bay of Husum	Husum	5
+Richardson Bay	Richardson's Bay|Richardson	2
+Kleiner Jasmunder Bodden		5
+Kempenfelt Bay	Kempenfelt	4
+Kenepuru Sound		17
+Vinterviken		19
+Sitka Sound		2
+Vitter Bodden		5
+Quaker Harbour		6
+Petuniabukta		20
+Shediac Bay	Shediac	4
+Tor Bay	Torbay|Tor	6
+Ettrick Bay	Ettrick	6
+Ladram Bay	Ladram	6
+Gelting Bay	Geltinger Bucht|Gelting	5
+Great South Bay	Great South	2
+Loch Resort	Loch Rèasort	6
+Pago Pago Harbor		2
+Palmer Bay	Palmer
+Kirkcudbright Bay	Kirkcudbright	6
+Penguin Bay	Penguin	6
+Paal Harbour
+Petter Bay	Petter
+Shelting Bay	Shelting	1
+South Bentinck Arm		4
+Botany Bay, Victoria Land	Botany Bay
+Belushya Bay	Belush'ya Guba|Belushya Lip|Belushya	1
+Hobarrow Bay	Hobarrow	6
+Dundrum Bay	Dundrum	6
+Loch na Dal		6
+Budle Bay	Budle	6
+Bowdoin Fjord		16
+Norton Bay	Norton	2
+Tillamook Bay	Tillamook	2
+Whitefish Bay	Whitefish	2,4
+Merrymeeting Bay	Maremiten|Merrymeeting	2
+Miho Bay	Miho	7
+Moore Embayment
+Morto Bay	Bay of Morto|Morto	13
+Mupe Bay	Mupe	6
+Murlough Bay	Murlough	6
+Nakat Bay	Nakat	2
+Noddy Bay	Noddy Bay, Newfoundland and Labrador|Noddy	4
+Nonsuch Bay, Antigua and Barbuda
+North Bentinck Arm		4
+North Friar's Bay	North Friar's
+Norway Bight
+Grazzini Bay	Grazzini
+Jessie Bay	Jessie
+Luisa Bay	Luisa	6
+Relief Inlet
+Rustad Bay	Rustad	6
+Sandown Bay	Sandown	6
+Kukra River	Bocana Río Cookra|Bocana Río Cucra|Bocana Río Cukra|Bocana de Río Kukra
+Laolao Bay	Lao Lao Bay|Lau Lau Bay|Laulau Bay|Magicienne Bay|Laolao	2
+Little Neck Bay	Little Neck	2
+Loch Brittle		6
+Loch Craignish		6
+Morinje	Morinjski zaljev|Morinje Bay
+Baisha Bay	Baishawan|Baisha
+Port Underwood	Te Whanganui / Port Underwood	17
+Vuzka Bay	Vuzka	8
+Yaquina Bay	Yaquina	2
+Darnley Bay	Darnley	4
+Johannessen Harbour
+Pujada Bay	Pujada	15
+Dumanquilas Bay	Dumanquilas	15
+Horseshoe Bay	Horseshoe	6
+Pago Bay	Pago	2
+Miramichi Bay	Miramichi	4
+Thousand Ships Bay	Thousand Ships
+Porvarinlahti	Borgarstrandsviken
+Suur Katel		18
+Ihasalu Bay	Ihasalu	18
+Open Bay, Papua New Guinea	Open Bay
+Gudauta Bay	Bukhta Gudautskaya|Gudauta
+Alliford Bay	Alliford	4
+Largo Bay	Largo	6
+Langland Bay	Langland	6
+Kamenev Bight
+Kinnagoe Bay	Kinnagoe	10
+Blackhead Bay	Blackhead	4
+Berg Bay	Berg
+Saint Vincent Bay	Baie de Saint-Vincent|Saint Vincent	12
+San Ignacio Lagoon
+Sandwich Bay	Sandwich	4
+Mewslade Bay	Mewslade	6
+Agardhbukta		20
+Carsaig Bay	Carsaig	6
+Kendirli Bay	Kendirli
+Trincomalee Bay	Trincomalee
+Krenkel Bay	Bukhta Krenkelya|Krenkel	1
+Ushki Bay	Zaliv Ushki|Ushki	1
+Bandırma Gulf	Bandirma Korfezi|Bandırma	13
+Sand Bay	Sand	6
+Rozelle Bay	Rozelle	3
+Semiahmoo Bay	Boundary Bay|Semiamo Bay|Semiamoo Bay|Semiamu Bay|Simiahmoo Bay|Semiahmoo	2,4
+Ringstead Bay	Ringstead	6
+Roberts Inlet
+Shelter Cove
+Shoal Bay	Shoal	3,4
+Sinclairs Bay	Sinclair Bay|Sinclairs	6
+Siren Bay	Siren
+Small Bay	Small	6
+Solari Bay	Solari
+Smitswinkel Bay	Smitswinkelbaai|Smitswinkel
+Baie de l'Oiseau	Christmas Harbour	12
+Blanche Bay	Blanche
+Esther Harbour
+Gwynn Bay	Gwynn
+Marshall Bay	Marshall
+Old Turkish bay		1
+Macdougal Bay	Macdougal
+Magens Bay	Magens	2
+Luce Bay	Bàgh Lus|Luce Bay - Bàgh Lus|Luce	6
+Mangles Bay	Mangles	3
+Marr Bay	Marr
+Matoya Bay	Matoya	7
+Maumee Bight
+Rambler Harbour
+Relay Bay	Relay
+Spanish Bay	Spanish	4
+Spence Harbor
+Spillane Fjord
+St. Barbe Bay	St. Barbe	4
+St. Mary's Bay, Devon	St. Mary's Bay	6
+St Andrews Bay	St Andrews	2,6
+St Oswald's Bay	St Oswald's	6
+Tai Long Wan, Sai Kung	Tai Long Wan	9
+Jackson Bay	Jackson's Bay|Open Bay|Jackson Bay / Okahu|Jackson	17
+Thorness Bay	Thorness	6
+Tilley Bay	Tilley
+Tønsberg Cove
+Alsford Bay	Alsford	6
+Annapolis Basin		4
+Arashi Beach	Arashi, Aruba
+Artanes Bay	Artanes
+Avalanche Bay	Avalanche
+Babbacombe Bay	Babbacombe	6
+Back Bay	Back
+Stokes Bay	Stokes	3,6
+Thurso Bay	Scrabster Bay|Thurso	6
+Telegraph Bay	Tai Hau Wan|Kong Sin Wan|Taihowan Bay|Telegraph	9
+Ambon Bay	Ambon	21
+Kakome Bay	Gjiri i Kakomesë|Bay of Kakome|Kakome Beach|Kakome
+Bahía Posesión	Possession Bay|Bahia Possession	23
+Baldoyle Bay	Baldoyle Estuary|Baldoyle	10
+Banff Bay	Banff	6
+Barleycove		10
+Bay of Harbours	Harbours	6
+Bay of Sails	Sails
+Bellafronto Bight
+Belleisle Bay	Belleisle	4
+St Peter's Pool, Malta	St. Peter's Pool
+Massacre Bay	Massacre	2
+Spiller Cove
+Devesil Bight
+Dragon Cove
+Buena Nueva Cove
+Visca Anchorage
+Twilight Bay	Twilight
+Clothier Harbour
+Brown Bay, Antarctica	Brown Bay
+Koppervik		6
+Fisher Bay	Fisher
+Mohnbukta		20
+Baie du Canot Rouge		4
+Bell Bay	Bell
+Havsbotn	Lützow-Holm Bay
+Sandefjord Ice Bay	Sandefjord Bay|Sandefjord Ice
+Sulphur Bay	Sulphur
+Togiak Bay	Togiak	2
+Provincetown Harbor		2
+Port Circumcision
+Penzance Bay	Penzance	17
+Aros Bay	Aros	6
+Geikie Inlet
+Freshwater Bay, Barbados
+Freshwater Bay	Freshwater	3
+Funter Bay	Funter	2
+Gael Hamke Bay	Gael Hamkes Bay|Gael Hamke	16
+Blunt Cove
+Filer Haven
+Grays Bay	Grays	4
+Hanalei Bay	Hanalei	2
+Good Bay	Good	4
+González Anchorage
+Grand Bay	Grand	4
+Great Egg Harbor Bay	Great Egg Harbor	2
+Greville Bay	Greville	4
+Gunnamatta Bay	Gunnamatta	3
+Gurnard Bay	Gurnard	6
+Gweebarra Bay	Gweebarra	10
+Machevna Bay	Bukhta Machevna|Machevna	1
+Bay of Pont-Mahé	Pont-Mahe|Pont-Mahe Bay	12
+Baie des Ha! Ha!	Ha! Ha! Bay	4
+Peconic Bay	Peconic	2
+Lunderston Bay	Lunderston	6
+Ashbridge's Bay	Ashbridge's	4
+Hallo Bay	Hallo	2
+Moira Sound		2
+Guichen Bay	Guichen	3
+Hecla and Griper Bay	Hecla and Griper	4
+Onelli Bay	Bahía Onelli|Onelli
+Hastings Arm		4
+Hawke's Bay Beach
+Hele Bay	Hele	6
+Engaño Bay	Engaño
+Sandwich Bay, Kent	Sandwich Bay	6
+Cowichan Bay	Cowichan	4
+Baffin Bay	Baffin	2
+Keeten-Mastgat	Mastgat
+Goodhope Bay	Goodhope	2
+False Bay, South Australia	False Bay	3
+Qbajjar	Qbajjar bay
+Hen and Chicken Bay	Hen and Chicken	3
+Xwejni Bay	Xwejni
+Gulf of Vasto	Golfo di Vasto|Vasto	25
+Echo Bay	Echo	2
+Hermitage Bay	Hermitage	4
+Bahía de Banderas
+Aldinga Bay	Aldinga	3
+Sattahip Bay	Ao Sattahip|Sattahip
+Prachuap Bay	Ao Prachuap Khiri Khan|Prachuap
+Amet Sound		4
+Bay at the Back of the Ocean	Camas Cuil an t-Saimh	6
+Arey Lagoon		2
+Goulais Bay	Goulais	4
+Towlers Bay, New South Wales	Towlers Bay|Morning Bay	3
+Tresilian Bay	Tresillian Bay|Tresilian	6
+Valkarkay	Laguna Val'karay	1
+Thibodeau Bay	Baie Thibodeau|Thibodeau	4
+Adélie Cove
+Bedeque Bay	Bedeque	4
+Goose Bay	Goose Bay (Newfoundland and Labrador)|Goose	4
+Chapman Lake	Lac Chapman	4
+Canada Bay, Newfoundland and Labrador	Canada Bay	4
+Omina Lake	Lac Omina	4
+Adolphe-Poisson Bay	Baie Adolphe-Poisson|Adolphe-Poisson	4
+Bouzanquet Bay	Baie Bouzanquet|Bouzanquet	4
+Cobequid Bay	Cobequid	4
+Rügischer Bodden		5
+Baie Larose		12
+Bay d'Espoir		4
+Ugashik Bay	Ugashik	2
+Caraquet Bay	Caraquet	4
+Shepody Bay	Shepody	4
+Amakhton Bay	Amakhtonskiy Zaliv|Amakhton	1
+Bream Bay	Bream	17
+Buchanan Bay	Buchanan	4
+Burgoyne Bay	Burgoyne	4
+Burnett Bay	Burnett	4
+Blanco Bay	Blanco	6
+Broad Bay, Lewis	Loch a Tuath|Broad Bay	6
+Broad Cove, Nova Scotia	Broad Cove, Lunenburg County, Nova Scotia|Broad Cove	4
+Buchan Gulf	Buchan	4
+Budd Inlet	Budd's Inlet	2
+Inner Bay	Inner	6
+Howard Bay	Howard
+Ingornachoix Bay	Ingornachoix	4
+Inner Harbor
+Invergowrie Bay	Invergowrie	6
+Veryan Bay	Veryan	6
+Ikatan Bay	Ikatan	2
+Mellieħa Bay	Għadira Bay|Mellieħa
+Tibar Bay	Tibar
+Careel Bay	Evening Bay|Careel	3
+Cave Bay, Barbados	Cave Bay
+Bone Bay	Caleta Bone|Bone Cove|Bone
+Vansittart Bay	Vansittart	3
+Vaida Bay	Vaida	1
+Chimney Bay	Chimney	4
+Cemlyn Bay and lagoon	Cemlyn	6
+Chateau Bay	Chateau	4
+Chincoteague Bay	Chingoteague Bay|Newhaven Bay|Chincoteague	2
+Chwaka Bay	Chwaka
+Cinq Cerf Bay	Cinq Cerf	4
+Etna Bay	Teluk Etna|Etna	21
+Egegik Bay	Egegik	2
+Baía de Santa Marta
+Woodward Bay	Woodward	4
+Trollhul		6
+Upstart Bay	Upstart	3
+Uranie Bay	Uranie	6
+Vaigattbogen		20
+Veantro Bay	Veantrow Bay|Veantro	6
+Vivonne Bay	Vivonne Bay, South Australia|Vivonne	3
+Wassaw Sound		2
+Waulkmill Bay	Waulkmill	6
+Weatherall Bay	Weatherall	4
+West Bay	West	4
+Witless Bay	Witless	4
+Lundåkra Bay	Lundåkrabukten|Lundåkra	19
+Nybroviken		19
+Vân Phong Bay	Vân Phong|Ben Goi Bay|Van Fong Bay|Vịnh Văn Phong
+Lung Ha Wan		9
+Yeongil Bay	Yeongilman Bay|Yeongilman|Yeongil
+San Blas Bay	San Blas
+York Sound		3
+Xi Beach		11
+Schomburgk Bay	Teluk Schomburgk|Schomburgk
+Halfmoon Cove
+Crescent Bay	Crescent
+Croker Bay	Croker	4
+Connoire Bay	Connoire	4
+Copes Bay	Copes	4
+Damien Bay	Damien	6
+Darrell Bay	Darrell	4
+Diable Bay	Diable	4
+Doris Bay	Doris	6
+Duke of York Bay	Duke of York	4
+East Bay	Bàgh na h-Àird' an Ear|East	4,6
+Stettin Bay	Stettin
+Isbjørnhamna		20
+Sōya Bay	Sōya	7
+Marina South
+Kwun Tong Tsai Bay	Kwun Tong Tsai Wan|Kwun Tong Tsai	9
+Fleming Bay	Fleming	4
+Evans Bay	Evans	4,17
+Foster Bay	Foster Bugt|Foster	16
+Englishman's Bay	Englishman's
+Estero Bay	Estero	2
+Foul Bay, Falkland Islands		6
+Hewitt Bay	Hewitt
+Hanotaux Bay	Baie Hanotaux|Hanotaux	4
+Jean-Pierre Bay	Baie Jean-Pierre|Jean-Pierre	4
+Kikendatch Bay	Baie Kikendatch|Kikendatch	4
+Mattawa Bay	Mattawa	4
+Durlston Bay	Durdlestone Bay|Durlston	6
+Lagrange Bay	Lagrange	3
+Königshafen		5
+LeConte Bay	LeConte	2
+Machir Bay	Machir	6
+Tariyunnuaq	Melville Sound	4
+Blue Bay, Curaçao
+Nehalem Bay	Nehalem	2
+Newport Bay	Newport	2
+Borebukta		20
+Braganzavågen		20
+Nordenskiöld Bay	Nordenskiöldbukta|Nordenskiöld	20
+Rindersbukta		20
+Yoldiabukta		20
+Deception Bay	Deception Bay (Queensland)|Deception	3
+Prorer Wiek		5
+Little Sound	Little Sound, Bermuda	6
+Murat Bay	Murat	3
+Kirchsee	Kirchsee (Poel, Mecklenburg-Vorpommern)	5
+Boca de Quadra	Bokay Inlet|Quadra Bay	2
+Boisguehenneuc Bay	Boisguehenneuc
+Baie Verte		4
+Transmarisca Bay	Transmarisca
+Claravågen		20
+Knik Arm		2
+Saglek Bay	Saglek	4
+Turnagain Arm		2
+White Park Bay	White Park	6
+Misionis Bay	Misionis
+Falmouth Bay	Falmouth	6
+Wilmot and Crampton Bay	Wilmot and Crampton	4
+Silverfish Bay	Silverfish
+North Taranaki Bight		17
+Pötenitzer Wiek		5
+Udarser Wiek		5
+Parry Sound		4
+Tees Bay	Tees	6
+Paarlahti
+Sandaig Bay	Sandaig	6
+Peterhead Bay	Peterhead	6
+Kimmeridge Bay	Kimmeridge	6
+Holes Bay	Holes	6
+Ommanney Bay	Ommanney	4
+Oakland Bay	Hammersley Bay|Oakland	2
+Oistins Bay	Oistins
+Orwell Bight
+Padilla Bay	Seno de Padilla|Padilla	2
+Padre Bay	Padre	2
+Panmure Basin	Kaiahiku|Panmure Lagoon|Te Kōpua Kai a Hiku	17
+Pearl Harbour, New Zealand	Pearl Harbour	17
+Perdido Bay	Perdido	2
+Perseverance Harbour		17
+Pinhay Bay	Pinhay	6
+Russell Bay	Russell
+Dolgaya Shchel		1
+Toll Bay	Zaliv Tollya|Toll	1
+Bjørnsholm Bay	Trend|Bjørnholm Bay|Bjørnsholm	22
+Hobsons Bay	Hobsons	3
+Loch Buie	Loch Buy	6
+Inninmore Bay	Inninmore	6
+Enard Bay	Bàgh Aoineart|Enard	6
+Catacol Bay	Catacol	6
+Constable Bay	Constable Bugt|Constable	16
+Pistolet Bay	Pistolet	4
+Pizos Bay	Pizos
+Ao Manao
+Skagit Bay	Skagit	2
+Plamondon Bay	Baie Plamondon|Plamondon	4
+Piciw Minikanan Bay	Baie Piciw Minikanan|Piciw Minikanan	4
+Saraana Bay	Baie Saraana|Saraana	4
+Verreau Bay	Verreau	4
+Ireviken		19
+Wreecher See	Wreechensee	5
+Northwest Arm	North West Arm	4
+Miles Bay	Miles	6
+Mosman Bay	Mosmans Bay|Goram Bullagong|Mosman Bay or Goram-Bullagong|Great Sirius Cove|Mosman	3
+Saddell Bay	Saddell	6
+Mo Tat	Mo Tat Wan	9
+Morsa Bay	Morsa	6
+Mount Hope Bay	Mount Hope	2
+Muddy Hole, Newfoundland and Labrador	Muddy Hole	4
+Murray Harbour
+Narval Bay	Narval	6
+Scratchell's Bay	Scratchell's	6
+Kızkumu		13
+La Poile Bay	La Poile	4
+Little Traverse Bay	Little Traverse	2
+Lanisso Bay	Lanisso
+Las Vegas Bay	Las Vegas	2
+Lavaca Bay	Lavaca	2
+Liddon Gulf	Liddon	4
+Minamata Bay	Minamata	7
+Limeslade Bay	Limeslade	6
+Little Moltke Harbor		6
+Port Walter		2
+Porpoise Bay	Porpoise	17
+Port Caledonia	Port na h-Albann	4
+Port Etches		2
+Port Gardner	Port Gardner Bay	2
+Port Gore	Ana-Mahanga|Te Anamāhanga	17
+Port Lorne		4
+Port Orchard		2
+Port Townsend Bay	Port Townsend|Ka-tal|Kah-tai|Port Townshend|Prot Townsend Harbor|Tsu-tlat-u-kwat	2
+Port au Port Bay	Port au Port	4
+Youngs Bay	Youngs River Bay|Youngs	2
+Coron Bay	Coron	15
+Loch Spelve		6
+Jøkel Bay	Jøkelbugten|Jøkel	16
+Mele Bay	Mele
+Coal Harbour	Coal Harbor	6
+Sami Bay	Sami	11
+Orca Inlet		2
+Cobscook Bay	Cobscook	2
+Barmouth Bay	Barmouth	6
+Mare Harbour		6
+Asknish Bay	Asknish	6
+Applecross Bay	Applecross	6
+Fleming Fjord		16
+Dakhla Bay	Dakhla
+Trawbreaga Bay	Trawbreaga	10
+Achnahaird Bay	Bàgh Achadh na h-Àirde|Achnahaird	6
+Adelaide Anchorage
+Albert Edward Bay	Albert Edward	4
+Alison Bay	Alison	16
+Alison Sound		4
+Keweenaw Bay	Keweenaw	2
+Kelp Bay	Kelp	6
+Portland Bay	Portland	3
+Kvichak Bay	Kvichak	2
+Keppel Sound		6
+Ymerbukta		20
+Passage Canal		2
+Belmont Bay	Belmont	2
+Berrys Bay	Blues Bay|Berrys	3
+Lindi Bay	Lindi
+Newquay Bay	Newquay	6
+Samish Bay	Samish	2
+Bestumkilen		20
+Bima Bay	Teluk Bima|Bima	21
+Blanc-Sablon Bay	Blanc-Sablon	4
+Mityushikha Bay	Mityushikha	1
+Rosia Bay	Rosia	6
+Rosse Bay	Rosse	4
+Sai Tso Wan, Tsing Yi	Sai Tso Wan	9
+Tai Long Sai Wan	Sai Wan	9
+Bay of Salga	Baía da Salga|Salga Bay|Salga
+Sanggar Bay	Sanggar	21
+Botany Bay, Kent	Botany Bay	6
+Jennycliff Bay	Jennycliff	6
+Lligwy Bay	Lligwy	6
+Hvervenbukta		20
+Callao Bay	Callao
+Braddock Bay	Braddock	2
+Solnechny Bay	Bukhta Solnechnaya|Solnechny	1
+Zhuravlev Bay	Zaliv Zhuravlëva|Zhuravlev	1
+Lima Bay	Bahía de Miraflores|Lima
+Memba Bay	Baía de Memba|Memba
+Admiralty Bay, Bequia	Admirality Bay, Bequia|Admiralty Bay
+Store Molla		20
+Ciolo		25
+Wenzhou Bay	Wan-chew Bay|Wen Chau Bay|Wenzhou Wan|Wen-chou Bay|Wenchow Bay|Wenzhou	9
+Sawyer Bay	Sawyer	4
+Melchior Harbour	Melchior Harbor
+San Rafael Bay	San Rafael	2
+Yueqing Bay	Yueqing Wan|Yueqing	9
+Robson Bight		4
+Rocky Bay	Rocky	4,6
+Rocky Harbour		9
+Hull Bay, U.S. Virgin Islands		2
+Sheathbill Bay	Sheathbill	6
+Shelter Bay, British Columbia	Shelter Bay	4
+Skerray Bay	Skerray	6
+Aialik Bay	Aialik	2
+Etty Bay	Etty Bay, Queensland|Etty Bay, Queensland, Australia|Etty	3
+Yorke Bay	Yorke
+Nanjizal	Mill Bay|Nanjizal Cove|Porth Nansisel|Mill Bay or Nanjizal	6
+Bay of Dili	Dili
+Crates Bay	Crates
+Domlyan Bay	Domlyan
+Durostorum Bay	Durostorum
+Golovnin Bay	Golovnin	2
+Hetta Inlet		2
+Humber Arm		4
+Irvine Bay	Irvine	6
+Pasaleng Bay	Pasaleng	15
+San Luis Obispo Bay	San Luis Obispo	2
+Mangawhai Harbour	Mangawai Harbour	17
+Carigara Bay	Carigara	15
+Useless Bay	Useless	2
+Lockers Bay	Lockers	4
+Macormick Bay	Macormick	4
+Mangarin Bay	Mangarin	15
+Manhasset Bay	Cow Bay|Gatzby Bay|Manhasset	2
+Matanzas Bay	Matanzas	2
+Mayaro Bay	Mayaro
+Maycock's Bay, Barbados
+Quincy Bay	Quincy	2
+Redfish Bay	Redfish	2
+Rennell Sound		4
+Princess Marie Bay	Princess Marie	4
+Pwlldu Bay	Pwlldu	6
+Raffles Bay	Raffles	3
+Rekata Bay	Rekata
+Rencontre Bay	Rencontre	4
+Swanson Bay	Swanson	4
+Sooke Basin		4
+South Oyster Bay	South Oyster	2
+Spaniard's Bay	Spaniard's	4
+St. George's Bay	St. George's	4
+St. John Bay	Saint John Bay|St. John	4
+St. Lunaire Bay	St. Lunaire	4
+St. Margaret Bay	St. Margaret	4
+St. Michaels Bay	St. Michaels	4
+St Peter's Pool, Orkney	St Peter's Pool|Saint Peters Pool	6
+Staring-baai		21
+Ste. Genevieve Bay	Ste. Genevieve	4
+Stepovak Bay	Stepovak	2
+Swinomish Channel	Swinomish Slough	2
+Tai Long Wan, Chi Ma Wan		9
+Tai Shue Wan
+Tasiusaq Bay	Tasiusaq Bugt|Tasiusaq	16
+Tautira Bay	Tautira	12
+Teremba Bay	Teremba	12
+The Basin	The Basin, Rottnest Island	3
+Tornquist Bay	Tornquist	6
+Aulds Cove	Aulds Cove, Nova Scotia|Camus an Tuirc-nimhe	4
+Aviron Bay	Aviron	4
+Swartz Bay	Swartz	4
+St Thomas' Bay	St Thomas'
+Bathurst Bay	Bathurst	3
+Cholmondeley Sound		2
+Barafundle Bay	Barafundle	6
+Badentarbat Bay	Baden Bay|Badentarbet Bay|Bàgh Bhad an Tairbeirt|Badentarbat	6
+Bahía Wulaia		23
+Bahía Concepción, Baja California Sur	Bahía Concepción
+Baring Bay	Baring	4
+Bay Le Moine		4
+Bay de Loup		4
+Bay of Angra	Angra
+Bay of St. Louis	Bay of Saint Louis|Saint Louis Bay|St. Louis Bay|St. Louis	2
+Bebek Bay	Bebek	13
+Payne Creek		6
+Porlier Bay	Porlier
+Johannsen Loch		6
+Pemba Bay	Baía de Pemba|Baía de Porto Amélia|Pemba
+Obhur Creek	Sharm Abhur
+Morte Bay	Morte	6
+Garnet Bay	Garnet	4
+Gibson Bay	Gibson	4
+Maumee Bay	Maumee	2
+Frederick Arm		4
+Frederick Sound		4
+Fredrikshald Bay	Fredrikshald	4
+Gadji Bay	Gadji	12
+Gardiners Bay	Gardiners	2
+Garia Bay	Garia	4
+Gernon Bay	Gernon	4
+God Bay	God	4
+Hadley Bay	Hadley	4
+Halls Bay	Halls	4
+Hanson Bay	Te Awapatiki|Hanson	17
+Graham Moore Bay	Graham Moore	4
+Grantham Sound		6
+Green Bay, Newfoundland and Labrador	Green Bay	4
+Grizzly Bay	Grizzly	2
+Ha Ha Bay	Ha Ha	4
+Harrison Bay	Scowlitz Indian Reserve No. 1|Williams Indian Reserve No. 2|Harrison	4
+Presque Isle Bay	Presque Isle	2
+Dunérbukta		20
+Anxious Bay	Anxious	3
+Emu Bay	Emu	3
+Sainte-Marguerite Bay	Baie Sainte-Marguerite|Sainte-Marguerite	4
+Xianglu Bay	Xianglu	9
+Henderson Inlet	South Bay	2
+Bathurst Inlet	Kiluhiqtuq	4
+Henderson Bay	Ōtaipango / Henderson Bay|Ōtaipango|Henderson	17
+Balmer See		5
+Hartstene Bay	Hartstene Bugt|Hartstene	16
+Éternité Bay	Baie Éternité|Eternity Bay|Éternité	4
+Port Neville		4
+Port Harvey		4
+Neipi Beach	Neipi Bay
+Haynes Inlet		2
+Hoeya Sound		4
+Maffin Bay	Maffin	21
+Makah Bay	Miekkaw Bay|Mukkaw Bay|Makah	2
+Tongue Bay	Bàgh Thunga|Tongue	6
+Jiepmaluokta	Hjemmeluftbukta	20
+Herring Cove	Herring Cove, Nova Scotia	4
+Herring Bay	Herring	2
+Dunalley Bay	Dunalley	3
+Allonby Bay	Allonby	6
+Herschel Bay	Herschel	4
+Holtz Bay	Holtz	2
+Homan Bay	Homan	4
+Hopeall Bay	Hope-all Bay|Hopeall	4
+Isthmus Bay	Isthmus	3,4
+Norfolk Bay	Norfolk	3
+Horseshoe Bay, Isle of Wight	Horseshoe Bay	6
+Cultus Bay	Bailey's Bay|Cultus	2
+Richardson Cove
+Compton Bay	Compton	6
+Brochu Lake		4
+Laskeek Bay	Laskeek	4
+Ambush Bay	Ambush
+Nevers Lake	Lac Nevers	4
+San Josef Bay	San Josef	4
+De La Galette Lake	La Galette Lake|Lac de la Galette	4
+Cockle Bay	Cockle	3
+Collier Bay, Newfoundland	Collier Bay	4
+Columbia River Estuary		2
+Coney Bay	Coney	4
+Confusion Bay, Newfoundland and Labrador	Confusion Bay	4
+Hazen Bay	Hazen	2
+Trial Bay	Trial	3
+Cadboro Bay	Cadboro	4
+Cameron Bay	Cameron	4
+Boatswain Bay	Boatswain	4
+Blue Hill Bay	Blue Hill	2
+Blue Mud Bay	Blue Mud	3
+Boulari Bay	Boulari	12
+Bowman Bay	Bowman	2,4
+Brae Bay	Brae	4
+Brentford Bay	Brentford	4
+Brighstone Bay	Brighstone	6
+Brook Bay	Brook	6
+Burtons Bay	Burtons	2
+Cagway Bay	Cagway
+Irene Bay	Irene	4
+Hotham Sound		4
+Valcour Bay	Valcour	2
+Ibbett Bay	Ibbett	4
+Ingebrigtsenbukta		20
+Inussulik Bay	Inussulik	16
+Irish Cove, Nova Scotia	Camus nan Éireannach|Irish Cove	4
+Puerto Marqués
+Pigeon Bay	Pigeon	2,4
+Lily Bay	Lily	2
+Unalaska Bay	Unalaska	2
+Hydra Bay	Romansbaai|Hydra
+Dieppe Bay, Antigua and Barbuda	Dieppe Bay
+Jumby Bay	Jumby
+Low Bay	Low
+Caplin Bay	Caplin	4
+Campbell Bay	Campbell	4
+Cape Norman Bay	Cape Norman	4
+Carbonear Bay	Carbonear	4
+Carmel Bay	Carmel	2
+Carr Inlet		2
+Case Inlet		2
+Jago Bay	Jago	4
+Chale Bay	Chale	6
+Ceibwr Bay	Ceibwr	6
+Chake-Chake Bay	Chake-Chake
+Chester Bay	Chester	4
+Choc Bay	Choc
+Choctawhatchee Bay	Choctawhatchee	2
+Port Royal Sound		2
+Awang Bay	Awang	21
+Anse au Foulon	Foulon Bay|Foulon Cove|Wolfe's Cove	4
+Pipas Bay	Pipas
+Willard Bay	Willard	2
+Undine Harbour		6
+Van Muydenbukta		20
+Vaskess Bay	Vaskess
+Wakeman Sound		4
+Warm Springs Bay	Warm Springs	2
+Waterfall Bay, Hong Kong	Waterfall Bay	9
+Waylen Bay	Waylen	3
+Weehawken Cove		2
+Well Bay	Well	4
+Fore River	Weymouth Fore River	2
+Whale Cove		2
+Wigtown Bay	Bàgh Bhaile na h-Ùige|Bàgh Wigtown|Wigtown Bay - Bàgh Bhaile na h-Ùige|Wigtown	6
+Wild Bay	Wild	4
+William Henry Bay	William Henry	2
+Winyah Bay	Winyah	2
+Woody Bay, Newfoundland and Labrador	Woody Bay	4
+Woody Bay, Isle of Wight	Woody Bay	6
+Worser Bay	Worser	17
+Wreck Cove, Nova Scotia	Camas na Luinge Briste|Camus na Luinge Briste|Wreck Cove	4
+Sai Tso Wan, Kowloon	Sai Tso Wan	9
+Sandy Bay, Devon	Sandy Bay	6
+Waratah Bay	Waratah	3
+Whitecliff Bay	Whitecliff	6
+Wellington Bay	Wellington	4
+White Bear Bay	White Bear	4
+Wilson Bay	Wilson	4
+Wynniatt Bay	Wynniatt	4
+Yam O	Yam O Tuk	9
+Kimanis Bay	Keemannees Bay|Telukan Kimanis|Kimanis
+Dampier Bay	Dampier	4
+Departure Bay	Departure Bay, British Columbia|Departure	4
+Dead Horse Bay	Dead Horse	2
+Creswell Bay	Creswell	4
+Dobbin Bay	Dobbin	4
+Dragon Bay	Dragon	4
+Dyke Acland Bay	Dyke Acland	4
+Eastern Bay	Eastern	2
+Cory Bay	Cory	4
+Coxs Bay	Opoututeka|Coxs	17
+Crawford Bay, Western Australia	Crawford Bay	3
+Damnable Bay	Damnable	4
+De Salis Bay	De Salis	4
+De la Beche Bay	De la Beche	4
+Deadman's Bay	Deadman's	4
+Deans Dundas Bay	Deans Dundas	4
+Denmark Bay	Denmark	4
+Devil Bay	Devil	4
+Boleń
+Duxbury Bay	Duxbury	2
+Dyke Ackland Bay	Dyke Ackland
+Eetookashoo Bay	Eetookashoo	4
+Nowe Warpno Bay	Nowe Warpno	5
+Notsuke Bay	Notsuke	7
+Abag Bay	Abag	15
+Long Bay, Antigua and Barbuda	Long Bay, Saint Philip
+Tromper Wiek	Tromper Bay	5
+Nabukjuak Bay	Nabukjuak	4
+Nevill Bay	Nevill	4
+François Bay	François	4
+Eldridge Bay	Eldridge	4
+Elwin Bay	Elwin	4
+Eqe Bay	Eqe	4
+Escambia Bay	Escambia	2
+Foggy Bay	Foggy	4
+Facheux Bay	Facheux Bay, Newfoundland and Labrador|Facheux	4
+Ferriter's Cove		10
+Finnie Bay	Finnie	4
+Flagler Bay	Flagler	4
+Fond d'Or Bay	Fond d'Or
+Fort Pond Bay	Fort Pond	2
+Forteau Bay	Forteau	4
+Four Rivers Bay	Four Rivers	4
+Bahía Chica
+Henryk Cove
+Magnan Lake	Lac Magnan	4
+Littleham Cove		6
+Antarctic Haven		16
+Brepollen		20
+Dunderbukta		20
+Fridtjovhamna		20
+Isbukta		20
+Kaldbukta		20
+Stormbukta		20
+Johnstons Bay	Johnstone's Bay|Johnstons	3
+Oak Bay	Oak	4
+Frenchman's Bay	Frenchman's	4
+Du Mâle Lake	Male Lake|Lac du Mâle	4
+Lagavulin Bay	Bàgh Lag a' Mhuilinn|Lagavulin	6
+Baie de la Dauphine		12
+Sheung Sze Wan		9
+Kilbella Bay	Kilbella	4
+Hansa Bay	Hansa
+Germein Bay	Baie Turenne|Germein	3
+Gymea Bay	Gymea Bay, New South Wales|Gymea	3
+Bond Sound		4
+Embleton Bay	Embleton	6
+Fog Bay, Northern Territory	Fog Bay	3
+Gullybukta		20
+Harkin Bay	Harkin	4
+La Hune Bay	La Hune	4
+Lindhagenbukta		20
+Nottinghambukta		20
+Kollerfjorden		20
+Samarinvågen		20
+Scheibukta		20
+Sommerfeldtbukta		20
+Tinayrebukta		20
+Vibebukta		20
+Wringcliff Bay	Wringcliff	6
+Sabinebukta		20
+Turret Bay	Turret	4
+Boca Ciega Bay	Boca Ciega	2
+Clam Bayou		2
+Caleta Zorra		23
+Machrihanish Bay	Machrihanish	6
+McSweeney Lake	Lac McSweeney	4
+Holt Inlet
+Muskegbukta
+Bourgeois Lake	Lac Bourgeois	4
+Glenwood Bay	Glenwood	4
+Otter Bay	Otter	4
+Ogden Bay	Ogden	4
+Orchard Bay	Orchard	6
+Partridge Bay	Partridge	4
+Patricia Bay	Patricia	4
+Pelham Bay	Pelham	2
+Pease Bay	Pease	6
+Pavlof Bay	Pavlof	2
+Okse Bay	Okse	4
+Onetangi Bay	Onetangi	17
+Orange Bay	Orange
+Oronto Bay	Oronto	2
+Oyster Bay	Oyster	2
+Paerdegat Basin		2
+Papatea Bay	Papatea	17
+Peale Passage		2
+Peary Bay	Peary	4
+Pennyhole Bay	Pennyhole	6
+Petrof Bay	Petrof	2
+Pickleweed Inlet		2
+Piling Bay	Piling	4
+Grande Baie		12
+Botany Bay, Trinity Peninsula	Botany Bay
+Wordie Bay	Wordie
+Baía da Parda
+Baía da Santana
+Pioneer Bay	Pioneer	4
+Bay of Sielmönken	Sielmönken	5
+Gamrie Bay	Gamrie	6
+Glenmore Bay	Glenmore	6
+Bliss Bay	Bliss Bugt|Bliss	16
+Barclay Bay, Greenland	Barclay Bugt	16
+Granville Fjord		16
+Waimea Inlet		17
+Limpert Bay	Limpert	6
+Pistol Bay	Pistol	4
+Pitt Passage	Crauford Channel	2
+Pleasant Bay, Cape Cod	Pleasant Bay	2
+Batemans Bay	Bateman Bay|Batemans	3
+Caleta Thornton
+Wellers Bay	Wellers	4
+Burnt Bay	Burnt	4
+Southwest Arm		4
+Egmont Bight		6
+Karamea Bight		17
+Northwest Bay	Northwest	4
+Mistake Bay	Mistake	4
+Napier Bay	Napier	4
+Toms Cove		2
+Wethersfield Cove		2
+Muscongus Bay	Muscongus	2
+Mereworth Sound		4
+Milne Inlet		4
+Moloaʻa Bay	Moloaʻa	2
+Moore Bay	Moore	4
+Mortier Bay	Mortier	4
+Tasiujaq	Murray Maxwell Bay	4
+Native Bay	Native	4
+Wheelers Bay	Wheelers	6
+Kwatsi Bay	Kwatsi	4
+Langdon Bay	Langdon Bay, Kent|Langdon	6
+Potagannissing Bay	Potagannissing	2,4
+Little Bay	Little	4
+Little Egg Harbor		2
+Little Trout Bay	Little Trout	4
+Kaunaʻoa Bay	Kaunaʻoa	2
+Rest Bay	Rest
+Pleasant Bay	Pleasant	2
+Pool of Virkie		6
+Port Bickerton, Nova Scotia	Port Bickerton	4
+Port Browning, British Columbia	Port Browning	4
+Port Madison	Soquamic Bay|Tu-che-kup	2
+Port Susan		2
+Porth Nanven		6
+Portuguese Bend		2
+Cowie Bay	Teluk Cowie|Cowie
+Bahía de Jobos	Jobos Bay|Jobos Bay National Estuarine Research Reserve	2
+Gull Harbour		6
+Chatham Harbour, Weddell Island	Chatham Harbour	6
+Strathlethan Bay	Strathlethan	6
+Swift Bay	Swift
+Salmon Cove
+Ardtornish Bay	Ardtornish	6
+Mount Bay	Mount	6
+Laxey Bay	Laxey
+Murder Hole Beach	Boyeeghter Bay	10
+Allman Bay	Allman	4
+Airds Bay	Airds	6
+Actaeon Sound		4
+Liberty Bay	Dogfish Bay|May's Inlet|Liberty	2
+Kelly Basin	Kelly Basin, Macquarie Harbour|Kelly Basin, Western Tasmania	3
+Labyrinth Bay	Labyrinth	4
+La Perouse Bay	La Perouse	2
+Port Pegasus	Port Pegasus / Pikihatiti|Pikihatiti	17
+Kahana Bay	Kahana	2
+Kelsey Bay	Kelsey	4
+Kew Bay	Kew	4
+Khawr al Baydah
+Koolama Bay	Koolama	3
+Kugrua Bay	Kugrua	2
+Port Valdez		2
+Quantuck Bay	Quantuck	2
+Reef Net Bay	O'Hare Cove|Squaw Bay|Reef Net	2
+Gravesend Bay	Nyack Bay|Gravesend	2
+Bere Bay	Bere	4
+Maracas Bay	Maracas
+Matupi Harbour
+Mutiny Bay	Mutiny	2
+Māmala Bay	Māmala	2
+Shoal Bay, New Zealand	Oneoneroa|Oneoneroa / Shoal Bay|Shoal Bay	17
+Bernier Bay	Bernier	4
+Big Bay	Awarua Bay|Te Hokiauau|Big	17
+Big Bay de Noc	Bay de Noc|Baie Noquet|Bay d' Enoc|Bay d'Enoquet|Bay de Nocquet|Bay de Noque|Bay de Noquets|Bay des Noguets|Bay des Noquet	2
+Bilbao Abra		14
+Birmingham Bay	Birmingham	4
+Black Bear Bay	Black Bear	4
+Siletz Bay	Siletz	2
+Kakovikha Bay	Kakovikha	1
+Round Harbour, Fogo, Newfoundland and Labrador	Round Harbour	4
+Rusheen Bay	Rusheen	10
+Rutherford Bay	Rutherford	4
+Sacred Bay	Sacred	4
+Sandy Bay	Sandy	4
+Saratoga Passage	Port Gardner	2
+Scoresby Bay	Scoresby	4
+Scrammy Bay	Scrammy	4
+Gipsvika		20
+Saltwick Bay	Saltwick	6
+Glenborrodale Bay	Glenborrodale	6
+Chiwan		9
+Hammersley Inlet		2
+Abrek Bay	Bukhta Abrek|Abrek	1
+Aldoma Bay	Aldoma	1
+Fernao Veloso Bay	Baía de Fernão Veloso|Fernao Veloso
+Smallpox Bay	Smallpox	2
+Stumpy Point Bay	Stumpy Point	2
+Henry Reid Bay	Homhovulu|Henry Reid
+Sabine Bay	Sabine	4
+San Carlos Bay	San Carlos	2
+Bay of Zekreet	Dawḩat Zikrīt|Zekreet
+Robinhood Bay	Robinhood	4
+Sandfly Bay	Sandfly	17
+Menzies Bay	Menzies	4
+Sarana Bay	Sarana	2
+Baía da Murdeira	Baía de Murdeira
+Swan Island Basin		2
+Uganik Bay	Uganik	2
+Shallow Bay	Shallow	4
+Shek Pai Wan	Aberdeen Bay|Shekpywan	9
+Sherard Bay	Sherard	4
+Meretoto / Ship Cove	Ship Cove|Meretoto	17
+Shoal Bay, British Columbia	Shoal Bay	4
+Silver Bay	Silver	2
+Sinclair Inlet	Sinclair's Inlet	2
+Sinepuxent Bay	Sinepuxent	2
+Skene Bay	Skene	4
+Smith Cove	Smith's Cove|Quartermaster Cove	2
+Smith Sound, Newfoundland and Labrador	Smith Sound	4
+Nordenskiöld Bay, Novaya Zemlya	Zaliv Nordenshel'da|Zaliv Nordenskiölda|Nordenskiöld Bay	1
+Baird Cove		2
+Burns Cove		2
+Dana Passage	Dana's Passage	2
+Eagle Harbor		2
+Chapman Bay	Chapman	2
+French Bay	French Bay / Otitori Bay|Opou Bay|Otitori Bay|French	17
+Canada Bay	Canada	3
+Boulder Bay	Reef Bay|Stoney Bay|Boulder	17
+Caroline Bay	Caroline	17
+Karaka Bay	Karaka	17
+Tarout Bay	Tarut Bay|Khalīj Tārūt|Tarout
+Molyneux Bay	Molineux Bay|Moulineux Bay|Molyneux	17
+Mackenzie Sound		4
+McNeill Bay	McNeill	4
+Nugent Sound		4
+Pendrell Sound		4
+Viner Sound		4
+Little Pike Bay	Little Pike	4
+Triton Bay	Triton	4
+Callville Bay	Callville	2
+George Inlet	George Arm	2
+Haikou Bay	Haikou	9
+Hempstead Harbor		2
+Kadashan Bay	Kadashan	2
+Langemak Bay	Langemak
+Lassul Bay	Lassul
+Nassau Bay, Papua New Guinea	Nassau Bay
+Nikolaya Bay	Usalginsky Bay|Nikolaya	1
+Sogod Bay	Sogod	15
+Baie de La Forêt	Concarneau Bay|La Forêt Bay	12
+Gerritsz Bay	Gerritsz
+Yakshin Bay	Yakshin	1
+Shawl Bay	Shawl	4
+Simoom Sound		4
+Shamrock Bay	Shamrock	4
+Marsalforn Bay	Marsalforn
+Kaugatoma Bay	Kaugatoma	18
+Bon Secour Bay	Bon Secour	2
+Low Lake	Lac Low	4
+McKay Bay	McKay	2
+McLoughlin Bay	McLoughlin	4
+Manuka Bay	Manuka	17
+Martin's Haven		6
+Māʻalaea Bay	Māʻalaea	2
+Long Bay, Barbados	Long Bay
+Long Harbour	Tai Tan Hoi|Tai Ton Hoi Hap	9
+Lord Mayor Bay	Lord Mayor	4
+Reid Bay	Reid	4
+M'Clure Bay	McClure Bay|M'Clure	4
+Machias Bay	Machias	2
+Magellan Bay	Magellan	15
+Mall Bay	Mall	4
+Man o' War Cove	Man of War Bay	6
+Marie Bay	Marie	4
+Matchedash Bay	Matchedash	4
+Mathesons Bay	Te Kohuroa / Mathesons Bay|Mathesons	17
+McKenzie Bight		4
+Chuckanut Bay	Chuckanut	2
+Prince Alfred Bay	Prince Alfred	4
+Prony Bay	Baie de Prony|Prony	12
+Purcell Bay	Purcell	4
+Purchase Bay	Purchase	4
+Quartermaster Harbor		2
+Radstock Bay	Radstock	4
+Ralphs Bay	Ralphs	3
+Rangihoua Bay	Oihi Bay|Rangihoua	17
+Spread Eagle Bay	Spread Eagle	4
+St. Croix Cove	St. Croix Cove, Nova Scotia	4
+St. Joseph Bay	Saint Joseph Bay|St. Joseph	2
+Storkerson Bay	Storkerson	4
+Sturdies Bay	Sturdies Bay, British Columbia|Sturdies	4
+Tai Ho Wan	Tai Ho	9
+Talland Bay	Talland	6
+Tennessee Cove		2
+The Ovens, Nova Scotia	The Ovens	4
+Aston Bay	Aston	4
+Thesiger Bay	Thesiger	4
+Thompson Sound		4
+Tickle Bay	Tickle	4
+To Kau Wan		9
+Torrent Bay	Rākauroa / Torrent Bay|Torrent	17
+Totland Bay	Totland	6
+Totten Inlet	Oyster Bay	2
+Austin Bay	Austin	4
+Anderson Bay	Anderson	4
+Jupiter Inlet		2
+Anglin Bay	Anglin	4
+Annie's Bay, Bermuda		6
+Ataliklikun Bay	Ataliklikun
+Au Train Bay	Au Train	2
+Augusta Bay	Augusta	4,25
+Swan Bay	Swan	3
+Stuart Bay	Stuart	4
+Stonehaven Bay	Stonehaven	6
+Sugar Loaf Bay	Sugar Loaf	16
+Fraskia Bay	Fraskia	11
+Mysterious Little Bay	Lü-He Cliff|Mysterious Little
+Berd Bay	Berd	1
+Bartlett Bay	Bartlett	4
+Bate Bay	Bate	3
+Batty Bay	Batty	4
+Bahía de Todos Santos
+Bahía del Carnero		23
+Baie de l'Isle-Verte		4
+Baillarge Bay	Baillarge	4
+Ballantynes Cove	Ballantynes Cove, Nova Scotia	4
+Balls Head Bay	Balls Head	3
+Barasway Bay	Barasway	4
+Barragán cove
+Barred Bay	Barred	4
+Barren Bay	Barren	4
+Bay Bulls		4
+Bay de Grave		4
+Bay of Arauco	Arauco	23
+Bay of Gods Mercy	Gods Mercy	4
+Bay of Wrecks	Wrecks
+Bedwell Bay	Bedwell	4
+Bedwell Sound		4
+Bay of Kampong Som	Kampong Som
+Halley Bay	Halley
+Little Bay, Sint Maarten
+Serasa Bay	Serasa

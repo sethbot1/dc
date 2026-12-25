@@ -1,0 +1,85 @@
+Orion	Ori|Orionis|Orion (constellation)
+Ursa Major	Charles's Wain|Larger Bear|UMa|Ursae Majoris|Arctus|Arktos|Great Bear|Ursa Maior
+Gemini	Gem|♊︎|Gemini (constellation)|Geminorum
+Ophiuchus	Oph|Serpentarius|Ophiuchi|Serpent Holder
+Sagittarius	Sagitarii|Sagittarius (constellation)|Sgr
+Cassiopeia	Cas|Cassiopeiae
+Taurus	Tau|Tauri|The Bull|♉︎
+Crux	Southern Cross|Cru|Cruc|Crucis
+Draco	Dra|Draco (constellation)|Draconis
+Cygnus	Cygni|Cyg|Cygnus (constellation)
+Lyra	Lyr|Lyrae
+Ursa Minor	Little Bear|Little Dipper|UMi|Ursae Minoris
+Leo	Leonis|Leo (constellation)
+Capricornus	Capricorn|Capri|♑︎|Capricorni|Sea goat
+Canis Major	Canis Majoris|CMa
+Virgo	Vir|Virginis|Virgo (constellation)
+Scorpius	Scorpio|Sco|Scorpii
+Andromeda	And|Andromeda (constellation)|Andromedae
+Aquarius	Aqr
+Boötes	Boo|Boötis
+Triangulum Australe	The Southern Triangle|TrA|Trianguli Australis
+Microscopium	Mic|Microscopii|the Microscope
+Musca	Mus|Muscae|the Fly
+Volans	Piscis Volans|The Flying Fish|Vol|Volantis
+Pavo	Pav|Pavonis|the Peacock
+Pictor	Equuleus Pictoris|Pic|Pictoris|the Easel
+Cetus	Ceti|Cet
+Mensa	Men|Mensa (constellation)|Mensae|the Table Mountain
+Circinus	Cir|Circini|the Compass
+Telescopium	Tel|Telescopii|The Telescope
+Norma	Nor|Normae|the Carpenter's Square
+Pyxis	Pyx|Pyxidis|The Ship's Compass
+Reticulum	Ret|Reticuli|the Reticle
+Pisces	Psc|Piscium|Pisces (constellation)
+Aquila	Aql|Aquilae
+Libra	Lib|Librae
+Centaurus	Cen|Centauri|the Centaur
+Eridanus	Eri|Eridani
+Carina	Car|Carinae|the Keel
+Pegasus	Pegasi|Peg|Pegasus (constellation)
+Hydra	Hya|Hydrae
+Perseus	Per|Persei
+Auriga	Aur|Aurigae
+Cepheus	Cep|Cephei
+Corona Borealis	Coronae Borealis|CrB|Crown of Ariadne|northern crown
+Canes Venatici	Canum Venaticorum|CVn
+Camelopardalis	Cam|Camelopardalus|Camelopardi|Camelopardus|the Giraffe
+Hercules	Her|Herculis
+Serpens	Serpentis|Ser
+Canis Minor	Canis Minoris|CMi
+Coma Berenices	Comae Berenices|Com
+Fornax	For|Fornacis|the Furnace
+Vulpecula	Vul|Vulpecula cum Ansere|Vulpeculae
+Corvus	Corvi|Crv
+Lepus	Lep|Leporis
+Triangulum	Trianguli|Tri
+Monoceros	Mon|Monocerotis
+Lupus	Lup|Lupi|Lupus (constellation)
+Vela	The Sails|Vel|Velorum
+Phoenix	Phe|Phoenicis
+Delphinus	Del|Delphini|Delphinus (constellation)
+Dorado	Dor|Doradus|Dorado (constellation)|the Swordfish
+Lynx	Lyn|Lyncis
+Puppis	Pup|the Poop Deck|the Stern
+Scutum	Sct|Scuti|Scutum Sobiescanum|Sobieski's Shield
+Caelum	Cae|Caeli|the Chisel
+Ara	Arae|Ara (constellation)|the Altar
+Sagitta	Sagittae|Sge
+Antlia	Ant|Antila|Antlia Pneumatica|Antliae|the Air Pump
+Piscis Austrinus	Piscis Australis|Piscis Austrini|Piscis Notius|PsA
+Lacerta	Lac|Lacertae|Little Cassiopeia
+Crater	Crt|Crateris|Crater (constellation)
+Apus	Aps|Apodis|the Bird of Paradise
+Sculptor	Scl|Sculptor (constellation)|Sculptoris
+Grus	Gru|Gruis|the Crane
+Columba	Col|Columba Noachi|Columba Noæ|Columbae|the Dove
+Horologium	Hor|the Clock|Horologii
+Hydrus	Hydri|Hyi|the Water Snake
+Equuleus	Equ|Equulei
+Leo Minor	Leonis Minoris|LMi|the smaller lion
+Corona Australis	Corona Austrina|Coronae Australis|Coronae Austrinae|CrA
+Octans	Oct|Octantis|the Octant
+Tucana	The Toucan|Tuc|Tucanae
+Chamaeleon	Cha|Chamaeleontis|the Chameleon
+Indus	Indi|Ind|Indus (constellation)

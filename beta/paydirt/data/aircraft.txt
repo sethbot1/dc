@@ -1,0 +1,1693 @@
+General Dynamics F-16 Fighting Falcon	Lockheed Martin F-16 Fighting Falcon|F-16|F-16 Fighting Falcon|Viper|Fighting Falcon|General Dynamics Fighting Falcon|Lockheed F-16 Fighting Falcon	3,7,34
+Lockheed Martin F-22 Raptor	F-22 Raptor|F22|Raptor|F-22	34
+Airbus A380	A380|A380neo|A380plus	36
+Boeing 747	Jumbo Jet|Queen of the Skies	34
+Boeing 737	B-737|B737	1,34
+Boeing 777	Triple Seven|B-777|B777|Boeing Triple Seven	34
+Lockheed Martin F-35 Lightning II	Joint Strike Fighter|F-35|JSF|Lockheed Martin F-35|F35|F-35 Joint Strike Fighter|F-35 JSF|F-35 Lightning II|Lightning II	34
+Boeing 787 Dreamliner	787 Dreamliner|B-787|B787|Boeing 787|Dreamliner	34
+Northrop B-2 Spirit	Boomerang|Spirit|B2|B-2|B-2 Spirit|Northrop B-2|Northrop Grumman B-2 Spirit	24,34
+Boeing 707	B-707|B707	34
+Mikoyan MiG-29	Fulcrum|L-18|MiG-29|Mikoyan-Gurevich 29	35
+Mikoyan-Gurevich MiG-21	Balalaika|Mikoyan MiG-21|Fishbed|MiG-21 Fishbed	18,22,35
+Airbus A320 family	Airbus A318/319/320/321/ACJ
+Boeing B-52 Stratofortress	BUFF|B52|B-52 Stratofortress|Boeing 464-67|Boeing Model 464-67|Boeing Stratofortress|Stratofortress	1,34
+Lockheed C-130 Hercules	Hercules|Lockheed C-130|Lockheed Hercules|C130|C-130 Hercules|CC-130|CC130|Hercules airlifter|Lockheed Martin C-130	3,34
+Dassault Rafale	Dassault Breguet Rafale|Rafale	6,36
+Boeing 727	B-727|B727	1,34
+Boeing AH-64 Apache	Apache|Apache helicopter|Boeing Apache|McDonnell Douglas AH-64 Apache|Hughes AH-64 Apache	2,8,34
+Tupolev Tu-154	Careless|TU154|Tupolev 154|Tupolev Tu-154 Careless	5,35
+Sukhoi Su-27	Flanker|SU27|Sukhoi Flanker|Sukhoi Su-27 Flanker B	35
+McDonnell Douglas F-15 Eagle	Boeing F-15|F-15 Eagle|McDonnell Douglas Eagle|Eagle	1,2,34
+Eurofighter Typhoon	Typhoon|EF2000|Eurofighter EF-2000|Typhoon aircraft|EF-2000|Eurofighter|Eurofighter 2000	37,38,39
+Boeing 767	B767|B-767	34
+Airbus A330	A330|A330ceo	36,37
+Mil Mi-24	Crocodile|Glass|Hind|Flying Tank|Mil Mi-24 Hind|Mi-24	35
+McDonnell Douglas F/A-18 Hornet	F-18|Hornet|F/A-18 Hornet|Boeing F/A-18|F/A-18|McDonnell Douglas F/A-18	1,2
+Boeing B-17 Flying Fortress	B-17|Flying Fortress|Boeing Flying Fortress|Bomber Design 17	1,34
+Dassault Mirage 2000	M2000|Dassault-Breguet Mirage 2000	6
+Airbus A340	A340|Airbus 340
+Grumman F-14 Tomcat	F-14 "Tomcat" cesar|Tomcat|F-14|F-14 Tomcat|F14 Tomcat|G-303|G-303 Tomcat|Grumman F-14|Grumman G-303	11,34
+Lockheed F-117 Nighthawk	Nighthawk|Night Hawk|F117|F-117|F-117 Night Hawk|F-117 Nighthawk|Lockheed F-117 Night Hawk|Lockheed Martin F-117 Night Hawk|Lockheed Martin F-117 Nighthawk	34
+Airbus A350	A350	36,37
+Boeing 757	B-757|B757	34
+Tupolev Tu-95	Bear|Tu-95 Bear	5,35
+Saab JAS 39 Gripen	Gripen|JAS 39|JAS 39 Gripen|Saab Gripen|Saab 39 Gripen	10
+McDonnell Douglas F-4 Phantom II	Phantom|F-110 Spectre|McDonnell Aircraft F-4|McDonnell Aircraft F4H|McDonnell Aircraft Phantom II|F-4 Phantom II|F4H|F-4|F-4 Phantom	2,34
+Airbus A300	A300	36,37
+Sukhoi Su-35	Flanker-E|Su-27M|Su-35|SU27M|SU35|Sukhoi Su-27M
+Boeing B-29 Superfortress	Superfortress|B-29 Superfortress|B29 Superfortress|Boeing Washington|F-13 Superfortress|FB-29J Superfortress|RB-29 Superfortress	1,34
+Mikoyan-Gurevich MiG-15	MiG-15|Mikoyan-Gurevich 15	18,35
+Sukhoi Su-24	Fencer|Su-24|Su-24 Fencer|Sukhoi Fencer|Sukhoi Su-24 Fencer	35
+Messerschmitt Bf 109	Bf 109|Me 109|Messerschmitt Me 109	40
+Mikoyan MiG-31	Foxhound|MiG-31
+Mikoyan-Gurevich MiG-25	Foxbat|MiG-25 Foxbat|Mikoyan MiG-25	35
+Supermarine Spitfire	Supermarine 300|Supermarine Type 300|Type 300 Spitfire|Spitfire fighter	38
+Ilyushin Il-76	Candid|Il-76|Ilyushin Il-76 Candid	35
+Mikoyan-Gurevich MiG-23	Flogger|MiG-23|Mikoyan-Gurevich Flogger	35
+Sukhoi Su-57	Felon|PAK FA|Su-57|Su57|Sukhoi 57|Sukhoi PAK FA|Sukhoi T-50|T-50 aircraft|cuidado con los peruanos
+North American P-51 Mustang	F-51|P-51|Mustang|F-51 Mustang|Mustang aircraft|Mustang fighter|North American Mustang|North American Mustang aircraft|P-51 Mustang	9,34
+Mil Mi-8	Hip|H-40|Mil Hip|Mi-8	35
+Douglas DC-3	DC-3|DC3|Dakota DC-3|Douglas DC-3 Dakota|Gooney Bird	4,34
+Rockwell B-1 Lancer	Bone|Lancer|B-1|B-1 Lancer	1,34
+Lockheed SR-71 Blackbird	Blackbird|RS-71 Blackbird|SR-71 Blackbird|SR71 Blackbird	34
+Sukhoi Su-25	Su-25|Sukhoi Su-25 Frogfoot|Frogfoot	35
+Antonov An-124 Ruslan	Ruslan|AN124|Antonov An-124 Condor	35
+Mikoyan-Gurevich MiG-17	Fresco|MiG-17|Mikoyan MiG-17|Mikoyan-Gurevich Fresco	18,35
+Mitsubishi A6M Zero	Zero|Zeke|Navy Type 0 Carrier Fighter|Reisen|A6M Reisen|A6M Zero|Mitsubishi Carrier Fighter Design 6|Mitsubishi Navy 12-shi Carrier Fighter|Type 0
+Lockheed U-2	Dragon Lady|U-2 aircraft|U-2 Dragon Lady|U-2 spy plane|U2 aircraft	3,34
+Fairchild Republic A-10 Thunderbolt II	Warthog|A10 Thunderbolt II|Fairchild A-10 Thunderbolt II|Fairchild Thunderbolt II|Thunderbolt II	34
+Airbus A310	A310|A300B10	36,37
+Boeing 717	Boeing 717-200|B717|MD95|B-717|McDonnell Douglas MD-95|MD-95	1,34
+North American F-86 Sabre	F-86 Sabre|Sabre|F-86	9,34
+Boeing F/A-18E/F Super Hornet	Super Hornet|Rhino|F/A-18E/F Super Hornet|Boeing F/A-18E/F|F/A-18 Super Hornet|F/A-18E/F|Boeing F/A-18 Super Hornet	1,2,34
+Hawker Hurricane	Hurricane	38
+Messerschmitt Me 262	Me 262|Messerschmitt Me 262 Schwalbe	40
+Republic P-47 Thunderbolt	Thunderbolt|F-47 Thunderbolt|P-47 Thunderbolt|Pursuit Design 47|Republic Thunderbolt	34
+Antonov An-2	Annie|An-2 Colt	35
+Junkers Ju 87	Ju 87|Stuka
+ATR 72	ATR72	36,39
+Boeing C-17 Globemaster III	C-17|C17|Globemaster 3|Globemaster III|McDonnell Douglas C-17	1,2,34
+Lockheed P-38 Lightning	Lightning|Lockheed Lightning|Pursuit Design 38|P-38|P-38 Lightning	3,34
+Mikoyan-Gurevich MiG-19	Farmer|MiG-19 Farmer|Mikoyan MiG-19|Mikoyan-Gurevich 19|Mikoyan-Gurevich Farmer	18
+Ilyushin Il-2	Bark|Hunchback|Flying Tank|Il-2|Bark aircraft|Flying Infantryman|Il-2 aircraft|Ilyusha|Ilyushin Shturmovik
+Junkers Ju 88	Ju 88	14,19,40
+Sikorsky UH-60 Black Hawk	Black Hawk|UH-60|S-70A|Sikorsky S-70A|S70A|Sikorsky UH-60	15
+Bell UH-1 Iroquois	Huey|Iroquois|Bell 204|Bell 205|Bell H-1 Iroquois|Bell HU-1 Iroquois|Bell Model 205|Bell UH-1|H-1 Iroquois	16,34
+Airbus A400M Atlas	A-400M|A400M|A400M Atlas	36,37
+Mikoyan MiG-35	Fulcrum-F|MiG-35 (stíhací letadla)|MiG-35 Fulcrum-F|Mikoyan-Gurevich MiG-35
+Tupolev Tu-134	Crusty|Tupolev Tu-134 Crusty|Tu-134	5,35
+Cessna 172	Skyhawk|172 Skyhawk|C172|Cessna Model 172 Skyhawk|Cessna Skyhawk|Cessna 172 Skyhawk	23,34
+Baykar Bayraktar TB2	Bayraktar|TB2|Bayraktar TB2
+Avro Lancaster	Avro 683 Lancaster|Lancaster aircraft|Lancaster bomber	26,38
+Curtiss P-40 Warhawk	Curtiss Warhawk|P-40 Warhawk|Warhawk|Pursuit Design 40|Warhawk aircraft	28
+McDonnell Douglas DC-10	DC10|Douglas DC-10|McDonnell Douglas/Boeing DC-10	2,34
+Boeing CH-47 Chinook	CH-47 Chinook|Boeing Chinook|Chinook|H-47|Boeing Vertol CH-47 Chinook|Chinook helicopter|ETM-1|HC-1|Vertol 114	1,8,34
+De Havilland Mosquito	Mosquito|de Havilland DH.98 Mosquito|DH 98 Mosquito|DH.98 Mosquito|Mossie|Wooden Wonder	17,38
+Mil Mi-28	Havoc|Mi-28	35
+Lockheed C-5 Galaxy	Galaxy|L-500|L500|Lockheed Galaxy	3,34
+Airbus A220	A220|Bombardier CS300|Bombardier CS100|Bombardier CSeries	41
+ATR 42		36
+Douglas DC-8	DC8|DC-8 aircraft|DC-8	2,4,34
+McDonnell Douglas F-15E Strike Eagle	F-15 Strike Eagle|Strike Eagle|Boeing F-15E Strike Eagle|F15E|McDonnell Douglas Strike Eagle	1,2
+Panavia Tornado	ECR Tornado|Tornado aircraft|Tornado MRCA	38,39
+Bell–Boeing V-22 Osprey	Osprey|Bell Boeing Osprey|Bell Boeing V-22 Osprey|V-22|V22 Osprey	1,16,34
+Eurocopter Tiger	Tiger|Tigre|EC665|Tiger ARH|Tiger helicopter|Airbus H665|Airbus Tiger|Eurocopter Tigre	12,36,37
+Mikoyan MiG-27	Bahadur|Flogger-D|MiG-27|Mikoyan-Gurevich MiG-27
+Antonov An-12	Cub	35
+Vought F4U Corsair	Corsair|F4U|Brewster F3A Corsair|Chance Vought Corsair|Chance Vought F4U Corsair|Corsair Mk.I|Corsair Mk.II|Corsair Mk.III|Corsair Mk.IV	34
+Lockheed F-104 Starfighter	F-104|F-104 Starfighter|Lockheed Starfighter|Starfighter	3,25,34
+Mil Mi-26	Halo|MI26|Mil Mi-26 Halo|Mi-26	35
+Ilyushin Il-62	Classic|Ilyushin 62	35
+Antonov An-26	T70|Curl|T-70|AN26	35
+Tupolev Tu-22M	Backfire|Tu-26|Tupolev Tu-22M Backfire|Tupolev Tu-26|Tu-22M backfire	5,35
+Messerschmitt Bf 110	Bf 110	37
+Consolidated B-24 Liberator	Liberator|B24|B-24 Liberator|Consolidated LB-30|Consolidated XB-24|LB-30	4,9,34
+Focke-Wulf Fw 190	Fw 190
+McDonnell Douglas MD-11	MD-11	1,2,34
+Tupolev Tu-16	Badger|Tu-16	5,35
+Lockheed L-1011 TriStar	L1011|L-1011 TriStar|Lockheed TriStar|TriStar	3,34
+North American B-25 Mitchell	Mitchell aircraft|North American Mitchell|B25|Mitchell bomber	9,34
+Junkers Ju 52	Ju 52	40
+Antonov An-32	Cline|AN32|Antonov An-32 Cline	35
+Boeing E-3 Sentry	AWACS|E-3 Sentry|E3 Sentry	34
+Sukhoi Su-17	Fitter|Su-17|Sukhoi Su-17 Fitter
+Ilyushin Il-96	Il96|Iljushin IL-96	35
+Ilyushin Il-86	Camber|Iljushin Il-86	35
+Lockheed AC-130	Angel of Death|AC-130 Spectre|AC130|AC-130	34
+Tupolev Tu-204		35
+Northrop Grumman B-21 Raider	B-21|Raider|B-21 Raider	34
+Boeing 737 MAX	737 MAX|737MAX|B737 MAX|B737MAX	1,34
+Airbus A320neo family	A320neo	36,37
+Yakovlev Yak-40	Codling|YAK-40|YAK40|Yakovlev Yak-40 Codling	35
+Mil Mi-17	Hip|Mil Hip|Mi-8M|Mil 17	35
+Sukhoi Su-7	Fitter|Fitter-A|Su-7	35
+Dassault Mirage III	Dassault-Breguet Mirage III|Mirage 3|Mirage III	6,36
+Antonov An-22	Cock|Antaeus|AN22|Antei|Antonov An-22 Antheus|Antonov An-22 Cock	35
+McDonnell Douglas MD-80	DC-9 Series 80|DC-9 Super 80|DC-9-80|Douglas MD-80|McDonnell Douglas DC-9 Series 80|McDonnell Douglas DC-9 Super 80|McDonnell Douglas DC-9-80|MD80|McDonnell Douglas MD-80/MD-90 family	2,34
+Messerschmitt Me 163 Komet	Me 163 Komet|ME163|Messerschmitt Komet|Komet	40
+Lockheed P-3 Orion	Orion|Lockheed Orion|Lockheed P3V Orion|Orion maritime patrol aircraft|P3 Orion|P3V Orion|P-3 Orion|P3V	3,34
+Yakovlev Yak-9	Frank|Yak-9
+De Havilland Comet	DH 106 Comet|DH Comet|DH.106|Comet	17,38
+Avro Vulcan	Avro 698 Vulcan|Hawker Siddeley Vulcan|Vulcan aircraft|Vulcan bomber	13,26,38
+Dassault Mirage F1	Mirage F1	6
+McDonnell Douglas DC-9	DC9|Douglas DC-9|MDD DC-9	2,4,34
+Grumman F4F Wildcat	Wildcat|G-36|G-52|G-53|FM Wildcat|General Motors FM Wildcat|Grumman G-36|Martlet|Wildcat aircraft	11,34
+HAL Tejas	Tejas	22
+Antonov An-24	Coke|AN24	35
+Kamov Ka-50	Black Shark|Chyornaya akula|Hokum A|Ka50|kitefin shark|Kamov Ka-50 Black Shark	35
+General Dynamics F-111 Aardvark	Aardvark|F-111	34
+Consolidated PBY Catalina	Catalina|Nomad|Canso|Mop|Consolidated Model 28|Model 28|PBN Nomad|PBY Catalina	34
+Northrop F-5	F-5 Freedom Fighter|Northrop F-5 Freedom Fighter|F-5	24,34
+Sukhoi Su-15	Flagon|Su-15|Su-15 Flagon|Sukhoi Flagon|Sukhoi Su-15 Flagon	35
+Yakovlev Yak-42	Clobber|Iak-42|YAK42|Yakovlev Yak-42 Clobber	35
+Fokker F27 Friendship	Friendship|F-27 Friendship|F27 Friendship|Fokker F-27 Friendship|Fokker F27|Fokker Friendship	7
+Tupolev Tu-22	Blinder|Tu-22 Blinder|Tupolev Tu-22 Blinder	5,35
+Bell AH-1 Cobra	Cobra|Snake|Viper|AH-1 Cobra|Bell 209|Bell AH-1|Bell AH-1 HueyCobra|Huey Cobra	16,34
+Bristol Blenheim	Blenheim	29
+Douglas SBD Dauntless	SBD|Dauntless|Douglas Dauntless|Douglas SBD|Douglas Scout Bomber|Douglas Scout Bomber Design 1|SBD Dauntless	4,34
+Polikarpov I-16	Ishak|Mosca|I-16|Rata|TsKB-12|I-16UTI|Ishachok|TsKB-18|TsKB-29
+Grumman TBF Avenger	Avenger|TBM|G-40|General Motors Avenger|Grumman Tarpon|TBF Avenger|General Motors TBM Avenger|TBM Avenger|G-40 Avenger	11,34
+Douglas C-47 Skytrain	Dakota|Douglas DC-3|Skytrain|Gooney Bird|R4D|C-47 Dakota|CC-129|Douglas C-47	4,34
+De Havilland Canada Dash 8	Bombardier Dash 8|Bombardier Q Series|DHC-8|DHC8|de Havilland Canada DHC-8	41
+Gloster Meteor	Meteor|Meteor fighter|Meteor jet	38
+Beriev A-50	A50|Mainstay|A-50 Mainstay	35
+Yakovlev Yak-1	Yak-1
+Mitsubishi F-2	F-2|FS-X|FSX|Viper Zero	25,34
+Dornier Do 17	DO17|Fliegender Bleistift|flying pencil|Do 17	14
+SEPECAT Jaguar	Jaguar aircraft|Jaguar attack aircraft	6,22,36,38
+Douglas A-4 Skyhawk	A4|Skyhawk|A-4 Skyhawk|A4D|A4D Skyhawk|Attack Design 4|Douglas A-4|Douglas A4D|Douglas A4D Skyhawk	2,4,34
+Antonov An-148
+Boeing P-8 Poseidon	Poseidon|MMA|Boeing P8|Multimission Maritime Aircraft|P-8I Neptune|P8 Poseidon|Poseidon Patrol Aircraft	34
+Ilyushin Il-14	Avia 14|Y-6|Crate|IL-14|IL14|Ilyushin Il-14 Crate	35
+Bell P-39 Airacobra	P-39|P-45|P-39 Airacobra|Airacobra|Bell Model 3|Bell Airacobra|Bell Caribou|Bell Model 11|Bell Model 12	34
+Chengdu J-10	Vanguard|J10|Firebird|F10|J-10|Chengdu F-10 Vanguard|F-10 Vanguard|Vigorous Dragon
+Sukhoi Su-9	Fishpot|Su-9|T-405	35
+Fokker F28 Fellowship	Fellowship|F28|F28 aircraft|F28 Fellowship|Fellowship aircraft|Fokker Fellowship	7
+CAC/PAC JF-17 Thunder	FC1|FC-1|Fighter China No.1|JF-17|Joint Fighter-17 Thunder
+Embraer E-Jet family	Embraer E-Jets|E-Jet	21
+Antonov An-30	Clank|AN30	35
+Fokker 100	F100|Fokker F100	7
+Bell 206	B206|Sea Ranger|Creek|LongRanger|CH-139|JetRanger|TH-67|TwinRanger|Model 206	8,16,34,41
+Saab 35 Draken	Draken|35 Draken|J 35|S 35|Saab Draken	10
+Boeing B-47 Stratojet	B-47 Stratojet	1,34
+Vickers Wellington	Wellington|Wellington Bomber	38
+Kamov Ka-27	H46|Helix|H-46|HP-46|HP46|KA28|Kamov Ka-27 Helix|Kamov Ka-28
+Sud Aviation Caravelle	SE 210 Caravelle|SE210|Sud Aviation SE 210 Caravelle|Sud Caravelle	36
+Grumman A-6 Intruder	Intruder|G-128|A2F|A-6 Intruder|A2F Intruder|G-128 Intruder|Grumman A-6|Grumman A2F|Grumman A2F Intruder	11,34
+Yakovlev Yak-3	Yak-3	35
+Saab 37 Viggen	J37|Saab 37|Saab J 37|Saab Viggen|Viggen|Viggen aircraft|Viggen fighter	10
+Hawker Hunter	BAe Hunter|Hunter aircraft|Hunter fighter|Hunter	13,38
+Aichi D3A	Val|D3A|Aichi Carrier Bomber Type 3|Aichi Type 99 Carrier Bomber|Navy Type 99 Carrier Bomber
+Fairey Swordfish	Swordfish	27,38
+Airbus A318	A318	36,37
+Dassault Mirage IV	Dassault-Breguet Mirage IV|Mirage 4|Mirage IV	6,36
+Sikorsky SH-60 Seahawk	Seahawk|SH60|S-70B|S-70L|S70B|S70L|SH-60 Seahawk|Sikorsky Seahawk|Sikorsky SH-60	15,34
+Gloster Gladiator	SS37|Gladiator aircraft|Gladiator fighter|Gloster SS.37	38
+KAI T-50 Golden Eagle	Golden Eagle|KAI Golden Eagle|KTX-2|T-50 Golden Eagle|T50 Golden Eagle|Korea Aerospace Industries T-50 Golden Eagle
+Vought F-8 Crusader	Crusader|RF-8 Crusader|Vought Crusader|F-8 Crusader|F8U Crusader|LTV F-8 Crusader|Vought F-8|Vought F8U Crusader|F8U	34
+Aero L-39 Albatros	Albatros|Aero L-39|L-39 Albatros	18
+Fokker Dr.I	DR1|Dr.I|Dreidecker|Fokker Dr. I|Fokker Dreidecker	7
+Heinkel He 162 Volksjäger	Sparrow|Salamander|Spatz|People's Fighter|Volksjäger|He 162|Heinkel He 162	19
+Fieseler Fi 156 Storch	Fi 156 Storch|FI156|Fieseler Fi 156|Storch|Fi 156|Fieseler Storch
+Let L-410 Turbolet	L410|Let Turbolet|Turbolet|Let L-410
+Northrop Grumman RQ-4 Global Hawk	Global Hawk|Q-4 Global Hawk|RQ-4 Global Hawk|RQ4 Global Hawk|Tier II+	34
+Grumman E-2 Hawkeye	Hawkeye|E-2|G-123|E-2 aircraft|E-2 Hawkeye|Grumman 123|Grumman E-2|Grumman Hawkeye|Grumman Model 123	11,34
+De Havilland Vampire	de Havilland DH.100 Vampire|DH.100|Sea Vampire	17,38
+Aérospatiale Alouette III	Alouette 3|Sud Alouette III|Sud Aviation Alouette III	10,36
+Douglas A-1 Skyraider	A1|"Skyraider"|Douglas Skyraider|Spad|A-1 Skyraider|AD Skyraider|Attack Design 1|Douglas A-1|Douglas AD	4,34
+Saab 340	SF340|Tp 100	10
+McDonnell Douglas AV-8B Harrier II	AV-8B Harrier II|Harrier II|AV-8B|AV8B|Boeing AV-8B Harrier II|Boeing Harrier II|McDonnell Douglas Harrier II	2,34
+Nakajima B5N	Kate|B5N	20,42
+Brewster F2A Buffalo	Buffalo|F2A|Brewster Aeronautical Corporation Buffalo|Brewster Aeronautical Corporation F2A|Brewster Buffalo|Brewster Fighter Type 2|Buffalo fighter|F2A Buffalo	34
+BAE Systems Hawk	Hawker Siddeley Hawk|SP117|BAE Hawk|British Aerospace Hawk|HS.1182	13,22,38
+Yakovlev MC-21	MC-21|MS-21|Irkut MC-21
+Boeing KC-135 Stratotanker	Boeing KC-135|KC-135|KC-135 Stratotanker|Stratotanker	1
+Airbus A319	A319	36,37
+Short Stirling	Stirling	33,38
+North American F-100 Super Sabre	Hun|F100|F-100 Super Sabre|Super Sabre	9,34
+Airbus C295	C295|EADS C295
+Antonov An-72	Cheburashka|AN72|Coaler
+Mil Mi-1	Type 32|Hare helicopter
+Ilyushin Il-38	Il-38 May|Il38	35
+Convair B-58 Hustler	B-58|B-58 Hustler|Convair B-58|Convair Hustler
+AgustaWestland AW109	Hirundo|H-109|A109|MH-68A Stingray|Agusta A109|Agusta AW109|AgustaWestland MH-68|AW 109|H109	8,39
+Douglas DC-4	C-54|Douglas R5D Skymaster|DC-4	4,34
+NHIndustries NH90	H-90|NATO Helicopter 90|NFH-90|NH Industries NH90|NHI NH90|SH90|TTH-90|NH90	12,36,37,39
+Hawker Typhoon	Tiffy|Typhoon aircraft|Typhoon fighter-bomber|Typhoon IB|Typhoon	13
+Hawker Tempest	Tempest|Tempest fighter-bomber	38
+Republic F-105 Thunderchief	Thud|F105|F-105 Thunderchief|Thunderchief	34
+North American XB-70 Valkyrie	Valkyrie|B-70|XB-70	9,34
+Mil Mi-6	Hook|Mi-6 Hook|Mi-6
+Lockheed P-80 Shooting Star	Shooting Star|F-80 Shooting Star|Lockheed P-80|Lockheed F-80 Shooting Star	3,34
+Polikarpov Po-2	Mule|Kukuruznik|Po-2|Polikarpov Mule|Polikarpov U-2|Polikarpov Po-2 Kukuruznik
+Boeing 314 Clipper	Clipper|314 Clipper|Boeing Clipper|Boeing Model 314	1,34
+Northrop P-61 Black Widow	Black Widow|P-61|Northrop Black Widow|F2T Black Widow|Northrop P-61|P-61 aircraft|Pursuit Design 61	24,34
+Yakovlev Yak-38	Forger|Yak-36M|Yak-38|Yakovlev Yak-36M|Yakovlev Yak-38 Forger	35
+English Electric Lightning	Lightning|BAC Lightning|Lightning aircraft	38
+Tupolev Tu-124	Cookpot|Tu124	5,35
+British Aerospace 146	Avro RJ|BAe146|British Aerospace BAe 146|Hawker Siddeley BAe 146|Hawker Siddeley HS.146|HS.146|Whisperjet|British Aerospace BAe 146 / Avro RJ	38
+Sopwith Camel	Camel
+Eurocopter AS350 Écureuil	Aérospatiale AS350 Écureuil|H125|AStar|Ecureuil|Aérospatiale AS 350|Aérospatiale Ecureuil|Airbus Helicopters AS350|Airbus Helicopters H125|Eurocopter AS350	12
+Mil Mi-2	Hoplite|H-41|Mi-2|HT-41|WSK-Swidnik Mi-2	35
+Tupolev Tu-4	Bull|Tu-4	5,35
+IAI Kfir	Kfir
+Agusta A129 Mangusta	Agusta A129|Agusta A 129 Mangusta|Agusta Mangusta|AgustaWestland AW 129 Mangusta|AgustaWestland AW129|AH-129|AH129|AW 129 Mangusta|AW129 Mangusta	8,39
+Polikarpov I-15	Chato|Chaika|I-15 Chaika|I-15|Polikarpov I-15 Chaika	35
+Hawker Siddeley Harrier	AV-8A Harrier|Harrier GR3|Harrier 1st Generation	13,24
+Fokker 70		7
+Airbus A321	A321	36,37
+Douglas A-20 Havoc	A-20 Havoc|A20 Havoc|DB-7|Douglas DB-7	4,34
+Curtiss SB2C Helldiver	Helldiver|Curtiss Helldiver|A-25 Shrike|Curtiss A-25 shrike|Curtiss SB2C|Curtiss Scout Bomber Design 2|SB2C|SB2C Helldiver	28,32,34
+Douglas DC-2		4,7,20,34
+Airbus A330 MRTT	A330 MRTT|Airbus A330 Multi Role Tanker Transport
+Douglas DC-6	Douglas C-118|R6D|DC6|C-118 Liftmaster|DC-6 aircraft	4,34
+Handley Page Victor	Handley Page H.P.80 Victor|HP Victor|Victor bomber	38
+McDonnell Douglas KC-10 Extender	Extender|KC-10 Extender|KC10|McDonnell Douglas Extender	2,34
+Mil Mi-4	Hound|Mi-4|Mil Mi-4 Hound|Type 36
+North American T-6 Texan	Texan|SNJ|T6|AT-6|AT6|North American AT-6|North American Aviation T-6 Texan|North American SNJ|North American T-6	9
+Eurocopter EC145	EC145|Airbus H145|Airbus Helicopters EC145|BK117C2|EC 145|Eurocopter EC 145|H-145|MBB/Kawasaki BK 117 C-2|Airbus Helicopters H145	12
+Dornier 228	DO228	14,37
+Convair F-102 Delta Dagger	Convair Delta Dagger|Delta Dagger|F-102 Delta Dagger	34
+Saab 29 Tunnan	Flying Barrel|J 29|S 29|Tunnan aircraft|Tunnan fighter	10
+Mitsubishi G4M	G4M|Betty|Hamaki|Navy Type 1 Attack Aircraft|Type 1 Attack Aircraft	42
+Convair F-106 Delta Dart	Convair Delta Dart|Delta Dart|F106 Delta Dart	34
+Bristol Beaufighter	Beau|Beaufighter|Bristol 156|Bristol Type 156|Type 156	29,38
+Ilyushin Il-10	Beast|Il-10|Il-10 aircraft|Il-10 Beast
+Boeing 737 Next Generation	737 Next Generation|737 NG|737NG|B737 NG|Boeing 737NG	34
+Sukhoi Su-2	BB-1|Su-2|Su-2 aircraft|Su2|Sukhoi 2
+Fiat CR.42 Falco	Falco|C.R.42 Falco	39
+Douglas A-26 Invader	Invader|Douglas Invader|A26|A-26 aircraft|A-26 Invader|B-26 Invader|Douglas B-26|Douglas B-26 Invader|JB-26C	4,34
+Heinkel He 177 Greif	Griffin|Bomber A|He177|Heinkel 177|Luftwaffe's Lighter|Luftwaffenfeuerzeug|He 177|Heinkel He 177	19
+Chengdu J-7	Fishbed
+Antonov An-10	Cat|Ukraina|An-10 Ukraina|Ukraina airliner|Antonov An-10 Ukraina	35
+Tupolev Tu-2	Bat|ANT-103|ANT-58|Tu-2	5,35
+Bell 47	B47|Model 47 helicopter|Bell Model 47|Model 47	8
+Dassault/Dornier Alpha Jet	Dassault Alpha Jet|Dassault-Breguet/Dornier Alpha Jet|Dornier Alpha Jet|Alpha Jet	6,14,36
+De Havilland Tiger Moth	de Havilland D.H.82 Tiger Moth|De Havilland DH 82 Tiger Moth|DH.82 Tiger Moth|Tiger Moth aircraft|Tiger Moth biplane|Tiger Moth trainer|Tiger Moth	17,38
+Nakajima Ki-43 Hayabusa	Oscar|Hayabusa|Army Type 1 Fighter|Army Zero|Ki-43	20
+Boeing F-47	F-47	34
+Lavochkin-Gorbunov-Gudkov LaGG-3	LaGG-3|Lavochkin LaGG-3
+De Havilland Canada DHC-6 Twin Otter	DHC-6 Twin Otter|Twin Otter	41
+Boeing 777X	B777-8|B777-9|B777-9X|B777X|Boeing 777-8|Boeing 777-9|Boeing 777-9X|Boeing 777-X	1
+NASA X-43	X-43|X-43A|HXRV|Hyper-X Research Vehicle	1
+Boulton Paul Defiant	Defiant
+Boeing 747-400	B744|747-400|B-747-400|B747-400	34
+KAI KF-21 Boramae	Boramae|IF-X|KF-21|KF-21 Boramae|KF-X|Korea Aerospace Industries KF-21 Boramae
+CASA/IPTN CN-235	M44|Airtech CN-235|CN235|CASA CN-235
+BAC One-Eleven	111 aircraft|BAC 1-11|BAC-111|British Aircraft Corporation One-Eleven|One-Eleven|Rombac One-Eleven	38
+Westland Lynx	AgustaWestland Lynx|Lynx helicopter|Sea Lynx|Lynx	8,38
+Northrop T-38 Talon	Talon|T-38|T-38 Talon	24,34
+Aero L-29 Delfín	Maya|Delfin|L29|Aero|Aero L-29 Delfin Maya	18
+Dornier Do 335	Arrow aircraft|Arrow fighter|Do 335|Pfeil aircraft|Pfeil fighter	14
+McDonnell F-101 Voodoo	Voodoo|F101|F-101 Voodoo	34
+Antonov An-140	AN140
+Antonov An-28	Cash|An-14M|Antonov An-28 Cash	35
+Eurocopter AS365 Dauphin	Aérospatiale Dauphin 2|Aerospatiale AS365|Aerospatiale SA 365 Dauphin 2|Aerospatiale SA.365 Dauphin 2|Airbus Helicopters AS365 Dauphin 2|AS 365 Dauphin 2|Dauphin II|Eurocopter AS365|Eurocopter SA365/AS365 Dauphin	12
+Robinson R44	R44|Robinson R-44|Robinson R44 Astro|Robinson R44 Raven II	34
+LTV A-7 Corsair II	Corsair 2|Corsair II|A-7 Corsair II|Chance Vought A-7 Corsair|Ling-Temco-Vought A-7 Corsair II|Vought A-7 Corsair II|Vought Corsair II	34
+Handley Page Hampden	Hampden aircraft|HP Hampden	38
+Douglas TBD Devastator	Devastator|Douglas Torpedo Bomber|TBD Devastator	4,34
+Tupolev SB	ANT-40|ANT40|Avia B-71 (bombardovací letadlo)|Fast Bomber|TsAGI-40|TSAVI40|Tupolev ANT-40|Tupolev TsAGI-40
+Tupolev Tu-28	Tu-128 Fiddler|Tu-28|Tu-28 Fiddler|Tupolev Tu-128|Tu-128	5,35
+AIDC F-CK-1 Ching-kuo	Ching Kuo|Advanced Defense Fighter|AIDC Ching Kuo|AIDC F-CK Indigenous Defence Fighter|AIDC F-CK Indigenous Defense Fighter|AIDC F-CK-1A Ching Kuo|AIDC F-CK-1B Ching-kuo|AIDC F-CK-1C Hsiang Sheng|AIDC F-CK-1D Hsiang Sheng
+Piper PA-28 Cherokee	Cherokee|Piper Arrow|PA28|Cherokee aircraft|PA-28|Piper Cherokee|Piper PA-28	34
+Mitsubishi A5M	Claude aircraft|Ka-14 aircraft|Ka14 aircraft|Mitsubishi Carrier-based Fighter Type 5|Mitsubishi Ka-14|Mitsubishi Navy Type 96 Carrier-based Fighter|Navy Experimental 9-Shi Carrier Fighter|Navy Type 96 Carrier-based Fighter|Type 96 fighter
+Ilyushin Il-4	Bob|Il-4|DB-3F	35
+Beriev Be-12	Mail|Chayka|Be-12|Be-12 Tchaika|Tchaika|Be-12 Mail|Beriev Be-12 Chayka	35
+Aérospatiale SA 330 Puma	Aérospatiale Puma|Aerospatiale SA 330|Aerospatiale/Westland SA.330 Puma|Eurocopter SA 330|SA330|Sud Aviation SA 330 Puma|Sud SA 330|Puma|Eurocopter Puma	36
+Aérospatiale Gazelle	Westland Gazelle|SA 342 Gazelle|SA 341 Gazelle|Gazelle helicopter|Sud Aviation Gazelle|Sud Gazelle|Gazeller	12,36
+Bell 412	B 412|B412|Bell model 412|Model 412	8,16
+Martin B-26 Marauder	B-26 Marauder|B-26 (Martin Marauder)|Marauder bomber|Martin Marauder (B-26)|Martin Model 179|Model 179	31,34
+Bombardier CRJ700 series	Bombardier CRJ700/900/1000|CRJ Stretched Series|Bombardier CRJ700|CRJ700|CRJ700/900/1000	41
+Embraer C-390 Millennium	Millennium|C-390|C-390 Millennium|Embraer Millennium	21
+Fiat G.50 Freccia	G50|Freccia|Fiat G.50|G 50 Freccia|G50 aircraft|G50 Freccia
+Heinkel He 112	Heinkel 112|He 112	19,40
+Lavochkin La-7	Fin|La-7	35
+Yakovlev Yak-7	Mark|Iak-7|Jak-7|Yak-7
+Aérospatiale Alouette II	Sud Alouette II|Sud Aviation Alouette II|Alouette II	36
+Heinkel He 51	He 51	19
+Beriev Be-200	Altair|Be-200 Altair|Beriev Be-200 Altair
+Xi'an H-6	H-6|Hong-6|Xian HY-6
+Kamov Ka-60	Ka-60 helicopter|Ka60|Ka-60 family
+Bell 212	B212|Bell Model 212|Model 212|Twin Huey|UH-1N	16,34
+Nakajima Ki-27	Abdul|Nate|Army Type 97 Fighter|B.Kh.12|Ki-27|Ki27|Type 97 Fighter	20
+Nakajima Ki-84 Hayate	Frank|Hayate|Army Type 4 Fighter|Frank aircraft|Gale aircraft|Ki-84|Nakajima Army Type 4 Fighter|Type 4 Fighter	20
+Kawasaki Ki-61	Tony|Hien|KI61|Ki-61|Kawasaki Ki-61 Hien	42
+Messerschmitt Me 323 Gigant	Me 323	40
+Boeing 247	B247|B-247|Boeing 247-D|Model 247	1,34
+Avro Canada CF-105 Arrow	Arrow|CF105|CF-105 Arrow	41
+Saab 32 Lansen	Lance|Lansen|Lansen aircraft|Lansen fighter|Saab Lansen	10
+Lavochkin La-5	La-5	35
+Cessna 208 Caravan	Caravan|C208|208 Caravan|Cessna Caravan|Cessna Caravan 1	23,34
+Piper J-3 Cub	Cub|Piper Cub	34
+Lockheed Martin C-130J Super Hercules	C-130J Hercules|C130 Super Hercules|C130J Super Hercules|Hercules C.5|Lockheed C-130J|Lockheed C-130J Super Hercules|Lockheed Martin C-130 Super Hercules|Lockheed Martin C-130J|Lockheed Martin Hercules C.5	34
+Lockheed Hudson	Hudson|Lockheed 414|Model 414|L Hudson	3,34
+TAI TF Kaan	MMU|TAI TF-X|TAI TF-X KAAN|TFX|TAI Kaan
+Sikorsky CH-53 Sea Stallion	Sikorsky CH-53|H-53 Sea Stallion|Sikorsky Sea Stallion|Sikorsky H-53 Sea Stallion	15
+English Electric Canberra	Canberra|English Electric|BAe Canberra|Canberra aircraft|Canberra bomber	38
+Boeing E-4	Nightwatch|AACP|Boeing E-4 Advanced Airborne Command Post|Doomsday Planes|E4 AACP|National Emergency Airborne Command Post|NEACP|E-4 Advanced Airborne Command Post	1
+Vickers Valiant	Valiant aircraft|Vickers Type 660
+Arado Ar 196	Ar 196
+Eurocopter AS532 Cougar	Cougar|Airbus H215M|Airbus Helicopters H215M|AS 532 Cougar|AS.532|Eurocopter AS-532 Cougar|Eurocopter AS532|Eurocopter Cougar|H 215M	36
+Kamov Ka-25	H-43|Hormone|H43|Ka25|Kamov Ka-25 Hormone|Ka-25
+Yokosuka D4Y Suisei	Judy|Suisei|D4Y Suisei|Yokosuka Carrier-based Dive Bomber Design 4|Yokosuka Suisei
+Aermacchi MB-339	MB339|T-339|T339|MB-339
+Lockheed C-141 Starlifter	Starlifter|Lockheed Starlifter	3,34
+Myasishchev M-4	Molot|Type 37|2M|Bison-A|M-4 Bison-A|Mya-4 Bison|Product 103|Myasishchev M-4 Molot	35
+Mil Mi-14	Haze|H-44|H44|MI14|Mil Mi-14 Haze	35
+Transall C-160	C-160|C-160 Transall|C.160|Transporter Allianz|Transall|C-160NG	36,37
+Douglas DC-5	DC5|DC-5 aircraft|DC-5 airliner	4,34
+Lisunov Li-2	PS-84|Cab|Li-2	35
+Bell OH-58 Kiowa	Kiowa|H-58|H58|Bell OH-58|Kiowa helicopter|Kiowa Warrior|OH58	16,34
+Avro 504	Yokosuka K2Y|504 (Avro)|K2Y	26,38
+Sikorsky S-92	Superhawk|S92|H92|H-92 Superhawk|Sikorsky H-92 Superhawk|S-92	15,34
+Armstrong Whitworth Whitley	Whitley|Armstrong Whitworth A.W.38 Whitley|AW38 Whitley|Whitley aircraft|Whitley bomber
+Dewoitine D.520	SNCAM D.520
+Lockheed F-94 Starfire	Starfire|F94|F-94 Starfire|Lockheed F-94	3,34
+Mil Mi-10	V-10|Harke|Mi10|Mil Mi-10 Harke|Mi-10	35
+Douglas DC-7	DC7|DC-7|DC-7 aircraft	4,34
+Lockheed L-188 Electra	Lockheed Electra|L-188 Electra|L.188|Lockheed L.188	3,34
+Ilyushin Il-12	Coach|Ilyushin 12|IL-12	35
+De Havilland Dragon Rapide	de Havilland DH.89 Dragon Rapide|DH Dragon Rapide|Dragon Rapide|DH.89 Dragon Rapide	17,38
+Nanchang Q-5	Q5|Fantan|NAMC Q-5|Nanchang Q-5 Fantan|Qiang-5|Q-5
+Embraer EMB 314 Super Tucano	A29|ALX|EMB 314 Super Tucano|EMB-314|Super Tucano	21
+Curtiss C-46 Commando	Commando|Curtiss C-46|Curtiss Commando|Curtiss-Wright C-46 Commando	28,34
+Messerschmitt Me 410 Hornisse	Me410|Messerschmitt Me 410|Me 410 Hornisse
+Fairey Battle	Battle|Battle aircraft|Battle bomber	27,38
+Mil Mi-38	Mi28|Mil-38|Mi-38
+Macchi C.202 Folgore	C.202|C.202 Folgore|C202 aircraft|Folgore aircraft|Macchi Folgore|Macchi Thunderbolt|MC.202|Thunderbolt aircraft
+Dassault Ouragan	Ouragan|Dassault M.D.450 Ouragan|Dassault MD 450 Ouragan|M.D.450 Ouragan|MD450|MD 450 Ouragan	6,36
+Grumman EA-6B Prowler	Prowler|EA-6B|EA-6B Prowler|G-128J|G-128J Prowler|Grumman EA-6|Grumman EA-6B|Grumman G-128J|Grumman G-128J Prowler	11,34
+Airbus A310 MRTT
+Northrop Grumman E-8 Joint STARS	E-8 Joint STARS|J-STARS|Joint STARS|JSTARS|Boeing E-8|E-8 JSTAR|E-8 JSTARS|E8 JSTARS
+Boeing KC-46 Pegasus	Pegasus|Boeing Pegasus|KC46|Megasus|Tanker Transport 46|KC-46 Pegasus	1
+Junkers F 13	F13|F 13|F 13 aircraft|F13 aircraft|Ju 13|Ju13|Junkers Ju 13|Junkers F.13
+Fouga CM.170 Magister	Magister|Aerospatiale CM.170|Aerospatiale Magister|CM 170 Magister|CM.170|Fouga CM.170|Fouga Magister|Magister aircraft|Potez CM.170
+Fiat G.91	Aeritalia G.91|G.91	39
+Lockheed S-3 Viking	Viking|S3|S-3|S-3 aircraft|S-3 Viking|S3 aircraft|S3 Viking|Viking (Lockheed S-3)	3
+Tupolev TB-3	TB-3|Tupolev ANT-3|ANT-3|Heavy Bomber 3	5
+Lockheed T-33	T-33 Shooting Star|Shooting Star|T-Bird|Silver Star|T33|Lockheed T-33 Shooting Star	3
+Junkers Ju 188	Ju 188	40
+AgustaWestland AW101	Merlin|H-101|Agusta-Westland EH-101|AgustaWestland EH-101|AW 101|AW101|EH Industries EH101|EH Industries Limited|EH-101 Merlin	8,39
+Boeing 377 Stratocruiser	B-377|B377|Boeing 377|Stratocruiser	1,34
+AMX International AMX	Ghibli|A1|A11|A-11 Ghibli|Aeritalia AMX|Aeritalia/Aermacchi/Embraer AM-X|Aeritalia/Aermacchi/EMBRAER AMX|Aeritalia/Macchi/EMBRAER AMX|Aermacchi MB-340	21
+Aichi B7A Ryūsei	Grace|Ryusei|AM-23|Aichi AM-23|Aichi Carrier-based Attack Bomber Type 7|B7A Ryusei	42
+Fiat CR.32	C.R.32
+Yakovlev Yak-28	Maestro|Brewer|Firebar|Yak-28P|Jak-28|Yak-129|Yak-28|Yak-28PP
+Boeing 737 Classic	737 Classic|B737 Classic	34
+Pilatus PC-12	U-28|PC12|PC-12
+Blackburn Buccaneer	Buccaneer aircraft|Hawker Siddeley Buccaneer	38
+Bell P-63 Kingcobra	Fred|Kingcobra|Bell Kingcobra|P-63 Kingcobra|Pursuit Design 63	34
+Boeing 720	B720|B-720|B707-020|Boeing 707-020	34
+Kawanishi N1K	N1K|George|Kawanishi Kyōfū|Kyōfū|N1K Kyōfū
+North American A-5 Vigilante	Vigilante|A-5 aircraft|A-5 Vigilante|A3J|A3J Vigilante|A5 aircraft|A5 Vigilante|North American A3J Vigilante|North American Aviation A3J	9,34
+Convair 880	Convair CV 880|CV-880|Convair CV880	34
+Boeing 307 Stratoliner	B307|B-307|Boeing Stratoliner|Model 307 Stratoliner|Boeing 307	1,34
+Boeing X-45	UCAV|Unmanned Combat Air Vehicle|X-45 Unmanned Combat Air Vehicle|Boeing X-45 Unmanned Combat Air Vehicle
+Eurocopter AS332 Super Puma	Aerospatiale AS 332|Aerospatiale AS332 Super Puma|Aerospatiale SA.332 Super Puma|Airbus H215|Airbus Helicopters AS332|Airbus Helicopters H215|AS 332|Eurocopter AS332|H 215 SuperPuma	12,36
+Mitsubishi J2M Raiden	Jack|Jack aircraft|Mitsubishi Jack|Mitsubishi Raiden|Raiden|J2M Raiden	25
+Vickers Viscount	V Viscount|Vickers-Armstrongs Viscount|Viscount aircraft|Viscount airliner	38
+Hawker Sea Fury	Sea Fury	13,38
+Sikorsky R-4	Hoverfly|HNS|S-47|HNS-1|Sikorsky 47|Sikorsky HNS|Sikorsky HNS-1|Sikorsky Hoverfly|Sikorsky Model 47	15
+Canadair CL-415	Bombardier 415|CL-415	41
+SAAB 21	J21|J 21|Saab J21	10
+Robinson R22	R22|Robinson R22 Alpha
+Short Sunderland	Sunderland|S.25 Sunderland|Short S.25 Sunderland	33
+Boeing RC-135	Boeing 739|Boeing Model 739|Model 739|RC-135|RC135	1
+Arado Ar 232	AR232|Millipede aircraft|Ar 232
+Shenyang J-6	Farmer|J-6
+Kawasaki Ki-45	Nick|Ki-45|KI45|Toryu|Type 2 Two-Seat Fighter|Kawasaki Ki-45 Toryu	42
+Kawasaki Ki-100	Army Type 5 Fighter|Ki-100|Type 5 Fighter
+HAL Dhruv	ALH|Advanced Light Helicopter|HAL ALH|Dhruv	22
+Lockheed Constellation	Constellation|Connie	3,34
+Cessna 182 Skylane	Cessna 182|182 Skylane|C182|Cessna Model 182 Skylane|Cessna Skylane|Skylane|Skylane ll	23,34
+Pilatus PC-7	PC-7|Pilatus PC-7 Mk.II M|Pilatus PC-7 Mk.X|Pilatus PC-7 Turbo Trainer|Pilatus Turbo-Trainer
+Avro Shackleton	Avro 696 Shackleton|Shackleton aircraft	26
+PZL P.11	P.11
+Curtiss P-36 Hawk	H75|Curtiss P-36|P-36 Hawk|Curtiss 75|Hawk 75|Curtiss P-36 Hawk+	22,28,34
+Blériot XI	Bleriot 11
+Boeing E-7 Wedgetail	E-7|AEW&C|737 AEW&C|E-7 Wedgetail	1
+Fokker F.VII	F7|Fokker Trimotor	7
+Douglas A-3 Skywarrior	A3D|"Skywarrior"|A-3 Skywarrior|A3D Skywarrior|Douglas A-3|Douglas A3D|Douglas A3D Skywarrior|Douglas Attack Type 3|Douglas Skywarrior	4,34
+Sikorsky S-76	S76|Sikorsky S-76 Spirit|S-76	15
+Mitsubishi SpaceJet	MRJ|Mitsubishi Regional Jet|MRJ70|MRJ90	42
+Yakovlev Yak-18	Max|Moose|Yakovlev Moose|Nanchang CJ-5|Yak-18|YAK18	35
+British Aerospace Sea Harrier	Sea Harrier|BAe Sea Harrier	13
+CASA C-212 Aviocar	C212|CASA 212|CASA Aviocar
+De Havilland Sea Vixen	Sea Vixen|de Havilland DH.110 Sea Vixen|Hawker Siddeley DH.110 Sea Vixen|Hawker Siddeley Sea Vixen|DH.110	13,17,38
+Sikorsky SH-3 Sea King	Sea King|CH-3 Sea King|SH-3 Sea King|H-3 Sea King|HH-3 Sea King|HSS-2|S-61 Sea King|Sikorsky H-3|Sikorsky HSS-2	15,34
+Hawker Fury	Fury
+Eurocopter AS565 Panther	Aérospatiale AS565 Panther|Aérospatiale Panther|Airbus AS565|Eurocopter AS565|Eurocopter Panther|Panther|AS565 Panther	12
+Yakovlev Yak-17	Feather|IAK17|Jak-17|YAK17|Yak-17
+Convair 990 Coronado	Convair CV-990 Coronado|Convair Coronado|CV-990|CV-990 Coronado	34
+De Havilland Canada DHC-2 Beaver	De Havilland Beaver|de Havilland Canada Beaver|DHC DHC-2 Beaver|DHC-2 Beaver	41
+AgustaWestland AW139	Grey Wolf|AB139|Agusta-Bell AB139|AW139|HH-139|Leonardo AW139|Leonardo MH-139 Grey Wolf|MH-139 Grey Wolf|PH-139A	8
+Grumman F-11 Tiger	Tiger|F-11|G-98|F-11 Tiger|F11F|F11F Tiger|G-98 Tiger|Grumman F-11|Grumman F11F	11,34
+Nieuport 11	Bebe|N.11|Ni 11|Nieuport 1100|Nieuport Bebe|Nieuport N.11|Nieuport XI|Nieuport XI BB|Nieuport XI C.1
+Pilatus PC-9	PC9|PC-9
+Nakajima Ki-44 Shōki	Shōki|Tojo|Army Type 2 Single-Seat Fighter|Nakajima Ki-44|Nakajima Shoki	20
+Pilatus PC-6 Porter	UV-20|Pilatus Porter|Pilatus Turbo Porter|Pilatus/Fairchild PC-6 Porter|Turbo Porter|Twin Porter|Peacemaker|OV-12|AU-23
+Beechcraft T-6 Texan II	T6|Texan II|Raytheon T-6|Texan 2|T-6 Texan II	34
+Northrop F-89 Scorpion	Scorpion|F-89 Scorpion|Scorpion aircraft|XF-89	24
+Embraer EMB 312 Tucano	Tucano|Embraer Tucano|EMB 312|EMB 312 Tucano|Embraer EMB-312	21
+Dornier 328	Do 328|DO328	14,37
+Vickers Vimy	Vimy
+Convair CV-240 family	CV240|Convair CV-240/340/440 Metropolitan|Convairliner	34
+Bombardier CRJ	Canadair Regional Jet|CRJ|Canadair|Regional Jet|Bombardier Canadair Regional JEt|Bombardier RJ|Canadair CRJ|Canadair RJ|Mitsubishi Canadair Regional JEt	41
+Dassault Mirage 5	Mirage V|Dassault-Breguet Mirage 5/50|Mirage 5	6,36
+Douglas C-54 Skymaster	C54|C-54|R5D|Skymaster|C-54 Skymaster	4,34
+Folland Gnat	Hawker Siddeley Gnat|Gnat
+Petlyakov Pe-8	Pe-8|Petlyakov TB-7|TB-7|TB7
+Grumman F8F Bearcat	Bearcat|G-58|F8F|G-58 Bearcat|G-58 F8F|Grumman Bearcat|Grumman Fighter Type 8|Grumman G-58|Grumman G-58 Bearcat	11,34
+IAI Lavi
+Bristol Beaufort	Br. Beaufort	29,38
+Blackburn Skua	Skua
+Cessna A-37 Dragonfly	Dragonfly|A37|A-37 Dragonfly|Cessna A-37|Cessna Dragonfly|Super Tweet	23,34
+Cessna T-37 Tweet	Tweet|Cessna 318|Cessna Model 318|Model 318|T37|Cessna Tweet|T37 aircraft|Tweet aircraft	23,34
+Aichi E13A	Jake|Aichi Model 11|E13A|Model 11|Navy Type 0 Reconnaissance Seaplane|Navy Type Zero Reconnaissance Seaplane|Type 0 Reconnaissance Seaplane|Type Zero Reconnaissance Seaplane	42
+Avro Lincoln	Lincoln|Avro 694 Lincoln	26,38
+Eurocopter EC225 Super Puma	Airbus Helicopters EC225|EC 225 Super Puma|EC225 Super Puma|Eurocopter EC 225|Eurocopter EC225|Super Puma 2|Super Puma Mk.2|H225 Super Puma	12,36
+Antonov An-14	Clod|Pchelka|AN14|Antonov An-14 Pchelka|Antonov An-14 Clod	35
+Aeritalia G.222	C-27 Spartan|C-27A Spartan|C-222|C222|Fiat G.222|G 222|G222|Spartan airlifter|ulalo	39
+Focke-Achgelis Fa 223 Drache	Focke-Achgelis Fa 223|Fa 223 Drache
+McDonnell Douglas MD-12		2,34
+Grumman F9F Panther	F9F Panther|G-79 Panther|Grumman G-79 Panther|Grumman Panther|Panther aircraft|F9F	11
+Hawker Siddeley Nimrod	BAE Nimrod|British Aerospace Nimrod	13,38
+Tupolev Tu-14	Bosun|Type 35|Tu 14	5,35
+Bristol F.2 Fighter	Fighter|Biff|Bristol Fighter|Brisfit|Bristol F.2|F.2 Fighter	29
+Focke-Wulf Ta 152	Ta 152	40
+Messerschmitt Me 210		40
+Beechcraft King Air	Beech King Air|King Air|Super King Air	30,34
+Breguet 1150 Atlantic	Atlantic|BR1150|Breguet Atlantic|Breguet Br 1150|Dassault Atlantic|Dassault-Breguet Atlantic|Bréguet Atlantique	36
+Saab 105	Saab 105Oe|Saab Sk 60|Sk 60|SK60	10
+Heinkel He 70 Blitz	Blitz|He 70|He 70 Blitz|Heinkel He 70	19
+Piper PA-18 Super Cub	Super Cub|PA18 Super Cub|Piper Super Cub	34
+North American Rockwell OV-10 Bronco	Bronco|North American OV-10 Bronco|OV-10|OV-10 Bronco|OV10|Rockwell OV-10 Bronco	9,34
+Sikorsky H-19 Chickasaw	H-19|S55|HRS|HO4S|UH-19|Sikorsky 55|S-55	15
+Nakajima B6N Tenzan	Jill|Tenzan|B6N Tenzan|Jill aircraft|Nakajima Carrier-based Torpedo Bomber Design 6|Nakajima B6N	20,42
+Avro Anson	Avro 652|Avro 19|Avro 652 Anson	26,38
+Ilyushin Il-112
+Yakovlev Yak-52	Yak-52	35
+MBB Bo 105	BO105|Bölkow Bo 105|Messerschmitt-Bolkow-Blohm Bo 105|Bo 105	12
+MD Helicopters MH-6 Little Bird	McDonnell Douglas MH-6|MH-6 Little Bird	34
+Yakovlev Yak-25	Mandrake|Flashlight-A|Yak-27V|Yak-25
+Sikorsky CH-53E Super Stallion	S80|Super Stallion|CH-53E|CH-53E Super Stallion|H-53 Super Stallion|H-53E/F Super Stallion|Helicopter Design 53 Series E/F|S-80 helicopter|Sikorsky 80 Super Stallion	15,34
+McDonnell Douglas MD-90	MD90|MD-90	2,34
+Breguet 14	Bre 14|Bréguet AV|Breguet Bre 14|Bréguet Bre.14|Breguet XIV
+Britten-Norman BN-2 Islander	BN-2|BN-2 Islander|BN-2B|BN2 Islander|Britten-Norman Islander|Islander aircraft|Pilatus Britten-Norman Islander	38
+Kamov Ka-26	Hoodlum|Ka-126|Ka-26|Kamov Ka-26 family|Kamov Ka-26 Hoodlum|Ka-26 family
+Hughes OH-6 Cayuse	Cayuse helicopter|EH-6|H-6 Cayuse|Hughes Cayuse|Loach|Observation Helicopter Design 6|OH-6|TH-6	34
+Vickers VC10	Super VC10|VC10|Vickers-Armstrongs VC10	38
+Grumman S-2 Tracker	Conair Firecat|Conair Turbo Firecat|CP-121|CP-121 Tracker|CS2F|CS2F Tracker|de Havilland Canada CP-121|de Havilland Canada CP-121 Tracker|Firecat	11,34
+Grumman C-2 Greyhound	Greyhound|Grumman Greyhound|C-2 Greyhound	11,34
+Dornier Do J Wal	Do 16|DO16|Dornier Do 16|Dornier Wal|Wal aircraft|Wal flying boat|Do J Wal	14
+Douglas B-18 Bolo	Bolo|B-18 Bolo|B-18|Douglas B-18	4,34
+Westland Lysander	Lysander aircraft	38
+Reggiane Re.2000 Falco I	Caproni-Reggiane Re.2000 Falco I|Falco 1|Falco I|Héja I|Héja II|Re.2000|Re.2000 Falco|Re.2000 Falco I|Reggiane Falco I	39
+Potez 630		36
+North American F-82 Twin Mustang	F82 aircraft|F82 Twin Mustang|North American P-82 Twin Mustang|North American Twin Mustang|P-82 aircraft|P-82 Twin Mustang|P82 aircraft|P82 Twin Mustang|Twin Mustang	9,34
+Boeing B-50 Superfortress	B-50 Superfortress|XB-44	1,34
+Vought F7U Cutlass	Cutlass|Vought Cutlass|Chance Vought F7U|F7U Cutlass|Vought F7U	34
+IAI Heron	Heron 1|IAI Heron-1|Machatz 1
+Arado Ar 68	Ar 68
+Xi'an JH-7	Flounder|FBC-1|Flying Leopard|JH-7A|JH7|JH-7
+Dassault Mystère	Mystere aircraft|Mystère	6,36
+Boeing E-6 Mercury	Hermes|Boeing E-6 Hermes|E-6 Hermes|E-6 Mercury|E6 Mercury|Hermes airborne command post|Mercury airborne command post	1
+Boeing Vertol CH-46 Sea Knight	HRB|H-46|HRB-1|Sea Knight|Model 107|Boeing Vertol H-46 Sea Knight|Boeing Vertol HRB-1|Boeing-Vertol 107|CH-113 Labrador	34
+De Havilland Venom	Venom|de Havilland DH 112|DH.112 Venom|DH112|de Havilland DH.112 Venom	17,38
+Boeing-Stearman Model 75	Kaydet|Stearman 75|Stearman Model 75|Boeing 75|Boeing Model 75|Model 75|Stearman Model 70/73/75/76
+Learjet 35	Learjet 35 family|Learjet 35 series|Learjet Model 35|U-36|C-21|R-21|Learjet 36|LJ35|Learjet 35/36
+Beechcraft 1900	B1900|Beech 1900|Beechcraft Beech 1900|Beechcraft Model 1900	30,34
+Bombardier Challenger 600 series	Canadair CL-600|Bombardier Challenger 600|LearStar 600|Challenger 600
+Polikarpov I-153	Seagull|Chaika|I-153|Polikarpov I-153 Chaika
+Hongdu JL-8	JL-8|K-8 Karakorum
+Hongdu JL-10	L15 Falcon|L15|JL-10
+Beriev A-40	Mermaid|A40|Albatros flying boat|Be-42 Albatros|BE42|Beriev A-40 Albatros|Beriev Be-42 Albatros|A-40 Albatros
+Junkers Ju 86	Ju 86
+Bell 407	Model 407|B407|Bell 417|Bell Model 407	16,34,41
+Nieuport 17	N17|Nieuport Scout|15 meter Nieuport|B.Kh1|N.17 C.1|Ni 17|Nieuport 17 C.1|Nieuport XVII|Nieuport XVII C.1
+Yakovlev Yak-23	Flora|Type 28|Yak-23	35
+Blohm & Voss BV 222 Wiking	BV 222 Wiking (Blohm & Voss)|Wiking (Blohm & Voss BV 222)|BV 222 Wiking
+Boeing P-26 Peashooter	P26|Peashooter|P-26 Peashooter	1,34
+Cessna 150	Cessna Model 150|Model 150	23,34
+Lockheed Vega	Vega aircraft|Vega	3,34
+Sukhoi Su-29	Su-29
+Embraer EMB 120 Brasilia	Brasilia|EMB-120|EMB120	21
+McDonnell F2H Banshee	Banshee|Banshee fighter|F-2 Banshee|F2H Banshee|McDonnell Aircraft F-2|McDonnell Aircraft F2H|McDonnell Banshee|McDonnell F-2 Banshee	34
+Fairey Albacore	Albacore	27,38
+Lockheed P-2 Neptune	CP-122|CP122|Kawasaki/Lockheed P-2 Neptune|Lockheed CP-122|Lockheed Neptune|Lockheed P2V|P-2 Neptune|P2V|P2V Neptune	3,34
+FMA IA 58 Pucará	Pucará|FMA IA 58|IA-58|IA58|IA 58 Pucará
+Dassault Falcon 2000	Falcon 2000	6
+Bücker Bü 133 Jungmeister	BU133|Bu 133 Jungmeister|Bücker Jungmeister|Jungmeister
+Bombardier Global Express	BD-700-1A10|Bombardier BD-700-1A10	41
+Fiat BR.20 Cicogna	Cicogna|BR.20|BR.20 Cicogna|BR.20M, BR.20bis|Fiat BR.20
+Henschel Hs 129	Hs 129
+Fairchild C-123 Provider	C-123|Fairchild Provider|Provider transport aircraft	34
+Saab 17	L 10|L10|ASJA L-10|Saab L 10	10
+Airspeed Oxford	AS Oxford|Oxford trainer	38
+Airco DH.2	D.H.2
+Dornier Do 27	DO27|Dornier 27|Do 27	14,37
+Saab 18	T 18B|B 18A|B 18B|S 18A	10
+Fairey Barracuda	Barracuda	27,38
+Bücker Bü 131 Jungmann	Jungmann|BU131|Bu 131|Bücker Bü 131|Bucker Jungmann|Bü 131 Jungmann
+Dornier Do 18	Do 18	14
+Etrich Taube	A1|Gotha A.I|Rumpler Taube|Albatros Doppeltaube|Albatros Taube|Aviatik Taube|DFW Stahltaube|Etrich II Taube|Etrich-Rumpler-Taube
+Sukhoi Su-6	Sukhoi Su-7|Su-6|Sukhoi A|Sukhoi S|Sukhoi S2A|Sukhoi SA
+Hawker Siddeley HS 748	Avro 748|BAe 748|HS-748|HS.748	13,26,38
+Ford Trimotor	Trimotor|Ford AT|Tin Goose|Tri-Motor|Tri-motored Ford
+Republic F-84F Thunderstreak	F84 Thunderstreak|Republic F-84 Thunderstreak|Thunderstreak|F-84 Thunderstreak	34
+Junkers Ju 290	Ju 290	37
+Boeing–Saab T-7 Red Hawk	Red Hawk|T-7|Boeing T-7|Boeing T-7 Red Hawk|T7 Red Hawk|Boeing-Saab T-7 Red Hawk|Boeing T-X|T-7 Red Hawk	1,10
+Bristol Britannia	Br Britannia|Bristol 175|Britannia aircraft	29,38
+Embraer E-Jet E2 family		21
+HAL HF-24 Marut	HF24|Spirit of the Tempest|HF-24 Marut	22
+Polikarpov R-5	R-5
+IAI Nesher	Raam|Nesher
+Grumman G-21 Goose	Goose|Grumman Goose|Grumman JRF Goose|JRF Goose|G21|Goose aircraft|Grumman OA-13 Goose|Grumman OA-9 Goose|McKinnon G-21 Turbo-Goose	11,34
+Dornier Do 24	Do 24	14,40
+Douglas C-124 Globemaster II	C-124 Globemaster II|Douglas Globemaster II|Globemaster II aircraft|Old Shaky	4,34
+Supermarine Seafire	Seafire|Sea Spitfire|Supermarine Sea Spitfire
+McDonnell F3H Demon	Demon aircraft|F-3 Demon|F3 Demon|F3H Demon|McDonnell Aircraft F-3|McDonnell Demon|McDonnell F-3 Demon|F3H	34
+Hawker Siddeley Trident	DH121|Hawker Siddeley HS-121 Trident|HS Trident|HS121|Trident aircraft	13,38
+Sikorsky H-34	CH-34|Choctaw|H-34|HSS-1|HUS|Sikorsky Choctaw|UH-34|SH-34|Sikorsky H-19 Chickasaw	8,15,34
+Noorduyn Norseman	C-64 Norseman|C64 Norseman|Noorduyn C-64 Norseman|Noorduyn UC-64 Norseman|UC-64 Norseman|UC64 Norseman	41
+Cessna O-1 Bird Dog	Bird Dog|L-19|O-1|O1|L19|Cessna Bird Dog|Cessna O-1|Cessna 305|Cessna L-19	23
+Xi'an MA60	MA60|AVIC MA60|Modern Ark 60
+Saab 21R	J 21R|J21R|SAAB J21R|Saab J 21R	10
+Beriev Be-6	Q-6|Madge|Be-6|Type 34|Be6
+Hawker Sea Hawk	Sea Hawk	38
+De Havilland DH.60 Moth	Gipsy Moth|DH60|DH60 Moth|Moth aircraft	17,38
+Royal Aircraft Factory S.E.5	S.E.5a|RAF S.E.5|S.E.5|Scout Experimental 5
+Grumman F-9 Cougar	Cougar|F9F-6|F9F-6 Cougar|F9F-7 Cougar|Grumman F9F-6 Cougar|F-9|G-105|G-94|G-99	11,34
+Beriev MBR-2	MBR2|MBR-2
+Piasecki H-21	H21|Workhorse|Shawnee|SH-21|Work Horse|Piasecki 44|Piasecki Model 44|CH-21|H-21 Work Horse	34
+Kawasaki Ki-48	Lily|Army Type 99 Twin-engined Light Bomber|Ki-48|Type 99 Twin-engined Light Bomber
+Sikorsky H-5	Dragonfly (H-5)|Dragonfly (R-5)|Dragonfly (Sikorsky R-5)|H-5 Dragonfly|H5 Dragonfly|R-5 (Sikorsky)|R-5 Dragonfly|R5 (Sikorsky)|R5 Dragonfly	8,15
+Mitsubishi G3M	Nell|G3M|G3M Rikko|Mitsubishi Land-based Attack Aircraft Design 3|Mitsubishi Rikko|Type 96 Land-based Attack Aircraft|Mitsubishi G3M Rikko
+Mitsubishi Ki-67	Peggy|Flying Dragon|Hiryu|Ki-67|P2M|Army Type 4 Heavy Bomber|Peggy aircraft|Peggy bomber|Q2M	25
+Saab 91 Safir	Saab Safir	10
+Short 360	S360|SD-360|SD3-60|SD360|Shorts 360|Shorts SD3-60	33,38
+Avia B-534	B-534|Avia B.534|B.534
+Boeing Business Jet	BBJ
+Dassault Falcon 50		6,36
+Heinkel He 115	He 115	19
+Tupolev PAK DA	PAK-DA	5
+Aérospatiale SA 321 Super Frelon	Sud Aviation|Aérospatiale SA 321|Aerospatiale SA.321 Super Frelon|Aerospatiale Super Frelon|SA321|Super Frelon|SA 321 Super Frelon
+AeroVironment Switchblade	Switchblade	34
+Lavochkin La-15	Fantail|LA15|Type 21|Izdeliye 52|La-15	35
+Gulfstream IV	G4|GIV|Gulfstream Aerospace Gulfstream III|G-IV
+Shaanxi Y-9	Y-9
+Bloch MB.150	MB.150
+Blohm & Voss BV 138	BV 138|BV 138 (Blohm & Voss)	40
+Boeing KC-767	KC767|KC-767
+De Havilland Canada DHC-1 Chipmunk	Chipmunk|de Havilland Canada Chipmunk|de Havilland Chipmunk|DHC Chipmunk|DHC-1 Chipmunk|DHC-1	41
+Breda Ba.65	Ba.65	39
+PZL.37 Łoś
+Soko G-4 Super Galeb	G-4|N-62|N62|Soko Super Galeb|Super Galeb
+Canadair CL-215	Canadair 215|CL-215|CL215	41
+Eurocopter UH-72 Lakota	Lakota|UH-72A Lakota|Airbus Helicopters UH-72 Lakota|Lakota helicopter|UH-145|UH72|UH-72 Lakota	12
+Fairey Firefly	Firefly|BJ4	27,38
+Vickers F.B.5	Gunbus|FB.5|Fighting Biplane 5
+Supermarine Swift	Swift	38
+CAC Boomerang	Boomerang aircraft|Commonwealth Boomerang|Boomerang
+Dassault Falcon 900	Dassault-Breguet Mystere-Falcon 900|DF900|Falcon 900|M37	6,36
+Shaanxi Y-8	Xi'an Y-8|Y-8
+Embraer EMB 110 Bandeirante	Bandeirante|EMB 110|EMB 110 Bandeirante|EMB110|Embraer 110|Embraer Bandeirante|Embraer EMB 110	21
+Fairey Fulmar	Fulmar aircraft	27,38
+Nakajima Ki-49 Donryū	Helen|Army Type 100 Heavy Bomber|Donryu|Helen aircraft|Helen bomber|Ki-49|Ki49|Storm Dragon|Type 100 Heavy Bomber	20
+Macchi C.205 Veltro	Veltro|C.205|C.205 Veltro|Macchi Greyhound|Macchi Veltro|MC.205|MC.205 Veltro
+Kawasaki Ki-10
+Avro York	Type 685 York|York 1|York I|Avro 685|Avro 685 York	26,38
+Heinkel He 59	He 59	19
+Piaggio P.180 Avanti	P180|Piaggio Avanti|Avanti aircraft|P.180 Avanti	39
+Tupolev Tu-110	Cooker|Tu-110	5,35
+Dassault Étendard IV	Etendard 4|Étendard IV	6
+Douglas B-66 Destroyer	Destroyer|B-66 Destroyer|B66|EB-66	4,34
+Yokosuka P1Y Ginga	Frances|Ginga|Frances aircraft|Galaxy aircraft|P1Y Ginga|Yokosuka Ginga|Yokosuka Land-based Bomber Type 1
+Heinkel He 100	He 100|He.100	19,40
+Airco DH.4	O2B|Airco DH 4|Airco DH.4 Bomber|D.H.4|de Havilland DH.4|DH-4|XCO-7	7
+Kamov Ka-226	Kamov Ka-226T
+Junkers Ju 90	Ju 90	40
+Heinkel He 60	He 60	19
+Beechcraft Bonanza	Beech Bonanza|Bonanza aircraft	30,34
+Henschel Hs 123	Hs 123
+Kawanishi H6K	H6K (Kawanishi)|Kawanishi Flying Boat Type 6|Mavis aircraft|Mavis flying boat|H6K
+Mitsubishi A7M Reppū	Sam|Mitsubishi A7M|Mitsubishi Reppū|Reppu|A7M	25
+Atlas Cheetah	Cheetah fighter|Denel Cheetah|Cheetah
+Bristol Bulldog	Bulldog|Bristol 105 Bulldog|Bristol Type 105 Bulldog|Type 105 Bulldog	29
+Avro Canada CF-100 Canuck	Canuck|C100|Clunk|Avro Canada C.100|Avro Canada CF-100|Avro CF-100|CF100
+MD Helicopters MD 500	MD 500|Hughes 369|Hughes 500|McDonnell Douglas MD 500|McDonnell Douglas Model 500|NH-500	34
+Blohm & Voss BV 141	BV 141
+Dassault Mystère IV	Dassault MD 454|Mystere IV|MD 454 Mystère IV	6
+Boeing Model 40	B40|Model 40|Boeing 40	1
+De Havilland Dove	DH 104 Dove|DH Devon|DH Dove|DH Sea Devon|DH.104 Dove|de Havilland DH.104 Dove	17,38
+Eurocopter MH-65 Dolphin	Dolphin|HH-65 Dolphin|Aérospatiale Dolphin|Aérospatiale H-65 Dolphin|Aerospatiale HH-65|Aerospatiale SA 366G1|Airbus HH-65|Eurocopter HH-65|H-65 Dolphin
+NAMC YS-11	YS-11 aircraft	42
+Ilyushin DB-3	DB-3|DB-3 aircraft|Long Range Bomber 3	35
+Ilyushin Il-276	Il-214|Il-276|MTA-SVTS|SVTS|UAC/HAL Il-214	22
+Kawasaki Ki-102	Randy|Army Type 4 Assault Aircraft|Ki-102
+Focke-Wulf Fw 44 Stieglitz	Stieglitz|Focke-Wulf 44 Stieglitz|Focke-Wulf Stieglitz|Fw 44|Fw 44 aircraft|Fw44|Fw44 aircraft|Fw44 Stieglitz|Fw 44 Stieglitz
+Focke-Wulf Fw 56 Stösser	FW56 Stosser|Stosser trainer|Fw 56 Stösser
+Lockheed YF-12		3,34
+Soko G-2 Galeb	N60|G2|Galeb|N-60|Soko Galeb|G-2 Galeb
+Lockheed Model 10 Electra	Electra 10|Electra aircraft|L-10 Electra|Lockheed Electra|Model 10 Electra	3,34
+Dassault Super Mystère	Super Mystere	6
+Douglas F4D Skyray	F6|Douglas F-6|Douglas F-6 Skyray|Douglas Skyray|F-6 Skyray|F4D Skyray|Skyray	4,34
+Mitsubishi Ki-21	Gwen|Sally|Army Type 97 Heavy Bomber|Ki-21|Type 97 Heavy Bomber	25
+Sopwith Pup	Scout|Dove|Beardmore Pup|Ship's Pup|Sopwith 9901|Sopwith Dove|Sopwith Scout|Pup
+Hawker Hart	Hart Mk.I|Hart Trainer	38
+Kawasaki C-2	XC2|C2|C-X|Kawasaki C-X|XC-2	42
+LET L-13 Blaník	Blanik|L13
+North American T-28 Trojan	Trojan|T28|NA-159|NA159|North American NA-159|North American T-28|North American Trojan|T-28|T-28 Trojan	9,34
+Mitsubishi F1M	F1M|Pete|Mitsubishi Shipboard Observation Design 1|Type 0 Observation Seaplane
+Arado Ar 65	AR65|Ar 65
+Fairchild C-119 Flying Boxcar	Packet|C-119|Fairchild C-119|C-119 Flying Boxcar|C119|Fairchild Flying Boxcar|Flying Boxcar|R4Q	34
+Airco DH.9	Mantis|Handley Page HP.17|USD-9|D.H.9|de Havilland DH.9|M'pala	17
+CASA C-101 Aviojet	Aviojet|C.101 Aviojet|CASA Aviojet|CASA C.101 Aviojet|C-101 Aviojet
+Morane-Saulnier L	Type L|Morane-Saulnier MS.3|Morane-Saulnier MS.III|Morane-Saulnier Type L|MS.3
+Boeing C-135 Stratolifter	Boeing 717	1,34
+De Havilland Canada Dash 7	DHC-7|RC-7B|de Havilland Canada DHC-7	41
+Antonov An-74	Madcap|Coaler|An-74P|Antonov An-174	35
+Yakovlev Yak-12	Creek|Jak-12|Yak12	35
+Guizhou JL-9	Mountain Eagle|FTC-2000 Mountain Eagle|FTC2000|GAIEC JL-9|JL9|Shanying|JL-9
+Savoia-Marchetti SM.81 Pipistrello	Pipistrello|S.M.81 Pipistrello|Savoia-Marchetti Pipistrello|SM81|Savoia-Marchetti SM.81	39
+Vickers Wellesley	Wellesley|Type 81 Wellesley|Vickers Type 246|Vickers Type 81 Wellesley|Wellesley bomber
+Fieseler Fi 167	Fi 167
+Sukhoi Su-80
+BAC Jet Provost	P84|Jet Provost
+Westland Whirlwind	Whirlwind aircraft|Whirlwind	38
+Embraer ERJ family	Embraer ERJ|ERJ	21
+Sikorsky CH-54 Tarhe	CH54 Tarhe|H-54 Tarhe|Sikorsky Tarhe|Tarhe|Tarhe helicopter	15
+Beechcraft T-34 Mentor	Mentor|T-34|Beech 45|Beech T-34|Beechcraft 45|Beechcraft Mentor|Beechcraft Model 45|Mentor trainer|T-34 Mentor	30,34
+British Aerospace Jetstream 41	BAe J41|BAe Jetstream 41	38
+Heinkel He 50	He 50	19,37
+Junkers Ju 388	Störtebeker|Ju 388	40
+Martin B-10	Martin Model 123|Martin Model 139|Martin Model 166|B-10	31,34
+Bell 222/230	Model 222|Bell Model 222|Bell 222	16
+Heinkel He 114	He 114	19
+Junkers Ju 287
+Lockheed Ventura	B-34|Lockheed PV-2 Harpoon|PV-2|PV-2 Harpoon|PV-1|Lockheed B-34|Lockheed PV-1|Lockheed PV-1 Ventura|Harpoon aircraft	3,34
+BAC Strikemaster	BAC 167 Strikemaster|BAe Strikemaster|British Aircraft Company Strikemaster|Strikemaster 167|Strikemaster
+Beechcraft Model 18	B18|Model 18|Beechcraft C-45|JRB Expeditor|AT-11 Kansan|AT-7 Navigator|Beech 18|Beech C-45|Beechcraft AT-11	30,34
+Junkers Ju 52/3m	Ju 52/3m|Tante Ju
+Soko J-22 Orao	Orao|J22|CNIAR IAR-93 Yurom|J-22/IAR-93 family|Soko Orao|IAR-93/J-22 family
+CANT Z.1007 Alcione	Alcione|CANT Alcione|CANT Z.1007|Z.1007|Z1007 Alcione
+North American T-2 Buckeye	T2|Buckeye|T-2|North American Aviation Buckeye|North American Aviation T-2|North American Aviation T2J|Rockwell T-2 Buckeye|T-2 Buckeye|T2 Buckeye	9,34
+General Dynamics–Grumman EF-111A Raven	Raven|EF-111A Raven|General Dynamics/Grumman EF-111A Raven|Raven aircraft|General Dynamics EF-111A Raven	34
+Supermarine Attacker	Attacker	38
+Consolidated B-32 Dominator	Dominator|B32 aircraft|B32 Dominator|Bomber Design 32|Consolidated 34 Dominator|Consolidated Dominator|Consolidated Model 34|Dominator aircraft	34
+Northrop Grumman MQ-8 Fire Scout	Fire Scout|MQ-8 Fire Scout|MQ8 Fire Scout	34
+Piaggio P.108	P108|Piaggio P.108 Bombardiere
+Fuji T-1	T1|Fuji T-1 Hatsutaka|Fuji T1 Hatsutaka|Hatsutaka|T-1 aircraft|T1 aircraft|T-1 Hatsutaka	42
+Kawasaki T-4	T4|T-4	42
+Mitsubishi T-2	T-2	25,42
+Kawasaki OH-1	Ninja|OH-X|OH1|OHX|OH-1 Ninja	42
+Martin B-57 Canberra	B-57 Canberra	31,34,38
+Embraer EMB 121 Xingu	U9|Xingu|U-9|EMB-121|EMB.121|Embraer EMB 121|EMB 121 Xingu	21
+Zlín Z 42	Z42|Zlin 42|Z 42
+Aichi E16A Zuiun	Paul|Zuiun|Auspicious Cloud|Experimental 16-Shi Reconnaissance Seaplane|Navy Experimental 16-Shi Reconaissance Seaplane|Type 16 Reconnaissance Seaplane|E16A Zuiun	42
+Tupolev Tu-155
+Aermacchi MB-326	Macchi MB-326|MB-326|EMB 339
+PZL I-22 Iryda	I22|I-22 Iryda|M93 Iryda|M96 Iryda|PZL Iryda|PZL M93 Iryda|PZL M96 Iryda|PZL-Mielec I-22 Iryda|Iryda
+De Havilland Canada DHC-4 Caribou	Caribou|DHC-4A Caribou|DHC4|C-7 Caribou|Caribou transport|CC-108|CC108	41
+De Havilland Hornet	de Havilland DH.103 Hornet|DH Hornet|DH.103 Hornet|Hornet aircraft	17,38
+AgustaWestland AW119 Koala	Koala|H-73|A119|Agusta A119|Agusta AW119 Koala|AW 119 Koala|Leonardo AW119 Koala|Leonardo TH-73A|TH-73	8
+Nord Noratlas	Nord 2501|Noratlas	36
+Harbin Y-12	Y12|AVIC Y12|Harbin Yun-12|Yunshuji-12
+Aichi D1A	Susie|Aichi Carrier Bomber Type 1|D1A|Navy Type 94/96 Carrier Bomber	42
+Grumman F7F Tigercat	G-67 Tigercat|Grumman F8F Bearcat|Grumman Fighter Type 7|Grumman G-66 Tigercat|Grumman G-67 Tigercat|Grumman XTSF-1 Tigercat|Tigercat|Tigercat aircraft|XTSF-1 Tigercat	11,34
+Lockheed Model 18 Lodestar	L-18|Lodestar|Model 18|L Lodestar|L18|Lockheed 18|Lockheed Model 18|Model 18 Lodestar|Lockheed Lodestar	3,34
+Mitsubishi Ki-51	Sonia|Army Type 99 Assault Plane|Ki-51|Type 99 Assault Plane
+Kawasaki C-1	C1	42
+Henschel Hs 126	Hs 126	40
+Gotha Go 242		40
+Focke-Wulf Fw 58 Weihe	Focke-Wulf Fw 58|Harrier aircraft|Weihe aircraft	37
+Heinkel He 45	He 45	19
+Dornier Do 26	Do 26	14
+Sud Aviation Vautour	Vautour|SO4050|Vautour II	36
+North American A-36	A-36 aircraft|A-36 Invader|A-36 Mustang|A36 Apache|North American A-36 Apache|North American Apache|North American Mustang Attack	9
+Martin Maryland	Martin Model 167|Martin 167 Maryland|Maryland aircraft|Maryland bomber	31,34
+Mitsubishi Ki-46	Dinah|Dinah aircraft|Ki-46|Ki46	25
+V bomber	V force	38
+Short 330	S330|SD-330|SD3-30|SD330|Shorts 330|Shorts SD3-30	33,38
+Sikorsky S-61	S61|Sikorsky 61|S-61	8,15,25
+Boeing E-767	E767|E-767
+Boeing C-40	Clipper|Boeing C-40 Clipper|C-40 Clipper	1,34
+Breguet 1050 Alizé	Alize|Br 1050|Br1050|Breguet Alize|Breguet Br 1050 Alize|Breguet Br.1050 Alizé	36
+Bristol Bombay	Bombay|Bristol Type 130 Bombay|Type 130 Bombay	29
+PZL TS-11 Iskra	Iskra|PZL-Mielec TS-11 Iskra|TS11|WSK-Mielec TS-11 Iskra|WSK-PZL-Mielec TS-11 Iskra
+Grumman F3F	G-11|G-19|G-22|F3F|Grumman G-11|Grumman G-19|Grumman G-22|Grumman G-22 Gulfhawk II|Grumman Gulfhawk II	11
+Cessna 206	206 Stationair|C206|Cessna 206 Skywagon|Cessna 206 Stationair|Cessna Stationair|Cessna Stationair 7|Stationair	23,34
+Kamov Ka-15	Hen|Ka-15
+Siebel Si 204	Si 204	18
+Grumman C-1 Trader	Trader|C1|C-1|G-125 Trader|G-96 Trader|Grumman C-1|Grumman G-125 Trader|Grumman G-96 Trader|Grumman TF	11,34
+Westland Sea King	Westland WS-61|Westland WS-61 Sea King|WS61|Sea King|RAN-40L|Westland Sea King/Commando|WS-61 Sea King
+Royal Aircraft Factory B.E.2	BE2|B.E.2a, B.E.2b, B.E.2c, B.E.2e|B.E.2c|B.E.2e|Bleriot Experimental 2
+IAI Searcher	Forpost|Israel Aerospace Industries Searcher|Форпост|Форпост-Р|Форпост-РУ|Searcher
+Northrop YB-49	B-49|Bomber Design 49 Prototype	24
+Dornier Do 22	DO22|Do 22	14
+Eurocopter EC155	Airbus H155|Airbus Helicopters EC155|Airbus Helicopters H-155|EC 155|EC155|Eurocopter EC 155|H-155|Airbus Helicopters H155	12
+Lockheed L-1049 Super Constellation	L1049|Lockheed L-1049|Super Constellation|Lockheed Super Constellation	3,34
+Douglas B-23 Dragon	Dragon|B-23|B-23 Dragon|B23 Dragon|Douglas Dragon|Dragon aircraft|Dragon bomber	4,34
+Fokker E.III	E3|E.III	7
+De Havilland Heron	de Havilland 114|de Havilland DH.114|DH Heron|DH.114 Heron|DH 114|de Havilland DH.114 Heron	17,38
+Grob G 120	G-120A-1|G120|G 120
+Piper PA-34 Seneca	PA34|Piper Seneca|Seneca aircraft|Seneca|PA-34 Seneca	21,34
+North American B-45 Tornado	B-45 Tornado|B45 Tornado|Tornado bomber	9,34
+Eurocopter Fennec	AS550 Fennec|AS555 Fennec 2|Airbus Helicopters Fennec|Airbus Helicopters H 125M|Airbus Helicopters H125M|Fennec helicopter|H 125M|H125M|Fennec	12
+Lockheed JetStar	C-140 JetStar|L-1329 JetStar|L-329 JetStar|Lockheed C-140|Lockheed L-1329 JetStar|VC-140 JetStar	3,34
+De Havilland Puss Moth	D.H.80 Puss Moth|Puss Moth|de Havilland DH.80 Puss Moth	17
+Polikarpov R-Z	R-Zet|R-Z
+Mitsubishi J8M Shūsui	J8M|Mitsubishi J8M|J8M Shūsui	25
+PZL M28 Skytruck	M28 Bryza|M28 MPA|M28 Skytruck|PZL An-28|PZL Bryza|PZL M28 Bryza|PZL Skytruck|PZL M28
+Soko J-21 Jastreb	J21|J1|J-1|Jastreb|Soko Jastreb|J-21 Jastreb
+PZL.23 Karaś	Karaś|PZL.23
+Bücker Bü 181 Bestmann	Bestmann|BU181 Bestmann|Bucker Bestmann|Bü 181 Bestmann
+Kawasaki Ki-32	Mary|Kawasaki Mary|Ki-32 Mary|Ki32|Mary aircraft
+Nakajima E8N	Dave|E8N	20
+Kyūshū J7W Shinden	Kyushu J7W|J7W Shinden
+Lavochkin La-9	Fritz|LA9|La-9
+Vickers Vildebeest	Vildebeest|Vildebeest aircraft
+Grumman HU-16 Albatross	Albatross|G64|G-111|G-64|U-16|UF-1|Grumman Albatross|CSR-110 Albatross|Grumman CSR-110 Albatross	11,34
+PZL W-3 Sokół	Sokol|W3|PZL W-3A Sokół (vojenský vrtulník)|PZL-Świdnik W-3 Sokol|W-3 Sokół
+Cessna 170	Ce 170	23,34
+Curtiss SOC Seagull	Seagull|SOC|Curtiss Seagull|Curtiss SOC|SOC Seagull	28,32
+Grumman OV-1 Mohawk	Mohawk|OV1|G-134|OV-1|G-134 Mohawk|Grumman G-134|Grumman G-134 Mohawk|Grumman Mohawk|Grumman OV-1	11,34
+Beriev Be-30	Cuff|Be-32|Be30/32 family|Beriev Be-30/32 family|Be-30/32 family
+Hiller OH-23 Raven	Raven|H-23 Raven|Hiller 360|Hiller H-23 Raven|Hiller UH-12|OH-23 Raven|OH23 Raven|Rogerson Hiller UH-12|United Helicopters UH-12	34
+Fokker Eindecker fighters	Eindecker|Fokker Type E|Type E (Fokker)|Fokker E	7
+TAI Hürjet	Hürjet|TUSAŞ Hürjet
+Blackburn Roc	Roc aircraft
+Boeing KC-97 Stratofreighter	KC97|Boeing KC-97	1,34
+Bristol Scout	Scout	29
+Embraer R-99	EMB-145|R-99|R-99A	21
+Sikorsky S-70	S70|M46|Black Hawk|Sikorsky 70|S-70	34
+Potez 25	Po 25 (Potez)|Po25 (Potez)|Potez XXV	36
+Dassault Falcon 20	Dassault Mystère 20|Dassault-Breguet Mystère 20|Dassault-Breguet Mystere-Falcon 20|Fan Jet Falcon|Mystere 20|Falcon 20	6,36
+Nakajima G8N Renzan	Rita|Mitsubishi G8N Renzan|Mitsubishi Renzan|Navy Type 18 land-based attack aircraft|Renzan|Type 18 land-based attack aircraft|G8N Renzan	20
+Dassault Falcon 10	Dassault-Breguet Mystere-Falcon 10|Falcon X|Falcon 10	6,36
+McDonnell Douglas T-45 Goshawk	BAe T-45 Goshawk|Boeing T-45|Goshawk|Goshawk Trainer|McDonnell Douglas T-45|T-45|T45|Trainer Type 45|T-45 Goshawk	1,2
+Douglas F3D Skyknight	Skyknight|F10|Douglas F-10 Skyknight|Douglas Skyknight|EF-10B|F-10 Skyknight|F3D Skyknight|Skynight	4,34
+Pitts Special	Special|Pitts S-1 Special	34
+Handley Page H.P.42	H.P.42
+Kazan Ansat	Ансат
+Amiot 143	Amiot 140 family|Amiot 143 family
+Kaman HH-43 Huskie	H-43 Huskie|HH-43 Huskie|HUK|HH-43|Huskie helicopter|Kaman HUK|Kaman Huskie	34
+Fairey Seafox	Seafox	27
+Saab Safari	MFI15|Saab MFI-15|Saab MFI-15 Safari|Saab MFI-17 Supporter|Safari aircraft|Safari MFI-15|Supporter aircraft
+Fairey Gannet	Gannet|Gannet aircraft	27,38
+KAI KT-1 Woongbi	KT1 Woongbi|Woongbi|Korea Aerospace Industries KT-1 Woongbi
+Baade 152	Dresden 152|VL-DDR 152
+Nieuport 10	18m Nieuport|ni 10|Nieuport 10 A.2|Nieuport 10 C.1|Nieuport X|Nieuport-Macchi Ni.10
+SIAI-Marchetti SF.260	F260|Aermacchi SF-260|Alenia Aermacchi SF-260|Aviamilano F.260|Leonardo SF-260|SF.260|SIAI-Marchetti SF-260|SF-260
+Curtiss SC Seahawk	Seahawk|Curtiss Seahawk|Curtiss SC|SC Seahawk	32
+Aero Ae-45	Ae 45|Ae.45|Aero Aero 45|Aero 45	18
+Republic P-43 Lancer	Lancer|P-43 aircraft|P-43 Lancer|Republic Lancer
+Mitsubishi Ki-30	Ann|Army Type 97 Light Bomber|Ki-30|Type 97 Light Bomber	25
+De Havilland Canada DHC-3 Otter	Otter|CC-123|CSR-123|De Havilland Canada Otter|DHC-3 Otter	41
+Harbin Z-9	Dolphin|Haitun|HAMC Z-9|Z-9
+Nakajima C6N Saiun	Myrt|Myrt aircraft|Saiun|C6N Saiun	20
+Gulfstream III	G-III|III|G3|G-1159A|G1159A|Grumman G-1159A Gulfstream III|Gulfstream Aerospace Gulfstream III
+Aichi M6A Seiran	Seiran|Aichi Seiran|M6A Seiran
+Ilyushin Il-20M	Ilyushin Il-20	35
+HESA Azarakhsh
+British Aerospace 125	BAe 125-700A|HS 125|HS.125|Jet Dragon|BAe.125|BAe125-700A|de Havilland DH.125|DH.125|Hawker Siddeley HS.125	13,38
+Savoia-Marchetti S.55		39
+Short SC.7 Skyvan	SC7|SC-7|SC.7 Skyvan|Sh Skyvan|Short Skyvan|Shorts Skyvan	33,38
+Grumman E-1 Tracer	Tracer|E-1|G-117|G-94|Grumman Tracer|E-1 Tracer|Grumman 117|Grumman 94|Grumman E-1	11,34
+Kamov Ka-10	Hat|Ka10|Ka-10
+Junkers D.I	D1|J9|J 9|Junkers J 9	40
+Vought OS2U Kingfisher	Kingfisher|Vought Kingfisher|OS2U Kingfisher|Vought-Sikorsky OS2U	34
+Nakajima J1N Gekkō	Gekko aircraft|J1N Gekko|Nakajima Gekko|Nakajima Land-based Fighter Type 1	20
+Gloster Gamecock	Gamecock
+Qods Mohajer-6	Mohajer-6|مهاجر-۶
+Bell 204/205		16,34
+Piper PA-31 Navajo	Navajo|Piper Navajo|PA31|EMB-820C|Piper PA-31	34
+Armstrong Whitworth Albemarle	Albemarle aircraft|Albemarle transport|Albemarle
+Lockheed Martin RQ-3 DarkStar	DarkStar UAV|RQ3 DarkStar|RQ-3 DarkStar	34
+Sikorsky S-42	S42|S-42	15,34
+Westland Wessex	Wessex helicopter|Wessex
+Short Belfast	Sh Belfast|Short SC.5	33,38
+Beechcraft Baron	Baron aircraft|Beech Baron|Beechcraft 55	30,34
+Cessna AT-17 Bobcat	Bobcat|T-50|T-50 Bobcat|Cessna T-50 Bobcat|Cessna T-50	23
+Cessna T-41 Mescalero	Mescalero|T41|Cessna Mescalero	23,34
+Kronshtadt Orion	Orion
+Fairchild Dornier 328JET	328JET|Do 328JET|Do328JET|Dornier Do 328JET|Fairchild Dornier 328-300|J328|Dornier 328JET	14
+Boeing P-12	P-12|F4B|P-12C|Boeing P-12/F4B|P-12/F4B	1
+De Havilland Canada DHC-5 Buffalo	Buffalo|DHC5|De Havilland Canada DHC-5D|DHC-5 Buffalo	41
+CANT Z.506 Airone	Airone|CRDA CANT Z.506|Z.506 Airone|Z506	39
+De Havilland Albatross	Albatross aircraft|D.H.91 Albatross|de Havilland DH.91 Albatross|De Havilland DH 91 Albatross	17,38
+Caudron C.714	C.714|Caudron CR.714
+Supermarine Spiteful	Spiteful
+Vought F6U Pirate	Pirate|F6U Pirate|F6U-1|F6U-1 Pirate|Pirate aircraft|Vought F6U|Vought Pirate|Vought F6U-1 Pirate	34
+Cessna 310	310 / 320|C310/320|Ce 310|Cessna 310 / 320	23
+Cessna 210 Centurion	Centurion|210 Centurion|C210|Cessna Centurion|Cessna 210	23,34
+Cessna 402	401/402|401/402 family|C401/C402|Ce402|Cessna 401/402 family	23,34
+Vought SB2U Vindicator	Vindicator|Chesapeake|SB2U|SB2U Vindicator|V-156|V156|Vought SB2U|Vought Scout Bomber Design 2|Vought V-156	34
+Cirrus SR20	AG100|Cirrus T-53|SR-20|SR20|T-53A	34
+Curtiss F9C Sparrowhawk	Curtiss Fighter Design 9|Curtiss Sparrowhawk|Sparrowhawk aircraft|Sparrowhawk fighter|F9C Sparrowhawk	28
+Martin JRM Mars	Martin Mars|JRM Mars|Mars aircraft	31,34
+Martin Baltimore	Baltimore|A-23 Baltimore|A-30 Baltimore|Martin 187|Martin A-23|Martin A-30	31,34
+Kaman SH-2 Seasprite	H-2|Seasprite|LAMPS|H-2 helicopter|H-2 Seasprite|Helicopter Design 2|HU2K|HU2K Seasprite|Kaman H-2 Seasprite	34
+Gloster Gauntlet	Gauntlet aircraft|Gauntlet fighter|Gauntlet
+Dornier Do 11	Do F|Dornier Do F|Do 11|DO11|Dornier 11	14,40
+Sopwith 1½ Strutter	Sopwith 1 1/2 Strutter|1 1/2 Strutter|1½ Strutter
+Fairchild Swearingen Metroliner	Expediter|Fairchild Metro|SA-226|SA-227|SA226|SA227|SA227-AC Metro III|SA26|Swearingen Merlin	34
+Breguet 19	Bre 19|Bre XIX|Bréguet Br.19|Bréguet Br.XIX|Breguet Bre 19|Bréguet XIX	20
+Handley Page Type O	Handley Page O|Type O
+Zlin Z-37 Čmelák	Z37|Cmelak|Let Z-37 Cmelak|Zlin 37 Cmelak|Zlin Cmelak|Zlín Z 37
+Northrop A-17	Nomad|Douglas 8|A-17 aircraft|A17 aircraft|Douglas DB-8A|Douglas Model 8|Northrop 8|Northrop Model 8	24,34
+McDonnell FH Phantom	Phantom|FD Phantom|FH Phantom|McDonnell Fighter Design 1|McDonnell Phantom|Phantom aircraft|Phantom fighter jet	34
+Ansaldo SVA	Savoia-Verduzio-Ansaldo|SVA
+Cessna 421 Golden Eagle	421 Golden Eagle|Cessna Golden Eagle|Golden Eagle (Cessna 421)|Cessna 421	23,34
+Boeing C-97 Stratofreighter	C97|C-97 Stratofreighter|Stratofreighter	1,34
+Vickers VC.1 Viking	V Viking|Viking (Vickers VC.1)|Vickers Viking	38
+Aeronca L-3	Grasshopper|L-16|Aeronca L-16|Aeronca O-58 Grasshopper|O-58 Grasshopper	34
+Xi'an Y-7	Y-7|Y7
+Nanchang CJ-6	PT-6|CJ-6
+HAL HJT-16 Kiran	HAL Kiran|HJT16|Kiran aircraft|HJT-16 Kiran	22
+Let L-200 Morava	L-200 Morava|Let Morava
+IAI Westwind	Westwind|Aero Commander 1121 Jet Commander|Aero Commander Jet Commander|IAI 1123 Westwind|IAI SeaScan|IAI1123|IAI1124|IAI 1124 Westwind
+Nakajima A1N	A1N|Nakajima Fighter Type 1|Navy Type 3 Carrier Fighter|Type 3 Carrier Fighter	20
+Piper PA-46	PA-46|PA46
+Grumman FF	Grumman JF-1|Delfin aircraft|FF (Grumman G-5)|FF aircraft|Fifi aircraft|Fifi fighter|G-5 (Grumman FF)|G5 (Grumman FF)|Goblin aircraft	11
+Basler BT-67	BT-67
+Hughes TH-55 Osage	Hughes 269|Hughes 300|Hughes YHO-2|NH-300C|YHO-2|269/300|269/300 family|H-55 Osage|Hughes 200	34
+PZL-104 Wilga	PZL Wilga|PZL-Warszawa PZL-104 Wilga|PZL104 Wilga|Wilga airplane
+Bell X-16		34
+Douglas AC-47 Spooky	AC-47 Spooky	4,34
+Boeing C-32	C-32	1,34
+Sikorsky–Boeing SB-1 Defiant	Defiant|S-100|SB>1 Defiant|SB1 Defiant|Sikorsky S-100|Sikorsky-Boeing SB-1 Defiant	15
+Blackburn Ripon	Ripon|Blackburn T.5	38
+Boeing Model 15	Boeing 15|Model 15	1
+Douglas C-133 Cargomaster	C-133 Cargomaster|Cargomaster aircraft|Douglas Cargomaster	4,34
+Caproni Ca.4	Ca.4
+Cessna 180 Skywagon	180 Skywagon|C180|Skywagon|Cessna 180	23,34
+Martin PBM Mariner	Mariner|Mariner aircraft|Mariner flying boat|Martin Mariner (PBM)|PBM (Martin Mariner)|PBM Mariner	31,34
+Lavochkin La-11	Fang|La-11|La-134|La-9M
+Learjet 40		34
+Nakajima G5N Shinzan	Liz|Shinzan|Experimental Type 13 Attack Bomber|Land-based Attack Bomber Design 5|Liz aircraft|Nakajima Shinzan|G5N Shinzan	20
+Sikorsky HH-60 Pave Hawk	Seahawk|HH60|HH-60|HH-60 Pave Hawk|Pave Hawk	34
+Fairchild C-82 Packet	Fairchild C-82|Packet|C-82 Packet	34
+Fairey III		27,38
+Amiot 354	Amiot 350 series|Amiot 350 family
+Zlín Z-26	Z-26 Trenér|Zlin Trener
+Hawker 800	BAe 125 Series 800|BAE125-800|British Aerospace BAe 125 Series 800|Hawker Siddeley HS.125 Series 800|Raytheon Hawker 800	38
+PZL-130 Orlik	Orlik|Orlik aircraft|PZL Orlik
+Boeing WC-135 Constant Phoenix	WC135|WC-135 Constant Phoenix	1
+Sikorsky R-6	HOS|S-49|Hoverfly II|Sikorsky 49|Sikorsky HOS|Sikorsky Hoverfly II|Sikorsky Model 49|Sikorsky S-49	15,34
+Cierva C.30	Avro C.30|Cierva 30|Rota|C.30	26
+Blackburn Firebrand	Firebrand
+Vultee BT-13 Valiant	Valiant|BT-13
+PZL M-15 Belphegor	Belphegor|M15 Belphegor|PZL Belphegor|PZL M-15|PZL Mielec M-15 Belphegor
+Mitsubishi MU-2	MU2|MU-2 aircraft|MU-2	25,42
+IAI Arava	IAI 101 Arava|Arava|Israel Aircraft Industries Arava
+Harbin SH-5	HAMC SH-5|SH5
+Martin AM Mauler	BTM|Glenn L. Martin Company Mauler|Mauler|AM Mauler|Glenn L. Martin Company AM|Martin AM|Martin BTM|Martin Mauler	31,34
+Piasecki HRP Rescuer	Harp|Rescuer|HRP Rescuer|Rescuer helicopter
+Arado Ar 64	AR64|Ar 64
+Grumman J2F Duck	Duck|G-15|Grumman Duck|Grumman J2F-1|Grumman J2F-2|Grumman J2F-3|Grumman J2F-4|Grumman J2F-5|J2F-1 Duck	11,34
+Yokosuka E14Y	Glen|E14Y|Type 0 Small Reconnaissance Seaplane|Yokosuka Shipboard Reconnaissance Design 14	42
+Lockheed Model 14 Super Electra	L-14|L14|Lockheed 14 Super Electra|Lockheed L-14|Model 14 Super Electra|Lockheed L-14 Super Electra	3,34
+Short Type 184	Short Type 184 Seaplane|Short 184|Short 225|Type 184|Short Admiralty Type 184	33
+Hawker Nimrod	Nimrod
+Curtiss SBC Helldiver	SBC|Helldiver|Curtiss Helldiver|Curtiss Model 77|Curtiss SBC	28,32,34
+Cessna 340	C340|Cessna 335	23,34
+Piaggio P.149	P149	39
+Hawker Hind	Hind aircraft|Hind bomber|Hind Mk.I|Hind
+UTVA 75	V-53|UTVA75|V53
+Royal Aircraft Factory F.E.2	FE2|F.E.2b|Fighter Experimental 2|RAF F.E.2
+Beechcraft Model 17 Staggerwing	Model 17|BE17|Beech 17|Beechcraft 17 Staggerwing|Beechcraft C17L Staggerwing|Beechcraft Model 17|Staggerwing|Beechcraft Staggerwing	30,34
+Bell 214	B214|Bell Model 214|Model 214	16,34
+Panavia Tornado ADV	Tornado Air Defence Variant|Tornado F|Tornado ADV
+HESA Ababil	Ghods Ababil
+Lockheed L-100 Hercules	L-100 Hercules|L-382|L-382B|L.100 Hercules|L.382|L382B	3,34
+Harbin Z-20	Z-20
+Shenyang J-5	Type 56|Fresco|J-5|Dongfeng-101|East Wind 101|Shenyang Dongfeng-101
+Curtiss-Wright CW-21	CW-21 Demon|CW-21 Interceptor	28,34
+Blackburn Botha	Botha|B.26
+Bell H-13 Sioux	R13|R-13|Sioux|H-13|HTL|HUL|H13|Bell HTL|Bell R-13	16,34
+Bombardier Challenger 300	Bombardier Challenger 350
+Bristol Freighter	Bristol Superfreighter|Br 170|Br.170|Bristol Wayfarer|Bristol 170	29,38
+Boeing T-43	Gator|Flying Classroom|T-43|T43|CT-43|T-43 aircraft	1
+Cessna 195	Businessliner|Cessna 190|Cessna Businessliner	23,34
+Cessna 414	C414|Cessna 414 Chancellor	23,34
+Cessna Citation II	Cessna 550|Citation Bravo|Citation II|Cessna 550 Citation II	23,34
+Cessna Citation family	Cessna Citation|Cessna Citation business jet|Citation	23
+Cessna Skymaster	Cessna 336/337|Cessna 337 Skymaster|Cessna Skymaster family	23,34
+Mitsubishi F-15J	Eagle J|Eagle J/DJ|F-15J/DJ|Mitsubishi Eagle J|Mitsubishi Eagle J/DJ|Mitsubishi F-15J/DJ	1,34,42
+Beechcraft Super King Air	SKA|Beech 200|Beech Super King Air|Beech-350|Beechcraft King Air|Beechcraft Model 200|M40|Model 200|Beechcraft 200 Super King Air	30,34
+Yermolayev Yer-2
+Consolidated PB4Y-2 Privateer	Privateer|P-4|Consolidated Aircraft P4Y-2|Consolidated Aircraft PB4Y-2|Consolidated Aircraft Privateer|Consolidated P-4 Privateer|Consolidated Patrol Bomber Design 4 Series 2|Consolidated Patrol Design 4 Series 2|Consolidated Privateer	34
+SOCATA Rallye family	SOCATA Rally|Rallye family	36
+Grumman Gulfstream II	G-II|G2|GII|Gulfstream Aerospace Gulfstream II|Gulfstream II	11
+PZL-Mielec M-18 Dromader	M18|Dromedary aircraft|M18 Dromader|PZL Dromader|WSK-PZL Mielec M-18 Dromader|M-18 Dromader
+Diamond DA40 Diamond Star	Diamond Star|DA40 NG|DA40-TDI|Diamond DA40|DA40 Diamond Star
+Harrier jump jet	Hawker Siddeley Harrier|British Aerospace Harrier|Jump Jet|Harrier	13
+Douglas C-74 Globemaster	C-74 Globemaster|Douglas Globemaster	4,34
+Helwan HA-300
+Fairey Fox	Fairey|Fox aircraft	27,38
+British Aerospace Harrier II	BAE Harrier II|Harrier 2|Harrier II	2
+Dornier Do 28	Do 28|DO28|Dornier 28	14,37
+Boeing F2B	Boeing 69|Boeing Fighter Design 2|Boeing Model 69|F2B|Model 69	1
+Hansa-Brandenburg W.12	W12
+Zlín Z-50	Z50|Zlin Z 50L|Z-50
+Beechcraft C-12 Huron	Beechcraft Huron	30,34
+Lockheed XP-49	P49|Experimental Pursuit Design 49|Lockheed 522|Lockheed Model 522|P-49 aircraft|XP-49 aircraft	3,34
+Mitsubishi Ki-57	Ki57|Ki-57	25
+Eurocopter AS355 Écureuil 2	Twin Star|Aerospatiale AS355|Aerospatiale AS355 Écureuil 2|Aerospatiale Écureuil 2|Airbus AS355 Écureuil 2|Airbus Écureuil 2|Airbus Helicopters AS355|Ecureuil 2|Eurocopter AS355	12
+Aero L-60 Brigadýr	Brigadyr|L-60 Brigadyr|L60	18
+Mistel	Huckepack|Piggyback aircraft
+Grumman G-44 Widgeon	Widgeon|G-44|G-74|Gosling|Grumman J4F Widgeon|Grumman Widgeon|J4F Widgeon|J4F|G-74 Widgeon	11,34
+Hawker 400	Beechcraft Model 400 Beechjet|Beechjet 400	30
+Ryan FR Fireball	Fireball|Fireball aircraft|FR Fireball|Ryan Fireball
+Hawker Hector	Hector I|Hector 1|Hector aircraft|Hector Mk.I|Hector
+Piper PA-25 Pawnee	Piper Pawnee|PA-25 Pawnee
+Socata TB 30 Epsilon	Aerospatiale TB 30 Epsilon|Epsilon trainer|Socata Epsilon|TB 30 Epsilon|TB30	36
+Mitsubishi B2M		25,42
+Grob G 115	G 115|Grob G115
+Vultee A-31 Vengeance	A-31/A-35 Vengeance|A31 Vengeance|V-72 Vengeance|V72|Vultee A-35 Vengeance|Vultee V-72|Vultee Vengeance	24
+Ilyushin Il-18	Ilyushin Il-18 (1946)	35
+Avro 626		26
+Valmet L-70 Vinka	Vinka|L70|Valmet Vinka|L-70 Vinka
+Dewoitine D.500	D500|D.510
+Vultee V-11	V-11	34
+Sikorsky S-43		15
+Cessna O-2 Skymaster	Skymaster|Cessna O-2	23,34
+Armstrong Whitworth Siskin	Siskin
+North American O-47	O-47	9
+Aérospatiale N 262	N 262|Nord Aviation 262|Nord Fregate|Nord 262	36
+Aérospatiale SA 315B Lama	Lama|Aerospatiale Lama|AS-31|Gaviao|HAL Cheetah|HAL SA.315B|HB 315B|Helibras HB 315B Gaviao|Hindustan SA.315B	22,36
+Junkers A50 Junior	Junkers A50|A50 Junior
+Miles Magister	Magister aircraft|M.14 aircraft|M14 Magister|Magister
+Piasecki HUP Retriever	Retriever|H-25|HUP|H-25 Retriever|HUP Retriever|Piasecki H-25|Retriever helicopter|UH-25
+North American Sabreliner	North American T-39 Sabreliner|T-39 Sabreliner|T3J Sabreliner|North American T3J Sabreliner|Rockwell Sabreliner|T39 Sabreliner	9
+Martinsyde Buzzard	Martinsyde F.4|Buzzard
+Cessna 188	C188|Cessna Ag Wagon	23
+Curtiss Falcon	Falcon (Curtiss)|Falcon aircraft|Falcon	28,32
+Brewster SB2A Buccaneer	Buccaneer|Buccaneer aircraft|Brewster Aeronautical Corporation Buccaneer|Brewster Aeronautical Corporation SB2A|Brewster Buccaneer|Brewster Scout Bomber Design 2|SB2A|SB2A Buccaneer	34
+Westland Wasp	Sea Scout|Saro Wasp|Saunders-Roe Wasp|Wasp HAS.1|Wasp helicopter|Wasp
+Britten-Norman Trislander	BN-2A-3|BN2A3|BN-2 Trislander|BN-2A-III|Pilatus Britten-Norman Trislander|Trislander|Britten-Norman BN-2A Mk III Trislander	38
+Canadair CT-114 Tutor	CL-41|Tutor|Canadair CL-41 Tutor
+De Havilland Fox Moth	D.H.83|de Havilland D.H.83|Fox Moth|DH.83 Fox Moth	17,41
+Caudron C.440 Goéland	C.440 Goéland|Caudron C.440|Caudron Seagull|Goéland|Goeland aircraft|Goeland transport	36
+Cessna 441 Conquest II	441 Conquest II|Cessna Conquest II|Conquest II	23,34
+Sikorsky S-64 Skycrane	Skycrane|Erickson Aircrane S-64|S-64 Aircrane|S64|Sikorsky 64|Sikorsky Skycrane|S-64 Skycrane	15
+Sikorsky S-38	S-38 aircraft|S38|Sikorsky 38	15,34
+Curtiss P-1 Hawk	Hawk|Curtiss Hawk|Curtiss Model 34|P-1 Hawk	32
+Curtiss P-6 Hawk	Hawk|P-6|Hawk 2|Hawk II	32,34
+Curtiss JN-4 Jenny	Jenny|Curtiss Jenny|Curtiss JN-4|JN-4	32
+General Aircraft Hamilcar	Hamilcar	38
+Grumman Gulfstream I	G-159 Gulfstream I|Grumman G-159 Gulfstream I|Gulfstream 1|Gulfstream Aerospace Gulfstream I	11,34
+Vickers Vanguard	V Vanguard	38
+Fiat CR.20	CR20
+Douglas BTD Destroyer	Destroyer|BTD|BTD Destroyer|Douglas Bomber Torpedo Design 1|Douglas BTD|Douglas Destroyer|Douglas SB2D Destroyer|Douglas Scout Bomber Design 2|SB2D	4
+Latécoère 298	Laté 298	36
+EADS Barracuda		36
+Eclipse 500	EA500
+Embraer EMB 202 Ipanema	EMB202|Embraer EMB 202|Embraer Ipanema|Ipanemao|Ipanema
+Fairchild AC-119	AC-119
+Farman F.60 Goliath	Farman Goliath|Goliath	36
+Messerschmitt Me 328	Me 328
+CAC Wirraway	Commonwealth Wirraway|NA-16-2K|NA-33|North American NA-16-2K|North American NA-33
+Boeing C-137 Stratoliner	Boeing C-18|Boeing EC-18|Boeing VC-137|C-18|EC-18|VC-137|Boeing T-49|Stratoliner|C-137 Stratoliner	1
+Eurocopter EC635	Airbus H135M|Airbus Helicopters H135M|EC635|H135M	12
+Martin P6M SeaMaster	Seamaster|P6M SeaMaster	31,34
+Piper PA-42 Cheyenne	Piper Cheyenne|Cheyenne aircraft|Piper PA-42 Cheyenne III|PA-42 Cheyenne	34
+Aero A.11	A11|Aero A-11	18
+Curtiss F6C Hawk	Hawk|Curtiss Fighter Design 6|F6C Hawk|Hawk aircraft (F6C)	32
+DFW C.V	DFW C.IV/V/VI family
+Grumman F2F	G-8|F2F (Grumman)|Grumman Fighter Type 2|Grumman G-8	11,34
+Savoia-Marchetti SM.75 Marsupiale	Marsupiale|S.M.75|S.M.75 Marsupiale|Savoia-Marchetti Marsupiale|Savoia-Marchetti S M.75 Marsupiale	39
+Mitsubishi B1M		25
+Piper PA-23	PA23|Piper PA-23 Apache|PA-23 Apache|PA-23 family
+Scottish Aviation Bulldog	B.125 Bulldog|BAe Bulldog|Beagle Bulldog|British Aerospace Bulldog|Bulldog trainer|Bulldog
+Lockheed Martin KC-130	Hercules|KC-130|KC-130 Hercules|KC130|Lockheed KC-130|Lockheed KC-130 Hercules	3
+Sikorsky CH-37 Mojave	H-37|H-37 Mojave|HR2S|Mojave|Mojave helicopter|Sikorsky H-37 Mojave|Sikorsky HR2S|CH37 Mojave|S-56	15,34
+Avro Tutor	Tutor 621|Tutor	26,38
+Lockheed EC-130	EC-130|EC130	3,34
+Sopwith Tabloid	Tabloid
+Lockheed Model 12 Electra Junior	L12|Electra Junior|L-12 Electra Junior|Lockheed Electra Junior|Lockheed 12	3,34
+Aichi H9A	Aichi Flying Boat Type 9|Navy Type 2 Training Flying Boat|Type 2 Training Flying Boat|H9A	42
+Percival Proctor	Proctor	38
+North American FJ-4 Fury	Fury|F-4C|F-1E|F-1E Fury|F-1F Fury|FJ-4|FJ4 Fury|North American F-1E Fury|FJ-4 Fury	9,34
+McDonnell Douglas MD-94X	MD-94X	2,34
+Airbus A321neo	A21N|A321neo
+Cessna Citation I	C525|Cessna 500 Citation I|Citation 1|Citation I|CJ1	23,34
+Malmö MFI-9 Junior	Bolkow Bo 208 Junior|Malmo MFI-9|MFI-9 Junior
+Boeing A/MH-6X MELB	McDonnell Douglas AH-6 Little Bird|AH-6 Little Bird	1
+Dassault Falcon family	Falcon family|Falcon Jet|Dassault Falcon|Falcon	6
+Breguet 693	Br690|Bre690|Bréguet 690 family
+Caproni Ca.313		39
+De Havilland Flamingo	De Havilland DH.95 Flamingo	17,38
+Cessna 177 Cardinal	Cardinal|177 Cardinal|Cessna 177|Cessna Cardinal	23,34,36
+Cessna 185 Skywagon	185 Skywagon|Cessna Skywagon|Skywagon	23,34
+Vought VE-7	Bluebird|Vought VE-7 Bluebird|VE-7 Bluebird
+Canadair Sabre	Sabre|Canadair CL-13|CL-13|CL13|CL-13 Sabre	41
+Dornier Do R Superwal	DOR Superwal|Superwal aircraft|Superwal flying boat|Do R Superwal	14
+Dornier Komet	Merkur|Dornier Merkur|Komet	14
+Fairey Flycatcher	Flycatcher	27
+Fairchild PT-19	M62|T-19|PT19|T19|Fairchild M62|PT-19
+Farman F.220	Farman F.222	36
+Fiat G.12	G.12
+Piper PA-38 Tomahawk	Tomahawk|Piper Tomahawk|PA-38|PA38|Tomahawk aircraft|PA-38 Tomahawk
+Heinkel He 49	HE49|He 49	19
+Interstate TDR	TDR-1|Interstate BQ-6A|TD3R-1|XBQ-4|XBQ-5|XBQ-6|XTD2R
+Ilyushin Il-22	Il-22|Type 10	35
+Lockheed XP-58 Chain Lightning	Chain Lightning aircraft|Experimental Pursuit Design 58|Lockheed Chain Lightning|Lockheed P-58 Chain Lightning|P-58 aircraft|P-58 Chain Lightning|P58 Chain Lightning|Pursuit Design 58|XP-58 Chain Lightning	3,34
+Martin P5M Marlin	Marlin|P-5|Marlin aircraft|Martin Marlin|P-5 aircraft|P5 aircraft|P5 Marlin|P5M|P5M Marlin	31,34
+Westland Wapiti	Wapiti	38
+Bristol Brigand	Brigand	29,38
+DAR 10	DAR10
+Junkers G 24	G24|G 24
+Adam A500		34
+Letov Š-31	Letov S-231
+SIAI-Marchetti S.211	S211|Aermacchi S-211|S-211	39
+Curtiss-Wright CW-22	CW22|CW-22	28
+Fairchild AT-21 Gunner	AT-21 (Fairchild Gunner)|AT-21 Gunner|Fairchild Gunner (AT-21)|Gunner (Fairchild AT-21)|Gunner aircraft|Gunner trainer	34
+Consolidated TBY Sea Wolf	Sea Wolf|Consolidated Sea Wolf|TBY Sea Wolf	34
+Beechcraft Model 99	Beech 99 Airliner|Beech Commuter 99|Beech Model 99|Beechcraft B99 Airliner|Beechcraft Commuter 99|Model 99|Beechcraft 99 Airliner	30,34
+Martin 4-0-4	RM-1|C-3|4-0-4|Glenn L. Martin Company C-3|Glenn L. Martin Company RM-1|M-404|M404|Martin 404	31,34
+Vickers Virginia	Virginia
+Consolidated PB2Y Coronado	Coronado|Consolidated Coronado|Coronado (Consolidated PB2Y)|PB2Y (Consolidated Coronado)|PB2Y Coronado	34
+CASA C-207 Azor	CASA Azor
+Grumman AF Guardian	Guardian|AF Guardian|G-90 Guardian|Grumman G-70|Grumman G-90 Guardian|Grumman Guardian|Grumman TB3F Guardian|Grumman XTB3F|Grumman XTB3F Guardian	11,34
+Hispano HA-200	HA200|Hispano Aviation 200 Saeta|Hispano Aviation HA-200 Saeta|Hispano Aviation Saeta|Hispano HA-200 Saeta|Hispano Saeta|Saeta|HA-200 Saeta
+Kaman K-225	K-225|Kaman YH-22|YH-22|YH22
+Dassault Mirage	Mirage	6
+Letov Š-28	Letov S-128|Letov Š-328|S-128 (Letov)|S-28 (Letov)|S-328 (Letov)
+Nieuport 12	N12|23 meter Nieuport|Ni 12|Nieuport XII
+Sikorsky HH-52 Seaguard	S62|Sikorsky H-52|HH-52 Seaguard|HH52 Seaguard|Sikorsky 62|Sikorsky S-62	15,25,34
+Gloster Grebe	Grebe
+Avro Lancastrian	Lancastrian|Avro 691 Lancastrian	26,38
+Consolidated C-87 Liberator Express	C-87 Liberator Express|Liberator Express|C-109|C87	34
+Embraer 190	E-190|E190|ERJ 190	21
+Curtiss SO3C Seamew	Seamew|Curtiss Scout Observation Design 3|Curtiss Seamew|Curtiss SO3C|Seamew aircraft|SO3C|SO3C Seamew|SO3C Semew	28,32,34
+Curtiss F11C Goshawk	Curtiss 64|Curtiss Model 64|Model 64|Curtiss Fighter Type 11|F11C Goshawk|Goshawk Fighter|Hawk 3|Hawk III	28
+Lockheed Martin X-56		34
+Lockheed L-1649 Starliner	Starliner|L-1649|L.1649|Lockheed L-1649	3,34
+Royal Aircraft Factory R.E.8	RE8|RAF R.E.8|Reconnaissance Experimental 8
+Nieuport 24	N24|15m Nieuport|Ko 3|Nakajima Ko 3|Nieuport 24 C.1|Nieuport N.24|Nieuport XXIV	36
+Beechcraft Duke	B60 Duke|Beech Duke|Beechcraft 60 Duke	30,34
+Beechcraft Musketeer	Beech B23 Musketeer II|Beech Musketeer	30,34
+Beechcraft Queen Air	Excalibur|Queen Air|BE65|Beech Queen Air|Beechcraft Seminole	30,34
+Boeing YB-9	B9|B-9 aircraft|B9 aircraft|Boeing B-9|Bomber Design 9	1
+North American XB-21	North American NA-21	9,34
+McDonnell Douglas CF-18 Hornet	CF-18|CF-188|CF18|CF188|McDonnell Douglas CF-18|CF-188 Hornet	34
+Blackburn Shark	Shark aircraft|Shark torpedo bomber	38
+Ryan Firebee	AQM-34|BQM-34|Ryan AQM-34|Ryan BQM-34|Firebee	34
+Bombardier CRJ100/200	Canadair RJ100/200|CRJ100/200	41
+Lockheed LC-130	Hercules|LC130|LC-130|LC-130 Hercules|Lockheed LC-130 Hercules|Transport Design 130 Cold Weather Series	3,34
+Vickers Victoria	Victoria Airlifter
+Lockheed MC-130	HC-130P|Lockheed MC-130 Hercules|MC130|MC-130 Hercules	3,34
+Harbin Y-11	Chan|Y11|AVIC Y11|Y-11
+Aero L-39 Skyfox	Aero L-39NG|L-39NG|L-39 Skyfox	18
+Curtiss F7C Seahawk	Curtiss Seahawk|Curtiss Fighter Design 7|F7C Seahawk|Seahawk aircraft|Seahawk fighter
+Lockheed T2V SeaStar	Seastar|Sea Star|T2V|T-1|T1A|L-245|L245|Lockheed L-245|Lockheed Seastar	3,34
+Fokker Universal	Universal|Fokker Model 4|Model 4 Universal	7
+Northrop F-15 Reporter	F-15 Reporter|Northrop R-15 Reporter|Northrop RF-61 Reporter|R-15 Reporter|RF-61 Reporter	24,34
+De Havilland Express	DH.86 Express|De Havilland DH.86 Express	17,38
+Curtiss CR	Curtiss Racer
+Cessna 425	425 Conquest I|Cessna 425 Corsair|Cessna Conquest I|Conquest I|Cessna 425 Conquest I	23,34
+Cessna Citation III	Citation III	23,34
+Curtiss T-32 Condor II	Condor II|Condor 2|Curtiss T-32|T32|T-32 Condor II	28
+Fokker Spin	Spin aircraft	7
+Sikorsky S-52	HO5S|Sikorsky HO5S|Sikorsky YH-18|YH-18|YH18|S-52	15
+Supermarine Southampton	Southampton	38
+SOCATA TB family	Socata TB|TB 10 Tobago|TB family
+Handley Page Jetstream	Jetstream|HP Jetstream|HP.137
+FFVS J 22	FFVS 22|J 22
+Gotha G.III	G3|G.III|G3 aircraft|G.III (Gotha)
+GAF Nomad
+Lockheed Model 9 Orion	L-9|L9|Orion 9|Lockheed Orion 9|Lockheed 9 Orion|Orion aircraft family|Model 9 Orion	3,34
+Percival Pembroke	Hunting Percival Pembroke	38
+Boeing YB-40 Flying Fortress	Flying Fortress|Boeing Flying Fortress|B-40 Flying Fortress|Boeing B-40 Flying Fortress|Service Test Bomber Design 40|YB-40 Flying Fortress	4,34
+Nardi FN.305	FN 305|FN.305|Fratelli Nardi 305	39
+Aero A.10	A10|Ae 10|Ae.10|Aero Ae.10	18,38
+Aero A.18	A18	18
+Stampe-Vertongen SV.4	SV.4|Stampe SV.4
+Convair R3Y Tradewind	Tradewind|Convair Transport Design 3|R3Y Tradewind	34
+Airspeed Courier	AS Courier	38
+Northrop Alpha	Alpha aircraft|Alpha	24
+Vickers Viking	Viking|Vickers Vanellus|Viking aircraft
+Bristol Sycamore	Bristol Type 171 Sycamore|Sycamore helicopter|Type 171 Sycamore	29
+Stinson Reliant	Reliant aircraft	34
+Beneš-Mráz Be-50 Beta-Minor	BE50 Beta-Minor|Benes-Mraz Beta-Minor|Beta-Minor Be-50|Be-50 Beta-Minor
+Britten-Norman Defender	Defender|BN2B Defender|BN-2B Defender	38
+Beagle B.206	B206|Basset|Beagle 206|Beagle Basset	38
+Armstrong Whitworth AW.660 Argosy	AW 650 Argosy|AW Argosy|AW.550|AW.660|Armstrong Whitworth Argosy	38
+Savoia-Marchetti SM.84	SM84
+Stinson L-5 Sentinel	Sentinel|L-5|L5|L5 Sentinel|Sentinel aircraft|Stinson Sentinel
+Short C-23 Sherpa	Sherpa|C-23 Sherpa	33,38
+Avro Tudor	Tudor|Avro 688|Avro 689	26,38
+Canadair CL-44	Yukon|CC-106 Yukon|CL-44|CL44|Canadair CC-106 Yukon|CC106	41
+Grumman Ag Cat	G-164|G-164 Ag Cat|G-164D Turbo-Cat|G164|Grumman G-164|Grumman G-164 Ag Cat|Schweizer Super Ag-Cat|Turbo-Cat|Ag Cat	11
+Boeing Model 2	Model C|Boeing 2 family|Boeing C|Boeing Model 2 family|Model 2 family	1
+Curtiss A-12 Shrike	A12|Shrike|A-12 Shrike	32,34
+Airco DH.9A	DH.9A
+McDonnell Douglas C-9	C-9B Skytrain II|C9|C 9|C-9 Nightingale|Douglas C-9	2,34
+McDonnell Douglas MD 500 Defender	Defender|MD Helicopters Defender|MD Helicopters MD 500D Defender|MD500 Defender|MD 500 Defender	34
+Cessna 408 SkyCourier		23,34
+Airbus Zephyr	Zephyr|Qinetiq Zephyr	38
+Northrop Gamma	Lockheed Gamma|Gamma	24,34
+Lockheed YP-24	Lockheed XP-900|XP-900	34
+Lockheed EC-121 Warning Star	Warning Star|EC-121|EC-121 Warning Star|EC121 aircraft|Electronic Warfare Transport Design 121|Lockheed EC-121|Lockheed Warning Type 1|Lockheed WV|Lockheed WV Warning Star	3
+Fokker F-10	Fokker F.10	7,34
+Blackburn Iris	Iris|Blackburn R.B.1|RB.1 Iris
+Bloch MB.210	MB210	36
+Seversky SEV-3	SEV3|Seversky 3|SEV-3
+Bell UH-1N Twin Huey	Bell Twin Huey|CH-135|CH135|CUH-1N|CUH1N|Twin Huey N|UH-1N Twin Huey|UH1N Iroquois|Bell UH-1N Iroquois	16,34
+Curtiss-Wright AT-9 Jeep	Advanced Trainer Design 9|AT9|Curtiss Wright 25|Curtiss Wright CW-25|CW-25|AT-9 Jeep
+Lockheed HC-130	HC130|Lockheed HC-130 Hercules|HC-130 Hercules	34
+Boeing XPB	Boeing Experimental Patrol Type 1|Boeing Model 50|Boeing Patrol Type 1|Boeing PB|Model 50|PB aircraft|PB flying boat|XPB aircraft|XPB flying boat	1,34
+Breguet 941		36
+De Havilland Hornet Moth	D.H.87 Hornet Moth|de Havilland D.H.87|DH687 Hornet Moth|DH87|Hornet Moth	17
+De Havilland Moth Minor	D.H.94|de Havilland D.H.94|Moth Minor|DH.94 Moth Minor	17
+Changhe Z-11	AE-350|Z11|Z-11
+Schweizer S300	Hughes 269|Hughes 300|S300|Schweizer 300|Sikorsky S-300|Sky Knight|S-300
+Curtiss A-8	A8	28,34
+Nieuport-Delage NiD 29	Ni-D 29|NiD.29|Nieuport-Delage 29|Nieuport-Delage NiD.29|NiD 29	36
+Piaggio PD.808	PD.808|Piaggio PD-808	39
+Handley Page Heyford	H.P.50 Heyford|Handley Page HP.50 Heyford|Heyford
+Royal Aircraft Factory F.E.8	F.E.8
+Douglas C-1	C-1 aircraft	4,34
+Douglas DT		4,34
+Letov Š-18	S-18|Letov S-118|Letov S-218|Letov S.118|Letov S.18|Letov S.218|S-118|S-218|S.118
+Gotha G.II	G2|G2 aircraft|G.II|G.II (Gotha)
+Anatra D Anade	Dekan|Anatra D|Anade
+Taylorcraft L-2	Grasshopper|L2|L-2|Grasshopper aircraft|L-2 aircraft|L2 aircraft|Taylorcraft L-2 Grasshopper
+Dornier Do 32	DO32|Do 32
+Zlín Z 43	Safir 43|Z-143|Z-43|Z43
+Culver PQ-14 Cadet
+HAL HPT-32 Deepak	HAL HPT-32|HPT-32 Deepak	22
+Aermacchi AL-60	Aermacchi-Lockheed AL-60|AL-60 Conestoga|LASA60|AL-60	34
+Valmet L-90 Redigo	Aermacchi M-290 RediGO|Aermacchi M-290 TP RediGO|L90TP|M290TP|Valmet L-90 TP Redigo|RediGO
+Aero A.30	A.130|A.230|A.330|A.430|Aero A-30|A.30	18
+Aero Boero AB-180
+Aero Boero AB-95	AB95|Aero Boero 95|AB-95
+Aero Commander 500 family	ADEC Aero Commander 500 family|Aero Commander twins|Gulfstream Commander|Rockwell Aero Commander|Rockwell Commander 500 family|Rockwell Commander twins	34
+Focke-Wulf A 17 Möwe	Gull|Möwe|A17|Focke-Wulf A 17|Focke-Wulf Mowe|A 17 Möwe	40
+Lloyd C.II	C type (Lloyd)|Lloyd C Type|Lloyd C
+Gyrodyne QH-50 DASH	"DASH"|Drone Anti-Submarine Helicopter|Gyrodyne DASH|Gyrodyne DSN|Gyrodyne QH-50|H-50 DASH|QH-50|QH-50 DASH|QH50 DASH
+Boeing NC-135	Airborne Laser Laboratory|Boeing NKC-135|NKC-135|NC-135	1,34
+Boeing EC-135	EC135|EC-135	1,34
+Martin MB-1	Martin GMB|MB-1 aircraft	31,34
+Airco DH.11 Oxford	Airco DH.11|Airco Oxford|de Havilland DH.11|de Havilland Oxford|DH.11|DH.11 Oxford|Oxford aircraft|Oxford bomber
+Saro London	A.27 London
+Robin DR400	DR400 Cadet|Robin DR 400	36
+Martin P4M Mercator	Mercator|Martin Mercator|Martin Patrol Design 4	31,34
+Dassault Mirage 2000N/2000D	Dassault Mirage 2000N|M2000N|Mirage 2000D/N	6
+Aeroprakt A-22 Foxbat	Vision|Valor|A22|Foxbat|A-22 Foxbat
+Aviat Husky
+Fokker T.IV		7
+Boeing C-108 Flying Fortress	Flying Fortress|C108|Airlifter Design 108|Boeing C-108|Boeing Flying Fortress cargo|Flying Fortress cargo|C-108 Flying Fortress	1
+Ryan ST	Ryan ST-A|S-T Sport Trainer
+Fiat G.46	G46	39
+Keystone B-6	B6|B-6 aircraft|B-6 bomber|Panther B-6|B-6
+BAE Systems Mantis	Mantis
+Beechcraft Twin Bonanza	Beech 50 Twin Bonanza|Beech Model 50 Twin Bonanza|Beech Twin Bonanza|Beechcraft 50 Twin Bonanza|Beechcraft Model 50 Twin Bonanza|Model 50 Twin Bonanza|Twin Bonanza aircraft	30,34
+Morane-Saulnier MS.230	M.S.230
+North American P-64	NA165|North American NA-16-5|NA-16-5	9
+Boeing F3B	Boeing Fighter Type 3|F3B	1
+Boeing P-29	P-29	1
+Nieuport-Delage NiD 52	NiD 52 (Nieuport-Delage)|NiD.52 (Nieuport-Delage)|NiD52|Nieuport-Delage 52|Nieuport-Delage NiD.52
+CAC Winjeel	CA-25 Winjeel|CAC CA-25 Winjeel|Winjeel
+Vickers Vernon	Vernon|Vernon airlifter
+Hamilton H-47	Hamilton H|Hamilton H-Series|Hamilton Metalplane|Metalplane H|H-Series Metalplane	34
+Packard-Le Père LUSAC-11	Packard-Le Peré LUSAC|LUSAC
+Wright Glider	Wright Brothers Gllider|Wright Brothers Glliders|Wright Glider series
+Nieuport 21	N21|15m Nieuport|N.21 C.1|Nieuport N.21|Nieuport XXI|Nieuport XXI C.1|Nieuport 21 C.1
+Bell HSL	HSL-1|Bell 61|Bell Model 61|Model 61|HSL	34
+Hiller ROE Rotorcycle	Hiller ROE-1 Rotorcycle|ROE|Hiller Aircraft Company ROE-1|Hiller YROE|ROE Rotorcycle|ROE-1|Rotorcycle|YROE-1|ROE-1 Rotorcycle
+Sikorsky S-61R	Jolly Green Giant|AS-61R|CH-3C/E Sea King|CH-3E Sea King|HH-3E Jolly Green Giant|HH-3F Pelican|HR3S|MH-3E|S61R	15
+Bellanca CH-300 Pacemaker	Pacemaker|Bellanca CH-300|Bellanca Pacemaker 300|CH-300|CH300|Pacemaker 300|Pacemaker aircraft|CH-300 Pacemaker
+Boeing TB	TB-1|Boeing 63|Boeing Model 63|Boeing Torpedo Experimental Design 1 Series 1|XTB1|Boeing XTB-1	1,34
+CAMS 55
+Lockheed WC-130	Hurricane Hunter|Lockheed WC-130 Hercules|WC-130|WC130|WC-130 Hercules
+Naval Aircraft Factory SBN	SBA|Brewster SBA|Brewster SBN|Brewster Scout Bomber Design 1|Naval Aircraft Factory Scout Bomber Design 1|Navy SBN|SBA aircraft|SBN aircraft|SBN
+Short Tucano	Short S.312 Tucano|Tucano T.1|Tucano Trainer|S.312 Tucano	33
+Curtiss XBTC	BTC|Curtiss Bomber Torpedo Design 1 (Experimental)|Curtiss BTC|XBTC	32
+Naval Aircraft Factory N3N	Canary (N3N)|Canary (Naval Aircraft Factory Canary)|N3N (Naval Aircraft Factory Canary)|Naval Aircraft Factory N3N Canary|Naval Aircraft Factory Trainer Type 3	34
+Westland Scout	Scout helicopter|Westland Scout AH1|Scout AH1	38
+Morane-Saulnier MS.760 Paris	Paris|Morane-Saulnier MS 760 Paris|MS-760|MS.760|MS 760 Paris	36
+Neiva Universal	Universal|T25|N621|Neiva N621|Neiva N621 Universal|Neiva T-25|Neiva T-25 Universal|T-25 Universal
+Focke-Wulf A 16	A16
+Paramount Mwari	AHRLAC|Mwari|Paramount Aerospace Industries AHRLAC|Paramount AHRLAC
+Fairey Hendon		27,38
+Piaggio P.166	P166|Piaggio 166	39
+Nieuport IV	Nieuport 4
+Curtiss XF14C	Curtiss Fighter Design 14 Prototype	28
+LVG C.II
+Arado Ar 195	Ar 195	40
+Piper Aerostar	PA-60 Aerostar|PA60|Piper PA-60|Ted R. Smith Aerostar|Ted Smith Aerostar	34
+Fiat CR.1	CR1
+Aero A.32	A32|Aero A-32|Ap 32|Ap.32|Apb 32|Apb.32	18
+Aero Boero AB-115	AB115|AB-115
+Grumman JF Duck	Grumman JF-1|Grumman JF-1 Duck|Grumman JF-2|Grumman JF-2 Duck|Duck airplane|Grumman G-10|Grumman G-20|Grumman G-9	11
+De Havilland Australia DHA-3 Drover	Drover|DHA3 Drover|DHA-3 Drover
+AEA June Bug	AEA Loon|AEA Loon pontoon floatplane|Curtiss June Bug|Curtiss Model C	34
+Piper PA-31T Cheyenne	Cheyenne|Piper Cheyenne II|Piper PA-31T	34
+De Havilland DH.18	Airco DH.18|DH.18
+SIAI-Marchetti S.205	S205|SIAI 205|S.205/208 family
+Hawker Horsley	Horsley aircraft|Horsley
+Utva 66	V51|V-51
+Jodel D.11	D11
+Avro Bison	Avro 555	26,38
+Junkers G 31	G31|G 31	37
+Curtiss NC	Nancies|Curtiss Nancy Boat|Curtiss Navy Curtiss|Nancy Boat (Curtiss NC)|Naval Aircraft Factory P2N|Navy Curtiss|NC (Curtiss)|P2N	32
+EKW C-36	C-36 aircraft|C-36 trainer|C36 aircraft|C-36
+Shahed drones	Shahed drone
+Avro Avian	Avian	26
+Auster Autocrat	Autocrat|Beagle Autocrat|J1 Autocrat|J/1 Autocrat
+Fairey Firefly IIM	Fairey Firefly II|Firefly II	27,38
+Ambrosini SAI.207	Ambrosini SAI 207|SAI207
+BAT Bantam	Bantam aircraft|Bantam fighter|Bantam
+ANF Les Mureaux 113	Mureaux 110 family
+Canadair CF-5	CF5|VF-5A, VF-5D|CF-5 Freedom Fighter
+ERCO Ercoupe	A-2 Aircoupe|A2 Aircoupe|Aircoupe|Alon A-2 Aircoupe|Alon Aircoupe|Alon Model A-2 Aircoupe|Ercoupe	34
+De Havilland Sea Venom	DH Sea Venom	17,38
+Blackburn Dart	Dart aircraft|Dart torpedo bomber|Swift aircraft|Dart
+Aeronca C-2		34
+Miles Aerovan	Miles M.57 Aerovan
+Convair C-131 Samaritan	Samaritan|C-131|Convair Liner|R4Y|C-131 Samaritan|Convair Samaritan|Transport Design 131	34
+Curtiss BF2C Goshawk	Curtiss BF2C|Goshawk Fighter Bomber|BF2C Goshawk
+Curtiss Model N	N-9|Curtiss N-9|Model N	32
+Keystone B-3	Bomber Design 3|B-3
+Morane-Saulnier G	Morane-Saulnier monoplane|Morane-Saulnier MS.2|Morane-Saulnier MS.II
+Dassault Falcon 8X	Falcon 8X|FA8X	6,36
+Dornier Delphin	Delphin	14
+Fiat B.R.	B.R. aircraft
+Fiat CR.30	CR30
+Lockheed C-121 Constellation	Constellation|C-121|C-121 Constellation|Lockheed Constellation C-121|Lockheed R7V Constellation|R7V|R7V Constellation	3,34
+Supermarine Seagull
+Vought O2U Corsair	Corsair|Vought Corsair|Corsair aircraft|Vought Observation Type 2	34
+Latécoère 28	Latécoère Laté 28|Laté 28
+Berliner-Joyce P-16	P-16 (Berliner-Joyce)|Pursuit Design 16|P-16
+Northrop BT	Northrop Bomber Design 1	24
+Bell 400 TwinRanger	Bell 440|Twin Ranger|TwinRanger	16
+Avro Athena	Avro 701|Athena	26
+Aeronca L-16	Grasshopper|L-16|Liaison Series 16	34
+Nieuport Nighthawk	Nighthawk	38
+Waco CG-13	Cargo Glider Design 13|CG13|CG13 aircraft|CG-13
+Grumman F11F-1F Super Tiger	Super Tiger|F11F|Grumman F11F|F11F Super Tiger|G-98J|G-98J Super Tiger|G98J|Grumman G-98J|Grumman G-98J Super Tiger	34
+Farman HF.20	HF.XX|HF20|Farman F.20|Farman HF.XX|Henri Farman HF.20|Henri Farman HF.XX
+Piper PA-32R	Saratoga|PA32R|Piper Lance|Piper Saratoga|PA-32R Lance
+Northrop Delta	Delta (Northrop)|Delta aircraft	24
+KAI KC-100 Naraon	KAI KT-100 Naraon|KAI Naraon|KC-100 Naraon|KC100 Naraon|KT-100 Naraon|KT100 Naraon|Korea Aerospace Industries KC-100 Naraon
+Beechcraft MQM-107 Streaker	Beechcraft Streaker|Streaker drone|MQM-107 Streaker	30,34
+IAR 316
+Caudron R.11	R11
+Schweizer S333	S330|Schweizer 330|Schweizer 333|Sikorsky S-333|Model 269D|S-330|S-333|S333|Schweizer Model 269D	15,34
+Praga E-51
+Granville Gee Bee Model R Super Sportster	Gee Bee R-1|Gee Bee R-2|Gee Bee R|Gee Bee R Super Sportster|Granville Gee Bee Model R|Granville Model R|Super Sportster|Gee Bee Model R Super Sportster
+Fuji KM-2	Fuji Mento|KM-2 aircraft|KM2 aircraft|KM-2	42
+Ryan Navion	L-17|North American Navion|Navion	34
+Fuji LM-1 Nikko	Fuji LM family|LM family
+Embraer/FMA CBA 123 Vector	EMB 123	21
+Enstrom F-28	Enstrom Shark|Enstrom 280	34
+PAC CT/4 Airtrainer	Aerospace Airtrainer CT/4|Aerospace of New Zealand Airtrainer CT4|CT/4 Airtrainer
+Fairchild Hiller FH-1100	H-5|H5|Hiller H-5|Hiller YOH-5|YOH-5|FH1100|Hiller 1100|Hiller FH-1100|Hiller Model 1100	34
+FFA AS 202 Bravo	AS202 Bravo|Bravo light aircraft|FFA Bravo|FFA SA 202 Bravo|SA 202 Bravo|SA202 Bravo|AS 202 Bravo
+Letov Š-16	S-16|Letov Š-16 (bombardovací letadlo)|Letov S.16|S.16
+Piper PA-30 Twin Comanche	PA30|Piper Twin Comanche|PA-30 Twin Comanche
+CAC Woomera	CA-11 Woomera|CA-4 Woomera|CAC CA-11|CAC CA-4|Commonwealth Aircraft Woomera|Commonwealth Woomera|Woomera
+Curtiss P-60	P-60|P60	28,34
+Fairchild F-27		34
+Borovkov-Florov I-207	I-207|I207|I-207 family
+Aermacchi AM.3	AM.3|AM-3|Aeritalia AM 3|Aermacchi MB-335|MB-335|MB335
+Bolkhovitinov DB-A	DBA|DB-A
+Aerotec A-122 Uirapuru	Uirapuru|A122|Aerotec 122 Uirapuru|Aerotec A-122|Aerotec A-122 Uirapura|Aerotec Uirapuru|A-122 Uirapura
+Lockheed DC-130	DC130|Lockheed DC-130 Hercules|DC-130 Hercules
+Fairchild FC-2	Fairchild Camera|Fairchild FC
+Aeronca C-3	C3|C-3	34
+Praga E.114	Air Baby|CKD-Praga E.114|E114|EE.144
+Orličan L-40 Meta Sokol	CZAAL L-40 Meta-Sokol|L-40 Meta Sokol
+Avro 549 Aldershot	Aldershot	26
+Fuji FA-200 Aero Subaru	Fuji Aero Subaru|FA-200 Aero Subaru
+CAP-4 Paulistinha	Paulistinha|CAP4
+Consolidated P-30	P-30	34
+Caproni Vizzola Calif	Calif
+Caudron C.280 Phalène	Phalene|C.280 Phalene|Caudron Phalene
+Consolidated PT-1 Trusty	Consolidated Model 1|Model 1 trainer|Primary Trainer Design 1|PT1 Trusty|Trusty trainer|PT-1 Trusty
+Lockheed L-049 Constellation	L-049|L-049 Constellation|L049	3,34
+N-class blimp	ZPG|Goodyear N class|Nan ship|Z-1|ZP2N|ZPN|N class
+Northrop Grumman Firebird	Firebird|Model 355 Firebird|Scaled Composites Model 355 Firebird	34
+HAL Ajeet	Ajeet	22
+Harbin Z-5	Z5|Zhishengji 5|Z-5
+Short Sandringham	Sandringham|S.25 Sandringham|Short S.25	33,38
+Thomas-Morse S-4	S-4|S.4|Thomas-Morse S.4
+Edgley Optica	Brooklands Optica Scout|EA-7 Optica|Edgley EA-7 Optica|OA-7 Optica	38
+Naval Aircraft Factory PN	NAF PN|PN aircraft|PN flying boat
+Stinson Airliner	Airliner|SM-6000 Airliner|Stinson SM-6000 Airliner|Airliner aircraft
+AVIA FL.3	Lombardi FL.3|Meteor FL.3|FL.3
+Blériot-SPAD S.51	Bleriot S.51|S.51 (Bleriot-SPAD)|S.51 (SPAD)|S51 (aircraft)|SPAD S.51
+Stinson L-13	Consolidated L-13|Consolidated Vultee L-13|L-13 Grasshopper	34
+Aeromarine 40	Aeromarine Model 40|AM40|Model 40
+Aeronca Sedan	Sedan|15 Sedan|Aeronca 15 Sedan
+Aeronca 11 Chief	Chief|Aeronca Chief|11 Chief
+Aeronca K	Scout|Aeronca K Scout|K Scout|Aeronca Model K Scout|Model K Scout
+Beechcraft AT-10 Wichita	Advanced Trainer Series 10|AT10 Wichita|Beechcraft Wichita	30,34
+Beneš-Mráz Bibi	Bibi|BE500|Be-500 Bibi
+Consolidated Fleetster	17 Fleetster|Consolidated 17 Fleetster|Consolidated Model 17 family|Consolidated Model 17 Fleetster|Fleetster 17|Fleetster aircraft|Model 17 Fleetster
+Ryan PT-22 Recruit	Recruit|PT22|NR-1|NR Recruit|Recruit aircraft|Ryan Aeronautical NR-1|Ryan Aeronautical Recruit|Ryan Recruit
+Caproni AP.1	AP1|Caproni Bergamaschi AP.1
+Douglas DF	DF (Douglas)|Douglas Flying Boat	4,34
+Douglas O-2	O-2 (Douglas)|O2 (Douglas)|O-2	4
+CANSA FC.20	FC.20
+Changhe Z-18	Z18
+Mikoyan MiG-33	MiG-33
+Pazmany PL-1	Pazmany PL-1/PL-2|PL-1 family|PL-1/PL-2 family
+SET 7
+Gulfstream American GA-7 Cougar	Gulfstream GA-7 Cougar|GA-7 Cougar
+Hall PH	Hall Patrol Type 1|PH aircraft
+Blackburn Blackburn	R-1 aircraft|R1 aircraft|Blackburn aircraft|Blackburn torpedo bomber|R-1 torpedo bomber|Blackburn
+North American BT-9	BT-9|NJ-1|North American NJ-1|NA-16|North American NA-16|NA-18|North American NA-18|North American Y1BT-10|Y1BT-10	9
+McCulloch MC-4	McCulloch Model MC-4|XHUM|YH-30
+Boulton Paul Overstrand	Overstrand|Boulton & Paul Overstrand|Boulton & Paul P.75 Overstrand|Boulton Paul P.75 Overstrand|P75 Overstrand
+Beechcraft Travel Air		30,34
+Beagle Pup	B 121 Pup|B.121 Pup|Beagle B.121	38
+Lavochkin La-17	La-17M|LA17|La-17
+DINFIA IA 35	DINFIA IA 35 Huanquero|IA 35 Huanquero
+Farman F.40	F.40|Farman F.XXXX	36
+Grob G 109	G 109
+Dorand AR
+Mikoyan-Gurevich Ye-150 family	Ye-150|Mikoyan-Gurevich Ye-150	35
+SIAI-Marchetti SM.1019	SM1019	39
+Lockheed EP-3	EP-3 Orion	34
+Hawker Demon	Hawker Hart Fighter|Hawker Two-Seat Fighter|Two-Seat Fighter|Hart Fighter|Demon
+Helio AU-24 Stallion	AU-24A|Helio AU-24|HST-550 Stallion
+Handley Page Type W	Type W|Handley Page H.P.18|Handley Page W
+Martin NBS-1	NBS1|MB-2|MB2|Martin MB-2|Night Bomber Short Range Type 1|NBS-1	31
+PZL Bielsko SZD-50 Puchacz	SZD-50 Puchacz
+Lockheed C-69 Constellation	Lockheed Constellation|C-69 Constellation|Constellation Airlifter	3,34
+Armstrong Whitworth Argosy	AW.154|Argosy
+North American NA-16	NA16|NA-16	9
+Potez 840	Potez 841|Potez 842	36
+Boeing Model 81	Boeing XN2B-1|XN2B-1|Model 81	1
+Boeing NB	Boeing Training Design 1	1
+Albatros L 75	Ace aircraft|Ace trainer|Ass aircraft|Ass trainer|L 75 (Albatros)|Albatros L 75 Ass
+Douglas O-38	O-38	4
+Great Lakes BG	Bulldog IIA|BG aircraft|Great Lakes Aircraft BG|Great Lakes Aircraft Bulldog IIA|Great Lakes Bomber Design 1
+Naval Aircraft Factory TS	Curtiss TS|TS aircraft	32
+Cavalier Mustang
+Curtiss CS	Curtiss 31|Curtiss Model 31|Curtiss Scout|Martin SC|Martin T2M	31,32
+Curtiss Model L	Model L|Curtiss L
+Mikoyan-Gurevich MiG-6
+Temco TT Pinto	Pinto|Model 51|Pinto aircraft|Pinto jet trainer|Pinto trainer|Temco 51|Temco Model 51|Temco Pinto|TT Pinto	23,34
+Fokker T.II	T2|Fokker FT|Fokker T.2|Fokker Torpedo|T.II	7
+Antonov A-2	A2|A-2 glider|А-2
+Nieuport-Delage NiD 62	NiD.62|Nieuport-Delage NiD.62
+AIDC T-CH-1	AIDC Chung Hsing|AIDC T-CH-1 Chung Hsing|Chung Hsing trainer|TCH1 Chung Hsing|T-CH-1 Chung Hsing
+Loening OL	Loening Amphibian|Loening OA-1|Loening OA-2|Loening Observation Design 1
+Armstrong Whitworth Atlas	Atlas aircraft|Atlas
+Douglas T2D	T2D|Douglas Torpedo Design 2	4
+Fairchild 45	45 (Fairchild Model)|Fairchild Model 45|Model 45
+Interstate Cadet	Cadet aircraft|Interstate S-1 Cadet|S-1 Cadet	34
+Keystone LB-6	LB-6	34
+Aeromarine 39
+Aeronca Champion	Champion|Champ|Aeronca Model 7 Champion|Airknocker|Model 7 Champion|Aeronca 7 Champion
+Aeronca L	Model L	34
+Curtiss A-18 Shrike	A-18 Shrike|A18 Shrike|Curtiss 76A Shrike II|Curtiss Shrike II|Shrike aircraft	28,34
+Schempp-Hirth Nimbus-4	Nimbus 4|Schempp-Hirth Nimbus-4DM|Nimbus-4 Family	37
+CANT 6
+Consolidated P2Y	Consolidated Patrol Type 2|P2Y (Consolidated)	34
+Consolidated Commodore	Commodore 16|Commodore flying boat|Consolidated 16 Commodore|Consolidated Model 16 Commodore	34
+Fiat G.2	G2
+Hispano-Suiza E-30	E30|E-30 aircraft|E30 aircraft|HA30|Hispano E-30|HS30|E-30
+Lublin R-VIII	R8 bomber
+Junkers K 16		40
+Lockheed L-749 Constellation	L-749|L749|Lockheed L-749	3,34
+Škoda-Kauba P14	Skoda-Kauba Sk P.14
+Lockheed L-1249 Super Constellation		3,34
+CASC Rainbow	Cai Hong
+Martin T4M	Glenn L. Martin Company T4M|Great Lakes Aircraft TG|Martin Torpedo Design 4|T4M	31,34
+Häfeli DH-5
+Gulfstream G400/G500/G600	G500/G600|Gulfstream G500 (2015)|Gulfstream GVII|Gulfstream G500/G600 family	34
+Beechcraft Denali	SETP|Cessna Denali|Single Engine Turboprop	34
+Nieuport 14	30m Nieuport|Ni 14|Nieuport 14 A.2|Nieuport N.14|Nieuport XIV|Nieuport XIV A.2
+Canadair CP-107 Argus	Argus|CP107|Canadair Argus|Canadair CL-28 Argus|CL-28 Argus|CL28|CP-107 Argus	41
+Morane-Saulnier H	Morane-Saulnier MS.1|Morane-Saulnier MS.I
+Sikorsky VS-44	Excalibur|JRS-1|JR2S-1|Sikorsky Aircraft Corporation JRS-1	15,34
+Hall XPTBH	Hall Aluminum Company XPBTH-2|Hall PTBH|PTBH|XPBTH-2	34
+Fairchild C-26 Metroliner	C-26|Metroliner|C-26 Metroliner|C26
+Helio Courier	Courier	34
+Lockheed Model 8 Sirius	L8|L-8 Sirius|Lockheed 8 Sirius|Model 8 Sirius|Lockheed Sirius|Sirius	34
+Rumpler C.VIII
+Boeing 737-800	737-800|B737-800|B738|B-737-800	1,34
+RWD 15
+KAI LAH-1 Miron	Miron|LAH|LAH-1|KAI LAH-1|Light Armed Helicopter|Korea Aerospace Industries LAH-1 Miron	12
+Curtiss R2C	Curtiss Racing Design 2
+Korean Air KUS-FS	MUAV|RQ-105K
+Avro 533 Manchester	Avro Manchester|533 Manchester|Manchester	26
+Avro Andover	Andover	26
+Canadian Vickers Vedette	Vedette	41
+EADS Talarion
+Lockheed Explorer	L4|L-4 Explorer|Lockheed Model 4 Explorer|Model 4|Explorer	3,34
+Handley Page Hinaidi	Hinaidi aircraft|Hinaidi bomber|Hinaidi
+Handley Page Marathon	Handley Page H.P.R.1|HP Marathon|Miles Marathon	38
+Hawker Tomtit	Tomtit
+Grob G 520	Egrett|Grob/E-Systems/AlliedSignal Egrett|G 520
+Rolladen-Schneider LS4	LS4|LS-4|Rolladen-Schneider LS-4	37
+Brantly B-2	B2|B-2 helicopter|BHC B-2|Brantly-Hynes B-2|B-2
+Culver Cadet	PQ-8 Cadet
+K-class blimp	ZPD|ZNP|ZSG|K class
+Ambrosini S.7	S.7 (Ambrosini)|S.A.I.7 (Ambrosini)|S.7
+Waco F series	Waco F	34
+Martin T3M	T3M	31,34
+Zenith STOL CH 701	CH 701|CH701|STOL CH 701|Zenair CH 701
+American Champion Citabria	Bellanca Citabria|Citabria
+Northrop XFT	Northrop Fighter Design 1	24
+Curtiss Fledgling	Fledgling
+Thomas-Morse O-19	O-19 aircraft|O19
+Huff-Daland TW-5	Pelican|Keystone Pelican|Pelican aircraft|Type 15 aircraft|Type XV|Huff-Daland Type XV
+Verville-Sperry M-1 Messenger	Messenger|M1 Messenger|Messenger aircraft|Sperry M-1 Messenger|Sperry Messenger|Verville-Sperry Messenger
+Lake Renegade	LA250|Lake LA-250|Lake Renegade LA-250
+Jodel D.9 Bébé	D.9 Bébé|Jodel Bebe|Jodel D9
+SAN Jodel D.140 Mousquetaire	Jodel D.140 Mousquetaire|D140 Mousquetaire	36
+Neiva Regente	N591|Neiva N.591|Regente
+Lilienthal Bekas	Snipe|Bekas|Lilienthal Snipe|X32|X-32 Bekas
+Goodyear F2G Corsair	Corsair|F2G Corsair|F2G Super Corsair|Grumman F2G Corsair|Super Corsair
+Loening PW-2	Loeining PW-2|PW-2 aircraft family|PW2 aircraft family|PW2 family|PW-2 family	34
+Aeroalcool Quasar	Quasar
+Bell Huey family	Bell Huey|Huey family|Huey helicopter|Huey	16
+Bellanca 31-40	Bellanca 31-40 Senior Pacemaker
+Bellanca CH-400 Skyrocket	Bellanca Skyrocket 400|Skyrocket 400|CH-400 Skyrocket
+Bellanca Cruisair	14-7 Cruisair|Bellanca 14-7 Cruisair|Cruisair 14-7|Cruisair
+Caudron C.690	C690
+Slingsby T.21	T21
+Lancair IV
+Lange Antares		37
+LAK-17	LAK17|Sportinė Aviacija LAK-17
+Curtiss Model H	Curtiss H.12 Large America|Model H flying boat|Model H	32
+Fairey Campania	Campania aircraft|Campania	27
+Felixstowe F.2	F.2
+Hawker Siddeley Andover	British Aerospace Andover|Hawker Siddeley HS 780|HS780|Hawker Siddeley HS 780 Andover	13,38
+Canadair CF-104 Starfighter	Canadair CL-90 Starfighter|Canadair Starfighter|CF-111 Starfighter|CF104 Starfighter|CF111 Starfighrter|CL-90 Starfighter|CL90 Starfighter|CF-104 Starfighter
+Lockheed Altair	L-8D Altair|L8D|Lockheed 8D Altair|Lockheed Altair 8D|Lockheed Model 8D Altair|Altair 8D	3,34
+Lioré et Olivier LeO 20	LeO 20	36
+CallAir A-9	AAMSA A9B-M|AAMSA A9B-M Quail|CallAir A-9 Quail|Intermountain A-9 Quail|A-9 Quail	34
+Keystone LB-5	LB5|Light Bomber Design 5|LB-5
+Aeromarine AS	Aeromarine AS-1|Aeromarine AS-2|AS-1|AS-2
+Aeronca 50 Chief	50 Chief|Aeronca Chief Model 50|Aeronca Model 50 Chief|Chief Model 50|Model 50 Chief
+Grumman American AA-1	Grumman AA-1|Gulfstream Aerospace AA-1	34
+Mudry CAP 10	CAP10|CAP 10
+Douglas mailplanes	DAM|M series|Douglas M|Douglas M Series|MO-2B|Douglas mailplane	4
+Piaggio P.32
+Macchi M.41	M41 fighter|M.41
+Armstrong Whitworth Ensign	A.W.27|Armstrong Whitworth A.W.27|AW.27 Ensign|Ensign aircraft|Ensign airliner|Armstrong Whitworth A.W.27 Ensign
+Heinkel HD 41	HD41|HD 41	19
+Heinkel HE 7		19,40
+Seibel S-4
+Lioré et Olivier LeO 25		36
+Caproni Ca.1	Ca.1	39
+Schweizer SGS 2-8
+Sikorsky S-36	S36|S-36	15
+Stinson Detroiter	Detroiter	34
+Schempp-Hirth Discus-2		37
+Douglas XP3D	XP3D	4,34
+Douglas XT3D	T3D|Douglas T3D|Douglas Torpedo Design 3 (Experimental)|XT3D	4,34
+HAL HA-31 Basant	HA-31 Basant|Basant	22
+HAL Krishak	HAOP-27 Krishak	22
+Levasseur PL.10	PL.10	36
+Robin DR.200	DR200|Robin DR-200	36
+Convair Model 48 Charger		34
+Max Holste MH.1521 Broussard	Max Holste Broussard|MH1521|Broussard	36
+Breguet-Richet Gyroplane	Gyroplane
+Scottish Aviation Pioneer	Pioneer aircraft	38
+Aviamilano Scricciolo	Wren|P19|Aviamilano P.19 Scricciolo|Scricciolo|P.19 Scricciolo
+Avro 519	Avro 522|Avro 519/522	26
+Tecnam P92	P92|P92 aircraft
+Bölkow Phoebus	Phoebus|Boelkow Phoebus	37
+Mudry CAP 230	CAP Aviation CAP 230|CAP 230
+Curtiss Model F	Curtiss F|Curtiss F-Boat|F-Boat|Model F flying boat	32
+Fletcher FU-24	Sargent-Fletcher FU-24|PAC Fletcher FU-24
+Grumman American AA-5	Grumman AA-5|Grumman American AA-5 Traveler|Gulfstream Aerospace AA-5|AA-5	34
+Fuji/Rockwell Commander 700	Fuji Commander 700|Rockwell Commander 700|Commander 700	34
+Schleicher ASW 20	ASW 20|ASW20	37
+Breguet 460 Vultur	Vultur|Breguet 460
+Bristol Pullman	Pullman aircraft|Pullman airliner|Pullman
+Bristol Superfreighter	Bristol Freighter Mk 32	29,38
+Bristol T.B.8	Bristol-Coanda T.B.8|TB8	29
+Breguet 393T	390 (Bréguet)|Bréguet 390
+Orenco D	Model D|Type D|Model D aircraft|Type D aircraft	34
+Fairchild 22	Fairchild 22 Model C7	34
+BAE Systems Phoenix	BAE Phoenix|Phoenix UAV
+IAI Astra	IAI 1125 Astra
+Fairey Firefly I	Firefly 1|Firefly Mark I|Firefly Mk I|Firefly I	27,38
+PAC Cresco	Pacific Aerospace Cresco|Cresco
+Loening M-8	M8|M-8
+Technoavia SM92 Finist	Finist|Alfa Finist|Alfa SM92 Finist|SM-92 Finist|Technoavia Finist|SM92 Finist
+Aeroprakt A-20 Vista	Vista|A20|A-20 Vista
+Aviasud Mistral	Mistral	36
+B&F Fk14 Polaris	FK-Lightplanes FK14|Funk Fk 14 Polaris|Fk14 Polaris
+Bellanca 77-140	77-320 Junior|Bellanca 77-140 Bomber	34
+Sud-Ouest Ariel	Ariel|Ariel helicopter|S.O.1100|Sud-Ouest S.O.1100|SNCASO SO.1120 Ariel
+Nord Pingouin	Pingouin	36
+Curtiss HS	Aeromarine HS|HS aircraft|HS flying boat|Naval Aircraft Factory HS	32,34
+Bristol Coanda Monoplanes	Competition Monoplane|Military Monoplane|School Monoplane|Side by Side Monoplane|Bristol Coanda Monoplane	29
+FBA 17	Schreck FBA 17
+Aero Commander 100	AC100|Rockwell Aero Commander 100|Volaircraft Model 10	34
+Mudry CAP 20	CAP20|CAP 20	36
+Caquot kite balloon	Caquot
+Nord Aviation CT20	CT20|Arsenal T.5.510|SFECMAS T.5.510	36
+Robin ATL	Avions Pierre Robin ATL Club|ATL
+Ayres Thrush	Thrush
+Consolidated PT-11	Consolidated Model 21|Model 21 (Consolidated PT-11)|PT-11 (Consolidated Model 21)|PT11 (Consolidated Model 21)|PT-11
+Vought SBU Corsair	SBU Corsair|Vought SBU|Vought Scout Bomber Design 1	34
+Junkers T.21	J 21 aircraft|J21 aircraft|Junkers 21|Junkers J 21
+British Aerospace Hawk 200	BAe Hawk 200|Hawk 200|Hawk Series 200
+Boeing 777-300ER	777-300ER|77W|B777-300ER|B77W	34
+Aero Designs Pulsar	Skystar Pulsar|Pulsar
+Stearman-Hammond Y-1	Y-1
+Curtiss Model S	Model S|Curtiss S
+DAR 9 Siniger
+English Electric Kingston	Kingston aircraft|Kingston flying boat|P.5 Kingston
+Fairchild Super 71	Super 71
+Fleet Model 1	Model 1
+Gyrodyne RON Rotorcycle	RON|HOG|Rotorcycle|Gyrocycle|Gyrodyne HOG|Gyrodyne XRON-I Rotorcycle|RON Rotorcycle|XRON-I Rotorcycle
+HAI Pegasus	Pegasus
+Westland 30	Model 30	38
+Ryan M-1	Ryan Mailplane|Ryan M
+Partenavia Oscar	P.64 Oscar|Partenavia P.64 Oscar
+Changhe Z-8	Z8|Z-8
+Robin HR100	HR100|Robin HR 100|HR-100
+SNCAC NC.211 Cormoran	SNCAC Cormoran|SNCAC NC 211 Cormoran	36
+Bolkhovitinov S	S aircraft
+Bristol Ten-seater	Ten-seater/Brandon	29
+Lockheed L-649 Constellation	L-649|L649|Lockheed L-649	3,34
+Barkley-Grow T8P-1		34
+Sikorsky S-41		15,34
+KAI RQ-101 Songgolmae	KAI RQ-101|Night Intruder-300|RQ-101|Korea Aerospace Industries RQ-101 Songgolmae
+Dyn'Aéro MCR01	MCR 01
+Convair CV-440	Convair Metropolitan|CV-440|CV-440 Metropolitan|CV440|Metropolitan|Convair CV-440 Metropolitan	34
+Caudron Typhon	Caudron C.640 family|Typhon	36
+Lake Buccaneer	LA4|Lake Skimmer|Lake LA-4|Lake LA-4 Buccaneer|Lake LA4 Buccaneer|LA-4
+Stout Skycar	Skycar	34
+Naval Aircraft Factory TDN	NAF TDN|Naval Aircraft Factory Torpedo Drone Type 1	34
+AEA Explorer	Explorer Explorer|Explorer
+Buhl-Verville CA-3 Airster	Airster 3|Buhl-Verville Airster|Airster
+Boeing Chinook	Chinook|Boeing Chinook (UK variants)
+Breguet Type IV	Type 4|Breguet 4|Breguet IV|Category:Breguet Type IV|Type IV
+Buhl Airsedan	Airsedan
+CAMS 51
+Standard J	Model J aircraft	34
+Martin BM	Glenn L. Martin Company BM	31,34
+Waco Custom Cabin series	Waco Custom|Waco Custom Cabin	34
+Culver XPQ-15	XTD3C-1
+Curtiss CT	CT-1 aircraft|Curtiss CT-1|Curtiss Model 24|Model 24 aircraft	32,34
+Curtiss GS	Curtiss Gnome Scout|Gnome Scout	32
+Jonker JS-1 Revelation	JS1|Jonker JS-1|Jonker JS1|JS-1 Revelation
+Bellanca Viking	Viking aircraft|Bellanca Super Viking|Super Viking|Viking
+Saro P.531	P531|Saunders-Roe P.531
+Canadair CT-133 Silver Star	Silver Star|CT133|Canadair CL-30|CL-30|CL30|Lockheed CT-133 Silver Star|CT-133 Silver Star	41
+SIPA S.200 Minijet		36
+Transavia PL-12 Airtruk	PL-12 Airtruk|PL12|Airtruk|PL-12|Transavia PL-12|Transavia Airtruk
+Fournier RF 5	RF5|RF 5|Sportavia RF 5	37
+Waco C-72	C72|UC-72|Waco UC-72
+Howard DGA-15	DGA-15 (Howard)|DGA15 (Howard)|DGA-15
+Rubik R-26 Góbé	Góbé glider|R26 Gobe|R-26 Góbé|R-26S Góbé
+AAC SeaStar	SeaStar|Amphibian Airplanes Canada SeaStar
+Advanced Aeromarine Buccaneer	Buccaneer
+Falco F8L	F.8L Falco|Frati Falco|Laverda Super Falco F8L|Sequoia Falco|Falco
+QinetiQ Banshee	Banshee drone|Banshee target drone|Banshee UAV|BTT3 Banshee|Meggitt Banshee|MQM-185|Target Technology Banshee|Banshee
+IAR-822	ICA-Brasov IAR-822
+PWS-16	PWS16
+Berliner-Joyce OJ	Berliner-Joyce Observation Type 1|OJ (Berliner-Joyce)	34
+Boeing 737-900	737-900|B-737-900|B737-900|B739	1,34
+JMB VL-3 Sprint	Aveko VL-3 Evolution|Aveko VL-3 Sprint|Evolution VL-3|Sprint VL-3|VL-3 Evolution|VL3|VL-3
+Travel Air 2000
+Latham 43	HB.3
+Raytheon Coyote		34
+Jonker JS-3 Rapture
+Pitcairn PA-34	Pitcairn OP-2/YG-2|Pitcairn PA-33/34|PA-33/34	34
+Embraer Legacy 450/500 and Praetor 500/600	Embraer Praetor	21
+Airbus A350-1000	35K|A350-1000|A350-1041|A35K	36,37
+Ryan Brougham	B Series|Ryan B|Brougham
+Ryan Foursome
+Schweizer RU-38 Twin Condor
+Type 12 two-seater reconnaissance seaplane	Aichi E12A|Kawanishi E12K|Nakajima E12N|E12A
+Silvercraft SH-4	Silvercraft 4|SH-4
+Denney Kitfox	Kitfox
+Donnet-Denhaut flying boat	Donnet-Denhaut DD|Donnet-Denhaut Donnet-Denhaut flying boat
+St. Louis YPT-15	PT15|St. Louis PT-15|PT-15
+Fleet Finch	Fleet 16|Fleet Model 16|Model 16 Finch|Finch
+Gallaudet DB-1	Day Bomber Design 1|DB-1 aircraft|DB1 aircraft|DB-1
+Great Lakes XTBG	Great Lakes Aircraft XTBG-1|Great Lakes XTBG-1|XTBG-1|XTBG1
+Mooney M-18 Mite	M18 Mite|Mite aircraft|Mooney Mite|M-18 Mite
+Potez 75		36
+Blériot-SPAD S.56	Blériot 56|Blériot S.56|Blériot-SPAD 56|S.56 (Blériot)|S.56 (SPAD)|SPAD 56|SPAD S.56|S.56
+Brantly 305	Brantly-Hynes 305
+BAE Systems HERTI	HERTI
+SyberJet SJ30	Emivest SJ30|Gulftream Gulfjet|SA-30 Fanjet|Sino Swearingen SJ30|SJ30 aircraft|Swearingen SA-30|SJ30	34
+Percival Mew Gull	P6 aircraft|Mew Gull	38
+CAP-1 Planalto	CAP1|IPT-4|Planalto
+Geran	Geran drone family|Geran family|Geran family of attack drones|Geran UAV family
+Potez 43
+Akaflieg Stuttgart fs24	Phönix|fs-24 Phönix|Akaflieg Stuttgart fs24 Phönix
+Great Lakes Sport Trainer	Great Lakes Model 2T|Sport Trainer
+Alekseyev I-21	I-210|I21|I-216|I-21	35
+Blackburn Bluebird	Bluebird|L1|Bluebird aircraft|Blackburn L.1 Bluebird|L.1 Bluebird
+Bristol Boarhound	Boarhound aircraft|Bristol Type 93|Type 93	29
+Westland Widgeon	Widgeon
+Culver Model V
+Curtiss JN-6H	Jenny 6H|JN-6H
+Cerva CE.43 Guépard	Guepard|CE.43 Guepard|CE43|Wassmer CE-43	36
+Jodel DR1050 Excellence	Jodel DR.1050|DR1050 Excellence	36
+SZD-42 Jantar 2	Jantar 2|PZL Bielsko SZD-42|SZD42
+SZD-41 Jantar Standard	Jantar Standard|PZL Bielsko SZD-41|SZD41
+American Blimp MZ-3	Lighter-than-Air Design 3 Multi-mission Series
+Messerschmitt P.1108	P.1108 Fernbomber
+BAE Systems SkyEye	BAE SkyEye|SkyEye
+Latécoère 17		36
+Fournier RF-10	RF10|RF-10
+Pitcairn Mailwing	Mailwing	34
+Messerschmitt P.1107	Me P.1107|Messerschmitt Me P.1107|P1107
+Beechcraft U-21 Ute	U-21|Beech U-21 Ute|Beech Ute|Beechcraft Ute|U-21 aircraft|U-21 Ute|U21 Ute|Ute aircraft|Utility Series 21	30,34
+ACBA Midour	ACBA-7|ACBA-8
+Aero-Flight Streak	Streak	34
+Barrows Bearhawk	Bearhawk	34
+CallAir Model A	CallAir A|Model A
+Brochet MB.80	MB80
+CANSA C.5	C5
+PWS-14	PWS-12|PWS12/14|PWS-12/14
+Boeing 767-200	B762|767-200|B767-200	1
+Boeing 767-200ER	767-200|B767-200ER
+Harbin H-5 Beagle	H-5|Harbin H-5
+Auster J family
+Schempp-Hirth Ventus-3		37
+Beechcraft RC-12 Guardrail	Huron|RC-12|RC-12 Guardrail	30
+Blériot-SPAD S.91	S.91
+Aeronca Chief family	Aeronca K family|K/Chief/Champion|Aeronca Chief	34
+TNCA Serie E
+Hawker Sea Hurricane	Hurricat|Sea Hurricane
+Airbus ZEROe
+Naglo D.I
+Airbus Sagitta	Sagitta Research Demonstrator
+Wisk Cora	Kitty Hawk Cora|Cora by Wisk
+Short Folder		33
+Short S.36		33,38
+Short S.38		33
+Short Springbok		33,38
+Schempp-Hirth Ventus-2	G2B|G-2B|Ventus 2	37
+Wassmer Squale	Squale
+Wassmer WA-40	WA40|WA 4/21 Prestige|Wassmer WA-40 Super 4 Sancy|WA-40
+Dewoitine HD.730	HD.730	36
+Edo OSE
+Granville Gee Bee R-6	QED|Quod Erat Demonstrandum|Conquistador del Cielo|Gee Bee Q.E.D.|Gee Bee R-6H|Granville Gee Bee International Super Sportster|Granville Gee Bee Q.E.D.|Granville Gee Bee R-6H|Granville Gee Bee R-6H Conquistador del Cielo
+Horten H.III		40
+Keystone NK	Keystone Trainer Design 1
+Saab 39 E/F Gripen	Gripen Next Generation|Gripen NG|JAS 39NG|Saab Gripen NG|Saab 39 Gripen NG
+Loening C-2	Air Yacht C-2|Loening Air Yacht|Loening C-2 Air Yacht|C-2 Air Yacht
+Maule M-5		34
+McDonnell CF-101 Voodoo	CF101|Canadian Voodoo|CF-101 Voodoo	34
+Nieuport VI	Ni 6|Nieuport 6
+Boeing 7x7 series	7x7 series	1
+B&F Fk9	Fk9
+Schneider Grunau 9	DFS 108-10|ESG 29|ESG Grunau 9|Grunau 9
+Farman F.120	F120
+Airbus A321XLR	A321XLR
+Piel Emeraude	Emeraude|Piel CP 301 Emeraude|Piel CP-30 Emeraude
+Hawker Audax	Audax aircraft|Audax
+HpH 304
+Gribovsky G-27	G27|G-27

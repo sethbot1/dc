@@ -1,0 +1,331 @@
+Turtle
+Tortoise	tortoises|testudinid|testudinids|Testudinidae
+Slider
+Sea turtle	marine turtle|marine turtles|sea turtles|Chelonioidea
+Green sea turtle	C. mydas|black (sea) turtle|Green turtle|Chelonia mydas
+Leatherback sea turtle	D. coriacea|Dermochelys coriacea|leatherback turtle|Pacific leatherback sea turtle
+Loggerhead sea turtle	Caretta caretta|loggerhead|loggerhead turtle
+Hawksbill sea turtle	Eretmochelys imbricata|hawksbill turtle
+European pond turtle	Emys orbicularis|European pond terrapin|European pond tortoise|Emys orbicularitosa
+Olive ridley sea turtle	Olive ridley turtle|Pacific ridley sea turtle|Pacific ridley turtle|Lepidochelys olivacea
+Hermann's tortoise	Testudo hermanni
+Red-eared slider	Trachemys scripta elegans
+Alligator snapping turtle	Macrochelys temminckii
+Greek tortoise	Moorish tortoise|spur-thighed tortoise|Testudo graeca
+Amazon mata mata	Chelus fimbriata|mata mata turtle|mata-mata|matamata|Chelus fimbriatus
+Kemp's ridley sea turtle	Kemp’s ridley turtle|Lepidochelys kempii
+Pig-nosed turtle	Fly River turtle|pitted-shelled turtle|Carettochelys insculpta
+Painted turtle	Chrysemys picta
+Central Asian tortoise	Afghan tortoise|Agrionemys horsfieldi|Testudo horsfieldii|Russian tortoise
+Flatback sea turtle	Flatback turtle|Natator depressus
+Angonoka tortoise	Astrochelys yniphora|Madagascan (plowshare) tortoise|Madagascan tortoise|ploughshare tortoise|plowshare tortoise
+Leopard tortoise	Stigmochelys pardalis
+Common snapping turtle	Chelydra serpentina
+African spurred tortoise	Centrochelys sulcata
+Aldabra giant tortoise	Aldabrachelys gigantea
+Big-headed turtle	Platysternon megacephalum
+Floreana giant tortoise	Charles Island giant tortoise|Chelonoidis niger niger|Chelonoidis nigra nigra|Chelonoidis niger
+Red-footed tortoise	Chelonoidis carbonarius|Chelonoidis carbonaria
+Indian star tortoise	Geochelone elegans
+Galápagos tortoise	Chelonoidis niger|Chelonoidis niger species complex|Chelonoidis nigra species complex|Galapagos giant tortoise|Galápagos tortoise complex|Galápagos tortoises|Geochelone elephantopus|Geochelone nigra
+Spotted turtle	Clemmys guttata
+Radiated tortoise	Astrochelys radiata
+Pancake tortoise	Malacochersus tornieri
+Burmese star tortoise	Burmese starred tortoise|Geochelone platynota
+Diamondback terrapin	terrapin|Malaclemys terrapin
+Pinta Island tortoise	Abingdon Island giant tortoise|Abingdon Island tortoise|Chelonoidis abingdonii|Pinta giant tortoise|Chelonoidis nigra abingdonii
+Chinese softshell turtle	Pelodiscus sinensis
+Hickatee	Dermatemys mawii|Central American river turtle
+Eastern long-necked turtle	Chelodina longicollis
+Yangtze giant softshell turtle	Rafetus swinhoei|Swinhoe’s soft shell turtle
+North American box turtle	Terrapene|box turtle
+Yellow-footed tortoise	Chelonoidis denticulata|South American yellow-footed tortoise|Chelonoidis denticulatus
+Pond slider	Yellow-bellied slider turtle|Trachemys scripta
+Wood turtle	Glyptemys insculpta
+African helmeted turtle	Pelomedusa subrufa
+Amboina box turtle	Cuora amboinensis|South Asian box turtle
+Elongated tortoise	Indotestudo elongata
+Kleinmann's tortoise	Egyptian tortoise|Testudo kleinmanni
+Asian forest tortoise	Asian tortoise|Manouria emys
+Ridley sea turtle	Lepidochelys|Ridley sea turtles
+Common box turtle	Terrapene carolina|box turtle
+Bog turtle	Glyptemys muhlenbergii
+Spider tortoise	Pyxis arachnoides
+Caspian turtle	Mauremys caspica
+Northern river terrapin	Batagur baska
+Marginated tortoise	Testudo marginata
+Blanding's turtle	Emydoidea blandingii
+Arrau turtle	Giant South American turtle|Podocnemis expansa
+Black softshell turtle	Black soft-shell turtle|Nilssonia nigricans
+Desert tortoise	Agassiz’s desert tortoise|Mojave desert tortoise|Gopherus agassizii
+Asiatic softshell turtle	Amyda cartilaginea|Southeast Asian soft terrapin
+Golden coin turtle	Chinese three-striped box turtle|Cuora trifasciata
+Euphrates softshell turtle	Rafetus euphracticus|Rafetus euphraticus
+Terrapin
+Chaco tortoise	Chelonoidis chilensis|Argentine tortoise
+Indian softshell turtle	Ganges soft-shelled turtle|Nilssonia gangetica
+Madagascan big-headed turtle	Erymnochelys madagascariensis|Madagascan big-headed side-necked turtle|Madagascar big-headed turtle
+Asian giant softshell turtle	Cantor's giant softshell turtle|Frog-faced softshell turtle|Pelochelys cantorii
+Asian box turtle	Cuora|Asian box turtles
+Florida softshell turtle	Apalone ferox
+Vietnamese pond turtle	Annam leaf turtle|Mauremys annamensis
+Bell's hinge-back tortoise	Bell’s hinged tortoise|Bell's eastern hinged tortoise|Kinixys belliana
+Malaysian giant turtle	Bornean river turtle|Orlitia borneensis
+Angulate tortoise	Bowsprit tortoise|Chersina angulata
+Arakan forest turtle	Heosemys depressa
+African softshell turtle	Trionyx triunguis
+Gopher tortoise	Gopherus polyphemus
+Roti Island snake-necked turtle	C. mccordi|Chelodina mccordi|mccordi, Chelodina
+Red-bellied short-necked turtle	Emydura subglobosa
+Spiny softshell turtle	Apalone spinifera
+Indochinese box turtle	Cuora galbinifrons
+Chinese pond turtle	Golden turtle|Mauremys reevesii|Damonia unicolor
+Travancore tortoise	Indotestudo travancorica
+Chicken turtle	Deirochelys reticularia
+Chinese box turtle	Cuora flavomarginata|Yellow-margined box turtle
+Impressed tortoise	Manouria impressa
+Cane turtle	Cochin forest cane turtle|Vijayachelys silvatica
+Yellow pond turtle	Asian yellow pond turtle|Mauremys mutica
+Indian narrow-headed softshell turtle	Chitra indica|Indian narrow-head softshell turtle
+River cooter	Pseudemys concinna
+Florida red-bellied cooter	Pseudemys nelsoni
+Asian leaf turtle	Brown stream terrapin|Cyclemys dentata
+Flat-backed spider tortoise	Flat-shelled spider tortoise|Pyxis planicauda
+Bolson tortoise	Gopherus flavomarginatus|Mexican giant tortoise|Yellow-bordered tortoise|Yellow-margined tortoise
+Black-breasted leaf turtle	Geoemyda spengleri
+Narrow-bridged musk turtle	Claudius angustatus
+Iberian pond turtle	Mediterranean pond turtle|Spanish pond turtle|Mauremys leprosa
+Texas tortoise	Berlandier’s tortoise|Gopherus berlandieri
+Malayan softshell turtle	D. subplana|Dogania subplana|Malayan soft-shelled turtle
+Mary River turtle	Elusor macrurus
+Giant Asian pond turtle	Heosemys grandis
+Forsten's tortoise	Indotestudo forstenii
+Western pond turtle	Actinemys marmorata
+Red-crowned roofed turtle	Batagur kachuga|Bengal roof turtle
+Indian flapshell turtle	Lissemys punctata
+Brahminy river turtle	Crowned river turtle|Hardella thurjii
+Coahuilan box turtle	Coahuila box terrapin|Terrapene coahuila
+Northern snake-necked turtle	Southwestern snake-necked turtle|Chelodina oblonga
+Black pond turtle	Geoclemys hamiltonii
+Eastern mud turtle	Kinosternon subrubrum
+Big-headed Amazon River turtle	Peltocephalus dumerilianus
+Twist-necked turtle	Platemys platycephala
+Japanese pond turtle	Mauremys japonica
+Black marsh turtle	Siebenrockiella crassicollis
+Yellow-spotted river turtle	Podocnemis unifilis|Yellow-headed sideneck turtle
+Painted wood turtle	Rhinoclemmys pulcherrima
+Pan's box turtle	Cuora pani
+Chersobius signatus	speckled Cape tortoise|speckled padloper tortoise|Homopus signatus
+Senegal flapshell turtle	Cyclanorbis senegalensis
+Wattle-necked softshell turtle	Palea steindachneri
+Painted terrapin	Batagur borneoensis|painted batagur|saw-jawed turtle
+Yellow mud turtle	Kinosternon flavescens
+Balkan terrapin	Mauremys rivulata|Western Caspian turtle|Balkan pond turtle
+Spiny turtle	Heosemys spinosa
+Trionychia	Trionychoidea
+Razor-backed musk turtle	Sternotherus carinatus
+Indian peacock softshell turtle	Nilssonia hurum
+Black-knobbed map turtle	Graptemys nigrinoda
+Tabasco mud turtle	Kinosternon acutum
+Burmese roofed turtle	Batagur trivittata
+Yellow-headed temple turtle	Heosemys annandalii
+Geometric tortoise	Psammobates geometricus
+Home's hinge-back tortoise	Kinixys homeana
+Yellow-blotched map turtle	Graptemys flavimaculata
+Escambia map turtle	Graptemys ernsti
+Forest hinge-back tortoise	Kinixys erosa|Serrated hinge-back tortoise
+Giant musk turtle	Staurotypus salvinii
+Striped mud turtle	Kinosternon baurii
+New Guinea snake-necked turtle	Chelodina novaeguineae
+Argentine snake-necked turtle	Hydromedusa tectifera
+Chinese stripe-necked turtle	Mauremys sinensis
+Burmese peacock softshell	Nilssonia formosa
+Tent tortoise	Psammobates tentorius
+Leith's softshell turtle	Nilssonia leithii
+Cagle's map turtle	Graptemys caglei
+Three-striped roofed turtle	Batagur dhongoka|Dhond Roofed Turtle
+Creaser's mud turtle	Kinosternon creaseri
+Brazilian snake-necked turtle	Hydromedusa maximiliani
+Big Bend slider	Trachemys gaigeae
+Keeled box turtle	Cuora mouhotii
+Yunnan box turtle	Cuora yunnanensis
+Texas map turtle	Graptemys versa
+Nubian flapshell turtle	Cyclanorbis elegans
+False map turtle	Graptemys pseudogeographica
+Alabama red-bellied cooter	Alabama red-bellied turtle|Pseudemys alabamensis
+Tricarinate hill turtle	three-keeled land tortoise|tricarinate hill tortoise|Melanochelys tricarinata
+Central American mud turtle	Kinosternon angustipons
+Yellow-bellied slider	Trachemys scripta scripta
+Mexican musk turtle	Staurotypus triporcatus
+Big-headed pantanal swamp turtle	Acanthochelys macrocephala|Pantanal swamp turtle
+Western swamp turtle	Pseudemydura umbrina|western swamp tortoise
+Red-headed Amazon River turtle	Podocnemis erythrocephala
+Sicilian pond turtle	Emys trinacris
+Northern map turtle	common map turtle|Graptemys geographica
+East African black mud turtle	Pelusios subniger
+Asian narrow-headed softshell turtle	Chitra chitra|Striped narrow-headed softshell turtle
+Magdalena River turtle	Podocnemis lewyana
+Indian roofed turtle	Pangshura tecta
+Yellow-headed box turtle	Cuora aurocapitata
+Black wood turtle	Rhinoclemmys funerea|Black river turtle
+Barbour's map turtle	Graptemys barbouri
+Pascagoula map turtle	Graptemys gibbonsi
+Smooth softshell turtle	Apalone mutica
+McCord's box turtle	Cuora mccordi
+Serrated tortoise	Psammobates oculifer|Psammobates oculiferus (unjustified emendation)|Serrated tent tortoise
+Assam roofed turtle	Pangshura sylhetensis
+Scorpion mud turtle	Kinosternon scorpioides
+Ouachita map turtle	Graptemys ouachitensis
+Chaco side-necked turtle	Acanthochelys pallidipectoris
+Southern river terrapin	Batagur affinis
+Philippine forest turtle	Philippine pond turtle|Siebenrockiella leytensis
+Malayan flat-shelled turtle	Notochelys platynota
+Black spine-neck swamp turtle	Acanthochelys spixii|Tortuga Cabezonus Vergorus
+West African black turtle	Pelusios niger
+Cooter
+Oldham's leaf turtle	Cyclemys oldhami|Cyclemys oldhamii
+Maranhão slider	Brazilian slider|Carvalho's slider|Trachemys adiutrix
+Loggerhead musk turtle	Sternotherus minor
+Saddle-backed Mauritius giant tortoise	Cylindraspis inepta
+Zhou's box turtle	Cuora zhoui
+Zambezi flapshell turtle	Cycloderma frenatum
+Sonora mud turtle	Kinosternon sonoriense|Sonoran mud turtle
+Oaxaca mud turtle	Kinosternon oaxacae
+Ryukyu black-breasted leaf turtle	Geoemyda japonica|Ryukyu leaf turtle
+Ringed map turtle	Graptemys oculifera
+Red-necked pond turtle	Mauremys nigricans
+Hispaniolan slider	Haitian slider|Hispaniolan elegant slider|Trachemys decorata
+Natal hinge-back tortoise	Kinixys natalensis
+Indian tent turtle	Pangshura tentoria
+Mekong snail-eating turtle	Malayan snail-eating turtle|Malayemys subtrijuga
+Dahl's toad-headed turtle	Mesoclemmys dahli
+Peninsula cooter	Pseudemys peninsularis
+Speke's hinge-back tortoise	Kinixys spekii
+Sulawesi forest turtle	Leucocephalon yuwonoi
+Six-tubercled Amazon River turtle	Six-tubercled river turtle|Podocnemis sextuberculata
+Four-eyed turtle	Sacalia quadriocellata
+Aubry's flapshell turtle	Cycloderma aubryi
+Rough-footed mud turtle	Kinosternon hirtipes
+Northern red-bellied cooter	Pseudemys rubriventris
+Brazilian radiolated swamp turtle	Acanthochelys radiolata
+Alabama map turtle	Graptemys pulchra
+Flattened musk turtle	Sternotherus depressus
+Burmese eyed turtle	Morenia ocellata
+Burmese flapshell turtle	Lissemys scutata
+Central Antillean slider	Trachemys stejnegeri
+D'Orbigny's slider	Trachemys dorbigni|Trachemys dorbignyi
+Irwin's turtle	Elseya irwini
+Furrowed wood turtle	Rhinoclemmys areolata
+Cuban slider	Trachemys decussata
+Indian black turtle	Melanochelys trijuga
+Mexican mud turtle	Kinosternon integrum
+West African mud turtle	Pelusios castaneus
+Chersobius boulengeri	Homopus boulengeri|Boulenger's cape tortoise
+African forest turtle	Pelusios gabonensis
+Burmese narrow-headed softshell turtle	Chitra vandijki
+Williams' mud turtle	Pelusios williamsi
+Serrated hinged terrapin	Pelusios sinuatus
+Pearl River map turtle	Graptemys pearlensis
+Indian eyed turtle	Morenia petersi
+Spotted box turtle	Terrapene nelsoni
+Vanderhaege's toad-headed turtle	Mesoclemmys vanderhaegei
+Brown roofed turtle	Pangshura smithii
+Yellow-bellied mud turtle	Pelusios castanoides|Yellowbelly mud turtle
+Adanson's mud turtle	Pelusios adansonii
+Savanna side-necked turtle	Podocnemis vogli
+Colombian wood turtle	Rhinoclemmys melanosterna
+Brown wood turtle	Rhinoclemmys annulata
+White-lipped mud turtle	Kinosternon leucostomum
+Spot-legged wood turtle	Rhinoclemmys punctularia|Spot-legged turtle
+Mexican spotted wood turtle	Rhinoclemmys rubida
+Red side-necked turtle	Rhinemys rufipes
+Parker's snake-necked turtle	Chelodina parkeri
+Southern New Guinea giant softshell turtle	Asian giant softshell turtle|New Guinea giant softshell turtle|Pelochelys bibroni
+Central American snapping turtle	Chelydra rossignonii
+Chersobius solus	Homopus solus|Nama padloper|Berger's cape tortoise
+Reimann's snake-necked turtle	Chelodina reimanni
+Pritchard's snake-necked turtle	Chelodina pritchardi
+New Guinea snapping turtle	Elseya novaeguineae|Western New Guinea Stream Turtle
+Seychelles giant tortoise	Aldabrachelys gigantea hololissa
+Maracaibo wood turtle	Rhinoclemmys diademata
+Large-nosed wood turtle	Rhinoclemmys nasuta
+Amur softshell turtle	Pelodiscus maackii|Northern Chinese softshell turtle
+Saw-shelled turtle	Northern Australian snapping turtle|Serrated Snapping Turtle|Myuchelys latisternum
+Alamos mud turtle	Kinosternon alamosae
+Domed Rodrigues giant tortoise	Cylindraspis peltastes
+Lobatse hinge-back tortoise	Kinixys lobatsiana
+Dunn's mud turtle	Kinosternon dunni
+Bourret's box turtle	Cuora bourreti
+Hoge's side-necked turtle	Mesoclemmys hogei|Ranacephala hogei
+Turkana mud turtle	Pelusios broadleyi
+Gulf snapping turtle	Elseya (Pelocomastes) lavarackorum|Elseya lavarackorum|Lavaracks' turtle
+Rio Grande cooter	Pseudemys gorzugi
+Texas river cooter	Pseudemys texana
+Fitzroy River turtle	Rheodytes leukops
+Jalisco mud turtle	Kinosternon chimalhuaca
+Beale's eyed turtle	Sacalia bealei|Beal's eyed turtle
+Okavango mud turtle	Pelusios bechuanicus
+African keeled mud turtle	Pelusios carinatus
+Herrera's mud turtle	Kinosternon herrerai
+Southern Vietnamese box turtle	Cuora picturata
+Réunion giant tortoise	Cylindraspis indica
+Saddle-backed Rodrigues giant tortoise	Cylindraspis vosmaeri
+Zulia toad-headed sideneck	Mesoclemmys zuliae
+Meso-American slider	Trachemys venusta
+Domed Mauritius giant tortoise	Cylindraspis triserrata
+Jamaican slider	Cat Island freshwater turtle|Cat Island slider|Trachemys terrapen
+Oblong turtle	Chelodina colliei|Narrow-breasted snake-necked turtle
+Lesser Chinese softshell turtle	Pelodiscus parviformis
+African dwarf mud turtle	Pelusios nanus
+Bellinger River snapping turtle	Myuchelys georgesi
+Enigmatic leaf turtle	Cyclemys enigmatica
+Ornate slider	Trachemys ornata
+South American snapping turtle	Chelydra acutirostris
+Namoi River snapping turtle	Western sawshelled turtle|Myuchelys bellii
+Tunisian tortoise	Testudo graeca nabeulensis|Tunisian spur-thighed tortoise
+Western Santa Cruz tortoise	Chelonoidis porteri|Santa Cruz Island giant tortoise|Chelonoidis niger porteri
+Volcán Wolf giant tortoise	Chelonoidis becki|Chelonoidis niger becki
+Nicaraguan slider	Trachemys emolli
+Hunan softshell turtle	Pelodiscus axenaria
+Northern yellow-faced turtle	Emydura tanybaraga
+Central African mud turtle	Pelusios chapini
+Variable mud turtle	Pelusios rhodesianus
+Western black-bridged leaf turtle	Cyclemys atripons
+Cuatro Ciénegas slider	Trachemys taylori
+Vietnamese three-striped box turtle	Cuora cyclornata
+Florida box turtle	Terrapene carolina bauri
+Cumberland slider	Cumberland turtle|Trachemys scripta troostii
+Durango mud turtle	Kinosternon durangoense
+Ivory Coast mud turtle	Pelusios cupulatta
+Malayan snail-eating turtle	Malayemys macrocephala
+Northern New Guinea giant softshell turtle	P. signifera|Pelochelys signifera|Variegated giant softshell turtle|signifera, Pelochelys
+Manning River snapping turtle	Myuchelys purvisi
+Upemba mud turtle	Pelusios upembae
+Yaqui slider	Trachemys yaquia
+Assam leaf turtle	Cyclemys gemeli
+Baja California slider	Trachemys nebulosa
+Fernandina Island Galápagos tortoise	Chelonoidis phantastica|Chelonoidis phantasticus
+Myanmar brown leaf turtle	Cyclemys fusca
+Eastern box turtle	Terrapene carolina carolina
+Sonoran Desert tortoise	Morafka’s desert tortoise|Gopherus morafkai
+Eastern black-bridged leaf turtle	Cyclemys pulchristriata
+Santanachelys	Santanachelys gaffneyi
+Southeast Asian softshell turtle	Amyda ornata
+Fujian pond turtle	Mauremys iversoni
+Suwannee alligator snapping turtle	Macrochelys suwanniensis
+Coastal plain cooter	Pseudemys concinna floridana|Pseudemys floridana
+Mississippi map turtle	Graptemys pseudogeographica kohni|Graptemys pseudogeographica kohnii
+Mauremys glyphistoma	Ocadia glyphistoma
+Gulf Coast box turtle	Terrapene carolina major
+Galápagos green turtle	Chelonia agassizii
+Chinese broad-headed pond turtle	Chinemys megalocephala
+Negev tortoise	Testudo werneri
+Desert box turtle	Terrapene ornata luteola
+Cuatro Cienegas softshell	Apalone spinifera atra|black spiny softshell
+Apalachicola snapping turtle	Macrochelys apalachicolae
+Philippen's striped turtle	Ocadia philippeni
+Three-toed box turtle	Terrapene carolina triunguis
+Ornate box turtle	Terrapene ornata ornata
+Spotted softshell turtle	Pelodiscus variegatus
+Mexican box turtle	Terrapene mexicana
+Hoan Kiem turtle	Rafetus leloii

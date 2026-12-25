@@ -1,0 +1,199 @@
+Milk
+Bread
+Eggs
+Cheese
+Butter
+Apple	apples
+Bananas	banana
+Chicken
+Cereal
+Water
+Chips	crisps
+Chocolate
+Candy	sweets
+Toilet paper	toilet roll
+Ice cream
+Pizza	frozen pizza
+Meat
+Fish
+Rice
+Pasta
+Vegetables
+Fruit
+Potatoes
+Tomatoes
+Carrots
+Onions
+Lettuce
+Cucumber
+Peppers
+Broccoli
+Mushrooms
+Oranges
+Grapes
+Strawberries
+Blueberries
+Lemons
+Limes
+Avocado
+Watermelon
+Pineapple
+Garlic
+Ginger
+Herbs
+Salad
+Beans	baked beans
+Tinned tuna	tuna
+Soup
+Sauce	pasta sauce
+Ketchup
+Mayonnaise
+Mustard
+Oil	olive oil
+Vinegar
+Salt
+Pepper
+Sugar
+Flour
+Baking powder
+Yeast
+Spices
+Honey
+Jam
+Peanut butter
+Nutella
+Marmite
+Coffee
+Tea
+Juice	orange juice
+Soda	fizzy drinks|coke
+Energy drink
+Yoghurt	yogurt
+Cream
+Ham
+Bacon
+Sausages
+Beef	mince|ground beef
+Steak
+Pork
+Lamb
+Turkey
+Salmon
+Prawns	shrimp
+Fish fingers
+Chicken nuggets
+Frozen chips	french fries
+Frozen peas	peas
+Ice	bag of ice
+Waffles
+Pancakes
+Bagels
+Croissants
+Wraps	tortillas
+Cakes	cake
+Birthday cake
+Doughnuts	donuts
+Cookies	biscuits
+Crackers
+Popcorn
+Nuts
+Granola bars
+Oats	oatmeal|porridge
+Dog food
+Cat food
+Cat litter
+Bird seed
+Nappies	diapers
+Baby food
+Baby wipes
+Shampoo
+Conditioner
+Soap
+Shower gel
+Toothpaste
+Toothbrush
+Deodorant
+Razors
+Shaving cream
+Tampons	pads
+Tissues
+Kitchen roll	paper towels
+Washing up liquid	dish soap
+Laundry detergent	washing powder
+Fabric softener
+Bleach
+Sponges
+Bin bags	trash bags
+Foil	aluminium foil
+Cling film	plastic wrap
+Sandwich bags
+Batteries
+Light bulbs
+Candles
+Matches
+Lighter
+Charcoal
+Flowers
+Greeting card	birthday card
+Magazine
+Newspaper
+Gift card
+Shopping bag
+Plasters	band-aids
+Painkillers	ibuprofen
+Vitamins
+Makeup
+Hair dye
+Tights
+Socks
+T-shirt
+Underwear
+Toys
+Pens
+Notebook
+Tape
+Superglue
+Umbrella
+Paper plates
+Straws
+Plastic cups
+Napkins
+Meal deal
+Sandwich
+Sushi
+Rotisserie chicken
+Hummus
+Olives
+Pickles
+Tofu
+Oat milk
+Soy milk
+Gluten free bread
+Noodles	instant noodles
+Couscous
+Quinoa
+Lentils
+Chickpeas
+Sweetcorn
+Coconut milk
+Stock cubes
+Gravy granules
+Custard
+Jelly	jello
+Marshmallows
+Sprinkles
+Vanilla extract
+Chewing gum	gum
+Mints
+Lottery ticket
+Phone charger
+Air freshener
+Mop
+Frying pan
+Barbecue
+Garden furniture
+Pumpkin
+Christmas tree
+Easter egg
+Advent calendar
+Fireworks

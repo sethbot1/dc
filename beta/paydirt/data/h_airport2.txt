@@ -1,0 +1,130 @@
+Plane	airplane
+Passport
+Luggage	suitcase|baggage
+Security
+Pilot
+Ticket
+Boarding pass
+Passengers
+Gate
+Runway
+Flight attendant	cabin crew|stewardess
+Duty free
+Metal detector
+Baggage claim	carousel
+Departure board	screens
+Taxi
+Control tower
+Cafe	coffee shop
+Restaurant
+Shops
+Customs
+Check-in desk
+Escalator
+Moving walkway	travelator
+Seats
+Toilets	bathroom
+Parking lot	car park
+Lounge
+Bar
+Trolley	luggage cart
+X-ray machine	body scanner
+Passport control	immigration
+Queue	line
+Police
+Sniffer dog	dog
+Terminal
+Helicopter
+Fuel truck
+Baggage handler
+Hangar
+Windsock
+Shuttle bus	bus
+Train
+Car rental
+Currency exchange
+Bookshop
+Magazines
+Neck pillow
+Perfume
+Toblerone
+Chocolate
+Alcohol
+Sunglasses
+Charging station
+Wifi
+Announcement	pa system
+Lost luggage
+Luggage tag
+Tray	bin
+Conveyor belt
+Liquids
+Plastic bag
+Jet bridge	air bridge
+Tarmac	apron
+Fire engine
+De-icing truck
+Air traffic controller
+Mechanic
+Cleaner
+Janitor
+Tsa agent	security guard
+Drug smuggler
+Tourist
+Business people
+Crying baby
+Delay
+Sleeping people
+Wheelchair
+Golf cart	buggy
+Prayer room	chapel
+Smoking area
+First aid
+Defibrillator
+ATM	cash machine
+Vending machine
+Water fountain
+Hand sanitizer
+Newsstand
+Flag
+Sign
+Clock
+Windows
+Elevator	lift
+Stairs
+Driver with a name sign	name sign
+Flowers
+Reunion
+Hugs
+Massage chair
+Capsule hotel	sleep pod
+Hotel
+Luggage wrapping
+Scales
+Visa
+Phone
+Laptop
+Headphones
+Backpack
+Duffel bag
+Stroller	pram
+Car seat
+Pet carrier
+Surfboard
+Skis
+Golf clubs
+Guitar case
+Marshaller
+Wheel chocks
+Tug	pushback tractor
+Ground power unit
+Stairs truck
+Catering truck
+Radar
+Black box
+Private jet
+Seaplane
+Concorde
+Birds
+Falcon
+Bird scarer

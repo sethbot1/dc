@@ -1,0 +1,123 @@
+Spiders	spider
+Snakes	snake
+Heights
+The dark	dark|darkness
+Death	dying
+Clowns	clown
+Ghosts	ghost
+Flying	planes|plane crash
+Sharks	shark
+Public speaking
+Monsters	monster
+Needles	injections|needle
+Being alone	loneliness
+Small spaces	enclosed spaces|claustrophobia
+Drowning	water|deep water
+Dentist	dentists
+Thunder	lightning|thunderstorms|storm
+Fire
+Dogs	dog
+Rats	mice|mouse|rat
+Failure
+Blood
+Bees	wasps|bee
+Insects	bugs
+Exams	tests
+Rejection
+Zombies
+Cockroaches	cockroach
+Doctors	doctor
+Hospitals	hospital
+War
+The unknown
+Bats	bat
+Crowds	people
+Germs	dirt|bacteria
+Birds
+Losing a loved one	losing loved ones
+Cancer	illness|disease
+Ageing	getting old|aging
+Commitment
+Burglars	burglar|robbers
+Murderers	serial killers|murderer|being murdered
+Aliens
+Dolls	doll
+The ocean	ocean|sea|thalassophobia
+Elevators	lifts|elevator
+Spending money	debt|being poor
+Horror movies	horror films
+Moths	moth|butterflies
+Crocodiles	alligators
+Lions	lion
+Bears
+Scorpions	scorpion
+Jellyfish
+Roller coasters	rollercoasters
+Driving
+Car crash	car accident
+Tunnels
+Bridges
+Holes	trypophobia
+Loud noises
+Balloons
+Fireworks
+Nightmares	bad dreams
+Sleep paralysis
+Losing your phone	phobia of losing phone
+Embarrassment	being embarrassed
+Change
+Their boss	boss
+Mother-in-law
+Police	prison|jail
+Being buried alive
+Quicksand
+Tsunami	tsunamis
+Earthquakes	earthquake
+Tornadoes	tornado
+Volcanoes
+Nuclear war	nuclear bombs
+Pandemic	covid
+Ai	robots
+Global warming	climate change
+The end of the world	apocalypse
+God
+The devil	satan|demons
+Hell
+Ouija board
+Mirrors
+Basements	basement
+Cemeteries	graveyard
+Mannequins
+Masks
+Friday the 13th	number 13
+Black cats
+Flying insects
+Frogs
+Worms	maggots
+Centipedes
+Ticks
+Leeches
+Sick	vomit|throwing up|vomiting
+Choking
+Going blind
+Losing teeth
+Being forgotten
+Intimacy
+Love
+Marriage
+Having children	childbirth|pregnancy
+Phone calls	answering the phone
+Job interviews	job interview
+Spam calls
+Forgetting something
+Falling
+Escalators
+Swimming
+Open spaces	agoraphobia
+Santa
+Bananas
+Vegetables
+Cotton wool
+Buttons
+Long words
+Teenagers

@@ -1,0 +1,586 @@
+Strait of Hormuz	Strait of Ormus|Strait of Ormuz|SoH|Hormuz
+English Channel	British Ocean|Britannic Ocean|the Channel|British Channel|La Manche|English	2,8
+Strait of Magellan	Strait of Victoria|Victoria Strait|Magellan Strait|Magellan	11
+Bosporus	Bosphorus|Istanbul Strait|Bosporus Thracian|Strait of Istanbul|Thracian Bosporus|Bosporus Strait
+Dardanelles	Hellespont|Hellespontos|Çanakkale Strait|Dardanelles Strait
+Strait of Gibraltar	Gibraltar	2
+Bering Strait	Behring Strait|Ice Curtain|Bhering Strait|Bering	1,5
+Strait of Malacca	Kra Strait|Malacca Strait|Strait of Kra|Malacca	3
+Bab al-Mandab Strait	Gate of Tears|Mandeb Strait|Bab El Mandeb Strait|Bab El Mandeb|Bab al-Mandab
+Kattegat	Kattegatt|Categat|Categate|Cattegat|Kategat|t'Schager Rack	12
+Korea Strait	Corea Str.|Corea Strait|Korea Str.|Str. of Corea|Str. of Korea|Strait of Corea|Strait of Korea|Korea	6
+Kerch Strait	Kertch|Cimmerian Bosporus|Kerchenskiy Proliv|Straits of Yenikale|Yenikale|Kimmerian Bosphorus|Straits of Taman|Strait of Kerch|Kerch	1
+Drake Passage	Drake Pass|Hoces Sea	11
+Sunda Strait	Selat Sunda|Sunda	3
+Strait of Dover	Straits of Dover|Pas-de-Calais|Dover Str.|Dover Strait|Dover Straits|Dover Streight|Dover Streights|Str. of Dover|Streight of Dover	2,8
+Bass Strait	Tasman Strait|Bass's Straits|strait between Australia and Tasmania|Bass	13
+Strait of Otranto	Otranto
+Torres Strait	Torres	13
+Denmark Strait	Greenland Strait|Strait of Denmark|Denmark	10
+Øresund	the Sound	12
+Davis Strait	Davis	4,10
+Cook Strait	Cook
+Strait of Messina	Messina Strait|Mesina Strait|Strait of Mesina|Messina
+Palk Strait	Argalikos kolpos|Palk's Strait|Palk
+Makassar Strait	Makassar	3
+Straits of Florida	Florida Straits|New Bahama Channel|Florida Strait	5
+Tsugaru Strait	Tsugar Str.|Tsugar Strait|Tsugaru Kaikyō|Tsugaru	6
+Strait of Tartary	Gulf of Tartary|Gulf of Tatary|Mamiya Strait|Tartar Strait|Tatar Strait|Tatarský průliv|Tartary	1
+Hudson Strait	Détroit d'Hudson|Hudson	4
+La Pérouse Strait	Soya Strait|La Pérouse	1
+Yucatán Channel	Strait of Yucatan|Yucatan Strait|Yucatán
+Kara Strait	Nassau Strait|Nassow Strait|Str. of Nassow|Strait of Nassau|Strait of Nassow|Kara	1
+Skagerrak	Skagerak|Skager-Rack	9,12
+Taiwan Strait	Black Ditch|Fokien Str.|Fokien Strait|Formosa Str.|Formosa Strait|Fujian Str.|Fujian Strait|Strait of Fokien|Strait of Formosa
+St George's Channel	Muir Bhreatan|Saint Georges Channel|Sianel San Siôr|St George's	2
+Straits of Tiran	Strait of Tiran
+East River	Sound River	5
+Karimata Strait	Caramata Strait|Carimata Strait|Selat Karimata|Karimata	3
+Golden Gate	Golden Gate channel|Golden Gate Strait	5
+North Channel	Sheuch|Sruth na Maoile|North Channel - Sruth na Maoile|North	2
+Singapore Strait	Straits of Singapore|Singapore	3
+Strait of Sicily	Strait of Sicilia|Stretto di Sicilia|Sicily
+Beagle Channel	Beagle	11
+Great Belt	Storebælt
+Strait of Bonifacio	Bonifacio	8
+Lombok Strait	Selat Lombok|Lombok	3
+Straits of Johor	Tebrau Reach|Johore Strait|Selat Johor|Selat Tebrau|Tebrau Strait
+Little Belt
+Luzon Strait	Luzon	7
+Mozambique Channel	Mozambique
+Nares Strait	Nares	4,10
+Gulf of Boothia		4
+Foxe Basin		4
+Strait of Georgia	Georgia Basin|Georgia Strait|Gulf of Georgia|Georgia	4,5
+Matochkin Strait	Matochkin Shar|Matochkin	1
+Irbe Strait	Irbe
+Kanmon Straits	Anato Straits|Bakan Straits|Shimonoseki Straits|Straits of Shimonoseki|Shimonoseki Kaikyo|Kanmon Kaikyō	6
+Kalmar Strait	Kalmar	12
+Windward Passage	Paso de los Vientos
+Fram Strait	Fram	9,10
+Strait of Juan de Fuca	Juan de Fuca Strait|Seno de Santa Rosa|Juan de Fuca	4,5
+Euripus Strait	Strait of Euripus|Euripus
+The Minch	North Minch	2
+Dmitry Laptev Strait	Dmitry Laptev	1
+Bali Strait	Selat Bali|Bali	3
+Vilkitsky Strait	Proliv Vil'kitskogo|Vilkitsky	1
+Menai Strait	Menai	2
+Qiongzhou Strait	Ch'iung-chou Strait|Hainan Strait|Kiungchow Strait|Strait of Hainan|Straits of Hainan|Qiongzhou
+Harlem River		5
+Fehmarn Belt
+Madura Strait	Selat Madura|Surabaya Strait|Madura	3
+M'Clure Strait	M'Clure	4
+Kennedy Channel	Kennedy	4,10
+Tsushima Strait	Eastern Channel|Tsushima	6
+Foveaux Strait	Te Ara-a-Kiwa|Foveaux
+The Solent		2
+Long Strait	Long	1
+Lancaster Sound	Tallurutiup Imanga	4
+Strait of Belle Isle	Labrador Straits|Straits of Belle Isle|Belle Isle	4
+Cabot Strait	Cabot	4
+Straits of Mackinac		5
+Sannikov Strait	Sannikov	1
+Falkland Sound	Estrecho de San Carlos|Falklanda markolo	2
+Yugorsky Strait	Yugorski Strait|Yugorsky	1
+Malta Channel	Malta
+Badung Strait	Badung	3
+Nevelskoy Strait	Proliv Nevel'skogo|Nevelskoy	1
+Victoria Harbour
+GIUK gap	G-I-UK
+Naruto Strait	Naruto Kaikyō|Naruto Passage|Naruto	6
+Eastern Bosphorus	Proliv Bosfor Vostochnyy	1
+Prince of Wales Strait	Prince of Wales	4
+Bransfield Strait	Fleet Sea|Bransfield
+Smith Sound		4,10
+Bungo Channel	Bungo-suidō|Bungo Strait|Bungo	6
+Balabac Strait	Balabac	7
+Hinlopen Strait	Hinlopenstretet|Hinlopen	9
+Parry Channel	Parry	4
+Saltstraumen	milo es el mejor	9
+Mona Passage		5
+Sumba Strait	Selat Sumba|Sumba	3
+Strelasund
+Fury and Hecla Strait	Fury and Hecla	4
+San Bernardino Strait	San Bernardino	7
+Robeson Channel	Robeson	4,10
+Dziwna
+Viscount Melville Sound		4
+Ombai Strait	Selat Ombai|Ombai	3
+Vitiaz Strait	Vitiaz
+Le Maire Strait	Detroit de la Maire|Estrecho de le Maire|Le Maire
+Jamaica Channel	Jamaica
+Hecate Strait	Hecate	4
+Shelikof Strait	Chelekhof Strait|Strait of Chelekhof|Strait of Shelikof|Shelikof	5
+Alas Strait	Allas Strait|Selat Alas|Alas	3
+Mindoro Strait	Mindoro	7
+Gerlache Strait	Belgica Strait|de Gerlache Strait|Gerlache
+Peenestrom
+Straits of Corfu	Corfu Channel
+Strait of Baltiysk	Baltiysk	1
+Bashi Channel	Bashi	7
+Surigao Strait	Surigao	7
+Pentland Firth		2
+Bangka Strait	Straat Banka|Banka Strait|Strait of Banca|Straits of Banca|Bangka	3
+Wetar Strait	Selat Wetar|Wetar	3
+Antarctic Sound
+Vries Strait	D. Vries Strait|De Vries S.|De Vries Strait|Friza S.|Friza Strait|Iturup S.|Iturup Strait|S. of De Vries|S. of the Vries	1
+Gelasa Strait	Gaspar Strait|Selat Gelasa|Straits of Gaspar|Gelasa	3
+Strait of Canso	Canseaux|Canso Strait|Gut of Canso|Straits of Canceau|Canso	4
+Akashi Strait	Akashi Kaikyō|Akashi	6
+Kuril Strait	First Kuril Strait|Chishima Strait|Shumshu Strait|Kuril	1
+Dixon Entrance		4,5
+Apolima Strait	Apolima
+Litke Strait	Lütke Strait|Litke	1
+Mentawai Strait	Selat Mentawai|Mentawai	3
+Spithead		2
+Tañon Strait	Tañon	7
+Queen Charlotte Strait	Queen Charlotte	4
+Chacao Channel	Canal Chacao|Canal de Chacao|Chacao	11
+Zanzibar Channel	Zanzibar
+Nemuro Strait	Hokkaido Str.|Hokkaido Strait|Kunashir Strait|Str. of Hokkaido|Str. of Yeso|Strait of Hokkaido|Strait of Yeso|Yeso Str.|Yeso Strait	1
+Northumberland Strait	Détroit de Northumberland|Northumberland	4
+Barrow Strait	Barrow	4
+The Narrows		5
+Ironbottom Sound
+San Juanico Strait	San Juanico	7
+Gulf of Corryvreckan	Strait of Corryvreckan	2
+M'Clintock Channel	McClintock Channel|M'Clintock	4
+Suur Strait	Suur
+Strait of Tiquina	Tiquina
+Kii Channel	Kii Suidō|Kii	6
+New Georgia Sound	The Slot
+Henichesk Strait	Tonky Strait|Henichesk
+Malygina Strait	Malygin Strait|Malygina	1
+Columbus Channel	Serpent's Mouth|Columbus
+Dampier Strait	Dampier|Dampi|Dampir|Selat Dampier	3
+Lemaire Channel	Lemaire
+Hōyo Strait	Hōyo Kaikyō|Hōyo	6
+Guardafui Channel	Guardafui
+Chatham Strait	Chatham	5
+Dolphin and Union Strait	Dolphin and Union	4
+Second Kuril Strait	Vtoroy Kuril'skiy Proliv|Paramushir Strait|Second Kuril	1
+Victoria Strait	Victoria	4
+Foxe Channel	Foxe	4
+Shokalsky Strait	Shokalsky	1
+Novsko Ždrilo
+Peel Sound		4
+Fourth Kuril Strait	Amphitrite Strait|Onekotan Strait|Fourth Kuril	1
+Bellot Strait	Bellot	4
+Prince Regent Inlet		4
+Ten Degree Channel	Ten Degree
+Carquinez Strait	Strait of Carquennes|Carquinez	5
+Cebu Strait	Bohol Strait|Cebu	7
+Dease Strait	Dease	4
+Krusenstern Strait	Mushir Strait|Krusenstern	1
+Jones Sound		4
+Svinesund		9,12
+Strait of Anián	Anián	4
+Kill Van Kull		5
+Väike Strait	Väike
+Bellsund	Bell Sound|Klok Sound	9
+Red Army Strait	Krasnoyarmyy Strait|Proliv Krasnoy Armii|Red Army	1
+Soela Strait	Soela
+Chongar Strait	Chonhar Strait|Chongar	1
+Anguilla Channel	Anguilla	2,8
+Luzhin Strait	Third Kuril Strait|Luzhin	1
+Alor Strait	Selat Alor|Alor	3
+Gulf of Kuşadası	Kousantasi Kioferzi|Gulf of Ephesus|Gulf of the Cayster
+Colville Channel	Colville
+English Strait	Espora|English
+Gastineau Channel	Gastineau	5
+Johnstone Strait	Johnstone	4
+McFarlane Strait	Mac Farlane|McFarlane
+Kildin Strait	Kildin	1
+Dominica Passage		8
+Guadeloupe Passage		8
+Velebit Channel	Morlach Channel|Morlački Kanal|Planinski Channel|Podgorski Channel|Velebit
+Maloe More	Small Sea Strait	1
+Bougainville Strait	Bougainville
+Raftsundet		9
+Karmsundet	Karmsund	9
+James Ross Strait	James Ross	4
+Sape Strait	Sapie strait|Sapy Strait|Strait of Sapy|Sape	3
+Tablas Strait	Tablas	7
+Clarence Strait	Khuran|Clarence	5,13
+Santa Barbara Channel	Santa Barbara	5
+Bismarck Strait	Estrecho de Bismarck|Bismarck
+Mycale Strait	Samos Strait|Mycale
+Split Gates	Splitska Vrata
+Martinique Passage		8
+Admiralty Sound	Estrecho Bouchard
+Endeavour Strait	Endeavour	13
+Anegada Passage		2
+Pertuis d'Antioche		8
+White Sea Throat	Gorlo Belogo Morya	1
+Haro Strait	Haro	4,5
+Frozen Strait	Frozen	4
+Guimaras Strait	Guimaras	7
+D'Entrecasteaux Channel	D'Entrecasteaux	13
+Amchitka Pass		5
+Duncan Passage
+Freeman Strait	Freemansundet|Freeman	9
+Tigres Strait	Baía dos Tigres|Great Fish Bay|Tigres Bay|Tigres
+Ekarma Strait	Proliv Ekarma|Ekarma	1
+Prince Gustav Channel	Prince Gustav
+Sundini
+Austrian Strait	Avstriyskiy Proliv|Austrian	1
+Tacoma Narrows	The Narrows	5
+Franklin Strait	Franklin	4
+Larsen Channel	Canal Larsen|Larsen
+Messier Channel	Messier	11
+Split Channel	Split
+Storstrømmen	Stor Ström
+Bohai Strait	Bohai
+Chios Strait	Chios Channel|Chios
+Roes Welcome Sound		4
+Moraleda Channel	Canal Moraleda|Moraleda	11
+Penola Strait	Estrecho Penola|Penola
+Boyd Strait	Boyd
+Grandidier Channel	Chenal Grandidier|Grandidier
+Matha Strait	Matha
+Basilan Strait	Basilan	7
+Tjeldsundet		9
+Snou Strait	Proliv Snou|Snou	1
+Diana Strait	Simushir Strait|Diana	1
+Errera Channel	Canal Errera|Errera
+Aguirre Passage	Canal Aguirre Cerda
+Jacques Cartier Strait	Jacques Cartier	4
+Penang Strait	Penang
+Kamchatka Strait	Kamchatskiy Proliv|Kamchatka	1
+Icy Strait	Icy	5
+Nine Degree Channel	Nine Degree
+Balintang Channel	Balintang	7
+Sullorsuaq Strait	Vaigat|Sullorsuaq	10
+Hvar Channel	Hvarski Kanal|Hvar
+Neumayer Channel	Neumayer
+Humen	Boca Tigris|Bocca Tigris|The Bogue|The Tigris|Humen Strait
+Gozo Channel	Gozo
+Bocas del Dragón	Dragon's Mouths
+Simpson Strait	Simpson	4
+Pemba Channel	Pemba
+Indispensable Strait	Indispensable
+Blackett Strait	Blackett
+Choiseul Sound		2
+Schollaert Channel	Schollaert
+Douglas Strait	Douglas	2
+Raz de Sein		8
+Fildes Strait	Estrecho Fildes|Fildes
+Rae Strait	Rae	4
+Forlandsundet		9
+Old Bahama Channel	Old Bahama
+Bussol Strait	Boussole Strait|Proliv Bussol'|North Urup Channel|Bussol	1
+Nelson Strait	Nelson	11
+Gisundet		9
+Brač Channel	Brački kanal|channel of Brač|Brač
+Jintotolo Channel	Jintotolo	7
+Marsdiep
+Alssund
+Sound of Jura		2
+Arthur Kill	Staten Island Sound	5
+Lady Franklin Bay		4
+Wilkins Strait	Wilkins	4
+Canigao Channel	Canigao	7
+Morton Strait	Estrecho Morton|Morton
+Verde Island Passage	Isla Verde Passage	7
+Mali Ždrelac
+Orléans Strait	Canal Orleans|Orléans
+Maurice Channel	Maurice	2
+Honguedo Strait	Honguedo	4
+Kitan Strait	Tomogashima Channel|Kitan	6
+Admiral Kuznetsov Strait	Admiral Kuznetsov	1
+Cross Sound		5
+Voosi Strait	Voosi kurk|Voosi
+Hari Strait	Hari kurk|Hari
+Nicholas Channel	Nicholas
+Revillagigedo Channel	Revillagigedo	5
+Tromsøysundet	Romssanuorri	9
+French Pass	Te Aumiro-o-te-Kawau-a-Toru|Te Aumiti (French Pass)
+British Channel	Proliv Britanskiy Kanal|British	1
+Jeju Strait	Saishu Strait|Jeju Haehyeop|Jeju
+Nelson Channel	Nelson	2
+Saint Vincent Passage
+Mytilini Strait	Mytilini
+Saint Lucia Channel	Saint Lucia	8
+Solbergfjorden		9
+Astafjorden		9
+Olgastretet		9
+Saint George's Channel	Saint George's
+Lembeh Strait	Lembeh	3
+Jones Channel	Jones
+French Passage	Paso Frances
+Sound of Islay		2
+Maliku Kandu	8 degree channel|Eight Degree Channel
+Peltier Channel	Peltier
+Hauge Strait	Hauge	2
+Rodman Passage	Paso Covadonga
+Pendleton Strait	Pendleton
+Washington Strait	Washington
+Murray Channel	Murray Strait|Murray	11
+Dundas Strait	Dundas	13
+Buttermilk Channel	Buttermilk	5
+Semiostrovskiy Reid	Semiostrovsky Reid	1
+Taymyr Strait	Taymyrskiy Proliv|Taymyr	1
+Nadezhda Strait	Proliv Nadezhdy|Rasshua Strait|Nadezhda	1
+Klara sjö	Saint Clare Lake	12
+Yuny Strait	Proliv Yunyy|Yuny	1
+Selayar Strait	Selat Selayar|Selayar	3
+Straits of Moyle		2
+Hassel Sound		4
+Hendriksen Strait	Hendriksen	4
+Investigator Strait	Investigator	13
+Goulet de Brest		8
+Ronne Entrance
+Concepción Channel	Concepción	11
+Amukta Pass		5
+Etolin Strait	Etolin	5
+Maclean Strait	Maclean	4
+Rivière Salée		8
+Ticao Pass		7
+Risøysundet		9
+Miyako Strait	Miyako	6
+Busan Strait	Western Channel|Busan	6
+Firth of Tay	Estrecho Tay
+Lewthwaite Strait	Lewthwaite
+Lientur Channel	Canal Lientur|Lientur
+Gull Channel	Canal Gull|Gull
+Tickle Channel	Tickle
+Argentino Channel	Canal Lautaro|Ferguson Channel|Argentino
+Hinks Channel	Canal Hinks|Hinks
+Quest Channel	Quest
+Gunnel Channel	Gunnel
+Croker Passage	Pasaje Croker
+Gilbert Strait	Estrecho Gilbert|Gilbert
+Kitano-seto Strait	Kita-no-seto|Kitano-seto
+Sound of Sleat	Sleat Sound	2
+Tāmaki Strait	Tāmaki
+Wide Channel	Canal Wide|Wide	11
+Sarmiento Channel	Sarmiento	11
+Picton Channel	Canal Picton|Picton	11
+Trinidad Channel	Canal Trinidad|Trinidad	11
+Tangafjørður
+English Narrows		11
+Olkhon Gate	Proliv Ol'khonskiye Vorota	1
+Rikord Strait	Proliv Rikorda|Ketoy Strait|Rikord	1
+Grøtsundet	Grøtsund	9
+Fitzroy Channel	Canal Fitz Roy|Fitzroy	11
+Bab Iskender	Eastern strait
+Admiralty Inlet	Admiralty Sound|Ensenada de Caamano	5
+White Strait	White
+Aripleri Passage
+Minamino-seto Strait	Minami-no-seto|Minamino-seto
+Edisto Inlet
+Evans Strait	Evans	4
+Fisher Strait	Fisher	4
+Trondheimsleia		9
+Prince Charles Strait	Prince Charles
+Nakano-seto Strait	Naka-no-seto|Nakano-seto
+Stefansson Strait	Stefansson
+Ob' Passage	Prokhod Ob'
+Nishino-seto Strait	Nisi-no-seto|Nishino-seto
+Normanna Strait	Estrecho Normanna|Normanna
+Styles Strait	Styles
+Kythira Strait	Kythira
+Sørøysundet		9
+Markham Sound	Proliv Markema	1
+Krenitsyn Strait	Proliv Krenitsyna|Kharimkotan Strait|Sixth Kuril Strait|Krenitsyn	1
+Deception Pass		5
+La Bocayna
+Martinique Channel	Martinique
+Penny Strait	Penny	4
+Peril Strait	Peril	5
+Langenuen		9
+Frøysjøen	Fröjsjöen	9
+Bird Sound		2
+Cornice Channel	Cornisa|Cornice
+Barlas Channel	Barlas
+Osmar Strait	Osmar
+Vinodol Channel	Vinodolski Kanal|Vinodol
+Erik Eriksenstretet		9
+Huvadhu Kandu
+Woodfield Channel	Woodfield
+Meek Channel	Meek
+Kista Strait	Kista
+Black Island Channel	Isla Negra|Black Island
+Powell Channel	Powell
+Cole Channel	Cole
+Lawrence Channel	Lawrence
+Maskelyne Passage	Maskelyne
+Iglika Passage
+Smolensk Strait	Smolensk
+Wellington Strait	Wellington	4
+Zamburu Passage	Passe de M'Zamboro	8
+Rosario Strait	Strait of Georgia|Canal del Rosario|Ringgold Channel|Boca de Flon|Boco de Fidalgo|Canal de Fidalgo|Canal de Nuestra Senora del Rosario|Canal del Nuestra Signora del Rosario|Gran Canal de Nuestra Senora del Rosario	5
+Saint-Barthélemy Channel	Saint-Barthélemy	8
+Burias Pass		7
+Guía Narrows		11
+Señoret Channel	Señoret	11
+Strait of Ithaca	Ithaca
+Rice Strait	Rice	4
+Baggensstäket		12
+Kurochkin Strait	Kurochkin	1
+Kellett Strait	Kellett	4
+Myeongnyang Strait	Uldolmok Strait|Myeongnyang
+Kvalsundet		9
+Iloilo Strait	Iloilo	7
+Crozier Channel	Crozier	4
+Danish Strait	Danish	4
+Eagle Passage		2
+Stewart Strait	Stewart	2
+Tasiujaq	Eclipse Sound	4
+Fitzwilliam Strait	Fitzwilliam	4
+Fugloyarfjørður
+Grenville Channel	Grenville	4
+Reynolds Strait	Reynolds
+Moraine Strait	Moraine
+Darwin Channel	Darwin	11
+Edøyfjorden		9
+Kihnu Strait	Kihnu
+Bárbara Channel	Bárbara	11
+St. Anthony Channel	Šibenski Kanal|Šibenik Channel|St. Anthony
+Stjernsundet	Joahkku|Stjernøysundet	9
+Maly Chaunsky Strait	Maly Chaunsky	1
+Adolphus Channel	Adolphus	13
+Cockburn Channel	Cockburn	11
+Cozumel Channel	Cozumel
+Geographe Channel	Geographe Passage|Geographe	13
+Alderney Race	Race of Alderney	8
+Inocentes Channel	Inocentes	11
+Addu Kandu
+Sealark Channel	Sealark
+Sir Francis Drake Channel	Sir Francis Drake	2,5
+Sir William Parker Strait	Sir William Parker	4
+Sumner Strait	Sumner	5
+The Rip		13
+Seno Skyring		11
+Haskell Strait, Antarctica	Haskell Strait
+Rasmussen Basin		4
+Kurkse Strait	Kurkse
+Barnhusviken		12
+Lengo Channel	Lengo
+Nggela Channel	Nggela
+Sortlandssundet	Sortlandsundet	9
+Malaspina Strait	Malaspina	4
+Zlogosh Passage
+Sognesjøen		9
+Alexandra Strait	Alexandra	4
+Backstairs Passage		13
+Ballantyne Strait	Ballantyne	4
+Cardigan Strait	Cardigan	4
+China Strait	China
+Comer Strait	Comer	4
+Crozier Strait	Crozier	4
+Desbarats Strait	Desbarats	4
+Digges Sound	Passe Digges	4
+Glacier Strait	Glacier	4
+Muli Strait	Selat Marianne|Muli	3
+Talgsjøen		9
+Maqueda Channel	Maqueda	7
+Kyle Rhea		2
+Rivalensundet		9
+Lindholm Strait	Proliv Lindgol'ma|Lindholm	1
+Krueng Cunda River		3
+Massey Sound		4
+Vladigerov Passage
+Severnyy Strait	Severnyy Proliv|Severnyy	1
+Dijmphna Sound	Dymphna Sund|Dijmphna Sund	10
+Hekla Sound	Hecla Sund|Hekla Sund	10
+Isanotski Strait	Isanotski	5
+Nærøysundet		9
+Active Pass		4
+Lady Ann Strait	Lady Ann	4
+Mactan Channel	Opon Channel|Mactan	7
+Ondo-no-seto	Ondono Seto	6
+Tasmanian Passage		13
+Mugla Passage
+Hell Gates
+Somosomo Strait	Somosomo
+Stikine Strait	Stikine	5
+Swinomish Channel	Swinomish Slough|Swinomish	5
+Dunøysundet		9
+Hazen Strait	Hazen	4
+Raccoon Strait	Raccoon	5
+Kizhskiy Strait	Kizhsky Strait|Kizhskiy	1
+Kodjupet		12
+Hells Gates		13
+Virgin Passage	Virgen Passage	5
+Sumer Passage
+Almarestäket	Stäketsundet	12
+Ammarqua Strait	Ammarqua	10
+Blake Channel	Blake	5
+Arnott Strait	Arnott	4
+Austin Channel	Austin	4
+Berhala Strait	Berhala	3
+Block Island Sound		5
+Boyer Strait	Boyer	4
+Broughton Strait	Broughton	4
+Boundary Pass		4,5
+Ernest Sound		5
+Franklinsundet		9
+Lydiannasundet		9
+Penghu Channel	Pescadores Channel|Penghu
+Chatham Channel	Chatham	4
+Glogovo Passage
+Ormholet		9
+Ōshima Strait	Ōshima	6
+Severo-Vostochnyy Strait	Severo-Vostochnyy Proliv|Severo-Vostochnyy	1
+Dact-el-Mayun
+Pitt Strait	Pitt's Strait|Sagewin Strait|Selat Sagewin|Strait Segewyn|Selat Segewin|Selat Sagawin|Pitt	3
+Hoppner Strait	Hoppner	4
+Houston Stewart Channel	Houston Stewart	4
+Humboldt Channel	Humboldt	4
+Pålsundet		12
+Julsundet	Julsund	9
+Magdalena Channel	Magdalena	11
+Pearse Strait	Pearse	4
+Port Orchard		5
+Principe Channel	Principe	4
+Pullen Strait	Pullen	4
+Wantsum Channel	Wantsum
+Haʻava		8
+Hilutangan Channel	Hilutangan	7
+South Passage		13
+St. Joseph Channel	St. Joseph	4,5
+Steffen Strait	Steffen
+Tiputa Pass		8
+Ward Hunt Strait	Ward Hunt
+Whaler Channel	Whaler	2
+Saratoga Passage	Port Gardner	5
+Fallos Channel	Fallos	11
+Hinchinbrook Channel	Hinchinbrook	13
+Kaigani Strait	Kaigani	5
+Zimovia Strait	Zimovia	5
+Stegesundet		12
+Storøysundet		9
+Schooner Channel	Schooner Passage|Schooner	4
+Izgrev Passage
+Alert Channel	Alert	2
+Blanche Channel	Blanche
+Barra Strait	Barra	4
+Dalco Passage	Dalco Pass	5
+Breitling
+Favorite Channel	Favorite	5
+Stocksundet		12
+Strait of El Río	El Río
+Danskegattet		9
+Sørgattet		9
+Langerak
+Tribune Channel	Tribune	4
+Strait of Fromentine	Fromentine	8
+Gilessundet		9
+Poortsundet		9
+Sørporten		9
+Vargsundet	Vargsund	9
+Clio Channel	Clio	4
+Klimash Passage
+Dana Passage	Dana's Passage	5
+Muria Strait	Muria	3
+Vaiʻava Strait	Vaiʻava	5
+Rassower Strom
+Ikerasassuaq Strait	Ikerasassuaq	10
+Kea Channel	Kea Strait|Kea
+Mississagi Strait	Mississagi	4
+Moser Channel	Moser	5
+Navy Board Inlet		4
+Nordkappsundet		9
+Peale Passage		5
+Pitt Passage	Crauford Channel	5

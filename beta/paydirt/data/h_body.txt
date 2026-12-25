@@ -1,0 +1,213 @@
+Arm
+Leg
+Head
+Hand
+Foot
+Nose
+Eye
+Ear
+Mouth
+Finger
+Toe
+Heart
+Knee
+Elbow
+Stomach	belly|tummy
+Brain
+Neck
+Shoulder
+Hair
+Chest
+Back
+Tongue
+Tooth	teeth
+Lung	lungs
+Skin
+Liver
+Kidney
+Ankle
+Wrist
+Hip
+Thumb
+Chin
+Lips
+Cheek
+Forehead
+Eyebrow
+Eyelash
+Eyelid
+Bum	butt|bottom|buttocks
+Thigh
+Calf
+Shin
+Heel
+Nail	fingernail|toenail
+Bone
+Muscle
+Blood
+Vein
+Artery
+Throat
+Jaw
+Skull
+Rib	ribs
+Spine	backbone
+Waist
+Palm
+Knuckle
+Armpit
+Belly button	navel
+Intestine	bowel
+Bladder
+Pancreas
+Spleen
+Gallbladder
+Appendix
+Oesophagus	esophagus
+Trachea	windpipe
+Larynx	voice box
+Pharynx
+Diaphragm
+Colon
+Rectum
+Thyroid
+Tonsils
+Adenoids
+Uvula
+Gums
+Palate
+Temple
+Scalp
+Nape
+Nostril
+Earlobe
+Eardrum
+Iris
+Pupil
+Retina
+Cornea
+Lens
+Optic nerve
+Femur
+Tibia
+Fibula
+Patella	kneecap
+Humerus
+Radius
+Ulna
+Clavicle	collarbone
+Scapula	shoulder blade
+Sternum	breastbone
+Pelvis
+Sacrum
+Coccyx	tailbone
+Vertebra
+Mandible
+Maxilla
+Cranium
+Cochlea
+Hammer	malleus
+Anvil	incus
+Stirrup	stapes
+Biceps
+Triceps
+Deltoid
+Pectoral	pecs
+Abs	abdominals
+Quadriceps	quads
+Hamstring
+Glutes	gluteus maximus
+Trapezius
+Latissimus dorsi	lats
+Sartorius
+Gastrocnemius
+Soleus
+Achilles tendon
+Ligament
+Tendon
+Cartilage
+Meniscus
+Anterior cruciate ligament	acl
+Aorta
+Vena cava
+Jugular	jugular vein
+Carotid artery
+Capillary
+Ventricle
+Atrium
+Lymph node
+Bone marrow
+Cerebellum
+Cerebrum
+Cerebral cortex
+Hippocampus
+Hypothalamus
+Amygdala
+Medulla oblongata
+Pituitary gland
+Pineal gland
+Adrenal gland
+Thymus
+Parathyroid
+Salivary gland
+Sweat gland
+Duodenum
+Jejunum
+Ileum
+Cecum
+Epiglottis
+Vocal cords
+Bronchi
+Alveoli
+Philtrum
+Glabella
+Lunula
+Cuticle
+Popliteal fossa	knee pit
+Anatomical snuffbox
+Canthus
+Tragus
+Helix
+Vitreous humour
+Sclera
+Aqueous humour
+Nerve
+Sciatic nerve
+Vagus nerve
+Ulnar nerve	funny bone
+Spinal cord
+Follicle
+Dermis
+Epidermis
+Groin
+Sole
+Arch
+Instep
+Ball of the foot
+Big toe
+Pinky	little finger
+Ring finger
+Index finger
+Middle finger
+Torso	trunk
+Abdomen
+Flank
+Dimple
+Freckle
+Mole
+Beard
+Moustache
+Sinus
+Septum
+Uterus	womb
+Ovary
+Placenta
+Hyoid	hyoid bone
+Scaphoid
+Metatarsal
+Metacarpal
+Phalanges
+Talus
+Calcaneus
+Cuboid
+Perineum

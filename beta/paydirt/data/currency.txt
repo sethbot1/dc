@@ -1,0 +1,733 @@
+Bitcoin	BTC|XBT|Bitcoins
+Euro	EUR|euros	3
+United States dollar	$USD|American dollars|American money|U. S. Dollar|U.S. Dollar|United States dollars|US dollars|USA dollar|USA dollars	5
+Pound sterling	British pound|Great British pound|pound|penny|sterling|pounds|quid|pence|GBP	1
+Renminbi	yuan|Chinese Yuan|yuan renminbi|yuan RMB|CNY|RMB
+Japanese yen	JPY|yen
+Indian rupee	INR|Rupee|Rupaya
+Canadian dollar	dollar of Canada|CAN$|CAD
+Russian ruble	ruble|RUB
+Swiss franc	Chf|CHF (Swiss Franc)|Confœderatio Helvetica Franc|Franc suisse|Franco svizzero|S₣|Schweizer Franken|Swiss franco|Swiss francs
+Israeli new shekel	ILS|shekel|NIS|Israeli new sheqel|new Israeli shekel|new Israeli sheqel|new sheqel|new shekel
+Australian dollar	dollar|dollars|AUD|Aussie dollar
+Polish złoty	złoty|PLN
+Turkish lira	TRL|TRY
+Swedish krona	SEK
+Monero	Monero Portable|XMR|Bitmonero
+Danish krone	DKK|danske kroner
+Ukrainian hryvnia	hryvnya|UAH|hryvnia
+Hungarian forint	forint|HUF
+Indonesian rupiah	Rupiah (1965-date)|IDR|rupiah
+Albanian lek	ALL|Lek
+Thai baht	THB|Siamese tical|tical|baht
+South Korean won	south korea won|KRW|the won
+Ruble	rouble
+Norwegian krone	krone|NOK
+Belarusian ruble	third Belarusian ruble|BYN
+Afghan afghani	AFN|afghani
+Kazakhstani tenge	KZT
+New Zealand dollar	dollar|dollars|NZD
+Bhutanese ngultrum	BTN|Bhutan currency|ngultrum
+Georgian lari	Lari|GEL
+Iranian rial	IRR
+Singapore dollar	dollar|dollars|SGD|Ringgit Singapore
+Ethereum	Ether|ETH|ethereum.org|Ethereum blockchain|Ethereum network|Ethereum platform|ETH blockchain|ETH Network|Ethereum Chain
+Romanian leu	RON|leu românesc
+Brazilian real	BRL|reais|real
+South African rand	Rand|ZAR
+Litecoin	LTC|Litecoins
+Latvian lats	lats|LVL
+Icelandic króna	ISK|króna
+Pakistani rupee	PKR
+Bangladeshi taka	BDT|taka 12272
+Deutsche Mark	DEM|D-Mark|DE-Mark|Deutschmark|German mark
+Lithuanian litas
+Serbian dinar	dinar|RSD|Serbia dinar
+Bulgarian lev	BGN|BGK|Lev|BGL|BGJ|Bulgarian lev (fourth)
+Estonian kroon	Kroon|EEK
+Czech koruna	CZK
+Argentine peso	ARS|peso convertible Argentina|Argentine convertible peso
+Saudi riyal	riyal|SAR
+Angolan kwanza	AOA|kwanza
+Mexican peso	MXN|currency of Mexico|Mexican centavo|Mexican new peso|Mexican nuevo peso|peso
+Croatian kuna	HRK
+Dinar	denar
+Nepalese rupee	Rupee (1932-date)|NPR
+North Korean won	KPW
+Macedonian denar	North Macedonian denar|denar|MKD
+Egyptian pound	EGP
+Eastern Caribbean dollar	XCD
+Hong Kong dollar	dollar|dollars|HKD
+Azerbaijani manat	Azerbaijan manat|manat|AZN
+Tajikistani somoni	TJS|currency of Tajikistan|Somoni|Tajik Somoni
+United Arab Emirates dirham	AED|Dirham (1973-date)|Emirati dirham|U.A.E. dirham
+Spanish peseta	ESP|Pta|Ptas.|Pts|peseta
+Malaysian ringgit	MYR|Ringgit Malaysia
+Mongolian tögrög	Mongolian tughrik|Mongolian tugrik|MNT|togrog|tughrik|tugrik
+Dirham	Dinar|Denar|Dirahm|Dirhem
+Algerian dinar	dinar|DZD
+Lao kip	kip|LAK|₭N
+Kuwaiti dinar	KWD
+Chilean peso	CLP
+Moroccan dirham	MAD|Maza
+Philippine peso	peso|PHP|Philippine piso|piso
+Kyrgyz som	som
+Iraqi dinar
+Uzbekistani sum	soʻm|UZS|Uzbek sum|Uzbek som
+Moldovan leu	MDL|leu
+CFA franc
+Vietnamese đồng	VND|đồng
+Jordanian dinar	Dinar (1949-date)|JOD
+Bosnia and Herzegovina convertible mark	mark|BAM|convertible mark
+Ghanaian cedi	GHS|cedi|GH₵|Ghana cedi
+Sri Lankan rupee	SLRs|Sri Lanka Rupee|Sri Lankan rupees|Tamil rupee|LKR
+Turkmen manat	TMT|Turkmenistani new manat|Turkmenistan new manat
+Nigerian naira	NGN|naira
+Ethiopian birr	ETB|Ethiopian dollar|bir
+Brunei dollar	BND
+New Taiwan dollar	NTD|TWD
+Dogecoin	DOGE
+Modern drachma	GRD|Greek drachma|modern Greek drachma
+Botswana pula	BWP
+French franc	franc|FRF	3
+Myanmar kyat	MMK|Burmese kyat|kyat
+Italian lira	Liva|lira italiana
+Kenyan shilling	Shilling|KES
+Syrian pound	SYP|Syrian lira
+Faroese króna
+Armenian dram	dram|AMD
+Ugandan shilling	Uganda shilling|UGX|USh
+Cuban peso	CUP
+Surinamese dollar	SRD
+Maldivian rufiyaa	rufiyaa
+Qatari riyal	Qatar riyal
+Cent
+Slovak koruna	SKK
+Zimbabwean dollar	ZWD|Zimdollar|ZWN|ZWR|ZWL
+Colombian peso	peso|COL$|Colomb peso
+Bahraini dinar	BHD
+Swazi lilangeni	emalangeni|Eswatini lilangeni|Swaziland lilangeni|lilangeni
+Mauritanian ouguiya	MRU|ouguiya
+Peruvian sol	PEN|Nuevo sol
+Cambodian riel	KHR|riel
+Yemeni rial	rial|YER|ريال
+Bahamian dollar	BSD
+Tanzanian shilling	Shilingi|TZS|Tanzanian schilling|Tanzanian shilingi|TSh
+Papua New Guinean kina	PGK|kina
+Lebanese pound	LBP|1000 lira|Lebanese pound (1939-date)
+Dutch guilder	Dutch gulden|NLG
+Gibraltar pound	GIP	1
+Liberian dollar
+Thaler
+Barbadian dollar	BBD
+Seychellois rupee	Rupee|Seychelles Rupee|SRe
+Mozambican metical	Metical
+Honduran lempira	HNL
+Namibian dollar	NAD
+Gambian dalasi	GMD|dalasi
+Haitian gourde	HTG|gourde
+Paraguayan guaraní	Guarani (1944-date)
+Lesotho loti	LSL|loti
+Malawian kwacha	MWK|Kwacha (1971-date)|Malawi kwacha
+Burundian franc	BIF
+Zambian kwacha	ZMW
+Soviet ruble	SUR
+Libyan dinar	dinar|LYD
+Rwandan franc	FRw|RWF
+Malagasy ariary	Madagascan ariary|ariary
+Djiboutian franc	DJF|Djibouti Franc
+Fijian dollar	Fijan dollar|Fiji Dollar|FJD
+Transnistrian ruble	Pridnestrovian ruble
+Guatemalan quetzal	GTQ|Guatemala quetzal|Quetzal (1925-date)|quetzal
+Panamanian balboa
+Mauritian rupee	MUR|Mauritius rupee|Rupee (1877-date)
+Guinean franc
+South Sudanese pound
+Omani rial	OMR
+Denarius		2
+Sierra Leonean leone	SLE|SLL|leone
+Cape Verdean escudo	Cape Verde escudo|CVE
+Bolivian boliviano	BOB|second boliviano|boliviano
+Nicaraguan córdoba	NIO|NIC|Cordoba Oro|Mariana Montserrat
+Jamaican dollar	Jay|JMD
+Binance	Binance Holdings Ltd
+Belize dollar	BZD
+Eritrean nakfa	ERN|Nkf|nakfa
+Congolese franc	CDF|Belgian Congolese franc|Franc Congolais
+Tunisian dinar	Tunis dinar|TND
+Tongan paʻanga	Tonga paʻanga|Pa anga|Pa'anga
+West African CFA franc	BCEAO franc|XOF
+Vanuatu vatu	Vatu|Vanuatu vatus
+Uruguayan peso	UYU
+Guyanese dollar	Money of Guyana|GYD
+CFP franc	franc|XPF|Franc Pacifique|Pacific Franc	3
+Sudanese pound	SDG
+São Tomé and Príncipe dobra
+Akçe	Akça
+Samoan tālā	Tala|WST|Tala (1967-date)
+Aruban florin	AWG|Afl.
+Costa Rican colón	CRC
+Bermudian dollar	BMD
+Solidus
+Venezuelan bolívar	bolivar|VEB
+Somali shilling	Currency of somalia|Sh.So.
+Central African CFA franc	franc CFA
+Manx pound
+Trinidad and Tobago dollar
+Bitcoin Cash	BCH|BCC|Bcash
+Austrian schilling	Schilling
+Belgian franc	BEF
+Irish pound	pound|punt|IEP
+Sestertius	Sesterces	2
+Finnish markka	Finnish mark|markkaa|markka|FIM
+Macanese pataca	MOP
+Cypriot pound	Cypriot lira
+Comorian franc	KMF
+Dominican peso	Dominican peso oro|peso oro
+Slovenian tolar	SIT|Tolar
+Solomon Islands dollar	Solomon Dollar
+Penny	pence|pennies	1
+Hungarian pengő	pengő
+Special drawing rights	SDR|XDR|special drawing right
+Maltese lira	MTP|Maltese pound|MTL
+Luxembourg franc	LUF|Luxembourgish franc
+Portuguese escudo	PTE
+Cayman Islands dollar	KYD|Dollar (1972-date)
+Yugoslav dinar
+Aureus		4
+Somaliland shilling
+Reichsmark	ℛℳ
+Cardano	ADA
+European Currency Unit	ECU
+Jersey pound	pound|JEP
+Groschen	groschen coin
+Guernsey pound
+As		2
+Falkland Islands pound	FKP
+East German mark	Mark (1948-1990)|mark of GDR|ostmark
+Coinbase	Coinbase Global|Coinbase, Inc. (Oakland, CA)|Coinbase, Inc.|COIN|Coinbase Global, Inc.	5
+Obol	obolus|obelus
+Czechoslovak koruna	CSK|koruna československá
+Netherlands Antillean guilder	ANG|Gulden (1828-date)|NAf
+Florin
+Antoninianus	pre-reform radiate	2
+Cuban convertible peso	CUC|chavito|Convertible peso (1994-2020)|convertible peso
+Guinea	Guineas	1
+Saint Helena pound		1
+Stater
+Tuvaluan dollar	TVD|Tuvalu dollar
+Kopeck	Kopek
+Tether	USDT
+Artsakh dram	Nagorno-Karabakh dram
+Abkhazian apsar
+Cook Islands dollar
+Vatican lira	VAL
+Pfennig	penny
+Ghazi	ghazwa|ghazw|gazi
+Rai stones	fei stone|Yapese stone money|rai stone
+Tetradrachm
+German mark
+Kiribati dollar
+Salvadoran colón	Colón|Salvadorean colon|SVC
+Hyperpyron
+Austro-Hungarian krone	Austrian crown|Austrian korona|Austro-Hungarian coroana|Austro-Hungarian corona|Austro-Hungarian crown|Austro-Hungarian korona|Austro-Hungarian koruna|Austro-Hungarian krona|Austro-Hungarian krune
+Diem	Libra|Diem Association|Diem Project|Facebook Coin|GlobalCoin|Libra Project
+Timor-Leste centavo coins	East Timor centavo coins
+Decentralized finance	DeFi
+Sammarinese lira
+Écu	Ecu (coin)|Ecus|French ecu
+Solana	SOL
+Spanish dollar	piece of eight|Pillar dollar
+Papiermark	German Papiermark
+Kuruş
+Follis		2
+Bosnia and Herzegovina dinar	dinar|BAD
+Sahrawi peseta	الصحراء المغربية|الدراهم المغربي
+French livre		3
+Rentenmark	German Rentenmark
+Austro-Hungarian gulden	Austrian florin|Austro-Hungarian florin|Austro-Hungarian forint
+Monégasque franc	MCF
+Ecuadorian sucre	sucre
+Dash	Darkcoin|Dash (cryptocurrency)
+FTX	FX TRADING LIMITED|XFTX
+IOTA	IOTA (cryptocurrency)|iotafoundation.eth
+Spanish real	Real
+Croatian dinar
+Caribbean guilder	Caribische gulden
+Zcash	ZEC
+Armenian ruble	Armenian rouble
+Manchukuo yuan
+Para
+Digital euro	e-euro	3
+Dupondius		2
+Gold dinar
+Iranian toman
+Quadrans	teruncius	4
+Quinarius	quinarii	2
+Farthing		1
+Karbovanets	UAK|Ukrainian karbovanets
+Sultani
+Zimbabwe Gold	ZiG|Zimbabwean gold|Zimbabwe ZiG
+Argenteus		2
+Semis		4
+Siliqua		2
+Bohemian and Moravian koruna	Bohemian and Moravian crown|protektorátní koruna
+Tron	TRX|Tronix
+Gulf rupee
+Shiba Inu	SHIB|Shib coin|Shib token|Shiba coin|Shiba Inu coin|shiba inu token|Shiba token
+Sequin	zecchino
+Tremissis		2
+Yugoslav krone	krone
+French Indochinese piastre
+Korean Empire won	Korean won
+Kraken		5
+Pound Scots	pounds Scots|Scots pound|Scottish pound
+Bancor
+Spintria	spintriae
+Spesmilo	10 spescentoj|100 spesdekoj|1000 spesoj
+East African shilling
+Danzig gulden
+Montenegrin perper
+South African pound
+Estonian mark
+African Monetary Union	afro|afriq
+Argentine austral	austral|ARA
+Voiceverse NFT plagiarism scandal	Voiceverse plagiarism scandal
+Palestine pound
+Spanish escudo	escudo
+Ecuadorian centavo coins
+Eco
+Øre
+Zaire	Congolese zaire|Zairean zaire
+Israeli pound	Israel pound|Israeli lira
+Ottoman lira
+Australian pound
+Sudanese dinar
+Moldovan cupon
+Conventionsthaler	Konventionstaler|Konventionsthaler
+Kraków złoty
+Chechen naxar
+Khaleeji
+Ancient drachma	hellenic drachma	4
+Guinean syli	GNS|GNE
+Latvian ruble	روبل|نسبة الـLVR|Latvian rublis
+Lithuanian talonas	LTT|talonas
+Malagasy franc
+German East African rupie
+Confederate States dollar
+Republika Srpska dinar
+French denier
+Biafran pound
+Korean yen
+British West African pound
+Tetri	Georgian tetri
+Ethereum Classic	ETC
+Straits dollar
+Tuvan akşa
+Peruvian inti	Inti (1985-1991)
+Triens		4
+Polish marka
+Swedish riksdaler	riksdaler
+Newfoundland dollar	NFD
+Maltese scudo	Coins of the Order of Saint John of Jerusalem
+Afghan rupee
+Israeli agora	agora
+New Zealand pound	NZ pound
+Peercoin	PPC|PPCoin
+Petro	petromoneda
+Polkadot
+Algorand	ALGO|Algorand blockchain|Algorand protocol
+Nano	XNO|XRB
+Malaya and British Borneo dollar
+Tajikistani ruble
+Malian franc	MLF|Mali franc
+Chilean escudo	Escudo (1960-1975)
+Portuguese real	real|reais|reis
+Fals	felus
+Algerian franc
+SUCRE	Sistema Unico de Compensacion Regional|XSU
+Vereinsthaler	Vereinstaler
+Angolan escudo	Angolan Escudo (1958-1977)
+Hawaiian dollar	dala
+Tunisian franc
+Sycee	yuanbao
+Phoenix	Greek phoenix
+Taiwanese yen
+Old Taiwan dollar
+Cistophorus	cistophor
+Namecoin	NMC
+Mt. Gox	Magic: The Gathering Online eXchange|Mt.Gox
+Bitfinex
+Filecoin	FIL
+Yemeni dinar	dinar|YDD
+Rhodesian dollar	RHD|Southern Rhodesia dollar|ZWC
+EOS.IO	EOS
+Bitconnect
+Old Israeli shekel	Old Shekel (1980-1985)
+USDC	USD Coin
+Firo	Zcoin
+Portuguese Timorese escudo
+Brazilian cruzado	BRC|cruzados
+Stelo
+Grivna
+Chinese cash	wen|cash
+Zanzibari rupee
+Livre tournois
+Liard
+Nigerian pound
+Libyan pound
+Primecoin	XPM
+Uniswap		5
+Crypto.com	MCO Malta DAX Limited
+Brazilian cruzeiro	cruzeiro|cruzeiros
+Aes grave
+Surinamese guilder
+Liechtenstein franc	Liechtenstein frank
+Equatorial Guinean ekwele
+Microsoft Points
+Miliarense	miliarenses|miliarensia|miliarensis|miliaresia|miliaresion
+Cologne mark
+Groat
+Silver as an investment	silver|XAG|silver as currency
+Ryō
+Scyphate
+Malawian pound	pound
+Saar franc
+Transcaucasian ruble
+Austrian krone
+Denga
+Japanese military currency	JMY|Japanese military yen
+Hungarian korona
+Shilling		1
+South Vietnamese đồng	VNCHD
+Chainlink	LINK
+Digital renminbi	DCEP|Digital Currency Electronic Payment|digital yuan|e-CNY|e-RMB
+Guinea-Bissau peso	Peso
+Georgian maneti
+Argentine real	real|argentinian real|Real (1813-1881)
+Kronenthaler
+South Korean hwan
+Skilling
+Biatec
+Liechtenstein krone
+Cambodian franc
+Krajina dinar
+Japanese mon
+Soldo
+Prussian thaler
+$Trump	Trump coin|Trump cryptocurrency|Trump meme coin
+East African rupee		1
+World	WLD|Worldcoin
+Greenlandic krone
+Chia
+German ostmark
+Fiume krone
+Revaluation of the Turkish lira	Denemek|İkinci Türk Lirası|Türk lirası|YTL|New Turkish lira
+Reichsthaler
+Contorniate
+Litra		4
+Bitcoin Gold
+Bitstamp
+Mozambican escudo
+Disney Dollars	Disney dollar
+Bolivian peso	BOP|Peso boliviano
+Saar mark
+Miliaresion	miliarense|miliarensia|miliaresia
+Burmese rupee
+Malayan dollar
+Sarawak dollar
+Hungarian adópengő
+French West African franc		3
+Hyderabadi rupee	Hali|Osmania sicca
+Aes signatum
+Victoriatus		4
+Bes		4
+Roman scudo
+Knife money	chin-tao|daobi|daoqian|jindao|kin tao|kin-tau|kine tao|tao-chien|tao-pi
+Aes rude		2
+Netherlands Indies guilder	Dutch East Indies guilder
+Equatorial Guinean peseta	Guinean peseta|Peseta guineana
+Nxt	Nxtcoin
+Tezos	XTZ
+New Hebrides franc
+Somalo	Italian Somaliland somalo
+Portuguese Timorese pataca
+German ostrubel	Ostruble|German ostruble
+Italian Somaliland rupia	Somali rupia
+E-gold
+Franga
+Stavraton
+North Vietnamese đồng	đồng
+Gridcoin	GRC
+Blockchain.com	Blockchain.info
+Brazilian cruzeiro real	BRR
+Banliang	banliang coin|banliang coins|p'an liang|panliang|ban liang
+Moroccan franc
+Mill	mille|Milray
+Ghanaian pound
+Zambian pound
+Gold franc
+Angolan angolar
+Alderney pound
+North Yemeni rial
+Quattrino
+Som	sum|soum
+Iranian qiran	kran|qerun
+Southern Rhodesian pound
+Rhodesia and Nyasaland pound
+Korean yang
+Ruanda-Urundi franc	Rwanda and Burundi franc
+Tolar	Joachimsthaler
+Eritrean tallero
+Polygon	Matic Network|Polygon (blockchain)
+Korean mun
+Avalanche	Avalanche blockchain|AVAX|Avalanche network
+Auroracoin
+Aksumite currency
+Jamaican pound	Pound (1822-1969)|Pound (1840-1969)
+Mexican real
+Coins and postage stamps of Sealand
+Basilikon	doukaton
+One pound coin	one pound|pound coin	1
+Semuncia		4
+Andorran diner
+Japanese government–issued currency in the Dutch East Indies	Dutch East Indies gulden|Dutch East Indies roepiah|Netherlands Indies gulden|Netherlands Indian roepiah
+Venetian lira
+HTX	Huobi
+BitMEX
+Chiemgauer
+Portuguese Guinean escudo
+Ancient Chinese coinage	coins of China
+Brazilian cruzado novo	cruzados novos|NCz$|BRN
+Sardinian lira
+Danish rigsdaler	rixdollar
+French Indian rupee	rupee|roupie
+Paraguayan peso
+Portuguese Indian escudo
+Cambodian tical
+Mongolian dollar
+Pim weight	pim|payim
+São Tomé and Príncipe escudo
+Baiocco
+Örtug	ortig
+Dai
+Aave	Aave Protocol|EthLend|آيف (تقانة)
+Digital rupee	e Rupee|e₹|eINR
+Luccan lira	Luccan pound
+Argentine peso ley	peso ley 18188|peso ley argentino
+Nova Scotian dollar
+Italian East African lira
+Zerocoin protocol	Zerocoin
+Sovereign Bolivar	VES|bolivar|Bs.S
+Ithaca Hours		5
+Gambian pound
+Rhodesian pound
+First Jewish Revolt coinage
+Norwegian speciedaler
+British North Borneo dollar
+Italian Somaliland lira	Somali lira
+Sovznak
+Japanese government–issued dollar in Malaya and Borneo
+Independent State of Croatia kuna	kuna
+Portuguese Indian rupia
+Gold Coast ackey
+Tunisian rial	rial
+West Irian rupiah	West New Guinea rupiah
+Algerian budju
+CryptoPunks	CtyptoPunks
+Angel
+British West Indies dollar
+Moroccan rial
+Réunion franc
+B yen	B type military scrip	5
+New Guinean mark
+Assignation ruble
+Norwegian rigsdaler
+Guatemalan peso
+AmbaCoin
+Papal lira
+Niue dollar
+Lombardo-Venetian lira	Lombardy-Venetia pound
+Norwegian penning	penning
+Sasanian coinage
+Japanese government–issued rupee in Burma	Japanese Government-Issued Rupee in Burma
+Quantum money
+Livre parisis
+Rhenish gulden	Rhenish guilder
+Vertcoin	VTC
+French sol	Spanish sueldo
+Dodrans		4
+Half crown	halfcrown	1
+Uncia
+Japanese government–issued Oceanian pound	Japanese government-issued Oceanian Pound
+Lewes pound		1
+Bitget
+OKX	OKEx
+Digital ruble	ruble
+Nicaraguan peso
+Spanish dinero	Space
+Georgian kuponi	Kuponi lari|GEK|Coupon lari
+Friedrich d'or
+Serbian perper
+South German gulden
+Tibetan tangka	Tam|tangka|dngul Tam
+Ukrainian shah
+Grzywna
+Danish West Indian daler
+Kutch kori
+Moidore	moydore
+Prutah
+Egyptian gold stater
+East African florin
+Argentine peso moneda nacional	m$n|peso moneda nacional
+Togolese franc
+Agontano	grosso agontano
+Trachy	trachea
+Katangese franc
+Sierra Leonean dollar
+Riau rupiah
+Giulio
+Coinage of the Republic of Venice
+Ionian obol
+Costa Rican peso
+Salvadoran peso	peso|Peso salvadoreño|Pesos salvadoreños|Salvadoran Pesos|Salvadorean peso|Salvadorian peso
+Danish West Indian rigsdaler
+Danish Indian rupee
+MobileCoin	MOB
+BTC-e
+Tripolitanian lira	MAL|Military Authority Lira
+Polushka
+Kerenka
+Bermudian pound
+Pitcairn Islands dollar
+Nepalese mohur	Nepalese mohar
+Portuguese dinheiro
+Lithuanian long currency
+Tuscan florin
+Japanese government–issued Philippine peso	Japanese government-issued Philippine peso
+Tyrian shekel
+Islamic State dinar	IS dinar|ISIS currency|ISIS dinar
+Indian paisa
+Almoravid dinar	currency
+Unidad de Fomento	CLF
+Wära
+Holey dollar
+Verge	XVG
+Bahamian pound
+Simoleon	Simolean
+BTCC	BTC & Crypto|BTC China
+Ecash
+Eusko
+Liberty dollar
+Upbit
+Bitvavo
+Canadian pound
+Ora
+Decimal Day		1
+Columnarios
+Jiao
+French Equatorial African franc
+Bremen thaler
+Iraqi Swiss dinar
+NEO
+Ceylonese rixdollar
+Gigliato	carlino|gillat
+Spade money
+Hacksilver
+Zanzibari ryal
+Azorean real
+Prince Edward Island dollar
+Mariengroschen
+Kissi penny
+Genoese lira
+Vietnamese cash
+Bitcoin Satoshi Vision	BSV|Bitcoin Satoshi's Vision|BSV Blockchain|Bitcoin SV
+Binance coin	Binance|BNB|BNB coin
+Boratynka
+Broad		1
+Kelantanese dinar
+Wu Zhu	Wu Chu coins|Wu Zhu cash coins|Wuzhu coins|五銖
+Tokugawa coinage
+Ryukyuan mon	mon
+Honduran peso
+Carthaginian coinage	Punic coinage|Punic currency|Carthaginian currency
+Pūl
+Titcoin
+Tenpō Tsūhō
+Great Qing Treasure Note
+Ant-nose coin	ant-nose money|jibi coin|yibi coin|yibi cowry
+1 sen coin
+Poltura
+Two Sicilies ducat
+Military payment certificate
+Bristol pound		1
+BerkShares		5
+Neapolitan lira
+Carolingian pound
+Central American Republic real
+Spanish colonial real
+Totnes pound		1
+Manghir	pūl|mankur|Mangır
+Aargau frank
+New Caledonian franc		3
+French Polynesian franc		3
+Albus
+Cape Verdean real
+Ticinese franco
+Meissen groschen	Meißner Groschen
+Catalan peseta
+Sumatran dollar
+ENaira
+Bukharan tenga
+AM-Lira
+British Columbia dollar
+New Brunswick dollar
+Weißpfennig
+Martinique franc
+Milanese scudo	scudo
+SafeMoon	SFM
+Parman lira
+Tuscan lira	Tuscan pound
+German South West African mark	mark
+Peruvian peseta
+Ionian gazeta
+Ural franc
+Ichibuban
+Dutch New Guinean gulden	Netherlands New Guinean gulden
+Fribourg frank	Frank
+Guadeloupe franc	franc	3
+Azerbaijani ruble
+Won of the Red Army Command	Red Army won
+Hamburg mark
+Saint Pierre and Miquelon franc
+Danzig mark
+Kushan coinage
+Leper colony money	leprosy colony money	5
+Mogadishu currency
+French Guianan franc
+Łódź Ghetto mark	Money of Litzmannstadt Ghetto
+French Camerounian franc
+Piedmontese scudo
+Hejaz riyal	Hejaz Saudi riyal
+Sardinian scudo
+Cochinchina piastre
+Greenlandic rigsdaler
+Bitnation
+North German thaler
+Double sestertius
+Quarter eagle		5
+Civil War token
+European Unit of Account
+Banknotes of the Yugoslav dinar
+Great Ming Treasure Note	大明寶鈔
+Gold penny		1
+Miniassegno
+Młynarki
+Freigeld
+Newfoundland pound
+Gemini	Gemini Trust Company, LLC	5
+Western Samoan pound
+Bolivian sol
+Fijian pound
+Tongan pound
+UIC franc	XFU

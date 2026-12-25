@@ -1,0 +1,235 @@
+Shirt
+Trousers	pants
+T-shirt
+Socks
+Shoes
+Hat
+Jacket
+Dress
+Skirt
+Shorts
+Jeans
+Coat
+Sweater	jumper
+Hoodie
+Gloves
+Scarf
+Underwear
+Bra
+Tie
+Belt
+Boots
+Glasses
+Watch
+Ring
+Necklace
+Earrings
+Bracelet
+Sunglasses
+Suit
+Pajamas	pyjamas
+Swimsuit	swimming costume
+Bikini
+Leggings
+Tights
+Vest
+Blouse
+Cardigan
+Sandals
+Flip flops
+Slippers
+Trainers	sneakers
+High heels	heels
+Cap	baseball cap
+Beanie
+Mittens
+Raincoat
+Bow tie
+Tuxedo
+Apron
+Uniform
+Costume
+Crown
+Tiara
+Headband
+Makeup
+Perfume
+Wig
+Mask
+Backpack
+Polo shirt
+Tank top
+Crop top
+Turtleneck	polo neck
+Sweatpants	joggers
+Sweatshirt
+Tracksuit
+Overalls	dungarees
+Jumpsuit
+Romper
+Onesie
+Robe	dressing gown
+Nightgown
+Slip
+Corset
+Girdle
+Garter
+Stockings
+Boxers
+Briefs
+Thong
+Long johns
+Thermals
+Waistcoat
+Blazer
+Parka
+Puffer jacket
+Windbreaker
+Trench coat
+Duffel coat
+Pea coat
+Poncho
+Cape
+Cloak
+Shawl
+Pashmina
+Kilt
+Sporran
+Kimono
+Yukata
+Sari
+Salwar kameez
+Kurta
+Lehenga
+Dhoti
+Sarong
+Lungi
+Hanbok
+Cheongsam	qipao
+Ao dai
+Dashiki
+Kaftan
+Abaya
+Hijab
+Niqab
+Burqa
+Turban
+Kippah	yarmulke
+Fez
+Toga
+Tunic
+Lederhosen
+Dirndl
+Sombrero
+Cowboy hat
+Cowboy boots
+Chaps
+Bandana
+Bucket hat
+Fedora
+Top hat
+Bowler hat
+Beret
+Flat cap
+Panama hat
+Visor
+Helmet
+Hard hat
+Earmuffs
+Balaclava
+Goggles
+Snorkel
+Wetsuit
+Diving suit
+Flippers
+Tutu
+Ballet shoes
+Leotard
+Leg warmers
+Wristband
+Sweatband
+Knee pads
+Shin guards
+Football boots	cleats
+Jersey
+Cufflinks
+Tie clip
+Cummerbund
+Braces	suspenders
+Pocket square
+Brooch
+Badge	name tag
+Anklet
+Toe ring
+Nose ring
+Contact lenses
+Monocle
+Hearing aid
+Braces on teeth	retainer
+Cast
+Bandage
+Plaster	band-aid
+Nappy	diaper
+Bib
+Mortarboard
+Academic gown
+Wedding dress
+Veil
+Armour	armor
+Chainmail
+Gauntlet
+Bulletproof vest
+Camouflage
+Spacesuit
+Lab coat
+Scrubs
+Hazmat suit
+Straitjacket
+Clogs
+Crocs
+Loafers
+Brogues
+Oxfords
+Moccasins
+Espadrilles
+Wellies	wellington boots|rain boots
+Uggs
+Platform shoes
+Stilettos
+Galoshes
+Spats
+Snowshoes
+Ice skates
+Roller skates
+Ski boots
+Cravat
+Ascot
+Bolo tie
+Ruff
+Doublet
+Breeches
+Bloomers
+Petticoat
+Bustle
+Hoop skirt	crinoline
+Pinafore
+Smock
+Sash
+Epaulettes
+Muumuu
+Ushanka
+Deerstalker
+Pith helmet
+Tricorne
+Bonnet
+Fascinator
+Snood
+Sock garters
+Culottes
+Jodhpurs
+Bell bottoms	flares
+Cargo pants
+Chinos
+Khakis
+Corduroys
+Capris

@@ -1,0 +1,510 @@
+Fox
+Lion	Panthera leo|African lion|Asiatic lion|P. leo|q140
+Tiger	Panthera tigris|tigers|tigress|P. tigris
+Wolf	C. lupus|gray wolf|gray wolves|grey wolves|timber wolf|timber wolves|grey wolf|Canis lupus
+Cat
+Dog
+Polar bear	ice bear|white bear|Ursus maritimus
+Giant panda	panda|Ailuropoda melanoleuca|panda bear|giant panda bear
+Jaguar	panter|P. onca|Panthera onca
+Cougar	puma|Felis concolor|mountain lion|catamount|Puma concolor
+Bear	Ursidae|ursid|ursids|bear family
+Cheetah	Felis lanea|Acinonyx jubatus|African cheetah|geopard|white cheetah|woolly cheetah
+Leopard	Panthera pardus|panther
+Raccoon	common raccoon|racoon|trash panda|P. lotor|North American raccoon|northern raccoon|Procyon lotor
+Wolverine	glutton|beaver eater|carcajou|Gulo gulo|quickhatch|skunk bear|wolverene|G. gulo
+Snow leopard	ounce|Uncia uncia|P. uncia|Panthera uncia
+Coyote	American jackal|brush wolf|Canis latrans|prairie wolf
+Red fox	fox|Vulpes vulpes|V. vulpes|Eurasian fox|European fox
+Red panda	fire fox|Himalayan raccoon|lesser panda|red cat-bear|firefox|Ailurus fulgens
+Hyena	hyaenas|hyaenid|hyaenids|hyenas|Hyaenidae
+Brown bear	Ursus arctos|grizzly bear
+Honey badger	Mellivora capensis|ratel
+Mongoose	herpestid|herpestids|mongoose family|mongooses|Herpestidae
+Bobcat	Felis rufus|Lynx rufus|red lynx
+Stoat	ermelin|ermilin|short-tailed stoat|short-tailed weasel|ermine|Mustela erminea
+Dingo	Canis dingo|Canis familiaris dingo|Canis lupus dingo
+Walrus	O. divergens|Trichechus rosmarus|P. rosmarus|Phoca rosmarus|Odobenus rosmarus|O. rosmarus|Odobenus divergens|T. rosmarus
+Caracal	Caracal caracal|Felis caracal|desert lynx|Lynx caracal|Persian lynx
+Pinniped	pinnipeds|seals and walruses|Pinnipedia
+Seal
+Serval	Leptailurus serval
+Arctic fox	polar fox|alopex|alopex lagopus|vulpes lagopus|V. lagopus|snow fox|Canis lagopus|blue fox
+Bengal tiger	Panthera tigris tigris
+American black bear	black bear|Ursus americanus
+Siberian tiger	P. t. altaica|P. tigris altaica|Amur tiger|Baekdusan tiger|Korean tiger|Manchurian tiger|Paektusan tiger|Panthera tigris altaica|Ussurian tiger
+Pallas's cat	manul|Pallas' cat|Otocolobus manul
+Otter	culazo|lutrines|the otter subfamily|Lutrinae
+African wild dog	African painted dog|Lycaon pictus|hyena dog|painted dog
+Meerkat	mierkat|Suricata suricatta|suricate
+Weasel	weasels|Mustela|the weasel genus
+Sun bear	Helarctos malayanus|Malayan sun bear|Malaysian sun bear
+Ocelot	dwarf leopard|Leopardus pardalis|ocelots
+Asiatic lion	Asian lion|Indian lion|P. l. persica|P. leo persica|Panthera leo persica|Persian lion
+Common raccoon dog	mangut|raccoon dog|tanuki|Nyctereutes procyonoides
+Fennec fox	fennec|Fennecus zerda|Vulpes zerda
+Dhole	C. alpinus|Asian wild dog|Asiatic wild dog|Cuon alpinus|red dog|red wild dog
+European wildcat	Felis silvestris|wild cat|wildcat|wildcats|wild cats|F. silvestris|Feils silvestris|Felis sylvestris
+Eurasian lynx	Lynx lynx
+Sable	Martes zibellina
+Golden jackal	C. aureus|Canis aureus|common jackal
+Marten	martens|Martes
+Clouded leopard	N. nebulosa|mainland clouded leopard|Neofelis nebulosa
+Least weasel	weasel|dwarf weasel|snow weasel|Mustela nivalis
+Sand cat	Felis margarita|sand dune cat
+Asian black bear	Asiatic black bear|Selenarctos thibetanus|Ursus thibetanus
+European badger	Eurasian Badger|Meles meles
+European pine marten	Martes martes|Pine Marten
+Leopard cat	Prionailurus bengalensis
+Badger
+European polecat	black polecat|forest polecat|Mustela putorius
+Jungle cat	Felis chaus|reed cat|swamp cat
+Earless seal	earless seal family|earless seals|true seals|phocids|Phocidae
+Eurasian otter	common otter|Eurasian river otter|European otter|Old World otter|Lutra lutra
+Iberian lynx	Lynx pardinus|Pardel lynx|L. pardinus|Lince ibérico
+Skunk
+Sea otter	Enhydra lutris
+Spotted hyena	laughing hyena|spotted hyaena|Crocuta crocuta
+Grizzly bear	grizzly|North American brown bear|Ursus arctos horribilis
+Canada lynx	Canadian lynx|Felis lynx|Felis lynx canadensis|Lynx canadensis
+Elephant seal	elephant seals|Mirounga
+Fishing cat	Prionailurus viverrinus
+Eared seal	otariids|eared seal family|eared seals|Otariidae
+African golden cat	Profelis aurata
+Striped hyena	Hyaena hyaena|striped hyaena
+American mink	Mustela vison|Neogale vision|Neovison vison|Neogale vison
+European mink	Mustela lutreola
+Jaguarundi	Herpailurus yagouaroundi|Herpailurus yaguarondi|Puma yagouaroundi
+Harbor seal	Common Seal|Phoca vitulina|Harbour Seal
+Aardwolf	civet hyena|maanhaar-jackal|Proteles cristata|Proteles cristatus|termite-eating hyena
+Spectacled bear	oso andino|oso andino de cara corta|oso de anteojos|Tremarctos ornatus
+Sloth bear	M. ursinus|Melursus ursinus|Ursus ursinus
+Lynx
+Wildcat
+Binturong	Arctictis binturong|Bearcat
+Asian golden cat	Asiatic golden cat|Pardofelis temminckii
+Black-footed cat	Felis nigripes|small-spotted cat
+Jackal
+Fossa	Cryptoprocta ferox|Cryptoprocte Féroce
+Corsac fox	Vulpes corsac
+Ferret	ferrets|Mustela putorius furo|Mustela furo
+Asian palm civet	Paradoxurus hermaphroditus|palm civet|musang|toddy cat
+Liger	Panthera leo × Panthera tigris|ligress
+Bengal fox	Vulpes bengalensis|Black tailed fox|Indian Fox
+Marbled cat	Pardofelis marmorata
+Beech marten	stone marten|house marten|Martes foina|white breasted marten
+Maned wolf	Chrysocyon brachyurus
+Grey seal	Atlantic seal|gray seal|Halichoerus grypus|horsehead seal
+Leopard seal	Hydrurga leptonyx|sea leopard
+African civet	civet|Civettictis civetta
+Sumatran tiger	Panthera tigris sondaica|Panthera tigris sumatrae
+Margay	Leopardus wiedii|Felis wiedii
+Oncilla	savanna tiger cat|savannah tiger-cat|Leopardus tigrina|Leopardus tigrinus|northern tiger cat|Felis tigrina|tiger cat
+Mediterranean monk seal	Monachus monachus
+Sea lion	sea lions|Otariinae
+Cave bear	Ursus spelaeus
+Chinese mountain cat	Chinese desert cat|pale desert cat|Felis bieti
+Kodkod	guigna|Leopardus guigna
+Bat-eared fox	big-eared fox|black-eared fox|Otocyon megalotis
+Panda
+Indochinese tiger	Panthera tigris corbetti
+Brown hyena	P. brunnea|Parahyaena brunnea|strandwolf|Brown Hyaena
+Genet	Genetta
+Bush dog	Speothos venaticus
+Kodiak bear	alaska bear|Ursus arctos middendorffi
+Kinkajou	P. flavus|Night ape|Potos flavus
+Bali tiger	Balinese tiger|Panthera tigris balica
+Ethiopian wolf	Red jackal|kuberow|Simian jackal|Simien fox|Canis simensis
+Bearded seal	Erignathus barbatus
+Olinguito	B. neblina|Bassaricyon neblina
+Caspian tiger	Panthera tigris virgata
+Rusty-spotted cat	Prionailurus rubiginosus
+Gray fox	Grey fox|Tree fox|Urocyon cinereoargenteus
+Amur leopard	Panthera pardus orientalis
+Siberian weasel	kolonok|Mustela sibirica
+American badger	Taxidea taxus
+Marbled polecat	European marbled polecat|Vormela peregusna
+Geoffroy's cat	Geoffroyis cat|Leopardus geoffroyi|Felis geoffroyi|Oncifelis geoffroyi
+Tilcayo	Leopardus tilcayo
+Baikal seal	Nerpa|Lake baikal seal|Phoca sibirica|Pusa sibirica
+Ringed seal	Pusa hispida
+South China tiger	Panthera tigris amoyensis|Chinese tiger|South Chinese tiger|Amoy tiger|P. tigris amoyensis
+Tibetan fox	Tibetan sand fox|Vulpes ferrilata
+Cape fox	Vulpes chama
+Andean mountain cat	Andean cat|Leopardus jacobita|Oreailurus jacobita
+Giant otter	P. brasiliensis|giant river otter|Pteronura brasiliensis
+Asian small-clawed otter	Asian short-clawed otter|oriental small-clawed otter|Aonyx cinerea
+Red wolf	Canis rufus|Canis lupus rufus
+Pampas cat	Leopardus colocolo|Colocolo|Chilean Pampa Cat|Leopardus colocola|Leopardus colocoa
+Culpeo	Lycalopex culpaeus
+Javan tiger	Panthera tigris sondaica|Sunda tiger
+Malayan tiger	Panthera tigris jacksoni
+Blanford's fox	Vulpes cana
+Egyptian mongoose	ichneumon|Herpestes ichneumon
+Southern elephant seal	Mirounga leonina
+Crab-eating fox	Cerdocyon thous|common fox|forest fox|wood fox
+Fisher	Pekania pennanti|fisher cat|Martes pennanti
+Flat-headed cat	Prionailurus planiceps
+Falkland Islands wolf	Dusicyon australis|Falkland Island wolf|Falkland Islands fox|Falkland Island fox|warrah
+Harp seal	Pagophilus groenlandica|Pagophilus groenlandicus
+Yellow-throated marten	Martes flavigula
+African palm civet	Nandinia binotata
+Barbary lion	Panthera leo leo
+Rüppell's fox	Rüppel's fox|Vulpes rueppellii
+Northern elephant seal	Mirounga angustirostris
+Sunda clouded leopard	Diard’s clouded leopard|Neofelis diardi
+Tigon	Panthera tigris × Panthera leo|tiglon
+Smooth-coated otter	Lutrogale perspicillata
+Mountain weasel	Altai weasel|Mustela altaica|pale weasel|solongoi
+American marten	American sable|Pacific marten|pine marten|Hudson Bay sable|Martes americana|American pine marten
+Small Indian civet	Lesser Oriental Civet|Viverricula indica|Oriental civet
+Arctic wolf	Canis lupus arctos|polar wolf|snow wolf|white wolf
+Kit fox	Vulpes macrotis
+South American coati	coatimundi|Nasua nasua|coatimundi's
+Short-eared dog	Atelocynus microtis|Small-eared zorro
+African wildcat	Felis lybica|African wild cat|Felis lybicus
+Pampas fox	Lycalopex gymnocercus
+Masked palm civet	Paguma larvata
+Large Indian civet	Civet cat|Viverra zibetha zibetha|Viverra zibetha
+American lion	P. atrox|American cave lion|North American lion|Panthera atrox
+Island fox	Urocyon littoralis
+Hooded seal	Cystophora cristata
+Crabeater seal	Lobodon carcinophaga|Lobodon carcinophagus
+Hawaiian monk seal	Monachus schauinslandi
+Steppe polecat	Mustela eversmanii
+Hoary fox	Lycalopex vetulus
+Swift fox	Vulpes velox
+Caspian seal	Pusa caspica
+California sea lion	Zalophus californianus
+Black-footed ferret	American polecat|Mustela nigripes|prairie dog hunter
+Darwin's fox	Lycalopex fulvipes
+Greater hog badger	Arctonyx collaris|Hog badger
+Striped skunk	M. mephitis|Mephitis mephitis
+Asiatic cheetah	Acinonyx jubatus venaticus|Indian cheetah|Iranian cheetah
+Dire wolf	direwolf|Aenocyon dirus
+Pale fox	Vulpes pallida
+Common genet	Genetta genetta
+Banded mongoose	M. mungo|Mungos mungo
+Tayra	Eira barbara
+South American gray fox	Chilla|Lycalopex griseus|South American grey fox
+Sechuran fox	Sechura fox|Lycalopex sechurae
+Bay cat	Catopuma badia
+Weddell seal	Leptonychotes weddellii
+White-nosed coati	coatimundi|coati|Nasua narica
+Hairy-nosed otter	Lutra sumatrana
+Antarctic fur seal	Arctocephalus gazella
+Asiatic linsang	Prionodon
+Steller sea lion	Eumatopias jubatus|Eumetopias jubatus|Lyon marine|Steller's sea lion
+Indian leopard	Panthera pardus fusca
+South American sea lion	Otaria dentro|Otaria flavescens
+Arabian wolf	Canis lupus arabs
+North American river otter	Lontra canadensis|Lutra canadensis|North American otter|northern river otter|river otter
+Northern fur seal	Callorhinus ursinus
+Spotted seal	Phoca largha
+Persian leopard	Panthera pardus saxicolor
+Sri Lankan leopard	Panthera pardus kotiya
+Indian wolf	Canis lupus pallipes
+Marine otter	Lontra felina
+Caribbean monk seal	Monachus tropicalis
+Malagasy civet	Fossa fossana|Striped civet
+Yellow mongoose	Cynictis penicillata
+Eurasian brown bear	Common brown bear|Ursus arctos arctos
+African clawless otter	Aonyx capensis
+African leopard	Panthera pardus pardus
+Ringtail	Bassariscus astutus|cacomistle|ring-tailed cat
+New Zealand sea lion	Hooker’s sea lion|Phocarctos hookeri
+Ross seal	Ommatophoca rossii
+Neotropical otter	Lontra longicaudis
+Crab-eating raccoon	Procyon cancrivorus
+Fur seal	Arctocephalinae
+South American fur seal	Arctocephalus australis|Arctophoca australis
+Nilgiri marten	Martes gwatkinsii
+Monk seal	monachus
+Iriomote cat	Prionailurus bengalensis iriomotensis
+Ferret-badger	ferret-badgers|Melogale
+Striped polecat	African polecat|African skunk|Cape polecat|Ictonyx striatus|striped muishond|striped weasel|zoril|zorilla|Zorilla striatus
+South American fox	Lycalopex|the South American foxes|false foxes|wolf foxes
+Australian sea lion	Australian sealion|Neophoca cinerea
+Himalayan brown bear	Ursus arctos isabellinus
+African wolf	African golden wolf|Canis anthus|Canis lupaster
+Ribbon seal	Histriophoca fasciata
+Banded linsang	Prionodon linsang
+Subantarctic fur seal	Arctocephalus tropicalis
+Brown palm civet	Paradoxurus jerdoni
+Spotted-necked otter	Hydrictis maculicollis|speckle-throated otter
+Marsh mongoose	Atilax paludinosus
+Otter civet	Cynogale bennettii
+Japanese marten	Martes melampus
+Atlas bear	Ursus arctos crowtheri
+Malabar large-spotted civet	Malabar civet|Viverra civettina
+Arabian leopard	Panthera pardus nimr
+Syrian brown bear	Kurdish brown bear|Ursus arctos syriacus
+Small-toothed palm civet	Arctogalidia trivirgata
+Banded palm civet	Banded civet|Hemigalus derbyanus
+Chinese ferret-badger	Melogale moschata
+Mexican wolf	lobo|Canis lupus baileyi
+Cacomistle	Bassariscus sumichrasti
+Southern river otter	Lontra provocax
+Asiatic wildcat	Felis lybica ornata|Felis silvestris ornata
+Cape genet	Genetta tigrina|Large Spotted Genet
+Common dwarf mongoose	dwarf mongoose|Helogale parvula|khadang esfahani
+Greater grison	Galictis vittata
+Yellow-bellied weasel	Mustela kathiah
+Galápagos fur seal	Arctocephalus galapagoensis
+Spotted linsang	Prionodon pardicolor
+African striped weasel	Poecilogale albinucha
+Large-spotted civet	Viverra megaspila
+Malayan civet	Malay civet|Viverra tangalunga
+Japanese badger	Meles anakuma
+Javan leopard	Panthera pardus melas
+Pantanal cat	Leopardus braccatus
+Juan Fernández fur seal	Arctocephalus philippii
+Japanese sea lion	Zalophus japonicus
+Northern olingo	Bassaricyon gabbii|olingo|bushy-tailed olingo
+Tundra wolf	Canis lupus albus
+Mink	great mink|little mink|Lutreola|Vison
+Guadalupe fur seal	Arctocephalus townsendi
+Galápagos sea lion	Zalophus wollebaeki
+Eastern falanouc	Falanouc|Eupleres goudotii
+Hose's palm civet	Diplogale hosei|Hose's civet
+Owston's palm civet	Chrotogale owstoni|Owston’s civet
+Back-striped weasel	Mustela strigidorsa
+Sulawesi palm civet	Macrogalidia musschenbroekii
+Asian badger	Meles leucurus
+Eurasian wolf	Canis lupus lupus
+Cozumel raccoon	Pygmy raccoon|Procyon pygmaeus
+Abyssinian genet	Genetta abyssinica
+Lesser grison	Galictis cuja
+Indonesian mountain weasel	Mustela lutreolina
+Ring-tailed vontsira	Galidia elegans|Malagasy ring-tailed mongoose|Ring-tailed mongoose
+White-tailed mongoose	Ichneumia albicauda
+Japanese wolf	Canis lupus hodophilax|Honshū wolf
+Sea mink	Neovison macrodon
+Humboldt's hog-nosed skunk	Conepatus humboldtii
+Striped hog-nosed skunk	Conepatus semistriatus
+Malayan weasel	Mustela nudipes
+Spirit bear	white bear|Kermode bear|Ursus americanus kermodei
+Common kusimanse	long-nosed kusimanse|Crossarchus obscurus
+Burmese ferret-badger	Melogale personata
+Patagonian weasel	Lyncodon patagonicus
+Eastern spotted skunk	Spilogale putorius
+Sunda stink badger	Mydaus javanensis
+Western spotted skunk	Spilogale gracilis
+Hokkaido wolf	Canis lupus hattai|Ezo wolf
+Eastern wolf	timber wolf|Algonquin wolf|C. l. lycaon|C. lupus lycaon|eastern timber wolf|timberwolf|Canis lupus lycaon
+Cape grey mongoose	Galerella pulverulenta
+Lutra	Aonyx
+Brown-tailed mongoose	Salanoia concolor
+Molina's hog-nosed skunk	Conepatus chinga
+Narrow-striped mongoose	Malagasy narrow-striped mongoose|Mungotictis decemlineata
+Japanese weasel	Mustela itatsi
+Pousargues's mongoose	Dologale dybowskii
+Eastern lowland olingo	Bassaricyon alleni|Allen's olingo
+Kamchatka brown bear	Far Eastern brown bear|Ursus arctos beringianus
+Tibetan blue bear	Tibetan bear|Ursus arctos pruinosus
+Javan ferret-badger	Melogale orientalis
+Indochinese leopard	Panthera pardus delacouri
+Bushy-tailed mongoose	Bdeogale crassicauda
+Palawan stink badger	Mydaus marchei
+Black-footed mongoose	Bdeogale nigripes
+Italian wolf	Canis lupus italicus
+Johnston's genet	Genetta johnstoni
+Rusty-spotted genet	Genetta maculata
+Angolan genet	Genetta angolensis
+Aquatic genet	Genetta piscivora
+Ethiopian dwarf mongoose	Desert Dwarf Mongoose|Somali dwarf mongoose|Helogale hirtula
+Spotted skunk	spotted skunk genus|Spilogale
+Saimaa ringed seal	Pusa saimensis
+Bornean ferret badger	Kinabalu ferret-badger|Melogale everetti
+Formosan clouded leopard	Neofelis nebulosa brachyura
+Panthera gombaszogensis	Eurasian jaguar|P. gombaszoegensis|Panthera gombaszoegensis|European jaguar
+Hooded skunk	M. macroura|Mephitis macroura
+Iberian wolf	Canis lupus signatus|lobo de punta de nabo
+Gambian mongoose	Mungos gambianus
+Cave hyena	Crocuta crocuta spelaea|Eurasian spotted hyena|Ice Age spotted hyena
+Stink badger	false badger|false badgers|stink badgers|Mydaus
+Broad-striped Malagasy mongoose	Galidictis fasciata
+Egyptian weasel	Mustela nivalis subpalmata|Mustela subpalmata
+Black-backed jackal	Lupulella mesomelas
+Central African oyan	African linsang|Poiana richardsonii
+Mexican grizzly bear	Ursus arctos nelsoni
+Florida panther	Puma concolor coryi
+Mongolian wolf	Canis lupus chanco|Woolly wolf
+Southern spotted skunk	Spilogale angustifrons
+Pardine genet	Genetta pardina
+Hausa genet	Genetta thierryi|Haussa genet
+Saharan striped polecat	Ictonyx libyca|Libyan striped weasel|North African Striped Weasel|Saharan striped weasel
+Golden palm civet	Paradoxurus zeylonensis
+American hog-nosed skunk	common hog-nosed skunk|Conepatus leuconotus
+Side-striped jackal	Lupulella adusta
+Meller's mongoose	Rhynchogale melleri
+Formosan black bear	gussin|karavau|ngalo|ngarox|somay|tangadex|tomay|tumay|tumaz
+Liberian mongoose	Liberiictis kuhni
+Angolan kusimanse	Crossarchus ansorgei
+Gobi bear	Ursus arctos gobiensis
+Ussuri brown bear	Black grizzly|Ezo brown bear|Ursus arctos lasiotus
+Alexander's kusimanse	Crossarchus alexandri
+North-Chinese leopard	Panthera pardus japonensis|North China leopard
+Jackson's mongoose	Bdeogale jacksoni
+Northwestern wolf	Canis lupus occidentalis|Mackenzie Valley wolf
+Crested servaline genet	Genetta cristata
+Long-nosed mongoose	Herpestes naso
+Durrell's vontsira	Salanoia durrelli
+Hog-nosed skunk	hog-nosed skunk genus|Conepatus
+Selous's mongoose	Paracynictis selousi|Selous' mongoose
+West African oyan	Poiana leightoni|Leighton's linsang
+Cape lion	Panthera leo melanochaitus
+Pygmy spotted skunk	Spilogale pygmaea
+Leopon	Panthera pardus × Panthera leo
+Grizzly–polar bear hybrid	Ursus maritimus × Ursus arctos|Ursus maritimus × Ursus arctos / Ursus arctos × maritimus
+Servaline genet	Genetta servalina
+Grandidier's mongoose	Giant-striped mongoose|Galidictis grandidieri
+Japanese otter	Lutra nippon
+Zanzibar leopard	Panthera pardus adersi|Zənzibar leopard
+Steppe wolf	Canis lupus campestris|steppenwolf
+King genet	Genetta poensis
+Bourlon's genet	Genetta bourloni
+Giant forest genet	Genetta victoriae|giant genet
+Flat-headed kusimanse	Crossarchus platycephalus
+Himalayan wolf	Canis himalayensis
+Civet
+Somalian slender mongoose	Galerella ochracea|Somali slender mongoose
+Himalayan black bear	Ursus thibetanus laniger
+Barbary leopard	Panthera pardus panthera
+Alaskan tundra wolf	Canis lupus tundrarum
+Japanese raccoon dog	tanuki|Nyctereutes viverrinus
+Marsican brown bear	Apennine brown bear|Ursus arctos marsicanus
+East Siberian brown bear	Ursus arctos collaris
+Balkan lynx	Lynx lynx balcanicus
+Congo clawless otter	Aonyx capensis congica|Aonyx congicus
+Caucasian wildcat	Felis silvestris caucasica
+Northwest African cheetah	Acinonyx jubatus hecki|Saharan cheetah
+Qinling panda	Ailuropoda melanoleuca qinlingensis
+Great Plains wolf	Canis lupus nubilus
+Western lowland olingo	Bassaricyon medius
+Cinnamon bear	Ursus americanus cinnamomum
+East-Southern African lion	Panthera leo krugeri|Transvaal lion
+East African lion	Panthera leo massaica|Masai lion
+California grizzly bear	California golden bear|Ursus arctos californicus
+Egyptian wolf	Canis lupaster lupaster|Canis aureus lupaster
+Polecat
+West African lion	Panthera leo senegalensis
+Japanese black bear	Ursus thibetanus japonicus
+Central African lion	Panthera leo azandica|North East Congo lion
+P. spelaea	Eurasian cave lion|Cave lion|European cave lion|P. spelea|Panthera spelaea|Panthera spelea|Steppe lion|Panthera leo spelaea
+Balochistan black bear	Ursus thibetanus gedrosianus|Baluchistan bear
+Small Indian mongoose	Urva auropunctata
+Hog badger	Arctonyx
+Southern African wildcat	Cape wild cat|Kaffir cat|South-African wild cat|Felis lybica cafra
+Southwest African lion	Katanga lion|Panthera leo bleyenberghi
+Vancouver Coastal Sea wolf	Canis lupus crassodon|Vancouver Island wolf
+Puijila	Puijila darwini
+Cozumel coati	Nasua narica nelsoni
+Stripe-necked mongoose	Urva vitticollis
+Hudson Bay wolf	Canis lupus hudsonicus
+Javan mongoose	Urva javanica
+Newfoundland wolf	Canis lupus beothucus
+Northern Rocky Mountain wolf	Canis lupus irremotus|Northern Rocky Mountains wolf
+Greenland wolf	Canis lupus orion
+Indian grey mongoose	Urva edwardsii
+Crab-eating mongoose	Urva urva
+Sardinian dhole	Cynotherium sardous
+Vietnam ferret-badger	Melogale cucphuongensis
+Marozi	Panthera leo maculatus
+Caucasian badger	Meles canescens
+North American cougar	Puma concolor cougar|Puma concolor couguar
+Sunda leopard cat	Prionailurus javanensis
+Newfoundland pine marten	Martes americana atrata
+Alaska Peninsula brown bear	peninsular grizzly|Ursus arctos gyas
+Ussuri black bear	Ursus thibetanus ussuricus
+Kenai Peninsula wolf	Canis lupus alces
+Interior Alaskan wolf	Canis lupus pambasileus|Yukon wolf
+Felis silverstris catus	Felis silvestris catus
+Northern lynx	Lynx lynx lynx
+British Columbia wolf	Canis lupus columbianus
+Pumapard	Puma concolor × Panthera pardus|Puma concolor x Panthera pardus
+Indian brown mongoose	Urva fusca
+Coywolf	Canis latrans × Canis lupus|woyote|Canis latrans var.
+Siberian lynx	Lynx lynx wrangeli
+Caucasian lynx	Lynx lynx dinniki
+Turkestan lynx	Central Asian lynx|Himalayan lynx|Lynx lynx isabellinus|Tibetan lynx
+Southeast African cheetah	Acinonyx jubatus jubatus|Cape cheetah|Namibian cheetah|South African cheetah
+Manitoba wolf	Canis lupus griseoalbus
+Labrador wolf	Canis lupus labradorius
+Arabian red fox	Vulpes vulpes arabica|V. v. arabica|V. vulpes arabica
+Ezo red fox	Vulpes vulpes schrenckii
+Common slender mongoose	Herpestes sanguineus
+Ruddy mongoose	Urva smithii
+Amazon weasel	Neogale africana
+ABC Islands bear	Ursus arctos sitkensis
+Kurdistan red fox	Vulpes vulpes kurdistanica
+South American cougar	Puma concolor concolor
+Cozumel fox	http://www.wikidata.org/.well-known/genid/4151201a037be72c7b418c8943d0d1d2
+Costa Rican cougar	Puma concolor costaricensis
+Bernard's wolf	Canis lupus bernardi
+Senegalese wolf	Canis lupaster anthus|Canis aureus anthus
+Ladoga ringed seal	Ladoga seal|Phoca hispida ladogensis|Pusa hispida ladogensis
+Pacific marten	Martes caurina
+Northern hog badger	Arctonyx albogularis
+Sri Lankan sloth bear	Melursus ursinus inornatus
+Short-tailed mongoose	Urva brachyura
+Glacier bear	blue bear|Ursus americanus emmonsii
+Florida black bear	Ursus americanus floridanus
+Coydog	Canis latrans × Canis lupus familiaris
+Scottish wildcat	Felis silvestris grampia|Highland tiger
+Cretan wildcat	Felis silvestris cretensis
+North American jaguar	Panthera onca arizonensis
+Baffin Island wolf	Canis lupus manningi
+Alexander Archipelago wolf	Canis lupus ligoni
+Southern Rocky Mountain wolf	Canis lupus youngi|Southern Rocky Mountains Wolf
+Korean fox	Vulpes vulpes peculiosa
+American red fox	Silver fox|Vulpes vulpes fulva|Vulpes vulpes fulvus|North American red fox|East American red fox|Northern American red fox|Vulpes fulva|Vulpes fulvus|American silver fox
+Angolan slender mongoose	Herpestes flavescens
+Haida ermine	Mustela haidarum
+Sumatran hog badger	Arctonyx hoevenii
+Florida black wolf	Canis rufus floridanus
+Stickeen brown bear	Ursus arctos stikeenensis
+Newfoundland black bear	Ursus americanus hamiltoni
+Nubian lion	Panthera leo nubica
+Northeast African cheetah	Acinonyx jubatus soemmeringii|Central African cheetah|North African cheetah|panther of Northeast Africa|Somali cheetah|Sudan cheetah
+East African cheetah	Acinonyx jubatus raineyi|Kenyan cheetah|Tanzanian cheetah
+Texas gray wolf	Canis lupus monstrabilis|Texas wolf
+Mackenzie River wolf	Canis lupus mackenzii
+Arabian wildcat	Felis lybica gordoni|Felis silvestris gordoni
+Coati
+White-footed fox	Vulpes vulpes pusilla
+Colombian weasel	Neogale felipei
+Collared mongoose	Urva semitorquata
+Barbados raccoon	Procyon lotor gloveralleni
+European leopard	Panthera pardus spelaea|European Ice Age leopard
+Sinai leopard	Panthera pardus jarvisi
+Sokoke dog mongoose	Bdeogale omnivora
+Cascade mountain wolf	Canis lupus fuscus
+Indian jackal	Canis aureus indicus
+Sumatran clouded leopard	Neofelis diardi diardi
+European jackal	Canis aureus moreoticus
+Sumatran dhole	Cuon alpinus sumatrensis
+American ermine	M. richardsonii|ermine weasel|Mustela richardsonii
+Caraval	cara-serval|Caracal caracal × Leptailurus serval
+Andean wolf	Dasycyon hagenbecki|Hagenbeck's Wolf
+Cantabrian brown bear	Iberian brown bear|Ursus arctos pyrenaicus
+Ussuri dhole	Chinese dhole|Cuon alpinus alpinus|Eastern Asiatic dhole|Indian wild dog
+Bahamian raccoon	Procyon lotor maynardi
+Carpathian lynx	Lynx lynx carpathicus|Central European Lynx
+Mexican bobcat	Lynx rufus escuinapae
+Corsican wildcat	Felis silvestris reyi
+Ekorus	Ekorus ekakeran
+Black mongoose	Galerella nigrata
+Sri Lankan jackal	Canis aureus naria
+Louisiana black bear	Ursus americanus luteolus
+Armbruster's wolf	Canis armbrusteri
+Tuscany lion	Panthera toscana
+Tres Marias raccoon	Procyon lotor insularis
+Argentine cougar	Puma concolor cabrerae
+Bornean clouded leopard	Neofelis diardi borneensis
+Leopardus munoai	Uruguayan Pampas Cat|Larranaga's Pampas Cat|Munoa's Pampas Cat|Uruguayan Colocolo|Uruguayan Pantanal Cat|Leopardus fasciatus
+Tibetan wolf	Canis lupus filchneri
+Clouded tiger cat	Clouded Oncilla|Leopardus pardinoides
+Linsang
+Olingo
+Kusimanse

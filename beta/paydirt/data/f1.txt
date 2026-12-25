@@ -1,0 +1,948 @@
+Lewis Hamilton	Lewis Carl Davidson Hamilton|Sir Lewis Carl Davidson Hamilton|Hamilton, Lewis|Hamilton, Lewis Carl Davidson|Hamilton, Lewis Carl Davidson Larbalestier|Hamilton, Lewis Carl Davidson Larbalestier, Sir|Hamilton, Lewis Carl Davidson, Sir|Hamilton, Lewis, Sir|Hammertime	1
+Max Verstappen	Franz Hermann|Max Emilian Verstappen|Hermann, Franz|Verstappen, Max|Verstappen, Max Emilian	6,10
+Michael Schumacher	Schumi|Schuey	2
+Ayrton Senna	Senna|Ayrton Senna da Silva	3
+Fernando Alonso	Fernando Alonso Díaz|El Nano	7
+Sebastian Vettel	Vettel|Baby Schumi	2
+Kimi Räikkönen	Iceman|Kimi|Kimi Matias Räikkönen|Raikkonen
+Juan Manuel Fangio		13
+Niki Lauda	Eas pedro Eduardo pinto|Pedrito eduardito pintito|Pedro eduardo pinto|Niki pls	11
+Alain Prost	Alain Marie Pascal Prost	5
+Jenson Button	Jenson Alexander Lyons Button	1
+Nico Rosberg	Rosberg|Nico Erik Rosberg	2
+Felipe Massa	Massa	3
+Charles Leclerc	Charles Marc Hervé Percival Leclerc|El predestinato|El príncipe de Mónaco|Charles Marc Hervé Perceval Leclerc|Shall Legleg
+Jackie Stewart	Sir John Stewart|Sir Jackie Stewart|Sir John Young Stewart|John Young Stewart	1
+Robert Kubica	Kubica, Robert Jozef|Robert Jozef Kubica
+Mika Häkkinen	Mika|Häkkinen|Mika Pauli Häkkinen
+Rubens Barrichello	Rubens|Rubinho Barrichello|Barrichello|Rubens Gonçalves Barrichello	3
+Mark Webber	Mark Alan Webber|The Aussie Grit	8
+Lando Norris		1,6
+Valtteri Bottas	Bottas|Valtteri|Valtteri Viktor Bottas
+Mario Andretti	Mario Gabriele Andretti	4,12
+Nelson Piquet	Nelson Piquet Sr.|Nelson Piquet Souto Maior	3
+Daniel Ricciardo	Honey Badger|Daniel Joseph Ricciardo|Danny Ric	8
+Sergio Pérez	"Checo" Pérez|Sergio "Checo" Pérez|Sergio Michel Pérez Mendoza|Sergio Pérez Mendoza
+Alberto Ascari		4
+Jack Brabham	Black Jack|Brabham|John Arthur Brabham|Sir John Arthur Brabham|Black Jack Brabham|Sir Jack Brabham	8
+Jacques Villeneuve	Villeneuve|Jacques Joseph Charles Villeneuve	14
+Kimi Antonelli	Andrea Kimi Antonelli	4
+David Coulthard	David Marshall Coulthard	1
+Damon Hill	Damon Graham Devereux Hill	1
+Nico Hülkenberg	Hulk|Nicolas Hulkenberg	2
+Giuseppe Farina	Emilio Giuseppe Farina|Nino Farina	4
+Bernie Ecclestone	Bernard Charles "Bernie" Ecclestone|Bernard Charles Ecclestone	1
+Carlos Sainz Jr.	Chili|Smooth Operator|Calos|El matador|Carlos Sainz|Carlos Sainz Vázquez de Castro	7
+James Hunt	James Simon Wallis Hunt	1
+Jarno Trulli		4
+Jules Bianchi	Jules Lucien André Bianchi	5
+Giancarlo Fisichella		4
+Juan Pablo Montoya	Juan P Montoya|Juan Pablo Montoya Roldan
+Jim Clark	James Clark	1
+Nigel Mansell	Nigel Ernest James Mansell	1
+Graham Hill	Norman Graham Hill	1
+Mike Hawthorn	John Michael Hawthorn	1
+Emerson Fittipaldi	Emerson Wojciechowska Fittipaldi	3
+Nick Heidfeld	Heidfeld	2
+Pierre Gasly		5
+Ralf Schumacher		2
+Romain Grosjean	Romain David Jeremie Grosjean	5,15
+Heikki Kovalainen	Heikki Johannes Kovalainen
+George Russell	George William Russell|George Williams Russell	1
+Oscar Piastri	Oscar Jack Piastri	8
+Esteban Ocon	Esteban José Jean-Pierre Ocon-Khelfane	5
+Kevin Magnussen	Magnussen|K-Mag|Kevin Jan Magnussen
+Alex Albon	Alexander Albon Ansusinha|Alexander Albon	1
+Lance Stroll	Lance Strulovitch	6,14
+Keke Rosberg	Keijo Erik "Keke" Rosberg|Keijo Erik Rosberg|Keijo Rosberg
+John Surtees	John Norman Surtees	1
+Jochen Rindt	Karl Jochen Rindt	2
+Daniil Kvyat	Daniil Vyacheslavovich Kvyat|the Torpedo
+Yuki Tsunoda		9
+Alan Jones	Alan Stanley Jones	8
+Jody Scheckter	Jody David Scheckter	16
+Mick Schumacher	Mick Betsch	2
+Stirling Moss	Sir Stirling Craufurd Moss|Sir Stirling Moss|Stirling Craufurd Moss	1
+Denny Hulme	Denis Clive Hulme|Denis Hulme
+Phil Hill		12
+Eddie Irvine	Fast Eddie|Edmund "Eddie" Irvine|Edmund Irvine Jr.|Irv the Swerve	1
+Nelson Piquet Jr.	Nelson Angelo Tamsma Piquet Souto Maior|Nelson Piquet|Nelsinho Piquet|Nelson Angelo Piquet|Nelson Piquet Junior	3
+Gilles Villeneuve	Joseph Gilles Henri Villeneuve	14
+Timo Glock		2
+Zhou Guanyu
+Takuma Sato	Sato	9
+Pedro de la Rosa	Pedro Martínez de la Rosa	7
+Adrian Sutil		2
+Gerhard Berger		11
+Alexander Wurz	Alex Wurz|Wurz, Alexander	11
+Roland Ratzenberger		11
+Antonio Giovinazzi	Antonio Maria Giovinazzi	4
+Narain Karthikeyan	Kumar Ram Narain Karthikeyan
+Pastor Maldonado	Maldonado|Pastor Rafael Maldonado Motta
+Oliver Bearman	Oliver James Bearman|Ollie Bearman	1
+Sébastien Bourdais	Sébastien Olivier Bourdais	5
+Sébastien Buemi	Buemi, Sebastien|Sebastien Olivier Buemi	15
+Anthony Davidson	Davidson, Anthony Denis|Anthony Denis Davidson	1
+Kamui Kobayashi		9
+Vitaly Petrov	Vitaly Aleksandrovich Petrov
+Jean Alesi	Giovanni Alesi	5
+Bruce McLaren	Bruce Leslie McLaren|McLaren, Bruce Leslie
+Nicholas Latifi	Nicholas Daniel Latifi	14
+Bruno Senna	Bruno Senna Lalli	3
+Vitantonio Liuzzi	Liuzzi, Vitantonio|Tonio Liuzzi|Vitantonio "Tonio" Liuzzi	4
+Heinz-Harald Frentzen		2
+Stoffel Vandoorne		6
+Marcus Ericsson	Marcus Thorbjörn Ericsson
+Nikita Mazepin	Nikita Dmitriyevich Mazepin
+Logan Sargeant		12
+Isack Hadjar	Isack Alexandre Hadjar	5
+Liam Lawson
+Kazuki Nakajima	Nakajima, Kazuki	9
+Mika Salo	Mika Juhani Salo
+Andrea de Cesaris		4
+Esteban Gutiérrez	Esteban Manuel Gutiérrez Gutiérrez
+Sakon Yamamoto		9
+Olivier Panis	Olivier Denis Panis	5
+Pascal Wehrlein		2
+Jaime Alguersuari	Alguersuari|Jaime Víctor Alguersuari Escudero	7
+Jos Verstappen	Johannes Franciscus "Jos" Verstappen	10
+Carlos Reutemann	Lole|Carlos Alberto Reutemann	13
+Franco Colapinto	Fran Colapinto|Franco Alejandro Colapinto	4,13
+Maria Teresa de Filippis		4
+Luca Badoer		4
+Riccardo Patrese	Riccardo Gabriele Patrese	4
+Jacky Ickx	Jacques Ickx|Jacques Bernard Ickx	6
+Karun Chandhok
+Alex Zanardi	Alessandro Zanardi|Alessandro Leone Zanardi	4
+Ronnie Peterson	Bengt Ronnie Peterson
+Michele Alboreto		4
+Sergey Sirotkin	Sergey Olegovich Sirotkin
+Paul di Resta		1
+Jean-Éric Vergne		5
+Johnny Herbert	John Paul "Johnny" Herbert|John Paul Herbert	1
+Christijan Albers		10
+Ricardo Zonta	Luiz Ricardo Zonta	3
+Giedo van der Garde	Giedo Gijsbertus Gerrit van der Garde	10
+Charles Pic		5
+Gabriel Bortoleto	Gabriel Lourenzo Bortoleto Oliveira	3
+Christian Klien	Klien, Christian	11
+Patrick Tambay		5
+Martin Brundle	Martin John Brundle	1
+Jérôme d'Ambrosio		6
+Felipe Nasr	Luiz Felipe de Oliveira Nasr	3
+Jack Doohan	Jack Michael Doohan	8
+Lella Lombardi		4
+Scott Speed	Scott Andrew Speed	12
+Colin Chapman	Anthony Colin Bruce Chapman	1,17
+Robert Doornbos	Robert Michael Doornbos	10
+Elio de Angelis		4
+Rio Haryanto
+Mark Blundell		1
+François Cevert	Albert François Cevert|Albert François Cevert Goldenberg	5
+José Froilán González	José Froilán González Pérez	13
+Maurice Trintignant	Maurice Bienvenu Jean Paul Trintignant	5
+Lucas di Grassi	Lucas Tucci Di Grassi	3
+Tony Brooks	Anthony Brooks|Charles Anthony Standish Brooks	1
+Clay Regazzoni	Gianclaudio Giuseppe Regazzoni|Gianclaudio Regazzoni	15
+Louis Chiron	Louis Alexandre Chiron	5
+Jochen Mass	Jochen Richard Mass	2
+Brendon Hartley
+Patrick Friesacher		11
+Thierry Boutsen	Thierry Marc Boutsen	6
+Pedro Diniz	Pedro Paulo Falleiros dos Santos Diniz	3
+Jacques Laffite	Jacques-Henri Laffite	5
+Didier Pironi	Didier Joseph Louis PIroni	5
+Luigi Fagioli	Luigi Cristiano Fagioli	4
+René Arnoux		5
+Helmut Marko	Dr. Helmut Marko	11
+Will Stevens	William Stevens|William "Will" Stevens|William Jonathan Richard Stevens	1
+Carroll Shelby	Carroll Hall Shelby	12
+Arvid Lindblad	Arvid Anand Olof Lindblad	1
+Max Chilton	Max Alexander Chilton|Maximilian Alexander Chilton	1
+Jolyon Palmer	Jolyon Carlyle Palmer	1
+Ukyo Katayama	片山右京	9
+Paul Belmondo	Paul Alexandre Belmondo	5
+Antônio Pizzonia		3
+Roberto Moreno	Roberto Pupo Moreno	3
+Marc Gené	Marc Gene i Guerrero	7
+Tom Pryce	Thomas Maldwyn Pryce	1
+Gianmaria Bruni	Bruni, Gianmaria|Gimmi Bruni	4
+Wolfgang von Trips		2
+Giovanna Amati		4
+Markus Winkelhock		2
+Roberto Merhi	Roberto Merhi Muntán	7
+Alexander Rossi	Alexander Michael Rossi	12
+Giorgio Pantano		4
+Cristiano da Matta	Cristiano Monteiro da Matta	3
+Chris Amon	Christopher Amon|Christopher Arthur Amon
+Jan Magnussen
+Dan Gurney		12
+Christian Fittipaldi		3
+Alex Yoong	Alexander Charles Loong "Alex" Yoong|Alexander Charles Yoong Loong|Alexander Charles Loong Yoong
+Zsolt Baumgartner
+Tiago Monteiro	Tiago Vagaroso da Costa Monteiro
+Satoru Nakajima	Nakajima Satoru|中嶋悟	9
+André Lotterer		2
+Pierluigi Martini		4
+Pedro Lamy
+Justin Wilson	Justin Boyd Wilson	1,17
+Adrián Campos		7
+David Brabham	David Philip Brabham	8
+John Watson	John Marshall Watson	1
+Peter Collins	Peter John Collins	1
+Mike Hailwood	Stanley Michael Bailey Hailwood	1
+Enrique Bernoldi		3
+Birabongse Bhanudej	Phīraphong Phānudēt|Prince Bira of Siam|Prince Birabongse Bhanudej Bhanubandh
+Nicola Larini		4
+JJ Lehto	Jyrki Järvilehto|Jyrki Juhani Järvilehto
+Taki Inoue		9
+Yuji Ide		9
+Pietro Fittipaldi	Pietro Fittipaldi da Cruz	3,12
+Jack Aitken		1
+Olivier Beretta
+Alfonso de Portago	Alfonso Cabeza de Vaca y Leighton	7
+Ralph Firman	Ralph David Firman Jr.
+Patrick Depailler		5
+Ludovico Scarfiotti		4
+Reine Wisell	Reine Tore Leif Wisell
+Carlos Pace		3
+Derek Warwick	Derek Stanley Arthur Warwick	1
+Philippe Adams		6
+Allan McNish		1
+Lorenzo Bandini		4
+Stefan Johansson	Stefan Nils Edwin Johansson
+Jean-Pierre Jabouille	Jean-Pierre Alain Jabouille	5
+Alessandro Nannini		4
+Nicolas Kiesa
+Jean-Pierre Beltoise	Jean-Pierre Maurice Georges Beltoise	5
+Franck Montagny		5
+Gastón Mazzacane		13
+Andrea Montermini		4
+Karl Wendlinger		11
+Bernd Schneider		2
+Éric Bernard		5
+Piero Taruffi		4
+Gianni Morbidelli		4
+Jean Behra	Jean Marie Behra	5
+Ivan Capelli	Ivan Franco Capelli	4
+Luciano Burti	Luciano Pucci Burti	3
+Tarso Marques	Tarso Anibal Santanna Marques	3
+Richie Ginther	Paul Richard "Richie" Ginther|Paul Richard Ginther|Richard Ginther	12
+Marc Surer		15
+Érik Comas		5
+Toranosuke Takagi		9
+Andrea de Adamich	Andrea Lodovico de Adamich	4
+Kenny Acheson	Kenneth Henry Acheson	1
+Bertrand Gachot		5,6
+Aguri Suzuki		9
+Hans-Joachim Stuck		2
+Hans Herrmann		2
+Ken Miles	Kenneth Henry Jarvis Miles|Kenneth Henry Miles	1
+Jean-Pierre Jarier	Jean-Pierre Jacques Jarier|Jean-Pierre Jacques Paul Jarier	5
+Kunimitsu Takahashi	Takahashi Kunimitsu	9
+Gunnar Nilsson	Gunnar Axel Arvid Nilsson|Gunner Nilsson
+Pedro Rodríguez	Pedro Rodriguez de la Vega
+Ricardo Rosset		3
+Conny Andersson	Conrad Andersson
+Giancarlo Baghetti		4
+Luigi Musso		4
+Willy Mairesse		6
+Bruno Giacomelli		4
+Lucien Bianchi		4,6
+Mauro Baldi	Mauro Giuseppe Baldi	4
+George Abecassis	George Edgar Abecassis	1
+Stefan Bellof		2
+Helmut Koinigg	Helmuth Koinigg	11
+A. J. Foyt	A.J. Foyt|Anthony Joseph Foyt, Jr.	12
+Wilson Fittipaldi Júnior	Ουίλσον Φιτιπάλντι	3
+Tomáš Enge
+Susie Wolff	Suzanne|Stoddart|Wolff|Susie Stoddart|Suzanne Stoddart|Suzanne Wolff	1
+Rafael Câmara	Rafael Chaves Câmara	3
+Karl Kling		2
+Reg Parnell	Reginald Parnell	1
+Vittorio Brambilla	Brambilla	4
+Bobby Unser	Robert William Unser	12
+Teo Fabi	Teodorico "Teo" Fabi|Teodorico Fabi	4
+Jackie Oliver	Keith Jack Oliver	1,17
+Patrick Nève		6
+Pierre Levegh		5
+Piercarlo Ghinzani		4
+Jo Bonnier	Joakim Bonnier
+Shinji Nakano	Nakano Shinji	9
+Tim Schenken	Timothy Theodore Schenken	8
+Luigi Villoresi		4
+Johnny Cecotto	Alberto "Johnny" Cecotto|Alberto "Johnny" Cecotto Persello|Johnny Alberto Cecotto|Johnny Alberto Cecotto Persello
+Jonathan Palmer	Jonathan Charles Palmer	1
+Michael Andretti	Michael Mario Andretti	12
+Eugenio Castellotti		4
+Silvio Moser		15
+Fabrizio Barbazza		4
+Alex Caffi	Caffi|Alessandro Giuseppe "Alex" Caffi	4
+Domenico Schiattarella	Domenico "Mimmo" Schiattarella	4
+Eddie Cheever		12
+Philippe Alliot		5
+Paul Frère		5,6
+Johnnie Parsons	Johnnie Woodrow Parsons	12
+Toulo de Graffenried		5,15
+Ronnie Bucknum		12
+Derek Bell	Derek Reginald Bell	1
+Andrea Chiesa		4,15
+Jean-Denis Delétraz		15
+Giorgio Francia		4
+Henri Pescarolo	Henri Jacques William Pescarolo	5
+Derek Daly	Derek Patrick Daly
+Olivier Gendebien	Olivier Jean Marie Fernand Gendebien	6
+Mike Parkes	Michael Johnson Parkes	1,17
+Roger Penske	Roger S. Penske|Roger Searle Penske	12
+Harry Schell		5,12
+Cliff Allison	Henry Clifford Allison	1
+Ian Scheckter		16
+Toshio Suzuki		9
+Alex Soler-Roig		7
+Marco Apicella		4
+Brian Redman	Brian Herman Thomas Redman	1
+Johnny Servoz-Gavin	George-Francis Servoz-Gavin|Georges Francis "Johnny" Servoz-Gavin	5
+Ricardo Rodríguez	Ricardo Rodriguez de la Vega|Ricardo Valentin Rodriguez|Ricardo Valentin Rodriguez de la Vega
+Ricardo Zunino		13
+Giovanni Lavaggi		4
+Jean-Louis Schlesser	Jean-Louis Paul Schlesser	5
+Louis Rosier		5
+Peter Gethin	Peter Kenneth Gethin	1
+David Murray		1
+Pascal Fabre		5
+Peter Walker	Peter Douglas Conyers Walker	1,14,17
+Felice Bonetto		4
+Riccardo Paletti		4
+Vincenzo Sospiri		4
+Vic Elford	Victor Henry Elford	1
+Max Papis	Massimiliano PAPIS	4
+Gabriele Tarquini		4
+Innes Ireland	Robert McGregor Innes Ireland	1
+Hermann Lang		2
+Christian Danner	Christian Josef Danner	2
+Manfred Winkelhock		2
+Kurt Ahrens Jr.	Kurt Ahrens|Kurt Karl-Heinrich Ahrens	2
+Luiz Razia	Luiz Tadeu Razia Filho	3
+Robert Shwartzman	Robert Mikhailovich Shwartzman
+Bob Anderson	Robert Anderson|Robert Hugh Fearon "Bob" Anderson|Robert Hugh Fearon Anderson	1
+Nino Vaccarella		4
+Ignazio Giunti	Ignazio Francesco Giunti	4
+Jo Siffert	Josef Siffert|Joseph "Jo" Siffert|Seppi Siffert|Joseph Siffert	15
+Martin Donnelly	Hugh Peter Martin Donnelly	1
+Peter Revson	Peter Jeffrey Revson	12
+Héctor Rebaque
+Oscar Alfredo Gálvez		13
+Chris Bristow	Christopher William Bristow	1
+Franco Rol		4
+André Simon		5
+Bill Vukovich		12
+Corrado Fabi		4
+Guy Ligier	Guy Camille Ligier	5
+Yves Giraud-Cabantous	Marius Aristide Yves Giraud-Cabantous|Yves Aristide Marius Giraud-Cabantous	5
+Rikky von Opel	Antonio Branco|Frederick  von Opel|Frederick "Rikky" von Opel	12
+Huub Rothengatter	Hubertus Rothengatter	10
+Roy Salvadori	Roy Francesco Salvadori	1
+John Love	John Maxwell Lineham Love
+Richard Attwood	Richard James David Attwood	1
+Mike Spence	Michael Henderson Spence	1
+Mike Beuttler	Michael Simon Brindley Bream Beuttler	1
+Eric van de Poele		6
+Bobby Rahal	Robert "Bobby" Woodward Rahal|Robert Woodward Rahal	12
+Ingo Hoffmann	Ingo Ott Hoffmann	3
+Alejandro de Tomaso		13
+Stefano Modena		4
+Danny Sullivan	Daniel John "Danny" Sullivan III|Daniel John Sullivan III	12
+Tony Brise	Anthony "Tony" William Brise|Anthony William Brise	1,17
+Chico Serra	Francisco "Chico" Serra|Francisco Adolpho "Chico" Serra	3
+Roger Williamson		1
+Jo Schlesser	Joseph Schlesser	5
+Bob Evans	Robert "Bob" Evans|Robert Neville Anthony Evans	1
+Tom Belsø
+Alex Ribeiro	Alex Dias Ribeiro|Alexandre Dias Ribeiro	3
+Arturo Merzario	Arturo Francesco Merzario	4
+Fred Agabashian	Fred Levon Agabashian	12
+Stuart Lewis-Evans	Stuart Nigel Lewis-Evans	1
+Guy Edwards	Guy Richard Goronwy Edwards	1
+Beppe Gabbiani		4
+Philippe Étancelin		5
+Eliseo Salazar	Eliseo Salazar Valenzuela
+Loris Kessel		15
+Emilio de Villota		7
+Stéphane Sarrazin	Sarrazin, Stephane	5
+Julian Bailey	Julian Terence Bailey	1
+Norberto Fontana	Norberto Edgardo Fontana	13
+Jean-Christophe Boullion	Jean de Bouillon|Jules Boullion	5
+Leo Kinnunen	Leo Juhani Kinnunen
+Kurt Adolff		2
+Dave Charlton	David William Charlton	1,16
+Divina Galica	Divina Mary Galica	1
+Desiré Wilson	Desire Randall Wilson	16
+Ryo Hirakawa	Ryou Hirakawa	9
+Gimax	Carlo Virginio Franchi	4
+Ernesto Brambilla	Brambilla|Ernesto 'Tino' Brambilla	4
+Felipe Drugovich	Felipe Drugovich Roncato	3,4
+Geki	Giacomo Russo	4
+Nanni Galli		4
+Luis Pérez-Sala	Luis Perez-Sala Valls-Taberner	7
+Trevor Taylor		1
+Hubert Hahne		2
+Umberto Maglioli		4
+Luiz Bueno	Luis Pereira Bueno|Luiz-Pereira Bueno	3
+Chico Landi	Francisco Sacco Landi	3
+Carlos Menditeguy		13
+Ron Flockhart	William Ronald Flockhart	1
+Larry Perkins	Larry Clifton Perkins	8
+Nello Pagani	Cirillo "Nello" Pagani|Cirillo Pagani	4
+Piers Courage	Piers Raymond Courage	1
+Paolo Barilla		4
+Onofre Marimón		13
+Siegfried Stohr		4
+Miguel Ángel Guerra		13
+John Crichton-Stuart, 7th Marquess of Bute	John Bute|John Dumfries|Johnny Dumfries|John Crichton-Stuart|John Colum Crichton-Stuart	1
+Dorino Serafini		4
+Slim Borgudd	Karl Edward Tommy "Slim" Borgudd
+Hermano da Silva Ramos		3,5
+Tony Rolt		1
+Doug Serrurier	Louis Douglas Serrurier	16
+François Migault		5
+Renzo Zorzi		4
+François Hesnault		5
+Alan Brown	Alan Everest Brown	1
+Jan Lammers	Johannes "Jan" Lammers|Johannes Antonius Lammers	10
+Maurício Gugelmin		3
+Peter Whitehead	Peter Nield Whitehead	1,17
+Manny Ayulo	Manuel Ayulo|Manuel Leaonedas Ayulo	12
+Philippe Streiff		5
+Rupert Keegan		1
+Geoff Lees	Geoffrey Lees	1
+Johnny Claes	Octave John Claes	6
+Emanuele Pirro		4
+Claudio Langes		4
+Rudi Fischer		15
+Eugène Chaboud	Marius Eugène Chaboud	5
+Yannick Dalmas		5
+Esteban Tuero	Esteban Eduardo Tuero	13
+Michael Bartels		2
+Rolf Stommelen	Rolf Johann Stommelen	2
+Volker Weidler		2
+Hans Binder		11
+Chris Irwin		1
+Enrico Bertaggia		4
+Lee Wallard	Leland Wallard	12
+Hiroshi Fushida		9
+Bernard de Dryver		6
+Ken Kavanagh	Thomas Kenrick "Ken" Kavanagh|Thomas Kenrick Kavanagh	8
+Théo Pourchaire	Théo Jérôme Julien Pourchaire	5
+Allen Berg	Allen Bernard Berg	14
+Ian Ashley	Ian Hugh Gordon Ashley	1
+George Eaton	George Ross Eaton	14
+Jim Hall	James Ellis Hall	12
+Giorgio Bassi		4
+Gijs van Lennep	Gijsbert van Lennep|Jonkheer Gijsbert van Lennep	10
+Michael Bleekemolen		10
+Consalvo Sanesi		4
+Chris Craft	Christopher Craft	1
+Fritz d'Orey	Frederico d'Orey|Frederico J C Themudo d'Orey	3
+Peter de Klerk		16
+Walt Ader		12
+George Follmer		12
+André Pilette		6
+Bob Bondurant	Robert Lewis Bondurant	12
+Georges Berger		6
+Sam Bird	Bird, Sam Jamie|Sam Jamie Bird	1
+Roberto Guerrero	Roberto José Guerrero Isaza	12
+Franco Forini		15
+Ben Pon		10
+Moisés Solana	Moises Solana Arciniega
+Ivor Bueb	Ivor Leon John Bueb	1
+Frank Gardner		8
+Warwick Brown		8
+John Miles		1
+Kenneth McAlpine		1
+Mark Donohue		12
+Howden Ganley	James Howden Ganley
+David Purley	David Charles Purley	1
+Tiff Needell	Timothy "Tiff" Needell|Timothy Richard Needell	1
+Brian Henton		1
+Pierre-Henri Raphanel		5
+Gérard Larrousse		5
+Lance Macklin	Lance Noel Macklin	1
+Eitel Cantoni	Eitel Danilo Cantoni
+Patrick Gaillard		5
+Joe Kelly	Joseph Michael Kelly
+Bill Holland	Willard Holland|Willard Saulsbury Holland	12
+Raymond Sommer	Pierre Raymond Sommer	5
+Eugène Martin		5
+Emanuele Naspetti	Emmanuele Naspetti	4
+Robert Manzon	Robert Jean Joseph Manzon	5
+John Taylor	John Malcolm Taylor	1,2
+Paco Godia	Francisco Godia Sales	7
+Alan Stacey		1
+Harald Ertl		11
+Hideki Noda		9
+Lamberto Leoni		4
+Franck Lagorce		5
+Olivier Grouillard		5
+Jean-Marc Gounon		5
+Hans Heyer		2
+Joachim Winkelhock		2
+Gerhard Mitter	Gerhard Karl Mitter	2
+Pedro Chaves	Pedro Antonio Matos Chaves
+Gianfranco Brancatelli		4
+Naoki Hattori		9
+Alberto Colombo		4
+Fairuz Fauzy	Mohamed Fairuz Fauzy|Mohammad Fairuz bin Mohd Fauzy|Muhammad Fairuz bin Mohd Fauzy
+Giulio Cabianca		4
+Álex Palou		7
+Brian Hart	Brian Roger Hart	1
+Masten Gregory		12
+Peter Arundell	Peter John Arundell	1
+David Hobbs	David Wishart Hobbs	1
+Wolfgang Seidel		2
+Hans Stuck		2,11
+Heini Walter		15
+Eppie Wietzes	Egbert Wietzes	14
+Giorgio Scarlatti		4
+Piero Carini		4
+Élie Bayol	Élie Marcel Bayol	5
+Ian Burgess		1
+Boy Hayje	Johan "Boy" Hayje	10
+José Dolhem		5
+Danny Ongais		12
+Gino Bianco	Luigi Emilio Rodolfo Bertetti Bianco	3,4
+Jean Lucas		5
+Pat Flaherty	George Francis Flaherty, Jr.	12
+Vern Schuppan	Vernon John Schuppan	8
+David Walker	Dave Walker	8
+Gerino Gerini		4
+Jackie Lewis		1,14
+Ken Wharton	Frederick Charles Kenneth Wharton	1
+Walt Hansgen	Walter Edwin Hansgen	12
+Torsten Palm
+Oscar Larrauri	Poppy Larrauri|Oscar Rubén Larrauri	13
+Tommy Byrne	Thomas Byrne
+Troy Ruttman		12
+Bob Sweikert	Robert Charles Sweikert	12
+Sergio Mantovani		4
+Cesare Perdisa		4
+Paddy Driver		16
+Jonathan Williams		1
+Bertil Roos
+Alessandro Pesenti-Rossi		4
+Gregor Foitek		15
+Raul Boesel	Raul de Mesquita Boesel	3
+Arthur Legat		6
+Bernard Collomb		5
+Brett Lunger	Robert Brett Lunger	12
+François Picard		5
+Alan Rees		1
+Mike Thackwell	Michael Thackwell
+Antonio Creus		7
+Geoffrey Crossley		1
+Roberto Bonomi	Roberto Wenceslao Bonomi Oliva	13
+Roelof Wunderink		10
+Jan Flinterman		10
+Roberto Mieres	Roberto Casimiro Mieres	13
+Tony Maggs	Anthony Francis O'Connell Maggs	16
+Carel Godin de Beaufort		10
+Alberto Uría
+Noritake Takahara		9
+Clemar Bucci		13
+Perry McCarthy		1,17
+Dieter Quester		11
+Jo Gartner	Josef Gartner|Josef "Jo" Gartner|Josef Anton Gartner	11
+Guy Mairesse		5
+Michel Leclère		5
+Fritz Riess		2
+Edgar Barth	Wilfried Edgar Barth	2
+Günther Bechem	Bernhard Nacke|Karl-Günther Bechem	2
+Emilio Zapico	Emilio Rodriguez Zapico	7
+Davide Valsecchi		4
+Tony Trimmer		1
+Robin Frijns	Robin Christiaan Maria Frijns	10
+Callum Ilott	Callum Benjamin Ilott|Ilott	1
+Pato O'Ward	Patricio O'Ward
+Charles de Tornaco		6
+Franco Comotti	Gianfranco Comotti	4
+Hans Klenk		2
+Guy Tunmer	Percival Guy Tunmer	16
+Max de Terra		15
+Jo Vonlanthen	Joseph Vonlanthen	15
+Sam Hanks	Samuel Dwight Hanks	12
+Joe Fry	Joseph "Joe" Gibson Fry|Joseph Gibson Fry	1
+Heinz Schiller		15
+Jackie Pretorius		16
+Brian Naylor	John Brian Naylor	1
+David Hampshire	David Alan Hampshire	1
+Bob Gerard	Frederick Roberts Gerard	1
+Paul Hawkins	Robert Paul Hawkins	8
+Jim Crawford	James Alan Crawford	1
+Chris Lawrence	Christopher John Lawrence	1
+Leslie Marr	Leslie Lynn Marr|Sir Leslie Lynn Marr, 2nd Bt.	1
+Clemente Biondetti		4
+Sam Tingle	Samuel Tingle
+Masahiro Hasemi		9
+Roger Laurent		6
+Adolfo Schwelm Cruz	Adolfo Carlos Julio Schwelm-Cruz|Adolfo Julio Carlos Schwelm-Cruz	13
+Max Jean		5
+Harry Blanchard	Harry Cutler Blanchard	12
+Henry Taylor		1
+Pablo Birger		13
+Eric Thompson	Eric David Thompson	1
+Ernie Pieterse		16
+Teddy Pilette		6
+Horace Gould		1
+John Cordts		14
+Graham McRae	Graham Peter McRae
+Keith Greene		1
+Kazuyoshi Hoshino		9
+Jimmy Stewart	James Robert Stewart	1
+François Mazet		5
+Timmy Mayer	Timothy Andrew Mayer	12
+Jimmy Bryan	James Ernest Bryan	12
+Peter Ryan	Peter Barry Ryan	14
+Gerry Ashmore	Gerald Ashmore	1
+Brian Shawe-Taylor	Brian Newton Shawe-Taylor	1
+Leslie Johnson	Leslie George Johnson	1
+Jack McGrath	John James McGrath	12
+Alberto Rodríguez Larreta		13
+Hap Sharp		12
+Cuth Harrison	Thomas Cuthbert Harrison	1
+Alfonso Thiele		4,12
+Helmut Niedermayr		2
+Gary Brabham	Gary Thomas Brabham	8
+Dani Clos		7
+Chanoch Nissany
+Carlo Facetti	Carlo Giovanni Facetti	4
+Juan Jover		7
+Geoff Duke	Geoffrey Ernest Duke	1
+Alfredo Pián		13
+Carlo Maria Abate		4
+Oliver Turvey	Oliver Jonathan Turvey	1
+Ma Qinghua
+Walt Faulkner	Walter Faulkner	12
+Michael May		15
+Jorge Daponte	Jorge Alberto Daponte	13
+Rudolf Krause	Rudolf Karl Krause|Eric Rudolf Krause	2
+Adolf Brudes	Adolf Brudes von Breslau	2
+Toni Ulmen		2
+Josef Peters		2
+Jacques Pollet		5
+Theo Helfrich	Theodor Helfrich	2
+Mauri Rose	Maurice Rose	12
+Ottorino Volonterio		15
+Neel Jani	Jani, Neel	15
+Georges Grignard	Auguste Georges Paul Grignard	5
+Mike Wilds	William Michael Wilds	1
+Sam Posey		12
+Eddie Keizan		16
+Robert O'Brien		12
+Mike Fisher	Michael Jeffry Fisher	12
+Tony Settember		12
+Dries van der Lof		10
+Tony Gaze	Frederick Anthony Owen Gaze	8
+Mike Sparken		5
+Nasif Estéfano		13
+Skip Barber		12
+Tony Bettenhausen	Melvin E. Bettenhausen|Melvin Eugene "Tony" Bettenhausen	12
+Rodger Ward		12
+Al Pease	Victor Pease	14
+Robin Widdows	Robin Michael Widdows	1
+Jerry Unser Jr.	Jerry Unser	12
+André Guelfi		5
+Eddie Sachs		12
+Jack Fairman		1
+Bill Brack	William Brack	14
+Henri Louveau		5
+Jacques Swaters		6
+John Cannon		14
+Ian Raby	Ian Ewart Raby	1
+Neville Lederle		16
+André Milhoux		6
+Ian Stewart	Ian Macpherson McCallum Stewart	1
+Basil van Rooyen		16
+Toni Branca	Antonio Branca	15
+Bob Said	Boris Said	12
+John Nicholson
+Duncan Hamilton	James Duncan Hamilton	1
+Roberto Lippi		4
+Jan Charouz
+Paul Pietsch		2
+Ernst Klodwig		2
+Björn Wirdheim
+Otto Stuppacher		11
+Ryan Briscoe	Ryan John Briscoe	8
+Mikko Kozarowitzky	Michael Kozarowitzky|Mikko Kozarowitsky
+Alberto Crespo	Alberto Augusto Crespo	13
+Kevin Cogan	John Kevin Cogan	12
+Juan Manuel Bordeu		13
+Piero Dusio	Pietro Ettore Dusio	4
+Jüri Vips
+Peter Ashdown	Peter Hawthorn Ashdown	1
+Mário de Araújo Cabral	Nicha Cabral
+George Amick	George R. Amick	12
+John Rhodes		1
+Jesús Iglesias	Jesus Ricardo Iglesias	13
+Lloyd Ruby		12
+David Piper	David Ruff Piper	1
+Duke Nalon		12
+Robert Wickens	Robert Tyler Wickens	14
+Fabio Leimer		15
+Gus Hutchison		12
+Albert Scherrer		15
+Rudolf Schoeller		15
+Damien Magee		1
+Fred Wacker		12
+Tony Crook	Anthony Crook|Thomas Anthony Donald Crook	1
+Ettore Chimeri	Ettore Muro Chimeri
+Piero Scotti		4
+Lance Reventlow	Lance Graf von Haugwitz-Hardenberg-Reventlow|Lawrence Graf von Haugwitz-Hardenberg-Reventlow	12
+Massimo Natili		4
+Renato Pirocchi		4
+Bill Aston	William Aston	1
+Ricardo Londoño	Ricardo Londoño-Bridge
+Bruce Halford		1
+Marcel Balsa	Marcel Lucien Balsa	5
+Henry Banks	Henry Edwin Banks	12
+Raffaele Marciello		4
+Jorge Bagration of Mukhrani	Prince George Bagration-Moukhransky|Jorge de Bagration y de Mukhrani|Jorge de Bagration	7
+Johnny Thomson		12
+Paul Russo		12
+Richard Robarts		1
+Chuck Stevenson	Charles Stevenson	12
+Peter Hirt		15
+Jim Rathmann		12
+Roberto Bussinello		4
+Tim Parnell		1
+George Constantine	George John Constantine	12
+Gaetano Starrabba	Prince Gaetano Starrabba di Giardinelli	4
+Colin Davis	Colin Charles Houghton Davis	1
+Piero Drogo		4
+Peter Broeker	Peter William Broeker	14
+Gino Munaron		4
+Pete Lovely	Gerard Carlton "Pete" Lovely	12
+Les Leston	Alfred Lazarus Fingleston	1,17
+Jac Nellemann	Jac Nelleman|Jacob Nelleman|Jacob Nellemann
+Bruce Johnstone	William Bruce Gordon Johnstone	16
+Daniel Juncadella	Daniel Juncadella Pérez-Sala	7
+Erwin Bauer	Erwin Erich Bauer	2
+Rodolfo González
+Alain de Changy	Alain Carpentier de Changy	6
+Stephen South		1
+David Kennedy	David Paul Kennedy|Dave Kennedy
+André Testut		5
+Keith Andrews		12
+Red Amick		12
+Don Edmunds		12
+Tony Shelly	Anthony Shelly	12
+Óscar González
+Ernst Loof		2
+Oswald Karch		2
+Dennis Poore	Roger Dennistoun Poore|W/Cdr. Roger Dennistoun Poore	1
+Duane Carter		12
+Graham Whitehead	Alfred Graham Whitehead	1
+Ken Downing	Kenneth Henry Downing	1
+Robin Montgomerie-Charrington	"Monty" Montgomerie-Charrington|Robert Montgomerie-Charrington|Robert Victor Campbell Montgomerie|Robert Victor Campbell Montgomerie-Charrington	1
+Dave Morgan		1
+Luigi Piotti		4
+Carl Scarborough		12
+Johnny Boyd		12
+John Fitch	John Cooper Fitch	12
+Leslie Thorne		1
+Eric Brandon		1
+Dick Gibson	Richard Gibson	1,17
+Don Branson		12
+Herbert MacKay-Fraser		12
+Peter Westbury		1
+Art Cross		12
+Aldo Gordini		5
+Luki Botha		16
+Charles Pozzi		5
+Trevor Blokdyk	John Trevor Blokdyk	16
+Jay Chamberlain		12
+Chuck Daigh	Charles George Daigh	12
+Tom Bridger	Thomas Bridger|Tommy Bridger	1,17
+Willi Heeks		2
+Michael Ammermüller		2
+Colin Kolles		2
+Roy Nissany
+Jordan King		1
+Pat O'Connor		12
+Andy Sutcliffe		1
+Alan Rollinson	Allan Rollinson	1
+Archie Scott Brown	William Archibald Scott Brown	1
+Masami Kuwashima		9
+Arthur Owen	Arthur William Owen	1
+Marshall Teague	Marshall Pleasant Teague	12
+Chet Miller	Chester Joseph Miller|Chester Miller	12
+Rob Schroeder	Robert Schroeder	12
+Chuck Arnold		12
+Theo Fitzau	Theodor Fitzau	2
+Mike Nazaruk		12
+Cecil Green		12
+George Connor	Charles George Connor	12
+Jimmy Davies	James Richard Davies	12
+Johnnie Tolan		12
+Dick Rathmann		12
+Mike Harris		16
+Bob Drake		12
+Philip Fotheringham-Parker		1
+Ernesto Prinoth		4
+Tony Marsh		1
+Paul Emery		1
+Bobby Ball	Robert Kay Ball	12
+Jerry Hoyt		12
+Fred Gamble	Frederick Kesner Gamble	12
+John Riseley-Prichard	John Henry Augustin Prichard	1
+John James	John Martin James	1
+Desmond Titterington		1
+Don Beauman	Donald Bentley Beauman	1
+Roger Loyer		5
+Christian Goethals		6
+Alexandre Prémat		5
+Jean-Claude Rudaz		15
+Artem Markelov	Artem Valeryevich Markelov
+Matteo Bobbi	Matteo Bobbi Matteo|Matteo Massimiliano Bobbi	4
+Asdrúbal Fontes Bayardo
+Brian McGuire		8
+Frank Armi	Frank Simon Armi Jr	12
+Art Bisch	Arthur James Bisch	12
+Peter Monteverdi		15
+Joie Chitwood	George Rice Chitwood	12
+Travis Webb		12
+Bill Whitehouse		1
+Paul Goldsmith		12
+Walt Brown	Walter Brown|Walter „Walt“ Brown|Walter Charles Brown	12
+Andy Linden		12
+Larry Crockett		12
+Myron Fohr	Myron William Fohr	12
+Bob Christie		12
+Mike Taylor	Michael Taylor	1
+Vic Wilson	Victor Wilson	1
+Brausch Niemann		16
+David Prophet		1
+Don Freeland		12
+William Cantrell		12
+Rodney Nuckey		1
+Willi Krakau		2
+Eddie Russo		12
+John Barber	John David Barber	1
+Sean Gelael	Muhammad Sean Ricardo Gelael
+Alfonso Celis Jr.	Alfonso Celis Enecoiz|Alfonso Celis
+James Calado	James John Calado	1
+Bas Leinders		6
+Clive Puzey
+Frank Dochnal		12
+Bruce Kessler		12
+William Ferguson	Willie Ferguson	16
+Kurt Kuhnke		2
+Giovanni de Riu		4
+Johnny McDowell	John Maxwell McDowell	12
+Mike MacDowel	Michael George Hartwell MacDowel	1,17
+Jimmy Jackson		12
+Len Sutton		12
+Billy Garrett		12
+Giorgio Mondini		15
+Jim Hurtubise	James Ernest Hurtubise|James Hurtubise	12
+Duke Dinsmore		12
+Chuck Weyant		12
+Danny Kladis	Dan Peter Kladis	12
+Bill Cheesbourg	William Bernard Cheesbourg	12
+Len Duncan		12
+Bob Scott		12
+Mack Hellings		12
+George Fonder	George Thomas Fonder	12
+John Campbell-Jones	Michael John Churchill Campbell-Jones	1
+Bud Tingelstad		12
+Jackie Holmes		12
+Ernie McCoy		12
+Mike Magill	Charles Michael Magill	12
+Gene Force		12
+Johnny Mantz		12
+Alex Blignaut		16
+Bill Schindler		12
+Eddie Johnson		12
+Gene Hartley		12
+Shorty Templeman		12
+Jimmy Reece		12
+Al Herman		12
+Carl Forberg	Carl Roy Forberg	12
+Oliver Gavin	Oliver Benjamin Gavin	1
+Helm Glöckler		2
+Ray Crawford	Raymond Crawford	12
+Rob Slotemaker	Rob	10
+Ludwig Fischer		2
+Günther Seiffert		2
+Ted Whiteaway		1
+Phil Cade	Phillip Cade|Philip Cade	12
+Luigi Taramazzo		4
+Karl Oppitzhauser		11
+Tom Jones	Earl Thomas Jones	12
+Jean Lucienbonnet		5
+Al Keller		12
+E. J. Viso	Ernesto Jose Viso Lossada
+Dennis Taylor		1
+Herbert Müller	Herbert Mueller	15
+Cal Niday		12
+Jud Larson		12
+Jimmy Daywalt		12
+Elmer George	Elmer Ray George	12
+Bobby Grim	Robert Grim	12
+Jim McWithey		12
+Bill Mackey		12
+Wayne Weiler		12
+Bayliss Levrett		12
+Bill Homeier		12
+Jack Turner	J. Turner|Cactus Jack	12
+Cliff Griffith		12
+Jim Rigsby	James William Rigsby	12
+Dempsey Wilson	Dempsey Cothrin Wilson	12
+Joe James		12
+Adderly Fong	Adderly Fong Cheun-Yue	14
+David Clapham	David Philip Clapham	16
+Brian Gubby		1
+Menato Boffa		4
+Satoshi Motoyama		9
+Naoki Yamamoto		9
+Ken Richardson	William Kenneth Richardson	1
+Enrico Toccacelo		4
+Ed Elisian	Editor Elisian|Edward Gulbeng Elisian	12
+Bob Veith		12
+Raymond Mays	Thomas Raymond Mays	1
+Bill Moss	William Moss	1
+Johnny Mauro		12
+Ray Reed	Raymond William Reed
+Emil Andres	Emil William Andres	12
+Syd van der Vyver		16
+Christophe Bouchut		5
+Charles Van Acker		12
+Joel Thorne		12
+Vittorio Marzotto	Vittorio Emanuele Marzotto	4
+Hervé Regout		6
+Giovanni Bracco		4
+Ninian Sanderson		1
+Franco Bordoni	Franco Bordoni-Bisleri	4
+Shane Summers	Shane Lister Summers	1
+Milt Fankhouser		12
+Bob Cortner	Robert Charles Cortner	12
+Lloyd Casner	Lloyd Perry Casner	12
+Casimiro de Oliveira	Antonio Casimiro Pinto de Oliveira
+Ray Mallock		1
+Akihiko Nakaya		9
+Ernie de Vos	Ernest Nathan de Vos	14
+Gianni Marzotto	Count Giannino Marzotto|Giannino Marzotto	4
+Cy Marshall	Cyrus Caswell Marshall	12
+Hal Robson		12
+Billy Devore		12
+Jean-Louis Lafosse	Jean-Louis Gabriel Lafosse	5
+Mike Salay		12
+Willard Cantrell		12
+Marvin Burke		12
+Nestor García-Veiga		13
+Al Miller	Allen Miller|James Allen Miller|Al Miller (racing driver, born 1907)	12
+Luigi Platé		4
+Danny Oakes		12
+Norm Houser		12
+Hal Cole		12
+Katsumi Yamamoto		9
+Leroy Warriner		12

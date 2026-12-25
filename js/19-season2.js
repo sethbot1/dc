@@ -1,15 +1,11 @@
 // ---------- Season 2 "Grand Reopening" (main game only; see the Season 2 design doc) ----------
 // Everything here only runs for a save that has S.s2. Season 1 saves are untouched by it.
-// Season 2 opens for everyone once the live show is over (S2_END), going by the web server's clock. Until then S.s2 is
-// dropped when a save loads, and any Season 2 save found before the end is taken back off, so nobody can switch it on
-// early by editing or importing a save, or by changing the computer's clock.
+// Season 2 is the only season. A Season 1 save (from this browser, the server or an import) moves over once, right after it
+// loads, with the usual full reset; a sealed copy of it is kept in this browser first (s2Begin).
 //
 // The ladder: Le Stelle shops and 24 new ingredients (in 02-game.js) → Rebirth for Laurels (by digits of Duecks this run)
 // → Blessings (×2 each) → Ascension for Crowns → Grand Tour for Passport Stamps (×30 each). Nonna's Pep Talk keeps anyone
 // from being stuck, and Recipe Cards buy skills in Nonna's Cookbook (free respec).
-// the live show starts 11:40 AM US Central on Monday 14 December 2026 (17:40 UTC) and runs 537.4 seconds (world/show.js)
-const S2_END=Date.UTC(2026,11,14,17,40,0)+538e3;
-let s2Open=false;   // set only from the web server's clock (s2Check below), never from this computer's clock
 const S2_BACKUP=KEY+"-season1-before-s2";
 const s2On=()=>!!S.s2;
 const s2New=()=>({v:1,lau:0,lsp:0,bl:0,st:0,made:0,reb:0,asn:0,sk:{},np:{t:0,ref:0,b:0},clk:0});
@@ -19,7 +15,6 @@ const s2City=k=>{const c=S2CITY[k%S2CITY.length];return L(c[0],c[1])+(k>=S2CITY.
 
 // keep the season's numbers sane whatever the save says
 {const h0=hydrate;hydrate=function(o){h0(o);
-  if(S.s2&&!s2Open)s2Soon();   // checked with the server right away, and taken off if the show isn't over
   if(S.s2){const d=s2New(),o2=S.s2&&typeof S.s2==="object"&&!Array.isArray(S.s2)?S.s2:{};S.s2=Object.assign(d,o2);
     ["lau","lsp","bl","st","made","reb","asn","clk"].forEach(k=>{const v=+S.s2[k];S.s2[k]=isFinite(v)&&v>=0?v:0});
     if(!S.s2.sk||typeof S.s2.sk!=="object"||Array.isArray(S.s2.sk))S.s2.sk={};{const q=S.s2.pq;S.s2.pq={};if(q&&typeof q==="object"&&!Array.isArray(q))for(const k in q){const v=+q[k];if(/^[0-9.e+-]+\|[0-9.e+-]+$/.test(k)&&isFinite(v)&&v>0)S.s2.pq[k]=v}}for(const k in S.s2.sk){const v=S.s2.sk[k]|0;if(v>0)S.s2.sk[k]=v;else delete S.s2.sk[k]}
@@ -368,26 +363,12 @@ function s2Begin(){if(S.s2||LOADFAIL)return false;
   const keep={mute:S.mute,perf:S.perf,kas:S.kas,td:S.td,fish:S.fish,mafia:S.mafia,ski:S.ski,foot:S.foot,pz:S.pz,ns:S.ns,dc:S.dc};
   s2Chain=null;S=Object.assign(fresh(),keep);S.s2=s2New();lastUKey="";s2Key="";recalc();save(true);return true}
 
-// Right after the live show every save moves into Season 2 with a reset. It goes by the web server's clock (the Date
-// header of a request to this site), not by the countdown's dc-show-ended event or this computer's clock, so nobody can
-// start Season 2 early. A save that comes back without Season 2 after that (another device, a cloud save) moves over too.
-var s2Busy=false,s2T=0;
-function s2Soon(d){clearTimeout(s2T);s2T=setTimeout(s2Check,d||0)}
-function s2Check(){if(s2Busy||s2Open)return;s2Busy=true;
-  fetch(location.pathname+"?s2="+Date.now(),{method:"HEAD",cache:"no-store"}).then(r=>{s2Busy=false;
-    const t=Date.parse(r.headers.get("date")||"");if(isNaN(t)){s2Soon(15000);return}
-    if(t>=S2_END){s2Open=true;s2Move();return}
-    if(S.s2)s2Undo();
-    s2Soon(Math.max(5000,Math.min(60000,S2_END-t)))}).catch(()=>{s2Busy=false;s2Soon(15000)})}
-// a Season 2 save before the show is over: take Season 2 and everything only Season 2 can give back off it
-function s2Undo(){delete S.s2;s2Chain=null;for(let i=S2_SHOP0;i<B.length;i++)S.own[i]=0;
-  [...S.up].forEach(id=>{if(/^s2/.test(id))S.up.delete(id)});A.forEach((a,i)=>{if(a.s2)S.ach.delete(i)});
-  lastUKey="";s2Key="";recalc();save(true)}
-function s2Move(){if(!s2Open||S.s2||LOADFAIL||!s2Begin())return;
-  toast(L("Season 2: Grand Reopening","Stagione 2: Grande Riapertura"),L("The show's over and a new season begins! Everything starts fresh: only your mini-game scores come with you. Open Rebirth to see what's new.","Lo spettacolo è finito e inizia una nuova stagione! Si riparte da zero: restano solo i punteggi dei minigiochi. Apri Rinascita per le novità."),12000);
+// Every save without Season 2 moves into it with a reset. The first check runs once all the scripts have run, so the
+// save is already loaded; later ones catch a Season 1 save that comes back (another device, a cloud save, an import, a wipe).
+function s2Move(){if(S.s2||LOADFAIL)return;const had=S.all>0||S.clicks>0;if(!s2Begin()||!had)return;   // a brand new player just starts, no message
+  toast(L("Season 2: Grand Reopening","Stagione 2: Grande Riapertura"),L("A new season begins! Everything starts fresh: only your mini-game scores come with you. Open Rebirth to see what's new.","Inizia una nuova stagione! Si riparte da zero: restano solo i punteggi dei minigiochi. Apri Rinascita per le novità."),12000);
   try{blip(523,.25,"sine",.12);setTimeout(()=>blip(784,.35,"sine",.12),180)}catch(_){}}
-s2Check();setInterval(s2Move,5000);
-addEventListener("dc-show-ended",()=>{if(!s2Open)s2Check()});   // the countdown says it's over: ask the server right away
+setTimeout(s2Move,0);setInterval(s2Move,5000);
 
 {const r0=renderAsc;renderAsc=function(){const on=!!S.s2;
   s2S1.forEach(el=>el.classList.toggle("s2off",on));s2Box.classList.toggle("s2off",!on);

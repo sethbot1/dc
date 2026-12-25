@@ -1,0 +1,136 @@
+Chair
+Table
+Bed
+Sofa	couch|settee
+Desk
+Wardrobe	closet
+Stool
+Bookcase	bookshelf
+Armchair
+Cabinet	cupboard
+Dresser
+Chest of drawers
+Nightstand	bedside table
+Coffee table
+Bench
+Shelf
+Lamp
+Dining table
+Rocking chair
+Recliner
+Bean bag
+Ottoman
+Footstool
+Tv stand
+Mirror
+Bunk bed
+Futon
+Mattress
+Office chair
+High chair
+Crib	cot
+Side table	end table
+Sideboard
+Buffet
+China cabinet
+Filing cabinet
+Vanity	dressing table
+Chaise longue
+Loveseat
+Sofa bed
+Bar stool
+Deck chair
+Folding chair
+Hammock
+Sun lounger
+Coat rack	hat stand
+Shoe rack
+Wine rack
+Headboard
+Chest	trunk
+Hope chest
+Piano
+Drawer
+Console table
+Kitchen island
+Nest of tables
+Credenza
+Armoire
+Chiffonier
+Chifforobe
+Tallboy
+Highboy
+Lowboy
+Bureau
+Secretary desk
+Roll-top desk
+Writing desk
+Davenport
+Divan
+Daybed
+Four-poster bed
+Murphy bed
+Waterbed
+Bassinet
+Cradle
+Playpen
+Changing table
+Throne
+Pew
+Wingback chair
+Adirondack chair
+Windsor chair
+Eames chair
+Papasan chair
+Egg chair
+Barcelona chair
+Butterfly chair
+Club chair
+Gaming chair
+Massage chair
+Swivel chair
+Wheelchair
+Step stool
+Pouffe
+Tuffet
+Settle
+Sectional
+Chesterfield
+Tete-a-tete
+Fainting couch
+Gateleg table
+Card table
+Pool table
+Picnic table
+Trestle table
+Pedestal table
+Occasional table
+Butler's tray
+Whatnot
+Etagere
+Larder
+Pie safe
+Hutch
+Welsh dresser
+Cellarette
+Commode
+Washstand
+Screen	room divider
+Umbrella stand
+Magazine rack
+Towel rail
+Grandfather clock
+Kotatsu
+Tansu
+Chabudai
+Zaisu
+Prie-dieu
+Misericord
+Vitrine
+Cassone
+Bergere
+Fauteuil
+Klismos
+Curule seat
+Triclinium
+Garderobe

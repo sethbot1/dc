@@ -294,7 +294,7 @@ function buildBg(W,H,dpr){const c=document.createElement("canvas");c.width=Math.
   poly(g,[W*.56,H*.755,W*.66,H*.75,W*.68,H*.8,W*.57,H*.81],"#d8b880");txt(g,"DUECK'S",W*.62,H*.78,`900 ${Math.round(W*.011)}px 'Abril Fatface',Georgia,serif`,"#a3301f");
   box(g,W*.495,H*.72,W*.022,H*.045,"#c9341f",3);ln(g,[W*.51,H*.72,W*.52,H*.68],"#fff",2);
   // bake the darkness in, leaving a dim pool of light around the desk
-  q=g.createRadialGradient(W*.5,H*.55,H*.12,W*.5,H*.55,W*.72);q.addColorStop(0,"rgba(0,0,0,.1)");q.addColorStop(.55,"rgba(0,0,0,.45)");q.addColorStop(1,"rgba(0,0,0,.82)");g.fillStyle=q;g.fillRect(0,0,W,H);
+  q=g.createRadialGradient(W*.5,H*.55,H*.12,W*.5,H*.55,W*.72);q.addColorStop(0,"rgba(0,0,0,.1)");q.addColorStop(.55,"rgba(4,2,14,.24)");q.addColorStop(1,"rgba(4,2,14,.62)");g.fillStyle=q;g.fillRect(0,0,W,H);
   g.globalCompositeOperation="destination-out";for(const k of["ld","rd","win","vent"]){const[x,y,w,h]=gr(k,W,H);g.fillRect(x,y,w,h)}g.globalCompositeOperation="source-over";return c}
 function hallLit(g,x,y,w,h,flip){box(g,x,y,w,h,"#3a3026");g.save();g.beginPath();g.rect(x,y,w,h);g.clip();
   checker(g,y+h*.62,y+h,x+w*(flip?.3:.7),y+h*.3,4,4,"#26241f","#8a8270",w*2.2);
@@ -365,17 +365,18 @@ function hud(g,W,H,R){const u=cl(Math.min(W,H)/560,.6,1.4),out=(s,x,y,f,c,al="le
   for(let i=0;i<5;i++){const on=i<us;box(g,(66+i*14)*u,37*u,10*u,13*u,on?(i<2?"#5ad07a":i<3?"#e8c23a":"#e8483a"):"rgba(255,255,255,.12)",2)}
   if(R.A.non&&R.A.non.lv>0&&!R.pout){const k=R.tape,fl=k<.25&&(t*3|0)%2;out("📼 "+L("Nonna's tape","Cassetta della Nonna"),16*u,58*u,`700 ${Math.round(12*u)}px 'DM Sans',sans-serif`,fl?"#ff6a5a":"#b9b4aa");box(g,16*u,76*u,120*u,7*u,"rgba(255,255,255,.12)",3);box(g,16*u,76*u,120*u*k,7*u,k<.25?"#ff6a5a":"#ffd87a",3)}}
 function usage(R){return R.pout?0:Math.min(5,1+(R.LD?1:0)+(R.RD?1:0)+(R.VD?1:0)+(R.light?1:0)+(R.cam?1:0)+(R.torch?1:0)+(R.fan?1:0))}
-function render(){if(!cv)return;const g=cv.getContext("2d"),{W,H,dpr}=lay;if(!W)return;g.setTransform(dpr,0,0,dpr,0,0);
-  if(!R){g.fillStyle="#000";g.fillRect(0,0,W,H);if(bg){drawOffice(g,W,H,idleR(),bg,t)}return}
+function render(){if(!cv)return;const g=cv.getContext("2d"),{W,H,dpr}=lay;if(!W)return;g.setTransform(dpr,0,0,dpr,0,0);const ink=o=>INK.show(g,"hellish",null,{t,...o});
+  if(!R){g.fillStyle="#000";g.fillRect(0,0,W,H);if(bg){drawOffice(g,W,H,idleR(),bg,t);ink({still:1})}return}
   if(st==="win"){g.fillStyle="#000";g.fillRect(0,0,W,H);const k=cl(R.wt/1.4,0,1),u=U;txt(g,k<1?"5 AM":"6 AM",W/2,H/2-(k<1?0:0),`900 ${Math.round(90*u)}px 'DM Sans',sans-serif`,`rgba(243,238,226,${k<1?1-k*.3:1})`);
     if(k>=1)txt(g,L("You made it!","Ce l'hai fatta!"),W/2,H/2+70*u,`700 ${Math.round(20*u)}px 'DM Sans',sans-serif`,"#ffe27a");return}
   drawOffice(g,W,H,R,bg,t);
   if(R.camT>0)drawCam(g,W,H,R,t,(1-R.camT)*H);
+  if(st!=="scare")ink(R.camT>.5?{vhs:.8,grade:.12,edge:.5,edgeBg:.45}:{});
   if(st==="scare"){const k=R.kill,e=cl(k.t/.22,0,1),j=(1-e*.3)*14*U,s=(k.who==="gno"?H*2.2:H*1.5)*(.35+.65*e),hy=HEAD[k.who][1];
-    g.fillStyle=`rgba(${(k.t*30|0)%2?60:0},0,0,.55)`;g.fillRect(0,0,W,H);who(g,k.who,W/2+rr(-j,j),H*.48-hy*s+rr(-j,j),s,{m:1,evil:1,t});glowEyes(g,k.who,W/2,H*.48-hy*s,s,1);return}
-  hud(g,W,H,R)}
+    g.fillStyle=`rgba(${(k.t*30|0)%2?60:0},0,0,.55)`;g.fillRect(0,0,W,H);who(g,k.who,W/2+rr(-j,j),H*.48-hy*s+rr(-j,j),s,{m:1,evil:1,t});glowEyes(g,k.who,W/2,H*.48-hy*s,s,1);ink({vhs:.6});return}
+  if(!hud_)hud(g,W,H,R)}
 function idleR(){return{n:1,pow:100,ld:0,rd:0,vd:0,light:null,torch:false,fan:false,tape:1,pout:0,A:{pom:{at:"stage"},moz:{at:"stage"},gno:{at:"back"},ana:{stg:0},fat:{stg:0,run:0,lv:0},non:{lv:0,wake:0},gel:{lv:0,on:0,t:0,melt:0}}}}
-function layout(){const f=$("nsField"),dpr=Math.min(2,devicePixelRatio||1),W=f.clientWidth,H=f.clientHeight;if(!W||!H)return;
+function layout(F){const f=F&&F.film?F:$("nsField"),dpr=Math.min(2,devicePixelRatio||1),W=f.clientWidth,H=f.clientHeight;if(!W||!H)return;
   cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);lay={W,H,dpr};U=cl(Math.min(W,H)/560,.6,1.5);ensureRooms();bg=buildBg(W,H,dpr)}
 // ---------- sound ----------
 const snd={step(v=1){SFX.tone(62,.14,"sine",.16*v,0,38);SFX.hiss(.09,260,1.2,.14*v)},
@@ -993,7 +994,8 @@ function buildSprites(yaw,jump){let n=0;const rx=Math.cos(yaw),rz=Math.sin(yaw),
   for(const d of DECO){if(UNIT[d[0]])bot(d[0],d[1],d[2],d[3],false,d[5],0,d[4]/UNIT[d[0]]);else{const h=d[4]*2.4;put(d[1],d[2]-h*50/240,d[3],h*.8,h,SPR[d[0]],d[5]*(.6+.4*Math.sin(T*2+d[1])))}}
   for(const i of NT.bats){const b=BATS[i];put(b[0],b[1]-.03,b[2],.8,1,SPR.bat,.7+.3*Math.sin(T*3+i))}
   COINS.forEach((c,i)=>{if(NT.coinG.has(i))return;const sp=Math.abs(Math.cos(T*2.2+i));put(c[0],c[1]+.1+Math.sin(T*2+i)*.06-.04,c[2],.84*Math.max(.12,sp),1.05,SPR.coin,.9)});return n}
-function render(dt){resize();const W_=cv.width,H_=cv.height;gl.viewport(0,0,W_,H_);gl.clearColor(0,0,0,1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);if(!P||!NT)return;
+let STG=null;
+function render(dt){resize();const W_=cv.width,H_=cv.height;if(!STG)STG=INK.stage(gl,"horror");if(!P||!NT){gl.bindFramebuffer(gl.FRAMEBUFFER,null)}else STG.begin(W_,H_);gl.viewport(0,0,W_,H_);gl.clearColor(0,0,0,1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);if(!P||!NT)return;
   const pe=[P.x,P.y+(1.62-.8*P.cr)+(P.hide<0?Math.sin(P.bob*Math.PI)*.05*Math.min(1,P.sp/3):0),P.z];EYE=pe;VYAW=P.yaw;
   let eye=pe,yaw=P.yaw,pitch=P.pitch,fov=1.22,cam=false,vx=0,vy=0,vw=W_,vh=H_;
   if(st==="scare"){yaw=J.yaw+(Math.random()-.5)*.03;pitch=0;P.yaw=angTo(P.yaw,J.yaw,.3)}
@@ -1006,14 +1008,14 @@ function render(dt){resize();const W_=cv.width,H_=cv.height;gl.viewport(0,0,W_,H
   const f=fwdOf(yaw,pitch),Pm=persp(fov,vw/vh,.05,90),V=look(eye,[eye[0]+f[0],eye[1]+f[1],eye[2]+f[2]]),VP=mul(Pm,V);
   gl.viewport(vx,vy,vw,vh);gl.enable(gl.DEPTH_TEST);gl.disable(gl.CULL_FACE);gl.useProgram(prog);
   gl.uniformMatrix4fv(U_.uVP,false,VP);gl.uniform1i(U_.uT,0);gl.uniform3fv(U_.uEye,eye);const rx=Math.cos(P.yaw),rz=Math.sin(P.yaw);gl.uniform3f(U_.uFP,pe[0]+rx*.16,pe[1]-.12,pe[2]+rz*.16);gl.uniform3fv(U_.uFD,P.fd);
-  gl.uniform1f(U_.uFI,cam?0:st==="scare"?1.4:flashOn()?(P.bat<.25?.6+P.bat*1.6:1):0);gl.uniform1f(U_.uAmb,cam?.16:.016);gl.uniform1f(U_.uFog,cam?.028:.07);gl.uniform1f(U_.uTime,T);gl.uniform1f(U_.uCam,cam?1:0);
+  gl.uniform1f(U_.uFI,cam?0:st==="scare"?1.4:flashOn()?(P.bat<.25?.6+P.bat*1.6:1):0);gl.uniform1f(U_.uAmb,cam?.16:.026);gl.uniform1f(U_.uFog,cam?.028:.07);gl.uniform1f(U_.uTime,T);gl.uniform1f(U_.uCam,cam?1:0);
   gl.uniform1f(U_.uHurt,cam?0:Math.min(1,P.hurt*.7+Math.max(0,P.fear-.55)*.25*(1+Math.sin(T*8))));gl.uniform1f(U_.uFear,P.fear);gl.uniform1f(U_.uFlat,0);gl.uniform2f(U_.uRes,vw,vh);gl.uniform2f(U_.uOff,vx,vy);
   gl.uniform4fv(U_.uL,LU);gl.uniform3fv(U_.uC,LC);gl.uniform1i(U_.uNL,nl);
   gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D_ARRAY,texA);gl.uniform1f(U_.uSpr,0);gl.bindVertexArray(vao);gl.drawArrays(gl.TRIANGLES,0,nV);
   gl.bindTexture(gl.TEXTURE_2D_ARRAY,texS);gl.uniform1f(U_.uSpr,1);gl.uniform1f(U_.uFlat,.75);gl.bindVertexArray(svao);gl.bindBuffer(gl.ARRAY_BUFFER,sbuf);
   let n=buildSprites(yaw);if(n){gl.bufferSubData(gl.ARRAY_BUFFER,0,SB,0,n);gl.drawArrays(gl.TRIANGLES,0,n/10)}
   if(st==="scare"){n=buildSprites(yaw,{eye,yaw,pitch});gl.disable(gl.DEPTH_TEST);gl.bufferSubData(gl.ARRAY_BUFFER,0,SB,0,n);gl.drawArrays(gl.TRIANGLES,0,n/10)}
-  gl.bindVertexArray(null)}
+  gl.bindVertexArray(null);STG.end(.05,90)}
 // ---------- the HUD ----------
 function hudDraw(){const w=hud.width,h=hud.height,g=hg;g.clearRect(0,0,w,h);if(!P||!NT||st==="menu")return;const u=cl(Math.min(w,h)/760,.75,1.6);
   const T_=(s,x,y,sz,c="#f4efe4",al="left",wt=700)=>{g.font=`${wt} ${Math.round(sz*u)}px 'DM Sans',sans-serif`;g.textAlign=al;g.textBaseline="middle";g.lineWidth=4*u;g.strokeStyle="rgba(0,0,0,.75)";g.strokeText(s,x,y);g.fillStyle=c;g.fillText(s,x,y)};
@@ -1116,11 +1118,28 @@ function frame(now){raf=0;if(!isOpen)return;const dt=Math.min(.05,(now-(lastF||n
 let from="ns";
 function open(src){from=src==="games"?"games":"ns";closeAllWins();isOpen=true;$("nsrw").hidden=false;hideTip();cv=$("nsrgl");hud=$("nsrhud");hg=hud.getContext("2d");initInput();if(PCOK)initGL();menu();if(PCOK)TCH.attach(tcfg());lastF=0;if(!raf)raf=requestAnimationFrame(frame)}
 function close(back){TCH.detach();stopLoops();unlock();isOpen=false;paused=false;$("nsrw").hidden=true;hideUI();st="menu";P=null;NT=null;K={};if(back){if(from==="games")openGames();else openNS()}}
-return{open,close:()=>close(false),get isOpen(){return isOpen},pc:PCOK,_dbg:()=>({get P(){return P},get NT(){return NT},get BOTS(){return BOTS},get st(){return st},get J(){return J},K,step,newRun,start,kill,win,enterHide,leaveHide,interactTarget,seenByPlayer,sees,los,field,GRID,COL,HIDE,BRK,CAMS3,nV:()=>nV,render})}})();
+// the intro's camera crew: real game, scripted shots, on a copy of the save (see js/22-intros.js)
+const film={k:"ns",cv:()=>cv,
+ load(){$("nsrw").hidden=false;cv=$("nsrgl");hud=$("nsrhud");hg=hud.getContext("2d");hideUI();if(!initGL())return false;const m=S.mute;S.mute=true;newRun(1);S.mute=m;stopLoops();st="play"},
+ shot(i){film.f=0;P.fl=true;P.bat=1;P.flick=1;BOTS.forEach(b=>{b.st="stage";b.x=2;b.z=2});J=null;st="play";P.hurt=0;P.cr=0;P.pitch=-.03;const pom=BOTS.find(b=>b.k==="pom"),moz=BOTS.find(b=>b.k==="moz");
+  if(i===0){P.x=19;P.z=50;P.yaw=0}if(i===1){P.x=39;P.z=36;P.yaw=0;if(pom)Object.assign(pom,{x:36,z:15,st:"stage",yaw:Math.PI});if(moz)Object.assign(moz,{x:44,z:15,st:"stage",yaw:Math.PI})}
+  if(i===2){P.x=61;P.z=16;P.yaw=Math.PI;if(pom)Object.assign(pom,{x:61,z:34,st:"chase",yaw:0})}if(i===3){J={k:"pom",t:0,b:pom||{x:0,z:0},yaw:P.yaw,how:""};st="scare"}},
+ run(dt,i,q){T+=dt;P.bat=1;const pom=BOTS.find(b=>b.k==="pom");if(i<2){P.z-=dt*(i?2:2.6);P.sp=2.6;P.bob+=dt*2.2;P.yaw=Math.sin(T*.9)*.16;P.flick=Math.sin(T*23)*Math.sin(T*7)>.72?.2:1}
+  if(i===2){P.sp=4;P.bob+=dt*3.4;P.z-=0;if(pom){pom.z=34-Math.pow(q,1.5)*16.2;pom.x=61+Math.sin(T*9)*.12;pom.bob=Math.abs(Math.sin(T*8))}P.yaw=Math.PI+Math.sin(T*13)*.02;P.flick=(T*14|0)%3&&(T*9|0)%4?1:.15;P.fear=1}
+  if(i===3)J.t+=dt;P.fd=fwdOf(P.yaw,P.pitch);render(dt)},
+ off(){$("nsrw").hidden=true;stopLoops();P=null;NT=null;J=null;st="menu"}};
+return{film,open,close:()=>close(false),get isOpen(){return isOpen},pc:PCOK,_dbg:()=>({get P(){return P},get NT(){return NT},get BOTS(){return BOTS},get st(){return st},get J(){return J},K,step,newRun,start,kill,win,enterHide,leaveHide,interactTarget,seenByPlayer,sees,los,field,GRID,COL,HIDE,BRK,CAMS3,nV:()=>nV,render})}})();
 
 // a still for the games room card
 function mini(c){const W=c.width,H=c.height,g=c.getContext("2d");ensureRooms();const r=idleR();r.light="L";r.A.pom.at="ldoor";r.A.ana.stg=2;r.n=3;
   drawOffice(g,W,H,r,buildBg(W,H,1),1);if(!FACES.pom0)fimg.addEventListener("load",()=>setTimeout(()=>{if(c.isConnected)drawOffice(g,W,H,r,buildBg(W,H,1),1)},0),{once:true})}
-return{open:openNS,close:()=>{if(FR.isOpen)FR.close();if(open)closeNS()},get isOpen(){return open||FR.isOpen},fr:()=>FR,mini,stats:nsS,_dbg:()=>({get R(){return R},get st(){return st},newNight,step,kill,win,move})}})();
+// the intro's camera crew: real game, scripted shots, on a copy of the save (see js/22-intros.js)
+const film={k:"ns",cv:()=>cv,
+ load(F){cv=$("nscv");ensureRooms();layout(F);newNight(3);S.ns.best=S.ns.best||0},
+ shot(i){newNight(3);R.time=0;if(i===0){R.light="L";R.A.pom.at="ldoor"}if(i===1){R.cam=true;R.camT=1;R.sel="stage"}if(i===2){R.cam=true;R.camT=1;R.sel="lhall";R.A.pom.at="lhall";R.glitch=.4}if(i===3){st="scare";R.kill={who:"moz",t:0}}},
+ run(dt,i,q){t+=dt;if(i===0){R.light=Math.sin(t*31)+Math.sin(t*17)>-.4&&q>.3?"L":null}if(i===1){R.glitch=q>.6&&q<.72?.5:.06;if(q>.66){R.sel="dining";R.A.pom.at="dining";R.A.moz.at="dining"}}if(i===2)R.glitch=.05;if(i===3)R.kill.t+=dt;if(R.glitch>0&&i!==2)R.glitch-=dt;
+  const h_=hud_;hud_=1;render();hud_=h_},
+ off(){R=null;st="menu";$("nsMsg").textContent=""}};let hud_=0;
+return{film,open:openNS,close:()=>{if(FR.isOpen)FR.close();if(open)closeNS()},get isOpen(){return open||FR.isOpen},fr:()=>FR,mini,stats:nsS,_dbg:()=>({get R(){return R},get st(){return st},newNight,step,kill,win,move})}})();
 
 const DCF={PET:IMG.img6,COW:IMG.img7,ZOM:IMG.img8};

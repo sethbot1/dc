@@ -1,0 +1,181 @@
+Coca-cola	coke
+Pepsi
+Sprite
+Fanta
+Dr Pepper
+Mountain Dew
+7 Up	7-up
+Root Beer
+Lemonade
+Ginger Ale
+Red Bull
+Monster	monster energy
+Iced Tea
+Gatorade
+Cream Soda
+Diet Coke
+Coke Zero
+Orange Juice
+Apple Juice
+Orangina
+Powerade
+Ribena
+Lucozade
+Irn-bru
+A&W
+Crush
+Sunkist
+Tango
+Vimto
+Lilt
+Schweppes
+Canada Dry
+Tonic Water
+Club Soda	soda water
+Sparkling Water
+LaCroix
+San Pellegrino
+Perrier
+Evian
+Fiji Water
+Starry
+Sierra Mist
+Surge
+Squirt
+Fresca
+Mello Yello
+Barq's
+Mug
+Dad's
+IBC
+Jones Soda
+Jarritos
+Sangria Senorial
+Sidral Mundet
+Inca Kola
+Guarana Antarctica	guarana
+Postobon
+Cola Cao
+Dandelion and Burdock
+Barr
+RC Cola
+Tab
+Crystal Pepsi
+Vanilla Coke
+Cherry Coke
+Pepsi Max
+New Coke
+Moxie
+Big Red
+Cheerwine
+Sun Drop
+Ale-8-one
+Faygo
+Shasta
+Vernors
+Green River
+Cactus Cooler
+Hawaiian Punch
+Capri Sun
+Kool-aid
+Hi-c
+Sunny D
+Snapple
+AriZona	arizona iced tea
+Lipton	lipton iced tea
+Nestea
+Pure Leaf
+Brisk
+V8
+Ocean Spray
+Minute Maid
+Tropicana
+Innocent
+Naked Juice
+Vitamin Water
+Prime
+BodyArmor
+Rockstar
+Bang
+Celsius
+NOS
+Full Throttle
+Burn
+Relentless
+5-hour Energy
+Fruit Shoot
+Robinsons
+R. White's
+Appletiser
+Elderflower Cordial
+Ginger Beer
+Bundaberg
+Solo
+Kirks
+L&P	lemon & paeroa
+Milo
+Calpis
+Ramune
+Pocari Sweat
+Mitsuya Cider
+Milkis
+Bubble Tea	boba
+Thums Up
+Limca
+Maaza
+Frooti
+Rooh Afza
+Almdudler
+Rivella
+Mezzo Mix
+Spezi
+Fritz-kola
+Club-mate
+Julmust
+Trocadero
+Solo Norway
+Cockta
+Kofola
+Kvass
+Malta
+Ting
+Cola Lemon
+Chinotto
+Aranciata
+Crodino
+Mirinda
+Slice
+Josta
+Ok Soda
+Jolt Cola
+Kombucha
+Horchata
+Sobe
+Yoo-hoo
+Nesquik
+Slush Puppie
+Squash
+Lemon Barley Water
+OpenCola	Open Cola
+Tizer
+Panda Pops
+Corona
+Leninade
+Afri Cola
+Duchess
+Vinea
+Kola Real	Big Cola|Real Cola
+Oronamin C	Oronamin
+Pepsi Blue
+NOCCO
+Akpan	akassa
+Strong Zero	-196˚C Strong Zero
+Mug Root Beer
+Shark Energy	Shark Energy Drink|Shark
+Champis
+Laoshan Cola
+Red lemonade
+Mojo	Mojo (sort drink)
+Gabu Gabu!
+Gorilla Energy
+Bornir Dhuchnir Doi

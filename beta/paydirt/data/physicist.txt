@@ -1,0 +1,1996 @@
+Albert Einstein	A. Einstein	1,2,6,9,16
+Isaac Newton	I. Neutonius|I. Newton|I. Newtonius|Isaacus Neutonus|Isaacus Newtonus|Sir Isaac Newton|Newton	3,5
+Leonardo da Vinci	Leonardo di ser Piero da Vinci|Leonardo|da Vinci|Leonard	7
+Nikola Tesla	Tesla|Nicola Tesla	1,10
+Marie Curie	Maria Curie-Skłodowska|Maria Salomea Skłodowska|Maria Skłodowska-Curie|Marie Curie-Skłodowska|Marie Skłodowska-Curie|Madame Pierre Curie|Marie Salomée Skłodowska Curie|Madame Curie|Mme Curie	4,8
+Benjamin Franklin	Franklin|Poor Richard|The First American|Richard Saunders|Ben Franklin|Silence Dogood	1
+Claudia Sheinbaum	Claudia Sheinbaum Pardo
+Stephen Hawking	Stephen William Hawking	3
+J. Robert Oppenheimer	Robert Oppenheimer|Oppenheimer|Julius Robert Oppenheimer|Julius Ropert Oppenheimer	1
+Thomas Edison	Edison|Thomas A. Edison|Thomas Alva Edison	1
+Galileo Galilei	Galilei|G. Galilei|Galileo|Galileo di Vincenzo Bonaiuti de' Galilei	7
+Immanuel Kant	Kant|Emanuel Kant	2
+Niels Bohr	N. H. D. Bohr|Niels Henrik David Bohr|N. Bohr	21,22
+Johann Wolfgang von Goethe	Goethe|Göthe|Johann Wolfgang Goethe|Johann Wolfgang Göthe|Johann Wolfgang von Göthe	2
+Angela Merkel	Angela Dorothea Merkel|Angela Kasner|Angela Dorothea Kasner|Madame No	2
+René Descartes	Cartesius|Renatus Cartesius|Renė Dekartas|Descartes	4
+Richard Feynman	Richard Phillips Feynman|Richard P. Feynman	1
+John von Neumann	Janos Lajos Neumann|John Louis von Neumann|Neumann János Lajos|János Neumann|von Neumann	1,10
+Leonhard Euler	Euler, Leonhard|Euler|L. Euler|Leonhard Paul Euler	8,9
+Arthur C. Clarke	Charles Willis|Arthur Charles Clarke|Arthur Clarke|Sir Arthur Charles Clarke	3
+Nicolaus Copernicus	Copernicus|Kopernikus|Mikołaj Kopernik|Niklas Koppernigk|Nikolaus Kopernikus	25
+Bernhard Riemann	Georg Friedrich Bernhard Riemann	2
+Tim Berners-Lee	Berners-Lee|Timothy John Berners-Lee|Sir Tim Berners-Lee|Sir Timothy John Berners-Lee|T Berners-Lee|T. J. Berners-Lee|T.J. Berners-Lee|TBL|TimBL	3,5
+Archimedes	Archimedes of Syracuse	13
+Brian May	Brian Harold May|BH May|B. H. May|Brian H May	3
+Alexander Graham Bell	Graham Bell|H. A. Largelamb|Alexander Bell|Alexander G. Bell	1,3,18
+Wernher von Braun	Wernher Magnus Maximilian Freiherr von Braun|Werner von Braun	1,2,6
+Neil deGrasse Tyson	Dr. Neil deGrasse Tyson|Neil Tyson	1
+Carl Friedrich Gauss	Karl Gauss|Johann Carl Friedrich Gauss|Gauss|C. F. Gauss|Gauß, Carl Friedrich	2
+Werner Heisenberg	Heisenberg|Werner K. Heisenberg|Werner Karl Heisenberg	2,6
+Gottfried Wilhelm Leibniz	Freiherr Gottfried Wilhelm von Leibniz|Gottfried Leibniz|Gottfried Wilhelm|Leibniz|Gottfried Wilhelm von Leibniz|Leibnitz	2
+Michael Faraday	Faraday	3
+Katherine Johnson	Katherine Goble|Katherine Coleman|Creola Katherine Johnson|Katherine Coleman Goble Johnson	1
+Avicenna	Alraaʼys Ibn sīnā|Abitianus|Ibn Sīnā|Pūr-i Sīnā|Aboû Alî al-Hosain ibn Abdallâh ibn Sînâ
+Blaise Pascal	Pascal|Amos Dettonville|Paskal Blez|Dettonville|Louis de Montalte	4
+Enrico Fermi	Fermi	1,7
+Max Planck	Max Karl Ernst Ludwig Planck	2,23
+Erwin Schrödinger	Schrödinger|Erwin Rudolf Josef Alexander Schröndinger|Erwin Schroedinger	2,12,16,24
+Kurt Gödel	Kurt Friedrich Gödel|Kurt Goedel	1,12,16
+Johannes Kepler	Johann Kepler|Johannes Keppler|John Kepler|John Keppler|Kepler|Keppler|Johanes Kepler	2
+Rosalind Franklin	R E Franklin|Rosalind E. Franklin|Rosalind Elsie Franklin	3
+James Clerk Maxwell	Maxwell	3,20
+Omar Khayyam	Hakim Omar Khayyám
+Roger Penrose	R. Penrose|Sir Roger Penrose	3,5
+David Hilbert	Hilbert	2,6
+Edward Teller	E. Teller|Teller Ede	1,10
+Paul Dirac	P A M Dirac|Paul A M Dirac|Paul Adrien Maurice Dirac	3,9
+Heraclitus	Heraclitus of Ephesus|Weeping Philosopher	13
+Grace Hopper	Admiral Hopper|Grace Brewster Hopper|Grace Brewster Murray|Grace Brewster Murray Hopper|Grace M. Hopper|Grace Murray|Grace Murray Hopper|Rear Admiral Grace Hopper	1
+Ernest Rutherford	Ernest Lord Rutherford|E. Rutherford
+Rajnath Singh	Rajnath|Rajnath Dev Singh	19
+Aage Bohr	Aage Niels Bohr	21,22
+Guglielmo Marconi	Marconi|Senatore Guglielmo Marconi|Guglielmo Giovanni Maria Marconi|Guglielmo Marchese Marconi	7
+Sally Ride	Dr Sally Kristen Ride|Sally K. Ride|Sally Ride- Hawley|Sally Kristen Ride	1
+Dmitri Mendeleev	Mendeleev|Dimitri Mendeleyev|Dmitri Ivanovich Mendeleev|Dmitri Ivanovich Mendeleyev|Dmitri Mendeleiev|Dmitri Mendeleyev|Dmitry Mendeleyev|Дмитрий Менделеев	8
+C. V. Raman	Sir Chandrasekhara Venkata Raman|Raman|C.V. Raman|Sir C V Raman|Sir C.V. Raman|Sir Chandrasekhara Raman|Chandrasekhara Venkata Raman	19
+James Watson	James D. Watson|James Dewey Watson|Jim Watson|J. D. Watson	1
+Pierre Curie		4
+James Watt	James von Breda Watt|James, Sr. Watt	3,20
+Fritz Haber		2,6
+Antoine Lavoisier	Lavoisier|Antoine Laurent de Lavoisier|Antoine Laurent Lavoisier	4
+Max Born		2,3,23
+Irène Joliot-Curie	Irène Curie	4
+Linus Pauling	Linus C. Pauling|Linus Carl Pauling	1
+Ludwig Boltzmann	Ludwig Eduard Boltzmann	12
+Wilhelm Röntgen	Wilhelm C. Röntgen|W. C. Röntgen|Wilhelm Conrad Roentgen|Wilhelm Conrad Rontgen|Wilhelm Roentgen|Wilhelm Konrad von Röntgen	2,6
+Thales of Miletus	Thales	13
+Andrei Sakharov	AndAndrei D. Sakharovrei Dmitrievich Sakharov|Andrei Dmitrievich Sakharov	11
+Henri Poincaré	Poincare|Jules Henri Poincare	4
+Emmy Noether	Amalie Emmy Noether|Emmy Nöther	2
+Satyendra Nath Bose	S N Bose|S.N. Bose	19
+Ibn al-Haytham	Abū ʿAlī al-Ḥasan ibn al-Ḥasan ibn al-Ḥaytham|al-Baṣrī|al-Miṣrī|Alhacen|Alhazen|Ptolemaeus Secundus|The Physicist
+Pierre-Simon Laplace	Laplace|Pierre Simon Marquis de Laplace|P.-S. de Laplace|P.S. de Laplace|Pierre-Simon de Laplace	4
+Subrahmanyan Chandrasekhar	Chandrasekhar Subrahmanyan|Subrahmanya Chandrasekhar|Subramanyan Chandrasekhar	1,19
+Edsger W. Dijkstra	Dijkstra|Edsger Wybe Dijkstra|E. W. Dijkstra|Edsger Dijkstra|EWD	14
+Robert Hooke	Hooke	3,5
+Sergei Korolev	S. P. Korolyov|Sergei Koroliov|Sergei Pavlovich Korolev|Sergei Pavlovich Korolyov|Sergej Koroljov	8,11
+William Shockley	William Bradford Shockley	1,3
+Abdus Salam	Muhammad Abdus Salam|Mohammad Abdus Salam
+Lord Kelvin	Kelvin|William Thomson|Baron Kelvin|Sir William Thomson|Sir William Thomson, Lord Kelvin|William (Lord Kelvin) Thomson|William Thomson, 1st Baron Kelvin	3
+Georges Lemaître	Georges Édouard Lemaître|Georges Henri Joseph Édouard Lemaître|Abbé Georges Lemaître|Abbé Lemaître|Georges Henri Lemaitre|Georges-Henri Édouard Lemaître
+J. J. Thomson	John Thompson|Sir Joseph John Thomson|Sir Joseph Thomson|Joseph John Thomson	3
+Al-Biruni	Muḥammad ibn Aḥmad Bīrūnī|Abu al-Rayhan al-Biruni|Abu Rayhan al-Biruni|Albirunius|Beruni|Biruni
+Christiaan Huygens	Christiaen Huygens|Christian Hugenius|Christian Huygens	14
+Emanuel Swedenborg	Emmanuel Swedenborg|Swedenborg|Immanuel Swedenborg	15
+Alessandro Volta	Alessandrino Volta|Alessandro Giuseppe Antonio Anastasio Volta	7
+Lise Meitner	Elise Meitner	12,15,16
+William of Ockham	Guilelmus de Ockham|William of Oakham|William of Occam	3,5
+Antonie van Leeuwenhoek	Anton van Leeuwenhoek|Antonie Philips van Leeuwenhoek	14
+Samuel Morse	Samuel Finley Breeze Morse|Brutus|Morse|Samuel F. B. Morse|S.F.B. Morse|S. F. B. Morse|Samuel F.B. Morse|Samuel Finley Breese Morse|Samuil Morze	1
+Joseph Fourier	Baron Jean-Baptiste-Joseph Fourier|Jean Baptiste Joseph Fourier	4
+Wolfgang Pauli	Wolfgang Ernst Pauli	1,9,12
+Ernest Lawrence	Ernest O. Lawrence|Ernest Orlando Lawrence	1
+Christopher Wren	Sir Christopher Wren|Christopher Michael Wren|Christopher, Sir Wren|Sir Christopher Michael Wren|Sir Wren	3,5
+John Dalton	Jn.Dalton	3
+Robert Boyle	Hon. Robert Boyle|Sir Robert Boyle
+Alfred North Whitehead		3,5
+Francis Crick	Francis H.C. Crick|Francis Harry Compton Crick	3
+Lev Landau	Лев Давидович Ландау|L. D. Landau|Lev Davidovich Landau|Lev Davydovitch Landau|Лев Ландау	8,11
+Boris Nemtsov	Boris Nemcov|Boris Yefimovich Nemtsov	8,11
+William Herschel	Wilhelm Herschel|Sir Frederick William Herschel|Frederick William Herschel|Sir William Herschel|Friedrich Wilhelm Herschel	3
+Robert H. Goddard	Robert Goddard|Robert Hutchings Goddard|Robert Hutchins Goddard	1
+Roger Bacon	Roger|Admirable Doctor|Doctor Mirabilis|Frater Rogerus|Roger Bacco|Roger Bacho|Roger Bachon|Roger Baco|Rogeri Baconis	3,5
+Joseph-Louis Lagrange	Giuseppe Luigi Lagrangia|José Luis Lagrange|Joseph Louis, Comte Lagrange|Luigi Lagrange	4
+Humphry Davy	Sir Humphry Davy|Sir Humphy Davy	3
+Amedeo Avogadro	Lorenzo Romano Amedeo Carlo Avogadro	7
+Alfred Wegener	Alfred Lothar Wegener	2
+Anders Celsius	Celsius	15
+John Bardeen		1
+Joseph Priestley	Joseph Priestly	3,5
+Anaximander	Anaximander of Miletus	13
+Edmond Halley	Edmund Halley	3,5
+Hans Bethe	Hans A. Bethe|Hans Albrecht Bethe	1,2,23
+Daniel Bernoulli	Yanique	9
+Daniel Gabriel Fahrenheit	Gabriel Daniel Fahrenheit	2,25
+Robert Bunsen	Robert Wilhelm Bunsen|Robert Wilhelm Eberhard Bunsen|Robert William Bunsen	2
+Owen Richardson	Sir Owen Richardson|Sir Owen Willans Richardson|Owen Willans Richardson	3
+Felix Bloch	Bloch|F. Bloch	1,9
+Manne Siegbahn	Karl Manne Georg Siegbahn	15
+Ernest Walton	Ernest Thomas Sinton Walton	3,24
+George Paget Thomson	George Thomson|Sir George Paget Thomson|Sir George Thomson	3,5
+Georges Charpak		4,25
+Charles Sanders Peirce	CSP|Peirce|Charles Sanders Santiago Peirce|C. S. Peirce|Charles Peirce|Charles S. Peirce	1
+Charles Barkla	Charles Glover Barkla	3,5
+Otto Hahn	O. Hahn|Otto Emil Hahn	2,6
+Al-Farabi	Abu Nasr al-Farabi|Alfarabi|Alpharabius|Farabi
+Eugene Wigner	Eugene P. Wigner|Eugene Paul Wigner	1,10
+Henry Cavendish		3,5
+Walther Bothe	Bothe|Walter Bothe|Walther Wilhelm Georg Bothe	2
+John Cockcroft	John D. Cockcroft|Sir John Douglas Cockcroft|John Douglas Cockcroft	3
+Rudolf Clausius	Rudolf Gottlieb|Rudolf Julius Emanuel Clausius|R. Clausius|R. J. E. Clausius	2
+Leucippus	Leucippus of Miletus	13
+Emilio Segrè	Emilio G. Segre|Emilio Gino Segre	1,7
+Luigi Galvani	Luigi Aloisio Galvani	7
+Percy Williams Bridgman	Percy Bridgman	1
+Frédéric Joliot-Curie	Frederic Joliot|Jean Frederic Joliot	4
+Riccardo Giacconi		1,7
+Ole Rømer	Olaus Roemer|Ole Christensen Romer	21,22
+Peter Debye	Peter Joseph William Debye|Petrus Josephus Wilhelmus Debije|Peter J. W. Debye|P.J.W. Debije|Petrus Debye	1,14
+Donald Glaser	Donald A. Glaser|Donald Arthur Glaser	1
+Heinrich Hertz	Heinrich Rudolf Hertz	2
+Steven Chu		1
+Jack Kilby	Jack Clair Kilby|Jack S. Kilby|Jack St. Clair Kilby	1
+Nicolas Léonard Sadi Carnot	Sadi Carnot|Leonard Sadi Carnot|Nicolas Carnot	4
+Igor Tamm	Igor Yevgenyevich Tamm	8,11
+Peter Grünberg	Grünberg|Gruenberg|Peter Andreas Gruenberg|Peter Andreas Grunberg|Peter Gruenberg	2
+Alexander Prokhorov	Aleksandr Prokhorov|Alexander Mikhailovich Prokhorov	8,11
+Konstantin Tsiolkovsky	Konstantin Eduardovich Tsiolkovsky|Tsiolkovsky	8,11
+Hermann Weyl	Hermann Klaus Hugo Weyl	1,2,6,9
+Hero of Alexandria	Hero	13
+Jacob Bernoulli	James Bernoulli	9
+David Gross	David J. Gross|David Jonathan Gross|D.J. Gross	1
+Tsung-Dao Lee	Li Zhengdao|T. D. Lee	1
+Walter Brattain	Walter Houser Brattain	1
+Thomas Kuhn	Thomas S. Kuhn|Thomas Samuel Kuhn	1
+Albert Fert		4
+Léon Foucault	John Bernard Foucault|Jean Bernard Leon Foucault	4
+Francis William Aston	Francis Aston	3
+Pavel Cherenkov	Pavel Alekseyevich Cherenkov	8,11
+Arnold Sommerfeld	Arnold Johannes Wilhelm Sommerfeld	2
+Anaxagoras	Anaxagoras of Clazomenae	13
+Simon van der Meer		14
+J. Hans D. Jensen	Hans Jensen|Johannes Hans Daniel Jensen	2,23
+Harold Urey	Harold C. Urey|Harold Clayton Urey	1
+Edward Mills Purcell	Edward Purcell|Ed Purcell	1
+Brian Josephson	Brian David Josephson	3
+John Logie Baird		3,20
+Ilya Prigogine	I Prigogine|I Prigozhin|I R Prigogine|I R Prigozhin|Ilya R Prigogine|Ilya R Prigozhin|Ilya Romanovich Prigogine|Ilya Romanovich Prigozhin|IR Prigogine	8
+Arthur Eddington	Sir Arthur Eddington|Sir Arthur Stanley Eddington	3
+Shin'ichirō Tomonaga	Sin-Itiro Tomonaga	17
+Andrey Kolmogorov	A. N. Kolmogorov|Andrey Kolmogoroff|Andrey N. Kolmogorov|Andrey Nikolaevich Kolmogorov|Андрей Николаевич Колмогоров	8,11
+Nicolaas Bloembergen	N. Bloembergen|Nico Bloembergen	1,14
+Hermann Minkowski	Minkowski|Herman Minkowski	2
+Martin Ryle	Sir Martin Ryle	3,5
+Alfred Kastler		4
+Ernst Ruska	Ernst August Friedrich Ruska	2,6
+Martin Lewis Perl	Martin Perl	1
+Leon M. Lederman	Leon Lederman|Leon Max Lederman	1
+Ahmed Zewail	Ahmed H. Zewail|Ahmed Hassan Zewail	1
+George Smoot	George Fitzgerald Smoot III|George Fitzgerald Smoot|George F. Smoot	1
+Rudolf Mössbauer	Rudolf L. Mössbauer|Rudolf Ludwig Mössbauer	2
+Gerard 't Hooft	Gerardus 't Hooft|Gerard|Gerardus|Hooft|G. Hooft|G.W. 't Hooft|Gerardus (Gerard) 't Hooft	14
+François Englert		4
+Vera Rubin	Vera C. Rubin|Vera Cooper|Vera Cooper Rubin|Vera Florence Cooper Rubin	1
+Carlo Rubbia		7
+Vandana Shiva		19
+Frits Zernike		14
+Masatoshi Koshiba		17
+Nikolay Basov	Nicolay Gennadijevitj Basov|Nikolay Gennadiyevich Basov	8,11
+Michio Kaku		1
+Yang Chen-Ning	Chen Ning Yang|C. N. Yang|C.N. Yang|Chen-Ning Franklin Yang|Yang Zhenning|杨振宁	1
+John Napier	Ioannes Neper|John Napier of Merchiston	3,20
+Louis de Broglie	Louis Victor Pierre Raymond duc de Broglie|Louis-Victor-Pierre-Raymond, 7th duc de Broglie|Prince Louis-Victor de Broglie	4
+Donna Strickland	D. Strickland|Donna Theo Strickland	18
+Murray Gell-Mann		1
+Leo Esaki	Reona Esaki	17
+Irving Langmuir		1
+Patrick Blackett	Patrick Blackett, Baron Blackett|Patrick Maynard Stuart Blackett	3
+William Alfred Fowler	William Fowler|William Alfred "Willy" Fowler	1
+Freeman Dyson	Freeman J. Dyson|Freeman John Dyson	1,3
+Josiah Willard Gibbs	Gibbs|J. Willard Gibbs|Josiah W. Gibbs	1
+Charles K. Kao	Gao Kun|Charles Kao|Charles Kuen Kao|Kao Kuen|Kuen Kao|Sir Charles Kao Kuen|Sir Charles Kuen Kao	1,3
+Leon Cooper	Leon Neil Cooper	1
+Shuji Nakamura		1,17
+Hendrik Lorentz	Hendrik A. Lorentz|H. A. Lorentz|Hendrik Antoon Lorentz|H.A. Lorentz|Lorentz|H.Lorentz	14
+Peter Higgs	Higgs P|P Higgs|Peter W. Higgs|Peter Ware Higgs	3
+Augustin-Louis Cauchy	Cauchy|Augustin Cauchy	4
+Luis Walter Alvarez	Luis Alvarez|Luis W. Alvarez	1
+James Chadwick	Sir James Chadwick	3,5
+Gerd Binnig	Binnig|Gerd K. Binnig|Gerd Karl Binnig	2
+Ilya Frank	Ilya Mikhailovich Frank	8,11
+Saul Perlmutter		1
+Heinrich Rohrer		9
+Johann Bernoulli	Jean Bernoulli|John Bernoulli	9
+Julian Schwinger	Julian Seymour Schwinger	1
+Willis Lamb	Willis E. Lamb|Willis Eugene Lamb|Willis Lamb, Jr|Willis Lamb, Junior	1
+Augustin-Jean Fresnel	Fresnel|Augustin Fresnel|Frenel Ogyusten Jan	4
+Yoichiro Nambu	Nambu Yoichiro|Nanbu Yoichiro|Yōichirō Nanbu	1,17
+François Arago		4
+Armen Sarkissian	Armen Vardani Sargsian|Armen Vardani Sarkissian	3,11
+Henri Becquerel	Antoine Henri Becquerel	4
+Roy J. Glauber	R.J. Glauber|Roy Jay Glauber	1
+Friedrich Wilhelm Bessel		2
+David J. Wineland	David Jeffrey Wineland	1
+William Gilbert	William Gilberd|William Gilbert of Colchester|William Gylberde	3,5
+Frank Wilczek	Frank A Wilczek|Frank Anthony Wilczek	1
+C. F. Powell	Cecil Powell|Cecil Frank Powell	3
+Dan Shechtman		1
+Antony Hewish		3,5
+Arthur Leonard Schawlow	Arthur L. Schawlow|Arthur Schawlow	1
+Isamu Akasaki	Akasaki Isamu	17
+Ernst Mach	Ernst Mach Jr|Ernst Waldfried Joseph Wenzl Mach	12
+Theophrastus	Theophr.|Theophrastus of Eresos	13
+Felix Klein	F. Klein|Christian Felix Klein|Felix Christian Klein	2,6
+Georg Bednorz	Johannes Bednorz|Johannes Georg Bednorz	2
+Konstantin Novoselov	K S Novoselov|K.S. Novoselov|Kostya S Novoselov|Sir Konstantin Sergeevich Novoselov	3,8,11
+Owen Chamberlain		1
+Ernesto Sabato	Ernesto R. Sabato|Ernesto Roque Sabato
+Louis Néel	Louis Eugène Felix Néel	4
+Willard Libby	Willard F. Libby|Willard Frank Libby	1
+Claude Cohen-Tannoudji	C. Cohen-Tannoudji|Claude Nessim Cohen-Tannoudji	4
+Philip W. Anderson	Philip Anderson|P. Anderson|P. W. Anderson|Philip Warren Anderson	1
+Andre Geim	A Geim|A K Geim|A.K. Geim|Andre K Geim|Andre Konstantin Geim|Andrey Geim|Andrey K. Geim|Sir Andre Konstantin Geim	3,11,14
+James Prescott Joule	J. P. Joule	3,5
+Klaus von Klitzing	von Klitzing|K v Klitzing|K von Klitzing|von Klitzing K	2
+Wilhelm Eduard Weber	Wilhelm Weber	2
+Sheldon Glashow	Sheldon Lee Glashow|Glashow|Sheldon L. Glashow	1
+Lars Onsager	L. Onsager	1,14
+Ivar Giaever	Giaever|Giaever I|I Giaever	1
+Robert Hofstadter		1
+Fred Hoyle	Sir Fred Hoyle	3
+Maurice Wilkins	Maurice H F Wilkins|Maurice Hugh Frederic Wilkins|Maurice Hugh Frederick Wilkins	3,5
+Robert B. Laughlin	Robert Betts Laughlin|Robert Laughlin	1
+Wolfgang Paul		2
+David Thouless	David James Thouless|Thouless, D.|Thouless, D. J.|David J. Thouless	1,3
+André-Marie Ampère	Ampère	4
+Hermann von Helmholtz	Helmholtz|Hermann Ludwig Ferdinand von Helmholtz	2,23
+Carl Gustav Jacob Jacobi	Jacobi|C. G. J. Jacobi|Carl Gustav Jacobi|Carolus Gustavus Iacobus Iacobi|Karl Gustavo Jacobi	2
+Mae Jemison	Mae C. Jemison|Mae Carol Jemison|Mae EL Jemison	1
+Adam Riess	A G Riess|A.G. Riess|Adam G Riess|Adam Guy Riess	1
+Ben Roy Mottelson	B. R. Mottelson|Ben Mottelson|Ben R. Mottelson|Benjamin Roy Mottelson	1,21,22
+Anthony Leggett	Sir Anthony James Leggett|Sir Anthony Leggett|Anthony James Leggett|Anthony J. Leggett	1,3
+Martinus J. G. Veltman	M.J.G. Veltman|Martin Veltman|Martinus Veltman	14
+Joseph von Fraunhofer	Joseph Ritter von Fraunhofer|Joseph v. Frauenhofer
+Polykarp Kusch		1,2
+Takaaki Kajita	T. Kajita|Kajita Takaaki	17
+John C. Mather	John Cromwell Mather|John Mather	1
+Dorothy Hodgkin	Dorothy Crowfoot|Dorothy Mary Crowfoot|Dorothy Crowfoot Hodgkin|Dorothy Mary Crowfoot Hodgkin|Dorothy Mary Hodgkin	3
+Thomas Young	Tomas Yunq	3,5
+William Rowan Hamilton	Hamilton|Hamilton Mathematics Institute|Sir William Rowan Hamilton	3,24
+Karl Weierstrass	Karl Theodor Wilhelm Weierstrass	2
+Horst Ludwig Störmer		2
+Maurice Allais	Maurice Félix Charles Allais	4
+Willard Boyle	Willard S. Boyle|Willard Sterling Boyle	1,18
+K. Alex Müller	Alex Mueller|Karl Alex Müller|Karl Alexander Mueller|Karl Alexander Müller	9
+Kenneth G. Wilson	Kenneth Geddes|Kenneth Geddes Wilson	1
+Sophie Germain	Marie-Sophie Germain	4
+Michel Mayor	M. G. E. Mayor|M. G. Mayor|M. Mayor|Michel G. E. Mayor|Michel Gustave E. Mayor|Michel Gustave Mayor|Michel Gustave Édouard Mayor	9
+Annie Jump Cannon	AJ Cannon	1
+Jerome Isaac Friedman	Jerome Friedman|Jerome I. Friedman	1
+Burton Richter		1
+Richard Adolf Zsigmondy	Richard Zsigmondy|Amiko di LaVereso	12
+Kip Thorne	Dr. Kip Thorne|K.S. Thorne|Kip Stephen Thorne|Kip S. Thorne	1
+Hiroshi Amano		17
+Georg Ohm	Georg Simon Ohm	2
+Jean-Baptiste Biot		4
+Theodor W. Hänsch	Hänsch TW|Hänsch, Theodor W.|T. W. Hänsch|Ted Hänsch|Th. W. Hänsch|Theo Hänsch|Theodor Haensch|Theodor Hansch|Theodor W. HAENSCH	1,2
+Wolfgang Ketterle		2
+Joseph Hooton Taylor Jr.	Joseph H. Taylor|Joseph Hooton Taylor	1
+Heinrich Wilhelm Matthias Olbers	Olbers's paradox Pallas Vesta|Heinrich Olbers|Heinrich Wilhelm Olbers	2
+Mileva Marić	Mileva Einstein|Mileva Marić Einstein	2
+Serge Haroche		4
+John Hasbrouck Van Vleck	John van Vleck|J. H. van Vleck|John H. Van Vleck	1
+Russell Alan Hulse	Russell Hulse|Russell A. Hulse	1
+Frederick Reines		1
+William Daniel Phillips	Bill Phillips|William D Phillips	1
+Siméon Denis Poisson	Denis Poisson	4
+Franz Boas	Father of American Anthropology|Franz Uri Boas	1,2
+Arthur Ashkin		1
+Steven Weinberg		1
+Werner von Siemens	Ernst Werner Siemens|Ernst Werner von Siemens	2,23
+Manfred Eigen		2
+Ernst Abbe	Ernst Karl Abbe	2
+Kai Siegbahn	Manne Kai Siegbahn	15
+Samuel C. C. Ting	Samuel Chao Chung Ting|Samuel Ting	1
+Toshihide Maskawa	Masukawa Toshihide|Toshihide Masukawa	17
+Makoto Kobayashi		17
+W. J. M. Rankine	W. J. Macquorn Rankine|William John Macquorn Rankine	3
+Theodor Svedberg	Theodor Svedburg	15
+John Robert Schrieffer	J. Robert Schrieffer|John R. Schrieffer|John Schrieffer	1
+Leo Szilard		1,2,10
+Pierre-Gilles de Gennes	De Gennes, P.-G.|P. de Gennes|Pierre deGennes	4
+Anders Jonas Ångström	Anders Ångström|Angstrom	15
+Nikolay Semyonov	Nikolai Nikolaevich Semenov|Nikolay Nikolaevich Semenov|Nikolay Nikolayevich Semyonov	8,11
+Nevill Mott	N. F. Mott|Sir Nevill Francis Mott|Sir Nevill Mott|Nevill Francis Mott	3,5
+William Crookes	Sir William Crookes	3
+Joseph Henry		1
+George de Hevesy	George Charles de Hevesy|György Bischitz	10,15
+Duncan Haldane	F. Duncan Haldane|F. Duncan M. Haldane|F.D.M. Haldane|Frederick D. Haldane|Frederick Duncan Michael Haldane	3
+J. Michael Kosterlitz	Mike Kosterlitz|John Kosterlitz|John M. Kosterlitz|Michael Kosterlitz|John Michael Kosterlitz	1,3
+Chien-Shiung Wu	Chieng-Shiung Wu|Wu Chien Shiung|Wu Jianxiong	1
+Svante Arrhenius	Svante August Arrhenius|Arrhenius	15
+George Gamow	Georgy Gamov|George Gammoff|Georgy Antonovich Gamov	1,8,11
+Norman Ramsey Jr.	Norman Foster Ramsey|Norman Ramsey|Norman F. Ramsey Jr.|Norman Foster Ramsey Jr.	1
+Hugh David Politzer	H. David Politzer|Hugh Politzer	1
+George E. Smith	George Smith|George Elwood Smith	1
+Robert Coleman Richardson	Bob Richardson	1
+Daniel C. Tsui	Daniel Chee Tsui	1
+James Cronin	James Watson Cronin	1
+Richard E. Taylor	Richard Taylor|Richard Edward Taylor	18
+John L. Hall	John Hall|John Lewis Hall	1
+Gilbert N. Lewis	Gilbert Newton Lewis|Gilbert Lewis	1
+Jocelyn Bell Burnell	Dame Jocelyn Bell|Dame Jocelyn Bell Burnell|Dame Susan Jocelyn Bell Burnell|Jocelyn Bell Burnel|Susan Jocelyn Bell|Susan Jocelyn Bell Burnell|Jocelyn Bell	3
+Oliver Heaviside		3
+Nicéphore Niépce	Joseph Nicéphore Niépce|Joseph Nicéphore Niepee|Joseph Niepce|Nikifor Niėps|Zhozef Nisefor Nʹeps|J.-N. Niepce	4
+Andrew Huxley	A. F. Huxley|Andrew Fielding Huxley|Sir Andrew Fielding Huxley|Sir Andrew Huxley	3,5
+Arthur B. McDonald	Arthur McDonald|Arthur Bruce McDonald	18
+John Herschel	J. F. W. Herschel|John F. W. Herschel|John Frederick Herschel|Sir John Frederick William Herschel|Sir John Herschel|John Frederick William Herschel	3,5
+Mikhail Lomonosov	M. B. Jiomohocob|M. V. Lomonosov|M.B.Jiomohocob|Michaelis, Lomonosow|Michail V. Lomonossov|Michailas Vasiljevičius Lomonosovas|Mikhail Vasil'yevich Lomonosov|Mikhail Vasilʹevich Lomonosov|Mikhail Vassil’evich Lomonosov	8
+Hans Georg Dehmelt		1,2
+Gerhard Ertl	Ertl|Ertl G|Ertl G. L.|Ertl GL|G Ertl|G L Ertl|Gerhard L Ertl|Gerhard Ludwig Ertl	2
+Herbert Kroemer		1,2
+Raymond Davis Jr.		1
+Eric Allin Cornell	E A Cornell|E.A. Cornell|Eric A Cornell|Eric Cornell	1
+Carl Wieman	C. E. Wieman|Carl E. Wieman|Carl Edwin Wieman	1
+Val Logsdon Fitch	Val Fitch|Val L. Fitch	1
+Jack Steinberger	J. Steinberger|Hans Jakob Steinberger	1,2,9
+Melvin Schwartz		1
+Henry Way Kendall	Henry Kendall|Henry W. Kendall	1
+James Rainwater	Leo James Rainwater|Leo Rainwater	1
+Jim Peebles	James Peebles|J. Peebles|P. J. Peebles|P. James E. Peebles|P. James Peebles|P. Peebles|Peebles, P. J. E. (Phillip James Edwin)|Phillip James Edwin Peebles	1,18
+Rainer Weiss	Rainer "Rai" Weiss|Rai Weiss	1
+Otto von Guericke	Otto von Gericke	2
+Bertram Brockhouse	Bertram Neville Brockhouse	18
+Max Delbrück	Max Ludwig Henning Delbrück	1,2
+David Brewster	Brewster|Sir David Brewster	3,20
+Gennady Zyuganov	Gennady Andreyevich Zyuganov|Gennadiy Ziuganov|Геннадий Андреевич Зюганов	8,11
+Émilie du Châtelet	Gabrielle-Emilie du Châtelet-Lomont|Marquise de Châtelet|Marquise de Du Châtelet	4
+Robert S. Mulliken	R. S. Mulliken|Robert Sanderson Mulliken	1
+Shen Kuo	Weng|Cunzhong|Shen Gua
+Jaroslav Heyrovský	Jaroslav Viktor Leopold Heyrovský
+Fritz Pregl	Friderik Pregl|Mihael Raimund	12,16
+Alain Aspect		4
+Hans Christian Ørsted	Hans Christian Oersted	21,22
+Isidor Rabi	I. I. Rabi|Israel Isaac Rabi|Isidor Isaac Rabi	1,16
+David Lee	David Morris Lee	1
+Gaspard-Gustave de Coriolis	Gaspard-Gustave Coriolis|Gustave Coriolis|Gustave Gaspard de Coriolis	4
+Douglas Osheroff	Douglas Dean Osheroff	1
+Allan MacLeod Cormack	Allan Cormack|Allan M. Cormack|Allan McLeod Cormack	1
+Igor Kurchatov	I. V. Kurchatov|Igor Vasil’evich Kurchatov|Igor Vasilyevich Kurchatov|Kurchatov	8,11
+Vladimir Arnold	V. I. Arnol'd|V.I. Arnol'd|Vladimir Igorevich Arnol'd	8,11
+Joseph Black		3,20
+Gustav Fechner	Gustav Theodor Fechner	2
+Edwin McMillan	E. M. McMillan|Edwin M. McMillan|Edwin Mattison McMillan	1
+Gustave Le Bon		4
+Gustav Kirchhoff	Gustav Robert Kirchhoff	2
+Stefan Hell	Hell S|Hell S. W.|Hell SW|Hell, Stefan|S Hell|S W Hell|Stefan W Hell|Stefan Walter Hell	2
+Carl Zeiss		2
+Archytas	Archytas of Tarentum	13
+Clifford Shull	Clifford Glenwood Shull	1
+Stanisław Ulam	Stanisław Marcin Ulam	1,25
+Anne L'Huillier	L'Huillier|Anne L’Huillier Wahlström|L'Huillier A	4,15
+Christian Wolff	Christian von Wolff|Johann Christian von Wolff	2
+Athanasius Kircher	Kircher|Athanasius Kircher SJ|Father Kircher|Fr. Athanasius Kircher|Pere Kircher	2
+Walter Gilbert	Wally Gilbert	1
+Joseph Rotblat	Sir Joseph Rotblat	3,25
+Gaston Bachelard	G. Bachelard	4
+Alec Todd	Alexander Robert Todd, Baron Todd|Alexander Robertus Todd|Sir Alexander Robertus Todd|Alexander Todd, Baron Todd|Alexander Todd	3
+Lazare Carnot	Nicolas Carnot|Lazare-Nicolas-Marguerite Carnot	4
+Jagadish Chandra Bose	Jagadis Chunder|Sir Jagadish Chandra Bose|Acharya Jagariis Chunder Bose
+Shinya Yamanaka	Shinya_Υamanaka	17
+Anton Zeilinger	Zeilinger|Zeilinger A	12
+Michael Levitt	Levitt|Levitt M|M Levitt	1,3
+John B. Goodenough	Goodenough|John Goodenough|Goodenough J|Goodenough J. B.|Goodenough JB|J B Goodenough|J Goodenough|John Bannister Goodenough	1
+Gérard Mourou	G Mourou|Gérard A. Mourou|Gérard Albert Mourou	4
+Pierre Gassendi		4
+Paul Flory	P J Flory|P.J. Flory|Paul J Flory|Paul John Flory	1
+Johann Heinrich Lambert	Jean-Henri Lambert	2,4
+John Archibald Wheeler	J Wheeler|J.A. Wheeler|John A. Wheeler|John Wheeler	1
+Gaspard Monge	Gaspard Monge Peluse|Gaspard, comte de Peluse Monge	4
+George Emil Palade		1
+Georg von Békésy	György Békésy	1,10
+Marin Mersenne	Mersenne|le Pere Mersenne|Marin Mersennus	4
+Aleksandr Popov	Alexander Popov|Alexander Stepanovich Popov|Aleksandr Stepanovich Popov	8
+Jan Oort	J. Oort|J.H. Oort|Jan Hendrik Oort	14
+Barry Barish	B.C. Barish|Barry C Barish|Barry Clark Barish	1
+Sidney Altman		1,18
+Brian Kobilka	B K Kobilka|B Kobilka|Brian K Kobilka|Brian Kent Kobilka|Kobilka B|Kobilka B. K.|Kobilka BK	1
+Conrad Gessner	Gesner|Konrad von Gesner|Conrad Gesner|Conrad von Gesner|Conradus Gesnerus|Konrad Gesner|Konrad Gessner	9
+William Lassell		3,5
+Bernard Katz	Bernhard Katz|Professor Sir Bernard Katz|Sir Bernard Katz	2,3
+Posidonius	Poseidonios|Posidonius of Apamea	13
+Luis Federico Leloir	Luis F. Leloir|Luis Leloir	4
+Hans Geiger	H. Geiger|Hans Gengar|Johannes Wilhelm Geiger	2,6
+Walter Kohn		1,12,18
+James Jeans	Sir James Hopwood Jeans|J H Jeans|J.H. Jeans|James H Jeans|Sir James Jeans|James Hopwood Jeans	3
+Paul Langevin		4
+Sofya Kovalevskaya	Sofya Vasilyevna Kovalevskaya|Sofia Kovalevskaia|Sofia Kovalevskaja|Sofia Kovalevsky|Sofja Kovalevskaia|Sofja Kovalevskaja|Sofja Kovalevskaya|Sofja Kovalevsky|Sofya Kovalevskaia	8,15
+John Hopfield	Hopfield|John J. Hopfield|John Joseph Hopfield	1
+Pierre Louis Maupertuis	de Maupertuis,P.L.M.|Pierre Louis Moreau de Maupertuis	4
+Alan J. Heeger	Alan Heeger|Alan Jay Heeger	1
+Paul Lauterbur	Paul Christian Lauterbur|Paul C. Lauterbur|Lauterbur|Lauterbur P|Lauterbur P. C.|Lauterbur PC|P C Lauterbur|P Lauterbur	1
+Andrew Fire	Andrew Z Fire|Andrew Zachary Fire	1
+Alexander Friedmann	Friedmann|Alexander Alexandrovich Friedman|Alexander Alexandrovich Friedmann|Alexandr Alexandrovich Friedmann	8,11
+John Pople	Sir John Anthony Pople|John Anthony Pople	3
+John Polanyi	John C Polanyi|John Charles Polanyi	2,10,18
+Sir George Stokes, 1st Baronet	George Stokes|Sir George Gabriel Stokes|Sir George Gabriel Stokes, 1st Baronet|Sir George Stokes|George Gabriel Stokes	3,24
+James Dewar	Sir James Dewar	3,20
+Imre Lakatos	Imre Lipschitz|Lakatos Imre	3,10
+William E. Moerner	WE Moerner|William Esco Moerner|William Moerner	1
+Laura Bassi	Laura Bassi Veratti|Laura Maria Caterina Bassi|Laura Maria Caterina Bassi Veratti	7
+Valdis Dombrovskis
+Denis Papin		4
+Hippolyte Fizeau	A. H. L. Fizeau|Armand Hippolyte Louis Fizeau|Hippolyte Louis Fizeau|Louis Armand Hippolyte Fizeau	4
+Gordon Moore	Gordon Earle Moore|Gordon E. Moore	1
+Peter Mansfield	Sir Peter Mansfield	3,5
+Mary Somerville	Mary Fairfax|Mary Fairfax Greig Somerville|Mary Fairfax Somerville|Mary Greig|Mary Sommerville|Mrs. Mary Somerville	3,20
+Odd Hassel
+Roger Joseph Boscovich	Rudjer J. Boškovic|Rugjer Josip Bošković|Ruđer Josip Bošković
+Avempace	Abenpace|Ibn Bâjja|Abempace
+Josef Stefan	Jožef Stefan
+Albert A. Michelson	A. A. Michelson|Albert Michelson|Albert Abraham Michelson	1
+Edward Witten	Ed Witten	1
+Émile Borel	Felix Edouard Justin Emile Borel	4
+Gerald Edelman	Gerald M. Edelman|Gerald Maurice Edelman	1
+Godfrey Hounsfield	Godfrey N. Hounsfield|Godfrey Newbold Hounsfield|Sir Godfrey Newbold Hounsfield	3,5
+Karl Schwarzschild	Karl Scharzschild	2
+Eadweard Muybridge	Helios|E. J. Muybridge|Eadweard J. Muybridge|Eadweard James Muybridge|Eduardo Santiago Muybridge|Edward James Muggeride|Edward James Muggeridge|Edward Muggeridge|Muybridge Eadweard J.	1,3,5
+William Hyde Wollaston		3,5
+John Clauser	John F. Clauser|John Francis Clauser	1
+Eric Betzig	Betzig E|R. Eric Betzig|Robert Eric Betzig	1
+Andrius Kubilius		11
+Gerhard Herzberg	Gerhard Heinrich Friedrich Otto Julius Herzberg	2,18
+Johann Deisenhofer		1,2
+Fritz Zwicky		9
+Isaac Barrow		3,5
+Emil Lenz	Heinrich Lenz|Emil Khristianovich Lenz|Heinrich Friedrich Emil Lenz	2,8
+Henry Moseley	Henry Gwyn Jeffreys Moseley	3,5
+Hermann Oberth	Hermann Julius Oberth	2
+Lee de Forest		1
+Marcellin Berthelot	Pierre Eugène Berthelot|Pierre Eugene Marcellin Berthelot|Marcelin Berthelot|M. Berthelot	4
+Giorgio Parisi	Parisi|G Parisi|Parisi G	7
+Ferenc Krausz	F. Krausz|Krausz Ferenc|F. Kraus|Frentz Kraus|Kraus, Frenç	10,12
+Philipp Lenard	Philipp Eduard Anton von Lenard|Philipp von Lenard	2,10
+Georges-Louis Leclerc, Comte de Buffon	Comte de Buffon|George Louis le Clerc de Buffon|George Louis Leclerc, Comte de Buffon|Georges-Louis Buffon|Georges-Louis-Leclerc de Buffon|Georges-Louis-Leclerc de Buffon (comte)|Louis Leclerc|Buffon	4
+Javier Solana	Francisco Javier Solana de Madariaga|Javier Solana Madariaga|Francisco Javier Solana Madariaga
+Moritz Schlick	Friedrich Albert Moritz Schlick	2
+Osborne Reynolds		3
+Liu Gang	Gang Liu	1
+Charles-Augustin de Coulomb		4
+Alexis Clairaut	Alexis Claude Clairaut	4
+Jean-Victor Poncelet		4
+Johann Jakob Balmer	Johann Balmer	9
+Tjalling Koopmans	Tjalling Charles Koopmans|T. C. Koopmans	1,14
+Julius von Mayer	Mayer Yulius Robert|Julius Robert von Mayer|Robert von Mayer|Robert Mayer	2
+Andrew S. Tanenbaum	Andrew Stuart "Andy" Tanenbaum|Andrew Stuart Tanenbaum|Andrew Tanenbaum|Andy Tanenbaum	1,14
+Lothar Meyer	Julius Lothar Meyer|Julius Lothar von Meyer	2
+George Biddell Airy	George Airy|Sir G. B. Airy|Sir George Biddell Airy	3,5
+Yakov Zeldovich	Ya. B. Zel'dovich|Yakov Borisovich Zel'dovich|Zel'dovich Ya. B.|Zel'dovich Yakov Borisovich	11
+John Clarke	Clarke, John	3
+Milutin Milanković
+Dudley R. Herschbach	Dudley Herschbach|Dudley Robert Herschbach	1
+Akio Morita		17
+E. Donnall Thomas	Don Thomas|E. D. Thomas|Edward Donnall Thomas	1
+Pierre Agostini	P. Agostini|Pierre A. Agostini	4
+Johan Gadolin		15
+Émile Clapeyron	Benoit Paul Emile Clapeyron	4
+Homi J. Bhabha	Homi Bhabha|Homi Jehangir Bhabha	19
+John Tyndall	John Tyndal	3,24
+Simon Stevin
+Evangelista Torricelli		7
+Brian Greene	Brian Randolph Greene	1
+Klaus Hasselmann	Klaus Ferdinand Hasselmann|K. F. Hasselmann	2
+Michel Eugène Chevreul	Michel Eugene Chever	4
+James Van Allen	J. A. Van Allen|James Alfred Van Allen|James A. Van Allen	1
+Stanislav Shushkevich	Stanislav Stanislavavich Shushkievich|Stanislaw Shushkievich	11
+Pierre Janssen	G. Janssen|Jules Janssen (1824-1907)|P.J.C. Janssen|Pierre Jules Cesar Janssen|Pierre Jules César Janssen (1824-1907)|Jules Janssen	4
+Adolphe Quetelet	Quetelet|Adolphe Lambert Jacques Quetelet|Lambert Adolphe Jacques Quetelet
+John William Strutt, 3rd Baron Rayleigh	3rd Baron Rayleigh|Lord Rayleigh|John William Strutt|John Strutt, Lord Rayleigh	3,5
+Robert Millikan	R. A. Millikan|Robert A. Millikan|Robert Andrews Millikan	1
+Carl Friedrich von Weizsäcker	Carl Friedrich Freiherr Weizsäcker|Carl Friedrich Weizsäcker	2
+Joseph Plateau	Joseph Antoine Ferdinand Plateau|Joseph-Antoine Plateau
+Theodore von Kármán		1,2,6,10
+Robert Noyce	Robert N. Noyce|Robert Norton Noyce	1
+Antonio Meucci	Antonio 'Santi Giuseppe' Meucci	1,7
+William Huggins	Sir William Huggins	3
+David Bohm	David Joseph Bohm	1,3
+Subhash Kak	Subhash C. Kak	19
+William Buckland	Buckland|Buckand	3,5
+Joseph Louis Gay-Lussac	Joseph-LGuy-Lussac|Joseph Gay-Lussac|Joseph Louis Gay–Lussac|Louis Gay Lussac|Louis Joseph Gay Lussac	4
+Arthur Compton	Arthur H. Compton|Arthur Holly Compton	1
+Lazzaro Spallanzani	Lazaro Spallanzani|Spall.|L. Spallanzani	7
+Nicole Oresme		4
+Valentin Glushko	Valentín Petróvich Gluchko|Valentin Petrovich Glushko	11
+Nicanor Parra	Nicanor Segundo Parra Sandoval
+Paul Ehrenfest	P. Ehrenfest	12,14
+Alexey Ekimov	Aleksey Yekimov|Alexei Ekimov|Alexei I. Ekimov|Alexei Ivanovich Ekimov|Alexei Ivanovich Yekimov|Alexei Yekimov	1,8,11
+Maria Goeppert Mayer	Maria Mayer|Maria G. Mayer|Maria Gertrude Goeppert Mayer|Maria Göppert|Maria Göppert-Mayer|M. Göppert‐Mayer	1,2
+Lawrence Bragg	William Lawrence Bragg	3
+Christian Doppler	Christian Andreas Doppler|Doppler|Christian Dopplerr	12
+Otto Schmidt	Otto Yulyevich Shmidt	8,11
+Louis E. Brus	Louis Brus|Louis Edward Brus	1
+Vito Volterra		7
+Margaret Cavendish, Duchess of Newcastle-upon-Tyne	Margaret Lucas|Margaret Cavendish|Duchess of Newcastle Margaret Cavendish|Margaret Cavendish Newcastle|Margaret Cavendish, Duchess of Newcastle|Margaret Duchess of Newcastle	3,5
+Willebrord Snellius	Snellius|Snell|W. Snellius (Snel van Royen)|Willebrord Snel|Willebrord Snel van Royen|Willebrord Snell|Willebrordus Snellius	14
+Jan Baptist van Helmont	Jan Baptista van Helmont|Jean Baptist van Helmont|Jean Baptiste van Helmont|Johann Baptist van Helmont
+Johannes Rydberg	Janne Rydberg|Johannes Robert Rydberg	15
+Willem de Sitter	W. de Sitter	14
+Henry Fox Talbot	William Henri Fox Talbot|Fox Talbot|H. Fox Talbot|Henri Fox Talbot|Vilʹi︠a︡m Genri Foks Talbot|Viliam Genri Foks Talbot|William Fox Talbot|William Henry Talbot|William Henry Fox Talbot	3
+John M. Martinis	John Matthew Martinis|John Martinis|J M Martinis|Martinis, John Matthew	1
+Loránd Eötvös	Eotvos Lorand	10
+C. P. Snow	Lord Snow|Baron Snow of Leicester|Charles Percy Snow|Charles Percy Snow, Baron Snow	3,5
+Mikhail Ostrogradsky	Mikhail Vasilievich Ostrogradsky|Mikhail Vasilyevich Ostrogradsky	8
+Pavel Florensky	Pavel Aleksandrovich Florensky|Pavel Alexandrovich Florensky	8,11
+Pyotr Kapitsa	Peter Kapitza|Pyotr Leonidovich Kapitsa	8,11
+Friedrich Mohs	Carl Friedrich Christian Mohs|Emanuel Friedrich Carl Christian Mohs	2
+J. D. Bernal	Desmond Bernal|John Bernal|John Desmond Bernal	3,24
+Colin Maclaurin	Colin M'laurine	3,20
+Rexhep Meidani	Rexhep Qemal Meidani
+Charles Wheatstone	Sir Charles Wheatstone	3
+Michel Devoret	M. H. Devoret|Michel Henri Devoret	4
+Heike Kamerlingh Onnes	H. K. Onnes|H. Kamerlingh Onnes	14
+Hans Lipperhey	Hans Lippershay|Hans Lippersheim|Hans Lippershey	2,14
+Robert Grosseteste	Robert of Lincoln|Bishop Grosthead|Robert Capito|Robert de Lincoln|Robert Greathead|Robert Groshead|Robert Grossatesta|Robert Grosse-Tete|Robert Grossestus	3,5
+Daniel Rutherford	Professor Daniel Rutherford|Rutherf.	3
+John Vincent Atanasoff	John V. Atanasoff	1
+Étienne-Louis Malus		4
+Francis Halzen	Francis Louis Halzen|Francis L Halzen|F. Halzen	1
+William Whewell	Reverend William Whewell	3,5
+Hertha Ayrton	Hertha Marks Ayrton|Phoebe Sarah Hertha Ayrton|Phoebe Sarah Hertha Marks|Phoebe Sarah Marks	3,5
+Yuri Oganessian	Yu. Ts. Oganessian|Yuri Tsolakovich Oganessian|Juri Zolakowitsch Oganessian|Juri Oganessian	8,11
+George Francis FitzGerald	George F. FitzGerald|George FitzGerald	3,24
+Johannes Diderik van der Waals	J.D. van der Waals|Johannes van der Waals	14
+Max von Laue	Max Theodor Felix von Laue|Max Felix Theodor von Laue|Max Laue	2
+Hideki Yukawa	Yukawa Hideki	17
+Jean Le Rond d'Alembert	D'Alembert|Jean Le Rond|Jean Le Rond d' Alembert|Jean-Baptiste Le Rond d'Alembert	4
+Meghnad Saha	Meghmad Saha|Prof. Meghnad Saha	19
+Valery Legasov	Valeri Alekseevich Legasov|Valery Alekseyevich Legasov|Valery Alexeyevich Legasov	11
+Horace Bénédict de Saussure	Horace B. de Saussure|Sauss.	4
+Leonard Susskind	Susskind|L. Susskind|Lenny Susskind	1
+Ernst Chladni	Ernst Florens Friedrich Chladni|Friedrich Chladni	2
+Benjamin Thompson	Benjamin Rumford Graf von|Benjamin Thompson, Count Rumford|Benjamin, comte de Rumford|Benjamin, Count Rumford|Benjamin, Graf von Rumford|Count Rumford|Count Rumford Benjamin Thompson|Reichsgraf von Rumford Benjamin|Sir Benjamin Thompson	1,3
+Kazimierz Marcinkiewicz		25
+Otto Robert Frisch	Otto Frisch|Otto R. Frisch	3,12
+Hermann Grassmann	Hermann Günther Grassmann	2
+Howard H. Aiken	Howard Aiken|Howard Hathaway Aiken	1
+Aleksandr Lyapunov	Aleksandr Mikhailovich Lyapunov	8
+Edme Mariotte		4
+Abram Ioffe	Abram Fedorovich Ioffe|Abram Joffe	8,11
+Samuel Langley	Samuel Pierpont Langley|Samuel Pierpont Langley (1834-1906)	1
+Edwin Howard Armstrong	Edwin Armstrong|Edward Howard Amstrong	1
+Francis Beaufort	F. Beaufort|Rear-Adm. Sir Francis Beaufort|Sir Francis Beaufort	3,24
+John Stewart Bell	J. S. Bell|John S. Bell	3,24
+Maurice Wilkes	Maurice V. Wilkes|Maurice Vincent Wilkes|Sir Maurice Vincent Wilkes	3
+Norman Lockyer	Joseph Norman Lockyer|Sir Joseph Norman Lockyer	3,5
+Henry Draper		1
+Auguste Piccard	Auguste Antoine Piccard	9
+Élie Cartan	E. Cartan|Elie Joseph Cartan	4
+Angelo Secchi	Pietro Angelo Secchi	7
+Thomas Harriot	Thomas Hariot	3,5
+Abdul Qadeer Khan	A. Q. Khan|Father of Pakistan's atomic|weapons program	19
+Sergey Vavilov	Sergei Ivanovich Vavilov|Sergey Ivanovich Vavilov|Vavilov Sergei Ivanovich|Vavilov, S.I.	8,11
+Michel Chasles	Michel Floréal Chasles	4
+Karl Guthe Jansky	Karl Jansky	1
+Thomas Graham		3
+Francis Collins	F. S. Collins|Francis S Collins|Francis Sellers Collins	1
+Dario Amodei		1
+Sviatoslav Vakarchuk	Svyatoslav Vakarchuk	11
+William Henry Bragg		3
+Klaus Fuchs	Emil Julius Klaus Fuchs|Klaus Emil Julius Fuchs	3
+Nikolay Zhukovsky	Nikolai Egorovich Zhukovskii|Nikolai Zhukovsky|Nikolay Yegorovich Zhukovsky|Zhukovskiĭ, Nikolaĭ Egorovich, 1847-1921|Nicolai Egorovich Joukowsky	8
+Ingrid Daubechies	Baroness Ingrid Daubechies	1
+Anatoly Fomenko	Fomenko|Anatoly T. Fomenko|Anatoly Timofeevich Fomenko	8,11
+Stephen Wolfram		1,3
+Pierre Méchain	Pierre François André Méchain	4
+Claude-Louis Navier	Claude Louis Marie Henri Navier	4
+Ernst Heinrich Weber		2
+Anthemius of Tralles	Anthemios of Tralles|Anthemius	13
+Mathurin Jacques Brisson	Brisson|Briss.	4
+René Antoine Ferchault de Réaumur	Réaumur	4
+Vikram Sarabhai	Vikram Ambalal Sarabhai|Vikram Ambalal Sarabhai Jain	19
+Piet Hein	Kumbel	21,22
+Tullio Levi-Civita		7
+Ash Carter	Ashton B. Carter|Ashton Baldwin "Ash" Carter|Ashton Baldwin Carter|Ashton Carter	1
+Victor Weisskopf	V. F. Weisskopf|V.F. Weisskopf|Victor Frederick "Viki" Weisskopf|Victor Frederick Weisskopf|Victor Frederik Weisskopf	1,12,16
+Brian Cox	Brian Edward Cox|Brian E. Cox	3,5
+Lawrence Krauss	Lawrence Maxwell Krauss|Larry Krauss|Lawrence M. Krauss	1
+Fritjof Capra		1,12
+Jacques Charles	J.A.C. Charles|Jacques Alexandre César Charles	4
+Julius Plücker		2
+Oskar Lafontaine		2
+Mihajlo Pupin	Michael I. Pupin|Michael Idvorsky Pupin|Michael Pupin|Mihajlo Idvorski Pupin	1
+Ambrose Fleming	John Fleming|Sir John Ambrose Fleming|Xhon Fleming|John Ambrose Fleming	3,5
+Vladimir K. Zworykin	Vladimir Kosma Zworykin|Vladimir Kosmich Zvorykin|Vladimir Kosmich Zworykin|Vladimir Koz'mich Zworykin|Vladimir Zworykin|Wladimir Kosmitsch Zworykin	1,8
+Albert Marth		2
+George Ellery Hale	George Hale	1
+David Brin	Glen David Brin	1
+Francesco Maria Grimaldi	Francesco Maria Grimaldi, SJ	7
+Ronald McNair	Ronald Erwin McNair	1
+Martin Rees	Baron Rees of Ludlow|Lord Martin Rees|Rees M. J.|Sir Martin Rees|Martin J. Rees|Martin John Rees	3
+Lex Luthor	Alexander Joseph "Lex" Luthor|Alexander Joseph Luthor|Alexander Luthor	1
+Dennis Gabor	Denis Gabor	3,10
+Jacobus Henricus van 't Hoff	J.H. van 't Hoff|Jacobus Henricus|Jacobus van't Hoff|Jacobus van 't Hoff|Jacobus H. van 't Hoff|Jacobus Henricus van't Hoff	14
+James Franck		1,2,6
+Gordon Freeman	The Freeman|Mr. Freeman|Anticitizen One|Dr. Freeman|The One Free Man|Dr. Gordon Freeman
+Gabriel Cramer	Cramer
+Isidore of Miletus	Isidore I of Miletus|Isidore of Miletus the Elder|Isidoros of Miletus|Isidorus of Miletus	13
+Pierre Duhem	Pierre Maurice Duhem|Pierre Maurice Marie Duhem	4
+Edmond Becquerel	Alexandre Edmont Becquerel|Alexandre-Edmond Becquerel|E. Becquerel	4
+Oleg Deripaska	Oleg V. Deripaska|Oleg Vladimirovich Deripaska	8
+Alan Guth	Alan H. Guth|Alan Harvey Guth	1
+George Green		3
+Antoine César Becquerel	Antoine Caesar Becquerel	4
+Tracy Caldwell Dyson	Tracy Ellen Caldwell	1
+Ene Ergma
+Ettore Majorana	Ettore Maiorana|Majorana, Ettore	7
+Lisa Randall	Dr. Lisa Randall|Lisa Joy Randall	1
+Nikolaus Joseph von Jacquin	Nicolaus Joseph von Jacquin|Jacq|Jacquin|Miklós József Jacquin|Nicolas Joseph von Jacquin|Nikolaus Joseph Freiherr von Jacquin|Nikolaus Joseph Jacquin|Nikolaus von Jacquin|Nicolás Joseph Jacquin
+Wilhelm Ostwald	Wilhelm Friedrich Ostwald|Friedrich Wilhelm Ostwald	2,8
+Fabiola Gianotti		7
+Rudolf Peierls	R.E. Peierls|Rudolf Ernst Peierls|Sir Rudolf Ernst Peierls|Sir Rudolph Ernst Peierls	2,3
+Hans Reichenbach		1,2
+Johannes Nicolaus Brønsted	Johannes Brönsted	21,22
+Jacobus Kapteyn	J. C. Kapteijn|Jacobus Cornelius Kapteijn|Jacobus Cornelius Kapteyn	14
+Victor Regnault	Henri-Victor Regnault|V. Regnault	4
+Eunice Newton Foote	Eunice Foote|Eunice Newton	1
+Strato of Lampsacus	Straton of Lampsakos	13
+Pierre Bouguer		4
+Edward W. Morley	Edward Morley|E. W. Morley|Edward Williams Morley	1
+Rolf Maximilian Sievert	Rolf Sievert	15
+C. N. R. Rao	C.N.R. Rao|Chintamani Nagesa Ramachandra Rao	19
+Nikolay Bogolyubov	Nikolay Nikolayevich Bogolyubov|Bogoliouboff, Nicolas|Bogolioubov, Nicolas|Bogoliuboff, Nicolas|Bogoliubov, N. N.|Bogolubov, N. N.|Bogolyubov Nikolai Nikolaevich|N. N. Bogoli︠u︡bov|Nikolai Nikolaevic Bogoljubov	8,11
+Walther Nernst	Walther Hermann Nernst	2,6
+Frederick Soddy		3,5
+Georg Christoph Lichtenberg	Conrad Photorin	2
+Pascual Jordan	Ernest Pascual Jordan	2
+Pieter van Musschenbroek	Petrus van Musschenbroek|P. van Musschenbroeck|P. van Musschenbroek|Peter van Musschenbroek	14
+Vladimir Shukhov	V. G. Shukhov|Vladimir G. Šuchov|Vladimir Grigorievich Shukhov|Vladimir Grigoryevich Shukhov|Vladimir Grigoryevich Choukhov	8,11
+Johann Josef Loschmidt	Jan Josef Loschmidt|Joseph Loschmidt	12
+Ida Noddack	Ida Tacke-Noddack	2
+Michael P. Anderson	Michael Phillip Anderson	1
+John Philoponus	Johannes Philoponus|Philoponus
+Arpad Elo	Elo|Arpad Emmerich Elo	1,10
+Gabriel Lamé		4
+Charles Marie de La Condamine	Cond.	4
+Yuri Kondratyuk	Aleksandr Shargei|Alexander Shargei|Alexandr Shargei|Yuri Vasilievich Kondratyuk|Yuri Vasilyevich Kondratyuk	8,11
+Rosalyn Sussman Yalow	Rosalyn Yalow|Rosalyn S. Yalow	1
+Carl Runge	Carl David Tolmé Runge	2
+Christian Heinrich Friedrich Peters	Christian Peters|C H F Peters|C.H.F. Peters|Christian H F Peters|Christian H.F. Peters	1,2,21,22
+Johann Wilhelm Ritter	Johann W. Ritter	2
+Walter Cunningham	Ronnie Walter "Walt" Cunningham|Walt Cunningham|Ronnie Walter Cunningham	1
+Hermann Bondi	Austrian scientist|Sir Hermann Bondi	3,12
+Mildred Dresselhaus	Dresselhaus|M. Dresselhaus|M. S. Dresselhaus|M. Spiewak|Mildred S. Dresselhaus|Mildred Spiewak|Mildred Spiewak Dresselhaus|Millie Dresselhaus	1
+Friedrich Hund	Friedrich Hermann Hund	2
+Jacques Charles François Sturm	Charles-François Sturm|Charles Sturm	4,9
+Ivars Godmanis
+Heinrich Gustav Magnus	Heinrich Magnus	2
+Mstislav Keldysh	Mstislav Vsevolodovich Keldysh	8,11
+Pierre Louis Dulong		4
+Jean-François Pilâtre de Rozier		4
+John Frederic Daniell		3,5
+René Just Haüy	Haüy R J|R. J. Haüy	4
+Christer Fuglesang	Arne Christer Fuglesang	15
+Michael Freedman	Michael Hartley Freedman|Michael H. Freedman	1
+Leon Theremin	Leon S. Theremin|Leon Termen|Lev Sergeevich Termen|Lev Sergeyevich Termen|Lev Theremin	1,8,11
+Paul-Émile Lecoq de Boisbaudran	François Lecoq de Boisbaudran	4
+Félix Savart		4
+John Henry Poynting	John Poynting	3
+John William Draper	John W. Draper|John Wm. Draper	1,3
+Ray Dolby	Ray Milton Dolby	1
+Robert Woodrow Wilson	Robert W. Wilson|R. W. Wilson|R. Wilson|Wilson, Robert Woodrow|Robert Wilson	1
+Fritz London	Fritz Wolfgang London	1,2
+Emil du Bois-Reymond	E. Du Bois-Reymond|Emil Heinrich du Bois-Reymond|Reymond Dubois	2
+Ludwig Prandtl		2
+Philip Abelson	Philip H. Abelson|Philip Hauge Abelson	1
+Oliver Lodge	Sir Oliver Joseph Lodge|Oliver Joseph Lodge|Oliver, Sir Lodge|Sir Oliver Lodge	3,5
+Lyman Spitzer	Lyman Strong Spitzer, Jr.	1
+Auguste Bravais		4
+Gregory Benford	Greg Benford|Gregory Albert Benford	1
+Giambattista della Porta	G. B. della Porta|Giovan Battista Della Porta	7
+Robert Adler		1,12
+Richard von Mises	R. V. Mises|Richard Edler von Mises|R. von Mises	12
+Friedrich Adler	Dr. Friedrich Adler	12,16
+Robert J. Van de Graaff	Robert Jemison Van de Graaff	1
+André-Jacques Garnerin		4
+Joseph Swan	Joseph Wilson Swan|Sir Joseph Wilson Swan	3
+Douglas Hofstadter	Douglas R. Hofstadter|Douglas Richard Hofstadter	1
+Leopold Infeld		25
+Aslı Erdoğan
+Mario Bunge	Mario Augusto Bunge	18
+Robert Langlands	Robert Phelan Langlands	1,18
+Paul Davies	P. C. W. Davies|Paul Charles William Davies	3
+Samuel Goudsmit	Sam Goudsmit|S. Goudsmit|Samuel A. Goudsmit|Samuel Abraham Goudsmit	1,14
+Johannes Stark	Johannes Nikolaus Stark	2
+Eugenio Beltrami		7
+Carl von Linde	Carl Paul Gottfried Linde|Carl Paul Gottfried von Linde	2
+John Playfair		3,20
+Louis Poinsot		4
+Gene Amdahl	Gene M. Amdahl|Gene Myron Amdahl	1
+Paul Gottlieb Nipkow	Paul Julius Gottlieb Nipkow	2,23
+David D. Friedman	David Friedman|David Director Friedman	1
+Claude Chappe		4
+Léon Brillouin	L. Brilli︠u︡ėn	1,4
+Themistius		7
+Hugh Everett III	Hugh Everett	1
+Henri Coandă	Coanda|Henry Coanda|Henri Marie Jean Gustave Coandă
+Sabrina Pasterski	Sabrina Gonzalez Pasterski|S Pasterski|Sabrina G. Pasterski	1
+Nikolai Denkov	Nikolai Denkov Denkov|Nikolay Denkov|Nikolay Denkov Denkov
+Ernst Heinkel	Heinkel, Ernst|Ernst Heinrich Heinkel	2
+Carlo Rovelli		7
+Judea Pearl		1
+Allen Newell		1
+Stephen Gray		3
+Jan Ingenhousz	John Ingen-housz	14
+Vincenzo Viviani		7
+Charles Fabry	Marie Paul Auguste Charles Fabry	4
+Bruno Pontecorvo	Bruno Maksimovich Pontekorvo	3,7,11
+Jeremy Hansen	Jeremy Roger Hansen	18
+Georgy Flerov	G.N.Flyorov|Georgii Nikolayevich Flyorov|Georgy Nikolayevich Flyorov|Georgy Flyorov	11
+George Johnstone Stoney	Johnstone Stoney	3,24
+Louis Harold Gray	L.H.Gray	3
+Charles H. Townes	Charles Hard Townes	1
+Charles Proteus Steinmetz	Karl August Rudolph Steinmetz|Charles P. Steinmetz|Charles Steinmetz	1,2
+Johann Christian Polycarp Erxleben	Erxleben	2
+Edwin H. Land	Edwin Herbert Land|Edwin Land|E. H. Land	1
+Grote Reber		1
+Giovanni Battista Venturi	Giambattista Venturi	7
+Jean-Charles de Borda	Borda|De Borda|Jean-Charles, chevalier de Borda|M. de Borda	4
+Kazimierz Fajans	Kasimir Fajans|Kasimir J. Fajans	1,25
+Heinrich Schwabe		2
+Marguerite Perey	Marguerite Catherine Perey	4
+Yakov Sinai	Ya. G. Sinai|Yakov G. Sinai|Yakov Grigor'evich Sinai|Yakov Grigoryevich Sinay	1,8,11
+Stephen Hales		3
+Petre Roman
+Aloysius Lilius		7
+Theodore Maiman	Theodore Harold "Ted" Maiman|Theodore Harold Maiman	1
+Bernard Lovell	Sir Bernard Lovell|Alfred Charles Bernard Lovell|Sir Alfred Charles Bernard Lovell	3,5
+Yrjö Väisälä	Y. Väisälä
+Tatyana Afanasyeva-Ehrenfest	Tatiana Afanassjewa|Tatiana Ehrenfest-Afanaseva|Tatyana Alexeyevna Afanasyeva|Tatyana Afanasyeva	8,14
+Paolo Giordano		7
+G. I. Taylor	Sir Geoffrey Ingram Taylor|Geoffrey Ingram Taylor	3
+John D. Barrow	John David Barrow|John Barrow	3
+David Deutsch	David Elieser Deutsch	3
+Vladimir Fock	Vladimir Aleksandrovich Fock	8,11
+Gabriel Lippmann	Gabriel J. F. Lippmann|Jonas Ferdinand Gabriel Lippmann|Joseph Ferdinand Gabriel Lippmann|M. Lippmann	4
+Arno Allan Penzias	Arno A. Penzias|Arno Penzias	1,2
+Hermann Carl Vogel		2
+Walter Schottky	Walter Hans Schottky|Walter Hermann Schottky|Walter H. Schottky	2,23
+August Kundt	August Adolf Eduard Eberhard Kundt	2
+Nathan Rosen		1
+Antoine Thomson d'Abbadie		4
+Paul Drude	Paul Karl Ludwig Drude	2
+Franz Ernst Neumann		2
+Christoph Scheiner	Christopher Scheiner|Christopher Shcneider|Christophorus Scheiner|Christophorus Scheinerus|Christopher Sheiner|Apelles	2
+Johann Philipp Reis	Philipp Reis	2
+Ursula Franklin	Ursula Martius Franklin	2,18
+Shannon Walker		1
+Carl Auer von Welsbach	Carl Auer, Freiherr von Welsbach|Carl Freiherr Auer von Welsbach|Freiherr Auer von Welsbach	12
+Jean Picard		4
+George Uhlenbeck	G. E. Uhlenbeck|G.E. Uhlenbeck|George Eugene Uhlenbeck	1,14
+Harry Nyquist	Harry Theodor Nyqvist	1,15
+Zurab Nogaideli	Zourab Noghaideli|Zurab Noghaideli	11
+Seyyed Hossein Nasr	Ḥusayn Naṣr|Hossein Nasr|Hoseyn Nasr
+Ivan Puluj	Ivan Pavlovych Puliui|Ivan Pului|Ivan Pulyui|Johann Puluj|Ivan Puliui
+Ferdynand Ossendowski	F. Antoni Ossendowski|Ferdynand Antoni Ossendowski	25
+Max Tegmark	Max Shapiro|Max Erik Tegmark|Tegmark	1,15
+Giovanni Battista Amici	Amici|Giovan Battista Amici	7
+Joseph Larmor	Sir Joseph Larmor	3,24
+Gustaf Dalén	Nils Gustaf Dalén|Nils Dalen	15
+Otto Stern	O Stern	1,2
+Elwin Bruno Christoffel		2
+Franz Karl Achard	Achard	2
+Moritz von Jacobi	Moritz Hermann|Boris Semyonovich Jacobi|Moritz Hermann Jacobi|Moritz Hermann von Jacobi|Boris Jacobi	2,8
+Richard Courant		1,2
+Richard Abegg	Richard Wilhelm Heinrich Abegg	2
+Friedrich Kohlrausch	Friedrich Wilhelm Georg Kohlrausch	2
+Christian Friedrich Schönbein	Christian Friedrich Schoenbein	2,9
+J. Allen Hynek	Dr. Josef Allen Hynek|Josef Allen Hynek	1
+Ruby Payne-Scott	Ruby Violet Payne-Scott
+David Edward Hughes	David E. Hughes|David Edwin Hughes	1,3
+Bruce Schneier		1
+Alan Sokal	Alan D Sokal|Alan D.Sokal|Alan David Sokal	1
+Thomas Johann Seebeck		2,8
+Vladimir Chelomey	Vladimir Nikolayevich Chelomey	11
+Reginald Fessenden	Reginald Aubrey Fessenden	18
+Ulf Merbold	Ulf D. Merbold|Ulf Dietrich Merbold	2
+Jess Wade	Dr. Jess Wade|Jessica A. F. Wade|Jessica A.F. Wade|Jessica Alice Feinmann Wade|Jessica Wade	3
+Robert Watson-Watt	Sir Robert Alexander Watson Watt	3
+Ehrenfried Walther von Tschirnhaus		2
+Katharine Burr Blodgett	Katharine B. Blodgett	1
+Ali Akbar Salehi
+Lev Artsimovich	Lev Andreyevich Artsimovich	8,11
+Raymond Damadian	Raymond Vahan Damadian	1,4
+George Atwood		3,5
+Lee Smolin		1,18
+Anselme Payen	Payen	4
+Robert Fludd	Fludd|Robert Flood|Robert Flutt|Robertus de Fluctibus	3,5
+Pyotr Lebedev	Petr Lebedev|Petr Nikolajevič Lebedev|Piotr Nikoláievich Liébedev|Pyotr Nikolaevich Lebedev	8
+Lewis Fry Richardson	L. F. Richardson|Lewis F. Richardson	3
+Mark Oliphant	Marcus 'Mark' Laurence Elwin Oliphant|Marcus Laurence Elwin Oliphant|Mark L. Oliphant|Mark Laurence Oliphant	1
+Vilhelm Bjerknes	Vilhelm Friman Koren Bjerknes
+Edwin Hall	E. H. Hall|Edwin H. Hall|Edwin Herbert Hall	1
+Elihu Thomson		1,3
+Vitaly Ginzburg	Vitaly L. Ginzburg|Vitaly Lazarevich Ginzburg	8,11
+Friedrich Paschen	Friedrich Louis Carl Heinrich Paschen|Louis Carl Heinrich Friedrich Paschen	2
+Beno Gutenberg	B. Gutenberg	1,2
+John Michell		3,5
+Johann Daniel Titius	Titius	2
+Max Abraham		2,23
+Alenush Terian
+Blasius Merrem	Merrem	2
+Louis Slotin	Louis Alexander Slotin	18
+K. Eric Drexler	Eric Drexler|Kim Eric Drexler	1
+Shirley Ann Jackson	Shirley A. Jackson	1
+Joseph-Nicolas Delisle	Joseph Nicholas De Lisle|Joseph Nicolas de L'Isle	4,8
+Christopher Polhem	Christopher Polhammar	15
+Anna Mani	Anna Mari|Anna Modayil Mani|A. M. Mani	19
+Jean Charles Athanase Peltier		4
+Franklin Chang-Díaz	Franklin Ramón Chang-Díaz	1
+Sara Seager	S. Seager	1,18
+Andrei Linde	Andrei Dmitriyevich Linde|Andrey Dmitriyevich Linde	1,8
+He Jiankui	Jiankui He
+Oskar Klein	O.B. Klein|Oskar Benjamin Klein	15
+Lene Hau	Lene Vestergaard Hau|L. V. Hau|Hau|Hau L|Hau L. V.|Hau LV|L Hau|Lene V. Hau	21,22
+Thomas Gold		1,12
+Jurij Vega	Georg Freiherr von Vega|Georg Vega|Jurij Bartolomej Vega|Jurij Bartolomej Veha
+Matthew Fontaine Maury	M. F. Maury|MATTHEW FONTAINE MAURY, LL.D|Mattyu Mauri	1
+Ralph Alpher	Ralph Asher Alpher	1
+C. H. D. Buys Ballot	C.H.D. Buys Ballot|Christophorus Buys Ballot|Christophorus Henricus Diedericus Buys Ballot	14
+Clayton Anderson	Clay Anderson|Clayton C. Anderson|Clayton Conrad Anderson	1
+John Smeaton	Smeaton	3,5
+Roger Cotes		3,5
+Kristian Birkeland	Kristian Olaf Bernhard Birkeland|Olaf Kristian Bernhard Birkeland
+Frédéric Cuvier	F.Cuvier|Georges-Frederic Cuvier	4
+William Sturgeon		3
+E. C. George Sudarshan	Ennackal C. G. Sudarshan|Ennackal Chandy George Sudarshan	1,19
+James Hansen	Hansen|Jim Hansen|J. Hansen|Hansen J|Hansen J. E.|Hansen JE|J E Hansen|James E Hansen|James Edward Hansen	1
+Richard C. Tolman	Richard Tolman|Richard Chace Tolman	1
+Edoardo Amaldi		7
+Wilhelm Wien	Wilhelm Carl Werner Otto Fritz Franz Wien	2
+K. Ferdinand Braun	Carl Ferdinand Braun|Ferdinand Braun|Karl Ferdinand Braun	2
+Tobias Mayer	Johann Tobias Mayer	2
+Johann Wilhelm Hittorf	Johann Hittorf|Wilhelm Hittorf	2
+Walther Gerlach	Walter Gerlach	2
+Sofia Okunevska	Sofia Okunewska-Moraczewska	16
+Cornelis Drebbel	Cornelis Drebbel van Alkmaar|Cornelis Drebber|Cornelis Jacobsz. Drebbel|Cornelis Jacobsz. Drebber|Cornelis Jacobszoon Drebbel|Cornelius Drebbel	14
+Clarence Zener	Clarence Melvin Zener	1
+Carlo Matteucci		7
+Émile Reynaud	Charles-Emile Reynaud	4
+Sergey Chaplygin	Sergey Alexeyevich Chaplygin|Сергей Алексеевич Чаплыгин	8,11
+Jean-André Deluc	Jean-André de Luc	4,9
+Claude Nicollier		9
+Francesco Algarotti	Count Francesco Algarotti|Francesco Algarotti conte|Francesco, conte Algarotti	7
+Fang Lizhi	Wang Yunran
+Hans Kramers	H. Kramers|H.A Kramers|Hendrik Anthony Kramers|Hendrik Anthonie Kramers|Hendrik Kramers	14
+Antonio Abetti		7
+Thomas Bradwardine	Thomas Bradwardin	3,5
+William Robert Grove	Sir William Robert Grove	3
+Prasanta Chandra Mahalanobis	P. C. Mahalanobis|Prasantha Chandra Mahalanobis	19
+Vitello	Witelo	2,25
+Peter Guthrie Tait	Peter Tait|P. G. Tait	3,20
+John Kerr		3,20
+Thomas Andrews		24
+Pieter Zeeman	P. Zeeman	14
+Andreas Sigismund Marggraf	Andreas Sigismund Marcgraf	2
+Theodor Kaluza	Theodor Franz Eduard Kaluza	2,6
+Walter Heitler	W.H. Heitler|Walter Heinrich Heitler	2,6,9
+Manfred von Ardenne	M von Ardenne|Manfred baron von Ardenne|von Ardenne|von Ardenne M	2,11,23
+Emil Wiechert	Emil Johann Wiechert	2,23
+Johann Benedict Listing	Listing|Johann Listing	2
+Gilles de Roberval	Gilles Personne de Roberval|Gilles Personne	4
+Pierre Varignon		4
+Peter Barlow		3
+Ali Qushji	Ali Kuşçu|Ali Quchtchi
+Stuart J. Russell	Stuart Russell|Stuart Jonathan Russell	3
+Mitchell Feigenbaum	M. J. Feigenbaum|Mitchell Jay Feigenbaum	1
+Charles Cros	Charles Emile-Hortensius Cros	4
+Lorenzo Mascheroni		7
+John M. Grunsfeld	John Mace Grunsfeld	1
+James Edward Keeler	James E. Keeler	1
+Abraham Pais	A. Pais|B. Pais|Bram Pais|Pais, Abraham	1,14
+Maurice de Broglie, 6th Duke of Broglie	Louis-César-Victor-Maurice de Broglie|Maurice de Broglie	4
+Abu Zayd al-Balkhi
+Randall Munroe	Randall Patrick Munroe	1
+Herman Kahn	Herman Bernard Kahn	1
+Paul Guldin		9
+Hans Albert Einstein	Hans Einstein	1,9
+Valdemar Poulsen		21,22
+J. Presper Eckert	John Presper Eckert|John Adam Presper Eckert, Jr.	1
+Albert Ghiorso	A Ghiorso	1
+Antonio de Ulloa	De Ulloa|Ulloa|Antonio de Ulloa y de la Torre-Giralt
+John Theophilus Desaguliers	J. T. Desaguliers|Reverend John Theophilus Desaguliers	3,4
+Friedrich Parrot	Parrot|Johann Jacob Friedrich Wilhelm Parrot	2,8
+John Polkinghorne	J. C. Polkinghorne|John C. Polkinghorne|John Charlton Polkinghorne|Sir John Polkinghorne	3
+Rashid Sunyaev	Rashid A. Sunyaev|Rashid Alievich Sunyaev	8,11
+Michael Foale	C. Michael Foale|Colin Michael Foale	1,3
+Gordon Gould	Richard Gordon Gould	1
+Robert H. Dicke	Robert Henry Dicke	1
+John Dollond		3,5
+Aleksey Krylov	Aleksey Nikolaevich Krylov|Alexei Krylov|Krylov A.N.|Krylov, Aleksei Nikolaevich	8,11
+George Zweig		1
+Walter Dornberger	Walter Robert Dornberger	1,2
+Hagen Kleinert		2
+Martin Schwarzschild	Martin Schwarzchild	1,2
+Johann Christian Poggendorff		2
+Abraham Gotthelf Kästner	A.G. Kaestner|Abraham G. Kästner	2
+François-Marie Raoult		4
+Edward Gibson	Edward George Gibson|Ed Gibson|Edward G. Gibson	1
+Alaksandar Milinkievič	Alaksandar Uładzimieravič Milinkievič	11
+Gersonides	Leo Hebraeus|Levi ben Gershon|Levi ben Gerson|Ralbag
+Michael D. Griffin	Michael Douglas Griffin	1
+Charles François de Cisternay du Fay		4
+Evelyn Fox Keller		1
+Enrico Betti	Enrico Betti Glaoui	7
+Nikolai Rukavishnikov	Nikolai Nikolayevich Rukavishnikov|Rukavishnikov, Nikolay|Nikolay Rukavishnikov	8,11
+Abraham-Louis Breguet	Brégnet	4,9
+Henry Darcy	Henry Philibert Gaspard Darcy	4
+Simon Singh	Simon Lehna Singh|Singh, Simon	3
+Macedonio Melloni		7
+Yvonne Choquet-Bruhat		4
+William Watson	Sir William Watson	3,5
+Boris Podolsky	Boris Yakovlevich Podolsky	1,8
+Yoshio Nishina	Nishina Yoshio	17
+André-Louis Debierne	A. Debierne|Andre Debierne	4
+Chester Carlson	Chester Floyd Carlson	1
+Federico Faggin		1,7
+Sydney Chapman	S. Chapman|Sidney Chapman	3
+Alfred J. Lotka	Alfred James Lotka|Alfred Lotka	1
+Daniel Swarovski	Swarovski Daniel	12
+Anatoly Alexandrov	Anatoliy P. Aleksandrov|Anatoly Petrovich Alexandrov	8,11
+Paul Lazarsfeld	Paul Felix Lazarsfeld	1,12,16
+James David Forbes	James Forbes	3,20
+Barnes Wallis	Barnes Wallace|Sir Barnes Neville Wallis	3,5
+Qutb al-Din al-Shirazi
+Wubbo Ockels	Wubbo Johannes Ockels	14
+Martin Lowry	T. M. Lowry|T. Martin Lowry|Thomas Martin Lowry	3,5
+Paul Ulrich Villard	Paul Villard	4
+Gerard K. O'Neill	Gerard Kitchen O'Neill|Gerard O'Neill	1
+Peter Waage
+Rasmus Bartholin		21
+Yakov Perelman	IAkov Isidorovich Perel'man|I︠A︡kov Isidorovich Perelʹman|Yakov Isidorovich Perelman	8,11
+Harold Brown		1
+Hannes Alfvén	Hannes Olof Gosta Alfvén|Olof Johannesson	15
+Zhores Alferov	Zhores Alfyorov|Zhores Ivanovich Alferov	8,11
+Franz Aepinus	Franz Ulrich Theodor Aepinus|Franz Äpinus|Franz Maria Äpinus	2,8
+Johann Karl Friedrich Zöllner		2
+Eugen Goldstein		2
+Walther Meissner	Fritz Walther Meissner	2
+Agnes Pockels	Agnes Luise Wilhelmine Pockels	2
+Samuel Clarke		3,5
+Wendy Freedman	Wendy L. Freedman|Wendy Laurel Freedman	1,18
+Nick Holonyak	Nick Holonyak Jr.	1
+Eliyahu M. Goldratt	Eliyahu Goldratt|Eliyahu Moshe Goldratt|Eliyahu M. Goldrattmmnj
+Dirk Frimout	Dirk Dries David Damiaan, Viscount Frimout
+Edith Clarke		1
+Margaret Lindsay Huggins	Margaret Lindsay Murray|Margaret Lindsay, Lady Huggins|mrs. Huggins	3,24
+Zénobe Gramme
+Édouard Branly	Branly|Branly, Edouard|Edouard Eugene Branly	4
+Kathryn C. Thornton	K R Cordell|Kathryn R Cordell|Kathryn Ryan Cordell|Kathryn Ryan Cordell Thornton|Kathryn Thornton	1
+Leonid Mandelstam	Leonid Isaakovich Mandelshtam|Leonid Isaakovich Mandelstam|Leonid Mandelshtam	8,11
+Berta Karlik		12
+Marietta Blau		12,16
+Edward Sabine	Sir Edward Sabine|E. Sabine|Gen. Edward Sabine|Gen. Sabine|General Sir Edward Sabine	3
+Rembert Dodoens	Dodoneus|R. Dodonaeus (Dodoens)|Dodoens
+Raoul Bott		1
+John L. Phillips	John Lynch Phillips	1
+Anders Johan Lexell		8,15
+Erik Ivar Fredholm	Ivar Fredholm	15
+Jules Jamin	J. Jamin|Jules Célestin Jamin	4
+Ismaël Bullialdus	Ismael Bouilliau|Ismael Boulliau	4
+Walter Lewin	Walter H. G. Lewin|Walter Hendrik Gustav Lewin|Walter Hendrik Gustaw Lewin|Walter HG Lewin	1,14
+Bob Lazar	Robert Lazar|Robert S. Lazar|Robert Scott Lazar	1
+Al-Khazini
+Hendrik Casimir	H.B.G. Casimir (Kasimier)|Hendrik Brugt Gerhard Casimir	14
+Bernhard Schmidt	Bernhard Woldemar Schmidt|Bernhart Voldemar Schmidt	2
+Isabella Karle	Isabella Helen Lugoski|Isabella Helen Lugoski Karle	1
+Joseph Petzval		10
+Marian Smoluchowski		25
+Eugene Parker	Eugene N. Parker|Eugene Newman Parker	1
+Henri Pitot		4
+Jacques Babinet		4
+Juan Maldacena	Juan M. Maldacena|Juan Martin MALDACENA	1,7
+Carl David Anderson		1
+Gustav Ludwig Hertz	Gustav Hertz	2,11,23
+Hans von Ohain	Hans J.P. von Ohain|Hans Joachim Pabst von Ohain	1,2
+Alfred Clebsch	Rudolf Friedrich Alfred Clebsch	2
+Guillaume Amontons		4
+Frances Spence	Frances Bilas Spence|Frances V. Bilas|Frances Veronika Spence	1
+Sverker Johansson	lsj	15
+Eberhard August Wilhelm von Zimmermann	Zimmermann|Eberhardt August Wilhelm von Zimmermann|Eberhard Zimmermann	2
+Thomas Fincke		21
+Wilhelm Julius Foerster	William Foester	2
+Sergey Kapitsa	S.P. Kapitsa|Sergei Petrovich Kapitsa|Sergey Petrovich Kapitsa|Serguei Kapitza	3,8,11
+Philipp Frank		12
+Joseph Valentin Boussinesq	Joseph Boussinesq	4
+Ole Worm	Olaus Wormius	21,22
+Henri Tresca		4
+Louis Paul Cailletet		4
+William Whiston		3
+Giambattista Benedetti	Giovanni Battista Benedetti|Giovanni Battista Benedicti	7
+Douglas Hartree	Douglas Rayner Hartree	3
+Walter A. Shewhart	Walter Andrew Shewhart|W. A. Shewhart	1
+Yulii Khariton	Y.B.Khariton|Yulii Borisovich Khariton	8,11
+Marino Ghetaldi	Marin Getaldić	7
+Euclides da Cunha	Euclides Rodrigues Pimenta da Cunha|Euclydes da Cunha|Euclydes Rodrigues Pimenta da Cunha
+Christopher Hansteen
+William Luther Pierce	Andrew Macdonald|William L. Pierce|William Luther Pierce III|William Pierce	1
+Harish-Chandra	Harish-Chandra Mehrotra	1,19
+Leona Woods	Leona Woods Marshall|Leona Woods Marshall Libby|Leona Marshall Libby|Leona Harriet Woods	1
+Professor Calculus	Professor Cuthbert Calculus|Cuthbert Calculus
+Cato Maximilian Guldberg
+William Withering	With.	3,5
+Steve MacLean	Steven Glenwood MacLean	18
+Georges Claude		4
+Jan Śniadecki		8,25
+Richard Mastracchio		1
+Bryce DeWitt	Bryce Seligman DeWitt	1
+Henry Augustus Rowland	Henry A. Rowland	1
+Robert W. Wood	Robert Wood|R. W. Wood|Robert Williams Wood	1
+Galileo Ferraris		7
+Walter Alvarez		1
+Vladimir Steklov	Stekloff V.A.|Stekloff W.|Steklov Vladimir Andreevich|Vladimir Andreevich Steklov	8,11
+Alfred Cornu	Marie Alfred Cornu	4
+Evgeny Lifshitz	Evgeny Mikhailovich Lifshitz|Евгений Михайлович Лифшиц	11
+Friedrich Ernst Dorn		2
+Johann Heinrich Schulze	J.H.Schulze	2
+Johannes Franz Hartmann	J. Hartmann|Juan Hartmann	2
+Erich Hückel		2
+Heinrich Wilhelm Dove	H. W. Dove	2
+Karl Friedrich Mohr	Friedrich Mohr	2
+Jules Antoine Lissajous		4
+Bengt Strömgren	B.G.D. Strömgren|Bengt Georg Daniel Strömgren	1,15,21,22
+Nicola Cabibbo		7
+Abram Alikhanov	Abram Alixanov|Abram Isaakovich Alikhanov|Alikhanov, Abram Isaakovich|Abraham I. Alikhanov|Abraham Alikhanov	8,11
+Abu Sahl al-Quhi	Abū Sahl Wayjan ibn Rustam al-Qūhī
+Kevin J. Anderson	Gabriel Mesta|K.J. Anderson|Kevin James Anderson	1
+Ferdinand Reich		2
+Gaston Planté		4
+Dennis W. Sciama	Dennis William Siahou Sciama|Dennis Sciama|Dennis William Sciama	3
+Catherine Asaro	Catherine Ann Asaro	1
+Charlotte Moore Sitterly	Charlotte Emma Moore Sitterly	1
+Yakov Frenkel	Yakov Il'ich Frenkel	8,11
+Bruno Rossi	Bruno Benedetto Rossi	1,7
+Jean-Antoine Nollet	Abbé Nollet	4
+Florian Cajori		1,9
+Christian Bohr	Chr. Bohr|Christian Harald Lauritz Peter Emil Bohr	21,22
+Hendrik C. van de Hulst	H.C. van de Hulst|Hendrik Christoffel van de Hulst|Henk van de Hulst	14
+Edward Arthur Milne	Arthur Milne	3
+Gabriele Veneziano		7
+Kenneth Bainbridge	Ken Bainbridge|Kenneth Tompkins Bainbridge	1
+Martin Knudsen	Martin Hans Christian Knudsen	21,22
+Joseph P. Allen	Joseph P. Allen IV|Joseph Percival Allen	1
+Théophile-Jules Pelouze	Jules Pelouze|Theo Pelouze|Théophile Pelouze	4
+Helen Quinn	Quinn|Helen Arnold Quinn|Helen R. Quinn|Helen Rhoda Arnold Quinn|Helen Rhoda Quinn	1
+Korado Korlević
+Gaspard de Prony	Gaspard Clair François Marie Riche de Prony	4
+Michał Heller	Michał Kazimierz Heller	25
+Steven Hawley	Steven Alan Hawley	1
+Ed Lu	Edward Tsang "Ed" Lu|Edward Tsang Lu	1
+John C. Slater	John Slater|J. C. Slater|John Clarke Slater|John Clarks Slater	1
+Yuval Ne'eman
+Anatole Abragam	A. Abragam	4
+Hantaro Nagaoka	Nagaoka Hantaro	17
+Miguel Alcubierre	Miguel Alcubierre Moya|M. Alcubierre
+Ernest Marsden	Sir Ernest Marsden	3
+James Challis	Challis F.R.S.	3
+José Celestino Mutis	Mutis|J. Celestino Mutis|J.C. Mutis|J.C.B. Mutis|José Celestino Mutis y Bosio
+Michael H. Hart		1
+Joan Feynman	Joan Hirshberg	1
+Dmitri Ivanenko	Dmitri Dmitrievich Ivanenko|Dmitry Dmitriyevich Ivanenko|Dmytro Dmytrovych Ivanenko|Dmytro Ivanenko	8,11
+John Mauchly	John William Mauchly	1
+Ralph Fowler	Sir Ralph Howard Fowler|Ralph Howard Fowler|Ralph H. Fowler	3,5
+Jacques-Arsène d'Arsonval	Arsène d'Arsonval	4
+Ludvig Lorenz	Ludvig Valentin Lorenz	21,22
+Jean Perrin	Jean-Baptiste Perrin	4
+Yuri Manin	Yuri I. Manin|Yuri Ivanovich Manin|Yuri Ivanovitch Manin	2,8,11
+Kurd Lasswitz		2
+Woldemar Voigt		2
+Georg Wilhelm Richmann		2,8
+Leonard Mlodinow	Dr. Leonard Mlodinow|L. D. Mlodimow|Leonard David Mlodinow	1
+Geoffrey Burbidge	G R Burbidge|G.R. Burbidge|Geoff Burbidge|Geoffrey R. Burbidge|Geoffrey Ronald Burbidge	1,3
+Evelyn Berezin		1
+Walter Thurnherr	Walter Turner	9
+Hans Schlegel	Hans Wilhelm Schlegel	2
+Zygmunt Florenty Wróblewski	Zygmunt Wroblewski	25
+Guidobaldo del Monte	Guido Ubaldi	7
+Frederick Seitz		1
+Theodore Lyman IV	Theodore Lyman	1
+Charles H. Bennett	Charles Bennett|C. H. Bennett|Charles Henry Bennett|C. Bennett	1
+Dmitry Dmitrievich Maksutov	Dmitri Maksoetov	8,11
+Claude Allègre	Claude J. Allègre|Claude-Jean Allègre	4
+Robert Brout		1
+William Robertson Smith	W. Robertson Smith	3,20
+Frank J. Tipler	Frank Jennings Tipler|Frank Jennings Tipler III	1
+Charles David Keeling	David Keeling|Charles Keeling|Dave Keeling	1
+Josiah Bartlett		1,3
+Mikhail Lavrentyev	Lavrentiev|Lavrent'ev|Lavrent’ev, M.A.|Lavrentieff|Mikhail Alekseevich Lavrentev|Mikhail Alekseevich Lavrentyev|Mikhail Alekseyevich Lavrentyev|M. A. Lavrentyev|Mikhail Alexeyevich Lavrentyev	8,11
+Lester Germer	L. H. Gemer|Lester Halbert Germer|L.H. Germer	1
+Fereydoon Abbasi	Fereydoon Abbasi-Davani|Fereydoun Abbasi Davani
+Tullio Regge	Tullio Eugenio Regge	7
+Bjarni Tryggvason	Bjarni Valdimar Tryggvason	18
+Mostafa Chamran
+Yakir Aharonov		1
+Clyde Cowan	Clyde Cowan, Jr|Clyde L. Cowan|Clyde Lorrain Cowan Jr	1
+Paul Héroult	Paul-Louis-Toussaint Héroult	4
+Loren Acton	Loren Wilber Acton	1
+Wander Johannes de Haas	J. de Haas|W.J. de Haas|Wander de Haas	14
+John Leslie	Sir John Leslie	3
+Artem Alikhanian	Alikhanian, Artyom Isaakovich|Artyom Isaakovich Alikhanian|Artem I. Alikhanyan|Artyom Alikhanian	8,11
+Giorgio Abetti		7
+Carl Størmer	F.C.M. Störmer|Fredrik Carl Mülerz Störmer|Fredrik Carl Mülertz Størmer
+Andrew J. Feustel		1
+Alfred Fowler		3
+Sean M. Carroll	Sean Carroll|Sean Michael Carroll	1
+Nima Arkani-Hamed		1,18
+Jean Léonard Marie Poiseuille		4
+Stephen Timoshenko	Stepan Prokofyevich Timoshenko|Stepan Prokopovich Timoshenko|S. P. Timoshenko|Stepan Prokopyovych Tymoshenko|Stepan Timoshenko	1,8
+Pierre Victor Auger	Pierre Auger	4
+Heinrich Barkhausen	Heinrich Georg Barkhausen|Heinrich G. Barkhausen	2
+Carl-Gustaf Rossby	Carl-Gustaf Arvid Rossby	1,15
+Grete Hermann	Margarethe Hermann|Grete Henry|Grete Henry-Hermann|Clara Margarete Hermann	2,3
+Freimut Börngen		2
+Heinrich Daniel Ruhmkorff		2
+Heinrich Rubens	Heinrich Leopold Rubens	2
+Gustav Heinrich Wiedemann		2
+Heinrich Christian Schumacher		2,21
+Ibn Sahl	Abu Saʿd al-ʿAlaʾ ibn Sahl
+Sabine Hossenfelder	Sabine Karin Doris Hossenfelder	2
+Heinz von Foerster		1,12
+Boris Rosing	Boris Lvovich Rosing	8,11
+Leo Kadanoff	L.P. Kadanoff|Leo P. Kadanoff|Leo Philip Kadanoff	1
+Leopoldo Nobili
+Joseph Polchinski	Joseph G. Polchinski|Joseph Gerard Polchinski	1
+Ludvig Faddeev	Ludvig D. Faddeev|Ludvig Dmitrievich Faddeev|Lyudvig D Faddeev	8,11
+Gilles Brassard		18
+Aleksandr Stoletov	Alexander Grigorievich Stoletov	8
+Johann Jakob Scheuchzer	J.J.Scheuchzer|Jean-Jacques Scheuchzer|Joh. Jacobo Scheuchzero|Johann Jacob Scheuchzer|Johann Scheuchzer	9
+Deborah S. Jin	Deborah Jin|Deborah Shiu-lan Jin	1
+Denis Pétau	Denis Petavius|Dionysius Petavius	4
+John Gribbin	John R. Gribbin	3
+David Saint-Jacques		18
+Hélène Langevin-Joliot	Hélène Langevin|Hélène Joliot|Hélène Joliot-Curie	4
+Maurice Goldhaber		1
+Aurel Stodola	A. B. Stodola|Aurel Boleslav Stodola	10
+John Henry Schwarz	John Schwarz|John H Schwarz	1
+Ewald Georg von Kleist		2,8
+Einars Repše
+Franz Xaver von Wulfen	Wulfen|Franz Xaver Freiherr von Wulfen	12
+Ernst, Baron von Feuchtersleben	Ernst|Baron Ernst von Feuchtersleben|Ernst von Feuchtersleben|Ernst, Freiherr von Feuchtersleben|Freiherr von Drechsel	12
+William Edward Ayrton		3,5
+Victor J. Stenger	Victor John Stenger	1
+Jan Terlouw	J.C. Terlouw|Jan Cornelis Terlouw	14
+Seymour Benzer		1
+Vannoccio Biringuccio	Vannoccio Bernigucio|Vannoccio Biringucci|Vannuccio Biringoccio|Vannuccio Biringucci|Vannuccio di Paolo Biringucci	7
+Charles Wolf	Charles Joseph Étienne Wolf	4
+Hezârfen Ahmed Çelebi	Hezârfen Ahmet Çelebi
+Edward Wilson	Edward A. Wilson|E. A. Wilson|Edward Adrian Wilson	3,5
+Aleksandr Aleksandrov	A. D. Alexandroff|Aleksandr Danilovich Aleksandrov|Aleksandrov Aleksandr Danilovich	8,11
+Vagn Walfrid Ekman	V. Walfrid Ekman	15
+Emmett Brown	Doc Brown|Emmett L. Brown|Emmett Lathrop Brown|Emmett Von Braun	1
+Ferdinand Monoyer		4
+George Nelson	George Driver Nelson	1
+Henri-Alexandre Deslandres	Henri Deslandres|H. Deslandres	4
+Ira Sprague Bowen	I. S. Bowen|Ira Bowen|Ira S. Bowen	1
+Jacques Philippe Marie Binet		4
+John Canton		3
+Théophile De Donder	Theophile Ernest de Donder
+Benedetto Castelli		7
+Edward Victor Appleton	Sir Edward Appleton|Sir Edward Victor Appleton	3,5
+Alexei Abrikosov	Aleksey Abrikosov|A A Abrikosov|A Abrikosov|A.A. Abrikosov|Abrikosov A|Abrikosov A. A.|Abrikosov AA|Aleksey A Abrikosov|Aleksey Alekseyevich Abrikosov	1,8,11
+Christian Mayer	Christianus Mayer	2
+Anton Flettner		2
+Charles Stark Draper	C. S. Draper|Charles S. Draper	1
+Adrien Auzout	Adrian Auzout	4
+Helmut Gröttrup		2
+Franz von Paula Schrank	Schrank|Franz de Paula Schrank|Franciscus de Paula Schrank	2
+Mark T. Vande Hei	Mark Thomas Vande Hei|Mark Vande Hei	1
+Hertha Sponer	Hertha Dorothea Elisabeth Sponer-Franck	2
+Friedrich Robert Helmert		2
+Sugata Mitra	Professor Sugata Mitra	19
+Frederick Lindemann, 1st Viscount Cherwell	Frederick Alexander Lindemann|Frederick Alexander Lindemann Cherwell	3
+Robert May, Baron May of Oxford	Robert M. May|Bob May|R. M. May|Robert McCredie May, Baron May of Oxford|Robert McCredie May|Sir Robert May|The Lord May of Oxford	1,3
+Maximilian Hell	Rudolf Maximilian Höll	10
+Johann Beckmann	Beckmann|Beckm.|J. Beckmann	2
+Hans Freudenthal	H. Freudenthal|V. Sirlof|V. Sirolf	2,14
+Walther Kossel	Walther Ludwig Julius Kossel	2
+Alexander Polyakov	A. M. Polyakov|Aleksandr Markovich Polyakov|Alexander Markovich Polyakov|Aleksandr Polyakov	1,8,11
+Jim Al-Khalili	Jameel Sadik Al-Khalili|Professor Jim Al-Khalili	3
+Maria Angela Ardinghelli	Maria Ardinghelli	7
+Siegfried Selberherr		12
+Julian Barbour		3
+Abu Muhammad al-Hasan al-Hamdani
+Louis Clément François Breguet	Louis Breguet|Louis Clément Bréguet|Louis-François-Clement Breguet	4
+An Wang	王安	1
+Jacques-Louis Soret	J.-L. Soret|Jacques Louis Soret-Odier|Prof. Soret|Professor Soret	9
+Walther Ritz	Walther Heinrich Wilhelm Ritz	9
+Raoul Pictet	Raoul-Pierre Pictet	9
+Stanton T. Friedman	Stanton Friedman|Stanton Terry Friedman	1,18
+Charles Galton Darwin	Charles Darwin|Sir Charles Galton Darwin	3
+William Astbury	W. T. Astbury|W.T. Astbury|William T Astbury|William Thomas Astbury	3
+Pierre Charles Le Monnier	Monnier,P.C.L.	4
+Harriet Brooks	H. Brooks|Harriet Brooks Pitcher	18
+Petrus Peregrinus de Maricourt	Peter of Maricourt|Petrus Peregrinus|Pierre de Maricourt	4
+Harry Daghlian	Haroutune Krikor "Harry" Daghlian Jr.|Haroutune Krikor Daghlian Jr.|Harry K. Daghlian, Jr.	1
+Amory Lovins	Amory B. Lovins	1
+Michael Berry	M.V. Berry|Michael V. Berry|Sir Michael Victor Berry|Michael Victor Berry	3
+John N. Bahcall	J N Bahcall|J.N. Bahcall|John Bahcall|John Norris Bahcall	1
+Mikhail Dolivo-Dobrovolsky	Michail Josipowitsch von Dolivo-Dobrowolsky|Mikhail Osipovich Dolivo-Dobrovolsky	8
+David Bakradze	Davit Bakradze	11
+William D. Coolidge	William Coolidge|William David Coolidge	1
+Firmin Abauzit		4
+William Nicholson		3
+Julius Edgar Lilienfeld		1,10,16
+Mario Savio		1
+Don Lind	Don Leslie Lind|Don L. Lind	1
+Herbert Feigl		1,12
+Laurent Cassegrain		4
+Jan Burgers	J.M. Burgers|Johannes Martinus Burgers	14
+Robert Serber	Bob Serber	1
+Gholam-Ali Haddad-Adel
+Frank Oppenheimer	Frank Friedman Oppenheimer	1
+Horace Lamb	Sir Horace Lamb	3,5
+Dirk Coster		14
+Gunnar Nordström		8
+Ashoke Sen		19
+Charles Augustus Young	Charles Young|C. A. Young|Charles A. Young|Chas. A. Young|YOUNG, C. A.	1
+Robert Ettinger	Robert Chester Wilson Ettinger	1
+Moshé Feldenkrais	Moshe Pinchas Feldenkrais	3,4,8
+Augusto Righi		7
+Giovanni Aldini		7
+Tom Kibble	Sir Thomas Walter Bannerman Kibble|T.W.B. Kibble|Thomas Kibble|Thomas W. Kibble|TW Kibble|Thomas Walter Bannerman Kibble	3
+Philippe Édouard Léon Van Tieghem	Tiegh.	4
+Isaak Khalatnikov	I.M. Khalatnikov|Isaak Markovich Khalatnikov	8,11
+Boris Borisovich Golitsyn	Boris Borisovich Galitzine|Boris Galitzine	8
+Wilhelm Hisinger	Hising.|Vilhelm Hisinger Vilhelmsson	15
+Robert Mills	Robert Laurence Mills	1
+Jens Seipenbusch	Jens Peter Seipenbusch	2
+Emil Warburg	Emil Gabriel Warburg	2,23
+Johann Gottlob Leidenfrost		2
+Heinrich Kayser	Heinrich Gustav Johannes Kayser	2,23
+Johann von Lamont		2,3,20
+Max Bense		2
+Georg Hermann Quincke		2,23
+Gotthilf Hagen	Gotthilf Heinrich Ludwig Hagen	2
+Alexander Lippisch	Alexander Martin Lippisch	2
+Sarah Frances Whiting		1
+Evgeny Velikhov	Evgeny Pavlovich Velikhov|Jevgeni Velihhov|Yevgeny Pavlovich Velikhov	8,11
+Elizabeth Alexander	Frances E. Alexander|Frances Elizabeth Somerville Alexander|Frances Elizabeth Somerville Caldwell	3
+Victoria Kaspi	Victoria Michelle Kaspi	1,18
+Rohini Godbole	Rohini M. Godbole|Rohini Madhusudan Godbole	19
+Rudolph Minkowski		1,2
+Zoltán Lajos Bay	Zoltan Bay	10
+Eugen Sänger		12
+David Ruelle	David Pierre Ruelle	4
+Ányos Jedlik		10
+Niccolò Zucchi
+Franco Malerba	Franco Egidio Malerba	7
+Jean-Marie Duhamel	Jean-Marie Constant Duhamel	4
+Roy Kerr	R. Kerr|R. P. Kerr|Roy P. Kerr|Roy Patrick Kerr
+Maurice Karnaugh		1
+Johann III Bernoulli	Jean Bernoulli|Johann Bernoulli	9
+Hedwig Kohn		1,2
+Julius von Hann	Julius Ferdinand von Hann	12
+Herbert Friedman		1
+Samuel Thomas von Sömmerring	Samuel Thomas Soemmerring|Samuel Thomas von Soemmering|Sömmering	2
+Paul Scherrer	Paul Hermann Scherrer	9
+Alvin M. Weinberg	Alvin Martin Weinberg|Alvin Weinberg	1
+Antonio Pacinotti		7
+Valentin Ceaușescu
+Arthur E. Kennelly	Arthur Edwin Kennelly|Arthur Kennelly	1
+Valentine Telegdi	Valentine L. Telegdi|Valentine Louis Telegdi|Valentin Telegdi	1,10
+Joseph A. Walker	Joseph Walker|Joseph Albert Walker	1
+Robert R. Wilson	Robert Wilson|Robert Rathbun Wilson	1
+Michael Green	Michael Boris Green	3
+Frank Elmore Ross	Frank E. Ross	1
+Willem Hendrik Keesom	W.H. Keesom|Wilhelmus Hendrikus Keesom|Willem Keesom	14
+Sidney Coleman	Sidney R. Coleman|Sidney Richard Coleman	1
+John Pendry	J. B. Pendry|J.B. Pendry|Sir John Brian Pendry	3
+John Jeffries		1
+George F. R. Ellis	George Ellis|G. F. R. Ellis|George Francis Rayner Ellis
+Martin David Kruskal	Martin D. Kruskal|Martin Kruskal	1
+Nergis Mavalvala	N Mavalvala	1
+Frank Wigglesworth Clarke	Frank Clarke|F W Clarke|Frank W. Clarke	1
+William de Wiveleslie Abney	Capt. William de Wiveleslie Abney|Captain Abney|Captain W. de W. Abney|Captain W. de W. Abney, RE|Captain William de Wiveleslie Abney|Lieutenant W. de W. Abney|Sir W. de W. Abney|Sir William de Wiveleslie Abney|W. de W. Abney	3
+Umberto Guidoni		7
+Claude Pouillet	Claude Servais Mathias Pouillet	4
+Pavel Schilling	Paul Schilling|Baron Pavel Lvovitch Schilling|Baron Pavel Lvovitch Schilling von Cannstadt	8
+Kees Schouhamer Immink	Kees A. Schouhamer Immink|Kees Immink|Kornelis Antonie Schouhamer Immink|Kornelis Schouhamer Immink|Schouhamer|Schouhamer Immink|Имминк, Кеес Схаухамер|Имминк, Кеес Схоухамер|Имминк, Киз	14
+Alfred Ewing	James Alfred Ewing|Sir James Alfred Ewing|James Ewing	3
+John Robison		3,20
+Laura Mersini-Houghton	Laura Mersini
+Émile Duclaux		4
+Andrey Piontkovsky	Andrey Andreyevich Piontkovsky	1,8,11
+Sulamith Goldhaber		1,12
+Robert A. Parker	Robert A. R. Parker|Robert Allan Ridley Parker	1
+Bernard Palissy	Bernardo De Palissy	4
+Harold D. Babcock	Harold Delos Babcock	1
+Robert Bartini	Roberto Oros di Bartini|Robert Ludvigovich Bartini	7,10,11
+Hans Peter Jørgen Julius Thomsen	Julius Thomsen	21,22
+Vladyslav Heraskevych	Vladyslav Mykhailovych Heraskevych|Vlad Heraskevych|Heraskevych, Vladyslav M.|Heraskevych, V.|Heraskevych, V. M.
+C. T. R. Wilson	C. Wilson|Professor C. T. R. Wilson|Wilson, C. T.R.|Charles Thomson Rees Wilson	3,20
+Georg Adolf Erman	Erman|Adolf Erman|Adolph Erman	2
+Walter Kaufmann		2
+Gustav Heinrich Tammann	Gustav Tammann|Gustav Heinrich Johann Apollon Tammann|Gustav Tamman	2,8,23
+Walther Müller		2
+Gustav Mie	Gustav Adolf Feodor Wilhelm Ludwig Mie	2
+August Beer		2
+Leonor Michaelis		1,2
+Johannes Nikolaus Tetens		2,21,22
+Eugénie Cotton		4
+Katherine Freese		1
+Charles W. Misner	Charles Misner|Charles William Misner	1
+Norris Bradbury	Norris Edwin Bradbury	1
+Adriaan Fokker	A.D. Fokker|Adriaan Daniël Fokker	14
+Vicky Kalogera	Vassiliki Kalogera|Vassiliki Vicky Kalogera|Vasiliki Kalogera	1,13
+Raja Ramanna		19
+John Cantius	Johann Cantius|Johannes Canthi|Johannes de Canthi|Johannes de Canthy|Johannes de Canti|Johannes de Canty|Johannes de Kanthi|Johannes von Kety	25
+Tivadar Puskás	Tivadar János Lambert Puskás|Tivadar János Lambert Puskás de Ditró|Tivadar Puskas de Ditro	10
+César Lattes	Lattes|Cesare Mansueto Giulio Lattes
+Pierre Weiss	Pierre-Ernest Weiss	4
+Jacques Curie		4
+Mazlan Othman	Mazlan Binti Othman|Professor Emerita Dato’ Seri Dr Mazlan Othman
+William Hopkins		3,5
+John Lennard-Jones	Sir John Edward Lennard-Jones	3
+Howard Georgi	Howard Mason Georgi III	1
+Gustave Trouvé	G. Trouve|Gustave Pierre Trouvé|Gustav Trouvé	4
+Paul Steinhardt	Paul J. Steinhardt|Paul Joseph Steinhardt	1
+William Higinbotham	William Alfred Higinbotham|Willy Higinbotham|cuzinsk	1
+Borzuya
+Johann II Bernoulli	Jean Bernoulli|Jean Bernouilli|Johann Bernoulli	9
+Franco Rasetti	Rasetti|F. D. Rasetti|F. Rasetti|Franco D. Rasetti|Franco Dino Rasetti|Rasetti, Franco Dino	7
+Charles Blagden	Charles Brian Blagden|Charles Bladgen	3
+C. V. Boys	Charles Vernon Boys|Sir Charles Vernon Boys|Charles Boys	3
+Edward Condon	Edward Uhler Condon|E. U. Condon|Edward U. Condon	1
+Yuri Milner	Yuri Bentsionovich Milner|Yuri Borisovich|Yuri Borisovich Milner	8,11
+Frederick G. Donnan	Frederick Donnan|Frederick George Donnan|Frederik George Donnan	3,24
+Jean-Baptiste Bélanger	Jean-Baptiste Charles Joseph Bélanger	4,18
+Ignacio Cirac	Cirac JI|J. Ignacio Cirac|Juan Ignacio Cirac|Juan Ignacio Cirac Sasturáin
+Taylor Wang	Taylor Gun-Jin Wang|Taylor G. Wang	1
+Arthur Jeffrey Dempster	Arthur Dempster	1,18
+Arthur Schuster	Sir Franz Arthur Friedrich Schuster|Franz Arthur Friedrich Schuster	2,3
+Giuseppe Occhialini	G. P. S. Occhialini|Giuseppe Paolo Stanislao Occhialini	7
+Henry Clifton Sorby		3
+Seth Neddermeyer	Seth H. Neddermeyer|Seth Henry Neddermeyer	1
+Karl Compton	Compton|K. T. Compton|Karl T. Compton|KT Compton|Karl Taylor Compton	1
+Michael Fisher	Michael E. Fisher|Michael Ellis Fisher	3,5
+Willem 's Gravesande	W.J. 's Gravesande	14
+Steven Strogatz	S H Strogatz|S Strogatz|SH Strogatz|Steve Strogatz|Steven Henry Strogatz|Steven H. Strogatz	1
+Philip Morrison		1
+Orest Khvolson	Orest Danilovich Khvolson|Орест Данилович Хвольсон	8,11
+Anatoli Bugorski	A. P. Bugorski|Anatoli Petrovich Bugorski|Anatoly Petrovich Bugorsky	8,11
+Knut Ångström		15
+Bertrand Halperin	B.I. Halperin|Bert Halperin|Bertrand I. Halperin	1
+Sakuma Shōzan	Sakuma Shouzan|Sakuma Zozan	17
+Igor Novikov	I D Novikov|Igor Dmitrievich Novikov|Igor Dmitriyevich Novikov	8,11
+Ibn Malka al-Baghdadi	Abu'l-Barakāt al-Baghdādī
+Karol Olszewski		16,25
+Isaac Beeckman	Isaak Beeckmann	14
+Balfour Stewart		3
+Benjamin Wilson	Wilson|B. Wilson|Ben. Wilson|Benj. Wilson|wilson b.	3
+Charles Bossut		4
+George Kistiakowsky	George B. Kistiakowsky|George Bogdanovich Kistiakowsky	1,8
+Henri-Louis Duhamel du Monceau	Duhamel du Monceau|H. L. Duhamel du Monceau|Henri-Louis Duhamel de Monceau|Henry Louis Duhamel du Monceau	4
+Cécile DeWitt-Morette	Morette|C DeWitt Morette|C Morette|C Morette DeWitt|Cecile Morette|Cecile Morette DeWitt|DeWitt Morette|DeWitt Morette C|Morette C	4
+Chushiro Hayashi		17
+Quintino Sella		7
+Luigi Palmieri		7
+Samuel T. Cohen	Samuel Theodore Cohen	1
+Victor Hess	Victor Franz Hess|Victor Francis Hess	1,12
+Johann Andreas Segner	Johann Andreas von Segner|Johann Segner|Jan Andrej Segner|János András Segner	10
+Robert Havemann		2
+Reiner Haseloff	Reiner Erich Haseloff	2
+Johann Georg Christian Lehmann	Johann Lehmann|Lehmann|J. G. C. Lehmann|Johann G. Lehmann|Lehm.	2
+Narinder Singh Kapany	Narinder S. Kapany|N. S. Kapany	19
+Willy Ley	Willy Otto Oskar Ley	1,2
+Aksel Berg	Aksel Ivanovich Berg	8,11
+Gian Francesco Giudice	Gian Giudice	7
+Cristina Roccati	Aganice Aretusiana|Christina Roccati	7
+Barys Kit	Boris Kit	1,2,8
+Marcia Neugebauer	Neugebauer	1
+Yvette Cauchois		4
+Esther M. Conwell	Esther Conwell Rothberg|Esther Marley Conwell	1
+Ștefania Mărăcineanu
+Reinhard Furrer		2
+William Penney, Baron Penney	William Penney|William Gordon Penney, Baron Penney|William George Penney	3,5
+Ulrich Walter	Ulrich Hans Walter	2
+Reinhold Ewald		2
+Ludwig Wilhelm Gilbert		2
+Franz Josef Gerstner	Frantisek Josef Gerstner|Franz Josef Ritter von Gerstner
+Rabia Salihu Sa'id
+Valerie Thomas	Valerie L. Thomas	1
+Giovanni Giorgi		7
+Eva Crane	Ethel Eva Widdowson	3
+Ralf Mackenbach		14
+John Joly	J. Joly	3,24
+Walter Munk	Munk|Munk W|Munk W. H.|Munk WH|W H Munk|W Munk|Walter H Munk|Walter Heinrich Munk	1,12
+Rudolf Haag		2
+Vladimir Veksler	Vladimir Iosifovich Veksler	11
+Jürgen Ehlers		2
+Samuel Morland	Sir Samuel Morland|Sir Samuel Morland, 1st Baronet	3,5
+Jerome Apt	Jerome Apt, III|Jay Apt	1
+Nicholas Metropolis	Nicholas Constantine Metropolis|Nick Metropolis	1,13
+Janusz Leon Wiśniewski	Janusz Wiśniewski	25
+Marcel Brillouin	Louis Marcel Brillouin	4
+Giovanni Poleni	Giovanni Poleni Marchese|Giovanni, Marchese Poleni|Ioannes Polenus|Johannes Polenus	7
+Charles Kittel		1
+Ami Argand	Argand|Aimé Argand
+André-Louis Danjon		4
+Edward Andrade	E. N. da C. Andrade|Edward Neville da Costa Andrade	3,5
+Christian Kramp		4
+Robert J. Lang	Robert Lang	1
+Wallace Clement Sabine	Wallace Clement Sabire	1
+Edwin Thompson Jaynes	Edwin Jaynes	1
+Jakob Hermann		8,9
+Demetrios Christodoulou	Demetrios L. Christodoulou	1,13
+Nikoloz Muskhelishvili	Nikolai Ivanovich Muskhelishvili|Nikolay I. Muskhelishvili	8,11
+Audouin Dollfus	Audouin Charles Dollfus	4
+Carl August von Steinheil	Carl August Steinheil	2
+Friedrich Waismann		12
+John Hopkinson		3
+Robert Bacher	Robert Fox Bacher	1
+Sumio Iijima	Iijima|Iijima S|Iijima Sumio|S Iijima	17
+Peter Goldreich	Peter M. Goldreich|Peter Martin Goldreich	1
+Alfred Perot	Jean-Baptiste Alfred Perot	4
+Nathaniel Bowditch		1
+Ole Jacob Broch	Ole Broch
+Humberto Fernández-Morán	Humberto Fernandez
+Waloddi Weibull	Ernst Hjalmar Waloddi Weibull|Waloddi Ernst Hjalmar Weibull	15
+Marco Antonio de Dominis	Marc’Antonio de Dominis|Marko Antonije Dominis|Markantun de Dominis|Markus Antonius de Dominis	7
+John-David F. Bartoe	John-David Francis Bartoe	1
+Jára Cimrman	Jára da Cimrman|Jaroslav Cimrman	16
+Mario Livio	M. Livio|Maryo Livyo	1
+Joseph Weber		1
+Albert-László Barabási	Albert Barabasi|Laszlo Barabasi	1,10
+Hendrik Wade Bode	H. W. Bode|Hendrik W. Bode	1
+Francesco Brioschi		7
+Henry Baker		3,5
+Isaak Kikoin	Isaak Konstantinovich Kikoin	8,11
+David Hahn	David Charles Hahn|Nuclear Boy Scout|Radioactive Boy Scout	1
+Aleksandr Andronov		8,11
+Robert Marshak	Robert E. Marshak|Robert Eugene Marshak	1
+Alan Lightman	Alan P. Lightman|Alan Paige Lightman	1
+Conny Aerts	C. Aerts|Conny Clara Aerts
+Simon von Stampfer	Simon Ritter von Stampfer	12
+Thomas Thomson	Thomson bis	3,20
+Gaston Tissandier		4
+E. T. Whittaker	Edmund Whittaker|Sir Edmund Taylor Whittaker|Edmund T. Whittaker|Sir Edmund Whittaker|Edmund Taylor Whittaker	3
+Holger Bech Nielsen	Holger Frits Bech Nielsen	21,22
+Jacob Aall
+André Blondel	Andre-Eugene Blondel	4
+Françoise Combes	F. Combes	4
+Heather Couper	Heather A. Couper|Heather Anita Couper	3
+Marcel Minnaert	Marcel Gilles Josef Minnaert|Marcel Gilles Jozef Minnaert|M. G. J. Minnaert	14
+Vilho Väisälä	Vilho Weisell
+Diederik Samsom	Diederik Maarten Samsom	14
+Clinton Davisson	C. J. Davisson|Clinton Joseph Davisson|Clinton J. Davisson|C. Davisson	1
+Peter Armbruster	Peter J. Armbruster	2
+Otto Lehmann		2
+Johann Gottlieb Friedrich von Bohnenberger	Johann Gottlieb Friedrich Bohnenberger	2
+Ralph Kronig	R. Kronig	2
+Carver Mead	Carver Andress Mead	1
+Oskar Vogt	Oscar Vogt|O. Vogt	2
+Yash Pal	Professor Yash Pal|Yash Pal Singh	19
+Albrecht Unsöld	Albrecht Otto Johannes Unsöld	2
+Ivan Artobolevsky	Ivan I. Artobolevskij|Ivan Ivanovich Artobolevsky|Ivan Ivanovitch Artobolevskii|Ivan Ivanovich Artobolevski	8,11
+Ali Moustafa Mosharafa	Ali Mostafa Mosharafa
+Lisa Kaltenegger		12
+Elda Emma Anderson		1
+Hilde Levi		2,21,22
+Joanna Haigh	Joanna D. Haigh|Joanna Dorothy Haigh	3
+Udupi Ramachandra Rao	U. R. Rao	19
+Viktor Kozin	Viktor Mikhailovich Kozin|Viktor Mikhaylovich Kozin	8,11
+Jennifer Tour Chayes	Jennifer Chayes|Jennifer T. Chayes	1
+Gabriela González	G. González|Gabriela Ines González	1
+Ritu Karidhal	Rocket Women	19
+Johann Schweigger	Johann Salomo Christoph Schweigger	2
+Mohammad Mehdi Tehranchi
+Bibha Chowdhuri		19
+Herbert W. Franke	W Franke Herbert|Herbert Werner Franke	12
+Peter Zoller	P. Zoller	12
+Julius Wess	J. Wess|Julius Erich Wess	12
+Friedrich Hasenöhrl	Fritz Hasenöhrl	12
+Étienne-Gaspard Robert	E. G. Robert|E. G. Robertson|E.G. Robert|E.G. Robertson|Etienne Gaspard Roberts|Etienne Gaspard Robertson|Etienne Robertson|Fantoscope
+Giuseppe Asclepi	Giuseppe Maria Asclepi	7
+Giovanni Battista Beccaria	Giacomo Battista Beccaria	7
+Samuel Vince		3
+Cumrun Vafa	Kamran Vafa	1
+George Hadley		3
+Ted Fujita	Tetsuya Theodore "Ted" Fujita	1,17
+Carlos Frenk	C S Frenk|C.S. Frenk|Carlos S Frenk|Carlos Silvestre Frenk|Sir Carlos Frenk	2,3
+John Ousterhout	John K. Ousterhout|John Kenneth Ousterhout	1
+John Houghton	John T. Houghton|John Theodore Houghton|Sir John Theodore Houghton	3
+William Spottiswoode		3
+Ernst Stueckelberg	Ernst Carl Gerlach Stueckelberg von Breidenbach	9
+Georges-Louis Le Sage
+Ali Javan		1
+Egon Orowan		1,3
+Abhay Ashtekar	Abhay Vasant Ashtekar	1,19
+Lúcio Lara	Lúcio Rodrigo Leite Barreto de Lara|Tchiweka
+Margaret Oakley Dayhoff	Margaret Belle	1
+Tito Livio Burattini	Tytus Burattini|Tytus Liwiusz Burattini	7,25
+Emil Wolf		1
+Oleg Losev	Oleg Vladimirovich Losev|Олег Лосев	8,11
+Grigory Landsberg	Grigoriy Landsberg|Grigory Samuilovich Landsberg	11
+Thomas Romney Robinson	T. R. Robinson|John Thomas Romney Robinson	3
+Pief Panofsky	Wolfgang Kurt Hermann Panofsky|Wolfgang K. H. Panofsky	1
+Hidetsugu Yagi	Yagi Hidetsugu	17
+Howard P. Robertson	H. P. Robertson|Howard Percy Robertson	1
+Francis Hauksbee	Francis Hauksbee the Elder|Francis Hawkesby	3
+Neil Turok	Neil G. Turok|Neil Geoffrey Turok
+Theodore Hall	Ted Hall|Theodore Alvin Hall|Theodore Alvin Holtzberg	1
+William Fothergill Cooke	Sir William Fothergill Cooke|William Cooke|William F. Cooke	3,5
+Peter Hirsch	Peter Bernhard Hirsch|Sir Peter Bernard Hirsch, FRS|Sir Peter Bernhard Hirsch	3
+Mary K. Gaillard	Mary Katharine Gaillard|Mary Katharine Ralph Gaillard	1
+Mohamed M. Atalla	"John" M. Atalla|"Martin" M. Atalla|Martin "John" M. Atalla|Martin Atalla|Martin “John” M. Atalla
+Mario Runco Jr.		1
+J. S. E. Townsend	John Sealy Edward Townsend|Sir John Sealy Edward Townsend|Sir John Townsend|John Sealy Townsend	3,24
+Gian Domenico Romagnosi		7
+Michael Albert		1
+Alexis Thérèse Petit		4
+Charles Sheffield	James Kirkwood|Charles A. Sheffield	1,3
+Jean Becquerel	Jean Antoine Edmond Marie Becquerel	4
+Bill Pickering	William Pickering|Sir William Pickering|Dr William Hayward Pickering|Sir William Hayward Pickering|William Hayward Pickering	1
+Alexei Starobinsky	Aleksey Aleksandrovich Starobinsky|Alexei A. Starobinsky|Alexei Alexandrovich Starobinsky|Alexei Starobinski	8,11
+Augusta Dejerine-Klumpke	Augusta Klumpke|Auguste Dejerine-Klumpke	4
+Nikolay Umov	Nikolay Alekseevich Umov	8
+Brandon Carter
+Balthasar van der Pol	B. van der Pol|Balthazar Van der Pol	14
+Frederick Guthrie		3
+Stanley Jaki	Stanley L. Jaki|Stanley Ladislas Jaki	1,10
+Michele Dougherty	M K Dougherty|M.K. Dougherty|Michele K Dougherty|Michele Karen Dougherty	3
+Johan Wilcke	Johan Carl Wilcke	15
+Johann Samuel König		2
+Max Wien	Max Karl Werner Wien	2,23
+Hans Joachim Schellnhuber		2
+Rolf-Dieter Heuer		2
+Paul Peter Ewald		2
+Richard Mollier		2,12
+Hans Reissner	Hans Jacob Reissner	2
+Rolf Landauer	Rolf W. Landauer|Rolf William Landauer	1,2
+Ernst Ising		1,2
+Elliott H. Lieb	Elliott Hershel Lieb|Elliott Lieb	1
+Ludwig Biermann	Ludwig Franz Benedikt Biermann	2
+Bobby Henderson		1
+Gottlieb Conrad Christian Storr		2
+Grigor Gurzadyan	G. A. Gurzadyan|Grigor A. Gurzadi︠a︡n|Grigor Aramovich Gurzadi︠a︡n	11
+Jeffrey Goldstone		3
+Inga Fischer-Hjalmars		15
+Ernest Moniz	Ernest Jeffrey Moniz	1
+Marcia Barbosa	Barbosa MC|M C Barbosa|Marcia C. Barbosa|Marcia Cristina Bernardes Barbosa
+Robert Detweiler	Bob Detweiler	1
+David Finkelstein	David Ritz Finkelstein	1
+M. G. K. Menon	Mambillikalathil Govind Kumar Menon	19
+Jürgen Kurths		2
+James Bjorken	James Daniel Bjorken	1
+Charlotte Froese Fischer	Charlotte Fischer	1,18
+Aba Andam	Aba A. Bentil Andam|Elizabeth Aba Bentil Andam
+Fidel Castro Díaz-Balart	Fidelito Castro|Fidel Ángel Castro Díaz-Balart
+Karen Ibasco	Karen Santos Ibasco
+Samuel L. Mitchill	Gentleman residing in this city,|Mitchill|Samuel Latham Mitchill|Samuel Mitchill	1
+Felice Fontana	Fontana|Gasparo Ferdinando Felice Fontana	7
+Gerhard Thiele	Gerhard Paul Julius Thiele	2
+Ernst Messerschmid	Ernst Willi Messerschmid	2
+Burkhard Heim		2
+Friederike Otto	Friederike E L Otto|Friederike Elly Luise Otto|Friederike E.L. Otto	2
+Stanford R. Ovshinsky	Stanford Ovshinsky|Stanford Robert Ovshinsky	1
+Max Bodenstein	Ernst August Max Bodenstein|Max Ernst August Bodenstein	2
+Dipesh Chakrabarty		19
+Catherine Bréchignac	Catherine Teillac	4
+John C. Baez	John Baez|John Carlos Baez	1
+Kees de Jager	Cees de Jager|Cornelis de Jager	14
+Franz S. Exner	Franz Serafin Exner	12
+François d'Aguilon	Franciscus Aguilonius|Franciscus de Aguilon|François Aguillon|François Aguilonius|François d'Aiguillon|François de Aguilón|Franciscus Aguillon
+C. R. Hagen	Carl Hagen|Carl R. Hagen|Carl Richard Hagen	1
+George Stibitz	Stibitz|Штибиц|G. R. Stibitz|G. Stibitz|George R Stibitz|George Robert Stibitz|Stibitz, George Robert|Джордж Роберт Штибиц|Джордж Штибиц	1
+Shahram Amiri
+Jakob II Bernoulli	Jacques Bernoulli|Jakob Bernoulli	8,9
+Domingo de Soto
+Jean-Daniel Colladon		4,9
+Léon Rosenfeld	L.J.H.C. Rosenfeld|Léon Jacques Henri Constant Rosenfeld
+Cornelius Lanczos	Lanczos Kornel|Kornél Lánczos	1,10,24
+Christian Møller	C. Møller	21,22
+John Scott Russell		3
+Antonino Zichichi		7
+František Běhounek		15
+Frank Press		1
+Wilhelm Anderson	Wilhelm Robert Karl Anderson	2,8
+Fleeming Jenkin	Henry Charles Fleeming Jenkin	3,20
+Arthur Wightman	Arthur Strong Wightman	1
+John Huxham		3,5
+Luciano Maiani
+Nathan Seiberg	Nati Seiberg	1
+Peter Wisoff	Peter Jeffrey Kelsay Wisoff	1
+George R. Price	George Robert Price	1
+Hugh Latimer Dryden	Hugh L. Dryden|H. L. Dryden|Hugh Dryden	1
+Gersh Budker	Gersh Itskovich Budker	11
+Hugh Huxley	Hugh E. Huxley|Hugh Esmor Huxley	3,5
+Rimantas Šadžius
+Harold Agnew	Harold Melvin Agnew	1
+Joseph W. Kennedy	Joseph Kennedy|Joseph William Kennedy	1
+Leonid Sedov	Leonid Ivanovich Sedov	8,11
+Robert L. Forward	Robert Lull Forward	1
+Roald Sagdeev	Roald Z. Sagdeev|Roald Zinnurovich Sagdeev	1,8,11
+James MacCullagh	James McCullagh	3,24
+Derek J. de Solla Price	Derek Price|D J PRICE|Derek John de Solla Price|Derek John Price	3
+Sidney Drell	Sidney D. Drell|Sidney David Drell	1
+Jean Malaurie		4
+Yasumasa Kanada		17
+Alejo Vidal-Quadras Roca	Aleix Vidal-Quadras
+Joel Stebbins		1,2
+Harvey Fletcher	Fletcher, Harvey, b. 1884	1
+Spiru Haret	Spiru C. Haret
+Sidney Darlington		1
+Richard Garwin	Richard Lawrence Garwin	1
+Oktay Sinanoğlu
+James H. Newman	James Hansen Newman	1
+G. N. Ramachandran	G. Ramachandran|Ramachandran|G.N. Ramachandran|Gopalasamudram Narayana Iyer Ramachandran|Gopalasamudram Narayanan Ramachandran|Ramachandran G|Ramachandran G N.|Ramachandran GN	19
+William Froude		3
+Daniel Kleppner		1
+Richard A. Muller	Richard Muller	1
+André Lichnerowicz		4
+Joanna Hoffman	Joanna Karine Hoffman	1,25
+Kornel Morawiecki	Kornel Andrzej Morawiecki	25
+Bruno Zumino		1,7
+Walter M. Elsasser	Walter Maurice Elsasser	1,2
+Erwin Madelung	Erwin Rudolf Madelung	2
+Georg Hamel		2
+Erhard Weigel		2
+Johanna Budwig		2
+Albert Betz		2
+Walter Gordon		2,23
+Gustav Zeuner	Gustav Anton Zeuner	2
+Benedict Friedlaender	Karl Nathan Adolf Benedikt Friedlaender	2
+Ernst Ulrich von Weizsäcker	Ernst Ulrich Weizsäcker	2
+Erwin Finlay-Freundlich	Erwin Freundlich	2
+Alfred Bucherer	Alfred Heinrich Bucherer	2
+Joachim Jungius	Jung	2
+Friedrich Carl Alwin Pockels		2
+Wilhelm Nusselt	Ernst Kraft Wilhelm Nußelt	2
+Caspar Georg Carl Reinwardt	C.G.C. Reinwardt|Kaspar Georg Karl Reinwardt|Reinw.|Reinwardt	14
+Raymond Gosling	R G Gosling|R.G. Gosling|Raymond George Gosling	3
+Samuel King Allison	Samuel K. Allison	1
+Adair Crawford		3
+Yury Kovalchuk	Yury Valentinovich Kovalchuk	8,11
+Stanley Mandelstam		1
+Yoseph Imry
+Barry Simon	Barry M. Simon|Barry Martin Simon	1
+Dorit Aharonov
+Xia Jia	Wang Yao
+Daniel Faraday		1,3
+Francisca Nneka Okeke	Franscisca Nneka Okeke|Franscisca Okeke
+Rajeshwari Chatterjee	Rajeswari Chatterjee|R. Chatterjee	19
+Pablo Echenique	Echenique Roba|Pablo Echenique Robba
+Tikvah Alper
+Corinne Le Quéré	Le Quéré|C Le Quéré|Le Quéré C	4,18
+Alexander Sergeev	Alexander Mikhailovich Sergeev|Sergeev Alexander Mikhailovich	8,11
+Dale Frail	D A Frail|D.A. Frail|Dale A Frail	18
+Jean-Jacques d'Ortous de Mairan	Jean Jacques Dortous de Mayran	4
+Bengt Edlén		15
+Hao Jingfang
+Alfred Landé		1,2
+Wilhelm Karl Ritter von Haidinger	Haidinger W|W. K. von Haidinger|William von Haidinger|Wilhelm Karl von Haidinger	12
+Juris Upatnieks		1
+Theodor Grotthuss	Theodor von Grotthuss	2,8
+Gilbert Walker	Sir Gilbert Thomas Walker|Gilbert Thomas Walker	3
+Nicholas Kurti	Nikolaus Kürti	3,10
+Wilhelm Cauer		2
+Jacob Leupold		2
+Gregor Wentzel		1,2
+Carlo Alberto Castigliano	Alberto Castigliano	7
+Henry Kater	Captain Henry Kater	3
+Andreas von Ettingshausen	Andreas Freiherr von Ettingshausen	2,12
+Wolfgang Rindler		1,12
+Paul Sophus Epstein		1,8
+Kálmán Tihanyi		10
+Seth Lloyd		1
+Matvei Bronstein	Matvei Petrovich Bronstein	11
+Edward C. Stone	Edward Stone|E. C. Stone|E. Stone|E.C. Stone|Edward Carroll Stone Jr.	1
+Francesco Lana de Terzi		7
+Karen Barad	Karen Michelle Barad	1
+Ezra T. Newman	Ezra Newman|Ezra Ted Newman|Ezra Theodore|Ezra Theodore Newman|Newman ET|Ted Newman	1
+Sylvia Fedoruk	Sylvia Olga Fedoruk	18
+Bert Bolin	Bert Rickard Johannes Bolin	15
+Gury Marchuk	Gury Ivanovich Marchuk	8,11
+Georges Sagnac		4
+Max Valier		12
+Felix Andries Vening Meinesz	F. A. Vening Meinesz|F.A. Vening Meinesz|Felix Vening Meinesz	14
+John Iliopoulos	Jean Iliopoulos|Ioannis Iliopoulos	4,13
+Arkady Migdal	Arkadii Benediktovich Migdal|Аркадий Бейнусович Мигдал|A. B. Migdal	11
+Thibault Damour	Damour, Thibault|T Damour|Th. Damour	4
+William Nicol		3,20
+Elizabeth Rona	Elisabeth Rona	1,10
+William Stanley Jr.	William Stanley	1
+Sigvard Eklund	Sigvard Arne Eklund	15
+Werner Israel		18
+Robert Herman		1
+Endel Lippmaa		11
+John August Anderson	John Augustus Anderson	1
+Henrik Svensmark	H Svensmark	21,22
+Erdal İnönü
+Prokop Diviš	Václav Divíšek|Procopius Divisch
+Henry Foster		3
+Louis-Sébastien Lenormand		4
+George Volkoff	George Michael Volkoff	18
+Prosper-René Blondlot	R. Blondlot|Rene Blondlot	4
+Herbert E. Ives	H. E. Ives|Herbert Eugene Ives|Herbert Ives	1
+Samuel T. Durrance	Samuel Thornton Durrance	1
+Marcel Deprez		4
+Mordehai Milgrom
+Shoichi Sakata		17
+Herbert York	Herbert F. York|Herbert Frank York	1
+Herman Chernoff	H. Chernoff	1
+Ronald Drever	R. W. P. Drever|Ron Drever|Ronald W. P. Drever|Ronald W.P. Drever|Ronald William Prest Drever	3
+Kastriot Islami	Kastriot Selman Islami
+Paul Ginsparg	Ginsparg|Paul Henry Ginsparg	1
+William Coblentz	William Weber Coblentz	1
+N. David Mermin	N.D. Mermin|Nathaniel David Mermin	1
+Paul Corkum	P. Corkum|Paul Bruce Corkum	18
+Jacob Perkins	J. Perkins	1
+John Aitken		3,20
+Joel Roberts Poinsett		1
+Artur Ekert	Artur K Ekert|Artur Konrad Ekert	3,25
+Albert W. Hull	Albert Wallace Hull|Albert Hull	1
+Antonius van den Broek	Antonius Johannes van den Broek	14
+Anatoly Blagonravov	Anatoly A. Blagonravov|Anatoly Arkadevich Blagonravov|Anatoly Arkadyevich Blagonravov|Anatoli Blagonravov	8,11
+Massoud Ali-Mohammadi	Masoud Ali-Mohammadi
+Jean-Jacques Favier		4
+Peter Carl Goldmark	Peter C. Goldmark|Péter Károly Goldmark	1,10
+Antony Garrett Lisi	Garrett Lisi	1
+Giovanni Caselli		7
+Hubert Curien		4
+Vincenzo Riccati		7
+William Barton Rogers	William B. Rogers	1
+Jorge E. Hirsch	Hirsch JE|J E Hirsch|J.E. Hirsch|Jorge Eduardo Hirsch	1
+Pierre Macquer	Macqueer|Pierre Joseph Macquer	4
+William Hallowes Miller	Miller W H|W. H. MIller	3
+Margaret Eliza Maltby	Margaret E. Maltby	1
+Andrew Strominger	Andrew Eben Strominger	1
+Stuart Hameroff		1
+Reimar Lüst		2
+Francis Simon	Sir Francis Simon	2,3
+Herwig Schopper	Herwig Franz Schopper	2
+Walter Augustin Villiger	Walter Villiger|Walther Augustin Villiger	9,23
+Carl Hindenburg	Carl Friedrich Hindenburg	2
+Leo Graetz		2,23
+Heinrich Wilhelm Brandes	Brandes, Heinrich Wilhelm, 1777-1834	2
+Otto Lummer	Otto Richard Lummer	2
+Arthur Korn		1,2,6
+James Russell	James T. Russell|James Torrance Russell	1
+Elsa Beata Bunge	Elsa Beata Wrede	15
+Akito Arima		17
+Paul Neményi	Paul F. Neményi|Paul Felix Nemenyi	1,10
+Hasan Abdullayev	Hasan Mammadbaghir oghlu Abdullayev	11
+Marvin Leonard Goldberger	Marvin Leonard|Marvin L Goldberger	1
+Stephen L. Adler	Stephen Louis Adler	1
+Bertha Swirles	Bertha Jeffreys|Bertha Jeffreys, Lady Jeffreys|Lady Jeffreys	3
+Harald Lesch		2
+Alfred Kleiner		9
+Silvia Torres-Peimbert	Silvia Torres Castilleja
+Janet Guthrie		1
+Katharine Way		1
+Maria Spiropulu		13
+Fred Singer	S. Fred Singer|Siegfried Fred Singer	1
+Arthur Jaffe	A M Jaffe|Arthur M. Jaffe|Arthur Michael Jaffe	1
+Dayton Miller	Dayton Clarence Miller	1
+Natalie Batalha	Batalha N. M.|N. M. Batalha|Natalie M. Batalha|Natalie M. Stout|Stout N. M.|Stout-Batalha N. M.	1
+Charles Stanhope, 3rd Earl Stanhope	Charles Mahon	3
+Houda-Imane Faraoun	Houda-Imane Feraoun
+George Batchelor	G. K. Batchelor|George K. Batchelor|George Keith Batchelor
+Laura Ferrarese	L. Ferrarese	7
+Anatoly Logunov	Anatoly Alekseyevich Logunov	8,11
+Roma Agrawal		3
+João Magueijo
+Banesh Hoffmann	B Hoffmann	1,3
+Nikolaus Poda von Neuhaus	Neuhaus|Poda|Nicolaus Poda von Neuhaus	12
+Jaak Aaviksoo
+Clifford Truesdell	C. A. Truesdell|C. Truesdell|Clifford Ambrose Truesdell|Clifford Ambrose Truesdell III	1
+Gertrude Scharff Goldhaber		1,2
+Kurt Debus	Kurt Heinrich Debus|Kurt H. Debus	1,2
+Hertha Wambacher		12
+Jacques Friedel		4
+Conyers Herring	W. Conyers Herring|William Conyers Herring	1
+Sylvester James Gates	Jim Gates|S. James Gates Jr.|Sylvester James Gates, Jr.	1
+Feza Gürsey
+Maximilian Haider		12
+Kenneth Ross MacKenzie	Kenneth MacKenzie	1
+Hippolyte Pixii		4
+Virginia Norwood	The Mother of Landsat|V.T. Norwood|Virginia T. Norwood|Virginia Tower|Virginia Tower Norwood	1
+Francis Perrin	Francis Henri Jean Siegfried Perrin	4
+Robert Emden	Jacob Robert Emden	9
+Theodoric of Freiberg	Dietrich	2
+Irwin I. Shapiro	I. I. Shapiro|Irwin Ira Shapiro|Irwin Shapiro	1
+Charles Étienne Louis Camus		4
+Guglielmo Libri Carucci dalla Sommaja	Count Libri-Carrucci|Guglielmo Libri	3,4,7
+J. J. Sakurai	Jun John (J. J.) Sakurai|Jun John Sakurai	1,17
+John Ellis	Jonathan Richard Ellis|John Ellis (physicist, born 1946)	3
+Carl Brunner von Wattenwyl	Brunner|Brunner v. Wattenwyl|C. Brunner von Wattenwyl|K. Brunner von Wattenwyl|Karl Brunner-von Wattenwyl|Karl Friedrich Brunner-von Wattenwyl|Wattenwyl	9
+Johannes Gessner	Gessner|J. Gessner|Johannes Gesner	9
+Bernhard Studer		9
+Auguste Arthur De la Rive		9
+Ivan Supek
+Frank Benford		1
+Gerald Guralnik	Gerald Stanford Guralnik	1
+Gian Carlo Wick	G. C. Wick	1,7
+Gregory Breit		1
+Nikolay Dollezhal	Nikolay Antonovich Dollezhal	8,11
+Henry DeWolf Smyth	Henry De Wolf Smyth	1
+Anne Lauvergeon		4
+Pierre-Simon Girard		4
+Pervez Hoodbhoy	Pervez Amirali Hoodbhoy
+Erwin Hahn	Erwin Louis Hahn	1
+Martin van Marum	Marum|Martinus van Marum	14
+David J. Griffiths	David Jeffrey Griffiths|David Griffiths	1
+Carl Anton Bjerknes	Carl Bierknes
+Silvanus P. Thompson	S.P. Thompson|Silvanus Phillips Thompson|Sylvanus Phillips Thompson	3
+Martin Kamen	Martin David Kamen	1,18
+Joseph Sauveur		4
+Erika Cremer		2
+W. G. Unruh	Bill Unruh|William George Unruh|William Unruh	18
+Eugenio Barsanti		7
+Paul MacCready	Paul B. MacCready|Paul B. MacCready, Jr.	1
+Fay Ajzenberg-Selove		1
+Johannes Browallius		15
+Joseph Engelberger	Joseph F. Engelberger|Joseph Frederick Engelberger	1
+Hans Berliner	Hans Jack Berliner	1
+Harrie Massey	Sir Harrie Stewart Wilson Massey
+He Zehui	Ho Zah-wei
+Melba Phillips	Melba Newell Phillips	1
+Lyman James Briggs		1
+Albert Allen Bartlett	Al Bartlett|Albert A. Bartlett	1
+Hugh Longbourne Callendar	Hugh Callendar	3
+Irina Rakobolskaya	Irina Vyacheslavovna Rakobolskaya	8,11
+Jean Bricmont
+Petrache Poenaru
+Herbert Goldstein		1
+Marshall Rosenbluth	Marshall Nicholas Rosenbluth	1
+Éleuthère Mascart	Éleuthère Élie Nicolas Mascart	4
+Frank G. Slaughter	Frank Gill Slaughter	1
+Vladimir Fortov	V. E. Fortov|Vladimir E. Fortov|Vladimir Evgen'evich Fortov|Vladimir Yevgenyevich Fortov	8,11
+Grigory Barenblatt	G. I. Barenblatt|Grigory Isaakovich Barenblatt	8,11
+Thanu Padmanabhan	T. Padmanabhan	19
+Arnold Wolfendale	Sir Arnold Whittaker Wolfendale	3
+Grigori Grabovoi	Grigori Petrovich Grabovoi|Grigorij Grabovoj|Grigorij Petrovič Grabovoj	8,11
+Pyotr Ufimtsev	Pyotr Yakovlevich Ufimtsev|Petr Ufimtsev	8,11
+Bill Foster	George William Foster	1
+Orso Mario Corbino	O. M. Corbino	7
+Athene Donald	Athene M. Donald|Athene Margaret Donald|Dame Athene Margaret Donald	3
+James M. Bardeen	James Bardeen|James Maxwell Bardeen	1
+Johann Euler	Johann Albert Euler|Johann Albrecht Euler|John-Albert Euler	8,9
+Douglas Lenat	D B Lenat|D Lenat|Doug B Lenat|Doug Lenat|Douglas B Lenat|Douglas Bruce Lenat	1
+Wilhelm Hallwachs	Wilhelm Ludwig Franz Hallwachs	2
+August Krönig		2
+Paul Gerber		2
+Paul Richard Heinrich Blasius		2
+Philipp von Jolly	Johann Philipp Gustav von Jolly	2
+Max Volmer		2
+Christian Samuel Weiss	C. S. Weiss	2
+Hermann Haken	Hermann P. J. Haken	2
+Arthur Berson	Arthur Josef Stanislaus Berson|FA Berson	2,23
+Wilhelm von Bezold	Johann Friedrich Wilhelm von Bezold|Wilhelm Johann Friedrich von Bezold	2
+Fritz Houtermans		2,9,11
+Hans Ferdinand Mayer		2
+Georg Friedrich von Reichenbach	Georg von Reichenbach	2
+Martin Knutzen		2
+Winfried Otto Schumann		2
+Georg von Arco	Georg Graf von Arco|Georg Graf von Arco-Valley|Georg Wilhelm Alexander Hans Graf von Arco	2,23
+Peter Freund	Peter George Oliver Freund	1,12
+Mary Archer	Dame Mary Archer|Dr. Mary Doreen Weeden|Lady Archer|Mary Doreen Weeden	3
+Jan Hendrik Schön	J H Schön|J. Hendrik Schön|Schön JH	2
+Pierre Borel		4
+Daulat Singh Kothari	Dr. D. S. Kothari	19
+Amos Dolbear	Amos Emerson Dolbear	1
+Evgeny Aramovich Abramyan	Abramyan, Evgeny Aramovich|Evgeny Abramyan	8,11
+Myriam Sarachik	M P Sarachik|M Sarachik|MP Sarachik|Myriam P Sarachik|Myriam P. Sharachik|Myriam Paula Morgenstein|Myriam Paula Sarachik	1
+Eli Yablonovitch		1
+Jun-ichi Nishizawa		17
+Michelle Thaller	Michelle L. Thaller|Michelle Lynn Thaller	1
+Elvira Fortunato	Elvira Maria Correia Fortunato
+Josh A. Cassada	Josh Aaron Cassada	1
+Charlotta Frölich		15
+Joyanti Chutia	Jaẏantī Cutīẏā	19
+Curtis Callan	Curtis Callan Jr|Curtis G Callan Jr|Curtis Gove Callan Jr|G Gove Callan	1
+Rajaâ Cherkaoui El Moursli	Cherkaoui El Moursli R|R. Cherkaoui El Moursli|Rajaâ C. El Moursli
+Oliver Penrose		3
+Ukichiro Nakaya		17
+Louis Bernacchi	Louis Charles Bernacchi
+Rudolph Koenig	Karl Rudolph Koenig	2
+Pablo Jarillo-Herrero	Jarillo-Herrero, P.|Jarillo-Herrero, Pablo|P. Jarillo-Herrero
+Arthur Geoffrey Walker		3
+Louis-Guillaume Le Monnier	Le Monn.	4
+Jonathan Mestel	Andrew Jonathan Mestel	3,5
+Gabrio Piola		7
+Yevgeny Zavoisky	Evgenij Zavojskij|Evgeny Zavoisky|Yevgeny Konstantinovich Zavoisky|Yevgeny Konstantinovich Zavoysky	8,11
+Gustav Naan		11
+Christopher Strachey	Christopher S. Strachey	3
+Edith Alice Müller	E. A. Muller|E.A. Müller|Edith A. Muller|Edith Alice Mueller|Edith Muller	9
+Donald William Kerst	D. Kerst|D. W. Kerst|Donald Kerst|Donald W. Kerst|Kerst, Donald William	1
+Felix Ehrenhaft	Ehrenhaft, Felix|F. Ehrenhaft	12
+Bruno Touschek		12
+Heinrich Friedrich Weber		9
+Martin Gutzwiller	Martin C. Gutzwiller|Martin Charles Gutzwiller	1,9
+Edward Fredkin		1
+Don L. Anderson	Don Lynn Anderson	1
+Berni Alder	Berni J. Alder|Berni Julian Alder	1,9
+Percy Alexander MacMahon	Percy MacMahon	3
+George Cheyne		3
+J. Richard Gott	John Richard Gott|John Richard Gott III	1
+Ernst Cohen	E.J. Cohen|Ernest Julius Cohen|Ernst Julius Cohen	14
+Phyllis Nicolson		3
+Kotaro Honda	Honda Kotaro	17
+Igal Talmi
+C. Kumar N. Patel	C. K. N. Patel|Chandra Kumar Naranbhai Patel|Chandra Kumar Patel|Kumar Patel	1,19
+Pelageya Polubarinova-Kochina	Kochina-Polubarinova, P.Ya.|Kochina, P.Ja|P.Ya. Kochina|Pelageya Yakovlevna Polubarinova-Kochina|Polubarinova Kochina, Pelageya Yakovlevna	8,11
+Giulio Racah		7
+Ugo Fano		1,7
+Louis Essen		3,5
+Ursula Keller	Keller, Ursula|U. Keller|Келлер, Урсула|У. Келлер|Урсула Келлер	9
+Tosio Kato	Tosio Katou	17
+William Duddell	William Du Bois Duddell	3
+Francesco Morano		7
+Klaus Buchner	Buchner, Klaus	2
+W. Jason Morgan	William Jason Morgan|Jason Morgan|J. Morgan|Morgan, Jason|Morgan, W. Jason|Morgan, William Jason|W. J. Morgan	1
+Alexander Volkov	Alexander Melentyevich Volkov	8,11
+Michael S. Turner	M. S. Turner|Michael Turner	1
+Isaak Pomeranchuk	Isaak Yakovlevich Pomeranchuk	8,11
+Knut Urban		2
+Robert Hanbury Brown	Robert Brown|R. Hanbury Brown|Robert H. Brown	3
+Josiah Latimer Clark		3
+Grigory Gamburtsev	Grigory Aleksandrovich Gamburtsev	8,11
+Mário Schenberg
+Norman Holter	Norman Jefferis "Jeff" Holter|Norman Jefferis Holter	1
+Federico Capasso		1,7
+Chandra Wickramasinghe	N. C. Wickramasinghe|N. Chandra Wickramasinghe|Nalin Chandra Wickramasinghe	3
+John Randall	Sir John Turton Randall|John Turton Randall	3
+James Wimshurst		3,5
+Alan Cottrell	Alan Howard Cottrell|Sir Alan Cottrell|Sir Alan Howard Cottrell	3
+Li Shanlan	Renshu|Qiuren|李善兰
+Jules Violle	Jules Louis Gabriel Violle	4
+Robert B. Leighton	Robert Leighton|Robert Benjamin Leighton	1
+Gerald Holton	Gerald James Holton	1,2
+James Thomson		3,24
+Hartland Snyder	Hartland S. Snyder|Hartland Sweet Snyder	1
+Louis Bertrand Castel		4
+Henri Chrétien	Henri Jacques Chrétien	4
+Stephen Wiesner	Stephen J. Wiesner	1
+Aleksander Jabłoński		25
+Kirstine Meyer	Kirstine Bjerrum Meyer|Kirstine Meyer-Bjerrum	21,22
+Stuart Parkin	Stuart Stephen Papworth Parkin	1,3
+Ivan Vakarchuk	Ivan Vakarčuk	11
+Gleb Wataghin	Gleb V Wataghin|Gleb Vassielievich Wataghin	7,8
+John Moffat	John W. Moffat	3,18
+İbrahim Hakkı Erzurumi	Erzurumlu Ibrahim Hakki
+Finn Malmgren	Finn Adolf Erik Johan Malmgren	15
+Paolo Frisi		7
+Alex Filippenko	Alexei Vladimir "Alex" Filippenko|Alexei Vladimir Filippenko|Alexei Filippenko	1
+Anders Knutsson Ångström		15
+Amédée Guillemin		4
+Andrew Watson	the friens|Andrew Watson (footballer, born 1856)	3,20
+Apollo Mussin-Pushkin	Apollo Musin-Pushkin|Apollon Moussin Puschkin|Apollos Apollosovich Musin-Pushkin|Apollos Moesin-Poesjkin|Apollos Mussin-Pushkin|Muss.Puschk.|Apollos Musin-Pushkin	8
+Simon Ramo		1
+Emil Konopinski	Emil J. Konopinski|Emil Jan Konopinski	1
+Pedro Paulet	Pedro Eleodoro Paulet Mostajo|peruvi
+László Tisza		1,10
+Dionysius Lardner		3,24
+Bernard d'Espagnat		4
+Miklós Konkoly-Thege	Miklos von Konkoly-Thege	10
+Jean-Baptiste L. Romé de l'Isle	J B L Rome de l´Isle|Jean Baptiste Louis De Romé De L'isle|Rome de l´Isle J B L	4
+Anatoly Dneprov	Anatoly Petrovich Mitskevich	11
+Jean Henri van Swinden	J.H. van Swinden|Jan Hendrik van Swinden	14
+Émile Henriot		4
+Milton S. Plesset	Milton Spinoza Plesset	1
+Bruria Kaufman		1
+Francesco Zantedeschi		7
+John Ziman	J. M. Ziman|John M. Ziman|John Michael Ziman	3
+Philip Ball	Ball, Philip|Philip Charles Ball	3
+Charles-Édouard Guillaume	Charles Guillaume	4,9

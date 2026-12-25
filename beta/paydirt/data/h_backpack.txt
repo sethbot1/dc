@@ -1,0 +1,130 @@
+Book	textbook
+Pencil
+Pen
+Notebook	exercise book
+Water bottle
+Laptop	chromebook
+Pencil case
+Lunch	lunch box|lunchbox|packed lunch
+Phone
+Charger
+Headphones	earphones|airpods
+Calculator
+Folder
+Binder
+Homework
+Rubber	eraser
+Ruler
+Paper
+Snacks	snack
+Sharpener	pencil sharpener
+Scissors
+Glue	glue stick
+Highlighter
+Markers	sharpie
+Crayons
+Coloured pencils
+Keys
+Wallet	purse
+Money
+Gum
+Tissues
+Hand sanitizer
+Lip balm	chapstick
+Deodorant
+Perfume
+Makeup
+Hairbrush
+Hair ties	hair tie|scrunchie
+Mirror
+Gym clothes	pe kit
+Trainers
+Jumper	hoodie
+Jacket	coat
+Umbrella
+Gloves
+Hat
+Planner	diary
+iPad	tablet
+USB stick	flash drive
+Mouse
+Library book
+Flash cards
+Sticky notes	post-it notes
+Stapler
+Paper clips
+Hole punch
+Protractor
+Compass
+Set square
+Tape
+Correction fluid	tipp-ex|wite-out
+Permission slip
+Report card
+Detention slip
+Crumbs
+Banana	squashed banana
+Old banana peel
+Apple
+Crisps	chips
+Granola bar
+Sandwich
+Juice box
+Chocolate
+Sweets	candy
+Thermos
+Cutlery
+Bus pass
+Id card	student id
+Lanyard
+Lock
+Glasses
+Sunglasses
+Contact lenses
+Inhaler
+Epipen
+Medicine	painkillers
+Plasters	band-aids
+Pads	tampons
+Mask
+Sunscreen
+Rubik's cube
+Fidget spinner
+Fidget toy
+Pokemon cards
+Playing cards	uno
+Football
+Nintendo switch
+Power bank	portable charger
+Adapter
+Camera
+Art supplies	sketchbook
+Paintbrush
+Clarinet	recorder
+Sheet music
+Drumsticks
+Lab goggles
+Lab coat
+Dictionary
+Atlas
+Crumpled paper
+Receipts
+Lost sock
+Stones	rocks
+Stickers
+Badges	pins
+Keyring	keychain
+Teddy bear
+Birthday card
+Note from friend
+Textbook you forgot to return
+Agenda
+Index cards
+Graph paper
+Whiteboard pen
+Elastic bands
+Dust
+Dirt
+Spider
+Mould	mold
+The dog	my dog

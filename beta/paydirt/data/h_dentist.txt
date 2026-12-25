@@ -1,0 +1,86 @@
+Drill	drilling
+Dentist
+Chair	dentist chair|dentist's chair
+Teeth	tooth
+Mirror	mouth mirror
+Bright light	light|lamp
+Toothbrush	toothbrushes
+Toothpaste
+Gloves	rubber gloves|latex gloves
+Mask	face mask
+Magazines	magazine
+Waiting room
+X-ray	x-rays
+Nurse	dental nurse|assistant|hygienist
+Needle	injection|anaesthetic|anesthetic|novocaine
+Floss
+Receptionist
+Crying	crying child
+Screaming	screams
+Mouthwash
+Sink	spit bowl|spittoon
+Braces
+Open wide	say ah
+Suction	sucker|suction tube
+Blood
+Filling	fillings
+Cavity	cavities
+Pliers
+Goggles	safety glasses
+Bib	paper bib
+Sticker	stickers
+Toys	children's toys
+Lollipop
+Fake teeth	dentures|model teeth
+Bill	invoice
+Pick	scraper|probe|dental pick
+Mint	minty smell
+Tooth fairy
+Posters of teeth	poster|posters
+Fish tank
+Laughing gas	nitrous oxide
+Cotton wool	cotton|cotton rolls
+Plastic cup	cup of water|water
+Bad breath
+Computer	screen
+Clock
+Radio	radio music
+Tissue	tissues
+Crown	crowns
+Implant	implants
+Root canal
+Extraction	tooth extraction
+Veneers
+Wisdom teeth	wisdom tooth
+Retainer
+Mouthguard
+Plaque
+Tartar
+Gums	bleeding gums
+Fluoride	fluoride varnish
+Disinfectant	bleach|antiseptic
+Cement	dental cement
+Mould	dental impression|alginate|putty
+Uv light	curing light
+Have you been flossing
+When did you last floss
+Numb face	numb mouth
+Drool
+Pain
+Nerves	nervous patient
+Appointment card
+Certificate	diploma
+Face shield
+Autoclave
+Lead apron	lead vest
+Forceps
+Scalpel
+Burr
+Drill bit
+Composite
+Amalgam
+Gutta-percha
+Rinse
+Does that hurt
+Ceiling
+Poster on the ceiling

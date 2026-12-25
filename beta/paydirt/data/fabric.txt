@@ -1,0 +1,133 @@
+Cotton
+Silk
+Wool
+Denim
+Leather
+Polyester
+Linen
+Velvet
+Nylon
+Satin
+Lace
+Fleece
+Felt
+Spandex	lycra|elastane
+Corduroy
+Cashmere
+Suede
+Canvas
+Rayon
+Tweed
+Flannel
+Chiffon
+Fur
+Jersey
+Tulle
+Burlap	hessian
+Viscose
+Acrylic
+Mesh
+Gingham
+Tartan	plaid
+Sequin
+Microfiber
+Terry cloth	towelling
+Chenille
+Muslin
+Organza
+Taffeta
+Brocade
+Gauze
+Hemp
+Bamboo
+Jute
+Mohair
+Angora
+Merino
+Alpaca
+Crepe
+Georgette
+Poplin
+Oxford cloth
+Chambray
+Twill
+Gabardine
+Seersucker
+Calico
+Cheesecloth
+Voile
+Batiste
+Cambric
+Damask
+Jacquard
+Toile
+Velour
+Velveteen
+Moleskin
+Sherpa
+Faux fur
+Pleather	faux leather
+Vinyl
+Latex
+Neoprene
+Gore-tex
+Kevlar
+Nomex
+Lyocell	tencel
+Modal
+Acetate
+Lame
+Organdy
+Tapestry
+Quilting
+Batik
+Ikat
+Paisley
+Houndstooth
+Herringbone
+Harris tweed
+Worsted
+Serge
+Broadcloth
+Baize
+Loden
+Boucle
+Madras
+Khadi
+Charmeuse
+Habotai
+Shantung
+Dupioni
+Pongee
+Matelasse
+Cretonne
+Chintz
+Ticking
+Duck
+Ripstop
+Drill
+Sateen
+Scrim
+Buckram
+Lawn
+Percale
+Dimity
+Fustian
+Camlet
+Barathea
+Cavalry twill
+Melton
+Grosgrain
+Faille
+Moire
+Ottoman
+Samite
+Kente
+Barkcloth
+Sea silk	byssus
+Spider silk
+Milk fiber
+Vicuna
+Qiviut
+Cuben fiber	dyneema
+Tyvek

@@ -1,0 +1,156 @@
+Hammer
+Screwdriver
+Saw
+Wrench	spanner
+Drill
+Pliers
+Axe
+Shovel	spade
+Knife
+Tape measure
+Ruler
+Chisel
+Nail
+Scissors
+Rake
+Level	spirit level
+Crowbar
+Ladder
+File
+Sandpaper
+Mallet
+Sledgehammer
+Chainsaw
+Pickaxe
+Hoe
+Trowel
+Hacksaw
+Allen key	hex key
+Nail gun
+Staple gun
+Sander
+Circular saw
+Jigsaw
+Table saw
+Vise	vice
+Clamp
+Wire cutters
+Utility knife	stanley knife
+Socket wrench	ratchet
+Adjustable wrench	monkey wrench
+Torque wrench
+Soldering iron
+Welder
+Glue gun
+Paintbrush
+Paint roller
+Scraper
+Putty knife
+Plane
+Router
+Lathe
+Drill press
+Grinder	angle grinder
+Multitool
+Swiss army knife
+Flashlight	torch
+Stud finder
+Plumb bob
+Chalk line
+Square	set square|speed square
+Compass
+Protractor
+Calipers
+Micrometer
+Multimeter
+Voltmeter
+Wire strippers
+Crimper
+Tweezers
+Tongs
+Shears
+Pruning shears	secateurs
+Hedge trimmer
+Lawnmower
+Leaf blower
+Weed whacker	strimmer
+Wheelbarrow
+Pitchfork
+Scythe
+Sickle
+Hatchet
+Machete
+Adze
+Maul
+Wedge
+Awl
+Punch
+Rasp
+Spokeshave
+Drawknife
+Mitre saw	miter saw
+Mitre box	miter box
+Coping saw
+Band saw
+Reciprocating saw
+Bow saw
+Tenon saw
+Pipe wrench
+Pipe cutter
+Plunger
+Plumber's snake	drain snake
+Basin wrench
+Bolt cutters
+Tin snips
+Rivet gun
+Blowtorch
+Heat gun
+Air compressor
+Jackhammer
+Cement mixer
+Jack	car jack
+Winch
+Pulley
+Lever
+Tap and die
+Reamer
+Burin
+Gouge
+Bradawl
+Gimlet
+Brace
+Auger
+Theodolite
+Vernier caliper
+Feeler gauge
+Centre punch
+Ball-peen hammer
+Claw hammer
+Needle-nose pliers
+Mole grips	vise-grips
+Impact driver
+Oscillating tool
+Dremel
+3d printer
+Cnc machine
+Laser cutter
+Oscilloscope
+Tachometer
+Anvil
+Bellows
+Crucible
+Whetstone
+Strop
+Needle
+Thimble
+Spindle
+Loom
+Potter's wheel
+Dibber
+Froe
+Peavey
+Cant hook
+Mattock
+Fid
+Marlinspike
+Fleam

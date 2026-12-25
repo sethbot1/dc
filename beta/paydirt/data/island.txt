@@ -1,0 +1,4536 @@
+Ireland	Airlan|Airlann|Auld Sod|Britannia Minor|Éire|Fódhla|Irland|Island of Ireland|Island of Saints	2,26,50,74
+Easter Island	Te pito o te kainga a Hau Maka|Rapa Nui|Isla de Pascua|Rapanui|Rappa Nui|Mata ki te rangi|Easter	18,49
+Guam	Guahan|Guam (USA)|Island of Guam|ISO 3166-1:GU|Territory of Guam|GUM|US-GU|Guaján	4,49
+Réunion	La Réunion|Bourbon Island|Île de la Réunion|La Réunion Island|Reunion Island|REU|ISO 3166-1:RE|Île de Bourbon	6,51
+Great Britain	GBR|Blighty|Britain|Albion|Britannia|Gt. Brit|mainland Britain	2,59,62,74
+Montserrat	Island of Montserrat|MSR	2
+Christmas Island	CXR|Christmas Island, Other Territories|Christmas Island, Other Territories, Australia|Territory of Christmas Island|Christmas	10,51
+Saint Helena	St. Helena|SH-HL
+Hispaniola	Hayti|Isla Espanola|La Española|Ayiti|Quisqueya|Cap Carcasse|Hispaniola Island|Hispanola|Island of Hispaniola	50
+Borneo	Borneo Island|Pulau Borneo|Boirneo|Borneu|Kalimantan|Kalimanten	1,34,49,61,64,67
+New Guinea	Papua|Nieuw-Guinea|Nueva Guinea|Neu Guinea|Niugini|Nouvelle Guinee|Nov-Gvineo|Papua Island|Pulau Papua	1,21,79,80,83
+Tahiti	Otaheitee	6,49
+Crete	Candia	3,53
+Java	Jawa|Cava|Pulau Jawa|Java Island|Jawa Island|Java, Indonesia|Pulau Java|Ява|ID-JW	1,51
+Okinawa Island	Grand Liuqiu|Grand Lu-chew|Grand Ryukyu|Okinava|Okinava I.|Okinava Is.|Okinava Island|Okinawa I.|Okinawa Is.	8,49,69
+Long Island	Long Island, New York|Long Island, NY|Long	4,5,50
+Mallorca	Majorca	7,53
+Isle of Wight	Wit|Wight|Wight Island|I. of Wight|I. Wight|Iktis|Island of Wight|Ouiktis|Wight I.	2,70
+Saint Martin	Sint Maarten|St. Martin	6,50
+Socotra	Saqatri|Suqatra
+Ibiza	Eivissa|Iviza	7,53
+Sumatra	Pulau Sumatera|Andalas|Andalus|Sumatera|Sumatra Island|Sumatera Island|Sumatra, Indonesia|Ruja|Sumatr	1,51
+Sakhalin	Kuye|Karafuto|Sakhalin Island|Saghalien|Saghalien I.|Saghalien Is.|Saghalien Island|Sakhalin I.|Sakhalin Is.	12,78
+Newfoundland	NFLD|Newfoundland Island|Island of Newfoundland|Terre-Neuve	5,50
+Kyushu	Kiusiu|Kyushu I.|Kyushu Is.|Kyushu Island	8,49,69,78
+Rhodes	Rhodos|Rodos|Rodou|Ρόδος	3,52
+Ascension Island	Ascension	50
+Bouvet Island	BVT|Bouvet	14,50
+Corfu	Kerkyra|Korfu|Corcyra|Corfu, Korfu, Kerkira|Kerkira	3,57
+Jeju Island	Jeju|Jeju-do|Cheju I.|Cheju Is.|Cheju Island|I. Quelpaert|I. Quelpart|Isle of Quelpaert|Isle of Quelpart	38,49
+Mindanao	Mindanao Island	9,64,66,67
+Sulawesi	Celebes|Celebes Islands|Pulau Sulawesi|Selebes|Sulawesi Island|Celebas|Celebesz|Sulaveso	1,49,65,67
+Santorini	Thira|Thera|Santorin|Santorini Greece	3,52
+Saipan, Northern Mariana Islands	Saipan Island|Saipan, MP|Saipan|Saipan, Northern Mariana	4,49
+Saba	Public Entity Saba	17,50
+Gran Canaria		7,50
+Lesbos	Lesvos|Mytilene|Mytilini	3,52
+Elba	Elba Island	11
+Oʻahu	O'ahu, Hawaii	4,49
+Vancouver Island	Île de Vancouver|Vancouver	5,49
+Shikoku	Shikoku Island|Shikoku I.|Shikoku Is.|Sikoki|Si-koke	8,49
+Capri	Capreae|Isle of Capri|Isola di Capri	11,60
+Luzon	Luzon Island|Lução	9,49
+Baffin Island	Baffin Land|Baffin	5,55
+Jan Mayen	Jan Mayen Island|Jan Mayen Land	14,55,77,81
+Gotland	Gothland	23,56
+Trinidad		50,54
+Clipperton Island	Passion Island|La Passion–Clipperton|Clipperton	6,49
+Sint Eustatius	Saint Eustatius|St. Eustatius|Statius|Statia	17,54
+South Island	The Mainland|Southern Island|Te Waipounamu|South	22,85
+Zealand	Seeland|Sjaelland|Zealand Island	13,56
+Ellesmere Island	Ellesmere	5
+Anglesey	Ynys Mon|Anglesea|Isle of Anglesey	2,74
+Timor	Timor Island|Pulau Timor	1
+Menorca	Minorca	7,53
+Navassa Island	Navaza|La Navase|Lanavaz|Lavash|Lavash Island|Navase|Navaza Island|UM-76|Navassa	4,54
+North Island	New Ulster|New Zealand North Island|North Island of New Zealand|North Island, New Zealand|Te Ika-a-Māui|North Island, NZ|North	22,49
+Howland Island	Worth Island|Howland	4,49
+Stromboli		11,60
+Lombok	Pulau Lombok|Lombok Island	1,51
+Bornholm		13,56
+Chios	Scio|Chios Island	3,52
+Victoria Island	Victoria	5,12,55
+Lanzarote		7,50
+New Britain	Neu-Pommern|New Britain (Papua New Guinea)	21,79,80
+Delos	Mint of Delos	3,52
+Naxos	Naxos Island	3,52
+Fuerteventura		7,50
+Flores	Floresa|Floresas|Flores Island|Pulau Flores	1,51
+Funen	Fyn|Funen Island	13
+Sark	Ser|Cerq	2,70
+Gozo	Ghawdex|Għawdex	53
+Euboea	Negroponte|Evvia|Evvoia	3,52
+Kos	Cos	3,52
+Öland	Oeland	23,56
+Cephalonia	Kefalonia Island|Kephallenia|Kefalonia|Kefallinia|Kefallonia	3,57
+Hiiumaa	Dagö|Hiidenmaa	16,56
+Barbuda		50
+Samos		3,52
+Lampedusa		11,53
+Ithaca	Ithaki	3,57
+Spitsbergen	Spitspergen|West Spitsbergen|West Spitzbergen|Spitzbergen|Vestspitsbergen	14,81
+Lord Howe Island	Lord Howe Island, New South Wales|Lord Howe Island, New South Wales, Australia|Lord Howe's Island|Lord Howe	10,85
+Wrangel Island	Wrangel	12,55
+Zakynthos	Zante|Mint of Zacynthus|Zacynthus	3,57
+Phú Quốc	Phu Quoc Island|Phu Quoc special zone|Phu Quoc, An Giang	87
+Isle of Skye	Skye|An t-Eilean Sgitheanach	2,50
+Maui	Island of Maui	4,49
+Patmos		3
+Robben Island	Robbeneiland|Robben	50
+Banks Island	Banks	5,55
+Kauaʻi		4,49
+Cape Breton Island	Cape Breton|Île du Cap-Breton	5,50
+Mykonos	Mint of Myconos|Myconos|Mikonos	3,52
+Ko Samui	Koh Samui|Samui island	36,87
+Jarvis Island	UM-86|Bunker Island|Jarvis	4,49
+Marajó	Ilha do Marajó	37
+Usedom		19
+Diego Garcia		2,51
+Sumbawa	Soembawa|Sumbava|Sumbawa Island|Pulau Sumbawa	1,51
+Bioko	Fernando Po|Fernando Poo	84
+Djerba	Djerba Island|Jarbah	53
+Antigua	Wadadli	54
+Kiritimati	Christmas Island	31,49
+Peter I Island	Peter I	68
+Tobago	Tobago Island	54
+Devon Island	Devon	5
+Aegina	Aigina|Egina	3
+Madura	Madura Island|Madoera|Pulau Madura	1,51
+Sylt		19,63
+Paros		3,52
+Alderney	GBA|Aurigny|Great Britain Alderney	2,70
+Lemnos	Limnos	3,52
+Alexander Island	Alexander I Island|Alexander I Land|Alexander Land|Alexander The First Island|Isla Alejandro I|Alexander	5,55
+Macquarie Island	Île Macquarie|Macquarie	10,49
+Comino	Kemmuna	53
+Borkum		19
+North Sentinel Island	North Sentinel	24,51
+Snake Island	White Island|Leuce|Island of Achilles|Serpent Island|Zmiinyi Island|Snake Island, Romania|Snake
+Isla de la Juventud	Isle of Pine, Cuba|Isle of Pines|Isle of Pines, Cuba|Isle of Youth	54
+Komodo	Komodo (island)|Pulau Komodo	1
+Bougainville Island	Bougainville	21,49
+Krk	Veglia|Krk Island|Curicum|Vegia	15,58
+Nantucket	Nantucket Island	4,50
+Guadalcanal	Isatabu	25,49
+Hong Kong Island	HK Island|Hong Kong	29,61
+Mindoro		9,61,64
+Kavaratti		24
+Saaremaa	Oesel|Osel|Saaremaa Island (Estonia)	16,56
+Île Amsterdam	New Amsterdam|Amsterdam Island|Amsterdam Islands|Nouvelle Amsterdam	6,51
+Milos	Melos|Melus|Mint of Melos	3,52
+Halmahera	Almahera|Djailolo|Gilolo|Jailolo|Jilolo|Khal'makhera|Halmahera Island|Pulau Halmahera	1
+Leyte	Leyte Island	9
+Cyprus	Island of Cyprus|Cyprus (island)|Yadnana	2
+Bjørnøya	Bear Island	14,77
+Salamis Island	Salamis|Mint of Salamis	3
+Sumba	Sandelhout|Sandalwood|Soemba|Tjendana|Pulau Sumba|Sandelhout Eiland|Сумба|Sumba Island	1,51
+Schiermonnikoog	Skiermûntseach	17,59,63
+Alcatraz Island	Alcatraz	4
+Rügen	Rugia|Ruegen|Rugia Island	19
+Andros, Greece	Andros	3,52
+Surtsey		35,50
+Hvar		15,58
+Seram Island	Serang|Seran|Ceram|Ceram Island|Pulau Seram|Серам|Seram	1,65
+Karpathos		3
+Rodrigues	Rodriguez|Rodrigues Islands|Rodriguez Island	51
+São Miguel Island	St. Michael's|San Miguel island|The Green island|São Miguel	20,50
+Samar	Samar Island	9,66
+Upolu	Upolu Island	49
+Samothrace	Samothraki	3
+K'gari	Fraser Island|Fraser|Gari|Fraser Island (Gari)|Fraser Island, Queensland|Fraser Island, Queensland, Australia|Great Sandy Island|K'gari (Fraser Island)|Île Fraser	10,83
+Viti Levu	Levu|Naviti Levu|Viti Leon|Viti Levu Island|Vitilevu|Vitu Levu	40,49
+Ambon Island	Amboyna|Amboina|Ambon|Pulau Ambon	1,65
+Malta		53
+Brač	Bratz|Brazza	15,58
+West Island, Cocos (Keeling) Islands	West Island, Other Territories|West Island, Other Territories, Australia|West Keeling Island|West Island|West Island, Cocos (Keeling)	10,51
+Terschelling		17,59,63
+Axel Heiberg Island	Axel Heiberg	5,55
+Vlieland		17,59,63
+Nevis	Dulcina|Neves|Meves|Meavis|Mevis|Nevis Island|Nievis	54
+Melville Island	Melville Island (Canada, Northwest Territories)|Melville	5,10
+Negros	mainland Negros|Negros Island	9,64
+Ikaria	Icaria	3,52
+Cocos Island	Isla del Coco District|Coco Island|Cocos	4,49
+Yakushima	Yaku Island|Yaku-shima	8,49
+Lefkada	Lefkas|Leucas|Mint of Leucas	3,57
+Kangaroo Island	Karta|Borda Island|Decres Island|Isle Borda|Isle Decres|Kanguroo Island|Pindinga|Kangaroo	10,51
+New Ireland	New Ireland island	21,79
+Mahé	Mahe Island	41,51
+Qeshm Island	Kishm|Keshm|Qishm|Qeshm	32,71
+Lolland		13
+Utøya		14
+Kodiak Island	Kodiak	4,49
+Saint Kitts	St Kitts|Saint Christopher|Saint Christopher Island|St. Christopher|Liamuiga|Saint Christopher's|St. Christopher's	54
+Southampton Island	Southampton	5
+Hydra	Hydra Island|Ýdra	3
+Gorée	Gorée Island|Île de Gorée|Island of Gorée	50
+Island of Mozambique	Ilha de Moçambique
+Europa Island	Europa	6
+Isle of Arran	Arran	2
+Liberty Island	Bedloe Island|Bedloes Island|Bedlow Island|Bedlow's Island|Great Oyster Island|Min-ne-ais|Minissais|Minnisais|Statue of Liberty World Heritage Site	4
+Panay	Panay Island	9,64
+Ruhnu	Runo|Roņu sala|Ruhnu Island	16
+Molokaʻi		4,49
+Stewart Island	Rakiura|Stewart Island/Rakiura|Stewart	22,49
+Ellis Island	Fort Gibson|Oyster Island|Gull Island|Anderson's Island|Bucking Island|Dyre Island|Ellis's Island|Gibbet Island|Ki-oshk	4
+Thasos	Thasos Island	3
+Korčula		15,58
+Île Saint-Paul	Saint Paul Island|St. Paul Island	6,51
+Prince of Wales Island	Prince of Wales	4,5,10,49,55
+Syros	Syra	3,52
+Pico Island	Ilha do Pico|Pico	20,50
+Savaiʻi	Savai'i Island	49
+Isla Grande de Tierra del Fuego	Big Island of the Land of Fire	18,50
+Santiago, Cape Verde	Santiago Island|São Tiago|São Tiago Island|Santiago	50
+Tsushima Island	Tsushima|Tsu Sima	8
+Cres	Cherso|Kersch	15,58
+Bangka Island	Banca|Banka|Bangka|Bangha|Banka Island|Pulau Bangka	1
+Kythira	Cherigo|Isle of Cherigo|Kithera|Cerigo|Cythera	3,52,57
+Skyros	Mint of Scyros|Skíros|Scyros	3,52
+Tinos	Mint of Tenos|Tenos	3,52
+Kish Island	Aphrodisias|Arakia|Qais|Arakata|Cataga|Cyprusa|Ghiss|Kamtina|Kataie	32,71
+Buru	Boeroe|Pulau Buru|Buru Island	1,65
+Margarita Island	Isla de Margarita|Isla de Margarita, Venezuela|Margarita Island (Venezuela)|Margarita, Nueva Esparta|Margarita	50,54
+Nias	Nias Island|Nieh|Nayas|Niasa|Niaso|Tanö Niha|Pulau Nias	1,51
+Kunashir	Kunashiri|Kunashiri Island|Kunashir Island	8,12,49,72
+Catanduanes	Province of Catanduanes	9,66
+Mljet	Melite|Melita|Meleda	15,58
+Príncipe	Principe island	50
+São Tomé	St. Thomas|Sao Tome Island	84
+Imbros	Gökçeada|Imroz|Mint of Imbros|Imvros	33,52
+Hormuz Island	Ormuz|Ormuz Island|Hormuz	32,71
+Muhu	Muhumaa	16,56
+Chiloé Island	Chiloë	18
+Islay	Islay - Ìle|Isle of Islay|The Queen of the Hebrides|Ìle	2,50
+Bering Island	Bering	12,75
+Sal, Cape Verde	Sal Island|Sal	50
+Hashima Island	Gunkanjima|Battleship Island|Hashima	8
+Falster		13,56
+Tongatapu	Tongatabu|Amsterdam Island|Isle Amsterdam|t’ Eijlandt Amsterdam	42,49
+Isle of Mull	Mull|Island of Mull|Mull, Scotland	2
+Schouwen-Duiveland	Schouwen-Duveland	17,59
+Vágar		50
+Peñón de Vélez de la Gomera	Badis|Rock of Badis|Vélez de la Gomera	7
+Streymoy		50
+Pemba Island	Pemba	51
+Kea	Zea|Ceos	3,52
+Terceira Island	Terceira	20,50
+Ios	Nio|Aina|Arsinoe|Anza|Mint of Ios|Nios|Little Malta|Phiniki|Phoeniki	3,52
+Kastellorizo	Megiste|Castellorizo|Kastelorizo|Megisti	3
+Kihnu		16
+Fogo, Cape Verde	Fogo Island|Fogo	50
+Rarotonga		49
+Reichenau Island	Insel Reichenau|Reichenau	19
+Eysturoy		50
+Herm	Haerme	2,70
+Murano		11,73
+Skellig Michael	Great Skellig	26,50
+Vaygach Island	Vaygach|Vaigatz	12,55,76
+South Georgia	South Georgia Island	2,50
+Amorgos		3,52
+Cozumel	Cozumel Island	39,54
+Serifos	Mint of Seriphos|Seriphos|Seriphus	3,52
+Rocas Atoll	Atol das Rocas	37,50
+Langeland		13
+Henderson Island	Elizabeth Island|San João Baptista|Henderson	2,49
+Vanua Levu		40,49
+Saint Vincent	St. Vincent|Hairouna|Youloumain	54
+Redonda		50
+Kosrae		44,49
+Gough Island	Gonçalo Álvares|Gough	2,50
+Ilha da Queimada Grande	Ilha Queimada Grande|Queimada Grande; Snake Island	37,50
+King William Island	King William	5,55
+Prince Patrick Island	Prince Patrick	5,55
+North Jutlandic Island	Nørrejyske Ø|Vendsyssel-Thy|North Jutlandic	13
+Vieques, Puerto Rico	Crab Island|Crab Island (Puerto Rico)|Vieques Island|Vieques Municipio|Vieques PR|Vieques	4,54
+Iona	Isle of Iona	2,62
+Vis	Lissa|Issa|Mint of Issa	15,58
+Boa Vista, Cape Verde	Boa Vista Island|Ilha da Boa Vista|Boa Vista	50
+Lānaʻi	Lanai Island|Pineapple Island	4,49
+Ross Island	Ross	68
+Pag	Baag|Pago	15,58
+Tenedos	Mint of Tenedos|Bozcaada	33,52
+Juan de Nova Island	Juan de Nova	6
+Kilwa Kisiwani	Quiloa	51
+Linosa		11,53
+Sentosa	Sentosa Island	46
+Ball's Pyramid		10,85
+Martha's Vineyard	Martha's Vineyard, Massachusetts|Martha's Vineyard, the Vineyard|Noepe|Marthae's Vineyard|No-pe	4,50
+Jura, Scotland	Isle of Jura|Diùra|Jura	2
+Koltur		50
+Somerset Island	Somerset	5,55
+Iturup	State's Island|States I.|Stats I.|Stats Is.|Stats Isl.|Stats Island|Yeteroo|Yeteroo I.|Yeteroo Island	12,49,72
+Bassas da India	Basse de Judie	6
+Sifnos		3,52
+Niʻihau		4,49
+Banaba	Ocean Island|Banaba Island	31,49
+Olkhon Island	Olkhon	12
+Lantau Island	Tai Yue Shan|Lantao Island|Lan Tao|Lan Tau|Lantau	29,61
+Awaji Island	Awaji	8
+Anticosti Island	Anticosti|Île d'Anticosti	5
+St. Lawrence Island	Saint Lawrence Island|St. Lawrence	4,75
+Montecristo		11,60
+Borðoy	Bordo|Bordoy	50
+São Vicente, Cape Verde	São Vicente Island|São Vicente	50
+Rab	Arbe|Otok Rab	15
+Kizhi Island	Kizhi	12
+Lítla Dímun		50
+Gavdos	Gavdos island	3,53
+Amager		13
+Tromelin Island	Trom island|Tromelin	6,51
+Tutuila	Tootooellah|Tutuila Island|Tutyella	4,49
+Sazan	Sazan Island	11,57,58
+Filfla		53
+Palawan	Palawan Island	9,61,64
+Espiritu Santo	Santo|Marina Island|Santo Island|Espíritu Santo Island	27,49
+Belitung	Belitoeng|Belitong|Belitung Island|Billiton|Billiton Island|Pulau Belitung|Belituna|Belitungas	1
+Unguja	Zanzibar Island|Zanzibar	51
+Sveti Stefan		58
+Madeira Island	Madeira	20,50
+Burano		11,73
+Nordaustlandet		14
+Tortuga	Turtle Island|Tortuga Island	54
+Suðuroy	Suduroy|Suðuroy (island in the Faroe Islands)	50
+Samsø		13
+October Revolution Island	October Revolution	12,76,88
+Venice Lido	Lido of Venice|Lido di Venezia	11,58,73
+Paxos	Paxi	3,57
+Mafia Island	Mafia	51
+Bolshevik Island	Bolshevik	12,76,88
+Moʼorea	Moʻorea	6,49
+Robinson Crusoe Island	Robinson Crusoe	18,49
+Ternate island	Pulau Ternate|Ternate	1,49
+Lošinj	Lötzing|Lussino	15,58
+Saint Thomas, U.S. Virgin Islands	St. Thomas|Saint Thomas Island|Island of Saint Thomas|Saint Thomas, United States Virgin Islands|St. Thomas, U.S. Virgin Islands|St. Thomas, Virgin Islands|Saint Thomas, VI|St. Thomas, VI|Saint Thomas	4,50,54
+Kalymnos	Calymna|Calydna	3,52
+Boracay	Boracay Island	9
+Saint Croix	Santa Cruz|Saint Croix Island|St Croix|St. Croix Island|Saint Croix, U.S. Virgin Islands|St Croix, U.S. Virgin Islands|St Croix, United States Virgin Islands	4,54
+Pianosa		11,60
+Sandoy	Sandoy (island in the Faroe Islands)	50
+Skopelos		3,52
+Ærø		13,56
+Kahoʻolawe		4,49
+Babeldaob	Babelthuap	66
+Hans Island	Tartupaluk Island|Hans	5
+Tinian, Northern Mariana Islands	Tenian-shima|Tinian Island|Tinian|Tinian, Northern Mariana	4,49
+Arwad	Aradus|Mint of Aradus
+Leros		3,52
+Skiathos		3,52
+Tortola	Tortola BVI|Tortola, British Virgin Islands	2,54
+Kotelny Island	Kotelny	12,55,88
+Föhr	Foehr	19,63
+Santo Antão, Cape Verde	Santo Antão Island|Santo Antão	50
+Hestur		50
+Folegandros	Mint of Pholegandros|Pholegandros	3,52
+Antikythera	Anticythera	3,57
+Severny Island	Northern Island|Severny	12,55
+Bathurst Island	Bathurst	5,10,55
+Masbate Island	Masbate	9
+Ometepe	Ometepe Island|Isla de Ometepe
+Efate	Ile Vate	27,49
+Nisyros		3,52
+Yos Sudarso Island	Yos Sudarso|Dolak|Dolok Island|Frederik Hendrik Island|Jos-Sudarso|Kimaam Island|Kolepom Island|Kolepon|Dolok	1
+Tidore Island	Tidore|Pulau Tidore	1
+Symi		3,52
+Kasos		3
+Salina, Sicily	Isola Salina|Salina	11,60
+Kotlin Island	Kotlin	12,82
+New Providence		28,54
+Inaccessible Island	Inaccessible	2,50
+Khortytsia	Khortitsa|Hortitsa|Hortytsia|Hortytsya|khortytsya
+Alicudi	Arcudi	11,60
+Abu Musa	Abu Musa Island	32,71
+Amrum		19,63
+Cabrera, Balearic Islands	Cabrera|Cabrera, Balearic	7,53
+Mykines, Faroe Islands	Mykines|Mykines, Faroe	50
+Flores Island	Flores (Azores)|Flores	5,20,49,50
+Devil's Island	Ile du Diable|The penal colony of Cayenne|Devil's	6,50
+Heimaey		35,50
+Big Diomede Island	Noonarbook|Ratmanov Island|Big Diomede	12,75
+Yonaguni	Yonagunijima|Yonaguni Island	8,49
+Kalsoy		50
+Nólsoy		50
+Marmara Island	Marmara Adası|Marmara	33,86
+Panarea		11,60
+Faial Island	Fayal|Faial	20,50
+Mainland, Shetland	Shetland Mainland|Mainland	2,59
+Coiba	Quibo|Coiba Island|Coiba National Marine Park|Quibo Island	49
+Oléron	Ilâte d'Olerun|Ile d'Oléron|Île-de-la-Liberté|Island of Oleron|Isle of Oléron|Oleron Island|Olerun	6,50
+Ko Pha-ngan	Koh Phangan	36,87
+Raʻiātea	Ulietea	6,49
+Isabela Island	Isabella|Isabela|Albemarle|Albemarle Island|Isabella Island|Isla Isabela|Isla Santa Isabel|Santa Isabel Island|Albemarle I.	30,49
+Torcello		11,73
+Ellef Ringnes Island	Ellef Ringnes	5,55
+Fugloy		50
+Kolguyev Island	Kolguyev	12
+Viðoy	Vidoy	50
+Nusa Penida	Penide|Noesa Panida|Noesa Peninda|Nusa Besar|Nusa Penida Island|Pulau Nusa Penida|Panida|Pulau Nusapenida|Nusapenida Island	1,51
+Anafi	Anaphe	3,52
+Kunoy		50
+Corvo Island	Corvo	20,50
+Fårö		13,23,56
+Santa Cruz Island	Santa Cruz|San Clemente|Norfolk|Norfolk Island|Indefatigable|Sta. Cruz|Isla Santa Cruz|San Clemente Island|Chavez Island	4,30,49
+Ishigaki Island	Ishigaki-jima|Ishigakijima|Ishigaki	8,49
+Læsø		13
+Edgeøya	Edge Island	14,55
+Île de Ré	ile de Rét|Rhe|Ile de Rhe|Île-Républicaine|Island of Re|Isle of Re|Isle of Rhe|Re Island	6,50
+Šolta		15,58
+Brava, Cape Verde	Brava Island|Brava	50
+Kaffeklubben Island	Kaffeklubben	43,55
+San Salvador Island	Guanahani|San Salvador District|San Salvador	28,54
+Kassari		16
+Bylot Island	Bylot	5
+Praslin		41,51
+Vormsi	Worms|Ormsö|Wormso	16,56
+Yuzhny Island	Southern Island|Yuzhny	12,55
+Rømø	Roemoe	13,63
+Astypalaia	Astypalaea|Mint of Astypalaea|Astypalea	3,52
+Stóra Dímun		50
+Philae Island	Philæ
+Poros		3
+Dugi Otok	Long Island	15,58
+Møn		13
+Mactan	Mactan Island	9,49
+Tanegashima		8,69
+Lewis and Harris		2
+Abruka		16
+Disko Island	Qeqertarsuaq Island|Disko
+Isla de los Estados	Staten Island	50
+Saint John, U.S. Virgin Islands	St John|Saint John, United States Virgin Islands|St John Island|St John, U.S. Virgin Islands|Saint John|Saint John, U.S. Virgin	4,54
+Agaléga		51
+Grímsey		35,81
+Île-d'Aix	Aix Island	6
+Santa Maria Island	Santa Maria	20,50
+Antiparos	Andiparos|Nisos Andiparos	3,52
+Skúvoy		50
+Bananal Island	Ilha do Bananal|Bananal	37
+Kythnos	Cythnos|Mint of Cythnos	3,52
+Manitoulin Island	Manitoulin	5
+Spetses		3
+Guernsey	Guernsey (island)|Guernsey I.|I. Garnsey|I. Guernsey|Isle of Garnsey|Isle of Guernsey|Garnsey|Guernesey|Garnsey I.	2,70
+Maio, Cape Verde	Maio Island|Maio	50
+Huahine		6,49
+Tubuai	Tubuai islands	6,49
+Ko Tao		36,87
+Guadalupe Island	Isla Guadalupe|Guadalupe	39,49
+San Cristóbal Island	Chatham|Lord Chatham|San Cristóbal|Chatam|Chatham Island|Chatam I.|Chatam Is.|Chatam Island|Chatham I.	30,49
+Spinalonga		3,52
+Osmussaar		16,56
+Malaita	Malaita Island	25,49
+Salas y Gómez Island	Salas y Gomez|Manu Motu Motiro Hiva|Motu Motiro Hiva|Sala y Gómez|Isla Salas y Gómez	18,49
+Wolin
+Mainland, Orkney	Pomona|Hrossey|Isle of Pomona|Megenland|Pomonia|Mainland	2,50
+Svínoy		50
+Barra	Isle of Barra|Barraigh	2,62
+Ko Chang		36,87
+Elephant Island	Elephant	68
+Buton	Boetoeng Eiland|Boeton|Booton|Pulau Buton|Boetoeng|Butung|Buton Island	1,65
+Gulangyu	Kou-lang-se	29,61
+Tino		11
+Annobón Island	Pagalu|Pigalu|Annobon|Annabon|Annabona|Anobon	84
+Sikinos	Mint of Sicinos|Sicinos	3,52
+Shikotan	Shikotan Island	12,49
+Amami Ōshima	あまみおおしま|奄美大島	8,49
+Pohnpei	Ponape	44,49
+Niutao		48,49
+Ganghwa Island	Ganghwa|Kanghwa|Ganghwa Do|Ganghwa I.|Ganghwa Is.|Ganghwado|Jianghua Dao|Jianghua Island|Jianghuadao	38
+Cominotto		53
+South Uist		2,50,62
+Rudolf Island	Crown Prince Rudolf Land|Prince Rudolf Island|Rudolf	12,55
+Urup	Company I.|Company Island|Company's I.|Company's Island|Urubbu	12,49,72
+Graciosa, Canary Islands	La Graciosa|Isla Graciosa|Graciosa|Graciosa, Canary	7,50
+Roatán	Rattan|Ruatan	54
+Goli Otok	Goli|Calva	15,58
+East Falkland		2,50
+Als	Alsen	13
+Ulleungdo	Dagelet Island|Ulleung Island|Ullŭng-do|Utsuryo-do	38,78
+Ugljan		15,58
+Peñón de Alhucemas	Alhucemas Rock	7
+Morotai	OTI|Pulau Morotai|Moretai|Morotai Island	1
+Lastovo		15,58
+Aitutaki	Aitutaki Atoll|Aitutaki Islands|Whytootake	49
+Senja		14,77
+Komsomolets Island	Komsomolets	12,76,88
+Rota, Northern Mariana Islands	Municipality of Rota|Rota Municipality|Rota Island|Rota|Rota, Northern Mariana	4,49
+Weno		44,49
+La Désirade		6,54
+Grand Cayman		2,54
+Wieringen		17,63
+Filicudi	Phoenicusa|Phoinikodes	11,60
+São Jorge Island	São Jorge	20,50
+Alboran Island	Alboran	7
+Fair Isle		2,59
+Benbecula	Beinn na Faoghla	2,62
+Palmaria	Isola Palmaria	11
+Minamitorishima	Marcus Island|Minami-Tori-shima|Minamitorishima Island	8
+King Island	Erobin|King	4,5,10,49,75
+Bintan Island	Bintan|Bintang|Riouw|Pulau Bintan	1
+Tanna	Tanna Island	27,49
+Perim	Mayun|Barīm|Perim Island
+Paramushir	Haramushiru	12,49,72
+Djurgården	Södra Djurgården	23
+Siberut	Great Fortune|Groot Fortuin|Se Beero|Siberoe Island|Siberoet Island|Siberoe|Siberut Island|Pulau Siberut	1,51
+Prince Charles Island	Prince Charles	5
+King George Island	Isla 25 de Mayo|King George	68
+Psara		3,52
+Tilos	Telos|Mint of Telos	3,52
+Roosevelt Island	Hog Island|Perkins Island|Manning Island|Blackwell 's Island|Blackwells Island|Franklin D. Roosevelt Island|Minnahanock Island|Minnahanonck|Minnahanonck Island	4
+Samosir	Samosir Island|Pulau Samosir	1
+Alonnisos	Iko|Alonissos|Liadromia	3,52
+Agistri	Angistri|Agkistri	3
+Graciosa	Graciosa Island	20,50
+Lampione		11,53
+Giannutri		11,60
+Anholt		13
+Goeree-Overflakkee	Gemeente Goeree-Overflakkee	17
+Hiva Oa		6,49
+North Uist		2,62
+Atauro	Atauro Island|Atauro Municipality
+Rote Island	Rote|Rotti|Roti|Roti-eiland|Pulau Rote	1,51
+Atlasov Island	Araido Island|Atlasov	12,72
+Sriharikota	Sri Hari Kota|Srihari Kota	24
+Iriomote Island	Iriomotejima|Iriomote	8,49
+Likoma Island	Likoma
+Anegada	Drowned Island	2,54
+Bawean	BXW|Bawean Island|Bawean land|Pulau Bawean	1
+Santa Catalina Island	Catalina|Catalina Island|Santa Catalina	4,49,54
+East Rennell		25,49
+Marie-Galante	Marigalant|Mawigalant	6,54
+Nosy Boraha	Boraha|Ile Sainte-Marie	51
+Vilsandi		16,56
+Halki	Halke|Chalke|Mint of Chalke|Chalki	3,52
+La Digue		41,51
+Fungus Rock		53
+Achill Island	Achill	26,50
+Niulakita		48,49
+Taiwan	Formosa|Dài-uăng|Formosa I.|Formosa Is.|Formosa Island|I. Formosa|I. Taiwan|Ilaod|Island of Formosa	61,66,69
+Rapa Iti	Oparo|Rapa|Little Rapa	6,49
+Salsette Island	Salsette	24,51
+Gröde		19,59
+Nuku Hiva	Nuka Hiva|Nukahiva|Nukuheva	6,49
+Flinders Island	Flinders	10
+Grande Terre	New Caledonia	6,51,83
+Bequia		54
+Gonâve Island	Gonâve	54
+Rùm	Rhum	2,62
+West Falkland	Isla Gran Malvina	2,50
+Futuna		6,27,49
+Cornwallis Island	Cornwallis	5,55,68
+Unst	Isle of Unst	2,59
+St Paul's Island	St Paul's	53
+Orchid Island	Lanyu|Botel Tobago|Butrulr|Butud|Butul|Futud|Hongtou Yu|Hungtou Yu|Koto island	66
+Poveglia		11,73
+São Nicolau, Cape Verde	São Nicolau Island|São Nicolau	50
+Wallis	Wallis Island	6,49
+Tuzla Island	Tuzla	12
+Capraia	Capraia Island	11,60
+Ambrym	Ambrim	27,49
+Tiree	Isle of Tiree	2,50
+Livingston Island	Smolensk|Livingston	68
+Caprera		11,60
+Buka Island	Buka	21,49
+Kvitøya		14,55
+Kimolos		3,52
+Itsukushima	Miyajima	8
+Leipsoi	Lipsi|Lepsia	3,52
+Malekula	Mallicollo|Malakula Island	27,49
+Wetar	Vetar|Pulau Wetar|Wetta|Eiland Wetar|Ветар|Wetar Island	1,65
+Hinnøya		14,77
+Giudecca		11,73
+Taveuni	Taveuni Island	40,49
+Fanø	Fanoe	13,63
+Staffa		2,62
+Attu Island	Attu	4,49
+Cat Island, Bahamas	Cat Island	28,54
+Lundy	Lundy Island	2
+Nanumanga		48,49
+Barentsøya		14,55
+Unimak Island	Ounimak|Unimak	4,49
+Masirah Island	Masirah
+Bardsey Island	Bardsey|Ynys Enlli	2,74
+Eleuthera	Eleuthera Island	28,54
+Penang Island	Penang|Prince of Wales Island|Prince of Wales Islands	34
+Little Diomede Island	Ignalook|Little Diomede	4
+Antipaxos		3,57
+Simeulue	Simalu|Babi|Hog|Pulau Simeulue|Simaloer|Simeulue island|Simulue|Vergens|Simatoer	1,51
+Santa Luzia, Cape Verde	Santa Luzia Island|Santa Luzia	50
+Ven	Hveen|Hven	23
+Nunivak Island	Nunivak	4,75
+Magerøya	Magerøy	14,55
+Jolo		9,64,67
+Grand Bahama		28,54
+Waigeo	Vajgeo|Waigen|Waigeo Island|Waigeoe|Waigeu|Waigiu|Waygiou|Waigoe|Pulau Waigeo	1
+Yapen	Japen|Jobi|Pulau Yapen|Japen Island|Sorenarwa|Sorenarwa Island|Yapen Island	1
+Pašman		15,58
+Rennell Island	Rennell	25,49
+Tavolara Island	Island of Tavolara|Tavolara	11
+Alor Island	ARD|Eiland Alor|Ombai Island|Pulau Alor|Alor|Ombai	1
+Naissaar	Nargen|Nargö|Nargon	16,82
+Gorgona	Isola Gorgona	11
+Murter	Mortero|Morter	15,58
+Oeno Island	Martha|Oeno Atoll|Oeno	2,49
+Vasilyevsky Island	Vasilievsky Island|Vasilyevsky	12,82
+Malpelo Island	Malpelo	49
+Deception Island	Deception	68
+Wellington Island	Isla Wellington|Wellington	18,49
+Weh Island	pulo we|Sabang Island|We Island|Sabang|Weh|Pulo Weh|Pulau Weh	1,51
+Bubiyan Island	Bubiyan	71
+Aegna	Aegna Island	16,82
+Miyako Island	Miyakojjima|Miyako	8,49,69
+Yell, Shetland	Yell	2,59
+Agathonisi	Tragia|Agathonesi	3,52
+Hoy, Orkney	Hoy	2,50
+Valentia Island	Valentia	26,50
+Amund Ringnes Island	Amund Ringnes	5,55
+Cebu	Cebu Island|Zebu	9
+Biak	Biak Island|Pulau Biak	1,49
+Hopen		14,55
+New Siberia		12,55
+Biševo		15,58
+Mehetiʻa		6,49
+Sipadan	Sipadan Island	34,67
+Rottnest Island	Rotto|Rottnest Island / Wadjemup|Rottnest Island, Western Australia|Rottnest Island, Western Australia, Australia|Wadjemup|Rottnest	10,51
+Olib	Otok Olib	15,58
+Isla de Mona	Mona|Mona Island|Isla Mona	4,54
+San Giorgio Maggiore		11,73
+Swains Island	Peregrina|Gente Hermosa Island|Jenning's Island|Olohega Island|Olosega Island|Quiros Island|Swains Island, American Samoa|Swains	4,49
+Rathlin Island	Rathlin	2,50
+Foula		2,50
+New Hanover Island	Lavongai|New Hanover	21,79
+Donousa	Donoussa	3,52
+Büyükada		33,86
+Södermalm		23,56
+Groote Eylandt		10
+Gogland	Hogland|Suursaari	12,82
+Baranof Island	Baranof	4,49
+Car Nicobar	Carnicobar|Car Nicobar Island	24
+Virgin Gorda		2,54
+Ayon Island	Ayon|Aijoun|Aijoun I.|Aijoun Is.|Aijoun Island|Ayon I.|Ayon Is.|I. Aijoun|I. Ayon	12
+Dikson Island	Dikson	12,76
+Yas Island	Yas	71
+Ulva		2,50
+Roosevelt Island, Antarctica	Roosevelt Island
+Malden Island	Independence Island|Malden	31,49
+Maupiti		6,49
+Belle Île	Belle-Isle|Belle-Ile-en-Mer|Île-de-l'Unité	6,50
+Isola di San Michele	San Michele	11,73
+Tulagi		25,49
+Sable Island	Sable	5,50
+Choiseul Island	Lauru|Choiseul	25,49
+Saona Island	Saona	54
+Great Barrier Island	Aotea|Aotea Island|Great Barrier Island (Aotea Island)|Great Barrier	22
+Prangli	Vrangö	16,82
+Unije	Unie|Otok Unije|Niä	15,58
+Tiran Island	Yotvat Island|Tiran
+Thurston Island	Thurston
+Manus Island	Manus	21,79
+Mangareva	Île Mangareva	6,49
+Neuwerk	Neewark|New-Werk|Newwark	19,59
+Snares Islands	High Island|The Snares|Tini Heke|Snares Islands/Tini Heke	22,49
+Makatea	Makatea Atoll (French Polynesia)	6,49
+Isola Bella	Isola Bella (Stresa)	11,57
+South Andaman Island	South Andaman	24,51
+Donauinsel	Danube Island
+Desertas Islands	Desertas	20,50
+Tinetto		11
+Chichagof Island	Chichagof	4,49
+Floreana Island	Charles|Santa Maria|Mercedes|Floreana|Charles I.|Charles Is.|Charles Island|Charles's I.|Charles's Is.	30,49
+Carriacou	Carriacou Island	54
+Culebra, Puerto Rico	Culebra Municipio|Culebra Island|Culebra PR|Culebra	4,54
+Tioman Island	Teoman|Pulau Tioman|Timoan|Tioman	34,61
+Chek Lap Kok	Chulocock|Chulocock Island	29,61
+Adelaide Island	Adelaide	12,55,68
+Čiovo		15,58
+İmralı	Kalolimno Island|İmralı Island	33,86
+Ada Kaleh
+Agios Efstratios	Ai Stratis	3,52
+Gotska Sandön		23
+Akimiski Island	Akimiski	5
+ʻEua	‘Eua Island|Middleburg|Middleburgh	42,49
+Île d'Yeu	Yeu	6,50
+Alofi Island	Alofi	6,49
+Siargao	Siargao Island	9,66
+Isle of Bute	Bute|Island of Bute	2,50
+Anatahan	Anatahan Island	4,49
+Levanzo		11,53
+Bennett Island	Bennett	12,55
+Belkovsky Island	Belkovsky	12,55
+Shumshu		12,49,72
+Misool	Batanme|Misool (Misool Utara)|Misool (Misool Utara) Island|Misool Island|Missool Island|Pulau Batanme|Pulau Misool (Misool Utara)|Missool|Pulau Misool	1
+Dia		3,52
+Waiheke Island	Waiheke	22
+Okinotori	Parece Vela|Okinotorishima	8,49,66
+Socorro Island	Saint Thomas|St Thomas|Saint Thomas Island|Isle of Saint Thomas|Isle of St Thomas|Isle Saint Thomas|Isle St Thomas|St Thomas Island|Socorro	39,49
+Failaka Island	Failaka	71
+Chatham Island	Chatham	22,49
+Zemlya Georga	Prince George Land	12,55
+Fatu-Hiva		6,49
+Adak Island	Adak	4,75
+Prins Karls Forland		14,55
+Lopud		15,58
+Pagan	Pagan Island	4,49
+Siple Island	Siple
+Ponza	Ponza island	11,60
+Alexandra Land		12,55
+Great Nicobar Island	Great Nicobar	24
+Corregidor	Corregidor Island	9
+Barren Island	Barren	24,51
+Larak Island	Larak	32,71
+Premuda	Permud	15,58
+Susak	Otok Susak|isola Sansego	15
+Cát Bà Island	Cát Bà
+Santa Isabel	Isabel|Ysabel|Mahaga|Isabel Island|Mahaga Island|Ysabel Island|Santa Isabel Island	25,49
+Asinara	Isola Asinara	11
+Manono Island	Manono	49
+Noirmoutier	île de Noirmoutier|Isle of Noirmoutier	6,50
+Pinta Island	Pinta|Abingdon|Abingdon I.|Abingdon Is.|Abingdon Island|Abington|Abington I.|Abington Is.|Abington Island	30,49
+Singapore	Mainland Singapore|Pulau Ujong|Singapore Island	46,61
+Ernst Thälmann Island	Cayo Blanco del Sur|Cayo Ernesto Thaelmann|Ernst Thälmann Cay|Ernst Thälmann	54
+Taipa	Taipa Island	29
+Ailsa Craig		2
+Acklins	Acklin|Acklin Island|Acklins Island|Aklin Island	28,50
+Ōkunoshima	Rabbit Island|Okunoshima Island|Ōkunoshima, Hiroshima	8
+Mayaguana		28,54
+Santiago Island	S. Marcos Is.|S. Marcos Island|Salvador I.|Salvador Is.|San Marcos I.|San Marcos Is.|San Marcos Island|San Salvador I.|San Salvador Is.	30,49
+Navarino Island	Isla Navarino|Navarino	18,49,50
+Great Bernera	Bernera	2,50
+Cayman Brac		2,54
+Eigg	Egg|Isle of Eigg	2,62
+Long Island, Bahamas	Long Island	28,54
+Inagua		28,50
+Unalaska Island	Ounalachka|Ounalaschka|Unalaska	4,49
+Bressay		2,59
+Antsiferov Island	Shirinki|Dilkov|Antsiferov	12,72
+Laysan	Kauo|Laysan Island	4,49
+Zavodovski Island	Zavodovski	2,50
+Elephanta Island	Gharapuri Island|Pory Island|Elephanta	24
+Silba	Otok Silba	15,58
+La Tortuga Island	La Tortuga	50,54
+Fasta Åland		45,56
+Taʻū	Tau, American Samoa|Ta‘ū Island	4,49
+Lamma Island	Lamma	29,61
+Manoel Island	Manoel	53
+Umnak		4,49,75
+Salawati	Salawat|Pulau Salawati|Salawati Island	1
+Sado Island	Sadogashima|Sadoshima|Sado	8,78
+Isla Mujeres		39,54
+James Ross Island	James Ross	68
+Wilczek Land	Земля Вильчека	12,55
+Brownsea Island	Branksea|Brownsea	2,70
+Marken		17
+Island of Montreal	Montreal Island|Ile de Montreal	5
+Abd al Kuri	Abd-el-Kuri
+New Georgia		25,80
+Kadavu Island	Kadavu	40,49
+Nikumaroro	Gardner Island	31,49
+Schoinoussa		3,52
+Chrysi	Chryse|Chrissi|Gaidouronisi|Chrisi	3,53
+Tåsinge		13
+Crooked Island, Bahamas	Crooked Island	28,54
+Rinca	Rincah|Rincha|Rindja Island|Rinja|Rintja Island|Rindja|Rinca Island|Pulau Rinca	1,49
+Ortygia	Ortigia	11,57
+Alamagan	Alamagan Island	4,49
+Kamaran
+Okinoshima		8
+Darwin Island	Darwin|Culpepper|Culpepper Island|Isla Darwin|Culpepper I.|Culpepper Is.|Darwin I.|Darwin Is.|I. Culpepper	30,49
+Aneityum	Anatom	27,49
+Saltholm		13
+Mors	Morsland|Morsø	13
+Borden Island	Borden	5,55
+Tikopia		25,49
+Faddeyevsky Peninsula		12,55
+Scott Island	Scott	68
+Mangaia		49
+Ilha Grande		37,50
+Maiʻao		6,49
+Enggano Island	Engano|Pulau Enggano|Telanchang|Telanjang|Enggano|Doea|Talandjang	1,51
+Sitra	Sitrah
+Mackinac Island	Mackinac	4
+Alegranza		7,50
+Anuta		25,49
+Therasia	Thirasia|Thirasia islet|Therasia (island)	3,52
+Isla del Sol	Isle of the Sun
+Fetlar		2,59
+Pserimos		3,52
+Aranuka		31,49
+Enderbury Island	Enderbury	31,49
+Canna, Scotland	Isle of Canna|Canna	2,62
+Baltra Island	Baltra	30,49
+Mandø	Mando Island|Manø|Manø Island	13,63
+Memmert		19,59,63
+Gyali	Giali	3,52
+Ilovik	Otok Ilovik	15,58
+Coloane	Ilha de Coloane	29
+Mount Putuo	Putu|Putuo|P'u-t'uo|P'u-t'uo-shan|Putuo I.|Putuo Island|Putuoshan I.|Putuoshan Island|Putuoshan	29,69
+Makira	San Cristobal	25,49
+Vir		15,58
+Ekarma	Ekaruma	12,72
+Prvić		15,58
+Run	Rhun|Run Island|Roen|Rhun Island|Pulau Rhun	1,65
+Stolbovoy Island	Stolbovoy	12,55
+Ventotene	Ventotene Island	11,60
+Coats Island	Coats	5
+Inishmore	Inis Mór	26
+Pitcairn Island	Occas Island|Pitcairn's Island|Pitcairn	2,49
+San Lazzaro degli Armeni		11,73
+Agrihan	Agrigan|Agrigan Island	4,49
+Santa Cruz del Islote	Santa Cruz Islet	54
+Rum Cay	Mamana|Santa Maria de la Concepción	28,54
+Sanafir Island	Sanafr Island|Sanafir
+Baratang Island	Baratang	24,51
+Karaginsky Island	Karaginsky	12,75
+Tory Island	Tory	26,50
+Stefansson Island	Stefansson	5
+Drvenik Veli	Drvenik Veliki	15,58
+Darwin's Arch	Darwin's Pillars|Pillars of Evolution	30,49
+Antimilos	Ephyre (ancient Greek name)	3,52
+Muna Island	Muna|RAQ|Pulau Muna|Moena|Moeng	1,65
+Ambae	Lepers Island|Ambae Island|Aoba Island	27,49
+Ambergris Caye		50
+Taketomi Island	Taketomi-jima|Taketomi	8,49
+Russky Island	Kozakevich Island|Russki Island|Russkiy Ostrov|Russky	12,76
+Lipari Island	Lipari	11,60
+Colonsay	Isle of Colonsay	2
+Visingsö		23
+Grande-Terre, Guadeloupe	Grande-Terre	6,50
+Erromango	Eromanga|Erromanga|Erromango Island	27,49
+Skorpios	Scorpios	3,53
+Elliðaey		35,50
+Butaritari		31,49
+Kaprije	Otok Kaprije	15,58
+Fire Island	Fire Island, NY|Fire	4,50
+Hoste Island	Isla Hoste|Hoste	18
+Bely Island	Bely	12,76
+Makronisos	Helene|Helena	3
+Apolima		49
+Kvaløya	Kvaløya, Troms	14,77
+Iž		15,58
+Mackenzie King Island	Mackenzie King	5,55
+Graham Bell Island	Graham Bell	12,76
+Raasay	Ratharsair|Isle of Raasay	2
+Bolshoy Lyakhovsky Island	Great Lyakhovsky Island|Bolshoy Lyakhovsky	12,55
+Burgazada	Burgaz Adası	33,86
+Afognak Island	Afognak	4,49
+Kalamos	Karnos|Kalamos island	3,57
+Epi	Epi (volcano)|Epi Island|Tasiko	27,49
+Ashuradeh		32
+Corisco	Corisco island	84
+Asuncion Island	Asuncion|Ascuncion|Ascuncion Island	4,49
+Coronation Island	Coronation
+Isle of Pines	Île des Pins|Isle of Pines, New Caledonia|Pines	6,49
+Isla de Aves	Isla Aves	54
+Onekotan		12,72
+Carney Island	Carney
+Ap Lei Chau	Aberdeen Island	29,61
+Chichijima	Peel Island|Peel|Main Island|Chi Chi Jima|Chi Chi Shima|Chi Chi To|Chi-chi Island|Chichi Island|Chichi Jima	8,49
+Admiralty Island	Khutsnoi Island|Ostrov Kutsnoi|Admiralty	4,49
+Clarence Island	Clarence	68
+Chongming Island	Ch'ung-ming|Ch'ung-ming Tao|Chongming Dao|Chung-ming Island|Chungming Island|Cungming Island|Tson-min|Chongming	29
+Žirje, Croatia	Žirje (Chorvatsko : ostrov)|Žirje	15,58
+Utila		54
+Santa Fe Island	Santa Fe|Barrington|Barrington I.|Barrington Is.|Barrington Island|I. Barrington|I. Santa Fe|Isla Barrington|Isla Santa Fe	30,49
+Providenciales		2,54
+Mocha Island	Mocha	18,49
+Dokos		3,52
+Tiburón Island	Tiburón	39
+Little Cayman		2,54
+Bahrain Island	al-Awal Island|Bahrein Island|Bahrain	71
+Muckle Roe		2
+Sørøya	Sörö	14,50,77
+Yamdena	Jamdena|Timorlaut|Jamrena|Pulau Yamdena|Ямдена|Yamdena Island	1
+Amchitka Island	Amchitka	4,49
+Marettimo	Marrètimu	11,53
+Moneron Island	Todojima|Kaiba Island|Moneron	12
+Andøya	Andö|Andøy	14,77
+Necker Island	Mokumanamana|Necker Island (Hawaii)|Necker	2,4,49,54
+Joinville Island	Joinville	68
+Bolshoy Begichev Island	Bigger Begichev Island|Bolshoy Begichev	12,88
+Jethou	Jetho	2,70
+Molat		15,58
+Sestrunj	Otok Sestrunj	15,58
+Muharraq Island	Muharraq
+Kornat	Veliki Kornat	15,58
+Whalsay	Whalsey	2,59
+Hornos Island	Hornos	18
+Gaua		27,83
+Coll	Isle of Coll	2,62
+Elafonisos		3
+Zlarin		15,58
+Viðey		35
+Chizumulu Island	Chizumulu
+Rikers Island	Rikers	4
+Kapiti Island	Kapiti	22,85
+Alejandro Selkirk Island	Isla Alejandro Selkirk|Isla Más Afuera|Marino Alejandro Selkirk|Mas Afuera|Alejandro Selkirk	18,49
+Gaztelugatxe	Gaztelugatx	7,50
+Isle of Sheppey	Sheppey	2
+Rurutu		6,49
+Ist	Otok Ist	15,58
+Pantar	Pandai Island|Pandij|Pantar Island|Pulau Pantar|Pandai	1,49
+Lokrum		15,58
+Irakleia	Heraklia	3,52
+Snow Hill Island	Snow Hill	68
+Sebatik Island	Sibetic|Sibetik|Sebatik|Sibatik|Pulau Sebatik	1,34,67
+Henrietta Island	Henrietta	12,55
+Arkoi	Arkioi	3,52
+Savo Island	Savo	25
+Zhokhov Island	Zhokhov	12,55
+Española Island	Hood Island|Espanola|Charles I.|Charles Is.|Charles Island|Charles's I.|Charles's Is.|Charles's Island|King Charles I.	30,49
+Jeannette Island	Jeannette	12,55
+Orona	Orona Island	31,49
+Green Island, Taiwan	Lutao|Green Island
+Saria Island	Saria	3
+Maly Taymyr Island	Maly Taymyr	12,88
+Ukerewe Island	Ukerewe
+Eglinton Island	Eglinton	5,55
+Šipan		15,58
+Sibuyan Island	Sibuyan	9
+Kong Karls Land		14,55
+Anak Krakatoa	Anak Rakata|Ariak Krakatau|Child of Krakatoa|Pulau Anak Krakatau|Anak Krakatau|Anakrakata|Anak Krakatau Island	1
+Gyaros	Gioura	3,52
+Wolf Island	Wolf|I. Wenman|I. Wolf|Isla Wolf|Lord Wenman|Lord Wenman I.|Lord Wenman Is.|Lord Wenman Island|Lord Wenman's I.	30,49
+Wrangell Island	Wrangell	4,49
+Campbell Island, New Zealand	Campbell Island|Motu Ihupuku|Moutere Ihupuku|Campbell Island / Motu Ihupuku	22,49
+Makanrushi	Makanru|Makanru-tō	12,72
+Greenland		50,55
+Matua	Matsuwa	12,72
+Dawson Island	Isla Dawson|Dawson	18,49
+Berezan Island	Berezan
+Iki Island	Iki-no-shima|Iki	8
+Mauke		49
+Batanta	Pulau Batanta|Batanta Island	1,49
+Mansel Island	Mansel	5
+Koločep		15,58
+Elafonisi		3
+St Mary's, Isles of Scilly	St Mary's, Cornwall|St Mary's	2
+Manuae		49
+Jost Van Dyke		2,54
+Graham Island	Graham	5,49
+Teraina	Washington Island|Prospect Island|Teeraina	31,49
+San Pietro Island	Isola San Pietro|Isla di San Pietro|Ìsola di San Pietro|Isoladi Santo Pietro|San Pietro	11,60
+Brecqhou		2,70
+Chirinkotan		12,72
+Moskenesøya	Moskenesøy	14,50
+Thursday Island	Thursday Island, Queensland|Thursday Island, Queensland, Australia|Thursday	10
+Keros		3,52
+Union Island	Union	54
+Meganisi	Taphus	3,57
+Drvenik Mali		15,58
+Cornwall Island	Cornwall	5,55
+Moresby Island	Moresby	5,49
+Basse-Terre Island	Basse-Terre	6,54
+Inisheer	Inis Oírr	26,50
+San Andrés	San Andres Island|Saint Andrew	54
+Savu	Havu|Sabu|Hawoe|Hawu|Pulau Sawu|Raehawoe|Rai Hwau|Raihawoe|Sabu Island	1
+Kao		42,49
+Middle Andaman Island	Middle Andaman	24,51
+Pharaoh's Island	Jazirat Firawn|Pharaoh's
+Bruny Island	lunawanna-alonnah|Bruny	10,85
+Milne Land	Ilimanngip Nunaa	43,81
+Smith Island	Smith	5,68
+Île de Sein	Enez Sun	6,50
+Codfish Island / Whenua Hou	Codfish Island|Whenuahou|Whenua Hou|Whenuahou Island	22,49
+Orust		23
+Medny Island	Medny	12,75
+Porquerolles		6,53
+Atiu	Atiu Island|Enuamanu|Vatiu|Wateeo	49
+Île-à-Vache	Isla Vaca|Ile e Vache|Ile-a-Vaches|Vache Island, Haiti	54
+Lembata	Kwella|Kawula|Lomblem|Lomblen|Lomblen Island|Pulau Lomblen|Kawoela|Kawoela Island|Lomblem Island	1,49,65
+Hainan Island	Hainan|Hainan Dao	29,61
+Eldey		35,50
+Bartolomé Island	Bartolomé	30,49
+Vele Srakane	Canidole Grande|Groß Kanidol|Velike Srakane	15,58
+Ada Bojana	Ada|Vada
+Pangkor Island	Dinding Island|Dingding Island|Great Dinding Island|Pulo Dingding|Pangkor	34
+Little Andaman		24,51
+Our Lady of the Rocks
+Pulau Ubin	Ubin	46
+Oinousses	Inousses	3
+Shōdoshima	Shodo Island|Shodo Sima|Shodo-shima	8
+Sir Bani Yas		71
+Harbour Island, Bahamas	Harbor Island|Eleuthera & Harbour Island|Harbour Island	28,54
+Tromsøya	Romssasuolu|Tromsö	14,77
+Santa Catarina Island	Ilha de Santa Catarina|Santa Catarina	37,50
+Idjwi	Ijwi|Ijwi Kingdom
+Dirk Hartog Island	Dirk Hartog Island, W.A.|Dirk Hartog Island, Western Australia|Wirruwana|Dirk Hartog	10
+Obi	Obi Island|Obira|Groot Obi|Groot Obi Island|Obimajor Island|Obimayor Island|Obira Island|Pulau Obi|Obimajor	1
+Baengnyeongdo	Pengyong To	38
+Aoshima, Ehime	Cat Island|Aoshima	8
+Chilov
+Astola Island	Haft Talar|Astola
+Maly Lyakhovsky Island	Maly Lyakhovsky	12,55
+Marakei		31,49
+Greenwich Island	Greenwich	68
+Venetian Ghetto		11,73
+Rangitoto Island	Rangitoto	22
+Pitt Island	Pitt Island (Rangiauria)|Rangiaotea|Rangiauria|Pitt	5,22,49
+Tofua		42,49
+Revillagigedo Island	Revillagigedo	4,49
+Mustique		54
+Islets of Ksamil	Ksamil Islets
+Kongsøya		14,55
+Northbrook Island	East Northbrook|Northbrook	12,55
+Grand Turk Island	Grand Turk	2,54
+Rineia	Rheneia	3,52
+Vanua Lava		27,49
+Jaco Island	Jaco	49
+Zverinac		15,58
+Schmidt Island	Schmidt	12,76
+Tresco, Isles of Scilly	Tresco	2
+Warbah Island	Warbah	71
+Broutona	Buroton	12,72
+Arguin		50
+Okushiri Island	Okushiri	8,78
+Taymyr Island	Taymyr	12,76
+Atka Island	Atka	4,49
+Rawaki	Rawaki Island	31,49
+Phillip Island	Snapper Island|Grant Island|Corriong|Millowl|Phillip Island, Victoria|Phillip Island, Victoria, Australia|Worne|Phillip	10,49
+Avşa		33,86
+Vivara	Isola di Vivara	11,60
+Ko Samet	Koh Samet	36,61
+Kiska	Kiska Island	4,49
+Vatersay	Bhatarsaigh	2,50,62
+Wiese Island	Wiese	12,55
+Manilaid		16,56
+Tabarca	New Tabarca	7,53
+Herschel Island	Herschel	5
+Snow Island	Snow	68
+Ilhéu das Rolas	Islet of Rolas	84
+Maria Island	Maria	10,49
+Värmdö		23,56
+Ringvassøya	Ráneš|Ringvassøy	14,50
+Meighen Island	Meighen	5,55
+Jindo	Chin-do|Jin-do	38
+Raivavae		6,49
+Maiana		31,49
+Krapanj		15,58
+Maewo		27,49
+Mataiva	Lazarev|Lazareff	6,49
+Shangchuan Island	St. John Island|St. John's Island|Shangchuan	29,61
+Shapinsay		2,50
+Out Stack		2,59
+Inishmaan	Inis Meadhóin|Inis Meáin	26
+Tahuata		6,49
+South Ronaldsay	South Ronaldshay	2,50
+Anvers Island	Antwerp Island|Antwerpen Island|Isla Amberes|Anvers	68
+Hrísey		35
+Rebun Island	Rebun-to|Rebun	8,78
+Bird Island, South Georgia	Bird Island	2,50
+Bass Rock		2
+Beata Island	Beata	54
+Isle Royale	Minong	4
+Silhouette Island	Silhouette	41,51
+Ua Huka		6,49
+Othonoi	Othoni|Fano|Thonuzi	3,58
+Coron Island	Coron	9,64
+Ketoy	Ketoi	12,72
+Raikoke		12,49,72
+Paulet Island	Paulet
+Oak Island	Oak	5
+Westray		2,50
+Nelson Island	Leipzig Island|O'Cain's Island|Strachans Island|Nelson	4,68,75
+Pentecost	Pentecost Island	27,49
+Roque del Este		7,50
+Farmakonisi	Pharmakousa	3
+Petite Martinique	Petit Martinique	54
+Bubaque		50
+Kastos		3,57
+Martín García Island	Martín García
+Nonouti		31,49
+Tashirojima	Cat Island|Tashiro Island|Tashiro-jima	8
+Levant Island	Ile de Levant|Ile du Levant|Isle du Levant|Isle of levant|Le minimum|Levant	6,53
+Harimkotan	Harimukotan|Kharimkotan	12,72
+McKean Island	McKean	31,49
+Sirri Island	Sirri	32,71
+Tokunoshima	Toku-no-shima	8,69
+Aunuʻu, American Samoa	Coco|Anuu|Aunu'u|Aunuu Island	4,49
+Redang Island	Great Rydangh island|Pulau Redang|Rydangh|Redang	34,61
+Adonara	Adenara|Adoenara|Adonara Island|Pulau Adonara|Adunara	1,49
+Levitha	Lebitha|Levetha	3
+Salisbury Island	Salisbury	5,12,55
+Rava		15,58
+Žut		15,58
+Holy Island, Anglesey	Holyhead Island|Holy Island	2,74
+Peleng	Peling|Paleng|Paleng Island|Peleng Island|Peling Island|Pulau Paleng|Pulau Peling	1
+Polyaigos		3,52
+Nea Kameni		3,52
+Papa Stour		2,50
+Akpatok Island	Akpatok	5
+Ragged Island, Bahamas	Ragged Island	28,54
+North Andaman Island	North Andaman	24,51
+Kuria		31,49
+Cubagua Island	Isla de Cubagua|Cubagua	50,54
+Niuatoputapu	Keppel Island|Traitors Island	42,49
+Marchena Island	Marchena|Bindloe|Bindloe I.|Bindloe Is.|Bindloe Island|Bindlos|Bindlos I.|Bindlos Is.|Bindlos Island	30,49
+Dall Island	Dall	4,49
+Lavan Island	Shaikh Shuaib Island|Lavan	32,71
+Antipsara		3,52
+Lifuka		42,49
+Ushakov Island	Ushakov	12,55,76
+Guguan	San Felipe|Guguan Island	4,49
+Byam Martin Island	Byam Martin	5,55
+Gigha	Gigha Island|Isle of Gigha	2,50
+Nīhoa	Bird Island|Moku Manu|Nihoa Island	4,49
+Skeppsholmen		23
+Block Island	Block	4,50
+Tupinambarana	Ilha Tupinambarana	37
+Canouan		54
+Langøya		14,77
+Kataja	Inakari	23,45
+Farallón de Pájaros	Urracas	4,49
+Mitiaro		49
+Bali	Baly|Island of Bali|Isle of Bali|Bali Island|Pulau Bali	1,51
+Birnie Island	Birdie Atoll|Birnie	31,49
+Manra	Manra Island	31,49
+Rottumerplaat		17,59
+Riesco Island	Isla Riesco|Riesco	18
+Montaña Clara		7,50
+Princess Royal Island	Princess Royal	5,49
+Santa Inés Island	Santa Inés	18,49
+Mezhdusharsky Island	Mezhdusharsky	12
+La Orchila Island	Isla La Orchila|La Orchila	50,54
+Gorgona Island	Gorgona|Isla Gorgona	49
+Charcot Island	Charcot Land|Charcot	68
+Austvågøya	Austvågøy	14,50
+Arorae		31,49
+Jabat Island	Jabat Island, Marshall Islands|Jabat	49
+Coche Island	Coche, Venezuela|Isla Coche|Isla de Coche|Coche	50,54
+Adams Island	Adams	5,22,49,68
+Kildin Island	Kildin	12
+Vrgada		15,58
+Takapoto		6,49
+Low Island	Low	68
+Rimatara		6,49
+Roque del Oeste		7,50
+Klein Bonaire		17,54
+Rousay		2,50
+Jackson Island	Jackson	12,55
+Hall Island	Hall	4,12,55,75
+Hamilton Island	Hamilton Island, Queensland|Whitsunday Islands|Hamilton	10,83
+Hao	Hao Atoll|Haorangi|Harp Island	6,49
+Padre Island	Isla Blanca|Finger Island|Isla Corpus Christi|Isla de Bayan|Isla de San Carlos de las Malaguitas|Isla de Santiago|Isla del Padre|Isla del Padre Balli|Isle Blanco	4
+Numfor	FOO|Noemfoer|Noemfoor|Noemfor Eiland|Numfoor|Numfoor Island|Pulau Numfoor|Pulau Numfor|Noemfor	1,49
+St. Ivan Island	St. Ivan
+Wiener Neustadt Island	Wiener Neustadt	12,55
+Rattanakosin Island	Rattanakosin|Ko Rattanakosin	36
+Shiashkotan	Shasukotan	12,72
+Vella Lavella		25,80
+Umm an Nasan
+Sarigan	Sarigan Island	4,66
+Pamanzi	Petite-Terre	6
+Agatti Island	Agatti	24
+Rusinga Island	Rusinga
+Home Island	Home Island, Other Territories|Home Island, Other Territories, Australia|Home	10,51
+Governors Island	Governor's I.|Governor's Is.|Noten Eylant|Governors	4
+Nisida		11,60
+Bolshoy Ussuriysky Island	Heixiazi Island|Bolshoy Ussuriysky	12,29
+Alimia	Nisís Alimiá	3,52
+Hooker Island	Hooker	12,55
+Lismore, Scotland	Lismore Island|Lismore	2
+Eday		2,59
+Uyedineniya Island	Uyedineniya	12,55
+Hahajima	Angel Island|Engel Island|Engel's Island|Ha Ha Island|Ha Ha Jima|Ha Ha Shima|Ha Ha To|Haha Island|Haha Jima	8,49
+Sicily	Sicilia|Island of Sicily	11,53
+Marado		38
+Hisingen		23
+North Keeling		10,51
+Pioneer Island	Pioneer	12,76
+Santo Stefano Island	Santo Stefano	11,60
+Rivanj	Otok Rivanj	15,58
+Farsi Island	Farsi	32,71
+Takutea		49
+Pate Island	Pate sultanate|Pate	51
+Brock Island	Brock	5,55
+Tigres Island	Tiger Island|Tigres	50
+Eriskay		2,50,62
+Cuba		54
+Beru		31,49
+Ua Pou	Ua Pu	6,49
+Annenkov Island	Annenkov	2,50
+Robert Island	Robert	68
+Bolshoy Shantar Island	Bolshoy Shantar	12,72
+Tarakan Island	Tarakan|Arakan|Arakan Island|Pulau Tarakan	1,67
+Thule Island	Morrell Island|Thule	2,50
+Damar Island	Damar|Damer|Damma|Pulau Damar	1,65
+Gardner Pinnacles		4,49
+Slotsholmen		13
+Papa Westray		2,50
+U Thant Island	Belmont Island|Man-o'-War Reef|U Thant	4
+Tamana, Kiribati	Tamana	31,49
+Tafahi		42,49
+Santa Clara Island	Santa Clara	7,18,49
+Guishan Island	Turtle Island|Steep Island|Gueishan Island|Guishan	49
+Pellestrina		11,73
+Sipora	Sipura|Good Fortune|Pora|Pulau Sipora|Sipoera|Sipora Island|Sipura Island	1,51
+Shannon Island	Shannon|Cannon-øya|Shannon Insel|Shannon Ø|Shannonön|Sjannøy	43,81
+Herreninsel		19
+Auckland Island	Auckland	22,68
+Vilkitsky Island	Vilkitsky	12,76
+Nikunau		31,49
+Tyuleny Archipelago	Tyuleniy Archipelago
+Cayo Coco		50
+Cayo Largo del Sur		54
+Beaufort Island	Beaufort	68
+Sveti Grgur		15,58
+Air Force Island	Air Force	5
+Aguijan	Aguijan Island|Aguigan|Aguigan Island|Aguiguan|Aguiguan Island|Aguihan|Aguihan Island	4,49
+Panglao Island	Panglao	9
+Budelli		11,60
+Keri	Keri island	16,82
+King Christian Island	King Christian	5,55
+Stronsay	Stronsay Island	2,50
+Yttygran Island	Yttygran	12,75
+San Blas Islands	San Blas	54
+St Agnes, Isles of Scilly	St. Agnes|Saint Agnes	2,50
+Ureparapara		27,49
+Samhah
+Agattu	Agattu Island	4,49
+Little Barrier Island	Hauturu|Hauturu/Little Barrier Island|Little Barrier (Hauturu Island)|Te Hauturu-o-Toi / Little Barrier Island|Little Barrier	22
+Umboi Island	Umboi	21,80
+North Pagai	North Pageh|North Pagi|Pagai Utara|Pulau Pagai Utara|Noord Pagai|Pagai Utara Island	1,51
+Mannar Island	Manar Island|Mannar
+Mangole Island	Mangala|Mangole|Mangola|MAL|Manguli|Mangoli|Mangoli Island|Pulau Mangole|Soela-Mangoli	1,65
+Mathraki		3,58
+Nusa Lembongan	Noesa Lembaogan|Nusa Lembongan Island|Pulau Nusa Lembongan|Nusa Lembongansa|Lembaogan	1,51
+Sveti Đorđe Island	Sveti Đorđe	58
+Roanoke Island	Roanok Island|Roanoke	4
+Vaindloo		16,82
+St. Matthew Island	Saint Matthew Island|St. Matthew	4,75
+Boyuk Zira	Nargin Island
+Arranmore		26,50
+Svenskøya		14,55
+Guanahani	Guanaham
+Gavdopoula		3
+Khao Phing Kan	Ko Khao Phing Kan	36
+Ogurja Ada
+McClintock Island	MacKlintok Island|McClintock	12,55
+Polillo Island	Polillo	9,66
+Sanday, Orkney	Sanda|Sanday	2,50
+Svetac	Sant'Andrea|Sveti Andrija|Sant'Andrea in Pelago	15,58
+North Ronaldsay	North Ronaldshay	2,50
+Pirallahi Island	Pirallahi
+Iony Island	Iony	12,72
+Ilhéu Raso		50
+Helgeandsholmen		23
+Brabant Island	Brabant	68
+Montagu Island	Isla Jorge|Montague Island|Montagu	2,50
+Etolin Island	Duke of York Island|Etolin	4,49
+Gruinard Island	Anthrax Island|Gruinard	2
+Solor	Pulau Solor|Solor Island	1,49
+Lougheed Island	Lougheed	5,55
+Manda Island	Manda Airport|Manda	51
+Aniwa	Aniwa Island	27,49
+Kınalıada		33,86
+Blå Jungfrun		23
+Rasshua	Rashowa	12,72
+Calf of Man		74
+Kitadaitōjima	Kita-Daitō Island|Kitadaitō Island	8,49
+Zembra
+Cheung Chau	Dumbbell Island	29,61
+Kuiu Island	Kuiu	4,49
+Zamami Island	Zamamijima|Zamami	8,69
+Tsing Yi	Tsing Yi Island	29
+Nootamaa		16,56
+Ambelau	Ambelau Island|Amblau|Ambalau Island|Pulau Ambalau	1,65
+Lütje Hörn		19,59
+Strongyli Megistis	Strogili Megistis|Strongyli Kastellorizou|Strongyli	3
+Island of the Dolls	La Isla de las Muñecas|Isla de las Muñecas	39
+Burray		2
+Zuqar Island	Jabal Zuqar|Jebel Zukur|Zuqar
+Heybeliada	Heybeliada Mahallesi|Halke|Halki|Chalki	33,86
+Mamula	Lastavica, Rondina	58
+Busuanga Island	Busuanga	9,61
+Lisianski Island	Lisianski	4,49
+Magnetic Island	Magnetic	10,83
+Berneray, North Uist	Berneray	2
+Île aux Cochons	Île aux Cochons (Crozet)	6,51
+Sant'Erasmo		11,73
+Fergusson Island	Moratau|Fergusson	21,80
+Caye Caulker	Cay Corker	54
+Hateruma	Haterumajima|Hateruma Island	8,66,69
+Taiping Island	Ligao|Nagashima|Ligaw|Ba Binh|Huangshanma Jiao|Huangshanma Zhi|Itu Aba|Itu Aba Island|Itu Aba Island / Taiping Island	49
+Jólnir		35
+Kvaløya, Finnmark	Kvaløy|Kvaloya	14,50
+Seymour Island	Seymour|Seymour I.|Seymour Is.	68
+Uunartoq Qeqertaq	The Warming Island	43,81
+Lib Island	Lib Island, Marshall Islands|Lib	49
+Bhola Island	Dakhin Shāhbāzpur Island|Dakshin Shabazpur|Shahbazpur Island|Bhola
+Taquile Island	Isla Taquile|Taquile
+Ko Lan		36,61
+Aquidneck Island	Rhode Island|Aquidneck	4
+Mota Lava		27,49
+Anuanuraro		6,49
+Ziegler Island	Ziegler	12,55
+Resolution Island	Mauīkatau|Resolution Island, New Zealand|Resolution	5,22,85
+Akutan Island	Akutan	4,49,75
+Saparua	Hanimoa|Honimoa|Pulau Saparua|Saparoea|Saparua Island	1,49
+Hayes Island	Hayes	12,55
+Tobi	Hatohobei|Kodgubi	66
+Farallon de Medinilla		4,49
+Laurie Island	Laurie
+Visokoi Island	Visokoi	2,50
+Ortac		70
+Selayar Island	Pulau Selayar|Salaier|Salajar Island|Salayar|Salayer|Saleier|Saleijer|Saleyer|Salajar	1
+St Martin's, Isles of Scilly	St. Martin's|Saint Martin's	2,50
+Ro, Greece	Rho	3
+Ramree Island	Ramree
+Mbamu	M´Bamou|Bamu|Ile Mbamou
+Pedra Branca, Singapore	Pedra Branca	46,61
+Pinzón Island	Dean|Duncan|Pinzón|Deane|Duncan Island|Dean Island|Dean I.|Dean Is.|Dean's Island	30,49
+Maun		15,58
+Drangey		35
+Dundee Island	Dundee	68
+Saint Pierre Island	Saint-Pierre|St Pierre|St. Pierre Island|I. de Saint-Pierre|I. of Saint-Pierre|I. Saint-Pierre|I. St-Pierre|Île de Saint-Pierre|Isle of Saint-Pierre	6,50
+Seiland		14,50
+Namiseom	Nami Island|Namisŏm	38
+Eiao	Knox island	6,49
+Sphacteria		3,57
+Isla Ángel de la Guarda		39
+Gemiler Island	Gemiler	33
+Kerrera		2
+Vohilaid		16,56
+Ilhéu Branco		50
+Scalpay, Inner Hebrides	Scalpay	2,50
+Muck, Scotland	Isle of Muck|Muck	2,50
+Saunders Island, Falkland Islands	Saunders Island|Saunders Island, Falkland	2,50
+Bellingshausen Island	Bellingshausen	2,50
+Bishop Rock	Bishop Rock, Isles of Scilly	2,50
+Elobey Grande	Great Elobey	84
+Riddarholmen		23
+Bogø		13
+Wilhelm Island	Wilhelmøya|Wilhelm	14,55
+La Blanquilla Island	Blanquilla Island|La Blanquilla	54
+Fejø		13
+Ammouliani	Amoliani|Ammouliani Island|Mouliani	3
+Flakstadøya		14,50
+Killiniq Island	Killiniq	5,55
+Kaʻula		4,49
+Just Room Enough Island	Hub Island|Just Room Enough	4
+Rábida Island	Jarvis|Rabida|Jervis|Jervis Island|Jarvis Island|I. Rabida|Jarvis I.|Jarvis Is.|Jervis I.	30,49
+Boreray, St Kilda	Boreray	2,50
+Akusekijima		8,69
+Moyenne Island	Moyenne	41,51
+Coulman Island	Coulman
+Gau Island	Gau	40
+Maré Island	Maré	1,6,49
+Morzhovets Island	Morzhovets	12
+Kållandsö		23
+Zannone	'isola di Zannone	11,60
+Kura Island	Kür Dili|Kura
+Bacan	Seki|Bacan (Batjan) island|Bachian|Batchian|Batjan Island|Batyan|Pulau Bacan|Bachan|Batjan	1
+Kume Island	Kumejima|Kume	8,49
+Burhou	Brecqhou	70
+Drygalski Island	Drygalski	68
+Faaite	Faaiti	6,49
+Buckle Island	Buckle	68
+Favignana	Favignana (island)	11,53
+Burias	Burias Island	9
+Candlemas Island	Candlemas	2,50
+Cameron Island	Cameron	5,55
+Jemo Island	Jemo|Jemo Island, Marshall Islands	49
+Petit Saint Vincent		54
+Kungsholmen		23
+Water Island, U.S. Virgin Islands	Water Island, United States Virgin Islands|Water Island, USVI|Water Island|Water Island, U.S. Virgin	4,54
+Champ Island	Champ	12,55
+Île Vanier		5,55
+Dahlak Kebir	Dahlak Kebr|Dehalak Deset|Dehalak Kebir
+Plavnik		15,58
+San Benedicto Island	Isla San Benedicto|San Benedicto	39,49
+Clare Island	Clare	26,50
+Sveti Nikola Island	Sveti Nikola	58
+Cockatoo Island	Wareamah|Cockatoo	10,51
+Vahanga		6,49
+Tronchetto		11,73
+Tanaga Island	Tanaga	4,49
+Half Moon Island	Half Moon	68
+Taravai	Île Taravai	6,49
+Pamban Island	Pamban	24
+Telendos	Nisída Télendos	3,52
+Katchal Island	Katchall Island|Katchal	24,51
+Isla Holbox	Holbox island|Holbox	39
+Mornington Island	Mornington	10,18,49
+Hare Island	Zayachy Ostrov|Zayachy Island|Hare	12
+Homonhon	Homonhon Island	9,66
+Bunaken	Pulau Bunaken|Boenaken|Boenakeng|Bunaken Island	1,67
+Ibo		51
+Trondra		2,50
+Ymer Island	Ymer	43,81
+Brännö		23
+Sturge Island	Sturge	68
+Flat Holm	Ynys Echni	2
+Grand Cay		28,54
+Minamidaitōjima	Minamidaito|Minamidaitō Island	8,49
+Koiluoto		12,56
+Pulau Tekong	Tekong	46
+Portsea Island	Portsea|Portsea Island, Hampshire	2
+Tarout Island	Tarout
+Tagula Island	Sudest|Tagula|Vanatinai	21
+Geojedo	Geoje Island	38
+Sri Lanka	Ceylon|Lanka-dvipa|Simhala-dvipa	51
+North Kent Island	North Kent	5
+Hengqin	Dom João e Montanha	29
+Bohol Island	Bohol	9
+South Sentinel Island	South Sentinel	24
+Geographical Society Island	Geographical Society	43,81
+Bellona Island	Bellona	25,80
+Bristol Island	Bristol	2,50
+Muckle Flugga		2,59
+Bogoslof Island	Bogoslof	4,75
+Skomer	Skomer Island	2
+Banggi Island	Banguey Island|Pulau Banggi|Banggi	34,61
+Fogo Island, Newfoundland and Labrador	Fogo Island	5,50
+Hatutu		6,49
+Flatey, Breiðafjörður	Flatey Island|Flatey	35
+Anuanurunga		6,49
+Atokos		3,57
+Arakamchechen Island	Arakamchechen	12,75
+Sulabesi Island	Sanana|Sanana Island|Soela-Sanana|Sula Besi|Sula Sanana|Sulabesi|Pulau Sulabesi	1,65
+Maligrad
+Kisimul Castle		2,62
+Okinoerabujima		8,69
+Utö	Utö (Korpo)|Utö (Pargas)|Utö (Väståboland)	45,56
+Vido		3,57
+Lågøya		14,55
+Palmarola		11,60
+Spaatz Island	Spaatz
+Fur		13
+Agioi Theodoroi		3,52
+Kapuiviit	Jens Munk Island	5
+Lubang Island	Lubang	9,61
+Darsah
+Soisalo		45
+Mohotani		6,49
+Sejerø		13
+Moucha Island	Maskali Island|Moucha Islands|Moucha
+Hengam Island	Hengam	32,71
+Kyra Panagia	Kira Panagia	3,52
+Foa		42,49
+Bryher	Bryher, Isles of Scilly	2,50
+Sušac	Otok Sušac|Cazza	15,58
+Ereikoussa	Nisi Erikousa	3,58
+Tenarunga	Tenania|Minto Island	6,49
+Cheduba Island	Manaung Island|Cheduba
+Île de la Possession	Île de la Possession (Crozet)	6,51
+Lamu Island	Lamu	51
+Balta, Shetland	Balta	2,59
+North Rona	Rona	2,50
+Aukena		6,49
+Kuroshima	Kuro Island	8,69
+Asinara National Park		11
+San Félix Island	Saint Felix|San Felice|San Félix	18,49
+Kisar	Kissa|Kissa Island|Poelaoe Kisar|Pulau Kisar|Yotowawa|Kisar Island	1,65
+Clarion Island	Clarion	39,49
+Port-Cros		6,53
+Nusa Kambangan	Execution Island|Noesa Kanbangan|Nusa Kambangan Island|Pulau Nusa Kambangan|Kanbangan|Nusakambangan|Nusakambangan Island|Pulau Nusakambangan	1,51
+Matureivavao	Atoll Maturei-Vavao	6,49
+Ronde Island	Ronde	54
+San Clemente Island	Kinkipar|San Clemente	4,49
+Šćedro		15,58
+Tenararo		6,49
+Ticao Island	Ticao	9
+Dinagat Island	Dinagat	9
+Côn Sơn Island	Con Son|Condor Island	61
+Manam Motu	Manam	21,79
+South Pagai	South Pageh|South Pagi|Southern Pagai Island|Pagai Selatan|Pagai Selatan Island|Pulau Pagai Selatan	1,51
+Traill Island	Traill Ø|Traill	43,81
+Signy Island	Signy
+Akamaru Island	Akamaru	6,49
+Gimsøya	Gimsøy	14,50
+Karl-Alexander Island	Charles Alexander Island|Karl-Alexander	12,55
+Vanikoro	Vanikolo	25,49
+Roca Partida		39,49
+Mayreau		54
+Rossel Island	Rossel	21,80
+Vaila		2,50
+Havelock Island	Swaraj Dweep|Havelock	24
+Koh Rong	Kaoh Rong	87
+St. Anastasia Island	St. Anastasia
+Supiori Island	Pulau Supiori|Soepiori|Soepiori Island|Supiori	1,49
+Stora Karlsö		23
+Great Blasket Island	Great Blasket	26,50
+Saarloq		43
+Femø		13
+Ovalau	Ovalau Island	40,49
+Scalpay, Outer Hebrides	Isle of Scalpay|Scalpay	2,50
+Ford Island	Rabbit Island|Marin Island|Little Goats Island|Moku'ume'ume|Poka'Ailana|Ford	4,49,68
+Saadiyat Island	Jazīrat as Sa‘dīyāt|Saadiyat
+Vangunu		25,49
+Isla de Santa Catalina		7,53
+Peristera	Nisi Peristera	3,52
+Chechen Island	Chechen	12
+Cunda Island	Cunda|Alibey Island|Balıkesir Alibey Island	33,52
+Munkholmen		14
+D'Urville Island, Antarctica	D'Urville Island	68
+D'Urville Island	Rangitoto ke te Tonga|Rangitoto ke te Tonga (D'Urville Island)|Rangitoto ki te Tonga (D'Urville Island)|D'Urville	22,85
+Alsta	Alstein|Alsten	14,77
+Shadwan Island	Shadwan
+Paradise Island	Hog Island (former)|Paradise	28,54
+Tablas Island	Tablas	9
+Stadsholmen		23
+Sant'Antioco Island	Isola di San Antioco|Isola di Sant'Antioco|Sant'Antioco	11,53
+Catalina Island	Isla Catalina|Catalina	54
+Amsterdam Island	Amsterdamøya|Amsterdam	14,55
+Sagar Island	Sagar|Sagardwip|Saugor Island	24
+Ammassalik Island	Ammassalik	43,50
+Coreca Reefs		11
+Male Srakane	Canidole Piccola|Klein Kanidol	15,58
+Egilsay		2,50
+Monito Island	Monito	4,54
+Great Saint James	Great Saint James Island|Great Saint James Island, USVI|Great Saint James, U.S. Virgin Islands	4,54
+Kabaena	Tokotua Island|Kabaena Island|Pulau Kabaena	1
+Ko Lipe		36
+Cedros Island	Cedros	39,49
+Barro Colorado Island	BCI|Barro Colorado
+Bayonnaise Rocks		8,49,66
+Elobey Chico		84
+Emerald Isle		5,55
+Motu Iti	Motu Iti (Marquesas Islands)|Hatu Iti|Kikimai	6,49
+Lihir Island	Lihir	21,49
+Annette Island	Annette	4,49
+Formigas		20,50
+Ontong Java Atoll		25,49
+Sacca Fisola		11,73
+Taro Island	Taro	25,49
+Seil		2
+Chacachacare		54
+Harmil	Harmil Island
+Kaşık Island	Spoon Island|Kaşık	33,86
+Inexpressible Island	Inexpressible
+Cook Island, South Sandwich Islands	Cook Island|Cook Island, South Sandwich	2,50
+Gavi		11,53
+Papey		35,50
+Lifou Island	Lifou	6,49
+Endelave		13
+Inishtrahull	Inishtrahull Island	26,50
+Sibiryakov Island	Sibiryakov	12,76
+Nassau		49
+Ilhéu Bom Bom		84
+Natuna Besar	Natuna|Boengoeran|Great Bunguran Island|Great Natoena|Great Natuna|Great Natuna Island|Groot Natoena|Natoena|Natuna Besar Island	1,61
+Hendurabi		32,71
+Tinakula		25,49
+Frösön		23
+Nottingham Island	Nottingham	5
+Romang	Roma|Pulau Romang|Romang Island	1,65
+Sombrero, Anguilla	Sombrero	2,54
+Assumption Island	Assumption	41,51
+Scarba		2
+Weizhou Island	Weizhou	29,61
+Bantayan Island	Bantayan	9
+Es Vedrà		7
+Rowett Island	Rowett	68
+Ko Mak		36,61
+Starokadomsky Island	Starokadomsky	12,55
+Île Ronde, Mauritius	Round Island|Ile Ronde	51
+Saunders Island, South Sandwich Islands	Saunders Island|Saunders Island, South Sandwich	2,50
+Clavering Island	Clavering	43,81
+Coburg Island	Coburg	5
+Laut Island	Laut|Pulau Laut|Pulo Laut|Laoet	1
+Zhoushan Island	Chusan|Chusan Island|Zhoushan	29,69
+Ko Phi Phi Don		36
+Ukko	Ukonkivi|Ukko's rock|Ukonsaari	45
+Panaitan	Princess Island|Prinsen-eiland|Pulau Panaitan|Princess|Prinsen|Princes|Panaitan Island|Pontangh|Prince's Island	1
+Liège Island	Liège
+Hayling Island	Hayling Island, Hampshire|Hayling	2
+Weddell Island	Weddell	2,50
+Great Cumbrae	Great Cumbrae Island	2
+Griend		17,63
+Sverdrup Island	Sverdrup	12,76
+Oodaaq	Oodaaq Qeqertaa|Oodaap Qeqertaa	43
+Asperö		23
+Psyttaleia	Leipsokoutala	3
+Miquelon	Grand Miquelon|Île Miquelon|Miquelon Island	6,50
+Nancowry Island	Nancowry	24
+Sivriada		33,86
+Wilczek Island	Wilczek	12,55
+Sherbro Island	Sherborough Island|Sherbro	50
+Nosy Mangabe
+Mousa, Shetland	Mousa Island|Mousa	2,50
+Payer Island	Payer	12,55
+Arnøya	Árdni|Arnøy	14
+Sotra	Sartor|Store Sotra	14,59
+Greely Island	Greely	12,55
+Marion Island	Marion	51
+Fuvahmulah		47
+Itaparica Island	Itaparica	37,50
+Puná Island	Puná	30
+Quinchao Island	Isla Quinchao|Quinchao	18,49
+Kolyuchin Island	Kolyuchin	12
+Seurasaari	Fölisön	45
+Bugio Island	Bugio	20,50
+Bau		40,49
+Nosy Komba
+Richards Island	Richards	5
+Kolchak Island	Kolchak	12,76
+Desecheo Island	Desecheo|Isla Desecheo	4,54
+Pharos	Faros
+Hart Island	Hart’s Island|Lesser Minneford Island|Hart	4,50
+Mangrove Cay		28
+Janitzio	Janitzio Island	39
+Mauritius Island	Mauritius|Isle Moris|Isle of France|Mauritian Island	51
+La Ronciere Island	La Ronciere	12,55
+Salm Island	Salm	12,55
+Madre de Dios Island	Isla Madre de Dios|Madre de Dios	18,49
+Vega Island	Vega
+René-Levasseur Island	Île René-Levasseur|René-Levasseur	5
+Spratly Island	Spratly	61
+North Seymour Island	Seymour|Seymour I.|Seymour Is.|Seymour Island|I. Seymour|I. Seymour Norte|Isla Seymour Norte|N. Seymour I.|N. Seymour Is.	30,49
+Aka Island	Akajima|Aka	8,69
+Tendra Spit	Tendra Peninsula|Tendra sandbar|Tendriv Spit
+Kamaka		6,49
+Woodlark Island	Woodlark	21,80
+Ons Island	Illa de Ons|Ons	7,50
+Bolshoy Tyuters	Tytärsaari|Tyterskär	12,82
+Kagalaska Island	Kagalaska	4,49
+Kesselaid		16,56
+Basilan Island	Basilan	9,64,67
+Betio		31,49
+Syrna		3
+Tiger Island	Tiger
+Bridgeman Island	Bridgeman	68
+Shikine-jima		8,66
+Frauenchiemsee		19
+Kulosaari	Brändö|Brändö Nl.	45,82
+Bjarnarey		35,50
+Wales Island	Wales	5
+Curieuse Island	Curieuse	41,51
+Amini, India	Amini Island	24,51
+Ko Phi Phi Le	Koh Phi Phi Lee|Koh Phi Phi Leh|Ko Phi Phi Leh	36
+Goodenough Island	Isla Goodenough|Goodenough	21,80
+Sula Sgeir		2,50
+Düne		19
+Yoronjima	Yoron Island	8,69
+Frégate Island	Frigate Island|Frégate	41,51
+Disappointment Island	Disappointment	22,49
+San Nicolas Island	San Nicolas	4,49
+Padar, Indonesia	Padar|Pada|Pulau Padar|Padar Besar|Pador|Padar Island|Padar Besar Island|Pulau Padar Besar	1,49
+Gräsö		23
+Lambay Island	Lambay	26,74
+Ogoy Island	Ogoy	12
+Noorderhaaks		17,59
+Gareloi Island	Gareloi	4,49
+Patos Island	Patos	54
+Mal di Ventre	Island of Mal di Ventre|Ìsola di Mal di Ventre	11,53
+Fatu Huku		6,49
+Rendova Island	Rendova	25,49
+Les Cayemites	Cayemites	54
+Jegindø		13
+Emae		27,49
+Lauttasaari	Drumsö	45,82
+Campobello Island	Campobello	5,50
+Ummanz		19
+Ravahere		6,49
+Sandwip Island	Sandwip
+Koufonisi		3,53
+Caravela		50
+Hanover Island	Hanover	18,49
+Karakelang	Karakelong Island|Talaud|Karakellang|Karakelong|Karakelang Island|Pulau Karakelang	1
+Rabi Island	Rabi	40,49
+Yerba Buena Island	Yerba Buena	4
+Île Jésus	Island of Laval|Jesus Island	5
+Ufenau
+Isola dei Pescatori	Isola Superiore	11
+Auskerry		2,59
+Oleny Island	Oleniy Island|Oleny	12,76
+Baleshare		2,50
+Baillie-Hamilton Island	Baillie-Hamilton	5,55
+Baluan Island	Baluan	21,79
+Cape Clear Island	Oileán Chléire|Cléire|Cape Clear	26
+Hatoma		8,69
+Kohama Island	Kohamajima|Kohama-jima|Kohama	8,69
+Whitsunday Island	Whitsunday	10,83
+Chuginadak Island	Chuginadak	4,49
+La Certosa		11,73
+Abel Island	Abeløya|Abel	14,55
+Iejima	Ie Island|Ieshima|Ie Shima	8,69
+Christiansø		13,56
+Kanaga Island	Kanaga	4,49
+Isle of Noss	Noss|Noss National Nature Reserve|Noss NNR|Noss Site of Special Scientific Interest|Noss SSSI	2,59
+New Kalabsha	Kalabsha
+Barra Head	Barra Head Ceann Bharraigh|Bearnaraigh|Berneray|Berneray of Barra Head|Eilean Bernera	2,62
+Ko Kut	Koh Kood	36,87
+Siau Island	Siau|Poeloe Karangetang|Pulau Siau|Siaoe|Karangetang	1,67
+Lehua	Lehua Island	4,49
+Luigi Island	Luigi	12,55
+Kiriwina		21,80
+Nora	Norah|Noura|Seyl-Nora
+Saint Peter Island	St. Peter Island|Saint Peter
+Flotta		2,50
+Škarda		15,58
+Tyuleny Island	Tyuleny	12,72
+Monuriki		40,49
+Grand Manan	Grand Manan Island	5
+Lyø		13
+Soay, St Kilda	Soay	2,50
+Petrogradsky Island	Petrogradsky	12
+Santo Stefano		11,60
+Aksi		16,82
+Akun Island	Akun	4,49
+Salt Cay, Turks Islands	Island Salt Cay|Salt Cay|Salt Cay, Turks	2,54
+Tjörn	Tiorn	23
+Gibbs Island	Gibbs	68
+New Island	New	2,50
+Inishturk		26,50
+Kobroor	Kobroor Island|Pulau Kobroor	1,51
+Hiw	Hiw Island	27,49
+Orø		13,45
+Jabuka		15,58
+Santa Rosa Island	Nicalque|Isla San Ambrosio|Isla Santa Margarita|Santa Rosa	4,49
+Powell Island	Powell	68
+Tobago Cays		54
+Torsö		23
+Thitu Island	Zhongye Island|Pag-asa Island|Thitu	9,49
+St. Cyricus Island	Cultural heritage monument in Bulgaria|St. Cyricus and Yulita|St. Cyricus
+Steep Holm		2
+Dekabristov Island	Dekabristov	12
+Moshchny Island	Lövskär|Lavansaari|Lavassaar|Moshchny	12,82
+Danes Island	Danskøya|Danes	14,55
+Souda		3
+Strombolicchio		11,60
+Kekova	Dolichiste	33
+Ingarö		23,56
+Trangan	Trangan Island|Terangan Island|Pulau Terangan	1
+Moore's Island	Moore's	28,54
+Bruce Island	Bruce	12,55
+Dassen Island	Dassen	50
+Dolin	Otok Dolin	15,58
+Motu One		6,49
+Willis Island	Willis Islets|Willis	10,83
+Montague Island	Montagu Island|Isla de Quiros|Ostrov Tsukli|Sukluk Island|Tsukli Island|Tzaklie Island|Montague	4,39
+Sangir Island	Sangi|Sangir|Sangihe|Sanghir|Pulau Sangihe Besar|Pulau Sangir|Sangiru Island|Sangihe Besar|Sangiru	1,67
+Shokalsky Island	Shokalsky	12,76
+Magdalena Island, Aysén Region	Isla Magdalena|Magdalena Island	18,49
+Sedir Island	Sedir	33,52
+Nusa Ceningan	Ceningan Island|Cheningan|Nusa Ceningan Island|Nusa Tjeningan|Tjeningan|Nusa Ceningansa	1,51
+Nipisat Island	Nipisat	43
+Madagascar	Madagascar Island	51
+Balabac Island	Balabac	9,61,64
+Kingdom of Elleore	Elleore	13
+Pontikonisi		3,53
+Udo		38
+Beaver Island	Beaver	4
+Kofiau	Kofia|Kofia Island|Kofiau Island|Kafiau|Pulau Kofiau	1
+Bowen Island	Bowen	5,10,49
+Bollons Island	Bollons	22,49
+Merelava		27,49
+Pebble Island	Pebble	2,50
+Eva-Liv Island	Yeva-Liv Island|Eva-Liv	12,55
+Eynhallow		2,50
+Moreton Island	Morton Island (Mulgumpin)|Moreton	10,49
+Wyre, Orkney	Veira|Viera|Veira, Orkney|Viera, Orkney|Wyre	2,50
+Batan Island	Batan	9
+Saliagos		3,52
+Apo Island	Apo	9
+Beqa		40,49
+Tower Island	Tower
+Villingili	Vilimalé	47,51
+Awashima Island, Niigata	Awa Island|Awa-shima|Awashima|Awashima Island	8,78
+Little Cornwallis Island	Little Cornwallis	5
+Île de l'Est	Île de l'Est (Crozet)	6,51
+San Servolo		11,73
+Desroches Island	Desroches	41,51
+Tustna		14
+Île-aux-Marins	Isle-aux-Marins|L'Ile-aux-Marins	6
+Isla de Las Palomas	Isla de Tarifa	7,50,53
+Mercury Islands	Mercury Islands (Iles d'Haussez)|Mercury	22
+Governador Island	Ilha do Governador|Governador	37
+Ireland's Eye		26,74
+Segula Island	Segula	4,49
+San Giulio Island	Isola San Giulio|San Giulio	11
+Piperi		3,52
+Vigur		35
+Nootka Island	Nootka	5,49
+Kapas Island	Kapas	34,61
+Samson, Isles of Scilly	Samson	2,50
+Soay, Inner Hebrides	Soay, Skye|Sòdhaigh|Sòthaigh|Soay	2,50
+Ilha Grande de Gurupá	Ilha Grande do Gurupa	37
+Södertörn		23,56
+Petermann Island	Petermann	68
+Mitkof Island	Mitkof	4,49
+Engelsmanplaat		17,59,63
+Arabi Island	Al Jazīrat al ‘Arabiyah|Arabi
+Ljusterö		23,56
+Peng Chau		29,61
+Colón Island	Isla Colon|Colón	54
+Dolgy Island	Dolgy	12
+Île Sainte-Marguerite		6,53
+Fais Island	Fais	44,49
+Kuş Island	Kuş	33
+Oshima	Ō-shima|Matsumae Ōshima|Oshima Ōshima	8,78
+Hulhulé	Hulhule Island	47,51
+Palea Kameni	Palaia Kameni|Palia Kameni	3,52
+Kadovar		21,49
+Adelsö		23
+Kinaros	Kinaros islet	3,52
+Malo	Malo Island	27,49
+Clarence Island, Chile	Isla Clarence|Clarence Island	18,49
+Palm Island, Grenadines	Palm Island	54
+Barrow Island	Barrow	10,51
+Lady Elliot Island	Lady Elliot	10,83
+Koror Island	Koror	49
+Mabul Island	Mabul	34,67
+Auhah Island	Auhah	71
+Misima Island	St. Aignan|Misima	21,79
+Replot	Raippaluoto	45
+Amaknak Island	Umaknak Island|Amaknak	4,49
+Amatignak Island	Amatignak	4,49
+Little Nicobar	Little Nicobar Island	24,51
+Phuket Island	Phuket	36
+Lemuy Island	Isla Lemuy|Lemuy	18,49
+Yanggakdo	Yanggakto|Yanggak
+Paama		27,49
+Astove Atoll	Astove Island	41,51
+Beechey Island	Beechey	5,55
+Yassıada		33,86
+Orcas Island	Orcas	4
+Caldey Island	Caldy Island|Caldey	2
+Oxeia		3,57
+Sir Abu Nu'ayr		71
+Farasan Island	Great Farasan Island|Farasan
+Jukdo	Chuk-to	38,78
+Isla de la Luna
+Inhaca Island	Inhaca	51
+South Stack		2,74
+Sotobanari	Fukapanari|Hotobanari Island|Sotobanarijima|Sotobanari Island	8,66
+Galešnjak		15,58
+Deserta Grande Island	Deserta Grande	20,50
+Uzunada	Drymousa	33
+Nagjuttuuq	Vansittart Island	5
+Mota	Sugarloaf Island	27,49
+Drummond Township, Michigan	Drummond Island|Drummond Township	4
+Thymaina	Fymaina	3,52
+Tanahbesar	Tanahbesar Island|Wokam|Wokam Island|Pulau Wokam	1
+Skokholm	Skokholm Island	2
+Fotö		23,56
+Runde		14,77
+Molène		6
+Kastellholmen		23
+Porto Santo	Porto Santo Island	20,50
+Nuʻulopa	Nulopa Island	49
+Flaherty Island	Flaherty	5
+Miangas	Meangis|Mianggas|Mianggas Island|Miangis Island|Palmas Island|Palmas-eiland|Miangis|Miangas Island|Pulau Miangas	1,67
+Yaya Island	Yaya	12,88
+Halul Island	Halul	71
+Bunce Island	Bance Island|Bence Island|Bunce
+Castaway Cay	Gorda Cay	28,50
+Cape Barren Island	Cape Barren Island, Tasmania|Cape Barren Island, Tasmania, Australia|Truwana / Cape Barren Island|Cape Barren	10
+Foley Island	Foley	5
+Rowley Island	Rowley	5
+Ant Atoll		44,49
+Patroklos	Gaidaronisi|Gaidouronisi|Patroklos, Attica|Patroklou charax|Patrokou nisos	3
+Selvagem Grande Island	Great Salvage Island|Selvagem Grande	20,50
+Gravina Island	Gravina	4,49
+Carcass Island	Carcass	2,50
+Smyley Island	Smilies Island|Smyley
+Granite Island	Granite	10
+Inishbofin, County Galway	Inishbofin	26,50
+Gioura		3,52
+Young Island	Young
+Gili Trawangan	Gili Trawangan Island|Noord Eiland|Pulau Gili Trawangan|Trewangan|Terawangan	1
+Mingulay	Miùghalaigh	2,50
+Wawonii Island	Wawoni|Pulau Wawoni|Wawoni Island|Pulau Wawonni|Wawonii|Wowoni|Pulau Wawonii	1,65
+Palue Island	Palu|Raja|Raja Island|Palu Raja|Pulau Palue|Rajah Island|Roesa Radja|Paloe|Paloweh	1,49
+Daru Island	Daru	21
+Dalma Island	Dalma	71
+Anderson Island	Wallace Island|Fisgard Island|Anderson Island, WA|Anderson	4
+Randalls Island	Randall Island|Randalls Island, NY|Randalls	4
+Långholmen		23
+Hagemeister Island	Hagemeister	4,75
+Björkö	Björkö, Ekerö	23,45
+Rainer Island	Rainer	12,55
+Woody Island	Phu Lam Island|Yong-hsing Island|Yongxing Island|Woody Island (SCS)|Woody	4,29,49,61
+Pfaueninsel	Peacock Island	19
+Moala Island	Moala|Tui Moala	40
+Vindication Island	Vindication	2,50
+Sedef Island	Sedef	33,86
+Ikema Island	Ikemajima|Ikema	8,49,69
+Basiluzzo		11,60
+Sveti Klement	Sv. Klement	15,58
+Vanna	Vannøya	14,77
+Île d'Orléans	Island of Orleans|Orleans Island	5
+Yunaska Island	Younaska|Yunaska	4,49
+Lazzaretto Vecchio		11,73
+Geruma Island	Gerumajima|Geruma	8,69
+Hirta	Hiort	2,50
+Sapientza		3,57
+Irabu Island	Irabujima|Irabu	8,69
+Armathia		3
+Hulhumalé		47,51
+Nepean Island	Nepean	10,49
+Jaina Island	Isla Jaina|Jaina	39
+Île des Pingouins	Île des Pingouins (Crozet)	6,51
+Stac an Armin		2,50
+Simonszand		17,59
+Foulness Island	Foulness	2,59
+IJsselmonde		17
+Ilha do Mel		37,50
+Ilhéu Caroço		84
+Malapascua	Malapascua Island	9
+Isola Maggiore		11
+Ko Ta Pu	James Bond Island	36
+Kefken Island	Kefken	33
+Ross Island, South Andaman district	Ross Island|Netaji Subhash Chandra Bose Island	24
+Flatey, Skjálfandi	Flatey	35
+Tahaa		6,49
+Nendö	Santa Cruz|New Guernsey|Santa Cruz Island|Ndende|Ndeni|Nendo Island|Nitendi|Lord Egmont's Island	25,49
+Lavsa		15,58
+Zvërnec Island	Zvërnec
+Shahi Island	Shahi	32
+Tauksi		16
+Middle Caicos		2,54
+Tiengemeten		17
+French Island	French Island, Victoria|French Island, Victoria, Australia|French	10
+Whiddy Island	Whiddy	26,50
+Saint Martin's Island	Daruchini Dwip|Narikel jinjira|Daruchini Island|St. Martin's Island|Saint Martin's
+Greifswalder Oie		19
+Liran	Babie|Liban|Eiland Liran|Liran Island|Pulau Liran|Lirang|Lirang Island|Pulau Lirang	1,65
+Pampus	Fort aan het Pampus	17
+Hornøya	Hornøy	14
+Arkoudi		3,57
+Falkonera		3,52
+Koh Rong Sanloem	Kaoh Rong Sanloem|Kos Rong Sam Lem	61
+Bạch Long Vĩ	Bạch Long Vĩ District|Bạch Long Vĩ special zone|Bạch Long Vĩ special administrative zone
+Fatutaka		25,49
+Papa Stronsay		2,50
+Bangaram Atoll	Bingaram Island	24
+Pamana Island	Dana|Nieuw|Dona Island|Dana Island|Nieuw-eiland|Ndana|Ndana Island|Pulau Ndana|Pamana	1,51
+Whidbey Island	Tscha-kole-chy|Whidby|Whidby Island|Whidby's Island|Whitbey|Whitbey Island|Whitbey's Island|Whidbey	4
+Kurima-jima	Kurimajima|Kurima Island	8,69
+Banda Neira	Naira|Banda Neira Island|Ile de Banda Neira|Niara|Neira Island|Pulau Neira	1,65
+Massey Island	Massey	5,55
+Komoran Island	Komeran|Komolom|Komolon|Silam Island|Komoran|Silam|Komolom Island|Pulau Komolom	1
+Amak Island	Amak	4,75
+Ambitle		21,49
+Bigeh	Jazā'ir Bījah
+Qikiqtaaluk	White Island	5
+Anchor Island	Pukenui|Anchor	22
+Pakin Atoll		44,49
+Hawadax Island	Rat Island|Hawadax Island, Alaska|Hawadax	4,49
+Richel		17,63
+Stoltenhoff Island	Stoltenhoff	2,50
+Ranongga		25,80
+Satawal	Satawal Island	44,49
+Rupat	Pulau Rupat|Roepat|Rupat Island	1
+Teuri Island	Teuri	8,78
+Shemya	Shemya Island	4,49
+Isay		2,50
+South Rona	Rona	2,50
+Gan		47,51
+Durrat Al Bahrain		71
+Alifushi		47,51
+Merig		27,49
+Furugelm Island	Furugelm	12,78
+Salt Spring Island	SSI|Saltspring Island|Salt Spring	5,49
+Helgö		23
+Ushkan Islands	Ushkan	12
+Spargi		11,60
+Chikly	Île Chekli
+Jakljan		15,58
+Teressa Island	Tarasa Dwip|Teressa	24,51
+Kruzof Island	Kruzof	4,49
+Russell Island	Russell	5,10
+Rossøya		14,55
+Daphne Major	Daphne Island	30,49
+Pantelleria Island	Isola di Pantelleria|Pantelleria	11,53
+San Ambrosio	San Ambrosio Island	18,49
+Isla del Congreso		7,53
+Nelson's Island	Abo Keer Island|Aboukir Island|Jazīrat Disūqī|Nelson's	2,51
+Switha		2,50
+Krestovsky Island	Krestovsky	12
+Lamb Holm	Lambholm	2,50
+Great Karimun	Karimun Besar|Karimun Besar Island|Pulau Great Karimun|Pulau Karimun Besar|Karimun|Great Karimon|Groot Karimoen|Mawas Island|Mawas	1
+Feklistova Island	Feklistov Island|Feklistova	12,72
+Eydhafushi		47,51
+Buldir Island	Buldir	4,49
+Minsener Oog	Oldoog	19,59
+Desolación Island	Desolación	18,49
+Fefan	Fefen Island|Fefen	44,49
+Veli Brijun	Veliki Brijun	15,58
+Runit Island	Runit	49
+Vignole		11,73
+Nansen Island	Brays Island|Nansen	12,55,76
+Gavrinis		6
+Viirelaid		16
+Abdul Kalam Island	Wheeler Island|Abdul Kalam	24
+Blup Blup		21,49
+St. Thomas Island	St. Thomas
+Campana Island	Isla Campana|Campana	18,49
+Aracena Island	Isla Aracena|Aracena	18
+Abu al Abyad
+Das Island	Dās	71
+Bransfield Island	Bransfield	68
+Gometra		2,50
+Giresun Island	Giresun	33
+Normanby Island	Normanby	21,80
+Great Sitkin Island	Great Sitkin	4,75
+Temoe	Crescent Island	6,49
+Ketron Island, Washington	Kitson Island|Ketron Island, WA|Kitron's Island|Kittson Island|Ketron Island	4
+Hinnavaru		47,51
+South Plaza Island	South Plaza	30,49
+Isola Madre		11
+Molokini		4,49
+Palmaiola		11
+Camano Island	Camano Island, WA|Camano Island, Washington|Camano	4
+Motu Nao		6,49
+Zabargad Island	Topasos Island|Topazios|Zabargad|Zebirget|St. John's Island, Egypt
+Pig Beach		28
+Yubu Island	Yubu	8,69
+Banda Api	Sangeang|Gunungapi|Gunungapi Island|Banda Api Island|Pulau Banda Api|Goenoengapi|Pulau Gunungapi	1
+Kalolimnos		3,52
+Ramsey Island	Ramsey	2,50
+Grande-Terre, Mayotte	Maore|Grande-Terre	6
+Bazaruto Island	Bazaruto
+Kulhudhuffushi		47,51
+Monhegan, Maine	Monchiggon|Monhegan Island	4,50
+Caja de Muertos Island	Caja de Muertos|Isla Caja de Muertos	4,54
+Ma Wan	Cowhee|Toong-Shing-Ow-A	29
+Secretary Island	Ka Tū-waewae-o-Tū|Secretary	22,85
+North Caicos		2,54
+Æðey	AEdey	35,81
+Åsværet	Åsvær	14,77
+Fort Drum	El Fraile Island	9
+Îles de la Madeleine	Iles des Madeleines|Islands of the Madeleine|Magdalen Islands	50
+Nomuka	'T Eylant Rotterdam|Anamocka|Rotterdam Island	42,49
+Arapaoa Island	Arapawa Island|Arapaoa	22
+Pessegueiro Island	Pessegueiro	20,50
+Linga Holm	Holm of Midgarth|Midgarth	2,50
+Saint John's Island	Sakijang Bendera Island|Saint John's	46
+Fonualei		42,49
+Bolshoy Solovetsky Island	Solovetsky Island|Bolshoy Solovetsky	12
+New Moor	New Moore|New Moore Island|Purbasha|Purbasha Island|South Talpatti|South Talpatti Island	24
+Santa Barbara Island	Santa Barbara	4,49
+Taprobana	Taprobane
+Dùn	Dùn, St Kilda	2,50
+Ligitan		34,67
+Latady Island	Latady
+Meizhou Island	Meizhou	29,69
+Franklin Island	Franklin	43
+Scrub Island, Anguilla	Scrub Island	2,54
+Mill Rock		4
+Bugala Island	Sesse Island|Bugala
+Kakan		15,58
+Faror Island	Farur Island|Farvar Island|Forur Island|Greater Farvar Island|Greater Faror Island|Faror	32,71
+Rutland Island	Rutland	24,51
+Daksa		15,58
+Piškera		15,58
+Galang Island	Pulau Galang|Galang	1,61
+Semyonovsky Island	Semyonovsky	12,88
+Alabat Island	Alabat	9
+Stor Island	Store Island|Stor	5
+Reyneke Island	Reyneke	12
+San Miguel Island	San Miguel	4,49
+Meloria	Meloria Shoal|Meloria Shoals	11
+Seguam Island	Seguam	4,49
+Faray	Fara	2,50
+Moutohorā Island	Whale Island|Motuhora|Motuhora Island|Moutohorā	22
+Guaitecas Archipelago	Islas Guaitecas	18,49
+Dana Island	Manavat|Provençal Island|Dana Adası|Dana	33
+Lakeba	Lakemba	40
+Koh Kong		87
+Kai Besar	Great Kai Island|Great Kei Island|Groot Kai|Kei Besar Island|Noehoe Tjoet|Noehoetjoet|Nuhu Cut|Nuhu Tjut|Nuhu Yuut	1,65
+ʻAta	Pylstaart Island|Pylstaert Island|Pylstart Island	42,49
+Rempang Island	Pulau Rempang|Rempang	1,61
+Beef Island	Beef	2
+Key Largo		4,50
+West Point Island	Albatross Island|Isla Remolinos|Westpoint Island|West Point	2,50
+Toga		27,49
+Lopevi		27,49
+Maafushi		47,51
+Tsoungria	Tsougria	3,52
+San Juan Island	San Juan	4
+Maddalena Island	La Maddalena|Maddalena	11
+Amantaní	Isla Amantani
+Pokonji Dol		15,58
+Amelia Island	Amelia	4,50
+Aspronisi		3,52
+Amlia		4,49
+Bulla Island	Khara-Zire|Bulla
+Heuksando	Heuksan Island	38
+Tegua		27,49
+Pingtan Island	Hai T'an Tao|Haitan Island|Pingtan	29,61
+Mombasa Island	Mombasa	51
+Lelu Island	Lelu	44,49
+Sule Stack	Stack skerry	2,50
+Tranholmen		23
+Lilla Karlsö		23
+Vahase		16
+Kusu Island	Peak Island|Kusu	46
+Alrø		13
+Samiopoula	Samiopoula islet	3,52
+Isle of May	May	2
+Dhidhdhoo	Dhiddhoo	47,51
+Cézembre	Île de Cézembre	6,70
+Kimitoön	Kimito|Kemiö|Kimito island	45
+Naifaru		47,51
+Tidra		50
+Miskan Island	Miskan	71
+Walney Island	Isle of Walney|Walney	2
+Store Koldewey		43,81
+Hareidlandet		14,77
+Mussau Island	Mussau	21,79
+Minu Island	Minoo Island|Minu	32
+Popov Island	Popov	12
+Lively Island	Lively	2,50
+Sorgu		16
+Tonowas	Dublon|Isla Dublon|Tonowas Island	44
+San Pietro di Castello		11,73
+Kudahuvadhoo		47,51
+Stjernøya		14,77
+Skantzoura		3,52
+Ilhéu Chão		20,50
+Doumer Island	Doumer	68
+Chergui
+Vallisaari		45,82
+Jurong Island	Jurong	46
+Cayo Guillermo		54
+Booth Island	Booth-Insel|Booth	68
+Bolama Island	Ilha de Bolama|Bolama	50
+Calf of Eday		2,50
+Banggai Island	Bangaya|Pulau Banggai|Banggai	1
+Lisy Island	Lisy	12,78
+Andørja	Áttir	14
+Horsburgh Island	Horsburgh	10,51
+Angel Island	Angel Island State Park|Fort McDowell|Angel	4
+Formosa	Ilha Formosa	50
+Isla de Isabel II		7,53
+Phippsøya		14,55
+Los Negros Island	Los Negros	21,79
+Zaķusala	Hasenholm|Zaķu sala
+Arthur Island	Arthur	12,55
+George Island	George	2,50
+Suurlaid		16
+Island of Flowers	Prevlaka Island	58
+Moffen		14,81
+Mischief Reef	Mischief Island	29,61
+Kosciusko Island	Kosciusko	4,49
+Villegagnon Island	Villegagnon	37
+Balambangan Island	Pulau Balambangan|Balambangan	34,64
+Bray Island	Bray	5
+Wards Island	Wards	4
+Nuʻutele		49
+Inishark		26,50
+Hadseløya	Hadseløy	14,77
+Utö, Sweden	Utö	23,56
+Hendrik Island	Hendrik	43
+Bagabag		21,79
+Bhasan Char	Char Piya|Thengar Char
+Angakauitai	Île Agakauitai	6,49
+Thurø		13
+Shimoji-shima	Shimojishima|Shimoji Island	8,69
+Beaver Island, Falkland Islands	Beaver Island|Beaver Island, Falkland	2,50
+Bremangerlandet		14
+Selaön		23
+Mitsukejima	Gunkanjima|Battleship Island|軍艦島	8
+Sea Lion Island	Sea Lion	2,50
+Rugged Island	Isla Rugosa|Lloyds Island|Ragged Island|Rugged	68
+Isla Zacate Grande
+Batiki		40,49
+Tunø		13
+Isla del Caño	Caño Island	49
+Æbelø		13
+Gaya Island	Gaya	34,61
+Uyea, Unst	Uyea	2,50
+Stonington Island	Stonington
+Nuns' Island	Île des Sœurs|Ile des Sours|Île des Soeurs|Nuns'	5
+Ngerekebesang	Ngerekebesang Island	49
+West Burra		2,77
+A Toxa Island	A Illa da Toxa|A Toxa	7,50
+Île Foch	Foch Island|Prinz Adalbert Insel	6,51
+Bongoyo Island	Bongoyo	51
+Monchique Islet		20,50
+Paleo Trikeri	Cicynethus|Old Trikeri	3
+Keppel Island	Keppel	2,50
+Pulau Semakau		46
+Pulau Brani	Brani Island	46
+Qikiqtaryuaq	Jenny Lind Island	5
+Duinen van Texel National Park	Duinen van Texel|NP-6|Dunes of Texel National Park|Nationaal Park Duinen van Texel	17
+Dursey Island	Dursey	26,50
+Lopez Island	Chauncey's Island|Chauncys Island|Swa-la-tch|Lopez	4
+Fonuafoʻou		42,49
+Topoxte
+Nosy Hara National Park	Chatham Island|Nosy Harana|Nosy Hara	51
+Adugak Island	Adougakh|Adugak	4,75
+Omey Island	Omey	26,50
+Skyropoula	Skiropúla	3,52
+Horseshoe Island, Antarctica	Horseshoe Island
+Fuga Island	Fuga	9
+Nananu-i-Ra		40,49
+Egholm		13
+Merir		66
+Mouro Island	Mordo Island|Mouro	7,50
+Mount Desert Island	Pesamkuk|Île des Monts Déserts|Mount Desert	4
+Isola del Garda		11
+Sveti Andrija, Dubrovnik	Sveti Andrija	15,58
+Anjediva Island	Anjidiv Island|Anjediva	24
+Bell Island	Ostrov Bell|Bell	5,12,50,55
+Engey		35,50
+Kubbar Island	Kubbar
+Trindade	Ilha da Trindade|Island of Trindade|Trindade Island|Trinidada	37,50
+Motutapu Island	Te Motu-tapu-a-Taikehu|Motutapu	22
+Tiga Island	Tiga	6,83
+Mrčara		15,58
+Gili Air	Gili Air Island|Pulau Gili Air|Aer	1
+Gaferut	Gaferut Island	44,49
+Utupua	Utupua Island	25,49
+Singkep	SIQ|Pulau Singkep|Singkep Island	1,51
+Iceland	Iceland island	35,77
+Fairway Rock		4
+Saï	Jazīrat Sāy
+Enderby Island	Enderby	22,49
+Inishtooskert		26,50
+North Brother Island, New York	North Border Island, East River|North Border Island, New York|North Border Island, New York City|North Brother Island	4
+Isla Escudo de Veraguas	Dekö|Escudo de Veraguas	50
+Tebing Tinggi Island	Rantau Island|Rantau Tebing Tinggi|Rantau Tebingtinggi|Tebingtinggi Island|Tebing Tinggi|Rantau|Pulau Tebing Tinggi	1
+Tetepare Island	Montgomery|Tetipari Island|Tetepare	25,80
+Ghizo Island	Ghizo	25,49
+Mulah	މުލައް	47,51
+Fidra		2
+Teshima		8
+Serrano Island	Isla Serrano|Isla Little Wellington|Serrano	18,49
+Omø		13
+Kaashidhoo		47,51
+Selvagem Pequena Island	Selvagem Pequena	20,50
+Ķīpsala	Žagaru Island
+Seskar		12,56
+Kikaijima	Kikai Island	8,69
+Tinhosa Grande		50
+Wiencke Island	Wiencke
+Luing		2
+Papa Little		2,50
+Selaru	Pulau Selaru|Selaroe|Selaru Island	1
+Misje		14
+Belle Isle		5
+Achillbeg	Achillbeg Island	26,50
+Alger Island, Russia	Alger Island	12,55
+Moyo Island	Mojo|Moyo|Mojo Island|Pulau Moyo	1
+Akilia	Akilia Island	43
+Ebeye Island	Ebeye	49
+Sanak Island	Sanak	4,49
+Ilhéu das Cabras		84
+Gil Island	Glini︠a︡nyĭ Island|Glinyanii Island|Glynanyi Island|Khilʹ Island|Gil
+Gairsay		2,50
+Lundey, Faxaflói	Lundey	35
+Prince Edward Island	Prince Edward	51
+Menjangan Island	Menjangan|Hertenbeest-Eiland|Pulau Menjangan|Hertenbeest|Mendjangan	1
+Rif		17,63
+Unga Island	Unga	4
+Taboga Island	Taboga	49
+La Sola Island	La Sola	50,54
+Landsat Island	Polar Island|Landsat	5
+Hongdo		38
+Ilhéu de Sal Rei		50
+Jekyll Island	Jekyll Island, Georgia|Jekyll Island, GA|Jekyll	4,50
+Ošljak		15
+Lucavsala
+Vanua Balavu		40
+Uno	Uno Island	50
+Sprogø		13
+Tumbatu		51
+Thoddoo		47,51
+Mfangano Island	Mfangano
+Wasini Island	Wasin Island|Wasini	51
+Yelagin Island	Yelagin	12,82
+Hanö		23
+Yarok Island	Yarok	12,88
+Silmido	Silmi-do	38
+Batam Island	Batam|Battam|ba dan dao|Ile de Batam|巴淡島|Kota Batam|Pulau Batam	1,61
+Konevets		12
+Loks Land		5
+Crevichon		70
+Taransay		2,50
+Holy Island, Firth of Clyde	Holy Isle|Holy Isle, Firth of Clyde|Holy Island (Arran)|Holy Island	2
+Sant'Elena		11,73
+Paşalimanı	Pasha Liman|Paşalimanı Island	33,86
+Nyord		13
+Otter Island	Otter	4,75
+Kioa		40,49
+Thinadhoo City	Thinadhoo	47,51
+Little Skellig		26,50
+Hascosay	Hascosay Island|Island of Hascosay	2,59
+Tawi-Tawi Island	Tawi-Tawi	9,64
+Reimersholme		23
+Charlton Island	Charlton	5
+Helena Island	Helena	5,55
+Ella Island	Eila Island|Ella Ø|Ella	43,81
+Malakal Island	Malakal	49
+Grytøya	Rivttek	14
+Pabbay, Harris	Pabbay	2
+Shamian	Shameen|Shameen Island	29,61
+Amukta	Amukta Island	4,49
+Hofmann Island	Hofmann	12,55
+Pulau Ketam	Crab Island|Ketam Island	34
+Laucala		40,49
+Vilm		19
+Kamorta Island	Camorta|Camorta Island|Kamorta	24,51
+Roxa	Canhabaque	50
+Hoeksche Waard		17
+Košljun		15,58
+Félicité Island	Félicité	41,51
+Ungoofaaru		47,51
+Kiy Island	Kiy	12
+Matty Island	Matty	5
+Kagamil Island	Chamil Island|Chuginok Island|Kagamila Island|Kagamiliak Island|Kagamiliakh Island|Kagamilyax|Khogamil Island|Kigalga Island|Ostrov Chuginok	4,75
+Gallinara		11
+Škrda		15,58
+Simbo		25,80
+Spetsopoula		3,52
+Coëtivy Island	Coetivy|Coëtivya	41,51
+Ukara Island	Ukara
+Mill Island	Mill	5,68
+Middle Island, Tristan da Cunha	Middle Island	2,50
+Perak Island	Perak|Pulau Perak	34
+Gharbi, Tunisia	Île Gharbi|Gharbi
+Terihi		6,49
+Interview Island	Interview	24
+Isla de la Plata		30,49
+Amatuku		48,49
+Zeča		15,58
+Kurba Vela		15,58
+Alnön		23
+Venø		13
+Koch Island	Koch	5
+Middle Island	Kawehnóhkwes tsi kawè:note|Middle	5
+Badu Island	Badu Island, Queensland|Badu Island, Queensland, Australia|Badu	10
+Conchagüita	Isla Conchagüita
+Graemsay		2,50
+Tokashiki Island	Tokashikijima|Tokashiki	8,69
+Agersø		13
+Agios Georgios	Belbina|Velvina|San Tzortzis	3,52
+Dänholm		19
+Aguni Island	Agunijima|Aguni	8,69
+Aiktak Island	Aiktak	4,49
+Lützelau
+Larsøya		14
+Fukue Island	Fukue	8,69
+Puffin Island	Priestholm|Ynys Seiriol|Puffin	2,26,50
+Ogami Island	Ōgami-jima|Ogami	8,49
+Resarö		23
+Guafo Island	Isla Guafo|Guafo	18,49
+Housay		2,50
+Danger Island, Great Chagos Bank	Danger Island	2,51
+Väddö		23,56
+Lembeh	Lembe|Limbe|Lembeh Island|Pulau Lembeh	1
+Vementry		2,50
+Sisters' Islands	Sisters'	46
+Raspberry Island	Raspberry	4,49
+Savave		48,49
+Po Toi	Po Toi Island	29
+Årø	Aarø	13
+Île Platte		41,51
+Oxna		2,50
+Bonaventure Island	Île Bonaventure|Bonaventure	5
+Téviec		6,50
+San Francesco del Deserto		11,73
+Deverall Island	Deverall
+Île aux Nattes		51
+Cavallo	Cavallo Island|Île Cavallo|Ile de Cavallo	6,60
+Bear Island	Bear
+Alphonse Atoll		41,51
+Tavşan Adası	Tavşan Adası (Istanbul)	33,86
+Notre Dame Island	Ile Notre-Dame|Notre Dame	5
+Île Howe		6,51
+Île Saint-Honorat	Lerina|Ile de Saint-Honorat|St. Honorat	6,53
+Changxing Island	Changxing	29
+Isla del Trocadero		7
+Ko Poda	Poda Island|Ko Po Da Nai	36
+Guiana Island	Guiana	50
+Inishmurray		26,50
+Inchcolm	Columba's Island	2
+Serifopoula		3,52
+Elasa		3,52
+Ko Lanta Yai		36
+Bonny Island	Bonny	84
+Psathoura		3
+South Walls		2,59
+Alaid Island	Alaid	4,49
+Strynø		13
+Omelek Island	Omelek	49
+Dōgojima	Dōgo|Dōgo Island	8,78
+Diego de Almagro Island	Diego de Almagro	18,49
+Pulusuk		44,49
+Tysnesøya	Tysnesøy	14,59
+Rammu		16,56
+Voorne-Putten		17
+East Burra		2,50,77
+Engeløya	Engeløy	14
+Kirkeøy		14
+Sálvora	Island of Sálvora|Sálvora Island	7
+Romblon Island	Romblon	9
+Sarakino		3,52
+Flekkerøy	Flekkerøya	14
+Eil Malk	Mecherchar	49
+Diamond Rock	Rocher du Diamant (Diamond Rock)	6,54
+Rose Island	Rose	19
+Pikelot	Pikelot Island	44,49
+Tinhosa Pequena		84
+Sakar Island	Sakar	21,79
+Anuchina	Akiyuri|Akiyuri-tō	12,49
+Buromskiy Island	Buromskiy
+Arta Velika	Arta Vela	15,58
+Bushrod Island	Bushrod	50
+Cardigan Island	Ynys Aberteifi|Cardigan	2,74
+Karmøy		14,59
+Emirau Island	Emirau	21,79
+Ruissalo		45
+Sangiang	Sanghyang|Dwars in de Weg|Dwars In Den Weg|Thwart The Way Island|Thwartway Island|Sangian|Thwartway|Sangiang Island|Pulau Sangiang	1
+Copinsay		2,50
+Aore	Aore Island	27,49
+ATOW1996		43,55
+South Stradbroke Island	South Stradbroke Island, Queensland|South Stradbroke, Queensland|South Stradbroke, Queensland, Australia|Minjerribah|South Stradbroke	10,83
+Khanderi	Khānderi Island	24
+Esperanto Island	Esperanto
+Isla de Tierra		7
+Kamome Island	Kamome jima|Kamomejima|Kamome	8
+Bruray		2,59
+Masson Island	Masson
+Khvostof Island	Khvostof	4,49
+St. George Island	Saint George Island|St. George	4
+Unalga Island	Unalga	4,49
+Vasafua		48,49
+Cồn Cỏ
+Pengjia Islet		69
+Zarembo Island	Zarembo	4,49
+Masnedø		13
+Little Tobago	Bird of Paradise Island|Ingram's Island	50
+Bigga, Shetland	Bigga	2,50
+Storøya		14,55
+Livø		13
+Rikord Island	isle of Rikord|Rikorda Island|Rikord	12
+Mago Island	Mago	40,49
+Nizki Island	Nizki	4,49
+St. Pierre Island, Farquhar	St. Pierre Island	41,51
+Askø		13
+Matuku Island	Matuku	40,49
+Texa	Teugsa|Texa - Teugsa	2,50
+Aptekarsky Island	Aptekarsky	12
+Ikeshima	Ike-jima|Ike Island	8
+Anangula Island	Anangula	4,49
+Grand Colombier		6
+Machias Seal Island	Machias Seal	4,5
+Daecheongdo	Techong Do	38
+Vromonas		3,57
+Babuyan Island	Babuyan	9
+Trinity Island	Trinity	68
+Tongoa	Tongoa Island	27,49
+Lo		27,49
+Hengsha Island	Hengsha Dao|Hengsha	29
+Tol	Tol Island	44,49
+Pecixe		50
+Kõinastu	Kõinastu laid	16
+Lavdara		15,58
+Sabrina Island	Sabrina	20,68
+Zavyalov Island	Zavyalova, O|Zavyalov	12,72
+Yeongjongdo	Yeongjong Island	38
+Île Tintamarre		6,50
+Handa Island	Handa|Handa, Scotland	2,50
+Upernivik Island	Upernivik	43
+Tjeldøya	Dielddasuolu	14
+Gili Motang	Gili Mota|Gili Motang Island|Motang Gili Island|Gilimota	1,51
+Qara Su	Qarasu Adası
+Pabay		2,50
+Longay		2,50
+Blidö		23,56
+Gorodomlya Island	Gorodomlya	12
+Haruku Island	Haruku|Oma|Pulau Haruku|Haroekoe|Haruk|Haruk Island	1,65
+Umm an Namil Island	Umm an Namil
+Funadhoo		47,51
+Gageodo	Gagado|Soheugsan Island|Soheuksan-do	38
+Hesselø		13
+Nimos		3,52
+Vatoa	Vatoa Island	40,49
+Hinchinbrook Island	Hinchinbrook	4,10,83
+Kilwa Island	Kilwa
+Staats Island	Staats	2,50
+Aristazabal Island	Aristazabal	5,49
+Pabbay, Barra Isles	Pabbay	2,50,62
+Little Cumbrae	Wee Cumbrae|Little Cumbrae Island	2,50
+Pulo Anna		66
+Jidda Island	Jidda
+Katina		15,58
+Kayak Island	Kayak	4,49
+Scarp, Scotland	Scarp	2,50
+Matakana Island	Matakana	22
+Drake's Island	Drake's	2,70
+Eschati	Mermigkas	3,52
+Padang Island	Pandang Island|Pandang|Pulau Padang|Padang	1
+Renaud Island	Renaud	68
+South Havra		2,50
+Muckle Skerry		2,50
+Veymandoo		47,51
+Uros floating islands	Uro Islands
+Cayo Sabinal		50
+Conway Reef		40,49
+Panaon Island	Panaon	9
+Hirado Island	Hirado	8,69
+Vestvågøya	Vest-Vågøy	14
+Anguillita		2,54
+Ouvéa Island	Ouvea	6
+Mosquito Island	Moskito Island(BVI)|Mosquito	2,54
+Mavulis Island	Mavudis|Mavulis	9
+Barsø		13
+Clarke Island	Clarke	10
+Caher Island	Caher	26,50
+Kolpina Island	Kolpina	12
+Cara Island	Cara	2,62
+Neduntheevu	Delft Island
+Aride Island	Aride	41,51
+Isla Grosa		7,53
+Zhanbay Island	Zhanbay
+Dog Island, Anguilla	Dog Island	54
+Royale Island	ile Royale|Royale	6,50
+Banda Besar	Lonthoir|Lontor|Lontar|Banda|Banda Island|Groot Banda|Pulau Banda Besar|Bandalontar|Banda Besar Island	1,65
+Isla Espíritu Santo		39
+Carlisle Island	Carlisle	4,49
+Londonderry Island	Isla Londonderry|Londonderry	18,49
+Bet Dwarka	Bet Shankhodhār	24
+Edgell Island	Edgell	5
+Manadhoo		47,51
+Tearaght Island	Tearaght	26,50
+Gavutu		25,80
+Avatanak Island	Avatanak	4,49
+Sherman Island	Sherman	68
+Makaroa		6,49
+Hunda		2,50
+Färingsö	Svartsjölandet	23
+Mayor Island / Tūhua	Tuhua|Mayor Island	22
+Aua Island	Aua	21,49
+Boigu Island	Boigu Island (Queensland)|Boigu Island, Queensland, Australia|Boigu	10
+Bolmsö		23
+Gili Meno	Gili Meno Island|Pulau Gili Meno	1
+Vulf
+Dent Island	Dent	22,49
+Conanicut Island	Conanicut	4
+Gordon Island	Isla Gordon|Gordon	18
+Vele Orjule		15,58
+Ko Tarutao		36
+Dobu Island	Dobu	21,80
+Gogenloe Island	Hohenlohe Island|Gogenloe	12,55
+St Ninian's Isle		2,50
+Lovön		23
+Fastnet Rock		26
+Cousine Island	Cousine	41,51
+Korkeasaari		45
+Sommers		12,82
+Baliceaux		54
+Chàm Islands	Cù Lao Chàm|Chàm
+Ekinlik Island	Ekinlik	33,86
+Hobulaid		16
+Qikiqtarjuaq	Big Island	5
+Yagishiri Island	Yagishiri	8,78
+Hatiya Island	Hatia Island|Hatiya
+Cooper Island	Cooper	2,54
+Kayoa	Ngailo|Kajoa Island|Pulau Kayoa|Kajoa|Kajoe|Kayoa Island	1
+Kalpeni	Kalpeni Island	24
+Green Turtle Cay		28
+Bernier Island	Bernier	10
+Pine Cay		50
+Erinia		3,52
+Manui	Île Manui	6,49
+Illa de Tagomago		7
+Tung Ping Chau	Ping Chau	29
+Etajima	Eta-jima	8
+Inchmarnock		2,50
+Trischen		19,59,63
+Karsibór		56
+Ap Chau	Robinson Island	29
+Île de la Passe
+Île Saint-Lanne Gramont		6,51
+Trinket Island	Trinket	24,51
+Goudier Island	Islote Goudier|Goudier
+Great Harbour Cay		28
+Liuqiu Island	Lambay Island|Hsiao Liuchiu|Little Liuqiu|Xiaoliuqiu|Lamay Island|Liuqiu
+Tiga Island, Malaysia	Tiga|Tiga Island|Pulau Tiga	34,61
+Wuvulu Island	Wuvulu	21,79
+Gorriti Island	Isla Gorriti|Gorriti	50
+Raft Island	Allshouse Island|Raft Island, WA|Raft	4
+Green Island	Dabuukji|Green	10,50,83
+Sacca Sessola		11,73
+Stroma, Scotland	Stroma|Island of Stroma	2,50
+Île Perrot	Perrot Island	5
+Jacquemart Island	Jacquemart	22,49
+Jason Islands	Jason	2,50
+Inis Cathaigh	Scattery Island	26
+Tanambogo		25,80
+Chirikof Island	Chirikof	4,49
+Illa Conillera		7,53
+Brevoort Island	Brevoort	5
+Koh Tonsay	Rabbit Island	87
+Metoma		27,83
+Swona		2,50
+Fuerte Island	Fuerte	54
+Wiay, Inner Hebrides	Wiay, Skye|Wiay	2,50
+Rasdhoo		47,51
+Rodsher	Rödskär|Redskarry|Ruuskeri	12,56
+Ytterøya	Ytterøy	14
+Robertson Island	Robertson
+Fonadhoo		47,51
+Jeløya	Jaeloen	14
+Cortegada Island	Cortegada|Illa de Cortegada	7
+Ilha Verde	Green Island|Green Isle	29
+Colom Island	Colom	7,53
+Makri		3,57
+Ynys Gored Goch	Ynys Gorad Goch	2
+Isle of Aix	île d'Aix|Aix Island|Aix	6
+St. David's Island, Bermuda	St. David's Island	2,50
+Ste. Anne Island	Ste. Anne	41,51
+Anden, Norway	Anden|Anda	14,77
+Kabara		40
+Spike Island, County Cork	Fort Mitchel|Fort Westmoreland|Spike Island	26
+Gaiola Island	Gaiola	11
+Namua	Namu'a Island	49
+Bull Island	North Bull Island|Bull	26,74
+Bere Island	Bere	26
+Gardiners Island	Isle of Wight|Gardners Island|Garners Eylant|Ma-shong-o-muc|Man-cho-nack|Manchannock|Manchonack|Manchonacke|Manchonat	4
+Lummi Island	Lummi Island, Washington|Lummi Island, WA|Lummi	4
+Hanimaadhoo		47,51
+Muldoanich		2,50
+Omega Island	Omega	68
+Inishvickillane		26,50
+Gag Island	Gak|Gag|GAV|Pulau Gag|Gagi	1
+Qum Island	Qum
+Brazilian Island	Isla Brasileña|Isla Brasilera|Brazilian	37
+Chissioua Mtsamboro		6
+Sitkalidak Island	Sitkalidak	4,49
+Bitra	bitra par|Bitra Island	24,51
+Island of Saint-Louis
+Temwen Island	Temwen	44
+Haʻano	Ha‘ano Island	42,49
+Melkøya	Muolkkut	14,77
+Lockyer Island	Lockyer
+Barry Island	Barry	2
+Walrus Island	Walrus Island, Pribilof Islands|Walrus	4,75
+Sveti Marko Island	Sveti Marko	58
+Mogador Island	Jazīra Mūkādūr|Mogador	50
+Bengkalis Island	Bengkalis|Pulau Bengkalis	1
+Crim Rocks		2,50
+Fana Island	Fanna|Fana	66
+Fara, Orkney	Fara	2,50
+Cranae		3,52
+Nishinoshima	Nishino-shima|Nishinoshima Island	8,78
+City Island, Bronx	Mulberry Island|Great Mulberry Island|Minefer's Island|Minneford Island|Minneweis|Minnewits|New City Island|City Island	4
+Redonda Rock	Redonda|I. Redonda|I. Redondo|I. Roca Redonda|Isla Roca Redonda|R. Redonda|Redonda I.|Redonda Is.|Redonda Island	30,49
+Samana Cay		28,50
+Seal Island, Anguilla	Seal Island	2,54
+Tap Mun	Grass Island, Hong Kong|Grass-Island	29,61
+Diu Island	Diu	24
+Tromøya	Tromøy	14
+Fitzroy Island	Fitzroy	10,83
+Akurey		35,50
+Grass Island, South Georgia	Grass Island	2
+Taohua Island	Taohua	29
+Ornö		23,56
+Shortland Island	Alu|Shortland	25,49
+Speedwell Island	Speedwell	2,50
+Loonalaid		16,56
+Maly Vysotsky Island	Ravansaari|Maly Vysotsky	12
+Gurskøya		14,77
+Nerlandsøya	Nerlandsö	14,50
+Queen Elizabeth II Island	Aspen Island|Queen Elizabeth II	10
+Shillay		2,50
+Bidong Island	Bidong	34,61
+Bucas Grande	Bucas Grande Island	9,66
+Rolla	Rálli	14,77
+Prescott Island	Prescott	5
+Kundur Island	Kundur|Pulau Kundur|Koendoer	1
+Stac Lee		2,50
+Otterøya		14,77
+Mageshima	Mage|Mage Island|Mageshima Island	8,69
+Iheya Island	Iheyajima|Iheya	8,69
+Spruce Island	Spruce	4,49
+Hansando	Hansan Island|Hansan-do	38,78
+Nekselø		13
+Mayne Island	Mayne	5
+Devenish Island	Devenish Island, County Fermanagh|Devenish	2
+Pondikonisi		3
+Little Sitkin Island	Little Sitkin	4,75
+Saibai Island	Saibai Island, Queensland|Saibai Island, Queensland, Australia|Saibai	10
+Felidhoo	ފެލިދޫ	47,51
+Ilhéu dos Pássaros		50
+Geomundo	Komun Do|Port Hamilton|Santo Group	38
+Namhaedo	Namhae-do	38
+Rangsang	Medang|Pulau Rangsang|Rangsang Island	1
+Ostrów Lednicki
+Hjelm		13
+Koh Tang		61
+Kamenny Islands	Kamenny Island|Kamenny	12,82
+Horn Island, Queensland	Horn, Queensland|Horn, Queensland, Australia|Horn Island	10
+Eilean Bàn	Eilean nan Gillean	2,50
+Petalas		3,57
+Calauit Island	Calauit	9,61
+Ra		27,49
+Mios Num	Meos Num|Mios Noem|Mios Num Island|Noem Island|Yerui Island|Miosnum|Pulau Noem|Pulau Num|Pulau Yerui	1
+Lingga Island	Lingga|Pulau Lingga	1,61
+Jacques Cousteau Island	Isla Cerralvo|Jacques Cousteau	39
+Anmyeondo	Anmyeon Island|Anmyŏn-do	38
+Makogai		40,49
+Schiza		3,52
+Kara Ada	Arkos	33
+Lamba, Shetland	Lamba Island|Lamba	2,50
+Markham Island	Markham
+Wallops Island	Wallops	4,50
+Ronay		2,50
+Zembretta	Île Zembretta
+Tanera Mòr	Tanera More|Tannara Mhòr|Tanera Mòr - Tannara Mhòr	2
+Lunga, Treshnish Isles	Lunga	2,50
+Isla Mayor	Isla del Barón	7
+Roi-Namur		49
+Drejø		13
+Matagi Island	Matagi	40,49
+Nesøya, Akershus	Nesøya	14
+Hearst Island	Hearst
+Giftun Islands	Jazā'ir Jiftūn|Giftūn Island|Giftun
+Rothschild Island	Rothschild
+Pellworm		19,63
+Hitra		14,50,77
+Anzersky Island	Anzersky	12
+Funafala		48,49
+Zavadovskiy Island	Zavadovskiy	68
+Preobrazheniya Island	Preobrazheniya	12
+Saaranpaskantamasaari		45
+Peleliu Island	Peleliu	49
+Yuri Island	Iurii|Yuri-tō|Yuri	12,49
+Christiana Island	Christiani island|Christiana	3,52
+Chisi Island	Nchisi Island|Shirwa Island|Chisi
+Ingøya	Ingøy|Fávle-Iččát	14
+Contadora Island	Contadora
+Moti Island	Moti|Moty|Pulau Moti	1
+Chalky Island	Chalky Island, New Zealand|Te Kākahu-o-Tamatea|Chalky	22,85
+Tanera Beag	Tanera Beg|Tannara Bheag|Tanera Beg - Tannara Bheag	2
+Herdla		14,77
+Becker Island	Becker	12,55
+Kura Rock	Kür Daşı Adası
+Chappaquiddick Island	Chappaquiddick|T'chappaquiddicket|Tchepiaquidenet	4,50
+Muostakh Island	Muostakh	12,88
+Ruapuke Island	Bench Island|Ruapuke	22
+Annet, Isles of Scilly	Annet	2,50
+Isla del Rey, Panama	Isla del Rey
+Skerryvore		2,50
+Antirhodos	Anti Rhodes|Antirrhodos
+Hidra		14
+Vila Franca Islet	Ilhéu de Vila Franca	20,50
+Cathedral Island, Wrocław	Ostrow Tumski|Cathedral Island
+Lilla Essingen		23
+Church Island	Ynys Tysilio|Llandysilio Island|Church	2,74
+Astrolabe Island	Astrolabe
+Ush Island	Ush	12,72
+Cuverville Island	Cuverville	68
+Inch Kenneth		2,50
+Inishbofin, County Donegal	Inishbofin	26,50
+Great Island	Great Island (Cork)|Great Island (Ireland)|Great	26
+Bjørnø		13
+Kullö		23
+Brusneva Island	Brusneva	12,88
+Boano	Boano Island|Buano|Pulau Buano|Buano Island	1
+Semau	Pulau Semau|Samaoe|Samoe|Semoe|Semanoe|Semaoe|Semau Island	1
+Walker's Cay		28,50
+Bergeggi	Isola di Bergeggi	11
+Bobrof Island	Bobrof	4,49,75
+São Luís Island	Maranhão Island|Upaon-Açu|Upaon-Açu Island|São Luís	37,50
+Umak Island	Umak	4,49
+Sedanka Island	Sedanka	4,49
+Booby Island	Booby	10,54
+Eorsa		2,50
+Little Colonsay		2,62
+Pourquoi Pas Island	Pourquoi Pas	68
+Oroluk Island	Oroluk	44,49
+Levrnaka		15,58
+Hildasay	Hildisay	2,50
+Davidof Island	Davidof	4,49
+Grant Island	Grant	68
+Tanfilyev Island	Suishō-tō|Tanfiliev Island|Tanfilyev	8,12
+Porcher Island	Porcher	5
+Ada Međica
+Agioi Pantes		3
+San Giorgio in Alga		11,73
+Linnusitamaa	Linnusita Maa	16
+Sit		15,58
+Tijat		15,58
+Bribie Island	Bribie	10,83
+Ulak Island	Ulak	4,49
+Koh Poulo Wai	Koh Wai	61,87
+Diogo Island	Diogo|Dinem Island|Dinem	9
+San Jorge Island	San Jorge	25,80
+Treasure Island, San Francisco	Treasure Island	4
+Moa Island	Banks Island|Moa Island, Queensland|Moa Island, Queensland, Australia|Moa	10
+Reinøya, Troms	Reinøya	14,77
+Planik		15,58
+Grassholm	Grassholm Island	2
+Phú Quý	Phu Quy Island|Phu Quy Special Administrative Region|Phu Quy, Lam Dong	61
+Kennedy Island	Kennedy	25,80
+Taliabu	TAX|Taliaboe|Taliabu Island|Pulau Taliabu	1
+East Caicos		2,54
+Haswell Island	Haswell
+Agerø		13
+Maher Island	Maher
+Borradaile Island	Borradaile	68
+Harilaid		16,56
+Tarama Island	Taramashima|Tarama	8,69
+Barren Island, Falkland Islands	Barren Island|Barren Island, Falkland	2,50
+Sanda Island	Sanda	2,50
+Grenada		54
+Isla de Mar		7
+Beauchene Island	Beauchene	2,50
+Triton Island	Banlu Zhi|Chung-chien Island|Luo Dao|Zhongjian Island|Triton	29,61
+Sandray	Sanndraigh	2,50
+Besboro Island	Besboro	4,49
+Tiritiri Matangi Island	Tiritiri Matangi	22
+Proti Island	Proti	3,57
+Carnac Island	Ngooloormayup|Carnac	10
+Mahibadhoo		47,51
+Eileach an Naoimh		2
+Takarajima		8,69
+Fort Jefferson	Fort Jefferson, Florida	4
+North Island, Seychelles	North Island	41,51
+Chira Island	Chira|Chira de Puntarenas|Chira District	49
+Kumbli		16,82
+Bleaker Island	Bleaker	2,50
+Zirku Island	Zirku|Zirkūh	71
+Chicken Rock		2,74
+Inchmurrin		2
+Samalga Island	Samalga	4,49
+Province Island	Île de la Province|Province	4,5
+Hovedøya		14
+Gruney	Gruney Island	2
+Île Bizard		5
+Egg Island	Egg	4,28,49,50
+Røstlandet	Røst	14,50
+Gamma Island	Gamma
+Funaota		48,49
+Géologie Archipelago	Pointe-Geologie Archipelago
+Half Moon Caye		54
+Catedral de Mármol		18
+Lagotellerie Island	ASPA-115|Lagotellerie
+Isle of Ewe	Ewe	2
+Cal Islet		20
+Lobos de Tierra		49
+Isla Suárez	Isla Suarez/Ilha de Guajará-Mirim	37
+Tambo Island	Illa de Tambo|Isla Tambo|Tambo	7
+Anydros	Amorgopoula	3,52
+Galindez Island	Galindez	68
+Kekerten Island	Kekerten	5
+Väike-Pakri		16,82
+Suur-Pakri		16,82
+Izena Island	Izenajima|Izena	8,69
+Kadan Island	King Island|Kadan
+Ízaro Island	Ízaro	7
+Analaitivu	Analativu	51
+Pulau Anak Bukom	Pulau Anak Bukum	46
+Strand		13,19,59
+Seal Island, South Africa	Seal Island
+Koukonesi		3,52
+Pulau Satumu		46
+Cerf Island	Cerf	41,51
+Île du Lys	Le Lys|Ile du Lise	6
+Isla del Rey, Chafarinas	isla del Rey Francisco|King Francisco island|King island|Isla del Rey	7,53
+Al-Hallaniyah
+Hunter Island	Hunter	5,10,49
+Tasmania	Van Diemen's Land|Dimens Land|Lutruwita|Diemen's Land|island of Tasmania|Mainland Tasmania|Tasmania Island|Tasmanian mainland	10,49,51,85
+Norman's Cay		28,50
+Hawkesbury Island	Hawkesbury	5
+Calvert Island	Calvert	5,49
+Duke of York Island	Duke of York	18,49
+Nusa Laut	Noesalaoet|Nusa Lau|Nusa Laut Island|Nusalaut|Nusalaut Island|Pulau Nusa Laut|Pulau Nusalaut|Laoet|Lautsa Island	1,65
+Winter Island	Winter
+Huevos		54
+Monos		54
+Haskeir	Great Haskeir|Haskeir Island	2,50
+Lady Musgrave Island	Lady Musgrave	10,83
+Austra, Norway	Austra	14
+Island of San Simón		7,50
+Bolshaya Muksalma		12
+Skarø		13
+Bastimentos Island	Bastimentos
+Stord		14
+Skogerøya	Sállan	14
+Aldra		14,77
+Birkholm		13
+Île d'Or	Îlot d'Or	6,53
+Nuʻulua	Nu'ulua Island	49
+Udone-shima		8,49
+Rathafandhoo		47,51
+Arholma		23,56
+Isle Martin		2,50
+Kau Sai Chau		29
+Hovgaard Island	Hovgaard-Insel|Hovgaard	43,68,81
+Prežba		15,58
+San Lorenzo Island	San Lorenzo	49
+Lambda Island	Lambda
+Fænø		13
+Peschany Island	Peschany	12,88
+Abadan Island	Abadan	32
+Marawah Island	Jazīrat Marawwaḩ|Marawah	71
+White Island, Isles of Scilly	White Island	2,50
+Shuyak Island	Shuyak	4,49
+Pirotan	Pirotan Island	24
+Mabel Island	Mabel	12,55
+Chkalov Island	Chkalov	12,72
+Lobos Island	Isla de Lobos|Lobos	50
+Rukkirahu		16
+Brosch Island	Brosch	12,55
+Kunë Island	Kunë
+Green Island, Saba	Dutch Green Island|Green Island	17,54
+Croker Island	Cape Mauritius|Croker	10
+Mazgaon	Mazagaon	24
+Tynningö		23
+Tobacco Caye	Tobacco Cay	54
+Latham Island	Latham	51
+Makunudhoo		47,51
+Saso Islands	Sarso Islands|Saso Island|Saso
+Danco Island	Danco
+Hoseason Island	Hoseason
+Isla del Carmen	Isla Carmen	39
+Sin Cowe Island	Rurok Island|Sin Cowe	61
+St. George's Caye	Saint George's Caye	54
+Megijima	Megi Island|Megishima	8
+Eta Island	Isla Piedra Buena|Isla Piedrabuena|Eta
+Kasselaid		16
+Kato Koufonisi	Kato Koufonision	3,52
+Vesiloo		16,56
+Kakeromajima	Kakeroma Island|Kakeroma-jima	8,69
+Zyudev Island	Zyudev	12
+Minna Island, Tarama	Minnashima|Minna Island	8,69
+Berlenga Grande Island	Berlenga Grande	20,50
+Yakobi Island	Jacob Island|Jacobieff Island|Jakobi Island|Ostrov Yakobiya|Yakobi	4,49
+Nordkvaløya		14
+Isola di San Clemente		11,73
+Ombo		14
+Silda, Kinn	Silda (Sogn og Fjordane)|Silda	14,77
+Verkhny Oseredok Island	Verkhny Oseredok	12
+Brokey		35
+Freeden Island	Freden Island|Freeden	12,55
+Hisøy		14
+Rebbenesøya	Ruobbá	14,77
+Mosken		14,50
+Oryukdo	Oryuk-to	38
+Mersea Island	Mersea	2
+West York Island	West York	9,61
+Mōtītī Island	Mōtītī	22
+Elbow Cay		28,50
+Rangatira Island	South East Island (Rangatira)|Rangatira|South East Island|Hokorereoro	22,49
+Hvasser		14,50
+Huftarøy		14,50
+Ruden		19
+Wahlbergøya	Whalberg island	14
+Jøa		14,77
+Málmey		35,81
+Quiriquina Island	Quiriquina	18,49
+Tairajima	Taira Island	8,69
+Archipelago of Sulcis	Archipelago of Sardegna	11
+South Caicos		2,54
+Ilhéu de Cima		50
+Chikil
+Ilhéu Grande		50
+St. George's Island, Bermuda	King's Island|Saint George's Island|Saint George's, Bermuda|St. George's Island	2,50
+Gadeokdo	Katoku Somu	38
+Orango	Ilha de Orango	50
+Paquetá Island	Paquetá	37
+Walpole Island	Walpole	6,83
+Lelepa	Lelepa Island	27,49
+Abagaitu Islet		12
+Stac Levenish		2,50
+White Island	White	68
+Vatulele		40,49
+Island of Limacos	Rachgoun Island	53
+Muuido	Richy Island	38
+South Malaita Island	Small Malaita|Maramasike|Maramasike Island|South Malaita	25,49
+Tombo Island	Tombo	50
+Nares Land		43
+San Esteban Island	San Esteban	39
+Simberi Island	Simberi	21,79
+Hjortø		13
+Maikoor	Maikor|Maikoor Island	1
+Hirvensalo		45
+Holm of Papa		2,50
+Desolation Island	Isla Desolacion|Desolation	68
+Hook Island	Hook	10,83
+Forewick Holm		2,50
+Eddystone Rocks	Eddystone|Eddystone Rocks (UK)	2,70
+Alpha Island	Isla Huidobro|Alpha
+Aspö, Karlskrona	Aspö	23
+San Pedro Nolasco Island	San Pedro Nolasco	39
+Nei Lingding Island	Lin Tin Island|Lintin|Neilingding Dao|Nei Lingding	29,61
+Kane Island	Kane	12,55
+Kuhn Island	Kuhn	12,43,55,81
+Hara Island	Hara	16
+Hertsön		23
+Mohni		16,82
+Umm al Maradim Island	Umm al Maradim
+Shuwaikh Island	Akkaz|Shuwaikh
+Dyrøya, Troms	Dyrøya	14,77
+Algrøyna	Algrøy	14
+Kräsuli		16,56
+Isla San José		39
+Sabine Island	Sabineön|Sabine	43,81
+Tasman Island	Tasman	10,85
+Ukulhas		47,51
+Oedo	Oejora-do	38
+Hellisey		35,50
+Cayo Santa María		54
+Ruda		15,58
+Aughinish, County Clare	Aughinish	26,50
+Cayo Guajaba		50
+Fainu		47,51
+Uvita Island	Uvita	54
+Gighay		2,50
+Wiay, Outer Hebrides	Wiay	2,50
+Gunna, Scotland	Gunna	2,50
+Jurmo	Jurmo of Korpo	45
+Waldenøya		14,55
+Petrovsky Island	Petrovsky	12
+Daebudo	Taebu-do|Daebu Island	38
+Eilean Chaluim Chille		2,50
+Quadra Island	Quadra	5
+Rambutyo Island	Rambutyo	21,79
+Sääminginsalo	Kerimäensaari	45
+Fuday		2,50
+Stora Essingen		23
+Barunguba / Montague Island	Barunguba Montague Island Nature Reserve|Barunguba / Montague	10,85
+Kendhoo		47,51
+Ano Koufonisi		3,52
+Trinity Island, Willis Islands	Trinity Island|Trinity Island, Willis	2,50
+Samphrey		2,50
+Kat O	Crooked Island	29
+Tepuka		48,49
+Cava, Orkney	Cava	2,50
+Uliaga Island	Uliaga	4,75
+Álsey		35,50
+Ilha Fiscal		37
+Makar Island	Makar	12,88
+Nagai Island	Nagai	4
+Pileni		25,49
+Bågø		13
+Charles Island	Charles	5
+Ocean Cay	Ocean Cay MSC Marine Reserve|Ocean Cay Marine Reserve	28,50
+Ono Island	Ono	40,49
+Ward Hunt Island	Ward Hunt	5,55
+Zanbil	Ostrov Duvannyy|Zenbil|Duvannyy|Duvanni Island
+Tava Island	Tava Adası|Tava
+Imeri Gramvousa	Tame Gramvousa	3,53
+Revythousa	Revithousa|Revithoussa	3
+Terminal Island	Isla Raza de Buena Gente|Rattlesnake Island|Terminal Island, CA|Terminal	4,49
+Changuu	Quarantine Island|Changa Island|Changuu Private Island|Kibandiko Island|Prison Island|Changuu Island	51
+Dino, Calabria		11,60
+Russarö		45
+Magdalena Island, Magallanes Region	Magdalena Island	18
+Gulhi		47,51
+Ndao Island	Dao|Ndao|Pulau Ndao|Dao Besar	1
+Northeast Cay	Beizi Island	9,61
+Buckingham Island	Buckingham	5
+Tubabao	Tubabao Island	9
+Hatteras Island	Croatoan Island|Hatteras	4,50
+Victoria Island, Lagos	Victoria Island
+Tukarak Island	Tukarak	5
+Nosy Mitsio
+Raijua	Bendjoer|Rai Jua|Randjoewa|Rae Djoewa|Raidjoea|Raidjua|Raijua Island|Pulau Raijua	1
+Larat	Pulau Larat|Larat Island	1
+Little Inagua		28,54
+Nacula		40,49
+Chugul Island	Chugul	4,49
+Rabot Island	Rabot
+Molara Island	Isola di Molara|Molara	11,60
+Inishnabro	Inis na Bro	26,50
+Qaruh Island	Qaruh	71
+Beiginis		26,50
+Kosa Dvukh Pilotov Island	Kosa Dvukh Pilotov	12
+Inchmickery	Inch Mickery|Mickry|Mickry Island	2
+Sardinia	island of Sardinia	11,53
+Kolosovykh Island	Kolosovykh	12,76
+Haulbowline		26,50
+Godøya	Godøy	14,77
+Mono Island	Mono	25,80
+Ko Phai		36,61
+Battowia	Battowia Island|Bettowia	54
+Boa Island	Boa	2
+Ushi Island	Ushi	12,78
+Linga, Busta Voe	Linga	2,50
+Kugong Island	Kugong	5
+Linga, Bluemull Sound	Linga	2,50
+Igitkin Island	Igitkin	4,49
+Little Tanaga Island	Little Tanaga	4,49
+Tagalak Island	Tagalak	4,49
+Valderøya	Valderøy	14,77
+Baarah		47,51
+Afentis Christos	Trigla	3
+Grmožur
+Ganryū-jima	Funa Island|Funa-jima|Ganryū Island	8
+Kinkasan	Mount Kinka	8,49
+Fenua Tapu		48,49
+Koniuji Island	Koniuji	4,49
+Nainativu
+Zmajan	Otok Zmajan	15,58
+Detaille Island	Detaille	68
+Norman Island	Norman	2,54
+Middle Mouse	Ynys Badrig	2,74
+Somerset Island, Bermuda	Somerset Island	2,50
+Hjörsey		35,50
+Thulusdhoo	Tulusdu	47,51
+Banana Island	Banana
+Nama		44,49
+Corocoro Island	Corocoro	50
+Mikhaylov Island	Ostrov Mikhaylova|Остров Михайлова|Mikhaylov	68
+Shidvar Island	Shidvar	32,71
+Vinga		23
+Møkster		14,50
+Chumbe Island	Chumbe	51
+Neil Island	Neill Island|Neil	24
+North Stack		2,74
+Hatsushima	Hatsu Island|Hatsushima Island	8
+Hjarnø		13
+Kai Kecil	Nuhuroa|Kei Kecil|Klein Kai|Klein Kei|Little Kei|Noehoe Rowa|Noehoerowa|Nuhurowa|Nuhu Roa	1,65
+Perumbalam		24
+Osterøy		14,59
+Pigeon Island	Pigeon	54
+Kayama Island	Kayamajima|Kayama	8,69
+Minna Island, Motobu	Minnajima	8,69
+Vypin	Vypeen	24
+Vardøya	Várggáidsuolu|Vuoreansaari	14
+Southwest Cay	Nanzi Island	61
+Shuna, Slate Islands	Shuna|Shuna, Slate	2
+Sanna, Nordland	Sanna	14
+Vallay		2,50
+Eilean Mhealasta	Mealasta Island	2,50
+Isla de La Cartuja		7
+Ponui Island	Chamberlins Island|Ponui Island (Chamberlins Island)|Te Pounui-o-Peretū|Ponui	22
+Inujima		8
+Bac Mòr	Dutchman's Cap	2,62
+Vejrø		13
+Cicia		40
+Tobishima, Yamagata	Tobishima	8,78
+West Caicos		54
+Sesoko Island	Sesokojima|Sesoko	8,69
+Kapalai		34,67
+Krautinsel		19
+St. Paul Island	St. Paul	5
+Litlmolla		14
+Mnemba Island	Mnemba|Mnemba Atoll|Mnemba Islands|Mnemba Marine Park	51
+Kellett Island	Kellett	29
+Île aux Aigrettes
+Assateague Island	Assaleague Island|Assatiegue Island|Assateague	4,50
+Kiwayu		51
+Papa, Shetland	Papa	2,50
+Tenggol Island	Pulau Tenggol|Tenggol	34,61
+Yeongheungdo		38
+Geirfuglasker		35
+Tongo Island	Tongo	3,57
+Telegraph Island	Telegraph
+Gand Island	Gand	68
+Igloolik Island	Igloolik	5
+Havøya		14
+Ilha de Tinharé		37,50
+Alto Velo Island	Alta Vela Island|Alto Velo	54
+Isla Calero	San Juan Rivera
+Isla Isabel	Isla Isabela|Isabel Island	39,49
+Andersson Island	Rosamel Island|Uruguay, isla|Andersson	68
+Chañaral Island	Isla Chañaral|Chañaral	18,49
+Curtis Island, Queensland	Curtis Island, QLD|Curtis Island	10,83
+Funk Island	Funk	5,50
+Flowerpot Island	Flowerpot	5
+Dundas Island	Dundas	5,49
+Santo Spirito		11,73
+Repi		3
+Navy Island	Navy	5
+Tun Veli	Otok Tun Veli	15,58
+Island Macaskin		2,50
+Jonassen Island	Jonassen	68
+Lysøya	Lysøen|Villa Lysøen	14,50
+Santa Maria della Grazia		11,73
+Velopoula	Parapola	3
+Gabo Island	Gabo	10
+Pulau Hantu	Ghost Island|Ghost Isle|Isle of Ghost	46
+Tinjil	Pulau Tinjil|Trouwere-eiland|Trouwers-eiland|Trowers-Eiland|Trowers|Tindjil|Trouwere|Tinjil Island	1,51
+Wislow Island	Wislow	4,49
+Tierra Bomba Island	Tierra Bomba	54
+Peuce Island	Peuce
+Dyaul Island	Dyaul	21,79
+Sonora Island	Sonora	5
+Kamen Ariy	Ary Kamen	12,75
+Kadmat Island	Kadmat	24
+Contreras Island	Contreras	18,49
+Jorge Montt Island	Jorge Montt	18,49
+Patricio Lynch Island	Patricio Lynch	18
+Garbh Eileach		2
+Marathos Island	Marathos	3,52
+Sledge Island	Sledge	4,75
+Oknö		23
+Kami-shima	Kamishima	8
+Albany Island	Albany	10,49
+Gabriola Island	Gabriola Island, BC|Gabriola	5
+Stosch Island	Stosch	18,49
+Franc Jozeph Island	Franz Joseph Island|Franc Jozeph
+Ginger Island	Ginger	2
+Coelleira		7
+Saturna Island	Saturna	5
+Isla Santa Catalina	Santa Catalina Island	39
+Viper Island	Viper	24
+Hammerhead Island	Hammerhead	4,75
+Ogijima	Ogishima|Ogi Island	8
+Bømlo	Bømmeløy	14
+Ertvågsøya	Ertvågøya|Ertvågsøy	14
+Skåtøy		14
+Rolvsøya	Rolvsøy	14,77
+Petrel Island	Petrel
+Eilean Trodday		2,50
+Siø		13
+Madaveli		47,51
+Pedassaar		16,82
+Île du Port		6,51
+Orangozinho		50
+Nissan Island	Nissan	21,49
+Dalkey Island	Dalkey	26,74
+Pulau Sudong		46
+Pulau Bukom	Bukom Island	46
+Mukawwa Island	Mukawwa
+Island of Brehat	Brehat|Île de Bréhat	6,70
+Mali Brijun		15,58
+Veliki Školj
+Fotuhaʻa		42,49
+Alden, Norway	Alden	14
+Chetlat Island	Chetlat	24,51
+Mali Školj
+Blakely Island, Washington	Blakely Island, WA|Blakely Island	4
+Lamont Island	Lamon Island|Lamont	12,55
+Koetlitz Island	Koettlitz Island|Koetlitz	12,55
+ʻUiha	‘Uiha Island	42,49
+Eretoka		27,49
+Isla Damas		49
+St Helen's, Isles of Scilly	St Helen's	2,50
+Mbudya Island	Mbudya	51
+Penelakut Island	Penelakut Island 7|Kuper Island|Penelakut	5
+Barrientos Island	Barrientos
+Kiatak	Northumberland Island	43
+Culatra Island	Culatra	20
+Craigleith		2
+Nabuyongo Island	Nabuyongo
+Zhujiajian Island	Zhujiajian Dao|Chu Chia Chien|Chu Chia Chien Island|Chu Chia Chien Tao|Zhu Jia Jian|Zhu Jia Jian Dao|Zhu Jia Jian Island|Zhujia Jian|Zhujiajian	29,69
+Caye Chapel		54
+Umananda Island	Peacock Island|Umananda	24
+Shark Island	Shark	10
+Crozier Island	Crozier	43
+Delta Island	Delta
+Isola Polvese		11
+Decatur Island	Decatur Island, Washington|Decatur	4
+Donghai Island	Donghai	29
+Traiguén Island	Traiguén	18,49
+Dream Island	Dream
+Dustin Island	Dustin
+Eagle Island, Antarctica	Eagle Island
+Engetsu Island	Takashima|Engetsu	8,49
+Falaoigo		48,49
+Katchatheevu	Kachchatheevu	24
+Kasiruta	Kasiruta Island|Pulau Kasiruta	1
+Uyea, Northmavine	Uyea Island|Uyea	2
+Glaros		3,52
+Muckle Green Holm		2,50
+Calf of Flotta		2,50
+Antelope Island	Antelope	4
+Laughing Bird Caye		54
+Aur Island	Pulo Aor|Aur	34,61
+Thổ Châu Island	Đảo Thổ Chu|Thổ Chu Island|Thổ Châu	87
+Ilha de Boipeba	Boipeba|Boipeba Island	37
+Ōmishima Island	Oomishima|Ōmishima	8
+Veierland		14
+Angolhitheemu		47,51
+Calvay		2,50
+Brandur		35,50
+Bound Skerry		2,50
+Càrna		2,62
+Barøya		14
+Selbjørn		14,50
+Toska		14,77
+Bastøy	Bastøy Island	14
+Åmøy		14
+Huraa	Hura	47,51
+Am Buachaille		2
+Uea	Uea Island	40,49
+Little Stirrup Cay	Co Co Cay|Coco Cay	28,54
+Bock		19
+Kawau Island	Kawau	22
+Sandy Island	Sandy Island, Anguilla|Sandy	2,49,54
+Nakanoshima	Ama Island	8,78
+Notojima		8
+Kudaka Island	Kubashima|Kutaka Island|Kudaka	8,66
+Takeshima		8,69
+Deokjeokdo	Deokjeok Island|Takuchaku Island|Takuchaku-do|Takuchakudo	38
+Popof Island	Popof	4,49
+Dhiffushi		47,51
+Pulau Palawan		46
+Linua		27,83
+Innamaadhoo		47,51
+Turøyna	Turøy	14
+Ndere Island	Ndere Island National Reserve|Ndere
+Noogimaa		16,56
+Nøtterøy	Nøtterø	14
+Raas Island	Ras|Pulau Raas|Raas	1
+Bald Island	Bald	10,51
+Sitkinak Island	Sitkinak	4
+Tugidak Island	Tugidak	4
+Belichy Island	Belichiy Island|Belichy	12,72
+Tavleøya		14,55
+Reksteren		14
+Ardoileán		26,50
+Easdale		2
+Dulichium	Doulichion	3
+Eilean Chathastail		2,62
+Eilean Dubh Mòr		2,50
+Pulau Ayu	Ayu|Aju|Ayu Island|Ayau Island|Pulau Ayau|Ajoe|Runi Island|Pulau Runi	1
+Al Marjan Island	Al Marjan	71
+Ardley Island	ASPA-150|Ardley
+Avalau		48,49
+Sangeang	Pulau Sangeang|Sangean Island|Sangeang Island|Sanghyang Island|Genoengapi|Goenoengapi|Sangean|Sanggeang|Pulau Sanghyang	1,51
+Hessa	Heissa	14,77
+Måsøya	Muosáidsuolu	14
+Malmøya		14
+Kågen	Gávvir	14
+Saarnaki laid	Saarnaki islet	16
+Little Kiska Island	Little Kiska	4,49
+Maamigili	Maamingili	47,51
+Tamatam		44,49
+Kükenthaløya		14,55
+Egger Island	Eggers Island|Egger	43
+Saint-Joseph Island	ile Saint-Joseph|Saint-Joseph	6,50
+Thousand Islands	Tusenøyane|Thousand	14,55
+Tautra		14
+Boreray, North Uist	Boreray	2
+Fuafatu		48,49
+Fora Islet		20,50
+Emäsalo	Emäsalo (Porvoo)|Emsalö	45,82
+Pyramid Island	Pyramid	4,49
+Möja		23,56
+Maboko Island	Kiboko Island|Maboko
+Falalop		44,49
+Romsø		13
+Putyatin Island	Putyatin	12,78
+Little Bernera		2,50
+Opasnost Rocks	Kamen Opasnosti	12
+Dorre Island	Dorre Island, Western Australia|Dorre Island, Western Australia, Australia|Dorre	10
+Dek Island	Deq|Dek
+New Year Island	New Year	10
+Lady Isle		2,50
+Tjøtta		14,77
+Cartier Island	Cartier	10,51
+Xiamen Island	Amoy Island|Hia-Men-Sou|Island Aimoey|Xiamen Dao|Xiamen	29
+Hashira Island	Hashira	8
+Arousa Island	Arousa	7,50
+Satonda Island	Pulau Satonda|Satonda	1,49
+Cayo Saetía	Saetia
+Fulidhoo	Fulidu|ފުލިދޫ	47,51
+Aman Island	Pulau Aman|Aman	34
+Saint Croix Island, Maine	Dochet Island|Saint Croix Island	4
+Mokoia Island	Mokoia	22
+Ukatny Island	Ukatnyy|Ukatny
+Helgøya	Helgøy	14
+Brusnik		15,58
+Hulhudhuffaaru		47,51
+Bulan Island	Bulan|Pulau Bulan|Boelan	1,61
+Nanshan Island	Nanshan	9,61
+Jomfruland		14
+Una-Una	Unauna|Binangoenang|Pulau Una-Una|Pulau Unauna|Una-Una Island|Oenaoena|Unauna Island	1
+Shalaurov Island	Shalaurov	12
+Walfisch	whale island	19
+Chowra Island	Chowra	24,51
+Pavuvu		25,49
+Dean Island	Dean	68
+Proclamation Island	Proclamation	68
+Tai A Chau		29
+Nguna		27,49
+Santahamina	Sandhamn	45,82
+Milandhoo		47,51
+Carache		50
+Amboyna Cay
+Watkins Island	Watkins	68
+Prat Island	Isla Prat|Prat	18,49
+Eluvaitivu		51
+Glimps Holm	Glims Holm	2,50
+Dashli ada	Dashli island|Daşlı Ada
+Satava		45
+Tortuga Island, Baja California Sur	Isla Tortuga	39
+Matemo Island	Matemo
+Galiano Island	Swiikw|Galiano	5
+Maly Begichev Island	Maly Begichev	12,88
+Cousin Island	Cousin	41,51
+Gavnø		13
+Ugamak Island	Ugamak	4,49
+Black Island	Black	68
+Great Palm Island	Great Palm	10,83
+Seaforth Island	Seaforth	2,50
+Dumaran Island	Dumaran	9,64
+Campeche Island	Campeche	37,50
+West Linga		2,50
+Bottle Island	Eilean Druim|Bottle	2
+Bramble Cay		10
+Brampton Island	Brampton	10,83
+Coquet Island	Coquet Island, England|Coquet	2,59
+Plane Island	Ile Plane|Jazirat al-Mussattahah|Jaziret el-Monbasta|Piana Island|Plana Island|Plane	53
+Tavarua		40,49
+Damsay		2,50
+Dalupiri Island	Dalupiri	9
+Handnesøya		14,77
+Mugdrum Island	Mugdrum	2
+Flodaigh	Flodday|Flodda	2,50
+Isla de Sacrificios	Isla Sacrificios	39
+Polonsky Island	Polonskogo|Taraku|Tarakutō|Polonsky	12
+Zelyony Island	Shiba Island|Zelyonyi|Zelyony	12,49
+Key West	Cayo Hueso|Thompson's Island	4
+Popina Island	Popina
+Grinda		23,56
+Nukulau		40,49
+Pender Island	Pender	5
+Pura Island	Pura|Nura|Pura Besar|Poera|Poera-Besar|Pulau Pura	1
+Lazarus Island	Pulau Sakijang Pelepah|Lazarus	46
+Smokvica Vela		15,58
+Male Orjule		15,58
+Sule Skerry		2,50
+Tigalda Island	Tigalda	4,49
+Lesser Tunb	Tunb as Sugra|Tunb Sugra|Lesser Tunb Island	32,71
+Sempu	Pulau Sempu|Sempoe Island|Sempu Island|Sempoe	1,51
+Skraeling Island	Skraeling	5
+Pelee, Ontario	Pelee Island	5
+Megalonisi	Nesope|Nisiopi	3,52
+Long Cay		28,50
+Kanacea		40
+Koldewey Island	Koldewey	12,55
+Holl Island	Holl	68
+Derbin Island	Derbin	4,49
+Shaw Island	Shaw Island, Washington|Shaw Island, WA|Shaw	4
+Atalanti Island	Atalanta|Atalanti	3,52
+Mangere Island	Maung’ Rē|Mangere	22,49
+Karlsøya, Troms	Karlsøya	14
+Sandøya, Telemark	Sandøya	14
+Hoarafushi		47,51
+Klobučar		15
+Avernakø		13
+Aziak Island	Aziak	4,49
+Gebe	Gebe Besar|Gebi|GEB|Gebi Island|Gebe Island|Pulau Gebe	1
+Manipa	Manipy|Manipa Island|Pulau Manipa	1
+Manpura Island	Manpura
+St. Joseph Island	St. Joseph	5
+Wolfe Island	Wolfe	5
+Barter Island	Barter	4
+Trizonia island		3
+Phoenix Island	Fenghuang Island|Phoenix	29
+Pongalei		48,49
+Lalu Island	Lalu
+Yoroshima	Yoro Island|Yorojima	8,69
+Ukejima	Ukeshima|Uke Island	8,69
+Bam Island	Bam	21,49
+Gran Roque	Isla El Gran Roque	54
+Guana Island	Guana	2,54
+Lavoisier Island	Lavoisier
+Kidney Island	Kidney	2,50
+Benjamin Island	Benjamin	18,49
+Melchor Island	Isla Melchor|Melchor	18,49
+Hassel Island, U.S. Virgin Islands	Hassel Island, United States Virgin Islands|Hassell Island|Hassel Island|Hassel Island, U.S. Virgin	4,54
+Horse Island, Summer Isles	Eilean nan Each|Horse Island|Horse Island - Eilean nan Each	2
+Killegray		2
+Cuvier Island	Repanga Island|Cuvier	22,49
+Pladda		2
+Lunga, Firth of Lorn	Lunga, Slate Islands|Lunga	2
+Big Coppitt Key		4
+Halsnøya	Halsnøy	14
+Lyddan Island	Lyddan
+Scrub Island	Scrub	2,54
+Liugong Island	Liu-kung Tao Island|Liugong	29
+Manabeshima	Manabe|Manabe Shima	8
+Rongé Island	Isla Curville|Rongé
+Tung Lung Chau	Lam Tong|Nam Tong Island|Tung Lung Island|Tung Lung To	29
+Wando	Wan-do	38
+Albatross Island	Albatross	2,10
+Cairn na Burgh Mòr	Cairn na Burgh More	2,62
+Cairn na Burgh Beag		2,62
+Mirihi	Mirihi Island Resort	47,51
+Indispensable Reefs		25,83
+Inchfad		2
+Fulaga		40,49
+Dravuni	Dravuni Island|Ndravuni Island	40
+Katič and Sveta Neđelja Islets	Katič	58
+Schwanenwerder		19
+Great Ganilly		2,50
+Blauort		19,59
+Uthörn		19,59,63
+Tertius		19,59
+Çatalada	Catal ada	33,52
+Chamisso Island	Chamisso	4
+Salt Island, British Virgin Islands	Salt Island|Salt Island, British Virgin	2,54
+Gaafaru		47,51
+Sobieszewo Island	Wyspa Sobieszewska|Sobieszewska island|Sobieszewo
+Hvalbakur		35,50
+Ulawa Island	Ulawa	25,49
+Biketawa		31,49
+Île aux Cerfs	Ile aux cerfs island	51
+Badger Island	Badger	10
+Haukkasalo		45
+Skjoldungen	Qoornoq|Saqqisikuik	43
+Munroe Island	Munroe	24
+Husarö		23,56
+Mekiro	Île Mekiro	6,49
+Gillock Island	Gillock
+Goat Island	Memel|Goat Island, New South Wales|Goat Island, New South Wales, Australia|Me-Mel|Goat	10
+Gorumna	Garmna	26,50
+Île Fourchue		6,54
+Kabudan Island	Kabudan	32
+Hernando Island	Hernando	5
+Herron Island	Herron Island, WA|Herron	4
+Wager Island	Wager	18
+Idse		14
+Kowloon Rock		29
+Inamba-jima	Inanba-jima	8,49
+Pulau Pawai		46
+Ichaboe Island	Ichaboe
+Isla Monserrate	Isla Monserrat	39
+Innarahu		16,56
+Isla Barú	Isla de Baru|Peninsula de Baru
+Illa de sa Porrassa	Isla de sa Porrassa	7
+Iç Ada, Antalya	İçada|Alimentaria	33
+Grande Glorieuse	Île Glorieuse|ile Grande Glorieuse	6
+Pléneau Island	Pléneau	68
+Random Island	Random	5
+Ilha de Santa Bárbara		37,50
+Dunk Island	Dunk	10,49
+Isla Santa Margarita		39,49
+Jeta	Ilha de Jeta	50
+Jibei Island	Ka-pòa Island|Ka-puà Island|Kiat-pòa Island|Kiat-puè Island|Kichigai|Kippō|Kitsubai|Jibei
+Johns Island, South Carolina	Johns Island	4,50
+Johnson Island	Johnson
+Keelung Islet		69
+Romanum		44,49
+Thérèse Island	Thérèse	41,51
+Reindeer Island	Reindeer	5
+Kiltan	Kiltān Island	24,51
+Fulhadhoo		47,51
+Siayan Island	Siayan	9
+Pamalican	Pamalican Island	9,64
+Moodie Island	Moodie	5
+Bokissa		27,83
+Esmeralda Island	Esmeralda	18
+Tonga Island	Tagui Island|Tonga	22
+Forty-Fours	Bertier|Motchuhar|Motuhara	22,49
+Kalaureia	Calauria|Kalavria	3
+Piliaieve		48,49
+Motupuakaka		48
+Vaadhoo		47,51
+Kytö		45
+Telikiai	Meang	48,49
+Bickerton Island	Bickerton	10
+Angamos Island	Angamos	18,49
+Cayo Fragoso		50
+Manuel Rodríguez Island	Manuel Rodríguez	18,49
+Eastern Isles		2
+Isola Sacra		11
+Leti	Leti Island|Pulau Leti|Letti|Letti Island|Pulau Letti	1,65
+Nomans Land		4,50
+Kelaa		47,51
+Burunee		47,51
+Mutton Island	Mutton	26
+Isla Grande		54
+Pasarel Island	Pasarel
+Great Camanoe		2
+Mursala Island	Musala|Pulau Musala|Mansalar|Mansillar|Mazular|Morsala|Musala Island|Moesala|Mursala	1,51
+Korovin Island	Korovin	4,49
+Nugent Island	Nugent Island, New Zealand|Nugent	22,49
+Elcho Island	Galiwinku|Elcho	10
+Fundo Island	Fundo	51
+Lulu Island	Lulu	5
+Lotus Island	Lotus	4,75
+Nusa Barong	Baron Island|Nusabarong Island|Baron|Baroeng Island|Barung Island|Noesa Baroeng|Nusa Barung|Nusa Barung Island|Pulau Nusa Barung	1,51
+Eilean Dubh, Kyles of Bute	Eilean Dubh	2
+Kuivasaari		45,82
+Illorsuit Island	Illorsuit	43
+Molholm Island	Molholm	68
+Odbert Island	Odbert	68
+Verkhoturov Island	Verkhoturov	12,75
+Sherkin Island	Sherkin	26
+Gola Island	Gola	26,50
+Poa Island	Poa	4,49
+Sweyn Holm		2,50
+Jambongan Island	Jambongan	34,64
+Illa del Rei		7,53
+Udot	Udot Island	44
+Foyn Island	Svend Foyn Island|Foyn
+Prováti		3,57
+Pulomilo Island	Pulo Milo|Pulomilo	24,51
+Ratonneau		6,53
+Ngor	Île de Ngor	50
+Gweal, Isles of Scilly	Gweal	2,50
+Dhanbidhoo		47,51
+Gribbell Island	Gribbell	5
+Fripp Island, South Carolina	Fripp Island	4
+Haʻafeva		42,49
+Fort Denison	Muddawahnyuh	10
+Double Island, Hong Kong	Wong Wan Chau|Double Island	29
+Chirpoy		12,72
+Yim Tin Tsai	Yim Tin Tsai Village	29
+Nggatokae Island	Gatukai Island|Nggatokae	25,80
+Vatu Vara		40,49
+Nilandhoo		47,51
+Plum Island	Plum	4,50
+Dore Holm		2,50
+Bjarkøya		14
+Blaiklock Island	Blaiklock
+Bildøyna	Bildøy	14
+Harley Island	George Harley Island|Ostrov Kharli|Harley	12,55
+Brady Island	Brady	12,55
+Schönau Island	Schönau	12,55
+Leykina Island	Leykina	12
+Eot	Eot Island	44,49
+Great Island, Falkland Islands	Great Island|Great Island, Falkland	2
+Enø		13
+Cherry Island	Cherry	2
+Preparis	Preparis Island
+Riems		19,56
+Al Futaisi		71
+Koos		19,56
+Prater Island	Prater	19
+Muuratsalo		45
+Kotu Island	Kotu	42,49
+Sveta Neđelja		58
+Gressholmen		14
+Teän		2,50
+Possession Island	Possession	10
+Isla Coronado	Isla Smith	39
+Thetis Island	Thetis	5
+Pangaimotu		42
+Ofu, American Samoa	Ofu Island|Fanfoue|Fanfueh|Ofu	4
+Barreta Island	Barreta	20
+Eskilsø		13
+Isdhoo		47,51
+Bugsuk	Bugsuk Island	9,64
+Bru, Rogaland	Bru	14
+Burke Island	Burke
+Cecilia Island	Cecilia
+Case Island	Case
+Hugla		14,77
+Caille Island	Caille	54
+Campbell Island	Campbell	5
+Cronenwett Island	Cronenwett	68
+Hoved Island	Hoved	5,55
+Fidalgo Island	Isla de Fidalgo|Perry's Island|Fidalgo	4
+Maroshi		47,51
+Tokinivae		48,49
+Tutanga		48,49
+Shengsi Islands	Shengsi	29
+Sakalua		48,49
+Santay Island	Santay	30
+Crump Island	Crump	50
+Tomma		14,77
+Cuttyhunk Island	Elizabeth Island|Sanford Island|Sandford Island|Catehank Island|Cattahunk|Cuddahunka Island|Cutty Hunk Island|Poocutohhunkunnoh|Cuttyhunk	4,50
+Deal Island	Deal	10
+Diaporos Island	Diaporos	3
+Dolleman Island	Dolleman
+Muko-jima	Muko Island|Muko Jima Island|Mukojima Island|Mukojima	8,49
+Shiraishi Island	Shiraishijima|Shiraishi	8
+Stari Ulcinj
+São Vicente Island	Ilha de São Vicente|São Vicente|São Vicente Island (São Paulo, Brazil)	37
+Talalolae		48,49
+Fatato		48,49
+Dot Island	Dot	2
+Dragonada		3,53
+Eden Rocks
+Naru Island	Narushima|Naru	8,78
+Nakadōri Island	Nakadori-jima|中通島|Nakadōri	8,69
+Epsilon Island	Isla Alberti|Epsilon
+Kavalga Island	Kavalga	4,49
+Steventon Island	Steventon	68
+Suurrahu		16
+Temotuloto		48,49
+Umm as Sabaan		71
+Vollmer Island	Vollmer	68
+Stirling Island	Stirling	25,80
+Rysa Little	Risa	2,50
+Changzhou Island	Dane’s Island|Changzhou	29
+Discovery Island	Riles Island|Discovery	4
+Zigzag Island	Zigzag
+Jintang Island	Jintang	29,69
+Cagraray	Cagraray Island	9
+Røvær		14
+Bolga		14
+Ommolkorm Island	Ommolkorm	32
+Yeronisos
+Hiddensee		19
+Helgøya, Innlandet	Helgøya	14
+Kondey	Gaafu Alifu|Kondē	47,51
+Vuaqava		40
+Cape Sable Island	Cape Island|Cape Sable	5,50
+Kirkkokari	Pyhän Henrikin saari|Saint Henry island|Saint Henry's Island|Kirkkokari (Köyliö)|Kirkkokari (Köyliönjärvi)|Kirkkokari (Säkylä)	45
+Leinøya		14,77
+Bergsøya, Herøy	Bergsøya	14,77
+Stephens Island	Stephens Island (Takapourewa)|Takapourewa|Stephens	22
+Liang Island	Lang Tao|Larne Island|Huāng-nang|Huàng-sang|Liang
+Anthony Island	Anthony	5,49
+Sandsøya, Troms	Sandsøya	14
+Loppa	Láhppi	14
+Maziwi Island	Maziwi	51
+Mathiveri		47,51
+Fiyoaree	Fiori	47,51
+Direction Island, Cocos (Keeling) Islands	Direction Island|Direction Island, Cocos (Keeling)	10,51
+Mulitefala		48,49
+Pakantou		48,49
+Chiburijima		8,78
+Gapado	Gapa Island|Gapa-do|Gapa-ri|Kapa-do	38
+Mosterøy		14
+Merdø		14
+Orsay, Inner Hebrides	Orasaigh|Orsay Island|Orsay|Eilean Orasaigh|Orsay - Eilean Orasaigh	2,50
+Schouten Island	Schouten's Isle|Schouten	10,85
+Barther Oie		19,56
+Ulvøya		14
+Andabeløya	Andabeløy	14
+Holsnøy		14
+Straumøya		14
+Sula, Solund	Indre Solund|Indre Solundøy|Sula	14
+Nairai	Nairai Island	40,49
+Raymond Island	Raymond Island, Victoria|Raymond Island, Victoria, Australia|Raymond	10
+Ainoshima	Ai Island|Aino Island	8
+Poilão		50
+Quatre
+Buise		19,59
+Henza Island	Heanza Island|Henzajima|Henza	8,49
+Mae Island	Maejima|Maeshima|Mae	8,69
+Socheongdo		38
+Nonsuch Island, Bermuda	Nonesuch Island|Nonsuch Island	2,50
+Spirkin Oseredok Island	Spirkin Oseredok
+Chetyre Paltsa		12,72
+Ilhéu Rabo de Junco		50
+Giraavaru		47,51
+Chuja Islands	Shushi Group|Chuja-gundo|Chuja	38
+Ardery Island	Ardery	68
+Maafilaafushi		47,51
+Dharavandhoo		47,51
+Moturiki	Moturiki Island	40
+Conception Island, Seychelles		41,51
+Atløyna	Atleö|Atløy	14
+Sør-Hidle	Hille|Hidle	14,59
+Pele	Pele Island	27,49
+Fares-Maathodaa	Faresmaathodaa	47,51
+Duke Island	Duke	4,49
+Batkachny Island	Batkachnyy Island|Batkachny	12
+Bundal Island	Bhandar Island|Bundle Island|Bundal
+Aspøya, Ålesund	Aspøy	14,77
+Haramsøya	Haramsøy	14
+Magoodhoo		47,51
+Inguraidhoo		47,51
+Vashafaru		47,51
+Rasgetheemu		47,51
+Innisfallen	Innisfallen Island	26
+Hjelmsøya		14
+Eerikulaid		16
+Inis Cealtra	Holy Island|Inishcaltra	26
+Middle Rocks		34,61
+Eilean Rìgh		2,50
+Eilean Liubhaird	Eilean Iuvard|Eilean Iuyard	2,50
+Durneva Island	Dūrnev Araldary|Durneva
+Salih Ada		33
+Saltés Island	Isla de Saltes|Saltés	7
+Querini Island	Querini	12,55
+San Giacomo in Paludo	Isolotto di San Giacomo in Palude|San Giacomo in Palude	11,73
+Hayman Island	Hayman	10,83
+Tree Island, South China Sea	Tree Island|Đảo Cây	61
+Muli		47,51
+Hernar		14
+Sajid Island	Sajīd
+Abbott Island	Abbott
+Nørve	Nørvøya	14,77
+Gjerdinga		14
+Litlesotra		14
+Sandøya, Agder	Sandöen|Sandøya	14
+Langøyene		14
+Kveøya	Kvæøya	14
+Agios Nikolaos	Ayios Nikolaos	3
+Rocky Island, South China Sea		29
+Rusnė Island	Rusnė
+Finey		47,51
+Himmafushi		47,51
+Avian Island	ASPA-117|Avian
+Prince Leopold Island	Prince Leopold	5
+Scotland Island	Scotland Island, New South Wales|Scotland Island, New South Wales, Australia|Scotland	10,49
+Pulau Tekukor		46
+Uman Island	Uman	44
+Dharanboodhoo		47,51
+Île-de-France		43,81
+Maly Shantar Island	Malyy Shantar|Maly Shantar	12,72
+Baba and Bhit Islands	Baba and Bhit
+Nordovy	Nordovyy	12
+Martensøya		14,55
+Nelsonøya		14,55
+Parryøya		14,55
+Totoya		40
+Ornsay		2,50
+Louise Island	Louise	5,49
+Thulhaadhoo		47,51
+Ta		44,49
+Kutu		44,49
+Yasawa		40,49
+Neny Island	Neny Islands|Neny	68
+Eyebroughy		2
+Phanagoria Island	Phanagoria	68
+Själö	Seili	45
+Viikinsaari		45
+Matak	Matak Island|Niulwan Island|Pulau Matak|Niulwan	1
+Kilpola	Kilpolansaari	12
+Rathlin O'Birne		26,50
+Fala-Beguets	Fanapanges	44,49
+Kõverlaid		16
+Millerand Island	Millerand	68
+Terre-de-Haut Island	Terre-de-Haut	6,54
+Terre-de-Bas Island	Terre-de-Bas	6,54
+Duke of York Island, Papua New Guinea	Duke of York Island	21,79
+Giraglia		6,53
+Soay Mòr		2,50
+Pabaigh Mòr		2,50
+Sara Peninsula	Sara Island|Sarı Yarımadası
+Rakata	Krakatoa|Krakata Island|Kratau|Pulau Krakata|Pulau Krakatau|Rakata Eiland|Krakatau|Krakatau Island	1
+San Marcos, Baja California Sur		39
+Bjerkøya		14
+Priest Island	An Clèireach|Eilean a' Chlèirich|Priest Island - An Clèireach|Priest	2
+Kirkibost		2,50
+Runmarö		23,56
+Ireland Island, Bermuda	Ireland Island	2
+Avery Island	Avery	4,50
+Lilleø		13
+Raine Island	Raina Island|Raines Islet|Raine	10
+Lamb	Lamb Island	2
+Mundoo		47,51
+Middleton Island	Middleton	4
+Chermin Island	Cermin Island|Pulau Chermin|Chermin
+Frei		14
+Radøy		14,59
+Don Det	Det island|Dondet
+Gaodeng Island	Kaoteng|Pei-sha Tao|Xiamu|Gaodeng	69
+Restinga Island	Restinga	37
+Oglodak Island	Oglodak	4,49
+Güvercinada	Pigeon Island|Güvercin Island	33
+Qeqertarsuaq	Herbert Island	43
+Sebuku, Sumatra	Poelaoe Seboekoe|Sebuku|Seboekoe|Sebuku Island|Pulau Sebuku	1
+Bikeman Island	Bikeman	31,49
+Île Vierge	Enez-Werc'h	6,70
+Hujing Island	Hujing Yu|Hóo-tsínn|Hó͘-chíⁿ|Kosei-tō|Hujing
+Baydukov Island	Baydukov	12,72
+Mercury Island	Mercury	50
+Velidhoo		47,51
+Selja, Stad	Selja	14,77
+Jerejak Island	Jerejak	34
+Vranjina
+Venetiko	Theganoussa	3,57
+Buariki		31,49
+Henbadhoo	Hainbudu|Henbandhoo	47,51
+Ilha do Cardoso		37,50
+Kolesovsky Island	Kolesovsky	12
+Zhongshan Island	Heangshan Island|Macao Island|Macau Island|Xiangshan Island|Zhongshan Dao|Zhongshan	29
+Adsiz Ada	Adsız Adası
+Podvodnyye Islands	Podvodnyye Ostrova|Podvodnyye
+Dongbaekseom	Dongbaek Island	38
+Allu		16,82
+South Brother Island, New York	South Border Island|South Border Island, East River|South Border Island, New York|South Border Island, New York City|South Brother Island, East River|South Brother Island	4
+Coney Island, Singapore	Coney Island|Pulau Serangoon	46
+Isla Natividad		39,49
+Bird Island, Falkland Islands	Bird Island|Bird Island, Falkland	2,50
+Mango	Mango Island	42,49
+La Tortue, Saint Barthélemy	La Tortue	6,54
+Captiva Island	Captiva	4
+Hachijō-kojima		8,49
+Inchkeith		2
+Inchgarvie	Inch Garvie	2
+Moster		14
+Salkay Island	Salkay	12
+Halvmåneøya		14,55
+Curtis Island	Curtis	22,49
+Salango Island	Isla Salango|Salango	30,49
+Fehendhoo		47,51
+Hugo Island	Isla Victor Hugo|Hugo
+Marianne Island	Marianne	41,51
+San Lucas Island	San Lucas
+Brough of Birsay		2,50
+Mokoliʻi	Chinaman's Hat	4,49
+Ko Kham		36,87
+Poro Island	Poro	9
+Ross Atoll		47,51
+Savage Island	Savage	4,49
+Hodikof Island	Hodikof	4,75
+Ostrów Grabowski
+Storselsøya	Hestmannøy|Hestmona|Selsøya	14
+Matiu / Somes Island	Somes Island|Matiu / Somes	22
+Shepard Island	Shepard	68
+Kandoodhoo		47,51
+Brother Isle		2
+Bowman Island	Bowman	68
+Borgarey		35,81
+Shurdhah	Sarda|Ishulli i Shurdhahit|Sardë|Shurdhah Island
+Gadhdhoo	Maavaarulaa|Gaddhoo	47,51
+Kunahandhoo		47,51
+Innetalling Island	Innetalling	5
+Maatsuyker Island	Maatsuyker	10,68
+Flodday near Vatersay	Flodday Island|Flodday	2,50
+Lunna Holm		2,50
+Bremen Island	Bremen	68
+Morris Island	Morris	4,50
+Great Bermuda, Bermuda	Bermuda|Main Island|Great Bermuda	2,50
+Jōgashima		8,49
+Dara Island	Dara	32
+Kizer Island	Kizer	68
+Leskov Island	Leskov	68
+Trossö		23
+Caye Sable
+Goidhoo		47,51
+Lonna		45
+Galijula		15
+Tefala		48,49
+Koh Russei	Bamboo Island
+Sammisoq	Christian IV Island|Christian IV Ø|Sangmissoq	43,50
+St. Michael Island	Saint Michael Island|St. Michael	4,75
+Ilhéu de Santa Maria	Isla de Angel|Quail island	50
+Skogsøya		14,77
+Dyrøya, Øksnes	Dyrøya	14,77
+Eilean nan Ròn		2,50
+Vassøy		14
+Varaldsøy		14
+Lang Tengah Island	Lang Tengah	34,61
+Storfosna		14
+Leguan Island	Leguan
+Jerolim	Otok Jerolim	15,58
+Tjøme	Tjøme Island	14
+Maradhoo		47,51
+Liuskasaari	Skifferholmen	45,82
+Ōnohara Islands	Ōnohara Jima|Sanbondake|Ōnohara	8
+Agios Minas Island	Agios Minas	3,52
+Agria Gramvousa	Wild Gramvousa	3,53
+Lynch Island	Lynch	68
+Yxlan		23,56
+Skorpa, Troms	Skárfu|Skorpa	14
+Moody Island	Moody
+Malacca Island	Pulau Melaka|Malacca	34
+Prion Island	Prion	2
+Mañagaha	Battleship|Battleship Island|Gunkan Island|Gunkan|Island of the Wily Ones|Isleta Managaha|Managaha Island|Managaja|Managasa Island	4
+Motugie		48,49
+Motufetau		48,49
+Motuloa		48,49
+Sacalin Island	Sacalin
+Svartsö		23,56
+Stepping Stones
+East Ongul Island	East Ongul
+Palm Island, Aruba	Palm Island	54
+Fauro Island	Fauro	25,80
+Arundel Island	Kohinggo|Arundel	25,80
+Schwanau, Schwyz	Schwanau
+Hõralaid		16
+Olson Island	Olson	68
+The Brothers (islands), Hong Kong	The Brothers|Mo To Chau	29
+Wakamatsu Island	Wakamatsu	8,69
+Deer Island	Deer	4,5,49
+Boaz Island, Bermuda	Boaz Island	2,50
+Sinmi Island	Sinmi-do|Sinmi
+Årøya		14
+Suðurey		35,50
+Grunay		2,50
+Oronsay, Outer Hebrides	Oronsay	2,50
+Hyskeir	Oigh Sgeir	2,62
+Bathala		47,51
+Kuusisaari	Granö	45
+Takaeang		31,49
+Kodakarajima	Kodakara Island	8,69
+Swan Islands, Falkland Islands	Swan Island|Swan Islands|Swan Islands, Falkland	2
+Wangi-wangi Island	Wangiwangi|Wantji-wantji|WNI|Pulau Wangi-Wangi|Wangi-wangi|Wandji|Wanji|Ile de Wangi-wangi|Pulau Wangiwangi	1
+Ersha Island	Napier Island|Ersha	29
+A Chau		29
+Manado Tua	Manadotua|Manadotua Island|Menado Toea|Old Manado Island|Pulau Manado Tua|Pulau Manadotua|Manadotoea|Manado Tua Island	1,67
+Kunghit Island	Kunghit	5,49
+Fualefeke	Fualifeke	48,49
+Unimai		48,49
+Île Anselme-Fay		5
+Bac Beag		2
+Brutus Island	Brutus	2
+Black Rock, South Georgia	Black Rock	2
+Hallands Väderö		23
+Hegurajima		8,78
+Ramírez Island	Ramírez	18,49
+Folly Island, New Zealand	Folly Island	22,49
+Maud Island	Maud Island (Te Hoiere)|Maud Island or Te Hoiere|Te Hoiere|Maud	22
+Kilby Island	Kilby	68
+Grinder Island	Grinder	68
+Shek Kwu Chau		29
+Arey Island	Arey	4
+Île de l'Ouest		6,51
+High Island	Leung Shuen Wan|High	29
+Al Lulu Island	Jazīrat al L'l'|Al Lulu	71
+Kudarikilu		47,51
+Isla Canela		7,50
+Gåsö		23
+Groais Island	Groais	5,50
+Ilha das Cobras		37
+Frenchman's Cay		2
+Hawkins Island	Isla de Colpas|Hawkins	4
+Yinlong Island	Tabarov Island|Tarabarov Island|Talabaluofu Dao|Tarabarovskiy|Yinlong Dao|Yinlong	29
+Fridtjof Island	Fridtjof
+Fualopa		48,49
+Gerlache Island	Gerlache
+Nayachar	Agnimari Char|Nayachar Island|Nayachara|Nayachara Island	24
+Goff's Caye		54
+Gossa		14
+Gourdin Island	Gourdin
+Hannah Island	Hannah
+Hawker Island	Hawker
+Henry Lawrence Island	Henry Lawrence	24
+Herføl		14
+Holm of Grimbister		2,59
+Håkøya	Ávká	14
+Koyama		51
+Kramer Island	Kramer
+Krogh Island	Krogh
+Oosäär	Kuradisäär	16
+Kwakéa		27,49
+Irving Island	Irving
+Isla Pérez		39
+Invisible Island	Invisible	2
+Georges Island	Georges Island National Historic Site|Georges	5,50
+Boularderie Island	An t-Eilean Mór|Boularderie	5,50
+Enterprise Island	Enterprise	68
+Madeline Island	Madeline	4
+Sauvie Island	Sauvie's Island|Sauvie	4
+Tagulandang	Pulau Tagulandang|Pulau Tahulandang|Taghulandang|Tahulandang|Tahulandang Island|Wanua Tagulandang|Tahoelandang|Tagulandang Island	1,67
+Itbayat Island	Itbayat	9
+Granary Island	Granary Island in Gdańsk|Granary
+Leningradskiy Island	Leningradskiy
+Novyy Island	Novyy
+Verblyud Island	Verblyud
+Jaz		15
+Kalvø, Genner Bugt	Kalvø	13
+Rukwanzi Island	Rukwanzi
+Pulau Biola	Violin Island|Biola	46
+Remøya		14,77
+Ustica Island	Ustica	11,60
+Embiez	ile des Embiez	6,53
+Îlet à Cabrit		6,54
+Dhonfanu		47,51
+Maalhos		47,51
+Alluttoq Island	Alluttoq	43
+Reethi Beach		47,51
+Entry Island	Île d'Entrée|Entry	5
+Ulva Island	Ulva Island, New Zealand|Ulva	22
+West Redonda Island	West Redonda	5
+Dhevvadhoo		47,51
+Ogliuga Island	Ogliuga	4,49
+Wolf Rock, Cornwall	An Welv|Wolf Rock	2
+Ongul Island	Ongul
+Emma Island	Emma
+Pedra Branca		10,68
+Teglholmen		13
+Faiava Lasi		48
+Three Hummock Island	Three Hummock	10
+Karkarpko Island	Karkarpko	12
+Webb Island	Webb
+Juan Guillermos Island	Juan Guillermos	18,49
+Rama Cay	Cayo Rama|Rama Key
+Chatham Island, Chile	Chatham Island	18,49
+Kiwai Island	Kiwai	21
+Isla Danzante	Danzante Island	39
+Churna Island	Charna Island|Churna
+Motulalo		48,49
+Ynys Moelfre		2,74
+East Mouse		2
+Salt Island, Anglesey	Salt Island	2
+Lindøya		14
+Prince's Island Park	Prince Island|Prince Island Park	5
+Fungu Yasini Island	Fungu Yasin|Fungu Yasini	51
+Kennon Island	Kennon	4,75
+Meck Island	Meck	49
+Griffith Island	Griffith	5,55
+Sonadia Island	Sonadia
+Finnhamn	Stora Jolpan	23
+Orfasay		2,50
+Frøya, Bremanger	Frøya	14
+Pysen		14
+Lindholm		13
+Yam Island	Iama Island|Yama|Iama|Iama Island, Queensland|Iama Island, Queensland, Australia|Turtle-backed Island|Yam Island, Queensland|Yam	10
+Tombos
+Owaraha	Santa Ana	25,49
+O'Connor Island	O'Connor	68
+Inchydoney		26
+Austral Island	Austral	68
+Honkala Island	Honkala	68
+McMullin Island	McMullin	68
+Ommundsen Island	Ommundsen	68
+Werlein Island	Werlein	68
+Cockburn Island	Cockburn
+Inishbiggle	Biggle|Inis Bigil	26,50
+Shirley Island	Shirley	68
+Chek Chau	Port Island	29,61
+Basalt Island	Fo Shek Chau|Basalt	29
+Eilean Mòr, Crowlin Islands	Eilean Mòr|Eilean Mòr, Crowlin	2
+Cruit Island	Cruit	26
+Rutland Island, County Donegal	Rutland Island|Inishmacadurn|Inishmacdurn	26,50
+Fladda-chùain		2,50
+Uzi Island	Uzi	51
+Pulau Senang		46
+North Twin Island	North Twin	5
+Storakalsøy	Storekalsøy	14,50
+Round Island, Isles of Scilly	Round Island	2,50
+Lankayan Island	Lankayan	34,64
+Sea Island	Sea	5
+Pim Island	Bedford Pim Island|Pim	5
+North Rock		4,5
+Nakura	Nokra Desēt
+Tungua		42,49
+Stillo Islet	Stil Island	57
+Obbolaön		23
+Matuku		42,49
+Ovaka		42,49
+Royal Geographical Society Island	Royal Geographical Society	5
+Marmot Island	Marmot	4,49
+Green Island, Hong Kong	Green Island	29
+Benton Island	Benton	68
+Green Island (Fortune), Newfoundland and Labrador	Green Island	5,6
+Bethel Island	Bethel	4
+Belchin Rock
+Benguerra Island	Benguerra
+Beta Island	Beta
+Bilyana Island	Bilyana
+Prall's Island	Prall's	4
+Litløya	Litløy	14,77
+Tufted Puffin Rock	Toporkov Island	12,75
+Ambergris Cay		54
+Araki	Araki Island	27,49
+Isla de Flores	Flores|Flores Island
+Isla Cardona	Cardona Island|Isla de Cardona|Sor Isolina Ferré Island	4,54
+Little Scrub Island	Little Scrub	2,54
+Moso		27,49
+Tærø		13
+Wielki Krzek
+Kaunissaari	Fagerö	45
+Barlow Island	Barlow
+Barren Island, Brooklyn	Barren Island	4
+Sierra Island	Sierra
+Bob Island	Bob
+Juncal Island	Juncal
+Cloyd Island	Cloyd	68
+Brosnahan Island	Brosnahan
+Litchfield Island	ASPA-113|Litchfield
+Crescent Island	Crescent	2
+Løkta		14,77
+Buvuma Island	Buvuma Islands|Buvuma
+Carrera Island	Carrera
+Castle Rock
+Chavez Island	Chavez
+Coney Island, County Sligo	Coney Island, Ireland|Inishmulclohy|Coney Island	26,50
+Thode Island	Thode	68
+Treasure Island	Mindemoya Island|Treasure	5
+Tuần Châu	Hạ Long|Phường Tuần Châu
+Tyssen Islands	Tyssen	2
+Udrikulaid	Udriku Laid	16
+Hermit Island	Hermit
+Roux Island	Roux
+Saddle Island, South Georgia	Saddle Island	2
+Savan	Savan Island	54
+Shah Porir Dwip	Shapuree Island
+David Island	David
+Crown Prince Frederik Island	Crown Prince Frederik	5
+Ingmarsö		23,56
+Cunningham Island	Cunningham	5,49
+Dallmann Nunatak	Jasoninsel
+Xiachuan Island	Xiachuan	29
+Dodman Island	Dodman
+Ridge Island	Ridge
+Sinclair Island	Sinclair
+Skua Island	Skua
+Spert Island	Spert
+Swindle Island	Swindle	5
+Tana Qirqos
+Teafuaniua		48,49
+Tenglo Island	Tenglo	18
+Tepuka Vili Vili		48,49
+Tern Island	Tern	2
+Savary Island	Áyhus (ʔayajuθəm / Mainland Comox)|Kayaykwon (ʔayajuθəm / Mainland Comox)|Savary	5
+DuBois Island	DuBois
+Aggijjat	Durban Island	5
+Débarquement Rock	Debarquement	68
+Ninoshima		8
+Ellingsøya	Ellingsøy	14
+Hisaka Island	Hisakajima|Hisaka	8,69
+Fale Fatu	Falefatu	48,49
+Fisher Island	Fisher	68
+Temotufoliki		48,49
+Steele Island	Steele
+Tabar Island	Tabar	21,49
+Underi	Underi Island	24
+Valchedram Island	Valchedram
+Valdes Island	Valdes	5
+Vissulaid		16,56
+Weertman Island	Weertman
+William Scoresby Archipelago
+Wyatt Island	Wyatt
+Adi Island	Pulau Adi|Adi Jaya|Adi	1
+Holm of Huip		2,50
+Farrel Island	Farrel	18,49
+Belnahua		2
+Vansittart Island	Vansittart	10
+Yule Island	Yule	21
+Znamenskiy Island	Znamenskiy
+Zukriegel Island	Zukriegel	68
+Øygarden Group
+Mancera Island	Isla Mancera|Mancera	18
+Rödlöga		23,56
+Nuʻusafeʻe	Nu'usafe'e Island	49
+Holm of Scockness		2,50
+Hundvåg		14
+New World Island	New World Island (Kanada : ostrov)|New World	5,50
+Meedhoo		47,51
+Storlandet	Iso-Nauvo|Storlandet (Nagu)|Storlandet (Pargas)|Storlandet (Väståboland)	45
+Eilean Fladday		2,50
+Hakata Island	Hakatajima|Hakata	8
+Feydhoo		47,51
+Føynland		14
+Manamansalo	Manamansalo (Vaala)|Manamansalo (island)	45
+Sekken		14
+Asmaløy		14
+Veøya		14
+Feevah		47,51
+Nadellaa		47,51
+Hundvåko	Hundvåkøy	14,50
+Canigao Island	Canigao	9
+Barmøya		14
+Hulhumeedhoo		47,51
+Orange Isle		29
+Finnøya, Nordland	Finnøya	14
+Stolmen		14,59
+Ylvingen		14
+Krøttøya		14
+Borgan, Norway	Borgan	14
+Bandidhoo		47,51
+Veyvah		47,51
+Île Plate		51
+Clark Island, New South Wales	Clark Island	10,85
+Pulau Merambong	Merambong Island	34
+Ko Phayam		36
+Ko Ngai		36
+Gaspar Grande
+Aspøya, Tingvoll	Aspøya	14
+Gjerdøya	Gjerøy	14
+Innoshima	Innoshima Island	8
+Naalaafushi		47,51
+Shimoshima Island, Amakusa	Amakusa Shimoshima|Shimoshima|Shimoshima Island	8,69
+Ikuchijima	Ikuchi Island|Ikuchishima	8
+Dolsando		38
+Ōmijima		8,78
+Timoteo Domínguez Island	Isla Timotéo Domínguez|Timoteo Domínguez
+Tsuken Island	Tsukenjima|Tsuken	8,49
+Miyagi Island	Miyagijima|Miyagi|Miyagi Island (Uruma, Okinawa)	8,49
+Hamahiga Island	Hamahigashima|Hamahiga	8,49
+Sinjido	신지도	38
+Kanditheemu		47,51
+Noho Island	Nohojima|Noho	8,69
+Sukho	Sukho_(island)	12
+Trety Island	Tretiy Island|Trety	12,72
+Umara Island	Umara	12
+Lyell Island	Lyell	5,49
+Kekurny Island	Kekurniy Island|Kekurny	12,72
+Maalhendhoo	Malandu	47,51
+Rusk Holm		2,50
+Ngwel	Ngwel Island	27,83
+Lou Island	Lou	21,79
+Halifax Island	Halifax
+Ohlin Island	Ohlin
+Dhigurah	Digura	47,51
+Maavah		47,51
+Tonaki Island	Tonakijima|Tonaki	8,69
+Askerøya		14
+Rakeedhoo	Rakidu|ރަކީދޫ	47,51
+Dahab Island	Jazīrat adh Dhahab|Geziret el-Dahab|Dahab
+Tuangku	Groot Banjak|Pulau Tuangk|Pulau Tuangku|Toeangkoe Island|Tuangk|Tuangk Island|Toeangkoe|Toengko|Tuangku Island	1
+Tangoa	Tangoa Island	27,49
+Tutuba	Tutuba Island	27,49
+Anonyme Island	Île Anonyme|Anonyme	41,51
+Bölscheøya		14,55
+Husøy, Tønsberg	Husøy	14
+Harøya		14
+Ytter-Vikna		14
+Håøya, Akershus	Håøya	14
+Isola di San Secondo	San Secondo	11,73
+Håja		14
+Hornby Island	Hornby	5
+Hippolyte Rocks		10
+Nellaidhoo		47,51
+Holhudhoo		47,51
+Kinbidhoo		47,51
+Uligan	Uleguma|Uligamu	47,51
+Ytre Norskøya		14
+Molhadhoo	Muladu|Mulhadhoo	47,51
+Saddle Island, South Orkney Islands	Montura, isla|Saddle Island|Saddle Island, South Orkney	68
+Virginia Key		4,50
+Cayo Levantado		50
+Kamen-Mukdykyn		12
+Karaitivu		51
+Little Karimun	Karimoen-ketjil|Karimun Kecil Island|Karimun-ketjil|Klein Karimoen|Klein Karimon|Little Carimon Island|Little Karimoen|Little Karimon|Karimun Anak	1
+Motu Oa		6,49
+Skorpidi Lefkada	Skorpidi	3,57
+East Linga		2,59
+Ann Island	Ann
+Argo Island	Argo
+Aldea Island	Aldea
+Alphard Island	Alphard
+Ammerön		23
+Andresen Island	Andresen
+Aniline Island	Aniline	2
+Armona Island	Armona	20
+Büyük Ada		33
+Astor Island	Astor
+Santa María Island, Chile	Santa Maria Island|Isla Santa María	18
+Hawkins Island, Bermuda	Hawkins Island	2,50
+Skjervøya		14
+Saunders Island	Appat|Appat Island|Saunders	43
+Hoandeddhoo		47,51
+Sebuku, Borneo	Sebuku|Sebuku Island|Seboekoe Island|seboekoet|Seboekoe|Pulau Sebuku	1
+Åmøya	Omnøy	14
+Uløya	Ulisuolu	14
+Vorterøya		14
+Landegode		14
+Thuraakunu	Turakuna	47,51
+Looe Island	Looe	2
+Acuña Island	Acuña	68
+Ariadhoo		47,51
+Sacca San Biagio	Sacca S. Biagio	11,73
+Sagchudak Island	Sagchudak	4,49
+Foakaidhoo		47,51
+Bileddhoo		47,51
+Mandhoo		47,51
+Utheemu		47,51
+Kurendhoo		47,51
+Olhuvelifushi		47,51
+Dhangethi		47,51
+Piherarh	Pisaras	44,49
+Madifushi		47,51
+Seskli		3,52
+Kihaadhoo		47,51
+Hithaadhoo		47,51
+Vesle Tavleøya		14,55
+Medvezhy Island	Medvezhy	12,72
+Monastyrskyi Island	Monastyrskyi
+Oremif		12
+Zykov Island	Zykov
+Nedorazumeniya Island	Nedorazumeniya	12,72
+Menshikov Island	Menshikov	12,72
+Gaadhoo		47,51
+St. Ignace Island	St. Ignace	5
+Kamadhoo		47,51
+Kudafari		47,51
+Selvær		14
+Ensay, Outer Hebrides	Ensay	2
+Pattiw		44
+Chistoy Banki		12
+Sørkappøya		14
+Jussarö		45,82
+Calicoan Island	Calicoan	9,49
+Gable Island	Gable
+Fiaraidh		2,50
+Kolhufushi		47,51
+Fladda, Treshnish Isles	Fladda	2,50
+Anguilla		2,54
+Yadua Tabu		40
+Orosay		2,50
+Hermetray		2
+Fuaigh Mòr		2,50
+Fletcher Island	Fletcher
+Praia Islet		20,50
+Duiker Island	Duiker
+Filladhoo		47,51
+Maakurathu		47,51
+Fota Island	Fota	26
+Fodhdhoo	Foddhoo	47,51
+Garden Island	Bauche Island|Garden Island, Western Australia|Garden Island, Western Australia, Australia|Garden	10
+Geldungur		35,50
+Foynøya		14
+Silda, Finnmark	Silda	14
+Feridhoo		47,51
+Guraidhoo		47,51
+Kendhikolhudhoo	Ken'dhikulhudhoo|Kendikolu	47,51
+Peristeres	Peristeres Island	3
+Basaral	Basaral Araly
+Browse Island	Browse	10
+Tanah Jampea	Djampea|Jampea Island|Paulau Tanahdjampea|Tana Djampea|Tana Jampea|Tanahjampea Island|Tanahdjampa|Tanahdjampea|Tanahjampea	1
+Shi Islet	Shiyu
+Velanai Island	Velanai	51
+Brion Island	Île Brion|Brion	5
+Vandhoo		47,51
+Price Island	Price	5,49
+June Island	June
+Agia Kyriaki		3
+Port Island	Port
+Prickly Pear Island	Prickly Pear	50
+Kappa Island	Kappa
+Proud Island	Proud	2
+Przybyszewski Island	Przybyszewski	68
+Besar Island, Malacca	Besar Island	34
+Klang Island	Pulau Klang|Klang	34
+Noomaraa		47,51
+Calayan Island	Calayan	9
+Sebesi	Bezee Island|Pulau Sebesi|Bezee|Sebesi Island	1
+Jersey	Jersey island|island of Jersey|isle of Jersey	70
+Inner Holm		2,50
+Leleuvia	Leleuvia Island	40,49
+Gianysada		3
+Tobias Island	Tobias	43,81
+Mana Island	Te Mana o Kupe|Mana Island, New Zealand|Te Mana-o-Kupe-ki-te-Moana-nui-a-Kiwa|Mana	22,85
+K Island	Island K
+Giglio Island	Isola del Giglio|Giglio	11,60
+Cheongsando		38
+Gili Iyang Island	Gili Iyang|Gili Aiyang|Gili Ijang|Gili Jang|Gili Ljang|Giliang|Giliyang Island|Pulau Gili Iyang|Ijang	1
+Owey Island	Owey	26
+Illa de s'Espartar		7,53
+Rastorguyev Island	Rastorguyev	12,76
+Mišnjak		15,58
+Kosmeč		15,58
+Keyodhoo	ކެޔޮދޫ	47,51
+Chrząszczewo Island	Chrząszczewska Island|Chrząszczewo	56
+Fenua Fala		22
+Idlidlya Island	Idlidlya	12
+Vacsay		2,50
+Isla Santa Cruz		39
+Vonavona	Vonavona Island|Wana Wana Island|Wanawana Island	25,80
+Breueh Island	Bras|Breue|Breueh|Lam Pujang|Lampoejang|Pulau Breueh|Beueh|Pulo Bras	1
+Brandsø		13
+Mamelles Island	Mamelles	41,51
+Garip Island	Garip	33,52
+Mānana	Rabbit Island|Mānana Island	4,49
+Moku Manu	Mokumanu	4,49
+Loaf Island	Loaf	4,75
+Maduvvari	Maduwaru|Maduvvaree	47,51
+Hithadhoo		47,51
+Bosch		17,59
+Piram Island	Piram	24
+Daga Island	Daga
+Alamode Island	Alamode	68
+Irisuna-jima	Idesuna-jima	8,69
+Eilean Tigh		2,50
+St Michael's Isle	St Michael's Island
+Lehtisaari, Helsinki	Lövö|Lehtisaari	45,82
+Dauan Island	Cornwallis Island|Dauan Island, Queensland|Dauan Island, Queensland, Australia|Dauan	10,49
+Daydream Island	Daydream Island, Queensland|West Molle Island|Daydream	10,83
+De Witt Island	De Witt	10
+Point Cires		53
+Stormolla	Molla	14
+Kaligagan Island	Kaligagan	4,49
+Ada Huja
+Janus Island	Janus
+Isla San Francisco		39
+Sibu Island	Sibu	34,61
+Väike-Tulpe	Väike-Tulpe island	16
+Kii Ōshima	Ōshima|Kushimoto Ōshima	8
+Anastasia Island	Anastasia	4
+Kopaitic Island	Kopaitic	18
+Mrduja		15,58
+Ko Wai		36,87
+Vadsøya	Vassøya|Store Vadsøya	14
+Dhoonidhoo	Dunidu	47,51
+Kongo Loto Lafanga		48,49
+Koome Island	Koome
+Koshava Island	Koshava
+Feøy	Føyno	14
+Guemes Island	Dog Island|Lawrence Island|Qweng7qwengíla7|Guemes	4
+Sheep Island, Argyll	Sheep Island	2,50
+Rennesøy		14,59
+Inchcailloch		2
+Kondul Island	Kondul	24,51
+Rootok Island	Rootok	4,49
+Saline Island	Saline	50
+Peter Island	Peter
+Vigra		14,77
+Landfall Island	Landfall	24
+Landrum Island	Landrum
+Langara Island	Langara	5
+Larrouy Island	Larrouy
+Linesøya		14
+Borøya, Tvedestrand	Borøya|Borøy	14
+Les Hanois	Hanois|Hanoveaux	70
+Lesidren Island	Lesidren
+Liia	Liialaid	16
+Lisboa Island	Lisboa
+Bahia Honda Key		4
+Ko Phra Thong		36
+Valcour Island	Valcour	4
+Wright Island	Wright
+Madden Island	Madden
+McNamara Island	McNamara
+McKinnon Island	McKinnon
+Mule Island	Mule
+Staple Island	Staple	2,59
+Jenny Island	Jenny
+Stokkøya		14
+Litlakalsøy	Litla Kalsøy|Litla Kalsøya|Litla Kalsøyi|Litlekalsøy	14
+Utlängan		23,56
+Lumus Rock
+Marshall Archipelago
+Barque Canada Reef
+Maurelle Island	Maurelle	5
+Tavira Island	Tavira	20
+Middle Island, Hong Kong		29
+Alison Reef
+Mirage Island	Mirage	68
+Monk Islands	Islotes Monje|Monk
+Mõndelaid		16,56
+Torgersen Island	Torgersen
+Ibar Rocks
+Telish Rock
+Shuna Island	Shuna, Loch Linnhe|Shuna	2
+Sharp Island	Kiu Tsui Chau|Sharp	29
+Bergö		45
+Gambier Island	Gambier	5
+Kuramathi		47,51
+Holm of Faray	Holm of Fara	2,50
+Whale Island	Whale	4,49
+Raimmandhoo	Raimandu|Raiymandhoo	47,51
+Nelson Rock		68
+Nolan Island	Nolan	68
+Nosy Berafia
+Williams Rocks
+Henfield Rock
+Rogozen Island	Rogozen
+Ninalaid		16,56
+Norske Islands	Norske	43,81
+Werd
+Odderøya		14
+Orr Island	Orr
+Pampa Island	Hunt Island|Pampa
+Pihlalaid		16
+O'Brien Island, Chile	O'Brien Island	18
+Ofolanga		42,49
+Pearse Island	Pearse	5
+Per Rock
+Peristerovrachoi		3
+Petit Canouan	Petite Canouan	54
+Petite Mustique	Mustique Island
+Piñero Island	Piñero
+Isla Todos Santos		39
+Waglan Island	Wang Lang Island|Waglan	29
+Beška
+Barbara Island	Islote Barbara|Barbara
+Stromay	Sromaigh|Stromaigh	2
+Hellisay		2,50
+Cuptana Island	Isla Cuptana|Cuptana	18,49
+Grand-Îlet		6,50
+Little San Salvador Island	Half Moon Cay|Little San Salvador	28,54
+Hanikatsi laid	Hanikatsi	16
+Hebao Island	Hebao	29,61
+Horse Isle		2,50
+Dhuvaafaru	Duwafuri	47,51
+Verlaten Island	Sertoeng Eiland|Verlaten|Verlaten-Eiland|Sertoeng|Sertung|Sertung Island|Pulau Sertung	1
+Tylos
+Sgeotasaigh	Scotasay	2,50
+Kouaku		6,49
+Linga, Yell Sound	Linga, Samphrey|Linga	2,50
+Little Roe		2,50
+Hei Ling Chau		29
+Garten		14
+Vot Tande		27,49
+Parrot Cay		2,54
+Telele		48,49
+Payar Island	Payar	34
+Makur, Chuuk	Magur	44,49
+Kinolhas		47,51
+Te Afualiku		48,49
+Fuagea		48,49
+Mateika		48,49
+Kilifarevo Island	Kilifarevo

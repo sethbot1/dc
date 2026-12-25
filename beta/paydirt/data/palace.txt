@@ -1,0 +1,2055 @@
+White House	President's House|Executive Mansion|Presidential Mansion|1600 Pennsylvania Avenue|President's Palace
+Neuschwanstein Castle	Neuschwanstein	3
+Palace of Versailles	Versailles|Chateau de Versailles|France. Chateau Versailles|Palais de Versailles|Versailles Castle|Versailles Palace|Versailles. Chateau|Versailles. Palais	2
+Forbidden City	Imperial Palace|Gugong|Old Palace (Beijing)|Zijin Cheng	8
+Buckingham Palace	Buck House|Buckingham House|Buckingham	1
+Alhambra	La Alhambra|Alhambra fortress	4
+Windsor Castle		1
+Potala Palace	Budala|Botala|Budala Gong|Budalagong|Pu-ta-la|Pu-ta-la Kung|Potala	8
+El Escorial	Escurial|Monastery of El Escorial|Royal Monastery of San Lorenzo de El Escorial|Royal Palace, El Escorial|Royal Seat of San Lorenzo de El Escorial	4
+Topkapı Palace	Topkapi|porco demone|Topkapi Museum|Topkapi Palace Museum|Topkapı Sarayı	7
+Winter Palace	Winter	6
+Uffizi	Galleria degli Uffizi|Uffizi Gallery	5
+Élysée Palace	Élysée	2
+Summer Palace	Yiheyuan|New Summer Palace|Yi He Yuan|Summer	6,8
+Belvedere, Vienna	Schloss Belvedere (Vídeň, Rakousko)|Belvedere	14
+Hawa Mahal	Hawa Mahal, Jaipur	10
+Apostolic Palace	Papal Palace|Palace of Sixtus V|Palazzi Pontifici|Palazzo Apostolico|Vatican Palace|Apostolic
+Golestan Palace	Golestan	13
+Doge's Palace	Palazzo Ducale|Doge's	5
+Tuileries Palace	Palais des Tuileries|Tuileries	2
+Drottningholm Palace	Drottningholms slott|Drottningholm	12
+Catherine Palace	Grande palais de Catherine|Catherine	6
+Hofburg	Hofburg Palace	14
+Kronborg	Elsinore|Kronborg Castle
+Kensington Palace	Nottingham House|Kensington	1
+Dolmabahçe Palace	Dolma Bageheh|Dolmabahçe Sarayı|Dolmabahçe	7
+Royal Palace of Caserta	Caserta Palace|Palace of Caserta|Reggia di Caserta	5
+Luxembourg Palace	Palais du Luxembourg|Palais du Senat|Luxembourg	2
+Sanssouci	Sanssouci Palace|Schloss Sanssouci	3
+Changdeokgung	Ch'angdŏkkung|Changdeok Palace|Changdeokgung Palace|Changdok-kung Palace|Chʻangdŏkkung Palace
+Hampton Court Palace	Hampton Court|Hampton Court Palace, London|Hampton Palace	1
+Quirinal Palace	Palazzo del Quirinale|Quirinale|Quirinal	5
+Mariinskyi Palace	Mariinsky Palace|Mariyinsky Palace|Mariinskyi	15
+The Crystal Palace	The Crystal	1
+Diocletian's Palace	Diocletian's
+Palace of Culture and Science	Culture and Science	9
+St James's Palace	Saint James's Palace|St James's	1
+Palais-Royal	Palais-Cardinal	2
+Palace of the Shirvanshahs	Palace of the Shirvanshahs in Baku|the Shirvanshahs	23
+Buda Castle
+Gyeongbokgung	Gyeongbok Palace|Gyeongbokgung Palace|Kyŏngbok Palace|Gyeongbok-gung|Kyŏngbok-kung|Kyŏngbokkung
+Palazzo Vecchio	Palazzo Vecchio Florence|Palazzo Vecchio in Florence	5
+Grand Palace	Phra Borom Maha Ratchawang|Grand Palace Bangkok|Phra Ratchawang Luang|Grand	25
+Generalife		4
+Livadia Palace	Livadia	15
+Palais des Papes	Palace of Popes|Papal Palace	2
+Würzburg Residence		3
+Amber Fort	Amber Palace|Ambar Palace|Amber Palace on Hill, Amber|Amer Fort|Amer Palace|Fort of Amer	10
+Alcázar of Seville	Reales Alcázares	4
+Tokyo Imperial Palace	The Imperial Palace|Kōkyo|Tokyo Imperial	16
+Palace of Whitehall	York Place|Palace of White Hall|Whitehall Palace|Whitehall, Westminster|Whitehall
+Palace of the Parliament	People's House|Palace of the pula|the Parliament	18
+Royal Palace of Madrid	Palacio Nueva|Palacio Real de Madrid	4
+Berlin Palace	Berlin City Palace|Berlin Royal Palace|Berlin	3
+Amalienborg	Amalienborg Palace|Amalienborg slott
+Stockholm Palace	The Royal Palace|The Royal Palace of Stockholm|Stockholm	12
+Holyrood Palace	Taigh an Ròid|Palace of Holyroodhouse|Edinburgh, Holyrood Palace|Holyrood Palace, Edinburgh|Holyrood	1
+Palais Bourbon	Chambre des Députés	2
+Royal Castle, Warsaw	Royal Castle in Warsaw	9
+Bakhchysarai Palace	Khan's Palace|Bakhchysarai	15
+Zwinger		3
+Hwaseong Fortress
+Cheong Wa Dae	Chʻŏngwadae|Gyeongmudae|Cheongwadae|Blue House
+Pena Palace	Pena National Palace|Pena	11
+Linderhof Palace	Linderhof	3
+Basilica Cistern		7
+Christiansborg Palace	Christiansborg Slot|Borgen|Christiansborg
+Royal Palace of Aranjuez	Palacio d' Aranjuez	4
+Sandringham House	Sandringham|Sandringham Estate	1
+Louvre Palace	Palais du Louvre|Louvre	2
+Mukden Palace	Shenyang Imperial Palace|Shenyang Imperial Palace Museum|Mukden	8
+Eggenberg Palace, Graz	Eggenberg Castle, Graz	14
+Royal Palaces of Abomey
+Zhongnanhai		8
+Lateran Palace	Lateran|Apostolic Palace of the Lateran|Palatium Lateranense	5
+Princely Abbey of Corvey	Corvey|Corvey Abbey	3
+Palazzo Farnese		5
+Rosenborg Castle	Rosenborg slot
+Alcázar of Segovia	Segovia Alcazar|Segovia Castle|Royal Palace of Segovia|Royal Alcázar of Segovia|Real Alcázar de Segovia	4
+Domus Aurea		5
+Bellevue Palace, Germany	Schloss Bellevue|Bellevue Palace	3
+Royal Palace of Amsterdam	City Hall|Royal Palace|State House|Amsterdam Burger Hall|Amsterdam City Hall|Amsterdam Civic Hall|Amsterdam Royal Palace|Amsterdam State House|Burger Hall
+Peleș Castle	Sinaia castle|Sinaia palace complex	18
+Royal Pavilion	Brighton Pavilion	1
+Lambeth Palace	Lambeth	1
+Norbulingka	Norbu Lingka	8
+Herrenchiemsee		3
+Kroměříž Castle	Kromeriz Archbishop's Palace	17
+Ca' d'Oro	Galleria Giorgio Franchetti alla Ca' d'Oro|Ca' d'Oro in Venice|Galleria Franchetti	5
+Clarence House		1
+Hôtel Matignon	Matignon|Hotel de Matignon	2
+Yıldız Palace	Yıldız Sarayı|Yıldız	7
+Beylerbeyi Palace	Beylerbeyi Sarayi|Beylerbeyi	7
+Palácio do Planalto		22
+Palais de Chaillot	Chaillot Palace	2
+Palazzo Barberini	Barberini Palace	5
+Rundāle Palace	Rundāle
+Chehel Sotoun	Jahan Nama Palace|Chehel Sotun	13
+Aljafería	Aljafería Palace	4
+Queen's House		1
+Palau Güell		4
+Grand Kremlin Palace	Grand Kremlin	6
+Çırağan Palace	Chiragan Palace|Ciragan|Çırağan Sarayı	7
+Saint Michael's Castle	Engineers' Castle|Mikhailovsky Castle|St Michael's Castle	6
+Chigi Palace	Palazzo Chigi|Chigi	5
+Kyoto Imperial Palace	Kyoto Imperial	16
+Taq Kasra	Arch of Ctesiphon|Taq-e Kasra|Taq-i Kisra	28
+Royal Palace, Oslo	Slottet
+Prince's Palace of Monaco	Prince's Palace|Princely Palace of Monaco
+Cecilienhof		3
+Deoksugung	Deoksugung Palace|Tŏksu Palace|Tŏksugung
+National Palace	National Palace of Mexico|Palace of the Viceroy|National
+Dresden Castle	Dresden Residenzschloss|Residenzschloss	3
+Vorontsov Palace	Alupka Palace|Vorontsov Palace (Alupka)|Vorontsov	6,15
+Palace of Tau	Palais du Tau|Tau	2
+Kadriorg Palace	Kadriorg
+Royal Palace of Turin	Palazzo Reale|Palazzo reale di Torino	5
+Palazzo Venezia		5
+Palazzo Strozzi		5
+Putin's Palace	Palace for Putin|Putin Palace|Residence at Cape Idokopas|Putin's	6
+Palace of Moncloa	Moncloa Palace|Moncloa	4
+Leinster House
+Palace of Mafra	Mafra National Palace|Mafra	11
+Sándor Palace	Sándor
+Royal Palace of Brussels	Royal Palace, Brussels	30
+Uraniborg
+Tauride Palace	Tauride	6
+Great Gatchina Palace	Gatchina Palace|Great Gatchina	6
+Royal Palace of Naples	Naples Palazzo reale|Palazzo reale di Napoli|Reggia Naples	5
+Palazzo Medici Riccardi		5
+Munich Residenz	Munich Residence	3
+Mysore Palace	Amba Vilas Palace|Mysuru Palace|Mysore	10
+Great Palace of Constantinople		7
+Mariinsky Palace	Mariinskii palace|Mariinsky	6
+Darul Aman Palace	Darul Aman
+Boukoleon Palace	Boukoleon	7
+Istana Nurul Iman
+Grassalkovich Palace	Grassalkovich	20
+Ca' Foscari		5
+Kremlin Senate		6
+Ca' Rezzonico	Ca' Rezzonico – Museum of 18th-century Venice|Museum of 18th-century Venice	5
+Ca' Pesaro		5
+Palace on the Isle	Palác Łazienki|Palace on the Water|Łazienki Palace	9
+Ali Qapu	Aali Qapu	13
+Grandmaster's Palace, Valletta	The Palace|Grandmaster's Palace	26
+Marble Palace	Marble	6,10,13
+Kafes		7
+Jal Mahal	Jal Mahal, Jaipur	10
+Palace of Zarzuela	Zarzuela|La Zarzuela|Zarzuela Palace	4
+Schleissheim Palace	Ensemble|Schleißheim palace complex|Schleissheim	3
+Sans-Souci Palace	Palace of Sans-Souci|Sans-Souci Palace, Haiti|Sans-Souci
+Charlottenlund Palace	Charlottenlund
+Chapultepec Castle	Palacio de Chapultepec
+ʻIolani Palace	ʻIolani
+Tsaritsyno Palace	Tsaritsyno Park + palace|Tsaritsyno	6
+Changgyeonggung	Chʻanggyŏng Palace|Chʻanggyŏnggung
+New Palace, Potsdam	Neues Palais|New Palace	3
+Yonghe Temple	Yonghe Palace|Yonghegong|Yonghe Gong|YongHe Lama Temple|Yonghe Lamasery|Yonghegong Lama Temple	8
+Presidential Palace, Warsaw	Polish Presidential Palace|Presidential Palace in Warsaw|Presidential Palace	9
+Alexander Palace	Alexander	6
+Sintra National Palace	Sintra National	11
+Hasht Behesht	Hasht Bihisht Palace|Hasht Behesht Palace	13
+Presidential Palace, Vilnius	Presidential Palace of Lithuania	24
+Akasaka Palace	Akasaka State Guest House|State Guest House, Akasaka Palace|Akasaka	16
+Haga Palace	Queen's Pavilion|Haga slott|Haga	12
+Heian Palace	Daidairi|Heian	16
+Royal Palace of La Granja de San Ildefonso	La Granja Palace, Madrid	4
+Palace of Queluz	Queluz National Palace|Queluz	11
+Château de Montsoreau	Castle Montsoreau|Chateau de Monsorau|Chateau de Monsoro|Montsoreau Castle	2
+Huis ten Bosch
+Ludwigsburg Palace	Schloss Ludwigsburg|Ludwigsburg	3
+Palazzina di caccia of Stupinigi		5
+Wallenstein Palace	Waldstein Palace|Wallenstein	17
+Palácio da Alvorada		22
+Palazzo Montecitorio		5
+Lake Palace	Jag Niwas|Lake	10
+Moika Palace	Yusupov Palace|Yusupov Palace on Moika|Moika	6
+Brown House, Munich	Braunes Haus	3
+Palazzo Grassi		5
+Palazzo del Te	Palazzo Te	5
+Palazzo dei Normanni		5
+Palace of the Grand Master of the Knights of Rhodes	Knights castle|the Grand Master of the Knights of Rhodes
+Malacañang Palace	Malacañang
+Belweder	Belweder in Warsaw	9
+Palace of Ardashir	Ardashir Palace|Ardashir	13
+Branicki Palace, Białystok	Branicki Palace	9
+Soestdijk Palace	Soestdijk
+Anichkov Palace	Anichkov	6
+Palace of the Porphyrogenitus	Tekfur Sarayi|the Porphyrogenitus	7
+Qasr al-Hayr al-Gharbi
+Palazzo Rucellai		5
+Palazzo Rosso		5
+Merdeka Palace	Independence Palace|Istana Merdeka|Merdeka	19
+Abdeen Palace	Palais Abidine|Abdeen	21
+Palace of Blachernae	Blachernae	7
+Belém Palace	Belém	11
+Ahsan Manzil
+Het Loo Palace	Rijksmuseum Paleis Het Loo|Het Loo
+Château de Saint-Cloud	Garden of St. Cloud|Palace of St. Cloud	2
+Kinský Palace	Goltz-Kinsky Palace|Kinský	17
+Ishak Pasha Palace	İshak Paşa Palace|İshak Paşa Sarayı|Ishak Pasha	7
+Ruzhany Palace	Ruzhany
+Saxon Palace	Saxon	9
+Palace of Castel Gandolfo	Castel Gandolfo|Apostolic Palace of Castel Gandolfo|Palazzo Apostolico di Castel Gandolfo|Papal Palace of Castel Gandolfo	5
+Palazzo Carignano		5
+Presidential Palace, Helsinki	Mariankatu 2|Presidential Palace
+Palazzo Madama, Turin	Palazzo Madama|Palazzo Madama and Casaforte degli Acaja, Turin	5
+Royal Palace of Cambodia	Royal Palace
+Museo Poldi Pezzoli	Casa Poldi Pezzoli|Museo Poldi Pezzoli di Milano|Palazzo Poldi Pezzoli	5
+Ducal Palace, Mantua	Palazzo Ducale|Ducal palace|Palazzo Ducale di Mantova|Palazzo Ducale Mantua	5
+Palacio de los López	Palacio de Lopez
+Grand Ducal Palace, Luxembourg	Grand Ducal Palace
+Kew Palace	Kew Palace (remains of)|Kew	1
+Palace of Aachen	Charlemagne's Palace in Aachen|Palace at Aachen|Aachen	3
+Al-Azm Palace	A'zm Palace|Azzam Palace|Al-Azm
+Ducal Palace, Urbino	Italy. Palazzo ducale Urbino|Palazzo di Federico da Montefeltro|Palazzo ducale d'Urbino|Palazzo ducale di Urbino|Palazzo ducale in Urbino|Palazzo ducale|Ducal Palace	5
+Gyeonghuigung	Kyŏnghŭi Palace|Kyŏnghŭigung
+La Fortaleza	Governor's Mansion|Santa Catalina Palace
+Palace of Culture	Culture	18
+Old Royal Palace	Greek Parliament building|Hellenic Parliament building|Royal Palace of Athens|Old Royal	17
+Fondaco dei Turchi		5
+Stroganov Palace	Stroganov	6
+Palace of Facets	Facets	6
+Quinta da Regaleira	The Palace of Monteiro the Millionaire	11
+Royal Palace of Milan	Palazzo Reale|Palazzo Reale di Milano|Palazzo Reale, Milan	5
+Alcázar de los Reyes Cristianos	Alcázar Nuevo	4
+Palazzo Chiericati		5
+Villa Farnese	Palazzo Farnese	5
+State Kremlin Palace	State Kremlin	6
+Doge's Palace, Genoa	Doge's Palace	5
+Palace of Venaria	Venaria	5
+Palazzo Pubblico		5
+Kraton Ngayogyakarta Hadiningrat	Kraton of Yogyakarta|Palace of Yogyakarta|Royal Palace of Yogyakarta	19
+Palazzo della Cancelleria	Palace of the Chancellery|Papal Chancellery	5
+Heijō Palace	Heijō-kyū|Heijōkyū|Heizei Palace|Nara Palace|Heijō	16
+Menshikov Palace	Menshikov Palace (Saint Petersburg)|Menshikov	6
+Basilica Palladiana		5
+Gresham Palace	Four Seasons Hotel Gresham Palace Budapest|Gresham
+Presidential Palace, Hanoi	Presidential Palace of Vietnam
+Rova of Antananarivo	Rova|Rova of Madagascar|Manjakamiadana|Rova Manjakamiadana|Queen's Palace
+City Palace, Potsdam	City Palace	3
+Palazzo Corsini, Rome	Palazzo Corsini	5
+Palácio da Bolsa	Stock Exchange Palace	11
+Palace of Placentia	Greenwich Palace|Placentia	1
+São Bento Palace	São Bento	11
+Achilleion	Achilleion (Corfu)|Achilleion on Corfu island
+Palazzo dei Conservatori		5
+Sponza Palace	Divona|Sponza
+Episcopal Palace, Astorga	Palacio Episcopal de Astorga	4
+El Badi Palace	El Badi	27
+Daming Palace	Daming Palace National Heritage Park|Site of Daming Palace|Daming	8
+Richmond Palace	Richmond	1
+Staszic Palace	Staszic	9
+Ca' Vendramin Calergi	Ca' Loredan Vendramin|Palazzo Loredan Vendramin|Palazzo Vendramin-Calergi	5
+Château de Rambouillet	Castle of Rambouillet|Rambouillet Palace	2
+Frederiksberg Palace	Frederiksberg
+Imperial City of Huế	Imperial City, Huế
+Presidential Mansion, Athens	New Royal Palace|Proedriko Megaro|Presidential Mansion
+Palazzo Borghese		5
+Flavian Palace	Flavian	5
+Museo Civico di Storia Naturale di Milano	MCSM|MCSNM|Milan Natural History Museum|MSNM|Museo civico di storia naturale|Museo di Storia Naturale di Milano	5
+Royal Palace of Gödöllő	Gödöllő Palace
+Palazzo Madama, Rome	Palazzo Madama	5
+Ulriksdal Palace	Ulriksdal	12
+Tatoi Palace	Tatoi
+Royal Palace of El Pardo	El Pardo	4
+Palacio de la Magdalena	Magdalena Palace	4
+Bridewell Palace	Bridewell|Bridewell Prison	1
+Summer Palace of Peter the Great	Summer Palace of Peter I	6
+Casa de Pilatos		4
+Casimir Palace	Kazimierz Palace|Casimir	9
+Glienicke Palace	Schloß Glienicke|Glienicke	3
+Hofburg, Innsbruck	Hofburg	14
+Troja Palace	Trojský Zámek|Troja	17
+Palace of the Grand Dukes of Lithuania	Lower castle|the Grand Dukes of Lithuania	24
+Palace of Ajuda	Ajuda National Palace|Palácio Nacional da Ajuda|Ajuda	11
+Zvolen Castle		20
+Montaza Palace	Montaza Garden|Montaza Garden, AlMandarahBahri|Montaza	21
+Hisham's Palace	Khirbat al-Mafjar|Khirbet el Mefjer|Hisham's
+Constantine Palace	Constantine	6
+Krásna Hôrka Castle		20
+Palacio de San Telmo		4
+Palace of Viceroy Laserna	Palace of the Counts of the Andes|Viceroy Laserna	4
+Palace of Geguti	Royal Palace of Geguti|Geguti
+Dusit Palace	Dusit	25
+Independence Palace	Dinh Doc Lap|Reunification Convention Palace|Independence
+Rosendal Palace	Rosendals slott|Rosendal	12
+Hama-rikyū Gardens	Hamarikyu Gardens	16
+Presidential Palace	Former presidential palace in Nanjing|Presidential Palace of Nanjing|Presidential	7,8
+Palazzo Braschi		5
+Charlottenhof Palace	Charlottenhof	3
+Monbijou Palace	Monbijou	3
+Palazzo Re Enzo	Palace of King Enzio of Sardinia|Palazzo Re Enzo - Palazzo del Podestà	5
+Vimanmek Mansion		25
+Aga Khan Palace	Aga Khan Palace Building|Aga Khan	10
+San Anton Palace	San Anton	26
+Bahia Palace	Bahia	27
+Yelagin Palace	Yelagin	6
+CEC Palace	CEC	18
+Krasiński Palace	Palace of the Commonwealth|Krasiński	9
+Noordeinde Palace	Palace (The Hague)|Palace Noordeinde|Paleis Noordeinde|Noordeinde
+Mandalay Palace	Mandalay
+Singha Durbar
+Palace of Charles V	Charles V	4
+Czernin Palace	Černín Palace|Czernin	17
+Palace of Nestor	Ano Englianos excavation|Nestor
+Palazzo Pamphilj		5
+Palace of the Dukes of Burgundy	the Dukes of Burgundy	2
+Tullgarn Palace	royal summer palace Tullgarn|Tullgarn	12
+Palazzo Spada		5
+Kronprinzenpalais	Crown Prince's Palace	3
+Katsura Imperial Villa	Katsura Rikyū|Katsura Rikyuu	16
+Palace of Capodimonte	Reggia di Capodimonte|Capodimonte	5
+Euxinograd	Euxinograd Palace
+Rosersberg Palace	Rosersberg Castle|Rosersberg	12
+Palace of the Kings of Navarre of Olite	Castle of Olite|Royal Palace of Olite|the Kings of Navarre of Olite	4
+Sofiero Palace	Sofiero Castle|Sofiero	12
+Bogor Palace	Bogor	19
+Ostankino Palace	Ostankino	6
+Beaumont Palace	Beaumont	1
+Verdala Palace	Verdala	26
+Tajbeg Palace	Tajbeg
+Beiteddine Palace	Bayt al-Din|Beiteddine
+Baron Empain Palace	El Palais Hindou|Baron Empain	21
+Government Palace, Peru	House of Pizarro|Palacio de Gobierno|Viceregal palace|Government Palace
+Scone Palace	Scone	1
+House of Nobility	House of Nobility (Sweden)|Riddarhus Palace|Swedish House of Knights|Swedish Riddarhuset|Swedish House of Nobility	12
+Tachara	palace of Darius I of Persia	13
+Schloss Weißenstein	monument D-4-71-172-31 (0)|Pommersfelden castle|Schloss Weissenstein der Grafen von Schönborn	3
+Noor Mahal
+Palazzo della Ragione, Padua	Palazzo della Ragione	5
+Falaknuma Palace	Taj Falaknuma Palace|Falaknuma	10
+People's Palace	Presidential Palace|New Shaab Palace|Qasr ash-Shaab|People's Palace, Damascus|People's
+Legislative Palace of Uruguay	Legislative Palace
+Palacio de las Cortes, Madrid	Palacio de las Cortes	4
+Kosava Castle
+Ak-Saray Palace	Aqsaray Palace|Ak-Saray
+Alcázar of Jerez de la Frontera	Castillo de Jerez de la Frontera|Alcázar de Jerez de la Frontera	4
+Mannheim Palace	Mannheim	3
+Nonsuch Palace	Nonsuch	1
+Royal Palace of Portici	Palace of Portici|Reggia di Portici	5
+Czapski Palace	Czapski	9
+Primate's Palace, Bratislava	Primate's Palace	20
+Palazzo Dario		5
+Palais Schwarzenberg	Schwarzenbergplatz|Schwarzenberg Palace	14
+Nordkirchen Castle	Schloss Nordkirchen	3
+Potocki Palace, Lviv	Potocki Palace	15
+Palazzo Contarini del Bovolo		5
+Maimun Palace	Maimun	19
+Beloselsky-Belozersky Palace	Belosselsky Belozersky Palace|Beloselsky-Belozersky	6
+Palace of Linares	Linares	4
+Perdana Putra
+Savoy Palace	Savoy	1
+Amusement Palace	Amusement	6
+Mikhailovsky Palace	Mikhaylovsky Palace (Saint Petersburg)|Mikhaylovsky Palace in Saint Petersburg|Mikhaylovsky Palace|Mikhailovsky	6
+Ribeira Palace	Ribeira	11
+Prince Gong's Mansion	Prince Gong Residence and Garden|Prince Gongwang's Residence and Garden	8
+Palacio de Cibeles	Palace of Communication|Palace of Cybele|Cybele Palace	4
+Palazzi Barbaro, Venice	Palazzo Barbaro|Palazzi Barbaro	5
+Hanuman Dhoka
+Palazzo Ferreria		26
+Palazzo Brera	Palazzo di Brera	5
+Domus Augustana		5
+Palais de la Cité		2
+Leh Palace	Leh	10
+Monserrate Palace	Monserrate	11
+Casa del Fascio	Casa del Popolo (Como, Italy)|Casa di Vetro|Casa Terragni|Palazzo di vetro|Palazzo Terragni	5
+Palazzo Schifanoia		5
+Chitralada Royal Villa	Suan Chitlada|Chitralada Palace	25
+Dunadd	Ancient capital of Dál Riata|Capital of Dalriada|Dùn Ad|Dun At|Fort of Add|Dunadd Fort|Dunadd Hillfort|Hill of Add|Seat of the Kings of Dalriada	1
+Kraljevski Dvor	Royal Palace
+Al Alam Palace	Al-Alam|Al-Alam Royal Palace|Qasr al Alam|Qasr Al Alam Royal Palace
+Royal Palace, Tonga	Fanga-tapu|Nukuʻalofa Palace|Royal Palace of Nukuʻalofa
+Palais Augarten		14
+Palazzo Altemps		5
+Kikin Hall		6
+Imperial Castle, Poznań	Imperial Castle in Poznań	9
+Palais de la Légion d'Honneur	hotel de Salm	2
+Mattancherry Palace	Dutch Palace|Mattancherry	10
+Charlottenborg Palace	Charlottenborg Slot|Charlottenborg
+Ostrogski Palace	Ostrogski	9
+Hallwyl Museum	Hallwyl House	12
+Solliden Palace	Solliden	12
+Vrana Palace	Vrana
+Nitra Castle		20
+Ihlamur Pavilion	Ihlamur Kasrı|Ihlamur Palace	7
+Palace of Darius in Susa	Darius Palace|Palace of Darius|Palace of Darius at Susa|Palace of Darius I at Susa|Palace of Darius I in Susa|Shushan Palace|Susa Palace|Susa palaces|Darius in Susa	13
+Palazzo Poli		5
+Al Yamamah Palace	Palace of Yamamah|Al Yamamah
+Palazzo Grimani di San Luca	casa Grimani	5
+Domus Tiberiana		5
+Liria Palace	Palacio de Liria|Liria	4
+Palazzo Labia		5
+Palazzo della Civiltà Italiana	Colosseo Quadrato|Palazzo della Civilta del Lavoro	5
+Palazzo dei Diamanti		5
+Palazzo del Podestà, Bologna	Palazzo del Podesta	5
+Palazzo d'Accursio	Palazzo Comunale in Piazza Maggiore, 6|Palazzo Comunale	5
+Celle Castle	Schloss Celle|Celle Palace|Celler Schloss	3
+Schloss Rastatt		3
+Royal Palace of La Almudaina		4
+Biebrich Palace	Biebrich	3
+Bonde Palace	Bonde	12
+Episcopal Summer Palace, Bratislava	Summer Archbishop's Palace	20
+Palazzo Barbaran da Porto		5
+Sapieha Palace, Warsaw	Sapieha Palace	9
+Palazzo dei Camerlenghi		5
+Tessin Palace	Tessin	12
+Aynalıkavak Pavilion	Aynalıkavak Kasrı|Aynalıkavak Palace	7
+The Istana
+Rheinsberg Palace	Rheinsberg	3
+Conservatorio di San Pietro a Majella	Conservatoire San Pietro a Majella de Naples|San Pietro a Majella Conservatory of Music	5
+Hotel Danieli	Palazzo Dandolo	5
+Palais Schaumburg		3
+Palazzo Davanzati	Davanzati Palace|Museo della Casa Fiorentina Antica.	5
+Palazzo Massimo alle Colonne		5
+Gomel Palace	Gomel
+Bangabhaban
+Peterhof Grand Palace	Grand palaise Peterhof|Peterhof Grand palaise|Peterhof Palace|Peterhof Palaise|Peterhof Grand	6
+Villa del Priorato di Malta	Villa Malta o delle Rose	5
+Çankaya Mansion		7
+Oscarshall	Oscarshall Palace
+Ras El Tin Palace	Ras El Tin	21
+Palace Modello
+Palazzo Pisani Moretta		5
+Massandra Palace	Massandra	15
+Cipanas Palace	Cipanas	19
+Palazzo Margherita	palazzo Piombino	5
+Palazzo Spini Feroni	Palazzo Spini Ferroni	5
+Palazzo Natoli	Palatium de Nantolio|Regia Natoli|Natoli Palace	5
+Banski dvor	Banate Administration Building
+Sorgenfri Palace	Sorgenfri
+Rideau Hall	McKay's Castle
+Santa Cruz Palace, Madrid	Santa Cruz Palace	4
+Government Palace	Aleksanterinkatu 3|Senaatintalo|Government
+Ehrenburg Palace	Ehrenburg	3
+Palazzo di Propaganda Fide		5
+Mukataa	Al-Muqata'a in Ramallah|Muqata'a Ramallah|Al-Muqata'a|Mukataa Ramallah
+Palazzo Piccolomini, Pienza	Palazzo Piccolomini	5
+Palazzo dei Priori		5
+Palais Rohan, Strasbourg	Musées de Strasbourg headquarters|Palais Rohan	2
+Elisabeta Palace	Elisabeta	18
+Royal Palace, Luang Prabang
+Bang Pa-In Royal Palace	Summer Palace|Bang Pa-In Royal	25
+Kaiservilla		14
+Buen Retiro Palace	Buen Retiro	4
+Klungkung Palace	Klungkung	19
+Temple of Anahita, Kangavar	Historic Monument of Kangavar|Anahita Temple (Kangavar)|Greek Temple (Kangavar)|Ma‘bad-e Ānāhītā|Kangavar Complex|Kangavar Palace	13
+Villa di Poggio a Caiano	Villa Medici|Villa Medicea|Villa Medicea in Poggio a Caiano|Villa Medicea of Poggio a Caiano	5
+Wrangel Palace	Wrangel	12
+Palazzo Doria-Pamphili	Palazzo Doria-Pamphilj	5
+Belvedere on the Pfingstberg		3
+Gartenpalais Liechtenstein	Palais Liechtenstein|Garden Palace|Gartenpalais der Rossau	14
+Palazzo Reale	Royal Palace of Genoa	5
+Sahebgharaniyeh Palace	Saheb Gharanieh Palace|Saheb Gharaniyeh Palace|Saheb Qaranieh Palace|Sahebqaraniyeh Palace|Saheb Qaraniyeh Palace|Sahebgharaniyeh	13
+Villa Ephrussi de Rothschild	villa Île-de-France|Villa Ephrussi|Villa Rothschild	2
+Dulber Palace	Dulber	15
+Cantacuzino Palace	Cantacuzino	18
+Ospedale L'Albergo Reale dei Poveri, Naples	Ospedale L'Albergo Reale dei Poveri	5
+Copper-Roof Palace	Copper-Roof	9
+Gustavo Capanema Palace	Gustavo Capanema	22
+National Assembly Building of Slovenia	National Assembly Building
+Palace of Heavenly Purity	Qianqing Gong|Qianqinggong|乾清宮|Heavenly Purity	8
+Cuba Palace	Cuba, Palermo|Cuba	5
+Palazzo Corner Spinelli	Palazzo Lando|Palazzo Lando-Corner-Spinelli	5
+Mateus Palace	Palácio de Mateus|Mateus	11
+Vladimir Palace	Vladimir	6
+Palazzo dello Spagnolo, Naples	Palazzo dello Spagnolo	5
+Qasr al-Basha	Napoleon's Fort|Palace of al-Ridwan|Pasha's Palace Museum|Qasr al-Ridwan|Radwan Castle
+Batoni Castle
+Palazzo San Callisto		5
+Bagatti Valsecchi Museum	Bagatti Valsecchi|Casa Museo Bagatti Valsecchi|Museo Bagatti Valsecchi|Palazzo Bagatti-Valsecchi	5
+Domus Transitoria		5
+North Carolina State Capitol
+Palazzo dei Banchi	Palazzo De' Banchi	5
+Holnstein Palace	Palais Holnstein|Holnstein	3
+Stiftsgården
+Paço Imperial	Imperial Palace	22
+Governor's Palace, Vatican	Governorate's Palace
+Branicki Palace, Warsaw		9
+Schwarzenberg Palace	Schwarzenberg Palace in Prague|Schwarzenberg Palace Prague|Schwarzenberg	17
+Palace of Daphne	Daphne	7
+Królikarnia		9
+Bishop's Palace, Kraków		9
+Brühl Palace, Warsaw		9
+Schloss Belvedere, Weimar	Schloss Belvedere	3
+Palazzo della Pilotta		5
+Palazzo Contarini Fasan		5
+Palazzo Pisani Gritti		5
+Palazzo Doria-Tursi	Palazzo Grimaldi Nicolò|Palazzo Tursi	5
+Altenstein Palace	Altenstein|Schloss Altenstein	3
+Electoral Palace, Koblenz		3
+Palazzo Massimo alle Terme		5
+Palazzo Zuccari, Rome	Palazzo Zuccari|Palazzetto Zuccari	5
+Palais Todesco		14
+Palais Coburg		14
+Prince-Bishops' Palace	Prince-Bishops'	30
+Festetics Palace	Festetics
+Kozłówka Palace	Kozłówka	9
+Madrasa of Granada	Palacio de la Madraza|Madrasah of Granada	4
+Izrael Poznański Palace	Izrael Poznański	9
+Ribat-i Sharaf	Robat Sharaf|Robat Sharaf Caravanserai|Robat-e Sharaf|Robāt-e Sharaf Caravanserai|Sharaf Caravanserai	13
+Maslak Pavilion	Maslak Kasrı	7
+Palazzo Pretorio, Palermo	Palazzo Pretorio	5
+Eski Saray	Sarây-ı Atîk-i Âmire|Old Palace	7
+Palacio del Senado	Palace of the Senate	4
+Palazzo Bianco	White Palace	5
+Virreina Palace	Virreina	4
+City Palace, Udaipur		10
+Paço de São Cristóvão	Palácio de São Cristóvão	22
+Bara Katra
+Petrovsky Palace	Petrovsky Palace, Moscow|Petrovsky	6
+Lakshmi Vilas Palace, Vadodara	Laxmi Vilas Palace	10
+Chowmahalla Palace	Chowmahallat|Chowmahalla	10
+Quinta de Olivos	Quinta presidencial de Olivos
+Palazzo del Viminale		5
+Palazzo Antinori		5
+Casa degli Omenoni		5
+Kubadabad Palace	Kubadabad	7
+Bengaluru Palace	Bengaluru	10
+Khaplu Palace	Khaplu Fort|Yabgo Khar|Khaplu
+Palazzo Barbaro Wolkoff		5
+Palazzo Belgioioso	Belgiojoso Palace|Belgioioso Palace	5
+Palazzo Litta, Milan	Palazzo Arese|Palazzo Litta	5
+Radvila Palace	Radvila	24
+Nicholas Palace	Nicholas	6
+Thun Palace	Thun	17
+Lalitha Mahal		10
+Jag Mandir Palace	Lake Garden Palace|Jag Mandir	10
+Monsoon Palace	Monsoon	10
+Dar Batha		27
+Balchik Palace	Balchik
+Archiepiscopal Palace of Alcalá de Henares	Archbishop's Palace of Alcalá de Henares	4
+Ducal Palace of Modena	Palazzo Ducale|Palazzo Ducale (Modena)	5
+Palazzo Castiglioni		5
+Palazzo della Ragione, Milan	Broletto Nuovo|Broletto Nuovo (Milan)|Palazzo della Ragione	5
+Roman College	collegio Romano	5
+Palais Kinsky		14
+Palazzo della Consulta		5
+Palazzo Valmarana		5
+Royal Palace of Bucharest		18
+Gustav III's Pavilion		12
+Friedenstein Palace	Schloss Friedenstein|Schlossmuseum Friedenstein|Friedenstein Castle|Friedenstein	3
+Winter Palace of Prince Eugene		14
+Palais Mollard-Clary		14
+Palau Reial Major		4
+Clam-Gallas Palace	Clam-Gallas	17
+Electoral Palace, Trier	Electoral Palace	3
+Palazzo Soranzo		5
+Palazzo Abatellis		5
+Sternberg Palace	Sternberger Palace in Prague|Šternberský Palace|Sternberg	17
+Palazzo Cellammare, Naples	Cellammare|Palazzo Cellammare	5
+Palais de Rumine
+Stadtpalais Liechtenstein		14
+Arvfurstens palats		12
+Palacio Federal Legislativo
+Palazzo della Loggia	Town hall of Brescia	5
+San Martín Palace	Anchorena Palace|Palacio San Martin|San Martín
+Prinsenhof, Ghent	Prinsenhof	30
+Potocki Palace, Warsaw	Dwór Denhoffów|Pałac Czartoryskich|Pałac Ossolińskich|Pałac Potockich|Pałac Potockich w Warszawie|Potocki Palace	9
+Palacio de Galiana, Toledo	Palacio de Galiana	4
+Chavarri Palace	Chavarri	4
+Palazzo San Giorgio		5
+Palazzo Uguccioni		5
+Archbishop's Palace	Palazzo Arcivescovile|Archbishop's	5
+Kraków Bishops Palace, Kielce	Palace of the Krakow Bishops in Kielce	9
+Shams-ol-Emareh		13
+Palazzo Pallavicini-Rospigliosi	Galleria Pallavcini	5
+Palais du Pharo		2
+Kretzulescu Palace	Crețulescu Palace|Kretzulescu	18
+Miramar Palace	Miramar	4
+Pszczyna Castle		9
+Palace of Nakhchivan Khans	Nakhchivan Khans	23
+Bo Palace	Palazzo del Bo	5
+New Michael Palace	Novo-Mihailovsky Palace|New Michael	6
+Palazzo Chigi-Saracini		5
+Lok Bhavan, Kolkata	Government House|Raj Bhavan|Lok Bhavan	10
+Herrenhausen Palace	Schloss Herrenhausen|Herrenhausen	3
+Pagaruyung Palace	Istano Basa|Pagaruyung	19
+Palazzo dei Notai		5
+Museum of the Risorgimento	Museo del Risorgimento|Museo del Risorgimento di Milano	5
+Palazzo Bembo		5
+Palace of the Generalitat Valenciana	Palau de la Generalitat Valenciana|the Generalitat Valenciana	4
+Slushko Palace	Slushko	24
+Ranighat Palace	Rani Mahal, Palpa District|Ranighat Darbar|Ranimahal|Ranighat
+Ramsar Palace	Marmar Palace|Ramsar Palace Museum|Ramsar Royal Palace|Marble Palace|Ramsar	13
+Ubud Palace	Ubud	19
+Nurullabai Palace	Nurullabay's palace|Nurullabai
+Murabba Palace	Murabba
+Palace of Queen Arwa	Queen Arwa
+Palazzo San Giacomo, Naples	Palazzo San Giacomo	5
+Presidential Palace, Laos	Presidential Palace in Vientiane|Presidential Palace
+Presidential Palace, Chișinău	oaia sandu|Presidential Palace in Chișinău
+Jorasanko Thakur Bari	Rabindra Bharati Museum	10
+Villa del Principe	Palazzo del Principe|Palazzo di Andrea Doria	5
+Ceremonial Palace of Georgia	Avlabari Presidential Residence|State Palace of Ceremonies|Palace of State Ceremonies|Avlabari Palace|former Presidential Palace of Georgia|Presidential Palace in Avlabari
+Palazzo Chiaramonte		5
+Metropolitan Palace, Lviv	Metropolitan Palace	15
+Palace of Antiochos	Antiochos	7
+Palazzo Tiepolo		5
+Palacio de las Garzas
+Heliopolis Palace	Al Ittihadiya Palace|Ittihadia Palace|Orouba Palace|Heliopolis	21
+Dar Si Said	Dar Si Said Museum	27
+Old Palace, Berlin	Altes Palais	3
+Palazzo Wedekind		5
+Palazzo del Senato	Palace of the Senate|Palacio del Colegio Elvótico	5
+Palazzo della Farnesina		5
+Palacio Quemado	Bolivian Palace of Government
+Palazzo Caprini		5
+Stolberg Castle		3
+Palais Harrach		14
+Shugakuin Imperial Villa	Shūgakuin Rikyū|Shugaku-in Imperial Villa	16
+Palazzo Porto in Piazza Castello		5
+Daikaku-ji	Daikaku-ji Temple	16
+Al-Gawhara Palace	Al-Gawhara	21
+Royal Villa of Monza	Monza Palace|Reggia di Monza|Royal Palace of Monza|Villa Reale|Palace of Monza	5
+Imperial Museum of Brazil	Imperial Palace, Petrópolis	22
+Royal Palace of Riofrío	Riofrío Royal Palace	4
+Royal Palace of Rabat	Royal Palace|Dar al-Makhzen	27
+Villa Belgiojoso Bonaparte	Villa Reale|Villa Comunale|Villa Reale di Milano|Royal Villa of Milan	5
+Dechencholing Palace	Dechencholing
+Palazzo Koch		5
+Palazzo del Capitaniato	loggia Bernarda|loggia del Capitanio	5
+Esterházy Palace	Esterházy	20
+Ming Palace	Imperial Palace|Site of Ming Palace|Ming	8
+Karlberg Palace	Karlberg	12
+Palazzo Comunale, Piacenza	Palazzo Gotico|Palazzo del Comune	5
+Palazzo Contarini Dal Zaffo	Palazzo Contarini Polignac Decazes|Palazzo Contarini Polignac	5
+Palazzo Giustiniani, Rome	Palazzo Giustiniani	5
+Palazzo Maffei, Verona	Palazzo Maffei Casa Museo|Palazzo Maffei	5
+Electoral Palace, Mainz	Kurfürstliches Schloss (Mainz)|Electoral Palace	3
+Palais Pallavicini		14
+Palais Trautson		14
+Japanese Palace	Japanisches Palais|Japanese	3
+Palazzo Spinelli di Laurino, Naples	Palazzo Spinelli di Laurino	5
+Myślewice Palace	Pałac Myślewicki|Myślewicki Palace|Myślewice	9
+Palais Strozzi		14
+Ghumdan Palace	Ghamdan Palace|Ghumdan
+Jahangir Mahal, Orchha	Citadel of Jahangir|Jahangir Citadel|Mahal-e-Jahangir Orchha|Orchha Palace	10
+Palais Wilson	Hôtel National
+Egmont Palace	Arenberg Palace|Egmont	30
+Verkiai Palace	Verkiai	24
+Andafiavaratra Palace	Andafiavaratra
+Yusupov Palace	Yusupov	6,15
+Unhyeongung	Unhyŏnʼgung
+Suan Pakkad Palace	Suan Pakkad	25
+Abbot's Palace	Abbot's Palace (Oliwa)|Abbot's	9
+Palazzo Giustinian		5
+Villa Wolkonsky		5
+Lubomirski Palace, Lviv	palace of Lubomirski, Lemberg|Lubomirski Palace	15
+Palais d'Antoniadis		21
+Manial Palace and Museum		21
+Palace of Infante don Luis	Palace of Boadilla del Monte|Infante don Luis	4
+Palace of Khudáyár Khán	Khudáyár Khán
+Palacio de las Dueñas	Dueñas|Duenas Palace|Las Duenas	4
+Dalkeith Palace	Dalkeith House|Dalkeith	1
+Gulustan Palace	Gulustan	23
+Royal Palace of Pedralbes	Palau Reial de Pedralbes|Pedralbes Royal Palace	4
+Mostowski Palace	Mostowski	9
+Carthage Palace	Carthage	29
+Ajuria Enea		4
+El Mechouar Palace	El Mechouar
+Dar Jamai Museum	Dar Jamaï palace	27
+Palais des Rais	Rais Palace
+Palazzo Balbi, Venice	Palazzo Balbi	5
+Palais ideal		2
+Palazzo Skanderbeg	Palazzetto Scanderbeg	5
+Palazzo Comunale, San Gimignano	Municipal Palace|Palazzo Popolo|Town hall of San Gimignano|Palazzo Comunale	5
+Palazzo Sacchetti	Sacchetti Palace	5
+Palazzo Mancini		5
+Vilhena Palace	Palazzo Vilhena|Vilhena	26
+Panah Ali Khan's Palace	Panah Ali Khan's	23
+Partal Palace	Partal	4
+Palace of Ganja Khans	Ganja Khans	23
+Iavoloha Palace	Iavoloha
+Palazzo dei Giureconsulti		5
+Raghadan Palace	Raghadan
+Khawarnaq	Khwarnaq|Khawanaq	28
+Palace of Lausus	Lauseion|Lausus	7
+Palazzo Ruspoli	Ruspoli Palace	5
+Heydar Aliyev Palace	Heydar Aliyev	23
+Palais de la Nation	Palace of the Nation
+Auckland Castle	Bishop's Castle|Bishop's Palace|Auckland Palace	1
+Republican Palace, Baghdad	القصر الجمهوري|القصر الحكومي|Republican Palace	28
+Nicolau Lobato Presidential Palace	Nicolau Lobato Presidential
+Palazzo dell'Arengario	Palazzo dell'Arengario di Milano|Arengario	5
+Palazzo Marino		5
+Archiginnasio of Bologna	Palazzo dell'Archiginnasio|Archiginnasio di Bologna	5
+Ibrahim Pasha Palace	İbrahim Paşa Sarayı|Ibrahim Pasha	7
+Palazzo Falconieri		5
+Palazzo Thiene	Gallerie di Palazzo Thiene|Palazzo Thiene galleries	5
+Prinzessinnenpalais		3
+Palazzo Porto, Vicenza	Palazzo Porto	5
+Palazzo Farnese, Piacenza	Civic Museum, Piacenza|Municipal Museum, Piacenza|Musei Civici di Piacenza|Musei Civici, Palazzo Farnese|Museo Civico di Piacenza|Palazzo Farnese	5
+Palazzo Maffei Marescotti	Palace of the Vicariate	5
+Strömsholm Palace	Strömsholm	12
+Royal Palace of Mari	Palace of Zimri-Lim|Zimri-Lim Palace
+Dedinje Royal Compound	Royal Compound, Belgrade|Dedinje Royal Compound (Belgrade)|Dedinje Royal Compound of Belgrade
+Ulvsunda Castle		12
+Palazzo San Felice, Naples	Palazzo San Felice	5
+Palais Equitable		14
+Salzburg Residenz	Residenz Salzburg|Salzburger Residenz	14
+Blank Palace	Pałac Blanka|Blank	9
+Palazzo Altieri		5
+Palazzo Salimbeni		5
+Palazzo del Panormita		5
+Palazzo Marigliano, Naples	Palazzo Marigliano	5
+Palazzo Orsini di Gravina		5
+Catete Palace	Palácio do Catete|Catete	22
+Palazzo Valentini		5
+Kraton Kasepuhan	Old Cirebon palace|Palace Kasepuhan	19
+Royal Palace, Wrocław	Wrocław Palace	9
+Palazzo Ferro Fini		5
+Palazzo Giustinian Lolin	Palazzo Giustinian Lolin, Venice	5
+Palazzo Patriarcale		5
+Palais Toskana		14
+Sapieha Palace, Lviv	Sapieha Palace	15
+Gezirah Palace	Lutfallah Palace|Gezirah	21
+Friedrichstein Palace	Friedrichstein Castle|Friedrichstein	6
+Palace of Sardar	Sardar Palace in Erivan|Sardar
+Palazzo Cavalli		5
+Palazzo Venezia, Naples	Palazzo Venezia	5
+Palais Esterházy		14
+Kraton Kanoman		19
+Palais du Rhin		2
+Palazzo Doria d'Angri		5
+Priory Palace	Priory	6
+Hôtel Saint-Pol		2
+Villa of Maxentius	Maxentian villa|Villa Maxentii	5
+Jaganmohan Palace	Jaganmohan	10
+Palau Baró de Quadras	Palau del Baró de Quadras	4
+Manhyia Palace	Manhyia
+Mandarin's House		8
+Primăverii Palace	Casa Ceaușescu|Ceaușescu Mansion|Spring Palace|Primăveri Palace|Primăverii	18
+Palazzo Vermexio	Palazzo del Senato|Palazzo del Vermexio	5
+Galatas Palace	Galatas
+Reggia di Quisisana		5
+Shuvalov Palace	Naryshkin-Shuvalov Palace|Shuvalov	6
+Kraków Bishops Palace, Warsaw	Pałac Biskupów Krakowskich w Warszawie	9
+Kamenny Island Palace	Kamenny Island	6
+Royal Jewelry Museum		21
+Bemposta Palace	Palácio da Bemposta|Bemposta	11
+Episcopal Palace, Braga	Episcopal Palace of Braga	11
+Deutschhaus Mainz		3
+Primate's Palace, Warsaw	Primate's Palace	9
+Palace of the Four Winds	the Four Winds	9
+Sikandar Bagh	Secundra Bagh	10
+Palazzo Beneventano del Bosco		5
+Schönborn Palace	Schönborn	15,17
+Alexis Palace	Alexis	6
+Palace of the Popes in Viterbo	Palazzo dei Papi di Viterbo|the Popes in Viterbo	5
+Pazo de Raxoi	Palace of the Rajoy family|Pazo de Raxoi, Santiago|Palacio de Rajoy	4
+Palace of St. Michael and St. George	Old palace of Corfu|Palaia anaktora|St. Michael and St. George
+Brutti Mansion	Brutti Palace
+Casino di Villa Boncompagni Ludovisi	Casino dell'Aurora Ludovisi	5
+Cooch Behar Palace	Cooch Behar Rajbari|Victor Jubilee Palace|Cooch Behar	10
+Palazzo Biscari		5
+Kamieniec Ząbkowicki Palace	Pałac Marianny Orańskiej|Zamek w Kamieńcu Ząbkowickim|Kamieniec Ząbkowicki	9
+Shiv Niwas Palace	Shiv Niwas	10
+Palazzo di Spagna		5
+Tyresö Palace	Tyresö Castle|Tyresö slott|Tyresö	12
+Palais Auersperg		14
+Palacio de Villena		4
+Sakakini Palace	Sakakini	21
+Słobity Palace	Słobity	9
+Tipu Sultan's Summer Palace	Tipu Sultan’s Palace|Tipu Sultan's Summer	10
+Royal Palace, Porto-Novo	King Toffa's Palace|Royal Palace Museum
+Washington Place	Governor's Mansion
+Panch Mahal, Fatehpur Sikri	Badgir|Panch Mahal	10
+Melik Haykaz Palace	Palace of Hamza Sultan|Melik Haykaz	23
+Saltykov Mansion	Ficquelmont Palace	6
+Neermahal		10
+Baabda Palace	Baabda
+Ješua D. Salom Mansion
+Palazzo Baldassini		5
+Haji Gulular Palace	Hacı Qulular palace|Hajigulular palace|Hajiqulular's mansion|Haji Gulular	23
+Raduškevičius Palace	Raduškevičius	24
+Palazzo Branconio dell'Aquila		5
+Palazzo Bonaparte	Palazzo Misciattelli	5
+Casa Vasari, Arezzo	Casa Vasari	5
+Ducal Palace of Sassuolo	Palazzo Ducale	5
+Palazzo dei Dieci Savi		5
+Palazzo Grimani di Santa Maria Formosa		5
+Palazzo Bentivoglio, Bologna	Palazzo Bentivoglio	5
+Palazzo Mezzanotte	Italian Stock Exchange Palace	5
+Qasr-e-Fatima	Mohatta Palace
+Trieste City Hall		5
+Palace of Seyid Mirbabayev	Seyid Mirbabayev	23
+Palazzo dei Convertendi		5
+Tyszkiewicz Palace, Vilnius	Tiškevičiai Palace	24
+Palazzo Giustinian Persico		5
+Monplaisir Palace	Monplaisir	6
+Palazzo di Sangro di Casacalenda, Naples		5
+Palazzo delle Assicurazioni Generali, Florence	Palazzo delle Assicurazioni Generali	5
+Palazzo Bartolini Salimbeni		5
+Torre de la Parada		4
+Padmanabhapuram Palace	Kalkulam Palace|Padmanapuram palace|Padmanabhapuram	10
+Ca' Sagredo	Ca' Sagredo Hotel	5
+Casa dei Tre Oci, Venice	Casa dei Tre Oci	5
+Guanabara Palace	Palácio Guanabara|Guanabara	22
+Palacio de los Capitanes Generales	Museum of the city of Havana
+Necessidades Palace	Palace of Necessidades|Necessidades	11
+Palazzo Venier dei Leoni		5
+Tiradentes Palace	Palácio Tiradentes|Tiradentes	22
+Považský hrad		20
+Fountain House	Sheremetiev Palace	6
+Žofín Palace	Žofín	17
+Bey's Palace	Bey's
+Dar Hussein		29
+Hôtel de Soissons		2
+Domus Municipalis		11
+Kōkyū	dairi	16
+Episcopal Palace, Porto	Episcopal Palace of Porto	11
+Hartlebury Castle		1
+Shōren-in	Shoren'in|Shōren-in Temple	16
+Ducal Palace of Colorno	Reggia di Colorno	5
+Palazzo Magnani, Bologna	Palazzo Salem|Palazzo Magnani	5
+Palazzo Vidoni-Caffarelli		5
+Galleria Alberto Sordi		5
+Ephraim Palace	Museum Ephraim-Palais|Ephraim-Palais|Ephraim	3
+Kyū Shiba Rikyū Garden		16
+Palazzo Schio		5
+Prince Henry Palace	Humboldt University Berlin main building|Prince Henry	3
+Archbishop's Palace, Lima	Archbishop's Palace of Lima
+Ducal Palace of Vila Viçosa		11
+Sultan's Palace, Zanzibar	Palace Museum
+Royal Palace of Fez	Royal Palace of Fes|Dar al-Makhzen Fez	27
+Palazzo Papadopoli	Palazzo Coccina Tiepolo Papadopoli	5
+Johann Pálffy Palace	Johann Pálffy	20
+Palais Modena		14
+Palazzo Serra di Cassano		5
+Siak Sri Indrapura Palace	Siak Sri Indrapura	19
+Estaus Palace	Palácio dos Estaus|Estaus	11
+Cluj-Napoca Bánffy Palace	Cluj-Napoca Bánffy	18
+Helbling House	Helblinghaus	14
+Dar al-Horra	Palacio de Dar-Al-Horra	4
+Schloss Seehof		3
+Palazzo Chiablese		5
+Palazzo Canossa, Verona	Palazzo Canossa	5
+Palazzo Durazzo-Pallavicini	Durazzo Pallavicini Palace|Gio Agostino Balbi Palace	5
+Jaburu Palace	Palace of the Jabiru|Palacio do Jaburu|Jaburu	22
+Pustý hrad		20
+The Astana, Sarawak	The Astana
+Konya Ark
+Qasr-e Abunasr	Abu-Nasr Palace	13
+Ingelheim Imperial Palace	Imperial Palace Ingelheim|Ingelheim Imperial	3
+Axel Oxenstierna palace		12
+Likava Castle	Likava	20
+Mirbach Palace	Mirbach	20
+Palace of the Government Commission of Revenues and Treasury	Palace of the Ministry of Revenues and Treasury|the Government Commission of Revenues and Treasury	9
+Palazzo Firrao, Naples	Palazzo Firrao	5
+Palazzo Carafa della Spina		5
+Behistun Palace	Bisotun Palace|Bisotun Old Caravanserai|Behistun	13
+Palace of the Dukes of Braganza	the Dukes of Braganza	11
+Palazzo Pojana, Vicenza	Palazzo Poiana|Palazzo Pojana	5
+Chattar Manzil	Bari Chhatri Manzil|Chutter Manzil|Chuttur Munzil|Farhad Baksh|farhat baksh|Ferad Buksh Palace|Furruh Bukhsh	10
+Palace of Villahermosa	Palacio de Villahermosa, Madrid|Villahermosa	4
+Manwŏltae	Manwoldae
+Palazzo Bernardo Nani		5
+Palazzo Contarini delle Figure		5
+Khas Mahal		10
+Italian Court		17
+Nieborów Palace	Nieborów	9
+Seteais Palace	Tivoli Palácio de Seteais|Seteais	11
+Palazzo Orio Semitecolo Benzon		5
+Palazzo Salviati		5
+Palazzo Michiel del Brusà		5
+Palazzo Thiene Bonin Longare		5
+Palazzo della Carovana		5
+Łomnica Palace	Łomnica	9
+Palazzo Moro Lin		5
+Casa del Labrador		4
+Aliʻiōlani Hale
+Palazzo Montalto		5
+Alcázar of the Caliphs	Andalusian Alcazar of Cordoba|Alcázar of the Caliphs (Córdoba)	4
+Hazarduari Palace	Bara Kothi|Nizamat Kila|Hazarduari	10
+Drogosze Palace	Drogosze	9
+Palazzo Querini Benzon		5
+Palazzo Surian Bellotto		5
+A Coruña City Hall	Town Hall of A Coruña|A Coruña Town Hall	4
+Saffron Palace	Zaafarana palace|Saffron	21
+Pearl Palace	Kakh-e Shams|Morvarid Palace|Shams Palace|Kakh-e Morvarid|Pearl	13
+Confectioners Palace	Sugar Palace|Confectioners	9
+Palace of the Governors	PotG|El Palacio Real de Santa Fe|Palacio Real de Santa Fe|PRdSF|the Governors
+San José palace	Museo Urquiza|Palacio San Jose
+Palazzo del Giardino		5
+Palais Thurn und Taxis		3
+Monte di Pietà, Naples	Palazzo del Monte di Pietà (Naples)|Palazzo del Monte di Pietà|Palazzo of Monte di Pieta	5
+Machado de Castro National Museum	National Museum Machado de Castro|Museu Nacional de Machado de Castro	11
+Palazzo Modello		5
+Palazzo Grazioli	Палаццо Грациоли	5
+Palais Lascaris		2
+Palazzo Giusti, Venice	Palazzo Giusti	5
+Aspremont Summer Palace	Aspremont Palace|Aspremont Summer	20
+Palace of Poitiers	Le Palais|Poitiers	2
+Palacio del Infantado, Guadalajara	Palace of Infantado	4
+Palace of the King of Rome	the King of Rome	2
+Anhakkung	Anhak Palace
+Presidential Palace of Cape Verde	Palacio Presidencial|Palácio do Governo de Cabo Verde|Palácio Presidencial de Cabo Verde|Palais présidentiel de Praia|Palácio da Presidência da República
+Romanov Palace	Romanov
+Palace of the Marqués de Dos Aguas	Palau del Marqués de Dos Aigües|the Marqués de Dos Aguas	4
+Oatlands Palace	Oatlands	1
+Kneuterdijk Palace	rijksmonument 17626|Kneuterdijk
+Deutschmeister-Palais		14
+Palazzo Comitini		5
+Palazzo Poggi		5
+National Museum of Natural History, Malta	Muzew Nazzjonali ta' Storja Naturali|National Museum of Natural History	26
+Sapieha Palace, Vilnius	Sapieha Palace	24
+Presidential Palace, Tbilisi	Atoneli Palace|Atoneli Residence|Presidential Palace at Atoneli Street|Presidential Palace of Georgia|Orbeliani Palace
+Prince Amr Ibrahim Palace	Amr Ibrahim Palace|Prince Amr Ibrahim	21
+Palais Rohan, Bordeaux	palais Rohan	2
+Ivrea Town Hall	Palazzo di Città	5
+Palazzo Flangini, Venice		5
+Chihil Sutun	Hendaki Palace
+Rio Branco Palace	Palácio Rio Branco|Rio Branco	22
+Casa Fenoglio-Lafleur	Casa Fenoglio-La Fleur	5
+Ca' de Sass	Ca de Sass (Milan)	5
+Casa Manzoni	casa di Alessandro Manzoni|House Manzoni	5
+Casa dei Cavalieri di Rodi		5
+Collegio di Spagna	Palazzo del Collegio di Spagna	5
+Palazzo Aragona Gonzaga		5
+Palazzo Bellavite		5
+Palazzo Bernardo a San Polo	Palazzo Bernardo di Canal	5
+Palazzo di Bianca Cappello	Palace of Bianca Cappello	5
+Palácio do Grilo	Palácio dos Duques de Lafões	11
+Odd Fellows Mansion, Copenhagen	Odd Fellows Mansion
+Palace of Unity	Unity
+Biely Kameň		20
+Thirumalai Nayakkar Mahal	Tirumalai Nayaka Palace	10
+As-Salam Palace	Al Salam Palace|Camp Prosperity|FOB Prosperity|Forward Operating Base Prosperity|The Peace Palace|As-Salam	28
+National Palace, Addis Ababa	Jubilee Palace|National Palace
+Palace of Omurtag	Omurtag
+Palazzo Capponi Stampa		5
+Palazzo Sciarra	Palazzo Sciarra Colonna di Carbognano	5
+Herod's Palace	Herod's Palace at Jerusalem|Herod's
+San Michele a Ripa		5
+Palacio de los Vivero	Vivero Palace	4
+Palazzo Adoldo		5
+Palazzo Albrizzi		5
+Palazzo Ariani		5
+Palazzo Barbarigo Minotto		5
+Palazzo Gondi		5
+Palazzo Torlonia	Giraud-Torlonia|Palazzo Castellesi	5
+Tower-palace of Guevara		4
+Tyzenhauz Palace	Tyzenhaus Palace|Tyzenhauz	24
+Palazzo Fusconi-Pighini		5
+Palazzo Jacopo da Brescia		5
+Villa Borghese Pinciana		5
+Palazzo degli Elefanti		5
+Domus Severiana		5
+Palazzo Pazzi		5
+Palazzo di Parte Guelfa		5
+Palace of Domitian	Domitian	5
+National Museum of Costume		11
+Palazzo delle Scuole Palatine	Scuole Palatine	5
+Casa Panigarola	Panigarola|Casa dei Panigarola	5
+Palace of Cortés, Cuernavaca	Cortés, Cuernavaca
+Palazzo Gabrielli-Borromeo		5
+Palais Leuchtenberg	Leuchtenberg palace, Munich	3
+Palazzo Corner della Regina	Ca’ Corner della Regina	5
+Palácio dos Bandeirantes	Bandeirantes Palace	22
+Palazzo Ghisilardi Fava	Palazzo Fava - sede del Museo Civico Medievale|Palazzo Ghisilardi|Palazzo Ghislardi Fava	5
+Casino Mediceo di San Marco	Casino Mediceo	5
+Palazzo Pepoli Vecchio	Palazzo Pepoli	5
+Palazzo Prosperi-Sacrati	Palazzo Prosperi-Sacrati, Ferrara	5
+Palazzo Serbelloni		5
+Civic Aquarium of Milan	Acquario civico di Milano|Acquario di Milano	5
+Palazzo Malvezzi Campeggi, Bologna	Malvezzi-Campeggi Palace, Bologna, Italy|Palazzo Malvezzi Campeggi	5
+Alcázar Genil		4
+Pilica Castle		9
+Palais des papes of Sorgues		2
+Palazzo Davia Bargellini, Bologna	Bargellini palace|Davia Bargellini palace|palazzo Bargellini|palazzo Davia Bargellini	5
+Palazzo Fava, Bologna	Palazzo Fava a Bologna|Palazzo Fava-Ghisilieri|Palazzo Fava	5
+Garuda Palace	Eagle Palace|Istana Garuda|Garuda	19
+Presidential Palace, Bissau
+Presidential Palace, Zagreb
+Royal Palace of Carditello		5
+Palazzo del Provveditore
+Archbishop's Palace, Seville	Archbishop's Palace	4
+Palazzo D'Anna Viaro Martinengo Volpi di Misurata		5
+Palazzo Garzoni		5
+Palazzo d'Aquino di Caramanico, Naples		5
+Palazzo Zorzi Galeoni		5
+Palazzo Loredan in Campo Santo Stefano		5
+Heidecksburg		3
+Sondershausen Palace	Sondershausen	3
+Palazzo Civena		5
+Palacio de Torre Tagle	Torre Tagle Palace
+Amiri Diwan of Qatar	Amiri Diwan of the State of Qatar
+Neuenstein Castle	Schloss Neuenstein	3
+Schloss Wolfenbüttel	Castle of Wolfenbüttel	3
+Saheb Ettabaâ Palace	Palace of Saheb Ettabaâ|Saheb Ettabaâ	29
+Dar Ibn Abi Dhiaf		29
+Abbasid Palace	Abbasid	28
+Palazzo Alicorni		5
+Palazzo del Governatore, Parma	Palazzo del Governatore	5
+Faiz Mahal
+Palais Schönborn-Batthyány		14
+Przebendowski Palace	Przebendowski	9
+Wilhelm Palais	Wilhelmspalais	3
+Erbdrostenhof		3
+Hereditary Grand Ducal Palace	Erbgroßherzogliches Palais|Hereditary Grand Ducal	3
+Palazzo Erizzo Nani Mocenigo		5
+Palazzo d'Afflitto		5
+Palazzo Giusti	Palazzo Giusti del Giardino	5
+Palazzo Foscari Contarini		5
+Palazzo Giacomo Spinola		5
+Palazzo Lomellini-Doria Lamba	Palazzo Stefano Lomellini	5
+Palazzo Malipiero-Trevisan		5
+Toshhovli Palace	Toshhovli
+Santos Palace	Palacio Santos|Santos
+Palace of the Reich President	the Reich President	3
+Stockalper Palace	Old and New Stockalper Palace|Stockalper
+Ghislieri College		5
+Al-Faw Palace	Water Palace|Al-Faw	28
+Baroque Palace of Oradea	Baroque Palace in Oradea	18
+Palazzo Riso	Palazzo Belmonte Riso|RISO, Museo d’Arte Contemporanea della Sicilia	5
+Piratini Palace	Palácio Piratini e Bens Móveis e Integrados|Piratini	22
+Baroque Palace, Timișoara		18
+Palace of the Immacolatella, Naples	the Immacolatella, Naples	5
+Casina Vanvitelliana		5
+Palazzo Nicolosio Lomellino	Palazzo Podestà	5
+Madinat al-Zahira	Al-Madinat al-Zahira	4
+Palace of Coudenberg	Coudenberg Palace|Court of Brussels|Koudenberg Palace|Palace of Koudenberg|Coudenberg	30
+Belgramoni–Tacco Mansion	Belgramoni-Tacco Palace
+Bogdan Saray	Agios Nikolaos	7
+Bushy House		1
+Palazzo Caotorta-Angaran		5
+Palazzo Civran Grimani		5
+Palazzo Falier		5
+Palazzo Grimani Marcello	Palazzo Grimani Marcello, Venice	5
+Palazzo Loredan Cini		5
+Palazzo Querini Dubois		5
+Palazzo Trevisan Cappello		5
+Palace of the Countess of Lebrija	Palacio de la Condesa de Lebrija|the Countess of Lebrija	4
+Istana Besar	Johor Grand Palace
+Karol Poznański Palace	Karol Poznański's palace|Karol Poznański	9
+Juliusz Heinzl Palace	Juliusz Heinzl	9
+Amar Mahal Palace	Amar Mahal	10
+Palace of Eternal Longevity	Changle Gong|Changle Palace|Changlegong|Yong Shou Gong|Yongshou Gong|Yongshougong|Yude Gong|Yude Palace|Yudegong	8
+Kolagiri fortress
+Franz Schön's Palace	Franz Schöen's Palace|New Schöen's Palace|New Schön Palace in Sosnowiec|Franz Schön's	9
+Marywil		9
+San Gennaro dei Poveri		5
+Baqcheh Jooq Palace	Baghcheh Juq Palace|Baqcheh Jooq	13
+Faust House	Mladotovsky palace	17
+Palazzo Municipale of Ferrara	Town hall of Ferrara	5
+Wańkowicz Manor in Vialikaja Sliapianka	Manor of Wańkowicz family in Minsk
+Sun Palace	Kalat Palace|Maqbara-ye Nader|Qasr-e Khorshid|Sun	13
+Kresija Building	Kresija Palace
+Qasr al-'Ashiq		28
+Salm Palace	Salm Palace on Hradčany Square in Prague|Salm Palace on Hradčany Square Prague|Salmovský palác in Prague|Salmovský palác Prague|Salmovský palác|Salm	17
+Brzostowski Palace	Bžostovskiai Palace|Brzostowski	24
+Hari Niwas Palace	Hari Niwas	10
+Palazzo Fontana Rezzonico		5
+Palazzo Soranzo Van Axel		5
+Kondapalli Fort	Hill Fort and Ruined Palace|Kondapalli Kota|Kondapalli Quilla	10
+Lazarraga Palace	Lazarraga	4
+Phaya Thai Palace	Royal Phya Thai Palace|Phaya Thai	25
+Palace of the Dey	Dey Hussein Palace|Dey Palace|the Dey
+Palazzo Savorgnan		5
+Palazzo Cambiaso Pallavicini	Palazzo Pallavicini Cambiaso|Palazzo Agostino Pallavicino	5
+Palazzo Panciatichi, Florence	Palazzo Panciatichi	5
+Palazzo Piccolomini, Siena	Palazzo Piccolomini	5
+Palazzo Ravaschieri di Satriano		5
+Palazzo Regio		5
+Palazzo Sansedoni	Palazzo Sansedoni, Siena	5
+Kareng Ghar		10
+Hasmonean and Herodian royal winter palaces	Hasmonean royal winter palaces
+Chodkiewicz Palace, Vilnius	Chodkevičiai Palace	24
+Academy Palace	Academy House|Palace of the Academies|Academy	30
+Palazzo Civran		5
+Palazzo Muti	Palazzo del Re	5
+Palazzo Smith Mangilli Valmarana	Palace Smith Mangilli Valmarana	5
+Palazzo della Borsa, Naples	Palazzo della Borsa	5
+Palazzo Nonfinito		5
+Oru Palace	Oru
+Istana Darussalam
+Shirbudun Palace	Shirbudun
+Palazzo Michiel dalle Colonne, Venice		5
+Palazzo Sclafani		5
+Governor's Palace of Mogadishu
+Prinz-Albrecht-Palais		3
+Palazzo Albertoni Spinola		5
+Casa Rocca Piccola		26
+Palacio Chiarino
+Darbar Mahal
+Dar Bach Hamba		29
+Dar Ben Abdallah		29
+Dar El Bey		29
+Dar Othman		29
+Palace of the Borgias	the Borgias	4
+Royal Palace Complex of Kandy	Royal Palace of Kandy
+Huliheʻe Palace	Hikulani Hale|Huliheʻe
+Lithuanian Theater, Music and Cinema Museum		24
+Pac Palace, Warsaw		9
+Palazzo Testa		5
+Bardak Siah Palace	Bardak Siah	13
+Palazzo del Capitano del Popolo, Perugia	Palazzo del Capitano del Popolo	5
+Broletto, Pavia	Broletto	5
+Museo di Roma		5
+Palazzo Belimbau	Palazzo Antoniotto Cattaneo	5
+Palazzo Borromeo		5
+Palazzo Brandolin Rota		5
+Palazzo Buono		5
+Palazzo Budini Gattai		5
+Palazzo dello Strozzino		5
+Palazzo Bolognetti-Torlonia		5
+Palace of Laredo	Laredo	4
+Jahangiri Mahal		10
+Ca' Zenobio degli Armeni		5
+Palacio de la Diputación de Pontevedra		4
+Lotus Mahal	Lotus Mahal Pavilion	10
+Wa Naa's Palace	Naa Yiri|Wa Naa's
+Taj Palace	Crown Palace|Taj
+Dar el Bacha	Dar Al Basha	27
+Zagulba Presidential Residence	Zughulba	23
+Ibrahim Khalil Khan palace		23
+Casa Venier		5
+Biscay Foral Delegation Palace	Bizkaia Delegation Palace|Biscay Foral Delegation	4
+Palau Robert		4
+Palacio Valdés Theatre		4
+Palazzo Campanella o di Baldassarre Lomellini	Palazzo Baldassarre Lomellini|palazzo di Cristoforo Spinola	5
+Palazzo Barbarigo Nani Mocenigo		5
+Palazzo Barbaja, Naples		5
+Taj Mahal	Taj Mahal Palace	10
+Palazzo Cesi-Armellini		5
+Palazzo Corsini	Palazzo Corsini al Parione	5
+Palais Ludwig Ferdinand	Siemens Palais	3
+Palazzo Barbarigo della Terrazza		5
+Palazzo Albergati	Palazzo Albergati, Bologna	5
+Osteiner Hof		3
+Palácio do Freixo		11
+Morzin Palace	Morzin	17
+Palazzo Gabrielli-Mignanelli		5
+Palazzo Hercolani, Bologna	Palazzo Ercolani|Palazzo Hercolani	5
+Palazzo Núñez-Torlonia		5
+Laranjeiras Palace	Palácio das Laranjeiras|Palácio Laranjeiras|Laranjeiras	22
+Palazzo Pepoli Campogrande, Bologna	Palazzo Pepoli Nuovo (o Campogrande)|Palazzo Pepoli Campogrande	5
+Palazzo delle Assicurazioni Generali	Palazzo Venezia di Milano	5
+Palazzo Spinola di Pellicceria	Palazzo Spinola a Pellicceria	5
+Presidential Palace of Yemen	Presidential Palace (Yemen)
+Palazzo Mozzi	Museo Bardini	5
+Presidential Palace, Nicosia
+Building of the Baku City Executive Power	Building of Baku City Executive Power	23
+Kasbah Palace, Tangier	Dar Al Makhzen|Sultanate Palace|Dar el Makhzen (Tangier)	27
+Royal Palace	Royal
+Pac Palace	Pac	24
+Iranian Consulate, Yerevan
+Archbishop's Palace of Salvador	Palace of the Archbishops|Palácio Arquiepiscopal da Sé|Palácio Arquiepiscopal de Salvador|Palácio da Sé|Palácio do Arcebispado|Palácio do Arcebispado de Salvador|Sé da Bahia	22
+Fukiage Palace	Fukiage	16
+Ram Bagh Palace	Ram Bagh Mahal|Ram Bagh Palace, Amritsar|Rambagh Palace, Amritsar|Summer Palace of Maharaja Ranjit Singh|Ram Bagh	10
+Palazzo Pisani a San Stefano		5
+Dar El Monastiri		29
+Dar Daouletli		29
+Royal Villa of Durrës
+Episcopal Palace, Cordoba	Episcopal Palace of Cordoba|Palacio Episcopal	4
+Palazzo Boldù a San Felice		5
+Palazzo Correggio		5
+Palazzo Antonini, Udine	Palazzo Antonini	5
+Palais Erzherzog Ludwig Viktor	Palace of Ludwig Viktor	14
+Royal Palace of Tripoli
+Geunjeongjeon
+Heldburg Fortress		3
+Al-Maashiq Palace	Al-Maashiq
+Tonkin Palace	State Guest House|Tonkin
+Mayura Park	Mayura Garden|Mayura Water Palace|Taman Mayura	19
+Palazzo Falson		26
+Bishop's Palace, Kirkwall	Bishop's Palace	1
+Palazzo Serristori, Rome	Palazzo Serristori	5
+Spinola Palace, St Julian's	Spinola Palace	26
+Umayyad Palace	Umayyad
+Palazzo della Borsa	Genoa Stock Exchange	5
+Palazzo Rusticucci-Accoramboni		5
+Kraton Kacirebonan		19
+Palais Pálffy		14
+Palais Lanckoroński		14
+Pálffy Palace	Pálffy	20
+Palazzo Caravita di Sirignano		5
+Palazzo Carrega-Cataldi		5
+Palazzo Corvaja	Palazzo Corvaia|Corvaja Palace	5
+Palazzo Donà della Madoneta		5
+Palazzo Emo Diedo		5
+Palazzo Fenzi	Palazzo Marucelli-Fenzi	5
+Palazzo di Sangro		5
+Casa Cogollo	House of Palladio	5
+Palazzo Balbi Piovera Raggio	Palazzo Raggio|Palazzo Balbi Piovera Francesco	5
+Palazzo Doria	Palazzo Gio. Battista and Andrea Spinola|Palazzo Gio Battista Spinola	5
+Palazzo Giustiniani Businello	Palazzo Giustinian Businello	5
+Palazzo Lercari-Parodi		5
+Togh's Melikian Palace	Melikian Palace in Tugh|Tugh's Melikian Palace|Togh's Melikian	23
+Istana Melawati
+Palazzo Gradenigo		5
+Sanam Chandra Palace	Sanam Chandra	25
+Palais Lobkowitz, Vienna		14
+Palazzo Dalla Torre		5
+Palais Ephrussi		14
+Konstanty Zamoyski Palace	Zamoyski Palace|Konstanty Zamoyski	9
+Palacio Taranco
+Basheer Bagh Palace	Basheerbagh Palace|Bashirbagh Palace|Basheer Bagh	10
+Palace of Marivent	Marivent Palace|Marivent	4
+Palazzo Corner Gheltof		5
+Palazzo Correr Contarini Zorzi		5
+Likani Villa	Romanov Palace
+Palazzo Gottifredo	Great Houses|Le Case Grandi|Gottifredo Palace	5
+Scheibler Palace	Scheibler	9
+Palazzo Contarini-Sceriman, Venice	Palazzo Seriman ai Gesuiti	5
+Government Palace, Dili	Government Palace
+Palace of Eternal Spring	Changchun Gong|Changchun Palace|Changchungong|Yongning Palace|長春宮|Eternal Spring	8
+Grand Palais	Palais d'Expositions
+Ksar Saïd Palace	Ksar Saïd	29
+El Mouradia Palace	El Mouradia
+Palazzo Soranzo Piovene		5
+Palazzo Pesaro Papafava		5
+Palazzo Molin Querini		5
+Domus Mercatorum		5
+Dąbroszyn Palace	Tamsel|Dąbroszyn	3
+Sobański Palace, Warsaw	Sobański Palace in Warsaw	9
+Wielopolski Palace	Wielopolski Palace in Krakow|Wielopolski	9
+Palazzo Mocenigo Gambara		5
+Museo di Palazzo Mocenigo		5
+Ahmad Shahi Pavilion		13
+Hasht Behesht Palace	Hasht Behesht Palace (Tabriz)|Hasht Behesht	13
+Carthage Royal Palace	Zarrouk Palace|Carthage Royal	29
+Symonowicz Palace	Symonowicz	9
+Liechtenstein Palace	Liechtenstein|Liechtenstein Palace (Kampa Island, Prague)	17
+Hamhung Royal Villa
+Palazzo Gussoni Grimani Della Vida		5
+Palazzo Spannocchi	Palazzo Spannocchi, Siena	5
+Palazzo Trevisan Pisani		5
+Palazzo Vitturi		5
+Palazzo Zaguri		5
+Shigaraki Palace	Shigaraki	16
+Kilimanoor Palace	Kilimanoor	10
+Royal Palace of Valladolid	Valladolid Royal Palace	4
+Ducal Palace of Lerma	Lerma Ducal Palace	4
+Khadra Palace	Qubbat al-Khadra|Khadra
+Pazo de Lourizán	Pazo of Lourizán	4
+Palazzo Tolomei		5
+Palazzo Priuli Ruzzini Loredan	Palazzo Priuli Ruzzini	5
+The Presbytere
+Palace of Charles of Lorraine	Charles of Lorraine	30
+Collegio Borromeo	Almo Collegio Borromeo|Almo collegio Borromeo, Pavia (PV)	5
+Macau Government Headquarters		8
+Moti Bagh Palace	Moti Bagh	10
+Palace of the Dukes of Medinaceli	the Dukes of Medinaceli	4
+Plungė Manor		24
+Palazzo Clary		5
+Palazzo Foscari		5
+Palais de l'Alma		2
+Inquisitor's Palace	Il-Palazz tal-Inkwiżitur|Sacred Palace|Inquisitor's	26
+Mohamedia Palace	Mohamedia	29
+Palazzo Angelo Giovanni Spinola		5
+Palazzo Doria Spinola	Palazzo Antonio Doria	5
+Ducal Palace, Lucca		5
+Palazzo Massari		5
+Palazzo Partanna, Naples	Palazzo Partanna	5
+Orvieto and the popes	Palazzo Soliano o dei Papi	5
+Palazzo Turchi di Bagno	Palazzo Turchi di Bagno (Ferrara)	5
+Pedro Ernesto Palace	Pedro Ernesto	22
+Mirza-Charbagh Residence	Mirza-Charbagh Palace
+Stadhouderlijk Hof	Stadhouder Palace
+Palace of the Dukes of Lorraine	the Dukes of Lorraine	2
+Istana Darul Hana	Istana Lama
+Palacio de Santa Cruz	Santa Cruz Palace	4
+Palais Lieben-Auspitz		14
+Palais Rasumofsky		14
+Centre de musique romantique française	Palazzetto Bru Zane	5
+Dar Hammuda Pasha	Dar Chahed|Dar Hammouda Pacha	29
+Dar Lasram		29
+Brejoeira Palace	Brejoeira	11
+Royal Palace of Ugarit
+Bagh-e Bala Palace	Bagh-e Bala
+Casa Padellàs	Padellàs's House	4
+Palacio de Fomento		4
+Lubomirski Palace, Warsaw		9
+Ducal Palace of Guastalla		5
+Palazzo della Credenza		5
+Palazzo Giusiana		5
+Habsburg Palace, Cieszyn	Cieszyn Habsburg Palace|Hunting palace of the Habsburgs in Cieszyn	9
+Palazzo Giustinian Pesaro		5
+Hof van Savoye		30
+Royal Palace of Évora	Palácio de Dom Manuel|Paços de Évora (restos)	11
+City Hall of Tilburg	Palace-Council House|Paleis-Raadhuis
+Casa del Cordón, Vitoria-Gasteiz	House of Cordon	4
+Ca' Tron		5
+Castello Cova	Palazzo Viviani Cova	5
+Palazzo Barzizza		5
+Palazzo Bevilacqua-Costabili	Palazzo Bevilacqua-Costabili, Ferrara	5
+Palazzo Bollani Erizzo		5
+Palazzo Borgherini-Rosselli del Turco		5
+Palazzo Brentani		5
+Palazzo Calbo Crotta		5
+Palazzo Capponi-Covoni		5
+Palazzo Carminati, Milan	Palazzo Carminati	5
+Palazzo Sormani	Palazzo Sormani Andreani	5
+Palazzo Zuccari, Florence	Palazzo Zuccari	5
+Palazzo D'Arco, Mantua	Fondazione d'Arco|Museo di Palazzo d'Arco|Palazzo d'Arco	5
+Palazzo Anguissola Antona Traversi	Palazzo Anguissola	5
+Kuthiramalika	Kuthira Malika	10
+Guenete Leul Palace	Guenete Leul
+Ca' Giustinian		5
+Gorkha Palace	Ghorkha Palace|Gorkha
+Palazzo Barberini ai Giubbonari		5
+Palazzo del Governatore di Borgo		5
+Buçaco Palace	Palace Hotel do Bussaco|Palace Hotel of Bussaco|Buçaco	11
+Buhaira Gardens	Palacio y jardines de la Buhaira	4
+Palazzo Cornazzani		5
+Palace of Sultan Mas'ud III	Sultan Mas'ud III
+Palazzo Lante	Palazzo Medici Lante (Rome)
+Hasani Palace	Hasani	28
+Bishop's Palace	Bishop's|Bishop's Palace (Galveston, Texas)
+Palace of Albéniz	Palacete Albéniz|Palauet Albéniz|Albéniz	4
+Palazzetto dei Nobili		5
+Palazzi Mocenigo		5
+Palazzina Marfisa d'Este	Palazzina di Marfisa d'Este|Palazzina of Marfisa d’Este	5
+Palazzo Agostini, Pisa	Palazzo Agostini	5
+Palazzo Ambrogio Di Negro	Palazzo Ambrogio De Nigro|Palazzo De Nigro Ambrogio	5
+Palazzo Barbieri		5
+Ducal Palace of Parma	Palazzo Ducale	5
+FAO Headquarters	Palazzo FAO	5
+Palazzo Mengarini		5
+Palace of the Patriarchate, Sremski Karlovci	The Patriarchate Court, Sremski Karlovci|the Patriarchate, Sremski Karlovci
+Palazzo della Banca Lombarda		5
+Rajwada	Rajwada palace	10
+Palazzo Molina, Venice	Palace of Two Towers|Palazzo Molina	5
+Palazzo Molin del Cuoridoro	Palazzo Molin del Cuoridoro (Venice)	5
+Palazzo Nainer		5
+Palazzo della Banca Commerciale Italiana		5
+Zafar Mahal		10
+Palazzo Saporiti		5
+Magazzini Bonomi		5
+Palais Porcia		3
+Palazzo Mattei Caetani	Palazzo Mattei Caetani (Rome)|Palazzo Caetani	5
+Republican Palace, Khartoum	Presidential Palace, Khartoum|Presidential Palace in Khartoum
+Palacio de Sobrellano		4
+Palazzo Valguarnera-Gangi	Palazzo Gangi	5
+Casa Guazzoni		5
+Palazzo Aldrovandi, Bologna	Palazzo Montanari|Palazzo Montanari Aldrovandi|Palazzo Aldrovandi	5
+Palazzo Felicini, Bologna	Casa Calzolari|Palazzo Calzolari|Palazzo Felicini poi Fibbia|Palazzo Felicini poi Pallavicini Fibbia|Palazzo Felicini	5
+Palazzo dei Consoli		5
+Presidential Palace, São Tomé	Palácio do Governo de São Tomé|Palácio do Povo|Presidential Palace of São Tomé e Príncipe
+Estoi Palace	Palácio de Estói|Estoi	11
+Campo das Princesas Palace	Palácio do Campo das Princesas|Campo das Princesas	22
+Itamaraty Palace	Itamaraty Palace (Rio de Janeiro)|Palácio do Itamaraty|Palácio Itamaraty|Palace of Itamaraty|Itamaraty	22
+Town Hall of Porto Alegre	Paço dos Açorianos|Paço Municipal de Porto Alegre	22
+Prinz-Carl-Palais	D-1-62-000-3536 in München	3
+Palazzo Meroni	Corso di Porta Romana 2	5
+Palazzo Fantuzzi, Bologna	palazzo Fantuzzi	5
+Presidential Office Building, Tirana	Presidential Palace of Tirana
+Presidential Palace, Ashgabat	Presidential Palace of Turkmenistan
+Palazzo Mezzabarba		5
+Presidential Palace Historical Site	Ho Chi Minh House
+Radziejowice Castle	Radziejowice Palace	9
+Palazzo Malvezzi de' Medici		5
+Presidential Palace, Naypyidaw
+Palazzo del Credito Italiano		5
+Palace Carminali Bottigella		5
+Palazzo Taverna, Rome		5
+Palazzo Torfanini, Bologna	Palazzo Torfanini|Palazzo Torfanini, poi Zucchini Solimei|Palazzo Zucchini Solimei	5
+Palazzo Isolani, Bologna	Palazzo Isolani	5
+Palazzo Bolognini Amorini Salina	Palazzo Bolognini Amorini|Palazzo Salina Amorini Bolognini	5
+Palazzo Caprara, Bologna	Palazzo Montpensier|sede della Prefettura|Palazzo Caprara	5
+Palazzo Grassi, Bologna	Palazzo Grassi	5
+Palazzo del Podestà, Mantua	Palazzo del Broletto|Palazzo del Podestà	5
+Al-Sakhir Palace	Al-Sakhir
+Hayreddin Palace	Palace of Kheireddine|Hayreddin	29
+Ōmi Ōtsu Palace	Ōmi Ōtsu	16
+Palacio de Pimentel		4
+Krzysztofory Palace	Krzysztofory	9
+Natore Rajbari
+Archduke Joseph's Palace	József főhercegi palota|Archduke Joseph's
+Purani Haveli		10
+Palazzo Costaguti		5
+Dar Hassan Pacha
+Palace of Venice, Istanbul	Venetian Palace|Venice, Istanbul	7
+Villa Marlia	Villa Pecci-Blunt|Villa Reale di Marlia	5
+Royal Palace of Casablanca
+Archbishop's Palace of Toledo	Palacio Arzobispal, Toledo	4
+Princess Khadija Palace	Princess Khadija	21
+Old Palace, Canterbury	The Old Palace|The Archbishop's Palace|The Archbishop's Palace or the Old Palace	1
+Vojković palace, Zagreb	Oršić-Rauch Palace|Vojković Palace
+Palazzetto da Lezze		5
+Palazzo Contarini Pisani		5
+Palazzo Corner Contarini dei Cavalli		5
+Palazzo Curti Valmarana		5
+Palazzo Morosini Brandolin		5
+Palazzo Ruzzini		5
+Palazzo Tiepoletto	Palazzo Soranzo Pisani	5
+Palazzo Tiepolo Passi		5
+Palazzo Ricca, Naples	Palazzo Ricca	5
+Palazzo Guelfi		5
+Governor's Palace, Rhodes
+Erlacherhof
+Herzog-Max-Palais		3
+Palais Clam-Gallas		14
+Bishop's Palace, Novi Sad	Vladičanski dvor (Novi Sad)
+Paradiso sul mare		5
+Palazzo Nani		5
+Palazzo Ducezio	Town hall of Noto	5
+The Ice House	ice palace	6
+Kien Trung Palace	Kien Trung
+Iburg Castle		3
+Khaznadar Palace	Palace of Khaznadar|Khaznadar	29
+Dar Caïd Nessim Samama		29
+Palazzo Paradiso		5
+Palazzo Genovese, Venice		5
+Palazzo Pretorio, Cividale del Friuli	Palazzo Pretorio	5
+Palazzo Roverella, Ferrara	Palazzo Roverella-Magnanini	5
+Seiyun Palace	Sultan al-Kathiri Palace|Kathiri Palace|Seiyun
+Bishop's Palace, Vršac	Bishop's Palace|Bishop's Palace in Vršac
+Archbishop's Palace, Trondheim
+Tansen Durbar	Palpa Durbar & Museum|Palpa Palace|Tansen Darbar|Tansen Palace
+Schloss Dyck	Castle Dyck	3
+Palazzo Contrari		5
+Palazzo Benzi Zecchini, Venice	Palazzo Benzi Zecchini	5
+Palazzo Botta Adorno	Palazzo Botta	5
+Dar Aziza	Cenine
+Casa Ferrario		5
+Palazzo del Comune, Parma	Palazzo del Comune	5
+Palazzo Cusani, Parma		5
+Ellingen Residence		3
+King Narai's Palace	King Narai's	25
+Episcopal Palace, Vienna		14
+Maru-Aten		21
+Palazzo dei Trecento		5
+Janasz Palace	Janasz	9
+Palais Hoyos		14
+Széki Palace, Cluj-Napoca	Szeky Palace	18
+Palazzo Giordano a Via Medina, Naples		5
+Palazzo Cassoli – Tirelli		5
+Palazzo Cattaneo-Adorno	palazzo Lazzaro e Giacomo Spinola	5
+Palazzo Cipriano Pallavicini	Palazzo di Cipriano Pallavicini	5
+Ducal Palace of Pesaro		5
+Palazzo Duodo		5
+Palazzo Erizzo a San Martino	Palazzo Erizzo	5
+Palazzo Estense		5
+Palace of the Bank of Italy	Palazzo della Banca d'Italia|Palace of Bank of Italy|the Bank of Italy	5
+Palazzo della Questura, Naples		5
+Palazzo di Riserva	Palazzo delle Poste|Palazzo della Riserva	5
+Bellevue Palace, Kassel	Schloss Bellevue|Palais Bellevue|Bellevue Palace	3
+Palace of the Counts of Azambuja	the Counts of Azambuja	11
+Palazzo dell'Arengo		5
+Palais am Festungsgraben		3
+Palazzo Gerolamo Grimaldi	Palazzo della Meridiana|Palazzo di Gerolamo Grimaldi	5
+Palazzo Giacomo Lomellini	Palazzo Giacomo Patrone Lomellini	5
+Palazzo Ghini		5
+Palazzo Giustinian Recanati		5
+Palazzo Lanfranchi, Pisa	Palazzo Lanfranchi	5
+Palazzo Latilla, Naples		5
+Palazzo Leone da Perego	Palace Leone da Perego	5
+Babolovo Palace	Babolovo	6
+Pella Palace	Pella	6
+Istana Bukit Serene	Bukit Serene Palace
+Bieliński Palace, Otwock Wielki	Bieliński Palace|Jezierski Palace|Palace in Otwock Wielki|Bieliński Palace in Otwock Wielki	9
+Wilhelm Ellis Rau Palace	Wilhelm Ellis Rau	9
+Palazzo Malipiero		5
+Palais Niederösterreich		14
+Bassenheimer Hof		3
+Palais Strousberg		3
+Cluj County Prefecture		18
+Palazzo del Monte di Pietà		5
+Northern Palace	Armana Palace|North Palace|Northern	21
+Palacio de Buenavista	Palacio de los Condes de Buenavista	4
+Kazanowski Palace	Kazanowski	9
+Zamoyski Palace, Warsaw	Zamoyski Palace	9
+Palace of the Minister of Treasury	Minister of Treasury Palace in Warsaw|the Minister of Treasury	9
+Theobalds House	Theobalds Palace|Theobalds Park College|Theobalds Park Hotel	1
+Dauerbach Palace	Dauerbach Palace, Timișoara|Dauerbach	18
+Deeg Palace	Deeg Bhawans (N-RJ-133)|Jal Mahal, Deeg|Water Palaces, Deeg|Deeg	10
+Palazzo Dandolo Paolucci		5
+Palazzo Manganelli, Catania		5
+Paszkówka Palace	Paszkówka	9
+Minor Radvilos Palace	Minor Radvilos	24
+Palazzo Martelli	Casa Martelli|Museo de Casa Martelli|Museo de Palazzo Martelli	5
+Arundel House	IISS	1
+Sobański Palace	Guzow Palace|Sobański	9
+Palazzo Interiano Pallavicini	Palazzo Paolo e Niccolò Interiano	5
+Palazzo Donà Giovannelli		5
+Palace of Earthly Honour	Wan'an Gong|Wan'an Palace|Wan'angong|Yikun Gong|Yikun Palace|Yikungong|翊坤宮|Earthly Honour	8
+Palazzo Hercolani		5
+Palazzo Stampa di Soncino, Milan	Palazzo Stampa di Soncino	5
+Prandau-Normann Castle
+Sikorski Palace	Sikorski	9
+Sa Pathum Palace	Sa Pathum	25
+Landshut Residence		3
+Montelupi Palace	Montelupi	9
+Michler's Palace	Michler Palace|Michler's	9
+Stillfried Castle		9
+Ernst Schön Palace	Ernest Schön Palace in Sosnowiec|Ernst Schön	9
+Michna Palace	Tyrš House|Tyršův dům|Michna	17
+Schaezlerpalais	Schaezler palace	3
+House of Vizarrón	Casa Vizarrón (El Puerto de Santa María)	4
+Casa de las Sirenas		4
+Hill Fort Palace	Ritz Hotel|Hill Fort	10
+Cuarto Real de Santo Domingo		4
+Safi Abad Palace	Safiabad Palace|Safiabad Mansion|Safi Abad	13
+Ruby Palace	Yaghut Palace|Ruby	13
+Palacio de Aguirre		4
+Dean's Palace, Warsaw	Dziekania Palace in Warsaw	9
+Schebek Palace	Schebek	17
+Ducal Palace of Gandia		4
+Goldstein Palace	Goldstein	9
+Gravisi–Barbabianca Mansion	Gravisi-Barbabianca Palace
+Gruber Mansion	Gruber Palace
+Buenos Aires City Hall	Municipal Palace of Buenos Aires
+Palazzo Soranzo Cappello		5
+Palazzo Tantucci	Palazzo Tantucci, Siena	5
+Episcopal Palace, Fiesole	palazzo vescovile|Episcopal Palace of Fiesole|Episcopal Palace	5
+Palazzo dei Vescovi a San Miniato al Monte	palazzo dei Vescovi of San Miniato al Monte	5
+Kurozwęki Palace	Kurozwęki|Kurozwęki Castle	9
+White House, Warsaw	White House in Łazienki	9
+Palazzo Spinola Gambaro	Palazzo Pantaleo Spinola	5
+Palazzo Pignatelli di Monteleone, Naples		5
+Palazzo Pretorio, Prato	Palazzo Pretorio	5
+Palazzo Sanvitale		5
+Villa Ocampo	Residencia de Victoria Ocampo
+National Palace of Culture, Managua	National Palace of Culture|Palace of Culture|National Palace
+Castle of Zafra	Parador de Zafra|Dukes of Feria Palace	4
+Varadis Palace	Varadis	25
+Curtea Nouă	Curtea Arsă|New Court	18
+Shakthan Thampuran Palace	Sakthan Thampuran Palace|Shakthan Thampuran	10
+Antoniny Palace	Antoniny	15
+Palazzo dell'Arsenale	Palazzo dell'ex Arsenale	5
+Palace of King Bell	Palace of the Kings Bell|King Bell
+Lopacinskiai Palace	Łopaciński Palace in Vilnius|Lopacinskiai	24
+Abramowicz Palace	Abramavičiai Palace|Abramowicz	24
+Windsor Palace	Windsor	25
+Namak Haram Deorhi	Jafarganj Deorhi|palace of Mir Jafar	10
+Palace of Duques de Pastrana	Duques de Pastrana	4
+Palace of Earthly Tranquility	Zhonggong|Zhong Gong|Kun ning Gong|Kunning Gong|Kunninggong|中宮|坤寧宮|Earthly Tranquility	8
+Palace of Parcent	Parcent	4
+Palace of Yashbak	Palace of Qawsun|Qasr Yashbak|Yashbak	21
+Palacio de los Guzmanes		4
+Beržėnai Manor		24
+Palazzo Gritti		5
+Palazzo Mastelli del Cammello	Palazzo del Cammello|Palazzo Mastelli	5
+Palazzo Pfanner		5
+Ramalhão Palace	Paço Real do Ramalhão|Palácio do Ramalhão|Palácio e Quinta do Ramalhão|Ramalhão	11
+Palazzo del Seminario dei Chierici	Seminario dei Chierici	5
+Palazzo Aldobrandeschi		5
+Palazzo dell'Antella		5
+Palais de France, Istanbul	Palais de France	7
+Istana Kota Manggalela
+Palazzo delle Poste, Naples		5
+Palácio de Lahane
+Palazzo Zorzi Bon		5
+Al-Saqqa House	Qaṣr al-Saqqā|Bayt al-Saqqā
+Jodha Bai Mahal	Jodhbai Mahal|Shabistan-i-Iqbal|Jodhbai's Palace|Jodh Bai Mahal|Jodhabai Mahal	10
+Palazzo Giugni		5
+Palais Porcia, Vienna	Palais Porcia	14
+Palais Schey von Koromla		14
+Palais Wittgenstein		3
+Castelmur Castle
+Owińska Palace	Palace in Owińska|Owińska	9
+Dar al-Sultan
+Dar Al Jaziri		29
+Dar Ben Achour		29
+Dar El Haddad		29
+Palacio de Campo Real	Palacio de Camporreal	4
+Museo Claudio Faina	Palazzo Faina	5
+Neumann Palace	Neumann	18
+Nikšić Royal Palace	Nikšić Royal
+Palazzo Primoli		5
+Episcopal Palace, Ivrea	Palazzo del Vescovado	5
+Khosrow Palace	Khosrow Mansion (Qasr-e Shirin)|Khosrow	13
+Prag Mahal		10
+De Reus Palace	Šuazeliai Palace|De Reus	24
+Institute of Valencia de Don Juan	Instituto Valencia of Don Juan	4
+Palazzo Cappello Layard	Ca Cappello	5
+Palais Besenval	Besenval Palace
+Czartoryski Palace	Czartoryski	9,14
+Casa Fontana-Silvestri		5
+Palazzo Bentivoglio, Ferrara		5
+Palazzo Branciforte, Palermo	Palazzo Branciforte	5
+Palazzo Canacci, Florence		5
+Palazzo Rosselli del Turco		5
+Palazzo Serristori, Oltrarno		5
+Palazzo del Collegio Puteano		5
+Palazzo Torrigiani Del Nero		5
+Palazzo Isnello		5
+Salles des Croisades	Salle des Croisades	2
+Kowdiar Palace	Kowdiar	10
+Palazzo degli Alessandri, Florence		5
+Fetta di Polenta	Casa Scaccabarozzi	5
+Akbari Mahal		10
+Badshahi Haveli		10
+Tahirid Palace	Tahirid
+Al Zaqura Building		28
+Tribhuvan Sadan
+Gbewaa Palace	Gbewaa
+Palazzo Pallavicini at Via San Felice	Palazzo Pallavicini|Palazzo Pallavacini at Via San Felice|Palazzo Pallavicini già Alamandini	5
+Ksar Nalut	Castle Nalut
+Palace of marqués de Miraflores	Palace de Miraflores|marqués de Miraflores	4
+Palazzo Minerbetti		5
+Samteling Palace	Samteling
+Sher Garhi Palace	Sher Garhi	10
+New Palace, Kolhapur	Lakshmi Vilas Palace, Kolhapur	10
+Sisodiya Rani Bagh		10
+Snagov Palace	Snagov	18
+Palazzo Dugnani		5
+Palazzo Frescobaldi, Florence		5
+Palazzo Gonzaga-Acerbi		5
+Palazzo Maccarani Stati		5
+Villa Barbarigo, Noventa Vicentina	Villa Barbarigo	5
+Palazzo del Circolo dell'Unione	Palazzo della Commenda di Castiglione	5
+Palazzo Trinci		5
+Xianyang Palace	Xianyang	8
+Niavaran Palace	Niavaran Mansion|Niavaran Exclusive Palace|Niavaran Private Palace|Niavaran	13
+Bettencourt Palace	Palacio Bettencourt|Bettencourt	11
+Radwaniyah Palace	Radwaniyah	28
+Palazzo dell'Annunziata		5
+Palazzo dell'Università, Catania	Palazzo dell'Università	5
+Milan Courthouse	Palazzo di Giustizia|Tribunale di Milano	5
+Palazzo Massimo Istoriato		5
+Palazzo di San Clemente		5
+Castle of La Suda	Castell de la Suda	4
+Anchieta Palace	Palácio Anchieta|Anchieta	22
+Bosch Palace	US Embassy in Argentina|Bosch
+Ducal Palace of Pastrana	Palace of Duke of Pastrana	4
+Palace of Bermejillo	Palacio de Bermejillo|Bermejillo	4
+Istituto agronomico per l'oltremare		5
+Palazzo Santucci		5
+Palazzo De Felice		5
+Palazzo dei Priori, Volterra	Palazzo dei Priori	5
+Palazzo Pucci, Florence	Palazzo Pucci	5
+Palazzo Bartolini-Torrigiani	Bartolini-Torrigiani Palace	5
+Presidential Palace, Conakry	Presidential Palace
+Palazzo Legnani Pizzardo, Bologna	Palazzo Legnani poi Pizzardi|Palazzo Legnani-Pizzardi|Palazzo Pizzardi	5
+Palazzo Ranuzzi	Palazzo Ruini|Palazzo di Giustizia|Palazzo Baciocchi|Palazzo Ranuzzi Baciocchi|Palazzo Ranuzzi, Bologna	5
+Palazzina Reale delle Cascine		5
+Palazzo Orlandini del Beccuto		5
+Arengario		5
+Palace of the Public Ministry	Antigo Palácio do Governo (Forte Apache)|the Public Ministry	22
+Palácio dos Condes de Castro Guimarães	Condes de Castro Guimarães Palace	11
+Palais Rothschild		14
+Acquario Romano		5
+Palazzo Bolchini		5
+Palazzo Broggi	Palazzo delle Poste|Palazzo della Borsa vecchia	5
+Presidential Palace of Honduras
+Palazzo Ginori	Palazzo Ginori, Florence	5
+Palazzo Zambeccari		5
+Al Baraka Palace	Beit Al Baraka|Bait Al Baraka|Bait Al Baraka Al Amer|Bait Al Barakah|Bait Al Barakah Palace|Bait Al Barakah Royal Palace|Bait al-Baraka Palace|Bait al-Baraka Royal Palace|Beit Al Barakah Palace
+Menelik Palace	Imperial Palace, Addis Ababa|Menelik
+Dar Jouini		29
+Camposagrado Palace	Camposagrado	4
+Naniwa Nagara-Toyosaki Palace	Former Naniwa Palace|Naniwa Nagara-Toyosaki	16
+Velthusen Palace	Velthusen Palace in Szczecin|Velthusen	9
+Mańkowski Palace	Mańkowski Palace in Kraków|Mańkowski	9
+Tahra Palace	Tahra	21
+Al-Rehab Palace	Al-Rehab	28
+Abdellia Palace	Palace Abdellia|Abdellia	29
+Dar Belhouane		29
+Dar El Cherif	Dar Echérif	29
+Palazzo dell'Aeronautica	Palazzo Aeronautica, Rome	5
+Jamai Palace	El-Jamai Palace|Jamai	27
+Istana Bandar
+Palazzo Marcello dei Leoni		5
+Palazzo Priuli Bon		5
+Sarny Palace	Sarny	9
+Palais Chotek		14
+Palazzo Ajutamicristo		5
+Palais Epstein		14
+Palazzo Giovanelli		5
+Thevally Palace	Thevally	10
+Episcopal Palace, Strasbourg		2
+Wittelsbacher Palais	Wittelsbacher Palace	3
+Gnecco Palace	Palace of Gnecco|Gnecco	29
+Burgk Castle		3
+Palazzo Pretorio, Lucca		5
+Schloss Wolfegg		3
+Electoral Palace, Amberg	Electoral Palace	3
+Palace of Prolonging Happiness	Chang Shou Gong|Changshougong|Palace of Long Happiness|Yan Qi Gong|Yan xi Gong|Yanqigong|Yanxigong|延禧宫|Yanxi Palace	8
+Hildburghausen Castle		3
+Dar Balma		29
+Schloss Philippsburg	Kurfürstliche Residenz in Ehrenbreitstein	3
+Dar Bayram		29
+Otford Palace	Otford Castle|Otford	1
+Admiralty House	Casa Miari|Palazzo Don Raimondo|Admiralty House (Valletta)	26
+Sibyllenort Palace	Sybillenort Castle|Sibyllenort	9
+Dar Djaït		29
+Koropets Palace	Koropets	15
+Palazzo Rovito		5
+Parma Courthouse	Palazzo del Tribunale|Palazzo di Giustizia di Parma	5
+Abd al-Hadi Palace	Qasr Abd al-Hadi|Abd al-Hadi
+Bhubing Palace	Bhubing	25
+Bishop's Palace, Wells	The Bishop's Palace and Bishop's House|The Bishop's Palace and Gardens	1
+Palazzo Bellisomi Vistarino		5
+Palazzo Benedetti a Santa Sofia, Venice	Palazzo Benedetti a Santa Sofia	5
+Palace of the Count of Flanders	Hôtel de Templeuve|the Count of Flanders	30
+Hotel Bristol Palace	Hotel Bristol	5
+National Youth and Children's Palace	National Youth Palace|National Palace of Students and Youth|National Palace|National Youth and Children's
+Palace of the Bishops of Castres	Palais épiscopal de Castres|the Bishops of Castres	2
+Spinola Palace, Valletta	Spinola House|Spinola Palace	26
+Fortuny Museum	Palazzo Fortuny|Museo Fortuny	5
+Palazzo Sangiorgi		5
+Palais Bartolotti-Partenfeld		14
+Palais Albert Rothschild		14
+Palazzo Cutò		5
+Palazzo Campanella	Palazzo Tommaso Campanella	5
+Palazzo Cassoli		5
+Palazzo Chigi alla Postierla	Palazzo Chigi alla Postierla, Siena	5
+Palazzo Chigi of Ariccia		5
+Palazzo Clemente della Rovere		5
+Palazzo Cocchi-Serristori		5
+Palazzo Cosmo Centurione		5
+Palazzo Datini		5
+Palazzo del Popolo, Todi	Palazzo del Popolo	5
+Palazzo delle Poste, Catania		5
+Palazzo delle Poste, Grosseto	Palazzo delle Poste	5
+Palazzo di Ludovico di Bux a via Nilo, Naples		5
+Palace of Theodoric	Theodoric	5
+Fanshawe Palace	Fanshawe	9
+Palais Erdődy	Palais Esterházy|Palais Erdödy-Fürstenberg	14
+Palazzo Gio Battista Grimaldi		5
+Palazzo Giorgio Spinola	Palazzo Spinola Giorgio	5
+Palazzo Giorgio Centurione	Palazzo Centurione Cambiaso|Palazzo Centurione Giorgio	5
+Palazzo Liviano		5
+Palazzo Maldura		5
+Deschan Palace	Deschan Palace in Timișoara|Deschan	18
+Ducal Palace of Rivalta	Reggia di Rivalta	5
+Zangla Monastery	Zangla Fort|Zangla Khar	10
+Small Nicholas Palace	Small Nicholas	6
+Widow's Palace, Plön	Johannisstraße 1 (Plön)|Witwenpalais (Plön)	3
+Saranrom Palace	Saranrom	25
+Resursa Obywatelska Palace	Resursa Obywatelska	9
+Węgierki Palace	Węgierki	9
+Bieganowo Palace	Bieganowo	9
+Klai Kangwon Palace	Klai Kangwon	25
+Biscainhos Museum	Palácio dos Biscainhos	11
+Dubara Palace	Dubara	21
+Palazzo del Touring Club Italiano	Palazzo Touring|Radisson Collection Palazzo Touring Club	5
+Maraslis House	Maraslis's House	15
+St Davids Bishop's Palace	Bishop's Palace, St Davids|St Davids Bishop's	1
+Palazzo Mazzetti		5
+Palazzo Vecchio de' Medici, Pisa	Palazzo Vecchio de’ Medici	5
+Mystki Palace	Mystki	9
+Shey Monastery		10
+Aina Mahal	Palace of Mirrors	10
+Amir Alin Aq Palace	Amir Alin Aq	21
+Artuklu Palace	Artukid Palace|Artuqid Palace|Artuklu	7
+Ca Bembo	Palazzo Marcello Sangiantoffetti	5
+Daria Daulat Bagh		10
+Këlcyrë Castle
+Shahi Qila, Burhanpur
+Genčić Family House	Genčić`s family house|Genčić Family House (Belgrade)|Genčić Family House in Belgrade
+Bang Khun Phrom Palace	Bang Khun Phrom	25
+Palazzo Muti Baglioni, Venice	Palazzo Muti Baglioni	5
+Devavesm Palace	Thewawes Palace|Thewawes Post Office|Devavesm	25
+Pomeranian Landowners Palace	Palace of the Pomeranian Land Owners|Pomeranian Landowners	9
+Dicasterial Palace	Dicasterial Palace, Timișoara|Dicasterial	18
+Galiny Palace	Galiny	9
+Lubostroń Palace	Palace in Lubostron|Lubostroń	9
+Radzyń Podlaski Castle	Radzyń Podlaski Palace	9
+Winchester Palace	Winchester	1
+Rospigliosi Castle	Castillo Rospigliosi
+Soleymaniyeh Palace	Soleymaniyeh	13
+Qajar Palace	Qasr-e Qajar|Qasr-i Qajar|Qajar	13
+Unzué Palace	Palacio Unzue|Quinta Unzue|Unzué
+Rashk-e Jenan	Rashk-e Janan|Isfahan Provincial Government Building	13
+Naseri Palace	Shahrestanak Palace|Naseri	13
+Jabłonna Palace	Jabłonna	9
+Jahan Nama Palace	Jahan Nama Palace (Farahabad)|Jahan Nama	13
+Firoz Shah palace complex	Hisar-i-Firuza	10
+Chodkiewicz Palace, Warsaw	Chodkiewicz Palace	9
+Galveias Palace	Galveias	11
+Hamarhus	Hamar bispeborg
+Palazzo Cendon		5
+Tamukkam Palace	Tamukkam	10
+Zahran Palace	Zahran
+Palazzo Marcello Toderini		5
+Palazzo Memmo Martinengo Mandelli		5
+Madan Mahal, Jabalpur	Jabalpur Madan Mahal|Madan Mahal	10
+Palazzo Stefano De Mari	Palazzo De Mari Stefano	5
+Palazzo Tirelli, Reggio Emilia	Palazzo Tirelli	5
+Palazzo Tirelli, Parma	Palazzo Tirelli	5
+Palazzo Tognetti		5
+Palazzo Tommaso Spinola	Palazzo Pessagno|Palazzo Spinola Pessagno|Palazzo Spinola Tommaso	5
+Palazzo Zuckermann, Padua	Palazzo Zuckermann	5
+Palazzo dei Congressi, Salsomaggiore Terme	Grand Hotel des Thermes	5
+Mohamed Ali Palace	Palace of Muhammad Ali|Mohamed Ali	21
+Muhammad bin Abdul Wahhab Al Faihani Palace	Al Faihani Palace|Muhammad bin Abdul Wahhab Al Faihani
+Sahood Fort
+Palazzo dei Tribunali		5
+Palazzo Orsi Mangelli		5
+Pamphilj Palace	Palazzo Pamphilj|Pamphilj Palace (Albano)|Pamphilj	5
+Palazzo Panicali		5
+Palazzo Penotti Ubertini		5
+Palazzo Pianetti		5
+Thonburi Palace	Phra Racha Wang Derm|Thonburi	25
+Palazzo San Giuliano, Catania		5
+Potocki Palace, Ivano-Frankivsk		15
+Dubiecki Palace in Vasylivka	Dubiecki Manor in Vasylivka	15
+Palacio de Orellana		4
+Palacio de la Conquista		4
+Palacio de los Capitanes Generales, Antigua Guatemala	Palace of the Captain Generals
+Bilokrynytsia Palace	Bilokrynytsia	15
+Ennejma Ezzahra	Nejma Ezzohara	29
+Phra Chuthathut Palace	Phra Chuthathut	25
+Phra Ram Ratchaniwet		25
+Baliati Zamindari	Baliati Palace
+Palace of la Espriella in Villaḥormes	Palace of la Espriella en Villahormes|la Espriella in Villaḥormes	4
+Diyalo Bangala
+Palazzo del Capitano del Popolo, Reggio Emilia	Palazzo del Capitano del Popolo	5
+Palazzo del Capitano del Popolo, Siena	Palazzo Grottanelli|Palazzo del Capitano del Popolo	5
+Palazzo del Genio Civile		5
+Palazzo del Governo, Grosseto	Palazzo del Governo	5
+Palazzo del Magnifico		5
+Łopaciński Palace	Lopacinskiai Palace (Bernardinai st.)|Łopaciński	24
+Mrigadayavan Palace	Mrigadayavan	25
+Llys Rhosyr	Cae Llys	1
+Palazzo del Capitano		5
+Mubarak Mandi Palace	Mubarak Mandi	10
+National Theatre and Dance Museum		11
+Nalknad Palace	Nalakanadu Palace|Nalknad	10
+Palace of Villamejor	Villamejor palace|Villamejor	4
+Palace of Tranquil Longevity	Ningshou Gong|Ningshou Palace|Ningshougong|Qianlong Garden|Qianlong Palace|寧壽宮|Tranquil Longevity	8
+Palace of the Dukes of Cadaval	Palácio dos Duques de Cadaval (Évora)|the Dukes of Cadaval	11
+Palacio de los Concejos	Palace of the Councils	4
+Palacio Minetti
+Granvelle Palace, Brussels	Granvelle Palace	30
+Africa Palace	Palace of Africa|Palace of the Colonies|Africa	30
+Palazzo Donini		5
+Palazzo Gio Vincenzo Imperiale		5
+Palazzo Pietro Spinola di San Luca		5
+Abdelhafid Palace	Abdelhafid	27
+Genoese Palace	Galata Podesta Sarayı|Genoese	7
+Palacio Veneciano	Casa Concha|Palacete Veneciano
+Palacio de los Castejones	Casa de los Clavos	4
+Palazzo della Reale Mutua Assicurazioni		5
+Faraggiana Ferrandi Natural History Museum	Natural history museum "Faraggiana Ferrandi"	5
+Montanaro Castle	Castello di Montanaro	5
+Palazzo Donati	Palazzo Donati former Benzoni|Palazzo Donati (formerly Albergoni, Vimercati)	5
+Bauer Hotel	Palazzo Bauer	5
+Kanika Palace	Kanika	10
+Saturia Zamindar Bari	Mia Bari
+Palais Apponyi		14
+Palais Eskeles		14
+Palais Nathaniel Rothschild		14
+Captaincy General of Catalonia	Old la Mercè Convent|Palace of the Captaincy General of Catalonia	4
+Chittaranjan Palace	Chittaranjan	10
+Palacio de La Cava		4
+Rzucewo Castle	Zamek Rzucewo|Rzucewo Palace	9
+Lal Mahal		10
+Paruskavan Palace	Paruskavan	25
+Palais Caprara-Geymüller		14
+Dhenkanal Palace	Gajlaxmi palace|Dhenkanal	10
+Kotowski Palace	Kotowski	9
+Ablaq Palace	Qasr al-Ablaq|Ablaq	21
+Bobrinsky Palace	Bobrinsky	6
+Alexan Pasha Palace	Alexan Pasha	21
+Nassau Palace, Brussels	Nassau Palace	30
+Trzebiechów Palace	Palace in Trzebiechów|Trzebiechów	9
+Palacete de São Bento	São Bento Mansion	11
+Broletto, Brescia	Broletto	5
+Casa Atellani	Casa degli Atellani	5
+Santa Maria Podone	chiesa di Santa Maria Podone	5
+Villa Romeo Faccanoni	Clinica Columbus	5
+Grand Hotel Rimini	Grand Hotel	5
+Palazzina Reale di Santa Maria Novella		5
+Palazzo Acciaiuoli		5
+Palazzo Adorni Braccesi		5
+Palazzo Busini Bardi		5
+Palazzo Bonacossi		5
+Palazzo Bonacolsi	Palazzo Castiglioni	5
+Palazzo Bonfadini Vivante		5
+Palazzo Caccini		5
+Palazzo Capponi alle Rovinate		5
+Palazzo Castani		5
+Palazzo Spinola		5
+Palazzo Guadagni Strozzi Sacrati	Palazzo Guadagni dell'Opera	5
+Palazzo Vecchietti	Palazzo Vecchietti, Florence	5
+Palazzo Viviani della Robbia, Florence	Palazzo Viviani della Robbia	5
+Palazzo Vivarelli Colonna		5
+Palazzo Lanfreducci	Palazzo alla Giornata	5
+Palazzo Canevaro	Palazzo Calcagnini	5
+Palazzo Annoni		5
+Palazzo Carmagnola	Carmagnola Dal Verme Palace	5
+Palazzo Besta		5
+Dar Moqri		27
+Gulzar Mahal
+Messina Palace	Messina	26
+Oslo Ladegård
+Casa Gioiosa	The House of Joy	5
+Croydon Palace	Old Palace|Old Palace School|Old Palace school of John Whitgift|Croydon	1
+Suralu Mud Palace	Suralu Palace|Suralu Mud	10
+Conceição Palace, Ponta Delgada	Conceição Palace	11
+Palazzo Mensini		5
+Bergomi Palace	Palazzo Bergomi|Bergomi	5
+Anchor Palace	Aladár Kudelich Palace|Kudelich–Sailer Palace|Anchor	18
+Garage Musumeci, Catania	Garage Musumeci|Garage Musmeci	5
+Hrymailiv Castle		15
+Palazzo della Provincia e della Prefettura		5
+Dhanbari Nawab family	Dhanbari Nawab Palace
+Palace of Oranjewoud	Oranjewoud Palace|Oranjewoud
+White Palace	White	28
+Casa Vanoni		5
+Raj Mahal		10
+Twekobe	Twekobe Palace|Mengo Palace|kabaka's home|Kabaka's palace|Lubiri Palace
+Palazzina Tempesti		5
+Palazzo Arcivescovile		5
+Villino Andreini		5
+Delizia di Belfiore		5
+Palazzo camerale	Palazzo camerale (Rome)	5
+Dar Glaoui	El Glaoui Palace	27
+Pineda Palace	Palau Pineda|Intendent Pineda Palace|Pineda	4
+Vila Flor Palace	Palácio de Vila Flor|Vila Flor	11
+Binche Palace	Binche	30
+Lalbagh Palace	Lalbagh	10
+Palace of Mukhrani	Mukhrani
+Mnebhi Palace	Mnebhi	27
+Garva Palace	Garva
+Al-Qudaibiya Palace	Al-Qudaibiya
+Tajhat Palace	Tajhat Rajbari|Tajhat
+Augustinianum College		5
+Coperto dei Figini	Portico dei figini	5
+Augustin Zulueta Palace	Augustin Zulueta	4
+Palau del Marquès de Lió		4
+Villa Croce Museum of Contemporary Art	Museum of Contemporary Art Villa Croce|villa croce contemporary art museum	5
+Palazzo Alliata di Villafranca		5
+Episcopal Palace, Siena	Palazzo Arcivescovile|Palazzo Arcivescovile, Siena|Archbishop's Palace	5
+Palazzo Asmundo, Palermo	Palazzo Asmundo	5
+Sardar Mahal		10
+Shah Jahani Mahal	Shahjahan's apartment	10
+Shwebo Palace	Shwebo
+Sotto Mayor Palace	Palácio Sotto Mayor, anexos e logradouro|Sotto Mayor	11
+Pawłowice Palace	Pawłowice	9
+Palazzo Compagni	Palazzo Cresci	5
+Palazzo Cusani		5
+Palazzo Bezzoli	Palazzo Del Bembo	5
+Palazzo Magnani Feroni		5
+Gallavresi Palace	Marchioness Palace|Town hall of Caravaggio|Gallavresi	5
+Palazzo Gerini		5
+Palazzo Gioeni Asmundo	Palazzo Gieoni d'Angiò|Palazzo Gioeni (Catania)	5
+Palazzo Malenchini Alberti		5
+Vyshnivetsky Palace	Vyshnivetsky Palace, Chaichyntsi|Vyshnivetsky	15
+Khursheed Jah Devdi	Khursheed Jah Devdi palace	10
+Palazzo Larderel		5
+Palazzo dei Cartelloni		5
+Czartoryski–Dzieduszycki Palace in Yabluniv	Palace of Czartoryski-Dzieduszycki	15
+Palazzo Taverna, Milan	Palazzetto Taverna|Palazzo Taverna	5
+Carrancas Palace	Museu Nacional Soares dos Reis|Palace of the Carrancas|Palacio dos Carrancas|Carrancas	11
+Philopatium		7
+Raphoe Castle	Bishop's Palace|Church of Ireland Bishop’s Palace, Raphoe
+Istana Maziah
+Palazzo Naldini	Palazzo Naldini del Riccio	5
+Palazzo Pola e Todescan		5
+Palazzo Ramirez de Montalvo		5
+Palazzo delle Vedove		5
+Palazzo Capponi, Florence	Palazzo Capponi	5
+Palazzo Gazelli	Torre Gazzelli|Palazzo Gazzelli	5
+Włodowice Palace	Włodowice	9
+Balsera Palace	Sendón palace|Balsera	4
+Royal Palace, Valencia	Del Real Palace|Real Palace of Valencia	4
+Palazzo Dall'Armi Marescalchi, Bologna	Palazzo Dall'Armi poi Marescalchi|Palazzo Marescalchi Dall'Armi	5
+Llano Ponte Palace	Llano Ponte	4
+Palacio de Ripalda	Palau de Ripalda	4
+Mayorazgo Palace	Mayorazgo	4
+Palazzo Orsini, Milan	Palazzo Orsini	5
+Palazzo Salis	Palazzo Salis (Tirano)	5
+Domus Galilaeana	Domus Galilaeana, Pisa (PI)	5
+Loggia dei Militi		5
+Palazzo del Comune		5
+Palácio Rio Negro, Manaus	Scholz Palace|Rio Negro Palace	22
+Pestana Palace	Pestana Palace Hotel|Pestana Palace Lisboa|Pestana	11
+Campos Eliseos Palace	Palace of the Champs Elysees|Campos Eliseos	22
+Archbishop's Palace, Uppsala	Ärkebiskopsgården|Archbishop's Palace of Uppsala	12
+Palace of the Popes in Anagni	Palace of Boniface VIII|the Popes in Anagni	5
+Palazzo De Ballis		5
+Puthia Rajbari
+Kyoto Sento Imperial Palace	Sentō Imperial Palace|Kyoto Sento Imperial	16
+Casa dei Cavalieri di Malta		5
+Presidential Palace, Cotonou
+Antônio Lemos Palace	Blue Palace|Antônio Lemos	22
+Casa da Junta	Antiga Provedoria da Real Fazenda	22
+Sumiyoshi Angū		16
+Bra Town Hall	Town hall|Town hall of Bra	5
+Palazzo Luraschi, Milan	Palazzo Luraschi	5
+Casa Radice Fossati	Stanga Attendolo Bolognini Palace|Radice Fossati House	5
+Palazzo Pozzi Besana, Milan	Palazzo Besana|Palazzo Pozzi Besana	5
+Palazzo Belloni, Bologna	palazzo Belloni	5
+Palazzo Dal Monte, Bologna	Palazzo Dal Monte|Palazzo Del Monte	5
+Palazzo Cospi Ferretti	Palazzo Cospi	5
+Palazzo degli Strazzaroli, Bologna	Palazzo Cenciaiuoli|Palazzo Francia Strazzaroli|Palazzo degli Strazzaroli	5
+Royal Palace, Tell el-Ful
+Yongdonggung
+Royal Residence of La Mareta		4
+Díaz Inguanzo Palace	Díaz Inguanzo	4
+Markeskua Palace	Isasi Jauregia (Markeskua)|Markeskua	4
+Royal Palace of Uvea		2
+Château de la Montagne
+Kamlapati Palace	Kamlapati	10
+Palazzo Giulio d'Este	Palazzo di Giulio d'Este|Palazzo Giulio d’Este, Ferrara	5
+Quetzalpapálotl
+Tepper Palace	Tepper Palace in Warsaw|Tepper	9
+Palace of the Viceroy	Hala dels Draps|the Viceroy	4
+Takanawa Residence	Takanawa Imperial Residence	16
+Lingkana Palace	Lingkana
+Zadracarta	Zadrakarta
+Queen's Tower	Queen Amalia of Greece tower (Ilion, Athens)
+The Royal Lodge, Holmenkollen
+Al Maamoura Palace	Al Ma'murah Palace|Al Mamoura Palace|Al Mamura Palace|Qasr al-Maamoura al-Amer|Al Maamoura
+Archbishop's Palace of Santiago de Chile	Palacio arzobispal de Santiago
+Palazzo dell'Esposizione		5
+Clementi Clinic building, Catania	Clinica Clementi	5
+Palazzo Donà Balbi		5
+Palazzo Priuli Stazio, Venice		5
+House of Abdus Salam	House of Abdus Salam, Jhang
+Palazzo Bonasoni, Bologna	palazzo Bonasoni|Palazzo Zerbini, già Bevilacqua	5
+Kính Thiên Palace	Kính Thiên
+Palazzo di San Crispino	Palazzo San Crispino	5
+Palais Meran	Palais Meran, Graz	14
+Palace of the Republic, Dakar	Palais de la République|the Republic, Dakar
+Suceava Administrative Palace	Administrative Palace in Suceava|Suceava Administrative	18
+Bishop's Palace, Llandaff	Bishop's Palace|Llys yr Esgob	1
+Palais Obizzi		14
+Ōkura Bakufu	Ōkura Gosho
+Plai Nern Palace	Plai Nern	25
+Palazzo Dorell	Bettina Palace|Villa Bettina	26
+Château des Rohan	Château des Rohan (Mutzig)	2
+Hostel de Verdelin	Casa delle Colombe|Palazzo Verdelin	26
+Maqua Palace	Maqua	4
+Palazzo Pendaglia	Ex chiesa ed ex convento di Santa Margherita	5
+Andul rajbari	Rajbari	10
+Schloss Oettingen	Residenzschloss Oettingen in Bayern	3
+Dar Djellouli		29
+Palazzo della Corgna, Castiglione del Lago	Palazzo Ducale (Castiglione del Lago)	5
+Fuggerschloss Babenhausen		3
+Hammam-Lif Palace	Hammam-Lif	29
+Dar Bou Hachem		29
+Auersperg Palace	Aueršperský palác|Auersperg	17
+El Safa Palace	As-Safa palace|El Safa	21
+Qasr Al-Hukm	Palace of Government|Al-Hukm Palace|al-ʽAdl Palace|Ibn Dawwas Palace
+Kyoto Ōmiya Palace	Kyoto Ōmiya Imperial Palace|Kyoto Ōmiya	16
+Episcopal Palace, Grosseto	Palazzo Vescovile	5
+Palazzo Santa Sofia		26
+Dar al-Taj Palace	Dar Al Taj	29
+Wackerbarth-Palais	Palace Wackerbarth	3
+Dar Ben Ayed		29
+Palais Szeps		14
+Santa Catarina Palace	Manor of Santa Catarina|Santa Catarina	11
+Neupauer-Breuner Palace	Palais Neupauer-Breuner|Neupauer-Breuner	14
+Gaddi Baithak
+Collegio Ghislieri		5
+Bishop's Castle, Fürstenau	Lower Castle with Garden Grounds
+Kłanino Palace	Kłanino	9
+Palazzo Vertemate-Franchi, Valchiavenna	Palazzo Vertemate-Franchi, Valtellina	5
+Sabet Pasal Palace	Sabet Pasal|Stone Palace|Versailles Palace of Iran	13
+Casa Coraggio, Bordighera	Casa Coraggio	5
+North Riverside Palace	North Riverside	21
+Palazzo dei Priori, Viterbo	Palazzo dei Priori	5
+Dragonara Palace	Dragonara	26
+Palazzo Becchi-Magnani	Palazzo Magnani|Palazzo Magnani, Reggio Emilia	5
+Palazzo Trabia		5
+Palazzo Tarasconi, Parma	Palazzo Tarasconi|Palazzo Soragna Tarasconi	5
+Dar Zarrouk		29

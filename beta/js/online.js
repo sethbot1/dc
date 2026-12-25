@@ -415,5 +415,5 @@ const ONLINE=(()=>{
   if(C.labs){every(30000,120000,()=>{if(!document.hidden)pollMarket()});setTimeout(pollMarket,2000)}
 
   setTimeout(start,1500);
-  return{open:()=>{render();loadBoard()},push,casinoBoard,feedback,trade,openClan:()=>{renderClan();loadClans()},call,signedIn:()=>!!st.token,every};
+  return{open:()=>{render();loadBoard()},push,casinoBoard,feedback,trade,openClan:()=>{renderClan();loadClans()},call,signedIn:()=>!!st.token,every,cred:()=>({api:api(),token:st.token,name:st.name,ch:CH}),signup:async n=>{/* a second account on a device starts a fresh game, so that choice stays on the Multiplayer tab */if(st.hadAcct&&!st.token)return L("This device already had an account. Sign in from the Multiplayer tab on the site first.","Questo dispositivo aveva già un account. Prima accedi dalla scheda Multigiocatore del sito.");await join(n);return st.token?"":formErr||L("That didn't work.","Non ha funzionato.")}};
 })();

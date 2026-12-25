@@ -1,0 +1,93 @@
+Ghost	ghosts
+Cobwebs	cobweb|spider web
+Spiders	spider
+Skeleton
+Bats	bat
+Creaky door	creaking door
+Candles	candle
+Zombie
+Vampire
+Blood
+Witch
+Coffin
+Black cat
+Skull
+Creaky stairs	creaky floorboards|stairs
+Dust
+Monster
+Mummy
+Old paintings	moving painting|portrait
+Mirror	broken mirror
+Doll	creepy doll
+Basement	cellar|dungeon
+Attic	loft
+Chains
+Rats	rat
+Organ	pipe organ
+Secret passage	secret door|trapdoor
+Chandelier
+Suit of armour	suit of armor
+Clown
+Poltergeist
+Werewolf
+Graveyard	gravestones
+Fog	mist
+Ouija board
+Crows	raven|crow
+Jack-o'-lantern	pumpkin
+Rocking chair
+Grandfather clock
+Bookcase	bookcase that opens
+Severed hand	hand
+Eyeballs	eyes in the painting
+Axe
+Knife
+Cauldron
+Broomstick
+Frankenstein's monster	frankenstein
+Dracula
+Demon
+Screams	screaming
+Dim lights	flickering lights
+Broken windows	broken window
+Bones
+Dead body	body
+Piano playing itself	piano
+Butler
+Owl
+Gargoyle
+Ghostbusters
+Scooby-doo
+Priest	exorcist
+Spell book	book of spells
+Potion
+Crystal ball
+Diary	old diary
+Music box
+Wardrobe
+Four-poster bed
+Elevator	lift
+Key	rusty key
+Candelabra
+Cold spot	cold draught
+Slime	ectoplasm
+Footprints
+Whispers	whispering
+Fake blood
+Actors	jump scare
+Strobe lights
+Smoke machine
+Exit sign	emergency exit
+Ticket
+Flashlight	torch
+Moths
+Beetles
+Rotting floor
+Wallpaper peeling
+Taxidermy	stuffed animals
+Electric chair
+Guillotine
+Iron maiden
+Tombstone
+Scarecrow
+Banshee

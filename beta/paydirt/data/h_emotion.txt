@@ -1,0 +1,150 @@
+Happy	happiness
+Sad	sadness
+Angry	anger
+Love
+Fear	scared
+Excited	excitement
+Bored	boredom
+Surprised	surprise
+Disgust	disgusted
+Jealous	jealousy
+Tired
+Nervous	nervousness
+Anxious	anxiety
+Joy	joyful
+Embarrassed	embarrassment
+Confused	confusion
+Guilty	guilt
+Proud	pride
+Lonely	loneliness
+Hungry
+Shy	shyness
+Envy	envious
+Hate	hatred
+Calm
+Stressed	stress
+Shame	ashamed
+Hope	hopeful
+Depressed	depression
+Grief
+Frustrated	frustration
+Worried	worry
+Annoyed	annoyance
+Disappointed	disappointment
+Grateful	gratitude
+Curious	curiosity
+Content	contentment
+Relief	relieved
+Shock	shocked
+Rage	furious|fury
+Lust
+Regret
+Nostalgia	nostalgic
+Awe
+Terror	terrified
+Panic
+Hurt
+Upset
+Amused	amusement
+Trust
+Anticipation
+Contempt
+Empathy
+Sympathy
+Compassion
+Pity
+Remorse
+Despair
+Misery	miserable
+Melancholy
+Ecstasy	ecstatic
+Euphoria	euphoric
+Bliss
+Elation	elated
+Delight	delighted
+Cheerful
+Glee
+Passion
+Affection
+Admiration
+Longing
+Desire
+Homesick	homesickness
+Heartbroken	heartbreak
+Betrayed	betrayal
+Resentment	resentful
+Bitter	bitterness
+Irritated	irritation
+Impatient	impatience
+Overwhelmed
+Insecure	insecurity
+Vulnerable
+Confident	confidence
+Brave	courage
+Determined	determination
+Inspired	inspiration
+Motivated
+Enthusiastic	enthusiasm
+Eager
+Zeal
+Peaceful	peace
+Relaxed
+Serene	serenity
+Comfortable
+Cosy
+Safe
+Satisfied	satisfaction
+Smug
+Triumphant	triumph
+Indifferent	apathy
+Numb
+Empty
+Restless
+Uneasy
+Suspicious
+Paranoid
+Dread
+Horror
+Alarmed
+Startled
+Astonished	astonishment
+Amazed	amazement
+Wonder
+Bewildered
+Perplexed
+Flustered
+Mortified
+Humiliated	humiliation
+Awkward
+Schadenfreude
+Ennui
+Angst
+Saudade
+Hygge
+Weltschmerz
+Wanderlust
+Limerence
+Compersion
+Sonder
+Fernweh
+Mudita
+Hangry
+Grumpy
+Moody
+Cranky
+Giddy
+Tender	tenderness
+Wistful
+Pensive
+Forlorn
+Dejected
+Despondent
+Indignant	indignation
+Exasperated
+Livid
+Spite
+Vengeful
+Sorrow
+Hysteria
+Catharsis
+Fomo

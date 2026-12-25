@@ -4,23 +4,28 @@
 // The best score is S.crd.best (S.run is the clicker's own play-time counter: never store anything there); the server reads it from the save for the "run" leaderboard.
 const MTO=(()=>{
 const PCOK=(()=>{try{const c=document.createElement("canvas");return!!(c.getContext("webgl2")||c.getContext("webgl"))}catch(e){return false}})();
-const VER="3";
+const VER="8";
 const base=()=>Math.max(G.cps||0,(G.click||1)*3,1);
 const num=(v,d=0)=>{v=+v;return isFinite(v)?v:d};
 // ---------- save: kept tidy so a bad or old save can't break the game ----------
 function crS(){if(!S.crd||typeof S.crd!=="object"||Array.isArray(S.crd))S.crd={};const z=S.crd;
   for(const k of["best","runs","coins","earned","far","smashed"])z[k]=Math.max(0,Math.floor(num(z[k])));
   z.mute=!!z.mute;return z}
-const host={data:crS,fmt:n=>fmt(n),it:typeof LANG!=="undefined"&&LANG==="it",
+const host={data:crS,ink:INK,fmt:n=>fmt(n),it:typeof LANG!=="undefined"&&LANG==="it",
   pay:m=>{const v=Math.round(Math.max(1,base()*Math.max(0,num(m))));earn(v);return v},
   save:()=>{crS();if(typeof save==="function")save(true)},
   net:{ready:()=>typeof ONLINE!=="undefined"&&ONLINE.signedIn(),call:(m,p,b)=>{const ch=ONLINE_CFG.ch;if(m==="GET")return ONLINE.call("GET",p+(p.includes("?")?"&":"?")+"channel="+ch);return ONLINE.call(m,p,Object.assign({channel:ch},b))}},
   close:()=>close()};
+const src=()=>new URL("js/run.bundle.js?v="+VER,document.baseURI).href,warm=()=>{if(PCOK)import(src()).catch(()=>0)};   // fetched during the intro
 let isOpen=false,root=null,inst=null,busy=false;
-async function open(){if(busy||isOpen)return;if(!PCOK){try{toastAlways("Corri, Dueck!",L("This game needs WebGL, which this browser doesn't have.","Questo gioco richiede WebGL, che questo browser non ha."))}catch(e){}return}
+// the intro runs the real game too: it boots it early, films it, and leaves it on its menu ready for open()
+const film={k:"crd",ok:false,ready:()=>film.ok,cv:()=>inst.film.canvas,
+ pre(){film.ok=false;if(!PCOK||inst||busy)return;busy=true;root=document.createElement("div");root.style.cssText="position:fixed;inset:0;z-index:2147483000";document.body.appendChild(root);import(src()).then(m=>m.boot(host,root)).then(i=>{inst=i;busy=false;film.ok=true;if(film.dead)film.off()}).catch(e=>{console.error(e);busy=false;teardown()});film.dead=0},
+ load(){inst.film.begin()},shot(i){inst.film.shot(i)},run(dt,i,q){inst.film.run(dt,i,q)},off(){film.dead=1;if(inst){inst.film.end();film.kept=1}}};
+async function open(){if(film.kept&&inst&&!isOpen){film.kept=0;closeAllWins();hideTip();isOpen=true;crS();return}if(busy||isOpen)return;if(!PCOK){try{toastAlways("Corri, Dueck!",L("This game needs WebGL, which this browser doesn't have.","Questo gioco richiede WebGL, che questo browser non ha."))}catch(e){}return}
   closeAllWins();hideTip();crS();isOpen=true;busy=true;
   root=document.createElement("div");root.style.cssText="position:fixed;inset:0;z-index:2147483000";document.body.appendChild(root);
-  try{const url=new URL("js/run.bundle.js?v="+VER,document.baseURI).href,m=await import(url);if(!isOpen)return;inst=await m.boot(host,root)}
+  try{const m=await import(src());if(!isOpen)return;inst=await m.boot(host,root)}
   catch(e){console.error(e);try{toastAlways("Corri, Dueck!",L("Couldn't start the game. Try again.","Impossibile avviare il gioco."))}catch(x){}teardown()}
   finally{busy=false}}
 function teardown(){isOpen=false;if(inst){try{inst.destroy()}catch(e){}inst=null}if(root){root.remove();root=null}}
@@ -52,5 +57,5 @@ function mini(c){const g=c.getContext("2d"),w=c.width,h=c.height;
   g.fillStyle="#d9a07a";g.beginPath();g.arc(cx,cy-124,16,0,7);g.fill();g.fillRect(cx+26,cy-140,11,34);
   g.fillStyle="#24201c";g.fillRect(cx-10,cy-117,20,4)}
 function stats(){return crS()}
-return{open,close,get isOpen(){return isOpen},mini,stats,pcok:PCOK}})();
+return{film,open,close,warm,get isOpen(){return isOpen},mini,stats,pcok:PCOK}})();
 // ===== /Corri, Dueck! =====

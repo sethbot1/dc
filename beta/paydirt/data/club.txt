@@ -1,0 +1,3030 @@
+Manchester United F.C.	Manchester United|Red Devils|MUFC|Man U|Man United|Man Utd|Manchester United Football Club	1,69
+Real Madrid CF	Real Football Club|Real Madrid Club of Football|Real Madrid Football Club|Royal Madrid|Royal Madrid Football Club|Real Madrid Club de Fútbol|RMCF|Real Madrid|Madrid FC	4,72
+Liverpool F.C.	LFC|FC Liverpool|Liverpool Football Club|The Kop|LiverpoolF.C.|Liverpool|The Reds	1,20,69,94
+Arsenal F.C.	AFC|Arsenal|Arsenal Football Club|The Ars|Arsenal London	1,69
+Manchester City F.C.	City|The Blues|The Citizens|Man City|Sky Blues|Manchester City|Manchester City F.C. Soccer|Manchester City Football Club|MCFC	1,69
+Tottenham Hotspur F.C.	Hotspur|Tottenham|The Lilywhites|Tottenham Hotspur|THFC|Spurs|Tottenham Hotspur Football Club	1,69
+SS Lazio	SSL|Società Sportiva Lazio|Lazio Calcio|Lazio Sport Society|Lazio Sports Society|S.S.Lazio|Sport Society Lazio|Sports Society Lazio	2,70
+AC Milan	A.C.M.|A.C.Milan|Association Football Milan|Associazione Calcio Milan|Milan	2,70
+FC Bayern Munich	Munich|Bayern|FCBM|FC Bayern München|Bayern Muenchen|Bayern Munchen|Bayern Munich|Bayern of Munich|Die Bayernf	3,71
+Paris Saint-Germain FC	Paris|PSGFC|PSG|Paris Saint Germain|Paris Saint-Germain Football Club|Paris SG	5,74
+Crystal Palace F.C.	Palace|Crystal Palace|The Eagles|CPFC|Crystal Palace Football Club|The Glaziers	1,69
+Juventus FC	JFC|Juventus of Turin|Juventus Turin|JuventusF.C.|JuventusFootballClub|Juve|Juventus|Juventus Football Club	2,70
+Aston Villa F.C.	Villa|Aston Villa|Aston Villa Football Club|AVFC|The Villans	1,69
+Inter Milan	F.C. Inter|F.C. Inter Milan|FC Internazionale Milano|FCInter|Football Club Inter|Football Club Inter Milan|Football Club Internazionale Milano|I M|Inter Milano	2,70
+Everton F.C.	Everton|The Blues|EFC|Everton Football Club|The Toffees	1,69
+Borussia Dortmund	Dortmund|BVB|Ballspielverein Borussia 09 e.V. Dortmund|Die Borussen|Die Schwarzgelben|The Black and Yellows	3,71
+Newcastle United F.C.	Newcastle|The Magpies|Newcastle United|Newcastle United Football Club|NUFC	1,69
+Leicester City F.C.	City|Leicester|Leicester City|LCFC|The Foxes|Leicester City Football Club|Leicester Fosse|Leicester Fosse FC|Leicester Fosse Football Club	1,80
+Leeds United F.C.	Leeds|United|L.U.F.C.|Leeds United|Leeds United A.F.C.|Leeds United Association Football Club|Leeds United Football Club|Leeds Utd|LeedsUnited	1,69
+Atlético Madrid	ATM|Atletico de Madrid|Atletico|Atl. de Madrid|Atleti de Madrid|Atletico of Madrid|AtléticoDeMadrid|ATM Football Club|Club Atlético de Madrid	4,72
+West Ham United F.C.	United|WHU|The Hammers|The Irons|West Ham|West Ham United|West Ham United Football Club|WHUFC	1,73
+AS Roma	ASR|A.S. Rome|A.S.R 1927|A.S.Roma|A.S.Rome|Associazione Sportiva Roma|La Roma|Rome Sport Association|The Wolfs	2,70
+Sporting CP	SCP|Sporting Club Portugal|Sporting Lisbon|Sporting Portugal	9,78
+SSC Napoli	Napoli|SSCN|Societa Sportiva Calcio Napoli|SSC Naples	2,70
+PSV Eindhoven	Eindhoven Football Club|Philips Sport Vereniging|PSV	7,76
+AFC Ajax	Ajax Amsterdam|Amsterdamsche Football Club Ajax|Ajax	7,76
+Galatasaray S.K.	Galatasaray|Galatasaray Sports Club|Galatasaray AŞ|Galatasaray Spor Kulübü	10,79
+Wolverhampton Wanderers F.C.	Wolves|Wolverhampton|Wanderers|WWFC|Wolverhampton FC Wolves|Wolverhampton Wanderers|Wolverhampton Wanderers Football Club|Wolverhampton Wolves|Wolverhampton Wolves FC	1,73
+Fulham F.C.	The Cottagers|Fulham|FFC|Fulham Football Club	1,69
+Fenerbahçe S.K.	Fenerbahçe Spor Kulübü|Fenerbahçe Sports Club|Fenerbahce|Fenerbahçe SK Football|Fenerbahçe Istanbul	10,79
+Bayer 04 Leverkusen	Bayer 04 Football|Bayer 04 Leverkusen Fußball GmbH|Bayer 04 Leverkusen Fußball GmbH Soccer|Bayer Leverkusen|Die Werkself|The Company XI|Leverkusen|Bayer	3,71
+FC Porto	FCP|Porto|Futebol Clube do Porto|F.C.Porto	9,78
+Athletic Bilbao	Athletic|Athletic Club de Bilbao|Athletic Club	4,72
+S.L. Benfica	Benfica|SLB|Sport Lisboa e Benfica	9,78
+Southampton F.C.	Southampton|S.F.C.|Southampton Football Club|SouthamptonFC	1,73
+FC Schalke 04	S04|FC Gelsenkirchen-Schalke 04|Schalke 0|Schalke04|Schalke 04	3,71
+AS Monaco FC	Monaco|ASMFC|AS Monaco|AS Monaco Football Club|ASMonaco|Association Sportive de Monaco Football Club	74
+West Bromwich Albion F.C.	The Albion|The Baggies|The Throstles|WBAFC|West Brom|West Bromwich Albion|West Bromwich Albion Football Club	1,73
+Feyenoord	FeyenoordRotterdam|Feyenoord Rotterdam	7,76
+Olympique de Marseille	Marseille|O Marseille|Olympic Marseille|Olympic of Marseille|Olympique Marseille	5,74
+ACF Fiorentina	Fiorentina|A.C. Fiorentina|A.C.F.Fiorentina|Associazione Calcio Fiorentina|Florentia Viola	2,70
+CR Flamengo	Clube de Regatas do Flamengo|Flamengo Rio de Janeiro|Flamengo	6,75
+Valencia CF	Valencia|V.C.F.|Valencia Club de Futbol|Valencia Club de Fútbol team|Valencia Club of Football|Valencia Football Club|ValenciaC.F.	4,72
+Atalanta BC	Atalanta|Atalanta Bergamasca Calcio|Atalanta Bergamo|AtalantaB.C.	2,70
+Beşiktaş J.K.	Besiktas|B.J.K.|Besiktas Jimnastik Kulubu|Beşiktaş J.K. (Football)	10,79
+Sevilla FC	S.F.C.|Sevilla|Sevilla Football Club|Sevilla Futbol Club|SevillaF.C.	4,72
+RCD Espanyol	RCD Espanyol de Barcelona|Espanyol|RCDE|Espanyol of Barcelona|R.C.D. Espanyol of Barcelona|Reial Club Deportiu Espanyol de Barcelona|Espanyol Barcelona	4,72
+SC Corinthians Paulista	Corinthians|SCCP|Sport Club Corinthians Paulista|Corinthians Paulista	6,75
+Eintracht Frankfurt	Frankfurt|Eintracht|The Eagles|Die Adler|Eintracht Frankfurt e. V.	3,71
+Borussia Mönchengladbach		3,71
+VfB Stuttgart	Die Schwaben|The Swabians|Verein für Bewegungsspiele Stuttgart 1893 e. V.|Stuttgart	3,71
+SV Werder Bremen	Werder|Werder Bremen|Die Grün-Weißen|Die Werderaner|The Green-Whites	3,71
+Parma Calcio 1913	Parma|AC Parma|Crociati|Parma A.C.|Parma Associazione Calcio|Parma Associazione Sportiva|Parma F.C.|Parma Foot Ball Club|Parma Football Club	2,70
+UC Sampdoria	UCS|Samp|Sampdoria Football Union|Sampdoria of Genoa|UCS 1946|Sampdoria	2,84
+Palermo FC	Palermo Football Club|Palermo Società Sportiva Dilettantistica|S.S.D. Palermo|Societa di Calcio Palermo|U.S. Città di Palermo|US Palermo|Palermo	2,84
+Genoa CFC	Genoa|Genoa Cricket and Football Club s.p.a	2,70
+Bologna FC 1909	Bologna|BFC1909|Bologna Football Club|Bologna Football Club 1909|BolognaFC1909	2,70
+São Paulo FC	São Paulo Futebol Clube|São Paulo	6,75
+Torino FC	Torino|Torino Football Club|TorinoF.C.|Turin F.C.|Turin Football Club	2,70
+Colo-Colo	Club Social y Deportivo Colo-Colo	51
+FC Zenit Saint Petersburg	FC Zenit|Football Club Zenit|VC Zenit Saint Petersburg|Zenit Saint Petersburg	11,82
+FC Dynamo Kyiv	Dynamo Kyiv|Football Club Dynamo Kyiv	24
+Coritiba Foot Ball Club	Coritiba F.C.	6
+Persepolis F.C.	Persepolis|FC Persepolis|Persepolis Football Club|PersepolisFC	45
+Sunderland A.F.C.	Sunderland|SAFC|Sunderland Association Football Club|The Black Cats	1,69
+VfL Wolfsburg	Wolfsburg|Die Wölfe|The Wolves	3,81
+Olympique Lyonnais	Lyon|O. Lyon|O. Lyonnais	5,74
+Celtic F.C.	Celtic|CFC|The Celts|The Hoops|Celtic Football Club|Celtic plc|The Bhoys	1,85
+FK Kauno Žalgiris	FK Spyris|FK Spyris Kaunas|Kauno Žalgiris|Spyris Kaunas	8,77
+FK Panevėžys	Panevėžys	8,77
+Villarreal CF	VCF|Villarreal|Villarreal 1923|Villarreal CF 1923|Villarreal Club de Futbol|Villarreal Club de Fútbol 1923|Villarreal Club de Fútbol, S.A.D.|Villarreal Club Football|Villarreal Club of Football	4,72
+FK Sūduva	Futbolo Klubas Sūduva Marijampolė|Sūduva	8,77
+Swansea City A.F.C.	City|Swansea|The Jacks|The Swans|SCAFC|Swansea City|Swansea City Association Football Club	1,73
+Nottingham Forest F.C.	Forest|The Reds|NFFC|Nottingham Forest|Nottingham Forest Football Club|Nottm Forest|Tricky Trees	1,69
+Udinese Calcio	First Bianconeri of Italy|Udinese FC|Udinese Football|Udinese Football Club	2,70
+Rangers F.C.	RFC|Rangers|Glasgow Rangers|Rangers Football Club|The Gers	1,85
+Real Sociedad	Donostia Football Club|Real Sociedad de Futbol|Real Sociedad de Fútbol, S.A.D.|San Sebastian Foot-Ball Club	4,72
+Burnley F.C.	Burnley|BFC|Burnley Football Club|The Clarets	1,73
+AFC Bournemouth	Bournemouth|Boscombe|The Cherries|AFCB|Boscombe F.C.|Boscombe Football Club|Bournemouth and Boscombe Athletic|Bournemouth and Boscombe Athletic F.C.|Bournemouth and Boscombe Athletic Football Club	1,69
+Club Atlético River Plate	River|CARP|River Plate|C.A. River Plate|RiverPlate	13,20,88,94
+Blackburn Rovers F.C.	Blackburn|Rovers|Blackburn Rovers|Blackburn Rovers Football Club|BRFC	1,73
+Cagliari Calcio	Cagliari	2,70
+Hamburger SV	Hamburg|Hamburger|HSV|Hamburg Sport Club|Hamburg SV|Hamburger Sport-Verein|HamburgerSV	3,71
+FK Riteriai	FK Trakai|Riteriai	8,77
+Real Betis	Betis|balompédicos|Beticos, verdiblancos|Real Betis Balompié S.A.D.|Real Betis football|Real Betis Soccer|Real Betis Balompié	4,72
+SE Palmeiras	Sociedade Esportiva Palmeiras	6,75
+1. FC Köln	1. FC Cologne|1. Fußball-Club Köln 01/07 e. V.|F.C. Koln|FCKoln	3,71
+PFC CSKA Moscow	PFC Central Sport Club of the Army Moscow	11,82
+FK Banga Gargždai	Banga Gargždai	8,77
+Santos FC	Santos Futebol Clube|Santos	6,75
+TSG 1899 Hoffenheim	Hoffenheim|1899 Hoffenheim|1899 Hoffenheim II|Die Kraichgauer|TSG Hoffenheim|TSG Hoffenheim II	3,71
+Birmingham City F.C.	City|Birmingham|Blues|BCFC|Birmingham City|Birmingham City Football Club	1,73
+Brighton & Hove Albion F.C.	BHA|Brighton|Albion|Brighton and Hove|BHAFC|Brighton & Hove Albion|Brighton & Hove Albion Football Club|Brighton F.C.|The Seagulls	1,69
+Watford F.C.	WFC|Watford|The Hornets|Watford Football Club|WatfordFC|WatfordFootballClub	1,73
+FC Augsburg	Augsburg|Die Fuggerstädter|FC Augsburg Football Team|FC Augsburg Soccer Team|Fußball-Club Augsburg|Fußball-Club Augsburg 1907 e. V	3
+Club Nacional de Football	Nacional|Nacional Montevideo|C. Nacional de F.|C.N. de F.|Club Nacional|Club Nacional de F.|Nacional de Football|Nacional of Montevideo|National Club of Football	20,94
+Stoke City F.C.	City|Stoke|The Potters|SCFC|Stoke City|Stoke City Football Club	1,73
+FA Šiauliai		8,77
+FC Hegelmann	Hegelmann	8,77
+Hertha BSC	Hertha|Hertha Berlin|Hertha Berliner Sport-Club|Hertha, Berliner Sport-Club e. V	3,81
+SC Freiburg	Die Breisgau-Brasilianer|Sport Club Freiburg|Sport-Club Freiburg e.V.|The Breisgau Brazilians|Freiburg	3,71
+Lille OSC	Lille|Lille Olympique Sporting Club|LOSC	5,74
+FC Džiugas Telšiai	Dziugas Telsiai|FK Džiugas Telšiai|FC Džiugas	8,77
+Red Star Belgrade	Crvena zvezda|F.C. Red Star|F.K. Crvena zvezda|FC Red Star Belgrade|Red Star of Belgrade	29
+FC Girondins de Bordeaux	Bordeaux FC|Bordeaux Girondins F.C.|Football Club des Girondins de Bordeaux|Girondins de Bordeaux	5
+DFK Dainava		8
+RB Leipzig	Die Roten Bullen|RasenBallsport Leipzig e.V.|The Red Bulls	3,71
+Fluminense FC	Fluminense Football Club|Fluminense	6,75
+FC Twente	Football Club Twente|Twente Enschede|Twente	7,76
+FC Shakhtar Donetsk	Shakhtar|Shakhtar Donetsk	24
+RC Celta de Vigo	Celta|RCCV|Celta Vigo|RC Celta|Real Club Celta|Real Club Celta S.A.D.|Celta de Vigo	4,72
+Al-Nassr FC	Al Nassr|Al Nassr Football Club	27,101
+FC Spartak Moscow	Spartak Moscow	11,82
+Cardiff City F.C.	Cardiff|City|CCFC|The Bluebirds|Cardiff City|Cardiff City Football Club	1,73
+Norwich City F.C.	City|Norwich|NCFC|Norwich City|Norwich City Football Club|The Canaries	1,73
+Bolton Wanderers F.C.	Bolton|Wanderers|Bolton Wanderers|Bolton Wanderers Football Club|BWFC|The Trotters	1,73
+US Sassuolo Calcio	Sassuolo|Sassuolo Calcio|Unione Sportiva Sassuolo Calcio	2,70
+RSC Anderlecht	Anderlecht|Royal Sporting Club Anderlecht|RSCA	12,86
+FC Lokomotiv Moscow	Lokomotiv Moscow	11,82
+Club de Gimnasia y Esgrima La Plata	G.E.L.P.|Gimnasia y Esgrima La Plata|Gimnasia y Esgrima LP|GyE La Plata	13,88
+Middlesbrough F.C.	MFC|Middlesbrough|The Boro|Middlesbrough Football Club	1,73
+Queens Park Rangers F.C.	The Hoops|QPRFC|Queens Park Rangers|Queens Park Rangers Football Club	1,73
+Hull City A.F.C.	City|Hull|The Tigers|HCAFC|Hull City|Hull City Association Football Club	1,69
+Panathinaikos F.C.	Panathinaikos Athlitikos Omilos|Panathinaikos	49
+FC Rubin Kazan	Rubin Kazan	11,82
+Hellas Verona FC	Verona|Hellas|H.V.F.C.|Hellas Verona|Hellas Verona Football Club|HellasVerona	2,84
+Deportivo de A Coruña	Depor|Deportivo|Club Deportivo de la Sala Calvet, Turcos|R.C. Deportivo de La Coruña|Real Club Deportivo de La Coruña|Real Club Deportivo de La Coruña S.A.D.|Real Club Deportivo de A Coruña	4,72
+FCSB	Fotbal Club FCSB|Steaua Bucureşti|Steaua	28
+RCD Mallorca	Mallorca|Real Club Deportivo Mallorca	4,83
+Rayo Vallecano	Rayo|Rayo Football|Rayo Vallecano de Madrid|Rayo Vellecano Football|Rayo Vellecano Soccer Club|Vallecano	4,72
+Hannover 96	H96|Hannoverscher Sport-Verein von 1896 e.V.	3,81
+Wigan Athletic F.C.	Athletic|Wigan|WAFC|The Latics|Wigan Athletic|Wigan Athletic Football Club	1,80
+Ipswich Town F.C.	Ipswich|Town|The Blues|ITFC|Ipswich Town|Ipswich Town Football Club|The Tractor Boys	1,69
+GNK Dinamo Zagreb	Dinamo Zagreb|Croatia Zagreb|GNK Dinamo|Građanski nogometni klub Dinamo Zagreb|NK Dinamo Zagreb	26,103
+Levante UD	Levante FC|Levante Football Club|Levante Sports Union|Levante UD Football|Levante Union Deportiva|Levante	4,72
+FK Partizan	Partizan|Partizan Belgrade	29
+Club Brugge KV	Club Bruges|Club Bruges KV|Club Brugge	12,86
+FC Dynamo Moscow	Dinamo Moscow|FC Dinamo-Moskva|FC Dinamo Moscow|Dynamo Moscow	11,82
+Reading F.C.	Reading|RFC|The Royals|Reading Football Club	1,80
+1. FC Union Berlin	FC Berlin|Union Berlin|1. Fußballclub Union Berlin|Berlin FC|Die Eisernen|FC Union Berlin|The Iron Ones	3,71
+Brentford F.C.	Brentford|BFC|The Bees|Brentford Football Club	1,69
+Sheffield United F.C.	United|The Blades|SUFC|Sheff Utd|Sheffield United|Sheffield United Football Club	1,73
+FK Jonava	Lietava|Jonava|FK Lietava|FK Lietava Jonava	8
+CA Osasuna	Club Atlético Osasuna	4,72
+FC Basel	FCB|FC Basel 1893|FCB 1893|FCB1893|Football Club Basel|Football Club Basel 1893|Basel	14,87
+1. FSV Mainz 05	Mainz|1. Fußball- und Sportverein Mainz 05 e. V.|Die Nullfünfer|Mainz 05|The Zero-Fivers|FSV Mainz	3,71
+S.C. Braga	Sp. Braga|Sporting Braga|Sporting Clube de Braga|Sporting de Braga	9,78
+AS Saint-Étienne	Saint-Étienne|ASSE|Association Sportive de Saint-Étienne Loire	5,90
+OGC Nice	Olympique Gymnaste Club Nice Côte d'Azur	5,74
+Granada CF	Granada Club de Futbol|Granada	4,83
+Getafe CF	Getafe|Getafe Club de Futbol|Getafe Club de Fútbol Team|Getafe Club of Football|Getafe Football Club	4,72
+Malmö FF	MFF|Malmo Fotbollforening	17,95
+1. FC Kaiserslautern	Kaiserslautern|FCK|1. FCK	3,81
+Málaga CF	MCF|Málaga Club of Football|Malaga Football Club|MálagaCF|Málaga	4,72
+Real Zaragoza	R. Zaragoza|Real Zaragoza S.A.D.	4
+AZ Alkmaar	AZ '67|Alkmaar Zaanstreek|The Cheese Farmers	7,76
+1. FC Nürnberg	1. FCN	3,81
+Al Hilal SFC	Al Hilal|Al-Hilal SC|Al Hilal Saudi Club	27,101
+Derby County F.C.	Derby|DCFC|The Rams|County|Derby County	1,73
+Empoli FC	EFC|Empoli|Empoli Football Club|EmpoliFC	2,84
+F.C. Copenhagen	FCK|FC København|Football Club Copenhagen	22,97
+Standard Liège	Royal Standard Club de Liege	12,86
+Real Valladolid	Valladolid|Real Valladolid Club|Real Valladolid Club de Fútbol, S.A.D|Real Valladolid Football|Real Valladolid Soccer	4,83
+Al Ahly SC	Al Ahly|Al Ahly Sporting Club	64
+FK Nevėžis	FC Nevezis Kedainiai|FK Nevezis Kedainiai|Nevėžis	8
+Lech Poznań		16,92
+SD Compostela	Sociedade Deportiva Compostela|Sociedad Deportiva Compostela	4
+FC Red Bull Salzburg	FCRBS|Football Club Red Bull Salzburg|Salzburg|Red Bull|Red Bull Salzburg	18
+Inter Miami CF	Vice City|Inter Miami|Inter Miami FC|Internacional de Miami|Internacional of Miami|Miami FC|Miami Football Club|Miami Soccer club|The Herons	15,91
+FC Nantes	FCNantes|Football Club of Nantes|Nantes	5,90
+Girona FC	Girona|Girona FC Club|Girona Futbol Club|Girona Futbol Club, S.A.D.|Girona Soccer Team	4,83
+Sporting de Gijón	Real Sporting de Gijon|Real Sporting de Gijon, S.A.D.|Sporting Gijon|Los Rojiblancos|Real Sporting|Rojiblancos|Sporting	4,83
+Górnik Zabrze		16,92
+FC Krasnodar	Krasnodar	11,82
+Peñarol	CA Peñarol|Club Atletico Peñarol|Peñarol de Montevideo|Peñarol Montevideo	20,94
+Botafogo FR	Botafogo de Futebol e Regatas	6,75
+FC St. Pauli	St. Pauli|Die Kiezkicker|FCSP|Football Club St. Pauli	3,81
+Rosenborg BK	Rosenborg	21,99
+Aberdeen F.C.	Aberdeen|AFC|Aberdeen Football Club|The Dons	1,85
+RC Lens	Lens|Racing Club de Lens	5,74
+LA Galaxy	Galaxy|Los Angeles Galaxy	15,91
+Trabzonspor		10,79
+Deportivo Alavés	Alavés|Alaves Football|Alaves Soccer|Deportivo Alaves Soccer	4,72
+SC Internacional	Sport Club Internacional|SCI|Internacional|Internacional Porto Alegre|S.C.I 1909|SC Internacional Porto Alegre	6,75
+SK Rapid Wien	Rapid Vienna|Rapid Wien|Sportklub Rapid Wien	18
+Huddersfield Town A.F.C.	Town|Huddersfield|HTFC|HTAFC|Huddersfield Town|Huddersfield Town Association Football Club|Huddersfield Town FC|Huddersfield Town Football Club|The Terriers	1,80
+Stade Rennais FC	Rennes|SRFC|Rennais|Stade Rennais|Stade Rennais Football Club	5,74
+Portsmouth F.C.	Portsmouth|PFC|Pompey|Portsmouth Football Club	1,73
+HNK Hajduk Split	Hajduk|Hajduk Split|HNK Hajduk	26,103
+Jagiellonia Białystok		16,92
+Nîmes Olympique	Nîmes	5
+Fortuna Düsseldorf	Fortuna|F95|Die Fortuna|Fortuna 95	3,96
+UD Almería	Unión Deportiva Almería	4,83
+US Lecce	Lecce|Lecce Sports Union|U.S.L.|U.S.Lecce|Unione Sportiva Lecce	2,70
+UD Las Palmas	Las Palmas|Unión Deportiva Las Palmas	4,83
+Racing de Santander	Racing Club de Santander|Racing Santander|Real Racing Club|Real Racing Club de Santander|Real Racing Club de Santander, S.A.D.|Real Santander SD	4,72
+Grêmio FBPA	Gremio Foot-Ball Porto Alegrense|Grêmio Football Porto Alegrense|Gremio Porto Alegre|Gremio|G.F.B.P.A.	6,75
+FK Žalgiris	Žalgiris|Zalgiris Vilnius	8,77
+KAA Gent	Ghent|Gent|Koninklijke Atletiek Associatie Gent	12,86
+VfL Bochum	VfL Bochum 1848|Bochum	3,81
+RC Strasbourg Alsace	Racing|Strasbourg|Racing Club de Strasbourg|Racing Club de Strasbourg Alsace|RCSA|Racing Strasbourg|Strasbourg Alsace	5,74
+Deportivo Cali	Asociación Deportivo Cali	50
+TSV 1860 Munich	1860 Munich|TSV 1860 München	3
+Coventry City F.C.	Coventry|City|CCFC|Sky Blues|Coventry City|Coventry City Football Club	1,69
+Como 1907	Como|Calcio Como|Como Calcio|F.C. Como	2,70
+FC Rostov	Rostov	11,82
+Elche CF	Elche Club de Fútbol, S.A.D.|Elche	4,72
+Ferencvárosi TC	Ferencvárosi Torna Club|FTC	31
+Stade de Reims	club creado por coquelin|Stade Reims	5,90
+FC Metz	FCM|FcMetz|Football Club of Metz|Metz Football Club|Metz	5,90
+CD Tenerife	Club Deportivo Tenerife, S.A.D.|Tenerife	4
+Club América	América|C.F. América|Club de Fútbol América|Club de Fútbol América S.A. de C.V.	23,98
+Clube Atlético Mineiro	Galo|Atletico Mineiro|Atletico-MG|CA Mineiro	6,75
+Qarabağ FK	The Barcelona of the Caucasus|The Horsemen|Qarabagh|Qarabağ|FC Qarabagh|FK Qarabağ|Qarabağ Futbol Klubu|Qarabagh FC|Qarabagh Football Club	36
+FC Groningen	Football Club Groningen|Groningen	7,76
+Blackpool F.C.	The Pool|Blackpool|BFC|The Tangerines|Blackpool Football Club|The Seasiders	1,80
+Charlton Athletic F.C.	Athletic|Charlton|CAFC|Charlton Athletic|Charlton Athletic Football Club|The Addicks	1,73
+FK Austria Wien	Austria Vienna|Fußballklub Austria Wien|Austria Wien	18
+AC ChievoVerona	Chievo|Associazione Calcio ChievoVerona|Chievo Verona|ChievoVerona	2,84
+FC Lorient	Football Club Lorient-Bretagne Sud|Lorient	5,74
+Spezia Calcio	A.C. Spezia|Foot-Ball Club Spezia|Spezia Calcio 1906	2,89
+BSC Young Boys	B.S.C. Y.B.|B.S.C.Y.B.|Berner Sport Club Young Boys|Young Boys	14,87
+Heart of Midlothian F.C.	Heart of Midlothian Football Club|Hearts|Heart of Midlothian	1,85
+FC Zürich	Zürich	14,87
+Club Atlético Independiente	Independiente|CA Independiente|Independiente de Avellaneda	13,88
+KRC Genk	Koninklijke Racing Club Genk	12,86
+Jeonbuk Hyundai Motors	Chonbuk Dinos|Chonbuk Dinos FC|Chonbuk Hyundai Dinos|Chonbuk Hyundai Dinos FC|Chonbuk Hyundai Motors FC|Jeonbuk Dinos|Jeonbuk Dinos FC|Jeonbuk Hyundai Dinos|Jeonbuk Hyundai Dinos FC	40
+FK Atlantas	Atlantas|Aras Klaipėda|Atlantas Klaipėda|Football Club Atlantas|PSK Aras Klaipėda	8,77
+SD Eibar	Eibar Football Club|Eibar Soccer Team|SD Eibar Club|SD Eibar Soccer|Sociedad Deportiva Eibar, S.A.D.	4,83
+Karlsruher SC	KSC|Karlsruher	3,81,96
+Barnsley F.C.	Barnsley|The Reds|BFC|Barnsley Football Club|Barnsley St. Peter's|The Tykes	1,80
+Catania FC	Catania|Catania Football Club	2,89
+Montpellier HSC	SOM|MPSC|MLSC|Montpellier Herault Sport Club|MPSCL	5,90
+SC Paderborn 07	Die Ostwestfalen|Paderborn 07|SCP 07|Sport-Club Paderborn 07 e.V.	3,71
+Cruzeiro EC	Cruzeiro Esporte Clube	6,75
+FC Dinamo Tbilisi	Dinamo Tbilisi	44
+Molde FK	MFK|Molde Fotballklubb	21,99
+Cádiz CF	Cadiz Club de Fútbol|Cádiz	4,83
+İstanbul Başakşehir F.K.	Başakşehir F.K.|ibfk|İstanbul Başakşehir	10,79
+Luton Town F.C.	Town|Luton|LTFC|The Hatters|Luton Town|Luton Town Football Club	1,80
+Arminia Bielefeld		3,81
+Toulouse FC	TFC|Toulouse|Toulouse Football Club	5,74
+FK Palanga	Palanga	8,77
+AJ Auxerre	Auxerre|AJA|Association de la Jeunesse auxerroise|Les Icaunais	5,74
+ŠK Slovan Bratislava		35
+Shamrock Rovers F.C.	Shamrock Rovers Football Club|Shamrock Rovers	34
+AC Sparta Prague	ACS|ACSparta|Athletic Club Sparta Prague|Sparta Prague|SpartaPrague	25,100
+IFK Göteborg	Änglarna|Blåvitt|IFK Göteborg Fotboll	17,95
+SK Slavia Prague	Slavia Prague|Slavia Prague FC|Slavia Prague Football|Slavia Praha|SlaviaPrague	25,100
+Grasshopper Club Zurich	Grasshoppers|Grasshoppers Zurich	14,87
+FK TransINVEST	TransINVEST	8,77
+Venezia FC	VFC|Arancioneroverdi|Venezia Football Club|VeneziaMestre|VeneziaMestre FC|Venice FC|Venice Football Club|Venezia	2,70
+Al-Ittihad Club	Al-Ittihad|Al-Ittihad Club Saudi Arabia|Al-Ittihad Football Club|Al-Ittihad Jeddah|Ittihad FC|Al Ittihad FC	27,101
+Brescia Calcio	BSFC|Brescia F.C.|Brescia Football Club	2
+FC Crotone	Crotone|Crotone Calcio|Football Club Crotone	2,89
+FC BATE Borisov	BATE|Borisov|BATE Borisov|FC BATE|Football Club BATE	32
+New York Red Bulls	New York/New Jersey MetroStars|NY Red Bulls|NY/NJ MetroStars|RBNY|Red Bull NY|Red Bulls|NYRB|MetroStars|Red Bull New York	15,91
+Dundee United F.C.	DUFC|Dundee Hibernian|Dundee United|Dundee United Football Club|The Tangerines|United|The Terrors	1,85
+SC Heerenveen	Sportclub Heerenveen|Heerenveen	7,76
+Sparta Rotterdam	Sparta	7,76
+FC Sheriff Tiraspol	Sheriff|FC Sheriff|Fotbal Club Sheriff|Sheriff Tiraspol	59
+SBV Vitesse	Vitesse|SBV Vitesse Arnhem|Stichting Betaald Voetbal Vitesse|Vitesse Arnhem	7
+Stade Brestois 29		5,74
+Racing Club de Avellaneda	Racing Avellaneda|Racing Club Avellaneda|Racing Club	13,88
+PFC Ludogorets Razgrad	Ludogorets|Ludogorets Razgrad|P.F.C. Ludogorets 1945|Professional Football Club Ludogorets 1945	42
+FC Utrecht	Football Club Utrecht|Utrecht	7,76
+Sheffield Wednesday F.C.	Wednesday|The Owls|SWFC|Sheff Wed|Sheffield Wednesday|Sheffield Wednesday Football Club	1,80
+Delfino Pescara 1936	Pescara|Pescara Calcio	2,89
+FC Hansa Rostock	Hansa Rostock	3,96
+Preston North End F.C.	Preston|The Lilywhites|PNEFC|Preston North End|Preston North End Football Club	1,73
+1. FC Heidenheim	Heidenheim|FCH|1. FC Heidenheim 1846	3,81
+Fortaleza Esporte Clube	Fortaleza|Fortaleza E.C.	6,75
+Hibernian F.C.	HFC|Hibernian|Hibees|Hibernian Football Club|Hibs	1,85
+FC Viktoria Plzeň	Viktoria Plzen	25,100
+NK Maribor	Nogometni Klub Maribor	47
+FC Dinamo Minsk	Dinamo|Dinamo Minsk|Football Club Dinamo Minsk	32
+Maccabi Tel Aviv F.C.	Maccabi Tel Aviv|Maccabi|Maccabi TA|Maccabi TA FC|Maccabi Tel-Aviv Football Club	37
+AC Monza	Monza|ACM|A C Monza Brianza 1912|A.C. Monza Brianza|A.C. Monza Brianza 1912|ACMonza|Associazione Calcio Monza|Associazione Calcio Monza Brianza 1912|Biancorossi	2,70
+FC Midtjylland	Midtjylland	22,97
+Frosinone Calcio	Frosinone 1928|Frosinone FC|Frosinone Football Club	2,70
+CD Leganés	CD Leganes Football|CD Leganes Soccer|Club Deportivo Leganés, S.A.D.|Leganes Football|Leganes Soccer Club|Leganés	4,83
+Millwall F.C.	MFC|The Lions|Millwall|Millwall Football Club	1,73
+SpVgg Greuther Fürth	SGF|Greuther|Greuther Furth	3,81
+US Livorno 1915	U.S. Livorno|U.S.L 1915|Unione Sportiva Livorno 1915|Livorno 1915	2,89
+Wisła Kraków	Towarzystwo Sportowe "Wisła" Kraków	16,92
+Bursaspor		10
+Ars et Labor Ferrara Calcio	SPAL|S.P.A.L. Ferrara|Società Polisportiva Ars et Labor	2
+Brøndby IF	BIF|Brondby Idraetsforening|Brøndbyernes Idrætsforening	22,97
+Newell's Old Boys	Cub Atlético Newell’s Old Boys	13,88
+Neftçi PFK	Neftchi Baku PFC	36
+D.C. United	DCU|United|Black-and-Red|United D.C.	15,91
+Real Oviedo	Real Oviedo S.A.D.	4,83
+Club Athletico Paranaense	Athletico Paranaense|Club Atlético Paranaense	6,75
+Sydney FC	Sydney Football Club|SFC|Sydney	41
+Siena FC	A.C. Siena|ACR Siena 1904|Associazione Calcio Siena|Robur Siena|Siena 1904|Siena Football Club|Siena Robur 1904|Siena	2
+Eintracht Braunschweig		3,81,96
+CR Vasco da Gama	Vasco|Club de Regatas Vasco da Gama|CRVG|Vasco da Gama	6,75
+SK Brann	Brann Bergen|Brann, SK|Sportsklubben Brann|Brann	21,99
+Helsingin Jalkapalloklubi	HJK Helsingfors|HJK Helsinki	30
+SK Sturm Graz	Sturm Graz	18
+Estudiantes de La Plata	Club Estudiantes de La Plata|Estudiantes LP	13,88
+SV Darmstadt 98	Darmstadt 98	3,81
+Gamba Osaka		19,93
+Djurgårdens IF Fotboll		17,95
+ADO Den Haag		7,76
+FC St. Gallen	F.C. St. Gallen 1879|Fussballclub St. Gallen 1879|St. Gallen	14,87
+Bristol City F.C.	City|The Robins|BCFC|Bristol City|Bristol City Football Club	1,73
+Al-Ahli Saudi FC	Al Ahli Jeddah|Al Ahli Saudi|Al Ahli Football Club|Al Ahli Jeddah FC|Al Ahli Sports Club|Al Ahli FC	27,101
+MSV Duisburg	Meidericher Spielverein Duisburg 02 e.V	3,96
+FC Dinamo București	FC Dinamo Bucharest|Dinamo București	28
+CFR Cluj		28
+Club Atlético Vélez Sarsfield	Velez Sarsfield|CA Vélez Sarsfield	13,88
+Motherwell F.C.	Well|MFC|Motherwell|Motherwell Football Club	1,85
+FC Vaduz	Vaduz	87
+FC Pyunik	Football Club Pyunik|Pyunik	39
+Al Sadd SC	Al Sadd Sports Club|Al Sadd	56
+HNK Rijeka		26,103
+Angers SCO	Angers|SCO|Angers Sporting Club de l'Ouest|SCO of Angers	5,74
+KV Mechelen	Y.R. K.V. Mechelen	12,86
+PFC CSKA Sofia	CSKA Sofia	42
+Dynamo Dresden	SG Dynamo Dresden	3,81
+SSC Bari	A.S. Bari|Bari Calcio|F.C. Bari|Football Club Bari|Società Sportiva Calcio Bari	2,89
+SD Huesca	Huesca Football Club|SD Huesca Football|SD Huesca Soccer|Sociedad Deportiva Huesca, S.A.D.|Sociedad Deportiva Huesca	4,83
+Kilmarnock F.C.	Kilmarnock|KFC|Killie|Kilmarnock Football Club	1,85
+AIK Fotboll	AIK Stockholm|AIK Solna	17,95
+F91 Dudelange	F91 Diddeleng	61
+LASK	L.A.S.K. Linz|Linzer ASK|Linzer Athletik-Sport-Klub	18
+FC Kairat	Kairat|Qairat|Football Club Kairat Almaty|Kairat Almaty|Qairat Almaty	43
+Esteghlal F.C.	Esteghlal Football Club|EsteghlalFC|FC Esteghlal|Esteghlal	45
+En Avant Guingamp	EAG|Guingamp|EA Guingamp|En Avant de Guingamp	5,90
+FK Bodø/Glimt	Bodø/Glimt	21,99
+FC Akhmat Grozny	FC Terek Grozny|Akhmat Grozny	11,82
+AC Omonia	AC Omonia Nicosia|Athletic Club Omonoia Nicosia|Omonia	38
+C.D. Guadalajara	Club Deportivo Guadalajara|Chivas del Guadalajara|Las Chivas, Campeonísimo	4,23,98
+Le Havre AC	Le Havre|HAC|Le Havre Athletic Club|Les Ciel et Marine	5,74
+Mamelodi Sundowns F.C.	Mamelodi Sundowns|Mamelodi Sundowns Football Club|Sundowns
+FC Lugano	Football Club Lugano|Lugano Football Club|Lugano	14,87
+Vissel Kobe		19,93
+FC Energie Cottbus	Energie Cottbus	3,81
+Guangzhou F.C.	Guangzhou Evergrande|Guangzhou Football Club|Guangzhou	48
+NK Lokomotiva Zagreb	NK Lokomotiva	26,103
+FC Sochaux-Montbéliard	FCSM|Sochaux-Montbéliard	5,90
+PFC Levski Sofia	Levski|PFC Levski	42
+FK Vojvodina	FK Vojvodina Novi Sad|Fudbalski klub Vojvodina|Vojvodina	29
+SC Bastia	Bastia|Sporting Club Bastiais|Sporting Club de Bastia	5
+IF Elfsborg	IFE	17,95
+FC Flora	FC Flora Tallinn|Flora	46
+Vitória S.C.	Vitoria de Guimaraes|Vitoria Guimaraes SC	9,78
+Urawa Red Diamonds	Urawa Reds	19,93
+Hammarby Fotboll	Bajen|Hammarby IF	17,95
+FK Sarajevo	Fudbalski klub Sarajevo|Sarajevo	53
+Kaizer Chiefs F.C.	Chiefs|Kaizer Chiefs|Kaizer Chiefs Football Club
+PFC Krylia Sovetov Samara	PFC Krylia Sovetov|FC Krylia Sovetov Samara	11,82
+Dijon FCO	Dijon|Dijon Football Côte d'Or	5,90
+NK Osijek	Nogometni klub Osijek	26,103
+Club Olimpia
+FC Sion	FCSion|Football Club of Sion|Football Club Sion|Sion	14,87
+FC Astana	Astana Football Club|Astana	43
+Seattle Sounders FC	Seattle Sounders|Seattle Sounders Football Club|Sounders FC|Sounders Football Club	15,91
+US Salernitana 1919	Salernitana FC|Salernitana Football Club|Salernitana Sports Union 1919|Unione Sportiva Salernitana 1919 S.r.l.|USS1919|Salernitana 1919	2,89
+Benevento Calcio	Benevento FC|Benevento Football Club	2,84,89
+AC Perugia Calcio	Associazione Calcistica Perugia Calcio|Perugia Calcio	2,89
+FC Chornomorets Odesa	Chornomorets Odesa	24
+AS Nancy Lorraine	AS Nancy|Association sportive Nancy-Lorraine|Nancy Lorraine	5,90
+Maccabi Haifa F.C.	Maccabi Haifa Football Club|Maccabi Haifa	37
+Alemannia Aachen		3,96
+Holstein Kiel	The Storks|Die Störche	3,81
+Los Angeles FC	LA FC|LA Football Club|LAFC|Los Angeles Football Club|Los Angeles	15,91
+FC Barcelona Atlètic	Barcelona "B"|CF Barcelona Atletico|F.C. Barcelona "B"|Fútbol Club Barcelona "B"|Futbol Club Barcelona Atletic|Barcelona Atlètic	4
+Córdoba CF	Cordoba Club de Futbol|Córdoba Club de Fútbol, S.A.D.|Córdoba	4,83
+Stade Malherbe Caen	S.M. Caen|Stade Malherbe de Caen	5
+Hércules CF	Hércules	4
+MŠK Žilina	ŠK Žilina	35
+Viking FK	Viking Fotballklubb	21,99
+Sivasspor		10
+The New Saints F.C.	TNS|The New Saints|The Saints|TNSFC	1
+Beitar Jerusalem F.C.	Beitar Jerusalem	37
+Konyaspor		10,79
+Lechia Gdańsk	KS Lechia Gdańsk	16
+Royal Antwerp FC	Royal Antwerp|Antwerp F.C.	12,86
+Śląsk Wrocław	WKS Śląsk Wrocław|Wojskowy Klub Sportowy "Śląsk"	16,92
+US Cremonese	Unione Sportiva Cremonese|Cremonese	2,84
+Yokohama F. Marinos	Yokohama Marinos	19,93
+FC Ural Yekaterinburg	FC Ural Sverdlovsk Oblast|Football Club Ural Sverdlovsk Oblast|Ural Yekaterinburg	11
+Kashima Antlers		19,93
+Wrexham A.F.C.	WFC|Wrexham|The Dragons|WAFC|Wrexham Association Football Club|Wrexham FC|Wrexham Football Club	1,73
+SV Austria Salzburg	Austria Salzburg|SV Salzburg	18
+NK Olimpija Ljubljana	Olimpija Ljubljana	47
+Bradford City A.F.C.	City|Bradford|The Citizens|BCAFC|Bradford City|Bradford City Association Football Club|The Bantams|The Paraders	1,80
+Ascoli Calcio 1898 FC	Ascoli Calcio|Ascoli Calcio 1898|Ascoli Football Club|Ascoli Picchio	2,84
+FC Pro Vercelli 1892	Pro Vercelli|Football Club Pro Vercelli 1892|Football Club Pro Vercelli 1892 S.r.l|U.S. Pro Vercelli Calcio|Unione sportiva pro Vercelli calcio|Pro Vercelli 1892	2,89
+New York City FC	New York City Football Club|NYCFC|New York City	15,91
+Vitória F.C.	Vitoria Futebol Clube|Vitoria de Setubal|Vitória	9
+Hapoel Tel Aviv F.C.	Hapoel Tel Aviv Football Club|Hapoel Tel Aviv	37
+Boavista F.C.	Boavista	9
+Argentinos Juniors	Asociacion Atletica Argentinos Juniors	13,88
+C.D. Nacional	Nacional|Clube Desportivo Nacional|Nacional da Madeira	9,78
+Aarhus Gymnastikforening	Aarhus GF|Aarhus Gymnastik Forening|AGF Aarhus|AGF Arhus|Århus GF	22,97
+NEC Nijmegen	NEC|Nijmegen Eendracht Combinatie	7,76
+C.F. Pachuca	Tuzas locas	23,98
+Willem II Tilburg	Willem II	7,76
+FK Vardar	Vardar	54
+Dundee F.C.	Dundee|DFC|Dundee Football Club|The Dee	1,85
+St Mirren F.C.	St Mirren|Saint Mirren Football Club|St. Mirren Football Club	1,85
+Videoton FC Fehérvár	Vidi|MOL Vidi|MOL Vidi FC|MOL Vidi Football Club|Videoton FC|Vidi FC	31
+C.F. Monterrey	Rayados|Pingüinos|Albiazúles|Rayados de Monterrey|Club de Fútbol Monterrey Rayados, A.C.|Club de Fútbol Monterrey	23,98
+Cerezo Osaka		19,93
+Cruz Azul	C.F. Cruz Azul|Club de Futbol Cruz Azul|Club Deportivo Cruz Azul|Cruz Azul Fútbol Club|Cruz Azul F.C.|C.D. Cruz Azul	23,98
+Amiens SC	Amiens Sporting Club|Amiens	5
+Nea Salamis Famagusta FC	Nea Salamina|Nea Salamis|Nea Salamina Famagusta FC|Nea Salamis Famagusta	38
+Piast Gliwice	Gliwicki Klub Sportowy Piast Gliwice	16,92
+Portland Timbers	Timbers|FC Portland Timbers|Football Club Portland Timbers|Portland Timbers FC|Portland Timbers Football Club|Portland Timbers Soccer|Portland Timbers Soccer Club|Soccer Club of Portland Timbers|Soccer Club Portland Timbers	15,91
+Oldham Athletic A.F.C.	Athletic|Oldham|OAAFC|Latics|Oldham Athletic|Oldham Athletic Association Football Club	1,102
+Swindon Town F.C.	Town|Swindon|STFC|The Robins|Swindon Town|Swindon Town Football Club	1,102
+1. FC Magdeburg	1. FCM|Der Club|Die Blau-Weißen|F.C. Magdeburg	3,81
+FC Ingolstadt 04	Ingolstadt 04	3,96
+CF Montréal	CFM|Montreal Impact|CF of Montreal|CFM Montreal|CFMTL|Club de Foot Montréal|Club of Football Montreal|Impact Montreal|Montreal Football Club	91
+AS Reggina 1914	A.S.D. Reggio Calabria|La Fenice Amaranto|Reggina 1914|Reggina 1918|Reggina Calcio|Reggina FC|Reggina Football Club|Urbs Reggina 1914	2
+Debreceni VSC	DVSC	31
+Heracles Almelo		7
+LR Vicenza	Vicenza|Lanerossi Vicenza|Lanerossi Vicenza Virtus|LR Vicenza Virtus	2,89
+FC Nordsjælland	Nordsjælland	22,97
+KF Tirana	Tirana F.C.|Tirana Football Club	33
+Servette FC	Servette|Servette Football Club	14,87
+FC Santa Coloma	Santa Coloma
+FC Luzern	Fussball Club Luzern|Luzern	14,87
+AS Trenčín	FK AS Trenčín|Trenčín	35
+F.C. Paços de Ferreira	Paços de Ferreira	9
+C.S. Marítimo	Maritimo	9,78
+FC Thun	Thun	14,87
+AC Ajaccio	Athletic Club Ajaccio|Ajaccio	5
+ES Troyes AC	ES Troyes|ESTAC|Troyes AC	5,74
+New England Revolution	Revolution|NER|Revs|NE Revolution|NE Revs|New England Revs|Revolution Soccer	15,91
+Ruch Chorzów		16
+Go Ahead Eagles		7,76
+Atlético Nacional		50
+Valletta F.C.	Valletta Football Club|Valletta	55
+Dundalk F.C.	Dundalk|DFC|Dundalk Football Club	34
+Cercle Brugge KSV	Cercle Brugge	12,86
+FC Torpedo Moscow	Torpedo Moscow	11
+Al Ain FC	Al Ain	58
+Albacete Balompié	Albacete Balompié, S.A.D.	4,83
+Tigres UANL		23,98
+FK Partizani Tirana	Partizani Tirana	33
+RKC Waalwijk	Rooms Katholieke Combinatie Waalwijk	7
+NK Celje	Celje|Nogometni Klub Celje	47
+KF Skënderbeu		33
+Modena FC 2018	Modena F.C.|Modena Calcio|Modena Football Club	2,84
+Novara FC	Novara Football Club|Novara Calcio|Novara	2,89
+Lincoln Red Imps F.C.	Lincoln F.C.|Lincoln Red Imps|Lincoln Red Imps Football Club
+Royale Union Saint-Gilloise	R. Union Saint-Gilloise|R. Union St.-Gilloise|Royale Union St.-Gilloise|Union Saint-Gilloise|Union St.-Gilloise	12,86
+CD Numancia	Club Deportivo Numancia de Soria, S.A.D.|Club Deportivo Numancia de Soria|Numancia	4
+Recreativo de Huelva	R.C.D. Huelva	4
+Le Mans FC	Le Mans Football Club|Le Mans U.C. 72|Le MUC|Le Mans	5,74
+Bohemian F.C.	Bohs|Bohemian	34
+Lillestrøm SK	LSK|Kanarifugla|Lillestrøm|Lillestrøm Sportsklubb	21,99
+FK Željezničar Sarajevo	Nogometni Klub Željezničar Sarajevo|Željezničar Sarajevo	53
+Excelsior Rotterdam	SBV Excelsior|SBV Excelsior Rotterdam	7,76
+C.F. Os Belenenses	Belenenses|Clube de Futebol Os Belenenses	9
+PEC Zwolle	PEC|FC Zwolle|PEC Zwolle '82	7,76
+FC Shakhtyor Soligorsk	FC Shakhtyor|FC Shakhtyor Salihorsk|Shakhtyor Soligorsk	32
+FC Zorya Luhansk	Zorya Luhansk	24
+Wolfsberger AC		18
+Klaksvíkar Ítróttarfelag	KI Klaksvik
+B36 Tórshavn	B36
+FC Ararat Yerevan	Ararat Yerevan	39
+Kayserispor	Kayseri Spor Kulübü	10
+AC Carpi	Carpi	2,89
+Sanfrecce Hiroshima		19,93
+Ankaraspor	Osmanlıspor	10
+Kawasaki Frontale		19,93
+Sheffield F.C.	Sheffield|SFC|Sheffield Football Club	1
+Antalyaspor	Antalyaspor Kulübü	10
+Peterborough United F.C.	Peterborough|United|Peterborough United|Peterborough United Football Club|PUFC|The Posh	1,80
+Hapoel Be'er Sheva F.C.	Hapoel Be'er Sheva Football Club|Hapoel Be'er Sheva	37
+Rotherham United F.C.	Rotherham|United|The Millers|RUFC|Rotherham United|Rotherham United Football Club	1,102
+FC Alashkert	Alashkert Martuni|Alashkert FC|Alashkert	39
+Associação Chapecoense de Futebol	Chape	6
+Royal Charleroi SC	R. Charleroi S.C.|Royal Charleroi	12,86
+KF Shkëndija	Škendija Tetovo|FK Shkëndija	54
+Dyskobolia Grodzisk Wielkopolski		16
+MTK Budapest FC	MTK|Magyar Testgyakorlók Köre Budapest Futball Club|MTK Budapest	31
+FK Rabotnicki	Rabotnicki	54
+FCI Levadia Tallinn	FC Levadia Tallinn|FCI Levadia|Levadia|Levadia Tallinn	46
+Odense Boldklub		22,97
+Havnar Bóltfelag
+SV Zulte Waregem	Essevee|Sportvereniging Zulte Waregem|Zulte Waregem	12,86
+HŠK Zrinjski Mostar		53
+Columbus Crew	Columbus Crew SC|Columbus Crew Soccer Club|Columbus SC|Columbus Soccer Club|Crew SC|Crew Soccer Club|the Crew|the Massive	15,91
+Académica de Coimbra	Academica|A.A.C. – O.A.F.|Associação Académica de Coimbra – O.A.F.|Associação Académica de Coimbra - O.A.F.	9
+Linfield F.C.	Linfield|Linfield Football Club	1
+Widzew Łódź	RTS Widzew Łódź	16,92
+Nagoya Grampus	Nagoya Grampus Eight	19,93
+St Johnstone F.C.	The Saints|SJFC|St Johnstone|St Johnstone Football Club	1,85
+FC Amkar Perm	Amkar Perm	11
+Zamalek SC	Zamalek|Al-Zamalek|El-Zamalek|Z.S.C.|Zamalek Club|Zamalek FC|Zamalek Sporting Club|ZamalekSportingClub	64
+FC Vorskla Poltava	Vorskla Poltava	24
+AEL Limassol	AEL FC|AEL Lemesos|AEL Limassol F.C.|Athlitiki Enosi Lemesou|FC AEL|ΑΕΛ Λεμεσού	38
+Chicago Fire FC	CHI|Chicago Fire|CF97|Chicago Fire Football Club|Chicago Fire S.C.|Chicago Fire Soccer Club|Men in Red|the Fire	15,91
+FC Lausanne-Sport	Lausanne-Sport	14,87
+Melbourne Victory FC	Melbourne Victory|Melbourne Victory Football Club	41
+IFK Norrköping	Idrottsföreningen kamraterna Norrköping|Snoka	17
+Orlando Pirates F.C.	Pirates|Orlando Pirates|Orlando Pirates Football Club|Orlando Pirates Football Club Natasha FC
+Toronto FC	Football Club of Toronto|Soccer Club of Toronto|Toronto Football Club|Toronto Soccer|Toronto Soccer Club|TorontoFC|Toronto	91
+Houston Dynamo FC	Dynamo|The Orange|Orange Crush|La Naranja|Dynamo FC|Die Oranje|Houston Dynamo|The Men in Orange	15,91
+Fortuna Sittard	Fortuna Geleen	7,76
+Rio Ave F.C.	Rio Ave	9,78
+BK Häcken	Getingarna|Häcken|Häcken Gothenburg|Bollklubben Häcken	17,95
+VVV-Venlo	Venlose Voetbal Vereniging Venlo	7
+Shirak SC	Shirak FC|Shirak	39
+Accrington Stanley F.C.	Stanley|Accrington|ASFC|Accrington Stanley|Accrington Stanley Football Club	1,102
+Bristol Rovers F.C.	The Pirates|Rovers|BRFC|Bristol Rovers|Bristol Rovers Football Club|The Gas	1,102
+Kasımpaşa S.K.	Kasımpaşa Spor Kulübü	10,79
+Sint-Truidense VV	K Sint-Truidense VV	12,86
+Notts County F.C.	NCFC|The Magpies|County|Notts|Notts County|Notts County Football Club	1,80
+FC Ufa	Ufa	11
+Orlando City SC	OCSC|Orlando City Soccer Club|Orlando City	15,91
+KS Cracovia	Cracovia	16,92
+Vancouver Whitecaps FC	Caps|Vancouver Whitecaps|Whitecaps|Vancouver Caps|Vancouver Caps FC|Vancouver Whitecaps Football Club|Whitecaps FC|Whitecaps Football Club	91
+Helsingborgs IF	HIF	17
+Valenciennes FC	Valenciennes	5
+Knattspyrnufélag Reykjavíkur	KR-ingar|KR Reykjavík	52
+Falkirk F.C.	Falkirk|FFC|Falkirk Football Club|The Bairns	1,85
+FK Budućnost Podgorica	Budućnost Podgorica	57
+FC Slovan Liberec	Slovan Liberec	25,100
+FC Karpaty Lviv	Karpaty Lviv	24
+Kuopion Palloseura	KUPS	30
+MKE Ankaragücü	Ankaragücü SK	10
+Raków Częstochowa		16,92
+Pisa SC	A.C. Pisa|A.C. Pisa 1909|A.C. Pisa 1909 S.S.D.|Associazione Calcio Pisa 1909|Pisa Calcio|SC Pisa|Pisa	2,84
+Östersunds FK	Östersund|ÖFK|OFK Ostersund|Östersunds fotbollsklubb	17
+Inverness Caledonian Thistle F.C.	Caley Thistle|ICTFC|Inverness Caledonian Thistle|Inverness Caledonian Thistle Football Club|Inverness	1
+Nõmme Kalju FC	Nomme Kalju	46
+Shanghai Shenhua F.C.	Shanghai Greenland Shenhua FC|Shanghai Shenhua	48
+Tokyo Verdy	Tokyo Verdy 1969|Verdy Kawasaki|Yomiuri FC	19,93
+Auckland City FC	Auckland City
+Colorado Rapids	CO Rapids|CO Rapids FC|Colorado Rapids FC|Colorado Rapids Football Club|Colorado Rapids Soccer|Colorado Rapids Soccer Club	15,91
+Moreirense F.C.	Moreirense|Moreirense Futebol Clube	9,78
+Qabala İK	Gabala FC	36
+Roda JC Kerkrade		7
+Sepahan S.C.	Sepahan|Foolad Mobarakeh Sepahan Football Club|Sepahan Esfahan|Sepahan Esfahan FC|Sepahan F.C.	45
+FK Kukësi	Kukësi	33
+Gil Vicente F.C.	Gil Vicente Futebol Clube|Gil Vicente	9,78
+Ulsan HD FC	Ulsan Hyundai FC|Ulsan Hyundai Football Club|Ulsan Hyundai Horang-i|Ulsan Hyundai Horang-i FC|Hyundai Horang-i Football Club|Ulsan HD	40
+Hibernians F.C.	Hibernians Football Club|Hibernians	55
+Oxford United F.C.	OUFC|Oxford United|Oxford United Football Club|Oxford Utd|Yellows	1,80
+FC Carl Zeiss Jena	Carl Zeiss Jena	3
+Strømsgodset Toppfotball	Strømsgodset TF	21
+Calcio Padova		2,84
+Atlanta United FC	ATL United|ATL United FC|ATL UTD|ATL UTD FC|Atlanta United	15,91
+CS Universitatea Craiova	Universitatea Craiova|CS Craiova|CS U Craiova|CSU Craiova|Știința Craiova|U Craiova|U CRAIOVA 1948 CLUB SPORTIV SA	28
+FC Aktobe	Aktobe	43
+CD Lugo	Club Deportivo Lugo|Lugo	4
+FC Metalist Kharkiv	F.C. Metalist Kharkov|Metalist Kharkov|Metalist Kharkiv	24
+Vålerenga Fotball		21,99
+De Graafschap	Vereniging Betaald Voetbal De Graafschap	7
+Odds BK	Odd Grenland BK	21
+NSÍ Runavík
+Samsunspor	Samsunspor FC	10,79
+FC Spartak Trnava	Spartak Trnava	35
+Sligo Rovers F.C.	Rovers|Sligo|SRFC|Sligo Rovers|Sligo Rovers Football Club|The Bit o' Red	34
+Kispest-Honvéd FC	Honved|Budapest Honved FC|Kispest-Honvéd	31
+C.D. Santa Clara	Santa Clara Azores	9,78
+FC Astra Giurgiu	Fotbal Club Astra Giurgiu|Astra Giurgiu	28
+Rosario Central	Club Atletico Rosario Central|CA Rosario Central	13,88
+Admira Wacker	SK Admira Wien|AdmiraWacker|FC Admira Wacker Mödling	18
+Shamakhi FK	Inter Baku PFC|Keşla FK	36
+Pakhtakor FC	F.C. Pakhtakor Tashkent|Pakhtakor Tashkent FK|Pakhtakor
+NAC Breda	NAC|NACB|NOAD ADVENDO Combinatie	7
+FC Baník Ostrava	Baník Ostrava	25,100
+Club Atlético Lanús	Club Lanus	13,88
+Shimizu S-Pulse		19,93
+Wellington Phoenix FC	Wellington Phoenix Football Club|Wellington Phoenix
+MFK Ružomberok		35
+FC Urartu	FC Banants|Football Club Banants|Urartu	39
+Júbilo Iwata		19,93
+Gençlerbirliği S.K.	Gençlerbirliği|Gençlerbirliği Spor Kulübü	10,79
+Kashiwa Reysol		19,93
+FC Tokyo	Tokyo	19,93
+Cerro Porteño	Cerro
+KF Teuta	KF Teuta Durrës	33
+FC Dinamo City	Klubi Sportiv Dinamo Tirana|KS Dinamo Tirana|Dinamo City	33
+SC Rheindorf Altach	Rheindorf Altach	18
+Cork City F.C.	Cork City	34
+FK Borac Banja Luka	Borac|Borac Banja Luka|FK Borac|Fudbalski Klub Borac	53
+Western Sydney Wanderers FC	WSW|Western Sydney Wanderers|Western Sydney Wanderers Football Club	41
+FK RFS	FC RFS|RFS	60
+Paris FC	Paris Football Club|PFC|Paris	5,74
+Doncaster Rovers F.C.	Doncaster|Rovers|Doncaster Rovers|Doncaster Rovers Football Club|DRFC	1,80
+Seinäjoen Jalkapallokerho	SJK	30
+Rot-Weiss Essen		3,96
+Tranmere Rovers F.C.	Rovers|TRFC|Tranmere|Tranmere Rovers|Tranmere Rovers Football Club	1,102
+Víkingur Gøta
+Wydad AC	Wydad Athletic Club	66
+Pafos FC	Paphos FC|Pafos	38
+FC Zimbru Chișinău	Zimbru|Fotbal Club Zimbru Chișinău|Zimbru Chișinău	59
+Sabah FK	Sabah FC|Sabah Football Club	36
+Real Murcia CF	Real Club de Fútbol, SAD|Real Murcia	4
+Grenoble Foot 38	GF38	5,90
+OFK Beograd	OFK Belgrade	29
+FC Inter Turku	Football Club Inter Turku|Football Club International Turku|Inter Turku	30
+SK Sigma Olomouc	Sportovni Klub Sigma Olomouc|Sigma Olomouc	25,100
+FC Milsami Orhei	FC Milsami-Ursidos|FC Milsami|Milsami Orhei	59
+Apollon Limassol FC	Apollon Limassol Men|Apollon Limassol	38
+Busan IPark	Busan I'Cons FC|Busan I'Park FC|Busan IPark Football Club|Daewoo Royals Football Club|Pusan Daewoo Royals FC|Pusan I.cons FC|Saehan Motors Football Club	40
+FC Alania Vladikavkaz	Alania Vladikavkaz	11
+Újpest FC	Lilák|Újpest Football Club|UFC|Újpest	31
+LDU Quito	LDU|Liga de Quito|Rey de Copas Ecuatoriano|Liga Deportiva Universitaria de Quito
+Çaykur Rizespor	Rizespor	10,79
+AEK Larnaca FC	AEK Larnaca	38
+FK Mladá Boleslav	Mladá Boleslav	25,100
+FC Dynamo Brest	FC Brest|Dynamo Brest	32
+FC Dila Gori	Dila Gori	44
+Shanghai Port F.C.	Shanghai Dongya F.C.|Shanghai Haigang F.C.|Shanghai SIPG F.C.|SIPG F.C.|Shanghai Port	48
+Tractor S.C.	Tractor 1970|Tractor Club|Tractor Club 1970|Tractor F.C.|Tractor Sazi Tabriz|Tractor Sports Club|Tractor Tabriz	45
+KF Laçi		33
+Philadelphia Union	Philadelphia|Union	15,91
+Plymouth Argyle F.C.	Plymouth|Argyle|PAFC|The Pilgrims|Plymouth Argyle|Plymouth Argyle Football Club	1,80
+FC Emmen	Football Club Emmen|Emmen	7
+Shandong Taishan F.C.	Shandong Taishan	48
+Crewe Alexandra F.C.	Crewe|The Alex|The Railwaymen|CAFC|Crewe Alexandra|Crewe Alexandra Football Club	1,102
+Leyton Orient F.C.	Orient|Leyton Orient|Leyton Orient Football Club|LOFC	1,80
+Pohang Steelers	Football Club Pohang Steelers|Pohang Atoms FC|Pohang Steel Atoms Football Club|Pohang Steel Dolphins Football Club|Pohang Steel Football Club|FC Pohang Steelers	40
+Víkingur Reykjavík	Knattspyrnufélagið Víkingur	52
+Pumas UNAM	Pumas|Club Universidad Nacional|UNAM Pumas	23,98
+Xerez CD	Xerez|Xerez Club Deportivo, S.A.D.	4
+U.D. Leiria	Uniao de Leiria|União Desportiva de Leiria	9
+NK Slaven Belupo		26,103
+KSC Lokeren Oost-Vlaanderen	Lokeren|Sporting Lokeren	12
+Fredrikstad FK		21,99
+Real Salt Lake	RSL|Claret and Cobalt|Real Salt Lake City	15,91
+FK Jablonec	Jablonec	25,100
+Al-Gharafa SC	Al-Gharafa Sports Club|Al-Gharrafa S.C.|Al-Gharafa	56
+FK Sutjeska Nikšić	Sutjeska Nikšić	57
+SV Ried	Ried	18
+FC Tobol	Tobol	43
+JK Narva Trans	FC Narva Trans	46
+FC Seoul	LG Cheetahs Football Club|Anyang LG Cheetahs|Anyang LG Cheetahs FC|Football Club Seoul|LG Cheetahs|Lucky-Goldstar FC|Lucky-Goldstar Football Club|Seoul	40
+Esporte Clube Vitória	E.C. Vitoria	6,75
+Polonia Warsaw	Polonia Warszawa|KS Polonia Warsaw	16
+FC Haka	Football Club Haka|Haka	30
+Athlitiki Enosi Larissa F.C.	A.E. Larissas|Athlitiki Enosi Larissa	49
+OFK Bačka	FK Bačka Bačka Palanka	29
+FC Shakhter Karagandy	FC Shakhtyor Karaganda|Shakhter Karagandy	43
+Melbourne City FC	City|Heart|Hearts|City Boys|Melbourne City Football Club|Melbourne City|Melbourne Heart FC|City Blues|Melbourne Heart	41
+Santos Laguna	Club Santos Laguna	23,98
+Al-Rayyan SC	Al-Rayyan Sports Club|Al-Rayyan	56
+Silkeborg IF	Silkeborg|Silkeborg Idrætsforening	22,97
+FC Gomel	FC Homel|FC Homieĺ|Gomel FC|Homel FC|Gomel|Homel	32
+FC Khimki	Khimki	11,82
+Randers FC	Randers Football Club|Randers	22,97
+Club Universidad de Chile	U de Chile	51
+Vejle Boldklub		22,97
+FC Volendam	Football Club Volendam|Volendam	7,76
+Adelaide United FC	Adelaide United|Adelaide United Football Club	41
+Portimonense S.C.	Portimonense Sporting Clube	9
+Gaziantep F.K.		10,79
+Birkirkara F.C.	Birkirkara Football Club|Birkirkara	55
+Cliftonville F.C.	The Reds|Cliftonville|CFAC|Cliftonville Football & Athletic Club	1
+FC Neman Grodno	Neman Grodno	32
+Danubio F.C.	Danubio Fútbol Club|Danubio	20,94
+Club Libertad	Libertad
+Club Puebla	CF Puebla|Club de Futbol Puebla|Club Puebla Fútbol|Puebla FC	23,98
+JEF United Chiba	JEF United Ichihara	19,93
+SC Cambuur	SC Cambuur Leeuwarden|Cambuur	7,76
+KF Vllaznia	KS Vllaznia Shkodër	33
+Grimsby Town F.C.	Town|Grimsby|The Mariners|GTFC|Grimsby Town|Grimsby Town Football Club	1,102
+Lincoln City F.C.	Lincoln|City|LCFC|Lincoln City|Lincoln City Football Club|The Imps	1,73
+Club Universitario de Deportes	Universitario|Federación Universitaria de Fútbol|La "U"|U of Lima|Universitario de Perú|University Club of Sports
+Club Atlético Banfield		13,88
+Burton Albion F.C.	Burton|Albion|BAFC|Brewers|Burton Albion|Burton Albion Football Club	1,80
+Wycombe Wanderers F.C.	Wycombe|Wanderers|WWFC|The Chairboys|Wycombe Wanderers|Wycombe Wanderers Football Club	1,80
+Zagłębie Lubin	KGHM Zagłębie Lubin	16,92
+Carlisle United F.C.	Carlisle|United|The Blues|CUFC|Carlisle United|Carlisle United Football Club|Cumbrians	1
+Al Shabab Club	Al Shabab|Al Shabab FC|Al-Shabab Football Club	27,101
+FC Prishtina	Football Club Prishtina|Prishtina	65
+FC Arsenal Tula	Football Club Arsenal Tula|Arsenal Tula	11
+Kickers Offenbach		3
+AaB Fodbold		22
+1. FC Lokomotive Leipzig
+FC Iberia 1999	FC Saburtalo|FC Saburtalo Tbilisi|Iberia 1999|Saburtalo Tbilisi	44
+Riga FC	Riga Football Club|Riga	60
+Esporte Clube Bahia	E.C. Bahia	6,75
+Avaí FC	Avai Futebol Clube|Avaí	6
+Albirex Niigata		19,93
+NK Domžale		47
+KV Oostende	Koninklijke Voetbalclub Oostende	12
+RB Omiya Ardija	Omiya Ardija	19
+St Patrick's Athletic F.C.	Athletic|Pats|The Saints|St Patrick's|SPAFC|St Patrick's Athletic|St Patrick's Athletic Football Club|St Pats	34
+Shelbourne F.C.	Shelbourne Football Club|Shelbourne	34
+Derry City F.C.	Derry City Football Club|The Candystripes|Derry City	34
+Seongnam FC	Cheonan Ilhwa Chunma FC|Ilhwa Chunma|Ilhwa Chunma Football Club|Seongnam Football Club|Seongnam Ilhwa Chunma|Seongnam Ilhwa Chunma FC|Chionan Ilhwa Chunma FC|Songnam Ilhwa Chungma FC|Seongnam	40
+FC Rapid București	FC Rapid 1923|Vulturii Vișinii|Rapid București	28
+Milton Keynes Dons F.C.	Milton Keynes Dons|Milton Keynes Dons Football Club|MK Dons|MK Dons F.C.|MKDFC	1,80
+Gimnàstic de Tarragona		4
+Al Qadsiah FC	Al-Qadsiah Saudi Club|Al-Qadsiah Saudi Club of Kings|Al-Qadsiah SC|AlQadsiah|AlQadsiah SC|Qadsiah FC|Qadsiah SC|Al Qadsiah	27,101
+Al Masry SC	Al Masry Sporting Club|Al Masry	64
+CD Castellón	Castellón	4,83
+US Avellino 1912	Associazione Sportiva Avellino 1912|Avellino Calcio 12 S.S.D.|Avellino Calcio 1912|U S Avellino|U.S. Avellino|Unione Sportiva Avellino|Unione Sportiva Avellino 1912|Avellino 1912	2,84
+Eskişehirspor		10
+Shonan Bellmare	Bellmare Hiratsuka	19,93
+NK Inter Zaprešić		26
+FC Tom Tomsk	Tom Tomsk	11
+Sporting Kansas City	SKC|Kansas City Wiz|Kansas City Wizards|Sporting Kansas City FC|Sporting Kansas City Football Club|Sporting Kansas City Soccer|Sporting Kansas City Soccer Club|Sporting KC|Sporting KC FC	15,91
+Neuchâtel Xamax FCS	Neuchatel Xamax|NeuchatelXamax|Xamax	14
+Club Atlético Huracán	Huracan de Parque Patricios	13,88
+Brisbane Roar FC	Brisbane Roar|Brisbane Roar Football Club	41
+Partick Thistle F.C.	Partick Thistle|Partick Thistle Football Club	1
+Central Coast Mariners FC	Mariners|CCMFC|Central Coast Mariners|Central Coast Mariners Football Club	41
+Avispa Fukuoka		19,93
+ND Gorica	HIT Gorica|Nogometno Društvo Gorica	47
+San Jose Earthquakes	Clash|Quakes|Earthquakes|Golden Bay Earthquakes|San Jose Clash|San Jose Quakes|SJ Clash|SJ Earthquakes	15,91
+Defensor Sporting	Defensor Sporting Club	20,94
+FC Dinamo Batumi	Dinamo Batumi	44
+Kalmar FF	KFF	17,95
+Alanyaspor		10,79
+Godoy Cruz Antonio Tomba	Godoy Cruz de Mendoza	13,88
+Al-Ettifaq Club	Al-Ettifaq|Ettifaq Dammam|Ettifaq FC|Al-Ettifaq FC	27,101
+Grazer AK	GAK|GAK 1902|Grazer AK 1902|Grazer AK FuÃŸball|Grazer Athletik-Klub	18
+Arka Gdynia		16
+Toluca FC	Diablos Rojos|Deportivo Toluca|Los Choriceros|Los Escarlatas|Toluca	23,98
+Espérance Sportive de Tunis	EST|Espérance de Tunis|ES Tunis|Espérance Tunis
+SV Elversberg	SV 07 Elversberg|Elversberg	3,71
+FC Koper	Football Club Koper|Koper	47
+AFC Wimbledon	Wimbledon|The Dons|AFCW	1,80
+Southend United F.C.	Southend|United|The Shrimpers|SUFC|Southend United|Southend United Football Club	1
+CS Fola Esch		61
+Anorthosis Famagusta FC	Anorthosis Famagusta	38
+Bury F.C.	Bury|BFC|The Shakers|Bury football club	1
+Colchester United F.C.	United|Colchester|CUFC|Colchester United|Colchester United Football Club	1,102
+AC Cesena	Associazione Calcio Cesena|Cesena AC|Cesena	2
+Sagan Tosu		19,93
+Raja CA	RCA|Raja Club Athletic	66
+Scunthorpe United F.C.	SUFC|Scunthorpe|Scunthorpe & Lindsey United|Scunthorpe & Lindsey United FC|Scunthorpe & Lindsey United Football Club|Scunthorpe United|Scunthorpe United Football Club|ScunthorpeUnited|ScunthorpeUnitedFC	1
+Shrewsbury Town F.C.	Town|Shrewsbury|STFC|Shrewsbury Town|Shrewsbury Town Football Club|The Shrews	1,102
+FSV Frankfurt		3
+1. FC Saarbrücken	1.F.C. Saarbrücken	3,96
+KFC Uerdingen 05		3
+SpVgg Unterhaching	Spielvereinigung Unterhaching	3
+Berliner FC Dynamo	BFC Dynamo Berlin|Dynamo Berlin|BFC Dynamo	3
+Ross County F.C.	Ross County Football Club|Ross County	1
+FC Noah	FC Artsakh|Football Club Noah|Noah	39
+Tromsø IL	Tromsø Idrettslag	21,99
+FK Čukarički	Čukarički	29
+Sport Club do Recife	Sport|SCR|Sport Recife	6,75
+FC Honka	Honka	30
+Club Deportivo Universidad Católica	Católica, La Franja, Los Cruzados	51
+GAIS	Göteborgs Atlet- och Idrottssällskap	17,95
+Millonarios F.C.	Millonarios Futbol Club|Millonarios	50
+Shabab Al Ahli Club	Shabab Al-Ahli Dubai Club|Shabab Al-Ahli Dubai FC|Shabab AlAhli|Shabab AlAhli Club|Shabab AlAhli Dubai FC|Shabab AlAhli Dubai Club	58
+Piacenza Calcio 1919	Lupa Piacenza S.S.D.|Piacenza Calcio Football Club|Piacenza Calcio	2
+NK Zagreb		26,103
+IFK Mariehamn	Idrottsföreningen Kamraterna Mariehamn	30
+NK Široki Brijeg		53
+SV Mattersburg	Mattersburg	18
+Fimleikafélag Hafnarfjarðar		52
+Mjällby AIF	MAIF|Mjällby Allmänna Idrottsförening	17,95
+FC Belshina Bobruisk	Belshina Bobruisk	32
+FC Torpedo-BelAZ Zhodino	Torpedo-BelAZ Zhodino	32
+TP Mazembe	Tout Puissant Mazembe
+SP Tre Penne	los pajeros asociason	63
+NK Istra 1961	NK Istra Pula|Nogometni klub Istra 1961	26,103
+ŁKS Łódź		16
+Atlético Junior	Júnior|Junior de Barranquilla	50
+Sporting Cristal	Club Sporting Cristal
+KV Kortrijk	Koninklijke Voetbalclub Kortrijk	12,86
+Asteras Tripolis F.C.	Asteras Tripolis|Asteras Tripoli F.C.	49
+Perth Glory FC	Glory|Perth|Perth Glory|Perth Glory Football Club|PGFC	41
+G.D. Estoril Praia	Estoril|Estoril Praia|Grupo Desportivo Estoril Praia	9,78
+FC Dallas	Burn|Hoops|Toros|FCD|Dallas 96|Dallas Burn|Dallas FC|Dallas Football Club|Dallas Soccer Club	15,91
+Botev Plovdiv		42
+Bohemians 1905	Bohemka|FC Bohemians Praha|The Kangaroos|Bohemians Prague|Bohemians Prague 1905|Bohemians Praha 1905	25,100
+F.C. Arouca	Futebol Clube de Arouca	9,78
+Göztepe S.K.	Goztepe Izmir	10,79
+KAS Eupen		12
+Esporte Clube Juventude	E.C. Juventude	6,75
+Foolad F.C.	Men of Steel|Foolad Khuzestan Football Club|Khuzestan Reds|Foolad	45
+Clermont Foot 63	CF63|Clermont Foot|Clermont Foot Auvergne 63	5,90
+Cambridge United F.C.	Cambridge|United|Cambridge United|Cambridge United Football Club|CUFC	1,80
+Stockport County F.C.	Stockport|The Hatters|SCFC|County|Stockport County|Stockport County Football Club	1,80
+FC Baku	FK Baku|Baku	36
+Flamurtari FC	Flamurtari Vlorë|Flamurtari	33
+FC Oleksandriya	PFC Oleksandria|PFK Oleksandria|Profesional'nyj Futbol'nyj Klub Oleksandrija|Oleksandriya	24
+S.C. Beira-Mar	Beira-Mar|Beira-Mar Aveiro|Sport Clube Beira-Mar	9,78
+FC Petržalka	1. FC Hydronika Petržalka|1. FC Petržalka|Engerau Pressburg|FC Artmedia Bratislava|FC Artmedia Petržalka|FC Petržalka 1898|FC Petržalka akadémia|FK Artmedia Petržalka|MFK Petržalka	35
+Exeter City F.C.	Exeter City|Exeter City Football Club|The Grecians|ECFC	1,102
+Northampton Town F.C.	Northampton|Town|NTFC|The Cobblers|Northampton Town|Northampton Town Football Club	1,102
+York City F.C.	York|City|York City|YCFC|York City Football Club|The Minstermen	1,102
+Al Duhail SC	Al-Duhail Sports Club|Al Duhail	56
+FC Rotor Volgograd	Football Club Rotor Volgograd|Rotor Volgograd	11
+Stuttgarter Kickers	S.V. Stuttgarter Kickers|Sportverein Stuttgarter Kickers e. V.	3
+Stevenage F.C.	SFC|Stevenage|SBFC|The Boro|Stevenage Borough|Stevenage Borough F.C.|Stevenage Football Club	1,80
+Mumbai City FC	Mumbai City Football Club|Mumbai City	62
+Nashville SC	Nashville Soccer Club|Nashville	15,91
+US Triestina Calcio 1918	Triestina|U.S. Triestina|Unione Sportiva Triestina|Unione Sportiva Triestina 1918|Triestina Calcio 1918	2,89
+Aalesunds FK		21,99
+Esbjerg fB	Esbjerg forenede Boldklubber	22
+Al Jazira Club		58
+Panionios F.C.	Panionios G.S.S.|Panionios	49
+Turun Palloseura	FC TPS|TPS (men's football)|TPS Turku	30
+FC Lovech	Litex|Lovech	42
+Győri ETO FC	Győri Egyetértés Torna Osztály Football Club|Raba ETO Gyor|Győri ETO	31
+Al Wahda FC	Al-Wahda Abu Dhabi|Al-Wahda S.C.C.|Al Wahda	58
+Hamilton Academical F.C.	Hamilton Academical Football Club|Hamilton Academicals|Hamilton Academical	1
+Al Wasl F.C.	Al Wasl Football Club|Al Wasl	58
+Yeni Malatyaspor		10
+Khazar Lankaran FK	Khazar Football Club|Khazar Lankaran|Xəzər Lənkəran|Khazar Lankaran FC	36
+Aris Limassol FC	Aris Limassol	38
+Beijing Guoan F.C.	Beijing Sinobo Guoan Football Club|Beijing F.C.|Beijing Guoan	48
+Goiás Esporte Clube	Goias E.C.	6,75
+Club León	Club Leon F.C.	23,98
+Lyngby Boldklub		22,97
+Denizlispor		10
+PFC Slavia Sofia		42
+Halmstads BK	HBK|Halmstads Bollklubb	17,95
+Cultural y Deportiva Leonesa	Cultural Leonesa	4,83
+FC Hradec Králové	Hradec Králové	25,100
+FC Aarau	Fussballclub Aarau 1902|Aarau	14
+FC DAC 1904 Dunajská Streda	Dunajská Streda|DAC 1904 Dunajská Streda	35
+1. FC Slovácko	1. FC Synot|1.FC SLOVÁCKO|1.FC SLOVÁCKO, a.s.	25,100
+KVC Westerlo	Westerlo|Koninklijke Voetbal Club Westerlo	12,86
+F.C. Famalicão		9,78
+UE Santa Coloma
+FC Drita	Drita|KF Drita	65
+Walsall F.C.	Walsall|WFC|The Saddlers|Walsall Football Club	1,102
+Yeovil Town F.C.	Town|Yeovil|The Glovers|Yeovil Town|Yeovil Town Football Club|YTFC	1
+ACR Messina		2
+FC Torpedo Kutaisi	Torpedo Kutaisi	44
+Once Caldas		50
+Port Vale F.C.	Vale|The Valiants|BPVFC|Burslem Port Vale|Burslem Port Vale FC|Burslem Port Vale Football Club|Port Vale|Port Vale Football Club|PVFC	1,102
+C.D. Tondela		9,78
+Atlas F.C.	Atlas Fútbol Club|Atlas Guadalajara|Club Atlas|Los Zorros|Atlas	23,98
+Vegalta Sendai		19,93
+FK Spartaks Jūrmala	Spartaks Jūrmala	60
+FC Orenburg	FC Gazovik Orenburg|Orenburg	11,82
+Yokohama FC	Yokohama	19,93
+Al Fateh SC	Al Fateh	27,101
+SS Juve Stabia	Societa Sportiva Juve Stabia	2,84
+Nuova Ternana 1925	Ternana Unicusano Calcio|Ternana Calcio	2,89
+Barnet F.C.	Barnet|BFC|The Bees|Barnet Football Club	1,102
+FC Cincinnati	CIN|FCC|Orange and Blue|FC Cincy|Football Club Cincinnati|Fussball Club Cincinnati LLC|Futbol Club Cincinnati|Knifey Lions|FC Cincinnati Holdings, LLC	15,91
+Associação Portuguesa de Desportos	Lusa|Portuguesa	6
+FC Ararat-Armenia	Ararat-Moscow Yerevan|Ararat-Moskva Yerevan|Ararat-Armenia	39
+FC Winterthur	Fussball Club Winterthur|Winterthur	14
+CD Mirandés	Club Deportivo Mirandes|Mirandés	4,83
+Associação Atlética Ponte Preta		6
+ASC Oțelul Galați	SC Oțelul Galați	28
+PFC Beroe Stara Zagora	Beroe|Beroe Stara Zabora|PFC Beroe	42
+FK Zeta	FK Zeta Golubovci|Zeta	57
+April 25 Sports Club	4.25 Sports Club
+Figueirense FC	Figueirense Futebol Clube|Figueirense	6
+Hapoel Haifa F.C.	Hapoel Haifa F. C.|Hapoel Haifa Football Club|Hapoel Haifa	37
+FC Lahti	Football Club Lahti|Lahti	30
+Suwon Samsung Bluewings	Suwon Samsung Bluewings Football Club|Suwon Samsung Bluewings FC	40
+Barcelona S.C.	Coloso de América
+Gaziantepspor		10
+Tampere United		30
+EB/Streymur
+FK Teplice	Teplice	25,100
+FC Lokomotiv Sofia	RSC|PFC Lokomotiv Sofia|Railway Sports Club|FC Lokomotiv 1929 Sofia|Lokomotiv Sofia	42
+UD Salamanca	UDS|Club Deportivo Salamanca|Unión Deportiva Española|Union Deportiva Salamanca|Unión Deportiva Salamanca, S.A.D.	4
+Newcastle Jets FC	The Jets|Newcastle United Jets|Newcastle United Jets FC|Newcastle United Jets Football Club|NUJFC|Newcastle Jets	41
+Korona Kielce		16,92
+Lierse SK	K. Lierse S.K.	12
+Thonon Evian Grand Genève FC	Evian Thonon Gaillard F.C.|Thonon Evian Grand Genève	5
+FK TSC	TSC|FK Bačka Topola|FK TSC Bačka Topola|Fudbalski Klub Topolya Sport Club|Fudbalski klub TSC|TSC Backa Topola	29
+C.F. Estrela da Amadora	Estrela|CF Estrela Amadora|Club Football Estrela da Amadora|Estrela Amadora|Estrela da Amadora|Clube de Futebol Estrela da Amadora	9,78
+FC Ordabasy	Football Club Ordabasy Shymkent|Ordabasy	43
+Rovaniemen Palloseura	RoPS	30
+FC Viitorul Constanța	Viitorul Constanța	28
+Alianza Lima	Club Alianza Lima
+FC Mika	Football Club Mika|Mika	39
+Hokkaido Consadole Sapporo	Consadole Sapporo	19
+FC Differdange 03	Differdange 03|Football Club Differdange 03	61
+FC Gandzasar Kapan	Gandzasar-Kapan FC|Gandzasar Kapan	39
+FCI Tallinn	FC Infonet	46
+FC Ballkani	KF Ballkani|Ballkani	65
+Oud-Heverlee Leuven	OH Leuven	12,86
+Deportivo Saprissa	Saprissa
+Mansfield Town F.C.	Town|Mansfield|The Stags|MTFC|Mansfield Town|Mansfield Town Football Club|Mansfield Wesley|Mansfield Wesleyans	1,80
+Club Atlético Colón	Colón de Santa Fe	13
+FC Shinnik Yaroslavl	Shinnik Yaroslavl	11
+FC Progrès Niederkorn	FC Progres Niedercorn|Football Club Progres Niederkorn|Progrès Niederkorn	61
+Chesterfield F.C.	Chesterfield|CFC|Chesterfield Football Club|The Spireites	1,102
+Gillingham F.C.	GFC|Gillingham|Gillingham Football Club|New Brompton F.C.|The Gills	1,102
+Rochdale A.F.C.	Rochdale|RAFC|The Dale|Rochdale Association Football Club	1,102
+Dumbarton F.C.	Dumbarton Football Club|Dumbarton	1
+Niteroiense FC	Niteroiense Futebol Clube|Niteroiense	6
+AS FAR	FAR|FAR Rabat	66
+Club Necaxa	Electricistas|Equipo de la Decada|Necaxa|Once Hermanos|Rayos|Rojiblancos	23,98
+Chemnitzer FC	Chemnitzer	3
+Minnesota United FC	MNU|Minnesota United|Minnesota United Football Club|MN United FC|MNU FC|MNUFC|the Loons	15,91
+PFC Sochi	FC Sochi	11,82
+CE Sabadell FC	Centre d'Esports Sabadell Futbol Club, S.A.D.|Sabadell FC|Centre d'Esports Sabadell Futbol Club|CE Sabadell	4
+AC Arlésien	AC Arles|Arlésien	5
+Dunfermline Athletic F.C.	Athletic|Dunfermline|DAFC|Dunfermline Athletic|Dunfermline Athletic Football Club|The Pars	1
+Akhisarspor	Akhisar Belediye Gençlik ve Spor Kulübü|Akhisar Belediye ve Gençlik Spor|Akhisar Belediyespor	10
+SKN St. Pölten	Sportklub Niederösterreich St. Pölten	18
+Jeunesse Esch		61
+Glentoran F.C.	Glentoran Football Club|Glentoran	1
+Vasas SC	Vasas FC|Vasas	31
+Örebro SK		17
+AC Bellinzona	Bellinzona	14
+Tre Fiori FC	Societa Polisportiva Tre Fiori|Tre Fiori Football Club|Tre Fiori	63
+AC Reggiana 1919	A C Reggiana 1919|A.C. Reggiana|Associazione Calcio Reggiana 1919|Reggio Audace F.C.|Reggio Emilia F.C.|Reggiana 1919	2,89
+US Boulogne	Boulogne	5,90
+FC Irtysh Pavlodar	Irtysh Pavlodar	43
+Vaasan Palloseura		30
+Floriana F.C.	Floriana Football Club|Floriana	55
+Adana Demirspor		10
+Hamrun Spartans F.C.	Ħamrun Spartans F.C.|Hamrun Spartans	55
+S.C. Olhanense		9
+Viborg FF	VFF|Viborg Fodsports Forening	22,97
+Pogoń Szczecin		16,92
+FK Velež Mostar	Velež|Rođeni|RSD Velež|RSD Velež Mostar|Velež Mostar	53
+Atromitos F.C.	Atromitos Athens|Atromitos	49
+Leixões S.C.	Leixões	9
+FC Bunyodkor	Bunyodkor
+FC Dacia Chișinău	Dacia Chișinău	59
+FC Minsk	FK Minsk|Minsk	32
+Red Bull Bragantino	Bragantino|Clube Atletico Bragantino|RB Bragantino	6,75
+Club Nacional
+Kapaz PFK	Kapaz PFC	36
+Crusaders F.C.	Crusaders Football Club|Crusaders	1
+FC Andorra	Andorra FC|Andorra Football Club|Football Club Andorra|president Ferran Vilaseca|Andorra	83
+Independiente Santa Fe	Albirojo|El Albirojo|Rojo Bogotano|Rojo Capitalino|Santa Fe|Los Leones|El León|Rojiblancos|Club Independiente Santa Fe	50
+Almere City FC	Almere City Football Club|Almere City	7
+JS Kabylie	J.S.K|J.S.K 1946|Jeunesse Sportive de Kabylie|JSKabylie
+Montevideo Wanderers F.C.	Montevideo Wanderers Futbol Club|Montevideo Wanderers	20,94
+SP La Fiorita		63
+Newport County A.F.C.	Newport|The Exiles|County|NCAFC|Newport County|Newport County Association Football Club	1,102
+FK Sileks	Sileks	54
+Cheltenham Town F.C.	Town|Cheltenham|The Robins|CTFC|Cheltenham Town|Cheltenham Town Football Club	1,102
+Calcio Foggia 1920	Foggia Calcio|U.S. Foggia	2,89
+Kitchee SC	Kit Chee Sports Club Limited|Kitchee Football Team|Kitchee Sports Club|Kitchee Sports Club Limited|Kitchee
+C.D. Aves	Aves|Desportivo das Aves|Clube Desportivo das Aves	9,78
+FC Barcelona C	Futbol Club Barcelona "C"|Barcelona C	4
+Kyoto Sanga FC	Kyoto Purple Sanga|Kyoto Sanga	19,93
+Enyimba F.C.	Enyimba International Football Club|Enyimba International F.C.|Enyimba	68
+Ceará Sporting Club	Ceará SC	6,75
+Crawley Town F.C.	Crawley|Town|The Reds|Crawley Town|Crawley Town Football Club|CTFC	1,102
+Royal Excel Mouscron	Royal Mouscron-Peruwelz	12
+Ilves	Ilves Tampere|FC Ilves	30
+F.C. Nassaji Mazandaran	Nassaji Mazandaran F.C.	45
+SV Waldhof Mannheim	Sportverein Waldhof Mannheim e.V.|Waldhof Mannheim	3,96
+VfL Osnabrück	Osnabrück	3,81
+Varese FC	Varese Calcio S.S.D.|A.S.D. Città di Varese|Città di Varese|Varese Calcio|Varese	2
+FK Liepāja	FK Liepāja/MOGO|Liepāja	60
+NŠ Mura	Nogometna Šola Mura|ŠD NŠ Mura 05	47
+AD Alcorcón	Agrupacion Deportiva Alcorcon	4
+Stabæk Fotball		21
+Marsaxlokk F.C.	Marsaxlokk Football Club|Marsaxlokk	55
+América de Cali	America de Cali S.A.	50
+Cape Town Spurs F.C.	Ajax Cape Town|Ajax Cape Town FC|Ajax Cape Town Football Club|Cape Town Spurs
+Mantova 1911	Mantova Football Club|Mantova Calcio|Mantova F.C.	2,84
+FC Vaslui	Vaslui	28
+SK Beveren	Sportkring Beveren|Beveren	12,86
+Fylkir	Fylkir FC|Ithrottafelagid Fylkir|Íþróttafélagið Fylkir	52
+São Caetano Futebol	A.D. São Caetano|Associacao Desportiva Sao Caetano	6
+SC Fortuna Köln	Fortuna Köln	3
+SC Preußen Münster	Die Adler|Preussen Munster	3,96
+FC Lusitanos	Lusitanos
+Club Deportivo Palestino	Palestino|Palestine FC|Palestine Football Club|Palestine Sports Club|Palestino Sports Club|C.D. Palestino	51
+Kecskeméti TE		31
+Real Unión		4
+Inter Club d'Escaldes	Inter Club Escaldes
+Bnei Yehuda Tel Aviv F.C.	Bnei Yehuda|Bnei Yehuda TA|Bnei Yehuda Tel Aviv	37
+Club Guaraní
+Querétaro F.C.	Queretaro|Gallos Blancos	23,98
+CS Sedan Ardennes	Club Sportif Sedan Ardennes	5
+FC Cartagena	Cartagena	4,83
+FC Unirea Urziceni	Fotbal Club Unirea Urziceni|Unirea Urziceni	28
+Knattspyrnudeild Keflavík	Keflavik Football Club	52
+FC Volyn Lutsk	Volyn Lutsk	24
+FC Baltika Kaliningrad	Baltika Kaliningrad	11,82
+Queen's Park F.C.	Queen's Park|The Spiders|QPFC|Queen's Park Football Club	1
+Arenas Club de Getxo		4
+Paide Linnameeskond		46
+FC Zestaponi	Zestaponi	44
+Criciúma Esporte Clube		6,75
+Fatih Karagümrük S.K.	Centone Karagümrük	10,79
+FC Jazz	Football Club Jazz|Jazz	30
+Livingston F.C.	Livingston|LFC|Livi|The Lions|Livingston Football Club	1,85
+US Alessandria Calcio 1912	Alessandria Calcio|F.C. Alessandria|FCAlessandria|Forza e Coraggio Alessandria|Unione Sportiva Alessandria Calcio 1912|Alessandria Calcio 1912	2
+KF Besa Kavajë		33
+Dalkurd FF	DFF	17
+FK Dečić	Dečić	57
+Fleetwood Town F.C.	Town|Fleetwood|Cod Army|Fleetwood Town|Fleetwood Town Football Club|FTFC	1,102
+Morecambe F.C.	MFC|Morecambe|Morecambe Football Club|The Shrimps	1
+MC Alger	M.C.A.|Mouloudia|Mouloudia C.A.|Mouloudia Chaabia|Mouloudia Club|Mouloudia Club Algiers|Mouloudia Club d'Alger|Mouloudia Club of Algiers|Mouloudia of Algiers
+Valmiera FC	Valmiera	60
+Mito HollyHock		19,93
+Ventforet Kofu		19
+FC Altyn Asyr	Altyn Asyr
+Hartlepool United F.C.	United|Hartlepool|Pools|HUFC|Hartlepool FC|Hartlepool Football Club|Hartlepool United|Hartlepool United Football Club|Hartlepools United	1
+Al Taawoun FC	Al-Taawon FC|Al Taawoun	27,101
+FK Dukla Prague	FK Dukla Praha|Dukla Prague	25
+Rot-Weiß Oberhausen		3
+FC Petrocub Hîncești	FC Petrocub|Petrocub Hîncești	59
+FK Radnički Niš	Radnički Niš	29
+Sliema Wanderers F.C.	Sliema Wanderers	55
+KF Egnatia		33
+FC Slavia Mozyr	Slavia Mozyr	32
+FC Feronikeli 74	Feronikeli|Klubi Futbollistik Feronikeli|KF Feronikeli|Feronikeli 74	65
+OFK Titograd	FK Mladost Podgorica	57
+Zira FK	Zirə Futbol Klubu	36
+Maccabi Netanya F.C.	Maccabi Netanya Football Club|Maccabi Netanya	37
+Oita Trinita		19
+FC Metalurgi Rustavi	FC Olimpi Rustavi|Metalurgi Rustavi	44
+Sumgayit FK	Sumgayit PFC	36
+FC Wacker Innsbruck	Wacker Innsbruck	18
+Bangor City F.C.	City|Bangor|The Citizens|BCFC|Bangor City|Bangor City Football Club	1
+FK Jelgava	Jelgava	60
+Pau FC	Foot club de Pau|Pau	5,90
+FK Viktoria Žižkov	Viktoria Žižkov	25
+S.C. Farense	Farense	9
+PFC Cherno More Varna		42
+Íþróttabandalag Akraness	IA Akranes|Ithrottabandalag Akraness|Skagamenn	52
+AS Cannes	Association Sportive de Cannes|Association Sportive de Cannes Football|Cannes	5
+SV Wehen Wiesbaden	Wehen Wiesbaden	3,96
+FK Haugesund	Fotballklubben Haugesund|Haugesund	21
+Knattspyrnufélagið Fram	Fram|Fram Reykjavik	52
+FC VSS Košice	Football Club VSS Košice|VSS Košice	35
+FC Zbrojovka Brno	Zbrojovka Brno	25,100
+Lyn Fotball	FK Lyn|Lyn Oslo|Lyn Toppfotball|Lyn 1896 FK	21
+FC Olimpik Donetsk	Olimpik Donetsk	24
+Myllykosken Pallo −47	Myllykosken Pallo -47|MYPA	30
+Drogheda United F.C.	Drogheda United Football Club|Drogheda United	34
+FC Bălți	FC Olimpia|FC Olimpia Bălți|FC Zaria Bălți|Football Club Zaria Bălți|Fotbal Club Zaria Bălți|Bălți	59
+Burgos CF	Burgos	4,83
+FK Rudar Pljevlja	Rudar Pljevlja	57
+FC Sioni Bolnisi	Sioni Bolnisi	44
+G.D. Chaves	Chaves|Grupo Desportivo de Chaves	9
+Ulisses FC	Ulisses	39
+Panetolikos F.C.	Panetolikos	49
+USM Alger	USMA|Union Sportive Médina d'Alger|USMAlger
+Hapoel Ironi Kiryat Shmona F.C.	Hapoel Ironi Kiryat Shmona Football Club|Ironi Kiryat Shmona F.C.|Hapoel Ironi Kiryat Shmona	37
+Casale FBC	Casale Calcio	2
+FK Spartak Subotica	Spartak Subotica	29
+Barrow A.F.C.	Barrow|BAFC|The Bluebirds|Barrow Association Football Club	1
+Club Atlético Tigre		13
+Johor Darul Ta'zim F.C.	JDT|Johor Darul Ta'zim Football Club|Kelab Bolasepak Johor Darul Ta'zim|Johor Darul Ta'zim
+Zhejiang Professional F.C.	Hangzhou Greentown F.C.|Zhejiang FC|Zhejiang Professional	48
+FC Dordoi Bishkek	FC Dordoi-Dynamo|Dordoi Bishkek
+FK Inter Bratislava	Inter Bratislava	35
+FC Zlín	FC Fastav Zlin|FC Trinity Zlín|Zlín	25,100
+Torquay United F.C.	United|Torquay|The Gulls|Torquay United|Torquay United Football Club|TUFC	1
+SS Folgore Falciano Calcio		63
+VfR Aalen	Verein für Rasenspiele 1921 e. V. Aalen|Verein für Rasenspiele Aalen	3
+Dagenham & Redbridge F.C.	Dagenham|Daggers|DRFC|Dagenham & Redbridge|Dagenham & Redbridge Football Club	1
+Talleres de Córdoba	Club Atlético Talleres	13,88
+Maccabi Petah Tikva F.C.	Maccabi Petah Tikva	37
+Montedio Yamagata		19
+FC Dordrecht	Football Club Dordrecht|Dordrecht	7
+ES Sétif	E.S.S|Entente Sportive Setifienne|ES Setifienne
+Larne F.C.	Larne|LFC|Larne Football Club	1
+FC Samtredia	Samtredia	44
+SC Telstar	SCT|Sportclub Telstar|Telstar Vrouwen|Witte Leeuwen|Telstar	7,76
+Club Tijuana		23,98
+AS Cittadella	Associazione Sportiva Cittadella|Cittadella	2,89
+US Ben Guerdane	Ben Guerdane
+TuS Koblenz		3
+PFC Lokomotiv Plovdiv		42
+Elazığspor	Çimentaş Elazığspor	10
+Guarani FC	Guarani Futebol Clube|Guarani	6
+FC Petrolul Ploiești	Petrolul Ploiesti	28
+Europa F.C.	College Europa Football Club|College Europa F.C.|Europa	1
+Odisha FC	Delhi Dynamos FC|Delhi Dynamos Football Club|Odisha	62
+Al-Fayha Club	Al-Feiha FC	27,101
+Charlotte FC	Charlotte Football Club|Charlotte MLS|Charlotte	15,91
+Austin FC	Austin Football Club|Austin	15,91
+Atlético Clube Goianiense	AC Goianiense	6,75
+FK Mogren	Mogren	57
+Zob Ahan Esfahan F.C.	Zob Ahan Football Club|Zob Ahan Esfahan|Zob Ahan Isfahan|Zob Ahan F.C.	45
+FC Saturn Ramenskoye	FC Saturn Moscow Oblast|FC Leon Saturn|Saturn Ramenskoye	11
+Incheon United FC	Incheon United|Incheon United Football Club	40
+Jeju SK FC	Bucheon SK|Bucheon SK FC|Bucheon Yukong FC|Jeju United|Jeju United FC|Jeju United Football Club|Yukong Elephants|Yukong Elephants Football Club|Jeju SK	40
+Club Sport Emelec	Emelec|Bicampeones|CS Emelec|Tricampeones
+SSV Jahn Regensburg	SSV Jahn|SSV Regensburg	3,96
+Buriram United F.C.	Buriram United
+Åtvidabergs FF		17,95
+Bala Town F.C.	Bala Town	1
+Al-Arabi SC	Ruma Sporting Saint FC nortch anthamce|Al-Arabi	56
+Sharjah FC	Al Sharjah SC|Sharjah C.S.C.|Sharjah	58
+SSC Ancona ASD	Ancona 1905|Anconitana|Piano San Lazzaro|S.S.C. Ancona|U.S. Ancona|U.S. Anconitana|Unione Sportiva Ancona 1905	2,89
+AC Horsens	Horsens fS|Horsens	22,97
+Red Star FC	Red Star	5,90
+US Catanzaro 1929	Catanzaro Calcio|Unione Sportiva Catanzaro|Catanzaro 1929	2,84
+Tokushima Vortis		19
+B68 Toftir
+Örgryte IS	ÖIS	17,95
+TSV Hartberg	Hartberg	18
+FC Nitra	Nitra	35
+Gefle IF	Gefle Idrottsförening	17,95
+FC Kuressaare	Kuressaare	46
+Treviso FBC	Treviso|Treviso F.B.C. 1993	2
+Real Jaén	Real Jaen C.F.	4
+Barry Town United F.C.	Barry Town United AFC|Barry Town F.C.|Barry Town United	1
+Bucaspor		10
+UE Sant Julià
+SV Sandhausen	SV Sandhausen 1916|Sandhausen	3
+Cobreloa	Club de Deportes Cobreloa	51
+Asante Kotoko S.C.	Kumasi Asante Kotoko FC|Porcupine Warriors|Asante Kotoko F.C.
+Persija Jakarta		67
+Fagiano Okayama	Okayama FC	19,93
+Valur	Valur Reykjavík|Knattspyrnufélagið Valur|Valur F.C.|Valur Football Club|Valur men's football	52
+Beerschot AC	Koninklijke Beerschot Antwerpen Club	12,86
+FC Eindhoven	Football Club Eindhoven|Eindhoven	7
+Forest Green Rovers F.C.	Rovers|Forest Green|FGRFC|Forest Green Rovers|Forest Green Rovers Football Club	1
+FK Pelister	Pelister	54
+NK Rudar Velenje		47
+Aldershot Town F.C.	Aldershot|Town|ATFC|The Shots|Aldershot Town|Aldershot Town Football Club	1
+Zalaegerszegi TE	ZTE|Zalaegerszegi Torna Egylet	31
+Accra Hearts of Oak S.C.	Hearts of Oak|Accra Hearts of Oak Sporting Club
+Enosis Neon Paralimni FC	Enosis Neon Paralimni	38
+Gazélec Ajaccio	Gazélec FCO Ajaccio|Gazélec Football Club Olympique Ajaccio|GFC Ajaccio|GFCO Ajaccio	5
+Waterford F.C.	Waterford United Football Club|Waterford United F.C.|Waterford	34
+FC Südtirol	Alto Adige calcio|Calcio Südtirol-Alto Adige|F.C. Südtirol-Alto Adige|Fc Alto Adige|FC South Tyrol|FC Suedtirol|Fussball Club Südtirol - Alto Adige|Fussball Club Suedtirol-Alto Adige|Sudtirol calcio	2,84
+SC Austria Lustenau	Austria Lustenau	18
+PFC Spartak Nalchik		11
+Al-Wakrah SC	Al-Wakrah Sports Club|Al-Wakrah	56
+Olympiakos Nicosia	Olympiakos Nicosia FC	38
+Roasso Kumamoto	Rosso Kumamoto	19
+CD Alcoyano	Club Deportivo Alcoyano|los rompe ortos|Alcoyano	4
+JK Sillamäe Kalev	Jalgpalliklubi Sillamäe Kalev	46
+FK Napredak Kruševac	Napredak Kruševac	29
+LB Châteauroux	Chateauroux|La Berrichonne de Chateauroux	5
+Xanthi F.C.	A.O. Xanthi|Xanthi	49
+Newtown A.F.C.	Newtown Association Football Club|Newtown	1
+Sandefjord Fotball		21,99
+FC Goa	Football Club Goa|Goa	62
+Pyramids FC	PFC|Pyramids	64
+Hatayspor		10
+Club Africain
+Sønderjyske Fodbold	SønderjyskE|Haderslev FK	22,97
+Sarpsborg 08 FF	Sarpsborg 08|Sarpsborg 08 Fotballforening	21,99
+Ítróttarfelag Fuglafjarðar	IF Fuglafjordur|ÍF Fuglafjørður
+Independiente Medellín	Deportivo Independiente Medellín|DIM	50
+Hallescher FC	Hallescher	3,96
+KF Renova	FK Renova	54
+Falkenbergs FF		17
+Quilmes Atlético Club	Quilmes AC|Quilmes Athletic Club	13
+Aurora Pro Patria 1919		2
+Darlington F.C.	Darlington|The Quakers|DFC|Darlington 1883|Darlington Football Club	1
+RAEC Mons		12,86
+Paksi FC	Paksi SE|Paksi	31
+Tianjin Jinmen Tiger F.C.	Tianjin Jinmen Tiger	48
+FC Yenisey Krasnoyarsk	Yenisey Krasnoyarsk	11
+Puskás Akadémia FC	Ferenc Puskas Football Academy|Puskás Akadémia	31
+FC Machida Zelvia	Machida Zelvia	19,93
+Persib Bandung	Persatuan Sepak Bola Indonesia Bandung	67
+Comunicaciones FC	Comunicaciones
+FC Taraz	Taraz	43
+WSG Tirol	Wattens|WSG Swarovski Tirol|WSG Wattens	18
+Coton Sport FC de Garoua	Cotonsport F.C. Garoua|Cotonsport Garoua
+Salford City F.C.	City|Salford|SCFC|Salford City|Salford City Football Club|The Ammies	1,102
+F.C. United of Manchester	FC United|FCUM|FCUoM|Football Club United of Manchester|Red Rebels	1
+FK Senica	Senica	35
+NK Čelik Zenica	Football club Celik Zenica|Fudbalski klub Čelik Zenica|Nogometni klub Čelik Zenica	53
+FK Dukla Banská Bystrica	Dukla Banská Bystrica	35
+FC Locomotive Tbilisi	FC Lokomotivi Tbilisi|Locomotive Tbilisi	44
+Al-Muharraq SC	Al-Muharraq
+América Futebol Clube	América|America Mineiro|America-MG|América Futebol Clube (MG)	6
+Independiente del Valle	C.S.D. Independiente del Valle
+Arema F.C.	Arema	67
+Zawisza Bydgoszcz		16
+SD Ponferradina	Sociedad Deportiva Ponferradina, S.A.D.|Sociedad Deportiva Ponferradina	4,83
+Rot Weiss Ahlen		3
+FK Makedonija G.P.	FK Makedonija Gjorče Petrov|Makedonija G.P.	54
+Stjarnan	Stjarnan Knattspyrnudeild|Stjarnan men's football	52
+F.C. Vizela	Futebol Clube de Vizela	9
+Altay S.K.		10
+Persebaya Surabaya	Persebaya Surabaya DU	67
+GIF Sundsvall	Giffarna|Norrlandslaget	17
+HNK Cibalia	Cibalia Vinkovci	26,103
+Paraná Clube	EC Pinheiros|Colorado EC	6
+Racing de Ferrol	Racing Club de Ferrol	4,83
+ASEC Mimosas
+FK Rad	FK Rad Belgrade|Rad	29
+FC Vitebsk	Vitebsk	32
+FC Atyrau	Football Club Atyrau|Atyrau	43
+KSK Beveren		12
+IF Brommapojkarna	IF BP	17,95
+Atlante F.C.	Atlante Football Club|Atlante Futbol Club|CF Atlante|Atlante	23
+Kapfenberger SV	Kapfenberger SV 1919|SV Kapfenberg	18
+FC Kaisar	Kaisar|FC Kaysar	43
+Queen of the South F.C.	Queen of the South|QOTSFC|Queen of the South Football Club|The Doonhamers	1
+Stade Lavallois	Stade Laval|Stade Lavallois Mayenne Football Club	5,90
+FC Istiklol	Istiqlol Dushanbe|Istiklol
+Bengaluru FC	Blues|BFC|Bengaluru Football Club|Bengaluru	62
+Unión Española		51
+Glenavon F.C.	GFC|Glenavon|Glenavon Football Club|Lurgan Blues	1
+Breiðablik	Breiðablik men's football	52
+Étoile Sportive du Sahel	ES Sahel|Etoile du Sahel
+Kardemir Karabükspor		10,79
+Östers IF	Öster|ÖIF|ÖFF|Östers FF	17
+Wisła Płock		16,92
+Tartu JK Tammeka	JK Tammeka Tartu	46
+Connah's Quay Nomads F.C.	Gap Connah's Quay Nomads Football Club|Gap Connah's Quay F.C.|Connah's Quay Nomads	1
+FC Gifu	Gifu	19
+FC Den Bosch	Football Club Den Bosch|Den Bosch	7
+Blaublitz Akita		19
+Kuwait SC	Al Kuwait Sports Club|Kuwait Sporting Club|Kuwait
+Al Wehda FC	Al Wehda	27,101
+GKS Katowice		16,92
+Tours FC	Tours Football Club|Tours	5
+Levadiakos F.C.	Levadiakos	49
+Podbeskidzie Bielsko-Biała		16
+MA Tétouan	MA Tetuán|Maghreb Athletic Tétouan|MATetuán|Moghreb Athletic Tétouan|Moghreb Athletic Tetuan|Moghreb Atletico Tetouan|Moghreb Atlético Tetuán	66
+Kocaelispor		10,79
+RNK Split		26
+Hanoi FC	Hà Nội F.C.|Hà Nội Football Club|Hà Nội T&T Football Club|Hanoi T&T F.C.|Hanoi
+University College Dublin A.F.C.	UCD AFC|University College Dublin	34
+C.D. Feirense	Clube Desportivo Feirense|Feirense	9
+First Vienna FC	First Vienna F.C. 1894|First Vienna Football Club 1894|First Vienna	18
+Ehime FC	FC Ehime|Ehime	19
+Clyde F.C.	Clyde Football Club|Clyde	1
+Thespa Gunma	Thespa Kusatsu|Thespakusatsu Gunma	19
+Tochigi SC	Tochigi Soccer Club|Tochigi	19
+Clube Náutico Capibaribe	Náutico	6,75
+Unión de Santa Fe	Club Atletico Unión	13,88
+FCV Farul Constanța	SSC Farul Constanța	28
+Al-Shorta SC	Al-Shorta Sports Club|Al-Shorta Baghdad|Al-Shorta
+Club Bolívar
+NK Varaždin	NK Varteks	26,103
+Knattspyrnufélag Akureyrar	KA Akureyri	52
+Sogndal Fotball	Sogndal Idrettslag Fotball|Sogndal IL Fotball	21
+MC Oran	Mouloudia of Oran|Mouloudia Club of Oran
+Waitakere United
+FC Daugava	FK Daugava Daugavpils|Daugava	60
+İstanbulspor	İstanbulspor A.Ş.	10
+Balzan F.C.	Balzan Football Club|Balzan	55
+Club Deportivo El Nacional	El Nacional|CD El Nacional
+Gwangju FC	Gwangju Football Club|Gwangju	40
+Tennis Borussia Berlin	TeBe	3
+Wuppertaler SV	Wuppertaler Sportverein|Wuppertaler SV Borussia	3
+FC Schaffhausen	Fussball Club Schaffhausen|Schaffhausen	14
+FK Novi Pazar	Fudbalski klub Novi Pazar|Novi Pazar	29
+FC Rot-Weiß Erfurt	Rot-Weiß Erfurt	3
+Hebei F.C.	Hebei Football Club|Hebei	48
+F.C. Penafiel	Futebol Clube Penafiel	9,78
+Racing FC Union Luxembourg	Racing Football Club Union Luxembourg|Racing FCU|RFC Union Luxembourg|RFCU Luxembourg	61
+V-Varen Nagasaki		19
+Al Raed S.FC	Al-Ra'ed|Al-Raed FC	27,101
+FC WIT Georgia	Football Club WIT Georgia|WIT Georgia	44
+Al-Faisaly SC	Al-Faisaly Sports Club|Al-Faisaly
+FK Metalurg Skopje	FK Metalurg|Metalurg Skopje	54
+SK Dynamo České Budějovice	Dynamo České Budějovice	25
+Virtus Entella	Entella Chiavari|VirtusEntella	2,84
+FC Kryvbas Kryvyi Rih	Kryvbas Kryvyi Rih	24
+FC Universitatea Cluj	Universitatea Cluj	28
+Harrogate Town A.F.C.	Harrogate|Town|HTAFC|Harrogate Town|Harrogate Town Association Football Club	1
+NK Zadar	Nogometni Klub Zadar	26,103
+HIFK Fotboll	HIFK Soccer	30
+CE Europa		4
+St. Louis City SC	MLS4TheLou|Saint Louis City SC|Saint Louis City Soccer Club|Saint Louis MLS team|St. Louis City Soccer Club|St. Louis MLS team|TKFC LC|St. Louis City	15,91
+Ethnikos Achna FC	Ethnikos Achna	38
+Gimcheon Sangmu FC	Gimcheon Sangmu	40
+Erzurumspor F.K.		10
+Greenock Morton F.C.	Greenock Morton Football Club|Morton Football Club|Greenock Morton	1
+KF Shkupi	Football Club Shkupi|FK Shkupi	54
+Coleraine F.C.	Coleraine Football Club|Coleraine	1
+FC Kolos Kovalivka	Kolos Kovalivka	24
+Hamarkameratene	HamKam	21,99
+FC Nizhny Novgorod	FC Olimpiyets Nizhny Novgorod|Nizhny Novgorod	11,82
+Matsumoto Yamaga FC	Matsumoto Yamaga	19
+Manchester United W.F.C.	Manchester United Women Football Club|MUWFC	1
+AS Vita Club	A.S.V. Club|AS V. Club|AS V.Club|AS Vita|AS Vita Club Kinshasa|AS Vita Kinshasa|Vita Club|Association Sportive Vita Club
+FK Teteks	Teteks	54
+FSV Zwickau		3
+FK Sloboda Tuzla	Sloboda Tuzla	53
+FK Olimpik	FK Olimpik Sarajevo|Olimpik	53
+IK Sirius Fotboll	IK Sirius FK	17,95
+Muangthong United F.C.	Muangthong United
+Saipa F.C.	Saipa	45
+Daejeon Hana Citizen	Daejeon Citizen|Daejeon Citizen FC|Daejeon Citizen Football Club|Daejeon Hana Citizen Football Club|Daejeon Hana Citizen FC	40
+HNK Šibenik		26
+Santa Cruz Futebol Clube	Santa Cruz|Santa Cruz FC	6
+KF Bylis	KS Bylis Balls|KS Bylis Ballsh	33
+SC Sète	F.C. Sète 34|SC Sétois|FC Sète|Sète	5
+Canon Yaoundé
+SG Wattenscheid 09		3
+FC Würzburger Kickers	Würzburger Kickers	3,96
+RFC Liège	R.F.C. de Liege|Royal Football Club de Liege	12
+Liga Deportiva Alajuelense	La Liga|Alajuelense|L.D. Alajuelense
+Ismaily SC	Ismaily	64
+FC Desna Chernihiv	SFC Desna Chernihiv|Desna Chernihiv	24
+Ergotelis F.C.	Ergotelis	49
+Viljandi JK Tulevik	Viljandi Tulevik	46
+Huachipato FC	Huachipato|Club Deportivo Huachipato	51
+Defensa y Justicia	Club Social y Deportivo Defensa y Justicia	13,88
+Casa Pia A.C.	Casa Pia Atlético Clube	9,78
+Raith Rovers F.C.	Raith Rovers Football Club|Raith Rovers	1
+CF Fuenlabrada	Fuenlabrada	4
+C.D. Jorge Wilstermann	Club Deportivo Jorge Wilstermann
+FC 08 Homburg	08 Homburg	3
+Club Sol de América
+FC Encamp	Encamp
+JK Tallinna Kalev	JK Kalev Tallinn	46
+CS Pandurii Târgu Jiu		28
+Umm Salal SC	Umm Salal	56
+1. FC Tatran Prešov		35
+FC Chikhura Sachkhere	Chikhura Sachkhere	44
+Extremadura UD		4,83
+Thể Công–Viettel FC	Thể Công|Viettel F.C.|Thể Công–Viettel
+BFC Daugavpils		60
+FC Blau-Weiß Linz	Blau-WeiÃŸ Linz|BW Linz|FC Blau-WeiÃŸ Linz|FC BW Linz|Blau-Weiß Linz	18
+FC Politehnica Timișoara	Politehnica Timișoara	28
+Al Ahli SC	Al Ahli Doha|Al Ahli	56
+Al-Quwa Al-Jawiya
+Akademisk Boldklub	AB Copenhagen|AB Gladsaxe|Akademisk BK|Akademisk Boldklub Gladsaxe|Fredericia Studenternes Kricketklub|Polyteknisk Boldklub	22
+Changchun Yatai F.C.	Changchun Yatai	48
+AC Libertas	A C Libertas|Libertas	63
+AC Oulu	ACO|Oulu	30
+Wanderers F.C.	Wanderers Football Club|Wanderers	1
+FC Naftan Novopolotsk	Naftan Novopolotsk	32
+UC AlbinoLeffe	AlbinoLeffe|Unione Calcio AlbinoLeffe	2
+Pontevedra CF	Pontevedra	4
+Cuiabá Esporte Clube	Cuiabá	6
+IK Start	Idrettsklubben Start	21,99
+FC Zhenis	Jenis|Zhenis	43
+Atlético Tucumán		13,88
+East Bengal FC	East Bengal Football Club|East Bengal	62
+FC Wil	Fussbal Club Wil|FC Wil 1900|Wil	14,87
+Everton de Viña del Mar		51
+Chennaiyin FC	Chennai ISL team|Chennaiyin	62
+Caracas F.C.	los hijos de tachira|Caracas Fútbol Club|Caracas
+Hapoel Petah Tikva F.C.	Hapoel Petah Tikva	37
+FC Nasaf	Nasaf Qarshi FC|Nasaf Qarshi FK|Nasaf Qarshi|Nasaf
+F.C. Ashdod	Moadon Sport Ashdod	37
+Degerfors IF		17,95
+FC Struga	Struga	54
+ÍBV	ÍBV 1111|IBV Vestmannaeyar|IBV Vestmannaeyjar|IBV Westmannaejar|Ithrottabandalag Vestmannaeyja|Íþróttabandalag Vestmannaeyja	52
+Lucchese Calcio	A S Lucchese-Libertas|A.S. Lucchese|A.S. Lucchese Libertas|A.S. Lucchese Libertas 1905|A.S.D. F.C. Lucca 2011|Associazione Sportiva Lucchese-Libertas|FC Lucca|Lucca 2011|Lucchese-Libertas	2,89
+FK Pobeda	Pobeda	54
+Aberystwyth Town F.C.	Aberystwyth Town Football Club|Aberystwyth Town	1
+Atlético Morelia	Club Deportivo Morelia|Club Atlético Morelia	23,98
+Diósgyőri VTK	DVTK|Diósgyőr|Diosgyőr-Vasgyári Testgyakorlók Köre	31
+Atlético Madrileño	Atletico Madrid B	4
+FC Neftchi Fergana	Neftchi Farg'ona|Neftchi Fergana
+MVV Maastricht	Maastrichtse Voetbal Vereniging|Maatschappelijke Voetbal Vereniging Maastricht	7
+Al-Nasr SC	Al-Nasr Dubai|Alshariqa|Al-Nasr	58
+AFC Eskilstuna	Athletic Football Club Eskilstuna|Eskilstuna	17
+Bray Wanderers F.C.	Bray Wanderers Football Club|Bray Wanderers A.F.C.|Bray Wanderers	34
+FC Dnepr Mogilev	Dnepr Mogilev	32
+HNK Gorica		26,103
+Mersin Talim Yurdu	Mersin Idmanyurdu	10
+FC Okzhetpes	Okzhetpes	43
+Sevilla Atlético	Sevilla Atletic	4
+Team Wellington FC	Team Wellington Football Club|Team Wellington
+Bromley F.C.	Bromley|BFC|Bromley Football Club|The Lillywhites|The Ravens	1,80
+FC ViOn Zlaté Moravce	FC Zlaté Moravce|ViOn Zlaté Moravce	35
+Syrianska FC	Syrianska Football Club|Suryoyo SK|Syrianska	17,95
+KF Trepça '89		65
+S.C.U. Torreense		9
+FK Mladost Lučani	Mladost Lučani	29
+CS Sfaxien
+Jong Ajax		7
+Dalian Shide F.C.	Dalian Wanda F.C.|Dalian Shide	48
+FK Radnik Bijeljina	FK Radnik|Radnik Bijeljina	53
+Southport F.C.	Southport|SFC|Southport Football Club|The Sandgrounders	1
+Tamworth F.C.	Tamworth|TFC|Tamworth Football Club|The Lambs	1
+Woking F.C.	WFC|The Cardinals|Woking|Woking Football Club	1
+Africa Sports d'Abidjan	Africa Sports National
+US Grosseto 1912	U.S. Grosseto F.C.|Unione Sportiva Grosseto|Grosseto 1912	2
+Manisaspor		10
+Sportivo Luqueño
+Cowdenbeath F.C.	Cowdenbeath Football Club|Cowdenbeath	1
+FC U Craiova 1948	FC Universitatea 1948|FCU Craiova|Fotbal Club U Craiova 1948|U Craiova 1948	28
+07 Vestur
+Chamois Niortais FC	Chamois Niortais Football Club|Chamois Niortais	5
+FK Příbram	1. FK Příbram|Příbram	25
+Bryne FK		21
+Orduspor		10,79
+Stal Mielec		16
+FK Auda	Auda	60
+SV Grödig	Grödig	18
+Argja Bóltfelag	AB Argir|AB Torshavn
+Jeonnam Dragons	Chunnam Dragons|Jeonnam Dragons Football Club|Chunnam Dragons FC|Jeonnam Dragons FC	40
+UE Lleida		4
+Abha Club	Abha	27,101
+FC Argeș Pitești	Argeş Piteşti|Dinamo Piteşti|FC Argeș	28
+Hvidovre IF	Hvidovre Idrætsforening	22
+FC Tskhinvali	Spartaki-Tskhinvali|Tskhinvali	44
+Assyriska FF		17
+FK Jagodina	Fudbalski klub Jagodina|Jagodina	29
+FF Jaro		30
+Associação Naval 1º de Maio	Naval	9
+JJK Jyväskylä		30
+Turan Tovuz	Turan Tovuz PFK	36
+FK Borac 1926	FK Borac Čačak|Borac 1926	29
+HFC Haarlem		7
+Wuhan Three Towns F.C.	Wuhan Three Towns	48
+Atlètic Club d'Escaldes	Atletic Escaldes
+Regar-TadAZ Tursunzoda
+Sutton United F.C.	Sutton|United|SUFC|Sutton United|Sutton United Football Club	1
+Al-Hazem FC	Al Hazem SC|Al-Hazem	27
+PFC Navbahor Namangan	Navbahor Namangan
+Kataller Toyama		19
+UD Ibiza		4
+Kayseri Erciyesspor		10
+Llanelli Town A.F.C.	Llanelli A F C|Llanelli AFC|Llanelli F.C.|Llanelly F.C.|Llanelli Town	1
+Shuvalan FK		36
+FC Lviv	Lviv	24
+Mjøndalen IF Fotball	Mjøndalen Idrettsforening	21
+FC Tiraspol	Football Club Tiraspol|Tiraspol	59
+Saint George SC	Saint George Sports Club|Saint George
+Giresunspor		10
+Athletic Bilbao B	Athletic Club|Athletic Club de Bilbao "B"|Bilbao Athletic|Bilbao Athletic Club	4
+Istres FC	Istres|F.C. Istres Ouest Provence|Football Club Istres Ouest Provence|FC Istres	5
+Boston United F.C.	Boston|United|The Pilgrims|BUFC|Boston United|Boston United Football Club	1
+FC SKA-Khabarovsk	FC SKA-Energiya Khabarovsk|SKA-Khabarovsk	11
+Gangwon FC	Gangwon Football Club|Gangwon	40
+AC Virtus	Virtus	63
+Calcio Lecco 1912	Calcio Lecco 1912 S.p.a.|Lecco Calcio|Lecco 1912	2,89
+FC Zhetysu	Zhetysu	43
+Real Madrid C		4
+FC Botoșani	FCBT|Fotbal Club Botoșani|Botoșani	28
+Finn Harps F.C.	Finn Harps Football Club|Finn Harps	34
+F.C. Alverca		9,78
+Baniyas Club	Baniyas SC	58
+CD Logroñés	Logroñés	4
+FC UTA Arad	UTA Arad	28
+Hafia FC	Hafia Football Club|Hafia
+CR Belouizdad	CRB|Chabab Riadhi Belouizdad
+C.D. Olimpia	Club Deportivo Olimpia|Olimpia
+C.F. União		9
+Phnom Penh Crown FC	Phnom Penh Crown Football Club|Phnom Penh Crown
+Platanias F.C.	A.O. Platania|Platanias Chania F.C.|Platanias	49
+USD Novese	Novese Calcio|Unione Sportiva Dilettantistica Novese	2
+Gateshead F.C.	Gateshead|GFC|Gateshead Football Club|The Heed|The Tynesiders	1
+Kidderminster Harriers F.C.	Kidderminster|Kiddy|Harriers|KHFC|Kidderminster Harriers|Kidderminster Harriers Football Club	1
+Ebbsfleet United F.C.	Gravesend|United|GNFC|The Fleet|Ebbsfleet|Ebbsfleet United|Ebbsfleet United Football Club|EUFC|Gravesend & Northfleet	1
+Club Sport Herediano	Heredia|CS Herediano|Florenses|Herediano
+The Strongest	Club The Strongest
+1. Wiener Neustädter SC	SC Magna Wiener Neustadt|SC Wiener Neustadt|1. Wiener Neustädter	18
+Envigado F.C.	Envigado Futbol Club|Envigado	50
+CD Eldense	Club Deportivo Eldense|Eldense	4,83
+Adanaspor		10
+FC Brașov	Brașov	28
+Portadown F.C.	Portadown Football Club|Portadown	1
+CS Grevenmacher		61
+Mosta F.C.	Mosta Football Club|Mosta	55
+Wiener Sport-Club		18
+BG Pathum United F.C.	Bangkok Glass F.C.|BG Pathum United
+Airdrieonians F.C.	Airdrie United Football Club|Airdrieonians Football Club|Airdrieonians	1
+Al-Khor SC	Al-Khor Sports Club|Al-Khor	56
+AC Juvenes/Dogana	Juvenes/Dogana	2,63
+SK Austria Klagenfurt	Klagenfurt|Austria Klagenfurt|Austria Klagenfurt FuÃŸball|SKAK	18
+Al-Zawraa SC	Al-Zawraa
+O'Higgins F.C.	Club Deportivo O'Higgins|O'Higgins de Rancagua|O'Higgins	51
+CE Principat	Club Esportiu Principat
+PAS Lamia 1964	P.A.S. Lamia 1964 F.C.	49
+CD Basconia	Club Deportivo Basconia|Club Deportivo Baskonia|CD Baskonia|Basconia	4
+NK Rudeš		26
+CF Extremadura	Extremadura	4
+Neom SC	Al-Suqoor Club|Neom Sports Club|Neom	27,101
+FK Babrungas Plungė	FK Babrungas|Babrungas Plungė	8
+Audax Italiano	Audax|Audax Club Sportivo Italiano|Audax Italiano La Florida	51
+NK Bravo	Nogometni klub Bravo	47
+Western United FC	Western Melbourne FC|Western United	41
+Polonia Bytom		16
+FC Tirol Innsbruck	Tirol Innsbruck	18
+San Diego FC	San Diego Football Club|San Diego MLS team|SDFC|San Diego	15,91
+FC Pune City	Pune City	62
+RS Berkane		66
+Bnei Sakhnin F.C.	Bnei Sakhnin|Hapoel Bnei Sakhnin|Ihud Bnei Sakhnin F.C.	37
+FK Apolonia	Apolonia	33
+FC Martigues	Football Club de Martigues|Martigues	5,90
+TOP Oss	FC Oss	7
+South China AA	South China|South China Athletic Association	48
+Dempo SC	Dempo Sports Club|Dempo	62
+Warta Poznań		16
+SS Arezzo	A C Arezzo|A.C. Arezzo|Arezzo Sports Society|Società Sportiva Arezzo|Unione Sportiva Arezzo	2,84
+FC SKA Rostov-on-Don	SKA Rostov-on-Don	11
+FC Fakel Voronezh	Fakel Voronezh Logo|Fakel Voronezh	11
+Al-Talaba SC	Talaba SC|Al-Talaba
+PAS Tehran F.C.	Pas F.C.|PAS Tehran	45
+FK Čelik Nikšić	Čelik Nikšić	57
+South Melbourne FC	South Melbourne Football Club|South Melbourne	41
+Instituto Atlético Central Córdoba	Instituto (Cba)|Instituto de Cordoba	13,88
+Paykan F.C.	Paykan Football Club|Paykan	45
+Tampines Rovers FC	BG Tampines Rovers FC|Tampines Rovers
+Ayr United F.C.	Ayr|United|AUFC|Ayr United|Ayr United Football Club|The Honest Men	1
+Limerick F.C.	Limerick|LFC|Limerick Football Club	34
+Bangkok United F.C.	Bangkok United
+Gold Coast United FC	Gold Coast United	41
+Ferro Carril Oeste	Club Ferro Carril Oeste	13
+FK Lovćen	Lovćen	57
+Centro Sportivo Alagoano	CSA	6
+Polideportivo Ejido	Club Polideportivo Ejido|CP Ejido|Poli Ejido	4
+Galway United F.C.	Galway United Football Club|Galway United	34
+OFK Petrovac		57
+Dorados de Sinaloa		23
+FK Mornar	Mornar	57
+Malavan F.C.	Malavan Sport and Cultural Club|Malavan Bandar Anzali|Malavan	45
+Yokohama Flügels		19
+Airbus UK Broughton F.C.	Airbus UK Broughton Football Club|Airbus UK Broughton	1
+C.A. Bella Vista	Club Atlético Bella Vista	20
+FC La Chaux-de-Fonds	Football Club La Chaux-de-Fonds|La Chaux-de-Fonds	14
+Yverdon-Sport FC	Yverdon FC|Yverdon Sport|Yverdon Sport Football Club	14
+FC Politehnica Iași	CSM Politehnica Iași|Politehnica Iași	28
+Skála ÍF
+FCV Dender EH	F.C. Verbroedering Dender Eendracht Hekelgem	12,86
+Altrincham F.C.	AFC|Altrincham|The Robins|Altrincham Football Club|Alty	1
+FC Gagra	Gagra	44
+NK Triglav Kranj		47
+Oriente Petrolero	Club Deportivo Oriente Petrolero
+FBC Melgar	Foot Ball Club Melgar
+Sport Boys	Club Sport Boys Association|Sport Boys Association
+Deportes Tolima	Club Deportes Tolima|El vinotinto y oro|Los pijaos	50
+PFC Lokomotiv Tashkent	Lokomotiv Tashkent FC|Lokomotiv Tashkent
+Águilas Doradas	Rionegro|Aguilas Doradas Rionegro|Gold Eagles	50
+FC Sachsen Leipzig	Sachsen Leipzig	3
+Rhyl F.C.	RFC|The Lilywhites|Rhyl|Rhyl Football Club	1
+Gainare Tottori		19
+Helmond Sport		7
+Brynäs IF	BIF|Brynäs Idrottsförening	17
+Gżira United F.C.	Gżira United	55
+Chonburi F.C.	Chonburi
+Fukushima United FC	Fukushima United	19
+FC Liefering	Liefering	18
+CF Reus Deportiu	Club de Futbol Reus Deportiu, S.A.D.|Reus Deportiu	4,83
+Bali United F.C.	Bali United	67
+FK Radnički 1923	FK Radnički Kragujevac|Radnički 1923	29
+Stirling Albion F.C.	Stirling Albion|Stirling Albion Football Club	1
+1. FC Frankfurt		3
+FC SKA-1938 Minsk	Zorka-BDU|Enerhetyk-BDU Minsk|FC Enerhetyk-BDU Minsk|FC Enierhietyk-BDU Minsk|Zorka-BDU-VA|Zvezda-BGU Minsk|FC SKA-1938|SKA-1938 Minsk	32
+Al-Wehdat SC	Al-Wehdat
+Santiago Wanderers	Club de Deportes Santiago Wanderers	51
+FC Košice	Košice	35
+ABC Futebol Clube	ABC FC
+Al-Riyadh SC	Al-Riyadh	27,101
+SK Austria Kärnten	Austria Kärnten	18
+Gretna F.C.	Gretna Football Club|Gretna	1
+Al Faisaly FC	Al Faisaly	27,101
+GKS Bełchatów		16
+FC Rukh Lviv	FC Rukh Vynnyky|Rukh Lviv	24
+Mohun Bagan Super Giant	Mohun Bagan FC|Mohun Bagan Football Club|Mohun Bagan SG	62
+Atlético Petróleos de Luanda	Atletico Petroleos Luanda
+CD Atlético Baleares	ATB|Atlètic Balears|Club Deportivo Atletico Baleares|Atlético Baleares	4
+CS Gaz Metan Mediaș		28
+Gøtu Ítróttarfelag	GÍ Gøta
+Landskrona BoIS	BoIS|Landskrona Boll och Idrottssällskap	17
+FC Rouen	Rouen|F.C. Rouen 1899|Football Club de Rouen 1899	5
+Royal Excelsior Mouscron	R.E. Mouscron	12,86
+Kerala Blasters FC	Kerala|KBFC|Kerala Blasters|Kerala Blasters Football Club	62
+Villarreal CF B	Villarreal Club de Fútbol B	4
+FC Dynamo Makhachkala	Dynamo Makhachkala	11,82
+Persipura Jayapura	Black Pearl	67
+PSFC Chernomorets Burgas		42
+FK Obilić	FK Obilić Belgrade|Obilić	29
+Lion City Sailors FC	Home United F.C.|Police SA|Lion City Sailors
+Sabail FK	FK Sabail|Səbail FK	36
+Dalian Professional F.C.	Dalian Aerbin F.C.|Dalian Yifang F.C.|Dalian Professional	48
+Emirates Club	Emirates C.S.C.|Emirates Cultural Sport Club	58
+Guangzhou City F.C.	Guangzhou City	48
+Rodez AF	Rodez Aveyron|Rodez Aveyron Football|Rodez Foot	5,90
+AGOVV	AGOVV Apeldoorn	7
+Abahani Limited Dhaka	Abahani|Abahani Krira Chakra|Abahani Krirachakra|Dhaka Abahani
+ASO Chlef	Shlef Olimpie
+FC Abdysh-Ata	Abdish-Ata Kant|FC Abdish-Ata Kant|Abdysh-Ata
+Lisburn Distillery F.C.	Lisburn Distillery Football Club|Lisburn Distillery	1
+FK Hajduk Kula	Hajduk Kula	29
+FK Voždovac	Voždovac	29
+Paysandu Sport Club	Paysandu S.C.	6
+Skeid Fotball		21
+Jaguares F.C.	Bestia|Chiapas FC|Chiapas Futbol Club|Felinos|Jaguares de Chiapas|Jaguares	23
+Old Etonians F.C.	Old Etonians	1
+Rangers International F.C.	Rangers International|Enugu Rangers	68
+FC Swift Hesperange	Football Club Swift Hesperange|Swift Hesper|Swift Hesperange	61
+FK Metta	Metta|FS Metta	60
+Tvøroyrar Bóltfelag	TB Tvøroyri
+Ballymena United F.C.	Ballymena United|Ballymena United Football Club	1
+Trelleborgs FF	TFF	17
+Al-Shamal SC	Al-Shamal Sports Club|Al-Shamal	56
+Al-Sailiya SC	Al-Sailiya Sports Club|Al-Sailiya	56
+Bradford (Park Avenue) A.F.C.	Bradford|The Avenue|BPA|Bradford PA|BPAAFC|Bradford (Park Avenue)|Bradford FC|Bradford Park Avenue Association Football Club	1
+Kristiansund BK	KBK|Kristiansund Ballklubb	21,99
+Borussia Neunkirchen	Neunkirchen e.V.	3
+UE Engordany
+Jönköpings Södra IF		17
+Rampla Juniors	Rampla Juniors FC|Rampla Juniors Football Club	20,94
+FC Pistoiese SSD	Pistoiese|Pistoiese F.C.|Pistoiese Football Club|U.S. Pistoiese 1921|Unione Sportiva Pistoiese 1921|Pistoiese SSD	2
+SuperSport United F.C.	SuperSport|Supersport United
+HB Køge		22
+Horoya AC
+FK Železiarne Podbrezová	ŽP Šport Podbrezová|Železiarne Podbrezová	35
+Tianjin Tianhai F.C.	Tianjin Quanjian|Tianjin Quanjian FC|Tianjin Songjiang|Tianjin Tianhai	48
+FK Zemun	Fudbalski klub Zemun|Zemun	29
+KS Kastrioti		33
+Union Douala	Union Sportive Douala
+C.D. Trofense	Trofense	9
+Clube de Regatas Brasil	CRB	6
+NK Aluminij	Aluminij|Nogometni Klub Aluminij	47
+Club Blooming	Blooming Santa Cruz
+Ajman Club		58
+Ermis Aradippou FC	Ermis Aradippou	38
+FC Fredericia	Fodbold Club Fredericia af 1991|Fredericia	22
+Eyüpspor		10,79
+Luftëtari FC	Luftëtari Gjirokastër|Luftëtari	33
+Police Tero F.C.	BEC Tero Sasana F.C.|BEC Tero Sasana Football Club|Police Tebrau F.C.|Police Tero
+Szombathelyi Haladás	Haladas	31
+SC Gjilani	KF Gjilani|Gjilani	65
+Port F.C.	Singhtarua F.C.|Port
+Beijing Chengfeng F.C.	Guizhou Renhe F.C.|Beijing Chengfeng	48
+SHB Da Nang	SHB Da Nang F.C.
+Prestatyn Town F.C.	Prestatyn Town	1
+Deportivo Táchira F.C.	Deportivo Táchira / aurinegro|Deportivo Táchira
+Thanh Hoa FC	FLC Thanh Hóa Football Club|Thanh Hóa Football Club|Thanh Hoa
+Panthrakikos F.C.	A.P.S. Panthrakikos|Panthrakikos	49
+Pyongyang Sports Club	Pyongyang City Sports Club
+United City F.C.	Ceres|Ceres–Negros|Ceres–Negros F.C.|Ceres–Negros Football Club|United City
+FC Halifax Town	Halifax|Halifax Town|The Shaymen|FCHT|Football Club Halifax Town	1
+Yangon United F.C.	Yangon United Football Club|Yangon United
+AmaZulu F.C.	Amazulu
+MFK Zemplín Michalovce		35
+Daegu FC	Daegu Football Club|Daegu	40
+San Marino Calcio	Victor San Marino	63
+NK IB 1975 Ljubljana	NK Interblock	47
+Chiangrai United F.C.	Chiangrai United Football Club|Chiangrai United
+FC Yerevan	Yerevan	39
+Damac Club	Damac FC	27
+KF Elbasani	Klubi i Futbollit or KF Elbasani|KS Elbasani	33
+CD Badajoz	CDB 1905|Club Deportivo Badajoz 1905|Club Deportivo Badajoz|Badajoz	4
+Macarthur FC	Macarthur Bulls|Macarthur Bulls FC|Macarthur Bulls Football Club|Macarthur Football Club|Macarthur South West United FC|Macarthur	41
+B-SAD	Belenenses SAD|Os Belenenses Futebol, SAD	9
+Carmarthen Town A.F.C.	Carmarthen Town	1
+Preah Khan Reach Svay Rieng FC	Preah Khan Reach F.C.|Svay Rieng F.C.|Preah Khan Reach Svay Rieng
+Académico de Viseu F.C.	Academico de Viseu	9
+FK Arkadag	Arkadag
+NorthEast United FC	NorthEast United Football Club|NorthEast United	62
+FC Voluntari	Voluntari	28
+Maghreb Fez	Maghreb of Fez	66
+Kagoshima United FC	Kagoshima United	19
+FC Sogdiana	Sogdiyona Jizzakh|Sogdiana Jizzakh|Sogdiana
+St Joseph's F.C.	St. Joseph F.C.|St Joseph's FRAC|St Joseph's	1
+Sepsi OSK Sfântu Gheorghe	Sepsi OSK|Sepsi Sfântu Gheorghe	28
+Giravanz Kitakyushu	New Wave Kitakyushu	19
+FC Santos Tartu	Santos Tartu|Football Club Santos Tartu	46
+Cosenza Calcio	Cosenza Calcio Srl	2,89
+Shenzhen F.C.	Shenzhen Ruby F.C.|Shenzhen Xiangxue Eisiti F.C.|Shenzhen Xiangxue Shangqingyin F.C.|Shenzhen	48
+A.O. Kerkyra		49
+FC KAMAZ Naberezhnye Chelny	KAMAZ Naberezhnye Chelny	11
+FC AP Brera Strumica	Akademija Pandev|AP Brera Strumica	54
+Herfølge Boldklub		22
+Bruk-Bet Termalica Nieciecza	LKS Nieciecza	16
+FK Javor Ivanjica	Fk Javor Matis|Fudbalski klub Javor Ivanjica|Javor Ivanjica	29
+Simba S.C.	Simba Sports Club
+Royal Engineers A.F.C.	Royal Engineers	1
+Varzim S.C.	Varzim Sport Club	9
+US Quevilly-Rouen Métropole	Union sportive quevillaise|US Quevilly-Rouen|US Quevilly|Quevilly-Rouen Métropole	5
+Longford Town F.C.	Longford Town Football Club|Longford Town	34
+B71 Sandoy
+Boldklubben 1903	B 1903	22
+CSKA Pamir Dushanbe	CSKA Pomir Dushanbe
+Boldklubben af 1893	BK 93 Copenhagen	22
+Vannes OC	Vannes Olympique Club	5
+Erchim FC	Erchim
+Union Sportive Créteil Football	US Creteil-Lusitanos	5
+FC Domagnano	Domagnano	63
+FK Tauras Tauragė	FK Tauras|Tauras Tauragė	8,77
+Kilikia FC	Kilikia	39
+Deportes Magallanes	Magallanes|Club Deportivo Magallanes	51
+Arbroath F.C.	Arbroath	1
+Song Lam Nghe An FC	Song Lam Nghe An
+NK Hrvatski Dragovoljac		26
+FC Avenir Beggen	Avenir Beggen	61
+FK Tomori	Tomori	33
+Selangor F.C.	Red Giants|Selangor FA|Selangor
+SC Veendam	SportClub Veendam|Veendam	7
+Londrina Esporte Clube	Londrina E.C.	6
+FK Sloga Jugomagnat	Sloga Jugomagnat	54
+Lommel SK	Lommel United	12
+FC Chiasso	Chiasso	14
+Al-Khaleej FC	Al-Khaleej Club of Saihat|Khaleej FC|Al-Khaleej	27,101
+FK Metalac Gornji Milanovac	Metalac Gornji Milanovac	29
+RWDM Brussels FC	FC Brussels|Football Club Molenbeek Brussels|Football Club Strombeek|Koninklijke Football Club Strombeek|Strombeek Football Club|Football Club Molenbeek Brussels Strombeek|RWDM Brussels	12
+Central Español		20,94
+FC Trapani 1905	FCT 1905|Football Club Trapani 1905|Trapani 1905	2,89
+Cardiff Met F.C.	Cardiff Met|Cardiff Metropolitan University Football Club|Cardiff Metropolitan University F.C.	1
+San Martín de San Juan		13,88
+Club Aurora
+Cienciano	Club Sportivo Cienciano
+Zagłębie Sosnowiec	Sosnowiec|Zagłębie	16
+Kokkolan Palloveikot	KPV	30
+FC Stahl Linz	FC Linz|Stahl Linz	18
+Ghazl El Mahalla SC	Ghazl El-Mahalla	64
+Ungmennafélagið Fjölnir		52
+Al Ansar FC	Al Ansar SC|Al-Ansar|Al-Ansar Beirut
+Centro Atlético Fénix		20,94
+Ljungskile SK	LSK	17
+FC Rànger's	Restaurant Camping Valira|Rànger's
+Ahal FK	FC Ahal
+Treze Futebol Clube	Galo da Borborema|Treze FC	6
+FK Radnik Surdulica	Radnik Surdulica	29
+MFK Karviná	MFK OKD Karvina	25,100
+Al Hilal Club	Al-Hilal (Omdurman)
+Al Merrikh SC	Al Merrikh
+C.A. Cerro	Cerro	20,94
+America Football Club		6
+Lorca FC	Lorca Futbol Club|Lorca	4
+AC Legnano	A. C. Legnano|A.S.D. Legnano Football 1913|Associazione Football Legnano|Football Club Legnano|Legnano Calcio|Legnano Football|Legnano soccer team|Associazione Calcio Legnano|Legnano	2
+Mirassol Futebol Clube		6
+Hobro IK	Hobro Idræts Klub	22
+FC Sportul Studențesc București	CSU Știința București|Sportul Studențesc București	28
+NK Krško Posavje	NK Krško	47
+Al-Okhdood Club	Al Okhdood	27
+SV River Plate Aruba	River Plate Aruba
+FK Vėtra	Vėtra	8,77
+Botafogo Futebol Clube	Botafogo-PB	6
+Zweigen Kanazawa		19
+Hapoel Jerusalem F.C.	Hapoel Jerusalem|Hapoel Katamon Jerusalem F.C.|Hapoel Jerusalem Football Club|Hapoel Katamon|Hapoel Katamon Jerusalem	37
+K Beerschot VA	Beerschot|Beerschot VA|Beerschot Voetbalclub Antwerpen|KFCO Beerschot Wilrijk|KFCO Wilrijk	12
+FC Isloch Minsk Raion	FC Islač|Isloch Minsk Raion	32
+RWD Molenbeek	RWDM|Royal Racing White|Royal White Star AC|White Star Athletic Club|White Star Club (de Bruxelles)|White Star Woluwe AC|Racing White Daring Molenbeek	12,86
+Atlético Bucaramanga	El Amarillo|Búcaros|El Bucaramanga|Leopardos|Los leopardos	50
+Atlético Clube de Portugal		9
+FC Van	Van	39
+Rah Ahan Tehran F.C.	Rah Ahan Football Club|Rah Ahan F.C.|Rah Ahan Tehran	45
+Club Olimpo	Club Olimpo de Bahia Blanca|Olimpo de Bahia Blanca	13
+Auckland FC	Auckland Football Club|Auckland
+CF Rayo Majadahonda	Club de Fútbol Rayo Majadahonda|Rayo Majadahonda	4
+Kisvárda FC	Kisvarda|Kisvárda Futball Club	31
+Sriwijaya F.C.	Sriwijaya Football Club|Sriwijaya	67
+PNG Hekari FC	Hekari United|Hekari United Football Club|PRK Hekari United|Hekari United FC|PNG Hekari
+AEL Kalloni F.C.	Kalloni Soccer Club Stani Dairy|Kalloni S.C.|AEL Kalloni	49
+IK Brage	IKB|Idrottsklubben Brage	17
+FK Tuzla City	FK Sloga Simin Han|Tuzla City	53
+GKS Górnik Łęczna	Górnik Łęczna	16
+Volos F.C.	Volos N.F.C.|Volos	49
+Hønefoss BK	Hønefoss Ballklubb	21
+FK Bokelj	Bokelj	57
+Fath Union Sport	FUS de Rabat	66
+FK Rudar Prijedor	Rudar Prijedor	53
+FK Horizont Turnovo	FK Turnovo|Horizont Turnovo	54
+Kano Pillars F.C.	Kano Pillars Football Club|Kano Pillars	68
+ASA 2013 Târgu Mureș	Targu Mures	28
+Paulista Futebol Clube		6
+Deportivo Quito	SD Quito|Sociedad Deportivo Quito
+FC AGMK	FC Olmaliq|Olmaliq FK|AGMK
+Boldklubben Frem		22
+Al-Riffa SC	Al-Riffa Sports Club|Riffa S.C.|Al-Riffa
+Blackburn Olympic F.C.	Blackburn Olympic Football Club|Blackburn Olympic	1
+Al Ahed FC	Ahed|Al Ahed|Al Ahed Football Club|Al-Ahed Sport Club
+Becamex Ho Chi Minh City FC	Becamex Binh Duong F.C.|Becamex Ho Chi Minh City
+UE Sant Andreu		4
+Vác FC	Dunakanyar-Vac FC|Vác	31
+Henan F.C.	Henan Jianye|Henan Jianye FC|Henan Songshan Longmen|Henan Songshan Longmen F.C.|Luoyang Longmen|Henan	48
+Tarxien Rainbows F.C.	Tarxien Rainbows Football Club|Tarxien Rainbows	55
+Al Shabab Al Arabi Club		58
+Mohun Bagan AC	Mohun Bagan|Mohun Bagan Athletic Club|Mohun Bagan SC|Mohun Bagan Sporting Club	62
+Cong An Ho Chi Minh City FC	Cong An Ho Chi Minh City
+Dungannon Swifts F.C.	Dungannon Swifts Football Club|Dungannon Swifts	1
+KS Lushnja	Klubi Futbollit Lushnja|Klubi Sportiv Lushnja	33
+Eastern SC	Eastern AA|Eastern Athletic Association|Eastern Football Team|Eastern Long Lions|Eastern Sports Club|Eastern Sports Club Football Team|Eastern FC|Eastern	48
+SC Faetano	Faetano	63
+FK Leotar	Leotar Trebinje|Leotar	53
+PSM Makassar		67
+SK Jugoslavija	Jugoslavija	29
+Brasiliense FC	Brasiliense Futebol Clube|Brasiliense	6
+SS Murata		63
+Sakaryaspor		10
+Alloa Athletic F.C.	Alloa Athletic Football Club|Alloa Athletic	1
+FK Slavija Sarajevo	Fudbalski klub Slavija|FK Slavija Istočno Sarajevo|Slavija Sarajevo	53
+FC Akzhayik	Akzhayik	43
+Sandnes Ulf	Sandnes Ulf TF|Sandnes Ulf Toppfotball	21
+Carrarese Calcio 1908	Carrarese Calcio S.r.l.|Carrarese Calcio	2,84
+C.S. Cartaginés	Cartago|Brumosos
+KF Llapi		65
+VfR Mannheim		3
+FC Biel-Bienne	Fussball Club Biel/Bienne|Biel-Bienne	14
+C.D. Veracruz	Club Deportivo Tiburones Rojos de Veracruz|Club Tiburones|Tiburones Rojos|Tiburones Rojos de Veracruz	23,98
+C.S.D. Municipal	Reds|Devils
+FK Bregalnica Štip	FK Bregalnica|Bregalnica Štip	54
+Sanat Naft Abadan F.C.	Sanat Naft FC|Sanat Naft Abadan	45
+Cefn Druids A.F.C.	Cefn Druids Association Football Club|NEWI Cefn Druids F.C.|Cefn Druids	1
+Real Sociedad B	Sanse	4,83
+SC Toulon	Sporting Toulon Var|Toulon	5
+Latina Calcio 1932	Latina|Latina Calcio|Latina FC	2
+FC Ryukyu	FC Ryukyu Okinawa|Ryukyu	19
+Feralpisalò		2,89
+ACF Gloria Bistrița	FC Gloria Bistrița|FC Gloria Progresul Bistrița|Gloria Bistrița	28
+FC Kärnten	Kärnten	18
+Club Real Potosí	Club Bamin Real Potosi
+Shamkir FC	FK Shamkir|Shamkir	36
+HVV Den Haag		7
+Békéscsaba 1912 Előre		31
+FC Aşgabat	Aşgabat
+Deportivo Pasto		50
+Gor Mahia F.C.	Taya|Gor Mahia Football Club|K'Ogalo|Mayienga|Sirkal|Gor Mahia
+Oryx Douala
+FK Kom	Kom	57
+MFK Skalica		35
+FC Neftekhimik Nizhnekamsk	Neftekhimik Nizhnekamsk	11
+POFC Botev Vratsa		42
+Hakoah Vienna		18
+FC Mulhouse	Football Club de Mulhouse|Mulhouse	5
+FC Mikashevichi	FC Granit Mikashevichi|Mikashevichi	32
+FK Sloboda Užice	Sloboda Užice	29
+FC Viktoria Köln	Viktoria Köln	3,96
+Ratchaburi F.C.	Ratchaburi Football Club|Ratchaburi Mitr Phol F.C.|Ratchaburi
+FK Smederevo 1924	Fudbalski klub Smederevo 1924|Smederevo 1924	29
+FC Juniors OÖ	FC Pasching|Fußballklub Superfund Pasching|Juniors OÖ	18
+Al-Karamah SC	Al-Karamah Sporting Club|Al-Karamah Sports Club|Al-Karamah
+Liaoning F.C.	Liaoning Whowin F.C.|Liaoning	48
+FK Pardubice	Pardubice	25,100
+Al Ittihad Ahli of Aleppo SC	Al Ittihad of Aleppo|Al-Ittihad Sports Club of Aleppo|Ahli of Aleppo SC|Al Ittihad Ahli of Aleppo
+KF Milano Kumanovë	FK Milano Kumanovo	54
+Kigwancha Sports Club	Sinŭiju Locomotive
+Al-Nahda Club
+FC Alay	Alay
+NK Veres Rivne	FC Veres Rivne	24
+SC Sagamihara	Sagamihara	19
+Renofa Yamaguchi FC	Renofa Yamaguchi	19
+FC Imabari	Imabari	19
+Azul Claro Numazu		19
+Al-Seeb Club	Al-Seeb|Seeb Club
+Al-Hussein SC	Al-Hussein Irbid|Al-Hussein Sport Club|Al-Hussein
+FK Šilas Kazlų Rūda	FK Šilas|Šilas Kazlų Rūda	8
+ŠKF Sereď	Sportovy Klub Futbalu Sered	35
+FC Sfîntul Gheorghe	Sfîntul Gheorghe	59
+Vanraure Hachinohe		19
+SSV Ulm 1846	SSV Ulm 1846 Fußball	3,96
+FC Suðuroy	Suðuroy
+Atlético San Luis	At. San Luis|Atlético de San Luis|Cachorros|Flan Luis	23,98
+Araks Ararat FC	Araks Ararat	39
+FC Akron Tolyatti	Akron Tolyatti	11,82
+AVS Futebol SAD	AVS Futebol	9,78
+Churchill Brothers FC	Churchill Brothers SC|Churchill Brothers	62
+S.D. Aucas	Sociedad Deportiva Aucas
+Cesena FC	A.S.D. Romagna Centro Cesena|Cesena Football Club|R.C. Cesena|Cesena	2,84
+Clube do Remo		6,75
+Manchester 62 F.C.	Manchester 62|Manchester 62 Football Club	1
+Suwon FC	Suwon City Government FC|Suwon Football Club|Suwon	40
+FC Dinamo-Auto Tiraspol	Dinamo-Auto Tiraspol	59
+FC Juárez	Bravos de Juárez|Fútbol Club Juárez|Juárez	23,98
+Sanat Mes Kerman F.C.	Mes Kerman F.C.|Sanat Mes Kerman	45
+Pärnu JK Vaprus		46
+FC Pakruojis	Pakruojis	8
+Stenhousemuir F.C.	Stenhousemuir Football Club|Stenhousemuir	1
+Cwmbrân Town A.F.C.	Cwmbrân Town	1
+Erbil SC	Erbil Sport Club|Erbil
+Mezőkövesdi SE	Mezőkövesd-Zsóry SE	31
+Bashundhara Kings	The Kings|দ্যা কিংস
+Rimini Calcio S.S.D.	A.C. Rimini 1912|Associazione Calcio Rimini 1912|Libertas Rimini|Rimini 1912|Rimini F.C.|Rimini FC 1912|Rimini Football Club	2
+Moss FK	Moss Fotballklubb	21
+Port Talbot Town F.C.	Port Talbot Athletic|Port Talbot Town Football Club|Port Talbot Town	1
+Spartak Myjava	TJ Spartak Myjava	35
+Vila Nova Futebol Clube		6
+Shooting Stars S.C.	3SC|Shooting Stars Football Club|Shooting Stars Sports Club	68
+SP Cailungo		63
+Afan Lido F.C.	Afan Lido	1
+Racing Club de Montevideo		20,94
+FC Besa Peja	KF Besa|Besa Peja	65
+Miedź Legnica		16
+Ravshan Kulob
+Bangu Atlético Clube		6
+Barakaldo CF	Barakaldo	4
+Bloemfontein Celtic F.C.	Celtic|Bloemfontein Celtic|Bloemfontein Celtic Football Club
+Boluspor		10
+Valencia CF Mestalla		4
+FC Gueugnon	Gueugnon	5
+FC Smorgon	FC Smarhoń|Smorgon	32
+Deportivo Pereira	los papás del nacional	50
+Hoang Anh Gia Lai FC	Hoang Anh Gia Lai
+Ashanti Gold S.C.	Ashanti Gold Sporting Club|AshGold
+SD Amorebieta		4
+FC Vado	Vado Calcio|Vado	2
+Geylang International FC	Geylang International Football Club|Geylang United FC|Geylang International
+Diyarbakırspor	Diyarbakırspor Kulübü	10
+FK Modriča	Modriča	53
+Ravenna FC	Ravenna Calcio|Ravenna Football Club|S.C. Ravenna Sport|Ravenna	2
+Safa SC	Al-Safa' SC|Safa
+FK Köpetdag Aşgabat	Köpetdag Aşgabat
+Tonnerre Yaoundé	Tonnerre Kalara Club de Yaounde
+Fujieda MYFC	Fujieda Nelson|Shizuoka Fujieda MYFC|shizuoka.Fujieda MYFC	19
+Hapoel Ramat Gan Givatayim F.C.	Hapoel Ramat Gan Givatayim	37
+CS Concordia Chiajna		28
+Radomiak Radom		16,92
+VfB Lübeck	Lübeck	3,96
+Maccabi Ironi Ashdod F.C.	Maccabi Ironi Ashdod	37
+C.D. Primeiro de Agosto	Primeiro de Agosto Football|Clube Desportivo Primeiro de Agosto
+ENPPI SC	ENPPI Sporting Club|ENPPI	64
+Simurq PIK	Simurq PFC	36
+Ards F.C.	Ards Football Club|Ards	1
+Joinville Esporte Clube	JEC|Joinville	6
+Gimnasia y Esgrima de Jujuy	Gimnasia de Jujuy|GyE Jujuy	13
+Maidstone United F.C.	Maidstone|United|MUFC|Maidstone United|Maidstone United Football Club|The Stones	1
+USL Dunkerque		5,90
+East Fife F.C.	East Fife	1
+UD Logroñés		4
+Cerro Largo F.C.	Cerro|Cerro Largo	20,94
+Al Ittihad Alexandria Club	El Ittihad El Sakandary	64
+SFC Opava		25
+Northwich Victoria F.C.	Victoria|Northwich|Northwich Victoria|Northwich Victoria Football Club|NVFC|The Vics	1
+Braintree Town F.C.	Town|Braintree|The Iron|Braintree Town|Braintree Town Football Club|BTFC	1
+UCAM Murcia CF	Universidad Catolica de Murcia Club de Futbol|UCAM Murcia	4
+US Orléans	Orléans	5,90
+Canterbury United Dragons	Canterbury United
+FC Fiorentino	Fiorentino	63
+PFK Metallurg Bekabad	PFC Metallurg Bekabad|Metallurg Bekabad
+Club San José	CD San José|SJS|CDSJ|Club Deportivo San José|San José Sports Club
+SV Babelsberg 03	Babelsberg 03	3
+Atlético Huila		50
+La Equidad	Club Deportivo La Equidad Seguros	50
+Daring Club Motema Pembe	Daring Club Motema Pemba
+FC Kyzylzhar	Kyzylzhar	43
+Warriors FC	Warriors Football Club|Singapore Armed Forces Football Club (SAFFC)|Warriors
+FC Kolkheti-1913 Poti	Kolkheti-1913 Poti	44
+FC Balzers	Balzers	14
+FC Dunav Ruse	Dunav Ruse	42
+East Stirlingshire F.C.	East Stirlingshire	1
+Boreham Wood F.C.	The Wood|BWFC|Boreham Wood|Boreham Wood Football Club	1
+FK Tukums 2000	Tukums 2000	60
+MFK Vítkovice	FC Vitkovice	25
+FC Saksan	Saksan|FC Saxan Ceadîr-Lunga|Football Club Saxan Gagauz Yeril|Saksan FC|Saxan|Saxan Ceadîr-Lunga|Saxan Ceadîr-Lunga FC|Saxan FC|FC Saxan	59
+Kamatamare Sanuki		19
+C.A. Progreso		20
+F.C. Luxembourg City	FC Rapid Mansfeldia Hamm Benfica|Football Club Rapid Mansfeldia Hamm Benfica|RM Hamm Benfica	61
+El Jaish SC	El Jaish	56
+FC Maxline Vitebsk	ML Viciebsk|FC Maxline Viciebsk|Maxline Vitebsk	32
+FC Swarovski Tirol	Swarovski Tirol	18
+Al-Ittihad SC	Al-ittihad
+Iwate Grulla Morioka		19
+Sabah F.C.	Sabah Football Club|Sabah Football Club Sdn Bhd|Persatuan Bola Sepak Sabah|Sabah FA|Sabah
+Hienghène Sport		5
+NK Tabor Sežana		47
+AC Nagano Parceiro	Nagano Elza|Nagano Parceiro	19
+AFC DWS	DWS|Door Wilskracht Sterk|DWS Amsterdam	7
+Llandudno F.C.	MBi Llandudno Football Club|Llandudno	1
+NK Radomlje		47
+FC Torpedo Minsk	FC Torpedo-MAZ Minsk|Torpedo Minsk	32
+Dover Athletic F.C.	Dover|Athletic|The Whites|DAFC|Dover Athletic|Dover Athletic Football Club	1
+SS Pennarossa		63
+DPMM FC	Duli Pengiran Muda Mahkota Football Club|DPMM
+FC Iskra-Stal	Iskra-Stal	59
+Athlone Town A.F.C.	Athlone Town Football Club|Athlone Town F.C.|Athlone Town	34
+Solihull Moors F.C.	Solihull Moors|The Moors|Solihull|SMFC|Solihull Moors Football Club	1
+FC Volgar Astrakhan	Volgar Astrakhan	11
+Vendsyssel FF	Vendsyssel Forenede Fodboldklubber	22
+CD Condal	Condal	4
+CF Badalona	Badalona	4
+Eastleigh F.C.	EFC|Eastleigh|The Spitfires|Eastleigh Football Club	1
+RC Celta Fortuna	Celta B|Celta de Vigo B|Celta Turista|Panda Team|RC Celta B|Real Club Celta de Vigo "B"|Celta Fortuna	4
+Harju JK Laagri		46
+Hapoel Kfar Saba F.C.	Hapoel Kfar Saba	37
+UE Cornellà		4
+Nebitçi FT	Balkan FK|Nebitçi Football Team|FC Balkan
+FC Chernomorets Novorossiysk	Chernomorets Novorossiysk	11
+FC Neptūnas	Neptūnas	8
+Mogi Mirim Esporte Clube		6
+FC Vostok	Vostok	43
+Esteghlal Khuzestan F.C.	Esteghlal of Khuzestan|Esteghlal Khuzestan	45
+Club Always Ready
+CF Andorinha	Andorinha	9
+FC Arda Kardzhali	Arda|Arda Kardzhali|FC Arda	42
+Speranța Nisporeni		59
+US Concarneau	Union Sportive Concarnoise|US Concarnoise|Concarneau	5
+FC CSKA 1948 Sofia	CSKA 1948|CSKA 1948 Sofia	42
+FK Be1	FK Nacionalinė futbolo akademija|Be1	8
+AC Prato	A C Prato|Associazione Calcio Prato|Prato	2
+FC Mynai	FC Minaj|Mynai	24
+APR F.C.	A.P.R.|APR FC Kigali|Armee Patriotique Rwandaise F.C.|Armée Patriotique Rwandaise Football Club
+AS Gubbio 1910	A S Gubbio 1910|A.S. Gubbio|Associazione Sportiva Gubbio 1910|Associazione Sportiva Gubbio 1910 S.r.l.|Gubbio FC|Gubbio 1910	2,89
+Dinamo Zugdidi	FC Dinamo Zugdidi|FC Baia Zugdidi	44
+Sorrento Calcio 1945		2
+IK Sleipner		17
+PFC Montana		42
+Grêmio Esportivo Brasil	Brasil de Pelotas	6
+Gwardia Warsaw	Gwardia Warszawa	16
+FC Dinamo Samarqand	FK Dinamo Samarqand|Dinamo Samarqand
+UN Käerjéng 97		61
+Tatabányai SC	FC Tatabanya|Tatabányai	31
+FC Avangard Kursk	Avangard Kursk	11
+Balıkesirspor		10
+Nejmeh SC	Nejmeh Club|Nejmeh Sporting Club|Nejmeh
+SC Tasmania 1900 Berlin	Tasmania 1900 Berlin	3
+Brechin City F.C.	Brechin City Football Club|Brechin City	1
+RFC Seraing		12
+SV Meppen	Meppen	3
+VfB Oldenburg	Oldenburg	3
+FC Vysočina Jihlava	Vysočina Jihlava	25
+Berwick Rangers F.C.	Berwick Rangers	1
+Pécsi MFC	PMFC|Pecsi Mecsek Football Club	31
+FC Bukhara	FJ Buxoro|PFK Buxoro|FK Buxoro|Bukhara
+Dynamos F.C.	Dynamos Football Club|Dynamos
+Esporte Clube Santo André		6
+IFK Värnamo		17,95
+Amed S.F.K.	Diyarbakır Büyükşehir Belediyespor|Amedspor	10
+Dolphin F.C.	Dolphins FC|Dolphin	68
+Cobresal	Club Deportes Cobresal	51
+C.A. Rentistas		20
+Stade Tunisien	Stade
+Young Africans S.C.	Yanga|Timu ya wananchi|Watoto wa Jangwani|Yanga SC|Young Africans Sports Club
+FC Spartak Varna	Spartak Varna|PFC Spartak Varna	42
+Albion Rovers F.C.	Albion Rovers Football Club|Albion Rovers	1
+Västerås SK Fotboll		17,95
+UD Melilla		4
+CA Bastia	Cercle Athletique Bastiais	5
+S.C. Covilhã	Cobilhã	9
+Chicago Stars FC	Chicago Red Stars|Red Stars|Chicago Stars	15
+Køge Boldklub		22
+Lori FC	FC Lori Vanadzor|Lori	39
+KSV Roeselare		12
+OFC Pirin Blagoevgrad	FC Pirin Blagoevgrad	42
+Football Bourg-en-Bresse Péronnas 01	FC Bourg-Peronnas	5
+SS Taranto 2025	Arsenale Taranto|Taranto Calcio|Taranto F.C. 1927|Taranto Sport	2
+Kotkan Työväen Palloilijat		30
+Bath City F.C.	City|Bath|BCFC|The Romans|Bath City|Bath City Football Club	1
+FC Locarno	Football Club Locarno|Locarno	14
+Impuls FC	Impuls FC Dilijan|Impuls	39
+OFK Grbalj		57
+Juan Aurich	Club Juan Aurich
+Deportes Quindío		50
+Boyacá Chicó F.C.	Boyacá Chicó	50
+Saba Qom F.C.	Saba Qom Football Club|Sabaye Qom|Saba Qom	45
+Adelaide City FC	Zebras|Adelaide City Football Club|Adelaide City	41
+Red Bull Bragantino II	Red Bull Brasil	6
+Nuovo Pordenone 2024 FC ASD	Pordenone Calcio|Pordenone F.C.|Pordenone Football Club|PordenoneFC	2
+Ionikos F.C.	Ionikos Nikaia F.C.|Ionikos	49
+FC Sopron	Sopron	31
+Al Batin FC	Al-Batin	27
+Hidd SCC	Hidd Sports and Cultural Club
+FK Khujand	Khujand
+FC UNA Strassen	UNA Strassen	61
+Floridsdorfer AC		18
+Al Dhafra FC	Al Dhafra S.C.C.|Al Dhafra Sport & Culture Club|Al Dhafra Club|Al Dhafra	58
+Al Kharaitiyat SC	Al Kharaitiyat	56
+Altınordu F.K.		10
+Unión La Calera	Union Calera	51
+Al-Jaish SC	Al-wathba Sports Club|Al-wathbaa|Al-Jaish
+Warri Wolves F.C.	Warri Wolves	68
+Shabab Al-Ordon SC	Shabab Al-Ordon Club|Shabab Al-Ordon
+Montrose F.C.	Montrose	1
+Kongsvinger IL Toppfotball	Kongsvinger Idrettslag|KIL Toppfotball|Kongsvinger Toppfotball	21
+FK Mačva Šabac	Mačva Šabac	29
+Club Atlético Nueva Chicago		13
+Odra Wodzisław Śląski	Odra Wodzisław	16
+Union Luxembourg	Union Sportive Luxembourg	61
+YSCC Yokohama	Yokohama Sports & Culture Club	19
+FK Atmosfera	Atmosfera	8
+G.D. Interclube	Grupo Desportivo Interclube|Inter Luanda
+Tusker F.C.	Tusker
+Al-Wahda SC	Al-Wahda Sports Club|Al-Wahda SC Damascus|Al-Wahda
+KF Malisheva		65
+Maardu Linnameeskond	Maardu FC Starbunker	46
+W Connection F.C.	W Connection
+Al-Tai FC	Al-Tai	27,101
+Ýedigen FC	HTTU Aşgabat|Ýedigen
+Colwyn Bay F.C.	The Bay|Seagulls|Colwyn Bay|CBFC|Colwyn Bay Football Club	1
+Ranheim Fotball		21
+Club Almagro		13
+Chengdu Rongcheng F.C.	Chengdu Better City|Chengdu Rongcheng	48
+Maidenhead United F.C.	Maidenhead|United|The Magpies|Maidenhead United|Maidenhead United Football Club|MUFC	1
+FC Annecy	FCAnnecy|Football Club Annecy|Football Club of Annecy|Annecy	5,90
+Sporting Fingal F.C.	Sporting Fingal	34
+Jamshedpur FC	Jamshedpur	62
+FK Minija	FK Minija (2017)|Minija	8
+FK Jedinstvo Bijelo Polje	Jedinstvo Bijelo Polje	57
+Deportivo Municipal	Club Deportivo Municipal
+Qingdao Hainiu F.C.	Qingdao Jonoon F.C.|Qingdao Manatee F.C.|Shandong Economic and Trade Commission F.C.|Qingdao Hainiu	48
+NK GOŠK Gabela		53
+MŠK Púchov	FK Púchov	35
+Ravan Baku FK	Ravan Baku FC	36
+Kettering Town F.C.	Kettering|Town|Kettering Town|KTFC|Kettering Town Football Club|The Poppies	1
+Salgaocar FC	Salgaocar Football Club|Salgaocar	62
+FC Nistru Otaci	Nistru Otaci	59
+Heartland F.C.	Heartland	68
+Mohammedan SC	Kolkata Mohammedan|Mohammedan SC (Kolkata)|Mohammedan Sporting Club (Kolkata)|Mohammedan Sporting Club|Mohammedan	62
+SK Kladno	Kladno	25
+Gainsborough Trinity F.C.	Gainsborough|Trinity|Gainsborough Trinity|Gainsborough Trinity Football Club|GTFC	1
+Internazionale FC Torino		2,70
+Thai Farmers Bank F.C.	Thai Farmers Bank Football Club|Thai Farmers Bank
+Neath F.C.	Neath Football Club|Neath	1
+CSM Ceahlăul Piatra Neamț		28
+S.S. Cosmos		63
+Qormi F.C.	Qormi Football Club|Qormi	55
+Haverfordwest County A.F.C.	Haverfordwest County	1
+Kaya F.C.–Iloilo	Kaya F.C.
+Eastbourne Borough F.C.	Eastbourne Borough Football Club|Eastbourne Borough	1
+TSV Havelse		3
+Real Burgos CF	Real Burgos	4
+Doxa Katokopias FC	Doxa Katokopias	38
+HŠK Građanski Zagreb	1. HŠK Građanski	26
+HNK Segesta		26
+Old Carthusians F.C.	Old Carthusians	1
+KF Shkumbini	KS Shkumbini Peqin|Shkumbini Peqin	33
+Wuhan Yangtze River F.C.	Wuhan F.C.|Wuhan Yangtze River	48
+Algeciras CF	Algeciras	4
+SV Eintracht Trier 05	Eintracht Trier|Eintracht Trier 05	3
+FC Khatlon	FC Vakhsh|Khatlon Qurghonteppa|Khatlon
+Madura United F.C.	Madura United Football Club|Madura United	67
+FC Jurong	Albirex Niigata Singapore|Albirex Niigata Singapore FC|Albirex Jurong FC|Albirex Niigata FC|Jurong
+Duhok SC	Dohuk Football Club|Dohuk Sports Club|Duhok Sport Club|Duhok Athletic Club|Duhok
+SC Villa	Nakivubo Boys FC|Nakivubo Villa FC|Sports Club Villa|ssalongo|Joogo|Villa
+Ituano FC	Ituano Futebol Clube|Ituano	6
+FC Concordia Basel	Fussball Club Concordia Basel|Concordia Basel	14
+K Beerschot VAC		12
+Asociación Civil Deportivo Lara	Red and Black|Twilighters|ACD Lara
+US Pergolettese 1932	Pergolettese 1932	2
+Alianza FC	Albos|Elefantes|La orquesta alba|Paquidermos|Alianza Fútbol Cub|Alianza
+Lleida CF	Lleida Esportiu|Club Lleida Esportiu|Lleida	4
+CARA Brazzaville
+Stade Malien	Stade
+US Rumelange	Union Sportive Rumelange|Rumelange	61
+Olympique Alès		5
+Leones Negros UdeG	Cachorros U. de G.|Leones Negros de la Universidad de Guadalajara	23
+NK Nafta Lendava		47
+Nyíregyháza Spartacus FC	Nyíregyháza Spartacus	31
+Chester F.C.	Chester|CFC|The Blues|Chester Football Club	1
+U.D. Oliveirense		9
+Fujairah FC	Al-Fujairah|Al-Fujairah SC|Fujairah SC|Al-Fujairah FC|Fujairah	58
+Hong Kong Rangers F.C.	Hong Kong Rangers	48
+Blyth Spartans A.F.C.	Blyth|The Spartans|Blyth Spartans|Blyth Spartans Association Football Club|BSAFC	1
+Sociedade Esportiva do Gama		6
+Ipatinga Futebol Clube	Betim Esporte Clube|Ipatinga Esporte Clube	6
+Şanlıurfaspor		10
+Al-Salmiya SC	Al-Salmiya
+FC Elista	Elista	11
+Grêmio Barueri Futebol		6
+Sportfreunde Siegen	SF Siegen	3
+Terrassa FC	Terrassa Futbol Club|Terrassa	4
+Royal Daring Club de Bruxelles	Daring Bruxelles Football Club|Daring Club de Bruxelles|Daring Club de Bruxelles Société Royale|Daring Football Club|Royal Daring Club Molenbeek	12,86
+Wealdstone F.C.	WFC|The Royals|The Stones|Wealdstone|Wealdstone Football Club	1
+Zamora F.C.	Zamora
+FK Banat Zrenjanin	Banat Zrenjanin	29
+FK Chmel Blšany	Chmel Blšany	25
+Szombierki Bytom		16
+CS Constantine
+C.D. Mafra	Club Deportivo Mafra	9
+FK Napredok	Napredok	54
+Nkana F.C.	Nkana
+Weymouth F.C.	Weymouth|WFC|The Terras|Weymouth Football Club	1
+Welling United F.C.	United|The Wings|Welling|WUFC|Welling United|Welling United Football Club	1
+USV Eschen/Mauren
+1. FK Drnovice	FK Drnovice	25
+KSV Waregem	Koninklijke Sportvereniging Waregem	12,86
+Yadanarbon F.C.	Yadanarbon
+Club Atlético Aldosivi	Aldosivi|Aldosivi de Mar del Plata	13,88
+Malkiya Club
+Gyeongnam FC	Gyeongnam Football Club|Gyeongnam	40
+FC Wiltz 71	Wiltz 71	61
+Delfín S.C.	Delfin Sporting Club
+FC Ulaanbaatar	Ulaanbaatar
+Smouha SC	Smouha Sporting Club|Smouha	64
+FC Andijon	FK Andijan|Andijon
+AD Ceuta FC	Club Atletico de Ceuta|AD Ceuta	4,83
+Shan United F.C.	Kanbawza F.C.|Shan United
+Khan Research Laboratories FC	Khan Research Laboratories Football Club|KRL F.C.|Khan Research Laboratories
+Gol Gohar Sirjan F.C.	Gol Gohar F.C.|Gol Gohar Sirjan	45
+Al-Jazeera SC	Al-Jazeera Club (Jordan)|Al-Jazeera
+Al Shahaniya SC	Al-Shahaniya Sports Club|Al Shahaniya	56
+Real Avilés Industrial CF	Real Aviles|Real Avilés C. F., SAD|Real Avilés C.F.|Real Aviles Club de Futbol|Real Avilés Industrial	4
+Al-Orobah FC	Al-Orobah	27
+Blau-Weiß 1890 Berlin	SpVgg Blau-Weiß 1890 Berlin	3,81
+Amica Wronki		16
+Merw FK	FC Merw
+Amnokgang Sports Club
+FC Zirka Kropyvnytskyi	Zirka Kropyvnytskyi	24
+NK Krka	Football club Krka	47
+FK Kolubara	Fudbalski klub Kolubara|Kolubara	29
+Naft Tehran F.C.	Naft Novin Tehran|Naft Tehran	45
+NK Zavrč		47
+Araz-Naxçıvan PFK	Araz PFK	36
+Grindavík	Knattspyrnudeild UMFG	52
+Al-Kholood Club	Al-Kholood	27
+FC Roskilde	Roskilde	22
+Marbella FC	UD Marbella|Marbella	4
+Bargh Shiraz F.C.	Bargh Shiraz	45
+CD Toledo	Club Deportivo Toledo|Toledo	4
+Karmiotissa FC	Karmiotissa Pano Polemidion|Karmiotissa	38
+Noravank SC	Noravank	39
+Atlético Tetuán	Club Atlético Tetuán	66,83
+Violette AC	Violette Athletic Club
+C.D. Universidad Católica	Universidad Catolica del Ecuador
+Atlético Ottawa	Atl. Ottawa
+SC Delhi	Sporting Club Delhi|Delhi	62
+CP Mérida		4
+Cong An Hanoi FC	The Hourses|The Imperial Citadel|The Wall|CAH|CAHN|The Public Security's Team|FC Hoang Dieu|Cong An Ha Noi FC|Cong An Hanoi
+Coquimbo Unido		51
+Mazatlán F.C.	Mazatlán Futbol Club|Mazatlán	23,98
+Sampaio Corrêa Futebol Clube	Sampaio Correa F.C.	6
+Independiente Rivadavia	Indesingente RiBadavia	13,88
+Barracas Central	Rosario central|Rosariocentral|Real Madrid	13,88
+Chongqing Liangjiang Athletic F.C.	Chongqing Liangjiang Athletic	48
+AS San Giovanni	S.S. San Giovanni|San Giovanni	2,63
+Institute F.C.	Institute Football Club|Institute	1
+Stranraer F.C.	Stranraer Football Club|Stranraer	1
+Sunshine Stars F.C.	Sunshine Stars	68
+CA Bizertin	CA Bizertine
+CS Hammam-Lif
+FK Dinamo Vranje	Dinamo Vranje	29
+FK Proleter Novi Sad	Proleter Novi Sad	29
+Miami FC	Miami Football Club|Miami	15
+FC Inhulets Petrove	Inhulets Petrove	24
+RWDM Brussels	Daring Brussels|Racing White Daring Molenbeek|RWDM	12
+FC Hermannstadt	Hermannstadt	28
+FK Garliava	Garliava	8
+Global F.C.	Global Football Club|Sugbo Warriors|Sugbu Warriors|The People's Club|Global Cebu F.C.|Global
+Deportivo Miranda F.C.	Deportivo Petare F.C.|Deportivo Miranda
+Boldklubben 1913	B 1913|B 1913 Odense	22
+FC Progresul București	Progresul București	28
+Étoile Filante de Ouagadougou	Étoile Filante (Ouagadougou)
+FC LNZ Cherkasy	LNZ Cherkasy	24
+Forge FC	Forge Football Club|Forge
+NK Travnik		53
+APOP Kinyras FC	APOP Kinyras Pegeia|APOP Kinyras Pegeia FC|APOP Kinyras Pegeias|APOP Kinyras Pegeias FC|APOP Kinyras Peyia|APOP Kinyras Peyia FC|APOP Kinyras Peyias|APOP Kinyras Peyias FC|APOP Kinyras	38
+A.S. Pirae	Pirae|Association Sportive Pirae	5
+CS Mioveni	Clubul Sportiv Mioveni	28
+Ayia Napa FC	Ayia Napa	38
+Kickers Emden		3
+SC Fives	Fives	5,74
+NK Primorje		47
+HNK Brotnjo	HNK Brotnjo Čitluk	53
+Portuguesa F.C.	Portuguesa
+Deportivo Cuenca	CD Cuenca|Club Deportivo Cuenca
+NK Croatia Sesvete		26
+Jomo Cosmos F.C.	Jomo Cosmos
+Aviron Bayonnais FC	Bayonne|Bayonnais|Aviron Bayonnais	5
+Fajr Sepasi Shiraz F.C.	Fajr Shahid Sepasi Shiraz Football Club|Fajr Sepasi Shiraz|Fajr Sepasi F.C.	45
+Csepel SC	Csepel	31
+FC Academia Chișinău	Academia Chișinău	59
+FC Etzella Ettelbruck	Football Club Etzella Ettelbruck|Etzella Ettelbruck	61
+Boa Esporte Clube		6
+Tallinna JK Legion		46
+FC Zhemchuzhina-Sochi	Zhemchuzhina-Sochi	11
+FK Drina Zvornik	Drina Zvornik	53
+FC Dynamo Barnaul	Dynamo Barnaul	11
+Zamora CF	Zamora	4
+Hallam F.C.	Hallam Football Club|Hallam	1
+Alicante CF	Alicante	4
+NK Zvijezda Gradačac		53
+FK Spartak Dubnica nad Váhom	MFK Dubnica|Spartak Dubnica nad Váhom	35
+Deportes La Serena	Club Deportes La Serena	51
+Deportes Iquique		51
+Persik Kediri	Persik	67
+Hassania Agadir	AGADIR|HUSA|HUSA AGADIR	66
+Hougang United FC	Hougang United Football Club|Hougang United
+FC Venus București	AS Venus București|Venus București	28
+FC Sokol Saratov	PFC Sokol|Sokol Saratov	11
+NA Hussein Dey	NAHD|Nasria
+Clube Atlético Juventus		6
+FC Ferizaj	Ferizaj	65
+FC Merani Martvili	Merani Martvili	44
+Alki Larnaca FC	Alki Larnaca	38
+KF Trepça		65
+HŠK Posušje	Hrvatski športski klub Posušje|NK Posušje	53
+Stade d'Abidjan
+KF Drenica		65
+Sociedade Esportiva e Recreativa Caxias do Sul	Caxias do Sul|Caxias	6
+C.A. Nacional Potosí	Nacional Potosi
+SC Verl	Verl	3
+FC Kamza	KS Kamza|Kamza	33
+Deportivo Maldonado		20,94
+Olympic Club Safi	Ocs|Olympique Club de Safi	66
+Miramar Misiones		20,94
+Campinense Clube	Campinense	6
+Carabobo F.C.	Carabobo Fútbol Club|La Vinotinto Regional|Padre del Aragua Fc|Granate|Carabobo
+Olaria Atlético Clube		6
+HŠK Concordia		26
+Porthmadog F.C.	Porthmadog	1
+Havant & Waterlooville F.C.	Havant|Havant & Waterlooville|Havant & Waterlooville Football Club|HWFC|The Hawks|Waterlooville	1
+Unión Magdalena	Banana Cyclone|The Samarios	50
+FC Polissya Zhytomyr	Football Club Polissya Zhytomyr|Polissya Zhytomyr	24
+Oxford University A.F.C.	Oxford University	1
+Sahel SC	Sahel Sporting Club - SSC|Sahel Sporting Club|Sahel
+RBC Roosendaal	Roosendaalse Boys Combinatie Roosendaal	7
+SCC Mohammédia		66
+Stafford Rangers F.C.	Stafford|Rangers|SRFC|Stafford Rangers|Stafford Rangers Football Club	1
+Dartford F.C.	Dartford Football Club|The Darts|DFC|Dartford	1
+MOIK Baku		36
+FC Amsterdam	Amsterdam	7
+Hakoah Amidar Ramat Gan F.C.	Hakoah Amidar Ramat Gan	37
+Universitario de Sucre	Club Universitario
+Ayacucho FC	Ajaxcucho|Los zorros|Ayacucho
+Sport Huancayo
+Club Deportivo Universidad César Vallejo	CD Universidad César Vallejo
+ZESCO United F.C.	ZESCO United
+JK Tallinna Sadam		46
+Al-Karkh SC	Al-Karkh
+Township Rollers F.C.	Township Rollers
+Cúcuta Deportivo		50
+F.C. Aboomoslem Khorasan	Aboomoslem FC|Aboumoslem F.C.|F.C. Aboomoslem|F.C. Aboumoslem	45
+FC Alga Bishkek	Alga Bishkek
+Forfar Athletic F.C.	Forfar Athletic Football Club|Forfar Athletic	1
+Puntarenas F.C.	Las sardinas, Las chuchecas|Puntarenas
+FK Inđija	Inđija	29
+Ba FA	Ba F.C.
+SEF Torres 1903	Torres	2
+Étoile Carouge FC	Étoile Carouge	14
+Ängelholms FF	ÄFF	17
+Racing CH	Racing Club Haïtien|RC Haïtien
+FK Skopje	Skopje	54
+F.C. Barreirense		9
+Centro Deportivo Olmedo
+World Team of the 20th Century
+Écija Balompié		4
+Libourne FA	FC Libourne|Football Club Libourne|Football Club Libourne-Saint-Seurin-sur-L'Isle	5
+FC Ordino	Ordino
+FK Iskra Danilovgrad	Iskra Danilovgrad	57
+FK Jerv	Jerv|Fotballklubben Jerv	21
+FK Pohronie	Pohronie	35
+Paradou AC
+Oxford City F.C.	Oxford City|The Hoops|OCFC|Oxford City Football Club	1
+Esporte Clube São Bento		6
+Naxxar Lions F.C.	NLFC|The Lions|Naxxar Lions|Naxxar|Naxxar Lions Football Club	55
+INF Clairefontaine	Institut national du football	5
+Fortaleza F.C.	Fortaleza|Fortaleza Fútbol Club	50
+FC Nouadhibou	Nouadhibou
+C.D. Universidad de Concepción	Campanil|Universidad de Concepción|C.D. Universidad de Concepcion .l.|U de Conce	51
+Glacis United F.C.	Glacis United Football Club|Glacis United	1
+Drumcondra F.C.	Drumcondra Football Club|Home Farm Drumcondra|Drumcondra	34
+Ümraniyespor		10
+Hapoel Hadera F.C.	Hapoel Hadera	37
+Guaratinguetá Futebol		6
+Manchester United F.C. Under-21s and Academy	Manchester United F.C. U23|Manchester United Football Club Under-23s|Manchester United F.C. Reserves and Academy	1
+A.C.C.D. Mineros de Guayana	AC Mineros de Guayana|Atlético Club Mineros de Guayana|Club Deportivo Mineros de Guayana|Mineros|Mineros de Guayana|Asociación Civil Mineros de Guayana
+San Juan Jabloteh F.C.	San Juan Jabloteh
+Nasarawa United F.C.	Nasarawa United Football Club|Nasarawa United	68
+S.L. Benfica de Macau	Benfica de Macau|Casa do Benfica em Macau	9,48
+C.D. Árabe Unido	DAU|Expreso Azul|Club Deportivo Arabe Unido
+AS Kaloum Star	Kaloum Star
+Akwa United F.C.	Football Club|Akwa United	68
+Al Nasr SCSC	Al-Nasr SC
+AS Adema	Adema
+Cork Celtic F.C.	Cork Celtic	34
+Haras El Hodoud SC	Haras El-Hodood|Haras El-Hodood SC|Haras El Hodoud	64
+Haiphong FC	Haiphong Football Club|Haiphong
+FC Arsenal Dzerzhinsk	Arsenal Dzerzhinsk	32
+CP Cacereño	Cacereño	4
+Deportes Concepción	Club Deportes Concepcion|Club Social y de Deportes Concepción	51
+Ñublense	Club Deportivo Ñublense	51
+EPA Larnaca FC	EPA Larnaca	38
+CA Spora Luxembourg		61
+Olympique Lillois	L'OL	5,74
+CD Guijuelo	Guijuelo|CD Albacete	4
+Kampala Capital City Authority FC	Kasasiro boys|KCCA football club|Kampala Capital City Authority Football Club|Kampala City Council FC|Kampala City Council Football Club|KCCA FC|KCCAFC|Kampala Capital City Authority
+Juventus Next Gen	Juventus Under-23|Juventus B|Juventus F.C. Under-23|Juventus II|Juventus U23|Juventus F.C. Next Gen	2,89
+FK Železničar Pančevo	Železničar Pančevo	29
+CS Tiligul-Tiras Tiraspol		59
+GFK Tikvesh	GFK Tikveš	54
+Olbia Calcio 1905	U.S. Olbia 1905	2
+Mbabane Swallows F.C.	Mbabane Swallows Football Club|Mbabane Swallows
+SFC Etar Veliko Tarnovo	OFC Etar Veliko Tarnovo	42
+Penybont F.C.	Pen-y-Bont FC|Penybont	1
+Tala'ea El Gaish SC	Tala'ae El Jaishis|Tala'ea El Gaish	64
+Carrick Rangers F.C.	Carrick Rangers Football Club|Carrick Rangers	1
+Volta Redonda FC	Volta Redonda Futebol Clube|Volta Redonda	6
+Som Maresme FC	CF Badalona Futur|Som Maresme	4
+FC Helsingør	Football Club Helsingør|Helsingør	22
+FC Samgurali Tskaltubo	FC Samgurali Tskhaltubo|Samgurali Tskaltubo	44
+Corinthian F.C.	Corinthian	1
+FC Corvinul Hunedoara	Corvinul Hunedoara	28
+Punjab FC	RoundGlass Punjab FC|Punjab Football Club|Punjab	62
+UP Langreo	Unión Popular de Langreo	4
+AD Ceuta	Asociacion Deportiva Ceuta	4
+Étoile Filante du Togo	Etoile filante|Etoile Filante (Lome)|Etoile filante de Lome
+ASKÖ Pasching	FC Superfund|SV Pasching	18
+AS Beauvais Oise	AS Beauvais|Association Sportive Beauvais Oise|L'Association Sportive Beauvais Oise|Beauvais Oise	5
+Juventud de Las Piedras		20,94
+Znicz Pruszków		16
+FK Viagem Ústí nad Labem	FK Usti nad Labem|Viagem Ústí nad Labem	25
+FC Tyumen	Tyumen
+IR Tanger	IRT|Ittihad Tanger|IRTanger	66
+Southern United FC	Otago United|Southern United
+SC de Goa	Sporting Clube de Goa|de Goa	62
+HNK Orašje		53
+KAC Marrakech	Kawkab Athletic Club of Marrakech|KACM	66
+Qizilqum FC	PFK Qizilqum|Qizilqum
+BFC Siófok	Bodajk FC Siofok	31
+Real C.D. España	Real Club Deportivo España|Real España
+Balestier Khalsa FC	Balestier Khalsa Football Club|Balestier Khalsa
+FC Stade Lausanne Ouchy	Stade Lausanne Ouchy	14
+Bayelsa United F.C.	Bayelsa United	68
+Bendel Insurance F.C.	Bendel Insurance Football Club|Bendel Insurance	68
+Penang F.C.	Football Association of Penang|Penang FA|Pulau Pinang FA|Penang
+Tafea F.C.	Tafea
+C.D. Águila	Eagles|Zopes
+Dukla Prague	ATK Prague|ATK Praha	25,100
+Caernarfon Town F.C.	Canaries|Caernarfon|Caernarfon Town|Caernarfon Town Football Club|Cofis	1
+FC Dynamo Bryansk	Dynamo Bryansk	11
+FC Dynamo Saint Petersburg	FC Dinamo Saint Petersburg|Dynamo Saint Petersburg	11
+Club Atletic Oradea	CAO	28
+Platense F.C.	Platense Football Club S.A. de C.V.|Platense
+Difaâ Hassani El Jadidi		66
+Doxa Drama F.C.	Doxa Drama	49
+SpVgg Bayreuth		3
+FBC Torinese	Torinese|FC Torinese 1894|Foot-Ball Club Torinese|FC Torinese	2,70
+Tai Po F.C.	Tai Po Football Club|Tai Po	48
+SG Sonnenhof Großaspach		3
+Pendikspor		10
+FK Arsenal Tivat	Arsenal Tivat	57
+FC Schaan	Schaan
+Malatyaspor	Malatya SK	10
+Mikkelin Palloilijat		30
+FC Ajax Lasnamäe	Ajax Lasnamäe	46
+Fremad Amager	Boldklubben Fremad Amager	22
+Djoliba AC	Djoliba Athletic Club
+Workington A.F.C.	The Reds|Workington|WAFC|Workington Association Football Club	1
+Boldklubben 1909		22
+Varbergs BoIS	Varbergs BoIS FC	17
+Wexford F.C.	Wexford Youths Football Club|Wexford Youths F.C.|Wexford	34
+Tampereen Pallo-Veikot		30
+FC Spartak Plovdiv	Spartak Plovdiv	42
+Schwarz-Weiß Essen		3
+UD Vecindario		4
+Kazma SC	Kazma Sporting Club|Kazma
+FK Belasica	Belasica	54
+Helsingin Palloseura	HPS	30
+Operário Futebol Clube		6
+FC Stade Nyonnais	Football Club Stade Nyonnais|Stade Nyonnais	14
+Ballinamallard United F.C.	Ballinamallard United Football Club|Ballinamallard United	1
+C.D. Marathón	Club Deportivo Marathon
+F.C. Motagua	Club de Fútbol Motagua|Club Deportivo Motagua|El equipo de Poseidón|El mimado de la afición|Las águilas azules|Motagua
+CO Roubaix-Tourcoing		5
+CSM Reșița	CSM Școlar Reșița	28
+Elman FC	Elman
+MC Oujda		66
+Wadi Degla SC	Wadi Degla	64
+Najran S.FC	Najran Sport Club|Najran SC	27,101
+Macaé Esporte Futebol Clube		6
+Tanjong Pagar United FC	Tanjong Pagar United
+Ohod Club	Ohob Club|Ohod Saudi Football Club|Ohud Medina	27
+Honda FC	Honda	19
+Club Atlético Atlanta		13
+Boston River		20,94
+Villa Nova Atlético Clube		6
+S.C. Salgueiros	Salgueiros	9
+FC Victoria Rosport	Victoria Rosport|Football Club Victoria Rosport	61
+Çetinkaya Türk S.K.	Cetinkaya
+US Monastir	Monastir City|Monastir
+AS Marsa	Marsa
+Wikki Tourists F.C.	Wikki Tourists Football Club|Wikki Tourists	68
+Olympic Charleroi	Charleroi-Marchienne|Royal Olympic Club de Charleroi-Marchienne|R.O.C. de Charleroi-Marchienne	12
+FC Alma-Ata	Cesna Almaty|FC Cesna|FC Tcesna|FC Tsesna|Alma-Ata	43
+Hyde United F.C.	Hyde|HFC|The Tigers|HUFC|Hyde FC|Hyde Football Club|Hyde United|Hyde United Football Club	1
+AFC Telford United	Telford|United|Telford United|The Bucks|AFCTU	1
+Aduana Football Club	Aduana Stars Football Club|Aduana Stars
+Atenas de San Carlos	Club Atlético Atenas	20
+ND Mura 05	Nogometno društvo Mura 05	47
+Phoenix Rising FC	Phoenix Rising|Arizona United|Arizona United SC|Arizona United Soccer Club|AZ United|AZU|Phoenix Rising Football Club|PHX Rising|PHX Rising FC	15
+Defence Force F.C.	Defence Force
+Montevideo City Torque		20
+CD Málaga	Málaga	4
+Tacuary	Tacuary FBC|Tacuary Football Club
+Club Rubio Ñu
+Liberty Professionals F.C.	Liberty Professionals
+C.R.D. Libolo
+FC Wohlen	Wohlen	14
+Sestao River Club	River|Sestao	4
+Nisa Aşgabat
+Pápai FC	Lombard-Papa TFC|Pápai	31
+Odra Opole		16
+Blauw-Wit Amsterdam		7
+Peterhead F.C.	Peterhead	1
+Thep Xanh Nam Dinh F.C.	Nam Dinh F.C.|Thep Xanh Nam Dinh
+Spartak Yerevan FC	FC Spartak Yerevan|Spartak Yerevan	39
+Cusco FC	Cusco
+NK Kamen Ingrad		26
+FK Berane	Berane	57
+FC Triesen	Triesen
+Kabuscorp S.C.P.	Kabuscorp Sport Clube do Palanca|Kabuscorp S.C.
+APEP FC	APEP Limassol|APEP Pitsilia|APEP	38
+SK Vorwärts Steyr	Vorwärts Steyr	18
+Schwarz-Weiß Bregenz	SC Bregenz|SC Schwarz-Weiß Bregenz	18
+Al-Fotuwa SC	Al-Fotuwa
+Associação Ferroviária de Esportes		6
+Jaguares de Córdoba	Jaguares F.C.	50
+IF Gnistan		30
+Rangers de Talca	C.S.D. Rangers|Club Social de Deportes Rangers de Talca|Club Social de Deportes Rangers	51
+F.C. Pars Jonoubi Jam		45
+FC Chambly Oise	Chambly|Football Club de Chambly-Thelle|FC Chambly|Chambly Oise	5
+Berchem Sport	K. Berchem Sport	12
+Mérida AD		4
+Hilal Al-Quds Club
+Gibraltar United F.C.	Gibraltar United
+Şagadam FK	FC Şagadam
+Lernayin Artsakh FC	Lernayin Artsakh Stepanakert|Lernayin Artsakh	39
+S.L. Benfica B	Benfica B	9
+Diriyah Club	Al-Diriyah Club	27,101
+Motor Lublin		16,92
+Associação Desportiva Ferroviária Vale do Rio Doce	Associação Desportiva Ferroviária	6
+Cangzhou Mighty Lions F.C.	Cangzhou Mighty Lions	48
+Louhans-Cuiseaux FC	97 هدف|CS Louhans-Cuiseaux|Louhans-Cuiseaux	5
+Rabat Ajax F.C.	Rabat Ajax	55
+AS Real Bamako	Association Sportive Real Bamako|Real Bamako
+Tegevajaro Miyazaki	Andiamo Kadokawa|Kadokawa Club|MSU FC	19
+Dhanmondi Sports Club	Sheikh Jamal Dhanmondi Club
+FK Mladost Doboj Kakanj	Mladost Doboj Kakanj	53
+FB Gulbene		60
+Budapesti VSC	BVSC	31
+OFC Spartak Pleven	PFC Spartak Pleven	42
+Petrojet SC	Petrojet|Petrojet FC	64
+Jong PSV		7
+FC Spaeri	Spaeri	44
+CD Ourense	Ourense	4
+União São João Esporte Clube	União São João E.C.	6
+KS Pogradeci	Klubi Sportiv Pogradeci	33
+Sevan FC	Junior Sevan FC|Sevan	39
+SK Super Nova	Sporta Klubs Super Nova|Super Nova	60
+Chelmsford City F.C.	Chelmsford|City|CCFC|Chelmsford City|Chelmsford City Football Club	1
+Agremiação Sportiva Arapiraquense	ASA de Arapiraca	6
+Pacific FC	Pacific Football Club|Pacific
+FK Utenis Utena	FK Utenis|Utenis Utena	8,77
+Hapoel Ra'anana A.F.C.	Hapoel Ra'anana|Hapoel Ra'anana Association Football Club|Hapoel Ra'anana F.C.	37
+CF Intercity	Intercity|Club de Futbol Intercity	4
+AF Elbasani		33
+Americano FC	Americano Futebol Clube|Americano	6
+FC Kokand 1912	Kokand 1912
+Glossop North End A.F.C.	Glossop North End	1
+Mons Calpe S.C.		1
+Club Almirante Brown	Almirante Brown de Isidro Casanova|VIRGEN DE LA B	13
+Club Plaza Colonia de Deportes	Plaza Colonia	20
+Vital'O FC	Vital'O
+C.D. FAS	Tigrillos
+Sporting CP B	Sporting Clube de Portugal B	9
+FC Kotayk	Kotayk	39
+Bodrum F.K.	Bodrumspor	10
+KF Dukagjini		65
+Shahr Khodro F.C.	Padideh F.C.|Padideh Khorasan FC|Padideh Khorasan Football Club|Shahr Khodro	45
+Kalba FC	Kalba	58
+Muaither SC	Al-Mu'aidar Sports Club|Muaither	56
+Tombense Futebol Clube		6
+FC Kharkiv	Football Club Metalist 1925 Kharkiv|Metalist 1925 Kharkiv|FC Metalist 1925 Kharkiv|Kharkiv	24
+Türkgücü München		3
+AC Pavia 1911 SSD	Pavia|A.C. Pavia 1911|A.C.P. 1911|AC Pavia|ACPavia1911|Associazione Calcio Pavia 1911|Football Club Pavia|Pavia 1911|Pavia 1911 SSD	2
+Cavalry FC	Cavalry Football Club|Cavalry
+AD Almería	Agrupación Deportiva Almería	4,72,83
+AS Magenta	Magenta	5
+FK Donji Srem 2015	FK Donji Srem|Donji Srem 2015	29
+Zvartnots-AAL FC	Zvartnots-AAL Football Club|Zvartnots-AAL	39
+Atlético Sport Aviação
+Hapoel Acre F.C.	Hapoel Akko|Hapoel Ironi Acre Football Club|Moadon Kaduregel Hapoel Akko|Hapoel Acre	37
+NK Međimurje		26
+Moroka Swallows F.C.	Moroka Swallows
+Free State Stars F.C.	Stars|Free State Stars|FS Stars|Makwane Computer Stars|Qwa Qwa Stars
+KF Liria Prizren	KF Liria	65
+Lamontville Golden Arrows F.C.	Golden Arrows|Golden Arrows F.C.|Lamontville Golden Arrows
+Olympique Béja
+NK Vitez		53
+Luzenac AP	US Luzenac	5
+Bangor F.C.	Bangor Football Club|Bangor	1
+KF Bashkimi	FK Bashkimi	54
+CSD Xelajú MC	Super Chivos|Xela
+Al-Shaab CSC		58
+Næstved Boldklub	Naestved BK	22
+Club Valencia
+KSV Hessen Kassel	FC Hessen Kassel|Hessen Kassel|KSV Hessen|VfL Hessen Kassel	3
+Wormatia Worms		3
+Dunaújváros FC	Dunaújváros	31
+Mérida UD		4
+FC Yelimay	FC Spartak Semey|Yelimay	43
+FK BASK	FK BASK TEK|BASK	29
+RC Roubaix	Roubaix	5
+Tallinna JK Dünamo	JK Dünamo Tallinn	46
+Ethiopian Coffee SC	Ethiopian Coffee FC|Ethiopian Coffee
+Bridge F.C.	Bridge Boys F.C.|Bridge Football Club|Julius Berger FC|Bridge	68
+Power Dynamos F.C.	Power Dynamos
+Stalybridge Celtic F.C.	Celtic|Stalybridge|SCFC|Stalybridge Celtic|Stalybridge Celtic Football Club	1
+S.V. Robinhood
+FK BSK Borča	BSK Borča	29
+Harbour View F.C.	Harbour View Football Club|Harbour View
+Sport Club Corinthians Alagoano	Corinthians Alagoano	6
+Wollongong Wolves FC	South Coast Wolves FC|Wollongong City F.C.|Wollongong Community F.C.|Wollongong F.C.|Wollongong Wolves|Wollongong Wolves Football Club	41
+Accra Great Olympics F.C.	Great Olympics|Accra Great Olympics
+US Viterbese 1908	A.S. Viterbese Calcio|Unione Sportiva Viterbese 1908|Viterbese 1908	2
+IFK Eskilstuna		17
+SC Kriens	Kriens	14
+Kaposvári Rákóczi FC	Kaposvári Rákóczi	31
+Pietà Hotspurs F.C.	Pietà Hotspurs	55
+FK Jezero	Jezero	57
+Kelantan F.C.	TRW|Kelantan Football Association|The Golden Deers|The Red Warriors|Kelantan
+FC Caspiy	Kaspii Aqtau|Caspiy	43
+Karvan İK	FK Karvan	36
+CD Maxaquene	Maxaquene
+COD Meknès		66
+Vefa S.K.	Vefa SC	10
+C.D. Plaza Amador	Plaza Amador|Club Deportivo Plaza Amador
+12 de Octubre Football Club	Club 12 de Octubre de Itaugua|Club 12 de Octubre
+Lewes F.C.	Lewes|LFC|Lewes Football Club|The Rooks	1
+Nadi F.C.	Nadi
+Chinezul Timișoara		28
+Associação Desportiva Recreativa e Cultural Icasa		6
+S.C. Freamunde	Sport Clube de Freamunde	9
+F.C. Kallon
+FC BKMA Yerevan	BKMA Yerevan	39
+Young Lions FC	Garena Young Lions Football Club|Young Lions
+CA Paris-Charenton		5
+SV Horn	Horn	18
+SSD Savoia 1908 FC	A.C. Savoia 1908|Associazione Calcio Savoia 1908|Savoia 1908|Savoia 1908 F.C.|U.S. Savoia 1908|SSD Savoia 1908	2
+AS Dragons	Amicale Sportive Dragons|Dragons
+Hutnik Kraków	Hutnik Nowa Huta	16
+FK Cementarnica 55	Cementarnica 55	54
+CD Teruel	Club Deportivo Teruel|Teruel	4
+Deportes Antofagasta	C.D.A|Club Deportes Antofagasta	51
+AFC Fylde	AFCF|Fylde|The Coasters|Kirkham & Wesham|Kirkham & Wesham F.C.|Kirkham & Wesham Football Club|KWFC	1
+Orange County SC	OCSC|Orange County Soccer Club|LA Blues|LA Blues SC|LA Blues Soccer Club|Los Angeles Blues|Los Angeles Blues SC|Los Angeles Blues Soccer Club|Orange County Blues	15
+Al-Minaa SC	Al-Minaa
+Zakho SC	Zakho FC|Zakho Football Club|Zakho
+SP Falcons	Selenge Press
+Joe Public F.C.	Joe Public
+Club Deportivo Guabirá	Guabira
+León de Huánuco
+Vasalund IF	Vasalunds IF	17
+FC Jūrmala	Jūrmala	60
+OFC Sliven 2000		42
+Gaborone United S.C.
+JS Saoura	JSS|Jeunesse Sportive Saoura
+Tatung F.C.	Leopard Cat F.C.|Tatung
+Hacettepe S.K.		10
+FC Antibes	Football Club Antibes Juan-les-Pins|Antibes	5
+Apollon Kalamarias F.C.	Apollon Kalamaria F.C.|Apollon Kalamarias	49
+F.C. Platinum
+FK Bežanija	Bežanija	29
+USM El Harrach	USMH|Union Sportive Madinet El Harrach
+Grays Athletic F.C.	Athletic|Grays|GAFC|Grays Athletic|Grays Athletic Football Club	1
+Orihuela CF	Orihuela	4
+Deportivo Armenio	CD Armenio|Club Deportivo Armenio	13
+Mpumalanga Black Aces F.C.	Mpumalanga Black Aces Football Club|Mpumalanga Black Aces
+Osasco Sporting	Oeste Futebol Clube	6
+Vittoriosa Stars F.C.	Vittoriosa Stars	55
+SC Young Fellows Juventus	Young Fellows Juventus	14
+Oulun Palloseura		30
+Boldklubben af 1967	B-67
+Real Cartagena		50
+Hapoel Ironi Ashkelon F.C.	Hapoel Ashkelon F.C.|Hapoel Ironi Ashkelon	37
+ASD Città di Gallipoli	A.S.D. Gallipoli Calcio	2
+Patriotas Boyacá	Lanceros|Boyacá Patriotas	50
+FK Sevojno	Sevojno	29
+Manama Club
+Azam F.C.	Azam
+Umeå FC	Umeå	17
+Histon F.C.	HFC|Histon|Histon Football Club|The Stutes	1
+FC Ruggell	Ruggell
+FC Saint-Éloi Lupopo	Saint-Éloi Lupopo
+FC Triesenberg	Triesenberg	96
+Deportivo Riestra		13,88
+Puszcza Niepołomice		16
+PFC Akademik Sofia	Akademik Sofia	42
+FC Nancy	Nancy	5
+Sheikh Russel KC
+FK Pirmasens	FK 03 Pirmasens|Pirmasens	3
+Freiburger FC	FFC|Freiburger	3
+FC Veris Chișinău	FC Veris|Veris Chișinău	59
+FK Mladost Velika Obarska	Mladost Velika Obarska	53
+Reilac Shiga FC	FC Mi-O Biwako|MIO Biwako Kusatsu|MIO Biwako Shiga|Sagawa Express Kyoto FC|Sagawa Express Kyoto SC|Reilac Shiga	19
+ACS Inter Ilfov	Academica Clinceni|ACS Buftea|FC Academica Argeș|FC Clinceni|Fotbal Club Academica Clinceni|Inter Ilfov|Inter Ilfov Clinceni|LPS HD Clinceni|CS Inter Ilfov	28
+Trujillanos F.C.	Trujillanos
+Worcester City F.C.	City|Worcester|WCFC|Worcester City|Worcester City Football Club	1
+Dhofar Club	Dhofar S.C.S.C.|Dhofar Sports, Cultural and Social Club
+Boeung Ket F.C.	Boeung Ket Angkor|Boeung Ket
+Rimyongsu Sports Club
+El-Kanemi Warriors F.C.	El-Kanemi Warriors	68
+Gostaresh Foulad F.C.	Gostaresh Foolad FC|Gostaresh Foulad	45
+FC Atert Bissen	Atert Bissen|Football Club Atert Bissen	61
+Associação Atlética Internacional	AA Inter de Limeira|Associacao Atletica Internacional (Limeira)|Associacao Atletica Internacional de Limeira|Inter de Limeira|Internacional de Limeira|Internacional-SP	6
+Al-Markhiya SC	Al-Markhiya Sports Club|Al-Markhiya	56
+Fidelis Andria 2018	Fidelis Andria S.r.l.	2
+FC Ameri Tbilisi	Ameri Tbilisi	44
+Mes Rafsanjan F.C.	Mes Rafsanjan	45
+FC Neftchi Kochkor-Ata	Neftchi Kochkor-Ata
+Operário Ferroviário Esporte Clube		6
+St Albans City F.C.	City|St Albans|The Saints|SACFC|St Albans City|St Albans City Football Club	1
+A.C. Lumezzane	A C Lumezzane|Associazione Calcio Lumezzane|Lumezzane Calcio	2
+PT Prachuap F.C.	Prachuap F.C.|PT Prachuap
+Stade Dudelange		61
+Rio Claro Futebol Clube		6
+Khor Fakkan Club	Al Khaleej Club	58
+UE Figueres		4
+Leiknir Reykjavík		52
+El Gouna FC	El Gouna	64
+Salgueiro Atlético Clube		6
+Associação Atlética Anapolina		6
+Moto Club de São Luís		6
+Fluminense de Feira Futebol Clube		6
+Worthing F.C.	WFC|Worthing|The Rebels|Worthing Football Club	1
+Penya Encarnada d'Andorra	Futbol Club Penya d'Andorra
+KF Vëllaznimi Gjakovë	Football Club Vëllaznimi|KF Vëllaznimi	65
+Kalamata F.C.	Kalamata	49
+Hatta Club		58
+Saigon FC	Hà Nội F.C.|Sài Gòn Football Club|Sài Gòn F.C.|Saigon
+Pezoporikos Larnaca FC	Pezoporikos Larnaca	38
+SD Logroñés		4
+Al-Ramtha SC	Al-Ramtha
+FC Lokomotíva Košice	Lokomotíva Košice	35
+Suphanburi F.C.	Suphanburi|Suphanburi Football Club
+St Michel United FC	St Michel United
+Grêmio Novorizontino		6
+NK Karlovac 1919		26,103
+FA Red Boys Differdange	Football Association Red Boys Differdange|Red Boys Differdange	61
+Esteghlal Ahvaz F.C.	Esteghlal Ahvaz	45
+Deportivo Morón	Club Deportivo Moron	13
+FC Viktoria 1889 Berlin	FC Viktoria 1889 Berlin Fußball GmbH|FC Viktoria Berlin|Viktoria Berlin|Viktoria 1889 Berlin	3
+Lynx F.C.	Lynx Football Club|Lynx	1
+FK Zvijezda 09	Zvijezda 09	53
+FC Rodina Moscow	Rodina Moscow	11
+Bidvest Wits F.C.	Wits|Wits University F.C.|Bidvest Wits
+A.S. Tefana		5
+A.E. Kifisia F.C.	A.E. Kifisia	49
+Vestri		52
+AS Mangasport	Mangasport
+Manila Digger F.C.	Manila Digger
+FC Ripensia Timișoara	Ripensia Timișoara	28
+Al-Najaf SC	Najaf FC|Al-Najaf
+Al-Saqr SC	Al-Saqr
+Pinkeo 2010 Chanthabouly Pakse F.C.	Lao Toyota FC|Lao Toyota Football Club|Pinkeo 2010 Chanthabouly Pakse
+Sporting de Bissau	Sporting Clube de Bissau
+Tainan City F.C.	Taiwan Steel Group|Tainan City Taiwan Steel|Taiwan Steel Group F.C.|Tainan City
+FC Krumkachy Minsk	FC Krumkačy Miensk|Krumkachy Minsk	32
+US Mondorf-les-Bains	Mondorf-les-Bains	61
+Huracán Valencia CF	Huracán Valencia	4
+FC Vereya	Vereya Stara Zagora|Vereya	42
+Alumni Athletic Club	Alumni AC	13,88
+FK Proleter Zrenjanin	Proleter Zrenjanin	29
+Omonia Aradippou		38
+FK Krupa	Krupa	53
+Club General Díaz
+Waterschei SV Thor	K. Waterschei S.V. Thor Genk	12
+Mathare United F.C.	Mathare United
+SSD Città di Teramo	S.S. Teramo Calcio	2
+Paro FC	Paro
+BSC Old Boys	Basler Sportclub Old Boys|Old Boys Basel	14
+Unionistas de Salamanca CF	Unionistas de Salamanca	4
+Karketu Dili F.C.	Karketu Dili
+Rewa F.C.	Rewa
+FC Vilniaus Vytis	Vilniaus Vytis	8
+FK Podgorica	Podgorica	57
+Kuala Lumpur City F.C.	Kuala Lumpur United F.C.|Kuala Lumpur City
+Mughan FK		36
+Deportivo Español		13
+Lee Man F.C.	Lee Man Football Club|Lee Man
+Ciudad de Murcia		4,83
+Inter Toronto FC	Y9FC|York 9 Football Club|York United|York United FC|York United Football Club|York9 FC|York9 Football Club|Inter Toronto
+Royale Union Tubize-Braine	A F C Tubize|AFC Tubize|Association Football Clubs Tubize|F.C. Tubize	12
+ASC Jeanne d'Arc
+Victoria București	FC Victoria Bucureşti|Victoria Bucarest|Victoria Bucharest|Victoria Bukareszt	28
+Al-Najma SC	Al-Najma	27
+FK Budućnost Banovići	Budućnost Banovići	53
+FC Etar 1924 Veliko Tarnovo	Etar 1924 Veliko Tarnovo	42
+Lorca Deportiva CF	Lorca Deportiva	4
+FC Mash'al	FK Mash'al Mubarek|Mash'al
+FC Chita	Chita	11
+Terengganu FC	Terengganu FA|Terengganu Football Club|Terengganu
+Cavese 1919	Cavese|Pro Cavese|S. S. Cavese 1919|S.S. Cavese 1919|Società Sportiva Cavese 1919|U.S.D. Cavese 1919|U.S.D. Pro Cavese 1394	2,89
+Aurora FC	Aurinegros|Aurora
+FC Minyor Pernik	PFC Minyor Pernik|Minyor Pernik	42
+Frigg Oslo FK		21
+FC Marek Dupnitsa	PFC Marek Dupnitsa|Marek Dupnitsa	42
+Kabwe Warriors F.C.	Kabwe Warriors
+Rocha F.C.	Rocha	20
+Estudiantes de Mérida F.C.	Estudiantes de Mérida
+FC Smolevichi	FC Smolevichi-STI|Smalavičy|Smolevichi	32
+G.D. Fabril	CUF Barreiro	9
+KFC Komárno		35
+Tauro FC	Tauro
+SSV Reutlingen 05		3
+Casa Estrella del Benfica
+Granada 74 CF	Granada 74	4
+East Riffa Club
+GKS Tychy		16
+Digenis Akritas Morphou FC	Digenis Akritas Morphou	38
+RAAL La Louvière	FC Charleroi|Racing Charleroi|Racing Charleroi-Couillet-Fleurus	12,86
+Berliner AK 07	Berliner Athletik-Klub 07 e. V.	3
+Annan Athletic F.C.	Annan Athletic	1
+Bonner SC	Bonner Sport-Club|Bonner	3
+PSMS Medan		67
+IFK Malmö		17
+ES Zarzis
+Maccabi Akhi Nazareth F.C.	Maccabi Ahi Nazareth Football Club|Maccabi Ahi Nazareth F.C.|Maccabi Akhi Nazareth	37
+Madureira Esporte Clube		6
+Elgin City F.C.	City|Elgin City Football Club|Elgin City	1
+Talleres de Remedios de Escalada	Talleres RE|Club Atlético Talleres de Remedios de Escalada	13
+S.V. Transvaal
+Taiwan Power Company F.C.	Taipower|Taipower FC|Taiwan Power Company
+Gyirmót FC Győr	Gyirmot SE	31
+Royal Excelsior Virton	Excelsior Virton|RE Virton	12
+Hayes & Yeading United F.C.	Hayes|United|Hayes & Yeading|Hayes & Yeading United|Hayes & Yeading United Football Club|HYUFC|The SkyEx Community Stadium	1
+Steel Azin F.C.	Steel Azin	45
+Niger Tornadoes F.C.	Niger Tornadoes Football Club|Niger Tornadoes	68
+FC Aris Bonnevoie	Aris Bonnevoie	61
+Constel·lació Esportiva
+Monagas S.C.	Monagas Sport Club
+Savona FBC	Savona Foot-Ball Club	2
+JS Kairouan
+FK Mladi Radnik 1926	FK Mladi Radnik|Mladi Radnik 1926	29
+Santiago Morning		51
+Stella Club d'Adjamé
+Transport United FC	Transport United
+Sarıyer S.K.	Sarıyer G.K.	10
+New Radiant S.C.
+Tupi Football Club		6
+SD Lemona	Sociedad Deportiva Lemona	4
+Ontinyent CF	Ontinyent	4
+NK Drava Ptuj	Drava	47
+SR Colmar		5
+Tishreen SC	Tishreen
+Kossa F.C.	Kossa
+NK Iskra Bugojno		53
+Olympique Club de Khouribga	OC Khouribga	66
+NK Jedinstvo Bihać		53
+FC Anyang	Football Club Anyang|Anyang	40
+Maziya S&RC	Maziya Sports and Recreation Club
+RAA Louviéroise		12
+Al Nasr Benghazi SC	Al-Nasser SC|Al Nasr Benghazi
+Szolnoki MÁV FC	Szolnoki MÁV	31
+FC Lida	Lida	32
+Real Tamale United	RTU
+Royal Leopards F.C.	Royal Leopards
+MO Constantine
+Chorley F.C.	CFC|Chorley|The Magpies|Chorley Football Club	1
+Alfreton Town F.C.	Town|The Reds|ATFC|Alfreton|Alfreton Town|Alfreton Town Football Club	1
+RCD Espanyol B	Reial Club Deportiu Espanyol de Barcelona "B"|Espanyol B	4
+Marsa F.C.	Marsa	55
+Platinum Stars F.C.	Platinum Stars
+African Stars F.C.	African Stars
+NK Bosna Visoko		53
+Gimnástica de Torrelavega		4
+Mbabane Highlanders F.C.	Mbabane Highlanders
+SS Virtus Lanciano 1924	Lanciano 1920|Lanciano Calcio|S.S. Lanciano Calcio|Società Sportiva Virtus Lanciano 1924|Virtus Lanciano|Lanciano Calcio 1920	2
+Beijing Sport University F.C.	Beijing Baxy F.C.|Beijing Enterprises Group F.C.|Běitǐdà|Beijing BSU|Beijing Sport University	48
+Albion F.C.	Albion Football Club|Albion	20
+Yeedzin FC	Yeedzin
+Hong Kong Pegasus F.C.	HK Pegasus|HK Pegasus FC|HK Pegasus Football Club|Hong Kong Pegasus|Hong Kong Pegasus Football Club|Sun Pegasus|Sun Pegasus FC|Sun Pegasus Football Club|TSW Pegasus	48
+Mochudi Centre Chiefs SC	Mochudi Centre Chiefs
+Louletano D.C.		9
+St. Lucia F.C.	St. Lucia	55
+Sydney United 58 FC	Sydney United FC|Sydney United 58	41
+FK Baník Most 1909	FK SIAD Most|FK Banik Most|Baník Most 1909	25
+FC Merani Tbilisi	Merani Tbilisi	44
+Donegal Celtic F.C.	Donegal Celtic	1
+KRC Mechelen	Racing Mechelen	12
+Fanja SC	Fanja
+S.C. Campomaiorense		9
+Long An FC	Đồng Tâm Long An F.C.|Long An
+Tiro Federal	Club Atletico Tiro Federal Argentino|Tiro Federal de Rosario	13
+FC Kuusysi	Kuusysi	30
+AFC Dacia Unirea Brăila	ACS Dacia Unirea Brăila|Dacia Unirea Brăila	28
+FCM Bacău		28
+Fovu Club	Fovu Baham
+Entente SSG	Entente Sannois Saint-Gratien	5
+Sud América	IASA	20
+Clube Atlético Sorocaba	Atlético de Sorocaba|Atlético Sorocaba	6
+C.D. Fátima	Fatima	9
+FC Jeunesse Canach	Jeunesse Canach	61
+Limoges Football		5
+Aizawl FC	Aizawl Football Club|Aizawl	62
+Vale of Leven F.C.	Vale of Leven	1
+Al-Fahaheel SC	Al-Fahaheel FC|Al-Fahaheel
+Nakhon Ratchasima F.C.	Nakhon Ratchasima Football Club|Nakhon Ratchasima
+Vienna Cricket and Football-Club		18
+Atletico Roma FC	A.S. Cisco Calcio Roma|Cisco Calcio Roma|Cisco Lodigiani|Cisco Roma|Atletico Roma	2
+FC Nõmme United	Nõmme United	46
+FC Baden	Baden	14
+Clube Atlético Penapolense		6
+Sporting Atlético	Sporting de Gijon B	4
+Ayeyawady United F.C.	Ayeyawady United
+Altonaer FC von 1893	Altona 93	3
+FK Zabjelo	Zabjelo	57
+Tersana SC	Tersana Sporting Club|Tersana	64
+Misr Lel Makkasa SC	Misr Lel Makkasa	64
+Suva F.C.	Suva
+Real Sport Clube		9
+Indy Eleven		15
+Sport Boys Warnes	Club Sport Boys Warnes
+Naft Masjed Soleyman F.C.	Naft Masjed Soleyman	45
+Associação Atlética Portuguesa	Portuguesa Santista	6
+El Entag El Harby SC	نادي الانتاج الحربي الرياضي|El-Entag El-Harby	64
+Cortuluá		50
+Brasília Futebol Clube		6
+Sukhothai F.C.	Sukhothai
+FC Molodechno	FC Zabudova Molodechno|FC Maladziečna|Molodechno	32
+CA Osasuna B	Osasuna Promesas|Osasuna B	4
+Bishop's Stortford F.C.	The Blues|BSFC|Bishop's Stortford|Bishop's Stortford Football Club	1
+Chelsea F.C. Academy	Chelsea Football Club Youth|Chelsea F.C. Development Squad and Academy	1
+ACS Poli Timișoara		28
+Enosis Neon Trust		38
+Betis Deportivo	Real Betis B	4
+HAŠK		26
+AS Dragons FC de l'Ouémé	Dragons FC de l'Ouémé
+Deportes Temuco		51
+Nara Club	Tonan Club	19
+Hantharwady United F.C.	Okktha United F.C.|Hanthawaddy United F.C.|Hantharwady United
+Shenzhen Peng City F.C.	Sichuan Jiuniu F.C.|Shenzhen Peng City	48
+Clube Oriental de Lisboa		9
+A.S. Vénus		5
+Edinburgh City F.C.	Edinburgh City	1
+Salgótarjáni BTC	SBTC	31
+São José Esporte Clube		6
+Al-Naft SC	Al-Naft
+Suwaiq Club	Al-Suwaiq Club
+Al-Orouba SC	Al-Orouba
+Tacuarembó F.C.	Tacuarembó	20
+RC Bafoussam	Racing Club Bafoussam|Racing Club de Bafoussam|Racing FC Bafoussam|Bafoussam
+Casa Sports
+FK Širvėna Biržai	Širvėna Biržai	8
+Lota Schwager		51
+FC Shukura Kobuleti	Shukura Kobuleti	44
+CD Puertollano	Puertollano	4
+CF Palencia	CF Palencia (1975-2013)|Palencia	4
+Club Atlético Los Andes		13
+Nagaworld FC	Naga World F.C.|Nagaworld
+FC Telavi	Telavi	44
+FC Obolon Kyiv	Obolon Kyiv	24
+VB Addu FC	VB Addu Football Club|VB Sports Club|VB Addu
+AS GNN	GNN
+Hampton & Richmond Borough F.C.	Hampton & Richmond Borough Football Club|Hampton & Richmond Football Club|Hampton & Richmond Borough	1
+Esporte Clube Novo Hamburgo		6
+Meizhou Hakka F.C.	Meizhou Hakka Football Club|Meizhou Wuhua|Meizhou Hakka	48
+JS Saint-Pierroise		5
+Red Sea FC	Red Sea
+Borneo F.C. Samarinda		67
+PAC Omonia 29M	Omonia 1948|People's Athletic Club "Omonia 1948"|People's Athletic Club "Omonia 29th May"	38
+Dewa United Banten F.C.	Martapura Football Club|Martapura FC|Dewa United F.C.|Dewa United Banten	67
+Al-Khaldiya SC	Al-Khaldiya
+Seoul E-Land FC	Seoul E-Land Football Club|Seoul E-Land	40
+Caudal Deportivo	Caudal de Mieres	4
+Nyasa Big Bullets FC	Big Bullets F.C.|Nyasa Big Bullets
+Sportivo Dock Sud		13
+Matera 1933	A.S.D. Matera Calcio|History of F.C. Matera|Matera Calcio S.r.l.|FC Matera	2
+FC Dinamo Yerevan	Dinamo Yerevan	39
+Charlotte Independence	CLT Independence|the Jacks	15
+F.C. Magpies	Bruno's Magpies FC	1
+Çorum F.K.		10,79
+CA Batna
+Coruxo FC	Coruxo	4
+Central Sport Club		6
+KFUM-Kameratene Oslo	KFUM Oslo|KFUM-Kam. Oslo|YMCA Oslo	21,99
+FK Sloga Doboj	Sloga Doboj	53
+River Atlético Clube	River-PI	6
+AFC Chindia Târgoviște	Chindia Târgoviște	28
+FK Grobiņa	Grobiņas SC/LFS|Grobiņas SC|Grobiņa	60
+Iwaki FC	Iwaki	19
+CD Ebro	Ebro	4
+FC Tsarsko Selo Sofia	Tsarsko Selo|FC Tsarsko Selo|Tsarsko Selo Sofia	42
+PFC Neftochimic Burgas		42
+Dibba FC	Dibba Al-Fujairah Club|Dibba Club|Dibba	58
+Bhayangkara Lampung F.C.	Bhayangkara FC|Bhayangkara Lampung	67
+FK Kozara Gradiška	Kozara Gradiška	53
+Deportivo Anzoátegui S.C.	Deportivo Anzoategui
+FC Florești	Fotbal Club Florești|Florești	59
+Étoile du Congo
+A.D. Isidro Metapán	C.D. Isidro Metapan
+FC Kuban Krasnodar	PFC Kuban Krasnodar|Kuban Krasnodar	11
+FC Tighina	Tighina	59
+AEP Paphos FC	AEP Paphos|APOP Paphos|Evagoras Paphos	38
+Strømmen IF	Strømmen Idrettsforening	21
+FK Bohemians Prague	Bohemians Prague	25
+FK Laktaši	Laktaši	53
+Zulia F.C.	Zulia
+KF Flamurtari		65
+Lobi Stars F.C.	Lobi Stars Football Club|Lobi Stars	68
+Social Futebol Clube		6
+Racing Besançon	Besançon RC	5
+FC KEK-u	KF KEK|KEK-u	65
+Amicale F.C.	Amicale
+Brønshøj Boldklub		22
+Pune FC	Pune Football Club|Pune	62
+Bakırköyspor		10
+Bandırmaspor		10
+DSV Leoben		18
+Margate F.C.	Margate Football Club|Margate	1
+PSIS Semarang		67
+BSG Stahl Brandenburg	Stahl Brandenburg|BSG Einheit Brandenburg|BSG Stahl Brandenberg|BSV Stahl Brandenburg|FC Stahl Brandenburg	3
+Portogruaro Calcio ASD	Calcio Portogruaro Summaga	2
+Nacional Futebol Clube		6
+Sandecja Nowy Sącz		16
+FC Mondercange	Mondercange	61
+Alianza Atlético	Club Alianza Atlético de Sullana
+PAS Hamedan F.C.	PAS Hamedan	45
+SK Blāzma	Blāzma	60
+Racing Club Beirut	Racing Beirut
+GD Maputo	Grupo Desportivo de Maputo
+Dubai CSC		58
+Nagdlunguaq-48
+Shaheen Asmayee FC	Shaheen Asmayee
+Gondomar S.C.	Gondomar Sport Clube	9
+Estrela Clube Primeiro de Maio
+Ocean Boys F.C.	Ocean Boys Football Club|Ocean Boys	68
+Machine Sazi F.C.	Machine Sazi Tabriz F.C.|Machine Sazi	45
+Yanbian Funde F.C.	Yanbian Funde	48
+OFC Vihren Sandanski	FC Vihren Sandanski	42
+Mumbai FC	Mumbai Football Club|Mumbai	62
+Portmore United F.C.	Portmore United
+São Bernardo FC	São Bernardo Futebol Clube|São Bernardo	6
+Curicó Unido	C.D.P. Curico Unido|C.D.P. Curi	51
+JSM Béjaïa
+Stade Briochin		5
+Sandvikens IF		17
+Caersws F.C.	Caersws	1
+Cork Hibernians F.C.	Cork Hibernians	34
+CSMD Diables Noirs	Diables Noirs
+Deportivo Fabril	Deportivo de La Coruña B|Real Club Deportivo Fabril	4
+KF Hysi		65
+FC Vushtrria	KF Kosova Vushtrri|KF Vushtrria|Vushtrria	65
+MKT Araz FK	FK MKT Araz	36
+Sportfreunde Lotte		3
+FC Grenchen	Grenchen	14
+Kedah Darul Aman F.C.	Kedah DA|Kedah Darul Aman
+Uganda Revenue Authority FC	Uganda Revenue Authority sports club|URA FC|URA SC|Uganda Revenue Authority SC|Uganda Revenue Authority
+Uberlândia Esporte Clube	Uberlandia E.C.	6,75
+PFC Septemvri Sofia	Septemvri Sofia PFC	42
+Al Tahaddy SC	Attahaddy Benghazi S.C.|Al Tahaddy
+G.D. Sagrada Esperança
+FC Guria Lanchkhuti	Guria Lanchkhuti	44
+Atlético Sanluqueño CF	Atlético Sanluqueño	4
+Luverdense Esporte Clube		6
+Duque de Caxias Futebol Clube		6
+Viktoria Aschaffenburg		3
+Koloale F.C.	Koloale
+Richmond Kickers	Kickers	15
+US Sambenedettese	Sambenedettese Calcio|U.S. Sambenedettese 1923|S.S. Sambenedettese Calcio|Sambenedettese	2
+Lautoka F.C.	Lautoka
+Persela Lamongan		67
+Perak F.C.	Perak FA|Perak
+Three Star Club
+AS Douanes	Douanes
+Liga Desportiva de Maputo	Liga Muçulmana de Maputo
+Charleston Battery	Battery	15
+FK Teleoptik	Teleoptik	29
+Olympic FC de Niamey
+Kaduna United F.C.	Kaduna United	68
+Celaya F.C.	Club Celaya|Celaya	23
+El Tanque Sisley	El tanque	20,94
+Al-Jahra SC	Al-Jahra
+UD San Sebastián de los Reyes		4
+Crucero del Norte	Northern Cruise|Northern Cruise Club|Crucero del Norte Mutual Club	13
+Othellos Athienou FC	Othellos Athienou	38
+CAPS United F.C.	CAPS United
+Adama City FC	Adama City

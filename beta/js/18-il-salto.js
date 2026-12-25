@@ -5,7 +5,9 @@ const GM={open:false};
 /* openGames: see 01-hoisted.js */
 /* closeGames: see 01-hoisted.js */
 /* renderGames: see 01-hoisted.js */
-$("gmGrid").onclick=e=>{const c=e.target.closest("[data-game]");if(!c)return;SFX.chip();if(c.dataset.game==="gh")GDH.open();else if(c.dataset.game==="cr")MTO.open();else if(c.dataset.game==="kq")KQ.open();else if(c.dataset.game==="sl")SL.open();else if(c.dataset.game==="td")TD.open();else if(c.dataset.game==="fs")FS.open();else if(c.dataset.game==="mf")(FAM.pcok?FAM:MF).open();else if(c.dataset.game==="sk")SK.open();else if(c.dataset.game==="fb")FB.open();else if(c.dataset.game==="pz")PZ.open();else if(c.dataset.game==="ns")NS.open();else if(c.dataset.game==="nsfr")NS.fr().open("games");else if(c.dataset.game==="dc")DC.open();else if(c.dataset.game==="cod")COD.open();else if(c.dataset.game==="bb")BB.open();else if(c.dataset.game==="jt")JT.open();else if(c.dataset.game==="lo")LO.open();else if(c.dataset.game==="drv")DRV.open();};
+const GOPEN={sb:()=>SBAN.open(),hc:()=>HC.open(),pd:()=>PDIRT.open(),cr:()=>MTO.open(),sl:()=>SL.open(),td:()=>TD.open(),fs:()=>FS.open(),mf:()=>(FAM.pcok?FAM:MF).open(),sk:()=>SK.open(),fb:()=>FB.open(),pz:()=>PZ.open(),ns:()=>NS.open(),nsfr:()=>NS.fr().open("games"),dc:()=>DC.open(),cod:()=>COD.open(),bb:()=>BB.open(),jt:()=>JT.open(),lo:()=>LO.open()};
+// every game starts with its own intro (js/22-intros.js), then opens underneath it
+$("gmGrid").onclick=e=>{const c=e.target.closest("[data-game]");if(!c)return;const k=c.dataset.game;if(!GOPEN[k])return;SFX.chip();INTRO.play(k,GOPEN[k])};
 $("gmClose").onclick=closeGames;
 
 // ---------- The Phoenix: a newspaper blows across the table now and then ----------

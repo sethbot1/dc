@@ -1,7 +1,5 @@
 #!/usr/bin/env bash
-# Builds ¡Corre, Mateo! (src in this folder, Three.js from npm) into ../js/run.bundle.js. The site itself needs no build step: only run this when you change something in here.
-#   one-time:  npm install   (in this folder)
+# Builds Corri, Dueck! (this folder + vendor/three) into ../js/run.bundle.js. Needs esbuild (npx fetches it). Afterwards bump VER in js/21-corri-dueck.js.
 set -e
-cd "$(dirname "$0")"
-npx esbuild main.js --bundle --minify --format=esm --target=es2020 --legal-comments=none --outfile=../js/run.bundle.js
-ls -la ../js/run.bundle.js
+cd "$(dirname "$0")"; V=../../vendor/three
+npx esbuild main.js --bundle --minify --format=esm --target=es2020 --legal-comments=none --alias:three=$V/three.module.js --alias:three/examples/jsm/utils/BufferGeometryUtils.js=$V/jsm/utils/BufferGeometryUtils.js --outfile=../js/run.bundle.js --allow-overwrite

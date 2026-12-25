@@ -1,0 +1,1230 @@
+Pikachu	Pika-Pika
+Bulbasaur	Fushigidane
+Charmander	Hitokage
+Charizard	Lizardon
+Squirtle	Zenigame
+Jigglypuff	Purin
+Mewtwo	Mega Mewtwo X|Mega Mewtwo Y
+Mew
+MissingNo.	Missing Number
+Eevee	Eievui
+Meowth	Nyarth
+Raichu
+Charmeleon	Lizardo
+Ivysaur	Fushigisou
+Psyduck	Koduck
+Mudkip	Mizugorou
+Venusaur	Fushigibana
+Butterfree
+Magikarp	Koiking
+Articuno	Freezer
+Unown	Unknown
+Wartortle	Kameil
+Lucario	Mega Lucario
+Pichu
+Snorlax	Kabigon
+Blastoise	Kamex
+Zapdos	Thunder
+Chikorita	Chicorita
+Caterpie
+Gengar	Gangar
+Jolteon	Thunders
+Moltres	Fire
+Rayquaza
+Lugia
+Gyarados
+Celebi
+Metapod	Transel
+Togepi	Togepy
+Gardevoir	Sirnight
+Torchic	Achamo
+Arceus	Sinnoh|Almighty Sinnoh
+Cyndaquil	Hinoarashi
+Flareon	Booster
+Beedrill	Spear
+Arbok
+Ditto	Metamon
+Kyogre
+Jynx	Rougela
+Espeon	Eifie
+Dragonite	Kairyu
+Entei
+Totodile	Waninoko
+Ekans	Arbo
+Weedle	Beedle
+Kakuna	Cocoon
+Lapras	Laplace
+Umbreon	Blacky|Bracky
+Mr. Mime	Barrierd
+Sandshrew	Sand|Sando
+Oddish	Nazonokusa
+Meganium
+Vaporeon	Showers
+Ninetales	Kyukon
+Pidgeot	Pigeot
+Slowpoke	Yadon
+Cubone	Karakara
+Ho-Oh	Houou
+Treecko	Kimori
+Turtwig	Naetle
+Deoxys
+Alakazam	Foodin
+Raticate	Ratta
+Leafeon	Leafia|Rīfia
+Vulpix	Rokon
+Quilava	Magmarashi
+Mimikyu	Mimikkyu
+Wobbuffet	Sonans|Sonansu
+Greninja	Gekkouga
+Nidorina
+Pidgey	Poppo
+Bayleef	Bayleaf
+Groudon
+Jirachi
+Nidoqueen
+Nidorino
+Rattata	Koratta
+Pidgeotto	Pigeon
+Spearow	Onisuzume
+Fearow	Onidrill
+Nidoran♂
+Kadabra	Yungerer
+Nidoran♀
+Pachirisu
+Chimchar	Hikozaru
+Suicune
+Kabutops
+Pinsir	Kailios
+Shuckle	Tsubotsubo
+Wooloo	Wooluu
+Persian
+Farfetch'd	Kamonegi
+Dialga
+Latios
+Registeel
+Regirock
+Giratina
+Glaceon	Glacia
+Raikou
+Dragonair	Hakuryu
+Haunter	Ghost
+Nidoking
+Koffing	Dogars|Dogas
+Abra	Casey|Abra (Pokémon)
+Hitmonlee	Sawamular
+Hitmonchan	Ebiwalar
+Feraligatr	Ordile
+Croconaw	Alligates
+Goldeen	Tosakinto
+Typhlosion	Bakphoon
+Blaziken	Bursyamo
+Sylveon	Nymphia
+Sandslash	Sandopan|Sandpan
+Voltorb	Biriridama
+Aerodactyl	Ptera
+Piplup	Pochama
+Oshawott	Mijumaru
+Kabuto
+Fuecoco	Hogator
+Quaxly	Kuwassu
+Heracross	Heracros
+Wigglytuff	Pukurin
+Gloom	Kusaihana
+Zekrom
+Latias
+Palkia
+Dratini	Miniryu
+Dewgong	Jugon
+Onix	Iwark
+Clefairy	Pippi
+Absol
+Gastly	Ghos
+Clefable	Pixy
+Bronzong	Dohtakun
+Porygon
+Golbat
+Poliwhirl	Nyorozo
+Golduck
+Arcanine	Windie
+Mawile	Kucheat
+Weezing	Matadogas
+Electrode	Marumine
+Regice
+Xerneas
+Yveltal	Yavultal
+Omastar	Omstar
+Hoppip	Hanecco
+Starmie
+Parasect
+Paras
+Shaymin
+Cleffa
+Riolu
+Smeargle	Doble
+Exeggutor	Nassy
+Igglybuff	Pupurin
+Chansey	Lucky
+Bellossom	Kireihana
+Garchomp	Gaburias
+Omanyte	Omnite
+Darkrai
+Ralts
+Tangela	Monjara
+Tyrogue	Balkie
+Machamp	Kairiky
+Victreebel	Utsubot
+Vileplume	Ruffresia
+Bellsprout	Madatsubomi
+Tauros	Kentauros
+Weepinbell	Utsudon
+Kangaskhan	Garura
+Tyranitar	Bangiras
+Seel	Pawou
+Kingler
+Poliwag	Nyoromo
+Shellder
+Krabby	Crab
+Poliwrath	Nyorobon
+Zubat
+Growlithe	Gardie
+Swampert	Laglarge
+Tentacool	Menokurage
+Horsea	Tattu
+Marowak	Garagara
+Reshiram
+Chatot	Perap
+Tepig	Pokabu
+Kyurem
+Samurott	Daikenki
+Seadra
+Wailord	Whaloh
+Skeledirge	Laudbon
+Venonat	Kongpang
+Skiploom	Popocco
+Kingdra
+Geodude	Ishitsubute|Isitsubute
+Empoleon	Emperte
+Mime Jr.	Manene
+Machop	Wanriky
+Mankey
+Primeape	Okorizaru
+Zangoose
+Munchlax	Gonbe
+Exeggcute	Tamatama
+Ponyta
+Rapidash	Gallop
+Buizel	Buoysel
+Tentacruel	Dokukurage
+Marshtomp	Numacraw
+Starly	Mukkuru
+Infernape	Goukazaru
+Crobat
+Slowbro	Yadoran
+Delibird
+Pawmi	Pamo
+Grimer	Betbeter
+Salamence	Bohmander
+Victini
+Keldeo
+Torkoal	Cotoise
+Marill	Maril
+Politoed	Nyorotono
+Slowking	Yadoking
+Corsola	Sunnygo
+Fennekin	Fokko
+Sprigatito	Nyahoja
+Genesect
+Hoothoot	Hoho
+Abomasnow	Yukinooh
+Zigzagoon	Jiguzaguma
+Pawmot	Parmot
+Cacnea	Sabonea
+Dubwool	Baiwooluu
+Togekiss
+Hitmontop	Kapoerer
+Jumpluff	Watacco
+Teddiursa	Himeguma
+Tropius
+Cloyster	Parshen
+Rotom
+Zorua
+Magnemite	Coil
+Misdreavus	Muma
+Kirlia
+Magneton	Rarecoil
+Diglett	Digda
+Lycanroc	Lugarugan
+Machoke	Goriky
+Torterra	Dodaitose
+Grotle	Hayashigame
+Roselia
+Grovyle	Juptile
+Roserade
+Budew	Subomie
+Sceptile	Jukain
+Larvitar	Yogiras
+Milotic	Milokaross
+Staryu	Hitodeman
+Magmar	Boober
+Chimecho	Chirean
+Sableye	Yamirami
+Mismagius	Mumargi
+Electabuzz	Eleboo
+Dugtrio
+Phanpy	Gomazou
+Minun
+Azelf	Agnome
+Cresselia
+Mesprit	Emrit
+Uxie	Yuxie
+Lickilicky	Berobelt
+Ursaring	Ringuma
+Snubbull	Bulu
+Lopunny	Mimilop
+Rufflet	Washibon
+Lanturn	Lantern
+Metagross
+Doduo	Dodo
+Buneary	Mimirol
+Granbull	Granbulu
+Braviary	Warrgle
+Centiskorch	Maruyakude
+Manaphy
+Scorbunny	Hibanny
+Chinchou	Chonchie
+Gallade	Erureido
+Croagunk	Gureggru
+Dunsparce	Nokocchi
+Stantler	Odoshishi
+Quagsire	Nuoh
+Houndour	Delvil
+Kilowattrel	Taikaiden
+Rowlet	Mokuroh
+Carnivine	Muskippa
+Hypno	Sleeper
+Ledian	Redian
+Seaking	Azumao
+Noctowl	Yorunozuku
+Ledyba	Rediba
+Dodrio	Dodorio
+Togetic	Togechick
+Gliscor	Glion
+Prinplup	Pottaishi
+Wailmer	Hoeruko
+Scyther	Strike
+Ludicolo	Runpappa
+Wooper	Upah
+Skarmory	Airmd
+Regidrago	Regidorago
+Regieleki
+Drowzee	Sleepe
+Snivy	Tsutarja
+Blissey	Happinas
+Happiny	Pinpuku
+Wynaut	Sohnano
+Seedot	Taneboh
+Sneasel	Nyula
+Tinkaton	Dekanuchan
+Emboar	Enbuoh
+Pheromosa	Pheroache|UB-02|UB-02 Beauty
+Steelix	Haganeil
+Rhyhorn	Sihorn
+Rhyperior	Dosidon
+Lileep	Lilyla
+Froslass	Yukimenoko
+Graveler	Golone
+Cacturne	Noctus
+Magby	Buby
+Houndoom	Hellgar
+Klefki	Cleffy
+Golem	Golonya
+Murkrow	Yamikarasu
+Annihilape	Konoyozaru
+Flygon
+Scizor	Hassam
+Sudowoodo	Usokkie
+Meltan
+Melmetal
+Dragapult	Dorapult
+Cetitan	Hulkujira
+Venomoth	Morphon
+Muk	Betbeton
+Arctozolt	Patchilldon
+Dracozolt	Patchiragon
+Elekid
+Ampharos	Denryu
+Serperior	Jalorda
+Zoroark
+Seviper	Habunake
+Regigigas
+Heatran
+Landorus	Landlos
+Natu	Naty
+Taillow	Subame
+Gligar	Gliger
+Mothim	Gamale
+Altaria	Tyltalis
+Crawdaunt	Shizariger
+Castform	Powalen
+Porygon2
+Sentret	Otachi
+Aipom	Eipam
+Smoochum	Muchul
+Chingling	Lisyan
+Staravia	Mukubird
+Staraptor	Mukuhawk
+Vigoroth	Yarukimono
+Patrat	Minezumi
+Azurill	Ruriri
+Volcanion
+Primarina	Ashirene
+Combusken	Wakasyamo
+Monferno	Moukazaru
+Kecleon	Kakureon
+Breloom	Kinogassa
+Spinda	Patcheel
+Carvanha	Kibanha
+Qwilfish	Harysen
+Luvdisc	Lovecus
+Meloetta
+Magearna
+Tangrowth	Mojumbo
+Delphox	Mahoxy
+Nuzleaf	Konohana
+Honchkrow	Dongkarasu
+Yanmega	Megayanma
+Azumarill	Marilli
+Xatu	Natio
+Walrein	Todoseruga
+Masquerain	Amemoth
+Lotad	Hassboh
+Lombre	Hasubrero
+Swablu	Tyltto
+Feebas	Hinbass
+Corphish	Heigani
+Sharpedo	Samehader
+Swellow	Ohsubame
+Ninjask	Tekkanin
+Sobble	Messon
+Inteleon	Intereon
+Spheal	Tamazarashi
+Lickitung	Beroringa
+Furret	Ootachi
+Ambipom	Eteboth
+Slakoth	Namakero
+Slaking	Kekking
+Miltank
+Girafarig	Kirinriki
+Solrock
+Flapple	Appryu
+Meowscarada	Masquernya
+Salazzle	Ennewt
+Weavile	Manyula
+Nosepass
+Pignite	Chaoboo
+Rhydon	Sidon
+Rampardos	Rampald
+Bastiodon	Torideps
+Magcargo	Magcargot
+Glalie	Onigohri
+Shiftry	Dirteng
+Shieldon	Tatetops
+Emolga	Emonga
+Magmortar	Booburn
+Camerupt	Bakuuda
+Donphan	Donfan
+Hippowdon	Kabaldon
+Vibrava
+Chandelure	Chandela
+Magnezone	Jibacoil
+Trapinch	Nuckrar
+Spinarak	Itomaru
+Shedinja	Nukenin
+Wurmple	Kemusso
+Aron	Cokodora
+Cetoddle	Arukujira
+Spiritomb	Mikaruge
+Fomantis	Karikiri
+Lurantis	Lalantes
+Eldegoss	Watashiraga
+Mareep	Merriep
+Luxray	Rentorar
+Shinx	Kolink
+Plusle	Prasle
+Pansage	Yanappu
+Servine	Janovy
+Sunflora	Kimawari
+Sunkern	Himanuts
+Ariados
+Bagon	Tatsubay
+Swalot	Marunoom
+Cobalion	Cobalon
+Thundurus	Voltolos
+Solgaleo
+Lunala
+Zygarde
+Drifblim	Fuwaride
+Drifloon	Fuwante
+Pelipper
+Wingull	Camome
+Vespiquen	Beequen
+Combee	Mitsuhoney
+Whiscash	Namazun
+Bronzor	Dohmirror
+Pikipek	Tsutsukera
+Herdier	Herderrie
+Lillipup	Yorterrie
+Medicham	Charem
+Panpour	Hiyappu
+Simipour	Hiyakkie
+Coalossal	Sekitanzan
+Popplio	Ashimari
+Porygon Z
+Froakie	Keromatsu
+Incineroar	Gaogaen
+Fidough	Pupimocchi
+Snover	Yukikaburi
+Wormadam	Minomadam
+Litten	Nyabby
+Yanma	Yanyanma
+Zacian
+Zamazenta
+Floatzel	Floazel
+Beautifly	Agehunt
+Sealeo	Todoggler
+Octillery	Okutank
+Relicanth	Glanth
+Darmanitan	Hihidaruma
+Drizzile	Jimereon
+Basculegion	Idaitou
+Phione
+Bidoof	Bippa
+Skitty	Eneco
+Baltoy	Yajilon
+Lunatone
+Floragato	Nyarote
+Shroomish	Kinococo
+Mamoswine	Mammoo
+Cranidos	Zugaidos
+Forretress	Foretos
+Marshadow
+Piloswine	Inomoo
+Snorunt	Yukiwarashi
+Pupitar	Sanagiras
+Numel	Donmel
+Slugma	Magmag
+Diancie
+Munna
+Dottler	Redomushi
+Orbeetle	Eolb
+Nincada	Tutinin
+Malamar	Calamanero
+Pansear	Baoppu
+Simisear	Baokkie
+Chespin	Harimaron
+Bonsly	Usohachi
+Pineco	Kunugidama
+Cradily	Yuradle
+Cascoon	Mayuld
+Volbeat	Barubeat
+Sneasler	Ohnyula
+Drapion	Dorapion
+Blipbug	Sacchimushi
+Kleavor	Basagiri
+Banette	Juppeta
+Quilladin	Hariborg
+Electivire	Elekible
+Flaaffy	Mokoko
+Dustox	Dokucale
+Luxio
+Illumise
+Manectric	Livolt
+Dusclops	Samayouru
+Axew	Kibago
+Cubchoo	Kumasyun
+Aurorus	Amaruruga
+Shelgon	Komoruu
+Tyrantrum	Gachigoras
+Terrakion
+Tornadus	Tornelos
+Virizion
+Silvally	Silvady
+Tapu Bulu	Kapu Bulul
+Cosmoem	Cosmovum
+Necrozma
+Tapu Koko	Kapu Kokeko
+Purugly	Bunyatto
+Huntail
+Gorebyss	Sakurabyss
+Barboach	Dojoach
+Pidove	Mamepato
+Stoutland	Mooland
+Watchog	Miruhog
+Fletchling	Yayakoma
+Grumpig	Boopig
+Claydol	Nendoll
+Metang
+Beldum	Dumbber
+Pyroar	Kaenjishi
+Komala	Nekkoara
+Audino	Tabunne
+Bouffalant	Buffron
+Deerling	Shikijika
+Minccino	Chillarmy
+Linoone	Massuguma
+Loudred	Dogohmb
+Makuhita	Makunoshita
+Whismur	Gonyonyo
+Meditite	Asanan
+Alomomola	Mamanbou
+Dewott	Futachimaru
+Ducklett	Koaruhie
+Tirtouga	Protoga
+Pombon	Pomuken
+Cinderace	Aceburn
+Araquanid	Onishizukumo
+Hariyama	Hariteyama
+Toxicroak	Dokurog
+Glameow	Nyarmar
+Clamperl	Pearlulu
+Frogadier	Gekogashira
+Oricorio	Odoridori
+Silicobra	Sunahebi
+Gothita	Gothimu
+Turtonator	Bakugames
+Dartrix	Fukuthrow
+Ribombee	Aburibbon
+Trumbeak	Kerarappa
+Toucannon	Dodekabashi
+Cherrim
+Braixen	Tairenar
+Cherubi	Cherinbo
+Fletchinder	Hinoyakoma
+Talonflame	Fiarrow
+Ursaluna	Gachiguma
+Mega Charizard Y
+Archen
+Koraidon	Winged King
+Urshifu	Wulaosu
+Calyrex	Budrex
+Bibarel	Beadaru
+Kubfu	Dakuma
+Remoraid	Teppouo
+Shellos	Karanakushi
+Finneon	Keikouo
+Mantine	Mantain
+Mantyke	Tamanta
+Elgyem	Ligray
+Gecqua	Miorī|Miorii
+Mareanie	Hidoide
+Exploud	Bakuong
+Delcatty	Enekororo
+Spoink	Baneboo
+Browt	Haburou
+Grookey	Sarunori
+Vanillite	Vanipeti
+Armaldo
+Mega Charizard X
+Gurdurr	Dotekkotsu
+Crabrawler	Makenkani
+Sawk	Dageki
+Scraggy	Zuruggu
+Scrafty	Zuruzukin
+Throh	Nageki
+Timburr	Dokkorer
+Sirfetch'd	Negigaknight
+Crabominable	Kekenkani
+Probopass	Dainose
+Swinub	Urimoo
+Chesnaught	Brigarron
+Hawlucha	Luchabull
+Pancham	Yancham
+Overqwil	Haryman
+Whimsicott	Elfuun
+Vivillon	Viviyon
+Gastrodon	Tritodon
+Lumineon	Neolant
+Carbink	Melecie
+Dedenne
+Noibat	Onbat
+Pawniard	Komatana
+Purrloin	Choroneko
+Hoopa
+Reuniclus	Lanculus
+Lairon	Kodora
+Meowstic	Nyaonix
+Togedemaru
+Darumaka	Darumakka
+Heatmor	Kuitaran
+Litwick	Hitomoshi
+Hippopotas
+Gible	Fukamaru
+Gabite
+Foongus	Tamagetake
+Toxtricity	Strinder
+Garbodor	Dustdas
+Trubbish	Yabukuron
+Burmy	Minomucchi
+Aggron	Bossgodora
+Silcoon	Karasalis
+Anorith	Anopth
+Surskit	Ametama
+Electrike	Rakurai
+Mr. Rime	Barrikohru
+Perrserker	Nyaiking
+Duskull	Yomawaru
+Dusknoir	Yonoir
+Skuntank	Skutank
+Hydreigon	Sazandora
+Yamask	Desumasu
+Stunky	Skunpuu
+Bounsweet	Amakaji
+Simisage	Yanakkie
+Decidueye	Junaiper
+Gourgeist	Pumpjin
+Kricketune	Korotock
+Skorupi	Scorupi
+Gulpin	Gokulin
+Mega Ampharos
+Leavanny	Hahakomori
+Lilligant	Dredear
+Maractus	Maracacchi
+Poochyena	Pochiena
+Shuppet	Kagebouzu
+Mightyena	Graena
+Kricketot	Korobohshi
+Beartic	Tunbear
+Cryogonal	Freegeo
+Haxorus	Ononokus
+Vanillish	Vanirich
+Boldore	Gantle
+Amaura	Amarus
+Avalugg	Crebase
+Bergmite	Kachikohru
+Goodra	Numelgon
+Rockruff	Iwanko
+Type: Null
+Tapu Lele	Kapu Tetefu
+Tapu Fini	Kapu Rehire
+Cosmog
+Bewear	Kiteruguma
+Bunnelby	Horubee
+Sawsbuck	Mebukijika
+Unfezant	Kenhallow
+Diggersby	Horudo
+Furfrou	Trimmien
+Heliolisk	Elezard
+Helioptile	Erikiteru
+Litleo	Shishiko
+Yungoos	Youngoose
+Drampa	Jijilong
+Cinccino	Chillaccino
+Wimpod	Kosokumushi
+Archeops	Archeos
+Basculin	Bassrao
+Carracosta	Abagoura
+Wishiwashi	Yowashi
+Pyukumuku	Namakobushi
+Frillish	Pururill
+Jellicent	Burungel
+Palpitoad	Gamagaru
+Seismitoad	Gamageroge
+Swanna
+Tympole	Otamaro
+Crocalor	Achigator
+Chi-Yu	Yiyui
+Brionne	Osyamari
+Dewpider	Shizukumo
+Golisopod	Gusokumusha
+Hisuian Growlithe
+Alolan Marowak
+Barbaracle	Gamenodes
+Binacle	Kametete
+Clauncher	Udeppou
+Clawitzer	Bloster
+Skrelp	Kuzumo
+Bruxish	Hagigishiri
+Hisuian Arcanine
+Hisuian Typhlosion
+Primal Groudon
+Comfey	Cuwawa
+Mudsdale	Banbadoro
+Minior	Meteno
+Mudbray	Dorobanko
+Runerigus	Deathbarn
+Sandygast	Sunaba
+Palossand	Sirodethna
+Morelull	Nemasyu
+Grimmsnarl	Ohlonge
+Sandaconda	Sadaija
+Gothorita	Gothimiru
+Krokorok	Waruvile
+Krookodile	Waruvial
+Sandile	Meguroco
+Stunfisk	Maggyo
+Alcremie	Mawhip
+Iron Jugulis	Tetsu no Koube|Tetsunokoube
+Torracat	Nyaheat
+Paldean Wooper
+Celesteela	Tekkaguya|UB-04 Blaster
+Shiinotic	Mashade
+Alolan Diglett
+Alolan Dugtrio
+Alolan Ninetales
+Galarian Rapidash	Rapidash
+Galarian Weezing	Weezing
+Corviknight	Armorga
+Spritzee
+Swirlix	Peroppafu
+Cutiefly	Abuly
+Salandit	Yatoumori
+Mega Garchomp
+Mega Gardevoir
+Mega Pidgeot
+Mega Steelix
+Gholdengo	Surfugo
+Miraidon	Iron Serpent
+Chien-Pao	Paojian
+Wo-Chien	Chionjen
+Terapagos
+Galarian Articuno	Articuno
+Galarian Zapdos	Zapdos
+Galarian Moltres	Moltres
+Eternatus	Mugendina
+Primal Kyogre
+Mega Latias
+Mega Latios
+Beheeyem	Ohbem
+Gumshoos	Dekagoose
+Duosion	Doublan
+Stufful	Nuikoguma
+Gothitelle	Gothiruselle
+Obstagoon	Tachifusaguma
+Lechonk	Gourton
+Quaxwell	Welkamo
+Oinkologne	Perfuton
+Dudunsparce	Nokokocchi
+Wyrdeer	Ayashishi
+Oranguru	Yareyuutan
+Skwovet	Hoshigarisu
+Toxapex	Dohidoide
+Arctovish	Uochilldon
+Farigiraf	Rikikirin
+Alolan Rattata
+Alolan Raticate
+Drednaw	Kajirigame
+Dracovish	Uonoragon
+Indeedee	Yessan
+Mega Blastoise
+Mega Gyarados
+Mega Kangaskhan
+Mega Slowbro
+Quaquaval	Wanival
+Toedscruel	Rikukurage
+Hisuian Voltorb
+Alolan Exeggutor
+Hisuian Electrode
+Applin	Kajicchu
+Revavroom	Burororoom
+Iron Valiant	Tetsu no Bujin|Tetsunobujin
+Mega Aerodactyl
+Mega Pinsir
+Clodsire	Dooh
+Conkeldurr	Roubushin
+Grapploct	Otosupus
+Mienfoo	Kojofu
+Mienshao	Kojondo
+Lokix	Exleg
+Roaring Moon	Todoroku Tsuki|Todorokutsuki
+Passimian	Nagetukesaru
+Kommo-o	Jyararanga
+Hakamo-o	Jyarango
+Falinks	Tairetsu
+Alolan Sandslash
+Alolan Sandshrew
+Alolan Muk
+Alolan Grimer
+Galarian Farfetch'd
+Mega Mewtwo X
+Pangoro	Goronda
+Hisuian Qwilfish
+Mega Heracross
+Cottonee	Monmen
+Aromatisse	Frefuwan
+Flabébé
+Floette
+Florges
+Noivern	Onvern
+Slurpuff	Peroream
+Alolan Raichu
+Bisharp	Kirikizan
+Escavalier	Chevargo
+Excadrill	Doryuzu
+Ferroseed	Tesseed
+Ferrothorn	Nutrey
+Klang	Gigiaru
+Klinklang	Gigigiaru
+Liepard	Lepardas
+Mandibuzz	Vulgina
+Musharna
+Sigilyph	Symboler
+Solosis	Uniran
+Swoobat	Kokoromori
+Vullaby	Valchai
+Woobat	Koromori
+Zweilous	Dihead
+Guzzlord	Akuziking|UB-05|UB-05 Glutton
+Durant	Aiant
+Aegislash	Gillgard
+Doublade	Nidangill
+Espurr	Nyasper
+Honedge	Hitotsuki
+Inkay	Maaiika
+Mega Mewtwo Y
+Klink	Giaru
+Mega Alakazam
+Lampent	Lampler
+Larvesta	Merlarva
+Volcarona	Ulgamoth
+Pawmo	Pamot
+Hisuian Sneasel
+Accelgor	Agilder
+Amoonguss	Morobareru
+Blitzle	Shimama
+Eelektrik	Shibibeel
+Eelektross	Shibirudon
+Galvantula	Dentula
+Joltik	Bachuru
+Scolipede	Pendror
+Tynamo	Shibishirasu
+Venipede	Fushide
+Whirlipede	Wheega
+Zebstrika	Zebraika
+Galarian Slowbro	Slowbro
+Galarian Slowking	Slowking
+Pecharunt	Momowaro|Momowarou
+Dragalge	Dramidoro
+Charjabug	Dendimushi
+Mega Beedrill
+Mega Gengar
+Mega Venusaur
+Alolan Meowth
+Galarian Meowth	Meowth
+Morpeko
+Kartana	Kamiturugi|UB-04|UB-04 Blade
+Thievul	Foxly
+Stakataka	Tundetunde|UB Assembly
+Alolan Persian
+Galarian Ponyta	Ponyta
+Galarian Slowpoke	Slowpoke
+Galarian Mr. Mime	Mr. Mime
+Galarian Corsola	Corsola
+Cursola	Sunigoon
+Gimmighoul	Collecurei|Gimmighoul Chest Form|Gimmighoul Roaming Form
+Copperajah	Daioudou
+Mega Scizor
+Frosmoth	Mothnow
+Alolan Vulpix
+Eiscue	Korippo
+Cofagrigus	Desukarn
+Deino	Monozu
+Golett	Gobit
+Golurk	Goloog
+Spidops	Wanaider
+Tarountula	Tamantula
+Nymble	Mamebatta
+Swadloon	Kurumayu
+Steenee	Amamaiko
+Tsareena	Amajo
+Rillaboom	Gorirander
+Dhelmise	Dadarin
+Gogoat
+Phantump	Bokurei
+Pumpkaboo	Bakeccha
+Skiddo	Meecle
+Trevenant	Ohrot
+Mega Sceptile
+Drilbur	Mogurew
+Xurkitree	Denjyumoku|UB-03|UB-03 Lightning
+Boltund	Pulsewan
+Zeraora
+Vikavolt	Kuwagannon
+Petilil	Churine
+Sewaddle	Kurumiru
+Crustle	Iwapalace
+Druddigon	Crimgan
+Dwebble	Ishizumai
+Fraxure	Onondo
+Gigalith	Gigaiath
+Karrablast	Kaburumo
+Roggenrola	Dangoro
+Shelmet	Chobomaki
+Vanilluxe	Baivanilla
+Scatterbug	Kofukimushi
+Spewpa	Kofuurai
+Iron Thorns	Tetsu no Ibara|Tetsunoibara
+Alolan Graveler
+Alolan Golem
+Alolan Geodude
+Tyrunt	Chigoras
+Stonjourner	Ishihengin
+Jangmo-o	Jyarako
+Goomy	Numera
+Sliggoo	Numeil
+Grubbin	Agojimushi
+Mega Rayquaza
+Sizzlipede	Yakude
+Raboot	Rabbifuto
+Carkol	Toroggon
+Galarian Darmanitan	Darmanitan
+Ting-Lu	Dinlu
+Enamorus	Lovetolos
+Spectrier	Wraithpos
+Glastrier	Blizzapos
+Ogerpon
+Fezandipiti	Kichikigisu
+Munkidori	Mashimashira
+Okidogi	Iineinu
+Mega Skarmory
+Bombirdier	Otoshidori
+Flamigo	Karamingo
+Mega Dragonite
+Mega Hawlucha
+Mega Emboar
+Mega Chandelure
+Mega Pyroar
+Scovillain
+Iron Moth	Tetsu no Dokuga|Tetsunodokuga
+Paldean Tauros	Tauros-Paldea
+Gouging Fire	Ugatsu Homura|Ugatsuhomura
+Mega Delphox
+Squawkabilly	Ikirinko
+Wattrel	Kaiden
+Hisuian Braviary
+Rookidee	Kokogara
+Corvisquire	Aogarasu
+Cramorant
+Mega Salamence
+Tranquill	Hatoboh
+Charcadet	Carbou
+Armarouge	Gurenarma
+Ceruledge	Soublades
+Blacephalon	UB Burst|Zugadoon
+Mega Camerupt
+Mega Blaziken
+Mega Houndoom
+Chewtle	Kamukame
+Mega Sharpedo
+Mega Swampert
+Nihilego	UB-01|UB-01 Symbiont|Uturoid
+Mega Scolipede
+Mega Dragalge
+Varoom	Buroron
+Mega Victreebel
+Dondozo	Heyrusher
+Wugtrio	Umitrio
+Finizen	Namiiruka
+Palafin	Irukaman
+Veluza	Migalusa
+Tadbulb	Zupika
+Bellibolt	Harabarie
+Pincurchin	Bachinuni
+Yamper	Wanpachi
+Mega Manectric
+Poipole	Bevenom|UB Adhesive
+Naganadel	Agoyon|UB Stinger
+Mega Excadrill
+Toedscool	Nonokurage
+Great Tusk	Idaina Kiba|Idainakiba
+Iron Treads	Tetsu no Wadachi|Tetsunowadachi
+Sandy Shocks	Suna no Kegawa|Sunanokegawa
+Smoliv	Minive
+Dolliv	Olinyo
+Hisuian Lilligant
+Hisuian Decidueye
+Shroodle	Shirushrew
+Glimmet	Kirame
+Glimmora	Kiraflor
+Grafaiai	Taggingru
+Arrokuda	Sasikamasu
+Barraskewda	Kamasujaw
+Wiglett	Umidigda
+Hisuian Samurott
+Galarian Yamask	Yamask
+Galarian Stunfisk	Stunfisk
+Toxel	Eleson
+Zarude
+Arboliva	Oliva
+Bramblin	Anokusa
+Brambleghast	Anohoragusa
+Capsakid	Capsaiji
+Brute Bonnet	Araburu Take|Araburutake
+Mega Starmie
+Mega Feraligatr
+Tatsugiri	Syaritatsu
+Iron Bundle	Tetsu no Tsutsumi|Tetsunotsutsumi
+Walking Wake	Uneru Minamo|Uneruminamo
+Mega Greninja
+Thwackey	Bachinkey
+Mega Abomasnow
+Flutter Mane	Habataku Kami|Habatakukami
+Scream Tail	Sakebu Shippo|Sakebushippo
+Slither Wing	Chi o Hau Hane|Chi wo Hau Hane|Chiwohauhane
+Buzzwole	Massivoon|UB-02|UB-02 Absorption
+Dipplin	Kamicchu
+Poltchageist	Chadesu
+Sinistcha	Yabasocha
+Hydrapple	Kamitsuorochi
+Iron Leaves	Tetsu no Isaha|Tetsunoisaha
+Mega Meganium
+Mega Chesnaught
+Gossifleur	Himenka
+Appletun	Tarupple
+Mega Floette
+Iron Boulder	Tetsu no Iwao|Tetsunoiwao
+Mega Eelektross
+Iron Hands	Tetsu no Kaina|Tetsunokaina
+Raging Bolt	Takeru Raiko|Takeruraiko
+Mega Raichu X
+Mega Raichu Y
+Flittle	Hirahina
+Rabsca	Beracas
+Espathra	Cuespatra
+Iron Crown	Tetsu no Kashira|Tetsunokashira
+Mega Gallade
+Mega Medicham
+Mega Metagross
+Mega Lucario
+Mega Aggron
+Mega Mawile
+Mega Scrafty
+Mega Malamar
+Hattrem	Tebrim
+Hatenna	Mibrim
+Hatterene	Brimuon
+Mega Froslass
+Mega Baxcalibur
+Arctibax	Segohru
+Frigibax	Sebie
+Baxcalibur	Seglaive
+Mega Chimecho
+Snom	Yukihami
+Mega Glalie
+Kingambit	Dodogezan
+Dachsbun	Bowtzel
+Tinkatink	Kanuchan
+Tinkatuff	Nakanuchan
+Orthworm	Mimizuzu
+Duraludon
+Cufant	Zoudou
+Impidimp	Beroba
+Mega Altaria
+Mega Audino
+Mega Diancie
+Maschiff	Orachifu
+Mabosstiff	Mafitiff
+Rolycoly	Tandon
+Nacli	Kojio
+Garganacl	Kyojiohn
+Naclstack	Jiodumu
+Klawf	Gakegani
+Hisuian Avalugg
+Archaludon	Briduras
+Mega Barbaracle
+Galarian Zigzagoon	Zigzagoon
+Mega Tyranitar
+Galarian Darumaka	Darumaka
+Morgrem	Gimoh
+Milcery	Mahomil
+Hisuian Sliggoo
+Hisuian Goodra
+Mega Lucario Z
+Rellor	Shigaroko
+Mega Lopunny
+Maushold	Ikkanezumi
+Tandemaus	Wakkanezumi
+Hisuian Zorua
+Hisuian Zoroark
+Cyclizar	Mototokage
+Greedent	Yokubarisu
+Mega Drampa
+Mega Banette
+Mega Sableye
+Dreepy	Dorameshiya
+Drakloak	Doronch
+Clobbopus	Tatakko
+Mega Falinks
+Mega Absol
+Polteageist	Potdeath
+Nickit	Kusune
+Houndstone	Hakadog
+Greavard	Bochi
+White Kyurem
+Eternamax Eternatus
+Mega Staraptor
+Mega Heatran
+Mega Scovillain
+Black Kyurem
+Wash Rotom
+Fan Rotom
+Heat Rotom
+Mow Rotom
+Frost Rotom
+Mega Glimmora
+Mega Zygarde
+Mega Golurk
+Mega Zeraora
+Mega Tatsugiri
+Mega Magearna
+Mega Absol Z
+Mega Darkrai
+Mega Crabominable
+Mega Meowstic
+Galarian Linoone	Linoone
+Mega Golisopod
+Mega Garchomp Z
+Sinistea	Yabacha
+Zygarde Complete Forme	Complete Forme
+Zygarde 50% Forme	50% Forme
+Galarian Darmanitan Zen Mode	Darmanitan Zen Mode
+Ogerpon Hearthflame Mask
+Ogerpon Cornerstone Mask
+Ogerpon Teal Mask
+Ogerpon Wellspring Mask
+Terapagos Stellar Form
+Terapagos Normal Form
+Terapagos Terastal Form
+Squawkabilly Green Plumage
+Squawkabilly Blue Plumage
+Squawkabilly Yellow Plumage
+Squawkabilly White Plumage
+Zygarde 10% Forme	10% Forme
+Shaymin Sky Forme	Sky Forme
+Darmanitan Zen Mode
+Toxtricity Low Key Form
+Toxtricity Amped Form
+Bloodmoon Ursaluna	Bloodmoon|Bloodmoon Beast
+Hoopa Confined
+Basculin Red-Striped Form	Red-Striped Form
+Basculin Blue-Striped Form	Blue-Striped Form
+Basculin White-Striped Form	White-Striped Form
+Shaymin Land Forme	Land Forme
+Deoxys Attack Forme	Attack Forme
+Deoxys Defense Forme	Defense Forme
+Deoxys Speed Forme	Speed Forme
+Hoopa Unbound
+Eternal Flower Floette	Eternal Flower
+Ultra Necrozma
+Dusk Mane Necrozma
+Dawn Wings Necrozma
+Ice Rider Calyrex	Ice Rider
+Shadow Rider Calyrex	Shadow Rider
+Lycanroc Midday Form	Midday Form
+Lycanroc Midnight Form	Midnight Form
+Lycanroc Dusk Form	Dusk Form
+Crowned Shield Zamazenta	Crowned Shield
+Crowned Sword Zacian	Crowned Sword
+Giratina Altered Forme	Altered Forme
+Giratina Origin Forme	Origin Forme
+Gimmighoul Chest Form
+Gimmighoul Roaming Form

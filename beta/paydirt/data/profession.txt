@@ -1,0 +1,1083 @@
+Teacher	professor|educator|schoolmaster|schoolmistress
+Doctor
+Police officer	policeman|cop|officer|cop|policeman|policewoman|Old Bill|police agent|woodentop
+Firefighter	fireman|fireman|firefighters|fire fighter|fireofficer|firewoman
+Nurse
+Lawyer
+Chef	cook|chef de cuisine|chef|professional cook
+Dentist
+Engineer
+Plumber
+Builder	construction worker|builder|building construction worker
+Farmer
+Pilot
+Actor	actress|movie actress|actors|actresses|movie actresses
+Scientist	natural philosopher
+Waiter	waitress|server
+Electrician
+Mechanic	grease monkey
+Cashier
+Accountant	accountants|accountant technician
+Vet	veterinarian
+Artist
+Singer	vocalist|songster|songstress
+Soldier
+Astronaut
+Driver
+Cleaner	janitor|janitor|custodian|building manager|building superintendent|custodian-engineer|facility manager|superintendent of buildings and grounds|caretaker
+Baker
+Hairdresser	beautician|hairdressers|hairstylist|hair stylist|hair dresser
+Barber	barbers
+Postman	mailman|mail carrier|postman|letter carrier|mailman|mailwoman|postal carrier|postie|postwoman
+Secretary	personal assistant|administrative assistant|clerical secretary|office assistant
+Manager	Mgr
+Athlete	sportsperson|athletes|sportsman|sportswoman|sports competitor
+Footballer
+Writer	author|author|authors|writers
+Journalist	reporter|journo|news reporter
+Photographer
+Musician
+Architect	building architects
+Carpenter
+Painter
+Judge
+Politician	pol|political leader|political figure|polit.
+President
+Ceo
+Programmer	software engineer|developer|coder|developer|dev|software developer|computer programmer|software programmer|coder
+Designer	design expert
+Psychologist	psychologists
+Therapist
+Surgeon
+Paramedic
+Pharmacist
+Librarian
+Receptionist
+Truck driver	lorry driver|lorry driver|truck drivers|truckie|driver|trucker
+Taxi driver
+Bus driver	bus operator|bus conductor|omnibus driver
+Train driver	railroad engineer|engine driver|loco pilot|railway driver|train operator
+Flight attendant	steward|stewardess|air host|air hostess|cabin crew member
+Security guard	guard|watchman|security agent|security guards|security officer
+Lifeguard
+Butcher	butchers|meat cutter
+Fishmonger	fishwife|fish seller|fish trader
+Florist	flower vendor|flower arranger
+Gardener	garden labourer|garden maintenance trainee|garden worker|gardening assistant|gardening worker|landscape labourer|landscaping labourer|landscaping operative|manual garden labourer
+Landscaper
+Tailor	tailoress
+Shoemaker	cobbler
+Blacksmith
+Welder
+Miner	miners
+Fisherman	fisherwoman|fisher
+Sailor	merchant sailor|merchant seaman|seaman|seafarer|mariner|merchant mariner
+Captain
+Spy	intelligence agent|secret agent|clandestine officer
+Detective	criminal investigator
+Private investigator
+Prison guard
+Bailiff	baile|bayle|court officer|bailli|batle
+Priest
+Nun
+Rabbi	Rav
+Imam
+Monk
+Undertaker	mortician|funeral director|mortician|undertaker|funeral home director
+Gravedigger	grave digger
+Coroner
+Optician	optometrist
+Orthodontist
+Physiotherapist	physical therapist
+Chiropractor
+Dietitian	nutritionist
+Midwife
+Anaesthetist	anesthesiologist
+Radiologist	radiologists|roentgenologist
+Cardiologist	cardiologists
+Dermatologist
+Neurologist
+Psychiatrist	shrink|alienist|psychiatrists|head-shrinker|shrinker
+Paediatrician	pediatrician
+Podiatrist
+Phlebotomist
+Speech therapist
+Social worker	social assistant|social workers|welfare worker
+Childcare worker	nanny|babysitter|manny|nanny girl|nannygirl|babysitters|baby-sitter
+Personal trainer	fitness instructor|fitness trainer|physical fitness instructor|physical fitness trainer
+Coach	trainer|coaches|sports coach|sport coach|athletic coach|coaching professional
+Referee	football referee|soccer referee|association soccer referee|association football referee
+Jockey
+Bodyguard	close protection officer|close protection operative|close protection specialist
+Bouncer
+Bartender	bartenders|barkeep|barkeeper|barmaid|barman|bar attendant|barperson|barwoman|drinks counter service worker
+Barista
+Sommelier	degustateur de vin|wine steward
+Butler	manservant|butler boy
+Maid	housemaid|maidservant|servant girl|home cleaner|house cleaner|house maid girl|household assistant|housemaid girl|housemaidgirl
+Housekeeper
+Chauffeur
+Valet	valet boy
+Concierge	property caretaker
+Bellhop	bellboy|bellman|hotel porter
+Tour guide
+Travel agent
+Estate agent	realtor
+Banker	Private Banker|private sector banker
+Stockbroker	financial adviser|broker-dealer|stock broker|investment advisor|investment adviser|investment broker|investment professional|registered investment adviser|regulated broker
+Economist	economists
+Actuary
+Auditor
+Insurance agent
+Salesperson
+Telemarketer
+Marketer
+Consultant
+Recruiter
+Data analyst
+Statistician	statisticians
+Mathematician
+Physicist
+Chemist	chemists|chemistryan
+Biologist
+Marine biologist
+Zoologist
+Botanist	phytologist|plant scientist|plant biologist
+Geologist	geologists
+Meteorologist	weatherman|meteorologists|weatherologist
+Archaeologist	archeologist|arky
+Paleontologist	palaeontologist
+Historian	historians|historiographer
+Anthropologist
+Astronomer
+Cartographer	cartographic scientist
+Surveyor	surveyors|geodetic surveyor|geomatics surveyor|women surveyor
+Urban planner	city planner|urbanist|town planner|municipal planner
+Interior designer
+Graphic designer
+Fashion designer	couturier|clothing designer
+Model	poser|sitter
+Makeup artist
+Tattoo artist	tattooer|tattooist
+Jeweler	jeweller
+Watchmaker	horologist|watchmender
+Locksmith
+Glazier	glaziers|glassworker|glassmith
+Glassblower
+Potter
+Sculptor
+Weaver
+Upholsterer
+Roofer
+Bricklayer	mason|mason|stonemason
+Plasterer
+Tiler
+Scaffolder
+Crane operator
+Chimney sweep
+Window cleaner
+Garbage collector	bin man
+Recycling worker
+Sewage worker
+Exterminator	pest control
+Beekeeper	apiarist|apiarist|apiculturist|beekper|honey farmer|mesilastepidamine
+Shepherd	shepherdess|sheepherder
+Rancher
+Cowboy
+Lumberjack	logger|chopper|jack|sawyer|faller|woodcutter|logger|bucker|busheler
+Tree surgeon	arborist|arboriculturist|tree doctor|tree surgeon|tree technican|tree worker
+Park ranger	forest ranger|ranger|park warden
+Zookeeper	animal keeper|zoo keeper
+Dog walker
+Dog groomer
+Animal trainer
+Farrier
+Taxidermist
+Tanner
+Cooper
+Fletcher
+Thatcher
+Wheelwright
+Dancer
+Choreographer	choreographist|choregrapher
+Comedian	comic|comedienne|comic actor
+Clown
+Magician
+Acrobat
+Stuntman	stunt double
+Director	regisseur
+Producer
+Screenwriter
+Editor
+Camera operator
+Sound engineer
+Key grip
+Gaffer
+Foley artist
+Best boy
+Dj
+Composer
+Conductor	orchestra director|orchestra conductor|musical conductor|musical director
+Piano tuner
+Luthier	string instrument maker
+Youtuber	influencer|social media influencer|influence marketer|influencer marketer|internet influencer|media influencer
+Streamer
+Game designer	game creator|puzzle creator
+Game tester
+Translator
+Interpreter
+Proofreader
+Cryptographer
+Ethical hacker
+Diplomat	ambassador
+Mayor
+Lobbyist
+Civil servant	public servant
+Tax collector	revenue collector
+Customs officer	customer
+Air traffic controller	Air Traffic Controller, ATC|ATCo
+Longshoreman	docker|stevedore
+Harbour master
+Diver
+Saturation diver
+Oil rig worker
+Lighthouse keeper	light keeper|lighthouse keepers
+Food critic	food writer|restaurant critic
+Food taster
+Ice cream taster
+Professional mourner
+Professional cuddler
+Mystery shopper
+Bingo caller
+Auctioneer	bid caller|commissaire priseur
+Croupier	dealer
+Bookmaker	bookie|bookie|turf accountant
+Snake milker
+Golf ball diver
+Odor tester
+Samurai	bushi|buke
+Geisha	geigi|geiko
+Knight
+Emperor	imperator
+King
+Prophet
+Ninja	shinobi
+Missionary	proselytizer
+Governor	provincial governor|governors|gov|gov'r|govs|guv|guvs
+Poet	poetry author|poetry writer|bard|poetess
+Sniper
+Chief executive officer	CEO|chief executive|CEx
+Mercenary	freelance|mercenaries|hired gun|merc|sellsword|soldier of fortune
+Intellectual	polymath|intellectuals|intelligentsia
+Merchant
+Aircraft pilot	pilot|aviator|aviatrix
+Muezzin	muezzins|Mu'azzin|muazzins
+Inventor
+Tenor	tenor (singer)|tenor voice
+Executioner	hangman
+Businessperson	dealer|business people|business women|businessman|business person|businesspeople|businessmen|businesswoman|businesswomen
+Domestic worker	servant|domestic employee|domestic helper|domestic staff|household employee|household worker|the help
+Pastor	Christian pastor|church pastor
+Songwriter	song writer
+Video assistant referee	VAR|video assistant referees
+Manga artist	Japanese comics artist|mangaka
+Association football player	association soccer player|player|football player|footballer|association footballer|soccer player
+Qadi	qadhi
+Waiting staff	server|waiters|waitron|waitress|foki|serving staff|table waiter|waiter boy|waitperson
+Entrepreneur	entrepreneurs
+Jester	fool|joker|jesters|fools|court jester|court jesters
+Regent	regentess
+Paparazzi	paparazzo|paparazza|paparazzis
+Wet nurse	milk mother|milkmother|wetnurse
+Broker
+Critic
+Scribe
+Geographer
+Warrior	fighter
+Artisan	craftsman|maker|craftsperson
+Privateer	corsair
+Goldsmith
+Pawnbroker	pawnshop|pawn shop|hockshop|pawn store|pawnbrokers shop
+Assistant referee	6th Law of association football|lineswoman|The Other Match Officials|linesman|association football assistant referee
+Sheriff	shire reeve
+Maritime pilot	pilot|harbor pilot|marine pilot|pilot of a ship|port pilot|ship pilot|ship's pilot
+Extra	background actor|background character|film extra
+Condottiere	condottieri|venture captain|venture captains|condottiero
+Webmaster	web developer|website operator|site author|web architect|webmistress|webops|website administrator|website coordinator
+System administrator	sysadmin|systems administrators|web administrator|web administrators|webadmin
+Sea captain	master|captain|ship captain|ship's master|captain of a ship|maritime captain|nautical captain|ship's captain
+Military personnel	military employee|military forces|military man|military members|military people|military woman
+Vicar	kyrkoherde|parish minister|vikářky
+General practitioner	family doctor|primary care physician|family and general practitioner|family physician|General Practice Doctor|generalist medical practitioners
+King of the Romans	king of Germany|elected monarch of the Holy Roman Empire
+Japanese idol	aidoru|J-pop idol|idol
+Flying ace	fighter ace|air ace
+Orator	speaker|public speaker|oratorian|oratist
+Computer scientist
+Audio engineer	sound director|recording engineer|sound engineer|musical engineer|music engineer|sound producer|first engineer
+Pin-up model	cheesecake|female pin-up|male pin-up|pin-up boy|pin-up girl
+Mattress tester
+Bureaucrat
+Animator	graphic artist|cartoonist|animation artist
+White-collar worker	nonmanual worker|white collar workers
+Software developer	software developers|software studio|software development engineer
+Crossword setter
+Voice actor	vocal actor|vocal actress|vocal artist|voice artist|voice-over performer|V A|voice actress|voice-over artist|voiceover artist
+Curator	museum curator|museum conservator
+Lady-in-waiting
+Clockmaker	clock maker
+Puppeteer	puppet artist|marionettist
+Ventriloquist
+Spokesperson	spokesman|spokesmen|spokespersons|spokeswoman|spokeswomen|Press Officer|spokespeople
+Real estate agent	realtor|real estate broker
+Illustrator	book illustrator
+Mime
+Busker
+Town crier	bellman
+Media presenter	hostess|host|presenter
+Political commissar	political officer
+Devadasi	Bayadere
+Falconer
+Cheesemonger
+Call girl	female escort
+Apprentice	apprentices
+Mime artist	mime|pantomime|pantomimist|mimer|pantomime artist
+Business magnate	magnate|tycoon
+Khatun	queen|consort|kadin|queen consort|hatun|khaness|khatan
+Employer	company|organization|government institution
+Agriculturist	agronomists|agriculturalist|agronomist
+Milliner
+Haberdasher	haberdashery
+Archivist
+White hat hacker	ethical hacker|whitehat|white hat
+Novelist	novel writer|novel author|novel creator
+Perfumer	master perfumer|perfume designer|perfumist|nose|fragrance maker|perfume maker|fragrance designer
+Epidemiologist	epidemiologists|epidemologist
+Lexicographer	dictionary compiler|dictionary editor|dictionary writer|dictionarist
+Chief financial officer	CFO|CFOO|chief financial and operating officer|chief financial officer (CFO)|finance director
+Correspondent	on-the-scene reporter
+Pedagogue	educationalist|educator|pedagogist|paedagogue
+Sign language interpreter
+Court reporter	stenographer
+Supermodel	top model
+Voice acting in Japan	seiyu|seiyuu|character voice|Japanese vocal actor/actress|Japanese voice actor/actress|voice idol
+Military attaché	defence attaché
+Encyclopédistes
+Kaymakam
+Make-up artist	makeup artist|MUA|hair and make-up artist|hair and make-up designer|make-up designer|film make-up artist|celebrity make-up artist|cinema make-up artist|make-up and hair designer
+Skald
+Paralegal	legal assistants|paralegal (Portugal)
+Notary
+Midshipman
+Ballet dancer	ballet performer|ballerina
+Television producer	producer|TV producer|producer (television)|series producer|television executive producer
+Navigator	naval navigator|pilot
+Miller
+Treasurer
+Farmworker	menial|agricultural worker|farm hand|agriculture worker|farm worker|field hand|field laborer|land worker|ranch worker
+Volcanologist	volcano researcher|vulcanologist
+Seismologist
+Preacher	homilist
+Griot	jali|jeli
+News presenter	anchor|newscaster|anchorman|anchorperson|newsreader|news anchor|television news anchor|anchor person|anchorwoman
+Joiner
+Test pilot
+Art director	art manager|artistic coordinator
+Hawker	bazaar|hawking|fairs|flea market|road show|farmers' market|street vending|mobile seller|rural market
+Columnist	newspaper columnist|syndicated columnist
+Seneschal	steward|Dapifer|senechal
+Linguist	linguistic scholar
+Entomologist
+Herpetologist
+Ornithologist
+Cantor	precentor|protopsaltes
+Journeyman	journeyperson|journeywoman
+Bounty hunter	bounty huntress
+Chief operating officer	COO|Chief of operations|chief operations officier|Operations officer
+Prefect
+Minister	envoy|minister plenipotentiary
+Mandarin
+Tutoring	private tutor|private teacher|tutor
+Chief technology officer	CTO|chief technical officer
+Costume designer	costumer|costumier|costume coordinator|costume maker
+Yogi	male yogi|yogin
+Mycologist
+Project manager	project coordinator|project lead
+Doula
+Faqīh	Muslim jurist|Islamic jurist
+Doorman	porter|doorkeepers|doormen|porters|doorperson|doorpersons|doorwoman|doorwomen|doorkeeper
+War correspondent	milblogger|military journalist|war journalist|war reporter
+Ama
+Chamberlain
+Peddler	canvasser|huckster|monger|solicitor|travelling salesman|cheapjack|colporteur|door-to-door salespersons|door-to-door seller
+Child actor	child actress|teen actor|juvenile actor
+Technician	worker in technology
+Showrunner	television show creator
+Egyptologist
+Web developer	webdev|Website developer
+Sports commentator	sportscaster|sports announcer|sports broadcaster|Football commentator|Football commentary|play by play announcer|shoutcaster|sport commentator|sport commentators
+Dominatrix	mistress|domme|pro-dom|pro-domme|professional dominant|professional dominatrix
+Bullfighter	toreador|torero
+Clerk	clerical worker
+Health professional	health care personnel|health care provider|health care worker|health professionals|healthcare personnel|medical personnel|health worker|medical professional|medical practitioner
+Double agent	double secret agent
+Character actor	character actress
+Theologian	theologist
+Supervisor	foreperson|supervisors|foreman|area coordinator|cell coach|straw boss|facilitator|boss|overseer
+Castellan	Warden
+Trader	financial trader|securities trader
+Aoidos
+Salesman	seller|saleswoman|sales associate|sales agent|sales personnel|salespeople|salesperson
+Prison officer	gaoler|jailer|correctional officer|prison guard|corrections officer|detention officer|penal officer|prison guards
+Postdoctoral researcher	postdoc|Post Doctoral fellow|post-doc|post-doctoral associate|post-doctoral research associate|post-doctoral researcher|post-doctoral scholar|Post-Doctorate|post-doctorate fellow
+Television director	television regisseur|TV regisseur|TV director
+Silovik	securocrat
+Onna-musha	female samurai|samurai women
+Playback singer	ghosting|ghost singing|playback singing in film|playback vocalist
+Justice of the peace	commissioner of the peace
+Ballet master	balletmaster
+Ship-owner	shipowner
+Network administrator
+Hitman	contract killer
+Keyboardist	clavierist|keyboard instrumentalist|keyboard player
+Mohel	Jewish circumciser|ritual circumciser
+Stripper	feature dancer|show dancer|striptease performer|striptease artist|striptease dancer|stripteaser
+Novice	newcomer|greenhorn
+Dabbawala	Tiffin Wallah
+Mahout
+Fedayeen	fidāʻiyyūn|fidāʻiyy|fidayun|fedayân
+Chief information officer	CIO
+Black hat hacker	blackhat|criminal hacker|malicious hacker|black hat
+Biochemist	biological chemist
+Coppersmith	redsmith
+Video jockey	veejay|visual jockey
+Expert witness	forensic expert|expert testimony|judicial expert|professional advisers|professional witness
+Milk delivery	milkman|milk peddler|milkwoman|milk man|milk men|milk deliverer
+House painter and decorator	painter|decorator|house painter|house decorator|painter and varnisher
+Database administrator	DBA|data base administrator
+Dragoman
+Teaching assistant	assistant teacher|education assistant|teacher's aide
+Announcer	radio broadcaster|radio announcer
+Qāriʾ	Quran reciter
+Barracks emperor	barrack emperor|military anarchy|soldier emperor
+Instrumentalist
+Antiquarian	antiquary
+Sofer	Scribes|sopherim
+General contractor	master builder|main contractor|prime contractor|MOE
+Adjunct professor	accredited professor|voluntary professor|volunteer professor
+Forester	woodward
+Pastry chef	pâtissier
+Professional mourning
+First officer	copilot|co-pilot
+Sociologist
+Helmsman	driver|helms|helmsperson
+Rag-and-bone man	junkman
+Astrologer	astrologist
+Governess
+Dockworker	docker|longshoreman|dock laborer|lumper|waterfront labourer|waterside labourer|waterside worker|wharf labourer|wharf rat
+Radio personality	radio host|radio jockey|radio program boss|radio people|host|radio presenter
+Stonemason	stone mason|stonecutter|stone cutter|master mason
+Meddah
+Master of ceremonies	compere
+Mountain guide
+Computer	reckoner|human computer
+Glossator
+Muhaddith	hadith scholar|Muhadit
+Business broker	business transfer agent
+Scissor grinder	knife sharpener|Sharpeners|knife grinder
+Theoretical physicist
+Hospodar
+Art critic	art criticism
+Political scientist	politologist|political scientists
+Environmentalist	conservationist|environmental activist
+Pundit	commentator|famous pundit|talking head
+Dental technician	Dental Technicians
+Porter	bearer
+Dramaturge	dramaturg|dramatic adviser|outside eye
+Creative director	creative
+Literary agent	publishing agent|writer's representative
+Apparatchik
+Auto mechanic	automotive mechanic|automobile mechanic|car mechanic
+Cartoonist	illustrator|animator|graphic artist|cartoon artist
+Civil engineer	civil engineers
+Drawer	illustrator|draftsman|drafter|sketcher|draughtsman|draughtswoman|draftswoman|author of the drawing|draughtsperson
+Prorector	assistant principal.|deputy principal|vice principal|vice-rector
+Day labor	day labourer
+Money changer
+Snake charmer
+Akhund	akhwand|akhoond
+Logothete
+Hunter	huntress|huntsman|huntswoman
+Assistant director	associate director
+Landscape architect	landscape architects|landscape designer
+Scenographer	scenic designer|set designer|stage designer
+Milkmaid	milk maid
+Prostitute	call girl|call boy|call boys|gentleman of the night|gentlemen of the night|working boy|working boys|call girls|ladies of the night
+Virologist	virologists
+Statutory auditor
+Silversmith
+Intermediary	mediator|middleman|go-between|middle-man
+Research fellow	teacher-researcher
+Production designer
+Filibuster	Filibuster (military)
+Saddlery	saddle maker|saddlemaker|harness maker|horse harness maker|leather harness maker|saddler
+Sports agent
+Inspector	police inspector|police lieutenant
+Watchman	night watchman
+Loan shark	usurer
+Essayist	essayists|essay writer
+Educator	teacher
+General manager	corporate general manager
+Promotional model	booth babe|spokesmodel
+Paperboy	newspaper deliverer|newspaper boy|paper boy|newspaper carrier
+Aquanaut	hydronaut
+Somatophylakes
+Naturalist	natural scientist|natural historian
+Executor
+Arabist
+Tax advisor	tax consultant|fiscal consultant
+Chief physician	chief of medicine|head physician|physician in chief|senior consultant|head of clinical department
+Psychotherapist	psycotherapist
+Organ building	organ maker|organ constructor|organ builder
+Pilot in command	captain|PIC|aircraft captain|airplane captain|captain of an aircraft|captain of an airplane|pilots in command
+Impressionist	impersonator|mimic|imitator|parodist|mimicry artist|Monomane Geinin
+Broker-dealer	brokerage|broker|online broker|stock broker
+Carabinier	Carabineer|Carbineer
+Kunoichi
+Posek	פוסק
+Microbiologist
+Harbourmaster	harbor master|harbour master|port authorities|port master|portmaster|harbormaster
+Script supervisor	continuity clerk|continuity supervisor|scriptgirl|script
+Murshid	murshidah
+Motivational speaker	inspirational speaker
+Stage magician	conjurer|illusionist|prestidigitateur|street magician|magician
+Deaconess	deaconesses
+Mountain man
+Film editor	editor|video editor|motion picture editor|editing director
+Chemical engineer	chemical engineers
+Station master	stationmaster|station agent|station manager|railway station manager
+Geneticist
+Video game producer	game producer
+Korean idol
+Apologist	Christian apologist|Christian apologists
+Grey hat hacker	grey hat
+Winemaker	Vigneron|grape grower|viticulturist|winegrower
+Matador
+Natural resource management	natural resources management|management of natural resources
+Yogini	female yogi|woman yogi
+Lackey
+Co-driver	navegador
+Virtual assistant	remote worker|online assistant|virtual staff member
+Talent agent	agent|theatrical agent|booking agent
+Maître d'hôtel	maître d'
+Oblate
+Chocolatier
+Certified Public Accountant	CPA
+Financier
+Basketball player	professional basketball player|basketballer|basketeer|cager|hoopster
+Art historian	historian of art
+Marksman	sharpshooter|sniper
+Connoisseur	connaisseur
+Sporting director
+Bacteriologist
+Machinist	fitter|fitter and turner
+Taxicab driver	cab driver|cabbie|taxi drivers|taxi driver
+Technical writer	documentarian|documenter|technical author
+Laboratory technician	research assistant|lab technician|laboratorian|laboratory assistant|laboratory worker|research technician|research technologist
+Street artist	busker|street performer|urban artist|street artists
+Switchboard operator	telephonist|telephone operator
+Office lady
+Supporting actor	day player|supporting actress
+Financial analyst	equity analyst|financial analysts|investment analyst|rating analyst|securities analyst
+Conferencier	compere
+Occupational therapist
+Law of agency	agency|agent|legal representation|legal agent
+Umpire	cricket umpire
+Performing artist	artist|performer|performers|scenic artist|music hall performer
+Medicine man	healer|physician|medicine woman
+Tinker
+Paraveterinary worker	veterinary assistant|veterinary nurse|veterinary technician
+Strongman
+Répétiteur	ballet repetiteur|opera repetiteur|rehearsal director
+Cronista	annalist|chronicler
+Court painter
+Humorist	raconteur
+Muhtasib	Muhtesip
+Philosopher king
+Gig worker
+Train conductor	conductor|guard|rail guard|railway guard|conductor in chief|senior conductor|train manager
+Adviser	counsel|advisor|of counsel
+Mountaineer	alpinist|mountain climber
+Benshi	katsuben
+Counsel	legal advisor|legal adviser|legal counsel|counsellor at law|legal consultant|juris-consultant
+Liaison officer	LNO
+Folk healer	healer
+Rikishi	sumo wrestler|sumotori
+Scout	scouts|talent scout|sport scout
+Futurist	foresight practitioner|horizon scanner|futurologist|prospectivist
+Comics artist	comic book artist|comic artist|comic book creator|comic strip artist|comic illustrator|graphic novel artist
+Hotel manager	hotelier|hotel keeper|hotel managers|hotel operator|Hoteliers|lodging manager|hotelkeeper
+Shipping agency	cargo broker|cargo brokers|liner agent|liner agents|own agencies|port agent|port agents|ship agent|ship agents
+Mechanical engineer	mechanical engineers
+Military advisor	military adviser|combat advisor
+Middle management
+Restaurateur	gastronomist|restauranteur
+Evolutionary biologist
+Women writers	female authors|women authors|woman of letters
+Harpsichordist
+Art dealer	picture dealer
+Geji	singing girl|female musician|Yiji
+Copywriter	copy writer
+Superintendent
+Actress
+Industrialist	industrial
+Preschool teacher	nursery school teacher
+Product manager	project manager|program manager|technical program manager
+Television personalities in Japan	Japanese talent|talento|television personality in Japan|tarento
+Man-at-arms	Gleve|Helm
+French moralists	French moralist|moralist
+Buyer	customer|buyers|payer|purchaser|paid customer|paying customer
+Train dispatcher	rail traffic controller|train controller
+Media proprietor	media expert|media magnate|media mogul|press magnate
+Drafter	draftsman|draftsperson|draughtsman|draughtsperson
+Medalist	medallist|сoin designer
+School teacher	schoolteacher
+Debunker
+Design engineer	construction engineer|designing engineer
+Da'i
+Vigilante	vigilantes|vigilante justice
+Psychoanalyst	analyst|psycho-analyst
+Notary public	public notary
+Flagman	level crossing guard|crossing keeper
+Tennis player
+Boxer	pugilist
+Tenant farmer	farm tenant
+Mukhtar
+Furrier
+Intimacy coordinator	intimacy director
+Conservator-restorer	restorer|art conservator|conservator
+Ceramist	ceramic artist|craft potter|ceramicist
+Diocesan administrator	archdiocesan administrator|provisor
+Dispatcher
+Librettist	opera librettist
+Lector	reader|lecturer
+Teamster	carter|wagoner
+Gynaecologist	women's doctor|gynecologist
+Electrical engineer	electrical engineers
+Gravure idol	guradoru|Gurabia aidoru
+Music critic	music reviewer
+Interim management	interim executive
+Road crew	roadie
+Aircraft maintenance technician	aircraft technician|airplane mechanic|aircraft mechanic
+Video game programmer	game programmer
+Customs broker	customs agent|Tullkonsult
+Prosector
+War artist
+Tawananna
+School counselor	counselor|guidance counselor
+Claims adjuster	adjuster of claims|claim adjuster|claim handler|claims handler|insurance adjuster|loss adjuster
+Scholar-official
+Protestant Reformers	Protestant reformer
+Gyōji
+Almoner
+Bladesmith	swordsmith|scythesmith|sword cutler|sword maker|sword smith|weaponsmith
+Trobairitz
+Theatrical producer	theatre producer|theater producer|stage producer|producer
+Personal stylist	stylist
+Business analyst
+Delegate	political representative
+Paleographer	palaeographist|paleographists|palaeographer
+Financial planner
+Dressmaker	couturier|mantua maker|modiste
+Weather presenter	weatherman|television weather broadcaster|television weathercaster|television weatherman|television weatherperson|weather broadcaster|weather reporter|weathercaster|weatherperson
+Quantity surveyor
+Medical examiner	forensic doctor|forensic physician
+Racing driver	race driver|auto racer|car racer|driver of racing vehicles
+Speechwriter
+Television actor	actor|actress|TV actor|television actress|TV actress
+Appraiser
+Intelligence officer
+Dub	voice dubber|dub actress|dubbing actor|dubbing actress|dub actor
+Purser
+Matagi
+Munshi	Teacher|Tutor|moonshee
+Bibliographer
+Parking enforcement officer	traffic warden|meter maid|meter man|meter woman|metermaid|meterman|meterwoman|parking inspector
+Pharmacy technician
+Ébéniste	woodworker|cabinet maker|ebonist|shriner|cabinetmaker
+Handyman	handyperson|building maintenance worker|handywoman
+Vocalist	munashid
+Schout-bij-nacht
+Flatulist	professional farter
+Primicerius	primikērios
+Syndic
+Property master	prop man|prop master|propmaster|property manager|props master
+Biographer
+Sky marshal	air marshal|flight marshal
+Showman	fairground artists|světští
+Narrator	storyteller|narrators
+Detection dog	sniffer dog|track dog
+Valet de chambre	Kammerjunker|groom of the bedchamber
+Spiritual direction	spiritual director|spiritual advisor|who provided spiritual guidance
+Prosaist	prosaists|prose writers|proser|prose writer
+Showgirl	chorus girl|show girl
+Colorist	coloring artist|comic book colourist|colourist
+Chartered accountant
+Music theorist	music theoretician|musical theoretician|musical theorist
+Business consultant	management consultant|business adviser|business advisor|corporate consultant
+Video blogger	vlogger
+Physiologist
+Entertainer
+Elevator operator	elevator girl|liftboy
+Chess player
+Able seaman
+Hofmeister	court-master|house-master
+Sport cyclist	racing cyclist|sports cyclist|competitive biker|competitive cyclist|sport bicyclist|sport biker
+Music video director	videoclip director
+Neuroscientist
+Shopkeeper	vendor|shopkeepers|storekeeper|retailer|warehouse keeper|store manager|depot master|shop manager|shop worker
+Majordomo
+Genealogist	family historian
+Race car driver	racing driver|auto racing driver|automobile racing driver|driver of racing automobiles|racecar driver|racing car driver|racing automobile driver
+Coureur des bois
+Common carrier	public carrier|carrier
+Wedding planner
+Gabbai
+Oprichnik
+Melamed	melammed
+Picador
+Shipbroker	Ship broker|broker maritime|shipping agent|transporteur marin
+City manager
+Atomic spies	atom spies
+Astrophysicist	astro-physicist
+Passenger pusher	pusher
+Systems analyst	computer systems analyst|systems analysts
+Cultural manager	cultural producer|cultural management|cultural programs manager|manager of culture
+Pioneer	combat engineer
+Photojournalist	news photographer|photo journalist|newsreel photographer|photo-reporter
+Equerry
+Artistic director
+Pathologist
+Educational robotics
+Basket weaver	basket maker|baskermaker|basketweaver|cestaio
+Abbé	abbot
+Washerwoman	launderer|laundress|laundrywoman|lavander|washwoman
+Ecologist
+Technology evangelist	technical evangelist
+Money mule	dropper|drop|smurfer
+Endocrinologist
+Subject-matter expert	domain expert|SME
+Heresiarch	arch-heretic|archheretic|haeresiarch
+Strategist
+Documentalist
+Lepidopterist	lepidopteran biologist|lepidopterologist
+Filí
+Art curator	exhibition curator|curator of an exhibition|curator of the exhibition|art exhibition curator
+Official	basketball referee|basketball ref|basketball umpire|basketball official
+Comptroller	financial controller
+Engraver
+Soaper	soap maker|soap manufacturer|soapmaker
+Focus puller	camera assistant|assistant camera
+Armourer	armorer|armor maker|armour maker
+Clinical supervision	supervision
+Emergency physician	emergency doctor|emergency medical physician|emergency medicine doctor|emergency medicine physician|emergency room physician|ER doctor|ER physician
+Mistress of the Robes
+Tirailleur
+Managing editor	editorial director
+Chief information security officer	CISO
+Sous-chef
+Lord of the manor	Lady of the Manor
+Aircraft marshalling
+Ethnographer	ethnographist
+Knocker-up	knocker-upper
+Physical chemist	chemical physicist|physicochemist
+Sleeper agent	sleeper|dormant agent|sleeper spy
+Penciller	penciler
+Podcaster	podcast presenter|podcast host|podcasthost|caster of the pod
+Numismatist	coin collector
+Impersonator
+Property developer	real estate developer
+Student teacher	preservice teacher|trainee teacher
+Baseball player	baseballer
+Children's writer	children's author|children's literature writer|children literature writer|children's book author|children's book writer
+Speech and language therapist	speech-language pathologist|speech pathologist|speech therapist
+Meister
+Officer
+Promoter	host|event promoter
+Ringmaster	ringleader
+Land defender	environmental defender|land protector|defender of the territory
+Traditional birth attendant	doula|midwife (wise woman)|traditional midwife
+Kotwal	Cotwal
+Judoka	judoist
+Typographer	typographers|typography worker|typography workers
+Fixer	cleaner
+Flight controller	flight operator
+Agricultural engineer
+Dental assistant	dental assistants
+Sailmaker
+Croatian studies	croatistique|hrvatistika|hrvatski studiji|Kroatistik|kroatistika
+Software architect
+Local historian	regional historian|historian of local history
+Literary editor	production editor|book editor|copy editor
+Radio operator	radio-telegraphist|radio telephone operator|radiotelegraphist|wireless operator
+Skilled worker	skilled laborer|skilled labourer
+Youxia	wandering vigilante|You Xia|Jau Haap|Jau4 Haap6|Jau4haap6
+Platelayer	fettler|ganger|plate-layer|rail transport maintenance workers|track foreman|track inspector|track worker|trackman|trackwoman
+Worker-priest
+Business manager	manager|company manager
+Broadcast engineering
+Engine officer	engineering officer
+Ship chandler	ship's stores|ship's chandler
+Driving instructor	driving instructors
+Engineering technologist
+Betel nut beauty
+Punchcutting	punch cutting
+Naval surgeon	naval physician|naval doctor|navy surgeon|ship's doctor|ship's surgeon
+Violist	viola player
+Bedel
+Account manager
+Law clerk	judge clerk|judicial clerk|judicial law clerk
+Second unit
+Obstetrician	obstetricians|obstretist
+Guide
+Voyageurs
+Fashion model	photo model
+Graphic artist	graphical artist
+Licensed practical nurse	LPN|LVN|licensed vocational nurse|practical nurse|vocational nurse
+Muwaqqit	miqati|muwakkit
+Prosthetist	prosthetist/orthotist
+Stock trader
+Chief executive
+Riksråd	Council of the Realm|Council of the States|Rigsraadet|Riksrådet
+Short story writer	short story author
+Stand-up comedian	stand-up comic|stand-up|standup|standup comedian|standup comic
+Systems integrator	system integrator
+Mayanist
+Boom operator	fishpole operator|tape operator
+Gruppenkommandeur
+Naval officer	navy officer
+Roman usurper
+Blacksmithing
+Rosh yeshiva
+Structural engineer
+Rat-catcher
+Lighting technician	electrical lighting technician|light tech|lighting tech
+Bargirl	hostess|B-girl|juicy girl
+Criminologist
+Union representative	trade union rep|trade union representative|union rep
+Handmaiden	lady's maid
+Online community manager	community manager
+Breeder	animal breeder
+Personal shopper
+Tricoteuse
+Site manager	building manager|site agent|construction manager
+Pharmacologist	pharmaceutical researcher|drug researcher
+Lineworker	lineman|linesman|PLT|line mechanic|powerline technician|powerline worker|communications linespersons
+Visual effects supervisor	VFX supervisor
+Brewer	beer brewer
+Script doctor	script consultant
+Beer sommelier	cicerone|beerologist|beer connoisseur|beer critic
+Type designer	typographer|typographers|typeface designer|font designer|font designers|font maker|font makers|fontmaker|fontmakers
+Music executive	record executive
+Jizamurai
+Oceanographer	oceanologist
+Subprefect	sub-prefect
+Media relations
+Video game artist	game artist
+Plus-size model
+Child model
+Churchwarden	church warden|lay warden
+Pyrotechnician
+Office management	office manager
+Operator
+Innovator	game changer
+Manufacturer	builder|maker|producer
+Clinical psychologist
+Climatologist	climate researcher|climate scientist|climatologe
+Innkeeper	innkeep|inn keeper
+Women photographers	women in photography|woman photographer
+Publicist	imagemaker
+Provost
+Smokejumper	firefighter
+Ticket controller	conductor|ticket inspector|ticket officer
+Head writer	headwriter|chief writer|lead writer|leadwriter|series writer
+Superstar	effet superstar
+Taikomochi
+Mediator
+Navajo Code Talker
+Campaign manager	campaign chair|campaign chairman|campaign consultant|campaign director|campaign coordinator
+Animalier	animal artist|animal sculptor|animalist|Sculpteur animalier
+Dalang	dhalang
+Physical education teacher	sports educator|physical educator|athletics instructor|gym teacher|P.E. teacher|physical education instructor|Physical Education Professional|sports teacher
+Garde manger	chef garde manger|pantry chef
+Horse trainer	racehorse trainer|horsebreaker
+Müderris	mudarris
+Certified Management Accountant	CMA
+Cosmologist	cosmologists
+Karateka	karate fighter
+Fetish model	bondage model
+Chef de cuisine	head chef|executive chef
+Special agent
+Stunt coordinator	stunt co-ordinator|fight coordinator|action co-ordinator|action coordinator|fight co-ordinator
+Loadmaster	cargo handler
+Page-turner
+Press secretary	press officer|head of press relations|press relations manager|press relations officer
+Feuerwerker	pyrotechnist
+Brewmaster	master brewer
+Marconisti	radio officer
+Bank teller	teller|bank clerk|bank tellers and related clerks
+Letterer	comic book letterer|comic letterer
+Illusionist	illusion maker
+Heilpraktiker	naturopath|complementary therapist|neuropathic doctor
+Assistant physician	resident physician
+Municipal clerk	town clerk|city clerk|board secretary|borough clerk|township clerk|village clerk
+Data entry clerk	data entry|data contributor|data entry clerks
+Herbalist
+Intendant
+Dishwasher	kitchen porter
+Shahbandar
+Medical physicist
+Shirabyōshi	shira-byōshi
+Officer of arms	heraldic officer
+Bhagat
+Scrutineer
+Meshimori onna
+Buttero
+Absentee landlord
+Cricketer	cricket player
+Biathlete
+Papyrologist
+Nuclear physicist
+Sugar painting
+Garden designer
+Trustee	fiduciary|trust fund manager
+Software analyst
+Real-life superhero
+Metallurgist
+Sėsėn	sæsæn|säsän
+Junior idol	chidol
+Grocer
+Rheumatologist
+Hebraist	Hebrew studies scholar
+Air observer
+Golfer	golf player|golfplayer
+Printmaker
+Nail technician	manicurist|nail artist
+Political pundit	political commentator|political critic
+Ice hockey player	hockey player|women's ice hockey player|men's ice hockey player
+Hikeshi	bikeshi
+Landscape painter	landscape artist|landscapist
+Traffic guard	traffic controller|flagman|flagger
+Content creator
+Cultural critic	culture critic
+Steel fixer
+Interior architect
+Polygraph
+Planter class	planter|plantation owner|plantation manager|plantationer
+Personal Care Assistant	home carer|home helper|personal care worker
+Law enforcement officer	law enforcement official|LEO|peace officer|law enforcement agent
+Professional golfer	pro golfer
+Kötter	crofter|cottar|cotter
+Clogmaker
+Sheep shearer	shearer
+Corsetmaker
+Germanist	German scholar|German studies scholar|German studies specialist
+Videographer
+Zabbaleen
+Serjeant-at-arms	sergeant at arms
+Kosher slaughterer	shochet|kosher butcher
+Information scientist	information specialist|information professional
+Senior lecturer	Sr. Lecturer|maître de conférences
+Vaquero	vaqueros|vaqueiro
+Iceman
+Electronics technician
+Surgical nursing	Operating Room Nursing|surgical nurse
+Alta cappella	alta|alta musica|haute musique
+Clinical research associate	CRA|clinical trial monitor
+Poster artist	poster designer|poster painter
+Program director	program coordinator|program manager|broadcast programming director|broadcasting program director|director of programs|programme director|programme manager|programming director|director of programming
+Race engineer
+Arbiter	chess referee|chess arbiter
+Bicycle mechanic	bicycle technician
+Independent financial adviser
+Factor	agent|commercial agent
+Consignor	forwarder|shipper|hauler|sender|shipping agent|logistics professional
+Window dresser
+Tokoyama
+Horticulturist	nurseryman|horticulturalist|hortist
+Yoriki
+Sound editor
+Professional wrestler	wrestler|luchador|pro wrestler
+Motorcycle courier	despatch rider|motorcycle messenger
+Pizzaiolo	pizzaria chef|pizzaria cook|pizzeria chef|pizzeria cook|Art of Neapolitan ‘Pizzaiuolo’|chef of pizza|cook of pizza|pizza chef|pizza cook
+Line producer	film line producer
+Ganadhara
+Bakuto
+Calligrapher	penman|writing artist
+Wardrobe stylist	stylist|fashion stylist
+Seignory
+Reader
+Figure skater
+Prison warden	warden|prison governor
+Musahharati	Ramadan drummer
+Radio producer
+Advanced practice nurse	APN|advanced practice registered nurse|APRN
+Rescuer	rescue worker
+Military nurse
+Amah
+Sinologist	sinologists
+Volleyball player	volleyballer|volleyball athlete
+Science communicator	popularizer of science|SciComm'er|scientific popularizer|science popularizer|populariser of science
+Orthoptist
+In-house counsel	In-house lawyer|in-house counsels|in-house lawyers
+Csikós
+Lapidary
+Schützen
+Data steward
+Pharmaceutical sales representative	medical sales representative|medical representative
+Gatekeeper
+Novice master	Magister novitiorum|mistress of novices|novice mistress|master of novices
+Flight dispatcher	airline dispatcher|flight follower|flight operations officer|flight planner
+Brehon
+Continuity announcer
+Arriero	muleteer in South America|drover|muleskinner
+Performance artist
+Memoirist
+Clinician
+Computer repair technician
+Cowman	cowherd|rancher|cattleman|cattlemen|cowhand|cowmen|ranchers|Cattle herder|cattle man
+Sports journalist	sportswriter|sports writer|sports columnist|sports reporter
+Architectural historian	Architecture historian|historian of architecture|historici architektury|historičky architektury|buildings archaeologist|building archaeologist
+Game warden
+Rapporteur
+Conservation officer
+Assyriologist
+Cheerleader	cheerleaders
+Technical director
+Death doula	death midwife,
+Lady's maid
+Culturologist	cultural academic|cultural scientist|cultural studies scholar
+Talmudist	Talmudic scholar
+Ship's company	crew of a ship|ship's crew|complement|boat crew|navy boat crew|navy ship crew
+Garde champêtre	veldwachter
+Classical guitar making	guitar maker
+Fusiliers marins	fusilier marin
+Latvian diplomatic service in exile	Latvian diplomatic service
+Müneccimbaşı	chief astrologer
+Business executive	company director|business owner|corporate executive|company head|head of a company
+Eurocrat	eurocrats
+Boilermaker	boiler maker
+Confucianist	Ru (Confucian scholar)|Confucian scholar
+Classical scholar	classicist|classics scholar
+Khananda
+Marriage officiant	officiant|celebrant|marriage celebrant|solemnizer|vow master|wedding celebrant|wedding officiant
+FAO Goodwill Ambassador
+Commercial astronaut	astronaut
+Kibbutz volunteer
+Master of Science in Engineering	MSE|M.Eng.Sci.|Masters of Science in Engineering
+Fullo
+Gardian
+Matron
+Mortgage broker
+Jinete
+Fangshi

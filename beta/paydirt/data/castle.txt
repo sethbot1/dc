@@ -1,0 +1,4798 @@
+Neuschwanstein Castle	Neuschwanstein	3
+Tower of London	The Tower|Her Majesty's Royal Palace and Fortress|His Majesty's Royal Palace and Fortress|Tower of London (London, England)	1
+Windsor Castle	Windsor	1
+Bastille	Bastille Saint-Antoine	4
+Himeji Castle	Hakuro Castle|Shirasagi Castle|White Egret Castle|White Heron Castle|Himeji	2
+Krak des Chevaliers	Castle Alhsn|Crac de l'Ospital|Crac des Chevaliers	12
+Prague Castle	Prague	6
+Wartburg	Schloss Wartburg|Wartburg Castle	3
+Malbork Castle	Castle of the Teutonic Order in Malbork|Malbork	10
+Edinburgh Castle	Edinburgh	1
+Castel Sant'Angelo	Mausoleum of Hadrian|Castel Sant'Angelo Rome|mausolée d'Hadrien|Castel Sant'Angelo in Rome	5
+Kronborg	Elsinore|Kronborg Castle
+Hofburg	Hofburg Palace	9
+Osaka Castle	Osaka	2
+Takht-e Soleymān	Takht-e Soleiman|Takht-e Suleiman|Takht-i-Suleiman	16
+Karlštejn	Karlstejn castle	6
+Alamut Castle	Citadel of Alamut|Qal‘eh-ye Alamūt|Alamut	16
+Qal'at Bani Hammad	Al Qal'a of Beni Hammad|बेनी हम्माद का अल क़ला
+Bran Castle	Bran
+Camelot		1
+Mir Castle Complex
+Kernavė
+Spiš Castle	Arx Scepusiensis|Spišský Hrad|Szepesi vár|Zipser Burg|Spiš	11
+Buda Castle	Buda
+Chillon Castle	Castle of Chillon|Chateau de Chillon|Chillon	17
+Bratislava Castle	Bratislava	11
+Hohenzollern Castle	Burg Hohenzollern|Hohenzollern	3
+Durham Castle	Durham	1
+Alcázar of Seville	Reales Alcázares	8
+Sahyun Castle	Qalat Saladin|Sahyun|Saladin Castle|Citadel of Salah Ed-Din	12
+Khotyn Fortress		7
+Sforza Castle	Castello Sforzesco|Sforza	5
+Shanhai Pass	Shanhai Pass of the Great Wall|Shanhaiguan
+Toompea Castle	Toompea
+Stirling Castle	Stirling	1
+Royal Castle, Warsaw	Royal Castle in Warsaw	10
+Bodiam Castle	Bodiam	1
+Riga Castle	Riga	22
+Château de Vincennes	Vincennes	4
+Vaduz Castle	Vaduz
+Heidelberg Castle	Heidelberg	3
+Hermann Castle	Narva castle|Narva fortress|Hermann
+Eltz Castle	Burg Eltz|Eltz	3
+Hohensalzburg Fortress	Festung Hohensalzburg	9
+Conwy Castle	Conway Castle|Castell Conwy|Conwy	1
+Nagoya Castle	Nagoya	2
+Edo Castle	Chiyoda Castle|Edo	2
+Caernarfon Castle	Caernarvon Castle|Carnarvon Castle|Castell Caernarfon|Caernarfon	1
+Dublin Castle	Dublin	15
+Kamianets-Podilskyi Castle	Kamianets-Podilskyi	7
+Kuressaare Castle	Kuressaare Episcopal Castle|Kuressaare
+Swallow's Nest		7
+Kumamoto Castle	kumamoto-jo|Kumamoto	2
+Matsumoto Castle	Fukashi Castle|Matsumoto	2
+Shuri Castle	Shuri	2
+Miramare Castle	Miramar|Castello di Miramare|Miramare Castle in Trieste|Museo Storico del Castello di Miramare|Miramare	5
+Gripsholm Castle	Gripsholm	13
+Namhansanseong
+Lubart's Castle	Lubart's	7
+Alcázar of Segovia	Segovia Alcazar|Segovia Castle|Royal Palace of Segovia|Royal Alcázar of Segovia|Real Alcázar de Segovia	8
+Acrocorinth	Akrokorinthos	18
+Akershus Fortress
+Beaumaris Castle	Beaumaris	1
+Trakai Island Castle	Trakai Castle|Trakai Island
+Habsburg Castle	Habsburg	17
+Corvin Castle	Hunedoara Castle|Hunyadi Castle|Corvin
+Dover Castle	Dover	1
+Kroměříž Castle	Kromeriz Archbishop's Palace|Kroměříž	6
+Rumelihisarı	Rumeli Hisarı	14
+Castel Nuovo	Castel Nuovo (Naples)	5
+Konopiště Castle	Konopiště	6
+Warwick Castle	Warwick	1
+Elmina Castle	Castellum Minae|Castelo de Sao Jorge da Mina|Castle of St. George’s|Dvorac Elmina|Dvorac Sao Khorkhe da Mina de Oro|Edina Abankese|Fort São Jorge da Mina|São Jorge da Mina|St. George del Mina
+Predjama Castle	Predjama	19
+Książ Castle	Fürstenstein|Schloss Fürstenstein|Książ Castle and park complex|Książ	10
+Devín Castle	Devín	11
+Pembroke Castle	Pembroke	1
+Matsue Castle	Matsue-jō|Matsue	2
+Wawel Castle	Wawel	10
+Kalmar Castle	Kalmar slott|Kalmar	13
+Arundel Castle	Arundel	1
+Nuremberg Castle	Nuremberg	3
+Leeds Castle	Leeds	1
+Egeskov Castle	Egeskov Slot|Egeskov
+Saint Michael's Castle	Engineers' Castle|Mikhailovsky Castle|St Michael's Castle|Saint Michael's
+Aljafería	Aljafería Palace	8
+Hochosterwitz Castle	Burg Hochosterwitz|Hochosterwitz	9
+Liechtenstein Castle	Burg Liechtenstein|Liechtenstein	9
+Gediminas's Tower	Gediminas Tower
+Ljubljana Castle	Ljubljana	19
+Hiroshima Castle	Carp Castle|Hiroshima	2
+Kantara Castle	Kantara
+Turku Castle	Åbo slott|Turun linna|Turku
+Citadel of Aleppo	Aleppo Citadel|Citadel of Aleppo 〈Aleppo Citadel〉	12
+São Jorge Castle	St. George's Castle|Castle of São Jorge|Castle of Saint George|São Jorge	21
+Haapsalu Castle	Haapsalu
+Margat	Marqab|Qalaat al-Marqab|Qalat Marqab	12
+Château de Chinon	Chinon|Chinon Castle	4
+Tintagel Castle	Tintagel	1
+Harlech Castle	Castell Harlech|Harlech	1
+Olavinlinna	Olofsborg|Olaf's Castle|Olof's Castle|St. Olaf's Castle|Olavinlinna Castle
+Dunnottar Castle	Dunnottar|Castle Dunnottar|Castle Dunotyr|Dunfoithir|Dunnottar Rock|Dunotyr|Dunotyr Castle|Dunotyr Castle in Merns	1
+Hever Castle	Hever	1
+Rock of Cashel		15
+Bamburgh Castle	Bamborough Castle|Bamburgh	1
+Linlithgow Palace	Linlithgow, Linlithgow Palace|Lùchairt Ghlinn Iucha	1
+Moritzburg Castle	Moritzburg	3
+Castle of Loarre	Loarre Castle	8
+Pidhirtsi Castle	Podhorce Palace|Pidhirtsi	7
+Bodrum Castle	Castle of Saint Peter|Bodrum	14
+Český Krumlov Castle	Český Krumlov	6
+Nijō Castle	Former Imperial Villa Nijō Castle|Nijoujou|Nijōjō|Nijō	2
+Kalat, Balochistan	Qalat|Kelat|Qilat|Kalat
+Azuchi Castle	Azuchi	2
+Bellver Castle	Bellver	8
+Ludlow Castle	Ludlow Castle, the standing structural remains|Ludlow	1
+Cardiff Castle	Castell Caerdydd|Cardiff	1
+Castel dell'Ovo		5
+Smederevo Fortress
+Three Towers of San Marino
+Inuyama Castle	Inuyama	2
+Hikone Castle	Hikone	2
+Gusuku Sites and Related Properties of the Kingdom of Ryukyu		2
+Špilberk Castle	Špilberk prison|Špilberk	6
+Königsberg Castle	Königsberger Schloss|Königsberg
+Château de Pierrefonds	Castle of Pierrefonds|Pierrefonds	4
+Trenčín Castle	Trenčín	11
+Urquhart Castle	Urquhart	1
+Glamis Castle	Glamis	1
+Vyborg Castle	Viborg Castle|Viipuri Castle|Vyborg
+Osu Castle	The Castle|Christiansborg|Castrum Friderici|Christianborg Castle|Christiansborg Castle|Dvorac Osu|Fort Christiansborg|Forte de Christiansborg|Hrad Osu
+Château du Haut-Koenigsbourg	Hohkönigsburg	4
+Alnwick Castle	Alnwick	1
+Bled Castle	Bled	19
+Montreal	Krak de Montreal|Montréal Castle
+Alcazaba of Almería	Alcazaba y Murallas del Cerro de San Cristóbal	8
+Beaufort Castle, Lebanon	Belfort|Shaqif Arnun|Beaufort Castle
+Pharaoh's Island	Jazirat Firawn
+Orava Castle	Oravský hrad|Orava	11
+Rozafa Castle	Rozafa Fortress|Rozafa
+Caerphilly Castle	Caerphilly	1
+Glücksburg Castle	Glücksburg	3
+Hohenwerfen Castle	Festung Hohenwerfen|Hohenwerfen	9
+Saint Hilarion Castle	Saint Hilarion
+Olesko Castle	Olesko	7
+Rochester Castle	Rochester	1
+Ananuri
+Dumbarton Castle	Dumbarton Military Hospital|Dumbarton	1
+Fushimi Castle	Fushimi-Momoyama Castle|Momoyama Castle|Fushimi	2
+Čachtice Castle	Čachtice	11
+Goryōkaku		2
+Château de Montsoreau	Castle Montsoreau|Chateau de Monsorau|Chateau de Monsoro|Montsoreau Castle|Montsoreau	4
+Palanok Castle	Mukacheve castle|Palanok Kalesi|Mukaçevo Kalesi|Palanok	7
+Königstein Fortress	Festung Königstein	3
+Château de Loches	Loches	4
+Palazzo dei Normanni		5
+Château Gaillard	Castle Gaillard	4
+Vajdahunyad Castle	Vajdahunyad
+Będzin Castle	Będzin	10
+Gifu Castle	Inabayama Castle|Gifu	2
+Qasr Kharana	Hraneh|Qasr al Harrana|Qasr al Kharanah
+Wewelsburg		3
+Apollonia–Arsuf	Arsuf
+Buffavento Castle	Buffavento
+Moorish Castle	Tower of Homage|Moorish	1
+York Castle	York	1
+Canossa Castle	Castello di Canossa|Canossa	5
+Berg Castle	Colmar-Berg|Berg	23
+Häme Castle	Hämeen linna|Tavastehus slott|Tavastia Castle|Häme
+Schloss Esterházy	Esterházy Palace Eisenstadt|Esterházy	9
+Qasr al-Hayr al-Gharbi		12
+Poenari Castle	Poenari
+Lincoln Castle	Lincoln	1
+Paphos Castle	Paphos
+Lida Castle	Lida
+Malmö Castle	Malmöhus|Malmö	13
+Golubac Fortress	Golubac
+Akhaltsikhe Castle	Rabati Castle|Akhaltsikhe
+Kreva Castle	Krewo castle|Kreva
+Gaziantep Castle	Gaziantep Kalesi|Gaziantep	14
+Hirosaki Castle	Hirosaki	2
+Beeston Castle	Beeston	1
+Okayama Castle	Okayama	2
+Alcazaba of Málaga	Malaga Alcazaba	8
+Château de Coucy	Coucy	4
+Corfe Castle	Corfe	1
+Palace of the Grand Master of the Knights of Rhodes	Knights castle	18
+Sigmaringen Castle	Sigmaringen	3
+Antonia Fortress
+Marksburg		3
+Ostroh Castle	Ostroh	7
+Ankara Castle	Ankara Kalesi|Ankara	14
+Castel Sant'Elmo	Belforte (Castel Sant'Elmo)	5
+Monmouth Castle	Castell Trefynwy|Monmouth	1
+Kufstein Fortress	Festung Kufstein	9
+Blarney Castle	Blarney	15
+Bilhorod-Dnistrovskyi fortress	Akkerman fortress	7
+Dunfermline Palace	Dunfermline Abbey, Palace And Kitchen	1
+Örebro Castle	Örebro slott|Örebro	13
+Rhuddlan Castle	Castell Rhuddlan|Rhuddlan	1
+Montfort Castle	Montfort
+Odawara Castle	Odawara	2
+Palace of Venaria		5
+Falkland Palace	Falkland Castle	1
+Larnaca Castle	Larnaca
+Old Castle	Altes Schloss|Altes Schloss (Stuttgart, Německo)|Old	3
+Carlisle Castle	Carlisle	1
+Babak Fort	Badh|Babak Fortress|Badhayn|Babak Castle	16
+Château de Montségur	Montségur	4
+Forchtenstein Castle	Burg Forchtenstein|Forchtenstein	9
+Château de Brissac	Brissac	4
+Český Šternberk Castle	Český Šternberk	6
+Fraxinetum	Fraxinet|The Fortress of Fraxinetum	4
+Gravensteen		24
+Castello Estense		5
+Castle of the Moors	Castelo dos Mouros e cisterna	21
+Kenilworth Castle	Kenilworth	1
+Vadstena Castle	Vadstena slott|Vadstena	13
+Winchester Castle	Winchester	1
+Castle of Guimarães	Guimarães Castle	21
+Skokloster Castle	Skoklosters slott|Skokloster	13
+Lublin Castle	Lublin	10
+Château de Foix	Foix	4
+Dunvegan Castle	Dunvegan	1
+Nottingham Castle	Nottingham	1
+Maruoka Castle	Maruoka	2
+Alcázar de los Reyes Cristianos	Alcázar Nuevo	8
+Kōchi Castle	Kōchi Park|Ōdakasa Castle|Ōtakasa Castle|Ōtakasaka Castle|Kōchi	2
+Dolbadarn Castle	Dolbadarn|Castell Dolbadarn	1
+Van Fortress		14
+Carisbrooke Castle	Carisbrooke	1
+Tre Kronor	Tre Kronor Castle	13
+Veliki Tabor Castle	Veliki Tabor	20
+Alanya Castle	Alanya	14
+Dunstanburgh Castle	Dunstanborough Castle|Dunstanburgh	1
+Trosky Castle	Trosky	6
+Valère Basilica	Church and castle Notre-Dame de Valère|Valère Castle	17
+Vianden Castle	Vianden	23
+Monnow Bridge	Monnow Bridge and Gateway|Monnow Bridge Gate, Monmouth	1
+Muiden Castle	Muiderslot|Muiden	26
+Novogrudok Castle	Navahrudak Castle|Novogrudok
+Borgholm Castle	Borgholms slott|Borgholm	13
+Kaunas Castle	Kaunas
+Dunrobin Castle	Dunrobin	1
+Mshatta	Qasr Mshatta
+Qasr al-Hayr al-Sharqi	Qasr al-Hayr East	12
+Cape Coast Castle	Carolusborg|Cape Coast
+Guédelon Castle	Guédelon	4
+Kolossi Castle	Kolossi
+Kanazawa Castle	Kanazawa	2
+Matsuyama Castle	Kinki Castle|Katsuyama Castle|Iyo Matsuyama Castle|Matsuyama	2
+Hammershus
+Bunratty Castle	Bunratty	15
+Sarvestan Palace		16
+Citadel of Damascus		12
+Tantallon Castle	Tantallon	1
+Caerlaverock Castle	Carlaverock Castle|Caerlaverock	1
+Burg Kreuzenstein	Kreuzenstein	9
+Lochleven Castle	Loch Leven Castle|Lochleven	1
+Wilhelmshöhe Palace	Schloss Wilhelmshöhe	3
+Czocha Castle	Czocha	10
+Belvoir Castle	Belvoir	1
+Kerak Castle	Kerak
+Warkworth Castle	Warkworth	1
+Aragonese Castle	Aragonese	5
+Castle of Almansa		8
+Kisimul Castle	Kisimul	1
+Läckö Castle	Läckö slott|Läckö	13
+Kilkenny Castle	Kilkenny	15
+Ujazdów Castle	Ujazdów	10
+Old Grodno Castle	Old Hrodna Castle|Old Grodno
+Kamerlengo Castle	Kamerlengo	20
+Qal'at Ja'bar	Caber Kalesi|قلعة جعبر	12
+Doune Castle	Doune	1
+Codnor Castle	Codnor	1
+Sidon Sea Castle	Sidon Sea
+Château de Castelnaud-la-Chapelle	Castelnaud-la-Chapelle	4
+Nyköping Castle	Nyköpings slott|Nyköpingshus|Nyköping	13
+Hillsborough Castle	Hillsborough Castle, Hillsborough Co. Down|Hillsborough	1
+Château des ducs de Bretagne		4
+Vilnius Castle Complex	Vilnius Castles
+Okazaki Castle	Okazaki	2
+Nakijin Castle	Nakijin	2
+Rumkale		14
+Castillo de Coca	Castle of Coca	8
+Hofburg, Innsbruck	Hofburg	9
+Colchester Castle	Colchester	1
+Burghausen Castle	Burghausen	3
+Castle Stalker		1
+Krásna Hôrka Castle	Krásna Hôrka	11
+Dunstaffnage Castle	Dunstaffnage	1
+Viljandi Castle	Vijandi Castle Ruins|Viljandi
+Porto Palermo Castle	Porto Palermo Fortress|Porto Palermo
+Loket Castle	Loket	6
+Bagras	Bagras Castle|Bakras Kalesi	14
+Raseborg Castle	Raaseporin linna|Raseborgs slott|Raseborg
+Uzhhorod Castle	Uzhhorod	7
+Łańcut Castle	Łańcut	10
+Culzean Castle	Culzean Castle, Garden & Country Park|Culzean	1
+Červený Kameň Castle	Červený Kameň	11
+Krasiczyn Castle	Krasiczyn	10
+Byblos Castle	Castle of Gibelet|Byblos
+Kastelholm Castle	Kastelholm|Kastelholma|Kastelholms slott
+Cēsis Castle	Cēsis	22
+Medininkai Castle	Medininkai
+Chirk Castle	Chirk	1
+Oxford Castle	Oxford Castle & Prison|Oxford	1
+Château de Beynac	Beynac	4
+Budatín Castle	Budatín	11
+Dubovac Castle	Dubovac	20
+Castle of Melfi		5
+Kokura Castle	Kokura	2
+Fotheringhay Castle	Fotheringay Castle|Fotheringhay motte and bailey castle|Fotheringhay	1
+Kiyosu Castle	Kiyosu-jō|Kiyosu	2
+Aizuwakamatsu Castle	Tsuruga Castle|Aizu-Wakamatsu Castle|Kurokawa Castle|Wakamatsu Castle|Aizuwakamatsu	2
+Eger Castle	Castle of Eger|Eger
+Hisham's Palace	Khirbat al-Mafjar|Khirbet el Mefjer
+Copenhagen Castle	Københavns Slot|Copenhagen
+Rivoli Castle	Castle of Rivoli|Rivoli	5
+Aberystwyth Castle	Aberystwyth	1
+Castle of Xavier	Castle of Xabier	8
+Racconigi Castle	Castle of Racconigi|Royal Castle of Racconigi|Racconigi	5
+Pernštejn Castle	Pernštejn	6
+Castle of San Andrés	San Andrés tower|San Andrés Castle	8
+Hambach Castle	Hambach	3
+Kimbolton Castle	Kimbolton	1
+Frankenstein Castle	Burg Frankenstein|Frankenstein	3
+Het Steen		24
+Ramana Tower
+Castel Capuano		5
+Carrickfergus Castle	Carrickfergus	1
+Old Sarum	Searoburh|Sorviodunum	1
+Portchester Castle	Portchester	1
+Maglič
+Bouzov Castle	Buzov Castle|Bouzov	6
+Red Tower	Kızıl Kule	14
+Kaunas Fortress
+Château de Talcy	Talcy	4
+Slane Castle	Slane	15
+Framlingham Castle	Framlingham	1
+Craigievar Castle	Craigievar	1
+Scarborough Castle	Scarborough Castle site|Scarborough	1
+Palace of the Kings of Navarre of Olite	Castle of Olite|Royal Palace of Olite	8
+Zolochiv Castle	Zolochiv	7
+Château de Châteaudun	Châteaudun	4
+Loevestein Castle	Castle Loevestein|Loevestein	26
+Tattershall Castle	Tattershall	1
+Limassol Castle	Limassol
+Voruta
+Belfast Castle	Belfast Castle, Antrim Road Belfast|Belfast	1
+Dinefwr Castle	Dynevor Castle|Castell Dinefwr|Old Dynevor Castle|Dinefwr	1
+Chepstow Castle	Castell Cas-gwent|Chepstow	1
+Lampron	Lambron|Les Embruns|Namrun|Tamrun	14
+Pieskowa Skała		10
+Qasr al-Azraq	Qasr Azraq
+Turaida Castle	Turaida	22
+Norwich Castle	Norwich Castle Museum and Art Gallery|Norwich	1
+Balga	Balga castle
+Hagi Castle	Hagi	2
+Shimabara Castle	Shimabara	2
+Château de Quéribus	Quéribus	4
+Gvozdansko Castle	Gvozdansko	20
+Zakimi Castle	Zakimi	2
+Bolingbroke Castle	Bolingbroke	1
+Vastseliina Castle	Vastseliina
+Qal'eh Dokhtar		16
+Grabštejn		6
+Peveril Castle	Castleton Castle|Peak Castle|Peveril	1
+Kyburg	Schloss Kyburg|Kyburg Castle	17
+Launceston Castle	Launceston Castle Keep and Attached Buildings|Launceston Castle motte, bailey and shell keep|Launceston	1
+Blair Castle	Blair	1
+Kórnik Castle	Kórnik	10
+Bauska Castle	Bauska	22
+Frangokastello	Frangokastello Fortress	18
+Gutenberg Castle	Gutenberg
+Kost Castle	Kost	6
+Medvedgrad		20
+Orlík Castle	Orlík	6
+Albrechtsburg	Albrechtsburg Castle|Schloss Albrechtsburg	3
+Pfalzgrafenstein Castle	Pfalz|Pfalzgrafenstein	3
+Sofiero Palace	Sofiero Castle	13
+Brougham Castle	Brougham Roman fort and Brougham Castle|Brougham	1
+Château de Caen	Castle of Caen|Caen	4
+Cahir Castle	Cahir	15
+Aggstein Castle	Burgruine Aggstein|Aggstein	9
+Braemar Castle	Braemar Castle, Braemar|Braemar	1
+Pevensey Castle	Anderida Castle|Pevensey	1
+Zbarazh Castle	Zbarazh	7
+La Mota Castle	Castle of La Mota|La Mota	8
+Castello Ursino	Castello Ursino (Catania)	5
+Bohus Fortress	Bohus fästning	13
+Montjuïc Castle	Castell de Montjuïc|Montjuïc fortress|Montjuïc	8
+Uppsala Castle	Uppsala slott|Uppsala	13
+Château de Commarque	Commarque	4
+Tyrol Castle	Castel Tirolo|Castle Tirol|Castle Tyrol|Schloss Tirol|Tirol Castle|Tyrol	5
+Sandal Castle	Sandal	1
+Koluvere Castle	Koluvere
+King John's Castle	King John's	15
+Moszna Castle	Moszna	10
+Raglan Castle	Castell Rhaglan|Raglan	1
+Kosava Castle	Kosava
+Knutstorp Castle	Knutstorp	13
+Gola Castle	Gola Dzierżoniowska Castle|Gola	10
+Reccopolis	Recópolis	8
+Herat Citadel
+Castell Coch		1
+Scone Palace		1
+Dunluce Castle	Dunluce	1
+Château de Roquetaillade	Roquetaillade	4
+Ostrožac Castle	Ostrožac	25
+Tmogvi
+The Castle, Newcastle	Newcastle upon Tyne Castle	1
+Powis Castle	Powys Castle|Powis	1
+Château du Plessis-Bourré		4
+Nimrod Castle	Nimrod Fortress|Nimrod	12
+Holt Castle	Castrum Leonis|Chastellion|Holt	1
+Conisbrough Castle	Conisburgh Castle|Conisbrough	1
+Othello Castle	Famagusta castle|Othello
+Alcázar of Jerez de la Frontera	Castillo de Jerez de la Frontera|Alcázar de Jerez de la Frontera	8
+Beckov Castle	Beckov	11
+Toron
+Ogrodzieniec Castle	Castle in Ogrodzieniec|Ogrodzieniec	10
+Nakagusuku Castle	Nakagusuku	2
+Rudkhan Castle	Roodkhan Castle|Rudkhan	16
+Fénis Castle	Fénis	5
+Craigmillar Castle	Caisteal Chreag a' Mhaoil Àird|Caisteal Chreag a' Mhuilleir|Craigmillar	1
+Altenburg Abbey	Benediktinerkloster Altenburg	9
+Santa Bàrbara Castle	Santa Bàrbara	8
+Lenzburg Castle	Lenzburg	17
+Křivoklát Castle	Křivoklát	6
+Laiuse Castle	Laiuse fortress ruins|Laiuse
+Ashford Castle	Ashford Castle, County Mayo|Ashford	15
+Kremenets Castle	Kremenets	7
+Landskron Castle	Landskron|Burg Landskron	9
+Ashtown Castle	Ashtown	15
+Riegersburg Castle	Riegersburg	9
+Halton Castle	Halton	1
+Dolwyddelan Castle	Castell Dolwyddelan|Dolwyddelan	1
+Dunster Castle	Motte and bailey at Dunster Castle|Dunster	1
+Lancaster Castle	Castle Lancaster|Castle of Lancaster|John O’ Gaunt’s Castle|Lancaster	1
+Castelvecchio		5
+Rheinfels Castle	Rheinfels	3
+Fredriksten
+Birr Castle	Birr	15
+Castle of Mey	Barrogill Castle|The Castle and Gardens of Mey	1
+Blackness Castle	Blackness	1
+Herstmonceux Castle	Herstmonceux Manor|Herst of the Monceux|Herstmonceux	1
+Dubno Castle	Dubno	7
+Biržai Castle	Biržai
+Prizren Fortress	Museum of the Fortress of Prizren|Fortress of Prizren
+Letohrádek Hvězda		6
+Lindisfarne Castle	Lindisfarne	1
+Baghaberd
+Petrelë Castle	Petrelë Fortress|Petrelë
+Kodak fortress		7
+Trim Castle	Trim	15
+Castle of Almourol		21
+Bobolice Castle	Bobolice	10
+Berkeley Castle	Berkeley	1
+Castle of the Pico	Castle of Mirandola|Castle Pico|Pico Castle|Castle of Pico	5
+Bash Tapia Castle	Bash Tapia
+Eilean Donan Castle	Castle Donan|Eilean Donan	1
+Goodrich Castle	Goodrich	1
+Château de Troussay	Troussay	4
+Matsumae Castle	Fukuyama Castle|Matsumae	2
+Imabari Castle	Imabari	2
+Kubota Castle	Akita Castle|Kubota	2
+Strečno Castle	Strečno	11
+Bouillon Castle	Bouillon	24
+Imperial Palace of Goslar		3
+Yoros Castle	Yoros	14
+Katsuren Castle	Katsuren	2
+Akita Castle	Akita Fort|Akita	2
+Ichijōdani Asakura Family Historic Ruins	Ichijodani|Ichijōdani Asakura Clan Ruins|Ichijōdani Castle	2
+Château de Lunéville	Lunéville	4
+Castle of Sümeg	Sümeg Castle
+Ducal Castle, Szczecin	Ducal Castle	10
+Stahleck Castle	Stahleck	3
+Palmyra Castle	Fakhr-al-Din al-Maani Castle|Palmyra	12
+Buonconsiglio Castle	Buonconsiglio	5
+Nitra Castle	Nitra	11
+Castillo San Felipe de Barajas	Castle San Felipe de Barajas|Castillo de San Felipe de Barajas
+Laxenburg castles	Schloss Laxenburg|Schlösser von Laxenburg	9
+Marburger Schloss	Marburg Landgrave's Castle|Marburg Castle	3
+Aarburg Castle	Schloss und Festung|Aarburg	17
+Bolton Castle	Bolton	1
+New Grodno Castle	New Hrodna Castle|New Grodno
+Grodziec Castle	Grodziec Burghof|Grodziec	10
+Chojnik Castle	Chojnik	10
+Trausnitz Castle	Trausnitz	3
+Gruyères Castle	Château de Gruyères|Castle of the counts of Gruyères|Gruyères	17
+Plassenburg		3
+Burg Lockenhaus	Lockenhaus Castle|Lockenhaus	9
+Beersel Castle	Beersel	24
+Muness Castle	Muness	1
+Zvíkov Castle	Zvíkov	6
+Donnington Castle	Donnington	1
+Šariš Castle	Šariš	11
+Château de Gien	Gien	4
+Château du Rivau		4
+Veveří Castle	Veveří	6
+Château de Vêves	Castle of Veves|Vêves	24
+Kildrummy Castle	Kildrummy	1
+Criccieth Castle	Castell Cricieth|Cricieth Castle|Criccieth	1
+Hedingham Castle	Hedingham	1
+Fort Bard	Bard Fort	5
+Atalaya Castle	Atalaya	8
+Castle of San Servando	Castillo de San Servando	8
+Royal Palace of La Almudaina		8
+Ross Castle	Ross	15
+Duart Castle	Duart Castle, Mull|Duart	1
+Deal Castle	Artillery castle at Deal|Deal	1
+Qasr Ibn Wardan		12
+Crathes Castle	Crathes	1
+Middleham Castle	Middleham	1
+Malahide Castle	Malahide	15
+Raby Castle	Raby	1
+Brzeg Castle	Zamek Piastów Śląskich w Brzegu|Brzeg	10
+Château de Falaise	Falaise	4
+Ľubovňa Castle	Ľubovňa	11
+Kidwelly Castle	Castell Cydweli|Kidwelly	1
+Glimmingehus		13
+Ardvreck Castle	Ardvreck	1
+Castle of Óbidos	Castelo de Obidos|Obidos Castle	21
+Duffield Castle, Derbyshire	Duffield Castle	1
+Tenczyn Castle	Tenczyn	10
+Upnor Castle	Artillery castle at Upnor|Upnor	1
+Ioannina Castle	Castle of Ioannina|Ioannina Fortress|Old Fortress of Ioannina|Ioannina	18
+Aoba Castle	Sendai Castle|Aoba	2
+Marugame Castle	Kameyama Park|Marugame	2
+Uwajima Castle	Uwajima	2
+Hirado Castle	Hirado	2
+Iwamura Castle	Iwamura	2
+Hara Castle	Hara	2
+Chillingham Castle	Chillingham	1
+Château de Puilaurens	Puilaurens Castle|Puilaurens	4
+Peyrepertuse		4
+Barnard Castle	Barnard	1
+Katz Castle	Katz	3
+Vischering Castle	Vischering	3
+Platamon Castle	Platamon	18
+Lietava Castle	Lietava	11
+Château de Beauregard, Loire Valley	Beauregard, Loire Valley	4
+Bergenhus Fortress
+Calatrava la Vieja		8
+Moncalieri Castle	Castle of Moncalieri|Moncalieri	5
+Huntly Castle	Huntly	1
+Angelokastro		18
+Sudeley Castle	Sudeley	1
+Chester Castle	Chester	1
+Maus Castle	Maus	3
+Castle of Almodóvar del Río	Castillo (Almodóvar del Río)|Castillo de Almodovar del Rio	8
+New Castle of Manzanares el Real	Castle of los Mendoza|castle of Manzanares el Real	8
+Berwick Castle	Berwick	1
+Čakovec Castle	Čakovec	20
+Canterbury Castle	Canterbury	1
+Laugharne Castle	Laugharne Castle, Market Street|Laugharne	1
+Chlemoutsi	Clermont|Castel Tornese	18
+Rheinstein Castle	Rheinstein	3
+Hermitage Castle	Hermitage	1
+Põltsamaa Castle	Põltsamaa
+Josselin Castle	Josselin	4
+Mamure Castle	Mamure	14
+Celje Castle	Celje	19
+Cardigan Castle	Cardigan	1
+Lviv High Castle	Lviv High	7
+Denbigh Castle and town walls	Denbigh Castle	1
+Château des Milandes		4
+Château de Menthon-Saint-Bernard	Menthon-Saint-Bernard	4
+Round Mardakan Fortress	Round Tower (Mardakan)
+Aberdour Castle	Aberdour	1
+Powderham Castle	Powderham	1
+Pishchalauski Castle	Pischalauski Castle|Pishchalauski
+Olyka Castle	Olyka	7
+Ali Pasha Castle	Ali Pasha Fortress|Vivari Fortress|Ali Pasha
+Falak-ol-Aflak	Falak-ol-Aflak Castle|Qal‘eh-ye Falak ol Aflāk|Shapur Khast Castle|Sepah Castle	16
+Ponte Nomentano		5
+Inverness Castle	Inverness	1
+Shahbulag Castle	Shahbulag
+Castle of St John the Baptist	Castillo de San Juan Bautista	8
+Carreg Cennen Castle	Castell Carreg Cennen|Carreg Cennen	1
+Ventspils Castle	Ventspils	22
+Nový zámok		11
+Zerzevan Castle	Zerzevan	14
+Skipton Castle	Skipton	1
+Akō Castle	Akō	2
+Komine Castle	Shirakawa-Komine Castle|Komine	2
+Tottori Castle	Kyūshōzan Castle|Tottori	2
+Oshi Castle	Oshi-jō|Oshi	2
+Akashi Castle	Akashi	2
+Ōzu Castle	Ōzu	2
+Sunpu Castle	Fuchū Castle|Shizuoka Castle|Sumpu Castle|Sunpu	2
+Toyama Castle	Toyama	2
+Tsuyama Castle	Kakuzan Castle|Tsuyama	2
+Komoro Castle	Kaiko-en|Komoro	2
+Bezděz Castle	Bezděz	6
+Carlow Castle	Carlow	15
+Kilchurn Castle	Kilchurn	1
+Ballyloughan Castle	Ballyloughan	15
+Čabraď Castle	Čabraď	11
+Taga Castle	Site of Tagajō|Taga no ki|Taga-jō|Taga	2
+Meersburg Castle	Alte Burg|Meersburg	3
+Masyaf Castle	Misyaf Castle|Masyaf	12
+Buchlov Castle	Buchlov	6
+Burg Castle	Castle	3
+Château d'Ancy-le-Franc		4
+Lewes Castle	Keep To Lewes Castle|Lewes	1
+Château de Choisy	Choisy	4
+Royal Castle, Poznań		10
+Castle of Diósgyőr
+Chastel Rouge	Qal’at Yahmur	12
+Tarasp Castle	Chastè da Tarasp|Tarasp	17
+Château de Dinan	Dinan	4
+Schloss Ahrensburg	Ahrensburg Castle|Ahrensburg	3
+Sønderborg Castle	Sønderborg Slot|Sønderborg
+Castle of Gormaz		8
+Fortezza of Rethymno		18
+Baranów Sandomierski Castle	Baranów Sandomierski	10
+Larisa	Larisa (Argos)|Larissa Fortress	18
+Château de Murol	Murol Castle|Murol	4
+Bernstein Castle	Burg Bernstein|Bernstein	9
+Mauterndorf Castle	Burg Mauterndorf|Mauterndorf	9
+Moritzburg		3
+Brough Castle	Brough	1
+Peñafiel Castle	Peñafiel	8
+Carew Castle	Carew	1
+Rožmberk Castle	Rosenberg|Rožmberk	6
+Sohail Castle	Castillo Sohail|Suel castle|Sohail	8
+Medzhybizh Fortress		7
+Neuchâtel Castle	Castle of Neuchâtel|Neuchâtel	17
+Castillo de La Calahorra		8
+Hohenbaden Castle	Hohenbaden	3
+Flint Castle	Castell y Fflint|Flint	1
+Sanok Castle	Sanok	10
+Verrès Castle	Verrès	5
+Château de Vitré	Vitré	4
+Cawdor Castle	Cawdor	1
+Manorbier Castle	Manorbier	1
+Appleby Castle	Appleby	1
+Vittskövle Castle	Vittskövle	13
+Larnach Castle	Larnach
+Quadrangular Mardakan Fortress	Quadrangular castle
+Rocha Forte Castle	Castle da Rocha Forte|Rocha Forte	8
+Restormel Castle	Restormel Castle: motte, bailey and shell keep|Restormel	1
+Drum Castle	Drum	1
+Orford Castle	Orford	1
+Llansteffan Castle	Llanstephan Castle|Castell Llansteffan|Llansteffan	1
+Pontefract Castle	Pontefract	1
+Castle of Silves		21
+Steinvikholm Castle	Steinvikholm
+Arad Fort
+Visconti Castle	Castello Visconteo, Pavia|Visconti Castle of Pavia|Visconti	5,17
+Kaninë Castle	Kanina Fortress|Kaninë
+Drumlanrig Castle	Drumlanrig	1
+Château de Fénelon	Fénelon	4
+Kajaani Castle	Kajaanin linna|Kajaneborg|Kajaani
+Tauragė Castle	Taurag Castle|Taurage's Castle|Tauragės pilis|Tauragie Castle|Tauroggen Castle|Taurogi Castle|Taurogy Castle|Tourag Castle|Tovrig Castle
+Torrechiara Castle	Castle of Torrechiara|Torrechiara	5
+Maribor Castle	Maribor	19
+Samobor Castle	Samobor	20
+Abu Qubays, Syria	Abu Qubays	12
+Bolcz Castle	Castle Bolczów|Bolcz	10
+Château de Châlus-Chabrol	Châlus-Chabrol	4
+Château de Clisson	Clisson	4
+Krzyżtopór		10
+Koz Castle	Cursat Castle|Koz Kalesi|Kürşat Castle|Koz	14
+Peckforton Castle	Peckforton	1
+Trakai Peninsula Castle	Trakai Peninsula
+Castle of Zafra		8
+Citadel of Besançon		4
+Richmond Castle	Richmond	1
+Manderley Castle	Ayesha Castle|Victoria Castle|Manderley	15
+Château de Saché	Saché	4
+Castle Rushen
+Bolsover Castle	Bolsover	1
+Aqaba Fortress
+Blagaj Fortress	Blagaj Castle|Old Town of Blagaj|Stjepan-grad	25
+Schengen Castle	Schengen	23
+Castle of Marvão	Castelo de Marvão	21
+Rzeszów Castle	Rzeszów	10
+New Navarino fortress	Niokastro|New Navarino castle	18
+Raka Castle	Arch|Raka	19
+Borthwick Castle	Borthwick	1
+Dirleton Castle	Dirleton Castle, Dovecot|Dirleton	1
+Scalloway Castle	Scalloway	1
+Threave Castle	Threave	1
+Bitchū Matsuyama Castle	Matsuyama Castle|Takahashi castle|Bitchū Matsuyama	2
+Takamatsu Castle	Takamatsu	2
+Wakayama Castle	Wakayama	2
+Iwakuni Castle	Yokoyama Castle|Iwakuni	2
+Yamagata Castle	Yamagata-jō|Ka-jō|Kasumiga-jō|Kichiji-jō|Kichijino-shiro|Yamagata	2
+Kagoshima Castle	Tsurumaru Castle|Kagoshima	2
+Ne Castle	Ne-jō|Nejō Castle	2
+Kadifekale	Pagos	14
+Beaufort Castle, Luxembourg	Beaufort Castle	23
+Hohenstaufen Castle	Hohenstaufen	3
+Bolków Castle	Bolków	10
+Qula
+Citadel of Tripoli	Castle of Saint-Gilles|Castle of Tripoli|Citadel of Raymond de Saint-Gilles|Fortress of Tripoli|Tripoli Citadel|Tripoli Fortress
+Bothwell Castle	Bothwell	1
+Château Pèlerin
+Nassau Castle	Nassau	3
+Banská Bystrica Castle	Banská Bystrica	11
+Norham Castle	Norham	1
+Swords Castle	Swords	15
+Dartmouth Castle	Dartmouth Artillery Castle|Dartmouth	1
+Castell y Bere		1
+Château de Montreuil-Bellay	Montreuil-Bellay	4
+Castle of Biar		8
+Fort Coenraadsburg	Fort St. Jago
+Fort Nassau, Ghana	Nassau Fort|Fort Nassau
+Kokořín Castle	Kokořín	6
+Château de Najac	forteresse de Najac|fortress of Najac|Forteresse Royale de Najac|Najac	4
+Aigle Castle	Aigle	17
+Schattenburg	Schattenburg Museum	9
+Château de Fougères	Castle|Castle of Fougeres|Fougères	4
+Rothesay Castle	Rothesay	1
+Sedan Castle	Chateau de Sedan|Sedan	4
+Střekov Castle	Střekov	6
+Château de Termes	Termes	4
+Mespelbrunn Castle	Schloss Mespelbrunn|Mespelbrunn	3
+St Andrews Castle	St Andrews	1
+Hallwyl Castle	Hallwil|Hallwyl	17
+Duino Castle	Duino	5
+Deganwy Castle	Degannwy Castle|Deganwy	1
+Dunbar Castle	Dunbar	1
+Leap Castle	Leap	15
+Château de Tarascon	King's René castle|René d'Anjou Art Centre|Tarascon	4
+Fort-la-Latte	Castle of the Rock Goyon	4
+Château de Montpoupon	Montpoupon	4
+Burg Teck	Teck	3
+Trifels Castle	Trifels	3
+Bäckaskog Castle	Bäckaskog	13
+Castillo de Vélez-Blanco	Castle of the Marquises of the Vélez	8
+Edzell Castle	Edzell	1
+Hoşap Castle	Hoşap Kalesi|Hoşap	14
+Wallingford Castle	Wallingford	1
+Lost Gardens of Heligan		1
+Zhovkva Castle	Zhovkva	7
+Château de Suscinio	Suscinio	4
+Castle Rising Castle	Castle Rising	1
+Roslin Castle	Rosslyn Castle|Roslin	1
+Château de Puymartin	Puymartin	4
+Walmer Castle	artillery castle at Walmer|Walmer	1
+Grodno Castle	Grodno	10
+Castle of Cardona		8
+Ballindalloch Castle	Ballindalloch	1
+Aydon Castle	Aydon Castle Main Buildings And Courtyard Walls|Aydon	1
+Château d'Annecy		4
+Castell Aberlleiniog		1
+Castle of Bouka	Preveza castle	18
+Pendragon Castle	Pendragon	1
+Château de la Brède	la Brède	4
+Château de Bonaguil	Bonaguil	4
+Srebrenik Castle	Old Srebrenik Fort, the historic site|Srebrenik Fortress|Srebrenik	25
+Castle of Rocca Calascio		5
+Sabayil Castle	Sabayil
+Kyiv Castle	Kyiv	7
+Toruń Castle	Toruń	10
+Cilgerran Castle	Castell Cilgerran|Cilgerran	1
+Château de Flers	Flers	4
+Niedzica Castle	Zamek w Niedzicy|Niedzica	10
+Qal'at Najm		12
+Dunguaire Castle	Dunguaire	15
+Bogenšperk Castle	Bogenšperk	19
+Grosmont Castle	Grosmont Castle Ruins|Grosmont	1
+Al Jalali Fort	Fort Al Jalali
+Devizes Castle	Devizes	1
+Atashgah Castle	Atashgah Site|Atashgah	16
+Ballymoon Castle	Ballymoon	15
+Clervaux Castle	Clervaux	23
+Sandomierz Castle	Sandomierz	10
+Jaunpils Castle	Jaunpils	22
+Nakhal Fort
+Yarmouth Castle	Yarmouth	1
+Otočec Castle	Otočec	19
+Glamoč Fortress		25
+Melbourne Castle	Melbourne	1
+Nizwa Fort
+Old Navarino castle	Old Pylos castle	18
+Smailholm Tower		1
+Morioka Castle	Kozukata Castle|Morioka	2
+Funai Castle	Niage Castle|Oita Castle|Funai	2
+Chihaya Castle	Chihaya	2
+Takeda Castle	Takeda	2
+Kasugayama Castle	Kasugayama	2
+Iga Ueno Castle	Ueno Castle|Iga Ueno	2
+Odani Castle	Odani	2
+Alcazaba of Mérida		8
+Kakegawa Castle	Kakegawa	2
+Bytów Castle	Bytów	10
+Klaipėda Castle	Klaipėda
+Fyvie Castle	National Trust for Scotland, Fyvie Castle|Fyvie	1
+Château de Puivert	Puivert	4
+Cetin Castle	Cetin	20
+Qalat, Naqadeh	Qalat	16
+Mirów Castle	Mirów	10
+Susedgrad	Susedgrad (Záhřeb, Chorvatsko)|Susedgrad Fortress	20
+Dürnstein Castle	Dürnstein castle ruins|Burgruine Dürnstein|Dürnstein	9
+Châteaux de Lastours	Lastours	4
+Sparrenberg Castle	Sparrenberg	3
+Landštejn Castle	Landštejn	6
+Houska Castle	Houska	6
+Mikulov Castle	Mikulov	6
+Rydboholm Castle	Rydboholm	13
+Castello Aragonese		5
+Wettin Castle	Wettin	3
+Burgdorf Castle	Burgdorf	17
+Castle of Elvas	Castelo de Elvas	21
+Turňa Castle	Turňa	11
+Carmine Castle	Carmine	5
+Muráň Castle	Muráň	11
+Dunollie Castle	Dunollie	1
+Armadale Castle	Armadale Castle, Skye|Armadale	1
+Panemunė Castle	Panemunė
+Château du Lude		4
+Spøttrup Castle	Spøttrup Borg|Spøttrup
+Burg Seebenstein	Seebenstein	9
+Castle Cornet	Castle Rock|Cornet Rock
+Brodie Castle	Brodie	1
+Borgeby Castle	Borgeby	13
+Redwood Castle	Redwood	15
+Palace of the Kings of Majorca		4
+Thun Castle	Thun	17
+Rosenburg	Rosenburg Castle|Schloss Rosenburg	9
+Château de Langoiran	Castle of Langoiran|Langoiran	4
+Burg Hardegg	Hardegg (hrad)|Hardegg Castle|Hardegg	9
+Fürsteneck Castle	Burg Fürsteneck|Fürsteneck	3
+Eternal Golden Castle	Erhkunshen Fort|Erkunshen Fortress|Eternal Golden Fort|It-tāi-kim-siânn|itsai chincheng|Jī-khun-sin Fort|Okusaikinjō|Uhrkuenshen Battery|Yizhai Jincheng
+Broughty Castle	Broughty Castle Museum|Broughty	1
+Arolsen Castle	Arolsen	3
+Anholt Castle	Anholt	3
+Lochranza Castle	Lochranza	1
+Shrewsbury Castle	Shrewsbury	1
+Lismore Castle	Lismore	15
+Dalhousie Castle	Dalhousie	1
+New Slains Castle	Slains Castle|New Slains Castle Ruins|New Slains Castle, Cruden Bay|New Slains	1
+Castle of Belmonte	Castillo de Belmonte	8,21
+Cuéllar Castle	Cuéllar	8
+Doonagore Castle	Doonagore	15
+Kilkea Castle	Kilkea	15
+Monzón Castle	Monzón	8
+Blatná Castle	Blatná Chateau|Blatná	6
+Elizabeth Castle	Elizabeth
+Castle Fraser		1
+Castle Tioram		1
+Island castle
+Llandovery Castle	Llandovery	1
+SnowCastle of Kemi
+Fortress of Deva	Fortress of Devei
+Siesikai Castle	Siesikai
+Peel Castle	Peel
+Llawhaden Castle	Llawhaden	1
+Dunscaith Castle	Dùn Scaich|Dun Scaich,castle,Tokavaig|Dùn Sgàthaich|Dun Scaith|Dùn Sgàthach|Dunscaith	1
+Castle of Púbol	Gala Dalí Castle House-Museum	8
+Coity Castle	Castell Coety|Coity	1
+Vufflens Castle	Château de Vufflens|Vufflens	17
+Shmemis	Chmemis Castle	12
+Carmarthen Castle	Carmarthen	1
+Claypotts Castle	Claypotts	1
+Château de Biron	Biron	4
+Ormonde Castle	Ormond Castle|Carrick-on-Suir Castle|Ormonde	15
+Saranta Kolones
+Newcastle Castle, Bridgend	Castell Newydd|Newcastle Bridgend Castle|Newcastle Castle	1
+Kenfig Castle	Castell Cynffig|Kenfig Castle & Medieval Town|Kenfig	1
+Castell Dinas Brân	Castle Dynas Bran	1
+Svirzh Castle	Svirzh	7
+Lyubcha Castle	Lubcha Castle|Lyubcha
+White Castle, Monmouthshire	Llantilio Castle|White Castle	1
+Floors Castle	Floors	1
+Kinbane Castle	Kenbaan Castle|Kinbane	1
+Mokrice Castle	Mokrice	19
+Gołuchów Castle	Gołuchów	10
+Château d'Aguilar		4
+Château d'Azay-le-Ferron		4
+Château de Fougères-sur-Bièvre	Fougères-sur-Bièvre	4
+Ogmore Castle	Castell Ogwr|Ogmore	1
+Poděbrady Castle	Poděbrady	6
+Gerdkuh	Dej-e Gonbadan|Derikunbed|Dez-e Gonbadan|Dezh-e Gonbadan|Diz-i Gunbadan|Gerdkooh|Gerdkuh Castle|Gird Koh|Gird-i-Koh	16
+Château de Montgeoffroy	Montgeoffroy	4
+Rashkan Castle	Rashkan	16
+Château d'Ainay-le-Vieil		4
+Knaresborough Castle	Knaresborough	1
+Noushijan	Noushijan Tappe	16
+Delgatie Castle	Delgaty Castle|Delgatie	1
+Lambsar Castle	Lambesar Castle|Lamasar Castle|Lambasar Castle|Lammasar Castle|Lamsar Castle|Lanbasar Castle|Lembesser Castle|Lemsher Castle|Lomasar Castle	16
+Tong Pass
+Itter Castle	Schloss Itter|Itter	9
+Belsay Castle	Belsay	1
+Dudley Castle	Dudley	1
+Butrón		8
+Ansembourg Castle	Ansembourg	23
+Caludon Castle	Caludon	1
+Pennard Castle	Pennard Castle & Church|Pennard	1
+Shoush Castle	Shush Castle|Shoush	16
+Archbishop's Palace, Nicosia	Archbishop's Palace
+Castle of Santa Catalina	Castillo de Santa Catalina	8
+Pazin Castle	Pazin	20
+Swansea Castle	Swansea	1
+Skenfrith Castle	Skenfrith	1
+Fort Nossa Senhora da Conceição	Fort of Our Lady of the Conception|Hormuz Castle|Qal'eh-ye Porteqaliha|Portuguese Castle	16
+Prudhoe Castle	Prudhoe Castle tower keep castle|Prudhoe	1
+Hastings Castle	Hastings	1
+Rocca Maggiore		5
+Lielstraupe Castle	Lielstraupe	22
+Nowy Sącz Castle	Nowy Sącz	10
+Qalaat al-Madiq	Qal'al al-Mudiq|Qal'at al-Madiq|Qalat el-Mudiq	12
+Doe Castle	Doe	15
+Aughnanure Castle	Aughnanure	15
+Skipness Castle	Skipness	1
+Nihonmatsu Castle	Nihonmatsu	2
+Alcazaba of Badajoz		8
+Kōriyama Castle	Yamato Kōriyama Castle|Kōriyama	2
+Fukuoka Castle	Fukuoka Jou|Fukuoka Jō|Fukuoka	2
+Hamamatsu Castle	Hamamatsu	2
+Okehampton Castle	Okehampton	1
+Berkhamsted Castle	Berkhamsted motte and bailey castle|Berkhamsted	1
+Yoshida-Kōriyama Castle	Kōriyama Castle|Yoshida-Kōriyama	2
+Kanayama Castle	Nitta Kanayama Castle|Ōta Kanayama Castle|Kanayama	2
+Ōgaki Castle	Ōgaki	2
+Saga Castle	Saga-jō|Saga	2
+Kawagoe Castle	Kawagoe	2
+Mito Castle	Mito	2
+Nagashino Castle	Nagashino	2
+Utsunomiya Castle	utsunomiya-jō|Utsunomiya	2
+Nakatsu Castle	Museum of the Okudaira|Nakatsu	2
+Sasayama Castle	Sasayama	2
+Ueda Castle	Matsuo-jō|Ueda	2
+Fukuchiyama Castle	Fukuchiyama	2
+Kishiwada Castle	Kishiwada	2
+Woodcroft Castle	Woodcroft	1
+Farleigh Hungerford Castle	Farley Castle|Farleigh Castle|Farleigh Hungerford	1
+Buckton Castle	Buckeden|Buckton	1
+Valkenburg Castle	Valkenburg	26
+Golub Castle	Golub-Dobrzyń Castle|Golub	10
+Findlater Castle	Findlater	1
+Helfštýn Castle	Helfštýn	6
+Château de Lusignan	Lusignan	4
+Blatnica Castle	Blatnica	11
+Tschanüff Castle	Tschanüff	17
+Alter Hof		3
+Vordingborg Castle	Vordingborg Slotsruin|Vordingborg
+Al-Rahba	Qalʿat ar-Rahba	12
+Migdal Afek
+Qasr Tuba
+Qalat, Piranshahr	Qalat	16
+Qalat, Mahabad	Qalat	16
+Tourbillon Castle	Château de Tourbillon|Tourbillon	17
+Sawayama Castle	Sawayama	2
+Chastel Blanc	Burj Safita	12
+Stafford Castle	Stafford Castle (Remains)|Stafford	1
+Agliè Castle	Agliè	5
+Dinas Emrys	Cwm-Yr-Ala	1
+Bourzey castle		12
+Švihov Castle	Švihov	6
+Hrubý Rohozec Castle	Hrubý Rohozec	6
+Reuland Castle	Reuland	24
+Lahneck Castle	Lahneck	3
+Burg Freundsberg	Freundsberg	9
+Schallaburg Castle	Schallaburg	9
+Lympne Castle	Lympne	1
+Nunney Castle	Nunney	1
+Castle of Castelgrande	Castelgrande	17
+Lemberk Castle	Lemberk	6
+Enniskillen Castle	Enniskillen	1
+Karlsburg Castle	Karlsburg	3
+Altenburg	Burg	3
+Wildenstein Castle	Wildenstein	3,17
+Château de Gisors	Gisors	4
+Güssing Castle	Burg Güssing|Güssing	9
+Laufen Castle	Laufen	17
+Saint-Maire Castle	Chateau Saint-Maire|Saint-Maire	17
+Nagahama Castle	Hō Park|Nagahama	2
+Balvenie Castle	Balvenie	1
+Burg Bruck	Schloss Bruck|Bruck	9
+Giebichenstein Castle	Giebichenstein	3
+Hertford Castle	Hertford	1
+Caldicot Castle	Caldicot Castle (unoccupied parts)|Caldicot	1
+Camber Castle	Winchelsea Castle|Camber	1
+Berry Pomeroy Castle	Berry Pomeroy	1
+Lissingen Castle	Lissingen	3
+Alsnö hus		13
+Bonțida Bánffy Castle	Bonțida Bánffy
+Bosjökloster		13
+Evenburg		3
+Château de Nemours	Nemours	4
+Norviliškės Castle	Norviliškės Manor|Norviliškės
+Valdštejn Castle	Valdštejn	6
+Donnafugata Castle	Castello di Donnafugata|Donnafugata	5
+Ammersoyen Castle	Kasteel Ammersoyen|Ammersoyen	26
+Xativa Castle	Castillo de Xàtiva|Castle of Xativa|Xativa	8
+St. Philip's Castle	St. Philip's	8
+Castle Menzies		1
+Château de Châteauneuf	Châteauneuf	4
+St Donat's Castle	St Donat's	1
+Forte Spagnolo, L'Aquila	L'Aquila Castle (L'Aquila, Italy)|Spanish Fort. L'Aquila|Forte Spagnolo	5
+Genovevaburg		3
+Southsea Castle	Chaderton Castle|Southsea	1
+Roman Theatre	Teatro Romano|Roman Theatre of Cádiz	8
+Portland Castle	Portland	1
+Château de Combourg	Castle of Combourg|Combourg	4
+Château de Montrichard	Montrichard	4
+Château de Billy	Billy	4
+Castle of Lorca	Fortaleza del Sol|Castillo de Lorca	8
+Noltland Castle	Noltland	1
+Fort Goede Hoop, Ghana	Fort Good Hope|De Goede Hoop|Fort Goede Hoop
+Château des Baux		4
+Kruševac Fortress
+Airth Castle	Airth	1
+Fort de Joux	Chateau de Joux	4
+Jabrin
+Fortress of Justinian	Tirana Fortress|Justinian Fortress|Kalaja e Tiranës
+Darłowo Castle	Castle of the Pomeranian Dukes in Darłowo|Rügenwalde Castle|Darłowo	10
+Candleston Castle	Candlestone Castle|Castell Candleston|Candleston	1
+Svartholm fortress
+Snežnik Castle	Snežnik	19
+Brežice Castle	Brežice	19
+Borač	New Borač|Borač Castle	25
+Khornabuji Castle	Khornabuji
+Neidpath Castle	Neidpath	1
+Barnwell Castle	Barnwell	1
+Brest Castle	Brest
+Castle Campbell		1
+St Fagans Castle	Castell Sain Ffagan|St Fagans	1
+Halshany Castle	Halshany
+Hadleigh Castle	Hadleigh	1
+Mains Castle	Mains Castle, Caird Park, Dundee|Mains	1
+Château de Belcastel	Belcastel	4
+Bock		23
+Duffus Castle	Duffus	1
+Montgomery Castle	Castell Trefaldwyn|Montgomery	1
+Łęczyca Castle	Łęczyca	10
+Chęciny Castle	Chęciny	10
+Legnica Castle	Piast Castle (Legnica)|Legnica	10
+Altena Castle	Altena	3
+Château d'Arques		4
+Bourscheid Castle	Bourscheid	23
+Bítov Castle	Bítov	6
+Larochette Castle	Larochette	23
+Taymouth Castle	Taymouth	1
+Araklovon Castle	Araklovon	18
+Sigulda Medieval Castle	Sigulda Medieval	22
+Gradačac Castle	Gradačac Fortress|Gradačac	25
+Oxwich Castle	Castell Oxwich|Oxwich	1
+Tematín	Tematín (hrad)	11
+Mont Orgueil	Gorey Castle
+Ludza Castle	Ludza medieval castle|Ludza	22
+Velenje Castle	Velenje	19
+Cocentaina Castle	Castillo de Cocentaina|Cocentaina	8
+Bodelwyddan Castle	Bodelwyddan	1
+Dornoch Castle	Dornoch, Castle Street, Bishops' Palace|Dornoch	1
+Featherstone Castle	Featherstone	1
+Fire Temple of Isfahan	Atashgah|Isfahan Fire Temple|Marabin Fortress|Marbin Fortress	16
+Carteia		8
+Auckland Castle	Bishop's Castle|Bishop's Palace|Auckland Palace|Auckland	1
+Bothal Castle	Bothal	1
+Trsat Castle	Trsat	20
+Ängsö Castle	Ängsö slott|Engsö slott|Ängsö	13
+Cambridge Castle	Cambridge Castle mound|Cambridge	1
+Dalkeith Palace	Dalkeith House	1
+Whittington Castle	Whittington	1
+St Mawes Castle	St Mawes	1
+Kuusisto Castle	Bishop's Castle in Kuusisto|Kuusisto
+Brandenbourg Castle	Brandenbourg	23
+Wolvesey Castle	Wolvesey	1
+Bilhorod Kyivskyi	Belgorod Kievsky	7
+Castle of Burgos		8
+Dinaburga Castle	Dinaburga	22
+Tynemouth Priory and Castle	Tynemouth Castle|Tynemouth Priory|Tynemouth Castle and Priory|Tynemouth Priory and	1
+Stokesay Castle	Stokesay	1
+Shahdiz	Dezkuh|Dizkuh|Shahdez|Shahdez Castle (Isfahan)|Shahdiz Castle	16
+Assos Castle	Assos castle, Cephallonia|Assos Fortress|Assos	18
+Wardour Castle	Old Wardour Castle|Wardour	1
+Castle of Mytilene	Mytilene Castle	18
+Scaligero Castle	Scaligero	5
+Donegal Castle	Donegal	15
+Ivrea Castle	Ivrea	5
+Kirby Muxloe Castle	Kirby Castle|Kirby Muxloe	1
+Roxburgh Castle	Roxburgh	1
+Zvornik Fortress		25
+Brownsea Castle	Brownsea	1
+Gniew Castle	Gniew	10
+Naryn Castle, Meybod	Narenj Castle (Meybod)|Narin Qal'eh of Meybod|Narin Castle (Meybod)	16
+Oystermouth Castle	Oystermouth	1
+Muncaster Castle	Muncaster Castle & Gardens|Muncaster	1
+Odiham Castle	Odiham	1
+Ptuj Castle	Ptuj	19
+Bungay Castle	Castle Remains|Bungay	1
+Crookston Castle	Crookston	1
+Ackergill Tower		1
+Mizuki Castle	Mizuki	2
+Fukui Castle	Fukui	2
+Bramber Castle	Bramber Castle Ruins|Bramber	1
+Takatō Castle	Takatō	2
+Leicester Castle	Leicester	1
+Sunomata Castle	Sunomata Ichiya Castle|Sunomata One Night Castle|Sunomata	2
+Gassantoda Castle	Gassan Castle|Gassan Toda Castle|Toda Castle|Gassantoda	2
+Fukuyama Castle	Hisamatsu Castle|Iyō Castle|Fukuyama	2
+Ōno Castle	Echizen Ōno Castle|Ōno	2
+Tsuwano Castle	Sanbonmatsu Castle|Tsuwano-jō|Tsuwano	2
+Maizuru Castle Park	Kōfu Castle|Maizuru Castle	2
+Minowa Castle	Minowa	2
+Tokushima Castle	Tokushima-jō|Tokushima	2
+Takashima Castle	Suwa-Takashima Castle|Takashima	2
+Matsushiro Castle	Kaizu Castle|Matsushiro	2
+Yonezawa Castle	Yonezawa	2
+Hachigata Castle	Hachigata	2
+Kannonji Castle	Kannonji	2
+Ford Castle	Ford	1
+Lumley Castle	Lumley Castle Hotel|Lumley	1
+Nevytske Castle	Nevytsky Castle|Nevytske	7
+Khust Castle	Castle Khust|Khust	7
+Kalø Castle	Kalø Slotsruin|Kalø
+Fiľakovo Castle	Fiľakovo	11
+Burgruine Rauhenstein		9
+Žovnek Castle	Žovnek	19
+Arsameia on the Nymphaeus	Eski Kale|Arsemia|Arsameia on the Nymphaios|Arsameia	14
+Palatinate-Mosbach-Neumarkt
+Chastelet	Ateret Fortress	12
+Castel National Park	Castel National Site
+Višegrad
+Walden Castle	Saffron Walden Castle|Walden	1
+Absalon's Castle	Absalons Borg|Absalon's
+Kendal Castle	Kendal	1
+Glenbuchat Castle	Glenbucket Castle|Glenbuchat	1
+Esch-sur-Sûre Castle	Esch-sur-Sûre	23
+Jurakudai	Juraku-dai|Juraku-tei|Jurakutei	2
+Compton Castle	Compton Manor|Castle Compton|Compton	1
+Falkenstein Castle	Falkenstein	3,9
+Wittelsbach Castle	Burg Wittelsbach|Wittelsbach	3
+Euryalus fortress	Castello Eurialo	5
+Howth Castle	Howth	15
+Trachselwald Castle	Trachselwald	17
+Sausenburg Castle	Sausenburg	3
+Tyresö Palace	Tyresö Castle|Tyresö slott	13
+Lembeck Castle	Schloss Lembeck|Lembeck	3
+Teleborg Castle	Teleborg	13
+Savoy Castle, Gressoney-Saint-Jean	Savoy Castle	5
+Lucera Castle	Lucera	5
+Dachau Palace		3
+Gutenfels Castle	Gutenfels	3
+Château de Montgilbert	Montgilbert	4
+Nürburg Castle	Nürburg	3
+Saltwood Castle	Saltwood Castle (uninhabited portions)|Saltwood	1
+Runkelstein Castle	Castle Runkelstein|Runkelstein	5
+Drisht Castle	Drisht
+Castle of Capdepera	Capdepera Castle	8
+Peralada Castle	Castell de Peralada|Castillo de Perelada|Peralada	8
+Castelli di Cannero		5
+Château d'Anjony		4
+Bråborg Castle	Bråborg	13
+Novo Brdo Fortress	Novo Brdo|Fortress (Novo Brdo)
+Château de Saint-Ulrich	Saint-Ulrich	4
+Liebenstein Castle	Liebenstein Castle (Rhine)|Liebenstein	3
+Nyborg Slot	Nyborg Castle
+Burg Plankenstein	Plankenstein Castle|Plankenstein	9
+Château de Guirbaden	Guirbaden	4
+Hollenfels Castle	Hollenfels	23
+Metternich Castle	Metternich	3
+Oberhofen Castle	Oberhofen	17
+Doorwerth Castle	Kasteel Doorwerth|Doorwerth	26
+Schloss Straßburg	Straßburg	9
+Yverdon-les-Bains Castle	Yverdon-les-Bains	17
+Hohenklingen Castle	Hohenklingen	17
+Duntrune Castle	Duntroon Castle|Duntrune	1
+Sooneck Castle	Sooneck	3
+Hochburg		3
+Moyland Castle	Castle Moyland|Kasteel Moyland|Schloss Moyland|Slot Moyland|Moyland	3
+Bottmingen Castle	Bottmingen	17
+Baynard's Castle	Baynard's	1
+Salzburg Residenz	Residenz Salzburg|Salzburger Residenz	9
+Borbeck Castle	Schloss Borbeck|Borbeck	3
+Sokolac	Sokolac Castle	20,25
+Sizergh	Sizergh Castle and Garden|Sizergh Castle	1
+Gliwice Castle	Gliwice	10
+Duns Castle	Duns	1
+Rötteln Castle	Rötteln	3
+Schönburg		3
+Castillo de Salobreña	Alcazaba|Alcazaba, Salobreña	8
+Durrës Castle	Durrës
+Kingswear Castle	Kingswear	1
+Castle of Leiria	Leiria Castle	21
+Château de Montaner	Montaner	4
+Penrith Castle	Penrith	1
+Château de Fleckenstein	Chateau du Fleckenstein|Fleckenstein	4
+Castello Orsini-Odescalchi		5
+Castle of Molina de Aragón	Molina de Aragón Castle	8
+Maltesholm Castle	Maltesholm	13
+Hazmburk		6
+Sargans Castle	Sargans	17
+Earl's Palace, Birsay	Earl's Palace	1
+Saint-Pierre Castle	Saint-Pierre	5
+Ruperra Castle	Rhiwperra|Rhiwperra Castle|Ruperra	1
+Tomar Castle	Castelo de Tomar|Tomar	21
+Khadjibey
+Culcreuch Castle	Culcreuch	1
+Methven Castle	Methven	1
+Rouen Castle	Rouen	4
+Berezhany Castle	Berezhany	7
+Koznik
+Château des ducs de Savoie	Chambéry|Château de Chambéry	4
+Tønsberg Fortress
+Libohovë Castle	Libohovë Fortress|Libohovë
+Melgund Castle	Melgund	1
+Castello dell'Imperatore		5
+Aizkraukle Castle	Aizkraukle	22
+Sarvandikar	Servantikar	14
+Kamieniec Ząbkowicki Palace	Pałac Marianny Orańskiej|Zamek w Kamieńcu Ząbkowickim	10
+Château de Meillant	Meillant	4
+Spiez Castle	Spiez	17
+Werdenberg Castle	Werdenberg	17
+Medieval Louvre Castle	Louvre Castle|Medieval Louvre	4
+Zrin Castle	Zrin (hrad)|Zrin	20
+Fortress of Doboj	Doboj Fortress	25
+Branik Castle	Branik	19
+Gwydir Castle	Gwydir	1
+Kieselstein Castle	Kieselstein	19
+Kayan Berd
+Schönborn Palace	Schoenborn Palace	7
+Krimulda Castle	Krimulda	22
+Kwidzyn Castle	Kwidzyn	10
+Olsztyn Castle	Olsztyn	10
+Gardiki Castle, Corfu		18
+Dryslwyn Castle	Castell Dryslwyn|Dryslwyn	1
+Gosford Castle	Gosford	1
+Pouancé Castle	Castle of Pouance|Pouancé	4
+Solidor Tower		4
+Château fort de Lourdes		4
+Castle of the Bishops of Sigüenza	Parador de Siguenza|Castle of Sigüenza	8
+Abergavenny Castle	Abergavenny	1
+Newcastle Emlyn Castle	Newcastle Emlyn	1
+Gorzanów Castle	Gorzanów	10
+Jawor Castle	Jawor	10
+Karatsu Castle	Karatsu	2
+Château de Bussy-Rabutin	Bussy-Rabutin	4
+Markree Castle	Markree	15
+Corgarff Castle	Corgarff	1
+Fort Apollonia
+Ruthin Castle	Ruthin	1
+Bužim Fort	Bužim Castle	25
+Rocca Paolina	Paolina Fort	5
+Broughton Castle	Broughton Castle and attached walls|Broughton	1
+Château de Montaigne	Montaigne	4
+Sib and Suran Castle	Sib Castle|Sib and Suran	16
+Qahqaheh Castle	Qahqaheh	16
+Castle of San Cristóbal	Castillo de San Cristobal	8
+Linköping Castle	Linköpings slott|Linköping	13
+Penrhyn Castle	Penrhyn	1
+Loughor Castle	Loughor	1
+Lydford Castle	Lydford	1
+Calatrava la Nueva		8
+Alūksne Castle	Alūksne	22
+Château d'Ancenis		4
+Drummond Castle	Drummond Castle, Mansion|Drummond Castle, Perthshire|Drummond	1
+Pomoriany Castle	Pomoriany	7
+Dundaga Castle	Dundaga	22
+Lidzbark Castle	Castle of Warmian Bishops in Lidzbark Warmiński|Lidzbark	10
+Cefnllys Castle	Castle Bank|Cefnllys|Dinieithon|Castell Glan Iethon, Castle Bank|Cefnllys Castles	1
+Carn Brea Castle	Carn Brea	1
+Affeton Castle	Affeton	1
+Requesens Castle	Requesens	8
+Bridgnorth Castle	Bridgnorth	1
+Huis te Ruurlo	Huize Ruurlo|Kasteel Ruurlo|Kasteel Huize Ruurlo	26
+Castle of Bragança	Bragança Castle|Castelo de Bragança	21
+Castle of Kars		14
+Castle of Tarifa	Castillo de Guzmán El Bueno (Tarifa)	8
+Castle of Trebujena	Castillo de Trebujena	8
+Schoenfels Castle	Schoenfels	23
+Spofforth Castle	Spofforth	1
+Dobele Castle	Dobele	22
+Tuczno Castle	Tuczno	10
+Dundrum Castle	Dundrum	1
+Rockingham Castle	Rockingham	1
+Worcester Castle	Worcester	1
+Patras Castle	Patras Fortress|Patras	18
+Rio Castle	Rio	18
+Bzovík Castle	Bzovík (fortified monastery)|Bzovik Monastery|Fortress Bzovík|Bzovík	11
+Castillo de Colomares	Castillo Monumento Colomares	8
+Grobiņa Castle	Grobiņa	22
+Vyshnivets Palace		7
+Blackrock Castle	Blackrock	15
+Edlingham Castle	Edlingham	1
+Castle of Paderne		21
+Castle of the Calatravos	Castle Calatravo|Castle of Alcañiz|Parador de Alcañiz	8
+Old Castle in Żywiec	Stary Zamek w Żywcu	10
+Castillo de Santa Catalina	Castle of Santa Catalina	8
+Lierna Castle	Castle Theodelinda|Castello della Regina Teodolinda|Lierna	5
+Talmberk Castle	Talmberg Castle|Talmberk	6
+Jalali Castle	Jalali	16
+Maymun-Diz	Maymun Dij|Maymun Dizh|Maymundiz|Meimoon Dej|Meimoon Dezh|Meimundiz	16
+Gulustan Fortress	Gulustan Castle
+Castello di Vezio	Vezio Castle	5
+Sycharth	Sycharth Mound and Bailey Castle|Sycharth Castle	1
+Tonbridge Castle	Tonbridge	1
+Rēzekne Castle	Rēzekne	22
+Kellie Castle	Kellie	1
+Naworth Castle	Naworth	1
+Kliczków Castle	Kliczków	10
+Forte di San Leo	Fortress of San Leo	5
+Neath Castle	Neath	1
+Tykocin Castle	Castle of Augustus II|Tykocin	10
+Castle of Alcalá de los Gazules	Castillo (Alcalá de los Gazules)	8
+Castillo de Lerés		8
+Castle of Matrera	Castillo de Matrera	8
+Château d'Anvaing	Château de Lannoy|Anvaing Castle	24
+Newport Castle	Newport	1
+Morpeth Castle	Morpeth	1
+Penrice Castle	Penrice Castle (ruins)|Penrice	1
+Picton Castle	Picton Castle & Woodland Gardens|Picton	1
+Rougemont Castle	Rougemont	1
+Pickering Castle	Pickering	1
+Penningby Castle	Penningby slott|Penningby	13
+Thirlestane Castle	Thirlestane	1
+Ripley Castle	Ripley	1
+Athenry Castle	Bermingham's Court|King John's Court|Athenry	15
+Ballinalacken Castle	Ballinalacken	15
+Lauriston Castle	Lauriston Castle, Cramond Road South, Edinburgh|Lauriston	1
+Midhope Castle	Midhope	1
+Elcho Castle	Elcho	1
+Rockfleet Castle	Carrickahowley Castle|Carrigahooly Castle|Rockfleet	15
+Totnes Castle	Totnes	1
+Oakham Castle	Oakham	1
+Ewyas Harold Castle	Ewyas Harold	1
+Tatebayashi Castle	Tatebayashi	2
+Takasaki Castle	Takasaki	2
+Kameyama Castle	Kameyama	2
+Shiroishi Castle	Shiroishi	2
+Shibata Castle	Shibata	2
+Yoshida Castle	Yoshida-jō|Yoshidajō|Yoshida	2
+Oka Castle	Bungo Oka Castle|Bungo-Taketa Castle|Taketa Castle|Oka	2
+Takaoka Castle	Takaoka	2
+Sakura Castle	Sakura	2
+Kuwana Castle	Kuwana	2
+Takada Castle	Takada	2
+Nanao Castle	Nanao	2
+Hachiōji Castle	Hachiōji	2
+Greys Court	Rotherfield Greys Castle|Greys Court; castle wall, towers and well house|Rotherfield Greys Court	1
+Greystoke Castle	Greystoke	1
+Château de Roquefixade	Roquefixade	4
+Rudelsburg		3
+Brederode Castle	Ruins of Brederode|Kasteel van Brederode|Rijksmonument 37110|Castle Brederode|Brederode	26
+Klopp Castle	Klopp	3
+Yılankale		14
+Someries Castle	Someries	1
+Hartlebury Castle	Hartlebury	1
+Akutagawayama Castle	Akutagawasan Castle|Akutagawayama	2
+Purtse Castle	Purtse
+Torre Grossa	Torre Grossa (San Gimignano)	5
+Hawarden Castle	Hawarden Old Castle|Hawarden	1
+Gurre Castle	Gurre Slot|Gurre
+Levice Castle	Levice	11
+Koerich Castle	Koerich	23
+Považský hrad		11
+Zborov Castle	Zborov	11
+Southampton Castle	Southampton	1
+Pogradec Castle	Pogradec Fortress|Pogradec
+Saint Louis Castle	Saint Louis
+Castle Sween	Castle Sweyn|Sween Castle	1
+Dunnideer Castle	Dunnideer|Castle of Dunnideer	1
+Birseck Castle	castle Birseck|Eremitage mit Burgruine Schloss Birseck|Hermitage with Birseck Castle ruins|Birseck	17
+Grandson Castle	Grandson	17
+Stegeborg Castle	Stegeborg	13
+Burg Rappottenstein	Rappottenstein Castle|Burg Rappottenstein (Rakousko)|Rappottenstein	9
+Burgruine Petersberg	Burg Petersberg	9
+Castle of Siklós	Siklós Castle
+Hasištejn Castle	Hasištejn	6
+Hylton Castle	Hylton	1
+Rabí Castle	Rabí	6
+Guildford Castle	Guildford	1
+Glenveagh Castle	Glenveagh	15
+Trauttmansdorff Castle	Trauttmansdorff	5
+Palace Staufeneck	Schloß Staufeneck	3
+Neuburg Castle	Schloss Neuburg|Schloss Neuburg a.d. Donau|Schloss Neuburg (Bayern)|Neuburg	3,17
+Münzenberg Castle	Münzenberg	3
+Burg Heidenreichstein	Heidenreichstein	9
+Lezhë Castle	Lezhë
+Laval Castle	Château de Laval|Laval	4
+Château de Lavardin	Lavardin	4
+Czorsztyn Castle	Czorsztyn	10
+Bewcastle Castle	Bew Castle|Bewcastle	1
+Burg Ottenstein	Ottenstein	9
+Reichenstein Castle	Reichenstein	3,17
+Näs Castle	Näs	13
+Claxton Castle	Claxton	1
+Château de Lichtenberg	Lichtenberg	4
+Heidecksburg		3
+Hörningsholm Castle	Hörningsholm	13
+Stallburg		9
+Burg Schlaining	Schlaining Castle|Schlaining	9
+Krapperup Castle	Krapperup	13
+Likava Castle	Likava	11
+Matsumori Castle	Matsumori	2
+Runder Berg		3
+Burg Greifenstein	Greifenstein Castle|Greifenstein	9
+Fantast	Fantast Castle
+Glenarm Castle	Glenarm	1
+Burg Vichtenstein	Vichtenstein	9
+Dillenburg Castle	Dillenburger Schloss|Dillenburg	3
+Dalaborg		13
+Ethie Castle	Ethie	1
+Winterstein		3
+Castle of Santa Àgueda		8
+Castello di Roccascalegna		5
+Dudhope Castle	Dudhope Castle, Barrack Road, Dundee|Dudhope	1
+Finstergrün Castle	Burg Finstergrün|Finstergrün	9
+Château de Hohbarr	Hohbarr	4
+Kriebstein Castle	Kriebstein Manor|Kriebstein	3
+Frienstein		3
+Okoř Castle	Okoř	6
+Neues Schloss	Neues Schloß Meersburg	3
+Burg Sommeregg	Sommeregg Castle|Sommeregg	9
+Lindholmen Castle	Lindholmen	13
+Kino Castle	Ki-no-jō|Kinojō|Ki Castle|Kino	2
+Château de Mauvezin	Mauvezin	4
+Castle of Barletta	Castello Svevo	5
+Bredevoort Castle	Castle of Bredevoort|Bredevoort	26
+Wolfsburg Castle	Wolfsburg	3
+Sterrenberg Castle	Sterrenberg	3
+Schaumburg Castle, Lower Saxony		3
+Güssenburg Castle	Güssenburg	3
+Hanstein Castle	Hanstein	3
+Montgrí Castle	Montgrí	8
+Newark Castle, Nottinghamshire	Newark Castle	1
+Tešanj Castle	Tešanj	25
+Corby Castle	Corby	1
+Clitheroe Castle	Clitheroe	1
+Barry Castle	Barry	1
+Caergwrle Castle	Hope Castle|Queen's Hope|Castell Caergwrle|Caergwrle	1
+Helfenburk		6
+Old town Đurđevac		20
+Divín Castle	Divin	11
+Morges Castle	Morges	17
+Dimdim Castle	Dim dim Castle|Qalay Dimdim|Dimdim	16
+Kozí hrádek		6
+Sovinec Castle	Sovinec	6
+Castello Piccolomini	castello Berardi-Piccolomini|Piccolomini Castle	5
+Castello di San Giorgio, Mantua	Castello di San Giorgio|Saint George Castle	5
+Sherwana Castle	Sherwana
+Ingelheim Imperial Palace	Imperial Palace Ingelheim	3
+Mingary Castle	Mingarry Castle|Mingary	1
+Castello Caldora	Caldora-Cantelmo Castle	5
+Westport House	Westport House Castle	15
+Parke's Castle	Parke's	15
+Castle of Cola	Castro da Cola	21
+Castle of Santa Maria da Feira		21
+Crom Castle	Crom	1
+Ardfinnan Castle	Ardfinnan	15
+Leamaneh Castle	Leamaneh	15
+Toszek Castle	Toszek	10
+Točník Castle	Točník	6
+Château de Trémazan	Trémazan	4
+Useldange Castle	Useldange	23
+Svaneholm Castle	Svaneholm estate|Svaneholm	13
+Rocchetta Mattei		5
+Ternopil Castle	Ternopil	7
+Turnberry Castle	Turnberry	1
+Sloup Castle	Sloup	6
+Frýdštejn Castle	Frýdštejn	6
+Kilitbahir Castle	Kilitbahir	14
+Ishëm Castle	Ishëm Fortress|Ishëm
+Mersch Castle	Mersch	23
+Stare Selo Castle	Stare Selo	7
+Castello Baradello	Baradello castle	5
+Castello Normanno	Norman fortress of Aci Castello	5
+Aberdeen Castle	Aberdeen	1
+Château d'Osthoffen		4
+Ussel Castle	Ussel	5
+Château de Saint-Malo	Saint Malo Castle|Saint-Malo	4
+Morlais Castle	Castell Morlais|Morlais	1
+Moydrum Castle	Moydrum	15
+Moyry Castle	Moyry	1
+Helmsley Castle	Helmsley	1
+Listowel Castle	Listowel	15
+Dubingiai Castle	Dubingiai
+Hereford Castle	Hereford	1
+Izad-Khast Castle	Izadkhast Castle|Izad-Khast	16
+Zalabiye	Zalabiye, Deir ez-Zor|Zalabiye, Syria	12
+Issogne Castle	Issogne	5
+Arechi Castle	Castle of Arechi|Arechi	5
+Franchimont Castle	Franchimont	24
+Château de Montfort	Montfort	4
+Shemiran Castle	Semiran Castle|Shemiran	16
+Rey Castle	Ray Castle|Rey	16
+Altdahn Castle	Altdahn	3
+Berwartstein Castle	Berwartstein	3
+Narrow Water Castle	Narrow Water	1
+Niesytno Castle	Niesytno	10
+Northampton Castle	Northampton Castle, remains of|Northampton	1
+Bouchout Castle	Bouchout	24
+Tickhill Castle	Tickhill	1
+Château de Villandraut	Villandraut	4
+Château de La Clayette	La Clayette	4
+Sanem Castle	Sanem	23
+Schuttbourg Castle	Schuttbourg	23
+Septfontaines Castle	Septfontaines	23
+Ashby de la Zouch Castle	Ashby de la Zouch	1
+Aspelt Castle	Aspelt	23
+Château de Bellevue	Bellevue	4
+Langley Castle	Langley Castle Hotel|Langley	1
+Rocca dei Rossi	Rossi Castle	5
+Shane's Castle	Edenduffcarrick|Shane's Castle ruins|Shane's	1
+Kostel Castle	Kostel	19
+Château de Keriolet	Keriolet	4
+Copertino Castle	Copertino	5
+Grinzane Cavour Castle	Castle of Grinzane Cavour|Grinzane Cavour	5
+Introd Castle	Castello di Introd|Introd	5
+New Castle	Neues Schloss Baden-Baden|New	3
+Poeke Castle	Poeke	24
+Galarsan-Gorarsan
+Hieraniony Castle	Hieraniony
+Spontin Castle	Spontin	24
+Tolquhon Castle	Tolquhon	1
+Maasi Castle	Maasilinn Castle|Maasi
+Eynsford Castle	Eynsford	1
+Iraj Castle	Ghaleh Iraj|Iraj Citadel|Qaleh Iraj|Iraj	16
+Parekhi		14
+Château de Beynes	Beynes	4
+Przemyśl Castle	Przemyśl	10
+Rufus Castle	Rufus	1
+Rydzyna Castle	Rydzyna	10
+Sandown Castle, Kent	Sandown Castle	1
+Hailes Castle	Hailes	1
+Château des Tourelles		4
+Alcazaba of Antequera	Antequera's Alcazaba	8
+Alsunga Castle	Alsunga	22
+Amberley Castle	Amberley	1
+Batenburg Castle	Batenburg	26
+Neuenstein Castle	Schloss Neuenstein|Neuenstein	3
+Vushtrri Castle	Old Tower|Kalaja e Vushtrrisë|Vojinović Tower|Vushtrri
+Trapessac		14
+Thurland Castle	Thurland	1
+Tiverton Castle	Tiverton Castle (uninhabited buildings)|Tiverton	1
+Tower-palace of Guevara		8
+Dunseverick Castle	Dunseverick	1
+Trematon Castle	Trematon	1
+Gwrych Castle	Gwrych	1
+Castle of Simancas		8
+Taunton Castle	Taunton	1
+Sielecki Castle	Sielecki	10
+Stolzembourg Castle	Stolzembourg	23
+Bargy Castle	Bargy	15
+Brahan Castle	Brahan	1
+Tamworth Castle	Tamworth	1
+Tosterup Castle	Tosterup	13
+Prezë Castle	Prezë Fortress|Prezë
+Cheremi historic site
+Methoni Castle	Methoni	18
+Areimeh Castle	Areima Castle|Areimeh	12
+Castle of San Marcos	Castillo de San Marcos	8
+Castillo de Alcalá la Real	Fortaleza de La Mota|Ciudad de La Mota	8
+Castle of Mertola	Castelo de Mertola	21
+Burgruine Mödling	Castle of Mödling|Burg Mödling	9
+Citadel of Safed	Safed|Safed Fortress
+Bristol Castle	Bristol	1
+Broniszów Castle	Broniszów	10
+Builth Castle	Builth Wells Castle|Builth	1
+Halych Castle	Halych	7
+Pustý hrad		11
+Gloucester Castle	Gloucester	1
+Hasegg Castle	Burg Hasegg|Hasegg	9
+Castle of Peracense		8
+Lipowiec Castle	Lipowiec	10
+Weeting Castle	Weeting	1
+Sokol	Soko|Soko Fort|Soko Fortress|Sokol Fort|Sokol Fortress	20
+Bodzentyn Castle	Bodzentyn	10
+Bowes Castle	Bowes	1
+Vik Castle	Wik Castle|Vik	13
+Torup Castle	Torup	13
+Ewloe Castle	Castell Ewloe|Ewloe	1
+Fa'side Castle	Falside Castle|Fa'side	1
+Farnham Castle	Farnham	1
+Finlaggan	Finlaggan Castle	1
+Castle of Santa Florentina	Castell de Santa Florentina	8
+Daugavgrīva castle	Dünamünde	22
+Castle of Cabrera	Castell de Cabrera	8
+Castle of Campo Maior		21
+Kelburn Castle	Kelburn Castle, Fairlie|Kelburn	1
+Schaaken Castle	Schaaken
+Otmuchów Castle	Otmuchów	10
+Kalepark		14
+Sokograd	Soko Fortress|Sokol Fortress|Soko Grad|Sokol Grad|Sokolgrad|Sokolgrad Fortress|Sokograd Fortress	25
+Witton Castle	Witton	1
+Castle of Vila Viçosa	Castelo de Vila Viçosa	21
+Castillo del Príncipe	Castle del Principe
+Carra Castle, Antrim	Carra Castle	1
+Wigmore Castle	Wigmore	1
+Wilton Castle	Wilton	1
+Caister Castle	Caister	1
+Calshot Castle	Calshot Castle: a 16th century artillery castle|Calshot	1
+Castle of Beja	Castelo de Beja	21
+Margam Castle	Margam	1
+Moreton Corbet Castle	Moreton Corbet	1
+Hay Castle	Hay	1
+Obi Castle	Obi	2
+Kaminoyama Castle	Kaminoyama	2
+Longtown Castle	Longtown castle and town|Longtown	1
+Château de Gizeux	Gizeux	4
+Château de Florac	Florac	4
+Dungarvan Castle	Dungarvan	15
+Embūte Castle	Embūte	22
+Castle of Baugé	Chateau de Bauge	4
+Hutovo Fortress		25
+Al Jahili Fort
+Lambton Castle	Lambton	1
+Château Grimaldi	Castle of Cagnes|Castle of Cagnes-sur-Mer|Grimaldi castle	4
+Jánský Vrch Castle	Jánský Vrch	6
+Maynooth Castle	Maynooth	15
+Pavlovac	New Town|Pavlovac Fortress	25
+Dundas Castle	Dundas Castle, Dovecot|Dundas	1
+Kushima Castle	Omura Castle|Kushima	2
+Ulcinj Castle	Ulcinj Old town|Kalaja|Ulcinj
+Obama Castle	Obama	2
+Pęzino Castle	Pęzino	10
+Knappogue Castle	Knappogue	15
+Wenecja Castle	Wenecji Castle|Wenecja	10
+Tsu Castle	Anotsu Castle|Tsu-jō|Tsu	2
+Harilaq Fortress
+Strzelce Opolskie Castle	Palace in Strzelce Opolskie|Zamek w Strzelcach Opolskich|Strzelce Opolskie	10
+Itami Castle	Arioka Castle|Itami	2
+Izushi Castle	Izushi	2
+Ōtaki Castle	Ōtaki	2
+Gujō Hachiman Castle	Hachiman Castle|Gujō Hachiman	2
+Hitoyoshi Castle	Hitoyoshi	2
+Yamanaka Castle	Yamanaka	2
+Carnasserie Castle	Carnasserie	1
+Castello a Mare		5
+Takatori Castle	Takatori	2
+Sumoto Castle	Sumoto	2
+Oława Castle	Oława Palace|Sobieski's Castle in Oława|Oława	10
+Siewierz Castle	Castle of Bishops in Siewierz|Siewierz	10
+Czersk Castle	Castle of the Masovian Dukes in Czersk|Czersk	10
+Oleśnica Castle	Oleśnica	10
+Tarout Castle	Tarout
+Plavecký Castle	Plavecký hrad|Plavecký	11
+Kašperk Castle	Kašperk	6
+Castle of Chinchilla	Chinchilla|Chinchilla Castle	8
+Castle of La Muela		8
+Castle of Jadraque	castle of El Cid	8
+Castle of Jimena de la Frontera	Castillo (Jimena de la Frontera)	8
+Godesburg		3
+Kurume Castle	Kurume	2
+Castle of Sant'Aniceto	Castle of Santo Niceto	5
+Korzkiew Castle	Korzkiew	10
+Bąkowiec Castle	Bąkowiec	10
+Oświęcim Castle	Oświęcim	10
+Pilica Castle	Pilica	10
+Rabsztyn Castle	Rabsztyn	10
+Slade Castle	Slade	15
+Feraklos Castle	Feraklos	18
+Christchurch Castle	Christchurch	1
+Maebashi Castle	Mayabashi Castle|Maebashi	2
+Morgraig Castle	Castell Morgraig|Morgraig	1
+Barcaldine Castle	Barcaldine	1
+Traquair House		1
+Brekov Castle	Brekov	11
+Çandır Castle	Çandır	14
+Carsluith Castle	Carsluith	1
+Niddry Castle	Niddry	1
+Banchette Castle	Castle of Banchette|Banchette	5
+Netley Castle	Netley	1
+Jasenov Castle	Jasenov	11
+Benton Castle	Benton	1
+Bronllys Castle	Castell Bronllys|Keep at Bronllys Castle|Bronllys	1
+Alloa Tower		1
+Castle of Arta	Arta Castle	18
+Novi Zrin
+Kropfenstein Castle	Kropfenstein	17
+Burgruine Glanegg	Glanegg	9
+Antvorskov	Antvorskov Kloster
+Colliston Castle	Colliston	1
+Alcázar Genil		8
+Ostrovica Castle	Ostrovica|Old Town of Ostrovica|Ostrovica Fort|Ostrovica Old Town|Ostrovica Fortress	25
+Inverlochy Castle	Inverlochy	1
+Wressle Castle	Ruins of Wressle Castle|Wressle	1
+Reszel Castle	Reszel	10
+Earl's Palace, Kirkwall	Kirkwall Earl's Palace	1
+Kellie's Castle	Kellie's
+Sklabiňa Castle	Sklabiňa	11
+Biely Kameň		11
+Šabac Fortress
+Šomoška Castle	Somoskő Castle|Šomoška	11
+Amagasaki Castle	Amagasaki	2
+Murakami Castle	Murakami	2
+Numata Castle	Numata	2
+Bedford Castle	Bedford Castle motte and bailey|Bedford	1
+Silifke Castle	Silifke	14
+Arco Castle	Castello di Arco|Arco	5
+Kronoberg Castle	Kronoberg Castle Ruin|Kronobergs slott|Kronoberg	13
+Burgruine Griffen	Burg Griffen	9
+Ključ Castle	Ključ Fortress|Old Ključ fort|Ključ	25
+Piltene Castle	Piltene	22
+Knepp Castle	Knap Castle|Knepp Castle ruin|The Ruins Of The Medieval Knepp Castle|Knepp	1
+Tsutsujigasaki Castle	Takeda Castle Ruins|Tsutsujigasaki	2
+Palatinate-Mosbach		3
+Mseilha Fort
+Wiston Castle	Wiston	1
+Lichnice Castle	Lichnice	6
+Baconsthorpe Castle	Baconsthorpe	1
+Kiel Castle	Kieler Schloss|Kiel	3
+Château de Pierre Scize	Pierre Scize	4
+Tolštejn Castle	Tollenstein|Tolštejn	6
+Château de Morlanne	Morlanne	4
+Fort de Bertheaume		4
+Ustra	Ustra Fortress
+Egerberk		6
+Clarendon Palace		1
+Burg Wiener Neustadt	Burg in Wiener Neustadt|Wiener Neustadt	9
+La Sarraz Castle	La Sarraz	17
+Burg Perchtoldsdorf	Perchtoldsdorf	9
+Old Castle Lachlan	Lachlan Castle|Old Lachlan Castle	1
+Burg Raabs an der Thaya	Raabs an der Thaya	9
+Angenstein Castle	Angenstein	17
+Château de Condé	Condé	4
+Pyrmont Castle	Pyrmont	3
+Lövstad Castle	Löfstad Castle|Löfstads slott|Lövstad slott|Lövstad	13
+Herzogenburg Monastery	Herzogenburg Priory	9
+Persenbeug Castle	Schloss Persenbeug|Persenbeug	9
+Dankwarderode Castle	Museum Burg Dankwarderode|Dankwarderode|Burg Dankwarderode	3
+Castle Sinclair Girnigoe	Girnigo	1
+Château de Commarin	Commarin	4
+Carrick Castle	Carrick	1
+Château du Landsberg		4
+Laudegg Castle	Burg Laudegg|Laudegg	9
+Marschlins Castle	Marschlins	17
+Quermançó Castle	Quermançó	8
+Torpa Castle	Torpa stenhus|Torpa	13
+Château du Frankenbourg		4
+Château de Brie-Comte-Robert	Brie-Comte-Robert	4
+Ciechanów Castle	Castle of the Masovian Dukes in Ciechanow|Ciechanów	10
+Cisy Castle	Cisy	10
+Château de Culan	Culan castle|Culan	4
+Burg Deutschlandsberg	Burgmuseum Archeo Norico|Burgmuseum Deutschlandsberg|Deutschlandsberg	9
+Clare Castle	Clare	1
+Clifford Castle	Clifford Castle and Barbican|Clifford	1
+Sävstaholm	Säfstaholm|Sävstaholms slott|Sävstaholm Castle	13
+Sövdeborg Castle	Sövdeborg	13
+Château de Busset	Busset	4
+Cly Castle	Cly	5
+Litice Castle	Litice	6
+Plön Castle	Plön	3
+Hohnstein Castle	Hohnstein	3
+Schwanenburg Castle	Schwanenburg	3
+Château de Goulaine	Goulaine	4
+Mikó Castle	Mikó
+Masino Castle	Masino	5
+Rotštejn Castle	Rotštejn	6
+Pambre Castle	Castelo de Pambre|Pambre	8
+Neu-Ems Castle	Burg Neu-Ems|Neu-Ems	9
+Anhalt Castle	Anhalt	3
+Château de Rambures	Rambures	4
+Château de Sarzay	Sarzay	4
+San Esteban de Deyo		8
+Pavone Canavese Castle	Castello di Pavone Canavese|Pavone Canavese	5
+Kaneda Castle	Kanata Castle|Kaneta Castle|Kaneda	2
+Harburg Castle	Harburg	3
+Runkel Castle	Runkel	3
+Burgruine Taggenbrunn	Burg Taggenbrunn	9
+Burgruine Gmünd	Burg Gmünd	9
+Plesse Castle	Burg Plesse|Burgruine Plesse|Plesse	3
+Wirtemberg Castle	Wirtemberg	3
+Castillo de Guardias Viejas		8
+Schiedberg Castle	Schiedberg	17
+Château de Beaufort	Beaufort	4
+Château de Bellegarde	Château de Bellegarde (Loiret)|Bellegarde	4
+Borl Castle	Borl	19
+Calenberg Castle	Calenberg	3
+Château de Landskron	Landskron	4
+Piel Castle	Piel	1
+Château de Bity	Bity	4
+Château de Noirmoutier	Noirmoutier	4
+Château de Puyguilhem	Puyguilhem	4
+Raudondvaris Castle	Raudondvaris
+Lordship of Broich	Schloss Broich	3
+Turjak Castle	Grad Turjak|Turjak	19
+Tarbert Castle	Tarbert	1
+Strmol Castle	Strmol	19
+Maglaj Fortress	Maglaj Castle	25
+Fürstenberg Castle	Fürstenberg	3
+Nideggen Castle	Burg Nideggen|Nideggen	3
+Ojców Castle	Zamek w Ojcowie|Ojców	10
+Cockermouth Castle	Cockermouth	1
+Coupland Castle	Coupland	1
+Cullahill Castle	Cullahill	15
+Newark Castle, Port Glasgow	Newark Castle	1
+Dunamase	Dunamase Castle|Rock of Dunamase	15
+Dalzell House		1
+Château de Creully	Castle of Creully|Creully	4
+Darnaway Castle	Darnaway	1
+Burg Hartenstein	Hartenstein|Schloss Hartenstein|Hartenstein Castle	9
+Heinfels Castle	Burg Heinfels|Heinfels	9
+Dhayah Fort	Dayah
+Craignethan Castle	Craignethan	1
+Nyon Castle	Nyon	17
+Argyrokastro Castle	Gortyniako dynamari|Gortynian stronghold|Argyrokastro	18
+Schalun Castle	Wildschloss|Schalun
+Orsini-Colonna Castle	Orsini-Colonna	5
+Castle of San Michele		5
+Sarre Castle	Sarre Royal Castle|Sarre	5
+Castle of Stilo	Norman Castle	5
+Norman Castle	Norman castle of Anversa degli Abruzzi|Norman	5
+Castle of St John		1
+Minsk Castle	Minsk
+Castle of Abrantes		21
+Château de Salignac	Salignac	4
+Juval Castle	Juval	5
+Château de Brézé	Castle of Breze|Brézé	4
+Verrucole Castle	Verrucole	5
+Ardgillan Castle	Ardgillan	15
+Frias Castle	Frias	8
+Castle of Saladin, Pharaoh's Island	Salah El-Din Castle
+Buchach Castle	Buchach	7
+Bagrat's Castle	Fortress of Bagrati|Bagrat's
+Thurant Castle	Burg Thurant|Thurant	3
+Château de Tonquédec	Tonquédec	4
+Tržan Castle in Modruš		20
+Château de Villerouge-Termenès	Villerouge-Termenès	4
+Ravenscraig Castle	Ravensheugh Castle|Ravenscraig	1
+Acton Burnell Castle	Acton Burnell	1
+Bydlin Castle	Bydlin	10
+Dolforwyn Castle	Castell Dolforwyn|Dolforwyn	1
+Aberdyfi Castle	Domen Las|Abereinion Castle|Aberdyfi	1
+Aboyne Castle	Aboyne	1
+Aizpute Castle	Aizpute	22
+Fort Fuentes	Forte di Fuentes	5
+Obere Burg
+Old Beaupre Castle	Old Beaupre	1
+Olderfleet Castle	Olderfleet	1
+Rocca Orsini		5
+Aymavilles Castle	Aymavilles	5
+Midmar Castle	Midmar	1
+Mitford Castle	Mitford	1
+Rocca Borromeo di Angera		5
+Castillo de Tabernas	Alcazaba	8
+Fiddaun Castle	Fiddaun	15
+Château de la Verrerie	la Verrerie	4
+Spynie Palace		1
+Castillo de San Julián	Castle of Saint Julian|Castle of San Julián	8
+Rostam Castle	Rostam	16
+Castle of Soto	tower of Soto	8
+Mardin Castle	Mordin|Mardin Kalesi|Mardin	14
+Sandsfoot Castle	Sandsfoot	1
+Hutton in the Forest	Hutton in the Forest Hall	1
+Narberth Castle	Narberth	1
+Huntington Castle, Clonegal	Clonegal Castle|Huntington Castle	15
+Blumenstein Castle, Palatinate	Blumenstein Castle(Pfalz)|Blumenstein Castle	3
+Mugdock Castle	Mugdock Castle, General|Mugdock	1
+Meydancık Castle	Meydancık	14
+Sobroso Castle	Sobroso	8
+Château de Trécesson	Trécesson	4
+Castillo de la Emperatriz Eugenia de Montijo	castle of the Empress Eugenia de Montijo	8
+Sydoriv Castle	Sydoriv	7
+Astwell Castle	Astwell	1
+Balgonie Castle	Balgonie	1
+Château de Blain	Blain	4
+Beaufort Castle, Scotland	Beaufort Castle|Castle Dounie	1
+Scaleby Castle	Scaleby Castle moated site|Scaleby	1
+Calatubo Castle	Calatubo	5
+Duntulm Castle	Duntulm	1
+Dunyvaig Castle	Dunyvaig	1
+Düsseldorf Castle	Düsseldorfer Schloss|Düsseldorf	3
+Château de Kérouzéré	Kérouzéré	4
+Osterburg	Osterburg, Weida	3
+Huntingtower Castle	Huntingtower	1
+Palace of the Kings of Navarre, Estella	Palacio de los Reyes de Navarra, Estella	8
+Mazzè Castle	Mazzè	5
+Montalto Dora Castle	Castello di Montalto Dora|Montalto Dora	5
+Ardencaple Castle	Ardencaple	1
+Tata Castle	Tata
+Rapperswil Castle	Rapperswil	17
+St Catherine's Castle	St Catherine's	1
+Burg Bideneck	Schloss Bidenegg|Bideneck	9
+Prozor Fortress		20
+Rokantiškės Castle	Rokantiškės
+Salmeniko Castle	Castle of Salmenico|Salmeniko	18
+Château de Ham	Ham	4
+Crichton Castle	Crichton	1
+St. Michael Fort	Štefano Castle	20
+Château de Montbrun	Montbrun	4
+Waardenburg Castle	Waardenburg	26
+Château de Jumilhac	Jumilhac	4
+Château de Gavaudun	Gavaudun	4
+Rauna Castle	Rauna	22
+Alton Castle	The Castle|Alverton|Alerton|Old Alton Castle|seat of the Earl of Shrewsbury until 1814|Alton	1
+Allington Castle	Allington	1
+Château du Champ de Bataille		4
+Château de l'Herm	l'Herm	4
+Château de Mehun-sur-Yèvre	Mehun-sur-Yèvre	4
+Sandgate Castle	Sandgate	1
+Fort Paté		4
+Fort Saint-André	Fort Saint-André (Villeneuve-lès-Avignon)	4
+Castle of Soutomaior	Soutomaior Castle	8
+Torres de Oeste		8
+Thornbury Castle	Thornbury	1
+Thirlwall Castle	Thirlwall	1
+Tong Castle	Tong	1
+Twthill, Rhuddlan	Twthill (Further and Additional Areas)|Twthill Castle|Twtil, Castle Motte	1
+Dzików Castle	Dzików	10
+Bickleigh Castle	Bickleigh	1
+Bishop's Palace, Kirkwall	Bishop's Palace	1
+Wanås Castle	Vanås slott|Wanås	13
+Dębno Castle	Dębno	10
+Oulu Castle	Oulun linna|Uleåborgs slott|Oulu
+Burg Neuhaus	Schloss Neuhaus an der Donau|Schloss Neuhaus|Neuhaus	9
+Tretower Castle	Tretower	1
+Tutbury Castle	Tutbury	1
+Tudela Castle	Tudela Castle (Asturias)|castle of Tudela (Olloniego)|Tudela	8
+Bellister Castle	Bellister	1
+Dagnum
+St Briavels Castle	St Briavels	1
+Stogursey Castle	Stogursey	1
+Ballygally Castle	Ballygally	1
+Dunbeath Castle	Dunbeath	1
+Barberstown Castle	Barberstown	15
+Aros Castle	Aros	1
+Alara Castle	Alara Kalesi|Alara	14
+Knock Castle	Caisteal Camus|Knock	1
+Tenby Castle	Tenby Castle Remains|Tenby	1
+Stone Castle	Stone	1
+Château d'Alleuze	Alleuze	4
+Sheffield Castle	Sheffield	1
+Chortkiv Castle	Chortkiv	7
+Borsh Castle	Fortress of Sopot|Borsh Fortress|Borsh
+Lëkurësi Castle	Lëkurësi Fortress|Lëkurësi
+Castle of Serpa	Castelo de Serpa	21
+Castle of Alvito	Castelo de Alvito	21
+Castle of Noudar	Castelo de Noudar|Noudar	21
+Bywell Castle	Bywell	1
+Heighley Castle	Heighley	1
+Ehrenberg Castle	Burg Ehrenberg|Ehrenberg	9
+Rocca Malatestiana		5
+Castle of Castelo Branco	Castelo de Castelo Branco	21
+Castle of Lanhoso	Castelo de Lanhoso	21
+Castelo de Monsaraz		21
+Castle of Montemor-o-Novo	Castelo de Montemor-o-Novo	21
+Qal'at al-Qatif	Qatif Castle
+Ostrý Kameň Castle	Ostrý Kameň	11
+Pajštún Castle	Pajštún	11
+Guthrie Castle	Guthrie	1
+Haverfordwest Castle	Hwlffordd Castle|Haverfordwest	1
+Haughton Castle	Haughton	1
+Wissekerke Castle	Kasteel Wissekerke|Wissekerke	24
+Biljoen Castle	Castle Biljoen|Biljoen	26
+Heimburg in Niederheimbach	Heimburg Castle	3
+Harewood Castle	Harewood	1
+Teylingen Castle	Slot Teylingen|Teylingen	26
+Fuensaldaña Castle	Fuensaldaña	8
+Drochil Castle	Drochil	1
+Eldership of Draheim	Starostwo of Draheim	10
+Dobor Fortress	Dobor|Dobor fort|Old town of Dobor	25
+Vecdole Castle	Old Dole Castle|Vecdole	22
+Walworth Castle	Walworth	1
+Brampton Bryan Castle	Brampton Bryan	1
+Brancepeth Castle	Brancepeth	1
+Frauenthal Castle	Frauental Castle|Schloss Frauental|Frauenthal	9
+Gilling Castle	Gilling	1
+Rochlitz Castle	Rochlitz	3
+Sigmundskron Castle	Firmiano Castle|Castle Sigmundskron|Sigmundskron	5
+Château de Tournon	castel of Tournon|Tournon	4
+Pettingen Castle	Pettingen	23
+Château de Bellocq	Bellocq	4
+Usk Castle	Usk	1
+Rocca dei Rettori		5
+Zahhak Castle	Zahhak	16
+Šlokenbeka Castle	Šlokenbeka	22
+Žumberk Castle	Hrad Žumberk|Žumberk	6
+Báthory Castle	Șimleu Silvaniei Fort|Báthory
+Castle of Belver		21
+Castle of Aznalmara	Castillo de Aznalmara	8
+Castle of Castilnovo		8
+Castle of Miranda de Ebro		8
+Castle of Pombal		21
+Castle of Torija		8
+Castle of Turégano	Pink Castle	8
+Castle of Zamora	Castle of Zamora, Spain	8
+Castle of Castro Laboreiro	Castro Laboreiro´s Castle	21
+Chartley Castle	Chartley	1
+Chipchase Castle	Chipchase Tower|Chipchase	1
+Château Moncade		4
+Wiśnicz Castle	Nowy Wiśnicz Castle|Wiśnicz	10
+Castle of Redondo	Castelo de Redondo	21
+Castle of Alandroal	Castelo do Alandroal	21
+Castle Acre Castle and town walls	Castle Acre Castle	1
+Heldburg Fortress		3
+Barrage Vauban		4
+Burgruine Araburg	Araburg	9
+Castle of Alegrete	Castelo de Alegrete	21
+Castle of Alter do Chão	Castelo de Alter do Chão	21
+Castle of Arnóia	Castelo de Arnoia	21
+Castle of Arraiolos	Castelo de Arraiolos	21
+Castle of Avis	Castelo de Avis	21
+Hornby Castle, Lancashire	Hornby Castle	1
+Château de Bannegon	Bannegon	4
+Viderup Castle	Viderup	13
+Estrella Castle	Estrella	8
+Askerton Castle	Askerton	1
+Bladenhorst Castle	Bladenhorst	3
+Bornem Castle	Marnix de Sainte-Aldegonde Castle|Bornem	24
+Château de Bourdeilles	Bourdeilles	4
+Château de Bazoches	Bazoches	4
+Château de Cropières	Cropières	4
+Liahavichy Castle	Lyakhovichi|Liahovichi|Liahavichy
+Lielvārde Castle	Lielvārde	22
+Liinmaa Castle	Vreghdenborch|Liinmaa
+Lowther Castle	Lowther Hall|Lowther	1
+Mackworth Castle	Mackworth	1
+Jōjō Castle	Jōjō	2
+Salvatierra Castle	Salvatierra	8
+Yuzuki Castle	Yuzuki	2
+Walled town of Vidoški	Stolac Castle|Stolac Fortress|Stolac Old town|Stolac Old town, the historic site|Vidoški|Vidovski	25
+Brecon Castle	Brecon	1
+Mettingham Castle	Mettingham Castle Remains|Mettingham	1
+Maxstoke Castle	Maxstoke	1
+Takayama Castle	Takayama	2
+Matsusaka Castle	Matsusaka	2
+Hinoe Castle	Hinoe	2
+Noda Castle	Negoya Castle|Mikawa Noda Castle|Noda	2
+Gardyne Castle	Gardyne	1
+Leybourne Castle	Leybourne	1
+Ludgershall Castle	Ludgershall	1
+Mow Cop Castle	Mow Cop	1
+Castle of Iznájar	Castillo de Iznájar	8
+Castillo de las Escobetas		8
+Hachinohe Castle	Hachinohe	2
+Siderokastron	Sidirokastro	18
+Château d'Étampes		4
+Świny Castle	Świny	10
+Kobryn castles	Kobryn Castle
+Qasr Burqu'
+Château de La Motte-Tilly	La Motte-Tilly	4
+Millom Castle	Millom	1
+Shiryōkaku		2
+Hiji Castle	Hiji	2
+Płock Castle	Castle of the Masovian Dukes in Płock|Płock	10
+Kitanosho Castle	Kitanosho	2
+Shōryūji Castle	Shenglong Temple City|Shōryūji	2
+Andělská Hora Castle	Andělská Hora	6
+Château de Crussol	Crussol	4
+Klenová Castle	Klenová	6
+Château de Lagarde	Lagarde	4
+Rauheneck Castle	Castle ruins of Rauheneck|Burgruine Rauheneck|Rauheneck	3,9
+Gýmeš Castle	Gýmeš	11
+Castle of Belalcázar	Castillo de Belalcazar|Castillo Gahete	8
+Janowiec Castle	Janowiec	10
+Koło Castle	Koło	10
+Racibórz Castle	Zamek Piastowski w Raciborzu|Racibórz	10
+Moy Castle	Moy	1
+Abergeldie Castle	Abergeldie	1
+Brechin Castle	Brechin	1
+Clara Castle	Clara	15
+Castle of Santa Cruz	Castillo de Santa Cruz	8
+Caisteal Maol	Castle Dunakin|Castle Moil|Dun Akyn|Dun Haakon|Dunakin Castle	1
+Żupny Castle	Zamek Żupny|Żupny	10
+Miki Castle	Miki	2
+Ichinomiya Castle	Ichinomiya	2
+Schwarzenburg		3
+Bukhansanseong
+Gylen Castle	Gylen	1
+Montferrand	Ba'rin	12
+Lilleborg, Bornholm	Lilleborg
+Kasselburg		3
+Ebernburg Castle	Burg Ebernburg|Ebernburg	3
+Sababurg		3
+Karasawa Castle	Karasawayama Castle|Karasawa	2
+Clackmannan Tower		1
+Greenknowe Tower	Greenknowe Tower, Gordon	1
+Topoľčany Castle	Topoľčany	11
+Desmond Castle	Desmond	15
+Castle of the Counts of Modica	Castle of Alcamo	5
+Thoor Ballylee		15
+Ostrovica Fortress		20
+Burnchurch Castle	Burnchurch	15
+Suncheon Castle	Suncheon
+Harbottle Castle	Harbottle	1
+Eye Castle	Eye	1
+Huntingdon Castle	Huntingdon	1
+Kyffhausen Castle	Kyffhausen	3
+Loulon	Lula Castle	14
+Schwerinsburg
+Castle of Fossa		5
+Castle of Ocre		5
+Castle of Sant'Eusanio Forconese		5
+Castle of Bominaco		5
+Castle of San Pio delle Camere		5
+Castle of Barisciano		5
+Anastasiopolis-Peritheorion	Peritheorion|Anastasioupolis|Anastasioupolis-Peritheorion|Anastasiopolis	18
+Dacre Castle	Dacre	1
+Barciany Castle	Barciany	10
+Antwerp Citadel	Citadel of Antwerp	24
+Amilakhvari castle
+Sheriff Hutton Castle	Sheriff Hutton	1
+Skipsea Castle	Skipsea Castle Hill|Skipsea	1
+Cawood Castle	Cawood	1
+Hodidjed	Hodidjed Fortress	25
+Westenhanger Castle	Westenhanger Manor|Westenhanger	1
+Brodnica Castle	Brodnica	10
+Hesperange Castle	Hesperange	23
+Wingfield Castle	Wingfield	1
+Château de Miglos	Miglos	4
+Cloughoughter Castle	Clogh Oughter Castle|Cloughoughter	15
+Castle Fortress of Almeida	Almeida|Castelo de Almeida|Castle of Almeida	21
+Gamleborg	Gamleborg Vikingborg
+Dynge Castle	Dynge	13
+Château d'Andlau		4
+Tsuchiura Castle	Tsuchiura	2
+Amagiri Castle	Amagiri	2
+Iwatsuki Castle	Iwatsuki	2
+Dromore Castle	Dromore	15
+Tateyama Castle	Tateyama	2
+Burrow Mump		1
+Baile Hill	Bayle Hill|The Old Baile|York Baile Hill	1
+Eijsden Castle	Eijsden	26
+Clun Castle	Clun	1
+Bleijenbeek Castle	Kasteel Bleijenbeek|Bleijenbeek	26
+Yonago Castle	Yonago	2
+Dobrá Voda Castle	Dobrá Voda	11
+Callaly Castle	Callaly	1
+Clavering Castle	Clavering	1
+Qalat, Charam	Qalat	16
+Minat al-Qal'a	Ashdod Sea Fortress|Ashdod Yam Fortress
+Kalâa of Ait Abbas
+Tomen y Mur	Tomen y Mur Roman Fort	1
+Čičava Castle	Čičava	11
+Hospitaller commandery of Saint-Jean-d'Acre	Akko castle
+Sverresborg
+Naganeupseong
+Belfort Castle	Belfort castle ruin|Belfort	17
+Žebrák Castle	Žebrák	6
+Château de la Roche Courbon	la Roche Courbon	4
+Château de Germolles	Germolles	4
+Saddell Castle	Saddell	1
+Burg Clam	Clam	9
+Burg Neulengbach	Neulengbach	9
+Kudryntsi Castle	Kudryntsi	7
+Karpień Castle	Karpień	10
+Castello della Manta		5
+Sion Castle	Sion	6
+Hama Castle	Hama	12
+Finlarig Castle	Finlarig	1
+Zandenburg		26
+Tomburg Castle	Tomburg	3
+Naxburg		3
+Opočno Castle	Opočno	6
+Brunnenburg		5
+Mylau Castle	Castle Mylau|Mylau	3
+Duborg Castle	Duborg	3
+Göksholm		13
+Schloss Hollenburg	Burg Hollenburg|Hollenburg	9
+Ashton Keynes Castle	Ashton Keynes Halls Close|Hall's Close|Ashton Keynes	1
+Hohenneuffen Castle	Hohenneuffen	3
+Altenklingen Castle	Altenklingen	17
+Château du Bernstein		4
+Châtelard Castle, Aosta Valley	Tour Châtelard|Châtelard Castle|Châtelard	5
+Otzberg Castle	Otzberg	3
+Castelmur Castle	Castelmur	17
+Tour de Crest		4
+Drežnik Castle	Drežnik	20
+Château de Clermont	Clermont	4
+Château de Ruthie	Ruthie	4
+Château de Chazeron	Chazeron	4
+Castle of Castelo Mendo	Castelo de Castelo Mendo	21
+Château de Cazeneuve	Cazeneuve	4
+Château de Châteaubriant	Châteaubriant	4
+Château de Conches-en-Ouche	Conches-en-Ouche	4
+Craigston Castle	Craigston	1
+Burg Lichtenwerth	Lichtwerth Castle|Lichtenwerth	9
+Liebenzell Castle	Liebenzell	3
+Liw Castle	Liw	10
+Claig Castle	Claig	1
+Sayn Castle	Sayn	3
+Castello di Brolio	Brolio Castle	5
+Château de Pierre-Percée	Pierre-Percée	4
+Château du Hohlandsbourg		4
+Château de Tiffauges	Tiffauges	4
+Bayernburg
+Château de l'Ortenbourg	l'Ortenbourg	4
+Schloss Heiligenberg	Heiligenberg	3
+Berneck Castle	Burg Berneck|Berneck	9
+Neurathen Castle	Neurathen	3
+Wegelnburg		3
+Augustusburg Hunting Lodge	Augustusburg	3
+Castel Sismondo	Castel Sigismondo|Castello Sigismondo|Castello Sismondo|Malatesta Castle|Rocca Malatesta|Rocca Malatestiana (Rimini)|Sigismondo Castle|Sismondo Castle	5
+Brahelinna	Brahe Castle
+Carrickabraghy Castle	Carrickabraghy	15
+Dunasead Castle	Dunasead	15
+Ballymalis Castle	Ballymalis	15
+Guttenberg Castle	Guttenberg	3
+Blankenburg Castle	Schloss Blankenburg|Blankenburg	3,17
+Ehrenfels Castle	Ehrenfels	3,9,17
+Jurisics Castle	Jurisics
+Schloss Moritzburg	Schloss Moritzburg (Zeitz)|Moritzburg	3
+Mittersill Castle	Schloss Mittersill|Mittersill	9
+Burgalimar Castle	Burgalimar	8
+Bulverket		13
+Are Castle	Burg Are|Are	3
+Château de Blandy-les-Tours	Blandy-les-Tours	4
+Pleissenburg		3
+Falkenstein		3
+Lichtenberg Castle	Lichtenberg	3
+Château de Montréal	Montréal	4
+Château de Montbéliard	Montbéliard	4
+Château de Pignerolle	Pignerolle	4
+Château de Robert le Diable	Robert le Diable	4
+Sanderburg
+Kronberg Castle	Kronberg	3
+Svojanov Castle	Svojanov	6
+Mathrafal	Mathrafal Castle	1
+Sevnica Castle	Sevnica	19
+Krumperk Castle	Krumperk	19
+Burg Geyersberg	Burg Geiersberg|Geyersberg	9
+Namedy Castle	Namedy	3
+Oberkapfenberg Castle	Burg Oberkapfenberg|Oberkapfenberg	9
+Croft Castle	Croft	1
+Castellet Castle	Castell de Castellet|Castellet	8
+Colwyn Castle	Colwyn	1
+Creevekeeran Castle	Creevekeeran	1
+Castillo de Gauzón		8
+Castle of Guadamur		8
+Hardenstein Castle	Burgruine Hardenstein|Hardenstein	3
+Dean Castle	Kilmarnock Castle|Dean	1
+Dairsie Castle	Dairsie	1
+Deddington Castle	Deddington	1
+Silesian Ostrava Castle	Silesian Ostrava	6
+Milengrad		20
+Hoheneck Castle	Burg Hoheneck|Hoheneck	3
+Château de Hohenfels	Hohenfels	4
+Kerpen Castle	Kerpen	3
+Burg Pürnstein	Pürnstein	9
+Schloss Rabenstein	Burg Rabenstein, Frohnleiten|Burg Rabenstein|Rabenstein	9
+Château de Rayne-Vigneau	Rayne-Vigneau	4
+Ryn Castle	Ryn	10
+Douglas Castle	Castle Dangerous|Douglas	1
+Drumburgh Castle	Drumburgh	1
+Dorneck Castle	Ruine Dorneck|Dorneck	17
+Socerb Castle	Socerb	19
+Castle Varrich		1
+Reifenstein Castle	Reifenstein	5
+Ronneburg Castle	Ronneburg	3
+Schönburg Castle	Burg Schönburg|Schönburg	3
+Sobień Castle	Sobień	10
+Sponheim Castle	Castle Sponheim|Sponheim	3
+Kamenice nad Lipou Castle	Kamenice nad Lipou	6
+Kalich		6
+Château de Lanquais	Lanquais	4
+Thorberg Castle	Thorberg Castle with outbuildings|Thorberg	17
+Château de Chaban	Chaban	4
+Horní Hrad Castle	Hauenštejn|Horní Hrad	6
+CastelBrando	Castle Brandolini d'Adda	5
+Koknese Castle	Koknese	22
+Castleknock Castle	Castleknock	15
+Besora Castle	Besora	8
+Počitelj Citadel	Počitelj Fortress	25
+Castle of Miranda do Douro	Castelo de Miranda do Douro|Miranda do Douro	21
+Castle of Banyeres	Castell de Banyeres de Mariola	8
+Bayat Castle	Bayat
+Ballycarbery Castle	Ballycarbery	15
+Château de Tournoël	Tournoël	4
+Airlie Castle	Airlie Castle, Airlie House|Airlie	1
+Skalat Castle	Skalat	7
+Starokostiantyniv Castle	Starokostiantyniv	7
+Achallader Castle	Achallader	1
+Château du Petit-Arnsberg		4
+Drábské světničky		6
+Château d'Harcourt		4
+Castello Tramontano	Tramontano Castle (Matera, Italy)	5
+Sarriod de la Tour Castle	Sarriod de la Tour	5
+Kretinga Manor
+Château d'Arques-la-Bataille		4
+Aya Castle	Aya	2
+Château d'Oricourt		4
+Şanlıurfa Castle	Urfa Castle|Şanlıurfa	14
+Château d'Usson		4
+Sabugal Castle	Castelo do Sabugal|Sabugal	21
+Château de Saint-Martin de Toques	Saint-Martin de Toques	4
+Château de Pflixbourg	Pflixbourg	4
+Castle of Bujalance	Moorish fortress, Bujalance|Alcazaba (Bujalance)	8
+Minard Castle	Minard	1
+Monea castle		1
+Oranmore Castle	Oranmore	15
+Çimpe Castle	Çimpe Kalesi|Çimpe	14
+Zolotyi Potik castle	Zolotyy Potik Castle	7
+Windeck Castle	Windeck	3
+Sibbesborg
+Korsholm Castle	Krysseborg|Korsholm
+Castle of Oblivion	Agabana|Andmaš|Anuš berd|Fortress of Oblivion|Giligerda|Giligerdon|Prison of Oblivion	16
+Castillo de Alcaudete		8
+Sar Yazd Fortress	Sassanid Fortress at Sar Yazd, Iran|Saryazd Castle	16
+Poulad Castle	Baladeh Castle|Noor Castle|Nur Castle|Pulad Castle|Poulad	16
+Gabri Castle	Ghal'eh Gabri|Qal‘eh-ye Gabrī|Qaleh Gabri|Gabri Castle (Ray)|Gabri	16
+Sinop Fortress	Sinop Castle	14
+Château de Wineck	Wineck	4
+Anebos Castle	Anebos	3
+Falkenštejn Castle	Falkenštejn	6
+Fetteresso Castle	Fetteresso	1
+Udine Castle	Udine	5
+Château de Dagsbourg	Dagsbourg	4
+Château de Hohenbourg	Hohenbourg	4
+Orchardton Tower		1
+Saru Castles	Saru|Soru|Greater Saru Castle|South Saru Castle|Southern Saru Castle	16
+Hume Castle	Hume Castle, castle and associated settlement|Hume	1
+Humewood Castle	Humewood	15
+Behestan Castle	Behestan	16
+Huntington Castle	Huntington	1
+Fujairah Fort
+Qal'eh Kuh of Ferdows	Kuh-e-Ghal'eh, Ferdows	16
+Falkenburg Castle	Falkenburg (Pfalz)|Falkenburg	3
+Grafendahn Castle	Castle Grafendahn|Grafendahn	3
+Tanstein Castle	Castle Tanstein|Tanstein	3
+Mulgrave Castle	Mulgrave	1
+Leskovec Castle	Šrajbarski Turn Castle|Leskovec	19
+Visconti-Sforza Castle	Castello Sforzesco (Vigevano)|Visconti-Sforza	5
+Doumely Castle	Chateau de Doumely|Doumely	4
+Castle of Soure	Castelo de Soure	21
+Citadel of Tartus	Tartus Castle	12
+Tullynally Castle	Pakenham Hall Castle|Tullynally	15
+D'Albertis Castle	Albertis Castle|D'Albertis	5
+Athlone Castle	Athlone	15
+Balhousie Castle	Black Watch Regimental Museum|Balhousie Castle, Hay Street, Perth|Black Watch Castle & Museum|Balhousie	1
+Château de Nobles	Nobles	4
+Red Bay Castle	Red Bay	1
+Château de Hohenstein	Hohenstein	4
+Château de Joyeuse Garde	Joyeuse Garde	4
+Château de La Petite-Pierre	Burg Lützelstein|La Petite-Pierre	4
+Château de La Roche	Castle of the rock|La Roche	4
+Landreville Castle	Chateau de Landreville|Landreville	4
+Château du Grand Jardin		4
+Château du Petit-Geroldseck		4
+Château de Bruniquel	Bruniquel	4
+Châtel-Argent		5
+Shankill Castle	Shankill	15
+Conversano Castle	Conversano	5
+Gorizia Castle	Castle of Gorizia|Gorizia	5
+Castle of Charles V	Castello di Lecce (Itálie)	5
+Palau Sacosta Castle	Palau Sacosta	8
+Pembridge Castle	Pembridge	1
+Castello di Manfredonia	Castello svevo angioino	5
+Castle of Evoramonte	Castelo de Evoramonte	21
+Castle of Portalegre	Portalegre Castle	21
+Rye Castle	RCM Ypres Tower|The Ypres Tower|Rye Castle Museum|Rye	1
+Salacgrīva fortress		22
+Al-Kahf Castle	Al-Kahf	12
+Al Falayah Fort	Al Fulayyah
+Alberbury Castle	Alberbury Castle, Remains Of|Alberbury	1
+Fast Castle	Fast Castle,950m NNE of Dowlaw|Fast	1
+Château d'Aulteribe		4
+Château de Lastours	Lastours	4
+Château de Ranrouët	Ranrouët	4
+Château de Grangent	Grangent	4
+Castello di Oliveto		5
+Qaleh-ye Komiz		16
+Qalʿat ibn Salama
+Quintin Castle	Quintin	1
+Ravensworth Castle	Ravensworth	1
+Ardrossan Castle	Ardrossan	1
+Altinaghree Castle	Altnacree Castle|Liscloon House|Ogilbys Castle|Altinaghree	1
+Antrim Castle	Massereene Castle|Antrim	1
+Armathwaite Castle	Armathwaite	1
+Langenstein Castle	Langenstein	3
+Laupen Castle	Laupen	17
+Gardeny Castle	Castell de Gardeny|Gardeny	8
+Fort Médoc		4
+Tidö Castle	Tidö	13
+Tower of Paterna		8
+Treago Castle	Treago	1
+Twizell Castle	Twizel Castle|Twizell	1
+Beverston Castle	Beverstone Castle|Quadrangular castle at Beverston|Beverston	1
+Blackrock College	Williamstown Castle	15
+Fortress of Cacela	Cacela Castle|Fortaleza de Cacela	21
+Jagdschloss Kranichstein		3
+Dunsany Castle and Demesne		15
+Eccleshall Castle	Eccleshall	1
+Edinample Castle	Edinample	1
+Elvaston Castle	Elvaston	1
+Castle of Arnedo		8
+Château de la Rochepot	la Rochepot	4
+Bavelaw Castle	Bavelaw	1
+Kilclief Castle	Kilclief	1
+South Cowton Castle	Cowton Castle|South Cowton	1
+St Quintins Castle	Llanblethian Castle|St Quentin's Castle|St Quintin's Castle (Llanblethian Castle)|St Quintins	1
+Balintore Castle	Balintore	1
+Ballinskelligs Castle	Ballinskelligs	15
+Ballymote Castle	Ballymote	15
+Barnbougle Castle	Barnbougle Castle, Edinburgh|Edinburgh, Barnbougle Castle|Barnbougle	1
+Dunboy Castle	Dunboy	15
+Dungiven Castle	Dungiven	1
+Dundonald Castle	Dundonald	1
+Château des Bories		4
+Château d'Olhain		4
+Sagunto Castle	Castell de Sagunt|Castle of Sagunto|Sagunto	8
+Strathaven Castle	Avondale Castle|Strathaven, Stonehouse Road, Avondale Castle|Strathaven	1
+Buttington	Tal-y-bont	1
+Ig Castle		19
+Burtnieki Castle	Burtnieki	22
+Caer Gybi	Roman Wall Surrounding St Cybi's Churchyard|Walls Of Upper Churchyard, Market Square|Caer Gybi Roman Fort|Holyhead Roman Fort	1
+Didymoteicho Fortress	Castle of Didymoteicho	18
+Burgruine Kaja	Kaja Castle Ruins	9
+Castello Borgia	Rocca dei Borgia	5
+Castle of Penedono	Castelo de Penedono	21
+Castle of Castelo de Vide	Castelo de Castelo de Vide	21
+Castle of Juromenha	Fortaleza de Juromenha|Castelo de Juromenha	21
+Castle of Lindoso	Castelo de Lindoso	21
+Castle of Monsanto		21
+Castelo de Nisa	Castle of Nisa	21
+Castle of Penamacor	Castelo de Penamacor|Penamacor Castle|Penamacor	21
+Castle of Portel	Castelo de Portel	21
+Paraggi Castle	Paraggi	5
+Chernelytsia Castle	Chernelytsia	7
+Castle of Andrade	Castle of Nogueirosa	8
+Şile Castle	Şile	14
+Pejačević Castle in Našice	Pejačević Manor	20
+Pišece Castle	Pišece	19
+Podsreda Castle	Podsreda	19
+Brinklow Castle	Brinklow	1
+Herzberg Castle	Herzberg	3
+Jedburgh Castle	Jedburgh	1
+Greencastle, County Down	Greencastle	1
+Haggerston Castle	Haggerston Castle, Northumberland|Haggerston	1
+Red Castle of Tripoli	Red Castle|Tripoli Castle
+Château Royal de Collioure		4
+Château de Conros	Conros	4
+Mirów Castle in Książ Wielki	Mirów Castle	10
+Junkarsborg
+Wattlesborough Castle	Wattlesborough Hall|Wattlesborough	1
+Wedderburn Castle	Wedderburn	1
+Weobley Castle, Gower	Weobley Castle	1
+Travnik Castle	Travnik Fortress|Travnik	25
+Urishay Castle	Urishay	1
+Viļaka Castle	Marienhausen Castle|Villack Castle Ruins|Viļaka	22
+Vrnograč Castle	Vrnograč	25
+Fonmon Castle	Fonmon	1
+Blairquhan Castle	Blairquhan House|Blairquhan	1
+Blenkinsopp Castle	Blenkinsop Castle|Blenkinsopp	1
+Brandon Castle	Brandon	1
+Greenhalgh Castle	Greenhalgh	1
+Meyendorff Castle	Podushkino Estate|Verigino Estate|Meyendorff
+Grosnez Castle	Grosnez
+Kalkum Castle	Schloss Kalkum|Kalkum	3
+Skånelaholm Castle	Skånelaholms slott|Skånelaholm	13
+Gaujiena Castle	Gaujiena medieval castle|Gaujiena	22
+Nynäs Castle	Nynäs slott|Nynäs	13
+Tynnelsö Castle	Tynnelsö	13
+Borve Castle, Benbecula	Borve Castle	1
+Château de Rosanbo	Rosanbo	4
+Hartenberg Castle	Hartenberg	6
+Geli Castle	Geli Castle (Mohammadabad)|Mohammadabad Mud Castle|Geli	16
+Ilok Castle	Castle Odescalchi in Ilok|Ilok	20
+Znojmo Castle	Znojmo	6
+Castle of Onda	Castillo Onda|Onda Castle	8
+Castle of Amieira do Tejo	Amieira	21
+Castle of Castro Marim		21
+Castle of Sancti Petri	Castillo de Sancti Petri	8
+Castle of Terena		21
+Castle of Thy-le-Château		24
+Castle of Torrelobatón		8
+Castle of Viana do Alentejo		21
+Castle of Zahara de los Atunes and Palace of Jadraza	Fortaleza y Casa Chanca (Barbate)	8
+Caus Castle	Caus	1
+Chichester Castle	Chichester	1
+Château d'Aiguèze		4
+Kayseri Castle	Kayseri	14
+Czchów Castle	Czchów	10
+Castle Roche	Castleroche	15
+Castle Saunderson	Castle Saunderson International Scouting Centre	15
+Killyleagh Castle	Killyleagh	1
+Kangelo Castle	Kangelo	16
+Kilcash Castle	Kilcash	15
+Kinneil House		1
+Kinnersley Castle	Kinnersley	1
+Ouren Castle	Ouren	24
+La Fontaine Castle	Mansfeld Castle|Mansfeld Palace|La Fontaine	23
+Castell Meredydd	Castell Machen|Machen Castle	1
+Dobrá Niva Castle	Dobrá Niva	11
+Wintrange Castle	Wintrange	23
+Xerigordos	Xerigordon	14
+Castelo de Santiago do Cacém		21
+Castle of Vinhais	Castelo de Vinhais	21
+Castle Balfour		1
+Castle Caulfield		1
+Auchindoun Castle	Auchindown Castle|Auchindoun	1
+Château de Pibrac	Pibrac	4
+Pirkštejn Castle	Pirkštejn	6
+Castell Dinas		1
+Carndochan Castle	Carndochan	1
+Carrigrohane Castle	Carrigrohane	15
+Cartington Castle	Cartington	1
+Castell Bryn Gwyn	Castell Bryngwyn Prehistoric Enclosure|Castell Bryngwyn	1
+Castle of Alcácer do Sal	Castelo de Alcacer do Sal	21
+Lordship of Homole	Homole Castle|Lordship of Hummel	10
+Castle of Cornago		8
+Castillo de Moguer	Castillo	8
+Montuenga Castle	Montuenga	8
+Castillo de Olvera		8
+Wolfsburg Castle, Neustadt	Wolfsburg Castle	3
+Matsukura Castle	Matsukura	2
+Suemori Castle	Suemori	2
+Dangan Castle	Dangan	15
+Harry Avery's Castle	Harry Avery's	1
+Hartshill Castle	Hartshill	1
+Lullingstone Castle	Lullingstone	1
+Château du Bouilh		4
+Château de Dreistein	Dreistein	4
+Leighlinbridge Castle	Black Castle|Leighlinbridge	15
+Letychiv Fortress		7
+Foulksrath Castle	Foulksrath	15
+Hopton Castle	Hopton	1
+Fort of São Filipe de Setúbal	St. Philip's Castle|Castelo de São Filipe|Castle of S. Filipe|Castle of Setubal|Fortress of São Filipe	21
+Toba Castle	Toba	2
+Castle of Saint Andrew	Its kale|St. Andrew's Castle	18
+Sturdza Palace	Sturdza Castle at Miclăușeni
+Korets Castle	Korets	7
+Krustpils Castle	Krustpils medieval castle|Krustpils	22
+Rossend Castle	Burntisland Castle|Rossend Castle, Burntisland|Wester Kinghorn Castle|Rossend	1
+Llangynwyd Castle	Llangynwyd	1
+Cantelmo Castle	Castello Cantelmo|Cantelmo	5
+Rosyth Castle	Rosyth	1
+Château de la Roque	la Roque	4
+Mellerstain House		1
+Metlika Castle	Metlika	19
+Meysembourg Castle	Schlass Meesebuerg|Meysembourg	23
+Mahalibeh Castle	Mahalibeh	12
+Kapsburg	Schloss Kaps	9
+Burt Castle	Birt Castle|Castelo de Burt|Burt	15
+Dilston Castle	Dilston	1
+Enniscorthy Castle	Enniscorthy	15
+Moorstown Castle	Moorstown	15
+Vecpiebalga Castle	Piebalga Castle|Vecpiebalga Castle Ruins|Vecpiebalga	22
+Kassiopi Castle	Kassiopi	18
+Gewerkenegg Castle	Gewerkenegg	19
+Llantrisant Castle	Castell Llantrisant|Llantrisant	1
+Castel Camponeschi	Camponeschi Castle	5
+Feartagar Castle	Jennings Castle|Feartagar	15
+Ruperra Motte	Craig Ruperra Motte	1
+Zwingenberg Castle	Zwingenberg	3
+Hillfort of Otzenhausen	Celtic circular wall of Otzenhausen	3
+Zeze Castle	Zezejō|Zeze	2
+Château de Virieu	Virieu	4
+Glinsk Castle	Glinsk	15
+Hayton Castle	Hayton	1
+Žužemberk Castle	Žužemberk	19
+Qasr Al Muwaiji
+Usuki Castle	Nyujima Castle|Usuki	2
+Kilcrea Castle	Kilcrea	15
+Ishigakiyama Ichiya Castle	Ishigakiyama Castle|Ishigakiyama Ichiya	2
+Castell de la Trinitat		8
+Castello del Catajo		5
+Cherkasy Castle	Cherkasy	7
+Awhala Fort
+Dybów Castle	Dybów	10
+Ostróda Castle	Ostróda	10
+Tanaka Castle	Tanaka	2
+Kururi Castle	Kururi	2
+Mihara Castle	Mihara	2
+Miyao Castle	Miyanoo Castle|Miyao	2
+Nishio Castle	Nishio	2
+Sekiyado Castle	Sekiyado	2
+Tomioka Castle	Tomioka	2
+Lochnaw Castle	Lochnaw	1
+Yamashina Mido	Yamashina Honganji|Yamashina Hongan-ji	2
+Festenstein Castle	Castel Festenstein|Festenstein	5
+Gösting Castle	Burgruine Gösting|Gösting	9
+Cafarlet
+Castle of Castellar de la Frontera	Castillo (Castellar de la Frontera)	8
+Harzburg		3
+Queenborough Castle	Queensborough Castle|Sheppey Castle|Queenborough	1
+Castle of Castelo Rodrigo	Castelo Rodrigo Castle	21
+Castle of Lousa	Castelo da Lousa	21
+Sucha Beskidzka Castle	Sucha Beskidzka	10
+Tanabe Castle	Tanabe	2
+Tatsuoka Castle	Tatsuoka	2
+Tahara Castle	Hakō Castle|Tahara	2
+Dobczyce Castle	Dobczyce	10
+Oporów Castle	Oporów	10
+Castle of Csesznek
+Burg Haimburg	Haimburg Castle|Ruine Haimburg|Haimburg	9
+Rathmacknee Castle	Rathmacnee Castle|Rathmacknee	15
+Malpaga Castle	Malpaga	5
+Tokmar Castle	Tokmar	14
+Ehrenburg		3
+Çeşme Castle	Çeşme	14
+Okō Castle	Okō	2
+Aldourie Castle	Aldourie	1
+Schenkenberg Castle	Schenkenberg castle ruin|Schenkenberg	17
+Hohentwiel Castle	Festung Hohentwiel|Hohentwiel	3
+Hardenburg		3
+Viniansky Castle	Vinné Castle|Viniansky	11
+Cardoness Castle	Cardoness	1
+Branč Castle	Branč	11
+Castle of Park	Park House|Park Castle|House of Park|Park Hay|The Park O' Luce	1
+Burleigh Castle	Burleigh	1
+Hajnáčka Castle	Hajnáčka	11
+Klevan Castle	Klevan	7
+Barmoor Castle	Barmoor	1
+Fort Nutjak	Nutjak	20
+Castelldefels Castle	Castillo de Castelldefels|Castelldefels	8
+Sutton Valence Castle	Ruins of Sutton Castle|Sutton Castle|Tower keep castle at Sutton Valence|Sutton Valence	1
+Penhow Castle	Penhow	1
+Crickhowell Castle	Alisby Castle|Alisby's Castle|Castell Crucywel|Crickhowell	1
+Castle Hackett		15
+Bourglinster Castle	Burglinster Castle|Bourglinster	23
+Karaman Castle	Karaman Citadel|Karaman	14
+Carrigaphooca Castle	Carrigaphooca	15
+Castle Donovan	Sowagh	15
+Ulsan Castle	Hakseong Park|Ulsan
+Torre del Diavolo		5
+Heinitzburg
+Torre Rognosa		5
+Burgruine Senftenberg		9
+Stein Castle, Aargau	Stein Castle	17
+Flitwick Castle	Flitwick Mount Hills|The Mount: a motte and bailey castle|Flitwick	1
+Gleaston Castle	Enclosure castle known as Gleaston Castle|Gleaston	1
+Groby Castle	Groby Castle Hill|Groby	1
+Le Destroit
+Aichelberg Castle	Burgruine Aichelberg|Aichelberg	9
+Łagów Castle	Castle of the Order of St. John in Łagów|Łagów	10
+Hartley Castle	Hartley Castle and associated earthworks|Ruins Of Former Castle To North Of Farmhouse|Hartley	1
+Castlecraig	Craig Castle|Castle Craig	1
+Castle Leod		1
+Radzyń Chełmiński Castle	Radzyń Chełmiński	10
+Sztum Castle	Sztum	10
+Bizeljsko Castle	Bizeljsko	19
+Comlongon Castle	Comlongon	1
+Nidzica Castle	Neidenburg|Zamek w Nidzicy|Nidzica	10
+Barnstaple Castle	Barnstaple	1
+Plympton Castle	Remains of Castle|Plympton	1
+Vršatec castle		11
+Shirburn Castle	Shirburn	1
+Somerton Castle	Somerton Castle And Outbuilding To North-west|Somerton	1
+Caverswall Castle	Caverswall	1
+Cooling Castle	Cooling	1
+Lavendon Castle	Lavendon	1
+Mold Castle	Mold The Bailey Hill|The Bailey Hill|Mold	1
+Pilsbury Castle	Pilsbury Castle Hills motte and bailey castle|Pilsbury	1
+Ravensworth Castle, Lamesley	Ravensworth|Ravensworth quadrangular castle|Ravensworth Castle	1
+Thurnham Castle	Godard's Castle|Thurnham	1
+Totternhoe Castle	Totternhoe	1
+Wark in Tyndale Castle	Wark Castle|Wark on Tyne Castle|Wark in Tyndale	1
+Hemyock Castle	Hemyock	1
+Hohenrechberg Castle	Hohenrechberg	3
+Château de Saissac	Saissac	4
+Château de Castelnau-de-Lévis	Castelnau-de-Lévis	4
+Hrušov Castle	Hrušov	11
+Bjelaj Fortress		25
+Riberhus
+Søborg Castle	Søborg Slot|Søborg
+Radyně Castle	Radyně	6
+Sadowara Castle	Kakushō Castle|Tajima Castle|Sadowara	2
+Shinjō Castle	Shinjō	2
+Kitsuki Castle	Kitsuki	2
+Tochio Castle	Tochio	2
+Roscrea Castle	Roscrea	15
+Carrickkildavnet Castle	Grace O'Malley's Castle|Kildavnet Castle|Kildownet Tower|Carrickkildavnet	15
+Crayke Castle	Crayke	1
+Greifenstein Castle	Burg Greifenstein|Burg Greifenstein (Filisur)|Greifenstein (Filisur)|Greifenstein	3,17
+Visborg		13
+Castle of Estremoz		21
+Aldford Castle	Aldford Blobb Hill|Aldford motte and bailey and shell keep castle|Blobb Hill|Aldford	1
+Altenbaumburg		3
+Beaudesert Castle	Beaudesert	1
+Amouda		14
+Mesocco Castle	Mesocco	17
+Münchenstein Castle	Schloss Munchenstein|Münchenstein	17
+Albiano d'Ivrea Castle	Castello di Albiano d'Ivrea|Albiano d'Ivrea	5
+Pharcadon	Mint of Pharcadon|Pharkadon	18
+Mirabello Castle	Mirabello	5
+Torre del Tostón		8
+Castillo de Santa Ana		8
+Starigrad Fortress		20
+Grižane Castle	Grižane	20
+Kasama Castle	Kasama	2
+Wakimoto Castle	Wakimoto	2
+Suwahara Castle	Suwahara	2
+Nagaoka Castle	Nagaoka	2
+Iimoriyama Castle	Iimori Castle|Iimoriyama	2
+Kuroi Castle	Kuroi	2
+Lihtenberk Castle	Lihtenberk	19
+Eaton Socon Castle	Eaton Socon	1
+Qalat, Bahmai	Qalat	16
+Menkemaborg		26
+Fortica Fortress in Otočac		20
+Rahinnane Castle	Rahinnane	15
+Fort Čačvina	Čačvina Castle	20
+Plaveč Castle	Plaveč	11
+Egremont Castle	Egremont	1
+Oswestry Castle	Oswestry	1
+Château de Montaillou	Montaillou	4
+Burgruine Neu-Montfort		9
+Burgruine Ras	Burg Ras	9
+Schlossberg Ulrichstein		3
+Burg Dürnstein	Burgruine Dürnstein|Dürnstein	9
+Burgruine Federaun		9
+Burgruine Finkenstein		9
+Ballymarkahan Castle	Ballymarkahan	15
+Conna Castle	Conna	15
+Weoley Castle	Weoley	1
+Tinnahinch Castle	Tinnahinch	15
+Geumjeongsanseong	Dongnaesanseong
+Hazlewood Castle	Hazlewood	1
+North Elmham Castle	North Elmham chapel and manor house|Ruined Church and Manor House|North Elmham	1
+Oponice Castle	Oponice	11
+Arnstein Castle	Arnstein ruins|Burgruine Arnstein|Arnstein	9
+Lemberg Castle	Castle Lemberg|Lemberg	3
+Schauenberg	Schauenberg Castle	17
+Husen Castle	Burgruine Husen in Hausach|Husen	3
+Strassberg Castle	Strassberg	17
+Horneck Castle, Germany	Horneck Castle	3
+Château d'Ambleville		4
+Herblingen Castle	Schloss Herblingen|Herblingen	17
+Dilsberg Castle	Bergfeste Dilsberg|Dilsberg	3
+Sanquhar Castle	Crichton Peel|Sanquhar	1
+Trutzeltz Castle	Burg Trutzeltz|Baldeneltz|Balduineltz|Burg Baldeneltz|Burg Balduineltz|Burg Neueltz|Neueltz|Trutzeltz	3
+Ehreshoven Castle	Ehreshoven	3
+Hamrštejn		6
+Château de Passy-les-Tours	Passy-les-Tours	4
+Botenlauben Castle	Burgruine|Botenlauben	3
+Schloss Seggau	Seggau	9
+Krásný Buk Castle	Krásný Buk	6
+Innes Chonnel Castle	Ardchonnel Castle|Innes Chonnel	1
+Château de Wittschloessel	Château de Wittschlœssel|Wittschloessel	4
+Lauterstein Castle	Lauterstein Castle (Marienberg)|Lauterstein	3
+Aarwangen Castle	Schloss Aarwangen|Aarwangen	17
+Prösels Castle	Castle Prösels|Prösels	5
+Jörgenberg Castle	Jörgenberg	17
+Ruegers Castle	Schloss Ruegers|Ruegers	9
+Worb Castle	Altes Schloss Worb|Old Worb Castle|Worb	17
+Manegg Castle	Manegg	17
+Château de Brosse	Brosse	4
+Campen Castle	Campen	3
+Cornštejn Castle	Cornštejn	6
+Château de Dourdan	Dourdan	4
+Eisenberg Castle, Korbach	Eisenberg|Eisenberg castle ruins	3
+Château de Beaucaire	Beaucaire	4
+Château de Buchenek	Chateau de Bucheneck|Buchenek	4
+Château de Frôlois	Frôlois	4
+Château de Hohenack	Château du Hohenack|Hohenack	4
+Château de Luzech	Luzech	4
+Cippico Castle	Cippico	20
+Drégely Castle	Dregely Siege|Drégely
+Katsuyama Date	Katsuyamadate	2
+Château de Chalmazel	Chalmazel	4
+Château de Chevron	Chevron	4
+Château de Coupiac	Coupiac	4
+Linz Castle	Castle of Linz|Burg Linz|Linz	3
+Château de Branzac	Branzac	4
+Wittringen Castle	Wittringen	3
+Château de La Palice	La Palice	4
+Château de Ramstein, Bas-Rhin	Chateau de Ramstein|Ramstein, Bas-Rhin	4
+Castle of Atienza		8
+Wildenburg Castle	Burg Wildenburg (Eifel)|Wildenburg	3
+Château de Monbazillac	Monbazillac	4
+Cimburk Castle	Cimburk	6
+Katzenstein Castle	Katzenstein	3
+Château de Rognac	Rognac	4
+Toky Castle	Castle in Toky|Toky	7
+Graines Castle	Graines	5
+Château de Budos	Budos	4
+Frauenstein Castle	Frauenstein	3
+Waldsteinburg		3
+Wiesenburg Castle	Wiesenburg	3
+Kastellaun Castle	Castle Kastellaun|Kastellaun	3
+Château de Kintzheim	Kintzheim	4
+Rheingrafenstein Castle	Rheingrafenstein	3
+Hessenstein Castle	Hessenstein	3
+Burg Kirkel	Kirkel	3
+Brochel Castle	Brochel	1
+Château de La Chapelle-Faucher	La Chapelle-Faucher	4
+Myres Castle	Myres	1
+Castello di Salle		5
+Proh Castle	Castello di Proh|Proh	5
+Duffield Castle, North Yorkshire	Duffield Castle	1
+Eltville Castle	Burg Eltville|Eltville	3
+Frankenstein Castle, Palatinate	Frankenstein Castle	3
+Lukov Castle	Lukov	6
+Burg Mannsberg	Schloss Mannsberg|Mannsberg	9
+Malenovice Castle	Malenovice	6
+Breitenstein Castle	Breitenstein	3
+Château d'Ochsenstein		4
+Scharfenberg Castle	Scharfenberg	3
+Scharzfels Castle	Burg Scharzfels|Scharzfels	3
+Château du Wasigenstein		4
+Chřibský hrádek		6
+Burgruine Kollmitz		9
+Nassenfels Castle	Nassenfels	3
+Vartnov		6
+Château de Castelnou	Castelnou	4
+Schloss Gutenberg	Gutenberg	9
+Château de Mauléon	Vieux Château (Mauléon-Licharre)|Mauléon	4
+Ballinbreich Castle	Ballinbreich	1
+Château de Balleure	Balleure	4
+Château de Bar-sur-Seine	Bar-sur-Seine	4
+Château de Beaumont-sur-Oise	Beaumont-sur-Oise	4
+Loch Gorm Castle	Loch Gorm	1
+Lucens Castle	Lucens	17
+Castle of Melgaço	Castelo de Melgaço	21
+Château de Maÿtie	Maÿtie	4
+Fortress of Miolans		4
+Burgruine Grafenstein	Burg Altgrafenstein	9
+Altleiningen Castle	Altleiningen	3
+Amlishagen Castle	Amlishagen	3
+Battenberg Castle	Battenberg	3
+Berum Castle	Berum	3
+Blankenheim Castle	Castle Blankenheim|Blankenheim	3
+Hornberg Castle	Hornberg	3
+Ludwigstein Castle	Castle of Ludwigstein|Ludwigstein	3
+Altrathen Castle	Altrathen	3
+Stettenfels Castle	Stettenfels	3
+Bodfeld		3
+Klusenstein Castle	Klusenstein	3
+Brömserburg		3
+Bentomiz Castle	Bentomiz	8
+Boutavent Castle	Castle of Boutavent|Boutavent	4
+Château de Brandon	Brandon	4
+Château de Breteuil	Breteuil	4
+Château de Mongenan	Mongenan	4
+Château de Montbron	Château de Montbron (Charente)|Montbron	4
+Montcornet Castle	Chateau de Montcornet|Montcornet	4
+Montegufoni Castle	Castello di Montegufoni|Montegufoni	5
+Castle of Nice	Castle Hill|Chateau de Nice|Colline de Nice|Colline du Chateau	4
+Castle of Numão	Castelo de Numão	21
+Château de Padern	Padern	4
+Château de Posanges	Posanges	4
+Porrentruy Castle	Château de Porrentruy|Schloss Pruntrut|Porrentruy	17
+Château de Rochebrune	Rochebrune	4
+Rouelbeau Castle	La Bâtie|Bâtie Cholay|Bâtie Compey|Roillebot|Sonneyro|Sonnoyre|Soubeyron|Souveyron|Rouelbeau	17
+Klempenow Castle	Klempenow	3
+Waldeck Castle	Waldeck	3
+Blankenstein Castle	Burg Blankenstein|Blankenstein	3
+Stickhausen Castle	Stickhausen	3
+Tannenfels Castle	Tannenfels	3
+Horst Castle	Horst Palace|Horst	3
+Burgruine Gallenstein	Burg Gallenstein	9
+Château du Girsberg	Petit-Ribeaupierre	4
+Neu-Bechburg Castle	Neu-Bechburg	17
+Neuleiningen Castle	Neuleiningen	3
+Burgruine Pfannberg	Burg Pfannberg	9
+Château de Pirou	Pirou	4
+Colcombe Castle	Colcombe	1
+Colombier Castle	Castle of Colombier|Colombier	17
+Peel of Lumphanan		1
+Château de Rougemont	Rougemont	4
+Dale Castle	Dale	1
+Dundarg Castle	Castle of Dunbarg|Castle of Dundarg|Cathair of Abbordobor|Dundargue Castle|Dundarg	1
+Gutenburg Castle	Gutenburg	3
+Gößweinstein Castle	Gößweinstein	3
+Hammerstein castle	Burg Hammerstein	3
+Helfenstein Castle	Helfenstein	3
+Dally Castle	Dally	1
+Denham Castle	Denham	1
+Tvrdalj Castle	Tvrdalj	20
+Ajman Castle	Ajman	19
+Gladsaxehus		13
+Lillö Ruin	Lillö	13
+Merckenburg Castle	Heukelum Castle|Merckenburg	26
+Škvorec Chateau	Savoia Castle	6
+Tour Philippe-le-Bel	Tower of Philip the Fair	4
+Hněvín Castle	Hněvín	6
+Château du Haut-Ribeaupierre		4
+Château du Hugstein		4
+Idstein Castle	Idstein	3
+Pottenstein Castle	Pottenstein	3
+Rabenstein Castle	Burgruine Rabenstein|Rabenstein	3,9
+Ramstein Castle	Ramstein	3
+Sombreffe Castle	Sombreffe	24
+Château du Hâ	Fort du Hâ	4
+Clough Castle	Clough	1
+Drimnagh Castle	Drimnagh	15
+Stein Castle	Stein	3
+Castel Menardo		5
+Castel Manfrino		5
+Castello Brown		5
+Castello Caldoresco	Caldora Castle	5
+Castello Franceschelli		5
+Castello ducale di Crecchio		5
+Castello di Carsoli		5
+Castle of Serravalle		5
+Castle of Sperlinga	La Rocca|Castello Natoli|Castello di Sperlinga|castra exempta citra flumen Salsum|Castrum Natolii|Natoli Manor	5
+Soncino's Castle	Castle of Soncino|Soncino's	5
+Strambino Castle	Castello di Strambino|Strambino	5
+Castello marchesale		5
+Roccaguglielma		5
+Siba Castle	Siba	16
+Landeck Castle	Landeck	3
+Château de Sagonne	Sagonne	4
+Saaleck Castle	Saaleck	3
+Castel Belasi – Contemporary Art Center for Eco Thought	Castel Belasi	5
+Château de Thorens	Thorens	4
+Château de Hunebourg	Hunebourg	4
+Mearns Castle	Mearns Castle, Waterfoot Road, Newton Mearns|Mearns	1
+Château de Moret	Moret	4
+Inzlingen Castle	Inzlingen	3
+Ortenberg Castle	Ortenberg	3
+Neuerburg		3
+Jordan's Castle	Jordan's	1
+Kaiserpfalz Kaiserswerth		3
+Castello Baglioni	Baglioni Castle	5
+Peñaflor Castle	Peñaflor	8
+Castle of Buitrago del Lozoya		8
+Braal Castle	Brawl Castle|Castle of Brathwell|Braal	1
+Ballymore Castle	Ballymore	15
+Macduff's Castle	East Wemyss, Macduff's Castle|Macduff's	1
+Wernerseck Castle	Burg Wernerseck|Wernerseck	3
+Château de Spesbourg	Spesbourg	4
+Château de Hattonchâtel	Hattonchatel	4
+Abbot's Tower		1
+Aberedw Castle	Aberedw	1
+Invercauld Castle	Invercauld House|Invercauld	1
+Tokat Castle	Dazimon Castle|Tokat	14
+Samsun Castle	Samsun	14
+Château de Portes	Portes	4
+Château d'Auberoche		4
+Château Bayard		4
+Château Vallombrosa		4
+Baillival Castle	Bulle Castle|Château baillival de Bulle|Baillival	17
+Vauclair Castle	Vauclair	4
+Château d'Agonac		4
+Château d'Apcher		4
+Ardvourlie Castle	Ardvourlie Castle, Harris|Harris, Ardvourlie Castle|Ardvourlie	1
+Ardtornish Castle	Ardtornish	1
+Château de Rustéphan	Rustéphan	4
+Novigrad Castle	Novigrad	20
+Odell Castle	Odell	1
+Olsborg Castle	Olsborg	13
+Castle of Ourém	Ourem Castle	21
+Rocca di Villalago		5
+Samnyeonsanseong
+Rocca di Borgia		5
+Oron Castle	Oron Castle with fountain and well|Château d’Oron|Oron	17
+Château d'Éguilly		4
+Château de Saint-Germain-Beaupré	Saint-Germain-Beaupré	4
+Château de Saint-Sauveur-le-Vicomte	Saint-Sauveur-le-Vicomte	4
+Rocca Abbaziale		5
+Castle of Castielfabib		8
+Miserden Castle	Miserden	1
+Mitchelstown Castle	Mitchelstown	15
+Balvaird Castle	Balvaird	1
+Słupsk Castle	Słupsk	10
+Château de Bayac	Bayac	4
+Sardar Castle	Aziz Khan Mokri Castle|Sardar Aziz Khan Castle|Sardar Aziz Khan Mokri Castle|Sardar Azizkhan Castle|Sardar	16
+Castle of Belvís de Monroy		8
+Castle of San Jorge	Castillo de San Jorge	8
+Bar Bar Castle	Bar Bar	16
+Khvor Castle	Khur Castle|Khvor	16
+Meimoon Ghal'eh	Mehman Ghal'eh|Mehman Ghal'eh Castle	16
+Irandegan Castle	Irandegan	16
+Rig Castle	Rig	16
+Selasal Castle	Salâsel Castel|Salasel Castle|Selasal	16
+Ali Ahmad Domab Castle	Ali Ahmad Domab	16
+Palazzo baronale	Baronial palace of Archi	5
+Xanzad Castle	Kanzad Castle|Xanzad
+Pertek Castle	Pertek	14
+Giresun Castle	Giresun	14
+Bayburt Castle	Bayburt Kalesi|Bayburt	14
+Bozcaada Castle	Bozcaada	14
+Neuscharfeneck Castle	Neuscharfeneck	3
+Château de Schœneck	Schœneck	4
+Šaunštejn Castle	Šaunštejn	6
+Château du Vieux-Windstein		4
+Château de Lutzelhardt	Lutzelhardt	4
+Château de Frœnsbourg	Frœnsbourg	4
+Château de Lœwenstein	Lœwenstein	4
+Cortachy Castle	Cortachy	1
+Kheshti Castle	Arbabi Castle|Sizan Castle|Adobe Castle|Kheshti	16
+Nasori Castle	Nassouri's Castle|Nasori	16
+Hornby Castle, North Yorkshire	Hornby Castle	1
+Horston Castle	Horsley Castle|Horsley Castle tower keep castle|Horston	1
+Bardestan Castle	Bardestan	16
+Zard Castle	Yellow Castle|Zard	16
+Zibad Castle	Zibad	16
+Qomchoqay Castle	Qomchoqay	16
+Dezak Castle	Dezak Palace|Dezak's Castle|Dezak	16
+Drachenfels Castle	Drachenfels	3
+Gräfenstein Castle	Gräfenstein	3
+Neudahn Castle	Castle Neudahn|Neudahn	3
+Castello di Botestagno	Peutelstein	5
+Guise castle	The fortified castle of Guise	4
+Château d'Aucors		4
+Lough Rynn Castle	Lough Rynn	15
+Castle of Warfusée		24
+Château de Thillombois	Thillombois	4
+Croy Castle	Kasteel Croy|Croy	26
+Château de la Madeleine	la Madeleine	4
+Château de Verteuil	Verteuil	4
+Sigiburg	Hohensyburg	3
+Strome Castle	Strome	1
+Château de Tancarville	Tancarville	4
+Château de Tayac	Tayac	4
+Château de Vallery	Vallery	4
+Château of Vauvenargues		4
+Castle of Verrazzano		5
+Château de Vendeuvre	Vendeuvre	4
+Château de Vieillecour	Vieillecour	4
+Château de Wœrth	Chateau de Woerth|Wœrth	4
+Château de la Bonnetie	la Bonnetie	4
+Château de la Guignardière	Chateau des Aventuriers|Le Chateau des Aventuriers|la Guignardière	4
+Château de la Napoule	la Napoule	4
+Château de la Roche-Jagu	la Roche-Jagu	4
+Castle of Avio	Sabbionara Castle|Avio castle	5
+Barengo Castle	Castello di Barengo|Barengo	5
+Auchen Castle	Auchen	1
+Auldhame Castle	Auldhame	1
+Château de Nérac	Nérac	4
+Château de Kaysersberg	Schlossberg|Kaysersberg	4
+Kilravock Castle	Kilravock	1
+Château de la Celle	la Celle	4
+Château de la Tourrette	Château de la Tourette|la Tourrette	4
+Château de Lacoste	Lacoste	4
+Château des Ducs de La Trémoille	Château de Thouars	4
+Château du Birkenfels		4
+Châtelard Castle, Vaud	Chatelard Castle|Châtelard Castle with fountain	17
+Château du Grand Ringelstein		4
+Château du Grand-Geroldseck		4
+Château du Hagelschloss		4
+Château du Hamel		4
+Château du Kagenfels	Chateau de Kagenfels	4
+Château du Lieu-Dieu		4
+Château du Petit-Ringelstein		4
+Felino Castle	Castello di Felino|Felino	5
+Gradara Castle	castello di Gradara|Gradara	5
+Dun Ringill	Dun Ringill,dun 800m E of Cille Mhaire	1
+Three castles of Husseren-les-Châteaux	Les Trois Chateaux	4
+Brody Castle	Brody	7
+Château de Condat, Dordogne	Chateau de Condat|Condat, Dordogne	4
+Niedensteiner Kopf		3
+Crupet Castle	Crupet	24
+Tarvastu Castle	Tarvastu
+Thomaston Castle	Thomaston	1
+Château de Bercy	Bercy	4
+Pen y Clawdd Castle	Pen y Clawdd Castle Mound|Pen y Clawdd	1
+Penkill Castle	Penkill	1
+Penstowe Castle	Kilkhampton Castle|Penstowe	1
+Pietrapelosa		20
+Castle of Massafra		5
+Monte Sant'Angelo Castle	Castello di Monte Sant'Angelo|Monte Sant'Angelo	5
+Castello di Monteodorisio		5
+Castello di Montesarchio		5
+Erichsburg		3
+Castle of Simontornya	Simontornya Castle
+Château de Cordès	Cordès	4
+Château de Ravel	Ravel	4
+Château de Vixouze	Vixouze	4
+Felsenburg	Untertorturm	17
+Castle of Arcos de la Frontera	Alcázar (Arcos de la Frontera)	8
+Château de Villemolin	Villemolin	4
+Wachsenburg Castle	Wachsenburg	3
+Castle of Pinhel	Pinhel Castle	21
+Piotrków Trybunalski Castle	Piotrków Trybunalski	10
+Portencross Castle	Portincross Castle|Portencross	1
+Portora Castle	Portora	1
+Poya Castle	Poya	17
+Prestatyn Castle	Prestatyn	1
+Rossmore Castle	Rossmore	15
+Château de Hauterive	Hauterive Castle|Hauterive	4
+Château du Prada		4
+Château de l'Empéri	l'Empéri	4
+Roch Castle	Roch	1
+Rowton Castle	Rowton Castle And Attached Stable Courtyard|Rowton	1
+Château de Baneuil	Baneuil	4
+Château de Ventadour	Ventadour	4
+Maele Castle	Male Castle|Maele	24
+Stenberga Castle	Stenberga
+Château de Fère-en-Tardenois	Fère-en-Tardenois	4
+Château de Herrenstein	Herrenstein	4
+Rathlin Castle	Bruce's Castle|Rathlin	1
+Red Castle, Angus	Red Castle, Lunan|Red Castle,Lunan Bay	1
+Risinghoe Castle	Risinghoe	1
+Rockstown Castle	Rockstown	15
+Ardglass Castle	Ardglass	1
+Louisenberg Castle	Louisenberg	17
+Donjon Lacataye	Keep Lacataye	4
+Fort de Bois l'Abbé		4
+Zemun fortress
+Prilepac
+Castle of Monterrey	Monterrey Castle|Castelo de Monterrei|Fortaleza de Monterrei|Parador Castillo De Monterrei	8
+Tebra Castle	Tebra	8
+Thorpe Waterville Castle	Thorpe Waterville	1
+Tinboeth Castle	Castell Dinbaud, Llananno|Castell Tinboeth|Castell Tinboeth, Llananno|Tinboeth	1
+Torrisdale Castle	Torrisdale	1
+Trilek Castle	Trilek	19
+Tully Castle	Tully	1
+Dunure Castle	Dunure	1
+Eglinton Castle	Eglinton Castle, Eglinton Country Park, Irvine|Eglinton	1
+Betchworth Castle	Ruins Of Betchworth Castle|Betchworth	1
+Biecz Castle	Biecz	10
+Blaenllynfi Castle	Castell Blaenllyfni|Castell Blaenllynfi|Blaenllyfni Castle|Blaenllynfi	1
+Fort Sekondi	Fort George
+Hampton Court Castle	Hampton Court, Herefordshire|Hampton Court|Hampton Castle	1
+Willibaldsburg		3
+Montfichet's Tower	Montfichet's Castle|Mountfiquit's Castle|Mountfiquit's Tower|Mountfitchet's Castle|Mountfitchet's Tower	1
+Château du Sart		4
+Dunlough Castle	Dunlough	15
+Eardisley Castle	Eardisley	1
+Château du Nideck		4
+Egeberg Castle	Egeberg
+Elgin Castle	Elgin	1
+Thetford Castle	Thetford Castle Hill|Thetford	1
+Drumtochty Castle	Drumtochty	1
+Benington Castle	Benington	1
+Basing House		1
+Barryscourt Castle	Barryscourt	15
+Baynard Castle, Cottingham	Baynard Castle	1
+Beaufront Castle	Beaufront	1
+Castrodouro Castle	Castrodouro	8
+Sketrick Castle	Sketrick	1
+Skryne Castle	Skryne	15
+Stewart Castle, Northern Ireland	Stewart Castle	1
+Ballincollig Castle	Ballincollig	15
+Tandragee Castle	Tayto Castle|Tandragee	1
+Château-Dauphin		4
+Sleaford Castle	Sleaford	1
+Busanjinseong	Busanjinjiseong|Busanjinseong Fortress
+Caerau Hillfort	Caerau Camp, Ely|Caerau Castle	1
+Caerhays Castle	Caerhays	1
+Hawthornden Castle	Hawthornden	1
+Losorion	Tamaris Tsikhe|Losorion Castle
+Castillo de Gigonza		8
+Burg Grub	Fortress Grub|Grub	9
+Castle of Castelo Bom		21
+Castle of Freixo de Espada-à-Cinta	Castelo de Freixo de Espada a Cinta	21
+Castle of Linhares	Castelo de Linhares da Beira	21
+Castle of Mogadouro	Castelo de Mogadouro	21
+Castle of Monforte	Castelo de Monforte|Castelo de Monforte de Rio Livre|Castle of Monforte (Chaves)	21
+Castle of Loulé	Castelo de Loule	21
+Castle of Mourão	Castelo de Mourão	21
+Castle of Ouguela		21
+Castelo de Oleiros		21
+Castle of Palmela	Castelo de Palmela	21
+Castle of Penas Róias	Castelo de Penas Roias|Penas Roias Castle	21
+Château de Dieppe	Château-Musée de Dieppe 76370|Dieppe	4
+Burgruine Dobra		9
+Castle of Pedraja		8
+Longroiva Castle	Castle de Longroiva|Castelo de Longroiva|Longroiva	21
+Terebovlia Castle	Terebovlia	7
+Muggia castle		5
+Shanqal Fort
+Valmiera Castle	Valmiera	22
+Vitturi Castle	Vitturi	20
+Gdańsk Castle	Gdańsk	10
+Dračí hrádok		11
+Cmurek Castle	Cmurek	19
+Gornja Radgona Castle	Gornja Radgona	19
+Buittle Castle	Buittle	1
+Bridgwater Castle	Bridgwater	1
+Bright Castle	Bright	1
+Bronsil Castle	Bronsil Castle Bridge And Moat|Bronsil	1
+Bryn Amlwg Castle	Castel Bryn Amlwg|Castell Bryn Amlwyg|Castle Bryn Amlwg|Bryn Amlwg	1
+Bryn Bras Castle	Bryn Bras	1
+Buckingham Castle	Buckingham	1
+Schloss Schönborn	Schönborn	9
+Gresham Castle	Gresham	1
+Haughley Castle	Haughley	1
+Château d'Excideuil		4
+Vieux-château de l'Île d'Yeu		4
+Gordon Castle	Gordon	1
+Stillfried Castle	Stillfried	10
+Watermouth Castle	Watermouth	1
+Wemyss Castle	Wemyss	1
+Pogragja Fortress	Gradište
+Upsall Castle	Upsall Castle: a quadrangular castle|Upsall	1
+Valangin Castle	Château de Valangin|Castle and its Fortifications|Valangin	17
+Velika Kladuša Castle	Velika Kladuša	25
+Warblington Castle	Warblington	1
+Bletchingley Castle	Bletchingley castle (ringwork and bailey)|Bletchingley	1
+Bletsoe Castle	Bletsoe	1
+Frankopan Castle	Frankopan	20
+Bolbec Castle	Bolebec Castle|Bolbec	1
+Bolebroke Castle	Bolebroke	1
+Reinbek Castle	Schloss Reinbek|Reinbek	3
+Fedderate Castle	Fedderate	1
+Fernie Castle	Fernie	1
+Forfar Castle	Forfar	1
+Forse Castle	Forse	1
+Fort Komenda
+Castle of Aixa		8
+Château de Saint-Fargeau	Saint-Fargeau	4
+Château de Sully	Sully	4
+Tak Aghaj Castle	Tak Aghaj	16
+Rocca di Urbisaglia		5
+Rocca di Mondavio		5
+Rocca Sanvitale, Sala Baganza	Rocca di Sala Baganza|Rocca Sanvitale	5
+Rocca d'Anfo		5
+Castillo de Alba		8
+Castle of La Suda	Castell de la Suda	8
+Castle of Montalbán		8
+Lennox Castle	Lennox Castle Auxiliary Hospital|Lennox Castle Hospital|Mental Defectives Hospital|Lennox	1
+Castle of Anguix		8
+Castle of Carrazeda de Ansiães	Castle of Carrazeda (ruins)	21
+Castle of Pioz		8
+Castle of Peñaranda de Duero		8
+Castle of Torre-estrella	Castillo de Torre Estrella (Medina-Sidonia)	8
+Castle of Torremormojón		8
+Castle of Ucero		8
+Castle of Zorita de los Canes-Alcazaba de Zorita		8
+Cessford Castle	Cessford	1
+Charlton Castle	Charlton	1
+Chiddingstone Castle	Chiddingstone	1
+Kilbolane Castle	Kilbolane	15
+Montecuccolo Castle	Castello di Montecuccolo|Montecuccolo	5
+Kacenštajn Castle	Kacenštajn	19
+Castle Upton		1
+Castle Howe		1
+Castle Oliver		15
+Castle Stuart		1
+Castle of Aguas Mansas		8
+Castle of Alcantarilha		21
+Castle of Aljezur		21
+Castle of Alcoutim	Castelo de Alcoutim	21
+Kinfauns Castle	Kinfauns	1
+Killymoon Castle	Killymoon	1
+Kerelaw Castle	Kerelaw	1
+Shindan Castle	Shindan
+Rustaq Castle	Rustaq Fort|Rustaq
+Kildonan Castle	Kildonan	1
+Kindrochit Castle	Kindrochit	1
+Kirkistown Castle	Kirkistown	1
+Ponts Couverts, Strasbourg		4
+Birtrange Castle	Birtrange	23
+Caer Castell Camp	Caer Castell Ring Motte|Caer Castell, St Mellons|Caer Castell	1
+Tregrug Castle	Llangibby Castle (Castell Tregrug)|Llangibby Castle|Tregrug	1
+Whorlton Castle	Whorlton	1
+Wray Castle	Wray	1
+Wulff Castle	Wulff
+Castle Forbes		1
+Castle of Santo Estêvão		21
+Castle of Sesimbra	Castelo de Sesimbra	21
+Castle of Torres Novas	Castelo de Torres Novas	21
+Castle of Vila Nova de Cerveira	Castelo de Vila Nova de Cerveira	21
+Castle of Valongo	Castelo de Valongo	21
+Castle Hill, Mere	Castle Hill	1
+Castle of Ugento	Ugento Castle	5
+Trancoso Castle	Castelo de Trancoso|Castle of Trancoso|Trancoso	21
+Caldwell, East Renfrewshire	Caldwell House|Caldwell Castle	1
+Château de Castillon	Castillon	4
+Château de Taillebourg	Taillebourg	4
+Carberry Tower		1
+Castell Moel	Green Castle Ruins|Green Castle	1
+Carrickmines Castle	Carrickmines	15
+Castell Arnallt	Castle Arnold|Castle Arnold, Llangattock nigh Usk	1
+Castell Gwallter	Castell Gwallter, Geneu'r Glyn	1
+Castle of Algoso	Algoso Castle|Castelo de Algoso|Algoso	21
+Hundsburg		3
+Cambi castle		20
+Castle of Leiva		8
+Château de Saint-Paul-d'Oueil	Saint-Paul-d'Oueil	4
+Château du Sou		4
+Château de Montrond	Montrond	4
+Loch Doon Castle	Loch Doon	1
+Olomouc Castle	Olomouc Premyslid Castle|Olomouc	6
+Ronov Castle	Ronov	6
+Sirotčí hrádek		6
+Zaliztsi Castle	Zaliztsi	7
+Kryvche Castle	Kryvche	7
+Mykulyntsi Castle	Mykulyntsi	7
+Staryi Zbarazh Castle	Staryi Zbarazh	7
+Brüggen Castle	Brüggen	3
+Wasserschloss Wilkinghege		3
+Castle Otway		15
+Elmley Castle	Elmley Castle (castle)|Elmley	1
+Hampstead Norreys Castle	Hampstead Norris Castle|Hampstead Norreys	1
+Brennhausen	Schloss	3
+Château de Bailleul	Bailleul	4
+Château de Boucard	Boucard	4
+Château de Cognac	Castle of Cognac|Cognac	4
+Erlach Castle	Erlach	17
+Threecastles Castle	Threecastles	15
+Leslie Castle	Leslie	1
+Lidgate Castle	Lidgate	1
+Loughmoe Castle	Loughmoe	15
+Luffness Castle	Luffness House|Luffness	1
+Luttrellstown Castle	Luttrellstown	15
+Castell de Sant Esteve de Mar		8
+Castle of San Luis de Bocachica
+Landshut Castle, Switzerland	Landshut Castle	17
+Old Sospel Bridge	Vieux pont de Sospel	4
+Johnstown Castle	Johnstown	15
+Tervuren Castle	Kasteel Tervuren|Tervuren	24
+Ballone Castle	Ballone	1
+Qomrud Castle	Qomrud	16
+Kirkoswald Castle	Kirkoswald	1
+Krāslava Old Palace		22
+Castillo de Atarés	Castillo de San Domingo de Atares|Atarés Castle
+Stanecastle	Irvine, Stanecastle Road, Stane Castle|Stane Castle	1
+Tower of Villanañe		8
+Castello Orsini		5
+Castello di Pereto		5
+Castello Caracciolo	Caracciolo Castle	5
+Castello di Oricola		5
+Little Cumbrae Castle	Little Cumbrae	1
+Castello Masciantonio	Castello ducale di Casoli	5
+Castello Gizzi		5
+Castello di Ortona dei Marsi	Castle of Ortona dei Marsi	5
+Castle of Gesualdo		5
+Castillo de San Buenaventura	Castillo de Caleta de Fuste|Castillo de Fuste	8
+Castlemore Moat		15
+Château de Boulogne-sur-Mer	Boulogne-sur-Mer	4
+Château de Hagueneck	Hagueneck	4
+Château de Heidwiller	Heidwiller	4
+Château de Reichenberg	Reichenberg	4
+Château de Reichenstein, Riquewihr	Château de Reichenstein|Reichenstein, Riquewihr	4
+Château du Warthenberg		4
+Norman Castle of Ariano Irpino	Ariano castle|Ariano Irpino castle|Ariano Irpino Norman fortress|Ariano Irpino Norman Castle	5
+Akova Castle	Mattegriffon|Akova	18
+Castle of Santa Maura		18
+O'Dea Castle	O'Dea	15
+Castle of Marialva	Marialva´s castle	21
+Marlborough Castle	Marlborough	1
+Marmaris Castle	Marmaris	14
+Mategriffon	Castello di Roccaguelfonia	5
+Maxey Castle	Maxey	1
+Amasya Castle	Amasya	14
+Al Hayl Fort	Al Hayl Castle
+Fatlips Castle	Fatlips	1
+Castello di Gagliano Aterno		5
+Newbridge Demesne	Newbridge Estate	15
+Castello De Sanctis	Castello di Roccacasale	5
+Castello ducale Cantelmo	Castello di Popoli	5
+Hope Castle	Blayney Castle|Hope	15
+Gallarus Castle	Gallarus	15
+Horsford Castle	Horsford	1
+Hospental Castle	Langobardenturm|Longobard Tower|Hospental	17
+Kinnairdy Castle	Kinnairdy	1
+Mahee Castle	Mahee	1
+Malton Castle	Malton	1
+Mountjoy Castle	Mountjoy	1
+Pencoed Castle	Pencoed	1
+Penllyn Castle	Castell Pen-llin|Castell Penllyn|Penllyn	1
+Tachibanayama Castle	Tachibana Castle|Tachibanayama	2
+Duncraig Castle	Duncraig	1
+Law Castle	Law	1
+Castello di Gamberale		5
+Menlo Castle	Menlo	15
+Burgruine Gurnitz		9
+Burgruine Liebenfels		9
+Burgstall Gegenpoint	Gegenpoint Castle Site	3
+Garz Castle	Grodziec Gord|Garz	3
+Muchalls Castle	Muchalls	1
+Newton Castle	Newton Castle (Blairgowrie and Rattray)|Newton	1
+Coxton Tower		1
+Burgruine Reinegg	Rinek	9
+Sakamoto Castle	Sakamoto	2
+Invermark Castle	Invermark	1
+Sundrum Castle	Sundrum	1
+Naryn Castle, Nain	Narenj Castle in Nein|Narenj Castle (Nain)|Narin Castle	16
+Château d'Aspremont		4
+Château d'Allègre		4
+Château d'Uriage		4
+Carbury Castle, County Kildare	Carbery Castle|Carbury Castle	15
+Trompenburgh		26
+Iwadeyama Castle	Iwadeyama	2
+Güvercinada Castle	Scalanova Castle|Kuşadası Castle|Güvercinada Fortress|Güvercinada	14
+Iwabitsu Castle	Iwabitsu	2
+Iwasaki Castle	Iwasaki	2
+Castle of Velasco	Castle of Velasco, Lezana de Mena	8
+Gleninagh Castle	Gleninagh	15
+Dough Castle	Dough	15
+Kakunodate Castle	Furushiroyama Castle|Kakunodate	2
+Shigisan Castle	Shigisan	2
+Llandough Castle	Llandough Castle, Llanfair|Llandough	1
+Knock Castle, Aberdeenshire	Knock Castle|Knock Castle, Ballater, Aberdeenshire	1
+Türcke Castle	Türcke	5
+Gaffron Castle	Historic centre of Rudna|Gawrony Castle|Gaffron	10
+Teočak Fortress	Teočak Castle	25
+Dardana Fortress
+Kamieniec Castle	Zamek Kamieniec|Zamek kamieniecki|Kamieniec	10
+Szczecinek Castle	Castle of the Pomeranian Dukes in Szczecinek|Szczecinek	10
+Bobrowniki Castle	Bobrowniki	10
+Castello De Sterlich-Aliprandi		5
+Numazu Castle	Numazu	2
+Kozukue Castle	Kozukue	2
+Koromo Castle	Shichishu Castle|Koromo	2
+Minakuchi Castle	Minakuchi	2
+Najima Castle	Najima Jou|Najima Jō|Najima	2
+Nakamurayama Castle	Nakamurayama	2
+Sagiyama Castle	Sagiyama	2
+Shakujii Castle	Shakujii	2
+Burgruine Gomarn	Burg Gomarn	9
+Gräpplang Castle	Gräpplang	17
+Hocheppan Castle	Castle Hocheppan|Hocheppan	5
+Hohensax Castle	Hohensax	17
+Hohenstein Castle	Burgruine Hohenstein|Hohenstein	3
+Burg Krems	Krems	9
+La Bâtiaz Castle	La Bâtiaz Castle ruines|La Bâtiaz	17
+Burgruine Hohenwart		9
+Ruine Schmirnberg	Burgruine Schmirnberg	9
+Burgruine Waisenberg		9
+Burgruine Weidenburg		9
+Ashdod-Yam	Ashdod Sea|Kal'at Al Mina|Old City of Ashdod
+Grevenburg		3
+Agena Castle	Agena	2
+Castle of Alarcón	Alarcon Castle|Castillo de Alarcon|Parador de Alarcón	8
+Schneeburg		3
+Castle Levan		1
+Kaneishi Castle	Kaneishi	2
+Kunohe Castle	Kunohe	2
+Drzewica Castle	Drzewica	10
+Kazimierz Dolny Castle	Kazimierz Dolny	10
+Kętrzyn Castle	Kętrzyn	10
+Międzyrzecz Castle	Międzyrzecz	10
+Rawa Mazowiecka Castle	Rawa Mazowiecka	10
+Uniejów Castle	Uniejów	10
+Burgruine Steinschloß	Ruine Steinschloss	9
+Burgruine Eppenstein	Burg Eppenstein	9
+Burgruine Hardegg		9
+Castles of Manderscheid		3
+Rožmitál pod Třemšínem Castle	Castle Rožmitál pod Třemšínem|Rožmitál pod Třemšínem	6
+Tabiano Castle	Castle of Tabiano|Tabiano	5
+Dunsoghly Castle	Dunsoghly	15
+Moussa Castle	Moussa
+Urasoe Castle	Urasoe	2
+Château de Durfort	Durfort	4
+Tabuk Castle	Tabuk
+Duboc Fortress
+Cowes Castle	West Cowes Castle|Cowes	1
+Tarset Castle	Tarset	1
+Kindlestown Castle	Kindlestown	15
+Allardice Castle	Allardyce|Castle of Allardice|Allardice	1
+Hachimanyama Castle	Ōmihachiman Castle|Hachimanyama	2
+Newark Castle, Fife	Newark Castle	1
+Hamada Castle	Hamada	2
+Mesía Castle	Castle of Mesía|Mesía	8
+Kastelburg		3
+Ringgenberg Castle	Ringgenberg Church|Ringgenberg	17
+Uster Castle	Burg Uster|Schloss Uster|Uster	17
+Preston Tower, East Lothian	Preston Tower	1
+Balquhain Castle	Balquhain	1
+Heidelsburg	Bunenstein	3
+Kuldiga Castle	Kuldiga	22
+Old Slains Castle	Old Castle Slains|Slains Castle|Old Slains	1
+Yakami Castle	Yakami	2
+Newark Castle, Selkirkshire	Newark Castle	1
+Arikoyama Castle	Arikoyama	2
+Konosumiyama Castle	Konosumiyama	2
+Gilnockie Tower	Armstrong's Tower|Gillknocky Tower|Gilnockie Castle|Gilnocky Tower|Hol-house|Holehouse Tower|Hollows Tower	1
+Nirayama Castle	Nirayama	2
+Drumcoltran Tower	Drumcoltran Castle	1
+Hreljin Castle	Hreljin	20
+Rujiena Castle	Rūjiena Fortress|Rujiena	22
+Kinlochaline Castle	Kinlochaline	1
+St Clears Castle	St Clears Mound and Bailey Castle|St Clears	1
+Dunskey Castle	Dunskey	1
+Aberuchill Castle	Aberuchill	1
+Sant Antoni Castle	Fort St. Anthony|Castell de Sant Antoni|Castillo de San Antonio|Castillo de Sant Antoni|Fort de Sant Antoni|Fortaleza de Fornells|Fortín de Fornells|St. Anthony’s Fort|Castle of Sant Antoni	8
+Danków Castle	Danków	10
+Craignish Castle	Craignish	1
+Killeavy Castle	Killevy Castle|Killeavy	1
+Aikwood Tower	Oakwood Tower	1
+Ardgowan Castle	Ardgowan Castle - Caisteal Àird a' Ghobhainn|Ardgowan	1
+Arnside Tower		1
+Ashintully Castle	Ashintully House|Ashintully	1
+Ayton Castle, Scottish Borders	Ayton Castle	1
+Ballinacarriga Castle	Ballinacarriga	15
+Ballyhannon Castle	Castlefergus|Ballyhannan Castle|Ballyhannon	15
+Balmangan Tower		1
+Bognie Castle	Conzie Castle|Bognie	1
+Carriganass Castle	Carriganass	15
+Belenkeşlik Castle	Belenkeşlik	14
+Dal Pozzo Castle	Dal Pozzo	5
+Naggar Castle	Naggar
+Ardee Castle	St. Leger's Castle|Ardee	15
+Sea Castle	Sea
+Roman Theatre of Jableh	Roman Theatre of Gabala	12
+Parga Castle	Castle of Parga|Parga	18
+Waeseong in Jukseong-ri, Gijang	Gijang Japanese Castle
+Dunham Castle	Dunham	1
+Dobra Kuća	Dobra kuća Fortress	20
+Burwell Castle	Burwell	1
+Burgruine Starhemberg		9
+Iberg Castle, Aargau	Iberg castle ruin	17
+Elsdon Castle	Elsdon Mote Hills|Mote Hills|Mote Hills motte and bailey castle|Elsdon	1
+Burgruine Moosburg/Arnulfsfeste	Burgruine Arnulfsfeste|Arnulfsfeste	9
+Hen Domen	Baldwins Castle|Hen Domen Mound & Bailey Castle|Muntgumeri|Old Montgomery Castle|Old Mound	1
+Great Ashfield Castle	Castle Hill Motte|Great Ashfield Castle Hill|Great Ashfield	1
+Great Canfield Castle	Canfield Castle|Canfield Castle and associated moated enclosure|Castle Canfield|Great Canfield	1
+Hallaton Castle	Hallaton Castle Hill Camp|Hallaton	1
+Krayenburg		3
+Küssaburg		3
+Milštejn Castle	Mühlstein|Milštejn	6
+Ham Castle	Home Castle|Homme Castle|Motte and bailey (Ham Castle) at Ham Farm|Ham	1
+Niederburg, Kobern		3
+Imperial Palace, Gelnhausen	Kaiserpfalz Gelnhausen	3
+Prümerburg		3
+Kozova Castle	Castle Kozowej|Kozova	7
+Pidhaitsi Castle	Pidhaitsi	7
+Hallforest Castle	Castle of Hallforest|Hallforest	1
+Shavvaz Castle	Shavaz Castle|Shavvaz	16
+Cadzow Castle	Cadzow	1
+Kušlat	Kučlat|Kušlat Fortress	25
+Macroom Castle	Macroom	15
+Ascot d'Oilly Castle	Ascott d'Oyley Castle|Ascot d'Oilly	1
+Regenstein Castle	Regenstein	3
+Gülek Castle	Gülek Kalesi|Gülek	14
+Kamičak Castle	Kamičak	20
+Prudnik Castle	Prudnik	10
+Şavşat Castle	Satlel Castle|Şavşat Kale|Şavşat Kalesi|Şavşat	14
+Shotwick Castle	Shotwick	1
+Stowey Castle	The Mount|Nether Stowey Castle|Stowey	1
+Pulford Castle	Pulford motte and bailey castle|Pulford	1
+Richmont Castle	Richmont	1
+Burgruine Weißenegg	Ruine Weissenegg|Burg Weißenegg	9
+Starborough Castle	Sterborough Castle|Starborough	1
+Ballinafad Castle	Castle of the Curlews|Ballinafad	15
+Danby Castle	Danby Castle: a quadrangular castle|Danby	1
+Świecie Castle	Świecie	10
+Neu-Homburg Castle	Homburg Ruin|Ruine Homburg|Neu-Homburg	17
+Weissenau Castle	Weissenau	17
+Serravalle Castle	Ruins of the medieval castle Serravalle|castello di Serravalle|Serravalle	17
+Virneburg Castle	Virneburg	3
+Watch Hill Castle	Bowden Watch|Bowden Watch Hill|Yarwood Castle|Watch Hill	1
+Bossonnens Castle	Bossonnens	17
+Château de Miramont	Miramont	4
+Château de Pieusse	Pieusse	4
+Freudenberg Castle	Freudenberg, medieval castle ruins|Freudenberg	17
+Asserbo Charterhouse	Asserbo Slotsruin
+Brimpsfield Castle	Brimpsfield	1
+Saalegg Castle	Burgruine Saalegg|Saalegg	9
+Burgruine Treffen	Burg Treffen	9
+Dağlı Castle	Dağlı	14
+Dudelange Castle	Dudelange	23
+Bertradaburg		3
+Yatsushiro Castle	Matsue Castle|Yatsushiro	2
+Mibu Castle	Mibu	2
+Ōdaka Castle	Ōtaka Castle|Ōdaka	2
+Tenjinyama Castle	Tenjinyama Castle (Bizen)|Tenjinyama	2
+Miyazu Castle	Miyazu	2
+Oda Castle	Oda	2
+Nochiseyama Castle	Nochiseyama	2
+Kanjōsan Castle	Kanjōzan Castle|Kanjōsan	2
+Shingū Castle	Shingū	2
+Yokote Castle	Yokote	2
+Minato Castle	Minato	2
+Karasuyama Castle	Karasuyama	2
+Ishida Castle	Ishida	2
+Ballynahow Castle	Ballynahow	15
+Kinlough Castle	Kinlough	15
+Painscastle Castle	Pain's Castle|Painscastle	1
+Topcliffe Castle	Maiden Bower|Maidens Bower|Topcliffe	1
+Burgruine Straßfried		9
+Cuckney Castle	Cuckney motte and bailey castle|Cuckney	1
+Dorstone Castle	Dorstone	1
+Naveira Castle	Castillo Naveira|Naveira
+Bury Castle, Selworthy	Bury Castle Camp|Bury Castle Camp, Brompton Regis|Bury Castle, Somerset|Bury Castle	1
+Büraburg		3
+Castle of Montemor-o-Velho	Montemor-o-Velho Castle	21
+Farnsburg Castle	Farnsburg Castle ruin|Farnsburg	17
+Anstey Castle	Anstey motte and bailey castle|Anstey	1
+Barwick-in-Elmet Castle	Barwick-in-Elmet|Hall Tower Hill, Wendel Hill	1
+Waytemore Castle	Bishop's Stortford Castle|Waytemore	1
+Bishopton Castle	Castle Hill Motte|Bishopton Castle Hill|Bishopton	1
+Burton in Lonsdale Castle	Castle Hill|Castle Hill motte and bailey castle|Burton in Lonsdale	1
+Bury Mount	Bury Mount Castle|Towcester Bury Mount	1
+Cainhoe Castle	Cainhoe	1
+Carlton Castle	Castle Carlton|Carlton	1
+Château de Cornod	Cornod	4
+Rondolino Castle	Castello Rondolino|Rondolino	5
+Erdut Castle	Erdut	20
+Castello di Terra		5
+Ruine Hauenstein	Burg Hauenstein	9
+Shimo-Akasaka Castle	Shimo-Akasaka	2
+Noshima Castle	Noshima	2
+Kanagasaki Castle	Kanegasaki Castle|Kanagasaki	2
+Nagashima Castle	Nagashima	2
+Kikuchi Castle	Kikuchi	2
+Tsurugaoka Castle	Tsurugaoka	2
+Shikano Castle	Shikano-jō|Shikano	2
+Krško Castle	Krško	19
+Mancınık Castle	Mancınık	14
+Ojstrica Castle	Ojstrica	19
+Biggleswade Castle	Biggleswade	1
+Culverhay Castle	Culverhay	1
+Esslemont Castle	Castle of Esslemont|Esslemont	1
+Hales Castle	Hales	1
+Royal palace of Werla		3
+Wedderborg		26
+Wark on Tweed Castle	Carham Castle|Wark Castle|Wark on Tweed	1
+Pleshey Castle	Pleshey Castle and town enclosure|Pleshey	1
+Edburton Castle Ring	Castle Rings|Castle Ring|Edburton Castle Rings|Motte and bailey castle on Edburton Hill|Edburton Castle	1
+Wormegay Castle	Motte and bailey castle in Wormegay village|Wormegay	1
+Cary Castle	Castle Cary|Cary	1
+Kuniyoshi Castle	Kuniyoshi	2
+Ina Castle	Ina	2
+Akagi Castle	Akagi	2
+Kamaha Castle	Kamaha	2
+Nanstein Castle	Burg Landstuhl|Burg Nanstein|Burgruine Nanstein|Castle of Landstuhl|Landstuhl Castle|Nanstein castle ruins|Sickingen Castle|Nanstein	3
+Neuberg		6
+Schachenstein Castle	Burg Schachenstein|Schachenstein	9
+Unspunnen Castle	Unspunnen	17
+Vilsegg Castle	Burg Vilsegg|Vilsegg	9
+Wildenberg Castle	Burg Wildenberg|Cultural heritage D-6-76-131-25 in Kirchzell|Wildenburg|Wildenberg	3,17
+Burgruine Gradenegg		9
+Stansted Mountfitchet Castle	Mountfitchet Castle|Stansted Castle|Stansted Mountfitchet	1
+Ardamullivan Castle	Ardamullivan	15
+Suzey Castle	Suzey	5
+Fraeylemaborg		26
+Okić Castle	Okić	20
+Udbina Castle	Udbina	20
+Blagaj Castle	Blagaj on the Korana|Blagaj	20
+Konradsburg		3
+Nagurumi Castle	Nagurumi	2
+Radcliffe Tower		1
+Kavilda stronghold
+Montorge Castle	Montorge castle ruin|Montorge	17
+Drishane Castle	Drishane	15
+Tour Barberousse		4
+Altes Schloss Bümpliz	old castle Bümpliz	17
+St. Andreas Castle	St. Andreas	17
+Château de Tiregand	Tiregand	4
+Ćmielów Castle	Ćmielów	10
+Auenstein Castle	Auenstein	17
+Nidau Castle	Castle|Nidau	17
+Château de Castelnau-Bretenoux	Castelnau-Bretenoux	4
+Château de Fallavier	Fallavier	4
+Château de Rothenbourg	Rothenbourg	4
+Zug Castle	Zug	17
+Tawseelah Castle	Tawseelah	16
+Château Rocher		4
+Landsberg Castle	Landsberg	3
+Château du Falkenstein		4
+Blonay Castle	château de Blonay|Blonay Castle with farmhouse and water well|Blonay	17
+Klingnau Castle	Klingnau	17
+Kasteln Castle	Kasteln	17
+Brunegg Castle	Brunegg Castle with tenant's house|Brunegg	17
+Castello di Monterone		5
+Veste Landskron		3
+Campell Castle	Campell|Campi Castle	17
+Château de Couzan	Couzan	4
+Dudeldorf Castle	Dudeldorf	3
+Château de Lutzelbourg	Lutzelbourg	4
+Château d'Arlempdes		4
+Château d'Aurignac	Category:Château d'Aurignac	4
+Château d'Opme		4
+Château d'Orcher		4
+Château de Belpuig	Belpuig	4
+Château de Berthier	Berthier	4
+Château de Bouvées	Bouvées	4
+Château de Brax	Brax	4
+Château de Cabrerets	Cabrerets	4
+Château de Cambiac	Cambiac	4
+Château de Castelnau-Montratier	Castelnau-Montratier	4
+Château de Chandioux	Chandioux	4
+Château de Fourquevaux	Fourquevaux	4
+Château de Grugnac	Grugnac	4
+Château de Herrebouc	Herrebouc	4
+Château de Lacapelle-Marival	Lacapelle-Marival	4
+Château de Larnagol	Larnagol	4
+Château de Lucéram	Lucéram	4
+Château de Mirabat	Mirabat	4
+Château de Montaiguillon	Montaiguillon	4
+Château de Montoire	Montoire	4
+Château de Nadaillac-de-Rouge	Nadaillac-de-Rouge	4
+Château de Pontevès	Pontevès	4
+Château de Puy-Launay	Puy-Launay	4
+Château de Rochetaillée	Rochetaillée	4
+Château de Saignes	Saignes	4
+Château de Saint-Ilpize	Saint-Ilpize	4
+Château de Sigy	Sigy	4
+Château de Sévérac	Sévérac	4
+Château de l'Alba	Château de l'Alba à L'Albenc|l'Alba	4
+Château de Bridoire	Bridoire	4
+Château de Bruzac	Bruzac	4
+Château de Castagnac	Castagnac	4
+Château de Carbonat	Carbonat	4
+Château de Challain-la-Potherie	Castle of Challain|Castle of Challain-la-Potherie|Chateau of Challain-la-Potherie|Challain-la-Potherie	4
+Champvent Castle	Château de Champvent|Champvent	17
+Chmemis Castle	Chmemis	12
+Château de Chouvigny	Chouvigny	4
+Château-sur-Epte Castle	Châteauneuf-sur-Epte|Château-sur-Epte	4
+Château de Châtillon-sur-Chalaronne	Châtillon-sur-Chalaronne	4
+Château de Cordon	Cordon	4
+Château de Coulans	Coulans	4
+Château de Courson	Courson	4
+Lichtenstein Castle	Burg Lichtenstein|Lichtenstein	3
+Château de Corcelle	Corcelle	4
+Château de Durban	Durban	4
+Steuerwald Castle	Burg Steuerwald|Steuerwald	3
+Waldstein Castle	Waldstein	3
+Bishop's Castle, Fürstenau	Lower Castle with Garden Grounds	17
+Rotenhan Castle	Burg Rotenhan|Höhenburg|Rotenhan	3
+Château de Helfenstein	Château du Helfenstein|Helfenstein Castle|Helfenstein	4
+Castello di Petroia		5
+Parella Castle	Castello di Parella|Parella	5
+Elmstein Castle	Elmstein	3
+Fracstein Castle	Fracstein	17
+Löcknitz Castle	Löcknitz	3
+Mildenstein Castle	Mildenstein	3
+Monschau Castle	Monschau	3
+Deel Castle	Deel	15
+Otsuboyama Kōgoishi		2
+Dunsandle Castle	Dunsandle	15
+Burgruine Friedburg	Friedburg	9
+Grange Castle	Grange	15
+Bischofstein Castle	Bischofstein	3,17
+Erfenstein Castle	Erfenstein	3
+Alt-Haldenstein Castle	Alt-Haldenstein	17
+Lindelbrunn Castle	Lindelbrunn	3
+Château du Nouveau-Windstein		4
+Scharfenstein Castle	Scharfenstein	3
+Spangenberg Castle	Spangenberg	3
+Wasenbourg		4
+Meistersel Castle	Burg Meistersel|Meistersel	3
+Löwenburg and Philippsburg		3
+Madenburg Castle	Madenburg	3
+Burgruine Dietrichstein	Burg Dietrichstein	9
+Château Lescombes		4
+Château de Ballon	Ballon	4
+Leignon Castle	Leignon	24
+Château de Levesville	Chateau de Leveville|Levesville	4
+Château de Lugny	Lugny	4
+Château de Marqueyssac	Château de Marqueyssac (Vézac)|Marqueyssac	4
+Château de Matval	Matval	4
+Alt-Scharfeneck Castle	Alt-Scharfeneck	3
+Old Wolfstein Castle	Burg Alt-Wolfstein|Old Wolfstein	3
+Altenstein Castle	Burgruine Altenstein|Altenstein	3
+Belmont Castle, Graubünden	Burg Belmont	17
+Bilstein Castle	Bilstein Castle (Lennestadt)|Bilstein	3
+Rieneck Castle	Burg Rieneck|Rieneck	3
+Bramberg Castle	Bramberg	3
+Boosenburg		3
+Château de Morimont	Morimont	4
+Schwarzenburg Castle	Schwarzenburg	17
+New Bolanden Castle	New Bolanden	3
+Château de Montferrand	Montferrand	4
+Château de Blanquefort	Blanquefort	4
+Château de Blâmont	Blâmont	4
+Château de Boulogne	Boulogne	4
+Château de Montlhéry	Montlhéry	4
+Château de Mursay	Mursay	4
+Château de Pagax	Pagax	4
+Château de Peyrelade	Peyrelade	4
+Château de Pierrefort	Pierrefort	4
+Château de Rauzan	Rauzan	4
+Château de Ravignan	Ravignan	4
+Rue Castle	Savoy castle, then bailiff's residence|Rue	17
+Steinsberg Castle	Steinsberg	3,17
+Střílky Castle	Střílky	6
+Burg Thalberg	Schloss Thalberg|Thalberg	9
+Liebegg Castle	Liebegg	17
+Turn Castle, Preddvor	Turn Castle near Preddvor	19
+Gnandstein Castle	Gnandstein	3
+Burg Golling	Golling	9
+Burgruine Greifenfels		9
+Škrljevo Castle	Škrljevo	19
+Grenzau Castle	Grenzau	3
+Grubenhagen Castle	Grubenhagen	3
+Grünwald Castle	Grünwald	3
+Neu-Aspermont Castle	Neu-Aspermont	17
+New Wolfstein Castle	Burg Neuwolfstein|New Wolfstein	3
+Burg Neuberg	Neuberg	9
+Norantola Castle	Norantola	17
+Pajrek Castle	Pajrek	6
+Crawford Castle	Lindsay Tower|Crawford	1
+Castle Coeffin	Coeffin	1
+Collairnie Castle	Collairnie	1
+Cotherstone Castle	Cotherstone	1
+Coventry Castle	Coventry	1
+Craigcrook Castle	Craigcrook Castle, Craigcrook Road, Edinburgh|Craigcrook	1
+Craigie Castle	Craigie Castle, Ayrshire|Craigie	1
+Croom Castle	Croom	15
+Crosbie Castle and the Fullarton estate		1
+Cruggleton Castle	Cruggleton	1
+Rožnov Castle	Rožnov	6
+Cresswell Pele Tower	Cresswell Castle, Northumberland|Cresswell tower house|Cresswell Castle	1
+Morton Castle	Morton	1
+Château de Curton	Curton	4
+Château de Domeyrat	Domeyrat	4
+Château de Duras	Château de Duras (France)|Duras	4
+Hardeg Castle	Hardeg	3
+Heiligenburg Castle	Heiligenburg	3
+Dalton Castle, Cumbria	Dalton Castle	1
+Darver Castle	Darver	15
+Denton Castle	Denton Darrow Green|Denton	1
+Derryquin Castle	Derriquin Castle|Derryquin	15
+Bokalce Castle	Bokalce	19
+Jablje Castle	Habach Castle|Habah Castle|Jable Castle|Jablje	19
+Ramparts of Aigues-Mortes		4
+Tour de Ratières		4
+Hohenecken Castle	Hohenecken	3
+Hohenfels Castle	Hohenfels Castle (Hohenfels)|Hohenfels	3
+Hohenfreyberg Castle	Hohenfreyberg	3
+Kaltenburg Castle	Kaltenburg	3
+Karneid Castle	Castle Karneid|Karneid	5
+Little France		3
+Ruine Klöch	Burg Klöch	9
+Randeck Castle	Burg Randeck|Randeck	3
+Château de Regnéville	Regnéville	4
+La Molière Castle	La Molière|Tour de la Molière	17
+Dinerth Castle	Castell Allt Craig-Arth|Dinerth	1
+Dingwall Castle	Dingwall	1
+Dinton Castle	Dinton Folly|Dinton	1
+Dobroyd Castle	Dobroyd	1
+Donjon de Maurepas		4
+Drivenik Castle	Drivenik	20
+Drumboe Castle	Drumboe	15
+Stauf Castle	Stauf	3
+Castelfraiano		5
+Castello Monforte	Monforte Castle	5
+Pasquini Castle	Castello Pasquini|Pasquini	5
+Castello di Santa Margherita Ligure		5
+Tour de Villa Castle	Tour de Ville Castle|Tour de Villa	5
+Castle of Vicarello	Castello di Vicarello	5
+Castle of Carpineto Sinello	Ducal Castle of Carpineto Sinello	5
+Candia Canavese Castle	Castelfiorito|Candia Canavese	5
+Riom Castle	Raetia Ampla|Riom	17
+Ruppertstein Castle	Ruppertstein	3
+Salzburg Castle	Burganlage|Salzburg	3
+Schlossberg Castle	château du Schlossberg|Schlossberg	17
+Schnellenberg Castle	Burg Schnellenberg|Schnellenberg	3
+Schönecken Castle	Schönecken	3
+Splügen Castle	Splügen	17
+Château Vicomtal Saint-Pierre de Fenouillet		4
+Gottlieben Castle	Gottlieben	17
+Oberburg, Kobern		3
+Kilmahew Castle	Kilmahew	1
+Polnoon Castle	Polnoon	1
+Castelo de Portuzelo		21
+Roman fort, Mušov	Roman fortress in Moravia	6
+Branzoll Castle	Branzoll	5
+Marid Castle	Marid Fortress|Qasr Marid|قصر مارد|Marid
+Qishla of Jeddah
+Treis Castle	Treis	3
+Burg Vlotho	Vlotho	3
+Waldmannshausen Castle	Waldmannshausen	3
+Welschbillig Castle	Welschbillig	3
+Wiesneck Castle	Burg Wiesneck|Wiesneck	3
+Taxis Castle	Schloss Taxis|Taxis	3
+Seeburg Castle	Seeburg Kreuzlingen|Seeburg	17
+Derval Castle	Château de Derval|Tour Saint-Clair|Castle of Derval|Derval	4
+Abinger Castle	Abinger Motte|Abinger	1
+Aghalard Castle	Aghalard	15
+Airds Castle	Airds	1
+Inverugie Castle	Inverugie	1
+Doune of Invernochty	Doun of Invernochty|Doune of Invernochty, motte	1
+Oxenfoord Castle	Oxenfoord	1
+Inverquharity Castle	Inverquharity	1
+Şebinkarahisar Castle	Castle of Şebinkarahisar|Şebinkarahisar	14
+Château du Touvet		4
+Château de Gageac	Gageac	4
+Castello Bufalini	Bufalini Castle	5
+Château d'Albon		4
+Château d'Angles-sur-l'Anglin		4
+Château d'Arcelot		4
+Château d'Arzens		4
+Avenches Castle	Avenches	17
+D'En-Bas Castle	Château d'En-Bas|D'En-Bas	17
+Château d'Essalois		4
+Château d'Orschwihr		4
+Château d'Orrouy		4
+Château de Rully	Rully	4
+Château de Réghat	Réghat	4
+Saint-Bernard Castle	Château de Saint-Bernard|Saint-Bernard	4
+Rocca Ubaldinesca	Castle of the Ubaldini	5
+Rocca di Verrua	Rocca di Verrua Savoia	5
+Malaspina Castle	Rocca Malaspina|Malaspina	5
+Orbe Castle	Château d'Orbe|Orbe	17
+Château d'Épinal		4
+Château de Sablé	Sablé	4
+Château de Saint-Crépin	Saint-Crépin	4
+Château de Saint-Germain-du-Salembre	Saint-Germain-du-Salembre	4
+Château de Saint-Izaire	Saint-Izaire	4
+Château de Sainte-Mère	Sainte-Mère	4
+Château de Salm	Salm	4
+Château de Sanzay	Sanzay	4
+Château de Sedaiges	Sedaiges	4
+Moulton Castle	King's Hall Park|Moulton Kings Hall|Moulton	1
+Midford Castle	Midford	1
+Milden Castle	Mound of Milden Castle|Milden	1
+Moniack Castle	Moniack	1
+Montrose Castle	Montrose	1
+Rocca Flea		5
+Rocca Sanvitale, Fontanellato	Sanvitale Castle|Rocca Sanvitale	5
+Manchester Castle	Manchester	1
+Château du Wineck	Château de Wineck	4
+Wohldenberg Castle	Wohldenberg	3
+Ardalan Castle	Ardalan Castle (Oshtoran)|Oshtoran Castle|Qal‘eh-ye Oshtorān|Ardalan	16
+Kalat Ahram Castle	Zar Khezer Khan Castle|Kalat Ahram	16
+Sheikh Makan Fort	Sheykh Makan Castle	16
+Palace of Milà i Aragó	Palau dels Mila i Arago	8
+Castle of Ayora		8
+Castle of Barcience		8
+San Joaquin Castle	San Joaquin	8
+Highcliffe Castle	Highcliffe	1
+Hilfield Castle	Hillfield Lodge|Hilfield	1
+Hinton Waldrist Castle	Hinton Waldrist	1
+Hezareh Castle	Bibi Minoo Castle|Bibi Minu Castle|Minab Castle|Hezareh	16
+Poshtab Castle	Poshtab	16
+Sang Castle	Tappeh-ye Qal‘eh Sangī|Old Sirjan|Qala-Sang (Sirjan County)|Qaleh Sangi (Sirjan County)|Qaleh-ye Sangi (Sirjan County)|Sang Castle (Sirjan County)|Sirjan Sang Castle|Stone Castle (Sirjan County)|Sirjan Stone Castle	16
+Zar Bolagh Castle	Zar Bolagh	16
+Firuzkuh Castle	Firuz Kuh Castle|Firuzkuh	16
+Mansur Kuh Castle	Mansur Kuh	16
+Hoddom Castle	Hoddom	1
+Chehel Dar Castle	Chehel Dar	16
+Estanavand Naruheh Castle	Estanavand Castle|Ustunabad Castle|Ustunawand Castle|Ustunawand Fortress|Ostanavand Castle|Estanavand Naruheh	16
+Forud Castle	Forud	16
+Ashpaz Khaneh Zahhak Castle	Ashpaz Khaneh Zahhak	16
+Mehrpadin Castle	Qal‘eh-ye Mehr Pādīn|Mehr Padin Castle|Mehrpadin	16
+Baqerabad Castle	Ariz Eco Castle|Ariz Ecocastle|Baqerabad	16
+Agha Khan Liravi-ye Castle	Hesar Castle|Agha Khan Liravi Castle|Agha Khan Liravi-ye	16
+Seh Kohye Castle	Castle of Three Mountains|Seh Kuheh Castle|Seh Kohye	16
+Qanj Ali Khan Afshar Castle	Hoshoun Castle|Ghanj Ali Khan Afshar Castle|Ghanjali Khan Afshar Castle|Ghanjalikhan Afshar Castle|Hashun Castle|Hoshoon Castle|Narenj Castle (Baft County)|Hoshun Castle|Qal‘eh-ye Hūshūn	16
+Mir Ghulam Hashemi Castle	Mir Gholam Hashemi Castle|Mir Ghulam Hashemi	16
+Keshit Castle	Keshit	16
+Heriduk Castle	Heriduk	16
+Shafiabad Castle	Shafiabad	16
+Allahabad Castle	Allahabad	16
+Jalal al-Din Castle	Jalaleddin Castle|Qal‘eh-ye Jalā od Dīn|Jalal al-Din	16
+Kohneh Castle, Shaab Jereh	Shaab Jereh Old Castle	16
+Sefid Castle, Nadushan	White Castle (Nadushan)	16
+Ammameh Castle	Maziar Castle|Maziyar Castle|Mazyar Castle|Ammameh	16
+Rize Castle	Rize	14
+Amasra Fortress	Amasra Castle|Amasra Kalesi	14
+Harput Castle	Harput	14
+Inkberrow Castle	Moated site 150m north east of Inkberrow Church|Inkberrow	1
+Horsburgh Castle	Horsburgh	1
+Château de Diedendorf	Diedendorf	4
+Ziaratgah Castle	Ziaratgah	16
+Pa Deh Castle	Padeh Castle|Pa Deh	16
+Hezar Darb Castle	Thousand Doors Castle|Hezar Darb	16
+Azhdeha Peykar Castle	Dragon Castle (Lar)|Azhdeha Paykar Castle|Dragon Body Castle|Dragon-like Castle|Ezhdeha Paikar Castle|Qal‘eh-ye Lār|Azhdeha Peykar	16
+Bayazeh Castle	Arg-e Bayazeh|Bayazeh Citadel|Narenj Castle (Bayazeh)|Qaleh-ye Bayazeh|Bayazeh	16
+Hulegu Khan Castle	Hulagu Khan Castle|Hulegu Khan	16
+Rahmanniyeh Castle	Rahmanniyeh	16
+Khormoj Castle	Mohammad Khan Dashti Castle (Khormoj)|Khormoj	16
+Tis Castle	Portuguese Castle (Chabahar)|Portuguese Castle (Tis)|Qal'eh-ye Tis|Tiz Castle|Tis	16
+Khavidak Castle	Khavidak	16
+Mézières Castle	Diesbach-Torny Castle|Mézières	17
+Nehbandan Citadel	Nehbandan Castle	16
+Castello della Pietra d'Amico		5
+Castello della Rancia		5
+Achanduin Castle	Achanduin	1
+Castle of Acquafredda		5
+Agazzano Castle	Castello di Agazzano|Agazzano	5
+Amantea Castle	Amantea Caslte|Amantea	5
+Avigliana Castle	Avigliana	5
+Castello di Belcaro		5
+Château des Rois ducs		4
+Château de Colombières	Castle of Colombières|Colombières	4
+Castello di Roccabianca	Rocca dei Rossi	5
+Château de la Barre	la Barre	4
+Château de Segonzac	Segonzac	4
+Château de Terre-Neuve	Castle of Terre Neuve|Terre-Neuve	4
+Château de Terraube	Terraube	4
+Château de Tramezaygues	Tramezaygues	4
+Château de Turenne	Turenne	4
+Château de Varax	Varax	4
+Château de Varey	Varey	4
+Château de Vaugrenier	Vaugrenier	4
+Château de Verdelles	Verdelles	4
+Château de Wangenbourg	Wangenbourg	4
+Château de Wasselonne	Wasselonne	4
+Château de l'Arthaudière	l'Arthaudière	4
+Château de la Bonnetière	la Bonnetière	4
+Château de La Besse	La Besse	4
+Château de la Calade	la Calade	4
+Château de La Bâtie-Seyssel	La Bâtie-Seyssel	4
+Château de la Faye	la Faye	4
+Château de la Gane	la Gane	4
+Château de la Grande Filolie	la Grande Filolie	4
+Château de la Juive	chateau de Clementigney|la Juive	4
+Château de la Mogère	la Mogère	4
+Majorie Castle	Château de la majorie|La Majorie|Majorie	17
+Château de la Valade	la Valade	4
+Château des Chauveaux		4
+Rocca Meli Lupi	Rocca di Soragna	5
+Poppi Castle	Poppi	5
+Bolgheri Castle	Bolgheri	5
+Santameri Castle	Castle of Santameri|Santameri	18
+Sauvey Castle	Sauvey	1
+Schisò Castle	Schisò	5
+Schloss Frondsberg	Frondsberg Castle|Frondsberg	9
+Seagate Castle	Seagate	1
+Seton Castle	Seton House|Seton	1
+Auchans Castle, Ayrshire	Dundonald, Kilnford Drive, Auchans House|Auchans Castle	1
+Auchenbreck Castle	Auchenbreck	1
+Auchenbathie Tower		1
+Audley's Castle	Audley's	1
+Balconie Castle	Balconie	1
+Balfour Castle, Angus	Balfour Castle	1
+Château de l'Oisellerie	l'Oisellerie	4
+Château de Lacaze	Lacaze	4
+Château Saint-Germain	Château de Saint-Germain	4
+Dunaneeny Castle	Dunineny Castle Ruins|Dunaneeny	1
+Château d'Aubigny	Château des Stuarts	4
+Château de La Motte	La Motte	4
+Château de Lascoux	Lascoux	4
+Château de Latoue	Latoue	4
+Château de Launac	Launac	4
+Château des Rudel		4
+Château de Saint-Laurent-les-Tours	Château des Tours-Saint-Laurent|Saint-Laurent-les-Tours	4
+Château des Ducs de Joyeuse		4
+Château du Bois de Sanzay		4
+Château du Bousquet	Château du Bousquet, Laguiole	4
+Château du Bourbet		4
+Château du Coudray-Salbart		4
+Château du Hallier		4
+Karreveld Castle	Karreveld	24
+Château du Mirail		4
+Château du Tournel		4
+Brescia Castle	Castle of Brescia|Brescia	5
+Castellamonte Castle	Castello di Castellamonte|Castellamonte	5
+Castello of Compiano	Castle of Compiano	5
+San Giuseppe Castle	San Giuseppe	5
+Castle of Gioiosa Guardia		5
+Castello di Lunghezza		5
+Dunderave Castle	Dunderave	1
+Château de Clérans	Clérans	4
+Château de Mauriac	Mauriac	4
+Château de Comper	Comper	4
+Château de Belhade	Belhade	4
+Château de Trigonant	Trigonant	4
+Parkavonear Castle	Parkavonear	15
+Castle of Penela	Castelo de Penela	21
+Penwortham Castle	Castle Hill|Castle Hill motte|Penwortham Castle Hill|Penwortham	1
+Perth Castle	Perth	1
+Castle of Calendasco	Castello di Calendasco	5
+Petit-Vivy Castle	Petit-Viv castle|Petit-Vivy	17
+Moncrivello Castle	Castello di Moncrivello|Moncrivello	5
+Castello di Monte San Giovanni Campano		5
+Montechino Castle	Castello di Montechino|Montechino	5
+Grasburg		3
+Château de Barbezieux	Barbezieux	4
+Huis ter Kleef	Schoten House	26
+Château of the Dukes of Bourbon	The Dukes of the Bourbon castle in Montluçon	4
+Château d'Assier		4
+Waldburg Castle	Waldburg	3
+Polhov Gradec Castle	Old Polhov Gradec Castle|Polhov Gradec	19
+Pittarthie Castle	Pittarthie	1
+Podington Castle	Podington	1
+Ponteland Castle	Ponteland	1
+Portaferry Castle	Portaferry	1
+Portlick Castle	Portlick	15
+Pravda Castle	Pravda	6
+Romont Castle	Romont	17
+Rudenz Castle	Castle of Rudenz|Rudenz	17
+S. Giorgio Castle	San Giorgio Castle|Castello di San Giorgio|S. Giorgio	17
+Castle of Muro Lucano		5
+Kunětická hora Castle	Kunětice Mountain Castle|Kunětická hora	6
+Karlsburg, Winnemark	Karlsburg|Carlsburg|Gereby	3
+Redcastle		1
+Château de Mavaleix	Mavaleix	4
+Château de la Lande	la Lande	4
+Saltoun Hall		1
+Rowallan Castle	Rowallan	1
+Prinsenkasteel		24
+Lauf Castle	Lauf	3
+Thurso Castle	Thurso	1
+Château de Ferrette	Ferrette	4
+Château de Gaussan	Gaussan	4
+Château de Gevrey-Chambertin	Gevrey-Chambertin	4
+Château de Greifenstein	Greiffenstein|Château de Greiffenstein|Greifenstein (Alsace)|Greifenstein	4
+Château de Hartmannswiller	Hartmannswiller	4
+Quoile Castle	Quoile	1
+Rahan Castle	Rahan	15
+Raphoe Castle	Bishop's Palace|Church of Ireland Bishop’s Palace, Raphoe|Raphoe	15
+Rappa Castle	Rappa	15
+Ritterswerder
+Fort Grey	Châté dé Rocquoïne|Chateau de Rocquaine
+Oberhof	Châteaux d'Oberhof	4
+Château de Montignac	Montignac	4
+Château de Largoët	Largoët	4
+Château de Saint-Côme-d'Olt	Saint-Côme-d'Olt	4
+Timpendean Tower		1
+Tower of Hallbar	Braidwood Castle|Hallbar Tower	1
+Tyrrellspass Castle	Tyrrellspass	15
+Unterhof Castle	Unterhof	17
+Besiekiery Castle	Besiekiery	10
+Bishop's Castle, Glasgow	Bishop's Castle	1
+Black Castle of Moulin	Caisteal Dubh	1
+Motte Aldeberg		3
+Burg Karlstein	Schloss Karlstein|Karlstein	9
+Landvogtei Castle of Baden	Landvogteischloss|Landvogtei Castle	17
+Dunkerron Castle	Dunkerron	15
+Eden Castle	Eden	1
+Ellesmere Castle	Ellesmere	1
+Tulliallan	Old Tulliallan Castle|Tulliallan Castle	1
+Citadel of Homs		12
+Picoña Castle	Picoña	8
+Beaumys Castle	Beaumys	1
+Bedlay Castle	Bedlay Castle, Chryston|Bedlay House|Bedlay	1
+Castle of Gallifa		8
+Sinap Castle	Sinap	14
+Skelmorlie Castle	Skelmorlie	1
+Sorbie Tower	Old Tower of Sorbie|Sorbie,Old Tower of	1
+Sorn Castle	Sorn	1
+South Cerney Castle	South Cerney	1
+Springfield Castle	Springfield	15
+Starý Rybník Castle	Starý Rybník	6
+Strancally Castle	Strancally	15
+Dunglass Castle	Dunglass	1
+Dunimarle Castle	Dunimarle	1
+Barr Castle	Barr	1
+Ballikinrain	Ballikinrain Castle	1
+Baltadvaris Castle	Baltadvaris
+Bampton Castle, Oxfordshire	Ham Court|Bampton Castle	1
+Banwell Castle	Banwell Castle, Terraces And Courtyard Walls|Banwell	1
+Barczewo Castle	Barczewo	10
+Barnes Castle	Barnes	1
+Barony and Castle of Kilbirnie		1
+Barony and Castle of Giffen		1
+Barretstown Castle	Barretstown	15
+Lochmaben Castle	Lochmaben	1
+Stobo Castle	Stobo	1
+Egmond Castle	Castle Egmond|Castle of Egmond aan den Hoef|Egmond	26
+Château de Saint-Geniès	Saint-Geniès	4
+Château du Plessis-Josso	Plessis-Josso castle	4
+Manoir de la Vermondie		4
+Buttercrambe Castle	Buttercrambe	1
+Bělá Castle	Bělá	6
+Cairnbulg Castle	Cairnbulg	1
+Gahur Castle	Gahur	16
+Ardeshir Castle	Ardashir Castle (Kerman)|Ardeshir	16
+Qal'eh Dokhtar, Kerman	Daughter Castle (Kerman)|Maiden Castle (Kerman)|Dokhtar Castle (Kerman)	16
+Shayzar Castle	Shayzar	12
+Rundersburg Castle	Burgruine Rundersburg|Burg Rundersburg|Rundersburg	9
+Castillo de Albanchez de Mágina	Castillo	8
+Paterno Castle	Paterno	8
+Castle of Castelo Melhor	Castelo de Castelo Melhor	21
+Castle of Chaves	Castelo de Chaves	21
+Castle of Celorico da Beira	Castelo de Celorico da Beira	21
+Castle of Esporão	Tower of Esporão	21
+Castle of Fontalva	Castelo de Fontalva	21
+Castelo de Idanha-a-Velha	Castle of Idanha-a-Velha	21
+Castle of Lamego	Castelo de Lamego	21
+Castle of Moreira de Rei		21
+Castle of Moura	Castelo de Moura	21
+Castle of Monção	Castelo de Monção	21
+Castle of Pena de Aguiar	Castelo de Pena de Aguiar	21
+Castelo de Porto de Mós		21
+Ramburg		3
+Castle of Lagos	Castelo de Lagos	21
+Plainburg	Burgruine Plainburg	9
+Dohna Castle	Dohna	3
+Beauregard Castle, Chippis	Beauregard|Beauregard Castle	17
+Sahood Fort
+Moinetre
+Otepää Castle	Otepää
+Trebnje Castle	Trebnje	19
+British Camp	Herefordshire Beacon	1
+Glengorm Castle	Glengorm Castle, Mull|Mull, Glengorm Castle|Glengorm	1
+HM Prison Castle Huntly	Castle Huntly	1
+Bredwardine Castle	Bredwardine Oldcastle|Bredwardine	1
+Bromwich Castle	Castle Bromwich Castle Hill|Bromwich	1
+Buckenham Castle	Castle including South West Moat Bridge|New Buckenham Castle|Buckenham	1
+Haus Bamenohl	Bamenohl Castle|Bamenohl House|Bamenohl Manor|House Bamenohl|Schloss Bamenohl|Bamenohler Schloss|Babbenole inferiore|Babenelle|Babenoelle	3
+Schloss Matzen	Matzen	9
+Glengarnock Castle	Glengarnock	1
+Goodrich Court		1
+Gorgier Castle	castle of Gorgier|Gorgier	17
+Gracar Turn		19
+Graciosa fortress	Fort Graciosa
+Grand-Vivy Castle	Grand-Vivy	17
+Great Barford Castle	Great Barford The Creakers|Great Barford	1
+Greeba Castle	Greeba
+Greenwich Castle	Greenwich	1
+Gregans Castle	Gregans	15
+Haggs Castle	Haggs	1
+Hamarhus	Hamar bispeborg
+Castillo de Alesga		8
+Bampur Castle	Bampur	16
+Kuh Qaen Castle	Hossein Qaeni Castle|Husayn Qa'ini Castle|Kuh-e Qaen Castle|Kuh Qaen	16
+Jushin Castle	Jushin	16
+Marble Village Lockheart Castle	Lockheart Castle|Milton Lockhart House|Marble Village Lockheart	2
+Château de Sauvebœuf	Sauvebœuf	4
+Château de la Fontaine	la Fontaine	4
+Château d'Eymet		4
+Pitfour Castle	Pitfour Castle, St Madoes|Pitfour	1
+Plean Castle	Cock-a-bendy Castle|Mengie Castle|Menzies Castle|Plane Castle|Plean Tower|Plean	1
+Kokemäki Castle	Kokemäki
+Heisingen Castle	Haus Heisingen|Heisingen	3
+Waughton Castle	Waughton	1
+Bolaman Castle	Bolaman	14
+Fordell Castle	Fordell	1
+Branxholme Castle	Branxholme	1
+Habsburgwarte		9
+Castle of Aldehuela	Torre de la Aldehuela	8
+Faringdon Castle	Faringdon Clump|Faringdon	1
+Fathom Castle	Fathom	1
+Ferniehirst Castle	Ferniehurst Castle|Ferniehirst	1
+Fincharn Castle	Glassery Castle|Fincharn	1
+Folkestone Castle	Caesar’s Camp|Folkestone	1
+Foulis Castle	Foulis	1
+Frauenfeld Castle	Frauenfeld	17
+Freudenfels Castle	Freudenfels	17
+Gannocks Castle	Gannock Castle|Gannocks	1
+Garbally Castle	Garbally	15
+Gilbertfield Castle	Gilbertfield	1
+Château de la Motte-Glain	la Motte-Glain	4
+Château de la Guerche	la Guerche	4
+Matochina Fortress	Bukelon Fortress
+Valdek Castle	Valdek	6
+Wareham Castle and town defences	Wareham Castle|the Walls	1
+Mehrnegar Castle	Mehrin|Mihrin|Mihrnigar|Mehrnegar	16
+Castle of Quel		8
+Bludov Castle	Bludovský Hrad|Bludov	6
+Rocca Estense, San Felice sul Panaro	Rocca Estense	5
+Visconti Rocca	Rocca Viscontea	5
+Rocca delle Caminate		5
+Castle of Meldola	Rocca di Meldola	5
+Ystrad Peithyll	Gwar-Cwm Castle|Castell Gwar-Cwm|Castell Gwarcwm|Castell Gwarcwm, Rhosgoch|Rhosgoch Motte	1
+Ziwiyeh Castle	Ziwiyeh	16
+Zuckenriet Castle	Zuckenriet	17
+Castillo de Albalat dels Sorells	Albalat dels Sorells town hall	8
+Castle of Almada		21
+Montclar Castle	Castell de Montclar|Montclar	8
+Château du Burgstall		4
+Castle of Chera	Castillo de Chera	8
+Castle of Alvor		21
+Castle of Braga		21
+Castle of Faria		21
+Castle of Pelegrina		8
+Castle of Riba de Santiuste		8
+Castle of Rattray		1
+Castle of Vidigueira		21
+Castle of l'Estriverie		24
+Château Lanessan		4
+John O'Gaunt's Castle	John of Gaunt's Castle|John O'Gaunt's	1
+Kames Castle	Bute, Kames Castle, Walled Garden|Bute, Kames Castle, Walled Garden Cottage|Bute, Kames Castle, Walled Garden, Greenhouse|Bute, Kames Castle, Walled Garden, Outbuilding|Kames	1
+Kelspoke Castle	Kelspoke	1
+Castle Salem, Cork	Castle Salem	15
+Al Bithnah Fort
+Aamaj Castle	Amaj Castle|Aamaj	16
+Kildare Castle	Kildare	15
+Killua Castle	Killua	15
+King's Castle, Ardglass	King's Castle	1
+Kingsley Castle	Castle Cob|Castle Cob motte|Kingsley Castle Cob|Kingsley	1
+Kington Castle	Kington Castle Hill|Kington	1
+Whittingehame Tower		1
+Skrapar Castle	Skrapari Castle|Skrapar
+Banc y Betws	Banc y Bettws|Castell Bach	1
+Aberysgir Castle	Aberyscir Castle Mound|Aberyscir Motte|Castell Aberysgir|Aberyscir Castle|Aberysgir	1
+Rhayader Castle	Rhayader	1
+Twmpath Castle	Twmpath|Twmpath Motte, Rhiwbina|Twmpath, Rhiwbina|Twmpath Motte	1
+Château Saint-Léon		4
+Wisbech Castle	Wisbech	1
+Château de la Grange Fort	Grange Fort Castle|la Grange Fort	4
+Winchcombe Castle	Winchcombe	1
+Uto Castle	uto-jō|Uto	2
+Barbaresco Castle	castle of Barbaresco|Barbaresco	5
+Castle Camps	Camps Castle	1
+Castle of Ródão	Castelo de Ródão	21
+Castle of Sortelha		21
+Castelo de Torre de Coelheiros		21
+Castle of Tavira	Castelo de Tavira	21
+Castelo de Torres Vedras		21
+Castle of Vila Flor	Castelo de Vila Flor	21
+Castelo de Veiros		21
+Castillo de Salas		8
+Castle Batch		1
+Castle Ashby House	Castle Ashby Manor|Castle Ashby	1
+Saillon Castle	Saillon	17
+Widdrington Castle	Widdrington	1
+Château de Cléron	Cléron	4
+Amelungsburg		3
+Castle of Guarda	Castelo da Guarda	21
+Castle of Alfaiates		21
+Castle of Alcobaça	Castelo de Alcobaça	21
+Castle of Aljustrel	Castelo de Aljustrel	21
+Castle of Alter Pedroso	Castelo de Alter Pedroso	21
+Castle of Arronches	Castelo de Arronches	21
+Castle of Barbacena	Castelo de Barbacena	21
+Castle of Borba	Castelo de Borba	21
+Rothschild Castle	Rothschildschloss|Rothschild	9
+Serviezel Castle	Serviezel	17
+Despeñaperros Castle	Castle of Despeñaperros|Despeñaperros	8
+Giribaile Castle	Castillo de Giribaile|Giribaile	8
+Bueren Castle	Kasteel de Bueren|Bueren	24
+Château de Montaigut	Montaigut	4
+Château de Bouges	Bouges	4
+Pfäffikon Castle	Pfäffikon Castle Complex|Pfäffikon	17
+Hunterston Castle	Hunterston	1
+House Böckum	Haus Böckum	3
+Château de Wangen	Wangen	4
+Benburb Castle	Benburb	1
+Bishop's Palace, Llandaff	Bishop's Palace|Llys yr Esgob	1
+Bourne Castle	Bourne	1
+Castle of Salir		21
+Donjon de Niort		4
+Marienburg Castle	Marienburg	3
+Albrechtsberg Castle	Schloss Albrechtsberg an der Pielach|Schloss Albrechtsberg|Albrechtsberg	9
+Schauenburg Castle	Schauenburg	3
+Bremervörde Castle	Bremervörde	3
+Castle of Castellano		5
+Leitenburg Castle	Lože Castle|Leutemberg Castle|Leitenburg	19
+Tarq Castle	Targhroud Castle|Tarq	16
+Davudabad Castle	Davoodabad Castle|Davoudabad Castle|Davud Abad Castle|Davudabad	16
+Morganstown Castle Mound	Morgan Castle|Morganstown Motte	1
+Llanthomas Castle Mound	Llanthomas Motte|Llanthomas Motte, Llanigon	1
+Domen Fawr, Tafolwern	Domen Fawr|Tafolwern Castle	1
+Crevenish Castle	Crevenish	1
+Château de Creil	Creil	4
+Locking Castle	Locking	1
+Castillo o Torre	Castle of Torre d'en Besora|Castle of Torre de Embesora	8
+FitzHarris Castle	FitzHarris	1
+Castle of Vilademàger	Castell de Vilademàger	8
+Alte Burg	Hofgut Aull	3
+Svrčin
+Castle of Redondos	Ruínas da Torre ou Castelo de Buarcos|Torre de Redondos|Tower of Redondos	21
+Carreghofa Castle	Carreghofa	1
+Bierutów Castle	Bierutów	10
+Ruesta Castle	Castle of Ruesta|Ruesta	8
+Castello di Caccamo		5
+Visconti-Castelbarco Castle	Visconti-Castelbarco	5
+Castle of Ventimiglia	Castle of Bonifato	5
+Qermez Castle	Qermez Castle (Qom County)|Qermez	16
+Mallow Castle	Mallow	15
+Kemény Castle	Kemény Castle in Brâncovenești, Mureș|Kemény
+Kalba Fort
+Kirkwall Castle	Kirkwall	1
+Kirtling Tower		1
+Foça Castle	Foça	14
+Landsfort Herle	Landsfort	26
+Laxton Castle	Laxton	1
+Sauchie Tower	Deven Tower|Sauchie Tower, tower and house	1
+Scotstarvit Tower		1
+Lochhouse Tower		1
+Terpersie Castle	Terpersie	1
+Megginch Castle	Megginch	1
+Caprington Castle	Caprington	1
+Affleck Castle	Affleck	1
+Ballycowan Castle	Ballycowan	15
+Rathcoffey Castle	Rathcoffey	15
+Apro Castle	A Pro Castle|Apro	17
+Château de Gratot	Gratot castle|Gratot	4
+Polanen Castle	Polanen	26
+Château d'Urendorf		4
+Château de Butenheim	Butenheim	4
+Château de Breuschwickersheim	Breuschwickersheim	4
+Château de Freundstein	Freundstein	4
+Château et cimetière de Châtenois		4
+Château de Reichenstein, Kientzheim	Château de Reichenstein|Reichenstein, Kientzheim	4
+Château de Weckmund	Weckmund	4
+Château de Wahlenbourg	Wahlenbourg	4
+Château des Hattstatt-Schauenbourg		4
+Château de Walbach	Walbach	4
+Château Wagenbourg		4
+Schloss Grosssölk	Grosssölk	9
+Fathabad Castle	Nafar Castle|Fathabad	16
+Château de Drée	Drée	4
+Paliachora	Palaiochora	18
+Karshahi Castle	Qal‘eh-ye Karshāhī|Karshahi	16
+Nether Horsburgh Castle	Nether Horsburgh	1
+Nisbet House		1
+Redhouse Castle	Redhouse	1
+Robgill Tower		1
+Meggernie Castle	Meggernie	1
+Margaret's Castle	Margaret's	1
+Akçakoca Castle	Akçakoca	14
+Château du Bec-Crespin		4
+Sesga Castle	Sesga	8
+Braniewo Castle	Braniewo	10
+Château des Rohan	Château des Rohan (Mutzig)	4
+Cluny Castle	Cluny	1
+Delves Hall		1
+Dundanion Castle	Galwey's Castle|Dundanion	15
+Erchless Castle	Erchless	1
+Finavon Castle	Finavon	1
+Limavady Castle	Limavady	1
+Mongavlin Castle	Mongavlin	15
+Necarne	Necarne Castle|Castle Irvine	1
+Newnham Castle	Newnham	1
+Northburgh Castle	Green Castle|Greencastle Castle, County Donegal|Northburgh	15
+Pittulie Castle	Castle of Pittulie|Pittullie Castle|Pittulie	1
+Hatton Castle, Angus	Hatton Castle	1
+Nirengi Castle	Nirengi	2
+Kilbline Castle	Kilbline	15
+Kilcoy Castle	Kilcoy	1
+Kilmartin Castle	Kilmartin Castle, Kilmartin|Kilmartin, Kilmartin Castle|Kilmartin	1
+Kirkhope Tower		1
+Liberton Tower	Liberton Tower, Liberton Drive, Edinburgh	1
+Rudbaxton Rath		1
+Tazouda Castle	Tazouda|Tazuda Castle
+Michalovice Castle	Michalovice	6
+Castello Mediceo		5
+Lammerside Castle	Lammerside	1
+Baldoon Castle	Baldoon	1
+Guardasone Castle	Castle of Guardasone|Guardasone	5
+Arkin's Castle	Arkin's	15
+Vlattenhaus		24
+Montestrutto Castle	Montestrutto	5
+Fengguiwei Fort	Dutch Fortress in Pehoe|Het Fort, Péou (Piscadore)|Hong-kūi-bóe Fort|Hong-kuī-bué Fort|Magong Fengguiwei Dutch Fort|Fengkueiwei Fort|Hong-kuī-bé Fort
+Earnaness		13
+Burgruine Hartneidstein		9
+Fenton Tower	Fenton Tower, Kingston|Kingston, Fenton Tower	1
+Udny Castle	Udny	1
+Fründsberg Castle	Fründsberg, medieval castle site|Fründsberg	17
+Venlaw	Peebles, Edinburgh Road, Venlaw Castle Hotel|Venlaw Castle|Venlaw Castle Hote|Venlaw House	1
+Oberer Mannenberg Castle	upper Mannenberg ruin|Oberer Mannenberg ruin|Oberer Mannenberg	17
+Dunduff Castle	Dunduff	1
+Careston Castle	Careston	1
+Partiscum	Castrum Partiscum
+Hagenwil Castle	Hagenwil	17
+Ravenscraig Castle, Aberdeenshire	Ravenscraig Castle	1
+Azeglio Castle	Azeglio	5
+Mercenasco Castle	Mercenasco	5
+Martinsburg, Mainz	Martinsburg	3
+Borshchiv Castle	Castle Borszczowie|Borshchiv	7
+Bidesgan Castle	Bidesgan	16
+Qulay'a	al-Sheikh Deeb Castle	12
+Inchdrewer Castle	Inchdrewer	1
+Appenzell Castle	Schloss von Appenzell|Appenzell	17
+Château du Vigneau		4
+Château de Tustal	Tustal	4
+Château de Mutigney	Mutigney	4
+Castle of Ojos Negros		8
+Bonshaw Tower	Bonshaw Tower And House	1
+Nahavand Castle	Nahavand	16
+Naryn Castle, Ardabil		16
+Cattaneo Castle	Castello Cattaneo|Cattaneo	17
+Reipoltskirchen Castle	Reipoltskirchen	3
+Fordyce Castle	Fordyce	1
+Horodok Castle, Ternopil Oblast	Horodok castle	7
+Westhall Castle	Westhall	1
+Zarnata		18
+Corse Castle	Corse	1
+Fukushima Castle	Kiso Fukushima Castle|Fukushima	2
+Hataya Castle	Hataya	2
+Hoshizaki Castle	Hoshizaki	2
+Johnstone Castle	Johnstone	1
+Jigginstown Castle	Jigginstown House|Jigginstown	15
+Tilquhillie Castle	Tilquhillie	1
+Aldie Castle	Aldie	1
+Tullibole Castle	Tullibole	1
+Ardblair Castle	Ardblair	1
+Barr Castle, Ayrshire	Barr Castle|Barr Castle, Galston|Lockhart Tower	1
+Dalkey Castle	Dalkey Castle and Heritage Centre|Goat Castle|Dalkey	15
+Rheban Castle	Rheban	15
+Castle of Aranda de Moncayo		8
+Kami-Akasaka Castle	Kami-Akasaka	2
+Favria Castle	Favria	5
+Pieniny Castle	Zamek Pieniński|Pieniny	10
+Azaka Castle	Hakumai Castle|Azaka	2
+Castle of Alcañices		8
+Old Sarum Castle	Old Sarum	1
+St Andrew's Castle, Hamble	St Andrews Castle	1
+Kawate Castle	Kawate	2
+Komaru Castle	Komaru	2
+Nagamori Castle	Nagamori	2
+Sakurabora Castle	Sakurabora	2
+Yokosuka Castle	Yokosuka	2
+Aremberg Castle	Aremberg	3
+Baldern Castle	Baldern, medieval castle site|Baldern	17
+Castels Castle, Luzein	Castels Castle	17
+Forstegg Castle	Medieval castle ruins of Forstegg|Forstegg	17
+Hochjuvalt Castle	Ausser-Juvalt|Juvalta|Hochjuvalt	17
+Burgruine Gutrat		9
+Burgruine Hieburg		9
+Burgruine Kühnburg	Burgruine Khünburg	9
+Burgruine Leonstein		9
+Liebeneck Castle	Burg Liebeneck (Pforzheim)|Liebeneck	3
+Burgruine Liemberg		9
+Neideck Castle	Burgruine Neideck|Neideck	3
+Burg Obervoitsberg	Burgruine Obervoitsberg|Obervoitsberg	9
+Prägrad Castle	Burgruine Prägrad|Prägrad	9
+Burgruine Reisberg		9
+Burgruine Steuerberg		9
+Treuenstein Castle	Treuenstein	5
+Waischenfeld Castle	Baudenkmal|Waischenfeld	3
+Burgruine Waxenegg		9
+Eselsburg Castle	Eselsburg	3
+Spaniola Castle	Tuor Spagniöla|Spaniola	17
+Sádaba Castle	Sádaba	8
+Merburg		3
+Coliath
+Achalm Castle	Achalm	3
+Sporkenburg		3
+Castle of Tolcinasco	Castello di Tosinasco|Tolcinasco Castle	5
+Carimate Castle	Castello di Carimate|Carimate	5
+Verboc Fortress	Kalaja e Verbocit
+Katsuyama Castle	Katsuyama	2
+Kōkokuji Castle	Kōkokuji	2
+Merlinpark Castle	Merlin Castle|Doughiska Castle|Merlinpark	15
+Chatan Castle	Chatan Gusuku|Chatan	2
+Namysłów Castle	Namysłów	10
+Osieczna Castle	Osieczna	10
+Merkenstein ruins	Ruine Merkenstein	9
+Sashiki Castle	Sashiki	2
+Nago Castle	Nago	2
+Ōzato Castle	Shimashī Ōzato Castle|Shimashii Ōzato Castle|Ōzato	2
+Tamagusuku Castle	Tamagusuku	2
+Castello Ruspoli		5
+Masnago Castle	Castello di Masnago, Varese|Museo d'arte moderna e contemporanea Varese|Masnago	5
+Shmankivtsi Castle	Place of Shmankivtsi Castle|Shmankivtsi	7
+Holt Castle, Worcestershire	Holt Castle	1
+Snodhill Castle	Snodhill	1
+Snape Castle	Snape	1
+Hatton Castle, Aberdeenshire	Hatton Castle	1
+Rait Castle	Rait	1
+Lickleyhead Castle	Lickleyhead	1
+Akaki Castle	Akaki
+Palaiokastro, Ios	Paleokastro|Palaiokastro of Ios|Paleokastro Ios|Ios Palaiokastro	18
+Castello Orsini di Nerola		5
+Coolhull Castle	Coolhull	15
+Maybole Castle	Maybole	1
+Greenan Castle	Greenan	1
+Athlumney Castle	Athlumney	15
+Gorteens Castle	Gorteens	15
+Corluddy Castle	Corluddy	15
+Vale Castle, Guernsey	Vale Castle
+Pandurica
+Bubenstein Castle	Bubenstein	3
+Rietburg		3
+Sannohe Castle	Shiroyama Park|Tomegasaki Castle|Sannohe	2
+McDermott's Castle	Carrick McDermott|MacDermot's Castle|McDermott Castle|McDermott's	15
+Ballylahan Castle	Ballylahan	15
+Softa Castle	Softa	14
+Skiathos Castle	Castle of Skiathos|Skiathos	18
+Dún Dealgan Motte		15
+Hiyama Andō Clan Fortified Residence ruins		2
+Torrecid	Castle of Torrecil	8
+Bass Castle	Bass Castle,Bass Rock|The Bass	1
+Castle of Montalvão	Castelo de Montalvão	21
+Pitsligo Castle	Castle of Pitsligo|Pitsligo	1
+Visconti Citadel	Cittadella viscontea	5
+Termonfeckin Castle	Termonfeckin	15
+Forchheim Fortress	Stadtbefestigung	3
+Ruine Henneberg	Henneburg	9
+Newtown Castle	Newtown	15
+Sprengelburg		3
+Pala Castle	Torre Palas|Pala	17
+Wulp Castle	Wulp	17
+Sissacherfluh Castle	Sissacherfluh Ruin|Sissacherfluh	17
+Knockhall Castle	Knockhall Castle, Dovecot Tower|Knockhall	1
+Nebákov Castle	Nebákov	6
+Cejkov Castle	Cejkov	11
+Sugiyama Castle	Sugiyama	2
+Takiyama Castle	Takiyama	2
+Rosenburg Castle	Ramsenburg|Rosenburg	17
+Eboshigata Castle	Eboshigata	2
+Sugaya Yakata	Sugaya Castle	2
+Yōgaiyama Castle	Yogaisan Castle|Sekisuisan Castle|Yogai Castle|Yōgaiyama	2
+Elphinstone Tower, Falkirk	Airth Tower, Elphinstone Tower, Dunmore Park|Elphinstone Tower, Dunmore Park|Elphinstone Tower	1
+Tomen y Rhodwydd	Castell yr Adwy|Castell-y-Rhodwydd	1
+Taki-no Castle	Taki-no-jō Castle|Taki-no-jo|Taki-no-jou|Takino-jo|Takino-jou|Takinojo|Takinojou|たきのじょう|滝の城	2
+Breznica Castle	Breznica	11
+Čeklís Castle	Čeklís	11
+Drumin Castle	Drumin	1
+Venetian Triangular Castle	Triangular fortress|Triangular Fortress of Butrint|Venetian Triangular
+Slingsby Castle	Ruins of Slingsby Castle|Slingsby	1
+Amroth Castle	Amroth	1
+Amisfield Tower		1
+Auchenharvie Castle	Auchenharvie	1
+Bardowie Castle	Bardowie	1
+Barholm Castle	Barholm	1
+Barntown Castle	Barntown	15
+Barscobe Castle	Barscobe House|Barscobe	1
+Belltrees Peel	Castle Semple Loch, tower house to S of loch	1
+Belvelly Castle	Belvelly	15
+Birse Castle	Birse	1
+Cakemuir Castle	Cakemuir	1
+Castle Cary Castle	Castle Cary	1
+Kilcoe Castle	Kilcoe	15
+Montanaro Castle	Castello di Montanaro|Montanaro	5
+Roppolo Castle	Castle of Roppolo|Roppolo	5
+Barmeath Castle	Barmeath	15
+Smarmore Castle	Smarmore	15
+Ernan Castle	Ernan	16
+Kilgobbin Castle	Kilgobbin	15
+Riniasa Castle	Riniasa	18
+Château de Chaillot	Chaillot	4
+Manujan Castle	Manujan	16
+Bila Castle	Bila	7
+Triermain Castle	Enclosure castle known as Triermain Castle|Triermain	1
+Fenny Castle	Fenny Castle: a motte and bailey castle|Fenny	1
+Neu-Baumburg Castle	Neu-Baumburg	3
+Eastcotts Castle	Eastcotts	1
+Iberg Castle, St. Gallen	Yburg|Iberg castle|Iberg castle ruins|Iberg, medieval castle ruins	17
+Rauschenburg	Rauschenburg Castle	3
+English Bicknor Castle	Motte and bailey castle at English Bicknor|English Bicknor	1
+Holdgate Castle	Holdgate	1
+Nový Šaumburk		6
+Ruine Puxerloch	Ruine Puxer-Loch|Puxerloch	9
+Rothenberg Fortress	Festung Rothenberg	3
+Auersburg Castle	Auersburg	3
+Clanx Castle	Burg zu Appenzell|Burgruine Clanx|Clanx Castle Ruin|Clanx	17
+Bavoriv Castle	Zamek w Baworowie|Bavoriv	7
+Lębork Castle	Lębork	10
+Butsniv Castle	Butsniv	7
+Chervonohorod Castle	Chervonohorod	7
+Horodyski Palace	Castle Kolędzianach	7
+Lychkivtsi Castle	Lychkivtsi	7
+Novosilka Castle	Novosilka	7
+Strusiv Castle	Strusiv	7
+Zavaliv Castle	Category:Zastavche Castle|Zavaliv	7
+Anavarza Castle	Anavarza Kalesi|Anavarza	14
+Cemilli Castle	Cemilli	14
+Kenmure Castle	Kenmure	1
+Lackeen Castle	Lackeen	15
+Burgruine Nussberg	Burg Nussberg	9
+Burgruine Karlsberg	Burg Karlsberg	9
+Kinnaird Castle, Brechin	Kinnaird Castle	1
+Cathcart Castle	Cathcart	1
+Tarradale Castle	Tarradale	1
+Eğirdir Castle	Eğirdir	14
+Cotta castle	Castello dei Cotta	5
+Forte Castellaccio		5
+Château de Vieillevie	Vieillevie	4
+Castle of Geraldo	Castelo de Geraldo	21
+Dunoon Castle	Dunoon	1
+Castlepook	Castle Pook	15
+Closeburn Castle	Closeburn	1
+Cockle Park Tower		1
+Blauenstein		17
+Couston Castle	Couston	1
+Cramond Tower	Cramond Tower, Kirk Cramond, Cramond, Edinburgh|Edinburgh, Cramond, Kirk Cramond, Cramond Tower	1
+Cranshaws Castle	Cranshaws	1
+Burgruine Wullroß	Burg- und Schlossruine Wullross, Weitensfeld|Burg- und Schlossruine Wullross	9
+Schallenberg Castle	Burgruine Schallenberg|Schallenberg	9
+Neu-Schauenburg Castle	Neu-Schauenburg	17
+Château de l'Hers	l'Hers	4
+Beirut Castle	Ancient Tell: Beirut Castle|Beirut
+Burg Scharfeneck	Scharfeneck	9
+Kordasht Castle	Kordasht	16
+Seraglio of Baabda	Baabda Serail
+South Moreton Castle	South Moreton	1
+Christmemel
+Knockin Castle	Knockin	1
+Lampeter Castle	Lampeter Castle Mound|Lampeter Motte|Stephens Castle|Lampeter	1
+Middleton Mount	Middleton Motte|Middleton Mount motte and bailey castle	1
+Moor End Castle	Moor End Castle Moated Site And Fish Pond|Moor End	1
+Namhae Castle	Namhae Japanese Castle|Seonso Castle|Namhae
+Kalec Castle	Kalec	19
+Kravjek Castle	Kravjek	19
+Koprivnik Castle	Koprivnik	19
+Lipnica Castle	Lipnica	19
+Castlelost Castle	Castlelost	15
+Ayton Castle, North Yorkshire	Ayton Castle	1
+Kilton Castle	Kilton	1
+Thurleigh Castle	Bury Hills|Thurleigh Bury Hills|Thurleigh	1
+Tibbers Castle	Tibbers	1
+Toddington Castle	Conger Hill|Conger Hill: a motte and bailey castle|Toddington Conger Hill|Toddington	1
+Herbeumont Castle	Château d'Herbeumont|Herbeumont	24
+Nowe Castle	Nowe	10
+Burgruine Fohnsdorf	Ruine Fohnsdorf	9
+Freudenau Castle	Freudenau|Freudenau castle ruin	17
+Pfeffingen Castle	Pfeffingen (Burg)|Pfeffingen	17
+Ruins of Radegg	Ruine Radegg|Radegg, medieval castle ruins with outworks	17
+Reussenstein Castle	Reussenstein	3
+Burgruine Wartenfels	Ruine Wartenfels	9
+Schmidtburg		3
+Schönrain Priory	Schönrain am Main	3
+Ulmen Castle	Burg Ulmen|Ulmen	3
+Château de Couffour	Couffour	4
+Wilgartaburg		3
+Erguel Castle	Erguel	17
+Illens Castle	Illens, ruins of the medieval castle|Illens	17
+Château de Calmont d'Olt	Calmont d'Olt	4
+Castle Rotondo	Castle Štafileo|Kofran-Rotondo	20
+Fowlis Castle	Fowlis	1
+Blackwater Castle	Blackwater	15
+Castle of Villaviciosa de Odón		8
+Gowran Castle	Gowran	15
+Attinghausen Castle	Medieval castle ruin Attinghausen|Attinghausen	17
+Auchinleck Castle, East Ayrshire	Lugar Water|Dippol Burn|Auchinleck Castle	1
+Dosrius Castle	Dosrius	8
+Burg Freiberg	Freiberg	9
+Burgruine Himmelberg		9
+Burgruine Grünburg	Ruine Grünburg	9
+Burgruine Silberberg		9
+Burgruine Twimberg		9
+Weyer Castle	Burgruine Weyer|Weyer	9
+Medija Castle	Medija	19
+Ichiuji Castle	Ichiuji	2
+Shichinohe Castle	Shichinohe	2
+Futamata Castle	Futamata-jō|Futamata	2
+Izaku Castle	Izaku	2
+Yagi Castle	Yagi	2
+Rikan Castle	Rikan	2
+Katsunuma clan residence ruins		2
+Furumiya Castle	Furumiya	2
+Koga Castle	Koga	2
+Mukaihaguroyama Castle	Mukaihaguroyama	2
+Sakado Castle	Sakado	2
+Horikoshi Castle	Horikoshi	2
+Masuyama Castle	Masuyama	2
+Uda Matsuyama Castle	Akiyama Castle|Kaguraoka Castle|Uda Matsuyama	2
+Shibushi Castle	Shibushi	2
+Shinoridate		2
+Hekirichi Bastion Fort	Hekirichi Bastion Fort of matsumae clan|戸切地陣屋(Hekirichi jin'ya)|松前藩戸切地陣屋跡(Matsumae-han Hekirichi Jin'ya ato)	2
+Shinpu Castle	Shinpu	2
+Moto Sakura Castle	Motosakura Castle|Moto Sakura	2
+Tanagura Castle	Kamegajō Castle|Tanagura	2
+Namioka Castle	Namioka Jo|Namioka	2
+Tamaru Castle	Tamaru	2
+Shirahata Castle	Shirahata	2
+Sōma Nakamura Castle	Nakamura Castle|Baryō Castle|Mutsu-Nakamura Castle|Sōma Nakamura	2
+Kanbe Castle	Kanbe	2
+Maudlin Castle	Black Castle of the Magalenes|Magdalen Castle|Maudlin	15
+Roodstown Castle	Roodstown	15
+Achasanseong
+Donore Castle	Donore	15
+The Mint		15
+Granuaile's Castle	Granuailes Castle Clare Island|Granuaile's	15
+Grallagh Castle	Grallagh	15
+Balrothery Tower		15
+Weissenfels Castle	Weissenfels	5
+Driffield Castle	Moot Hill|Great Driffield Moat Hill|Driffield	1
+Keiss Castle	Keiss Castle,350m SSE of Square of Keiss|Old Keiss Castle|Keiss	1
+Hohenberg Castle	Ruine Hohenberg|Hohenberg	9
+Frohburg Castle	Frohburg	17
+Ascott Earl Castle	Ascott Earl motte and bailey castle|Ascott Earl	1
+Aslockton Castle	Cranmer's Mound|Aslockton	1
+Hrymailiv Castle	Hrymailiv	7
+Bakewell Castle	Bakewell Castle Hill|Motte and bailey castle on Castle Hill|Bakewell	1
+Bampton Castle, Devon	Bampton The Mote|Bampton Castle	1
+Kotsiubyntsi Castle	Kotsiubyntsi	7
+Old Chortkiv Castle	Chortkiv Castle (old)|Old Chortkiv	7
+Bytham Castle	Castle Bytham|Bytham	1
+Castle Combe Castle	Castle Combe	1
+Castle Neroche		1
+Chipping Norton Castle	Chipping Norton	1
+Cagnis Castle	Castello Cagnis|Cagnis	5
+Banff Castle	Banff	1
+Leuktron Castle	Beaufort castle|Leuctro castle|Leuktro castle|Lefktro Castle|Leuktron	18
+Kalamata Castle	Kalamata	18
+Torre Canavese Castle	Castello di Torre Canavese|Torre Canavese	5
+Château de Doué-la-Fontaine	Motte castrale de Doué-la-Fontaine|Doué-la-Fontaine	4
+Shiwa Castle	shiwa-jō|Shiwa	2
+Keith Marischal	Keith Marischal House	1
+Littledean Camp	Old Castle of Dene|Little Dean camp	1
+Old Warden Castle	Old Warden Quince Hill|Quince Hill|Quince Hill ringwork, Old Warden|Old Warden	1
+Renhold Castle	Howbury ringwork and medieval trackway|Renhold Ring|Renhold	1
+Shrule Castle	Shrule	15
+Ruine Ligist	Burg Ligist	9
+Sommêtres	Spiegelberg ruins|Ruine Spiegelberg	17
+Shimofuri Castle	Shimofuri	2
+Gesslerburg Castle	Gessler Castle|Gesslerburg	17
+Castell Vell de Rosanes	Castellví Castle	8
+Okishio Castle	Ojio Castle|Okishio	2
+Naegi Castle	Naegi	2
+Wakasa Oniga Castle	Oniga Castle|Wakasa Oniga	2
+Twelve Garrisons of Southern Hokkaido		2
+Kaneyama Castle	Kaneyama	2
+Kiriyama Castle	Kiriyama	2
+Tobiyama Castle	Tobiyama	2
+Takatenjin Castle	Takatenjin	2
+Kōnomine Castle	Kōnomine	2
+Kozjak Castle	Kozjak	19
+Lož Castle	Lož	19
+Majšperk Castle	Majšperk	19
+Ortnek Castle	Ortnek	19
+Potravlje Fortress	Potravnik	20
+Rabštejnek Castle	Rabštejnek	6
+Ashley Castle	Gains Castle|Ashley	1
+Bourn Castle	Bourn Hall Ringwork|Bourn	1
+Bâtie-Beauregard	La Bâtie	17
+Etonbury Castle	Etonbury	1
+Harderwykenburg		3
+Hailes Castle, Gloucestershire	Hailes Castle|Hailes Castle, Stanway	1
+Halton Castle, Northumberland	Halton Castle|Halton Tower|Halton Tower, Northumberland	1
+Hanley Castle	Hanley	1
+Fernelmont Castle	Fernelmont	24
+Clifton Hall, Cumbria	Clifton Hall tower|Clifton Hall	1
+Tolmin Castle	Tolmin	19
+Ongar Castle	Ongar	1
+Pinxton Castle	Wynns Castle|Pinxton	1
+Bicton Castle	Bicton Castle Mound|Bicton motte and bailey castle|Bicton	1
+Tellarought Castle	Terrerath Castle|Tellarought	15
+Vipava Castle	Vipava	19
+Yielden Castle	Yielden	1
+Castell d'Eramprunyà	Eramprunya Castle	8
+Höhingen Castle	Höhingen	3
+Hewelsfield Motte		1
+Owston Ferry Castle	Kinaird Castle|Kinaird motte and bailey castle|Kinnard's Ferry Castle|Owston Ferry	1
+Genbao Castle	Genbao	2
+Stockport Castle	Stockport	1
+Swerford Castle	Swerford	1
+Liddel Strength		1
+Motte of Urr	Mote of Urr|Mote of Urr,motte	1
+Bu Maher Fort	Qal‘at Bū Māhir
+Dryhope Tower		1
+Marmels Castle	Marmels	17
+Obřany Castle	Obřany	6
+Starý Světlov		6
+Wartenstein Castle	Wartenstein	17
+Burgruine Wolkenstein	Burg Wolkenstein	9
+Frauenburg	Burgruine Frauenburg	9
+Glossop Castle	Mouselow Castle|Ringwork in Castlehill Wood|Glossop	1
+Castle of Alcocer	Al Quşayr|Alcocer|Al Quseir|Al-Qusair|qalat of Alcocer	8
+Isawa Castle	Isawa	2
+Šaumburk Castle	Šaumburk	6
+Tretower Court		1
+Ferns Castle	Ferns	15
+Zvečaj Castle	Zvečaj	20
+Scandelion Castle	Scandelion
+Šteberk Castle	Šteberk	19
+Cheney Longville Castle	Cheney Longville	1
+Castlekirk	Hen's Castle|Kirk Castle	15
+Ruine Neu-Leonroth	Burg Neu-Leonroth	9
+Tece Castle	Tece	14
+Llancaiach Fawr		1
+Ogle Castle	Ogle	1
+Iwadono Castle	Iwadono	2
+Burg Lichtenegg	Burgruine Lichtenegg, Wartberg im Mürztal|Burgruine Lichtenegg|Lichtenegg	9
+East Orchard Castle	Norchete Manor|East Orchard	1
+Burgruine Goldenstein		9
+Burgruine Lichtengraben/Painburg	Ruine Painburg	9
+Toksansŏng	Doksanseong
+Bodrumkale		14
+Ruine Offenburg		9
+Burgruine Sturmberg	Burgruine Alt-Sturmberg|Burgruine Alt- bzw. Unter-Sturmberg	9
+Gestelnburg		17
+Newton St Loe Castle	Castle (remains of)|Castle Keep In The Grounds Of Newton Park|Newton St Loe	1
+Kozograd castle	Archaeological area - Old town of Kozograd|Kozograd fortress|Old town of Kozograd - Archaeological area	25

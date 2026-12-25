@@ -614,7 +614,7 @@ function rainLayer(g,W,H){const r=wx.rain;if(r<.05)return;g.fillStyle=`rgba(50,6
 // ---------- render ----------
 let dToast={s:"",t:0},rTxt={s:"",t:0};function showDist(d){dToast={s:N(DN[d]),t:3}}
 const isCar=o=>o&&o.vt!==undefined;
-function render(dt){const g=cv.getContext("2d"),{W,H,dpr}=lay;if(!W)return;const ref=me(),spd=hyp(ref.vx,ref.vy);
+function render(dt){const g=cv.getContext("2d"),{W,H,dpr}=lay;if(!W)return;const big=bigMap;const ref=me(),spd=hyp(ref.vx,ref.vy);
   const b0=cl(Math.min(W,H)/560,.7,1.6),tz=onFoot?b0*1.5:P.jet?b0*.62:b0*1.1*(1-Math.min(.25,spd/statsOf(P).max*.25));cam.z+=(tz-cam.z)*.06;
   const lx=ref.x+ref.vx*(onFoot?.12:.35),ly=ref.y+ref.vy*(onFoot?.12:.35);cam.x+=(lx-cam.x)*.12;cam.y+=(ly-cam.y)*.12;
   const z=cam.z,vx0=cam.x-W/2/z,vy0=cam.y-H/2/z,vx1=cam.x+W/2/z,vy1=cam.y+H/2/z,inV=(o,m=60)=>o.x>vx0-m&&o.x<vx1+m&&o.y>vy0-m&&o.y<vy1+m;
@@ -649,7 +649,7 @@ function render(dt){const g=cv.getContext("2d"),{W,H,dpr}=lay;if(!W)return;const
   for(const f of fx){if(f.puff)continue;g.globalAlpha=Math.min(1,f.t*2);tag(g,f.s,f.x,f.y-(1.1-f.t)*30,f.c,15)}g.globalAlpha=1;
   if(P&&P.jet){drawJet(g,P.x,P.y,P.a,JET.c,false,1)}for(const j of jets)drawJet(g,j.x,j.y,j.a,"#4a5560",false,1);if(heli)drawHeli(g,heli);
   // screen space
-  g.setTransform(dpr,0,0,dpr,0,0);nightLayer(g,W,H,z,vx0,vy0,vx1,vy1);rainLayer(g,W,H);hud(g,W,H,z,ref,spd,dt)}
+  g.setTransform(dpr,0,0,dpr,0,0);nightLayer(g,W,H,z,vx0,vy0,vx1,vy1);if(!big)INK.show(g,"noir",null,{t});rainLayer(g,W,H);hud(g,W,H,z,ref,spd,dt)}
 function hud(g,W,H,z,ref,spd,dt){const tg=mis||job?target():VILLA;
   if(tg){const sx=(tg.x-cam.x)*z+W/2,sy=(tg.y-cam.y)*z+H/2;if(sx<20||sy<20||sx>W-20||sy>H-20){const a=Math.atan2(sy-H/2,sx-W/2),mm=Math.min((W/2-34)/Math.abs(Math.cos(a)||1e-9),(H/2-34)/Math.abs(Math.sin(a)||1e-9)),ax=W/2+Math.cos(a)*mm,ay=H/2+Math.sin(a)*mm;
     g.save();g.translate(ax,ay);g.rotate(a);g.fillStyle=mis||job?"#5fd37a":"#f0c040";g.strokeStyle="rgba(0,0,0,.5)";g.lineWidth=2;g.beginPath();g.moveTo(16,0);g.lineTo(-10,-11);g.lineTo(-5,0);g.lineTo(-10,11);g.closePath();g.fill();g.stroke();g.restore()}}

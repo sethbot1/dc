@@ -1,0 +1,1228 @@
+Mount Kilimanjaro	Kilimanjaro|Kilima-Njaro|Mount Kilimawn|Mt Kilimanjaro
+Mount Fuji	Mt Fuji|Fujisan|Fujiyama|Fuji-san|Fuji Mountain|Fuji-yama|富士山|Fuji	3
+Mount St. Helens	St. Helens|Saint Helens|Goat Rocks dome|Mount Saint Helens|Saint Helens, Mount	1
+Mount Vesuvius	Vesuvius	13
+Mount Ararat	Ararat|Agri Dagi|Greater Ararat|Mount Aghri|Mount Agri
+Mount Etna	Etna|Aetna|Èttena|Èttina|Mount Aetna	13
+Mauna Kea	Mount Mauna Kea|Maunakea	1
+Teide	El Teide|Mount Teide
+Chimborazo	Mount Chimborazo	5
+Mount Damavand	Demavend|Mount Demavend|Damavand
+Mount Merapi	Merapi	2
+Mauna Loa	Mauna Loa Volcano	1
+Mount Paektu	Baekdu|Baekdu Mountains|Changbai Mountain|Paektu|Paektu Mountain
+Mount Tambora	Tamboro|Tambora	2
+Popocatépetl	Volcan Popocatepetl	12
+Mayon	mount Mayon|Mt. Mayon	10
+Mount Pinatubo	Pinatubo	10
+Mount Erebus	Erebus
+Mount Rainier	Mt Rainier|Mt. Regnier|Tacoma|Tahoma|Rainier	1
+Cotopaxi		5
+Île Amsterdam	New Amsterdam|Amsterdam Island|Amsterdam Islands|Nouvelle Amsterdam	9
+Kīlauea	Kilauea (Havaj, Havajské ostrovy : sopka)|Vulcão Kilauea	1
+Mount Kazbek	Kazbegi|Kazbek	7
+Hekla	Hecla	4
+Klyuchevskaya Sopka	Klyuchevskoi	7
+Mount Pelée	Pelée	9
+Mount Cameroon	Cameroon
+Mount Nyiragongo	Mt. Nyiragongo|Nyiragongo
+Vulcano	Hiera|Isola di Vulcano|Therasía|Thérmessa	13
+Semeru	Gunung Semeru|Mount Semeru|Mt. Semeru	2
+Mount Agung	Gunung Agung|Mt. Agung|Agung	2
+Île Saint-Paul	Saint Paul Island|St. Paul Island	9
+Parícutin	Volcán de Parícutin	12
+Mount Apo	Mt. Apo|Apo	10
+Llullaillaco	Llullaillaco Volcano|Mount Llullaillaco|Volcan Llullaillaco	6,8
+Nevado del Ruiz	Glaciar Nevado del Ruiz|La Mesa de Herveo	16
+Laki	Lakagigar	4
+Taal Volcano	Taal|Mount Taal	10
+Mount Ruapehu	Ruapehu|Ruapehu volcano	19
+Mount Asama	Asama	3
+Grímsvötn		4
+Mount Sinabung	Sinabung Mount|Sinabung	2
+Sakurajima	Mount Sakurajima|Sakura Island|桜島	3
+Mount Erciyes	Erciyes
+Mount Aso	Aso-san|Aso	3
+Volcán de Fuego		11
+Ball's Pyramid
+Hallasan	Halla Mountain
+Mount Bromo	Gunung Bromo|Bromo	2
+Katla		4
+Erta Ale		18
+Mount Rinjani	Rinjani	2
+Snæfellsjökull		4
+Avachinsky	Avacha volcano|Avachinskaya Sopka|Vulkan Avachinskaya Sopka	7
+Iztaccihuatl	Ixtaccihuatl	12
+Galeras	Galeras Volcano|Volcan Galeras	16
+Mount Kerinci	Kerinci	2
+Tungurahua		5
+Beerenberg
+Inaccessible Island		17
+Nyamuragira	Mount Nyamuragira
+Pico do Fogo
+Mount Unzen	Unzen-dake|Unzen	3
+Mount Elgon	Mt. Elgon|Elgon
+Koryaksky	Vulkan Koryakskaya Sopka	7
+Mount Shasta	Mount Sasty|Mount Shaste|Mount Tsashti|Mount Tsashtl|Pit Mountain|Sasty Peak|Shaste Peak|Shatasia|Snowy Butte	1
+Parinacota	Nevado Parinacota	6,14
+Copahue	Volcan Copahue	6,8
+Emi Koussi
+Mount Hood	Wy'east|Hood	1
+Mount Ontake	Kiso Ontake|Mount Kiso Ontake|Ontake	3
+Shiveluch		7
+Mount Karisimbi	Mont Karisimbi|Karisimbi
+Mount Pico	Montanha do Pico|Pico
+Haleakalā	East Maui Volcano	1
+Puy de Dôme		9
+Sangay		5
+Novarupta		1
+Askja		4
+Bárðarbunga	Bardarbunga	4
+Mount Taranaki	Mount Egmont|Taranaki|Taranaki Maunga	19
+Hunga Tonga–Hunga Haʻapai	Hunga Tonga-Hunga Ha'apai
+Monte Pissis		8
+Mount Baker	Mt. Baker|Koma Kulshan|Kulshan|Kw’eq Smaenit|Kwelshán|Qwú’mə Kwəlshéːn|Baker	1
+Osorno	Osorno Volcano	6
+Volcán Tajumulco		11
+Villarrica		6
+Kelud	Gunung Kelut|Keloed|Kelut	2
+La Soufrière
+Mount Hasan	Hasan Dağı|Hasan
+Mount Tongariro	Tongariro	19
+Irazú Volcano	Irazú	22
+Atlasov Island	Araido Island	7
+Cayambe	Cayambe volcano|Volcán Cayambe	5
+Vogelsberg	Vogelsberg Mountains	20
+Yellowstone Caldera	Yellowstone Supervolcano|Yellowstone volcano	1
+Piton de la Fournaise	Piton de la fournaise inlanguage:simple	9
+Tupungato	Cerro Tupungato|Tupungato Volcano	8
+Santa María	Gagxanul	11
+Eldfell		4
+Acotango		6,14
+Volcán Barú
+Licancabur	Licancabur Volcano|Licancaur Volcano	6,14
+Öræfajökull	Mount Oraeka|Oraeka	4
+Soufrière Hills	Soufriere Hills volcano|Soufrière Hills Volcano (Montserrat)	17
+Mount Karthala	Karthala|Le Kartala|Le Karthala
+Huaynaputina		15
+Mount Terror	Terror
+Misti	Misti Volcano|Volcan Misti	15
+Chaitén	Chaite	6
+Kelimutu	Keli Mutubuurai	2
+Hanish Islands
+Pacaya	Pacaya Volcano|Volcano Pacaya	11
+Tamu Massif
+Puyehue-Cordón Caulle		6
+Ijen	Gunung Ijen|Ijen Mountain|Kawah Ijen	2
+Mehetiʻa		9
+Incahuasi	Nevado de Incahuasi	6,8
+El Chichón	Chichonal|El Chichón Volcano	12
+Pichincha	Rucu Pichincha|Guagua Pichincha|Pichincha Volcano	5
+Momotombo	Volcán Momotombo|Mamea|Momotombo volcano
+Mount Marapi	Marapi, Indonesia|Marapi, Sumatra|Mount Marapi, Indonesia|Mount Marapi, Sumatra|Marapi	2
+Puy de Sancy		9
+Krafla		4
+Mount Redoubt	Mt. Redoubt|Redoubt Volcano|Redoubt	1
+Mawson Peak
+Graham Island	Ferdinandea	13
+Calbuco		6
+Cumbre Vieja
+Llaima		6
+Socorro Island	Saint Thomas|St Thomas|Saint Thomas Island|Isle of Saint Thomas|Isle of St Thomas|Isle Saint Thomas|Isle St Thomas|St Thomas Island	12
+Lassen Peak	Mt. Lassen	1
+Mount Bandai	Bandai San|Bandai	3
+Galunggung	Gunung Galunggung	2
+Floreana Island	Charles|Santa Maria|Mercedes|Floreana|Charles I.|Charles Is.|Charles Island|Charles's I.|Charles's Is.	5
+Tronador	Cerro Tronador|Volcan Tronador	6,8
+Ascraeus Mons
+Arsia Mons	Nodus Gordii
+Mount Adams	Klickitat|Mt. Adams|Adams	1
+Nemrut	Nemrut Volcano
+Pinta Island	Pinta|Abingdon|Abingdon I.|Abingdon Is.|Abingdon Island|Abington|Abington I.|Abington Is.|Abington Island	5
+Mount Scenery	Scenery
+Antsiferov Island	Shirinki|Dilkov	7
+Volcán Wolf		5
+Mount Haku	Hakusan|Haku-san|Haku	3
+Nevado de Toluca	Xinantecatl	12
+Poás Volcano	Poás	22
+Santiago Island	S. Marcos Is.|S. Marcos Island|Salvador I.|Salvador Is.|San Marcos I.|San Marcos Is.|San Marcos Island|San Salvador I.|San Salvador Is.	5
+Pavonis Mons
+Barren Island
+Mount Slamet	Mountain Slamet|Slamet	2
+Concepción	Volcán Concepción|Vulcano Concepción
+Volcán Tacaná		11
+Mount Batur	Gunung Batur|Batur	2
+Zavodovski Island		17
+Mount Cleveland	Mt. Cleveland|Cleveland Volcano|Cleveland Volcano (Alaska)|Mount Cleveland (Alaska)|Mount Cleveland Volcano|Cleveland	1
+Mount Longonot	Longonot
+Kanlaon	Canlaón|Canlaón Mountain|Canlaón Volcano|Kanla-on|Kanlaon Volcano	10
+Raung	Gunung Raung	2
+Antofalla		8
+Acatenango		11
+Syrtis Major Planum
+Lanín	Volcan Lanin	6,8
+Coropuna		15
+La Grande Soufrière	Soufrière	9
+Taftan	Kuh-e Taftan|Mount Taftan
+Antisana	Antisana volcano	5
+Mismi	Nevado Mismi	15
+Piton des Neiges	Snow Peak	9
+Quilotoa	Laguna de Quillota	5
+Mount Shishaldin	Mt. Shishaldin|Shishaldin	1
+Volcán de Agua		11
+Mount Suribachi	Paipu Yama|Suribachi Yama|Suribachi	3
+Mount Süphan	Süphan
+Illiniza	Illiniza volcano|Illinizas	5
+Guallatiri	Wallatiri|Guallatiri, Chile	6
+Kamaʻehuakanaloa Seamount	Lō'ihi Seamount	1
+Izalco	Izalio
+Mount Katmai	Katmai	1
+Mount Merbabu	Mountain Merbabu|Merbabu	2
+Maderas	Maderas Volcano|Volcán Maderas
+Mount Yōtei	Ezo Fuji|Mount Shiribeshi|Mount Yōteizan|Yōtei-zan|Yōtei	3
+Hengill		4
+Eldgjá		4
+Uturuncu		14
+Mount Salak	Salak volcano|Salak	2
+Morne Diablotins
+Kronotsky	Vulkan Kronotskaya Sopka	7
+Maipo	Volcan Maipo	6
+Hudson Volcano	Mount Hudson|Hudson	6
+Mount Yasur	Yahul|Yasur|Yasur Volcano
+Hayli Gubbi		18
+Mount Dempo	Dempo	2
+Herðubreið		4
+Santa Ana Volcano	Santa Ana|Ilamatepec Volcano|Lamatepec Volcano
+Mount Liamuiga	Mount Misery|Liamuiga
+Pico de São Tomé
+Pico Basilé	Mount Santa Isabel|Pico de Santa Isabel
+Reventador		5
+San Cristóbal Volcano	Volcán San Cristóbal|San Cristóbal
+Española Island	Hood Island|Espanola|Charles I.|Charles Is.|Charles Island|Charles's I.|Charles's Is.|Charles's Island|King Charles I.	5
+Krasheninnikov		7
+Tolbachik	Tolbachik volcano|Vulkan Tolbachikskiy	7
+Porak	Axarbaxar
+Pomerape		6,14
+Lewotobi	Lewotobi Laki-laki|Lewotobi Perempuan	2
+Ubinas		15
+Fagradalsfjall	Fagradalsfjall á Reykjanesi|Langhóll|Mount Fagradalsfjall	4
+Nevado Tres Cruces		6,8
+Maat Mons
+Asahi-dake	Mount Asahi|Mount Asahidake	3
+Mount Sabyinyo	Sabyinyo
+Shinmoedake	Shimmoedake|Mount Shinmoe	3
+Turrialba Volcano	Turrialba	22
+Ofu-Olosega		1
+Ichinsky	Vulkan Ichinskaya Sopka	7
+Rangitoto Island		19
+Kao
+Sarychev Peak	Matsuwa Fuji|Vulkan Sarycheva	7
+Rano Raraku	Rano Raraku (volcano)|Ranoraraku	6
+Socompa	Volcan Socompa	6,8
+Gamalama	Mount Gamalama	2
+Ampato		15
+Daisetsuzan Volcanic Group	Daisetsu|Daisetsu Mountains|Daisetsuzan|Taisetsuzan	3
+Augustine Volcano	Chernabura|Mount Augustine|Mt. St. Augustine|Augustine	1
+Azufral	Volcan Azufral	16
+Puracé		16
+Acamarachi		6
+Broutona	Buroton	7
+Central Island	Crocodile Island
+Sierra Nevada de Lagunas Bravas		6,8
+Mount Papandayan	Mountain Papandayan|Papandayan	2
+Tangkuban Perahu	Gunung Tangkuban Parahu|Gunung Tangkubanperahu	2
+Ulawun	Ulawun Volcano	21
+Mount Lokon	Kentur Lokon|Lokon	2
+Uzon	Uzon caldera|Vulkan Uzon	7
+Marchena Island	Marchena|Bindloe|Bindloe I.|Bindloe Is.|Bindloe Island|Bindlos|Bindlos I.|Bindlos Is.|Bindlos Island	5
+Mount Okmok	Mt. Okmok|Okmok Caldera|Okmok	1
+Tindfjallajökull		4
+Mount Nantai	Mount Futara|Mount Nantaisan|Nantai San|Nantaisan|Nantai	3
+Mount Tokachi	Tokachi-dake|Tokachi	3
+Kverkfjöll		4
+Torfajökull		4
+Nea Kameni
+Aracar	Volcan Aracar	8
+Akademia Nauk	Академия Наук|Mount Science Academy	7
+El Altar	Altar|Altar, Ecuador|El Altar volcano	5
+Mount Gede	Gunung Gede|Gede	2
+Albor Tholus
+Terevaka		6
+Elysium Mons
+Ollagüe		6,14
+Lascar	Mt. Lascar	6
+Cofre de Perote	Cofre de Peru en tanga	12
+Rincón de la Vieja Volcano	Rincón de la Vieja	22
+Falso Azufre	Cerro Falso Azufre|Volcan Falso Azufre	6,8
+Mount Adatara	Adatarayama|Mount Adatarayama|Adatara	3
+Antuco		6
+Dukono	Mount Dukono	2
+Mount Wrangell	Mt. Wrangell|Wrangell	1
+Cerro El Muerto		6,8
+Mount Popomanaseu	Popomanaseu
+Cumbal Volcano	Volcan Cumbal|Cumbal	16
+Arjuno-Welirang	Gunung Arjuna|Gunung Arjuno	2
+San Pedro		6
+Mount Pavlof	Mt. Pavlof|Pavlof Volcano|Pavlof	1
+Mount Gamkonora	Gunung Gamkonora|Gamkonora	2
+Hualālai	Hualalai Mountain	1
+Soputan	Gunung Soputanpatepangan	2
+Mount Awu	Gunung Awu|Awu	2
+Brennisteinsalda		4
+Mount Sibayak	Gunung Sibayak|Sibayak	2
+Cordón del Azufre		6,8
+Irruputuncu		6,14
+La Garita Caldera		1
+Myōjin-shō		3
+Karangetang	Awu Karangetang	2
+Cerro Azul	Quizapú	6
+Mount Bona	Bona	1
+Cerro El Cóndor		8
+Kaiserstuhl		20
+Mount Iwate	Iwate san|Iwate	3
+Menengai	Menengai, Kenya
+Mount Bisoke	Bisoko|Bisoke|Kirunga Visoke|Mont Visoke|Visoke
+Mount Rishiri	Rishiri Dake|Rishiri Fuji|Rishiri	3
+Aucanquilcha		6
+Mount Arayat	Arayat|Aláya	10
+Tacora		6
+Mount Iliamna	Iliamna Volcano|Mt. Iliamna|Iliamna	1
+Jabal al-Tair Island
+Ebeko	Monte ebeko	7
+Mount Akagi	Akagisan|Akagi-yama|Akagiyama|Mount Akagisan|Mount Akagiyama|Akagi	3
+Tipas		8
+Kolumbo	Kolumbos
+Eiríksjökull		4
+Rano Kau	Ranokau|Rano Kao	6
+Mount Lawu	Lawu Mountain|Lawu	2
+Malinche	Matlalcueye	12
+Mount Blackburn	Mt. Blackburn|Blackburn	1
+Telica
+Cerro Negro	Volcano Cerro Negro|Volcán Cerro Negro
+Mount Usu	Usu	3
+Rábida Island	Jarvis|Rabida|Jervis|Jervis Island|Jarvis Island|I. Rabida|Jarvis I.|Jarvis Is.|Jervis I.	5
+Mounts of Cantal	Cantal volcano|Cantal mountains	9
+Michinmahuida		6
+Pinzón Island	Dean|Duncan|Pinzón|Deane|Duncan Island|Dean Island|Dean I.|Dean Is.|Dean's Island	5
+Alcedo Volcano	Alcedo	5
+Mount Osore	Osore	3
+Tolimán	Volcan Toliman	11
+Mount Iwaki	Oiwaki|Oiwaki Sama|Okufuji|Peak Tilesius|Tsugaru Fuji|Iwaki	3
+Marmolejo	Cerro El Marmolejo	6,8
+Mount Rausu	Rausu-dake|Rausu	3
+Mount Sumbing	Soembing volcano, Java|Mountain Sumbing|Sumbing	2
+Pichu Pichu		15
+Mutnovsky	Mutnovsky volcano	7
+Corcovado Volcano	Corcovado	6
+Domuyo		8
+Tupungatito	Volcan Tupungatito	6
+Mount Talang	Talang	2
+Zuqar Island	Jabal Zuqar|Jebel Zukur
+Corazón	Corazón volcano	5
+Hecates Tholus
+Chachani		15
+Tharsis Montes
+Říp	Georgsbert|Sankt Georgsberg|Říp Mountain
+Mount Ciremai	Gunung Ceremai|Gunung Cereme|Mount Ceremai|Mt. Ciremai|Mount Cereme|Ciremai	2
+Mount Saint Catherine	Saint Catherine, mount|Saint Catherine
+Cerro Escorial		6,8
+Helgafell		4
+Lastarria	Volcan Lastarria	6,8
+Mount Chōkai	Chokai-san|Chōkai	3
+Azhdahak
+Chikurachki	Vulkan Chikurachki	7
+The Quill	Mount Mazinga
+Atacazo	volcano Atacazo	5
+Imbabura Volcano	Imbabura|Imbabura (Ecuador)	5
+Mount Bachelor	Bachelor	1
+Bogoslof Island		1
+Mount Akutan	Akutan	1
+Karaca Dağ
+Mount Kusatsu-Shirane	Mount Shirane|Kusatsu-Shirane	3
+Taapaca		6
+Mount Ruang	Awu Ruang|Ruang	2
+Buckle Island
+Kanaga Volcano	Mt. Kanaga|Mount Kanaga|Kanaga	1
+Cabaray		14
+Tyatya	Vulkan Tyatya	7
+Mount Hibok-Hibok	Catarman Volcano|Hibok-Hibok Volcano|Hibok-Hibok	10
+Isluga		6
+Mount Balbi	Balbi	21
+Paluweh	Rokatenda	2
+Kamen	Vulkan Kamen	7
+Mount Tendürek	Tendürek Dağı|Tendürek
+Mount Mikeno	Mikeno
+Descabezado Grande		6
+Cerro Bayo Complex		6
+Mount Kaimon	Kaimondake|Mount Kaimondake|Satsuma Fuji|Kaimon	3
+Mount Isarog	Isarog	10
+Mount Garibaldi	Garibaldi	23
+Toussidé	Tarso Toussidé
+Teneguía
+San Félix Island	Saint Felix|San Felice	6
+Mont Ross		9
+Golovnin		7
+Volcán San Pedro		11
+Bláhnjúkur		4
+Capelinhos	Capelinhos Mountain|Capelinhos Volcano|Volcano of Capelinhos
+Carihuairazo	Carihuayrazo|Carihuairazo volcano	5
+Marsili	Marsili Seamount	13
+Cerro Solo		6,8
+Mount Amagi	Amagi Mounatains|Amagi Volcano|Amagi	3
+Tutupaca		15
+Tharsis Tholus
+Trölladyngja		4
+Tinguiririca Volcano	Volcan Tinguiririca|Tinguiririca	6
+Taupō Volcano	Taupō	19
+Sabancaya		15
+Zhupanovsky	Sopka Zhupanovskaya	7
+Tvashtar Paterae
+Nevado San Francisco		6,8
+Amak Volcano	Amak	1
+Pico Viejo
+Tiger Island
+Mount Vsevidof	Mt. Vsevidof|Vsevidof	1
+Nevado de Santa Isabel	Nevado Santa Isabel|Santa Isabel Glacier|Santa Isabel volcano|Santa Isabel	16
+Tanaga		1
+Zapatera	Zapatera Vulcano|Volcán Zapatera
+Bridgeman Island
+Mount Sindoro	Mount Sundoro|Sindoro	2
+Viedma	Viedma Volcano|Volcán Viedma	6,8
+Mount Tarumae	Mount Tarumai|Tarumae-san|Tarumae	3
+Kavachi	Kavachi volcano|Kavachi's oven|Sharkcano
+Sairecabur		6,14
+Ankaratra
+Cotacachi Volcano	Cotacachi	5
+Mount Klabat	Gunung Klabat|Klabat	2
+Skjaldbreiður		4
+Lökbatan Mud Volcano	Lok-Batan Mud Cone|Lökbatan Mud
+Marion Island
+Mount Churchill	Churchill	1
+Ara	Mount Ara
+Callaqui	Callaquén Volcano|Callaqui Volcano|Volcán Callaquén|Volcán Callaqui|Volcán de Callaqui	6
+Three Sisters		1
+Dzenzursky		7
+Mount Mihara	Mihara Yama|Mihara	3
+Mount Hakone	Hakone Mountains|Hakone Volcano|Hakone Yama|Hakoneyama|Hakone	3
+Jabuka
+Alaid volcano	Vulkan Alaid|Alaid	7
+Mount Carlisle	Mt. Carlisle|Carlisle	1
+San José	Volcan San Jose	6,8
+Loki Patera
+Merelava
+Baluan Island		21
+Mount Malabar	Gunung Malabar|Malabar	2
+Lonquimay		6
+Mount Daisen	Hōki Daisen|Hōki Fuji|Izumo Fuji|Daisen	3
+Mount Shari	Shari-dake|Shari	3
+Hokkaido Koma-ga-take	Oshima Fuji|Uchiura-dake|Ezo Koma-ga-take|Koma-ga-take|Oshima Koma-ga-take|Mount Hokkaido Koma	3
+Mount Batutara	Batu Tara|Batutara	2
+Mount Gahinga	Gahinga
+Arintica		6
+Fourpeaked Mountain		1
+Chiles	Chiles volcano	5,16
+Tromen	Volcan Tromen	8
+Kohala	Kohala Mountains	1
+Mount Haruna	Haruna Sa|Harunasan|Mount Harunasan|Haruna	3
+Aira Caldera		3
+Cerro del Azufre		6
+Atsonupuri	Atosanupuri|Etorofu-Atosanupuri|Gora Atsonupuri	7
+Miñiques	Miñiques Volcano	6
+Mount Gassan	Gassan|Ga Ssan|Mount Kuroushi	3
+Mount Patuha	Mountain Patuha|Patuha	2
+Volcán Putana	Machuca|Jorqencal|Putana	6,14
+Ok		4
+Mount Norikura	Mount Norikuradake|Norikuradake|Norikura	3
+Mount Muria	Gunung Muria|Muria	2
+Seulawah Agam	Cot Seulawah Agam|Goldberg|Seulawaih Agam|Selawadjanten|Seulawain Agam|Solawa Agam|Solawaik Agam	2
+Mount Tandikat	Gunung Tandikat|Tandikat	2
+Geureudong	Gunung Geureudong|Bur ni Geureudong|Bur ni Telong	2
+Baluran	Gunung Baluran	2
+Puʻu ʻŌʻō		1
+Asacha		7
+Adwa	Dabita	18
+Aguilera		6
+Mount Aniakchak	Aniakchak Crater|Aniakchak I|Aniakchak I volcano|Aniakchak II|Aniakchak II volcano|Aniakchak volcano|Aniakchak	1
+Kambalny	Kambalnaya Sopka	7
+Yate	Monte Yate	6
+Mount Bosavi	Bosavi	21
+Cuicocha	Cuicocha Lake|Laguna Cuicocha|Laguna de Cuicocha	5
+Quetrupillán		6
+Mount Adagdak	Mt. Adagdak|Adagdak	1
+Kerlingarfjöll		4
+Mount Azuma-kofuji	Azuma-kofuji	3
+Doña Juana		16
+Horns of Hattin
+Palea Kameni	Palaia Kameni|Palia Kameni
+Monte Burney	Mount Burney|Mt. Burney	6
+Sotará	Volcan Sotara	16
+Mount Guntur	Gunung Guntur|Guntur	2
+Mount Kirishima	Kirishima Mounatains|Kirishima Volcanoes|Kirisima|Kirishima	3
+Gorely		7
+Los Patos	Tres Quebradas	6,8
+Tecuamburro		11
+Apagado	Hualiaque	6
+Mount Talakmau	Mount Talamau|Talakmau	2
+Brennisteinsfjöll	Brennisteinsgígar	4
+Mount Hazalo	Mount Ayalu|Hazalo	18
+Rumiñahui	Rumiñahui volcano	5
+Mount Penanggungan	Gunung Penanggungan|Penanggungan	2
+Gunung Karang	Mountain Karang	2
+Fuss Peak		7
+Mount Akita-Komagatake	Komaga Dake|Mount Akita-Koma|Akita-Komagatake	3
+Sara Sara		15
+Kick 'em Jenny	Kick'Em-Jenny|Mt. Kick-'Em-Jenny|Mt. Kick'Em-Jenny
+Cerro Negro de Mayasquer		16
+Copiapó	Cerro Azufre|Azufre|Copiapó volcano	6
+Lautaro		6
+Mammoth Mountain		1
+Tocorpuri		6,14
+Makushin Volcano	Makushin	1
+Cerro Macá		6
+Mount Manengouba	Mont Manengouba|Manengouba
+Sorikmarapi	Sorik Marapi|Sarik Merapi	2
+Cerro del Nacimiento		8
+Mount Eniwa	Eniwa-dake|Eniwa	3
+Mount Kujū	Kuju renzan|Kuju Mountains|Kujū	3
+Shiant Islands	Shiant Isles	17
+Makian		2
+Pantelleria Island	Isola di Pantelleria	13
+Herbert Island		1
+Mount Spurr	Mount Spurr (Aljaška : sopka)|Mt. Spurr|Spurr	1
+Kuwae
+Ardoukoba
+Kasatochi Island		1
+Yunaska Island	Younaska	1
+Krýsuvík		4
+Tenorio Volcano	Volcan Tenorio|Tenorio	22
+Khodutka		7
+Volcán Darwin		5
+Ilyinsky	Ilyinskaya Sopka	7
+Mount Belinda	Belinda	17
+Mojanda		5
+Linzor		6,14
+Mount Makiling	Mount Maquiling|Makiling	10
+Mount Tampomas	Mountain Tampomas|Tampomas	2
+Hualca Hualca		15
+Udina		7
+Mount Nikkō-Shirane	Mount Oku-Shirane|Mount Shirane|Oku-Shirane San|Shirane San|Nikkō-Shirane	3
+Yucamane	Yucamani	15
+Ebulobo	Keli Ebulobo	2
+Borawli		18
+Caichinque		6
+Mount Suswa	Suswa crater|Suswa
+Apollinaris Mons	Apollinaris Patera
+Ambitle		21
+Mount Colo	Gunung Colo|Gunung Una|Colo	2
+Lars Christensen Peak
+Mount Hachimantai	Hachiman Tai|Hachimantai	3
+Paniri	Cerro Paniri	6
+Ajusco		12
+Tolhuaca		6
+Palomo		6
+Payún Matrú		8
+Sumaco	Volcán Sumaco	5
+Mount Kupe	Mont Koupé|Kupe
+Santa Margarida Volcano	Volcà de Santa Margarida|Santa Margarida
+Cerro Tuzgle		8
+Mount Meakan	Me-akan-dake|Mount Akan|Meakan	3
+Zheltovsky	Zheltovskaya Sopka	7
+Cerro Bravo		16
+Lopevi
+Mount Gharat	Gharat
+Mount Telomoyo	Mountain Telomoyo|Telomoyo	2
+Fonualei
+Babuyan Claro Volcano	Mount Pangasun|Babuyan Claro	10
+Bagabag		21
+Tunkin Depression	Tunkinskaya kotlovina|Tunkinskaya Vpadina|Tunka valley	7
+Pele
+Mount Sirung	Sirung	2
+Empedocles		13
+Esjufjöll		4
+Mount Epomeo	Monte Epomeo|Epomeo	13
+Khangar		7
+Korovin Volcano	Korovin	1
+Sapas Mons
+Morne Watt
+Mount Somma	Somma	13
+Mount Iraya	Iraya	10
+Mount Edgecumbe	Mt. Edgecumbe|Edgecumbe	1
+Mount Besar	Besar	2
+Bakening		7
+Mount Griggs	Mt. Griggs|Griggs	1
+Mount Singgalang	Gunung Singgalang|Singgalang	2
+Abu		3
+Akhtang		7
+Mount Fentale	Fentale	18
+Mount Bental/Tal Al-Gharam	Tal Al-Gharam|Mount Bental|Bental/Tal Al-Gharam
+Chagulak Island		1
+Mount Kawi	Gunung Kawi|Gunung Kawi-Butak|Kawi	2
+Mount Ungaran	Mountain Ungaran|Ungaran	2
+Cagua Volcano	Cagua	10
+Ambang		2
+Mount Wilis	Gunung Wilis|Wilis	2
+Mount Mahawu	Mahawu	2
+Sierra Negra		5
+La Cumbre	Uziel|Las Cumbres	5
+Namarunu	Namarunu, Kenya
+Pular		6
+Mount Alayta	Alayta	18
+Mount Pangrango	Gunung Pangrango|Pangrango	2
+Mount Tomuraushi	Tomuraushi-yama|Tomuraushi	3
+Mount Oku	Oku
+Rajabasa	Gunung Rajabasa	2
+Mascarin Peak
+Talagabodas	Gunung Talagabodas|Mountain Telagabodas	2
+Planchón-Peteroa	Planchon-Peteroa Volcano	6,8
+Ceraunius Tholus
+Tyrrhenus Mons	Tyrrhena Patera
+Mount Egon	Egon	2
+Hornopirén		6
+Poike		6
+Medvezhya	Medvezh'ya Gora	7
+Uratman		7
+Prestahnúkur		4
+Nevados de Chillán		6
+Juriques		6,14
+Bratan		2
+Cerro Pantoja	Cerro Pantojo|Peak Pantojo	6,8
+Aguas Calientes	Simba|Cerro Aguas Calientes	6
+Mount Wayang-Windu	Wayang-Windu	2
+Tunupa	Tunupa volcano	14
+Late
+Mount Chiginagak	Chiginagak	1
+Baransky	Baransky Volcano|Mount Sashiusu|Sashiusu-dake	7
+Sinarka		7
+Big Ben
+Opala		7
+Ticsani		15
+Tskhouk-Karckar	Qarqar
+Mount Amukta	Mt. Amukta|Amukta	1
+Fukutoku-Okanoba	Fukutoku-Oka-no-Ba	3
+Mount Cayley	Cayley	23
+Bely		7
+Mount Tangkoko	Gunung Tangkoko|Mount Tongkoko|Tangkoko	2
+Cerro del León		6
+Trident Volcano	Mount Trident|Trident	1
+Mount Douglas	Mt. Douglas|Douglas	1
+Mount Oakan	Mount Oakandake|Oakandake|Oakan	3
+Nevado de Longaví		6
+Mount Yake	Mount Yakedake|Yake-dake|Yakedake|Yake	3
+Casablanca		6
+Mount Hodson	Hodson	17
+Isla Zacate Grande
+Valles Caldera	Jamez Caldera|Jamez eruption|Jamez supervolcano|Jemez Caldera|Jemez eruption|Jemez supervolcano	1
+Croscat	Croscat volcano
+Chupiquiña	Chupikiña	6,15
+Helgrindur		4
+Iyang-Argapura		2
+Kuntomintar		7
+Inielika	Wolo Inelika	2
+El Totumo	El Totumo Mud Volcano	16
+Tristan Da Cunha Island	Tristan Island|Tristan da Cunha	17
+Iliwerung	Ile Adowajo	2
+Mount Tateshina	Suwa Fuji|Tateshina Yama|Tateshinayama|Tateshina	3
+Prometheus
+Mount Sempu	Sempu	2
+Água de Pau Massif	Agua de Pau|Agua de Pau volcano|Fogo volcano
+Volcán Santo Tomás		11
+Nuevo Mundo volcano	Nuevo Mundo	14
+Mendeleyeva		7
+Mount Moffett	Mt. Moffett|Moffett	1
+Uranius Mons
+Ranakah	Poco Ranaka	2
+Fremrinámur	Fremrinamar	4
+Mount Ragang	Ragang	10
+Gula Mons
+Mount Myōkō	Myōkō	3
+Mount Kalatungan	Catatungan|Kalatungan	10
+Ciomadul	Csomád
+Gunungapi Wetar		2
+Berutarube	Mount Berutarube	7
+Sollipulli		6
+Hohe Acht		20
+Theistareykjarbunga	Þeistareykjarbunga	4
+Þórólfsfell		4
+Solimana		15
+Camiguin de Babuyanes	Mount Camiguin	10
+Chiliques		6
+Mallahle		18
+Sierra Nevada		6
+The Barrier	Barrier Volcano
+Yantarni Volcano	Yantarni	1
+Qualibou
+Mocho-Choshuenco		6
+Michincha		6,14
+Jbel Hebri	Jebel Hebri
+Karpinsky Group	Vulkan Karpinskogo	7
+Keilir		4
+Alngey		7
+Tatun Volcanic Group	Ta-tun|Tatun Volcano Group
+Jovis Tholus
+Hadriacus Mons
+Anaun		7
+Ushas Mons
+Patomskiy crater		7
+Mount Khabarjina	Khabarjina
+Sangeang Api		2
+Taunshits	Taunshitz	7
+Mount Kaba	Malang Kaba|Kaba	2
+Ugashik-Peulik		1
+Pulosari	Mount Pulasari|Poelasari|Pulasari|Mount Pulosari	2
+Ra Patera
+Chirip		7
+Zavaritski Caldera	Vulkan Zavaritskogo	7
+Shōwa-shinzan		3
+Mount Recheshnoi	Mt. Recheshnoi|Recheshnoi	1
+Sete Cidades Massif	Sete Cidades|Caldeira das Sete Cidades
+White Chuck Cinder Cone		1
+Amirani
+Mount Yufu	Bungo Fuji|Yufu Dake|Yufu	3
+Grímsnes		4
+Huequi	Volcán Huequi	6
+Nevado El Fraile	Cerro El Fraile|El Fraile	6,8
+Westdahl Volcano	Westdahl Peak|Mt. Westdahl|Mount Westdahl|Westdahl	1
+Pyre Peak	Mt. Seguam|Seguan Volcano|Mount Seguam	1
+Mount Wurlali	Wurlali	2
+Mount Dutton	Mt. Dutton|Dutton	1
+Isanotski Peaks	Ragged Jack	1
+Mount Overlord	Overlord
+Mount Naeba	Naeba	3
+Quetena	Quetena Volcano	14
+San Martin Tuxtla	Volcan de San Martin	12
+Cerro Blanco	Volcán Nevado|Robledo	8
+Reclus		6
+Mount Mageik	Mt. Mageik|Mageik	1
+Antillanca Group		6
+Korosi
+Mount Iō	Atosa Nupuri	3
+Sif Mons
+Mount Kialagvik	Mt. Kialagvik|Kialagvik	1
+Moti Island	Moti|Moty|Pulau Moti	2
+Kollóttadyngja		4
+Theia Mons
+Yelovsky	Yelovsky Volcano	7
+Taburete
+Newberry Volcano	Newberry	1
+Melimoyu		6
+Tahual		11
+Tavkvetili
+Hiuchigatake	Hiuchiga Take|Mount Hiuchigatake	3
+Gutanasar
+Cerro Colorado		6
+Volcà del Montsacopa	Montsacopa volcano
+Mount Matutum	Matutum	10
+Uranius Tholus
+The Volcano	lava fork volcano|The	23
+Ulysses Tholus	Ulysses Tholis
+Cerro Machín	Volcán Cerro Machín	16
+Mount Lamongan	Lamongan	2
+Mount Gareloi	Gareloi Volcano|Gareloi	1
+Hoher Hagen		20
+Hrómundartindur		4
+Mount Masaraga	Masaraga	10
+Mount Kamojang	Kamojang Crater|Kawah Kamojang|Kamojang	2
+Ccarhuarazo	Qarwarasu	15
+Bolshoy Semyachik		7
+Smirnov	Iwayama	7
+Snæfell		4
+Mount Kendang	Mountain Kendang|Kendang	2
+Suchitan		11
+Mount Melibengoy	Mount Parker|Melibengoy	10
+Manuk	Manuk Island|Mount Manuk|Manoek|Pulau Manuk	2
+Mount Ile Lewotolok	Lewotolo|Ile Lewotolok	2
+Mentolat		6
+Uliaga Island		1
+Búrfell		4
+Tres Vírgenes		12
+Mount Jarvis	Mt. Jarvis|Jarvis	1
+Mount Lurus	Gunung Lurus|Lurus	2
+Didicas Volcano	Didica Volcano|Didicas	10
+Cabalian Volcano	Cabalian	10
+Cordón de Puntas Negras		6
+Mount Empung	Gunung Empong|Empung	2
+Sibualbuali	Dolok Sibualbuali	2
+Mount Patah	Gunung Patah|Patah	2
+Inierie	Inerie	2
+Bukit Daun		2
+Mount Azumaya	Azumaya San|Azumaya	3
+Buldir Volcano	Buldir	1
+Mount Gilbert	Mt. Gilbert|Gilbert	1
+Mount Kukak	Mt. Kukak|Kukak Volcano|Kukak	1
+Hayes Volcano	Hayes	1
+Mount Shiretoko	Shiretoko-dake|Shiretoko	3
+Kaʻala	Mount Ka'ala|Mt. Ka'ala	1
+Uksichan		7
+Ozza Mons
+Pico do Cabugi
+Kebeney		7
+Koʻolau Range		1
+Gish Bar Patera
+Mount Barbaro	Mons Gaurus|Barbaro	13
+San Pablo		6
+Biu Plateau
+Miño Volcano	Miño	6
+Palpana	Cerro Palpana	6
+Milešovka
+Mount Gordon	Mt. Gordon|Gordon	1
+Milna		7
+Casiri		15
+Rota	Volcán Rota|Cerro Rota
+Akita-Yakeyama	Mount Akita-Yake|Mount Akita-Yakeyama	3
+Barkhatnaya Sopka	Sopka Barkhatnaya|Barkhatnaya	7
+Puntiagudo-Cordón Cenizos		6
+Kell		7
+Tshibinda
+Leroboleng		2
+Wai Sano		2
+Prevo Peak		7
+Schmidt		7
+Tupan Patera
+Bam Island	Bam	21
+Mount Hermonit	Hermonit Mountain|Hermonit
+Amaterasu Patera
+Mount Peres	Mount Teon|Peres
+Carrán-Los Venados		6
+Dazhbog Patera
+Masubi
+Fueguino		6
+Malinao Volcano	Malinao	10
+Mount Martin	Mt. Martin|Martin	1
+Mount Algidus	Algidus Mons|Algidus	13
+Mount Nila	Gunung Nila|Gunung Nila Island|Pulau Gunung Nila|Nila	2
+Bibinoi Hill		2
+Mount Kunyit	Belirang|Kunyit	2
+Apoyeque	Apoyeque Volcano|Volcán Apoyeque
+Colachi		6
+Mount Ashitaka	Ashitaka-yama|Ashitaka	3
+San Carlos
+Billy Mitchell		21
+Mount Hagen	Hagen	21
+Jocotitlán	Xocotepetl	12
+Platanar Volcano	Platanar	22
+Mount Kaguyak	Mt. Kaguyak|Kaguyak	1
+Shishel		7
+Sacabaya		14
+Mount Karakuni	Karakuni Dake|Karakunidake|Karakuni	3
+Mount Shiribetsu	Shiribetsu-dake|Shiribetsu	3
+Bud Dajo	Mount Dajo	10
+Brothers Seamount	Brothers Volcano	19
+Emperor of China		2
+Cerro Prieto		12
+Sincholagua Volcano	Cerro Sincholagua|Sincholagua	5
+Mount Andromeda	Andromeda	17
+Mount Darnley	Darnley	17
+Quadrant Peak		17
+Puna Pau	Punapau|Puna A Pau|pukao factory	6
+Bořeň
+Hoher List		20
+Sutter Buttes		1
+Amasing Hill		2
+Mount Amorong	Amorong	10
+Hochsimmer		20
+Eldvörp–Svartsengi	Svartsengi	4
+Poco Leok		2
+Udokan Plateau	Udokan	7
+Cay		6
+Lvinaya Past		7
+Mount Sukaria	Sukaria	2
+Komarov	Volcano Komarov|Vulkan Komarova	7
+Macizo de Teno	Teno massif
+Goryashchaya Sopka		7
+Demon	Gora Demon	7
+Fuchskaute		20
+Mount Hōei	Hōei Zan|Hōeizan|Hōei	3
+May-Ya-Moto	Maji ja moto
+Taufstein		20
+Iliboleng		2
+Agnano		13
+Ilimuda		2
+Axial Seamount	Axial Volcano|Coaxial Seamount
+Lubukraya	Mount Lubuk Raya|Mount Lubukraya|Dolok Lubuk Raya	2
+Mount Sukai	Kōgai San|Mount Kōgai|Sukai San|Sukai	3
+Mount Tigalalu	Gunung Tigalalu|Tigalalu	2
+Niigata-Yakeyama	Yake Yama|Mount Yake|Mount Niigata-Yake|Niigata-Yake-Yama	3
+Rakata	Krakatoa|Krakata Island|Kratau|Pulau Krakata|Pulau Krakatau|Rakata Eiland|Krakatau|Krakatau Island	2
+Puy de Lassolas		9
+Mount Steller	Mt. Steller|Steller	1
+San Pedro de Tatara	San Pedro-Pellado|San Pedro de Tarara	6
+Sierra Velluda		6
+Tilocálar		6
+Yanteles		6
+Huanquihue Group		6,8
+Mount Kirigamine	Kirigamine	3
+Mount Warning	Wollumbin|Warning
+Eggella		7
+Serra de Santa Bárbara
+Tobaru	Gunúng Tobaru|Mount Tobaru	2
+Mount Denison	Mt. Denison|Denison	1
+Mont de la Dives		9
+Shatsky Rise
+Thordarhyrna		4
+Balagan-Tas	Balaghan Taas	7
+Mount Sanbe	Sanbe San|Sanbesan|Sanbe	3
+Mount Kamui	Kamuinupuri|Mashu-dake|Mount Mashu|Kamui	3
+Mount Perseus	Perseus	17
+Koh-i-Sultan
+Mount Fuppushi	Fuppushi-dake|Fuppushi	3
+Little Mount Cameroon	Etinde
+Pavlof Sister		1
+Kula	Kula volcano
+Prison of Solomon	Kūh-e Zendān-e Soleymān|Zendan-e Soleyman
+Morne Plat Pays
+Quimsachata		15
+Morne aux Diables
+Katzenbuckel		20
+Mont Mézenc	Mount Mezenc	9
+Ndete Napu		2
+Riang Kotang		2
+Mount Butak	Butak	2
+Karmelenberg	Karmelen-Berg	20
+Thor
+Fort Rock		1
+Chaos Crags		1
+Grensdalur		4
+Mount Silay	Silay	10
+Thrihnukagigur	Þríhnúkagígur	4
+Ahyi Seamount	Ahyi Seamount - Active Hydrothermal Discharge|Ahyi	1
+Zuidwal volcano	Zuidwal
+Puy Griou		9
+Curacoa volcano	Curacoa
+NW Rota-1	Northwest Rota	1
+Mount Perbakti	Gunung Perbakti|Perbakti	2
+Sanbangsan
+Kaitoku Seamount		3
+Seonginbong
+Mount Emmons	Emmons	1
+Ililabalekan		2
+Oku Volcanic Field
+Frosty Peak Volcano	Frosty Peak|Cold Bay Volcano	1
+Puy Pariou		9
+Pogromni Volcano	Pogromni	1
+Tarso Yega
+Volcan du Diable		9
+Mount Unabetsu	Unabetsu-dake|Unabetsu	3
+Mount Takahara	Mount Takaharayama|Takahara-yama|Takaharayama|Takahara	3
+Bolshoy Kekuknaysky	Bolshoy Kekuknaysky Volcano	7
+Kami-Nari Patera
+Mount Rittmann	Rittmann
+Medicine Lake Volcano	Medicine Lake	1
+Mount Kurikoma	Kurikoma Yama|Kurikomayama|Mount Kurikomayama|Kurikoma	3
+Snowy Mountain		1
+Volcan Rumoka	Rumoka|Rumoka volcano
+Methana Volcano	Methana
+Tal Saki
+Spokoyny		7
+Volcán Ecuador		5
+Vulcão da Urzelina	Urzelina
+El Ermitaño		6
+Mount Raiden	Raiden-yama|Raiden	3
+Monte Muambe
+Mount Boucherie	Boucherie	23
+Mount Dana	Mt. Dana|Dana	1
+Mount Sourabaya	Sourabaya	17
+Compton–Belkovich Thorium Anomaly	CBTA|CBHRF|Compton-Belkovich Anomaly|Compton-Belkovich High-Reflectance Feature|Compton-Belkovich Thorium Anomaly|Compton–Belkovich Anomaly
+Mount Madja-as	Mount Madia-as|Madja-as	10
+Červená hora	Červená
+Biliran		10
+Ettringer Bellerberg	Ettringer Bell-Berg	20
+Mount Canobolas	Gaanha bula|Canobolas
+Greater Ararat
+South Island
+Wonchi		18
+Mount Kinbō	Kinpo-zan|Kinbo-zan|Mount Kinpo|Kinbō	3
+Mount Iizuna	Iizuna Yama|Iizuna	3
+Congo Volcano	Cerro Cariblanco, Cerro María Aguilar|Volcán Congo|Cerro Congo|Congo	22
+Mount Taylor	Mount Taylor, New Mexico|Mt. Taylor|Taylor	1
+Salín		6,8
+Bolshaya Ipelka	Gora Bol'shaya Ipel'ka	7
+Los Atlixcos		12
+Kinich Ahau Patera
+Malang Plain		2
+Ah Peku Patera
+Manua Patera
+Kitumbeine Volcano	Kitumbeine
+Puy de la Vache		9
+Camaldoli hill	Camaldoli|Collina dei Camaldoli	13
+Mount Serua	Serua	2
+Tri Sestry		7
+Mælifellshnjúkur		4
+Þorbjörn		4
+Hoherodskopf		20
+Citerne	La Citerne	9
+Dofan		18
+Ernstberg	Ernst-Berg	20
+Scharteberg		20
+Pūtauaki	Mount Edgecumbe	19
+Harra es-Sawad
+Mount Manaia	Manaia|Manaia Peaks	19
+Rodderberg	Rodder-Berg	20
+Mount Mekunnai	Mekunnai	3
+Coffee Crater		23
+Devils Desk		1
+Harras of Dhamar
+Mount San Cristobal	San Cristobal	10
+Neuhewen		20
+Mount Kurohime	Kurohime Yama|Kurohimeyama|Mount Kurohimeyama|Kurohime	3
+Mount Vayotssar	Vayots sar|Vayotssar
+Tortuguero Volcano	Tortuguero Hill|Cerro Tortuguero|Tortuguero	22
+Mate Grande	Gran Mate	6
+Mount Maria	Mount Maria, Malaysia|Maria
+Little Matterhorn
+Mount Chūbetsu	Chubetsu-dake|Chūbetsu	3
+Harra of Arhab
+Mælifell		4
+Maungawhau / Mount Eden	Mount Eden|Maungawhau|Mount Eden Domain|Mt. Eden	19
+Roden Crater		1
+Nevado Tres Cruces Central		6
+Purupuruni		15
+Aluto		18
+Sousaki volcano	Sousaki
+El Escondido	El Escondido volcano	16
+Inacaliri	Cerro Inacaliri	6,14
+Nabukelevu
+Dieng Volcanic Complex	Mount Batur	2
+Mount Takachiho	Takachiho no Mine|Takachiho	3
+Mount Hutapanjang	Hutapanjang	2
+Mawenzi
+Mount Furano	Furano-dake|Furano	3
+Amboy Crater		1
+Mount Horohoro	Horohoro-yama|Horohoro	3
+Ilaló		5
+Mount Hotaka	Hotakayama|Joshu-Hotakayama|Mount Hotakayama|Mount Joshu-Hotaka|Mount Joshu-Hotakayama|Hotaka	3
+Mount Onnebetsu	Onnebetsu-dake|Onnebetsu	3
+Piip Volcano	Piip	7
+Supply Reef		1
+Železná hůrka
+West Mata
+Nieuwerkerk	Mount Sempu	2
+Eifuku	Eifuku Seamount	1
+Nikkō Seamount	Nikkō Kaizan|Nikkō Volcano	3
+Isolation Point
+Karaha Crater	Kawah Karaha	2
+Uranius group of volcanoes
+Nerother Kopf		20
+Hochkelberg		20
+Mount Victoria	Takarunga|Takarunga / Mount Victoria|Victoria	19
+Ōkataina Caldera	Okataina Volcanic Centre|Okataina	19
+Mount Tehama	Brokeoff Mountain|Brokeoff Volcano|Tehama	1
+Knüllköpfchen		20
+Rauher Kulm		20
+Cacho Negro Volcano	Volcán Cacho Negro|Cacho Negro	22
+Mount Ōmuro	Mount Omuroyama|Omuroyama|Ōmuro	3
+Mount Moriyoshi	Moriyoshi Yama|Moriyoshizan|Mount Moriyoshizan|Moriyoshi	3
+Rockeskyller Kopf	Rockeskyllerkopf	20
+Cocoa Crater		23
+Crow Lagoon		23
+Dakataua		21
+Cerro Nicholson		15
+Alagogshak		1
+Lucifer Hill		17
+Mount Zhuzi	Mt. Zhuzi|Zhuzi Mountain|Zhuzi
+Titovskaya Sopka	Gora Titovskaya Sopka	7
+Mount Furi	Furi	18
+Nagy-Eged Hill	Great Eged  Hill
+Coronado	Coronado volcano	12
+Mount Stromboli	Stromboli|Stromboli Volcano	13
+Imun		2
+Itasy volcanic field
+Kyle Cone
+La Negrillar		6
+Tanganasoga	Tanganasoga volcano
+Tawhaki Patera
+Benham Rise	Philippine Rise|Luzon Plateau|Benham Plateau	10
+Maungarei	Mount Wellington|Maungarei / Mount Wellington	19
+Level Mountain		23
+Ōtāhuhu / Mount Richmond	Mount Richmond|Otahuhu	19
+Reiden Patera
+Romanovka stratovolcano		7
+Monte Gordo
+Mount Teon	Teon	2
+Frosty Volcano	Frosty	1
+Tatajachura	Cerro Tatajachura	6
+Sarik-Gajah		2
+Bukit Lumut Balai		2
+Chandragup	Chandra Gup mud volcano|Chandrakup
+Mount Nyohō	Nyohō-zan|Nyohō	3
+Laguna Verde		6
+Pyroclastic Peak		23
+Mount Samakke Nupuri	Samakkenupuri-yama|Mount Samakkenupuri|Samakke Nupuri	3
+Mount Tsurumi	Tsurumi Dake|Tsurumidake|Tsurumi	3
+Mount Batok	Gunung Batok|Batok	2
+Mount Masurai	Mount Masurai, Indonesia|Mountain Masurai|Masurai	2
+Las Lajas	Puebla
+Desenberg		20
+Emuruangogolak	Emuruangogolak, Kenya
+West Maui Mountains	Mauna Kahalawai	1
+Mount Tauhara	Tauhara	19
+Suiyo Seamount		3
+Höwenegg		20
+Minami-Hiyoshi Seamount	Minami-Hiyoshi|Minamihiyoshi Seamount	3
+Iriomote submarine volcano	Submarine Volcano NNE of Iriomotejima|Iriomote submarine	3
+Yersey		2
+Havre Seamount	Havre Volcano	19
+Palinuro Seamount	Palinuro|Palinuro Volcano	13
+Tana		1
+Veitskopf		20
+Randecker Maar		20
+Pic du Mascarin		9
+Davidof Volcano	Davidof	1
+Mont Marion-Dufresne		9
+Bilstein		20
+Longgang volcanic field	Longgang volcano group
+Girekol
+Dietzenley		20
+Otzberg		20
+Hiruzen	Hiru-zen|Mount Hiruzen	3
+Itcha Mountain		23
+Ravensberg	Ravenskopf	20
+Bus-Obo
+Mount Pānīʻau	Pānīʻau	1
+Tajogaite	Tajogaite volcano
+Saebyeol Oreum	Saebyeororeum
+Michoacán–Guanajuato volcanic field	Michoacan-Guanajuato Volcanic Field	12
+Mount Mitoku	Mitoku	3
+Mount Shifon	Shifon
+Litli-Hrútur		4
+East Epi
+Pico Matias Simão
+Mulciber
+Las Derrumbadas		12
+Aluchin		7
+S P Crater		1
+Thomagata Patera
+Roundtop Mountain	Roundtop|Mount Roundtop	1
+Aliso		5
+Mount Takawangha	Takawangha	1
+Nova Iguaçu Volcano	Nova Iguaçu
+Olca-Paruma		6
+Surt
+Formica Leo		9
+Mount Halimun	Gunung Halimun|Halimun	2
+Tumisa	Cerro Tumisa	6
+Mount Balungao	Balungao	10
+Mount Komochi	Komochi	3
+Mount Madarao	Madarao Yama|Madarao	3
+Otake	Tokara Fuji	3
+Mount Futago	Futago	3
+Mount Kanmuri	Kanmuriga Take|Kanmuri	3
+Boomerang Seamount		9
+Fukujin	Fukujin Okanoba|Fukujin Seamount	1
+Jbel Tamarrakoit
+Jbel El Koudiate
+Jbel Outgui
+Eden Patera
+Pirgel	Pirgel Mud Volcano
+Daikoku Seamount		1
+Esmeralda Bank
+Hochstein		20
+Maunaulu	Mauna Ulu	1
+Keluo
+Gleiberg		20
+Vetzberg		20
+Harrat Lunayyir
+Cerro Tujle		6
+Waitomokia		19
+North Head	Maungauika|North Head / Maungauika	19
+Nigorigawa Caldera	Nigorikawa	3
+Kiska Volcano	Mount Kiska|Kiska	1
+Dotsero		1
+Pilot Butte		1
+Durango volcanic field		12
+Anvil Peak		1
+Goat Mountain	Goat Mountain (Brewster County, Texas)	1
+Buzzard Creek		1
+Eickelberg Peak		1
+Mount Mokoto	Mokotoyama|Mokoto-yama|Mokoto	3
+Perboewatan
+Sierra la Primavera		12
+Pabellón de Inca		6
+Prümscheid		20
+Mount Ophir	Mt. Ophir|Ophir	2
+El Viejo Volcano	El Viejo	22
+Puʻu Huluhulu		1
+Chopo Volcano	Chopo	22
+Māngere Mountain	Mount Mangere|Te Ara Pueru|Te Pane-o-Mataoho	19
+Santa Clara Volcano	North Cinder Cone|Santa Clara	1
+Bellerberg Volcano	Bellerberg	20
+Mount Yakeishi	Mount Yakeishidake|Yakeishidake|Yakeishi	3
+Mount Tabor	Mt. Tabor|Tabor	1
+Mount Maku	Makuyama|Mount Makuyama|Maku Yama|Maku	3
+Kamoamoa		1
+Kiaraberes-Gagak	Mount Kiaraberes-Gagak	2
+Devil's Woodyard
+Lesnovo Volcanic Cone	Lesnovo Cone
+Flourmill Volcanoes		23
+Espíritu Santo	Espíritu Santo (volcano)	6,8
+Zamama
+Tchabal Nganha
+Carachipampa		8
+Māhukona	Mahukona Volcano	1
+Loloru		21
+Teahitiʻa		9
+Submarine 1922		2
+Kasuga 1	Kasuga Seamount	1
+Mount Koma	Mount Komagatake|Hakone Komagatake|Mount Hakone Komagatake|Mount Koma (Hakone)|Koma	3
+Monaco Bank
+Nanook Dome		23
+Albert Park Volcano	Albert Park	19
+Mount Smart	Rarotonga / Mount Smart|Smart	19
+Waiowa		21
+East Molokaʻi Volcano	Wailau|East Molokaʻi	1
+Central Skåne Volcanic Province
+Mount Ōgi	Mount Ōginosen|Ōginosen|Ōgi	3
+Tweed Volcano	Tweed
+Tumble Buttes		1
+Heiðarsporðar	Heidarspordar	4
+Blue Lake Crater		1
+Black Rock Desert volcanic field		1
+Mont Richard-Foy		9
+Eoseungsaengak
+Chaxas	Cerro Chaxas	6
+San Joaquin
+Danan		2
+Nonda
+Doon Hill
+Río Murta		6
+Jackson Volcano	Jackson	1
+Letha Taung	Singu Plateau
+Kurose Hole		3
+Karymshina		7
+Papayo		12
+Pastos Grandes		14
+Kinrara	Kinrara Crater
+Koshkulak		7
+Dodubong
+Cancajanag		10
+Casitahua	Casitagua	5
+Choquelimpie		6
+Lexone		6
+Hydrographers Range	Hydrographers Range, New Guinea	21
+Chusmiza		6
+Argo Point
+Pahvant Butte	Pah Vant Butte|Pahvan Butte|Pahvent Butte|Pavant Butte	1
+Taurere / Taylor Hill	Mount Taylor|Taylors Hill|Taylor Hill|Flat Hill|Mt Taylor|Te Taurere	19
+Yellowstone Plateau Volcanic Field	Yellowstone Plateau	1
+Porvenir Volcano	Volcán Porvenir|Porvenir	22
+Victory		21
+Cova
+Sammaebong	Sammae Peak|Sammaebong Peak
+Tafua-upolu	Mount Tafua Upolu
+Likuruanga	Mount Likuruanga	21
+Suwolbong	Suwolbong Peak
+Camp Hill		23
+Crack in the Ground		1
+Jeoji Oreum	Jeojioreum
+Keda Cone	Kena Cone	23
+Geum Oreum
+Kana Cone		23
+Ben Lomond		19
+Fumarole Butte		1
+Tuzo Wilson Seamounts		23
+Malvizza mud volcanoes	Malvizza Bubbles	13
+Ōmurodashi	Oomurodashi|Oumurodashi	3
+Ata Caldera		3
+Cerro Chanka
+Rocard		9
+Niland Geyser	Mundo mud pot|Slow One|W9	1
+Moua Pihaa		9

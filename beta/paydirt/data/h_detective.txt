@@ -1,0 +1,151 @@
+Sherlock holmes
+James bond
+Hercule poirot	poirot
+Miss marple
+Scooby-doo
+Batman
+Columbo
+Inspector gadget
+Jason bourne
+Nancy drew
+Velma
+Watson	dr watson|john watson
+Austin powers
+Magnum pi	magnum
+Monk	adrian monk
+Johnny english
+Ethan hunt
+Jake peralta
+The pink panther	inspector clouseau|clouseau
+Luther
+Benoit blanc
+Veronica mars
+The hardy boys	hardy boys
+Mata hari
+Dick tracy
+Philip marlowe
+Sam spade
+Enola holmes
+Jessica fletcher
+Carmen sandiego
+Kim possible
+Alex rider
+Black widow
+Nick fury
+Inspector morse	morse
+Endeavour
+Detective pikachu
+Detective conan	conan edogawa|jimmy kudo
+L
+Rust cohle
+Bosch	harry bosch
+Alex cross
+Cormoran strike
+John rebus	rebus
+Kojak
+Cagney
+Lacey
+Starsky
+Hutch
+Sonny crockett
+Ricardo tubbs
+Dana scully	scully
+Fox mulder	mulder
+Horatio caine
+Gil grissom	grissom
+Leroy jethro gibbs	gibbs
+Abby sciuto
+Patrick jane
+Richard castle
+Kate beckett
+Temperance brennan
+Seeley booth
+Olivia benson
+Elliot stabler
+Shawn spencer
+Burton guster
+Rosa diaz
+Amy santiago
+Captain holt
+Charles boyle
+Terry jeffords
+Jimmy mcnulty
+Bunk moreland
+Lester freamon
+Saga noren
+Sarah lund
+Wallander	kurt wallander
+Montalbano	salvo montalbano
+Maigret	jules maigret
+Father brown
+Brother cadfael
+Vera	vera stanhope
+Jane tennison
+Jonathan creek
+Rosemary
+Thyme
+Gil shephard
+Dirk gently
+Sam vimes
+Basil of baker street
+Ace ventura
+Jack reacher
+Jack ryan
+Jack bauer
+Sydney bristow
+Chuck bartowski
+Sterling archer	archer
+Lana kane
+Napoleon solo
+Illya kuryakin
+Maxwell smart
+Agent 99
+George smiley
+Harry palmer
+Evelyn salt
+Lorraine broughton
+Eggsy
+Harry hart
+Argylle
+Perry the platypus	agent p
+Cody banks
+Juni cortez
+Carmen cortez
+Mr. and mrs. smith
+Allan pinkerton	pinkerton
+Eliot ness
+Frank serpico
+Kim philby
+Guy burgess
+Anthony blunt
+Sidney reilly
+Virginia hall
+Noor inayat khan
+Edward snowden
+Aldrich ames
+Robert hanssen
+C. auguste dupin	auguste dupin
+Lord peter wimsey
+Albert campion
+Mma ramotswe	precious ramotswe
+Lisbeth salander
+Mikael blomkvist
+Harry hole
+Phoenix wright
+Professor layton	layton
+Cole phelps
+Harry du bois
+Kim kitsuragi
+Tintin
+Spike spiegel
+Dale cooper	agent cooper
+Sam and max
+Encyclopedia brown
+Harriet the spy
+Danger mouse
+Secret squirrel
+Hong kong phooey
+Mystery inc
+Shaggy
+Daphne
+Fred jones

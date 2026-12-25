@@ -1,0 +1,1327 @@
+Ant
+Bee
+Fly
+Butterfly
+Mosquito
+Ladybug	ladybird
+Wasp
+Beetle
+Grasshopper
+Moth	moths|Heterocera
+Dragonfly
+Cricket
+Cockroach	roach
+Bumblebee
+Praying mantis	mantis
+Caterpillar
+Honey bee
+Termite
+Flea
+Hornet
+Firefly	lightning bug|glowworm
+Stick insect	walking stick
+Cicada
+Earwig
+Bed bug
+Louse	head lice|lice
+Locust
+Fruit fly
+Horsefly
+Housefly
+Gnat
+Midge
+Maggot
+Aphid	greenfly
+Stag beetle
+Dung beetle	scarab
+Silverfish
+Yellow jacket
+Murder hornet	asian giant hornet
+Fire ant
+Bullet ant
+Army ant
+Carpenter ant
+Leafcutter ant
+Queen bee
+Killer bee
+Carpenter bee
+Mason bee
+Damselfly
+Mayfly
+Crane fly	daddy longlegs
+Water strider	pond skater
+Water boatman
+Stink bug	shield bug
+June bug
+Japanese beetle
+Rhinoceros beetle
+Hercules beetle
+Goliath beetle
+Weevil	boll weevil
+Colorado beetle	potato beetle
+Tiger beetle
+Bombardier beetle
+Click beetle
+Longhorn beetle
+Emerald ash borer
+Bark beetle
+Deathwatch beetle
+Diving beetle
+Whirligig beetle
+Burying beetle
+Soldier beetle
+Carpet beetle
+Flour beetle	mealworm
+Ground beetle
+Leaf insect
+Katydid	bush cricket
+Mole cricket
+Weta
+Assassin bug
+Kissing bug
+Spittlebug	froghopper
+Leafhopper
+Treehopper	thorn bug
+Planthopper
+Lanternfly	spotted lanternfly
+Whitefly
+Mealybug
+Scale insect
+Cochineal
+Thrips
+Lacewing
+Antlion
+Snakefly
+Dobsonfly
+Scorpionfly
+Caddisfly
+Stonefly
+Sawfly
+Ichneumon wasp
+Gall wasp
+Fig wasp
+Tarantula hawk
+Velvet ant
+Mud dauber
+Potter wasp
+Sweat bee
+Leafcutter bee
+Hoverfly
+Robber fly
+Botfly
+Tsetse fly
+Sandfly
+Black fly
+Blowfly	bluebottle
+Greenbottle
+Deer fly
+Bee fly
+Flesh fly
+Drain fly
+Monarch butterfly	monarch|monarch|milkweed|wanderer|black veined brown|common tiger|Danaus plexippus
+Luna moth	Actias luna
+Atlas moth
+Silkworm
+Death's-head hawkmoth	Acherontia
+Cinnabar moth	Tyria jacobaeae
+Clothes moth
+Booklouse
+Webspinner
+Ice crawler
+Backswimmer
+Giant water bug
+Water scorpion
+Madagascar hissing cockroach
+German cockroach
+American cockroach
+Orchid mantis
+Springtail
+Toe-biter
+Swallowtail butterfly	swallowtail butterflies|Papilionidae
+Skipper	kelolong|ulat kelolong|Hesperiidae
+Apollo	Parnassius apollo|Apollo butterfly|Mountain Apollo|la papallona grisa
+Small tortoiseshell	Aglais urticae
+Geometer moth	geometrids|Geometridae
+Scarce swallowtail	Iphiclides podalirius|Pear-tree Swallowtail|Sail Swallowtail
+Hummingbird hawk-moth	Hummingbird moth|Hummingbird hawkmoth|Macroglossum stellatarum
+Common blue	Polyommatus icarus
+Green-veined white	Pieris napi
+Silver-washed fritillary	Argynnis paphia
+Blue
+White
+Copper
+Borer
+Admiral
+Dart
+Emerald
+Beauty
+Harlequin ladybird
+Large blue	Large blue butterfly|Maculinea arion|Phengaris arion
+Meadow brown	Maniola jurtina
+Rove beetle	devil's coach horse
+Carpet
+Blister beetle
+Holly blue	Celastrina argiolus
+Fire beetle
+Swift
+Lady
+Green hairstreak	Callophrys rubi
+Peppered moth	Biston betularia
+Speckled wood	Pararge aegeria
+Jewel beetle
+Cockchafer
+Six-spot burnet	six-spot burnet moth|Zygaena (Zygaena) filipendulae|Zygaena filipendulae
+Small heath	Coenonympha pamphilus|Small heath butterfly
+Queen Alexandra's birdwing	Ornithoptera alexandrae
+Christmas beetle
+Wave
+Lackey moth	Malacosoma neustria
+Marsh fritillary	Euphydryas aurinia
+Queen of Spain fritillary	Issoria lathonia
+Bogong moth	Agrotis infusa
+Codling moth	Cydia pomonella
+Large copper	Large copper butterfly|Lycaena dispar
+Large tortoiseshell	Nymphalis polychloros
+Ringlet	Aphantopus hyperantus
+Witchetty grub
+Garden tiger moth	Arctia caja
+Honeypot ant
+Pug
+Weaver ant
+Bagworm moth	Psychidae
+Scarce copper	Lycaena virgaureae
+Silver Y	Autographa gamma|Phytometra gamma
+Bulldog ant
+Map	map (Nymphalidae)|Map butterfly|Araschnia levana
+Brown hairstreak	Thecla betulae
+Heath fritillary	Melitaea athalia
+Clouded Apollo	Parnassius mnemosyne
+Dark green fritillary	Speyeria aglaja
+Small pearl-bordered fritillary	Boloria (Clossiana) selene|silver-bordered fritillary|Boloria selene
+Pharaoh ant
+Crazy ant
+Diamondback moth	Plutella xylostella
+Silver-studded blue	Plebejus argus
+Glanville fritillary	Melitaea cinxia
+Adonis blue	Lysandra bellargus
+Fall webworm	Hyphantria cunea
+Many-plumed moth	Alucitidae
+Short-tailed blue	Cupido argiades
+Dingy skipper	Erynnis tages
+Black arches	Lymantria|Lymantria monacha|Nun moth
+Niobe fritillary	Fabriciana niobe
+Brown-tail moth	Euproctis chrysorrhoea|Brown-tail
+Pearl-bordered fritillary	Boloria euphrosyne
+Cabbage moth	Barathra brassicae|Mamestra brassicae
+European corn borer	Ostrinia nubilalis
+Small blue	Cupido minimus
+Purple hairstreak	Favonius quercus
+Essex skipper	Thymelicus lineola
+Turnip moth	Agrotis segetum
+Purple-edged copper	Lycaena hippothoe
+Chalkhill blue	Lysandra coridon
+Grayling	Hipparchia semele
+Small skipper	Thymelicus sylvestris
+Gatekeeper	Hedge Brown|Pyronia tithonus
+Large skipper	Ochlodes sylvanus
+Ermine moth	ermine moth family|Yponomeutidae
+Willowherb hawkmoth	Proserpinus proserpina|Proserpinus proserpinus
+Tortoiseshell
+Purple-shot copper	Lycaena alciphron
+Winter moth	Operophtera brumata
+Dusky large blue	Phengaris nausithous
+Poplar hawkmoth	Laothoe populi
+White-letter hairstreak	Satyrium w-album
+Poplar admiral	Limenitis populi
+Pine processionary	Thaumetopoea wilkinsoni|Thaumetopoea pityocampa
+Indianmeal moth	zavíječ paprikový|Indian meal moth|Indian mealmoth|Plodia interpunctella
+Rustic
+Beet armyworm	asparagus fern caterpillar|Spodoptera exigua
+Scarlet tiger moth	Callimorpha dominula
+Horse-chestnut leaf miner	Cameraria ohridella|horse-chestnut leafminer
+Large chequered skipper	Heteropterus morpheus
+Buff-tip	Phalera bucephala
+Scarce fritillary	Euphydryas maturna
+Oak processionary	Thaumetopoea processionea
+Oak eggar	Lasiocampa quercus
+Large yellow underwing	Phalaena pronuba|Noctua pronuba
+Ghost moth	Hepialus humuli
+Mottled umber	Erannis defoliaria
+Angoumois grain moth	Sitotroga cerealella
+Black hairstreak	Satyrium pruni
+Geranium bronze	Cacyreus marshalli
+Lulworth skipper	Thymelicus acteon
+Lobster moth	Stauropus|Stauropus fagi
+Heart and dart	Agrotis exclamationis
+Flannel moth	Megalopygidae
+Hornet moth	Hornet Clearwing Moth|Sesia apiformis
+Common Mormon	Papilio polytes
+Olive skipper	Pyrgus serratulae
+Oberthür's grizzled skipper	Pyrgus armoricanus
+Fall armyworm	Fall Armyworm Moth|Spodoptera frugiperda
+Nine-spotted moth	Amata phegea
+Friar
+Red-bodied swallowtail	Atrophaneura
+Large emerald	Geometra papilionaria
+Red underwing	Catocala nupta
+Owl butterfly	Caligo
+Grey dagger	Acronicta psi
+Bordered white	Pine Looper|Bupalus piniaria
+Scarce large blue	Phengaris teleius
+Mediterranean flour moth	Ephestia kuehniella|flour moth|mealmoth|meal moth|mill moth
+Northern brown argus	Aricia artaxerxes
+Large grizzled skipper	Pyrgus alveus
+Giant leopard moth	giant leopard caterpillar|Hypercompe scribonia
+Crow
+Tiger
+Bird-cherry ermine	Yponomeuta evonymella
+Sycamore	Acronicta aceris
+Setaceous Hebrew character	Xestia c-nigrum
+Angle shades	Phlogophora meticulosa
+Lesser wax moth	Achroia grisella
+Malacosoma castrense	Malacosoma castrensis
+Burnet companion	Euclidia glyphica|Burnet Companion Moth
+Small mountain ringlet	Erebia epiphron
+Pine beauty	Panolis flammea
+Arctia matronula	Pericallia matronula
+Peach blossom	Thyatira batis
+Grapholita funebrana	Aspila funebrana
+Canary Islands large white	Pieris cheiranthi
+Twin-spot fritillary	Brenthis hecate
+Garden carpet	Xanthorhoe fluctuata
+Herald	Scoliopteryx libatrix
+Scotch argus	Erebia aethiops
+Diacrisia purpurata	Rhyparia purpurata
+Orange swift	Triodia sylvina
+Grass skipper	Grass Skippers|Hesperiinae
+Brimstone moth	Opisthograptis luteolata
+Comet moth	Argema mittrei
+Common carpet	Epirrhoe alternata
+Mythimna unipuncta	armyworm|common armyworm|rice armyworm|true armyworm moth|white-speck moth|Pseudaletia unipuncta
+Clouded border	Lomaspilis marginata
+American lady	American Painted Lady|Vanessa virginiensis
+Osiris blue	Cupido osiris
+Copper underwing	Amphipyra pyramidea
+Allancastria cerisyi	Zerynthia cerisy
+Sooty orange tip	Zegris eupheme
+Ematurga atomaria	Hypomecis atomaria
+High brown fritillary	Fabriciana adippe
+Common footman	Manulea lurideola|Eilema lurideola
+Manulea complana	Eilema complana|Scarce Footman
+Wittia sororcula	Eilema sororcula
+Brahmaea europaea	Acanthobrahmaea europaea
+Miller	Acronicta leporina
+Satellite	Eupsilia transversa
+Swallow-tailed moth	Ourapteryx sambucaria
+Viceroy	Viceroy butterfly|Limenitis archippus
+Safflower skipper	Pyrgus carthami
+Alpine grizzled skipper	Pyrgus andromedae
+Riband wave	Idaea aversata
+Cabbage looper	Trichoplusia ni
+Latticed heath	Chiasmia clathrata
+Yellow-tail	Euproctis similis
+Tyta	Four-spotted moth|Tyta luctuosa
+Lesser yellow underwing	Noctua comes
+Gold swift	Phymatopus hecta
+Green longhorn	Adela reaumurella
+Longhorn moth	Nemophora degeerella
+Leek moth	Acrolepiopsis assectella
+Dot moth	Melanchra persicariae
+Double-striped pug	Gymnoscelis rufifasciata
+Poplar kitten	Furcula bifida
+Feathered thorn	Colotois pennaria
+Scalloped oak	Crocallis elinguaria
+Mellicta aurelia	Melitaea aurelia
+Lime-speck pug	Eupithecia centaureata
+Currant pug	Eupithecia assimilata
+Pachliopta jophon	Atrophaneura jophon
+Willow beauty	Boarmia rhomboidaria|Peribatodes rhomboidaria
+Small lappet moth	Phyllodesma ilicifolia
+Argent and sable	Argent and sable moth|Rheumaptera hastata
+Bright-line brown-eye	Lacanobia oleracea
+Collita griseola	Dingy Footman|Eilema griseola
+Buff ermine	Spilosoma lutea
+Underwing
+Argus
+Tree-nymph
+Skipperling	the skipperlings|Heteropterinae
+Mimathyma ambica	Apatura ambica|Indian Purple Emperor
+Campaea margaritata	Campaea margaritaria
+Brindled beauty	Lycia hirtaria
+Essex emerald	Thetidia (Antonechloris) smaragdaria|Thetidia smaragdaria
+Blood-vein	Timandra comae
+Australian painted lady	Vanessa kershawi
+New Zealand red admiral	Red admiral|Vanessa gonerilla
+Mouse moth	Amphipyra tragopoginis
+Xerces blue	Glaucopsyche xerces
+Northern grizzled skipper	Pyrgus centaureae
+Coxcomb prominent	Ptilodon capucina
+African armyworm	Spodoptera exempta
+Duskywing	Skipper|Erynnis Schrank, 1801|Erynnis
+Juniper pug	Eupithecia pusillata
+Common wave	Cabera exanthemata
+Silky ringlet	Erebia gorge
+Water ringlet	Erebia pronoe
+Common Quaker	Orthosia cerasi
+Green pug	Pasiphila rectangulata
+Dun-bar	Cosmia trapezina
+Arctia aulica	Hyphoraia aulica
+Long-tailed skipper	Proteus Longtail / Bean Leaf-roller|Urbanus proteus
+Macrosaccus robiniella	Phyllonorycter robiniella
+Carpet moth	Trichophaga tapetzella
+Dark dagger	Acronicta tridens
+Juniper carpet	Thera juniperata
+Euschemon	Euschemon rafflesia
+Ochropacha	Ochropacha duplaris
+Dryandra moth	Carthaeidae|Carthaea saturnioides
+Papilio multicaudata	two-tailed swallowtail|Papilio multicaudatus
+Queen	Danaus gilippus|queen butterfly
+Rosy grizzled skipper	Pyrgus onopordi
+Buff arches	Habrosyne pyritoides
+Small fan-footed wave	Idaea biselata
+Sunset morpho	Morpho hecuba
+V-pug	Chloroclystis v-ata
+Wormwood pug	Eupithecia absinthiata
+Common pug	Eupithecia vulgata
+Tawny speckled pug	Eupithecia icterata
+Brindled pug	Eupithecia abbreviata
+Treble-bar	Aplocera plagiata
+Engrailed	Ectropis crepuscularia
+Common emerald	Hemithea aestivaria
+Trogonoptera trojana	Troides trojana
+Hebrew character	Orthosia gothica
+Rothschild's birdwing	Ornithoptera (Schoenbergia) rothschildi|Ornithoptera rothschildi
+Garden dart	Euxoa nigricans
+Flame shoulder	Ochropleura plecta
+Katha depressa	Katha deplana|Eilema depressa
+Ripart's anomalous blue	Polyommatus ripartii
+Spread-winged skipper	Pyrginae
+Saddleback caterpillar	saddleback caterpillar moth|Acharia stimulea
+Orsotriaena	Medus Brown|Orsotriaena medus
+Dotted border	Agriopis marginaria
+Parnassius stubbendorfi	Parnassius stubbendorfii
+Baltimore checkerspot	Euphydryas phaeton
+Sandy grizzled skipper	Pyrgus cinarae
+Tagiades tethys	White-banded Flat|Daimio tethys
+Sagenosoma	Sagenosoma elsa
+Mullein moth	Shargacucullia verbasci
+Small dusty wave	Idaea seriata
+Madeiran large white	Pieris wollastoni
+Marbled minor	Oligia strigilis
+Larch pug	Eupithecia lariciata
+Cloaked pug	Eupithecia abietaria
+Common white wave	Cabera pusaria
+Golden-rod pug	Eupithecia virgaureata
+Yellow-spotted ringlet	Erebia manto
+Bright eyed ringlet	Erebia oeme
+Nutmeg	Anarta trifolii|Discestra trifolii
+Paratrea	Paratrea plebeja
+Mottled beauty	Alcis repandata
+Fritillary
+Common swift moth	Hepialus lupulinus|Pharmacis lupulina|Korscheltellus lupulina
+Map-winged swift	Pharmacis fusconebulosa
+Pink bollworm	Pectinophora gossypiella
+Hofmannophila	Hofmannophila pseudospretella
+Almond moth	dried currant moth|fig moth|tropical warehouse moth|Cadra cautella
+Poplar grey	Acronicta megacephala
+Square-spot rustic	Xestia xanthographa
+Common marbled carpet	Dysstroma truncata|Marbled Carpet
+Straw underwing	Thalpophila matura
+Provençal fritillary	Melitaea deione
+Grey chi	Antitype chi
+Schinia scutosa	Protoschinia scutosa|Schinia nuchalis
+Forest tent caterpillar moth	Malacosoma disstria
+Tetheella	Tetheella fluctuosa
+Yellow admiral	Vanessa itea
+West Coast lady	West Coast lady butterfly|Vanessa annabella
+Malaysian moon moth	Actias maenas
+Western pygmy blue	Lycaena exilis|Brephidium exilis
+Tarucus balkanicus	Tarucus balkanica
+Gothic	Naenia typica
+Arhopala japonica	Amblypodia japonica
+Colorado hairstreak	Hypaurotis crysalus|Colorado Hairstreak Butterfly
+Scalloped hazel	Odontopera bidentata
+Cream wave	Scopula floslactata
+Grey pug	Eupithecia subfuscata
+Freyer's pug	Eupithecia intricata
+Small angle shades	Euplexia lucipara
+Mottled pug	Eupithecia exiguata
+Slender pug	Eupithecia tenuiata
+Foxglove pug	Eupithecia pulchellata
+Silver-ground carpet	Xanthorhoe montanata
+Neococytius	Neococytius cluentius
+Bordered pug	Eupithecia succenturiata
+Purple thorn	Selenia tetralunaria
+Lesser broad-bordered yellow underwing	Noctua janthina
+Laysan noctuid moth	Agrotis laysanensis
+Armyworm
+Broadtail royal	Creon
+Crinopteryx	Crinopteryx familiella
+Neptis columella	Phaedyma columella|Short-banded Sailer
+Rhinopalpa	Rhinopalpa polynice
+Mint moth	Pyrausta aurata
+Blotched emerald	Comibaena bajularia
+Autumnal moth	Epirrita autumnata
+Drepana cultraria	Watsonalla cultraria
+Aethiopana	Acraea Blue|Aethiopana honorius
+Sara longwing	Heliconius sara
+Svensson's copper underwing	Amphipyra berbera
+Marbled beauty	Bryophila domestica
+Ancistroides folus	Grass Demon|Udaspes folus
+Dusky grizzled skipper	Pyrgus cacaliae
+Cryphia raptricula	Bryophila (Bryoleuca) raptricula|Bryophila raptricula
+Lintneria geminus	Sphinx geminus
+Amphonyx duponchel	Cocytius duponchel
+Dolba	Dolba hyloeus
+Catocala coniuncta	Catocala conjuncta
+Small square-spot	Diarsia rubi
+Ingrailed clay	Diarsia mendica
+Manulea palliatella	Eilema palliatella
+Apamea ophiogramma	Lateroligia|Lateroligia ophiogramma
+Pūriri moth	ghost moth|Aenetus virescens
+Calinaga	Calinaginae
+Necyria	Lyropteryx (Necyria)
+Great purple hairstreak	Atlides halesus
+Tehama	Tehama bonifatella
+Six-striped rustic	Xestia sexstrigata
+Double square-spot	Xestia triangulum
+Rohana parisatis	Black Prince|Apatura parisatis
+Gray hairstreak	Strymon melinus|Grey Hairstreak
+Streak	Chesias legatella
+Eurema lisa	little yellow|Pyrisitia lisa
+Shoulder-striped wainscot	Leucania comma
+True lover's knot	Lycophotia porphyrea
+Broad-barred white	Hecatera bicolorata
+American snout	Libytheana carinenta|American Snout Butterfly
+White-shouldered house moth	Endrosis sarcitrella
+Oak hook-tip	Watsonalla binaria
+May highflyer	Hydriomena impluviata
+Malacosoma alpicolum	Malacosoma alpicola
+Antherina	Antherina suraka
+California tortoiseshell	Nymphalis californica
+Papilio memnon mayo	Papilio mayo
+Bassarona durga	Blue Duke|Euthalia durga
+Lorquin's admiral	Limenitis lorquini
+Abaratha angulata	Chestnut Angle|Odontoptilum angulata|Odontoptilum angulatum
+Marbled green	Nyctobrya muralis
+Melissa blue	Plebejus melissa
+Chilades lajus	Chilades laius|Lime Blue
+Graphium macleayanus	Macleay's swallowtail|Graphium macleayanum
+Cinquefoil skipper	Pyrgus cirsii
+Short-cloaked moth	Nola (Nola) cucullatella|Nola cucullatella
+Sudeten ringlet	E. sudetica|Erebia sudetica
+De Prunner's ringlet	Erebia triaria|Erebia triarius
+Muschampia baeticus	Carcharodus boeticus|Carcharodus baeticus
+Autumn ringlet	Erebia neoridas
+Lapland ringlet	Erebia embla
+Black ringlet	Erebia melas
+Lychnis	Hadena bicruris
+Phyllodesma tremulifolium	Phyllodesma tremulifolia
+Comoro friar	Amauris comorana
+Madagascan friar	Amauris nossima
+Red-banded hairstreak	Calycopis cecrops
+Sandy carpet	Perizoma flavofasciata
+Jaeger's anetia	Anetia jaegeri
+Clethrogyna antiquoides	Orgyia|Orgyia antiquoides
+Spathilepia	Angulate Spreadwing|Spathilepia clonius
+Kirinia climene	Esperarge climene
+Gold spangle	Autographa bractea
+Epilecta linogrisea	Noctua linogrisea
+Cornutiplusia circumflexa	Autographa circumflexa
+Apantesis quenseli	Grammia quenseli
+Autumnal rustic	Eugnorisma glareosa|Eugnorisma glareosum
+Arctia alpina	Acerbia alpina
+Arctia lapponica	Pararctia lapponica
+Montescardia tessulatella	Montescardia tessulatellus
+Emmetia angusticollella	Coptotriche angusticollella
+Lancia phrontisalis	Lancia
+Light brown apple moth	Epiphyas postvittana
+Leaf blotch miner moth	Acrocercops brongniardella
+Callicore hesperis	Hesperis Numberwing|Catagramma hesperis
+Levuana moth	Levuana iridescens
+Chitoria ulupi	Tawny Emperor|Apatura ulupi
+Lithomoia solidaginis	Xylena solidaginis
+Ashworth's rustic	Ashworthis rustic|Xestia (Megasema) ashworthii|Xestia ashworthii
+Spinach	Eulithis mellinata
+Acanthosphinx guessfeldti	Acanthosphinx guessfeldtii
+Akbesia	Akbesia davidi
+Lunar underwing	Omphaloscelis lunosa
+Chilodes maritimus	Chilodes maritima
+Spruce carpet	Thera britannica
+Forest ringlet	Helm's butterfly|Dodonidia helmsii
+Archduke	Lexias
+Evena	Catuna
+Eudocima tyrannus	Adris tyrannus
+Eastern tent caterpillar	Malacosoma americanum
+Neaveia	Neaveia lamborni
+Kamehameha butterfly	Vanessa tameamea
+Laothoe austanti	Laothoe austauti
+Bassarona recta	Euthalia recta
+Sheep moth	common sheep moth|elegant sheep moth|western sheep moth|Hemileuca eglanterina
+Symphaedra	Baronet|Euthalia nais
+Swainson's crow	Euploea swainson
+Biak dark crow	Euploea albicosta
+Gerosis bhagava	Common Yellow-breasted Flat|Daimio bhagava|Satarupa bhagava
+Eurytides marcellinus	Protographium marcellinus
+Acmon blue	Aricia acmon|Plebejus acmon|Icaricia acmon
+Foulquier's grizzled skipper	Pyrgus bellieri
+Perigrapha munda	Anorthoa munda|Orthosia munda
+Borbo bevani	Lesser Rice Swift|Bevan's swift|Pseudoborbo bevani
+Paramsacta marginata	Paramsacta pura
+Cupitha	Wax Dart|Cupitha purreea
+Exometoeca	Exometoeca nycteris
+Oerane pugnans	Pemara pugnans
+Windia	Windia windi
+Eupithecia addictata	Eupithecia rudniki
+Eupithecia contraria	Eupithecia fuscoferruginea
+Atrophaneura astorion varuna	Common Batwing|Atrophaneura varuna
+Pachliopta schadenbergi	Atrophaneura schadenbergi
+Blomer's rivulet	Venusia blomeri
+Raetzer's ringlet	Erebia christi|Rätzer’s ringlet
+Piedmont ringlet	Erebia meolans
+Mylothris agathina	Mylothris xantholeuca
+Fiery skipper	Hylephila phyleus
+Arctic ringlet	Erebia disa
+Ceylon tree nymph	Idea iasonia
+D'Abrera's tiger	Parantica dabrerai
+Aphrodite fritillary	Speyeria aphrodite
+Great spangled fritillary	Speyeria cybele
+Lesser false fritillary	Anetia briarea
+Muschampia cribrellum	Favria cribrellum
+Setema cereola	Manulea (Setema) cereola|Manulea cereola
+Midway noctuid moth	Agrotis fasciata
+Frosted orange moth	Gortyna flavago
+Apantesis proxima	Mexican tiger moth|Notarctia proxima
+Abantiades atripalpis	Trictena atripalpis
+Praeacedes	Praeacedes atomosella
+Firetips	Pyrrhopyginae
+Lantanophaga pusillidactyla	Lantanophaga pusillidactylus
+Cameraria arizonella	Phyllonorycter arizonella
+Dystebenna	Dystebenna stephensi
+Rice moth	Corcyra cephalonica
+Arhopala alea	Panchala alea|Sahyadri Rosy Oakblue
+Satyrium sassanides	Superflua sassanides|White-line Hairstreak
+Stimula	Stimula swinhoei
+Aboetheta	Aboetheta pteridonoma
+Parantirrhoea	Travancore evening brown|Parantirrhoea marshalli|Parantirrhœa marshalli
+Hermes copper	Lycaena hermes
+Archigenes savitri	Abisara atlas|Abisara savitri
+Northern deep-brown dart	Aporophyla lueneburgensis
+Pyropteron chrysidiforme	Pyropteron chrysidiformis
+Oeneis tarpeja	Oeneis tarpeia
+Polypogon plumigeralis	Pechipogo plumigeralis
+Hemistola simplex	Hemistola fulvimargo
+Pale November moth	Epirrita christyi
+November moth	Epirrita dilutata
+Eusphecia melanocephala	Sesia melanocephala
+Macaria bisignata	Semiothisa bisignata
+Macaria pinistrobata	Semiothisa pinistrobata
+Macaria transitaria	Semiothisa transitaria
+Abaratha	Odontoptilum
+Minor shoulder-knot	Brachylomia viminalis
+Grapeleaf skeletonizer	Harrisina americana
+Eudocima aurantia	Khadira aurantia
+Orothalassodes falsaria	Thalassodes falsaria
+Scopula achroa	Dasybela achroa
+Scopula acinosa	Antitrygodes acinosa
+Prothysana felderi	Zolessia felderi
+Eustroma reticulatum	Eustroma reticulata
+Katreus	Giant scarce sprite|Katreus johnstonii
+Sweetbay silkmoth	Callosamia securifera
+Papilio sjoestedti	Papilio sjostedti
+Yellowtail moth	Hylesia metabus
+Pandora moth	Coloradia pandora|Pandora Pinemoth
+Jamaican monarch	Danaus cleophile
+Aldania thisbe	Neptis thisbe
+Buck moth	Hemileuca maia
+Tricolor buckmoth	Hemileuca tricolor
+Sulawesi pied crow	Euploea eupator|Vanoort's crow
+Tobler's crow	Euploea tobleri
+Mascarene crow	Euploea euphon
+Arawacus sito	Thecla sito
+Balkan fritillary	Boloria graeca
+Uncompahgre fritillary	Clossiana improba acrocnema|Boloria acrocnema
+Apodemia palmeri	gray metalmark|Palmer's metalmark|Apodemia palmerii
+Meadow argus	Junonia villida
+Sandia hairstreak	Callophrys mcfarlandi|Callophrys (Sandia) mcfarlandi|Sandia mcfarlandi
+Fabulous green sphinx moth	Tinostoma smaragditis
+Aetherie fritillary	Melitaea aetherie
+Oplerclanis rhadamistus	Pseudoclanis rhadamistus
+Euphaedra justicia	Euphaedra justitia|Euphaedra (Euphaedrana) justitia
+Calopieris	Calopieris eulimene
+Eurytides epidaus	Protographium epidaus
+Eurytides philolaus	Protographium philolaus
+Meek's graphium	Graphium meeki
+Lithacodia uncula	Deltote uncula|silver hook
+Silky hairstreak	chlorinda hairstreak|Pseudalmenus chlorinda
+Carline skipper	Pyrgus carlinae
+Orgyia leucostigma	Hemerocampa leucostigma
+Pardaleodes fan	Ankola|Ankola fan
+Kumothales	Kumothales inexpectata
+Sukidion	Sukidion inores
+Weiske's tiger	Parantica weiskei|Miriamica weiskei
+Eupithecia tarapaca	Eupithecia taracapa
+Lintneria merops	Sphinx merops
+Eupithecia cimicifugata	Eupithecia grata
+Eupithecia emporias	Eupithecia emporia
+Eupithecia homogrammata	Eupithecia meszarosi
+Common wood-nymph	Cercyonis pegala
+Erebia calcaria	Erebia calcarius
+Gavarnie ringlet	Erebia gorgone
+Mesapia	Mesapia peloria
+Eublemma ostrina	Eublemma ostrinum
+Eublemma purpurina	Eublemma purpurinum
+Sooty ringlet	Erebia pluto
+Mauritian friar	Amauris phoedon
+Ceylon tiger	Parantica taprobana
+Electra's tree-nymph	Idea electra
+Crowley's tiger	Parantica crowleyi
+Least tiger	Parantica pumila
+Sumbawa tiger	Parantica philo
+Kirby's tiger	Parantica kirbyi
+Salvin's anetia	Anetia cubana
+Tarache areloides	Acontia areloides
+Painted apple moth	Orgyia anartoides
+Grass emerald	Pseudoterpna pruinata
+Tarache idella	Hemispragueia idella
+Scopula sentinaria	Holarctias sentinaria
+Misius	Misius misius
+Chortodes fluxa	Photedes fluxa
+Hypsocompe permaculata	Hypercompe permaculata
+Arctia dejeani	Hyphoraia dejeani
+Chelis puengeleri	Holoarctia puengeleri
+Apocrisias	Apocrisias thaumasta
+Hairstreak
+Hawkmoth
+Checkerspot
+Nematocentropus schmidi	Archepiolus schmidi
+Yponomeuta rorrella	Yponomeuta rorrela
+Coptotriche admirabilis	Tischeria admirabilis
+Phykodes	Phycodes
+Evergreen bagworm	Thyridopteryx ephemeraeformis
+Karsholtia	Karsholtia marianii
+Calybites hauderi	Caloptilia hauderi
+Nemaxera	Nemaxera betulinella
+Abrenthia	Abrenthia cuprea
+Pantosperma	Pantosperma holochalca
+Synpalamides phalaris	Synpalamides dionaea
+Pandemos pasiphae	Pandemos
+Caloptilia magnifica	Calybites magnifica
+Cameraria cretaceella	Phyllonorycter cretaceella
+Oecia	Oecia oecophila
+Chrysectropa	Chrysectropa roseofasciata
+Caloptilia bistrigella	Micrurapteryx bistrigella
+Stoeberhinus	Stoeberhinus testaceus
+Acrodipsas myrmecophila	Pseudodipsas myrmecophila
+Flos fulgida	Arhopala fulgida|Shining Plusblue
+Trapezites argenteoornatus	Anisyntoides argenteoornatus
+Ephoria	Colabata
+Leucinodes cordalis	Sceliodes cordalis
+Tamsica floricolans	Tamsica floricolens
+Oreolyce vardhana	Arletta vardhana
+Cooksonia neavei	Sheffieldia neavei
+Memphis artacaena	Cymatogramma artacaena
+Tajuria melastigma	Ops melastigma
+Udara akasa	Akasinula akasa
+Maradana vidualis	Zitha vidualis
+Kasania	Kasania arundinalis
+Amphisbatis	Amphisbatis incongruella
+Campatonema lineata	Sabulodes lineata
+Coenonympha haydenii	Hayden's ringlet|Coenonympha haydeni
+Archips georgianus	Archips georgiana
+Anaphe	Anaphela
+Archips packardianus	Archips packardiana
+Archips rileyanus	Archips rileyana
+Chitoria sordida	Apatura sordida|Sordid Emperor
+Burara vasutana	Green Awlet|Bibasis vasutana
+Spitosa fylla	Dark Judy|Abisara fylla
+Pasture day moth	Apina callisto
+Afriodinia rutherfordii	Abisara rutherfordii
+Nycteropa	Nycteropa subovalis
+Creteus	Cyrina
+Bunaeopsis zaddachi	Bunaeopsis zaddachii
+Eupithecia dearmata	Gymnoscelis dearmata
+Digrammia gnophosaria	Semiothisa gnophosaria
+Digrammia subminiata	Semiothisa snoviata
+Digrammia irrorata	Semiothisa irrorata
+Harutalcis fumigata	Arichanna fumigata
+Bracca subfumosa	Arycanda subfumosa
+Herimosa albovenata	Anisynta albovenata
+Dickson's copper	Chrysoritis dicksoni|Dickson's Strandveld Copper
+Pionenta ochreata	Antepione ochreata
+Micrulia catocalaria	Calluga catocalaria
+Gondysia consobrina	Gondysia pertorrida
+Hellinsia osteodactyla	Hellinsia osteodactylus
+Koyaga virescens	Lithacodia virescens
+Lassaba tayulingensis	Medasina tayulingensis
+Lassaba acribomena	Medasina acribomena
+Hesperilla munionga	Oreisplanus munionga
+Dichagyris acclivis	Richia acclivis
+Timoconia flammeata	Signeta flammeata
+Tetracis cervinaria	Synaxis cervinaria
+Tetracis hirsutaria	Synaxis hirsutaria
+Xestia alaskae	Pachnobia alaskae
+Kona giant looper moth	Scotorythra megalophylla
+Amblychia moltrechti	Elphos moltrechti
+Eucyclodes gavissima	Anisozyga gavissima
+Scopula pinguis	Antilycauges pinguis
+Orthocabera sericea	Myrteta sericea
+Scopula adenensis	Glossotrophia adenensis
+Sarisa	Sarisa muriferata
+Scea circumscripta	Thirmida circumscripta
+Xerodes contiguaria	Zethenia contiguaria
+Cerura liturata	Neocerura liturata
+Lipomelia	Lipomelia subusta
+Cerautola adolphifriderici	Epitola adolphifriderici
+Pseudothyatira	Pseudothyatira cymatophoroides
+Archaeoprepona chromus	Noreppa
+Eldana	Eldana saccharina
+Diplodira	Diplodira jamaicalis
+Archigalleria	Archigalleria proavitella
+Paraterpna	Paraterpna harrisoni
+Acontia albida	Stylorache albida
+Amsels' hawkmoth	Rethera amseli
+Morwennius decoratus	Marumba decoratus
+Greater large blue	Phengaris arionides
+Nicobar crow	Cinnamon Crow|Euploea scherzeri
+Pearl crescent	Phyciodes tharos
+Biak threespot crow	Euploea tripunctata
+Sulawesi striped blue crow	Euploea configurata
+Cordelia's crow	Euploea cordelia
+Schaus's crow	Euploea blossomae
+Pagenstecher's crow	Euploea doretta
+Seychelles crow	Euploea mitra
+Appias aegis	Pieris aegis|Appias (Phrissura) aegis|Phrissura aegis
+Hoary comma	Polygonia gracilis
+Euphaedra adolfifrederici	Euphaedra adolfifriderici
+Abaratha ransonnetii	Golden Angle|Caprona ransonnetii
+Eurytides celadon	Protographium celadon
+Eurytides agesilaus	Protographium agesilaus
+Eurytides dioxippus	Protographium dioxippus
+Graphium anthedon	Graphium milon|Milon's Swallowtail
+Variable checkerspot	Chalcedon checkerspot|Euphydryas chalcedona
+Pyrrhia purpurina	Pyrrhia purpura
+Jamides limes	Lampides limes
+Euproctis limbalis	Urocoma limbalis
+Koyaga viriditincta	Lithacodia viriditincta
+Minute noctuid moth	Helicoverpa minuta
+Western pine elfin	Incisalia eryphon|Callophrys eryphon
+Arhopala silhetensis	Sylheti|Sylhet Oakblue|Sylheti Oakblue|Amblypodia silhetensis|Silhetensis|Sylhetensis|Sylhetia Oakblue
+Arhopala rama	Amblypodia rama
+Celatoxia albidisca	Whitedisc hedge blue|Cyaniris albidisca
+Evena niji	Catuna niji
+Evena angustatum	large pathfinder|Catuna angustatum
+Evena oberthueri	Oberthur's  Pathfinder|Catuna oberthueri
+Rough prominent	Nadata gibbosa|tawny prominent
+Cryphia ereptricula	Bryophila (Bryoleuca) ereptricula|Bryophila ereptricula
+Aslauga kallimoides	Paraslauga kallimoides
+Glyptoteles	Glyptoteles leucacrinella
+Pachyodes amplificata	Terpna amplificata
+Omochroa	Omochroa spurca
+Agyrtiola	Agyrtiola niepelti
+Arsina	Arsina silenalis
+Ahmetia	Ahmetia achaja
+Pseudochrysops	Pseudochrysops bornoi
+Eupithecia subtacincta	Eupithecia tabidaria
+Girida rigida	Eupithecia rigida
+Eupithecia rubeni	Eupithecia propria
+Eupithecia fessa	Eupithecia pallescens
+Eupithecia uighurica	Eupithecia lutulenta
+Paonias excaecatus	Paonias excaecata
+Bosara dilatata	Chloroclystis dilatata
+Bosara linda	Chloroclystis linda
+Bosara errabunda	Axinoptera errabunda|Chloroclystis errabunda
+Sandhill rustic	Luperina nickerlii
+Atrophaneura astorion zaleucus	Atrophaneura zaleucus
+Elzunia humboldt	Humboldt's Elzunia|Elzunia humboldtii
+Magdalena alpine	Erebia magdalena
+Mnestra's ringlet	Erebia mnestra
+Zapater's ringlet	Erebia zapateri
+Sardinian meadow brown	Maniola nurag
+Delias rosenbergii	Delias rosenbergi
+Delias poecilea	Delias poecila
+Pieriballia	Viardi White|Pieriballia viardi
+Stygian ringlet	Erebia styx
+Prairie sphinx moth	Euproserpinus wiesti
+Manado yellow tiger	Parantica menadensis
+Bonthain tiger	Parantica sulewattan
+Fat tiger	Parantica rotundata
+Timor yellow tiger	Parantica timorica
+Biak tiger	Parantica marcia
+Zinken's tiger	Parantica albata
+Eupithecia annulata	Eupithecia vinsullata
+Dannatt's tiger	Parantica dannatti
+Erebus caprimulgus	Erebus orion
+Delias kuhni	Delias kuehni
+Martania taiwana	Perizoma ochreotincta
+Diana fritillary	Argynnis diana|Speyeria diana
+Regal fritillary	Speyeria idalia
+Eupithecia brevifasciaria	Horisme brevifasciaria
+Eupithecia eurytera	Horisme eurytera
+Pseudocollix hyperythra	Horisme hyperythra
+Taguaiba ypthima	Taygetis ypthima
+David's tiger	Parantica davidi
+New Ireland yellow tiger	Parantica clinias
+Angled tiger	Parantica garamantis
+Macaria anataria	Itame anataria
+Microplutodes hilaropa	Plutodes hilaropa
+Bastilla vitiensis	Parallelia prouti
+Anomis nigritarsis	Rusicada nigritarsis
+Psilalcis albibasis	Boarmia albibasis
+Chamaita ranruna	Zobida ranruna
+Malacodea	Malacodea regelaria
+Conilepia	Conilepia nigricosta
+Moeros	Moschler's Ruby-eye|Moeros moeros
+Apantesis virgo	Grammia virgo
+Parthenice tiger moth	Apantesis parthenice|Grammia parthenice
+Kerr's noctuid moth	Agrotis kerri
+Arctia testudinaria	Hyphoraia testudinaria
+Ephestris	Ephestris melaxantha
+Aloa lactinea	Amsacta lactinea|red costate tiger moth
+Phaloe cubana	Sphaeromachia cubana
+Chelis beanii	Neoarctia beanii
+Chelis cervini	Holoarctia cervini
+Flame brocade	Trigonophora flammea
+Aphyarctia	Aphyarctia surinamensis
+Chelis czekanowskii	Hyperborea czekanowskii
+Didasys	Didasys belae
+Fasslia	Fasslia hampsoni
+Gonotrephes	Gonotrephes friga
+Piedmont anomalous blue	Polyommatus humedasae
+Zenophassus	Zenophassus schamyl
+Andeabatis	Andeabatis chilensis
+Opostegoides albellus	Opostegoides albella
+Ailanthus webworm	Atteva aurea
+Dysoptus anachoreta	Ecpathophanes anachoreta
+Dysoptus chiquitus	Ecpathophanes chiquita
+Ischnocanaba	Ischnocanaba euryzona
+Liopycnas	Liopycnas percnombra
+Incurvarites	Incurvarites alienella
+Fangalabola	Deborrea malgassa|D. malgassa
+Ernolytis	Ernolytis chlorospora
+Dicanica	Dicanica acrocentra
+Heterostasis	Heterostasis extricata
+Irinympha	Irinympha aglaograpta
+Psyche quadrangularis	Amicta quadrangularis
+Tetracmanthes	Tetracmanthes astrocosma
+Tehama bonifatella	Tehama
+Sauterina hexameris	Caloptilia hexameris
+Fuscoptilia emarginatus	Fuscoptilia emarginata
+Pterotopteryx spilodesma	Alucita spilodesma
+Chersogenes brachyptera	Ambloma brachyptera
+Sauterina phiaropis	Caloptilia phiaropis
+Povolnya platycosma	Caloptilia platycosma
+Nuritamburia chlorocalla	Bradleyella chlorocalla
+Phyllocnistis magnoliella	Phyllocnistis magnoliaeella
+Hellinsia balanotes	Oidaematophorus balanotes
+Hyposmocoma bitincta	Aphthonetus bitincta
+Hyposmocoma agnetella	Neelysia agnetella
+Hyposmocoma catapyrrha	Euperissus catapyrrha
+Gerdana	Gerdana caritella
+Holcoceroides	Holcoceroides ferrugineotincta
+Intercapperia	Intercapperia scindia
+Ischnopsis	Ischnopsis angustella
+Stockophorus	Stockophorus charitopa
+Chrysopolomides	Chrysopolomides nivea
+Nymphostola	Tarata Flat Moth|Nymphostola galactina
+Thyrocopa apatela	Hodegia apatela
+Leucoptera celastrella	Proleucoptera celastrella
+Thalera pistasciaria	Hethemia
+Akesina	Akesina basalis
+Scaptesylomima	Scaptesylomima bicoloroides
+Paelia	Paelia lunuligera
+Alinguata	Alinguata neblina
+Chrysocrambus craterellus	Chrysocrambus craterella
+Acrodipsas cuprea	Pseudodipsas cuprea
+Acrodipsas brisbanensis	Pseudodipsas brisbanensis
+Apodemia zela	Emesis zela
+Purlisa gigantea	Purlisa giganteus
+Iolaus pallene	Aphniolaus pallene
+Adaina simplicius	Adaina naiadopa
+Rachana mioae	Eliotia mioae
+Ectomyelois ceratoniae	Apomyelois ceratoniae
+Dodanga cristata	Almonia cristata
+Callicore cynosura	BD butterfly|Catagramma cynosura
+Euryphura concordia	Crenidomimas concordia
+Pediasia siculella	Pediasia siculellus
+Dolicharthria charonialis	Mabra charonialis
+Pselnophorus albitarsella	Pselnophorus albitarsellus
+Xanthomelaena	Xanthomelaena schematias
+Polyphagozerra coffeae	Zeuzera coffeae
+Celaenorrhinus ficulnea	Charmion ficulnea
+Aslauga ernesti	Egumbia catori
+Aslauga katangana	Euliphyrodes katangana
+Loxomorpha cambogialis	Chrysobotys cambogialis
+Allotinus horsfieldi	Paragerydus horsfieldi
+Neurosigma	Panther|Neurosigma siva
+Euxanthe eurinome	Godardia eurinome
+Euxanthe trajanus	Godardia trajanus
+Fire grid burnet	Arniocera erythropyga
+Tlascala	Tlascala reductella
+Adaina bolivari	Paravinculia bolivari
+Pilodeudorix virgata	Kopelates virgata
+Neocrambus	Neocrambus wolfschlaegeri
+Apsidophora	Apsidophora purpurorbis
+Ardekanopsis	Ardekanopsis griseella
+Astrapometis	Astrapometis saburalis
+Delopterus	Delopterus basalis
+Goya ovaliger	Atopothoures ovaliger
+Karachia	Karachia xylochromella
+Harnochina	Harnochina rectilinea
+Klimeschiola	Klimeschiola philetella
+Paragalasa	Paragalasa exospinalis
+Basacallis	Basacallis tarachodes
+Taniva	Taniva albolineana
+Hypsopygia albidalis	Ocrasa albidalis
+Zizula cyna	cyna blue|Lycaena mela
+Craniophora harmandi	Acronicta nigromaculata
+Burara harisa	Bibasis harisa
+Zebra caterpillar	Melanchra picta
+Perixera obliviaria	Anisodes obliviaria
+Perixera porphyropis	Anisodes porphyropis
+Barred straw	Eulithis pyraliata
+Cyclophora lichenea	Anisodes lichenea
+Cyclophora subpallida	Anisodes subpallida
+Cyclophora intermixtaria	Anisodes intermixtaria
+Cyclophora urcearia	Anisodes ordinata
+Aloeides taikosama	Zeritis orthrus
+Afriodinia delicata	Abisara delicata
+Spitosa fylloides	Abisara fylloides
+Afriodinia gerontes	Abisara gerontes
+Afriodinia neavei	Abisara neavei
+Afriodinia rogersi	Abisara rogersi
+Afriodinia talantus	Abisara talantus
+Afriodinia tantalus	Abisara tantalus
+Necyria bellona	Bellona Metalmark|Lyropteryx (Necyria) bellona|Lyropteryx bellona
+Olethreutes palustrana	Phiaris palustrana
+Aphnaeus hutchinsonii	Aphnaeus drucei
+Cigaritis elima	Scarce Shot Silverline|Aphnaeus elima
+Macrotarsipus africana	Macrotarsipus africanus
+Liptena yakadumae	Liptena yukadumae
+Spiralisigna acidna	Gymnoscelis acidna
+Trapezites luteus	Trapezites lutea
+Spiralisigna subpumilata	Gymnoscelis subpumilata
+Glaucoclystis expedita	Gymnoscelis expedita
+Squash vine borer	Melittia cucurbitae
+Abaciscus atmala	Semiothisa atmala
+Chiasmia emersaria	Semiothisa emersaria
+Chiasmia monticolaria	Semiothisa monticolaria
+Chiasmia nora	Semiothisa nora
+Albinospila floresaria	Prasinocyma floresaria
+Drepana uncinula	Watsonalla uncinula
+Iridopsis ephyraria	Anacamptodes ephyraria
+Iridopsis pergracilis	Anacamptodes pergracilis
+Fibuloides corinthia	Acroclita corinthia
+Peridrome subfascia	Peridrome subfasia|Anagnia subfascia
+Trimenia malagrida	Argyrocupha malagrida
+Torbenia aurivilliusi	Ornipholidotos aurivilliusi
+Catabenoides vitrinus	Catabenoides vitrina
+Heliothis decorata	Masalia decorata
+Ponometia fasciatella	Fruva fasciatella
+Bryolymnia ensina	Elaphria ensina
+Psectrotarsia hebardi	Erythroecia hebardi
+Psectrotarsia suavis	Erythroecia suavis
+Psaphida damalis	Eutolype damalis
+Atethmia pinkeri	Evisa pinkeri
+Goniographa marcida	Eugraphe marcida
+Leucinodes laisalis	Sceliodes laisalis
+Hypotrix trifascia	Hexorthodes trifascia
+Hypotrix optima	Hexorthodes optima
+Hypotrix hueco	Hexorthodes hueco
+Brachylomia discolor	Lomilysis discolor
+Proutiella latifascia	Josia latifascia
+Proutiella tegyra	Josia tegyra
+Acratodes phakellurata	Xystrota phakellurata
+Lassaba parvalbidaria	Medasina parvalbidaria
+Lassaba brevipennis	Medasina brevipennis
+Stalk borer	Papaipema nebris
+Eremobina pabulatricula	Pabulatrix pabulatricula
+Phrissogonus laticostata	Phrissogonus laticostatus
+Chrysocraspeda ozophanes	Ptochophyle ozophanes
+Lophoptera longipennis	Sadarsa longipennis
+Pseudodeltote coenia	Lithacodia coenia
+Tetracis fuscata	Synaxis fuscata
+Tetracis mosesiani	Synaxis mosesiani
+Tetracis jubararia	Synaxis jubararia
+Pelagodes proquadraria	Thalassodes proquadraria
+Syntypistis subgeneris	Quadricalcarifera subgeneris
+Hypotrix diplogramma	Trichorthosia diplogramma
+Anhypotrix tristis	Trichorthosia tristis
+Hypotrix ferricola	Trichorthosia ferricola
+Hypotrix parallela	Trichorthosia parallela
+Eupterote subcurvifera	Sangatissa subcurvifera
+Tentax argentescens	Tolpia argentescens
+Basalia melanosticta	Tolpia melanosticta
+Actebia opisoleuca	Protexarnis opisoleuca
+Cyrtojana	Cyrtojana trilineata
+Scopula erici	Aletis erici
+Schinia mexicana	Adonisea mexicana
+Scopula albivertex	Epicosymbia albivertex
+Acontia ruffinellii	Hoplotarache ruffinellii
+Scopula cuneilinea	Antitrygodes cuneilinea
+Scopula parvimacula	Antitrygodes parvimacula
+Scopula pirimacula	Antitrygodes pirimacula
+Scopula trisinuata	Isoplenia trisinuata
+Scopula poliodesma	Autanepsia poliodesma
+Rhuma thiobapta	Oxyphanes thiobapta
+Eucyclodes sanguilineata	Osteosema sanguilineata
+Scopula terminata	Glossotrophia terminata
+Scopula kuldschaensis	Stigma kuldschaensis
+Scopula conscensa	Zygophyxia conscensa
+Scopula relictata	Zygophyxia relictata
+Heterorta	Heterorta plutonis
+Coronidia subpicta	Homidiana echenais|Homidiana subpicta
+Stempfferia insulana	Epitola intermedia
+Stempfferia leonina	Epitola leonina
+Stempfferia staudingeri	Epitola staudingeri
+Stempfferia tumentia	Epitola tumentia
+Stempfferia uniformis	Epitola uniformis
+Geritola albomaculata	Epitola albomaculata
+Geritola gerina	Epitola gerina
+Stempfferia cercene	Epitola convexa
+Stempfferia carcina	Epitola dunia
+Stempfferia congoana	Epitola nigrovenata
+Cephetola viridana	Epitola viridana
+Astygisa circularia	Petelia circularia
+Catocala persimilis	Ephesia persimilis
+Catocala columbina	Ephesia columbina
+Catocala nubila	Ephesia nubila
+Catocala butleri	Ephesia butleri
+Catocala dotatoides	Ephesia dotata
+Stempfferia iturina	Epitola iturina
+Hypophytala vansomereni	Phytala vansomereni
+Tripteridia acroscotia	Micromia acroscotia
+Lyces minuta	Leptactea minuta
+Azanicola	Azanicola adspersa
+Disaulota	Disaulota leptalina
+Heteropacha	Heteropacha rileyana
+Jacutscia	Jacutscia strigata
+Pseudacrobasis	Pseudacrobasis nankingella
+Jakuarte	Jakuarte martinalis
+Eccopisa	E. effractella|Eccopisa effractella
+Comachara	Comachara cadburyi
+Aepylopha	Aepylopha thalassia
+Cantheleamima	Cantheleamima excisa
+Paranarsia	Paranarsia joannisiella
+Artona martini	Fuscartona martini
+Neptis goochii	Neptis goochi
+Chazaria incarnata	Heliothis incarnata
+Euploea boisduvali	Euploea boisduvalii
+Sumatran crow	Euploea martinii
+Seram crow	Euploea dentiplaga
+Javan crow	Euploea gamelia
+Weymer's crow	Euploea latifasciata
+Spartan crow	Euploea lacon
+Bismark crow	Euploea eboraci
+Illidge's ant blue	Acrodipsas illidgei
+Paraduba owgarra	Paraduba owzgarra
+Erysichton lineatus	hairy line blue|Erysichton lineata
+Kaplan's thestor	Thestor kaplani
+Caligula boisduvali	Caligula boisduvalii
+Euphaedra zaddachii	Euphaedra crawshayi
+Paralucia aurifera	Paralucia aurifer
+Wineland blue	Lepidochrysops bacchus
+Abantis adelica	Caprona adelica
+Abaratha agama	Caprona agama
+Suastus minutus	Suastus minuta
+Eurytides asius	Papilio asius|Protographium asius
+Eurytides zonaria	Protographium zonaria
+Eurytides calliste	Protographium calliste
+Eurytides anaxilaus	Protographium anaxilaus
+Eurytides thyastes	Papilio thyastes|Protographium thyastes
+Eurytides leucaspis	Protographium leucaspis
+Edith's checkerspot	Bay checkerspot|Euphydryas editha
+Tajuria luculentus	Iolaus luculentus
+Jamides virgulatus	Lampides virgulatus
+Maliattha blandula	Lithacodia blandula
+Koyaga senex	Lithacodia senex
+Koyaga falsa	Lithacodia falsa
+Pseudodeltote formosana	Lithacodia formosana
+Lovegrass noctuid moth	Hypena plagiota
+Kaholuamano noctuid moth	Hypena senicula
+Achrosis incitata	Sabaria incitata
+Confused moth	Helicoverpa confusa
+Micrelephas interruptus	Argyria antonialis
+Flax elachista	Anachrostis elachista
+Auzatellodes arizana	Hyalospectra arizana
+Shirozuozephyrus birupa	Chrysozephyrus birupa
+Seripha coelicolor	Seripha coelilcolor
+Evena crithea	Infuriating Pathfinder|Catuna crithea
+Evena sikorana	Catuna sikorana
+Lophoptera squammigera	Lophoptera costata
+Scopula forbesi	Cartaletis forbesi
+Schrankia macula	Hypenopsis macula
+Scopula urnaria	Ignobilia urnaria
+Ephialtias choba	Actea choba
+Nyctosia coccinea	Nyctosia cocinea
+Western tussock moth	Hemerocampa vetusta
+Lophophelma luteipes	Terpna luteipes
+Lophophelma iterans	Terpna iterans
+Aeolochroma olivia	Terpna olivia
+Aeolochroma pammiges	Terpna pammiges
+Lophophelma taiwana	Terpna taiwana
+Lophophelma rubroviridata	Terpna rubroviridata
+Lophophelma erionoma	Terpna furvirubens
+Dindicodes crocina	Terpna crocina
+Pachyodes haemataria	Terpna haemataria
+Pachyodes ornataria	Terpna ornataria
+Pachyodes pratti	Terpna pratti
+Pachyodes leucomelanaria	Terpna leucomelanaria
+Metaterpna differens	Terpna differens
+Gunda javanica	Norasuma javanica
+Eugraphosia	Eugraphosia rubrizonea
+Euzeugapteryx	Euzeugapteryx speciosa
+Dixanaene	Dixanaene lepidocaena
+Graphelysia	Graphelysia strigillata
+Deua	Deua imbutana
+Abnormipterus	Abnormipterus abnormis
+Chrysozana	Chrysozana croesus
+Dinometa	Dinometa maputuana
+Agunaix	Agunaix lacrumans
+Clemendana	Clemendana pacifera
+Doloma	Doloma leucocephala
+Anaulosia	Anaulosia impolita
+Ninguta schrenckii	Ninguta schrenkii
+Plexiphleps	Plexiphleps stellifera
+Mallika jacksoni	Jackson's leaf|Jackson's leaf butterfly|Kallima jacksoni
+Aoa affinis	Aoa
+Madrone butterfly	Eucheira
+Thoressa varia	Praethoressa varia
+Polytremis pellucida	Zinaida pellucida
+Polytremis eltola	Zenonoida eltola
+Sovia albipectus	Halpemorpha albipectus
+Ectomis labriaris	Heronia
+Gegenes hottentota	Afrogegenes hottentota
+Craniophora fasciata	Fascionycta fasciata
+Lintneria tricolor	Sphinx tricolor
+Lintneria justiciae	Sphinx justiciae
+Scopula origalis	Scopula danieli
+Pareupithecia	Eupithecia spadix
+Rhinoprora palpata	Eupithecia variegata
+Eupithecia graefi	Eupithecia stikineata
+Proserpinus terlooi	Proserpinus terlooii
+Mesoptila excita	Eupithecia excita
+Mesoptila deviridata	Eupithecia deviridata
+Mesoptila festiva	Eupithecia festiva
+Bosara epilopha	Chloroclystis epilopha
+Ardonis dentifera	Chloroclystis dentifera
+Pasiphilodes diaboeta	Chloroclystis diaboeta
+Pasiphilodes diaschista	Chloroclystis diaschista
+Bosara emarginaria	Chloroclystis emarginaria
+Pasiphilodes eurystalides	Chloroclystis eurystalides
+Pasiphilodes hypodela	Chloroclystis hypodela
+Pasiphilodes isophrica	Chloroclystis isophrica
+Pasiphilodes luteata	Chloroclystis luteata
+Mnesiloba cauditornata	Eupithecia cauditornata
+Bosara modesta	Chloroclystis modesta
+Pasiphilodes nina	Chloroclystis nina
+Bosara phoenicophaes	Chloroclystis phoenicophaes
+Bosara pygmaeica	Chloroclystis pygmaeica
+Pasiphilodes rufogrisea	Chloroclystis rufogrisea
+Pasiphilodes subpalpata	Chloroclystis subpalpata
+Ardonis thaumasta	Chloroclystis thaumasta
+Seram small tree-nymph	Ideopsis klassika
+Hewitson's small tree-nymph	Ideopsis hewitsonii
+Telegonus anaphus	Yellow-rimmed Flasher|Astraptes anaphus
+Pasiphilodes subtrita	Chloroclystis woodjonesi
+Gymnoscelis bryodes	Chloroclystis bryodes
+False Mnestra ringlet	Erebia aethiopellus
+Gymnoscelis admixtaria	Chloroclystis admixtaria
+Bosara atypha	Chloroclystis atypha
+Bosara callinda	Chloroclystis callinda
+Bosara catabares	Chloroclystis catabares
+Pasiphilodes chlorocampsis	Chloroclystis chlorocampsis
+Ardonis chlorophilata	Chloroclystis chlorophilata
+Bosara cuneativenis	Chloroclystis cuneativenis
+Marbled ringlet	Erebia montana
+Erebia pawloskii	Erebia pawlowskii
+Eupithystis	Eupithecia foedatipennis
+Choranthus orientis	Cuban skipper|Pyrrhocalles antiqua
+Mocis marcida	Remigia marcida
+Pontia shawii	Baltia shawii|Baltia shawi
+Pontia butleri	Baltia butleri
+White speck ringlet	Erebia claudina
+Catocala clintoni	Catocala clintonii
+Aholibah underwing	Catocala aholibah
+Father Schoenig's chocolate	Parantica schoenigi
+Felder's tiger	Parantica phyle
+Sumatran chocolate tiger	Parantica tityoides
+Mesoptila unitaeniata	Eupithecia unitaeniata
+Mythimna albomarginata	Aletia albomarginata
+Pseudocollix kawamurai	Horisme kawamurai
+Taguaiba rectifascia	Taygetis rectifascia
+Ochlodes venatus	Ochlodes venata
+Morishita's tiger	Parantica hypowattan
+Abaciscus paucisignata	Alcis paucisignata
+Flores tiger	Parantica wegneri
+Eulepidotis juliata	Eulepidotis julianata
+Toxoproctis croceola	Euproctis croceola
+Arna pseudoconspersa	Euproctis pseudoconspersa
+Lobophorodes sabinata	Epilobophora sabinata
+Plusiodonta coelonota	Plusiodonta chalsytoides
+Bastilla joviana	Parallelia curvisecta
+Bastilla solomonensis	Parallelia solomonensis
+Bastilla subacuta	Parallelia subacuta
+Maxates centrophylla	Gelasma centrophylla
+Hyposada aspersa	Oruza aspersa
+Danielithosia immaculata	Tigrioides immaculata
+Coryphista meadii	Rheumaptera meadii
+Hypomecis monotona	Boarmia monotona
+Dichagyris exacta	Yigoga exacta
+Eudocima homaena	Othreis homaena
+Epimydia dialampra	Epimydia dialampa
+Chlorocrisia	Chlorocrisia irrorata
+Cleptophasia	Cleptophasia scissa
+Schneider's surprise	Tiradelphe schneideri
+Zabulon skipper	Lon zabulon
+Hobomok skipper	Lon hobomok
+Podomachla chromis	Nyctemera chromis
+Euxoa tronellus	Euxoa tronella
+Cryptocala chardinyi	Noctua chardinyi
+Juxtarctia multiguttata	Spilosoma multiguttata
+Lemyra inaequalis	Spilosoma inaequalis
+Agreeable tiger moth	Spilosoma congrua
+Lemyra everetti	Spilosoma everetti
+Lemyra pilosa	Spilosoma pilosa
+Apantesis williamsii	Grammia williamsii
+Apantesis virguncula	Grammia virguncula
+Apantesis arge	Grammia arge
+Apantesis phyllira	Grammia phyllira
+Apantesis ornata	Ornate Tiger Moth|Grammia ornata
+Apantesis f-pallida	Grammia f-pallida
+Apantesis elongata	Grammia elongata
+Apantesis figurata	Grammia figurata
+Apantesis doris	Grammia doris
+Apantesis anna	Grammia anna
+Apantesis allectans	Grammia allectans
+Mangina syringa	Argina syringa
+Mangina argus	Argina argus|Crotalaria Podborer
+Andesobia sanguinea	Phragmatobia sanguinea
+Lemyra kannegieteri	Spilosoma kannegieteri
+Fulvocompe ockendeni	Hypercompe ockendeni
+Fulvocompe beckeri	Hypercompe beckeri
+Stictocompe cermelii	Hypercompe cermellii|Hypercompe cermelii
+Fulvocompe lemairei	Hypercompe lemairei
+Oxyptera laeta	Hypercompe laeta
+Oxyptera ochreator	Hypercompe ochreator
+Striatochrista takamukui	Miltochrista takamukui
+Dysschema tricolora	Dysschema tricolor
+Sesapa koshunica	Miltochrista koshunica
+Lyclene acteola	Asura acteola
+Andesobia jelskii	Paracles imitatrix
+Pseudohemihyalea ambigua	Aemilia ambigua
+Arctia subnebulosa	Pararctia subnebulosa
+Hesudra divisa	Agylla divisa
+Ghoria subpurpurea	Agylla subpurpurea
+Trichromia persimilis	Hyponerita persimilis
+Arctia parthenos	Platarctia parthenos
+Arctia ornata	Platarctia ornata
+Arctia mirifica	Preparctia mirifica
+Arctia buddenbrocki	Preparctia buddenbrocki
+Haemanota abdominalis	Neritos abdominalis
+Olepa ricini	Pericallia ricini
+Aethalida pasinuntia	Pericallia pasinuntia
+Lepidojulia	Lepidojulia arnaui
+Hypidota	Hypidota neurias
+Zatrephes mirabilis	Lalanneia mirabilis
+Thorybes pylades	Cecropterus pylades

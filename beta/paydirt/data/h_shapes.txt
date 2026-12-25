@@ -1,0 +1,135 @@
+Circle
+Square
+Triangle
+Rectangle
+Cube
+Sphere
+Pentagon
+Hexagon
+Octagon
+Cylinder
+Cone
+Pyramid
+Diamond
+Star
+Oval
+Rhombus
+Trapezoid	trapezium
+Parallelogram
+Heptagon	septagon
+Nonagon	enneagon
+Decagon
+Prism
+Heart
+Ellipse
+Kite
+Semicircle
+Crescent
+Cross
+Arrow
+Hendecagon	undecagon
+Dodecagon
+Cuboid	rectangular prism
+Tetrahedron
+Octahedron
+Dodecahedron
+Icosahedron
+Torus	donut
+Hemisphere
+Polygon
+Quadrilateral
+Polyhedron
+Isosceles triangle
+Equilateral triangle
+Scalene triangle
+Right triangle	right-angled triangle
+Triangular prism
+Hexagonal prism
+Pentagonal prism
+Square pyramid
+Frustum
+Ellipsoid
+Spheroid
+Oblate spheroid
+Prolate spheroid
+Annulus
+Sector
+Segment
+Arc
+Quadrant
+Lens	vesica piscis
+Teardrop
+Chevron
+Helix
+Spiral
+Tesseract	hypercube
+Mobius strip
+Klein bottle
+Icosagon
+Chiliagon
+Myriagon
+Megagon
+Triskaidecagon	tridecagon
+Tetradecagon
+Pentadecagon
+Hexadecagon
+Octadecagon
+Pentagram
+Hexagram	star of david
+Heptagram
+Trefoil
+Quatrefoil
+Squircle
+Stadium
+Capsule
+Reuleaux triangle
+Rhomboid
+Cuboctahedron
+Truncated icosahedron	soccer ball|buckyball
+Rhombicuboctahedron
+Rhombic dodecahedron
+Antiprism
+Bipyramid
+Parallelepiped
+Rhombohedron
+Paraboloid
+Hyperboloid
+Hyperbolic paraboloid	pringle
+Catenoid
+Cardioid
+Cycloid
+Lemniscate	infinity
+Astroid
+Deltoid
+Parabola
+Hyperbola
+Salinon
+Arbelos
+Superellipse
+Gabriel's horn
+Koch snowflake
+Sierpinski triangle
+Menger sponge
+Scutoid
+Gomboc
+Oloid
+Sphericon
+Stellated dodecahedron
+Line
+Point
+L-shape
+Cylinder shell
+Trapezohedron
+Golden rectangle
+Enneahedron
+Digon
+Monogon
+Hexahedron
+Heptahedron
+24-cell
+120-cell
+600-cell
+Simplex
+Apeirogon
+Cissoid
+Balbis

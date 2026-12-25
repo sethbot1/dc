@@ -1,0 +1,200 @@
+Knife
+Fridge	refrigerator
+Oven
+Fork
+Spoon
+Sink
+Stove	hob|cooker
+Plate
+Pan	frying pan|skillet
+Pot	saucepan
+Microwave
+Toaster
+Bowl
+Cup
+Food
+Dishwasher
+Table
+Kettle
+Cutting board	chopping board
+Spatula
+Blender
+Freezer
+Counter	countertop
+Mug
+Glass
+Chair
+Sponge
+Dish soap	washing up liquid
+Cupboard	cabinet
+Drawer
+Trash can	bin|garbage can
+Oven mitt	oven glove
+Whisk
+Tongs
+Ladle
+Peeler
+Grater
+Colander
+Strainer	sieve
+Rolling pin
+Can opener	tin opener
+Bottle opener
+Corkscrew
+Measuring cup
+Measuring spoon
+Mixing bowl
+Mixer	stand mixer
+Hand mixer
+Food processor
+Air fryer
+Coffee maker	coffee machine
+Teapot
+Tea towel	dish towel
+Paper towel	kitchen roll
+Apron
+Recipe book	cookbook
+Spice rack
+Salt shaker
+Pepper grinder	pepper mill
+Salt
+Pepper
+Sugar
+Flour
+Oil
+Vinegar
+Tin foil	aluminum foil
+Plastic wrap	cling film
+Parchment paper	baking paper
+Ziploc bag
+Tupperware
+Baking sheet	baking tray
+Cake tin	cake pan
+Muffin tin
+Cooling rack
+Casserole dish
+Dutch oven
+Wok
+Griddle
+Slow cooker	crock pot
+Pressure cooker
+Instant pot
+Rice cooker
+Waffle maker	waffle iron
+Sandwich press	panini press
+Toaster oven
+Ice cube tray
+Ice cream scoop
+Pizza cutter
+Pizza stone
+Garlic press
+Lemon squeezer	juicer
+Zester
+Mortar and pestle
+Meat tenderizer
+Meat thermometer
+Kitchen timer	timer
+Scale	kitchen scale
+Funnel
+Basting brush	pastry brush
+Turkey baster
+Cookie cutter	biscuit cutter
+Piping bag
+Skewer
+Toothpick
+Chopsticks
+Straw
+Napkin
+Coaster
+Placemat
+Trivet
+Extractor fan	range hood
+Tap	faucet
+Garbage disposal
+Drain
+Dish rack
+Knife block
+Knife sharpener
+Cleaver
+Bread knife
+Paring knife
+Mandoline
+Melon baller
+Apple corer
+Egg slicer
+Egg timer
+Egg cup
+Nutcracker
+Lobster cracker
+Butter dish
+Gravy boat
+Sugar bowl
+Cake stand
+Serving platter
+Tray
+Lazy susan
+Bread bin	bread box
+Fruit bowl
+Cookie jar
+Wine rack
+Wine glass
+Shot glass
+Decanter
+Pitcher	jug
+Thermos
+Lunch box
+Water filter
+French press	cafetiere
+Moka pot
+Espresso machine
+Coffee grinder
+Milk frother
+Fondue set
+Ramekin
+Souffle dish
+Pie dish	pie plate
+Loaf tin	loaf pan
+Bundt pan
+Springform pan
+Roasting pan	roasting tin
+Steamer
+Bamboo steamer
+Double boiler	bain-marie
+Tagine
+Paella pan
+Crepe pan
+Sous vide
+Kitchen torch	blowtorch
+Mezzaluna
+Pastry blender
+Dough scraper	bench scraper
+Pasta maker	pasta machine
+Spaghetti spoon	pasta fork
+Slotted spoon
+Wooden spoon
+Potato masher
+Potato ricer
+Salad spinner
+Cherry pitter
+Avocado slicer
+Spiralizer
+Trussing needle
+Kitchen shears	scissors
+Fish slice
+Oyster knife
+Jar
+Mason jar
+Magnet	fridge magnet
+Window
+Light
+Mop
+Broom
+Fire extinguisher
+Smoke alarm
+Stool
+Clock
+Calendar
+Radio
+Mouse
+Cockroach
+Ant

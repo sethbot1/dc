@@ -1,0 +1,97 @@
+Swimming pool	pool
+Captain
+Life boats	lifeboat|lifeboats
+Buffet	food
+Cabin	cabins
+Restaurant	restaurants
+Deck
+Bar	bars
+Casino
+Anchor
+Passengers	people|tourists
+Crew
+Bed	beds
+Life jacket	life jackets|lifejackets
+Theatre	theater
+Sun loungers	deck chairs|deckchairs
+Spa
+Gym
+Shops	gift shop
+Hot tub	jacuzzi
+Sea view	ocean view|balcony
+Water slide	water slides
+Band	live music
+Cocktails	drinks
+Waiters	waiter
+Elevator	lift|lifts
+Old people	pensioners|retired people
+Cinema
+Engine room	engine
+Bridge
+Steering wheel	helm|wheel
+Life ring	lifebuoy|life preserver
+Mini golf	crazy golf
+Nightclub	disco
+Kitchen	galley
+Porthole	portholes
+Library
+Kids club
+Sea sickness	seasick people
+Radar
+Horn	foghorn
+Flag
+Stairs
+Towel animals	towel swan
+Sunburnt people
+Basketball court
+Climbing wall	rock climbing wall
+Running track
+Ice rink
+Chapel
+Doctor	medical centre
+Jail	brig
+Morgue
+Laundry
+Shuffleboard
+Bingo
+Karaoke
+Comedian
+Magician
+Piano	pianist
+Chandelier
+Art gallery	art auction
+Photographer
+Duty free
+Zip line
+Surf simulator
+Bumper cars
+Arcade
+Helicopter pad	helipad
+Funnel	funnels|chimney
+Gangway	gangplank
+Muster station
+Safety drill
+Propeller
+Ballast
+Satellite dish
+Cctv
+Hand sanitizer
+Norovirus
+Sun cream
+Excursion desk
+Room service
+Minibar
+Safe
+Bathroom	toilet
+Captain's table
+Formal dress	evening gown
+Champagne
+Ice sculpture
+Afternoon tea
+Crepes
+Seagulls	seagull
+Dolphins
+Iceberg
+Pirates
+Stowaway
+Rose	jack and rose

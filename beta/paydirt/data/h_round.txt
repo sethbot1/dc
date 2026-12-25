@@ -1,0 +1,187 @@
+Ball
+Wheel
+Sun
+Earth	globe
+Moon
+Orange
+Plate
+Coin
+Clock
+Pizza
+Basketball
+Football
+Tyre	tire
+Donut
+Apple
+Bubble
+Cookie	biscuit
+Ring
+Button
+Eye	eyeball
+Planet
+Marble
+Balloon
+CD	dvd
+Watermelon
+Grape
+Pea
+Tennis ball
+Golf ball
+Bowling ball
+Ping pong ball
+Snowball
+Meatball
+Egg yolk
+Bagel
+Burger
+Pancake
+Tortilla
+Cake
+Pie
+Bottle cap
+Lid
+Manhole cover
+Table	round table
+Rug
+Mirror
+Steering wheel
+Frisbee
+Discus
+Record	vinyl
+Drum
+Cymbal
+Gong
+Ferris wheel
+Roundabout
+Hula hoop
+Trampoline
+Dartboard
+Roulette wheel
+Poker chip
+Medal
+Badge
+Pill
+Tablet
+Contact lens
+Lens
+Magnifying glass
+Pupil
+Iris
+Head
+Belly button
+Belly	pregnant belly
+Polka dot
+Full stop	period
+Zero
+Letter o
+Circle
+Sphere
+Target
+Bullseye
+Crystal ball
+Disco ball
+Bauble
+Pearl
+Bead
+Ball bearing
+Cannonball
+Wrecking ball
+Crop circle
+Crater
+Petri dish
+Cell
+Atom
+Raindrop
+Hailstone
+Cherry
+Blueberry
+Tomato
+Onion
+Cabbage
+Pumpkin
+Melon
+Peach
+Plum
+Lemon slice
+Cucumber slice
+Pepperoni
+Oreo
+Smartie	m&m
+Gobstopper
+Gumball
+Mint	polo
+Lollipop
+Cheerio	cheerios
+Crumpet
+English muffin
+Cheese wheel
+Babybel
+Scoop of ice cream
+Takoyaki
+Falafel
+Arancini
+Snare drum
+Pokeball
+Pac-man
+Death star
+Kirby
+The eye of sauron
+London eye
+Colosseum
+Stonehenge
+O2 arena	millennium dome
+Igloo
+Yurt
+Porthole
+Washing machine door
+Plughole
+Shower head
+Saucepan
+Wok
+Sieve
+Hat box
+Pie chart
+Dial
+Compass
+Speedometer
+Cog	gear
+Pulley
+Washer
+Nut
+Screw head
+Hockey puck
+Curling stone
+Shot put
+Medicine ball
+Exercise ball
+Zorb
+Armadillo
+Pufferfish
+Sea urchin
+Sand dollar
+Ladybug
+Tree trunk	tree ring
+Lily pad
+Nest
+Halo
+Wreath
+Crown
+Bangle	bracelet
+Earring
+Monocle
+Glasses
+Yo-yo
+Spinning top
+Fidget spinner
+Smiley face	emoji
+Spotlight
+Traffic light
+Tyre swing
+Cotton reel
+Toilet roll
+Sellotape
+Tambourine
+Banjo
+Tortoise shell
+Merry-go-round	carousel
+Pi

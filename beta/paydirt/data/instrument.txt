@@ -1,0 +1,175 @@
+Guitar
+Piano
+Drum	drums
+Violin
+Trumpet
+Flute
+Saxophone
+Cello
+Bass	bass guitar
+Clarinet
+Harp
+Ukulele
+Trombone
+Recorder
+Triangle
+Harmonica
+Xylophone
+Tambourine
+Keyboard
+Tuba
+Oboe
+Bagpipes
+Banjo
+Organ
+Accordion
+Viola
+French horn
+Maracas
+Electric guitar
+Cymbal
+Bassoon
+Double bass
+Piccolo
+Synthesizer	synth
+Kazoo
+Mandolin
+Lute
+Bongo	bongos
+Conga
+Sitar
+Gong
+Cowbell
+Castanets
+Glockenspiel
+Snare drum
+Bass drum
+Timpani	kettledrum
+Harpsichord
+Cornet
+Euphonium
+Lyre
+Bell
+Steel drum	steelpan
+Djembe
+Didgeridoo
+Marimba
+Vibraphone
+Theremin
+Ocarina
+Pan pipes	pan flute
+Cor anglais	english horn
+Bugle
+Flugelhorn
+Sousaphone
+Fiddle
+Cajon
+Wood block
+Vocals	voice
+Melodica
+Tin whistle
+Otamatone
+Hurdy-gurdy
+Balalaika
+Bouzouki
+Oud
+Shamisen
+Koto
+Erhu
+Pipa
+Guzheng
+Tabla
+Sarod
+Veena
+Kalimba	thumb piano|mbira
+Kora
+Taiko
+Bodhran
+Zither
+Autoharp
+Dulcimer
+Concertina
+Bandoneon
+Celesta
+Clavichord
+Fortepiano
+Mellotron
+Vuvuzela
+Shofar
+Alphorn
+Conch
+Sheng
+Shakuhachi
+Duduk
+Ney
+Cimbalom
+Gamelan
+Hang	handpan
+Rainstick
+Guiro
+Cabasa
+Claves
+Vibraslap
+Slide whistle
+Musical saw	saw
+Glass harmonica
+Jew's harp	jaw harp
+Nose flute
+Serpent
+Sackbut
+Shawm
+Crumhorn
+Viola da gamba	viol
+Theorbo
+Rebec
+Crwth
+Hardanger fiddle
+Nyckelharpa
+Ondes martenot
+Keytar
+Drum machine
+Sampler
+Turntable
+Talking drum
+Cuica
+Surdo
+Agogo
+Berimbau
+Charango
+Quena
+Cavaquinho
+Dobro	resonator guitar
+Pedal steel	lap steel
+Contrabassoon
+Bass clarinet
+Basset horn
+Wagner tuba
+Ophicleide
+Carillon
+Calliope
+Barrel organ
+Harmonium
+Spoons
+Washboard
+Stylophone
+Sarangi
+Esraj
+Mridangam
+Ghatam
+Dhol
+Tanpura
+Zurna
+Saz	baglama
+Qanun
+Santoor
+Kemenche
+Gusli
+Kantele
+Morin khuur
+Dan bau
+Gayageum
+Janggu
+Tromba marina
+Aeolian harp
+Octobass
+Chapman stick

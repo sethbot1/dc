@@ -1,0 +1,101 @@
+King
+Queen
+Moat
+Knight	knights
+Throne
+Dungeon
+Drawbridge
+Sword	swords
+Tower	towers
+Armour	armor|suit of armour
+Princess
+Horse	horses
+Guards	guard|soldiers
+Flag	flags
+Prince
+Shield
+Archers	archer|bow and arrow
+Jester
+Walls
+Crown
+Cannon	cannons
+Dragon
+Torches	torch
+Great hall	banquet hall
+Treasure
+Stables
+Chapel
+Portcullis
+Servants	servant
+Feast	banquet
+Tapestry	tapestries
+Prisoners	prisoner
+Candles
+Catapult	trebuchet
+Battlements
+Turret
+Kitchen
+Spiral staircase
+Arrow slits	arrow slit
+Gate	gatehouse
+Courtyard
+Keep
+Cook
+Blacksmith
+Axe
+Spear
+Lance
+Crossbow
+Mace
+Chainmail	chain mail
+Rats
+Well
+Fireplace
+Wine	goblet|chalice
+Four-poster bed
+Gold
+Jewels
+Coat of arms
+Ghost
+Torture chamber	rack
+Stocks
+Chains
+Executioner
+Lord
+Lady
+Squire
+Page
+Monk	priest
+Minstrel	lute
+Wizard	merlin
+Round table
+Secret passage
+Garderobe	toilet
+Chamber pot
+Boiling oil
+Siege tower
+Battering ram
+Falcon	hawk
+Hunting dogs	dogs
+Pig	roast pig|hog roast
+Straw
+Barrels
+Armoury	armory
+Library
+Scrolls	scroll
+Quill
+Maidservant	maid
+Bishop
+Duke
+Baron
+Peasant	peasants
+Gargoyle
+Buttress
+Crypt
+Granary
+Herb garden
+Jousting arena	jousting
+Trumpet	fanfare
+Stained glass
+Bear skin rug
+Gift shop

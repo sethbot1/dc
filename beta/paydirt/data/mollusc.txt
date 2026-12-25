@@ -1,0 +1,725 @@
+Octopus	octopodes|octopods|octopus order|Octopoda
+Cephalopod	Cephalopods|Cephalopoda
+Squid	squids|Teuthida
+Gastropod	Gastropoda
+Shell
+Clam
+Snail
+Mussel
+Slug
+Oyster
+Chiton	Chitons|Polyplacophoran|Sea cradle|Polyplacophora
+Nautilus	Nautilidae
+Tusk shell	Scaphopoda
+Common octopus	Octopus vulgaris
+Nudibranch	Nudibranchs|Nudibranchia
+Blue-ringed octopus	Hapalochlaena
+Blue mussel	mussel|Common mussel|Mytilus edulis
+Colossal squid	Mesonychoteuthis hamiltoni
+Cockle	Cardiidae
+Vampire squid	Vampyroteuthis infernalis
+Common periwinkle	Littorina littorea|winkle|Edible periwinkle
+Giant clam	Tridacna gigas
+Nautiloid	Nautiloidea
+Zebra mussel	Dreissena polymorpha
+Common cuttlefish	Sepia officinalis
+White-lipped snail	Cepaea hortensis|White-lipped banded snail
+European squid	Loligo vulgaris
+Giant Pacific octopus	giant octopus|Enteroctopus dofleini|Pacific giant octopus|North Pacific giant octopus
+Scallop	Pectinidae
+Mediterranean mussel	Mytilus galloprovincialis
+Giant squid	A. dux|Architeuthis dux
+Heteroconchia	Heterodonta
+Cone snail	Conilithidae|Taranteconidae|Conidae
+Spanish slug	Arion vulgaris
+Shipworm	Shipworms|Teredinidae
+Common cockle	Cardium edulis|Cerastoderma edule
+Freshwater pearl mussel	Margaritifera margaritifera
+Pacific oyster	Japanese oyster|Crassostrea gigas
+Humboldt squid	jumbo flying squid|jumbo squid|Dosidicus gigas
+Spirula	Spirula peronii|Spirula spirula
+Cuttlefish	Sepiidae
+Mimic octopus	Thaumoctopus mimicus
+Apple snail	apple snails|Ampullariidae
+Aliger gigas	Queen conch|Lobatus gigas
+Geoduck	Pacific geoduck|Panopea generosa
+Argonaut	paper nautilus|Argonauta
+Ark clam	ark clam family|Arcidae
+Swan mussel	Anodonta cygnea
+Soft-shell clam	Ipswich clam|Piss clam|Soft clam|Softshell clam|Steamer clam|Mya arenaria
+Bobtail squid	Sepiolida
+Pinna nobilis	Pinna incurvata|Pinna aculeatosquamosa|Pinna cornuformis|Pinna ensiformis|Pinna gigas|Pinna nigella|Pinna rudis
+Chambered nautilus	pearly nautilus|N. pompilius|Nautilus pompilius
+Sepia	jibia|Sapia
+Seven-arm octopus	H. atlanticus|Haliphron atlanticus
+Sea butterfly	sea butterflies|Thecosomata
+Japanese flying squid	Todarodes pacificus
+Rudists	rudist|the Rudist order|Hippuritoida
+Duck mussel	Anodonta anatina
+Southern blue-ringed octopus	Hapalochlaena maculosa
+Vampyromorphida	Vampyromorpha
+Red-rimmed melania	Melanoides tuberculata|Malaysian Trumpet Snail
+Giant cuttlefish	Giant Australian cuttlefish|Sepia apama
+Firefly squid	Watasenia scintillans
+Arion ater rufus	Arion rufus|Red slug
+Eastern oyster	Crassostrea virginica
+Sea angel	sea angels|Gymnosomata
+Caribbean reef squid	Sepioteuthis sepioidea
+European flying squid	Todarodes sagittatus
+Common blanket octopus	Tremoctopus violaceus
+Greater blue-ringed octopus	Hapalochlaena lunulata
+Pteriida	Pterioida
+Dog whelk	Nucella lapillus
+Venus comb murex	Murex pecten
+Scaly-foot gastropod	scaly-foot snail|sea pangolin|volcano snail|Chrysomallon squamiferum
+New Zealand mud snail	New Zealand mudsnail|Potamopyrgus antipodarum
+Bigfin squid	Magnapinna
+Hard clam	quahog|Mercenaria mercenaria|quahaug|round clam
+Maxima clam	small giant clam|Tridacna (Chametrachea) maxima|Tridacna maxima
+Curled octopus	Eledone cirrhosa
+Wentletrap	Epitoniidae
+California sea hare	Aplysia californica
+Bigfin reef squid	Sepioteuthis lessoniana
+Pod razor	Ensis siliqua
+Blue-lined octopus	Hapalochlaena fasciata
+Decollate snail	Rumina decollata
+Olive snail	Olividae
+Incirrata	Incirrina
+Flamingo tongue snail	Cyphoma gibbosum
+Queen scallop	Aequipecten opercularis
+Umbrella octopus	umbrella octopuses|Opisthoteuthidae
+Limecola balthica	Macoma baltica|Macoma balthica
+Banana slug	Ariolimax
+Elimia
+Pigtoe
+Rocksnail
+Slitshell
+Hornsnail
+Pebblesnail
+Tryonia
+Siltsnail
+Cavesnail
+Springsnail
+Nitida
+Shoulderband
+Goniatite	Goniatitida
+Hooked squid	Onychoteuthidae
+Green ormer	Haliotis tuberculata
+Monetaria caputserpentis	Cypraea caputserpentis
+Quagga mussel	Dreissena rostriformis bugensis|Dreissena bugensis|Dreissena rostiformis bugensis
+Blanket octopus	Tremoctopus
+Rhombosepion elegans	Sepia elegans
+Peregriana peregra	Radix peregra
+Depressed river mussel	Pseudanodonta complanata
+Ocenebra erinaceus	Ocenebra erinacea
+Ascarosepion tullbergi	Metasepia tullbergi
+Spanish dancer	Hexabranchus sanguineus
+Saccostrea cucullata	Sydney rock oyster|Saccostrea cuccullata
+Windowpane oyster	Placuna placenta
+Golden cowrie	Lyncina aurantium
+Appalachian elktoe	Alasmidonta raveneliana
+Doridoidei	Doridacea
+Ascarosepion	Metasepia
+Razor shell	Ensis arcuatus
+Pharaoh cuttlefish	Sepia|Sepia pharaonis
+Telescope octopus	Amphitretus pelagicus
+Desmoulin's whorl snail	Vertigo moulinsiana
+Escargot de Quimper	Elona quimperiana
+Whip-lash squid	Mastigoteuthidae
+Peringia ulvae	Laver spire shell|Hydrobia ulvae
+Grooved carpet shell	Ruditapes decussatus|Tapes decussata|Venerupis decussata|Tapes decussatus
+Neon flying squid	Ommastrephes bartramii|Ommastrephes bartrami
+Caribbean reef octopus	Octopus briareus
+Flabellinopsis iodinea	Flabellina iodinea|Spanish shawl
+Kerry slug	Geomalacus maculosus
+Plebecula giramica	Actinella giramica
+Emerald green snail	Papuina pulcherrima|Papustyla pulcherrima
+Dog cockle	Glycymeris glycymeris
+California mussel	Mytilus californianus
+Gumboot chiton	Cryptochiton stelleri
+Cahaba elimia	Elimia cahawbensis
+Dwarf sea hare	Aplysia parvula
+Brook floater	Alasmidonta varicosa
+Sepiadarium kochi	Sepiadarium kochii
+Moroteuthopsis longimana	Kondakovia longimana
+Pacific razor clam	Siliqua patula
+Acanthosepion esculentum	Golden Cuttlefish|Sepia esculenta
+Pinnoctopus macropus	Octopus macropus
+East Pacific red octopus	Octopus rubescens
+California two-spot octopus	Octopus bimaculoides
+Shelled slug	Testacella haliotidea
+Dulcerana granularis	Bursa granularis
+Portuguese oyster	Crassostrea angulata
+Luria isabella	Cypraea isabella
+Alloteuthis africana	Loligo africana|Alloteuthis africanus
+Fanshell	Cyprogenia stegaria
+Shiny pigtoe	Fusconaia cor
+Ochlockonee moccasinshell	Medionidus simpsonianus
+Altamaha arcmussel	Alasmidonta arcula
+Elktoe	Alasmidonta marginata
+Margarya chinensis	Chinese mystery snail|Cipangopaludina chinensis
+Oyster mussel	Epioblasma capsaeformis
+Conasprella arcuata	Conus arcuatus
+Vittina natalensis	Neritina natalensis
+Knobbed whelk	Busycon carica
+Scotch bonnet	Phalium granulatum|ridged bonnet|Semicassis granulata
+Gould's razor shell	Solen strictus
+False angelwing	Petricolaria pholadiformis
+Rocky Mountain capshell	Acroloxus coloradensis
+Rhombosepion orbignyanum	Sepia orbignyana
+Martialia	Martialia hyadesi
+Glaucus marginatus	Glaucilla marginata
+Painted snake-coiled forest snail	Anguispira picta
+Helix ceratina	Corsican snail|snail of Corsica|Tyrrhenaria ceratina
+Arion circumscriptus silvaticus	Arion silvaticus
+Granulated Tasmanian snail	Anoglypta launcestonensis|blabady bloob
+Franklin Mountain woodland snail	Ashmunella pasonis
+Plebecula anaglyptica	Actinella anaglyptica
+Fat Guam partula	Partula gibba
+Halkieriid	Halkieriidae
+Caper elimia	Elimia olivula
+Geniculate river snail	Lithasia geniculata
+Armigerous river snail	Lithasia armigera
+Varicose rocksnail	Lithasia verrucosa
+Lily Shoals elimia	Elimia annettae
+Excised slitshell	Gyrotoma excisa
+Rough hornsnail	Pleurocera foremani
+Coldwater elimia	Elimia modesta
+Mainstream river snail	Leptoxis praerosa
+Antarctic scallop	Adamussium colbecki
+Doridina	Euctenidiacea
+Lyncina carneola	Cypraea carneola
+Naria spurca	Erosaria spurca
+Conasprella tornata	Conus tornatus
+Green floater	Lasmigona subviridis
+Dwarf wedgemussel	Alasmidonta heterodon
+Eugemmula monilifera	Gemmula monilifera
+Cyrillia linearis	Raphitoma linearis
+Pahranagat pebblesnail	Fluminicola merriami
+Moapa pebblesnail	Fluminicola avernalis
+Columbia pebblesnail	Fluminicola columbiana
+Purple bankclimber	Elliptoideus sloatianus
+Naticarius stercusmuscarum	Natica stercusmuscarum
+Atlantic surf clam	Spisula solidissima
+Kuphus polythalamius	Kuphus polythalamia
+Acanthosepion lycidas	Sepia lycidas
+Theliderma intermedia	Quadrula intermedia|Cumberland monkeyface pearly mussel
+Rotundaria couchiana	Quadrula couchiana|Rio Grande monkeyface
+Antiopella cristata	Janolus cristatus
+Glass octopus	Vitreledonella richardi
+Shoal sprite	Amphigyra alabamensis
+Mandela's nudibranch	Mandelia mirocornata
+Santa Barbara shelled slug	Binneya notabilis
+Red triangle slug	Triboniophorus graeffei
+White desert snail	Eremarionta immaculata
+Physa
+Lampasopsis rhodostoma	Bursa rhodostoma
+Chalicopoma semicostulatum	Omphalotropis semicostulata
+Madagasikara madagascariensis	Madagasikara madagascarensis
+Jay's river snail	Lithasia jayana
+Elk River file snail	Lithasia lima
+Squat elimia	E. variata|Elimia variata
+Pagoda slitshell	Gyrotoma pagoda
+Pyramid slitshell	Gyrotoma pyramidata
+Elimia pybasii	Elimia pybasi
+Smooth rocksnail	Leptoxis virgata
+Spotted rocksnail	Leptoxis picta
+Plicate rocksnail	Leptoxis plicata
+Giant honeycomb oyster	Hyotissa hyotis
+Lyncina lynx	Cypraea lynx
+Conasprella orbignyi	Conus orbignyi
+Conasprella perplexa	Conus perplexus
+Conasprella mindana	Conus mindanus
+Conasprella lucida	Conus lucidus
+Brother spike	Elliptio fraterna|Elliptio fraternum
+Tar River spinymussel	Elliptio steinstansana|Tar River spiny mussel
+Lioplax cyclostomatiformis	Lioplax cyclostomaformis|Cylindrical lioplax
+Heterololigo	Loligo bleekeri
+Sagittunio nasutus	Ligumia nasuta
+Atlantic pigtoe	Fusconaia masoni
+Carolina heelsplitter	Lasmigona decorata
+Benthomangelia thalassica	Pleurotomella thalassica
+Slender campeloma	Campeloma decampi
+Phantom cave snail	Pyrgulopsis texana
+Conasprella pagoda	pagoda cone|Conus pagodus
+Golden pebblesnail	Somatogyrus aureus
+Tennessee pebblesnail	Somatogyrus currierianus
+Cahaba pebblesnail	Clappia cahabensis
+Decoradrillia pulchella	Fenimorea halidorema
+Oliveragemmula congener	Gemmula congener
+Cryptogemma periscelida	Gemmula periscelida
+Cryptogemma praesignis	Gemmula microscelida
+Leufroyia leufroyi	Raphitoma leufroyi
+Sorgenfreispira brachystoma	Bela brachystoma
+Gila tryonia	Tryonia gilae
+Seminole siltsnail	Cincinnatia vanhyningi
+Mitra stictica	Mitra strictica
+Swordtip squid	Uroteuthis (Photololigo) edulis|Uroteuthis edulis
+Bliss Rapids snail	Bliss Rapid snail|Taylorconcha serpenticola
+Birdwing pearlymussel	Lemiox rimosus
+Naria ocellata	Erosaria ocellata
+Neoterebra nassula	Terebra nassula
+Neoterebra protexta	Terebra protexta
+Tuatua	Paphies subtriangulata
+Antarctic neosquid	Alluroteuthis antarctica|Alluroteuthis antarcticus
+Lampadioteuthis	wonderful firefly squid|Lampadioteuthis megaleia
+Rhombosepion prashadi	Sepia prashadi
+Spathidosepion papillatum	Sepia papillata
+Theliderma tuberosa	Quadrula tuberosa
+Winged mapleleaf	Quadrula fragosa
+Hovorbis rodriguezensis	Africanogyrus rodriguezensis
+Exsuperoteuthis depressa	Opisthoteuthis depressa
+Diamondback tritonia	Tritonia festiva
+Warty dorid	Doris verrucosa
+Patagonian red octopus	Enteroctopus megalocyathus
+Alpiniropa	Allocharopa okeana
+Bonhamaropa erskinensis	Allocharopa erskinensis
+Macroctopus maorum	Octopus maorum
+Lava rock mountain snail	Oreohelix waltoni
+Catalina mountain snail	Radiocentrum avalonense
+Bicolor cactus snail	Xerarionta tryoni
+Banded dune snail	Helminthoglypta walkeriana|Morro shoulderband
+Mission Creek Oregonian	Cryptomastix magnidentata
+Alinda biplicata	Balea biplicata
+Perpolita hammonis	Nesovitrea hammonis
+Allenoconcha retinaculum	Buffetia retinaculum
+Rock snail	Codringtonia codringtonii
+Gomphroa remyi	Hypnophila remyi
+Deroceras vascoana	Deroceras vascoanum
+Mysticarion porrectus	Helicarion porrectus
+Chittenango ovate amber snail	Novisuccinea chittenangoensis
+Boreal top	boreal top snail|Zoogenetes harpa
+Macularia sylvatica	Cepaea sylvatica
+Morongo desert snail	Eremarionta morongoana
+Corbiculacea	Corbiculoidea
+Rock oyster	Rock oyster genus|Saccostrea
+Chilean mussel	Mytilus platensis|Mytilus chilensis
+Walnut elimia	Elimia bellula
+Silt elimia	Elimia haysiana
+Banded elimia	Elimia fascinans
+Slowwater elimia	Elimia interveniens
+Dutton's river snail	Lithasia duttoniana
+Muddy rocksnail	Lithasia salebrosa
+Knobby rocksnail	Lithasia curta
+Lacy elimia	Elimia crenatella
+Closed elimia	Elimia clausa
+Pupa elimia	Elimia pupaeformis
+Rough-lined elimia	Elimia pilsbryi
+Pygmy elimia	Elimia pygmaea
+Striate slitshell	Gyrotoma lewisii
+Ribbed slitshell	Gyrotoma pumila
+Round slitshell	Gyrotoma walkeri
+Ringed hornsnail	Pleurocera annulifera
+Telescope hornsnail	Pleurocera walkeri
+Rugged hornsnail	Pleurocera alveare
+Corpulent hornsnail	Pleurocera corpulenta
+Shortspire hornsnail	Pleurocera curta
+Upland hornsnail	Pleurocera showalteri
+Pleurocera catenaria	Pleurocera albanyensis|Black-crest elimia
+Short-spired elimia	Elimia brevis
+Cobble elimia	Elimia vanuxemiana
+Constricted elimia	Elimia impressa
+Aristovasum cassiforme	Vasum cassiforme
+Maiden rocksnail	Leptoxis formosa
+Bigmouth rocksnail	Leptoxis occultata
+Painted rocksnail	Leptoxis taeniata
+Coosa rocksnail	Leptoxis showalterii
+Pythia cecillii	Pythia cecillei
+Conasprella rainesae	Conus rainesae
+Conus franciscanus	Hybrid Cone|Conus hybridus
+Eastern elliptio	Elliptio complanata
+Yellow lance	Elliptio lanceolata
+Fuzzy pigtoe	Pleurobema strodeanum
+Conasprella stearnsii	Conus stearnsii
+Conasprella ximenes	Conus ximenes
+Conasprella bajanensis	Conus bajanensis
+Antarctoneptunea benthicola	Penion benthicolus
+Striped nerite	Theodoxus transversalis
+Louisiana pearlshell	Margaritifera hembeli
+Leucosyrinx kirai	Comitas kirai
+Comispira obtusigemmata	Comitas obtusigemmata
+Tapered cavesnail	Fontigens holsingeri
+Greenbrier cavesnail	Fontigens turritella
+Sibogasyrinx pikei	Leucosyrinx pikei
+Socorro springsnail	Pyrgulopsis neomexicana
+Ash Meadows pebblesnail	Pyrgulopsis erythropoma
+Oasis Valley springsnail	Pyrgulopsis micrococcus
+Corded pyrg	Corded purg|Pyrgulopsis nevadensis
+Kurtzia atrostyla	Kurtziella atrostyla
+Kurtzina beta	Kurtziella beta
+Pyrgospira aenone	Pyrgospira obeliscus
+Ovate pebblesnail	Somatogyrus excavatus
+Atlas pebblesnail	Somatogyrus humerosus
+Ouachita pebblesnail	Somatogyrus amnicoloides
+Knotty pebblesnail	Somatogyrus constrictus
+Rolling pebblesnail	Somatogyrus strengi
+Savannah pebblesnail	Somatogyrus tenax
+Moon pebblesnail	Moom pebblesnail|Somatogyrus obtusus
+Angular pebblesnail	Somatogyrus biangulatus
+Panhandle pebblesnail	Somatogyrus virginicus
+Clathrodrillia wolfei	Drillia wolfei
+Propebela cancellata	Oenopota cancellata
+Lamellitrophon huttonii	Xymene huttonii
+Oliveragemmula speciosa	Gemmula speciosa
+Oliveragemmula kieneri	Gemmula kieneri
+Pseudogemmula pseudogranosa	Gemmula pseudogranosa
+Powelligemmula rarimaculata	Gemmula rarimaculata
+Mimic cavesnail	Phreatodrobia imitata
+Crystal Spring springsnail	Pyrgulopsis crystalis
+Jackson lake springsnail	Pyrgulopsis robusta
+Roswell springsnail	Pyrgulopsis roswellensis
+Kingman springsnail	Pyrgulopsis conica
+Clathurella canfieldi	Glyphostoma canfieldi
+South Sierra Nevada springsnail	Pyrgulopsis giuliani|Southern Sierra Nevada springsnail
+Bruneau hot springsnail	Pyrgulopsis bruneauensis
+Page springsnail	Pyrgulopsis morrisoni
+Montezuma Well springsnail	Pyrgulopsis montezumensis
+Grand Wash springsnail	Pyrgulopsis bacchus
+Austrobela procera	Gymnobela procera
+Point of Rocks tryonia	Tryonia elata
+Sportingoods tryonia	Tryonia angulata
+Ponderous siltsnail	Cincinnatia ponderosa
+Pygmy siltsnail	Cincinnatia parva
+Crystal siltsnail	Cincinnatia helicogyra
+Wekiwa siltsnail	Cincinnatia wekiwae
+Moroteuthopsis	Kondakovia
+Austropyrgus dyerianus	Angrobia dyeriana
+Chamalycaeus yanoshigehumii	Chamalychaeus yanoshigehumii
+Chamalycaeus miyazakii	Chamalychaeus miyazakii
+Litthabitella elliptica	Alzoniella elliptica
+Lobaunia danubialis	Hauffenia danubialis
+Partecosta nassoides	Impages nassoides
+Edgbastonia acuminata	Jardinella acuminata
+Sculpin snail	Stiobia nana
+Schilderina achatidea	Schilderia achatidea
+Tumbling Creek cavesnail	Antrobia culveri
+Salamander mussel	Simpsonaias ambigua
+Inquisitor rufovaricosus	Inquisitor rufovaricosa
+Round ebonyshell	Reginaia rotulata
+Naticarius hebraeus	Natica hebraea
+Glyphepithema alapapilionis	Naticarius alapapilionis
+Neoterebra dislocata	Terebra dislocata
+Neoterebra glossema	Terebra glossema
+Neoterebra arcas	Terebra arcas
+Punctoterebra succincta	Terebra succincta
+Neoterebra hemphilli	Terebra hemphilli
+Neoterebra armillata	Terebra armillata
+Neoterebra concava	Terebra concava
+Neoterebra pedroana	Terebra pedroana
+Toheroa	Paphies (Taria) ventricosa|Paphies ventricosa
+Sphaerium transversum	Long Fingernail Clam|Musculium transversum
+Echinoteuthis atlantica	Mastigoteuthis atlantica
+Magnapinna talismani	Mastigoteuthis talismani
+Euspira nitida	Euspira pulchella
+Euspira montagui	Lunatia montagui
+Diloma nigerrimum	Diloma nigerrima
+Callianax biplicata	Olivella biplicata
+Spectacle case pearly mussel	Cumberlandia monodonta
+Hastula raphanula	Duplicaria raphanula
+Hauffenia minuta	Islamia minuta
+Golden volute	Provocator mirabilis
+Amethyst gem clam	Gemma gemma
+Hood ancylid	Ferrissia mcneili
+Striped flying squid	Eucleoteuthis luminosa
+Gold lace nudibranch	Halgerda terramtuentis
+Lined pocketbook	Lampsilis binominata
+Cave physa	Physella spelunca
+Wet rock physa	Physella zionis
+Rotundaria tuberculata	Cyclonaias|purple wartyback|Cyclonaias tuberculata
+Hovorbis starmuehlneri	Africanogyrus starmuehlneri
+Abrytasites	Abrytusites
+Ampullaceana ampla	Radix ampla
+Australian freshwater limpet	Ancylastrum cumingianum
+Hemisepius typicus	Sepia (Hemisepius) typica|Sepia typica
+Duvaucelia odhneri	Whip fan nudibranch|Tritonia nilsodhneri
+Marbled disc	Discus marmorensis
+Cargoa impexa	Okenia impexa
+Fjordia capensis	Flabellina capensis
+Bonhamaropa tarravillensis	Allocharopa tarravillensis
+Coryphellina marcusorum	Flabellina marcusorum
+Boulder pile mountain snail	Oreohelix jugalis
+Vortex banded mountain snail	Oreohelix vortex
+Fametesta mirabilis	Hirasea mirabilis
+Wreathed cactus snail	Xerarionta redimita
+Plain cactus snail	Xerarionta intercisa
+Kern shoulderband	Helminthoglypta callistoderma
+Bentosites macleayi	Sphaerospira macleayi
+Powelliphanta marchanti	Powelliphanta marchantii
+Domunculifex littorinella	Actinella littorinella
+Achatinella apexfulva cestus	Achatinella cestus
+Youwanjela wilsoni	Hadra wilsoni
+Wollastonaria oxytropis	Hystricella oxytropis
+Basedowena hinsbyi	Pleuroxia hinsbyi
+Callina bulverii	Discula bulverii|Discula bulweri
+Partula clarkei	Partula turgida
+Attenborougharion rubicundus	Helicarion rubicundus
+False ark shell	Cucullaeidae
+Badwater snail	Assiminea infirma
+Plesiothyreus cytherae	Phenacolepas crenulata
+Tritonoranella ranelloides	Bursa ranelloides
+Alanbeuella corrugata	Bursa corrugata
+Trochomodulus carchedonius	Modulus carchedonius
+Chalicopoma laevigatum	Omphalotropis laevigata
+Leucophytia bidentata	Auriculinella bidentata
+Suminoe oyster	Crassostrea ariakensis
+Anadara secticostata	Anadara floridana
+Farrer's scallop	Chlamys farreri
+Spindle elimia	Elimia capillaris
+Flaxen elimia	Elimia boykiniana
+Gladiator elimia	Elimia hydei
+Knotty elimia	Elimia interrupta
+Round-rib elimia	Elimia nassula
+Notosetia aoteana	Putilla aoteana
+Notosetia neozelanica	Putilla neozelanica
+Copulabyssia tenuis	Copulabyssia corrugata
+High-spired elimia	Elimia hartmaniana
+Ribbed elimia	Elimia laeta
+Puzzle elimia	Elimia varians
+Pirenella incisa	Cerithidea djadjariensis
+Pirenella microptera	Cerithidea microptera
+Spiral hornsnail	Pleurocera brumbyi
+Skirted hornsnail	Pleurocera pyrenella
+Cerithideopsis pliculosa	Cerithidea pliculosa
+Cerithidea balteata	Cerithidea ornata
+Fusiform elimia	Elimia fusiformis
+Hearty elimia	Elimia jonesi
+Nautilus cookanus	Nautilus cookanum
+Striped rocksnail	Leptoxis vittata
+Lyrate rocksnail	Leptoxis lirata
+Rotund rocksnail	Leptoxis ligata
+Knob mudalia	Leptoxis minor
+Spiny river snail	Io fluvialis
+Pseudolilliconus korni	Conus korni
+Purpuradusta fimbriata	Cypraea fimbriata
+Polygona filosa	Fusinus filosus
+Pseudolilliconus kuiperi	Conus kuiperi
+Aristofusus helenae	Fusinus helenae
+Barbarofusus kobelti	Fusinus kobelti
+Conasprella mazei	Conus mazei
+Conasprella mcgintyi	Conus mcgintyi
+Florida lance	Elliptio waltoni
+Chipola slabshell	Elliptio chipolaensis
+Pseudolilliconus boschorum	Conus boschorum
+Southern pigtoe	Pleurobema georgianum
+Alabama spike	Elliptio arca
+Conasprella armiger	Conus armiger
+Longfin inshore squid	Doryteuthis pealeii|Loligo pealeii
+Inflated heelsplitter	Potamilus inflatus
+Elaphriella meridiana	Archiminolia meridiana
+Monilispira monilifera	Crassispira monilifera
+Leucosyrinx eurina	Comitas eurina
+Leucosyrinx aequatorialis	Comitas aequatorialis
+Comispira exstructa	Comitas exstructa
+Leucosyrinx melvilli	Comitas melvilli
+Leucosyrinx pagodaeformis	Comitas pagodaeformis
+Leucosyrinx halicyria	Comitas halicyria
+Leucosyrinx paupera	Comitas paupera
+Kuroshioturris oahuensis	Comitas oahuensis
+Forkshell	Epioblasma lewisii
+Upland combshell	Epioblasma metastriata
+Rhodopetoma amycus	Leucosyrinx kantori
+Paciocinebrina lurida	Ocinebrina lurida
+Falsuszafrona pulchella	Zafrona pulchella
+Paciocinebrina interfossa	Ocinebrina interfossa
+Burchia clionella	Leucosyrinx clionella
+Falsuszafrona idalina	Zafrona idalina
+Phenatoma roseum	Phenatoma rosea
+Cantharidus antipodum	Cantharidus antipoda
+Huachuca springsnail	Pyrgulopsis thompsoni
+Brown springsnail	Pyrgulopsis sola
+Elongate-gland springsnail	Pyrgulopsis isolata
+Chupadera springsnail	Pyrgulopsis chupaderae
+Verde Rim springsnail	Pyrgulopsis glandulosa
+Distal-gland springsnail	Pyrgulopsis nanus
+Vitta zebra	zebra nerite|Neritina zebra
+Vittina turrita	Neritina turrita
+Hidden pebblesnail	Somatogyrus decipiens
+Mud pebblesnail	Somatogyrus sargenti
+Tallapoosa pebblesnail	Somatogyrus pilsbryanus
+Sparrow pebblesnail	Somatogyrus parvulus
+Coosa pebblesnail	Somatogyrus coosaensis
+Opaque pebblesnail	Somatogyrus tennesseensis
+Reverse pebblesnail	Somatogyrus alcoviensis
+Thick-lipped pebblesnail	Somatogyrus crassilabris
+Stocky pebblesnail	Somatogyrus crassus
+Pygmy pebblesnail	Somatogyrus pygmaeus
+Granite pebblesnail	Somatogyrus hinkleyi
+Quadrate pebblesnail	Somatogyrus quadratus
+Dwarf pebblesnail	Somatogyrus nanus
+Channeled pebblesnail	Somatogyrus wheeleri
+Fluted pebblesnail	Somatogyrus hendersoni
+Utah roundmouth snail	Valvata utahensis
+Crassispira flavescens	Crassispira affinis
+Zeatrophon mortenseni	Xymene mortenseni
+Pseudodaphnella punctifera	Kermia punctifera
+Oliveragemmula sogodensis	Gemmula sogodensis
+Oliveragemmula gilchristi	Gemmula gilchristi
+Anisogemmula ambara	Gemmula ambara
+Deceptigemmula hastula	Gemmula hastula
+Pandalosia ephamilla	Schwartziella ephamilla
+Apataxia cerithiiformis	Rissoina (Apataxia) cerithiiformis|Rissoina cerithiiformis
+Oliveragemmula cosmoi	Gemmula cosmoi
+Anisogemmula lisajoni	Gemmula lisajoni
+Oliveragemmula rosario	Gemmula rosario
+Oliveragemmula dampierana	Gemmula damperierana
+Anisogemmula graeffei	Gemmula graeffei
+Oliveragemmula diomedea	Gemmula diomedea
+Oliveragemmula vagata	Gemmula vagata
+Kilburnigemmula gemmulina	Gemmula gemmulina
+Powelligemmula pseudomonilifera	Gemmula pseudomonilifera
+San Bernardino springsnail	Pyrgulopsis bernardina
+New Mexico hotspring snail	Pyrgulopsis thermalis
+Three Forks springsnail	Pyrgulopsis trivialis
+Davis County springsnail	Pyrgulopsis davisi
+Pecos springsnail	Pyrgulopsis pecosensis
+Fairbanks springsnail	Pyrgulopsis fairbanksensis
+Fossil springsnail	Pyrgulopsis simplex
+Gila springsnail	Pyrgulopsis gilae
+Naegele springsnail	Pyrgulopsis metcalfi
+Median-gland Nevada springsnail	Pyrgulopsis pisteri
+Tecticrater subcompressus	Tecticrater subcompressa
+Collonista rubricincta	Leptothyra rubricincta
+Collonista verruca	Leptothyra verruca
+Archierato maugeriae	Hespererato maugeriae
+Imbricaria flammea	Ziba flammea
+Leufroyia concinna	Raphitoma concinna
+Scabrotrophon stuarti	Nipponotrophon stuarti
+Quitabaquito tryonia	Tryonia quitobaquitae
+Bivetopsia rugosa	Trigonostoma rugosum
+Juturnia kosteri	Tryonia kosteri|Koster's tryonia
+Amargosa tryonia	Tryonia variegata
+Grated tryonia	Tryonia clathrata
+Minute tryonia	Tryonia ericae
+Marginellopsis serrei	Pugnus serrei
+Lienardia rigida	Clathurella rigida
+Enterprise siltsnail	Cincinnatia monroensis
+Austrobela xanthias	Xanthodaphne xanthias
+Acanthodaphne abbreviata	Buccinaria abbreviata
+Leucosyrinx undosa	Paracomitas undosa
+Pseudopusula antillarum	Cleotrivia antillarum
+Strigatella tristis	Mitra tristis
+Isara swainsonii	Mitra swainsonii
+Subcancilla belcheri	Mitra belcheri
+Neotiara fultoni	Mitra fultoni
+Anguloclavus multicostatus	Horaiclavus multicostata
+Puncturella granulata	Cranopsis granulata
+Asperdaphne subrissoides	Tritonoturris subrissoides
+Syntomodrillia lissotropis	Splendrillia lissotropis
+Deceptigemmula deshayesii	Unedogemmula deshayesii
+Asperdaphne lactea	Eucyclotoma fusiformis
+Purpuraturris undosa	Turris undosa
+Purpuraturris cryptorraphe	Turris cryptorrhaphe
+Purpuraturris omnipurpurata	Turris omnipurpurata
+Purpuraturris nadaensis	Turris nadaensis
+Retidrillia pruina	Drilliola pruina
+Vokesinotus perrugatus	Urosalpinx perrugata
+Gyrineum perca	Biplex perca
+Inquisitor tuberosus	Brachytoma tuberosa
+Chamalycaeus expanstoma	Chamalychaeus expanstoma
+Chamalycaeus takahashii	Chamalychaeus takahashii
+Terebra anilis	Cinguloterebra anilis
+Terebra pretiosa	Cinguloterebra pretiosa
+Myurellopsis kilburni	Myurella kilburni
+Eulodrobia eulo	Jardinella eulo
+Edgbastonia colmani	Jardinella colmani
+Edgbastonia coreena	Jardinella coreena
+Edgbastonia edgbastonensis	Jardinella edgbastonensis
+Edgbastonia corrugata	Jardinella corrugata
+Edgbastonia pallida	Jardinella pallida
+Edgbastonia jesswisseae	Jardinella jesswiseae
+Euthria cornea	Euthria cormea
+Paradusta hungerfordi	Notadusta hungerfordi
+Dolomena turturella	Laevistrombus turturella
+Syntomodrillia cookei	Leptadrillia cookei
+Punctoterebra nitida	Strioterebrum nitidum
+Lepetella clypidellaeformis	Tectisumen clypidellaeformis
+Flat pebblesnail	Lepyrium showalteri
+Terebra triseriata	Triplostephanus triseriatus
+Inquisitor intertinctus	Inquisitor intertincta
+Inquisitor varicosus	Inquisitor varicosa
+Inquisitor sterrhus	Inquisitor sterrha
+Gibbula albida	Steromphala albida
+Heterogen	Heterogen longispira
+Arganiella exilis	Heraultiella exilis
+Paratectonatica tigrina	Natica maculosa
+Glyphepithema floridana	Natica tedbayeri
+Naria poraria	Erosaria poraria
+Naria miliaris	Erosaria miliaris
+Euglesa nitida	Pisidium nitidum
+Phrontis tiarula	Nassarius tiarula
+Euglesa supina	Pisidium supinum
+Sinistrofulgur contrarium	Busycon contrarium
+Pyganodon cataracta	Anodonta cataracta
+Neoterebra doellojuradoi	Terebra doellojuradoi
+Neoterebra rushii	Terebra rushii
+Neoterebra vinosa	Terebra vinosa
+Neoterebra acrior	Terebra acrior
+Neoterebra alba	Terebra alba
+Neoterebra crenifera	Terebra crenifera
+Slab-sided naiad	Lexingtonia dolabelloides
+Antarctic flying squid	Todarodes filippovae
+Angolan flying squid	Todarodes angolensis
+Falsilunatia subperforata	Amauropsis subperforata
+Roseaplagis caelatus	Cantharidus caelatus
+Unedogemmula bisaya	Lophiotoma bisaya
+Sibogasyrinx variabilis	Shutonia variabilis
+Moroteuthopsis ingens	Moroteuthis ingens
+Filippovia knipovitchi	Moroteuthis knipovitchi
+Coahuilix de hubbs snail	Coahuilix hubbsi
+Zidona dufresnii	Zidona dufresnei
+Ylistrum japonicum	Ylistrum japonicuｍ
+Cracking pearlymussel	Cracking pearly mussel|Hemistena lata
+Dwarf cuttlefish	Sepia bandensis
+Ascarosepion mestus	Reaper cuttlefish|Red cuttlefish|Sepia mestus
+Acanthosepion smithi	Sepia smithi
+Ascarosepion plangon	Sepia plangon
+Gould's squid	Nototodarus gouldi
+Capellinia vittata	Eubranchus vittatus
+Amphorina farrani	Eubranchus farrani
+Atalodoris sparsa	Onchidoris sparsa
+Banff Springs snail	Physella johnsoni
+Utah physa	Physella utahensis
+Snake River physa snail	Physa natricina|Physella natricina|Snake River physa
+Carminodoris nodulosa	Hoplodoris nodulosa
+Vampyronassa	Vampyronassa rhodanica
+Decorisepia hedleyi	Sepia hedleyi|Sepia novaehollandiae
+Diaphoreolis flavovulta	Cuthona flavovulta
+Tochuina gigantea	Tochuina tetraquetra
+Canaridiscus engonatus	Discus engonatus
+Canaridiscus scutulus	Discus scutula
+Argonauta bottgeri	Argonauta boettgeri
+Gasflame nudibranch	Bonisa nakaza
+Spurilla faustina	Aeolidiella faustina
+Letomola contortus	Letomola contorta
+Exquisitiropa	Silky snail|Roblinella agnewi
+Corinomala tumida	Pilsbrycharopa tumida
+Pacifia goddardi	Flabellina goddardi
+Luisella babai	Flabellina babai
+Scelidoropa gatliffi	Pernagera gatliffi
+Gonospira funiculus	Gonospira funicula
+Fametesta operculina	Hirasea operculina
+Setobaudinia spina	Damochlora spina
+Victorville shoulderband	Helminthoglypta mohaveana
+Magazine Mountain middle-toothed snail	Inflectarius magazinensis
+Mesa shoulderband	Helminthoglypta coelata
+Forrestena	Jacksonena delicata
+Achatinella apexfulva leucorraphe	Achatinella leucorrhaphe|Achatinella leucorraphe
+Karok hesperion	Vespericola karokorum
+Tongaland cannibal snail	Maputaland cannibal snail|Natalina wesseliana
+Pondoland cannibal snail	Natalina beyrichi
+Naesiotus akamatus	Galapagos land snail|Bulimulus akamatus
+Vertigo clementina	Sterkia clementina|Insular birddrop
+Fanulena amiculus	Dolapex amiculus
+Western three-toothed land snail	Triodopsis occidentalis
+Flat-spired three-toothed snail	Triodopsis platysayoides
+Spelaeoconcha	S. paganettii|Spelaeoconcha paganettii
+Strange many-whorled land snail	Millerelix peregrina
+Shasta sideband	Monadenia troglodytes
+Keeled sideband	Monadenia circumcarinata
+Ambigolimax wiktori	Malacolimax wiktori
+Alabama vertigo	Vertigo alabamensis
+Calocochlea pan	Calocochlia pan
+Chilostoma ziegleri	Kosicia ziegleri
+Lord Howe flax snail	Maoristylus bivaricosus
+Plectotropis inexpectata	Aegista inexpectata
+Thousand Palms desert snail	Eremarionta millepalmarum

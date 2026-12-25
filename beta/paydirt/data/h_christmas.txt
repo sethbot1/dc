@@ -1,0 +1,146 @@
+Santa	santa claus|father christmas
+Tree	christmas tree
+Presents	gifts
+Snow
+Reindeer
+Rudolph
+Elf	elves
+Star
+Angel
+Stocking
+Lights
+Turkey
+Snowman
+Ornaments	baubles
+Carols	carol singing
+Candy cane
+Jesus
+Sleigh
+Bells	jingle bells
+Mistletoe
+Holly
+Wreath
+Tinsel
+Gingerbread	gingerbread man|gingerbread house
+Cookies
+Milk
+Eggnog
+Mulled wine
+Mince pie
+Christmas pudding
+Fruitcake
+Yule log
+Crackers
+Paper crown
+Cards
+Wrapping paper
+Ribbon	bow
+Family
+Church
+Nativity	nativity scene
+Mary
+Joseph
+Three wise men	three kings|magi
+Shepherds
+Manger
+Bethlehem
+Donkey
+Stable
+Gold
+Frankincense
+Myrrh
+North pole
+Chimney
+Fireplace
+Coal
+Naughty list
+Advent calendar
+Advent
+Christmas eve
+Boxing day
+December
+Winter
+Holiday
+Christmas jumper	ugly sweater
+Mariah carey	all i want for christmas is you
+Last christmas	wham
+Home alone
+Elf the movie
+Die hard
+Grinch
+Scrooge	a christmas carol
+Tiny tim
+It's a wonderful life
+Polar express
+Love actually
+Frosty the snowman
+Nutcracker
+Mrs claus
+Elf on the shelf
+Secret santa
+White elephant
+Ham
+Roast potatoes
+Brussels sprouts
+Stuffing
+Cranberry sauce
+Gravy
+Pigs in blankets
+Chestnuts
+Hot chocolate
+Poinsettia
+Ivy
+Pine cone
+Partridge in a pear tree
+Turtle doves
+French hens
+Calling birds
+Five gold rings
+Geese a-laying
+Swans a-swimming
+Maids a-milking
+Lords a-leaping
+Drummers drumming
+Pipers piping
+Ladies dancing
+Krampus
+Sinterklaas
+Black pete
+La befana
+St nicholas
+Panettone
+Stollen
+Pandoro
+Lebkuchen
+Kfc
+Christmas market
+The queen's speech	king's speech
+Pantomime
+Midnight mass
+Candles
+Letters to santa
+Mall santa
+Dasher
+Dancer
+Prancer
+Vixen
+Comet
+Cupid
+Donner
+Blitzen
+Noel
+Nog
+Snow globe
+Ice skating
+Fairy lights
+Train set
+Bah humbug
+Twelfth night
+Epiphany
+Three french hens
+Christingle
+Wassail
+Figgy pudding
+Kwanzaa
+Festivus
+Tio de nadal

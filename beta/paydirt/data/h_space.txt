@@ -1,0 +1,142 @@
+Star
+Planet
+Moon
+Sun
+Earth
+Asteroid
+Comet
+Black hole
+Mars
+Galaxy
+Satellite
+Astronaut
+Rocket	spaceship
+Meteor	meteoroid
+Jupiter
+Saturn
+Venus
+Mercury
+Neptune
+Uranus
+Pluto
+Milky way
+Space station	iss|international space station
+Aliens
+Nebula
+Space junk	space debris
+Supernova
+Constellation
+Light
+Dust
+Gas
+Telescope	hubble|james webb
+Vacuum	nothing
+Gravity
+Dark matter
+Dark energy
+Radiation
+Solar system
+Universe
+Rings
+Crater
+Exoplanet
+Dwarf planet
+Neutron star
+Pulsar
+Quasar
+Magnetar
+White dwarf
+Red dwarf
+Red giant
+Brown dwarf
+Supergiant
+Binary star
+Star cluster	globular cluster
+Wormhole
+White hole
+Asteroid belt
+Kuiper belt
+Oort cloud
+Heliosphere
+Solar wind
+Solar flare
+Sunspot
+Corona
+Aurora
+Cosmic rays
+Cosmic microwave background
+Gravitational waves
+X-rays
+Gamma rays	gamma ray burst
+Radio waves
+Photons
+Neutrinos
+Hydrogen
+Helium
+Ice
+Iron
+Plasma
+Antimatter
+Sirius
+Polaris	north star
+Alpha centauri
+Proxima centauri
+Betelgeuse
+Rigel
+Vega
+Andromeda
+Europa
+Titan
+Ganymede
+Callisto
+Io
+Enceladus
+Triton
+Phobos
+Deimos
+Charon
+Ceres
+Eris
+Haumea
+Makemake
+Sedna
+Vesta
+Halley's comet
+Oumuamua
+Voyager	voyager 1
+Rover	curiosity|perseverance
+Lunar rover	moon buggy
+Flag
+Golf ball
+Footprints
+Spacesuit
+Tesla	tesla roadster|starman
+Space probe
+Planet nine
+Great red spot
+Olympus mons
+Magellanic cloud
+Orion nebula
+Crab nebula
+Horsehead nebula
+Pillars of creation
+Supermassive black hole
+Event horizon
+Singularity
+Accretion disc
+Laika
+Monkey
+Tardigrades
+Space telescope
+Gps
+Nuclear waste
+Dropped toolbag
+Lagrange point
+Void	bootes void
+Interstellar medium
+Trojan
+Centaur
+Protostar
+Quark star
+Blazar
+Golden record

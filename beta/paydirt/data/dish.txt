@@ -1,0 +1,2914 @@
+Pizza		2
+Hamburger	burger|cheeseburger|burger|beef hamburger|hamburger sandwich|Hamburgh ſauſage	1,9
+Spaghetti	pasta	2
+Sushi		6
+Taco		5
+Hot dog		1
+French fries	fries|chips|chips|freedom fries|Belgian fries|finger chips|hot chips|hranolky|fries	8
+Fried chicken		1
+Steak
+Lasagna	lasagne|lasagne	2
+Macaroni and cheese	mac and cheese|mac & cheese|macaroni cheese|macaroni pie	1
+Ramen		4,6
+Curry		7
+Burrito		5
+Fried rice		4
+Fish and chips		3
+Chicken nuggets		1
+Sandwich
+Salad
+Soup
+Spaghetti bolognese	spag bol|bolog|spag bol|spaghetti bolognaise	2
+Noodles		4
+Rice
+Chicken curry		7
+Pancakes		1
+Meatballs		2
+Mashed potato	mashed potatoes
+Kebab	doner kebab|doner	7,9,13
+Nachos		1,5
+Quesadilla		5
+Dumplings		4
+Paella		10
+Chili		1
+Pie
+Stew
+Roast chicken
+Omelette	omelet	8
+Chicken wings	buffalo wings	1
+Caesar salad		1
+Meatloaf		1
+Ribs	bbq ribs|spare ribs|side ribs	1
+Grilled cheese	grilled cheese sandwich|grilled cheese sandwich	1
+Sunday roast	roast dinner	3
+Shepherd's pie		3
+Cottage pie		3
+Bangers and mash		3
+Toad in the hole		3
+Cornish pasty	pasty	3
+Beef wellington		3
+Full english breakfast	english breakfast	3
+Ploughman's lunch		3
+Haggis		3
+Irish stew
+Garlic bread		2
+Spring roll	egg roll	4,14,18
+Pad thai		14
+Dim sum		4
+Falafel	tamiyya
+Hummus		13
+Shawarma
+Gyros	gyro	12
+Poutine
+Goulash	Hungarian goulash
+Schnitzel		9
+Risotto		2
+Gnocchi		2
+Ravioli		2,8
+Carbonara	spaghetti carbonara|pasta alla carbonara|spaghetti alla carbonara|spaghetti carbonara	1,2
+Alfredo	fettuccine alfredo	1,2
+Pho		18
+Banh mi		18
+Kimchi		11
+Bibimbap	bi bim bap|bi bim bop	11
+Korean bbq		11
+Fajitas		1
+Enchilada		5
+Tamale	tamales|tamal	5
+Guacamole		5
+Ceviche	cebiche|sebiche|seviche	5
+Empanada	pastel|empada	5,10
+Arepa
+Feijoada		17
+Jambalaya	jumbalaya	1
+Gumbo		1
+Clam chowder		1
+Lobster roll		1
+Philly cheesesteak	cheesesteak	1
+Blt		1
+Club sandwich	clubhouse sandwich	1
+Sloppy joe		1
+Corn dog	corndog	1,11
+Pulled pork		1
+Brisket		1
+Biscuits and gravy	biscuits with gravy|gravy and biscuits	1
+Chicken and waffles		1
+Chicken pot pie	pot pie	1
+Tuna casserole		1
+Green bean casserole		1
+Chicken parmesan	chicken parm	2
+Eggplant parmesan		2
+Chicken tenders		1
+Pigs in blankets
+Scrambled eggs
+Eggs benedict		1
+French toast		8
+Avocado toast
+Baked beans		1
+Beans on toast		3
+Jacket potato	baked potato
+Hash browns		1
+Tater tots		1
+Onion rings
+Mozzarella sticks		1
+Potato salad		1,9
+Coleslaw		1
+Stuffed peppers	Ardei umpluţi
+Stir fry		4
+Teriyaki chicken		6
+Orange chicken		1,4
+Sweet and sour chicken		4
+Kung pao chicken		4
+General tso's chicken	General Tso|Gen. Tso|Gen. Tso chicken|Gen. Tso's chicken|Gen. Zuo's chicken|General Tso chicken|General Zuo's chicken	1,4
+Peking duck	Peking roast duck	4
+Chow mein		4
+Lo mein	Banmian	4
+Wonton		4
+Bao	bao bun	4
+Mapo tofu		4
+Hot pot		4
+Congee		4
+Tempura		6
+Udon		6
+Soba		6
+Gyoza	potstickers	6
+Tonkatsu		6
+Katsu curry	chicken katsu|chicken cutlet|torikatsu	6
+Miso soup		6
+Onigiri	rice ball	6
+Okonomiyaki		6
+Takoyaki		6
+Yakitori		6
+Sashimi		6
+Donburi		6
+Bento		6
+Butter chicken		7
+Chicken tikka masala	tikka masala	3,7
+Tandoori chicken		7
+Korma		7
+Vindaloo		7
+Biryani		7
+Samosa	sambosa|sambosak|sambusa|samuza|singada|smoosa|somaas|somasi|somosa	7
+Naan		7
+Dosa		7
+Idli		7
+Dal		7
+Pakora		7
+Palak paneer		7
+Rogan josh	roghan ghosht|روگن جوش	7
+Satay		14,15
+Nasi goreng		15
+Laksa	laksa noodles
+Rendang	randang|Randang minang	15
+Green curry	thai green curry	14
+Red curry	kaeng phet	14
+Tom yum		14
+Summer roll		18
+Adobo		19
+Lumpia		19
+Moussaka	musaka	12
+Souvlaki		12
+Spanakopita		12
+Greek salad	horiatiki|horiatiki salad	12
+Tzatziki		12
+Dolma		12,13
+Tabbouleh
+Shakshuka
+Kofta	kofte
+Kibbeh	kebbeh
+Tagine	Tagines|Tajines|Amazigh tajine stew|tajine
+Couscous
+Jollof rice	riz au gras|benachin|ceebu jën|jollof|party rice|zaamè	16
+Fufu	akpu|cassava fufu|foofoo|foufou|fufuo|utara akpu|utara	16
+Bobotie	bobotjie
+Bunny chow
+Injera
+Piri piri chicken	peri peri chicken	17
+Jerk chicken
+Pierogi
+Borscht
+Beef stroganoff
+Chicken kiev	cotelette de volaille|supreme de volaille a la Kyiv|chicken Kyiv
+Stuffed cabbage
+Sauerkraut		9
+Bratwurst		9
+Currywurst		9
+Pretzel		9
+Fondue
+Raclette		8
+Rosti
+Swedish meatballs
+Smorgasbord
+Ratatouille		8
+Coq au vin		8
+Beef bourguignon	beef Burgundy|boeuf a la Bourguignonne|bœuf bourguignon	8
+Quiche		8
+Croque monsieur		8
+Escargot		8
+Bouillabaisse		8
+Cassoulet		8
+Foie gras		8
+French onion soup		8
+Crepe	crêpes	8
+Steak frites		8
+Moules-frites	moules frites|Moules et frites
+Duck confit		8
+Nicoise salad		8
+Tapas		10
+Tortilla	spanish omelette	5,10
+Patatas bravas		10
+Gazpacho		10
+Churros		10
+Croquettes		10
+Bacalhau		17
+Francesinha		17
+Minestrone		2
+Bruschetta		2
+Calzone		2
+Caprese salad	Insalata Caprese	2
+Antipasto		2
+Arancini		2
+Polenta		2
+Osso buco		2
+Saltimbocca		2
+Focaccia		2
+Panini		2
+Pepperoni pizza		2
+Margherita pizza		2
+Hawaiian pizza	Pizza Hawaii
+Deep dish pizza		1
+Burrito bowl		1
+Chimichanga		1,5
+Huevos rancheros		5
+Pozole		5
+Mole		5
+Elote		5
+Cuban sandwich
+Ropa vieja	shredded meat|ropavieja
+Steak and kidney pie		3
+Scotch egg		3
+Sausage roll		3
+Meat pie		2
+Surf and turf
+Poke	poke bowl|poki|Ahi poke|Poke Rice	1
+Loco moco		1
+Lobster
+Crab cakes		1
+Shrimp scampi
+Shrimp cocktail
+Fish tacos		5
+Fish fingers	fish sticks
+Salmon
+Tofu
+Ramen noodles	instant noodles
+Cereal
+Porridge	oatmeal
+Toast
+Tiramisu		2
+Gelato		2
+Cannoli		2
+Panna cotta		2
+Tortellini		2
+Cannelloni		2
+Pesto pasta	pasta al pesto|pesto	2
+Penne arrabbiata	arrabbiata	2
+Vitello tonnato		2
+Bagna cauda		2
+Aglio e olio	spaghetti aglio e olio	2
+Frittata		2
+Carpaccio		2
+Prosciutto		2
+Pasta e fagioli		2
+Piccata	chicken piccata	2
+Chicken marsala	marsala	2
+Piadina		2
+Farinata		2
+Caponata		2
+Porchetta		2
+Bistecca alla fiorentina		2
+Fritto misto		2
+Puttanesca	spaghetti alla puttanesca	2
+Orecchiette		2
+Seafood linguine		2
+Supplì		2
+Gelato affogato	affogato	2
+Panettone		2
+Biscotti		2
+Apple pie		1
+Cornbread		1
+Grits		1
+Shrimp and grits		1
+Cobb salad		1
+Pumpkin pie		1
+Brownie		1
+Key lime pie		1
+Cheesecake		1
+Chicken fried steak	country fried steak	1
+Collard greens		1
+Succotash		1
+Sweet potato casserole		1
+Turkey	roast turkey|thanksgiving turkey	1
+Stuffing		1
+Hushpuppies	hush puppies	1
+Crawfish boil		1
+Étouffée		1
+Banana split		1
+S'mores		1
+Buffalo chicken dip		1
+Frito pie		1
+Cioppino		1
+Spam musubi		1
+Croissant		8
+Baguette		8
+Croque madame		8
+Creme brulee		8
+Souffle		8
+Macaron		8
+Eclair		8
+Profiterole		8
+Steak tartare		8
+Frog legs		8
+Gratin dauphinois	potatoes dauphinoise	8
+Tarte tatin		8
+Pot-au-feu		8
+Blanquette de veau		8
+Crepe suzette		8
+Mille-feuille	cream slice|custard slice|vanilla slice|milfey	8
+Pain au chocolat		8
+Chocolate mousse		8
+Tartiflette		8
+Choucroute garnie	choucroute	8
+Vichyssoise		8
+Sole meunière		8
+Chateaubriand		8
+Aligot		8
+Hachis parmentier		8
+Galette		8
+Pâté		8
+Terrine		8
+Madeleine		8
+Clafoutis		8
+Soupe au pistou		8
+Brandade		8
+Quenelle		8
+Gougère		8
+Moules marinières		8
+Cordon bleu	schnitzel cordon bleu	8
+Chapati	roti	7,14
+Paratha		7
+Poppadom		7
+Aloo gobi		7
+Vada		7
+Vada pav		7
+Bhel puri		7
+Pani puri		7
+Gulab jamun	gulab jamuns|gulabjamun	7
+Jalebi		7
+Kulfi		7
+Raita		7
+Chole bhature		7
+Rajma		7
+Sambar		7
+Rasam		7
+Upma		7
+Uttapam		7
+Poha		7
+Malai kofta		7
+Paneer tikka		7
+Paneer butter masala		7
+Shahi paneer		7
+Chicken 65		7
+Bhindi masala		7
+Aloo paratha		7
+Keema		7
+Kheer		7
+Ladoo		7
+Ras malai		7
+Dal makhani		7
+Jalfrezi		7
+Madras curry	madras	7
+Bhuna		7
+Saag		7
+Pulao		7
+Momo		7
+Lassi	Sweet Lassi	7
+Chutney		7
+Gobi manchurian		7
+Fish curry		7
+Goan fish curry		7
+Misal pav		7
+Puri		7
+Thali		7
+Sweet and sour pork	gu lao rou|gulaorou|guloujuk|gu lou juk	4
+Egg fried rice		4
+Wonton soup		4
+Hot and sour soup		4
+Egg drop soup		4
+Char siu		4
+Dan dan noodles		4
+Scallion pancake		4
+Soup dumplings	xiaolongbao	4
+Chop suey		4
+Beef and broccoli	beef with broccoli	1,4
+Twice-cooked pork		4
+Crispy duck		4
+Prawn toast		4
+Siu mai	shumai	4
+Har gow		4
+Chicken feet		4
+Zongzi		4
+Mooncake		4
+Egg tart		4
+Sesame chicken		4
+Lemon chicken		4
+Black bean chicken		4
+Ma la xiang guo		4
+Century egg		4
+Tomato and egg	tomato egg stir fry	4
+Red braised pork		4
+Buddha jumps over the wall		4
+Bird's nest soup		4
+Shark fin soup		4
+Steamed fish		4
+Youtiao		4
+Jianbing		4
+Mochi		6
+Dango		6
+Taiyaki		6
+Dorayaki		6
+Sukiyaki		6
+Shabu-shabu		6
+Edamame		6
+Japanese curry		6
+Gyudon		6
+Karaage		6
+Yakisoba		6
+Tamagoyaki		6
+Natto		6
+Unagi		6
+Teppanyaki		6
+Omurice		6
+Tamago kake gohan		6
+Oden		6
+Wagyu		6
+Chirashi		6
+Nigiri		6
+Maki		6
+Temaki		6
+Tsukemen		6
+Somen		6
+Ochazuke		6
+Matcha ice cream		6
+Nikujaga		6
+Korokke		6
+Senbei		6
+Anpan		6
+Melonpan		6
+Nabe		6
+Chazuke		6
+Kaiseki		6
+California roll		1,6
+Bulgogi		11
+Korean fried chicken		11
+Tteokbokki	rice pasta|simmered rice cake	11
+Kimbap		11
+Japchae		11
+Kimchi stew	kimchi jjigae	11
+Galbi		11
+Samgyeopsal		11
+Naengmyeon		11
+Sundubu-jjigae	soft tofu stew	11
+Budae-jjigae	army stew	11
+Samgyetang		11
+Jajangmyeon		11
+Hotteok		11
+Bingsu	pat-bingsu	11
+Sundae		11
+Haemul pajeon	pajeon|korean pancake	11
+Kimchi fried rice		11
+Ramyeon		11
+Mandu	dumpling	11
+Jjamppong		11
+Dakgalbi		11
+Gamjatang		11
+Seolleongtang		11
+Tteokguk		11
+Banchan		11
+Doenjang jjigae		11
+Dalgona	ppopgi	11
+Chorizo		10
+Jamon iberico	jamón|jamon serrano	10
+Sangria		10
+Salmorejo		10
+Pan con tomate		10
+Calamari		10
+Gambas al ajillo	garlic prawns	10
+Pulpo a la gallega		10
+Fabada		10
+Cocido madrileño		10
+Crema catalana		10
+Flan		5,10
+Pisto		10
+Bocadillo		10
+Albondigas		5,10
+Pintxos		10
+Boquerones		10
+Torrijas		10
+Manchego		10
+Ajoblanco		10
+Leche frita		10
+Arroz negro		10
+Morcilla		10
+Padron peppers	pimientos de padron	10
+Ensaimada		10
+Magdalenas		10
+Baklava	pakhlava	12,13
+Turkish delight	lokum|loukoumi	13
+Lahmacun	Lahma bi'ajin|Lahmajoun|lahmajun|lamadjo|Middle Eastern pizza|Turkish pizza	13
+Pide		13
+Kofte		13
+Borek		13
+Manti	manta|mantu|manty	13
+Iskender kebab		13
+Shish kebab		13
+Adana kebab		13
+Menemen	menemen (food)	13
+Simit		13
+Meze		13
+Imam bayildi		13
+Pilaf		13
+Lentil soup	Mercimek çorba|Mercimek çorbası|Mercimek soup	13
+Ayran	tan|dhallë|doogh|abdug	13
+Kunafa		13
+Gozleme		13
+Turkish breakfast		13
+Turkish eggs	cilbir	13
+Kumpir	Turkish baked potato	13
+Sutlac		13
+Cacik		13
+Lokum		13
+Sucuk		13
+Mercimek köftesi		13
+Gado-gado		15
+Mie goreng		15
+Soto ayam	soto	15
+Nasi padang		15
+Tempeh		15
+Bakso	baso|Indonesian meat ball|Indonesian meat balls|Indonesian meatball|Indonesian meatballs	15
+Martabak		15
+Sambal		15
+Nasi campur		15
+Babi guling		15
+Ayam goreng		15
+Rawon		15
+Nasi uduk		15
+Egusi soup		16
+Suya	Spicy Grilled Kebab|tsire	16
+Pounded yam		16
+Puff-puff		16
+Moi moi		16
+Akara		16
+Ogbono soup	draw soup	16
+Pepper soup		16
+Eba	Gari|Pinon|Ebe|ugali|Garri, thickened cassava jam	16
+Efo riro	Spinach stew	16
+Chin chin		16
+Ofada rice	Unpolished rice	16
+Amala	alibo|swallow	16
+Okra soup	Okro soup	16
+Fajita		5
+Churro		5
+Tostada		5
+Chilaquiles		5
+Salsa	sauce|salsa (food)	5
+Pico de gallo		5
+Carnitas		5
+Al pastor	tacos al pastor|Taco al pastor|Tacos al pastor|Taco de trompo|Tacos de trompo	5
+Barbacoa		5
+Menudo		5,19
+Chiles rellenos	chile relleno	5
+Chiles en nogada		5
+Flauta	taquito|tacos dorados|flauta|taco dorado	5
+Sope		5
+Gordita		5
+Torta		5
+Tlayuda		5
+Aguachile	agua chile|agua chiles|aguachiles|aguas chile|aguas chiles	5
+Cochinita pibil		5
+Birria		5
+Carne asada		5
+Totopo	tortilla chip	5
+Refried beans	frijoles refritos	5
+Tres leches cake		5
+Champurrado		5
+Atole		5
+Horchata		5
+Pan de muerto		5
+Conchas	concha	5
+Quesabirria	quesotacos|red tacos	5
+Tlacoyo		5
+Huarache		5
+Esquites		5
+Cemita	Sema|Cema|Semita	5
+Caldo de pollo		5
+Sopa de fideo		5,10,19
+Tortilla soup		5
+Caldo de camaron		5
+Queso fundido		5
+Chicharron		5
+Breakfast burrito		5
+Salsa verde		5
+Chalupa		5
+Machaca		5
+Panucho		5
+Salbute		5
+Picadillo		5
+Discada	cowboy wok|plowdisc cooker	5
+Cabrito		5
+Mexican rice		5
+Nopales		5
+Chapulines		5
+Escamoles		5
+Sopaipilla	Sopapillas	5
+Buñuelo		5
+Cajeta		5
+Tinga	tinga de pollo	5
+Molletes	mollete	5
+Tacos dorados		5
+Chili con queso		5
+Sauerbraten		9
+Spätzle		9
+Black forest cake	black forest gateau	9
+Frankfurter	frankfurter würstchen|Frankfurter|Frank sausage|Frankfurt sausage|Frankfurter sausage	9
+Weisswurst		9
+Knödel		9
+Kartoffelpuffer	potato pancake|pan-fried potato pancakes	9
+Rouladen	roulade	9
+Eisbein		9
+Schweinshaxe		9
+Strudel	apple strudel	9
+Stollen		9
+Lebkuchen		9
+Pumpernickel		9
+Leberkäse		9
+Leberwurst		9
+Bockwurst		9
+Knackwurst		9
+Maultasche	maultaschen	9
+Flammkuchen		9
+Königsberger klopse		9
+Labskaus	Lobscouse|Lapskaus	9
+Mett		9
+Rote grütze		9
+Berliner	berliner (doughnut)|Berliner Pfannkuchen	9
+Baumkuchen		9
+Bienenstich		9
+Kohlroulade	cabbage roll	9
+Zwiebelkuchen		9
+Zwiebelrostbraten		9
+Schupfnudel		9
+Käsespätzle	Kasnocken	9
+Grünkohl		9
+Obatzda		9
+Himmel und erde		9
+Saumagen	Pfalzer Saumagen|sow's stomach	9
+Dampfnudel		9
+Matjes		9
+Rollmops		9
+German chocolate cake		9
+Blood sausage		9
+Eintopf		9
+Thuringian sausage		9
+Pastel de nata		17
+Caldo verde		17
+Bifana		17
+Bacalhau à brás	Bacalhau à la Brás	17
+Bacalhau à gomes de sá	Bacalhau à la Gomes de Sá	17
+Cataplana		17
+Arroz de marisco		17
+Alheira		17
+Chouriço		17
+Linguiça		17
+Polvo à lagareiro	octopus à Lagareiro|octopus Lagareiro style	17
+Sardines		17
+Açorda	açorda à Alentejana	17
+Cozido à portuguesa		17
+Queijo da serra		17
+Pão de ló		17
+Arroz doce		17
+Bolo de arroz		17
+Broa		17
+Malasada		17
+Migas		10,17
+Carne de porco à alentejana		17
+Caldeirada		17
+Ameijoas à bulhão pato	Bulhão Pato clams|Clams à la Bulhão Pato	17
+Presunto		17
+Bolo rei		17
+Tripas à moda do porto	Tripas à la moda do Porto|Dobrada à la moda do Porto|Dobrada à moda do Porto	17
+Leitão	leitão da bairrada	17
+Ovos moles de aveiro		17
+Travesseiro		17
+Pastel de bacalhau		17
+Rissole		17
+Prego		17
+Farofa		17
+Sinigang		19
+Lechon		19
+Pancit		19
+Halo-halo		19
+Balut	balut (food)	19
+Sisig		19
+Kare-kare		19
+Tapa		19
+Longganisa		19
+Bibingka		19
+Puto		19
+Leche flan		19
+Turon		19
+Taho		19
+Tocino		19
+Bulalo		19
+Tinola		19
+Dinuguan		19
+Kinilaw		19
+Crispy pata		19
+Bicol express		19
+Lugaw		19
+Arroz caldo		19
+Laing		19
+Pinakbet		19
+Champorado		19
+Ensaymada		19
+Pandesal		19
+Embutido		19
+Mechado		19
+Kaldereta		19
+Afritada		19
+Isaw		19
+Kwek kwek		19
+Palabok		19
+Chicken inasal	Bacolod chicken inasal|inasal	19
+Inihaw		19
+Ube halaya		19
+Polvoron	polvorones	10,19
+Sapin-sapin		19
+Kutsinta		19
+Siopao		19
+Batchoy		19
+Chicharon		19
+Ginataan		19
+Daing		19
+Tuyo		19
+Bagoong		19
+Yorkshire pudding		3
+Bubble and squeak		3
+Black pudding		3
+Welsh rarebit		3
+Scone		3
+Trifle		3
+Crumpet		3
+Sticky toffee pudding		3
+Eton mess		3
+Spotted dick		3
+Jellied eels		3
+Pork pie		3
+Mushy peas		3
+Christmas pudding		3
+Mince pie		3
+Bakewell tart		3
+Victoria sponge		3
+Shortbread		3
+Cullen skink		3
+Cawl		3
+Lancashire hotpot		3
+Eccles cakes	eccles cake	3
+Bread and butter pudding		3
+Jam roly-poly		3
+Battenberg cake		3
+Banoffee pie		3
+Cranachan		3
+Fish pie		3
+Stargazy pie		3
+Faggot		3
+Kedgeree		3
+Coronation chicken	poulet Reine Élizabeth	3
+Mulligatawny		3
+Ploughman's		3
+Crumble		3
+Cock-a-leekie soup		3
+Stovies		3
+Laverbread		3
+Bara brith		3
+Welsh cake		3
+Piccalilli		3
+Chip butty		3
+Deep-fried mars bar		3
+Treacle tart		3
+Bedfordshire clanger		3
+Pie and mash		3
+Steak pie		3
+Marmite		3
+Clotted cream		3
+Popcorn	popcorns|pop-corn|popped corn|popped popcorn|popping corn
+Potato chips	Crisps|chip|potato crisp|crisp|potato chip
+Waffle	dough-based cake	8
+Béchamel sauce	white sauce|béchamel
+Pancake	hotcake|flapjack|griddlecake|serguio massa	1
+Olivier salad	Russian salad|American salad|Party Salad|vegetable salad
+Muesli	musli
+Shakshouka	shakshuka
+Bigos	traditional Polish dish
+Papadam	papadum|papar|pappadam|poppadom|poppadum|papad	7
+Cinnamon roll	cinnamon bun|cinnamon Danish|cinnamon snail|cinnamon swirl
+Chili con carne	chili	5
+Gimbap	kimbap|seaweed roll	11
+Cooked rice	rice|boiled rice
+Croquette
+Aspic	kholodets
+Chocolate cake	cake flavored with chocolate
+Wiener schnitzel	Wienerschnitzel
+Hollandaise sauce	Dutch sauce|hollandaise
+Tomato sauce	pasta sauce|spaghetti sauce|Sunday gravy
+Cucumber sandwich		3
+Chicken balti		3
+Parkin		3
+Lardy cake		3
+Feta		12
+Fruit salad	fruit cocktail
+Sujuk	sucuk	13
+Lángos	lalanga
+Appam	hopper|appa|kallappam|palappam|vellappam	7
+Saganaki		12
+Pastitsio		12
+Avgolemono		12
+Loukoumades		12
+Taramosalata		12
+Tiropita		12
+Fasolada		12
+Tomato soup
+Pea soup
+Panipuri	golgappa|Pani Puri|gup chup|phoochka|pani ke batashe|puchka	7
+Surströmming	hapansilakka|hapusilk
+Stifado		12
+Kleftiko		12
+Skordalia		12
+Galaktoboureko		12
+Keftedes		12
+Kokoretsi		12
+Magiritsa		12
+Harira
+Bougatsa		12
+Halva		12
+Melomakarono		12
+Kourabiedes		12
+Loukaniko		12
+Fava		12,13
+Gemista		12
+Ladyfingers	savoiardi|sponge finger|Naples biscuits|Savoiarde PAT|boudoir	2
+Dondurma	Dövme dondurma|Maraş dondurması|Turkish ice cream	13
+Ossobuco	ossobuco alla milanese	2
+Pizza Margherita		2
+Horiatiki		12
+Tirokafteri	Tirosalata|htipiti|kopanisti|ktipiti	12
+Revani		12
+Koulouri		12
+Tsoureki	Nan e gisu|tsureki	12,13
+Paximadi		12
+Ladera		12
+Tulumba	bamiyeh|tulumba tatlısı
+Youvetsi		12
+Soutzoukakia		12
+Trahana		12
+Massaman curry		14
+Som tam	green papaya salad	14
+Mango sticky rice		14
+Tom kha kai		14
+Pemmican
+Koshary	kushari|kushary|koshari
+Salade niçoise	Niçois salad|Niçoise salad|Niçard salad	8
+Ful medames	foul|Ful medames salad
+Fudge		1
+Zabaione	sabayon|zabaglione|zabajone	2
+Khichdi	khichri
+Velouté sauce
+Panang curry		14
+Khao soi		14
+Thai fried rice	khao phat	14
+Pad see ew		14
+Larb		14
+Pad kra pao	phat kaphrao|pad kaprao|pad kra pao|pad krapao|pad krapow	14
+Yellow curry		14
+Boat noodles		14
+Granita	Scirobetta|Granita PAT	2
+Pastirma		13
+Onion ring	onion rings	1
+Drunken noodles	pad kee mao|pad ki mao|pad kimao	14
+Nam tok		14
+Thai basil chicken		14
+Khao kha mu	ka moo|ka mu|kao ka moo|kao ka mu|kha moo|kha mu|kha mu phalo|khao kha moo	14
+Khanom chin		14
+Sai krok isan		14
+Nam phrik		14
+Khao tom		14
+Waldorf salad		1
+Pork rind	pig skin|couenne|pork skin
+Chimichurri
+Sai ua		14
+Kaeng som		14
+Khanom buang		14
+Pla ra		14
+Bun cha	bún chả	18
+Bánh xèo		18
+Cao lầu		18
+Bún bò huế		18
+Roast beef
+Ugali	bugali|busuma|kimyet|kuon|ngima|obusuma|posho|sembe|ubugali
+Chả giò		18
+Cơm tấm		18
+Bánh cuốn		18
+Hủ tiếu	Hu tieu Saigon	18
+Bún riêu		18
+Bánh chưng	chung cake	18
+Bánh bao		18
+Bún		18
+Hákarl
+Kalakukko
+Basbousa	Basbusa
+Bryndzové halušky
+Asado
+Mì quảng		18
+Chè		18
+Bánh canh		18
+Cháo		18
+Canh chua		18
+Nem		18
+Chả lụa		18
+Bò kho		18
+Bò lúc lắc		18
+Birthday cake	Devrajsah
+Grass jelly	leaf jelly	4
+Ashure	Barbara|Varvara|ashura porridge|Aşure|Noah's pudding
+Flammekueche	tarte flambee	8,9
+Syrniki	Syrnyky
+S'more	s'mores	1
+Consommé		8
+Rasgulla	Rasagola|rasgullah|roshogolla|rosogolla	7
+Egg coffee		18
+Nước chấm	nước mắm pha	18
+Bánh tráng		18
+Bún đậu mắm tôm		18
+Blancmange	Biancomangiare PAT	2,8
+Red velvet cake		1
+Amatriciana	amatriciana sauce	2
+Barfi	burfi|barfee|borfee|borfi|burfee	7
+Ice cream cone	Ice Cream Cones	2
+Thieboudienne	Ceebu jen|Thiébou dieune|Tiep bou dien
+Unleavened bread
+Rojak	rujak	15
+Chana masala	channa masala|channay|masala channa	7
+Baked Alaska	glace au four|Norwegian omelette|omelette a la norvegienne|omelette surprise	1
+Pampushka
+Turrón	torró|torrone	10
+Fattoush	Cookbook:Fattoush
+Ice cream
+Cake
+Chicken noodle soup
+Muhallebi	mehallabiyya
+Qatayef	qatayef dumplings
+Sorrel soup	green borscht|green shchi|green soup|schav|shav|shchav|shtshav
+Glögg	Glögi
+Fried ice cream		1
+Chicken soup
+Cookie	cookies|biscuit|biscuits
+Vegetable soup
+Mushroom soup
+Cupcake
+Donut	doughnut
+Chocolate	chocolate bar
+Candy	sweets
+Pudding
+Pumpkin soup
+Osechi	osechi ryōri	6
+Vinegret	Vinaigrette
+Sour cereal soup	żur|kyselo|West Slavic fermented cereal soups|zurek|sour rye soup
+Cendol	Cendoi	15
+Fabada asturiana		10
+Lokma	loukoumades|lokma fritter|lokma tatlısı|loqmat al qadi|loukmades|loukoumas|luqaimat|luqmat al-qadi|zalabyieh	12,13
+Lemang	Lamang	15
+Pav bhaji	Bhajee Pao|Bhajee Pav|Bhaji Pav|Pao Bhajee|Pao Bhaji|Pav Bhajee	7
+Salty liquorice	salmiak|salmiakki|salty licorice
+Licitar	Licitars
+Cacio e pepe		2
+Jello	jelly|gelatin
+Butternut squash soup
+Milkshake
+Leek and potato soup	potato soup
+Beef stew
+Muffin
+Lava cake	molten chocolate cake|chocolate lava cake|molten lava cake|chocolate fondant|fondant au chocolat
+Carrot cake
+Macaroon	coconut macaroon
+Broccoli cheddar soup	broccoli soup
+Gefilte fish
+Oliebol	oley‐cooks|oliebollen|olykoke|olykoek
+Panzanella		2
+Meat floss	Dembu|pork floss|Denbu|flossy pork|meat wool|pork sung|yuk sung|rousong	4,6
+Kadayif	Engelshaar|Kadayifi
+Espagnole sauce	spanish sauce
+Carrot soup
+Chocolate chip cookie	choc chip cookie
+Lobster bisque	bisque
+Alphabet soup
+Oxtail soup
+Fish soup
+Marshmallow
+Seafood chowder
+Cotton candy	candy floss|fairy floss
+Corn chowder	sweetcorn soup
+Lollipop	sucker
+Cassata	Sweet|Cassata siciliana PAT	2
+Biangbiang noodles	biang biang noodles|biangbiang noodle	4
+Stuffed leaves	Koupepia|Leaf roll|Stuffed cabbage leaves|Stuffed grape leaves|Stuffed vine leaves|sarma	12
+Pissaladière	Pissalandrea|Pissalandrea or Pissaladière	2,8
+Christmas cake
+Savory spinach pie	spinach pie|spanakopita	12
+Ragù		2,8
+Boerewors
+Thousand Island dressing	Sophia LaLonde
+Gummy bears	gummies|gummy worms
+Popsicle	ice lolly|ice pop
+Frozen yogurt	froyo
+Sorbet
+Sherbet
+Rice krispies treat	rice crispy treat
+Pecan pie
+Black bean soup
+Lemon meringue pie
+Brunswick stew
+Blueberry pie
+Burgoo
+Cold beet soup	cold borsch|cold borscht
+Galantine		8
+Amuse-bouche	amuse gueule	8
+Allumette	fine julienne|julienne
+Mititei
+Oyakodon	chicken and egg bowl	6
+Jian dui	benne ball|sesame seed ball|sesame seed laddu|Zin Deoi|Jin deui	15
+Peremech	Pәrәmәç|belyash
+Peanut butter and jelly sandwich	PB&J|peanut butter & jam sandwich	1
+Banana bread
+Strawberry shortcake
+Strawberry cheesecake
+Sancocho
+Chocolate pudding
+Ajiaco
+Bread pudding
+Banana pudding
+Vanilla ice cream
+Chocolate ice cream
+Oreo
+Italian wedding soup
+Truffle	chocolate truffle
+Caramel
+Zuppa toscana
+Pasta salad	noodle salad	2
+Ribollita		2
+Kugel
+Asida	aseeda|assida
+Yakiniku	焼肉	6
+Pizza quattro formaggi	Four-Cheese Pizza|Quattro formaggi pizza|pizza ai quattro formaggi	2
+Toffee
+Shchi
+Solyanka
+Ukha
+Rassolnik
+Okroshka
+Pavlova
+Meringue
+Custard
+Tarator
+Shkembe chorba
+Sponge cake
+Pound cake
+Angel food cake
+Lablabi
+Spaghetti alle vongole		2
+Pincho	Pintxo
+Stock	broth|bouillon|bone broth|soup base
+Ghapama
+Stroganina
+Flemish stew	carbonade flamande
+Vatrushka
+Hyderabadi biryani	Hyderabadi biriyani
+Nata de coco		19
+Churrasco	bbq	10
+Kogel mogel
+Mornay sauce
+Bundt cake
+Ice cream cake
+Wedding cake
+Coffee cake
+Lemon cake
+Potjiekos
+Callaloo
+Pepperpot
+Goat curry
+Blondie
+Cake pop
+Swiss roll
+Gajar ka halwa	gajar halwa|gajjar halwa	7
+Dhokla		7
+Chakalaka
+Chawanmushi	chawan-mushi	6
+Virgin boy egg	Tong zi dan
+Lontong		15
+Rump steak	striploin
+Dal bhat
+Cachupa	Katxupa
+Bak kut teh
+Strepsils
+Coulibiac
+Tanghulu	Bingtang hulu	4
+Nettle soup	utrica soup	13
+Yule log	buche de noel
+Fruit cake
+Gingerbread	gingerbread man
+Gingerbread house
+Tom kha gai	tom kha
+Sugar cookie
+Oatmeal raisin cookie	oatmeal cookie
+Peanut butter cookie
+Snickerdoodle
+Fortune cookie
+Danish	danish pastry
+Ostkaka	Swedish cheesecake
+Maltesers
+Mitraillette	Américain
+Oatmeal ball	choklate ball
+Kakigōri		6
+Ikizukuri		6
+Fuet
+Turnover	apple turnover
+Tart	fruit tart
+Lemon tart
+Galbitang
+Yukgaejang
+Mississippi mud pie	mud pie
+Chocolate pie
+Coconut cream pie
+Boston cream pie
+Nihari
+Peach pie
+Haleem
+Rhubarb pie
+Ash reshteh
+Duxelles
+Lamian	la mian|pulled noodle	4
+Soup joumou	Freedom soup|Haitian pumpkin soup|Independence Soup|Joumou soup|Soup jouwoumou|soupe au giraumon
+Spaghetti and meatballs	spaghetti with meatballs	1
+Kapsalon	shoarma with french fries
+Tumpeng		15
+Krówki	mou|cream fudge|muh-muhs
+Gulai	gule	15
+Pizza quattro stagioni	four seasons pizza|quattro stagioni|la quattro stagioni|pizza 4 stagioni|pizza alle quattro stagioni	2
+Dressed herring	Shuba|Selyodka pod shuboy
+Taboon bread	laffa	13
+Pickled herring	Bismarck herring
+Po' boy		1
+Ballokume
+Banana cake
+Strawberry pie
+Ghormeh sabzi
+Sweet potato pie
+Fesenjan
+French silk pie
+Grasshopper pie
+Cock-a-leekie
+Moon pie
+Whoopie pie
+Pop tart
+Toaster strudel
+Twinkie
+Brown windsor soup
+Funnel cake
+Stone soup
+Fried oreo
+Turtle soup
+Mock turtle soup
+Elephant ear	beaver tail
+Snert
+Beignet
+Waterzooi
+Carbonnade
+Pişmaniye	saray helvası (variant)	13
+Unadon		6
+Cocido	cozido	10
+Chelow kabab	čelow kabāb|chelo kabab|chelo kebab
+Çoban salatası	Çoban salata|çoban salad	13
+Charoset	charoses|charoseth|haroses|haroset|haroseth
+Buddha's delight	lo han jai|lo hon jai|Luóhàn zhāi	4
+Ema datshi
+Asam pedas	asam padeh	15
+Zuccotto		2
+Babka
+Chocolate liquor	cocoa liquor|cocoa mass|cocoa paste
+Bananas Foster		1
+Chanakhi
+Shoti
+Kulen
+Fruit soup
+Daifuku
+Shaved ice	snow cone
+Celery soup
+Asparagus soup
+Bubble tea	boba
+Cauliflower soup
+Egg waffle
+Beer soup
+Bread soup
+Cup-a-soup
+Castella
+Campbell's soup
+Primordial soup
+Hodgepodge
+Mulligan stew
+Pottage
+Gruel
+Panzerotti	panzerotto|Panzerotti PAT	2
+Buccellato	Piccillato|Buccellato PAT	2
+Monkey brains
+Crostini	crostino	2
+Oblea	galletas suizas|oblaten|oblatne|wafer cookie	2,5,9,10
+Agnolotti	Agnelot|agnolotto	2,8
+Lohikeitto
+Tavukgöğsü	tavuk göğsü	13
+Piperade	Piperrada
+Toum	salsat toum|sauce toum|toumya
+Hallaca	hallacas|hallaquita|hallaquitas|hayaca|hayacas
+Reuben sandwich		1
+Agliata		2
+Knish	knishes
+Lazanki
+Cherry pie
+Miguelitos		10
+Pecel		15
+Pagpag
+Mustamakkara	black sausage
+Peanut stew	peanut sauce|domoda|maafe|mafe|domodah|groundnut stew|maffe|tigadegena|tigadeguena
+Cream of chicken
+Maamoul
+Chocolate fondue
+Chocolate fountain
+Chocolate covered strawberry	chocolate strawberries
+Candy apple	toffee apple|caramel apple
+Peanut brittle	brittle
+Nougat
+Marzipan
+Rock candy
+Chocolate salami	Salame turco PAT	2,17
+Crab cake	crab cakes|crabcake	1
+Bakmi	bamii	15
+Oxtail	cow's tail
+Borani
+Lokša	lokše|loksha|lokshe|patenta|přesňák|šumpál
+Avial		7
+Gudeg		15
+Nasi kuning	nasi kunyit	15
+Forshmak	vorschmack
+Lobster Thermidor		8
+Karnıyarık		13
+Zosui		6
+Nagasari		15
+Papeda		15
+Pinnekjøtt
+Cuajada
+Cobbler		1
+Kerak telor		15
+Zhingyalov hats	jingalov hats|zhengyalov hac|Jengyal bread
+Struffoli		2
+Klepon	Buah melaka|Kalalapon|Kuih pancit|Ondeh-ondeh|Onde-onde	15
+Gnetum africanum	afang|eru|okazi|wild spinach
+Licorice
+Cotton cake
+Dulce de leche
+Arroz con leche
+Alfajor
+Brigadeiro
+Sopapilla
+Opera cake
+Financier
+Ile flottante	floating island
+Croquembouche
+Taralli	Taralli PAT	2
+Sfenj
+Tuna pot
+Champon	chanpon	6
+Noon chai	gulabi chai|Sheer chai
+Tzimmes	tsimmes
+Frikandel	Dutch Dawg|Freakandel
+Çörek		13
+Lula kebab
+Pepernoot
+Liverwurst	liver sausage|leberwurst
+Bakpia	hopia	4,15
+Gỏi cuốn	Bánh tráng cuốn|Nem cuốn|salad roll|summer roll|Vietnamese Spring Roll	18
+Lampredotto		2
+Polbo á feira
+Gâteau Basque
+Sea cucumbers as food	sea cucumber flesh|sea cucumber meat|holothurian as food|sea cucumber as food
+Serundeng		15
+Şekerpare
+Ipoh white coffee
+Curd rice		7
+Mimosa salad
+Beondegi		11
+Orbit
+Ovos moles	ovos moles de Aveiro	17
+Ketoprak	ketoprak (dish)|ketoprakJakarta	15
+Chapli kebab
+Khorovats
+Stuffed squash	Kousa Mahshi|Punjene tikvice|stuffed zucchinis	13
+Tahchin	Tah Chin|tahcin
+Tuna fish sandwich	tuna sandwich	1
+Beggar's chicken	baked stuffed chicken|Hangzhou simmer chicken|jiaohua ji|rich and noble chicken|yellow mud simmer chicken
+Kupati
+Paris-brest
+Religieuse
+Canele
+Galette des rois	king cake
+Palmier
+Parfait
+Semifreddo
+Zeppole
+Sfogliatella
+Pandoro
+Amaretti
+Ladyfinger
+Pizzelle
+Scaccia	Scacciata|Scacciata PAT	2
+Ndolé
+Klenät	fattigmann|kleina|klejner
+Hwajeon	flower cake|화전	11
+Rumford's Soup	economy soup|Rumfordsuppe
+Kkakdugi	diced radish kimchi
+Bolinhos de bacalhau	pasteis de Bacalhau
+Fricasse
+Shebakia	chebakia|Griouech|Griwesh
+Svið
+Jugging
+Garbure		8
+Palm nut soup	banga|abenkwan|Amiedi|banga soup|izuwo ibiedi|ofe akwu|oghwo amiedi	16
+Lomo saltado
+Otak-otak	Origin from Muar	15
+Angels on horseback
+Chocolate pizza	Chocolate pizza (dish)	1
+Afghan salad
+Serabi	Chwee kueh	15
+Boondi	Bonde	7
+Pistachio ice cream
+Kuli-kuli	Kluklu|Peanuts bars	16
+Stuffed tomatoes	stuffed tomato
+Crudités		8
+Custard tart	flans pâtissier	8
+Nisholda	Nishallo|Nishaldo
+Chipolata	cocktail sausage
+Sachertorte
+Linzer torte
+Kaiserschmarrn
+Germknodel
+Dobos torte
+Kurtoskalacs	chimney cake
+Medovik	honey cake
+Pastila
+Stroopwafel
+Poffertjes
+Speculoos	biscoff
+Princess cake
+Kladdkaka
+Semla
+Cardamom bun
+Kringle
+Gianduiotto	Giandujotto PAT	2
+Almond paste	Pasta reale|Pasta di mandorle PAT	2,13
+Garlic soup
+Peixinhos da horta
+Bamba
+Güllaç		13
+Blåbärssoppa	bilberry soup|blueberry soup
+Onsen tamago		6
+Arnavut ciğeri	Albanian liver	13
+Papas arrugadas	Canarian wrinkly potatoes	10
+Ham and eggs	eggs and ham|eggs with ham|ham with eggs
+Stracciatella		2
+Matoke	Amatooke|Ebitooke|Ekitooke|Ekitookye|Igitoki|Matooke
+Pan bagnat		8
+Fried bread
+Seafood pizza		2
+Pasta con le sarde		2
+Liver and onions
+Acıbadem kurabiyesi	bitter almond cookie	13
+Pani câ meusa	bread with spleen	2
+Pempek		15
+Bazin	bazeen
+Perkedel	manis	15
+Afang soup	Spinach And Okazi Leaves (Afang)|Afang	16
+Milanesa
+Namul		11
+Dakos		12
+Batik cake	Arretjescake|Hedgehog slice|Kek Batik|Arretje Nof|Arretjes|Kalter Hund
+Mishti doi	sweet curd
+Hubba Bubba
+Pithivier		8
+Bozbash	abgoosht-e sabzi|bozbaş
+Bika ambon		15
+Kurnik
+Obwarzanek krakowski
+Mojo
+Lao Gan Ma	laoganma|老干妈
+Salsa criolla
+Lamington
+Anzac biscuit
+Fairy bread
+Butter tart
+Knickerbocker glory
+Arctic roll
+Jaffa cake
+Rocky road
+Millionaire's shortbread	caramel slice
+Rock cake
+Simnel cake
+Bannoffee
+Treacle sponge
+Syllabub
+Basque cheesecake	San Sebastian|burnt Basque cheesecake|Basque-style cheesecake	10
+Sujebi	hand-pulled dough soup|Suiton|ttŭdŏ-guk	11
+Coto makassar	coto Mangkasara	15
+Cheese on toast		3
+Okinawa soba		6
+Macaroni salad
+Fideuà		10
+Small sausage in large sausage
+Tarta de Santiago		10
+Kilishi	beef jerky|Nigerian beef jerky	16
+Leberknödel		9
+Salisbury steak		1
+Hash
+Mastava	Mastaba|Mastawa
+Piyaz		13
+Thoran	Poriyal|upperi
+Fricandeau	girello
+Usban	osban
+Cacciatore	cacciatora	2
+Panta bhat
+Qingtuan		4
+Grünkohlessen	Långkål
+Kibinai
+Maror
+Yangnyeom chicken	Yangnyeom chikin
+Completo
+Zagorski štrukli	Zagorski Štruklji
+Urap		15
+Bubur kacang hijau		15
+Honeycomb toffee	cinder toffee|honeycomb candy|sponge toffee
+Matzah brei	matzah brie|matzo brei|matzoh brei
+Murukku		7
+Mazamorra	masamorra	10
+Ants climbing a tree	ants climbing a hill|ants climbing a log|ants creeping up a tree|ants on the tree|mayishangshu
+Cocada	Cocadas
+McRib
+Castagnaccio		2
+Hünkârbeğendi		13
+Matar paneer	muttar paneer|Mattar paneer	7
+Café liégeois		8
+Barbajuan
+Bap		11
+Bombe glacée	ボンベグラッセ	8
+Kolak		15
+Momiji manjū		6
+Japanese milk bread	Milk bread|Hokkaido milk bread|Shokupan	6
+Bubur cha cha		15
+Pithali	Milani|Mənda (|Milli Bhaat
+Pasta al pomodoro	Neapolitan spaghetti|spaghetti alla napoletana|tomato pasta	2
+Beer can chicken
+Bordelaise sauce	Sauce bordelaise
+Posset
+Junket
+Summer pudding
+Queen of puddings
+Semolina pudding
+Tapioca pudding
+Vanilla pudding
+Butterscotch pudding
+Poached pear
+Baked apple
+Cherries jubilee
+Peach melba
+Dirt cake	dirt pudding
+Icebox cake
+Dump cake
+Mug cake
+Skillet cookie	pizookie|cookie cake
+Edible cookie dough	cookie dough
+Cookie sandwich	ice cream sandwich
+Choc ice
+Pignolata	Pignolata di Messina PAT	2
+Frutta martorana	Frutti di Martorana PAT	2
+Yaksik	yakbap	11
+Rijstevlaai
+Spinach soup
+Gachas		10
+Salteña	Argentina
+Bir pletok		15
+Wajik	Wajit|ꦮꦗꦶꦏ|kue wajik	15
+Soto padang		15
+Qurutob
+Sushi pizza
+Mrouzia
+Kashk bademjan	kashk-e bademjan|kashk-o bademjan|Kashk e badamjan
+Tinutuan	tinutuan porridge|bubur tinutuan	15
+Zarda		7
+Nasi dagang	Dagang rice
+Seffa
+Sautéed reindeer
+Snail caviar	escargot caviar|escargot pearls|pearls of Aphrodite|snail egg|snail eggs|white caviar
+Gujeolpan
+Tàⁿ-á-mī	Dan-zai noodles|Ta-a mi|Tan-tsai noodles|Tann-a noodles|Tōo-sió-gue̍h Ta-a noodles|Tu-hsiao-yue Tan-tsai noodles|daami|Ta-a noodles
+French tacos	tacos|Lyonese tacos|Lyonnese tacos|tacos lyonnais	5,8
+Seblak		15
+Sayur asem		15
+Sholezard
+Bakwan	bakwan sayur|bala bala|ote ote	15
+Kruidnoten
+Marraqueta
+Flaki	Flaczki
+Neapolitan wafer
+Tartelette	tartlet	8
+Basler Läckerli	Basler Läggerli|Basler Leckerli|Läggerli
+Polkagris
+Monte Cristo sandwich		1
+Gatsby
+Fried eggplant	fried aubergine
+White Rabbit	White Rabbit Creamy Candy
+Quindim
+Basundi		7
+Panella	panelle	2
+Snow skin mooncake	crystal mooncake|ice skin mooncake|snowy mooncake	4
+Pastafrola
+Veal Orloff	French-style meat|Veal Orlov|Veal Prince Orloff|Veal Prince Orlov	8
+Roti buaya		15
+Roti john
+Pölsa
+Suprême sauce
+Soft serve	mcflurry|blizzard
+Ice cream float	root beer float
+Dippin' dots
+Dessert pizza
+Puppy chow	muddy buddies
+Monkey bread
+Devil's food cake
+Marble cake
+Coconut cake
+Upside-down cake	pineapple upside-down cake
+Vanilla cake
+Funfetti cake	confetti cake
+Hummingbird cake
+Lane cake
+Gateau
+Torte
+Petit four
+Matcha cake
+Crepe cake
+New york cheesecake
+Chocolate cheesecake
+Kūčiukai	slizhyki
+Gethuk	ꦒꦼꦛꦸꦏ|Getuk	15
+Zalabiyeh
+Pfeffernüsse
+Mixed pickle	mixed pickles
+Arem-arem		15
+Älplermagronen
+Backhendl
+Papa a la huancaína	Papa a la Hancaina
+Nauryz kozhe	March soup|Nauryz koje|Nooruz kozhe
+Cold Soup	cold sweet soup
+Tahu sumedang		15
+Hujiao bing	bánh tiêu	4
+Mulgikapsad
+Mesclun		8
+Chakery	bodé|thiacry|Thiakry
+Soparnik
+Brem		15
+Macun	macun şekeri	13
+Rice and curry	curry rice|rice curry
+American fried rice	khao phat amerikan	14
+Makhan Bada	Badusha|balushahi	7
+Gazelle ankles	kaab el-ghzal
+Oncom		15
+Lupis	Kuih lopes	15
+Saksang	Sangsang	15
+Bossam		11
+Lemper		15
+Ayam Taliwang		15
+Hingel	Khinkal
+Tempoyak		15
+Ekmek kadayıfı		13
+Bülbül yuvası	bülbülyuvası	13
+Tripes à la mode de Caen		8
+Belgian waffle
+Shirin polo
+Pasta alla gricia	spaghetti alla gricia	2
+Chashushuli
+Buddha bowl
+Stigghiola		2
+Akhni
+Praline		8
+Medivnyk
+Kue cucur	Cucur|Cucur cake	14,15
+Bread pakora
+Yayla çorbası	yayla soup|yoğurt çorbası	13
+Kaeng pa	forest curry|jungle curry|Gaeng pa	14
+Kotlet schabowy	schabowy
+Chraime
+Şambali	Şam tatlısı
+Lakerda		13
+Vínarterta	Randalín
+Kesra	kessra|Khobz el f'tir
+Pescado frito	pescaíto frito
+Dagwood sandwich	Dagwood	1
+Manchurian	gobi manchurian
+Bacon Explosion		1
+Apfelküchle		9
+Placenta cake
+Botillo
+Sauce Robert
+Yogurt
+Chocolate coin
+Easter egg	chocolate egg
+Candy cane
+Hard candy
+Jelly bean
+Fruit roll-up
+Caramel popcorn
+Fruit pastille
+Suji ka halwa	Shira|Mohan Bhog|Sheera|Sooji halwa|Suji halwa
+Paya	siri paya
+Porkkanalaatikko
+Achu	Achu (soup)|Yellow soup
+Cilok	Cilok Goreng	15
+Mohr im Hemd
+Sarmale
+Doria		6
+Rød pølse	pølse
+Balado		15
+Hamonado		19
+Balti	bāltī gosht|Birmingham balti
+Luther Burger	donut burger|Luther Burgers	1
+Red beans and rice		1
+Moros y Cristianos		10
+Shkmeruli	Chkmeruli
+Siomay		15
+Sütlü Nuriye	Nuriye dessert	13
+Bauernfrühstück		9
+Tetrazzini		1
+Esqueixada		10
+Kebapche
+Kemal Pasha dessert	Kemalpaşa dessert	13
+Omo tuo	rice ball|ɛmo tuo
+Tramezzino		2
+Malakoff
+Koba
+Kyaraben	charaben	6
+Yellow rice
+Salt potatoes	boiled potatoes	1,9
+Pantxineta
+Romazava
+Gulyásleves	goulash soup
+Ekuru	White Moi Moi|white Moinmoin	16
+Christmas carp		9
+Karedok		15
+Lawar		15
+Macaroni casserole
+Bsisa	Bssisa
+Tongseng		15
+Ayam kecap	Ayam masak kicap	15
+Sinangag	garlic rice|garlic fried rice	19
+Eru	Eru (soup)|Eru (food)
+Halal snack pack	HSP
+Dame blanche	coupe Dänemark	8
+Merci
+Kopanisti	Kopanisti mykonou	12
+Buttermilk koldskål
+Griot
+Mongolian beef
+Dambou	dambu jollofff|dambu	16
+Cassatella di sant'Agata	cassatedda di sant'Àgata|minnuzzi 'i sant'Àjita	2
+Fig cake	morgado de higo|pa de figues|pamfígol|pampolfígol|pan de higo|panfigo|panfígol|queijo de figo|queso de higo
+Isi ewu	spicy goat head	16
+Pitepalt
+Mućkalica
+Bolo do caco		17
+Taguella
+Cioccolato di Modica	Chocolate of Modica|cioccolata modicana|Modica Chocolate|Cioccolato di Modica PGI	2
+Xuixo		10
+Sirop de Liège	Liege syrup
+Haupia
+Chapagetti
+Zelten		2
+Drunken shrimp		4
+Zürcher Geschnetzeltes
+Dendeng		15
+Nasi ulam		15
+Babaocai	Happosai|Happousai|Palbochae	4
+Hawawshi	hawwaoshi
+Pilaki
+Pesarattu	Pulla|Chilla|Poodla|cheeldo|pesara attu|pesara dosa
+KFC Original Recipe
+Ayva tatlısı	quince dessert	13
+Bregenwurst
+Tucupi
+Seada	Sebada	2
+Coppia ferrarese	Coppia Ferrarese PGI	2
+Cuccìa	Cuccìa PAT	2
+Tom yum kung	Tom yam kung|Tom yum goong	14
+Israeli salad
+Berner Platte
+Halawet el jibn
+Kongbap		11
+Zatiruha
+Orama	oromo
+Krechek	Krecek	15
+Stoemp		8
+Balkenbrij
+Chikwangue	chikwanga|kikwanga|kwanga
+Mie ayam	mi ayam	15
+Duck à l'orange		8
+Tsvikli	Ćwikła
+Nasi kucing	Sega kucing	15
+Orzotto		2
+Pasta mollicata		2
+Instant rice
+Koko	Hausa koko
+Klappertaart		15
+Xarém	Xerém	17
+Fugazza
+Neera	palm nectar	15
+Bean pie	Muslim bean pie	1
+Ewa aganyin	Ewa agoyin	16
+Undhiyu		7
+Scotch broth
+Nasi lengko	rice lengko	15
+Mie kangkung	kale noodles	15
+Tteok-galbi		11
+Dadar gulung	kue dadar gulung	15
+Tapioca chips	cassava chips	15
+Nyama choma
+Rasstegai
+Aushak	ashak
+Thepla		7
+Székelykáposzta	cabbage stew a la Székely
+Tyrkisk peber
+Pinza		2
+Bopis		19
+Bollito misto		2
+Koose	bean cake
+Pan de jamón
+Clamato		5
+Nasi bakar		15
+Filipino spaghetti		19
+Pantua
+Trident	Trident gum
+Stir-fried water spinach
+Kuru fasulye	Turkish dry beans	13
+Baba
+Sopa de mondongo
+Fruit-tella	Fruittella
+Dulce de batata	doce de batata doce
+Sheki halva	Sheki pakhlava|Shaki baklava|Shaki halva|Shaki pakhlava|Sheki baklava
+Erissery
+Moorkop
+Mongolian barbecue	Mongolian Barbeque
+Buridda		2
+Casado
+Buntil		15
+Bánh tét		18
+Mee rebus	Mi Jawa|Mi kuah|Mi rebus|boiled noodles	15
+Taro dumpling		4
+Pyzy
+Chicken à la King		1
+Shemai
+Huli-huli chicken	Huli-huli sauce|Huli-huli
+Erős Pista	Strong Steve
+Satsebeli
+Manchow soup		7
+Abula		16
+Vori vori	bori-bori|vorí vorí de pollo
+Lacón	Lacon Gallego	10
+Goxua
+Hochzeitssuppe		9
+Sukuma wiki	Sukuma Wiiki
+Caldo galego	бульон по-галисийски|кальдо гальего	10
+Isterband
+Mish-mash
+Kue talam		15
+Macaroni soup		2
+Lotek	makanan tradisional	15
+Karpas
+Sindhi biryani
+Dibi
+Bubur ketan hitam		15
+Tekwan		15
+Espetada		17
+Mie kocok	shaken noodle|Mi Kocok	15
+Shkedei marak
+Schäufele
+Schwenker
+Pasta with strawberries	strawberry spaghetti|strawberry pasta
+Pork tail	pig's tail
+Arròs a banda
+Oeufs en meurette	œufs en meurette
+Rempeyek		15
+Muffuletta		1
+Pekasam		15
+Patriotic soup		4
+Shrimp curry	prawn curry
+Rummaniyeh	rummaniyya|رمّانية|rummaneyye	13
+Dal bati	Dal baati
+Nasi kebuli		15
+Achma
+Sate lilit		15
+Pindang		15
+Sate kambing	goat satay|lamb satay	15
+Hochepot
+Se'i		15
+Mie celor		15
+Mimosa Sugar Balls	Nakul dana|Prasad dana|Tarasari|mimosa sugar ball
+Arsik		15
+Ham and egg bun
+Sfințișori	mladenci|mucenici|mucenici moldovenești
+Tomato chutney	Tometor chatney
+Num banhchok	Cambodian rice noodles|Khmer noodles|nom pachok|nom panchok|noum bahnchok|num banh chok|num pachok|num panchok
+Boodog
+Kanji		7
+Soft Khichuri
+Tuwon shinkafa	Rice pudding	16
+Quesada pasiega		10
+Wasawasa	hygienic
+Matapa
+French dip	Au Jus Sandwich|Roast Beef Au Jus,|French dip sandwich	1
+Street food of Thailand
+Mosbolletjies
+Pigs in a blanket
+Pancotto		2
+Mantecada	mantecadas de Astorga	10
+Bici bici	Bici bici dessert	13
+Kichadi		7
+Minchee	Min chi|Minchi	4
+Kesäkeitto	Summer soup
+Akki rotti		7
+Giouvetsi	Youvetsi	12
+Karah Parshad	Krah parsad
+Tebirkes	Københavnerbirkes|Thebirkes
+Joulutorttu	christmas tart
+Mango float	crema de mangga|mango graham float|mango icebox cake|mango refrigerator cake|mango royale	19
+Skippy
+Galbi-jjim		11
+Pepes		15
+Cağ kebabı	Bîco	13
+Rengginang		15
+Robatayaki		6
+Garden salad	salad|vegetable salad|green leaf salad|green salad
+Gui
+Julekake
+Nazook	Nazuk|Nazouk
+Sate padang	Padang satay	15
+Bourek
+Hopje
+Chocolate-covered fruit
+Talkhan
+Mathura peda		7
+Pane di Altamura	Pane di Altamura PDO	2
+Casabe	casabe de yuca|cassava bread|cazabe
+Ciambella	ring-shaped cake|Boslan|Zambëla|Ciorchiedo|Ciambella PAT	2
+Intxaursaltsa
+Dirty rice	Rice dressing
+Abunuabunu	Abubunabunu
+Shakarap	Shakarop
+Eggplant salads and appetizers	eggplant salad
+Crozets de Savoie		8
+Agnolini	agnolini Mantovani|agnulì|agnulìn	2
+Caragols a la llauna
+Poon choi		4
+Polonaise sauce	Polonaise
+Qalayet bandora	galayet bandora
+Soki
+Chwee kueh	chúi-kóe|shuiˊ banˊ|súi- pán|suiˋ banˋ|zui2 guê 2
+Bocconotto	boconotto	2
+Potjevleesch		8
+Kuluban		15
+Hrechanyky	Grechanyky
+Tahu campur		15
+Strapatsada	kagianas	12
+Ramazan pidesi	Ramadan pide	13
+Strapačky
+Cholera
+Lychee pork		4
+Helzel	false kishke|gefilte helzel|heldzl|helzele
+Shahan ful	Fūl|Shahanful
+Shark chutney
+Spanakorizo		12
+Cotriade		8
+Kue putri salju	Putri salju cake	15
+Kalamay		19
+Bubur pedas	bubur sambas|spicy porridge	15
+Sulu köfte		13
+Watermelon steak
+Æbleflæsk
+Chả cá Lã Vọng	chả cá	18
+Gepuk	empal gepuk	15
+Vangibath	Vangi bath|Vangi Bhat	7
+Baba de camelo		17
+Jingjiang rousi	jīngjiàngròusī|sauteed shredded pork in sweet bean sauce|Jing jiang rou si
+Papo-de-anjo		17
+'Ota 'ika	coconut fish
+Kateh
+Negimaki		1,6
+Msoki
+BK Chicken Fries	Chicken fries
+Babute	Babate
+Balila	Balila (chakula)
+Nasi minyak		15
+Tahricht	Ahriche
+Berkoukes	aish|berkukesh
+Chongqing hot pot	mala hot pot	4
+Gaisburger Marsch		9
+Danbing	egg pancake|rolle egg crêpe
+Boeber
+Nokul		13
+Taktouka
+Babi kecap		15
+Xá Lợi Pagoda raids
+Edikang ikong	Edikaikong soup|Edikang ikong soup	16
+Angus burger
+Rakott krumpli
+Ekwang	Ekpang Nkwukwo	16
+Abacha	African salad	16
+Zozulia
+Iekei ramen
+Chingri malai curry	Chingrir malaikari|Prawn Malai|prawn malai curry
+10 won bread	10 Yen Bread
+Albap	roe bibimbap|roe rice	11
+Stuffat tal-Fenek
+Hoe-deopbap	raw fish bibimbap	11
+Mie bakso	Bakso Mee|Mee Bakso|Mi bakso|Indonesian Meatball noodle soup|Meatball noodles	15
+Bolu kukus		15
+Maritozzo		2
+Knife-cut noodles	Dao xiao mian|Daoxiao mian	4
+Klondike bar
+Jaynagarer Moa	Moa|Moya|Jaynagarer Moya|Joynagarer Moa|Joynagarer Moya	7
+Kabab torsh
+Burgo		15
+Chicken fillet roll	chicken roll
+Military chocolate
+Bondiola sandwich
+Bombay sandwich
+Blue moon
+Raw chocolate
+Konro	Konro Soup|Sup Konro	15
+Mi krop	mee crob|mee grob|mee krob|meecrob|meegrob|meekrob	14
+Mombar
+Sol over Gudhjem
+Montreal-style smoked meat	smoked meat|Montreal smoked meat|Montreal-style pastrami
+Café gourmand
+Sosis Bandari	Port sausage
+Kuivaliha
+Neccio		2
+Pavê
+Luzhu huoshao		4
+Bienmesabe
+Sultsina
+Dosirac	Dosirac (paldo)|Paldo Dosirac
+Bogobe jwa lerotse	slap-pap
+Pyeonsu
+Pootharekulu	paper sweet	7
+Chausson aux pommes		8
+Betutu		15
+Corn fritter		15
+Crab Louie	Crab Louis Salad|King of Salads	1
+Cốm		18
+Delele
+Draw soup		16
+Chili shrimp
+Empal gentong		15
+Fried plantain	dodo|kelewele|kɔkɔɔ a y'akye
+Garlic fingers	garlic cheese fingers|garlies
+Gigantes plaki	Gigandes plaki
+Githeri
+Ossenworst	Amsterdam ossenworst
+Devils on horseback		3
+Kue leker	Leker Cake	15
+Amiwo	Am I Wooton
+Gajak	gachak	7
+Merveilleux
+Fio Fio
+Egbo		16
+Roti sai mai	Ayutthaya's cotton candy|roti-wrapped candy floss	14
+Bua loi	Khanom bua loi
+Nasi bogana	bogana|sega bogana|sego bogana	15
+Nasi tim		15
+Ogi	Koko|Pap|Eko|akamu	16
+Shanghai fried noodles		4
+Kue semprong	uih sepit	15
+Drisheen
+Jagdwurst
+Sauce bercy	bercy
+Guasacaca	Wasakaka
+Tamale pie		1
+White Christmas
+Ofe Achara		16
+Watercress soup
+Piracaldo
+Seven-layer salad		1
+Cenil	Cêthil|ꦕꦼꦤꦶꦭ꧀	15
+Spundekäs		9
+Stuffed dates
+Möpkenbrot		9
+Gnocchi alla romana		2
+Nasi gandul		15
+Rica-rica	rica	15
+Žganci
+Cream tubes	torpedo dessert	13
+Eel soup
+Crocchè		8
+Chaku	Chaku (Nepalese cuisine)|Chaku (Newari cuisine)
+Nasi jamblang	Rice Jamblang	15
+Snow White salad
+Es kelapa muda	es degan	15
+Pârjoale	Moldavian Pârjoale|pârjoală
+Şöbiyet		13
+Cherry kebab
+Pelau
+Tunde ke kabab	Tunday kabab	7
+Gilda
+Kue rangi		15
+Sodd
+Kuai
+Arroz caldoso	Caldoso
+Parrozzo	pan rozzo	2
+Koe'sister
+Chitranna		7
+Mianwo		4
+Pig head	pork head
+Ravitoto
+Orange cuttlefish	orange squid
+Sukalki
+Sapo tahu		15
+Injo-gogi-bap	injogogibap
+Bacalhau à Zé do Pipo	Bacalhau à la Zé do Pipo	17
+Blindhuhn	Westfälisches Blindhuhn
+Mfarakeh	mofarakah|mufarakā|mufaraqah
+Dhansak		7
+Dagobert	club|smos|smoske
+Mondeghili		2
+Botok	bothok	15
+Ishlykly
+Kue ape		15
+Roti gambang		15
+Kue pukis	pukis	15
+Lobster Newberg		1
+Kue gapit		15
+Muzhuzhi
+Bhindi fry	Bharwan bhindi|Okra fry|Bhendi fry
+Kue satu		15
+Stuffed mushrooms
+Dan wake	bean dumpling|Danwake|Ɗan wake	16
+Gizdodo	gizzard and dodo	16
+Dumle
+Saure Zipfel	Blaue Zipfel	9
+Åland pancake
+Hergma	harqma|hregma|ifenza|kerʻine|loubia bil kerʻine
+Vepřo knedlo zelo
+Mustacciuoli		2
+Chaogan		4
+Tjvjik
+Sushi burrito	sushirrito	1
+Picada
+Morioka jajamen	Jajamen	6
+Makchang	makchang-gui	11
+Silog		19
+Eel noodles	siān-hî ì-mī
+Nasi liwet		15
+Pudim Molotov	Molotof	17
+Abbamele		2
+Baci di dama		2
+Brutti ma buoni	Bruttiboni|Mandorlati di San Clemente|Brutti e buoni	2
+Arayes	arrayes
+Mihidana
+Banana cream pie
+Festival	festivals|Jamaican festival|Jamaican festivals
+Chiclets	Adams Chiclets
+Mahdjouba	Mhadjeb|mahjouba
+Olive bread	olivenbrot	2
+Khoresh karafs	Celery stew
+Kasha varnishkes
+Kemplang		15
+Maghaz	Magaj|Магаз	7
+Tabouna bread
+Tootsie Roll
+Andes chocolate mints	Andes|Andes Candies|Andes Bar|Andes Mints
+Eclipse
+Guajolota		5
+Hallulla
+Kelane	Kalana|Kelaneh
+Bustrengo		2
+Ryžový nákyp	Rice pudding cake
+Kuksi	Kuksu	11
+Custard bun		4
+Giurgiulena		2
+Pelamushi
+Cream stew		6
+Kalio		15
+Honey toast		6
+Nièr beurre	black butter
+Barazek	barazeq|برازق
+Bacalao al ajoarriero		10
+Koktal	Koktal (dish)
+Celery Victor		1
+Dahi baigana		7
+Loobia polo
+Taco pizza		5
+Takjil
+Sunga pitha	Chungapura Pitha|Chunga Pitha
+Tfaya
+Ukwa	Bread fruit	16
+Pundi		7
+Catànies		10
+Huevos rotos	Huevos estrellados
+Phirni	firni|Phirin	7
+Ayam pansuh
+Mumbar dolması	stuffed intestines|bumbar|keebah
+Aloo tama	Alu tama
+Olive all'ascolana	olive ascolane ripiene	2
+Eka soup	Beniseed soup
+Pawpaw soup		16
+Dobrada
+Maluns
+Tibok-tibok	tibuktíbuk
+U' pastizz 'rtunnar	U' pastizz rtunnar PAT	2
+'Mpanatigghi		2
+Cimpa		15
+Bánh bèo	water fern cake	18
+Choila	Chhoyela|Chhwela
+Baked ziti		2
+Bombay potato
+Ciccioli		2
+Es goyobod		15
+Es buah		15
+Ahle Wurst	Aahle Worscht
+Eight treasure rice	bā bǎo fàn|Babaofan	4
+Cahuamanta	caguamanta	5
+Olluquito
+Kwacoco
+Suea rong hai	crying tiger|crying tiger beef	14
+Sogan-dolma	stuffed onions	13
+Ayam goreng kalasan		15
+Pane coi santi	pan co' santi|pan coi santi|pan dei santi	2
+Romeu e Julieta	Romeu and Julieta
+Sagu
+Venetian sauce
+Tigelada		17
+Wolgwa-chae		11
+Konowata		6
+Binte biluhuta		15
+Mie gomak	Mi Gomak	15
+Düğün çorbası	Turkish wedding soup|Wedding soup	13
+Keumamah		15
+Twist
+Zhizhig-galnash	cirdingis
+Kue bingka	Bingka|Bingka Cake	15
+Timphan		15
+Kolkata biryani
+Chicken chasseur	Poulet chasseur|Poulet à la chasseur|Pollo alla cacciatora	8
+Tocană
+Lamprais
+Vincisgrassi		2
+Virado	Virado à Paulista
+Saffranspannkaka	Gotland pancake|Gotlandspannkaka|saffron pancake
+Hornazo		10
+Eiernockerl
+Sekba		15
+Yin yang fried rice		4
+Suspiro de limeña
+Sugolo		2
+Bánh đậu xanh	mung bean cake	18
+Battered sausage	sausage in batter	3
+Chhena jalebi
+Putu piring	Kueh tutu
+Chajá
+T'anta wawa	Guagua de pan
+McArabia	McKebab|McOriental|McTurco
+Nasi katok
+Bouyiourdi	bougiourdi	12
+Scouse		3
+Bogurar doi	Bograr Doi|Curd of Bogra
+White boiled shrimp		4
+Julienne
+Sarpuria
+Pastel de feijão	queijadas de feijão	17
+Khoresht mast
+Aletria		17
+Daab chingri	Dab chingri
+Shahi jilapi	Dhakaiya Shahi Jilapi
+Itak gurgur		15
+Krupuk kulit	Rambak|Jangek|Camilan khas minang|Skin Crackers|Karupuak jangek	15
+Madumongso	Nasi Manih	15
+Tutug oncom	tutug oncom rice|Nasi Oncom
+Tumact me tulez
+Banga rice	Palm oil rice	16
+Ofe Oha	Oha soup	16
+Ofe Owerri	Ofé Owere	16
+Adalu	beans and corn porridge	16
+Nilaga		19
+Agidi	eko	16
+Galician bread	IGP Pan Gallego|Pan galego|PGI Галицький хліб|Пан гальєго	10
+Fërgesë
+Catatos
+Gâteau magique
+Farl
+Ping on bun		4
+Shorshe ilish	sorshe ilish|sorse ilish
+Jolada rotti	Jawari Roti|Jonna rotte|Jowar roti	7
+Köttsoppa
+Peanut pie		1
+Mie lethek	Mie letheg	15
+Slavski kolač
+Cotoletta alla bolognese		2
+Layali lubnan
+Crocetta di Caltanissetta	Crocetta of Caltanissetta	2
+Boulfaf
+Humba		19
+Chè trôi nước		18
+Paçanga böreği	paçanga	13
+Mafrum	Mafroom|Mafroum
+Paelya		10,19
+Black raspberry ice cream
+Big League Chew
+Otong soup		16
+Kadu bouranee
+Bazooka	Bazooka bubble gum|Bazooka chewing gum|Bazooka chicle
+Kazunoko
+Brussels waffle	Brusselse wafel|gaufre de Bruxelles
+Tajine lham-lahlou	lham lahlou|tajine lahlou
+Hokey pokey
+Airwaves	Cool Air|Airwaves gum
+Street food in South Korea
+Soldaditos de Pavía		10
+Chestnut pie
+Flake		3
+Patatas a lo pobre
+Revuelto Gramajo
+Ros bratel
+Baccalà mantecato		2
+White cake
+Barbecue spaghetti
+Poqui poqui		19
+Nasi goreng jawa
+Ansungtangmyun
+Kikomando
+Khao mu daeng		14
+Pallubasa		15
+Bougna
+Chtitha
+Bulz
+Run down	rondón|Rondong
+Ambula	Ambul|Ambulo
+Asaro		16
+Tagine malsouka	tajine malsouqa
+Mücver		13
+Pholourie		7
+Heotjesatbap	heotjesabap	11
+Svele
+Nasi lemuni	lemuni rice
+Schlachteplatte
+Pizza Rossini	Rossini Pizza
+Pininyahang manok		19
+Tajine mtewem	Mtewem
+Tarte al d'jote
+Crescentina modenese	Tigella	2
+Polpettone di melanzane		2
+Es doger		15
+Sardenaira	piscialandrea|pissadella|pissalandrea|pizza all'Andrea|pizzalandrea	2
+Mhancha	المغربية
+Kerala beef fry	Beef Ularthiyathu	7
+Sou		4
+Oudnin el kadhi
+Cuchifritos
+Ciauscolo	ciabuscolo|ciavuscolo|Ciauscolo PGI
+Diot
+Extrawurst
+Pasta 'ncasciata	pasta 'ncaciata
+Ofe Ujuju
+Mote de queso	Empanada
+B.C. roll	British Columbia roll
+Bánh phu thê	Phu Thê Cake	18
+Natas do Céu		17
+Cactus fries	nopalitos fritos
+Maboké
+Philippine asado		19
+Stuffed cookie
+Raviole du Dauphiné		8
+Ossa di morto	Bone of the dead (buiscuits)|Dead man's bones (cookie)|Ossa i mortu|Ossa di morto PAT	2
+Kak'ik	kaq-ik|kaq'ik
+Ming'oko
+Owo soup	owo|ofe owo|ogh|oghwevwri|oghwo|oghwo evwri|oghwo ofigbo|oghwoevwri|ogwofibo	16
+Atama soup	Banga soup	16
+Bisciola	pan di fich|panettone Valtellinese|Bisciola PAT	2
+Bacalhau com natas	Cod with cream|Cod with double cream	17
+Catfish stew		1
+Corn crab soup		4
+Cơm hến
+Pataniscas	Pataniscas de bacalhau	17
+Sweet shells	Gavvalu	7
+Jif
+Gulgula		7
+McPlant
+Ciğer kebabı	ciğer kebap	13
+Zeroa
+Wedding cabbage
+Carcamusas	carcamusa	10
+P'tcha
+Tang bu shuai	Tong bat lat|Tong but lut	4
+Skirlie
+Guoba cuisine	Gabacai	4
+French onion dip		1
+Caldume		2
+Osmanthus cake	Osmanthus jelly	4
+Swikee		15
+Dali ni horbo		15
+Torta 900	cake 900|torta Novecento	2
+Wappameshi
+Ulmyeon		11
+Meuseukat		15
+Adrem	food from|tholpit|tolpit	15
+Kagoshima ramen		6
+Galette-saucisse		8
+Piada dei morti		2
+Baodu	Bao du	4
+Milkfish congee
+Tjälknöl	tjælaknul|tjälknul
+Äggakaka	Äggakaga
+Maocai		4
+Empanadilla		19
+Sili ice cream		19
+Sorrowful Rice	char siu egg rice
+Baked pork chop rice
+Beyran soup	beyran	13
+Bayrisch Kraut		9
+Bamiyeh
+Cupeta		2
+Prawn Rougaille
+'Nzuddi		2
+Kafbikh
+Fruit Gushers	gushers
+Okoho		16
+Butifarra	jamón del país sandwich
+Gambas con gabardina
+Udang balado	sambal shrimp	15
+Persimmon pudding		1
+Chhenabara
+Karides güveç
+Mamuang kuan		14
+Unnakai	Kaayada|Unnakkaay	7
+Crab curry
+Fatias de Tomar		17
+Miodek turecki	Turkish honey
+Khao jee pâté	Lao bánh mì|Laotian bánh mì
+Sarbhaja	Sorbhaja
+Sitabhog	Burdwaner Sitabhog
+Dengke mas naniura	Dengke Naniura	15
+Kapurung		15
+Nasi tempong		15
+Sambal tuktuk	Tuktuk sauce	15
+Paomo		4
+Pihlaja
+Chhilka roti	Chhilka pitha|Chilka roti	7
+Jalangkote		15
+Sop saudara		15
+Medfouna	Rissani|Berber pizza|desert pizza
+Paofan
+Mie caluk	Caluk noodles	15
+Kömbe		13
+Sate klatak	Klatak Satay	15
+Torcetti		2
+Dwaeji-gukbap	pork and rice soup
+Kimay
+Panhas		9
+Mie Bangladesh		15
+Isombe
+Chocolate salo
+Pichi-pichi	pitsi-pitsi	19
+İzmir Bomb Kurabiye	İzmir bombası|praline stuffed cookies|Izmir bomb	13
+Tootsie Pop	Tootsie Pops
+Bar-le-duc jelly		8
+Charleston Chew
+Jenkki
+Kudos	Kudos bar|Kudos granola
+Ladob
+Boil up
+Mamba
+Goto		19
+Pâte à bombe
+Ukazi soup	Okazi soup	16
+Filet américain	américain préparé|préparé
+Akhuni
+Apple bread
+Teochew porridge
+Dal puri	Dal poori|Dalpuri	7
+Phu Quoc fish sauce
+Kongen af Danmark
+Tablet
+Imelletty perunalaatikko	sweetened potato casserole
+Youmian
+Winterfresh
+Bubblicious
+Pfefferpotthast		9
+Trida
+Chueo-tang	loach soup	11
+Smarties	Rockets
+Tuwon masara	Tuwo|Tuwo masara (corn meal)	16
+Ofe Nsala	White soup|Nsala soup	16
+Tirit
+Horalky
+Tatar böreği		13
+Serviettenknödel	serviettenkloß|serviettenklöße	9
+Goshtaab	Goshtaba|Goshtabe|Gushtab	7
+Pom
+Trippa alla romana		2
+Pasteli	παστέλι
+Samyang Ramen	Samyang 1963
+Parmo
+Erachichor
+Almond pressed duck	Mandarin pressed duck|Pressed duck
+Babbouche
+Nasi paprik	Nasi pad prik
+Petit salé
+Jello shot	Gelatin shot|Jell-O shot|Jelly shot
+Bourekas
+Farsu magru
+Peanuts and Coke	farmer's Coke
+Pon ye gyi
+Selat solo		15
+Ifumi	I fu mie	15
+Pundut Nasi		15
+Geplak		15
+Roti bolen		15
+Ie bu peudah		15
+Dezhou braised chicken
+Snail pepper soup
+Desperation pie		1
+Apio
+Kanika		7
+Mangalorean chicken sukka	Kori Sukka	7
+Tarua
+Lechon manok		19
+Zeeuws spek
+Katemak		15
+Koki
+Llapingacho
+Makkaraperunat
+Weckewerk
+Rat-on-a-stick
+Saka saka	Ravitoto
+Pane fratau	pane frattau	2
+Shab deg	Shab daig|Shabdeg	7
+Tlačenka
+Chorizo de Pamplona
+Pink Sauce
+Chaudfroid sauce	chaud-froid sauce
+Dek Ngor	Ddek Ngoo|Dek agira apena|Dek Ngor Lapena
+Kasundi	Kashondi|Kashundi
+Cameline sauce	galandine sauce|galantine sauce|sauce cameline
+Editan		16
+Toasted ravioli	fried ravioli|T-rav
+Pecora alla callara	pecora alla cottora	2
+Ila Alasepo	ila asepo	16
+Marghi special	Margi cuisine|Margi special	16
+Meghli
+Mutabbaq samak
+Chả rươi	sandworm omelette
+Chocolate crinkle
+Sườn nướng		18
+Meso 'z tiblice
+Oodkac	odkac|muqmad
+Gelo di melone	Gelo di melone PAT	2
+Ohaw	rur	6
+Pitina		2
+Dinengdeng
+Doodhpak		7
+Tolkusha
+McVeggie
+Snack Wrap
+Patoleo	Patoli	7
+Khanom thuai		14
+Vigorón
+Samay baji
+Keshi yena
+Pastelón
+Kondowole
+Coburger Bratwurst
+Shrimp creole		1
+Crab jujube		4
+Pan meino		2
+Rellenitos de plátano
+Biscuit cake
+Biscotti di San Martino	San Martino (cookie)|biscuits of Saint Martin	2
+Jam tart		3
+Talabaw	talapaw
+Vaho
+Bensone		2
+Phá lấu
+Gombovtsi
+Braaibroodjie	braai bread|Braaibroodjies
+Čokolešnik
+Cơm bình dân
+Dazhu gansi
+Zereshk polo	Barberry Rice and Saffron Chicken|Zereshk polow
+Shuizhu		4
+Kondreh	Kondreh (food)
+Jaffna crab curry	Kakuluwo curry
+Shulyky
+Jipang	bipang|gipang	15
+Grilled cold noodles	Barbecue cold noodles
+Champús
+Edinburgh rock	Edinburgh Castle rock
+Alajú		10
+Hapanlohko
+Krembanan
+Tihlo
+Babarsa
+Nabadwip-er lal doi	Nabadwip’s Red Curd
+Shirokuma		6
+Kawareʻ
+Ledikeni	Lady Kenny
+Getuk goreng		15
+Ombusombus	Ombus ombus	15
+Lampet	lappet	15
+Manuk napinadar		15
+Tameletjie
+Tortita negra		10
+Sinasir	Pancake|Rice Pancakes	16
+Babelutte
+Ifisashi
+Sevillian bollo	Bollo|Bollo sevillano	10
+Barrel chicken	Earthenware chicken|Kiln-roasted chicken|Tongzi chicken|Wongzi chicken|àng-á chicken|àng-á-ke|tháng-á chicken|tháng-á-kue
+Soetpatats
+Laoyou rice noodles	Laoyoufen
+Saskatoon berry pie
+Mandryky	Mandryka|Mandrykas
+Igado		19
+Alu Potala Rasa		7
+Upplandskubb
+Organic chocolate
+Mallung
+Rava idli	Sooji idli|Suji idli	7
+Khanom tan		14
+Kampot pepper crab
+Pastasciutta antifascista	Anti-fascist pasta	2
+Hagebuttenmark	Rose hip jam|rosehip jam
+Pain suisse
+Rollò		2
+Bazirou
+Riz à l'impératrice		8
+Qarta
+Marianne
+Fraise Tagada		8
+Funchoza	Funchoza salad
+Mataz	haluš|psyhaluje
+Nugatti
+Pata tim	patatim	19
+Nik-L-Nip
+Peruvian pollada
+Happy pizza	Happy pizza (food)
+Big Red		1
+Edo black soup	omoebe	16
+Kekefia		16
+Yam pepper soup
+Bubble Yum
+Pate acha	gote|pete acha|tere	16
+Mignon
+Stride	Stride gum
+Yin Yang fish
+Espada com banana
+Sinanglay		19
+Broeder
+Texas Tommy
+Nero
+Payday	Payday bar|Payday candy bar
+Caramello Koala
+Tatranky
+Lekkerbekje
+Lontong dekem		15
+Lemon ice cream
+Rogel	Rogel cake
+Cansi	Kansi	19
+Mebos
+Hảo Hảo
+Ayam kodok		15
+Potato kugel
+Whistle Pops	melody pops
+Sport szelet	Sport slice
+Kiampong	kiampung	19
+Krautshäuptchen	Krautshäubchen
+Bai ye		4
+Conejo en salmorejo		10
+Cacasse à cul nu		8
+Chartreuse		8
+Tourtière du Lac-Saint-Jean
+Goose as food
+Chungmu-gimbap
+Luwombo	Empombo|Luwombos|Mpombo|Oluwombo|Ugandan Luwombo
+Vieta	Vieta (dish)
+Ikokore		16
+Loaded fries
+Arook
+Kola kanda
+Baba-sharpanyna
+Kadayif noodles
+Machh bhaja
+Poduthol
+Rajas con crema		5
+Patranque
+Pieds paquets		8
+Cheese straw
+Pain à la grecque
+Hrous	horus|hrouss
+Sangrecita
+Zucchine alla scapece		2
+Iris	Iris (pastry)	2
+Lumpia semarang		15
+Rougaille	rougail	8
+Kaikouxiao	Kai kou xiao|Zhimazao	4
+Ikinari Dango	ikinaridango	6
+Nyanya
+Panackelty	panaculty
+Androlla
+Hungarian sausages	Kolbász
+Waldviertler
+Scorcolga	scordolea
+Tagalia
+Firinda	Madakwa|Mashed beans sauce
+Myma
+Pleah sach ko	plea sach ko|pleah saiko|plear sach koh
+Sanquette	sanganhèta
+Nocciolini di Chivasso		2
+Boulaghmane	dgig lmegli
+Zeytoon parvardeh
+Sang amb ceba
+Palate cleanser
+Swiss steak
+Quaking pudding
+Achira
+Sinalau	Sinalau bakas|Sinalau manuk|Sinalau payau|Sinalau sada|Sinalau sapi|Sinalau vogok|Sinalau wogok
+Neobiani		11
+Riste	Rista	7
+Kolot		13
+Clemole
+Lou fo tong	Cantonese slow-cooked soup	4
+Fricot
+Bánh cáy		18
+Kaalilaatikko	cabbage casserole
+Charleston red rice	red rice|Savannah red rice
+Chocolate marquise		8
+Cơm nắm
+Erkuai
+Dole Whip	Dole Soft Serve|Pineapple whip
+Bacalhau à Narcisa	Bacalhau à Narcisa (dish)|Bacalhau à la Narcisa|Bacalhau à Braga|Bacalhau à Minhota	17
+Ashoka Halwa		7
+Stuffed mallow		13
+Ukodo		16
+Cockentrice
+Chimole	relleno negro
+Usi		16
+Spaghetti taco
+Souvla
+Shakriyeh
+Dragon's Breath
+Romeritos
+Khanom babin
+Trileçe
+Marquesita
+Tipatipa		15
+Kiamoy		19
+Obe ata		16
+Wu geng chang wang
+Roust	Rost
+Cassatella di Agira		2
+Sate taichan	taichan satay	15
+Shoyumame		6
+Prażonki
+Mao xue wang		4
+Spaghetti alla carrettiera
+Nesselrode pudding	pouding Nesselrode
+Bagara khana
+Ulaniv-style potatoes
+Guastedda dolce nissena		2
+Clam pie	Clam pie (dish)
+Mefun		6
+Beaver stew
+Dutchie
+Brown shrimp as food	brown shrimp flesh|brown shrimp meat
+Pistiddu		2
+Gorohlianyky
+Broodje gezond
+Cadbury Eclairs
+Cadbury Roses
+Carne de chango
+Cottage pudding		1
+Enormous Omelet Sandwich
+Imperial ruso
+Kidyo	Kulkuls	7
+Smint
+Tuotuorou
+Ume suishō	Umesuishō	6
+Portrait of Louis XVI	Louis XVI, King of France and Navarre
+Pohulpohul		15
+Rujak soto		15
+Trancam
+Sno-ball		1
+Gilgeori toast	Korean street toast
+Vihreät kuulat	Vihreitä kuulia
+Kajiki Manjū
+Usukawa Manju		6
+Yaroa
+Telera
+Salt bread	Shio pan
+Water pie
+Tarte à l'badrée		8
+Supersize
+Daetong-bap
+Bolus	baulus
+Mollete de Antequera	Mollete of Antequera	10
+Pastel azteca
+Bánh bột chiên	bột chiên
+Relleno negro	Chilmole
+Balparmak tatlısı
+Putok		19
+Wonder Bread		1
+Nerikuri	Karaimo-mochi|Nettabo|Nettakuri
+Craquelin
+Stuffed turnips
+Poorman's Meal
+Ovelgönne bread roll
+Ofe akwụ	Ofe rice	16
+Alivongvong	Alifongfong|Alibongbong
+Raviola di ricotta di Caltanissetta	raviola di ricotta nissena|raviola di ricotta of Caltanissetta	2
+Holy Spina		2
+Scraps
+Torta delle rose		2
+Chighitma
+Costrada from Pontedeume	Costrada
+Strela candy
+Sweethearts
+Dots
+Sisu
+Sixlets
+Maque choux
+Mexican pizza		5
+Midget Gems
+Salukara		19
+Hilachas
+Moche	motsi|músi|mutsi	19
+Pustakari	postikan
+Kissuto rombo
+Zajiangmian
+Bubble Tape
+Beef kway teow
+Miyar zogale		16
+Gurasa		16
+Beemans gum	Beemans
+Kinalas		19
+Ruisleipä
+Sindhi pulao
+Subric
+Freedent
+NY Dosas
+Kandu kukulhu
+Reese's Take 5	Take 5
+Uncle Joe's Mint Balls
+Quiaude
+Doghramaj	doğramac|ovduq|ovduq-doğramac
+Dentyne
+Dubble Bubble
+Bánh tráng nướng	Bánh đa nướng
+Tehane
+Mr. Tom
+Black Jack
+Sirabij
+Indori poha		7
+Xidoufen
+Spice Burger
+Goat meat pepper soup	Pepper soup	16
+Takabb Anti-Cough Pill
+Clear toy candy
+Airheads
+Apteekin Salmiakki
+Bottle Caps
+Cayeye
+Enfrijoladas		5
+Pantteri
+Kağıt kebabı	kağıt kebap	13
+Jiggs dinner
+Torcik Wedlowski
+Kanjika
+Napoleon sweets
+Batata kbab
+Sugar Daddy
+Chèvre chaud	warm goat cheese salad	8
+Zabala
+Ayam panggang		15
+Burmese fried rice	fried rice with boiled peas
+Cassia flower bud salad	mezali phu thoke
+Okchun-dang	okchundang|color marble candy|okchun|saek kusŭl sathang	11
+Omar
+Pizzarello	Pizzarello (food)|Pizzaridd	2
+Top Ramen
+Bakakak hayam		15
+Aakkoset
+Pagit-pagit		15
+Pares		19
+Totché	toetche|toitché
+Pudingový koláč
+Judías de El Barco de Ávila		10
+Pkaila
+Párek v rohlíku	sausage in roll|Czech-style hot dog
+Natinombur	Dengke Natinombur	15
+Edo traditional food	Bini cuisine
+Chicken breast steak with peach
+Bannu pulao
+Almond chicken
+Jiaoquan		4
+Tom som		14
+Traditional rice of Sri Lanka
+Bibikkan
+Changwang noodles	Chang-Wang noodles
+Aligue fried rice
+Chha kh'nhei
+Macaroni schotel	makaroni schotel	15
+Cinavu	abai|abay|avay|cinabu|cinabuane|inavu|inavuy|qavai|binariyaw
+Kue putu mayang		15
+Shagorana	Sodori khana|Sodori thala
+Kashiwameshi		6
+Peruvian ceviche
+Tan ngang	Tan Angangba|Tal Angangba
+Ajmokac	Ajmokac (dish)|Ajmokac (food)
+Porcupine meatballs
+Texas smoked brisket	Smoked brisket
+Walleye sandwich		1
+Ossetra	asetra|ossetra caviar
+Kkanpunggi
+Fouée	fouace
+Sha cha beef
+Coniglio alla sanremese		2
+Kore mochi		6
+Et	籺(hé)	4
+Kahi
+Serinakaker
+Bagharj
+Belgium sausage	Saucisson d’Ardenne
+Bullens pilsnerkorv
+Češnjovka	Češnovka
+Fläskkorv	pork sausage
+Chorizo de Bilbao
+Lokerse paardenworst
+Prahok ktis	prahok k'tih|prahok katih|prahok kteih|prahok ktiss
+Frank's RedHot	Frank's Red Hot
+Siu haau sauce
+Maryland crab soup
+Chupe andino
+Mute	Mute (soup)
+Lemon bar	Lemon square
+Bulan dan mek
+Kesaria Peda
+Apple crumble
+Aboukir
+Encharcada
+Thin Mints
+Dre-si
+Givré
+Limber
+Cherry Garcia
+Vacherin glacé	frozen vacherin
+Mergpijpje
+Prague cake	Pražský koláč
+Vinegar pie
+Poi
+Zlevanka	Zlijevka
+Xis
+Argentine cake	Argentine cake of Dolores|Dolores cake
+D'Elidas
+Cream Box
+Blueberry pancake
+Pão Alentejano	Alentejo bread|Alentejano bread
+Herculaneum loaf
+Pone
+Nutribun	Nutri-bun|Nutriban

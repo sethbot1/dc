@@ -1,0 +1,158 @@
+Ham
+Cheese
+Turkey
+Lettuce
+Tomato
+Mayo	mayonnaise
+Peanut butter
+Jelly	jam
+Bacon
+Chicken
+Mustard
+Tuna
+Egg
+Onion
+Pickles
+Salami
+Butter
+Roast beef
+Cucumber
+Avocado
+Bologna	baloney
+Ketchup
+Steak
+Pastrami
+Egg salad
+Beef
+Peppers
+Spinach
+Sprouts
+Hummus
+Olives
+Pepperoni
+Corned beef
+Sauerkraut
+Meatballs
+Pulled pork
+Sausage
+Banana
+Nutella
+Chips	crisps
+Fish fingers	fish sticks
+Salmon
+Cream cheese
+Prosciutto
+Mozzarella
+Provolone
+Swiss cheese
+Cheddar
+Brie
+American cheese
+Pesto
+Basil
+Honey
+Marmalade
+Marmite
+Vegemite
+Coleslaw
+Hot sauce
+Bbq sauce
+Ranch
+Oil
+Vinegar
+Jalapenos
+Banana peppers
+Mushrooms
+Arugula
+Cranberry sauce
+Stuffing
+Gravy
+Pork belly
+Pork
+Lamb
+Falafel
+Tofu
+Tempeh
+Crab
+Shrimp
+Lobster
+Oysters
+Sardines
+Anchovies
+Catfish
+Liverwurst
+Spam
+Tongue
+Head cheese
+Mortadella
+Capicola
+Nduja
+Chorizo
+Tzatziki
+Feta
+Halloumi
+Paneer
+Gouda
+Blue cheese
+Havarti
+Muenster
+Pimento cheese
+Horseradish
+Russian dressing
+Thousand island
+Remoulade
+Aioli
+Sriracha
+Chutney
+Piccalilli
+Branston pickle
+Relish
+Giardiniera
+Pickled carrots
+Daikon
+Cilantro
+Kimchi
+Watercress
+Radish
+Beetroot	beet
+Carrot
+Apple
+Pear
+Fig
+Sun-dried tomatoes
+Eggplant
+Zucchini
+Potato
+French fries	chips
+Hash brown
+Black pudding
+Haggis
+Marshmallow fluff	fluff
+Sugar
+Hundreds and thousands	sprinkles
+Ice cream
+Chocolate
+Whipped cream
+Strawberries
+Cinnamon
+Sloppy joe
+Ground beef
+Hot dog
+Goat cheese
+Ricotta
+Truffle
+Foie gras
+Pate
+Duck
+Schnitzel
+Kebab
+Spaghetti
+Baked beans
+Coronation chicken
+Jackfruit
+Portobello
+Alfalfa
+Capers
+Dill
+Egg mayonnaise
+Cress

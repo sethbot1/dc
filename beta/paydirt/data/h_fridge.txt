@@ -1,0 +1,163 @@
+Milk
+Eggs
+Cheese
+Butter
+Ketchup
+Juice	orange juice
+Water
+Yogurt
+Leftovers
+Soda	coke|fizzy drink
+Lettuce
+Ham
+Mayonnaise	mayo
+Mustard
+Meat
+Bacon
+Chicken
+Apples
+Carrots
+Tomatoes
+Jam	jelly
+Pickles
+Salad
+Cream
+Sour cream
+Cream cheese
+Hot sauce
+Salad dressing	ranch
+Wine
+Strawberries
+Grapes
+Cucumber
+Onion
+Celery
+Peppers
+Lemon
+Lime
+Broccoli
+Spinach
+Mushrooms
+Deli meat	lunch meat
+Turkey
+Salami
+Hot dogs
+Sausages
+Ground beef	mince
+Steak
+Fish
+Shrimp	prawns
+Salmon
+Tofu
+Hummus
+Salsa
+Guacamole
+Olives
+Maple syrup
+Soy sauce
+Bbq sauce
+Worcestershire sauce
+Horseradish
+Relish
+Tartar sauce
+Sriracha
+Pesto
+Parmesan
+Mozzarella
+Feta
+Cottage cheese
+Margarine
+Buttermilk
+Almond milk
+Oat milk
+Soy milk
+Iced tea
+Lemonade
+Energy drink
+Champagne
+Coffee creamer
+Iced coffee
+Tortillas
+Bread
+Cake
+Pudding
+Jello
+Pie
+Pizza
+Chinese food
+Soup
+Rice
+Pasta
+Pasta sauce
+Blueberries
+Raspberries
+Oranges
+Melon	watermelon
+Kiwi
+Avocado
+Corn
+Cabbage
+Cauliflower
+Kale
+Zucchini
+Eggplant
+Asparagus
+Green beans
+Radish
+Beets
+Ginger
+Garlic
+Herbs	parsley
+Cilantro
+Scallions
+Brussels sprouts
+Sauerkraut
+Kimchi
+Miso
+Capers
+Anchovies
+Fish sauce
+Oyster sauce
+Hoisin sauce
+Tahini
+Wasabi
+Curry paste
+Tomato paste
+Chutney
+Cranberry sauce
+Applesauce
+Baby food
+Breast milk
+Baby formula
+Insulin
+Medicine
+Eye drops
+Nail polish
+Batteries
+Film	camera film
+Face mask
+Baking soda
+Yeast
+Sourdough starter
+Cookie dough
+Egg whites
+Liverwurst
+Pate
+Caviar
+Oysters
+Crab
+Lobster
+Lard
+Duck fat
+Stock	broth
+Kombucha
+Kefir
+Vermouth
+Tonic water
+String cheese
+Lunchables
+Ice pack
+Shelf
+Light
+Crisper drawer
+Mould	mold

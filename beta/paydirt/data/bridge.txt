@@ -1,0 +1,2831 @@
+Golden Gate Bridge	Golden Gate|The bridge that couldn't be built	1
+Brooklyn Bridge	East River Bridge|New York and Brooklyn Bridge|Brooklyn	1
+Tower Bridge	Tower	1,2
+London Bridge	London	1,2
+Millau Viaduct		3
+Øresund Bridge	Øresundsbron|Øresund	12,22
+Akashi Kaikyo Bridge	Pearl Bridge|Akashi Kaikyo	11
+Crimean Bridge	Crimea Bridge|Kerch Bridge|Krymsky Bridge|Kerch Strait Bridge|Crimean	7,13
+Sydney Harbour Bridge	Sydney Harbour
+Charles Bridge	Karlův most|Charles
+Stari Most	Old Bridge|Mostar bridge|Mostar Köprüsü	19
+Pont du Gard		3
+Bosphorus Bridge	Bosporus Bridge|Bogazici Bridge|First Bosphorus Bridge|15 Temmuz Şehitler Köprüsü|Bosphorus	6
+Aqueduct of Segovia	Old Town of Segovia and its Aqueduct	8
+Forth Bridge	Forth Rail Bridge|Forth	2
+Verrazzano–Narrows Bridge	Verrazano Bridge|Verrazano-Narrows Bridge|Verrazzano Bridge|Verrazzano-Narrows Bridge|Verrazzano–Narrows	1
+Rialto Bridge	Ponte di Rialto|Rialto	4
+Vasco da Gama Bridge	Vasco da Gama	20
+Mehmed Paša Sokolović Bridge	Sokollu Mehmed Paşa Köprüsü|Mehmed Paša Sokolović	19
+Ponte Vecchio	Vecchio Bridge	4
+George Washington Bridge	GWB|Geo Washington Bridge|GW Bridge|George Washington	1
+Bridge of Sighs		4
+Great Belt Bridge	Storebælts Bridge|Storebæltsforbindelsen|Great Belt Fixed Link|Great Belt	22
+Danyang–Kunshan Grand Bridge	Danyang–Kunshan Grand	5
+Westminster Bridge	Westminster	2
+Yavuz Sultan Selim Bridge	Third Bosphorus Bridge|Yavuz Sultan Selim	6
+Millennium Bridge, London	Millennium Bridge	2
+Hong Kong–Zhuhai–Macau Bridge	Gǎngzhū'ào Dàqiáo|HKZMB|Hong Kong-Macau bridge|Hong Kong-Macau tunnel|Hong Kong-Zhuhai Bridge|Hong Kong-Zhuhai-Macao Bridge|Hong Kong-Zhuhai-Macau bridge|Hong Kong–Zhuhai–Macao Bridge|HZMB	5
+Vizcaya Bridge	Portugalete Suspension Bridge|Vizcaya	8
+1915 Çanakkale Bridge	Çanakkale 1915 Bridge|Çanakkale Suspension Bridge|Dardanelles Bridge|1915 Çanakkale	6
+Széchenyi Chain Bridge	Chan Bridge|Lanchid|Szechenyi Chan Bridge|Szechenyi lanchid|Széchenyi Chain	10
+Pont Alexandre III		3
+Manhattan Bridge	Manhattan	1
+Pont Neuf		3
+Fatih Sultan Mehmet Bridge	Second Bosphorus Bridge|Fatih Sultan Mehmet	6
+Rio–Antirrio Bridge	Charilaos Trikoupis bridge|Rion-Antirrion bridge|Rio-Antirrio bridge|Rio–Antirrio
+King Fahd Causeway
+Pontcysyllte Aqueduct	Pontcysyllte Aqueduct and Canal	2
+Waterloo Bridge	Waterloo	2
+Russky Bridge	Russky	7
+Ponte Morandi	Morandi Bridge|Viadotto Polcevera|Polcevera Viaduct	4
+Galata Bridge	Galata Köprüsü|Galata	6
+Menai Suspension Bridge	Menai Suspension	2
+Pont Saint-Bénézet	Avignon Bridge	3
+Lake Pontchartrain Causeway	chaussée du lac Pontchartrain|The Causeway	1
+Ponte Sant'Angelo		4
+Ponte Milvio	Ponte Molle|Milvian Bridge	4
+Pont de Normandie		3
+Bridge of the Americas	Puente de las Américas|Thatcher Ferry Bridge	1
+Trajan's Bridge	Bridge of Apollodorus over the Danube|Trajan's	15,23
+Most SNP	Nový most|New Bridge|Bridge of the Slovak National Uprising|Most Slovenskeho narodneho povstania
+Francis Scott Key Bridge	Francis Scott Key	1
+Pont des Arts		3
+Danube Bridge	Friendship Bridge|Danube	23
+Alcántara Bridge	Alcántara	8
+Williamsburg Bridge	Williamsburg	1
+Hangzhou Bay Bridge	Hangzhou Bay	5
+Humber Bridge	Humber	2
+Liberty Bridge	Freedom Bridge|Liberty Bridge (Budapest)|Szabadság Bridge|Liberty	10
+25 de Abril Bridge	Salazar bridge|Ponte 25 de Abril|25 de Abril	20
+Qingdao Jiaozhou Bay Bridge	Jiaozhou Bay Bridge|Qingdao Haiwan Bridge|Qingdao Jiaozhou Bay	5
+Si-o-se-pol	Allah-Verdi Khan Bridge|Allahverdi Khan Bridge|Si O Se Pol Bridge	21
+Öland bridge	Olandsbron	12
+New Europe Bridge	Calafat–Vidin Bridge|Vidin–Calafat Bridge|New Europe	23
+Magdeburg Water Bridge	Magdeburg Canal Bridge|Magdeburg Water	9
+The Iron Bridge	The Iron	2,8
+Southwark Bridge	Southwark	2
+Kapellbrücke	Kapellbrucke, Chapel Bridge|Kappelbrücke|Chapel Bridge	24
+Dom Luís I Bridge	Dom Luis Bridge|Dom Luís Bridge, Porto|Luiz I Bridge|Ponte Dom Luis I|Luis I bridge|Dom Luís I	20
+Queensboro Bridge	59th St Bridge|59th Street Bridge|Ed Koch Bridge|Ed Koch Queensboro Bridge|Queensboro	1
+Confederation Bridge	Pont de la Confédération|Pont de la Konföderation|Confederation	14
+Tsing Ma Bridge	Tsing Ma	5
+Lambeth Bridge	Lambeth	2
+First Thai–Lao Friendship Bridge	First Thai–Lao Friendship	16
+Albert Bridge, London	Albert Bridge	2
+Blackfriars Bridge	Blackfriars	2
+Latin Bridge	Latinska bridge|Princip's Bridge|Latin	19
+Donghai Bridge	Donghai	5
+Rio–Niterói Bridge	Rio–Niterói	25
+Gamla bron		12
+Vauxhall Bridge	Regent Bridge|Vauxhall	2
+Pont de l'Alma		3
+Glienicke Bridge	Glienicke	9
+Mária Valéria Bridge	Mária Valéria	10
+Pelješac Bridge	Pelješac
+Huajiang Canyon Bridge	Huajiang Grand Canyon Bridge|Huajiang Canyon	5
+Britannia Bridge	Britannia Tubular Bridge|Britannia	2
+Rainbow Bridge	Rainbow	1,11,14
+Pons Aemilius		4
+Elisabeth Bridge	Erzsébet Bridge|Elisabeth	10
+Tacoma Narrows Bridge	Tacoma Narrows Bridge (2007)|Tacoma Narrows	1
+Stone Bridge	Kamen Most|Fatih Sultan Mehmet Köprüsü|Stone Bridge in Skopje|Stone	6,7,9,21
+Severn Bridge	Severn	2
+Ponte dell'Accademia		4
+Chelsea Bridge	Chelsea	2
+Howrah Bridge	New Howrah Bridge|Rabindra Setu|Howrah	18
+Quebec Bridge	Pont de Québec|Quebec	14
+Marco Polo Bridge	Lugou Bridge|Marco Polo	5
+Mackinac Bridge	Big Mac|Mighty Mac|Mackinac	1
+Landwasser Viaduct	Landwasserviadukt	24
+Paton Bridge	Paton	13
+Palace Bridge	Palace	7
+Erasmusbrug	Erasmus Bridge
+Oberbaum Bridge	Oberbaumbrücke|Oberbaum	9
+Margaret Bridge	Margit Bridge|Margit híd|Margaret	10
+Pont de Bir-Hakeim	pont de Passy	3
+Bang Na Expressway	Burapha Withi Expressway	16
+Reichsbrücke
+Forth Road Bridge	Forth Road	2
+Hungerford Bridge and Golden Jubilee Bridges	Charing Cross Railway Bridge	2
+Hohenzollern Bridge	Hohenzollernbrücke|Hohenzollern	9
+Clifton Suspension Bridge	Clifton Suspension	2
+Megyeri Bridge	Megyeri híd|Megyeri	10
+Zhangjiajie Glass Bridge	Longtan Valley Glass Suspension Bridge|Zhangjiajie Grand Canyon Glass Bridge|Zhangjiajie Glass	5
+Ponte della Libertà	Venice Railroad Bridge|Venice Railway Viaduct	4
+Pont Mirabeau		3
+I-35W Mississippi River bridge	35W Bridge|I-35W Bridge|Interstate 35W Bridge	1
+Roman bridge of Córdoba	Puente romano	8
+Little Belt Bridge	Little Belt	22
+Suramadu Bridge	Suramadu
+Pont d'Iéna		3
+Khaju Bridge	Khaju	21
+Duge Bridge	Beipanjiang Bridge|Duge	5
+Sino-Korean Friendship Bridge	China North Korea border crossing #2195|Sino-Korean Friendship	5
+Helix Bridge	Helix
+Friendship Bridge	Friendship	3,7,9,25
+Kazungula Bridge	Kazungula
+Osman Gazi Bridge	İzmit Bay Bridge|Osmangazi Bridge|Osman Gazi	6
+Eshima Ohashi Bridge	Eshima Bridge|Eshima Ohashi	11
+Pons Fabricius	Fabricius Bridge|Fabricius pons|Iudaeorum pons|Ponte dei Quattro Capi|Ponte Fabricio|Ponte Quattre Capi	4
+Roman Bridge	Roman bridge (Trier)|Roman	3,9
+Ponte Pietra		4
+Chenab Rail Bridge	Chenab Bridge|Chenab Rail	18
+Europa Bridge	Europabrücke|Europa
+Samuel Beckett Bridge	Samuel Beckett
+Band-e Kaisar		21
+Dragon Bridge	Zmajev most|Dragon	5
+Triple Bridge	Triple
+Hammersmith Bridge	Hammersmith	2
+Pont de la Concorde		3,14
+Garabit viaduct		3
+Pulteney Bridge	Pulteney	2
+Golden Bridge	Cầu Vàng|Da Nang Golden Bridge|Golden	18
+Maria Pia Bridge	Ponte de D. Maria Pia|Maria Pia	20
+Ponte della Costituzione		4
+Afghanistan–Uzbekistan Friendship Bridge	Afghanistan–Uzbekistan Friendship
+Ambassador Bridge	Ambassador	1,14
+Kyiv Metro Bridge	Kyiv Metro	13
+Gateshead Millennium Bridge	Blinking Eye Bridge|Winking Eye Bridge|Gateshead Millennium	2
+Pamban Bridge	Indira Gandhi Road Bridge|Pamban	18
+Bridge of Peace	Always Bridge
+Ada Bridge	Ada	15
+Pons Cestius		4
+Krk Bridge	Krk
+Khudafarin Bridges	Khoda Afarin Bridges|Khodaafarin Bridges|Khudaferin Bridges	21
+Göltzsch Viaduct		9
+Chords Bridge	Bridge of Strings|Jerusalem Bridge of Strings|Jerusalem Light Rail Bridg|Jerusalem Chords Bridge|Chords
+Atatürk Bridge	Atatürk	6
+Baluarte Bridge	Baluarte
+Suez Canal Bridge	Egyptian-Japanese Friendship Bridge|Mubarak Peace Bridge|Shohada 25 January Bridge|Suez Canal
+Octávio Frias de Oliveira Bridge	Octávio Frias de Oliveira	25
+Penang Bridge	Penang
+Petőfi Bridge	Petőfi	10
+Petit Pont	Petit-Pont-Cardinal-Lustiger	3
+Pons Sublicius	Ponte Sublicio	4
+Mesi Bridge	Mes Köprüsü|Mes Bridge|Mesi
+Alamillo Bridge	El Alamillo Bridge and Viaduct|El Alamillo bridge|Alamillo	8
+Johor–Singapore Causeway	Johor-Singapore Causeway
+Kyrkbron, Umeå	Kyrkbron	12
+Three Countries Bridge	Three Countries	3,9
+Puente de la Mujer
+Árpád Bridge	Árpád	10
+Centennial Bridge, Panama
+Sidu River Bridge	Sidu River	5
+Ponte Sisto		4
+Pont Saint-Michel		3
+Tatara Bridge	Tatara	11
+Pont au Change		3
+Rákóczi Bridge	Rákóczi híd|Rákóczi	10
+Arkadiko Bridge	Kazarma Mycenaean Bridge|Arkadiko
+Cable ferry	punt|chain ferry|floating bridge|swing ferry
+Magere Brug	Bridge 242|Skinny bridge
+Allenby Bridge	Jordan West Bank border crossing #1488|Allenby border crossing|King Hussein Bridge|Al-Karameh Bridge|Allenby
+Antonivka Road Bridge	Antonivskyi Bridge|Antonovskiy Bridge|Antonivka Road	13
+Red Bridge	Red	7,13
+Tromsø Bridge	Tromsø	17
+Svinesund Bridge	Svinesundsbron|Svinesundsbrua|Svinesund	12,17
+Juscelino Kubitschek bridge		25
+Tay Bridge	Tay Rail Bridge|Tay	2
+Battersea Bridge	Chelsea Bridge|Battersea	2
+Krymsky Bridge	Crimean Bridge|Krymsky	7
+Puente Nuevo	Ronda's new bridge	8
+Runyang Yangtze River Bridge	Runyang Bridge Complex|Runyang Yangtze River Highway Project|Runyang Yangtze River	5
+Brusio spiral viaduct		24
+Pont d'Austerlitz		3
+Anichkov Bridge	Anichkov	7
+Monnow Bridge	Monnow Bridge and Gateway|Monnow Bridge Gate, Monmouth|Monnow	2
+Pegasus Bridge	Pegasus	3
+Hell Gate Bridge	New York Connecting Railroad Bridge|The East River Arch Bridge|Hell Gate	1
+Victory Bridge, Yerevan	Haghtanak bridge
+Chengyang Bridge	Fengyu Bridge|Yongji Bridge|Chengyang Wind and Rain Bridge|Chengyangfengyu Bridge|Panlong Bridge|Yongji Bridge of Chengyang|Chengyang Yongji Bridge|Chengyang	5
+Glenfinnan Viaduct		2
+Pont au Double		3
+Zhivopisny Bridge	Zhivopisny	7
+Hardanger Bridge	Hardanger	17
+Sutong Yangtze River Bridge	Sutong Bridge|Sutong Yangtze River	5
+Cần Thơ Bridge	Cần Thơ
+Millennium Bridge	Millennium	7
+Waldschlösschen Bridge	Waldschlösschen	9
+Pont Notre-Dame		3
+Kintai Bridge	Kintai-kyō|Kintaikyō Bridge|Kintai	11
+Bolshoy Obukhovsky Bridge	Great Obukhovo Bridge|Bolshoy Obukhovsky	7
+Pont Royal	pont des Tuileries|pont National	3
+Pont des Invalides		3
+Pont Saint-Louis		3
+Skopje Aqueduct
+Victoria Falls Bridge	Victoria Falls
+Dyavolski most	Devil's Bridge
+Korea–Russia Friendship Bridge	Korea Russia Friendship Bridge|Korea–Russia Friendship	7
+Eiffel Bridge, Ungheni		23
+Laguna Garzón Bridge	Laguna Garzón
+Red Bridge, Yerevan	Red Bridge
+Auckland Harbour Bridge	Auckland Harbour
+Kanmon Bridge	kanmonkyo|Kanmonkyo Bridge|Kanmon	11
+Lupu Bridge	Lupu	5
+Grosvenor Bridge	Victoria Railway Bridge|Grosvenor	2
+Blackfriars Railway Bridge	Blackfriars Railway	2
+Rama VIII Bridge	Rama VIII	16
+Sunshine Skyway Bridge	Sunshine Skyway	1
+San Juanico Bridge	San Juanico
+Sky Bridge 721
+Iron Gate I Hydroelectric Power Station		15,23
+Pont du Carrousel		3
+6th October Bridge	6th October
+Pont Louis-Philippe		3
+Pont de Sully		3
+Banpo Bridge	Banpo
+Ha'penny Bridge	Liffey Bridge|Ha'penny
+Puente Romano, Mérida	Roman Bridge over Guadiana River|Merida Roman Bridge	8
+Pont de l'Archevêché		3
+Ponte degli Scalzi		4
+Mahatma Gandhi Setu	Gandhi Setu|Ganga Setu	18
+Sami Bridge	Sami	17
+El Ferdan Railway Bridge	El Ferdan Railway
+Sanjō Ōhashi	Sanjō Ōhashi Bridge	11
+Storseisundet Bridge	Storseisundet	17
+Robert F. Kennedy Bridge	RFK Bridge|Robert F Kennedy Memorial Bridge|Triboro Bridge|Triborough Bridge|Robert F. Kennedy	1
+Aioi Bridge	Aioi	11
+Viaduc d'Austerlitz		3
+Chaotianmen Bridge	Chaotianmen	5
+Apollo Bridge	Apollo
+Great Seto Bridge	Seto Great Bridge|Great Seto	11
+Adolphe Bridge	Adolphe
+Anji Bridge	Dashiqiao|An Ji Bridge|Great Stone Bridge|Safe Crossing Bridge|Zhaozhou Bridge|Anji	5
+Second Thai–Lao Friendship Bridge	Second Thai–Lao Friendship	16
+General Rafael Urdaneta Bridge	General Rafael Urdaneta
+Sangarius Bridge	Sangarius	6
+Padma Bridge	Padma Multipurpose Bridge|Padma
+Ludendorff Bridge	Bridge at Remagen|Ludendorff	9
+Incheon Bridge	Incheon
+Vanšu Bridge	Gorky Bridge|Vanšu
+Governor Nobre de Carvalho Bridge	Macau–Taipa Bridge|Governor Nobre de Carvalho	5
+Jamaraat Bridge	Jamaraat
+Yi Sun-sin Bridge	Yi Sun-sin
+Bridge of No Return	Neolmun Bridge
+Annunciation Bridge	Blagoveshchensky Bridge|Annunciation	7
+Trinity Bridge, Saint Petersburg	Troitsky Bridge|Trinity Bridge	7
+Great Bridge of Hrazdan
+Zeeland Bridge	Zeeland
+Jamuna Bridge	Jamuna Multi-Purpose Bridge|Jamuna
+Wandsworth Bridge	Wandsworth	2
+Passerelle Léopold-Sédar-Senghor		3
+Volga Hydroelectric Station		7
+Pont de la Tournelle		3
+Lanfranconi Bridge	Lanfranconi
+Staryi Bridge	Amur Bridge, Dnipro|Amurskyi mist|Amur Bridge|Staryi	13
+Wiesen Viaduct		24
+Franjo Tuđman Bridge	Franjo Tuđman
+Saratov Bridge	Saratov	7
+Bagration Bridge	Bagration	7
+The Rolling Bridge	The Rolling	2
+Pont de Bercy		3
+Mala Rijeka Viaduct
+Xihoumen Bridge	Xihoumen	5
+Yokohama Bay Bridge	Bay Bridge|Yokohama Bay	11
+Pont d'Arcole		3
+Lions Gate Bridge	Lions Gate	14
+Jiangyin Yangtze River Bridge	Jiangyin Bridge|Jiangyin Yangtze River	5
+Bandra–Worli Sea Link		18
+Mindaugas Bridge	Mindaugas
+Gazela Bridge	Gazela	15
+Yangpu Bridge	Yangpu	5
+Tanners' Bridge	Tanners'
+Rama IX Bridge	Rama IX	16
+Ponte dell'Ammiraglio	Admiral's bridge	4
+U Bein Bridge	U Bein
+Branko's Bridge	Branko's	15
+Pont Marie		3
+Pont amont	Upriver Bridge	3
+Pont aval		3
+Charles Kuonen Suspension Bridge	Charles Kuonen Suspension	24
+Blue Bridge	Blue	7
+Nanjing Yangtze River Bridge	Nanjing Yangtze River	5
+Krämerbrücke		9
+Birchenough Bridge	Birchenough
+Đurđevića Tara Bridge	Đurđevića Tara
+Ponte Santa Trinita		4
+New River Gorge Bridge	New River Gorge	1
+Golden Horn Metro Bridge	Golden Horn Metro	6
+Putney Bridge	Putney Bridge (That Part In Wandsworth)|Putney	2
+Lions' Bridge, Sofia	Lions' Bridge
+Carrick-a-Rede Rope Bridge	Carrick-a-Rede Bridge|Carrick-a-Rede Rope	2
+Egyptian Bridge	Egyptian	7
+South Stack		2
+Askøy Bridge	Askøy	17
+Vincent Thomas Bridge	Vincent Thomas	1
+Capilano Suspension Bridge	Capilano Suspension	14
+Solkan Bridge	Solkan
+Acueducto de los Milagros	Miraculous Aqueduct|Proserpina Aqueduct	8
+Vidyasagar Setu	Second Hooghly Bridge|Vidyasagar Bridge	18
+Prince of Wales Bridge	Ail Groesfan Hafren|M4 Second Severn Crossing|M4 Severn Bridge|Pont Tywysog Cymru|Second Severn Crossing|Prince of Wales	2
+Pančevo Bridge	Pančevo	15
+Kew Bridge	King Edward VII Bridge|Kew	2
+James Joyce Bridge	James Joyce
+Green Bridge	Green	7
+Pont Charles-de-Gaulle		3
+Pont de Grenelle	pont de Grenelle-Cadets-de-Saumur	3
+Poniatowski Bridge	Poniatowski
+Pont de Tolbiac		3
+Fourth Thai–Lao Friendship Bridge	Fourth Thai–Lao Friendship	16
+Liteyny Bridge	Aleksandrovsky|Liteyny	7
+Peace Bridge	Peace	1,2,14
+Long Biên Bridge	Doumer Bridge|Cầu Long Biên|Pont Paul-Doumer|Long Biên
+Euphrates Tunnel
+Fehmarn Sound Bridge	Fehmarn Sound	9
+Tyne Bridge	New Tyne Bridge|Tyne	2
+Chesapeake Bay Bridge–Tunnel	CBBT|Lucius J. Kellam, Jr. Bridge-Tunnel|Chesapeake Bay Bridge-Tunnel	1
+Bayonne Bridge	Bayonne	1
+Cannon Street Railway Bridge	Cannon Street Railway	2
+Wuhan Yangtze River Bridge	Wuhan Yangtze River	5
+Ponte di Tiberio	Ponte d'Augusto	4
+Tabiat Bridge	Tabiat	21
+Mánes Bridge	Mánesův most|Mánes
+Rio Negro Bridge	Manaus–Iranduba Bridge|Ponte Rio Negro|Rio Negro	25
+Liberty Bridge, Novi Sad	Liberty Bridge	15
+Bank Bridge	Bank	7
+Chesapeake Bay Bridge	Bay Bridge|Gov. William Preston Lane Jr. Memorial Bridge|William Preston Lane Junior Memorial Bridge|Chesapeake Bay	1
+Höga Kusten Bridge	Höga Kusten	12
+Benjamin Franklin Bridge	Delaware River Bridge|Ben Franklin Bridge|Benjamin Franklin	1
+Ponte delle Guglie		4
+Terzi Bridge	Tailors' Bridge|Terezije Bridge|Terzije Bridge|Terzij Bridge near Đakovicа|Terzijski Bridge (Bistražin)|Terzi
+Ponte Vittorio Emanuele II	Bridge Vittorio Emanuele II	4
+Stonecutters Bridge	Stonecutters	5
+Eagles' Bridge, Sofia	Eagles' Bridge
+Augustus Bridge	Augustus	9
+Arouca 516	516 Arouca	20
+Amizade Bridge	Friendship Bridge|Amizade	5
+Bhumibol Bridge	Bhumibol	16
+Seven Mile Bridge	Seven Mile	1
+Goteik viaduct	Gohteik viaduct
+Grand Canyon Skywalk		1
+Katarina Elevator		12
+Art Bridge	Bridge of Arts|Most na Umetnosta|Art
+Pont Rouelle		3
+Richmond Bridge, London	Richmond Bridge	2
+Pont del Diable		8
+Loschwitz Bridge	Blue Wonder|Loschwitz	9
+Queen Louise Bridge	Queen Louise	7
+Davtashen Bridge	Davtashen
+Bolsheokhtinsky Bridge	Okhtinsky Bridge|Peter the Great Bridge|Bolsheokhtinsky	7
+Krungthep Bridge	Krungthep	16
+Pivnichnyi Bridge	Northern Bridge|Moskovskyi Bridge|Moskow Bridge|Pivnichnyi	13
+New Yalu River Bridge	Korea-China Amnok River Bridge|Sino-Korean Amnok River Bridge|New Yalu River	5
+Písek Stone Bridge	Písek Stone
+Passerelle Debilly		3
+Tianjin Grand Bridge	Tianjin Grand	5
+Starý most
+Third Thai–Lao Friendship Bridge	Third Thai–Lao Friendship	16
+Malabadi Bridge	Malabadi	6
+Bolshoy Moskvoretsky Bridge	Bolshoy Moskvoretsky	7
+Severan Bridge	Cendere Bridge|Chabinas Bridge|Septimius Severus Bridge|Severan	6
+Richmond Bridge	Richmond Bridge, Tasmania|Richmond
+Silver Bridge	Silver	1
+Kanuni Sultan Suleiman bridge	Kanuni Sultan Suleiman bridge (Istanbul)	6
+Carioca Aqueduct		25
+Pont National		3
+O'Connell Bridge	O'Connell
+Bronx–Whitestone Bridge	the Whitestone|Whitestone Bridge|Bronx–Whitestone	1
+Conwy Suspension Bridge	Conwy Suspension	2
+Humen Bridge	Humen Pearl River Bridge|Humen	5
+Kvalsund Bridge	Kvalsund	17
+Ponte delle Tette		4
+Saint-Nazaire Bridge	Saint-Nazaire	3
+Langkawi Sky Bridge	Langkawi Sky
+Sandö Bridge	Sandöbrön|Sandö	12
+Strömsund Bridge	Strömsund	12
+Uddevalla Bridge	Uddevalla	12
+Rande Bridge	Rande	8
+Sultan Abdul Halim Muadzam Shah Bridge	Second Penang Bridge|Sultan Abdul Halim Muadzam Shah
+Helgeland Bridge	Helgeland	17
+Queensferry Crossing	Forth replacement crossing	2
+Blauwbrug	Bridge 236
+Third Mainland Bridge	Third Mainland
+Qasr El Nil Bridge	Qasr al-Nil Bridge|Qasr El Nil
+Črni Kal Viaduct
+Malaysia–Singapore Second Link	Tuas Second Link
+Nelson Mandela Bridge	Nelson Mandela	8
+Zubizuri	Puente del Campo Volantin	8
+Murinsel	Aiola Island Bridge|Mur Island|Mur Island Bridge
+Anghel Saligny Bridge	Anghel Saligny	23
+Antonivka Railway Bridge	Antonivka Railway	13
+Japanese Bridge	Chùa Cầu|Japanese Covered Bridge|Japanese
+Muntplein, Amsterdam	Muntplein
+Grand Duchess Charlotte Bridge	Red Bridge|Grand Duchess Charlotte
+Rosario-Victoria Bridge	Rosario-Victoria
+Ponte della Paglia		4
+San Roque González de Santa Cruz Bridge	San Roque González de Santa Cruz
+Delal Bridge	Delal
+Tancredo Neves Bridge	Fraternity Bridge|Tancredo Neves	25
+Ponte Umberto I		4
+Ponte Cavour		4
+Daughters of Jacob Bridge	Daughters of Jacob
+Pupin Bridge	Zemun-Borča Bridge|Pupin	5,15
+New Bridge, Mitrovica	Ibar Bridge|Mitrovica Bridge|Ibër Bridge
+Libertador General San Martín Bridge	Libertador General San Martín
+General Artigas Bridge	General Artigas
+Atlantic Bridge, Panama	Third Bridge over Panama Canal|Atlantic Bridge	5
+Barton Swing Aqueduct		2
+Tappan Zee Bridge	Governor Malcolm Wilson Tappan Zee Bridge|Malcolm Wilson Tappan Zee Bridge|Tappan Zee	1
+Sandnessund Bridge	Sandnessund	17
+Ava Bridge	Ava
+Koror–Babeldaob Bridge	Japan-Palau Friendship Bridge|K-B Bridge|K–B Bridge|Koror-Babeldaob Bridge|Koror–Babeldaob
+Circle Bridge	Circle	22
+Arslanagić Bridge	Arslanagića Ćuprija|Arslanagića Most|Arslanağa Köprüsü|Arslanagić	19
+Bridge near Limyra		6
+Abdoun Bridge	Abdoun
+Puente de Alcántara	Puente de Alcántara, Toledo	8
+Precious Belt Bridge	Baodai Bridge|Precious Belt	5
+Farø Bridges		22
+Ponte Nomentano		4
+Arrábida Bridge	Ponte da Arrábida|Arrábida	20
+Pont de pierre		3,4
+Dhola–Sadiya Bridge	Bhupen Hajarika Bridge|Dr. Bhupen Hazarika Setu|Dr. Bhupen Hazarika Bridge|Dhola–Sadiya	18
+Genoa-Saint George Bridge	Genoa-Saint George viaduct|Genoa-Saint George	4
+Anzac Bridge	Glebe Island Bridge|Anzac Bridge in Sydney|Glebe Point Bridge|Anzac
+Zolotoy Bridge	Zolotoy	7
+Langwieser Viaduct	Langwieser Viadukt	24
+Tjörn Bridge	Tjörnbron|Tjörn	12
+Ōnaruto Bridge	Ōnaruto	11
+Royal Gorge Bridge	Royal Gorge	1
+Merefa-Kherson bridge		13
+Salginatobel Bridge	Salginatobel	24
+Skarnsund Bridge	Skarnsund	17
+Trnovo Bridge	Trnovo
+Khabarovsk Bridge	Khabarovsk	7
+New Railway Bridge	New Railroad Bridge|New Railway	15
+Castelvecchio Bridge	Castelvecchio	4
+Pont Valentré		3
+SkyBridge		14
+Replot Bridge	Raippaluoto Bridge|Replotbron|Replot
+Mathematical Bridge	Wooden Bridge|Queens' Bridge|Queens' College, Mathematical Bridge|Mathematical	2
+Streymin Bridge	Streymin
+San Diego–Coronado Bridge	San Diego–Coronado	1
+Iron Gate II Hydroelectric Power Station		15,23
+Pont de la Margineda
+Queen Emma Bridge	Queen Emma
+Festina lente		19
+Dona Ana Bridge	Lower Sambesi Bridge|Dona Ana
+Les Ferreres Aqueduct	Pont del Diable|Aqüeducte de les Ferreres|Pont de les Ferreres	8
+Ponte Garibaldi	Giuseppe Garibaldi Bridge|Garibaldi Bridge	4
+Rạch Miễu Bridge	Rạch Miễu
+Blagoveshchensk–Heihe Bridge	Amur River Bridge|Heilongjiang River Bridge|Blagoveshchensk–Heihe	5,7
+Kizuna Bridge	Kizuna
+Tajik–Afghan Friendship Bridge	Tajikistan–Afghanistan Friendship Bridge|Tajik–Afghan Friendship
+Sundøy Bridge	Sundøy	17
+Roosevelt Island Bridge	Roosevelt Island	1
+Inglisild
+Passerelle Simone-de-Beauvoir		3
+Pivdennyi Bridge	Southern Bridge|Pivdennyi	13
+Bolshoy Kamenny Bridge	Bolshoy Kamenny	7
+Chiswick Bridge	Chiswick Bridge And Attached Balustrades|Chiswick	2
+Skye Bridge	Skye	2
+Norfolk Southern–Gregson Street Overpass	11 foot 8+8 Bridge|The Can-Opener|The Can-Opener Bridge|11 foot 8 Bridge	1
+Maslenica Bridge	Maslenica
+Cize–Bolozon viaduct	Cize-Bolozon viaduct	3
+Cumbemayo	Kumbe Mayo|Cumbe Mayo
+Gwangan Bridge	Diamond Bridge|Gwangandaegyo|Gwangan
+Älvsborg Bridge	Älvsborgsbron|Älvsborg	12
+Yangluo Yangtze River Bridge	Wuhan Yangluo Yangtze River Bridge|Yangluo Yangtze River	5
+Luding Bridge	Luding Chain Bridge|Luding Iron-Chain Bridge|Luding	5
+Aizhai Bridge	Aizhai	5
+Tjeldsund Bridge	Tjeldsundbrua|Tjeldsund	17
+Sotra Bridge	Old Sotra Bridge|Sotra	17
+Ting Kau Bridge	Ting Kau	5
+Queen Elizabeth II Bridge	QEII Bridge|Queen Elizabeth II	2
+Bear Mountain Bridge	Bear Mountain	1
+Bridge of Four Lions		7
+Baling River Bridge	Baling River	5
+Puente de Segovia, Madrid	Bridge of Segovia	8
+Schlossbrücke		9
+Sai Van Bridge	Sai Van	5
+Västerbron		12
+Ponte Vecchio, Bassano		4
+Mike O'Callaghan–Pat Tillman Memorial Bridge	Hoover Dam Bypass Bridge|Mike O'Callaghan Pat Tillman Memorial Bridge|Mike O'Callaghan–Pat Tillman Memorial	1
+Bridge of Arta	Narda Köprüsü
+Hartland Covered Bridge	Hartland Bridge|Hartland Covered	14
+Ongryu Bridge	Ongryu
+Tsakona Arch Bridge	Tsakona Arch
+Hålogaland Bridge	Hålogalandsbrua|Hålogaland	17
+Assut de l'Or Bridge	Assut de l'Or	8
+Maputo–Katembe bridge	Maputo–Catembe Bridge
+Royal Albert Bridge	Royal Albert	2
+Brăila Bridge	Danube Bridge|Brăila	23
+Euripus Bridge	Chalkida Bridge|Euripus
+Pag Bridge	Paški most|Pag
+Mapo Bridge	Mapo Grand Bridge|Seoul Bridge|Mapo
+Sultan Haji Omar Ali Saifuddien Bridge	Temburong Bridge|Sultan Haji Omar Ali Saifuddien
+Pevchesky Bridge	Choristers' Bridge|Pevchesky	7
+Ponte Palatino		4
+Overtoun Bridge	Overtoun	2
+Waibaidu Bridge	Garden Bridge|Waibaidu	5
+Malleco Viaduct
+Pons Neronianus	Bridge of Nero	4
+Constantine's Bridge	Constantine's	6
+Tokyo Bay Aqua-Line	Tokyo Wan Aqua-Line Expressway|Trans-Tokyo Bay Highway	11
+Grunwald Bridge	Grunwald
+Alconétar Bridge	Alconétar	8
+Spean Thma
+Hercílio Luz Bridge	Hercílio Luz	25
+Stone Bridge, Riga	October Bridge|Oktobra tilts|Akmens tilts
+Pont du Garigliano		3
+Kokushkin Bridge	Kokushkin	7
+Blue Water Bridge	Blue Water	1,14
+Damiyah Bridge	Damia Bridge|Gesher Adam|Jordan West Bank border crossing #1484|Jisr ed Damiye|Damiyah
+Voroshilovsky bridge		7
+Lotus Bridge	Lotus	5
+La Constitución de 1812 Bridge	La Pepa Bridge|La Constitución de 1812	8
+Hàn River Bridge	Hàn River
+Haliç Bridge	Haliç	6
+Mameyand		21
+Uzunköprü Bridge	Uzun Köprü|Uzunköprü	6
+Tokyo Gate Bridge	Dinosaur Bridge|Tokyo Gate	11
+Asparuhov Bridge	Asparuhov most|Asparuhov
+Łazienki Bridge	Łazienkowski Bridge in Warsaw|Łazienkowski Bridge, Warsaw|Łazienkowski Bridge|Łazienki
+Kuradisild
+Pont Jacques Chaban-Delmas		3
+Šeher-Ćehaja Bridge	Šeher Ćehaja's bridge, the historic monument|Šeher-Ćehaja	19
+Storstrøm Bridge	Storstrøm	22
+Nusle Bridge	Nuselský most|Nusle
+Kap Shui Mun Bridge	Kap Shui Mun	5
+Bloukrans Bridge	Bloukrans
+Legion Bridge	Most legií|Legion
+Tasman Bridge	Tasman
+Kinzua Bridge	Kinzua	1
+Memorial Bridge	Memorial	16
+Svatopluk Čech Bridge	Čechův most|Čech Bridge|Svatopluk Čech
+Belenski most	Byala Bridge
+Megane Bridge	Meganebashi|Spectacles Bridge|Megane	11
+Underground City, Montreal	Underground City|RESO	14
+Palacký Bridge	Palackého most|Palacký
+Queen Juliana Bridge	Queen Juliana
+Maurzyce Bridge	Maurzyce
+Grenland Bridge	Grenland	17
+Eads Bridge	Eads	1
+Bridge over Saint Volodymyr Descent		13
+Yeongjong Bridge	Yeongjong
+Akinada Bridge	Akinada	11
+Hirado Bridge	Hirado	11
+Kurushima Kaikyō Bridge	Kurushima Kaikyō	11
+Huangpu Bridge	Huangpu	5
+Batman Bridge	Batman
+Köhlbrand Bridge	Köhlbrand	9
+Yugra Bridge	Surgut Bridge|Yugra	7
+Sundial Bridge at Turtle Bay		1
+Nanpu Bridge	Nanpu	5
+Nine-arched Bridge	Nine-holed Bridge|Nine-arched	10
+Djurgårdsbron		12
+Kanchanaphisek Bridge	Kanchanaphisek	16
+Besleti Bridge	Besleti
+BP Pedestrian Bridge	BP Pedestrian	1
+Prístavný most	Harbour Bridge|Dukla Heroes' Bridge|Most hrdinov Dukly
+Potseluev Bridge	Potseluev	7
+Suada and Olga bridge	Most Suade i Olge|Vrbanja bridge	19
+Ponte Regina Margherita		4
+Langebro		22
+Qatar–Bahrain Causeway	Qatar Bahrain Friendship Bridge|Qatar Bahrain Causeway
+Ponte Duca d'Aosta		4
+Passerelle
+Lena Bridge	bridge across the Lena River|bridge over the Lena River|Lena	7
+Varadin Bridge	Varadin	15
+Shahi Bridge	Akbar's bridge|Akbari bridge|Shahi Pul or Royal Bridge|Shahi Bridge, Jaunpur|Shahi	18
+Drammen Bridge	Drammen Highway Bridge|Drammen	17
+Italian Bridge	Italian	7
+Kaarsild
+Ponte Vella		8
+Butchers' Bridge	Butchers'
+Ufa Rail Bridge	Ufa Rail	7
+Busan–Geoje Bridge	Busan-Geoje bridge|Geoga Grand Bridge|Grand Geoga bridge|Busan-Geoje Fixed Link|Busan–Geoje
+Wadi el Kuf Bridge	Wadi el Kuf
+Barnes Railway Bridge	Barnes Bridge|Barnes Railway	2
+Puente de Isabel II	Puente de Isabeal II|Puente de Triana|Isabel II Bridge	8
+Exchange Bridge	Birzhevoy Bridge|Exchange	7
+Alexander Nevsky Bridge	Alexander Nevsky	7
+Malo-Kalinkin Bridge	Malo-Kalinkin	7
+Old Bridge, Svilengrad	Mustafa Pasha Bridge|Old Bridge
+Zaporizhzhia Arch Bridge	Arcual bridge in Zaporizhzhia|Zaporizhzhia Arch	13
+Baliqiao	Bali Bridge	5
+Wadi Araba Crossing	Yitzhak Rabin Crossing
+Rochefort-Martrou Transporter Bridge	Rochefort-Martrou Transporter	3
+Umut Bridge	Umut	6
+Tumski Bridge	Tumski
+Urmia Lake Bridge	Shahid Kalantari Bridge|Urmia Lake	21
+Lyduvėnai Bridge	Lyduvėnai
+Faidherbe Bridge	Pont Faidherbe|Faidherbe
+Sino-Nepal Friendship Bridge	Sino-Nepal Friendship	5
+Nhật Tân Bridge	Nhật Tân
+Mỹ Thuận Bridge	Cầu Mỹ Thuận|Mỹ Thuận
+Rendsburg High Bridge	Rendsburg High	9
+Jacques Cartier Bridge	Montreal Harbour Bridge|pont du Havre|pont Jacques-Cartier|Jacques Cartier	14
+Raftsund Bridge	Raftsundbrua|Raftsund	17
+Holborn Viaduct	Bridge or viaduct over Farringdon Street	2
+Giurgeni–Vadu Oii Bridge	Giurgeni – Vadu Oii Bridge|Giurgeni–Vadu Oii	23
+Puente de Piedra	Bridge of Lions	8
+Richmond–San Rafael Bridge	San Rafael Bridge|Richmond Bridge|John F. McCarthy Memorial Bridge|Richmond–San Rafael	1
+Rama III Bridge	Rama III	16
+Broadway Bridge	Broadway	1
+Kassuende Bridge	Ponte Kassuende|Kassuende
+Bogibeel Bridge	Bogibeel	18
+Pont de Neuilly		3
+Žeželj Bridge	Žeželjev most|Žeželj	15
+Wushan Yangtze River Bridge	Wushan Yangtze River	5
+Matadi Bridge	Matadi
+Ponte Salario		4
+Theodor Heuss Bridge	Theodor Heuss	9
+Alexander Hamilton Bridge	Alexander Hamilton	1
+Plaka Bridge	Plaka
+Shahrestan Bridge	Jasr Hossein Bridge|Jasr Husayn Bridge|Jey Bridge|Pol-e Shahrestan|Pol-e Shahristan|Pul-i Shahristan|Shahrestan	21
+Green's Bridge	Greensbridge|Green's
+Jade Belt Bridge	Jade Belt	5
+Dicle Bridge	Dicle Köprüsü|Pira Dehderî|Dicle	6
+High Bridge	Aqueduct Bridge|High	1
+Tianxingzhou Yangtze River Bridge	Tianxingzhou Yangtze River	5
+Hernando de Soto Bridge	Hernando de Soto	1
+Clyde Arc	Squinty Bridge	2
+Edmund Pettus Bridge	Edmund Pettus	1
+Solidarity Bridge	Solidarity
+Hampton Court Bridge	Hampton Court	2
+Kierbedź Bridge	Kierbedzia Bridge|Kierbedź
+Bridge Pavilion		8
+Pingtang Bridge	Pingtang	5
+Throgs Neck Bridge	Throgs Neck	1
+Pochtamtsky Bridge	Pochtamtsky	7
+Tancarville Bridge	Tancarville	3
+Union Chain Bridge	Hutton, River Tweed, Union Bridge|Union Bridge, River Tweed, Hutton|Union Chain Suspension Bridge|Union Suspension Bridge|Union Chain	2
+Innoshima Bridge	Innoshima Ō-hashi|Innoshima	11
+Holy Cross Bridge	Świętokrzyski Bridge|Holy Cross
+Twickenham Bridge	Twickenham	2
+Pierre Laporte Bridge	Frontenac Bridge|Pont Pierre-Laporte|Pierre Laporte	14
+Pont d'Aquitaine		3
+Xinguang Bridge	Xinguang	5
+Bridge of Toledo		8
+Bugrinsky Bridge	Olovozavodsky Bridge|Bugrinsky	7
+Goat's Bridge	Goat's	19
+Wanzhou Yangtze River Bridge	Wanzhou Yangtze River	5
+Old Sava Bridge	Stari savski most u Beogradu|Old Sava	15
+San Mateo–Hayward Bridge	San Mateo Bridge|San Mateo-Hayward Bridge|San Mateo–Hayward	1
+Rungra Bridge	Rungra
+Yanggak Bridge	Yanggak Road Bridge|Yanggak
+Mezcala Bridge	Mezcala
+Norrbro		12
+Willemsbrug	Willemsbrug, Rotterdam
+Roman Bridge of Chaves	Roman Bridge	20
+Puente de San Martín	San Martin bridge	8
+Varda Viaduct	Varda Bridge	6
+Nordhordland Bridge	Nordhordland	17
+Busan Harbor Bridge	Bukhang bridge|Busanhang Bridge)|Busanhangdaegyo|Busan Harbor
+Old Bridge	Old Bridge of Heidelberg|Old	9
+Krasnoyarsk Bridge	Krasnoyarsk	7
+Ponte Principe Amedeo Savoia Aosta		4
+Barrandov Bridge	Barrandovský most|Barrandov
+Inhul Bridge	Inhul	13
+Caesar's Rhine bridges		9
+Thanlwin Bridge	Thanlwin
+Haringvlietdam
+Anping Bridge	Wuli Bridge|Anping	5
+Spean Praptos	Kampong Kdei Bridge
+Sunda Strait Bridge	Sunda Strait
+Kennedy Bridge	Kennedy's Bridge|Pont Kennedy|Kennedy	9
+María Cristina Bridge	María Cristina	8
+Trift Bridge	Trift	24
+Puente Viejo		8
+St Elmo Bridge	St Elmo
+Rama VI Bridge	Rama VI	16
+Railway Bridge, Riga	Railway Bridge|Railway Bridge over Daugava in Riga
+Ayub Bridge	Ayub
+Shanghai Yangtze River Tunnel and Bridge	Shanghai Yangtze River Tunnel and	5
+Shenzhen–Zhongshan Link	Shenzhen-Zhongshan Link	5
+Teufelsbrücke	Devil's Bridge	24
+Pont Neuf, Toulouse	Pont-Neuf	3
+Phra Pin-klao Bridge	Phra Pin-klao	16
+Broom Bridge	Broome Bridge|Brougham Bridge|Quaternion Bridge|Broom
+Geierlay		9
+Monivong Bridge	Monivong
+Aggersund Bridge	Aggersund	22
+Knippelsbro		22
+Ponte dei Tre Archi		4
+Volodarsky Bridge	Volodarsky	7
+Brücke von Andau	bridge of Andau	10
+Port Mann Bridge	Port Mann	14
+Katima Mulilo Bridge	Katima Mulilo
+Stone Bridge, Vushtrri	Stone Bridge|Ura e Gurit (Vushtrri)|Ura e Gurit në Vushtrri|Vojinović Bridge|Vushtrri Stone Bridge
+Woodrow Wilson Bridge	Wilson Bridge|Woodrow Wilson	1
+Jordan River Crossing	Sheikh Hussein Bridge
+Mumbai Trans Harbour Link	Mumbai Trans Harbour Link (MTHL)|Sewri-Nhava Sheva Trans Harbour Link	18
+Shaharah Bridge	Shaharah
+Pont de l'Iroise		3
+Ponte Amerigo Vespucci		4
+Ponte Giuseppe Mazzini		4
+Yakov Novichenko Bridge	DPRK-Russia Road Bridge|Yakov Novichenko	7
+Ponte alle Grazie		4
+Puente Transbordador	Transbordador del Riachuelo|Nicolás Avellaneda Transporter Bridge
+Honeymoon Bridge	Honeymoon	1,14
+Guadiana International Bridge	Guadiana International	8,20
+Newport Transporter Bridge	Newport Transporter	2
+Franco-Brazilian Binational Bridge	Franco-Brazilian Binational	3,25
+Madison Avenue Bridge	Madison Avenue	1
+Seán O'Casey Bridge	Seán O'Casey
+Podilskyi Bridge	Podilsko-Voskresensky Bridge|Podilskyi	13
+General Belgrano Bridge	General Belgrano
+Tajik–Afghan bridge at Tem-Demogan
+Tumen Border Bridge	China North Korea border crossing #2067|Tumen Border	5
+Tumen River Bridge	China North Korea border crossing #2071|Tumen River	5
+Gordie Howe International Bridge	GHIB|Detroit River International Crossing|New International Trade Crossing|Gordie Howe International	1,14
+Story Bridge	Story
+Bridge of the Gods		1
+Thanh Hóa Bridge	Thanh Hóa
+Old Railway Bridge	Old Railway	15
+Cobblers' Bridge	Cobblers'
+Gisund Bridge	Gisund	17
+Andøy Bridge	Andøy bru|Andøybrua|Andøy	17
+Pont Gustave-Flaubert	Gustave Flaubert Bridge	3
+Bali Mandara Toll Road
+Krka Bridge	Krka
+Queen Alexandrine Bridge	Queen Alexandrine	22
+Wearmouth Bridge	Wearmouth	2
+Henry Hudson Bridge	Henry Hudson	1
+Müngsten Bridge	Müngsten	9
+Troja Bridge	Trojský most|Troja
+Taksin Bridge	Taksin	16
+Jintang Bridge	Jintang	5
+Carola Bridge	Carolabrücke|Carola	9
+Neak Loeung Bridge	Tsubasa Bridge|Neak Loeung
+Ouse Valley Viaduct	Balcombe Viaduct	2
+Bixby Bridge	Bixby Creek Bridge|Bixby	1
+Volgograd Bridge	Volgograd	7
+Minato Bridge	Minato	11
+Libeň Bridge	Libeňský most|Libeň
+Mohammed VI Bridge	Mohammed VI	5
+Sheikh Jaber Al-Ahmad Al-Sabah Causeway	Jaber Causeway
+Chonhar Bridge	Chonhar Railway bridge|Chongar bridges|Chonhar	13
+John A. Roebling Suspension Bridge	Cincinnati-Covington Bridge|Cincinnati-Covington Suspension Bridge|Covington-Cincinnati Bridge|Covington-Cincinnati Suspension Bridge|Ohio River Bridge|Roebling Bridge|Roebling Suspension Bridge|John A. Roebling Suspension	1
+Nicholas Chain Bridge	Nicholas Chain	13
+Samora Machel Bridge	Ponte Samora Machel|Samora Machel
+Lakshman Jhula	Laxman Jhula	18
+Hakuchō Bridge	Hakuchō	11
+Angostura Bridge	Angostura
+Gjemnessund Bridge	Gjemnessund	17
+Edong Yangtze River Bridge	Edong Bridge|Edong Yangtze River	5
+Seohae Bridge	Seohae Daegyo|Seohae
+Ponte della Maddalena	Ponte del Diavolo	4
+Sidi Rached Viaduct
+Skjomen Bridge	Skjombrua|Skjomen	17
+Lysefjord Bridge	Lysefjord	17
+Bolesławiec railway viaduct	Bolesławiec rail viaduct
+Miles Glacier Bridge	Million Dollar Bridge|Miles Glacier	1
+Astoria–Megler Bridge	Astoria–Megler	1
+Bosideng Bridge	Bosideng	5
+Karnali Bridge	Karnali Bridge (Chisapani)|Karnali
+Deir ez-Zor suspension bridge
+Siekierki Bridge	Siekierkowski Bridge in Warsaw|Siekierkowski Bridge, Warsaw|Siekierkowski Bridge|Siekierki
+Kriva Ćuprija		19
+Marcelo Fernan Bridge	Marcelo Fernan
+Roman bridge in Ilidža	Plandište Bridge in Ilidža	19
+Sidi M'Cid Bridge	Pont Sidi M'Cid|Sidi M'Cid
+Silesian–Dąbrowa Bridge	Śląsko-Dąbrowski Bridge|Silesian–Dąbrowa
+Jules Wijdenbosch Bridge	Jules Wijdenbosch
+Jiaxing-Shaoxing Sea Bridge	Jiaxing-Shaoxing Sea	5
+Vasabron		12
+Margaret Hunt Hill Bridge	Margaret Hunt Hill	1
+Centralbron		12
+Spreuer Bridge	Spreuer	24
+Lomonosov Bridge	Lomonosov	7
+Harvard Bridge	Harvard	1
+Freixo Bridge	Freixo	20
+Taedong Bridge	Taedong
+Sinamalé Bridge	China-Maldives Friendship Bridge|China–Maldives Friendship Bridge|Maldives Bridge|Male Bridge|Sinamalé
+Lansdowne Bridge	Sukkur Bridge|Lansdowne
+Tay Road Bridge	Tay Road	2
+San Antón Bridge	San Antón	8
+Dumbarton Bridge	Dumbarton	1
+Atchafalaya Basin Bridge	Atchafalaya Basin	1
+Guangji Bridge	Guangji	5
+Covered Bridge, Lovech	Covered Bridge
+Conwy Railway Bridge	Pont Reilffordd Conwy|Tubular Railway Bridge|Conway Tubular Bridge|Conwy Tubular Bridge|Conwy Railway	2
+Kerch railway bridge	Kerch railroad bridge
+Igelsta Bridge	Igelstabron|Igelsta	12
+Chesters Bridge	Chesters	2
+Bridge of Sighs, Oxford	Hertford College, Bridge Over New College Lane|Bridge of Sighs	2
+East-Link
+Pont du Diable, Hérault		3
+Al-Sarafiya Bridge	Al-Sarafiya
+Pulaski Bridge	Pulaski Bascule Bridge|Pulaski	1
+Benicia–Martinez Bridge	Benicia–Martinez	1
+Ponte Coperto		4
+Gorica Bridge	Gorica
+Sfalassà Viaduct		4
+Lidingöbron		12
+Ghotour Bridge	Pol-e Ghotour|Pol-e Qatur|Pol-e Qotur|Qatur Bridge|Qotur Bridge|Ghotour	21
+Tuchkov Bridge	Tuchkov	7
+Foresthill Bridge	Auburn Bridge|Auburn-Foresthill Bridge|Foresthill	1
+John Frost Bridge	John Frostbrug|John Frost
+Pitkäsilta
+Finland Railway Bridge	Finland Railway	7
+Ponte dell'Industria		4
+New Darnytskyi Bridge	New Darnytskyi	13
+Phú Mỹ Bridge	Phú Mỹ
+Skansen Bridge	Skansen	17
+Hermitage Bridge	Hermitage	7
+Island Bridge, Riga	Salu tilts|Island Bridge
+Baron of Mauá International Bridge	Baron of Mauá International	25
+Salto Grande Bridge	Puente Salto Grande|Salto Grande
+Marseille Transporter Bridge	Marseille Transporter	3
+Rosh HaNikra Crossing
+Arco de Santa Catalina	Santa Catalina Arch
+Thuận Phước Bridge	Thuận Phước
+145th Street Bridge	145th Street	1
+Chain of Rocks Bridge	Chain of Rocks	1
+Ponte Girevole	ponte di San Francesco di Paola	4
+La Salve		8
+Puente de la Unidad
+Konohana Bridge	Konohana	11
+Anshun Bridge	Anshun	5
+Bac de Roda Bridge	Calatrava Bridge|pont de Bac de Roda|Bac de Roda	8
+Simón Bolívar International Bridge	International Simon Bolivar Bridge|Simón Bolívar International
+Ji'an Yalu River Border Railway Bridge	Ji'an Yalu River Bridge|Ji'an Yalu River Border Railway	5
+Bryggebroen		22
+Seongsu Bridge	Seongsu
+Čobanija Bridge	Čobanija	19
+Southern Bridge	Southern
+Kosinj Bridge	Kosinj
+Temernitsky Bridge	Temernitsky	7
+Kharkiv Metro Bridge	Kharkiv Metro	13
+Rama VII Bridge	Rama VII	16
+Nipponbashi		11
+Danjiang Bridge	Tamkang Bridge|淡江大橋|Danjiang
+Yalu River Broken Bridge	Yalu River Broken	5
+Aguieira Dam		20
+Meriç Bridge	Meriç	6
+Irgandı Bridge	Irgandı	6
+Fleisch Bridge	Fleischbrücke (Nürnberg)|Fleisch	9
+Horace Wilkinson Bridge	Horace Wilkinson	1
+Mjøsa Bridge	Mjøsa	17
+Alexandra Bridge	Alexandra|Royal Alexandra Interprovincial Bridge	14
+Vejle Fjord Bridge	Vejle Fjord	22
+Commodore Barry Bridge	Commodore Barry	1
+Queshuachaca
+Dyrøy Bridge	Dyrøy	17
+General Stefan Grot-Rowecki Bridge	General Stefan Grot-Rowecki
+Irpin Bridge, Hostomel		13
+Ampera Bridge	Ampera
+Italia Viaduct		4
+World Cup Bridge	World Cup
+Adomi Bridge	Volta Bridge|Adome Bridge|Adomi
+Zárate–Brazo Largo Bridge	Zarate-Brazo Largo Bridge|Zárate–Brazo Largo
+Ponte del Risorgimento		4
+Pont des Marchands		3
+Van Brienenoord Bridge	Van Brienenoordbrug|Van Brienenoord
+Sint Servaasbrug
+Anderson Bridge	Anderson
+Kocher Viaduct		9
+Eko Bridge	Eko
+Aji Chay Bridge	Tauris Bridge|Aji Chay	21
+Ruyi Bridge	Ruyi	5
+Key Bridge	Francis Scott Key Memorial Bridge|Francis Scott Key Bridge|Key|Key Bridge (Washington, D.C.)	1
+Weidendammer Bridge	Weidendammer	9
+Gdańsk Bridge	Gdański Bridge|Gdańsk
+Glen Canyon Dam Bridge	Glen Canyon Dam	1
+Ferenc Deák Bridge	Deák Ferenc Bridge|Deák Ferenc híd|Ferenc Deák	10
+Qaraötkel Bridge	Ramstore Bridge|Qaraötkel
+Baikovsky Bridge	Baikovsky	7
+Lalazar Bridge	Laləzar|Lalazar
+Cavenagh Bridge	Cavenagh
+Osterøy Bridge	Osterøy	17
+Leonard P. Zakim Bunker Hill Memorial Bridge	Bunker Hill Bridge|Bunker Hill Memorial Bridge|Leonard P. Zakim Bunker Hill Bridge|Zakim Bridge|Leonard P. Zakim Bunker Hill Memorial	1
+Minpu Bridge	Minpu	5
+Pont Flavien		3
+White Bridge	Bridge of Love|White	6,15
+Namhae Bridge	Hadong-Namhae Bridge|Namhae
+Puente de Occidente
+Tuti Bridge	Tuti
+Yichang Yangtze River Highway Bridge	Yichang Yangtze River Highway	5
+Bab El Kantra Bridge	Pont El Kantara|Bab El Kantra
+Brig o' Doon		2
+Bechyně Bridge	Bechyně
+Cernavodă Bridge	Cernavodă	23
+Sallingsund Bridge	Sallingsund	22
+High Moselle Bridge	Hochmosel Bridge|High Moselle	9
+Fulham Railway Bridge	Putney Railway Bridge|Fulham Railway	2
+Nanjing Qixiashan Yangtze River Bridge	Fourth Nanjing Yangtze Bridge|Nanjing Qixiashan Yangtze River	5
+Viaur Viaduct	Viaduc du Viaur	3
+Dandalo bridge
+Alex Fraser Bridge	Annacis Bridge|Alex Fraser	14
+Kazansky Bridge	Kazansky	7
+Roman Bridge of Vila Formosa	Bridge of Vila Formosa|Ponte de Vila Formosa	20
+Vebjørn Sand Da Vinci Project		17
+Longjiang Bridge	Longjiang	5
+Qingshui River Bridge	Qingshui River	5
+Clachan Bridge	Bridge over the Atlantic|Clachan Bridge, Seil|Clachan	2
+Middle Bridge, Basel	Middle Bridge|Mittlere Rheinbrücke|Mittlere Brücke	24
+Python Bridge	Python
+Baishazhou Yangtze River Bridge	Third Wuhan Yangtze River Bridge|Wuhan Baishazhou Yangtze River Bridge|Baishazhou Yangtze River	5
+Kossuth Bridge	Kossuth	10
+Yachi River Bridge	Yachi River	5
+Talbot Memorial Bridge	Talbot Memorial
+Maria Skłodowska-Curie Bridge, Warsaw
+Xupu Bridge	Xupu	5
+Manchac Swamp Bridge	Manchac Swamp	1
+Jungfern Bridge	Jungfern	9
+Olympic Bridge	Olympic
+Fredrikstad Bridge	Fredrikstad	17
+Kola Bay Bridge	Kola Bay	7
+Roseman Covered Bridge	Roseman Bridge|Roseman Covered	1
+Demidov Bridge	Demidov	7
+Armando Emilio Guebuza Bridge	Armando Emilio Guebuza
+Pons Probi		4
+Krung Thon Bridge	Krung Thon	16
+Ćumurija Bridge	Ćumurija	19
+Kelvinbridge	Great Western Road Bridge|Great Western Road Bridge, Glasgow	2
+Macdonald-Cartier Bridge	Macdonald-Cartier	14
+Moltke Bridge	Moltkebrücke|Moltke	9
+Old Town Bridge	Old Town	17
+Native Jetty Bridge	Native Jetty
+High Bridge, Lincoln	High Bridge|High Bridge, 207, 209 and 210, High Street	2
+Eleutherna Bridge	Eleutherna
+Trinity Bridge, Greater Manchester	Trinity Bridge	2
+Flour Bridge	Flour	7
+Attock Bridge	Old Attock Bridge|Attock
+Ponte de São João		20
+Albarregas Roman bridge		8
+San Michele Bridge	Ponte Rothlisberger|Ponte San Michele|San Michele	4
+Jacques-Gabriel Bridge	Pont Jacques-Gabriel (Blois)|Jacques-Gabriel	3
+Karamagara Bridge	Karamagara	6
+Aurora Bridge	George Washington Memorial Bridge|Aurora Avenue Bridge|Lake Union Bridge|Aurora	1
+Jembatan akar
+Gimsøystraumen Bridge	Gimsøybrua|Gimsøystraumen	17
+First Engineer Bridge	First Engineer	7
+Unity Bridge	Unity
+Kosciuszko Bridge	Kosciuszko	1
+Liberty Bridge, Zagreb	Liberty Bridge
+Ryōgoku Bridge	Ryōgoku-bashi|Ryōgoku	11
+Valakampiai Bridge	Valakampiai
+Ponte Giacomo Matteotti		4
+Zohar Bridge	Zohar
+Stádlec Suspension Bridge	Stádlec Suspension
+Sampsonievsky Bridge	Sampsonievsky	7
+Ushakovsky Bridge	Ushakovsky	7
+Baratashvili Bridge	Nikoloz Baratashvili Bridge|Baratashvili
+Borgarfjarðarbrú
+Sonjuk Bridge	Sonjuk
+Teglværksbroen		22
+Prek Tamak Bridge	Prek Tamak
+Puente de Boyacá
+Pont du Mont-Blanc	Mont Blanc Bridge	24
+Cambie Bridge	Cambie Street Bridge|Cambie	14
+Deutz Suspension Bridge	Deutzer Brücke|Deutz Suspension	9
+Tajik–Afghan bridge at Panji Poyon	Tajikistan–Afghanistan bridge at Panji Poyon
+Takutu River Bridge	Takutu River	25
+Tongjiang-Nizhneleninskoye railway bridge	Heilong Jiang Bridge Project	5,7
+Alfred Beit Road Bridge	Alfred Beit Road
+Nitzana Border Crossing
+Thousand Islands Bridge	Thousand Islands	1,14
+Lewiston–Queenston Bridge	Lewiston–Queenston Border Crossing|Queenston–Lewiston Bridge|Lewiston–Queenston	1,14
+Tees Transporter Bridge	Middlesbrough Transporter Bridge|Tranny|Transporter Bridge|Tees Transporter	2
+Maruyama Dam	Maruyama-damu	11
+Third Bridge	Bridge Darcy Castelo de Mendonca|Third	25
+Bãi Cháy Bridge	Bãi Cháy
+Naranarayan Setu		18
+Nivedita Setu	Second Vivekananda Bridge	18
+Putra Bridge	Putra
+Holzbrücke Bad Säckingen		9,24
+Saltstraumen Bridge	Saltstraumentbrua|Saltstraumen	17
+Mjøsund Bridge	Mjøsund	17
+Hadsel Bridge	Hadselbrua|Hadsel	17
+Måløy Bridge	Måløy	17
+Saraighat Bridge	Saraighat	18
+John Paul II Bridge	Third Millennium John Paul II Bridge|John Paul II
+Trần Thị Lý Bridge	Trần Thị Lý
+Obukhovsky Bridge	Obukhovsky	7
+Staro-Kalinkin Bridge	Staro-Kalinkin	7
+Ponte Testaccio		4
+Sundsvall Bridge	Sundsvallsbron|Sundsvall	12
+Karmsund Bridge	Karmsund	17
+Novospassky Bridge	Novospassky	7
+Elgin Bridge	Elgin
+Zwierzyniecki Bridge	Zwierzyniecki
+Bridgewater Bridge	Bridgewater
+Ponte dei Pugni	Bridge of Fists|Fists Bridge	4
+Caiyuanba Bridge	Caiyuanba	5
+Burrard Bridge	Burrard Street Bridge|Burrard	14
+Ponte Eiffel		20
+Penghu Great Bridge	Penghu Sea-crossing Great Bridge|Penghu Great
+Chelsea Embankment		2
+Sunniberg Bridge	Sunniberg	24
+Ganter Bridge	Ganter	24
+Kylling Bridge	Kylling	17
+Qari Bridge	Qari	21
+Pont Saint-Martin		4
+Trezzo sull'Adda Bridge	Trezzo sull'Adda	4
+Pont du Diable		3
+Patriarshy Bridge	Patriarshy	7
+Rostokino Aqueduct	Millionny Bridge	7
+Pont Julien		3
+Žďákov Bridge	Žďákov
+Eurymedon Bridge	Eurymedon	6
+Prince Edward Viaduct	Bloor Street Viaduct|Bloor Viaduct|Prince Edward Viaduct System	14
+Tsunoshima Bridge	Tsunoshima Ōhashi|Tsunoshima	11
+Brevik Bridge	Brevik	17
+Lethbridge Viaduct	High Level Bridge	14
+Longfellow Bridge	Cambridge Bridge|Salt-and-Pepper Bridge|Longfellow	1
+Hiền Lương Bridge	Hiền Lương
+Richmond Railway Bridge	Richmond Railway	2
+Musmeci Bridge	جسر موزمشي|Bridge over the Basento river|Musmeci	4
+Fades viaduct		3
+Amarube Viaduct		11
+Kanuni Bridge	Kanuni	6
+Küçükçekmece Bridge	Küçükçekmece	6
+Ponte Nuovo, Ivrea	Ponte Nuovo	4
+Oued Tensift Bridge	Oued Tensift
+Varjanauli Bridge	Varjanauli
+Zogu Bridge	Mat Bridge|Zogu
+Hrazdan Gorge Aqueduct
+Veresk Bridge	Veresk	21
+Battersea Railway Bridge	Chelsea River Bridge|Cremorne Bridge|Battersea Railway	2
+Tilikum Crossing	Caruthers Crossing|Tilikum Crossing, Bridge of the People	1
+Pentele Bridge	Pentele	10
+Ten Arches Bridge	On Kemerli Köprü|الجسور العشرة|Ten Arches
+Saruhashi Bridge	Saruhashi|Monkey Bridge|Saru-hashi	11
+Path		14
+Nine Arch Bridge	Nine Arches Bridge, Demodara|Nine Arch
+Bennerley Viaduct		2
+Zarafshan Bridge	Zarafshan
+Angers Bridge	Angers	3
+Rombak Bridge	Rombaksbrua|Rombak	17
+Tranebergsbron	Traneberg bridge	12
+Delaware Memorial Bridge	Delaware Memorial Bridges|Delaware Memorial Fixed Bridges|Delaware Memorial	1
+Kutai Kartanegara Bridge	Kutai Kartanegara
+Stord Bridge	Stord	17
+Chirundu Bridge	Otto Beit Bridge|Chirundu
+Emmerich Rhine Bridge	Emmerich Rhine	9
+Zhijing River Bridge	Zhijinghe River Bridge|Zhijing River	5
+Nydeggbrücke		24
+Richmond Lock and Footbridge		2
+Pont Ambroix	Money Bridge|Ambrussum Bridge|St. Ambroix Bridge	3
+Untertorbrücke		24
+Solis Viaduct		24
+Bridge of Augustus	Ponte d'Augusto	4
+Sanahin Bridge	Sanahin
+Sheikh Zayed Bridge	Sheikh Zayed
+Jingyue Yangtze River Bridge	Jingyue Yangtze River	5
+Nanjing Dashengguan Yangtze River Bridge	Third Nanjing Yangtze Bridge|Nanjing Dashengguan Yangtze River	5
+Hardinge Bridge	Hardinge
+Haizhu Bridge	Haizhu	5
+Arthur Ravenel Jr. Bridge	Arthur Ravenel Jr.	1
+Highline179	Reutte bridge
+Fshajt Bridge	Fshajt
+New Yamuna Bridge	New Yamuna	18
+Akköprü		6
+Bent Bridge	Curved Bridge|Eğri Köprü|Bent	6
+Skeppsholmsbron		12
+Kiz Bridge	Qaflankuh Bridge|Pol-e Dokhtar (Qezel Uzan)|Kiz	21
+Craigavon Bridge	Craigavon	2
+Ponte Punta Penna Pizzone		4
+Hannam Bridge	Hannam
+Banghwa Bridge	Banghwa
+Viaduc des Arts		3
+Malan Bridge	Pul-e Malan|Pul-i Malan|Malan
+Ponte Vecchio, Ivrea	Ponte Vecchio	4
+Stavanger City Bridge	Stavanger City	17
+Ypsilon	Ypsilon Bridge	17
+Mughrabi Bridge	Maghariba Bridge|Mughrabi
+Sudarshan Setu	Okha–Beyt Dwarka Signature Bridge	18
+Tarr Steps	Tarr Steps at NGR SS 8677 3211	2
+Togetsukyo Bridge	Togetsu Bridge|Togetsukyō|Togetsu-kyō|puente Togetsukyo	11
+Marlow Bridge	Marlow	2
+Senegambia bridge
+Svendborgsund Bridge	Svendborgsund	22
+Phra Pok Klao Bridge	Phra Pok Klao	16
+King Hamad Causeway
+Luoyang Bridge	Luoyang	5
+Chungsong Bridge	Chungsong
+Bridge of Sighs, Cambridge	St John's College, New Bridge|Bridge of Sighs	2
+English Bridge	English	7
+Shibanpo Yangtze River Bridge	Shibanpo Yangtze River	5
+Thê Húc Bridge	Thê Húc
+Desouk Bridge	Desouk
+Struve Railroad Bridge	Struve Railroad	13
+Maidenhead Railway Bridge	Maidenhead Viaduct|The Sounding Arch|Maidenhead Railway	2
+Mustaj-bey Bridge	Mustaj-bey	19
+Ponte alla Carraia		4
+Carter Bridge	Carter
+Japoma Bridge	Edea Bridge|Pont Des Allemands|Japoma
+Weinan Weihe Grand Bridge	Weinan Weihe Grand	5
+Beijing Grand Bridge	Beijing Grand	5
+Segura Bridge	Ponte de Segura|Segura	8,20
+Pont-barrage de Monsin
+Dubăsari Dam
+Coppename Bridge	Coppename
+Kadin most
+Dashengguan Yangtze River Bridge	Dashengguan Yangtze River	5
+Sault Ste. Marie International Bridge	Sault Ste. Marie International	1,14
+Île de Ré bridge		3
+Ravning Bridge	Ravninge Bridge|Ravning	22
+Saudi–Egypt Causeway	King Salman Bridge
+Friesenbrücke	Weener railway bridge	9
+Macombs Dam Bridge	Macombs Dam	1
+Pulaski Skyway		1
+City Hall Bridge	Puente del Ayuntamiento|City Hall	8
+Borodinsky Bridge	Borodinsky	7
+Varodd Bridge	Varoddbrua|Varodd	17
+Talmadge Memorial Bridge	Eugene Talmadge Memorial Bridge|Savannah Bridge|Talmadge Memorial	1
+Cheung Tsing Bridge	Cheung Tsing	5
+Ap Lei Chau Bridge	Ap Lei Chau	5
+Taipei Bridge	Taipei Great Bridge|Taipei
+Rathausbrücke, Zurich	Rathaus Brücke|Rathausbrucke|Rathausbruecke	24
+Youyi Bridge	Youyi
+Pont de Wandre
+Saigon Bridge	Saigon
+Currents Bridge	Corrientes Bridge|Currents	8
+Guandu Bridge	Guandu
+Chương Dương Bridge	Chương Dương
+Moalagh Bridge	Amol First Metal Bridge|Amol Metal Bridge|Amol Suspension Bridge|Felezi Bridge|Moalagh	21
+Ponts Jumeaux		3
+Vikramshila Setu		18
+Tromøy Bridge	Tromøy	17
+Adži-paša's bridge	Old Bridge over the Ribnica
+Ananuri Bridge	Ananuri
+Limfjordsbroen		22
+Kantemirovsky Bridge	Kantemirovsky	7
+St. James's Bridge	St. James's
+Boulak Bridge	Abou al-Ela Bridge|Abou El Ela Bridge|Boulac Bridge|Boulaq Bridge|Fuad I Bridge|Bulaq Bridge|Boulak
+Arlington Memorial Bridge	Memorial Bridge|Arlington Memorial	1
+Fabiani Bridge	Fabiani
+Father Mathew Bridge	Father Mathew
+Masnedsund Bridge	Masnedsund	22
+Beisfjord Bridge	Ankenesbrua|Beisfjordbrua|Beisfjord	17
+DuSable Bridge	Michigan Avenue Bridge|DuSable	1
+Slauerhoffbrug
+JP Setu	Ganga Railroad Bridge|Digha–Sonpur Bridge	18
+Radès–La Goulette bridge	Radès-La Goulette Bridge
+Mogilyovsky Bridge	Mogilyovsky	7
+Martyrs Bridge	Martyrs
+Third Avenue Bridge	Third Avenue	1
+Nanjing Baguazhou Yangtze River Bridge	Second Nanjing Yangtze Bridge|Nanjing Baguazhou Yangtze River	5
+Minden Aqueduct	Wasserstraßenkreuz Minden	9
+Guldborgsund Bridge	Guldborgsund	22
+Novo-Konyushenny Bridge	Novo-Konyushenny	7
+First Winter Bridge	First Zimny bridge|First Winter	7
+Second Winter Bridge	Second Zimny bridge|Second Winter	7
+Kolonádový most
+Kinniya Bridge	Kinniya
+Wilson Pinheiro Binational Bridge	Ponte Binacional Wilson Pinheiro|Puente de la Amistad|Wilson Pinheiro Binational	25
+Changbai–Hyesan International Bridge	Changbai–Hyesan International	5
+Linjiang Yalu River Bridge	Linjiang Yalu River	5
+Ilok–Bačka Palanka Bridge	25 May Bridge|Ilok–Bačka Palanka	15
+Žirmūnai Bridge	Žirmūnai
+Godavari Bridge	Godavari	18
+Quneitra Crossing
+Ram Jhula	Ram Jhula Bridge	18
+Carquinez Bridge	Carquinez	1
+Stolma Bridge	Stolma	17
+Eiksund Bridge	Eiksund	17
+Bowen Bridge	Bowen
+Ironworkers Memorial Second Narrows Crossing		14
+Sortland Bridge	Sortlandbrua|Sortland	17
+Brønnøysund Bridge	Brønnøysundbrua|Brønnøysund	17
+St. Peter's Bridge	Ambrož Bridge|St. Peter's
+Sungai Johor Bridge	Jambatan Sungai Johor|Sungai Johor
+Swing Bridge	Swing
+Seri Wawasan Bridge	Seri Wawasan
+Staro-Nikolsky Bridge	Staro-Nikolsky	7
+Panteleymonovsky Bridge	Panteleymonovsky	7
+Hielanman's Umbrella		2
+Qiantang River Bridge	Qian Tang River Bridge|Qiantang River	5
+Ponte della Magliana		4
+Kashkan Bridge	Kashgan Bridge|Kashkan	21
+Songwe Bridge	Songwe
+Pretoria Bridge	Pretoria	14
+Aerial Lift Bridge	Aerial Lift	1
+De Hef	Konigshavenbrug|Koningshaven Bridge
+Lusitania Bridge	Lusitania	8
+Kallady Bridge	Kallady
+Kilifi Bridge	Kilifi
+Orb Aqueduct		3
+Briare aqueduct		3
+Veluwemeer Aqueduct	Aqueduct Veluwemeer
+Wuhu Yangtze River Bridge	Wuhu Yangtze River	5
+High Level Bridge, River Tyne	High Level Bridge	2
+Luzhniki Metro Bridge	Luzhniki Metro	7
+Enneüs Heerma Bridge	Bridge 2001|Enneüs Heerma
+Silver Jubilee Bridge	Runcorn Bridge|Runcorn-Widnes Bridge|Silver Jubilee	2
+Hämeensilta
+Husutong Yangtze River Bridge	Husutong Yangtze River	5
+Tongling Yangtze River Road-railway Bridge	Second Tongling Yangtze River Bridge|Tongling Yangtze River Road-railway	5
+Novosibirsk Metro Bridge	Novosibirsk Metro	7
+Grandfey Viaduct		24
+Pont de Brotonne	Brotonne Bridge	3
+Tsūjun Bridge	Tsūjun-kyō|Tsūjun	11
+Žvėrynas Bridge	Žvėrynas
+Bridge of Lies		23
+Tsar's Bridge, Nikšić	Carev most
+Aesepus Bridge	Aesepus	6
+Truong Tien Bridge	Cau Trang Tien|Trang Tien Bridge|Truong Tien
+Leontes Bridge	Leontes
+Mingzhou Bridge	Mingzhou	5
+Shapuri Bridge	Shapuri Bridge (Khorramabad)|Shapuri	21
+Penkalas Bridge	Penkalas	6
+Stoney Creek Bridge	Stoney Creek	14
+Podolsko Bridge	Podolsko
+Pont d'Aël		4
+Washington Bridge	Washington	1
+Trisanna Bridge	Trisannabrücke|Trisanna
+Friedrichs Bridge	Friedrichsbrücke|Friedrichs	9
+Laureano Gómez bridge	Pumarejo bridge
+Old Bridge, Pontypridd	Hen Bont Pontypridd|Pontypridd Bridge	2
+Vytautas the Great Bridge	Vytautas the Great
+Aza Bridge	Aza
+Abrisham Bridge	Abrisham	21
+Ulsan Bridge	Ulsan
+Münsterbrücke, Zurich	Münsterbrücke|Muensterbruecke|Münster Brücke	24
+Ponte Pietro Nenni	Pietro Nenni Bridge	4
+George V Bridge, Orléans	George V Bridge	3
+Vàm Cống Bridge	Vàm Cống
+Jisr el-Majami	Jisr Majami
+Merah Putih Bridge	Red-White Bridge|Merah Putih
+Puente Colgante de Santa Fe
+Irrawaddy Bridge	Irrawaddy
+Jin'an Bridge	Jin'an Jinshajiang Bridge|Jin'an	5
+Puente Valentín Alsina	Puente Ezequiel Demonty|Puente Uriburu|Alsina Bridge
+Princes Bridge	Princes
+Borovnica Viaduct
+Pumarejo bridge
+Stara Ćuprija	Old stone bridge in Konjic	19
+Hackerbrücke		9
+Minneapolis Skyway System		1
+Wilson Bridge	Pont Wilson (Tours)|Wilson	3
+Besalú Bridge	bridge of Besalú|Besalú	8
+Yangsigang Yangtze River Bridge	Yangsigang Yangtze River	5
+Jisr Isdud	Ad Halom Bridge
+Semey Bridge	Semipalatinsk Bridge|Semey
+Claiborne Pell Newport Bridge	Claiborne Pell Newport	1
+Bømla Bridge	Bømla	17
+Mellah Slimane Bridge	Pont Mellah Slimane|Mellah Slimane
+Folda Bridge	Folda	17
+Puente de la Barqueta	La Barqueta bridge	8
+Dodhara Chandani Bridge	Dodhara Chandani
+Niagara Falls Suspension Bridge	Niagara Falls Suspension	1
+Tamar Bridge	Tamar	2
+Liede Bridge	Liede	5
+Fyksesund Bridge	Fyksesund	17
+Beipan River Guanxing Highway Bridge	Beipan River Guanxing Highway	5
+Dazi Bridge	Dazi	5
+Dalsfjord Bridge	Dalsfjord	17
+Yingwuzhou Yangtze River Bridge	Parrot Island Bridge|Yingwuzhou Yangtze River	5
+Puli Bridge	Puli	5
+Mülheim Bridge, Cologne	Mülheimer Brücke|Mülheim Bridge	9
+Alte Brücke		9
+Betsy Ross Bridge	Delair Bridge|Betsy Ross	1
+Railway Bridge, Kaunas
+Bergsøysund Bridge	Bergsøysund	17
+Mohaka Viaduct
+Alversund Bridge	Alversund	17
+Puente de los Franceses		8
+Shambat Bridge	Shambat
+Syzran Bridge	Syzran	7
+Santa Quiteria Bridge	Santa Quiteria	8
+Orinoquia Bridge	Second Orinoco crossing|Orinoquia
+El Mek Nimr Bridge	Mac Nimir Bridge|El Mek Nimr
+Burgo Bridge	Burgo	8
+Aomori Bay Bridge	Aomori Bay	11
+Bính Bridge	Bính
+Tähtiniemi Bridge	Tähtiniemen silta|Tähtisilta|Tähtiniemi
+River Niger Bridge	Onitsha Bridge|River Niger Bridge in Onitsha|River Niger
+Rosendale Trestle		1
+Caravan Bridge	Caravan	6
+Vyšehrad railway bridge	Vyšehradský most
+Térénez bridge		3
+Hovenring
+Erqi Yangtze River Bridge	Erqi Yangtze River	5
+Ikitsuki Bridge	Ikitsuki	11
+Mersey Gateway Bridge	Mersey Gateway	2
+Tirantes Bridge	Tirantes	8
+Esplanade Bridge	Esplanade
+Kingston Railway Bridge	Kingston Railway	2
+Hradecky Bridge	Hradecky
+Golden Ears Bridge	Golden Ears	14
+Bridge of National Unity		10
+Chongryu Bridge	Chongnyu Bridge|Chongryu
+Alssund Bridge	Alssund	22
+Ilsan Bridge	Ilsan
+Paldang Bridge	Paldang
+Skanstullsbron		12
+Kohala Bridge	Kohala
+Skjervøy Bridge	Skattørsundet bridge|Skattørsundetbrua|Skjervøy	17
+Kuokkala Bridge	Kuokkala
+Langlois Bridge	Pont de Langlois|Langlois	3
+Strömbron		12
+Nerlandsøy Bridge	Nerlandsøy	17
+Cheviré Bridge	Pont de Cheviré|Cheviré	3
+Park Avenue Viaduct		1
+Pont d'Engordany
+Pont dels Escalls
+Lazarevsky Bridge	Lazarevskiy Bridge|Lazarevsky	7
+Liuguanghe Bridge	Liuguanghe	5
+Nansha Bridge	Second Humen Bridge|Nansha	5
+Chiapas Bridge	Chiapas
+Meshginshahr suspension bridge		21
+Raja Isteri Pengiran Anak Hajah Saleha Bridge	Queen Saleha Bridge|RIPAHS Bridge|Sungai Kebun Bridge|Raja Isteri Pengiran Anak Hajah Saleha
+Nissibi Bridge	Nissibi	6
+Cebu–Cordova Link Expressway	CCLEX|Cebu-Cordova Link Expressway
+Ankerbrua		17
+César Gaviria Trujillo Viaduct
+Kessock Bridge	Kessock	2
+Severins Bridge	Severinsbrücke|Severins	9
+West Gate Bridge	Westgate Bridge|West Gate
+Imbaba Bridge	Embaba Bridge|Imbaba
+Changhua–Kaohsiung Viaduct	Bagua Mt. – Renwu Viaduct|Changhua-Kaohsiung Viaduct
+Rose Fitzgerald Kennedy Bridge	Barrow Crossing|New Ross Bypass Bridge|Pink Rock Bridge|Rose Fitzgerald Kennedy
+Fred Hartman Bridge	Fred Hartman	1
+Barelang Bridge	lang|Barelang
+Infante Dom Henrique Bridge	Ponte Infante Dom Henrique|Infante Dom Henrique	20
+North Bridge, Edinburgh	Edinburgh, North Bridge|North Bridge	2
+Victor Bodson Bridge	Victor Bodson
+Hangang Bridge	Hangang
+Åmodt bro		17
+Lake Polyfytos Bridge	High Bridge of Servia|Servia's High Bridge|Lake Polyfytos
+Sennoy Bridge	Sennoy	7
+Old North Bridge	Old North	1
+Inca Bridge	Inca
+Skenderija Bridge	Eiffel Bridge|Skenderija	19
+Braník Bridge	Branický most|Most inteligence|Braník
+Homeland Bridge	Homeland
+Haengju Bridge	Haengju
+Hōrai Bridge	Hōrai	11
+Wan'an Bridge	Wan'an Bridge (Pingnan)|Wan'an	5
+Narrows Bridge	Bridge No. 953|Narrows
+Atal Pedestrian Bridge	Atal Pedestrian	18
+Leonel Viera Bridge	Leonel Viera
+Centenario Bridge	Puente del Centenario|Centenario	8
+Vivekananda Setu	Bally Bridge|Willingdon Bridge	18
+Morlaix viaduct	Viaduc de Morlaix	3
+Dangsan Railway Bridge	Dangsan Railway
+Magdalena Abakanowicz Bridge	Vistula pedestrian and bicycle bridge in Warsaw|Magdalena Abakanowicz
+Cross-City Bridge	Średnicowy Bridge|Cross-City
+Negrelli Viaduct
+Hillsgrove Covered Bridge	Hillsgrove Covered	1
+Frank Sherwin Bridge	Frank Sherwin
+Malacca Strait Bridge	Malacca Strait
+Liu To Bridge	Liu To	5
+Barrage Vauban		3
+Pont Séjourné		3
+Roman bridge of Salamanca		8
+Bridge of the Holes	Bridge of Holes|Pont des Trous
+Ponte da Cava da Velha	Ponte Nova da Cava da Velha	20
+Borovsko Bridge	Borovsko
+Gueuroz Bridge	Bridge over the Trient|Gueuroz	24
+Ponte Gobbo	Ponte del Diavolo|Ponte Vecchio	4
+Visconti Bridge	Ponte visconteo|Visconti	4
+Suleiman Bridge	Suleiman
+Eiserner Steg		9
+Torne River Railway Bridge	Torne River Railway	12
+Kincardine Bridge	Kincardine	2
+Falkenberg Bridge	Falkenberg	12
+Danviksbro	Danviksbron|Danvik bridge	12
+Åkviksundet Bridge	Åkviksundet	17
+Aursund Bridge	Aursund	17
+Champlain Bridge	Champlain|Champlain Bridge (Montreal, 1962–2019)	14
+Bras de la Plaine Bridge	Bras de la Plaine	3
+Somerset Bridge, Bermuda		2
+Harbour Bridge	Harbour	13
+Mirna Bridge	Mirna
+San Telmo Bridge	San Telmo	8
+Sannesund Bridge	Sannesund	17
+Lalon Shah Bridge	Lalon Shah
+Kolia Bhomora Setu		18
+Canso Causeway		14
+Salmon Bay Bridge	Salmon Bay	1
+Yeongdo Bridge	Yeongdo
+University Bridge	University	1,14
+Memphis & Arkansas Bridge	Memphis-Arkansas Memorial Bridge|Memphis & Arkansas	1
+Jernbanebroen over Limfjorden	Limfjord Railway Bridge	22
+Chirk Aqueduct		2
+Lindaunis Bridge	Lindaunis	9
+Kamennoostrovsky Bridge	Kamennoostrovsky	7
+Guangzhou Bridge	Guangzhou	5
+Berbice Bridge	Berbice
+Frederik IX Bridge	Frederick IX Bridge|Kong Frederik IX's Bro|Frederik IX	22
+Vilsund Bridge	Vilsund	22
+Tsurumi Tsubasa Bridge	Tsurumi Tsubasa	11
+Oddesund Bridge	Oddesund	22
+Skansbron		12
+Pont de l'Artuby		3
+Deh Cho Bridge	Deh Cho	14
+Deusto Bridge	Deusto	8
+Chaudière Bridge	Chaudière	14
+University Heights Bridge	University Heights	1
+Grattan Bridge	Grattan
+Haiyin Bridge	Haiyin	5
+Lille Langebro		22
+Fort Frances–International Falls International Bridge	Fort Frances–International Falls International	1,14
+Horacio Guzmán International Bridge	Horacio Guzmán International
+Chavanon Viaduct		3
+Tripartite Bridge	Tripartite	7
+Dekabristov Bridge	Dekabristov	7
+Kashin Bridge	Kashin	7
+Al Maktoum Bridge	Al Maktoum
+Preobrazhensky Metro Bridge	Preobrazhensky Metro	7
+Brazil–Peru Integration Bridge	Brazil-Peru Integration Bridge|Brazil–Peru Integration	25
+Whirlpool Rapids Bridge	Lower Steel Arch Bridge|Whirlpool Bridge|Whirlpool Rapids	1,14
+Rusumo International Bridge	Rusumo International
+Tienditas Bridge	Atanasio Girardot International Bridge|Tienditas
+Beatus Rhenanus Bridge	Beatus Rhenanus	3,9
+Karkamış Bridge	Karkamış	6
+Paso de los Libres–Uruguaiana International Bridge	Paso de los Libres–Uruguaiana International	25
+Rača Bridge	Rača	15
+Widnes–Runcorn Transporter Bridge	Widnes-Runcorn Transporter Bridge|Widnes–Runcorn Transporter	2
+Nybrua		17
+Rouen Transporter Bridge	Rouen Transporter	3
+Al Garhoud Bridge	Al Garhoud
+Rosie Hackett Bridge	Marlborough Street Bridge|Rosie Hackett
+Mellows Bridge	Mellows
+Mkapa Bridge	Mkapa
+Namdang Stone Bridge	Namdang Stone	18
+Nyali Bridge	Nyali
+O'Donovan Rossa Bridge	O'Donovan Rossa
+Oławski Bridge	Oławski
+Peace Bridge, Wrocław
+Petras Vileišis Bridge	P. Vileišio tiltas|Vilijampolė Bridge|Petras Vileišis
+Qingzhou Bridge	Qingzhou Min River Bridge|Qingzhou Minjiang Bridge|Qingzhou	5
+Palu IV Bridge	Palu IV
+Djupfjordstraumen Bridge	Djupfjordstraumenbrua|Djupfjordstraumen	17
+Martin Luther King Bridge	Veterans Bridge|Dr. Martin Luther King, Jr. Bridge|Missouri Route 799|Martin Luther King	1
+Bolte Bridge	Bolte
+George IV Bridge	George IV	2
+Torgovy Bridge	Torgovy	7
+Lower Swan Bridge	Nizhny Lebyazhy Bridge|Lower Swan	7
+Betancourt Bridge	Betancourt	7
+Chonghai Bridge	Chonghai	5
+Bridge of Mantible		8
+Loopline Bridge	Loop Line Railway (Dublin)|Loopline
+Cadore Viaduct		4
+Ponte Guglielmo Marconi	Marconi Bridge|Guglielmo Marconi Bridge	4
+Ormaiztegi Viaduct	Viaducto de Ormaiztegi	8
+Aksay Bridge	The Bridge of Aksay|Aksay	7
+Ponte della Musica-Armando Trovajoli	Ponte della Musica	4
+Sant Boi Bridge	Sant Boi	8
+Mahakam Bridge	Mahakam
+Inderhavnsbroen	Inner Harbour Bridge	22
+Rusumo Bridge	Rusumo
+Avon Aqueduct	Avon Aqueduct, Union Canal|Union Canal, Avon Aqueduct	2
+Chongming–Qidong Yangtze River Bridge	Chongming–Qidong Yangtze River	5
+Rostov railway drawbridge		7
+Chikugo River Lift Bridge	Chikugo River Lift	11
+Djupfjord Bridge	Djupfjordbrua|Djupfjord	17
+Jones Bridge	Jones
+Pont de Recouvrance		3
+Gavmishan Bridge	Gavmishan	21
+Buda Bridge	Buda
+Wards Island Bridge	Wards Island	1
+Misis Bridge	Misis	6
+Old Stone Bridge, Prizren	Stone Bridge
+Tampico Bridge	Tampico
+Jinnah Bridge	Jinnah
+Kirov Bridge	Kirov
+Marine Parkway–Gil Hodges Memorial Bridge	Marine Parkway-Gil Hodges Memorial Bridge|Marine Parkway–Gil Hodges Memorial	1
+Ponte dei Bareteri		4
+Harlem River Lift Bridge	Park Avenue Bridge|Park Avenue Railroad Bridge|Harlem River Lift	1
+James River Bridge	James River	1
+Sørstraumen Bridge	Sørstraumen bru|Sørstraumen	17
+Honshū–Shikoku Bridge Project	Honshū-Shikoku Bridge Project	11
+Ma Wan Viaduct		5
+Old Rhine Bridge	Brücke bei konstanz|Old Rhine	9
+Malviya Bridge	Dufferin Bridge|Malviya	18
+Huey P. Long Bridge	Huey P. Long Bridge (Baton Rouge)|Huey P. Long	1
+Changtai Yangtze River Bridge	Changtai Yangtze River	5
+Juneau–Douglas Bridge	Juneau-Douglas Bridge|Juneau–Douglas	1
+Colorado Street Bridge	Colorado Street|Colorado Street Bridge (Pasadena, California)	1
+Paul Sauer Bridge	Paul Sauer
+Bridge of Grand Arvou	Rû Prévôt	4
+Cathedral Bridge	Cathedral	9
+Arthur Laing Bridge	Arthur Laing	14
+Bridge of Dee		2
+Gladesville Bridge	Gladesville
+Granville Street Bridge	Granville Street	14
+Gemarrin Bridge	Gemarrin
+New Pamban Bridge	New Pamban	18
+Hisingsbron		12
+Bolshoy Krasnokholmsky Bridge	Bolshoy Krasnokholmsky	7
+Bolshoy Ustinsky Bridge	Bolshoy Ustinsky	7
+Stone Arch Bridge	Stone Arch	1
+Smolensky Metro Bridge	Smolensky Metro	7
+Ponte San Lorenzo		4
+Taft Bridge	Connecticut Avenue Bridge|Million Dollar Bridge|New Connecticut Avenue Bridge|William Howard Taft Bridge|William Howard Taft Memorial Bridge|Taft	1
+Rhodes Footbridge
+Barca Bridge	Barca	8
+Zhongshan Bridge	Lanzhou Huanghe Ironbridge|Yellow River Steel Bridge, Lanzhou|Zhongshan	5
+Chain Bridge	Chain	9
+Waalbrug
+Benjamin Sheares Bridge	Benjamin Sheares
+Al-Qa'im border crossing
+Old Exe Bridge	Old Exe	2
+Red Dragon Bridge	Red Dragon	7
+Crown Prince Bridge	Crown Prince	9
+Saloma Link	Saloma Bridge|Saloma Link Bridge
+Oak Street Bridge	Oak Street	14
+Sarasin Bridge	Sarasin	16
+Narayani Bridge	Narayani Bridge, Bharatpur|Narayani Bridge, Gaindakot|Narayani
+Teddington Lock Footbridges		2
+San Jorge Bridge	Pont de Sant Jordi|San Jorge	8
+Bollman Truss Railroad Bridge	Bollman Iron Truss Bridge|Bollman Suspension and Trussed Bridge|Bollman Suspension Truss Bridge|Bollman Truss Railroad	1
+Dongho Bridge	Dongho
+Monmouth Viaduct	Monmouth Viaduct Bridge	2
+Ovčiji Brod		19
+Dhubri-Phulbari bridge	Pratima Baruwa Pande Bridge	18
+Guldbron		12
+Natale Capellaro Walkway	Passerella Natale Capellaro	4
+14th of July Bridge	14th of July
+Paseo Marítimo de Pontevedra	Paseo Marítimo, Pontevedra	8
+Moselle Viaduct		9
+Flehe Bridge	Flehe	9
+Emperor's Bridge	Emperor’s bridge, the historical monument|Emperor's	19
+Agana Spanish Bridge	Puente Español de Agaña|Sagon I Tolai Acho|Agana Spanish	1
+Kovin Bridge	Smederevo-Kovin bridge|Kovin	15
+Atharanala	Atharnala	18
+Kandija Bridge	Kandija
+Wallis Annenberg Wildlife Crossing	Liberty Canyon Wildlife Crossing	1
+Liuguanghe Xiqian Expressway Bridge	Liuguanghe Xiqian Expressway	5
+South Bridge	South Bridge (Cologne)|South	9
+Brücke der Solidarität		9
+Karviná-Darkov bridge	Most Sokolovských hrdinů (Darkov)
+Prek Kdam Bridge	Prek Kdam
+Salah Bey Viaduct
+Roman Bridge of Cangas de Onís	Cangas de Onís Roman Bridge	8
+Anna Jagiellon Bridge	Anny Jagiellonki Bridge|Południowy Bridge|Southern Bridge|Southern Bridge (Warsaw)|Southern Bridge in Warsaw|Anna Jagiellon
+Portaikos Bridge	Portaikos
+Ishwar Gupta Setu	Kalyani Bridge	18
+Pont de la Caille		3
+Wheeling Suspension Bridge	Wheeling Bridge|Wheeling Suspension	1
+Ozimek Suspension Bridge	Ozimek Suspension
+Hagelsund Bridge	Hagelsund	17
+Hakata–Ōshima Bridge	Hakata-ōshima ōhashi|Hakata-Ōshima Bridge|Hakata–Ōshima	11
+Steinerner Steg		4
+Barentin Viaduct		3
+Chushul Chakzam	Chakzam|Chakzam Bridge	5
+Amu Darya Pipeline Bridge	Amu Daria River Bridge|Amu Darya Pipeline
+Beipan River Hukun Expressway Bridge	Beipan River Hukun Expressway	5
+Bidwell Bar Bridge	Bidwell Bar	1
+Denham Suspension Bridge	Denham Suspension
+Dimuhe River Bridge	Dimuhe Bridge|Dimuhe River	5
+King Alexander Bridge	King Alexander	15
+Haicang Bridge	Haicang	5
+Beatrix Bridge	Beatrix
+Kawarau Gorge Suspension Bridge	Kawarau Gorge Suspension
+Franz Joseph Bridge	Štefanik Bridge|Janáček Bridge|Franz Joseph
+Cologne Rodenkirchen Bridge	Cologne Rodenkirchen	9
+Broughton Suspension Bridge	Broughton Suspension	2
+Bietigheim Viaduct	Bietigheim Enz Valley Viaduct	9
+President Bridge	New Ulyanovsk Bridge|President	7
+Jonava railway bridge
+Eglisau railway bridge		24
+Government Bridge	Arsenal Bridge|Government	1
+Kew Railway Bridge	Kew Railway	2
+Victoria Bridge	Victoria Jubilee Bridge|Victoria	14
+Kordhocë bridge
+Nyons Bridge	Nyons	3
+Pont sur la Laye		3
+Rathaus Bridge	Rathausbrücke|Town Hall Bridge|Rathaus	9
+Royal Border Bridge	Royal Border	2
+Stal̕əw̓asəm Bridge	Riverview Bridge|Patullo Bridge replacement|Stal̕əw̓asəm	14
+Indiano Bridge	Indian Bridge|Indiano	4
+Kolbäck Bridge	Kolbäck	12
+Kungsbron		12
+Pålsundsbron	Mälarvarvsbron	12
+Sidney Lanier Bridge	Sidney Lanier	1
+Riksbron		12
+Tana Bridge	New Tana Bridge|Tana	17
+Sergio Osmeña Bridge	Mactan-Mandaue Bridge|Sergio Osmeña
+Shuanglong Bridge	Double Dragon Bridge|Shuanglong	5
+Engineer Carlos Fernández Casado Bridge	Engineer Carlos Fernández Casado	8
+Castilla–La Mancha Bridge	Puente de Castilla-La Mancha|Castilla–La Mancha	8
+Mears Memorial Bridge	Mears Memorial	1
+Taoyaomen Bridge	Taoyaomen	5
+Ponte do Saber		25
+Jiujiang Yangtze River Expressway Bridge	Jiujiang Yangtze River Expressway	5
+Anqing Yangtze River Railway Bridge	Anqing Yangtze River Railway	5
+Poya Bridge	Poya	24
+Xiamen Zhangzhou Bridge	Xiamen Zhangzhou	5
+Second Wuhan Yangtze River Bridge	Second Wuhan Yangtze River	5
+Third Tagus Crossing		20
+Jingzhou Yangtze River Bridge	Jingzhou Yangtze River	5
+Roman bridge of Lugo	Old bridge of Lugo	8
+Schmittentobel Viaduct		24
+Wittelsbacherbrücke		9
+Marnan Bridge	Marnan	21
+Kingston Bridge, London	Kingston Bridge	2
+Davazdah Cheshmeh	Davazdah Cheshmeh Bridge|Davazdah Pelleh	21
+Joubi Bridge	Jubi Bridge|Choobi Bridge|Chubi Bridge|Daryacheh Bridge|Haft Dast Bridge|Joobi Bridge|Lake Bridge (Isfahan)|Saadatabad Bridge|Seven Hands Bridge	21
+Langeland Bridge	Langeland	22
+Puente Sampayo Bridge	Ponte Sampaio Bridge|Puente Sampayo	8
+Joe's Bridge	Joe's
+Egernsund Bridge	Egernsund	22
+Seogang Bridge	Seogang
+Cheonho Bridge	Cheonho
+Wonhyo Bridge	Wonhyo
+Keane Bridge	Surma bridge|Sylhet Keane Bridge|Sylhet old bridge|Keane
+Misa Bridge	Misa
+John James Audubon Bridge	John James Audubon	1
+Bolsøy Bridge	BEB is AWSOME|Bolsøy	17
+Børøy Bridge	Børøybrua|Børøy	17
+Elgeseter Bridge	Elgeseter	17
+Johanneshovsbron		12
+Santiago Bridge	Puente de Santiago, Pontevedra|Santiago	8
+Vila Real Bridge	Viaduto do Corgo|Vila Real	20
+Qinglong Railway Bridge	Qinglong Railway	5
+Ba Son Bridge	Thu Thiem 2 Bridge|Ba Son
+Yachi Railway Bridge	Yachi Railway	5
+Xiangshan Harbor Bridge	Xiangshan Harbor	5
+Almö Bridge	Almö	12
+Holliwell Covered Bridge	Holliwell Covered	1
+Karaj B1 bridge	B1 Bridge|B1 Highway Bridge|Shahid Raisi Bridge|Bileqan Bridge|Raisi Bridge	21
+Rheinkniebrücke	Rheinknie Bridge	9
+Pulvermuhl Viaduct
+Ulla Viaduct	Ulla River Viaduct (Atlantic axis)	8
+Chroy Changvar Bridge	Chroy Changva Bridge|Chroy Changvar
+João Gomes Bridge	João Gomes	20
+Cinta Costera
+Segovia Viaduct		8
+Cardè Bridge	Cardè	4
+Yumemai Bridge	Yumemai	11
+Evergreen Point Floating Bridge	New SR 520 Floating Bridge|Evergreen Point Floating	1
+Platano Viaduct		4
+Ullasund Bridge	Ullasund	17
+Central Bridge	Tsentralny Bridge|Central	13
+Munkholm Bridge	Munkholm	22
+Puch Bridge	Puh Bridge|Puch
+Dongjak Bridge	Dongjak
+Gimpo Bridge	Gimpo
+Queen Margrethe II's Bridge	Queen Margrethe II's	22
+Galton Bridge	Galton	2
+Hoge Brug
+Mathur Aqueduct		18
+Moscow Bridge	Moscow
+Gangdong Bridge	Gangdong
+Jamsil Bridge	Jamsil
+Seongsan Bridge	Seongsan
+Laurier Avenue Bridge	Laurier Avenue	14
+Dongjin Bridge	Jianchunmen Pontoon Bridge|Dongjin	5
+Central Elevated Walkway		5
+Drvenija Bridge	Drvenija	19
+Pont de Sassanat
+Five-Pavilion Bridge	5 Pavilion Bridge|Bridge with Five Pavilions|Five Pavilions Bridge|Lianhua Bridge|Lianhua Qiao|Lianhuaqiao Bridge|Lotus Blossom Bridge|Lotus Bridge|Lotus Flower Bridge	5
+Grain Bridge	Grain
+Lai Chi Kok Bridge	Lai Chi Kok Bay Bridge|Lai Chi Kok	5
+Tsing Yi North Bridge	Tsing Tsuen Road|Tsing Tsuen Bridge|Tsing Yi North	5
+Pedestrian bridge	Youth Bridge|mladosti bridge|Most mladosti|Pješački bridge|Pješački most	13
+Brazzaville–Kinshasa Bridge	Brazzaville–Kinshasa
+Viaduc de la Jonction		24
+Hangang Railway Bridge	Hangang Railway
+Stampetta Bridge	Stampetta
+Boyne Viaduct
+Tsing Yi South Bridge	Tsing Yi Bridge|Tsing Yi South	5
+Novosibirsk Rail Bridge	Novosibirsk Rail	7
+Stuguflåt Bridge	Stuguflåtbrua|Stuguflåt	17
+Memphis Suspension Railway	Memphis Monorail|Mud Island Monorail	1
+Goat Canyon Trestle		1
+Cedar Covered Bridge	Cedar Covered	1
+Hammer Bridge	Hammer
+Bill Russell Bridge	Charlestown Bridge|North Washington Street Bridge|Bill Russell	1
+Causey Arch	Causey Arch, Tanfield	2
+Railway Bridge, Ivrea	Ivrea railway bridge	4
+Roman Bridge of Catribana	Roman bridge at Catribana	20
+Roman Bridge over the Ribeira de Odivelas	Roman bridge over Odivelas brook|Ponte romana sobre a ribeira de Odivelas	20
+Arrah–Chhapra Bridge	Ara–Chhapra Bridge|Arrah–Chhapra	18
+Secret Town, California	Secret Town, CA|Secret Town	1
+Victoria Bridge, Worcestershire	Victoria Bridge	2
+Longteng Bridge	Yutengping Bridge|Longteng Bridge (1907)|Longteng
+Minhocão	Via Elevada Presidente Costa e Silva	25
+Pons Agrippae	Bridge of Agrippa	4
+Word Bridge	Puente de la Palabra|Word	8
+Ria Bridge	Ria	8
+HSwMS Manligheten
+Porto Boat Bridge disaster	Ponte das Barcas	20
+Demerara Harbour Bridge	Demerara Harbour
+Floating Bridge, Dubai	Floating Dubai Bridge
+Kawazu-Nanadaru Loop Bridge	Nanadaru Elevated Bridge|Kawazu-Nanadaru Loop	11
+Nescio Bridge	Nesciobrug|Nescio
+Jiujiang Yangtze River Bridge	Jiujiang Yangtze River	5
+Porta d'Europa		8
+Buntun Bridge	Buntun
+Xijin Bridge	Xijin	5
+Bridge near Kemer	Bridge Remains	6
+Horsa Bridge	Horsa	3
+Michael Davitt Bridge	3rd Michael Davitt Bridge|Michael Davitt
+Kaiser Wilhelm Bridge	Kaiser Wilhelm	9
+Spuyten Duyvil Bridge	Spuyten Duyvil	1
+Djurgårdsbrunnsbron		12
+Đồng Nai Bridge	Dong Nai Bridge|Đồng Nai
+Runde Bridge	Rundebrua|Runde	17
+Busseau Viaduct	Viaduc de Busseau-sur-Creuse	3
+Kinzie Street railroad bridge	Carroll Avenue bridge|Chicago & Northwestern Railway Bridge	1
+Liljeholmsbron		12
+Sommarøy Bridge	Sommarøy	17
+Çobandede Bridge	Çobandede	6
+Lampėdžiai Bridge	Lampėdžiai
+Lantau Link		5
+MacArthur Causeway	County Causeway	1
+Magapit Suspension Bridge	Magapit Suspension
+The Triplets bridges
+Quaibrücke, Zurich	Quaibrücke|Quai Brücke|Quaibruecke	24
+Puente Colgante
+Hussaini Suspension Bridge	Hussaini Rope Bridge|Hussaini Suspension
+Sky Ride		1
+Third Millennium Bridge	Third Millennium	8
+Monkwearmouth Railway Bridge	Sunderland railway bridge|Monkwearmouth Bridge|Monkwearmouth Railway	2
+Thăng Long Bridge	Thăng Long
+Pont d'Oxford		3
+Veterans Memorial Bridge	Veterans Memorial|Veterans Memorial Bridge (Steubenville, Ohio)	1
+Viaducto de Montabliz		8
+Yajisha Bridge	Yajisha	5
+Zacatal Bridge	Zacatal
+Annesley Bridge	Annesley
+Umshiang Double-Decker Root Bridge	Umshiang Double-Decker Root	18
+Stadshusbron		12
+Havøysund Bridge	Havøysund	17
+Caruthersville Bridge	Caruthersville	1
+Morrison Bridge	Morrison	1
+Jubilee Bridge	Jubilee	18
+Knight Street Bridge	Knight Street	14
+Ladozhsky Bridge	Ladozhsky	7
+Albert Bridge, Belfast		2
+Ancien Pont	Ancien Pont Bridge
+8 November Bridge	Pont 8 Novembre|8 November
+Bridge of Lions		1
+Adriatic Bridge	Adriatic
+Airoli Bridge	Airoli	18
+Al-Aimmah Bridge	Al-Aaimmah bridge|Al-Aimmah
+Basarab Overpass		23
+Caracău Viaduct	Caracău bridge	23
+Chollerford Bridge	Chollerford Bridge Over River North Tyne|Chollerford	2
+Rivaz Bridge	Chund Bridge|Rivaz
+Porsgrunn Bridge	Porsgrunn	17
+Frederick Douglass Memorial Bridge	Frederick Douglass Memorial	1
+Fužine Bridge	Fužine
+Götaälvbron		12
+Pont basculant de la Seyne-sur-Mer		3
+Cross Bay Veterans Memorial Bridge	Cross Bay Bridge|Cross Bay Parkway Bridge|Cross Bay Veterans Memorial	1
+King Christian X's Bridge	Kong Christian den X's Bro|King Christian X's	22
+Cabrillo Bridge	Cabrillo	1
+Houphouët-Boigny Bridge	Houphouët-Boigny
+Viau Bridge	Ahuntsic Bridge|Pont Viau|Viau	14
+Savines Bridge	Savines	3
+Pont de l'Harteloire		3
+Dongting Lake Bridge	Dongting Lake	5
+Charles-De Gaulle Bridge	Charles-De Gaulle	14
+Band-e Amir	Band-e Amir Dam	21
+Sykkylven Bridge	Sykkylvsbrua|Sykkylven	17
+Portage Bridge	Portage	14
+Great Harbor Bridge	Dagang Bridge|Great Harbor
+Lezíria Bridge	Lezíria	20
+Ponte Lucano		4
+Franklin Delano Roosevelt Bridge	FDR Memorial Bridge|Franklin Delano Roosevelt Memorial Bridge|Franklin Delano Roosevelt	1,14
+Rumichaca Bridge	Rumichaca
+Pont de Rei		3,8
+Matveevsky Bridge	Matveev Bridge|Matveevsky	7
+Fifth Thai–Lao Friendship Bridge	5th Thai-Lao Friendship Bridge|Fifth Thai–Lao Friendship	16
+Stânca–Costești Dam		23
+Kineshma Bridge	Kineshma	7
+Kerki-Kerkichi Bridge	Atamurat-Kerkichi Bridge|Kerki-Kerkichi
+Tour Eiffel Bridge	Tour Eiffel	14
+Amur Bay Bridge	Amur Bay	7
+Preobrazhensky Bridge	Preobrazhenskyi bridges|Preobrazhenskoho bridges|Preobrazhensky	13
+Novoarbatsky Bridge	New Arbat Bridge|Novoarbatskiy Bridge|Novoarbatsky	7
+Murom Bridge	Cable bridge in Murom|Murom	7
+Ponte da Ajuda		8,20
+Osten Transporter Bridge	Osten Transporter	9
+Warrington Transporter Bridge	Bank Quay Transporter Bridge|Warrington Transporter	2
+Balclutha Road Bridge	Balclutha Road
+Vaterland Bridge	Vaterland	17
+Alaköprü Dam		6
+Pasupati Bridge	Pasupati
+Mannar Bridge	Mannar
+Monorail Suspension Bridge	Monorail Suspension
+Nehru Bridge	Nehru	18
+Jisr Jindas	Baibars Bridge
+Old Alton Bridge	Goatman's Bridge|Copper Canyon Road Bridge|Old Alton	1
+Barcelos Bridge	Ponte de Barcelos|Barcelos	20
+Ponte do Prado		20
+Prule Bridge	Prule
+Queshi Bridge	Queshi	5
+Read Bridge	Read
+Rijeka Crnojevića Bridge	Rijeka Crnojevića
+Seri Saujana Bridge	Seri Saujana
+Rhine Bridge	Rhine	3,9
+Herøy Bridge	Herøy	17
+Lewis and Clark Bridge	Longview Bridge|Lewis and Clark	1
+Pierre Pflimlin Bridge	Pierre Pflimlin	3,9
+Black Hawk Bridge	Black Hawk	1
+Newburgh–Beacon Bridge	Hamilton Fish Newburgh-Beacon Bridge|Hamilton Fish Newburgh–Beacon Bridge|Newburgh-Beacon Bridge|Newburgh–Beacon	1
+Outerbridge Crossing		1
+Integration Bridge	Integration	25
+Rainbow Bridge & Veterans Memorial Bridge	Rainbow Bridge|Port Arthur-Orange Bridge|Port Arthur–Orange Bridge|State Highway 87 Bridge at the Neches River|Rainbow Bridge & Veterans Memorial	1
+Gramercy Bridge	Veterans Memorial Bridge|Louisiana Highway 3213|Gramercy	1
+Rędzin Bridge	Rędziński Bridge|Rędzin
+Seán Heuston Bridge	Seán Heuston
+Thủ Thiêm Bridge	Thủ Thiêm
+Rambler Channel railway bridge	Rambler Channel Bridge|Tsing Lai Bridge	5
+Smezhny Bridge	Smezny bridge|Smezhny	7
+Upper Swan Bridge	Verkhny Lebyazhy Bridge|Upper Swan	7
+Borovoy Bridge	Borovoi Bridge|Borovoy	7
+Semyonovsky Bridge	Semyonovsky	7
+Bebresh Viaduct
+Citadel railway bridge	Citadel Rail Bridge
+Burnside's Bridge	Lower Bridge|Rohrback's Bridge|Burnside's	1
+Brunkeberg Tunnel		12
+Ponte Flaminio	Ponte Flaminio (Rome)	4
+Novo-Kamenny Bridge	Novo-kamenniy Bridge|Novokamenny Bridge|Novo-Kamenny	7
+São Vicente Suspension Bridge	São Vicente Suspension	25
+Crusell Bridge	Crusellbron|Crusellinsilta|Crusell
+Hedong Bridge	Hedong	5
+Lashkar Bridge	Band-e Lashgar|Band-e Lashkar|Lashgar Bridge|Pol-e Band-e Lashgar|Pol-e Band-e Lashkar|Pol-e Lashgar|Pol-e Lashkar|Lashkar	21
+Xiluo Bridge	Xiluo
+Sigismund Augustus Bridge	Sigismund Augustus
+Liffey Railway Bridge	Liffey Bridge|Liffey Railway
+Augusta Deglava bridge	Deglava bridge|Augusts Deglavs bridge
+Victor Emmanuel I Bridge	Ponte Vittorio Emanuele I|Victor Emmanuel I	4
+Cheongdam Bridge	Cheongdam
+Pont Ruzizi I
+Pont Ruzizi II
+Løkke Bridge	Løkke bro|Løkke	17
+Tretten Bridge	Tretten	17
+Jirásek Bridge	Jiráskův most|Jirásek
+Nyerere Bridge	Kigamboni Bridge|Nyerere
+Thai–Myanmar Friendship Bridge	Thai-Myanmar Friendship Bridge|Thai–Myanmar Friendship	16
+Noirmoutier Bridge	Pont de Noirmoutier|Noirmoutier	3
+Cape Cod Canal Railroad Bridge	Cape Cod Canal Railroad	1
+Hobart Bridge	Hobart
+Commodore Schuyler F. Heim Bridge	Commodore Schuyler F. Heim	1
+Second Narrows Rail Bridge	Second Narrows Bridge|Second Narrows Rail	14
+Erskine Bridge	Erskine	2
+Taizhou Yangtze River Bridge	Taizhou Bridge|Taizhou Yangtze River	5
+Cilandiras Bridge	Cilandiras	6
+Iron Bridge, Riga	Semigallia Bridge|Iron Bridge
+Puente Nicolás Avellaneda	New Nicolas Avellaneda Bridge|Nicolás Avellaneda Bridge
+Jek Bridge	Jek
+Agen aqueduct		3
+Kathipara Junction		18
+King Abdullah Bridge	Jordan West Bank border crossing #1492|King Abdullah
+Pol Siah	Black Bridge|Victory Bridge|Siah Bridge|Siyah Bridge|Pol Siyah|polsiah	21
+Main Street Bridge	John T. Alsop Junior Bridge|Main Street	1
+Rafael Alberti Bridge	Rafael Alberti	8
+Ponte del Paradiso		4
+Portage Lake Lift Bridge	Portage Lake Lift	1
+Stokkøy Bridge	Stokkøy	17
+Longdon-on-Tern Aqueduct	Longdon-Upon-Tern aqueduct|Canal aqueduct over River Tern	2
+Luggie Aqueduct	Forth And Clyde Canal, Luggie Water Aqueduct|Luggie Water Aqueduct	2
+Tresfjord Bridge	Tresfjord	17
+Dimitrovsky Bridge, Novosibirsk		7
+Manampitiya Bridge	Manampitiya
+Goodwill Bridge	Goodwill
+Türr István Bridge	Bajai Bridge|István Türr Bridge|Türr István	10
+Sky Gate Bridge R	Kansai International Airport Access Bridge	11
+Kotri Bridge	Kotri-Hyderabad Bridge|Kotri
+Stanley Ferry Aqueduct	Stanley Ferry	2
+Wufengshan Yangtze River Bridge	Wufengshan Yangtze River	5
+Five Bridges of Amakusa	Amakusa Gokyō|Amakusa Pearl Line	11
+Inuyama Bridge	Inuyama	11
+Signature Bridge	Signature	18
+Pol Sefid	White Bridge (Ahvaz)	21
+Yaquina Bay Bridge	Bridge #1820|Yaquina Bay Bridge No. 01820|Yaquina Bay	1
+Pattullo Bridge	Riverview Bridge|stal̕əw̓asəm Bridge|Pattullo	14
+Hans Wilsdorf Bridge	Hans Wilsdorf	24
+Plougastel Bridge	Albert-Louppe Bridge|Plougastel	3
+Thoppumpady Harbour Bridge	Mattancherry Bridge|Thoppumpady Harbour	18
+Frankford Avenue Bridge	Frankford Avenue	1
+Anhinga Trail		1
+Clark Bridge	Clark	1
+Gazanchi Bridge	Qazanchi Bridge|Kazanchi Bridge|Gazanchi
+Craigellachie Bridge	Craigellachie	2
+Iron Bridge, Timișoara	Steel Bridge|Metal Bridge, Timișoara	23
+Viaduc de Chillon		24
+Jannowitz Bridge	Jannowitzbrücke|Jannowitz	9
+Magdalen Bridge	Magdalen	2
+Esplanade Riel		14
+Trinity Bridge, Crowland	Trinity Bridge	2
+Ponte di San Francesco		4
+Gongchen Bridge	Gongchen	5
+Broken Bridge	Duanqiao|Tuan Bridge|Duan Bridge|Duan Qiao|Tuan Chiao|Broken	5
+New Taipei Bridge	New Taipei
+Futase Dam		11
+Nysa Bridge	Nysa	6
+Pergamon Bridge	Pergamon	6
+Chateaubriand Bridge	Chateaubriand	3
+Zatoka Bridge	Zatoka Lift Bridge|Zatoka	13
+Van Stadens Bridge	Van Stadens
+Puddefjord Bridge	Puddefjord	17
+Source of the Nile Bridge	New Jinja Bridge|Source of the Nile
+Arvida Bridge	Arvida aluminium Bridge|Arvida	14
+Arapsu Bridge	Arapsu	6
+Macestus Bridge	Macestos Bridge|Macestus	6
+Mendota Bridge	Mendota	1
+Gojo Bridge	Gojo	11
+Ōi Dam	Ohi Dam	11
+Ross Bridge	Ross
+Ponte Buriano	Ponte a Buriano	4
+Nijmegen railway bridge
+Rendsburg Loop		9
+Schleusen Bridge	Schleusenbrücke|Schleusen	9
+Trengsel Bridge	Trengsel bro|Trengsel bru|Trengsel	17
+Ponte dei Trepponti	Trepponti bridge|Trepponti	4
+Wakato Bridge	Wakato	11
+Black Rocks Viaduct	Viaduc de Roche-Taillade|Viaduc des Rochers Noirs	3
+Aciliu Viaduct		23
+Portage Viaduct	Genesee Arch Bridge	1
+Albert Bridge, Glasgow	Albert Bridge|Albert Bridge, River Clyde, Glasgow	2
+Wiehltal bridge		9
+Nandu River Iron Bridge	Nandu River Iron	5
+Ponte delle Torri	Ponte delle Torri, Spoleto	4
+Lower Volta Bridge	Sogakope Bridge|Lower Volta
+Polyanthos Bridge	Polyanthos
+Fatih Bridge	Bönce Bridge|Fatih	6
+Gazi Mihal Bridge	Gazi Mihal Köprüsü|Gazi Mihal	6
+Chishi Bridge	Chishi	5
+Camsdorf Bridge	Camsdorfer Brücke|Camsdorf	9
+Souleuvre Viaduct		3
+Duisburg-Hochfeld Railway Bridge	Duisburg-Hochfeld Railway	9
+Choluteca Bridge	Choluteca
+Merihaansilta
+Finkensilta
+Kruunuvuorensilta	Kruunuvuori Bridge
+De Bosset Bridge	De Bosset
+Pont de Vieille-Brioude		3
+Habba Kadal		18
+New Saraighat Bridge	New Saraighat	18
+New Zaporizhzhia Dniper Bridge	New bridges over the River Dnieper|New Zaporizhzhia Dniper	13
+San Francesco di Paola Bridge	San Francesco di Paola	4
+Huangzhou Wind-rain Bridge	Huangzhou Wind-rain	5
+Qarshi Bridge	Qarshi
+Henichesk Bridge	Iron Bridge|Iron Bridge, Henichesk|Henichesk	13
+Woljeonggyo	Gyeongju Chunyanggyoji and Woljeonggyoji|Woljeong Bridge|gyeongju chun-yang-gyojiwa woljeong-gyoji|Gyeongju Chunyang Bridge and Woljeong Bridge|경주 춘양교지와 월정교지
+Lužný most
+Phan Fa Lilat Bridge	Phan Fa Lilat	16
+Verrugas Bridge	Verrugas
+Omdurman Bridge	Old White Nile Bridge|White Nile Bridge|Omdurman
+Coleman Bridge, Singapore	Coleman Bridge
+Langqi Min River Bridge	Langqi Minjiang Bridge|Langqi Min River	5
+Kinmen Bridge	Kinmen
+Willis Avenue Bridge	Willis Avenue	1
+Charenton Metro-Viaduct	Viaduc métro 8 de Charenton	3
+Monostori Bridge	Monostor Bridge|New Danube Bridge|Monostori	10
+Almond Valley Viaduct	36 Arch Viaduct|Almond Valley Viaduct, Kirkliston	2
+Culloden Viaduct	Clava Viaduct|Culloden Moor Viaduct|Nairn Viaduct	2
+Tian'e Longtan Bridge	Tian'e Longtan	5
+Neidpath Viaduct	Queen's Bridge	2
+Noefefan Bridge	Noefefan
+Coastal Road		18
+Jugha Bridge	Jugha
+Mumbai Skywalk Project		18
+Plus 15		14
+Ribblehead Viaduct	Batty Moss Viaduct	2
+Viaduct of Moresnet
+Kronverksky bridge	Cronwork Bridge	7
+Ufa Belaya River Bridge	Orenburgsky Bridge|Ufa Belaya River	7
+Kao-Ping Hsi Bridge	Kao-Ping Hsi
+Teldreka Bridge	Deleriga Bridge|Teldreka
+Margaret McDermott Bridge	Margaret McDermott	1
+Pont du Robinet		3
+Rakotzbrücke		9
+Ballochmyle Viaduct		2
+Yibna Bridge	Jumping Bridge|Yibna
+Fil Bridge	Fil	6
+Double Bridge	Çifte Bridge|Double	6
+Dry Bridge	Dry	15
+Mount Hope Bridge	Mount Hope	1
+Hite Crossing Bridge	Hite Crossing	1
+Waterloo Bridge, Betws-y-Coed	Waterloo Bridge	2
+Walt Whitman Bridge	Walt Whitman	1
+Xiling Yangtze River Bridge	Xiling Yangtze River	5
+Zhongxian Yangtze River Bridge	Zhongxian Yangtze River	5
+Egongyan Bridge	Egongyan	5
+Dryburgh Suspension Bridge	Dryburgh Bridge|Dryburgh Suspension	2
+Kjellingstraumen Bridge	Kjellingstraumbrua|Kjellingstraumen bru|Kjellingstraumen	17
+Presidente Ibáñez Bridge	Presidente Ibáñez
+Angus L. Macdonald Bridge	Angus L. Macdonald	14
+Žampach viaduct
+Gründjitobel Viaduct		24
+Chief William Commanda Bridge	Prince of Wales Bridge|Chief William Commanda	14
+Powerscourt Covered Bridge	Powerscourt Covered	14
+Auguetbrücke	Hunzigenbrucke	24
+Haus-Knipp railway bridge		9
+Faux Namti Bridge	Wujiazhai Railway Bridge|Inverted V Bridge|Faux Namti	5
+Rio Puerco Bridge	Rio Puerco	1
+Kōraibashi	Korai-bashi|Kōrai Bridge	11
+Ponte Tron, Venice	Ponte Tron	4
+Ravenna Bridge	Ravenna	9
+Eiserne Bridge	Eiserne	9
+Ponte de Rubiães		20
+Union Arch Bridge	Cabin John Bridge|Cabin John Aqueduct|Cabin John Aqueduct Bridge|Union Arch	1
+Pont Grand		3
+Aigi Bridge	Aigi	11
+Chester Bridge	Chester	1
+Mohammad Hassan Khan Bridge	Mohammad Hassan Khan	21
+Regent Bridge	Edinburgh, Regent Bridge|Regent Bridge, Edinburgh|Regent	2
+Qingchuan Bridge	Qingchuan	5
+Stallbron		12
+Kaiserbrücke, Mainz	Kaiserbrücke	9
+Schierstein Bridge	Schierstein	9
+Badong Yangtze River Bridge	Badong Yangtze River	5
+Fangsheng Bridge	Fangsheng	5
+Kingston–Rhinecliff Bridge	George Clinton Kingston–Rhinecliff Bridge|Kingston–Rhinecliff	1
+Low Level Bridge	Low Level	14
+Old Naini Bridge	Old Naini	18
+Royal Victoria Dock Bridge	Royal Victoria Dock	2
+John Seigenthaler Pedestrian Bridge	John Seigenthaler Pedestrian	1
+New Portimão Bridge	New Arade Bridge|New Portimão	20
+Ma'anshan Yangtze River Bridge	Ma'anshan Yangtze River	5
+Meiko Nishi Ohashi roadway bridges		11
+Zhanghua Lishui Grand Bridge	Zhanghua Lishui Grand	5
+Satakunnansilta	Satakunta Bridge
+Bandai Bridge	Bandai	11
+Ain Diwar Bridge	Ain Diwar
+Beipan River Shuibai Railway Bridge	Beipan River Shuibai Railway	5
+Christine Falls Bridge	Christine Falls	1
+Daning River Bridge	Daning River	5
+George V Bridge, Glasgow	George V Bridge|King George V Bridge	2
+Røssesund Bridge	Røssesund	17
+Liebknecht Bridge	Karl Liebknecht Bridge|Karl-Liebknecht-Brücke|Liebknechtbrücke|Liebknecht	9
+Old Bridge of Dezful	Dezful Sasanian Bridge|Dezful Sassanid Bridge|Pol-e Qadīm-e Avval|Sasanian Bridge (Dezful)|Sassanid Bridge (Dezful)|Dezful Old Bridge	21
+Yongtong Bridge	Yongtong	5
+Chajiaotan Bridge	Chishuihe Bridge Chajiaotan|Hongjun Chishuihe Bridge|Chajiaotan	5
+Fredriksdalsbron	Kvarnbron|Mårtensdalsbron	12
+Remøy Bridge	Remøy	17
+Cogan House Covered Bridge	Cogan House Covered	1
+Newton Navarro Bridge	Newton Navarro	25
+Alviksbron		12
+Jamestown Verrazzano Bridge	Jamestown Verrazzano	1
+Klarabergsviadukten		12
+Långholmsbron		12
+Markland Locks and Dam		1
+Songpu Bridge	Songpu	5
+Sankt Eriksbron	S:t Eriksbron|Saint Erics bridge	12
+Sittaung Bridge	Sittaung
+Mariebergsbron		12
+Kvalsaukan Bridge	Kvalsaukan	17
+Gröndalsbron		12
+Essingebron		12
+Fredhällsbron		12
+Åselistraumen Bridge	Åselibrua|Åselistraumen bru|Åselistraumen	17
+Redheugh Bridge	Third Redheugh Bridge|Redheugh	2
+Old Wye Bridge, Chepstow	Old Wye Bridge|Town Bridge|Chepstow Bridge|Wye Bridge|Road bridge over River Wye	2
+Purana pul		18
+Mishima Skywalk		11
+Peak Walk		24
+Najiehe Railway Bridge	Najiehe Railway	5
+Atal Setu, Jammu and Kashmir	Bashohli Bridge|Atal Setu Bridge	18
+Ponte Sublicio		4
+Denton Bridge	Denton
+Goethals Bridge	New Goethals Bridge|Goethals	1
+Viaduct Považská Bystrica
+Neubrügg	Neubrügg (vgl. Bern/BE)	24
+Lekki-Ikoyi Link Bridge	Lekki-Ikoyi Link
+Shichijo Bridge	Shichijo	11
+Walton Bridge	Sixth Walton Bridge|Walton	2
+Gorsexio Viaduct	Gorsexio Bridge	4
+Vilvoorde Viaduct
+Viaduto do Chá	Tea Viaduct|Three Vintens Viaduct	25
+Opiki Toll Bridge	Opiki Toll
+Thilamalé Bridge	Greater Malé Connectivity Project|Malé-Thilafushi Bridge|Thilamalé
+Admiral Clarey Bridge	Ford Island Bridge|Admiral Clarey	1
+Alamuchee-Bellamy Covered Bridge	Livingston  Covered Bridge|Alamuchee-Bellamy Covered	1
+Alvord Lake Bridge	Alvord Lake	1
+Blaydon Bridge	Blaydon	2
+Blažo Jovanović Bridge	Blažo Jovanović
+Braddan Bridge	Braddan Bridge, Isle of Man|Braddan
+Homer M. Hadley Memorial Bridge	Third Lake Washington Bridge|Homer M. Hadley Memorial	1
+President B. J. Habibie Bridge	President B. J. Habibie
+Godeok–Topyeong Bridge	Godeok Bridge|Godeok-Topyeongdaegyo|godeoktopyeongdaegyo|Guri Bridge|Godeok-Topyeong Bridge|Godeok–Topyeong
+Bạch Đằng Bridge	Bạch Đằng
+Beckholmsbron		12
+Dornoch Firth Bridge	Dornoch Bridge|Dornoch Firth	2
+Hohe Brücke, Vienna
+Konrad Adenauer Bridge	Konrad Adenauer	9
+Zrinski Bridge	Zrinski	10
+Pakokku Bridge	Pakokku
+Simone Veil Bridge	Simone Veil	3
+Lea Bridge	Lea	2
+Ponte do Pedrido	Bridge of O Pedrido	8
+Kaidatsky Bridge	Kaidatsky	13
+Pingnan Third Bridge	Third Pingnan Bridge|Pingnan 3rd Bridge|Pingnan Third	5
+Lacey V. Murrow Memorial Bridge	Lacey V. Murrow Memorial	1
+Kahayan Bridge	Kahayan
+Hongqi Bridge	Hongqi	5
+Yanghwa Bridge	Yanghwa
+Gayang Bridge	Gayang
+Theodore Roosevelt Bridge	Theodore Roosevelt	1
+Eagle Pass–Piedras Negras International Bridge	Eagle Pass–Piedras Negras International	1
+Bank Street Bridge	Bank Street Canal Bridge|Bank Street	14
+Corporation Street Bridge	Corporation Street	2
+Kurilpa Bridge	Kurilpa
+Esperanto Bridge	Esperanto
+Belvárosi Bridge	Old town bridge|Belvárosi	10
+Bridge of Remembrance
+Gwangjin Bridge	Gwangjin
+Yeongdong Bridge	Yeongdong
+Barnhusbron		12
+Bogoda Wooden Bridge	Bogoda Wooden
+Alkaff Bridge	Alkaff
+Barmouth Bridge	Barmouth railway bridge|Barmouth Viaduct|Barmouth	2
+West Street pedestrian bridges		1
+Lavant Viaduct
+Ponte di Varlungo		4
+Seafarers Bridge	Seafarers
+Gediminas Bridge	Gediminas
+Nichols Bridgeway		1
+Henderson Waves	Henderson Road Bridge
+American Bridge, Saint Petersburg	The American Bridge	7
+Belarusian rail bridge in Moscow		7
+Ponts Couverts, Strasbourg		3
+Studenci Footbridge	Studenška brv
+Old Sospel Bridge	Vieux pont de Sospel|Old Sospel	3
+Beigang Tourist Bridge	Beigang Tourist
+Butt Bridge	Butt
+Culemborg railway bridge	Kuilenburgse spoorbrug|Culemborg spoorbrug
+Elizabeth River Bridge	Elizabeth River
+Hannibal Bridge	Hannibal	1
+Edith Cavell Bridge	Edith Cavell
+Hawkesbury River railway bridge
+Bridge on the Neretva	Jablanica Bridge	19
+King Edward VII Bridge	King Edward Railway Bridge|King Edward VII	2
+Lucin Cutoff		1
+Jamsil Railway Bridge	Jamsil Railway
+Vembanad Rail Bridge	Vembanad Rail	18
+Windsor Railway Bridge	Windsor Railway	2
+Coronation Bridge	Coronation	18
+Terenah		21
+Zarichna		13
+Soniachna	Sonyachna|Imeni Hutovskoho	13
+Tuen Mun–Chek Lap Kok Link		5
+Cykelslangen	Bicycle Snake	22
+Louis-Hippolyte-La Fontaine Bridge–Tunnel	Louis-Hippolyte Lafontaine Bridge-Tunnel	14
+Decebalus Bridge, Timișoara		23
+General Ion Dragalina Bridge, Timișoara	General Ion Dragalina Bridge|Stephan the Great Bridge	23
+Walkway over the Hudson	Poughkeepsie Bridge	1
+Fallasburg Bridge	Fallasburg	1
+Temse Bridge	Temsebrug|Temse
+Bridge at Oinoanda	Urluca Bridge	6
+Rusanivskyi Bridge	Rusanivka Old Bridge|Rusanivskyi	13
+Kopu Bridge	Old Kopu Bridge|Historic Kopu Bridge|Kopu
+Sakonnet River rail bridge		1
+Hembrug
+Little Current Swing Bridge	Little Current Swing	14
+New Richmond Swing Bridge	New Richmond Swing	1
+Tobin Bridge	Tobin	1
+Niagara Cantilever Bridge	Niagara Cantilever	1,14
+Charlemagne Viaduct
+Clark Street Bridge	Clark Street	1
+Cortland Street Drawbridge		1
+Franklin Street Bridge	Franklin-Orleans Street Bridge|Franklin Street	1
+Frednes Bridge	Frednes	17
+Fremont Bridge	Fremont	1
+Fuller Warren Bridge	Fuller Warren	1
+La Salle Street Bridge	La Salle Street	1
+Montlake Bridge	Montlake	1
+Hoholmen Bridge	Hoholmen bru|Hoholmen	17
+Sandhornøy Bridge	Sandhornøy bru|Sandhornøy	17
+Brattsund Bridge	Brattsund bru|Brattsund	17
+Ponte Vecchio, Cesena	Ponte Vecchio	4
+Juárez–Lincoln International Bridge	Bridge #2|Bridge number 2|Juarez-Lincoln International Bridge|Puente #2|Puente Juárez-Lincoln|Puente numero 2|Juárez–Lincoln International	1
+Empress Elisabeth Bridge	Kaiserin-Elisabeth-Brücke|Empress Elisabeth
+Koshiji Bridge	Koshidō bridge|Koshiji	11
+Kota Chambal Bridge	Kota Chambal	18
+Lasbela Bridge	Lasbela
+Luangwa Bridge	Luangwa
+Lucan Bridge	Lucan
+Wanzhou Railway Bridge	Wanzhou Yangtze River Railway Bridge|Wanzhou Railway	5
+Moerdijk bridges
+Jianzha Yellow River Bridge	Jianzha Yellow River	5
+Tacony–Palmyra Bridge	Tacony–Palmyra	1
+Infinity Bridge	Infinity	2
+John Paul II Bridge, Puławy
+Vĩnh Tuy Bridge	Vĩnh Tuy
+Most Ljubavi		15
+Varniai Bridge	Varniai
+West-Link
+West Kowloon Corridor		5
+Woronora River Bridge	Woronora River
+Wadi Laban Bridge	Wadi Leban Bridge|Wadi Laban
+Admiraliteitsbrug
+Thanh Trì Bridge	Thanh Trì
+Teodoro Moscoso Bridge	Teodoro Moscoso	1
+Wabash Avenue Bridge	Wabash Avenue	1
+Wells Street Bridge	Wells Street Bridge (1922)|Wells Street	1
+Støvset Bridge	Støvset bro|Støvset bru|Støvsetbrua|Støvset	17
+Kåkern Bridge	Kåkern bridge (2002)|Kåkern bru|Kåkern	17
+Sundklakkstraumen Bridge	Sundklakkstraumen bru|Sundklakkstraumen	17
+Airport Flyover, Brisbane	Airport Flyover
+Henry Ford Bridge	Henry Ford	1
+Connel Bridge	Connel Ferry Bridge|Connel	2
+Frisco Bridge	Frisco	1
+Rangthylliang 1 root bridge		18
+Harahan Bridge	Rock Island Bridge|Big River Crossing|Harahan	1
+Indre Sunnan Bridge	Indre Sunnan bru|Sunnanbrua|Indre Sunnan	17
+Kalvøyrevet Bridge	Kalvøyrevet	17
+Kingston Bridge, Glasgow	Kingston Bridge	2
+Bolshoy Petrovsky Bridge	Bolshoy Petrovsky	7
+Hörn Bridge	Hörn	9
+Elvet Bridge	Elvet	2
+Phan Phiphop Lila Bridge	Phan Phiphop Lila	16
+Arida Border Crossing
+Ballard Bridge	Ballard Bascule Bridge|Ballard	1
+Birecik Bridge	Birecik	6
+Broken Bridge, Chennai		18
+Business Bay Crossing
+Candaba Viaduct	Pulilan–Apalit Bridge
+Capilano Bridge	Capilano	14
+Cleveland Bridge	Cleveland	2
+Clopton Bridge	Clopton Bridge And Attached Former Toll House|Clopton	2
+Duplicate Tsing Yi South Bridge	Duplicate Tsing Yi South	5
+Ketelbrug
+Passerelle de la Paix		3
+Lachapelle Bridge	Cartierville Bridge|Lachapelle	14
+Provencher Bridge	Provencher	14
+Pont Vieux	Vieux Bridge|Pont Vieux de Cluses	3
+Vantage Bridge	Vantage	1
+Port à l'Anglais Bridge	Port à l'Anglais	3
+King Fahd Bridge	King Fahd
+Pont Anne-de-Bretagne	Anne of Brittany Bridge	3
+Greenpoint Avenue Bridge	Greenpoint Avenue	1
+Karnin Lift Bridge	Karnin Lift	9
+Nockebybron		12
+Goshree bridges		18
+Guozigou Bridge	Guozigou	5
+Guyue Bridge	Guyue	5
+Haikou Century Bridge	Haikou Century	5
+Winona Rail Bridge	Winona Rail	1
+Galipeault Bridge	Galipeault	14
+Clair–Fort Kent Bridge	Clair – Fort Kent Bridge|Clair–Fort Kent	1,14
+San Ignacio de Loyola International Bridge	Puente San Ignacio de Loyola|San Ignacio de Loyola International
+Second Abidjan Bridge	Second Abidjan
+Mackenzie King Bridge	Mackenzie King	14
+Kama Bridge	Kama	7
+Puente de los Peligros		8
+Lower Guadiana International bridge		8,20
+Yevheniia Bosh Bridge	Evgenia Bosh Bridge|Yevheniia Bosh	13
+Navodnytskyi Bridge	Bridges in Kyiv|Navodnytskyi	13
+Ernest Oppenheimer Bridge	Sir Ernest Oppenheimer Bridge|Ernest Oppenheimer
+Ogdensburg–Prescott International Bridge	Seaway Skyway|Ogdensburg–Prescott International	1,14
+Waldshut–Koblenz Rhine Bridge	railroad viaduct Koblenz-Waldshut|Waldshut–Koblenz Rhine	9,24
+Francisco de Paula Santander International Bridge	Francisco de Paula Santander Bridge|Francisco de Paula Santander International
+Sauer Valley Bridge	Sauer Valley	9
+Poldasht-Shah Takhti Bridge	Poldasht-Shah Takhti	21
+Paso del Norte International Bridge	Paso del Norte International	1
+Dubuque–Wisconsin Bridge	Dubuque–Wisconsin	1
+Marble Bridge	Marble	7
+Godavari Arch Bridge	Godavari Arch	18
+Myllysilta	Kvarnbron
+De Oversteek
+Calandbrug
+Verige bridge
+Hedel Bridge	Hedel
+Over Bridge	Telford's Bridge|Over	2
+John S. Thompsonbrug	John S. Thompson Bridge
+Maha Bandula Bridge	Maha Bandula
+Malir River Bridge	Malir River
+Pont de Saint-Cloud		3
+Albion Viaduct	Quarter Mile Bridge|Maribyrnong River Viaduct
+Ostrovul Mare Bridge	Ostrovul Mare	23
+Patapat Viaduct
+Pazhou Bridge	Pazhou	5
+Podtureň Viaduct
+Ponte Velha de Padastros	Ponte Velha|Ponte de Padastros	20
+Ponte de Frieira	Ponte medieval de Frieira	20
+Bridge of Serves	Ponte de Serves	20
+Ponte de Mem Gutierres		20
+Ponte de Portas de Ródão		20
+Ponte Velha do Vouga	Ponte de Vouga	20
+Bowrington Bridge	Canal Road Flyover|Bowrington	5
+Rikers Island Bridge	Francis R Buono Memorial Bridge|Francis R. Buono Bridge|Rikers Island	1
+Gateway to the Americas International Bridge	Gateway to the Americas International	1
+Sir Leo Hielscher Bridges
+Omsund Bridge	Omsund	17
+Rory O'More Bridge	Rory O'More
+Río Cruces Bridge	Río Cruces
+Sanyuan Bridge	Sanyuan	5
+Seri Gemilang Bridge	Seri Gemilang
+Subhash Bridge	Subhash	18
+Topolog Viaduct		23
+Sultan Mahmud Bridge	Sultan Mahmud
+Tegsbron		12
+Ochiai Dam	Shin Ochiai Dam|Shin'ochiai Dam	11
+Lifford Bridge	Lifford	2
+Capodarso bridge	Ponte Capodarso	4
+Carmelo Bridge	Carmelo
+King Oscars Bridge	Oscar's Bridge|Kung Oscars bro|Oscarsbron|King Oscars	12
+Pancer Viaduct
+Santa Ifigênia Viaduct	Santa Ifigênia Bridge	25
+Harrison Avenue Bridge	Harrison Avenue	1
+Higashi Kobe Bridge	Higashi Kobe	11
+Steel Bridge	Steel	1
+Berlagebrug	Bridge 423
+Isoisänsilta
+Lauttasaari bridge	Lauttasaaren silta
+Legions of Marshal Józef Piłsudski Bridge	Legions of Marshal Józef Piłsudski
+Ponte della Maddalena, Naples		4
+Ponte sul Taro	Taro Bridge	4
+Subways	Subways in Rostov-on-Don	7
+Kuala Terengganu Drawbridge
+Kaisantunneli
+Gheshlagh Bridge	Qeshlaq Bridge|Gheshlagh	21
+Mariánský most
+Cesse Aqueduct		3
+Verftsbrua		17
+Zhanjiang Bay Bridge	Zhanjiang Bay	5
+Hawthorne Bridge	Hawthorne	1
+ASB Bridge	Armour-Swift-Burlington Bridge|ASB	1
+Arthur Kill Vertical Lift Bridge	Arthur Kill Vertical Lift	1
+Avoncliff Aqueduct		2
+I-35W Saint Anthony Falls Bridge	35W Bridge|I-35W Bridge|Interstate 35W Bridge|Saint Anthony Falls Bridge|I-35W Saint Anthony Falls	1
+Dock Bridge	Dock	1
+Cincinnati Southern Bridge	Cincinnati Southern	1
+Danziger Bridge	Danziger	1
+Interstate Bridge	Interstate	1
+Elster Viaduct		9
+Répudre Aqueduct		3
+Islandbridge	Sarah's Bridge|Island Bridge
+General Serrador Bridge	Puente General Serrador|General Serrador	8
+Galcerán Bridge	Galcerán	8
+Jawahar Setu		18
+Jiangwan Bridge	Jiangwan	5
+Schwanentorbrücke		9
+Kota Intan Bridge	Hoenderpasar Bridge|Kota Intan
+Karameh Border Crossing
+Kelvin Aqueduct		2
+Kylesku Bridge	Drochaid a' Chaolais Chumhaing|Kylesku	2
+Rue de l'Avenir	Moving sidewalk, Exposition Universelle	3
+Dundas Aqueduct		2
+PATH Lift Bridge	PATH Lift	1
+Sunshine Bridge	Sunshine	1
+Treetop Walk Saarschleife	Treetop path Saarschleife	9
+Henningsvær Bridge	Henningsvær	17
+Engøysundet Bridge	Engøysundet	17
+Linesøy Bridge	Linesøy	17
+George Rogers Clark Memorial Bridge	Second Street Bridge|Clark Memorial Bridge|George Rogers Clark Memorial	1
+Tree-top walk Beelitz-Heilstätten	Baumkronenpfad Beelitz-Heilstätten	9
+Natchez–Vidalia Bridge	Natchez–Vidalia	1
+Old Vicksburg Bridge	Old Vicksburg	1
+Kinzie Street Bridge	Kinzie Street	1
+Tønsberg Canal Bridge	Tønsberg Canal	17
+Gallox Bridge	Gallox	2
+Julien Dubuque Bridge	Julien Dubuque	1
+Pelham Bay Bridge	Amtrak Hutchinson River Bridge|Pelham Bay	1
+Pocinho Bridge	Pocinho road-rail bridge|Pocinho	20
+Sagamore Bridge	Sagamore	1
+Laviolette Bridge	Laviolette	14
+Itabashi Bridge	Itabashi	11
+Rochester Bridge	Rochester	2
+Rollemberg–Vuolo Road–Railway Bridge	Rollemberg-Vuolo Road-Railway Bridge|Rollemberg–Vuolo Road–Railway	25
+Baijusi Yangtze River Bridge	Baijusi Yangtze River	5
+Delaware River–Turnpike Toll Bridge	Delaware River – Turnpike Toll Bridge|Delaware River–Turnpike Toll	1
+Humber Bay Arch Bridge	Gateway Bridge|Humber River Arch Bridge|Humber River Pedestrian Bridge|Humber Bay Arch	14
+Jingūbashi	Jingu Bashi|Harajuku Bridge|Harajuku Cosplay Bridge|Shrine Bridge	11
+Riegelmann Boardwalk	Coney Island Boardwalk	1
+Bridge of Flowers		1
+Brent Spence Bridge	Brent Spence	1
+Crooked River High Bridge	Crooked River High	1
+Isaac Lee Patterson Bridge	Isaac Lee Patterson Memorial Bridge|Rogue River Bridge|Isaac Lee Patterson	1
+Usui Bridge	Usui Bridge No. 3|Megane Bridge|Usui	11
+North Arm Bridge	North Arm	14
+Sågbro bridge	Sågbro
+Perth Bridge	Smeaton's Bridge|Perth	2
+Limpapeh Bridge	Limpapeh
+Guri–Amsa Bridge	Guri–Amsa
+Busan Bridge	Busan
+French King Bridge	French King	1
+Bridge at Nimreh
+Ponte Molino		4
+Lejonströmsbron		12
+Lingdingyang Bridge	Lingdingyang	5
+Bazi Bridge	Ancient Bridges of Shaoxing|Bazi	5
+Tamsui Lover's Bridge	Tamsui Lover's
+Huitong Covered Bridge	Huitong Covered	5
+Sand Martin Bridge	Sand Martin	5
+Kharaba Bridge	Kharaba
+Old Bridge, Huntingdon	Huntingdon Bridge	2
+Columbia–Wrightsville Bridge	Veterans Memorial Bridge|Columbia–Wrightsville	1
+McFarlane Bridge	McFarlane
+Luokou Yellow River Railway Bridge	Luokou Yellow River Railway Bridge, Jinan|Luokou Yellow River Railway	5
+Alton Bridge	Alton	1
+Canal Lake Concrete Arch Bridge	Canal Lake Concrete Arch	14
+Rockville Bridge	Rockville	1
+Akinada Tobishima Kaido		11
+Ponte di Pioraco		4
+Monroe Street Bridge	Monroe Street|Monroe Street Bridge (Spokane, Washington)	1
+Rio Grande Gorge Bridge	Rio Grande Gorge	1
+Rocky Creek Bridge	Rocky Creek	1
+Hamm Railway Bridge	Hamm Railway	9
+Neckar Viaduct, Weitingen		9
+Goz Abu Goma Bridge	Goz Abu Goma
+Hochdonn High Bridge	Hochdonn High	9
+Markersbach viaduct		9
+Bridge to Nowhere	Mangapurua Bridge|Mangapurua Bridge "Bridge to Nowhere"
+Rhine Bridge, Germersheim	Rhine Bridge, Germersheim (railway)	9
+Sandridge Bridge	Sandridge Pedestrian Bridge|Sandridge Railway Line Bridge|Sandridge
+Stößensee Bridge	Stössenseebrücke|Stößensee	9
+Riddings Junction Viaduct	Liddel Viaduct|Riddings Viaduct	2
+Choisy-le-Roi bridge	Pont de Choisy-le-Roi	3
+Llandinam Bridge	Llandinam	2
+Bayfront Bridge	Bayfront
+Porta Magna	solid ground entrance of the Venetian Arsenal|Land gate of the Venetian Arsenal	4
+Gorzów Wielkopolski railway viaduct	Railway viaduct in Gorzów
+Conchi viaduct	Viaducto de Loa
+Mary McAleese Boyne Valley Bridge	Boyne River Bridge|Boyne Valley Bridge|Mary McAleese Boyne Valley
+Saale-Elster Viaduct		9
+Fuyuan Road Bridge	Fuyuan Road	5
+Jimei Bridge	Jimei	5
+Kuttippuram bridge		18
+Uttamanusorn Bridge	Uttamanusorn	16
+Kalurghat Bridge	Kalurghat
+Iron Wolf Bridge	Geležinis Vilkas Bridge|Iron Wolf
+Ponte Settimia Spizzichino		4
+Clackline Bridge	Clackline
+Dames Point Bridge	Napoleon Bonaparte Broward Bridge|Dames Point	1
+Carrbridge Packhorse Bridge	Old Bridge|Carrbridge, Old Bridge|Carrbridge, Old Bridge Over River Dulnain|Old Bridge, Carrbridge|Carrbridge Packhorse	2
+Cardiff Bridge	Cardiff	2
+Möljä Bridge	Möljä
+Bahnhofbrücke, Zurich	Bahnhof Brücke|Bahnhofbrucke|Bahnhofbruecke	24
+Hvítá bridge
+Khan Jahan Ali Bridge	Rupsa bridge|Khan Jahan Ali
+Coon Rapids Dam		1
+Frank Gehry Bridge	Frank Gehry	8
+Taboada Bridge	Ponte Taboada|Taboada	8
+Carinthian Bridge	Carinthia Bridge|Carinthian
+Rokkiporkkana
+Govan–Partick Bridge	Govan-Partick Bridge|Govan–Partick	2
+Second Niger bridge	2nd Niger Bridge|2nd Onitsha Bridge|Second Onitsha Bridge
+Macau Bridge	Macao Bridge|fourth Macau–Taipa bridge|Macau	5
+Rossi Bridge	Rossi	7
+Gouranga Bridge	Gouranga	18
+Zhusheng Bridge	Zhusheng	5
+Kalachev Bridge	First Shot bridge|Kalachev
+Pons Maior	Pons Major	4
+Oddamavadi Bridge	Oddamavadi
+Chaloem La 56 Bridge	Chaliam La 56 bridge|Hua Chang bridge|Chaloem La 56	16
+Liuchong River Bridge	Liuchonghe Bridge|Liuchong River	5
+Venice Beach Boardwalk		1
+Blue Nile Road and Railway Bridge	Blue Nile Road and Railway
+Tausendfüßler		9
+Mangfall Bridge	Mangfall	9
+Crumlin Viaduct		2
+Guchuan Bridge	Guchuan
+Yabakei Bridge	Yabakei	11
+Washington Avenue Bridge	Washington Avenue	1
+Moodna Viaduct		1
+Road bridge across the Desna		13
+Shin Railway Viaduct	Invershin Viaduct|Oykel Viaduct	2
+Shankend Viaduct		2
+Loch nan Uamh Viaduct	Gleann Mama Viaduct|Glenmama Viaduct	2
+Águila Aqueduct	Acueducto del Águila|Acueducto de Maro	8
+Carrollton Viaduct		1
+Dutton Viaduct	Dutton Railway Viaduct	2
+Stühlinger Bridge	City Tram Bridge|Stühlinger	9
+Broxburn Viaduct	7 Arches Viaduct|Broxburn Viaduct, Kirkliston|Newbridge Viaduct|Ratho Viaduct	2
+Detroit–Superior Bridge	Veterans Memorial Bridge|Detroit-Superior Bridge|Detroit-Superior High Level Bridge|Detroit–Superior	1
+Sankey Viaduct	The Nine Arches	2
+Leaderfoot Viaduct	Drygrange Viaduct	2
+Nine Arches Bridge	Nine Arches
+Meldon Viaduct		2
+İstasyon Bridge	İstasyon	6
+Bariura Old Bridge	Bariura Old
+Payra Bridge	Lebukhali Bridge|Payra
+Execution Bridge, Ghent	Execution Bridge
+Tunga Bridge	Tunga	18
+Şahruh Bridge	Şahruh	6
+Bridge of Oich	Victoria Bridge|Oich, Bridge Of Oich|Drochaid Obhaich	2
+Omekaido Overbridge	Shinjuku Big Girder Bridge	11
+Jincheon Nongdari Bridge	Jincheon Nonggyo|Jincheon Nongdari
+Baç Bridge	Baç	6
+Old Weir Bridge	Old Weir
+Tunca Bridge	Ekmekçizade Ahmed Pasha Bridge|Tunca Köprüsü|Tunca	6
+Haburman Bridge	Haburman Köprüsü|Haburman	6
+Ayala Bridge	Ayala
+Prek Pnov Bridge	Prek Pnov
+Koh Kong Bridge	Koh Kong
+Karađoz-beg bridge	Karađoz-beg bridge in Blagaj	19
+Pont de Cubelles	Pont Romà	8
+Ponte Mosca	Ponte Mosca, Turin	4
+Wolverton Viaduct		2
+Betsiboka Bridge	Betsiboka
+Old Bridge, Hasankeyf		6
+Cochecton–Damascus Bridge	Cochecton–Damascus	1
+Verrières Viaduct		3
+Mabini Bridge	Nagtahan Bridge|Mabini
+Pulau Muara Besar Bridge	Pulau Muara Besar
+Jinlun Bridge	Jinlun
+3rd Narmada Bridge	3rd Narmada	18
+Lenora wooden bridge
+Netaji Subhas Chandra Bose Setu		18
+Passerelle de Bessengué
+Kosor Bridge	Kosorska Ćuprija|Kosor	19
+Inglis Bridge, Monmouth	Inglis Bridge	2
+Kundannoor flyover		18
+Lynn Canyon Suspension Bridge	Lynn Canyon Suspension	14
+Île d'Orléans Bridge	Louis-Alexandre-Taschereau Bridge|Orleans Island Bridge|pont de l'ile|pont de l'ile d'Orleans|pont Taschereau|Taschereau Bridge|Île d'Orléans	14
+Baldwin Bridge, Koblenz	Balduinbrücke	9
+Second Wanzhou Yangtze River Bridge	Second Wanzhou Yangtze River	5
+Titlis Cliff Walk		24
+Real Ferdinando Bridge	Real Ferdinando	4
+Suspension Bridge of San Marcello Piteglio	Ponte sospeso di San Marcello Piteglio	4
+Yuzui Yangtze River Bridge	Yuzui Yangtze River	5
+St. Johns Bridge	St. Johns	1
+Nærøysund Bridge	Nærøysund	17
+Chain Bridge at Falls of Schuylkill		1
+Eastern span replacement of the San Francisco–Oakland Bay Bridge	Eastern span replacement of the San Francisco–Oakland Bay	1
+Fengdu Yangtze River Bridge	Fengdu Bridge|Fengdu Yangtze River	5
+Fossum Bridge	Fossum	17
+Échallod Bridge	Échallod	4
+Hegigio Gorge Pipeline Bridge	Hegigio Gorge Pipeline
+Luojiao River Bridge	Luojiao River	5
+Mid-Hudson Bridge	Franklin Delano Roosevelt Mid-Hudson Bridge|Mid-Hudson	1
+Regency Bridge	Regency Suspension Bridge|Regency	1
+Alte Nahebrücke	Old Nahe Bridge	9
+Honoré-Mercier Bridge	Honore Mercier	14
+Arenas Bridge	Bridge no. 466|Río La Plata bridge|Arenas	1
+Jersey Bridge	Jersey|Jersey Bridge (Cherrytree Township, Pennsylvania)	1
+Yuribey Bridge	Yuribey	7
+Ellis Bridge	Swami Vivekanand Bridge|Ellis	18
+Hindenburg Bridge	Hindenburg	9
+Northern Railway Bridge	Nordbahnbrücke|Northern Railway
+Burdekin Bridge	Burdekin River Bridge|Silver Link|Burdekin
+Castielertobel Viaduct		24
+Berwick Bridge	Berwick	2
+Lune Aqueduct	Lancaster Canal Lune Aqueduct	2
+Plunketts Creek Bridge No. 3		1
+Saint-Nicolas-de-Campagnac Bridge	Saint-Nicolas-de-Campagnac	3
+Shuangbao Grand Bridge	Shuangbao bridge|Shuangbao Grand	5
+Papineau-Leblanc Bridge	Papineau-Leblanc	14
+Piacenza cable-stayed bridge		4
+19th Street Bridge	19th Street	1
+Albert Bridge, Brisbane
+Bahia Honda Rail Bridge	Old Bahia Honda Bridge|Bahia Honda Rail	1
+Bellefontaine Bridge	Bellefontaine	1
+Cairo Rail Bridge	Cairo Rail	1
+Changshou Yangtze River Railway Bridge	Changshou Yangtze River Railway	5
+Abdal Bridge	Abdal Köprüsü|Abdal	6
+Almirante Sarmento Rodrigues Bridge	Ponte Almirante Sarmento Rodrigues|Barca d'Alva roadbridge|Almirante Sarmento Rodrigues	20
+Saraçhane Bridge	Saraçhane	6
+Wuhan Junshan Yangtze River Bridge	Junshan Bridge|Wuhan Junshan Yangtze River	5
+East Huntington Bridge	East Huntington	1
+Anqing Yangtze River Bridge	Anqing Yangtze River	5
+Cable Bridge	Cable	1
+Cao Lãnh Bridge	Cao Lãnh
+Coast Meridian Overpass		14
+Bridge of Misericordia		8
+Fengjie Yangtze River Bridge	Fengjie Yangtze River	5
+George Street Bridge, Newport	George Street Bridge	2
+Greenville Bridge	Greenville	1
+Andalucía Bridge	Puente de Andalucía|Andalucía Bridge (Córdoba)|Andalucía	8
+Tabriz Cable Bridge	Tabriz Cable	21
+Lijiatuo Yangtze River Bridge	Lijiatuo Yangtze River	5
+Metropolis Bridge	Metropolis	1
+Tweed Bridge	Peebles, Tweed Bridge|Tweed Bridge, Peebles|Tweed	2
+Pecos River High Bridge	Pecos River High	1
+Hongji Bridge	Hongji	5
+Sheely Bridge	Carbondale Bridge|Sheely	1
+Shifeng Bridge	Shifeng	5
+Black Suspension Bridge	Kaibab Trail Suspension Bridge|Black Suspension	1
+Smaalenene Bridge	Smaalenene	17
+Thebes Bridge	Thebes	1
+Victoria Bridge, Melbourne	Victoria Bridge
+Zhongzhou Yangtze River Bridge	Zhongzhou Yangtze River	5
+Rainha Santa Isabel Bridge	Ponte Rainha Santa Isabel|Rainha Santa Isabel	20
+Wulingshan Bridge	Wulingshan	5
+Nanxi Bridge	Nanxi Yangtze River Bridge|Nanxi	5
+Kangbo Yangtze River Bridge	Hejiang Bridge|Kangbo Yangtze River	5
+Bodie Creek Suspension Bridge	Bodie Creek Suspension	2
+Sakitama Bridge	Sakitama	11
+Cheonsa Bridge	Second Saecheonnyeon Bridg|Cheonsa
+Prince Andrew Bridge	Prince Andrew Bridge (Novi Sad)|Prince Andrew	15
+Aldford Iron Bridge	Aldford Iron	2
+Bridge of Don		2
+Regeringsgatans bro	Bridge of Regeringsgatan	12
+Rooster Bridge	Cock Bridge|Rooster
+Columbia Railroad Bridge	Columbia Railroad	1
+Dean Bridge	Dean Bridge, Edinburgh|Dean	2
+Lorraine railway viaduct		24
+Tauber Bridge, Rothenburg ob der Tauber		9
+Walnut Lane Bridge	Walnut Lane	1
+Manseibashi	Mansei Bridge	11
+Hutiaoxia Jinsha River Bridge	Hutiaoxia Jinsha River	5
+Chertsey Bridge	Chertsey	2
+Zuoz Bridge	Zuoz	24
+Danyor Suspension Bridge	Danyor Bridge|Danyore Bridge|Danyor Suspension
+4 de Abril Bridge	4 de Abril
+Fuma Yangtze River Bridge	Fuma Yangtze River	5
+Jiefang Bridge	Jiefang	5
+Jinan Yellow River Bridge	Jinan Yellow River	5
+Çatalan Bridge	West Bridge|Çatalan	6
+Praga Bridge	Puente de Praga, Madrid|Praga	8
+National Unity Bridge	National Unity
+Kastellholmsbron		12
+Kendall Bridge	Kendall
+Kongolo Bridge	Kongolo
+Malmskillnadsbron		12
+Maraimalai Adigal Bridge	Maraimalai Adigal	18
+Market Street Bridge	Market Street	1
+McKinley Bridge	McKinley	1
+Lipcani–Rădăuți-Prut Bridge	Lipcani–Rădăuți-Prut	23
+Sicklauddsbron		12
+Renmin Bridge	Renmin	5
+Riddarholmsbron		12
+Ship Canal Bridge	Ship Canal	1
+Sickla kanalbro		12
+Siyuan Bridge	Siyuan	5
+Giske Bridge	Giske	17
+Lego-Brücke	Lego bridge	9
+Northam Bridge	Northam	2
+Pont d'Anyós
+Pont de la Tosca
+Rantau Panjang–Sungai Golok Bridge	Rantau Panjang–Sungai Golok	16
+Reimersholmsbron		12
+Rice Bridge	Edmund Rice Bridge|Rice
+Rickenbacker Causeway		1
+South Portland Street Suspension Bridge	South Portland Street Suspension	2
+Nanpan River Qiubei Bridge	Nanpan River Qiubei	5
+Abraham Lincoln Bridge	Abraham Lincoln	1
+Bøkfjord Bridge	Bøkfjord	17
+Wannian Bridge	Wannian	5
+Ziyang Bridge	Ziyang	5
+Bianyuzhou Yangtze River Railway Bridge	Bianyuzhou Yangtze River Bridge|Bianyuzhou Yangtze River Railway	5
+Devil's Bridge	Pont ar Fynach|Devil's	2
+Çeşnigir Bridge	Çeşnigir	6
+Youtefa Bridge	Holtekamp Bridge|Youtefa
+Julto Pul	Hanging Bridge, Morbi|Jhulto Pul|Zulta pul	18
+Zhaoqing Bridge	Zhaoqing	5
+Tongjin Bridge	Tongjin	5
+Guanghui Bridge	Guanghui	5
+Chalfont Viaduct		2
+Héroes del Chaco Bridge	Héroes del Chaco
+King Louis Bridge	King Louis	9
+Long Beach International Gateway	Long Beach International Gateway Bridge|Gerald Desmond Bridge Replacement	1
+Holzbrücke Rapperswil-Hurden		24
+Pie-IX Bridge	Le Caron Bridge|Pie-IX	14
+Teleport Bridge	Teleport	11
+Rod El Farag Axis Bridge	Rod El Farag Axis
+Kanamala Bridge	Kanamala	18
+Nuomi Bridge	Glutinous Rice Bridge (Beigang River)|Nuomi
+Bakewell Bridge	Bakewell	2
+Bigsweir Bridge	Bigsweir	2
+Fetsund Bridge	Fetsund	17
+Sepung Bridge	Sepung
+Alaskan Way Viaduct		1
+Siøsund Bridge	Siøsund	22
+Waterford Covered Bridge	Waterford Covered	1
+Murat Bridge	Murat	6
+Tickford Bridge	Tickford	2
+Victoria Bridge, Glasgow	Victoria Bridge, River Clyde, Glasgow|Victoria Bridge	2
+Mechi Bridge	Mechi	18
+Svinøy Bridge	Svinøybrua|Svinøy	17
+Acosta Bridge	Acosta	1
+Amelia Earhart Memorial Bridge	Amelia Earhart Bridge|Amelia Earhart Memorial	1
+Ann W. Richards Congress Avenue Bridge	Ann W. Richards Congress Avenue	1
+Annisquam Bridge	Annisquam	1
+Avonmouth Bridge	Avonmouth	2
+Beebe Bridge	Beebe	1
+Bewdley Bridge	Bewdley	2
+Pulau Sekati Bridge	Pulau Sekati
+Luther Bridge	Lutherbrücke|Luther	9
+Wiwilíbrücke	Wiwili Bridge	9
+Jordan River Bridge	Jordan River
+Clemenceau Bridge	Clemenceau
+Noryang Bridge	Noryang
+60 Years Victory Bridge	60 years of Victory bridge|60 Years Victory	7
+Xiamen Bridge	Xiamen	5
+Orange Isle Bridge	Orange Isle	5
+Foreshore Freeway Bridge	Foreshore Freeway
+Waverley Bridge	Waverley Bridge, Edinburgh|Waverley	2
+Marble Valley Bridge	Ouadi El Roukham bridge|Marble Valley
+Azzone Visconti Bridge	Ponte Vecchio|Ponte Grande|Ponte Azzone Visconti|Azzone Visconti	4
+West Montrose Covered Bridge	West Montrose Covered	14
+West Seattle Bridge	West Seattle	1
+William R. Bennett Bridge	William R. Bennett	14
+Azenha Bridge	Azenha	25
+Huvudstabron		12
+Kiền Bridge	Kiền
+Gmündertobelbrücke	Gmundertobel bridge|Gmündertobelbrücke (Schwanenbrücke)	24
+Swinford Toll Bridge	Swinford Bridge|Swinford Toll	2
+Swing Bridge, River Tyne	Swing Bridge|Newcastle Swing Bridge	2
+Thị Nại Bridge	Thị Nại
+Union Bridge, Aberdeen		2
+Virginia Dare Memorial Bridge	Virginia Dare Memorial	1
+Mary Bridge, Timișoara	Maria Bridge, Timișoara	23
+Stirling Old Bridge	Old Bridge|Stirling Old	2
+Ellsworth Street Bridge	Ellsworth Street	1
+Liancheng Bridge	Liancheng	5
+Chahlari Ghat Bridge	Chahlari Ghat	18
+Obrenovac-Surčin Bridge	Most Obrenovac–Surčin|Obrenovac-Surčin	15
+Zaton Bridge	Zaton	7
+Mudeirej Bridge	Mudeirej
+Durgam Cheruvu Bridge	Durgam Cheruvu	18
+Linn Cove Viaduct		1
+Irakkandi Bridge	Irakkandi
+Duke Ellington Bridge	Calvert Street Bridge|Duke Ellington Memorial Bridge|Duke Ellington	1
+Nibelungen Bridge	Nibelungenbrücke (Regensburg)|Nibelungenbrücke|Nibelungen	9
+Paryeong Bridge	Paryeong
+Stříbro bridge	stone bridge with a gate tower in Stříbro
+Tayan Bridge	Tayan
+Ricardo Palma Bridge	Puente Ricardo Palma|Ricardo Palma
+Gupo Bridge	Gupo
+Bogyoke Aung San bridge	Bogyoke Aung San Bridge (Bilu Kyun)|Thanlwin Bridge (Chaungzon)|General Aung San Bridge (Bilu Kyun)
+Erkkilän silta	Erkkilä bridge
+Brig o' Balgownie		2
+Tiszavirág bridge		10
+Bukit Bunga–Ban Buketa Bridge	Bukit Bunga–Ban Buketa	16
+City Island Bridge	City Island	1
+Pont de Sèvres		3
+Jubilee Parkway		1
+Jonava Bridge	Jonava
+Taurosta Bridge	Taurosta
+Ponte Minich		4
+Namhang Bridge	Namhangdaegyo bridge|Namhang
+Salbitbrücke	Salbit Bridge	24
+Cutler–Donahoe Bridge	Cutler–Donahoe	1
+Bell's Bridge	Bell's	2
+Bow Bridge	Bow Bridge, Central Park|Bow	1
+Ponte das Taipas	Ponte do Rio Ave|Ponte sobre o Rio Ave	20
+Chinook Pass Entrance Arch		1
+Clare College Bridge, Cambridge	Clare College, Clare Bridge|Clare College Bridge	2
+Garden Bridge	Garden	2
+Darul Hana Bridge	Darul Hana
+Kingsgate Bridge	Kingsgate	2
+Pont de Berne		24
+Wye Bridge, Monmouth	Wye Bridge	2
+Dronning Louises Bro		22
+Fairy Bridge	Fairy
+Strömsborgsbron		12
+Tahune AirWalk
+Te Rewa Rewa Bridge	Te Rewa Rewa
+Tradeston Bridge	squiggly bridge|Tradeston	2
+Jubilee Bridge, Brussels	Jubelfeestbrug|Pont du Jubilé|Jubilee Bridge
+Dunlop Bridge	Dunlop	3
+Dutton Horse Bridge	Dutton Horse	2
+Laukonsilta
+New Jersey Route 158	Centre Street Bridge|NJ 158	1
+Arganzuela Footbridge	Puente de Arganzuela|Arganzuela Bridge	8
+Jack Pesch Bridge	Jack Pesch
+Jiak Kim Bridge	Jiak Kim
+Library Bridge	Library
+Lek Yuen Bridge	Lek Yuen	5
+Windsor Bridge	Windsor	2
+Morianbron		12
+Pont Pla
+Raudsild
+Bridge of Las Tres Fuentes		8
+Le Day Viaduct		24
+Ponte delle Sirenette		4
+Gundián Bridge	Ponte de Gundián|Gundián	8
+Cimeta railway bridge	Cimeta Bridge (Indonesia)|Cimeta Bridge
+Blair Bridge	Blair	1
+Indooroopilly Railway Bridge	Indooroopilly Railway
+Riga Bridge	Riga Bridge (Velikaya River)|Riga	7
+Magok Bridge	Magok
+Crooked River Railroad Bridge	Crooked River Railroad	1
+Silver Jubilee Railway Bridge Bharuch		18
+Albert Edward Bridge	Albert Edward	2
+Black Potts Railway Bridge	Black Potts Railway	2
+Île-aux-Tourtes Bridge	Île-aux-Tourtes	14
+Gandaki Golden Footbridge
+Dream Bridge	Yume no Ōhashi|Dream	11
+Sudama Setu		18
+Cents-Neudorf-Weimershof bridge and elevator
+Bridgeport Covered Bridge	Bridgeport Covered	1
+Captain Cook Bridge, Sydney	Captain Cook Bridge, New South Wales
+Meudon Viaduct	Viaduc de Meudon	3
+Chepstow Railway Bridge	Chepstow Rail Bridge|Chepstow Railway	2
+Modoș Bridge, Timișoara		23
+MacNeill's Egyptian Arch	Egyptian Arch Over Camlough Road	2
+Rulo Rail Bridge	Rulo Rail	1
+Sampreeti Bridge	Sampreeti Setu|Sampreeti	18
+Casselman Bridge	Casselman	1
+Charlie Earp Bridge	Charlie Earp
+Clackmannanshire Bridge	Clackmannan Bridge|Upper Forth Crossing|Clackmannanshire	2
+Colossus Bridge	Upper Ferry Bridge|Colossus	1
+Drawbridge, California	Drawbridge	1
+Edison Bridge	Edison	1
+Dumbarton Rail Bridge	Dumbarton Rail	1
+Hurricane Gulch Bridge	Hurricane Gulch	1
+Giuliana Bridge	Jeliana Bridge|Giuliana
+Glasgow Bridge, Glasgow	Broomielaw Bridge|Glasgow Bridge	2
+Grafton Bridge	Grafton
+High Bridge of Kentucky		1
+Hollandse Brug
+Hølen Viaduct		17
+Muir Trestle	Alhambra Valley Trestle	1
+Keddie Wye		1
+Červená Railway Bridge	Červená railway bridge (the old)|Červená Railway
+Úvaly Railway Bridge	Railway bridge in Úvaly|Úvaly Railway
+Pacific Electric Railroad Bridge	Southern Pacific Railroad Bridge|Pacific Electric Railroad	1
+Queen Elizabeth II Bridge, River Tyne	QE2 Metro Bridge|Queen Elizabeth II Metro Bridge	2
+Lo Wu Bridge	Lo Wu	5
+Piercebridge Roman Bridge	Cliffe Roman Bridge|Roman bridge at Piercebridge|Piercebridge Roman	2
+Ponte da Mizarela	Mizarela Bridge|Bridge of Mizarela	20
+Cornish–Windsor Covered Bridge	Cornish Bridge|Cornish-Windsor Bridge|Cornish-Windsor Covered Bridge|Cornish–Windsor Bridge|Cornish–Windsor Covered	1
+Saint-Laurent Railway Bridge	Saint-Laurent Railway	14
+Tulip Viaduct		1
+Union Pacific Missouri River Bridge	UP Omaha Railroad Bridge (1916)|Union Pacific Missouri River	1
+Roman Bridge of Viviers	Viviers Roman bridge	3
+Sky Pool, London	Sky Pool	2
+Bowrington Canal		5
+Garfinny Bridge	Garfinny
+Nutty Narrows Bridge	Nutty Narrows	1
+Hampton Roads Bridge–Tunnel		1
+Wadakura Bridge	Wadakura	11
+Castleton Bridge	Castleton	1

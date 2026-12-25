@@ -1,0 +1,29 @@
+// What travels between the match on the server and the browsers. Both sides import this file, so they can't disagree.
+export const FLOWS = ['wait', 'check', 'live', 'dead', 'wipe', 'inbound', 'over'], BALLS = ['dead', 'held', 'air', 'pass', 'loose'];
+export const BTN = ['shoot', 'pass', 'lob', 'cross', 'step', 'hesi', 'sprint'];
+const HEAD = 34, EACH = 24, i16 = v => Math.max(-32767, Math.min(32767, Math.round(v))), u8 = v => Math.max(0, Math.min(255, Math.round(v)));
+const wrapA = a => Math.atan2(Math.sin(a), Math.cos(a));
+export function pack(m, t, rate, cut) {
+  const n = m.P.length, a = new ArrayBuffer(HEAD + n * EACH), d = new DataView(a), b = m.b; d.setUint8(0, 1); d.setUint32(1, t >>> 0, true); d.setUint8(5, FLOWS.indexOf(m.flow)); d.setUint8(6, u8(rate * 150)); d.setUint8(7, u8(m.score[0])); d.setUint8(8, u8(m.score[1])); d.setUint8(9, u8(m.clock * 10)); d.setUint8(10, m.poss | (m.cleared ? 2 : 0) | ((m.winner || 0) << 2)); d.setUint8(11, u8(m.hype * 255)); d.setUint8(12, cut & 255);
+  const s = b.shot, h = b.state === 'held' ? m.P.indexOf(b.holder) : 255; d.setUint8(13, BALLS.indexOf(b.state)); d.setUint8(14, h < 0 ? 255 : h); d.setUint8(15, (s ? 1 : 0) | (s?.hit ? 2 : 0) | (b.missed ? 4 : 0) | (b.through ? 8 : 0) | (b.pass?.kind === 'alley' ? 16 : 0)); d.setUint8(16, b.pass ? m.P.indexOf(b.pass.to) : 255); d.setUint8(17, n);
+  [b.p.x, b.p.y, b.p.z].forEach((v, i) => d.setInt16(18 + i * 2, i16(v * 1800), true)); [b.v.x, b.v.y, b.v.z].forEach((v, i) => d.setInt16(24 + i * 2, i16(v * 1000), true)); d.setUint8(30, b.pass ? u8(b.pass.T * 100) : 0); d.setUint8(31, b.pass ? u8(b.pass.t * 100) : 0);
+  m.P.forEach((p, i) => {
+    const o = HEAD + i * EACH, q = p.st; d.setInt16(o, i16(p.x * 1800), true); d.setInt16(o + 2, i16(p.z * 1800), true); d.setInt16(o + 4, i16(p.y * 1800), true); d.setInt16(o + 6, i16(wrapA(p.yaw) * 10000), true); d.setInt16(o + 8, i16(p.vx * 2000), true); d.setInt16(o + 10, i16(p.vz * 2000), true);
+    d.setUint8(o + 12, (p.wish.stance ? 1 : 0) | (p.hold ? 2 : 0) | (p.handsUp ? 4 : 0) | (p.hand > 0 ? 8 : 0) | (p.afk ? 16 : 0) | (p.boost > 0 ? 32 : 0) | (p.slow > 0 ? 64 : 0) | (p.ready ? 128 : 0)); d.setUint8(o + 13, u8(p.stam * 255)); d.setUint8(o + 14, u8((p.dph % 1) * 255)); d.setUint8(o + 15, p.sn || 0);
+    d.setUint16(o + 16, q ? Math.min(65535, Math.round(q.t * 1000)) : 0, true); d.setUint8(o + 18, q && q.rel != null ? 1 + u8(Math.min(2.5, q.rel) * 100) : 0); d.setUint8(o + 19, (q?.done ? 1 : 0) | (q?.auto ? 2 : 0)); d.setUint8(o + 20, u8((q?.h || 0) * 50)); d.setUint8(o + 21, p.rolls || 0); d.setUint16(o + 22, p.ack || 0, true);
+  });
+  return a;
+}
+export function unpack(a) {
+  const d = new DataView(a); if (d.getUint8(0) !== 1 || a.byteLength < HEAD) return null; const n = d.getUint8(17); if (a.byteLength < HEAD + n * EACH) return null; const g = d.getUint8(10), f = d.getUint8(15), I = o => d.getInt16(o, true);
+  const s = { t: d.getUint32(1, true), flow: FLOWS[d.getUint8(5)], rate: d.getUint8(6) / 150, score: [d.getUint8(7), d.getUint8(8)], clock: d.getUint8(9) / 10, poss: g & 1, cleared: !!(g & 2), win: g >> 2 & 1, hype: d.getUint8(11) / 255, cut: d.getUint8(12), b: { state: BALLS[d.getUint8(13)], holder: d.getUint8(14), shot: !!(f & 1), hit: !!(f & 2), missed: !!(f & 4), through: !!(f & 8), alley: !!(f & 16), to: d.getUint8(16), p: [I(18) / 1800, I(20) / 1800, I(22) / 1800], v: [I(24) / 1000, I(26) / 1000, I(28) / 1000], T: d.getUint8(30) / 100, pt: d.getUint8(31) / 100 }, P: [] };
+  for (let i = 0; i < n; i++) { const o = HEAD + i * EACH, F = d.getUint8(o + 12), r = d.getUint8(o + 18), k = d.getUint8(o + 19); s.P.push({ x: I(o) / 1800, z: I(o + 2) / 1800, y: I(o + 4) / 1800, yaw: I(o + 6) / 10000, vx: I(o + 8) / 2000, vz: I(o + 10) / 2000, stance: !!(F & 1), hold: !!(F & 2), up: !!(F & 4), hand: F & 8 ? 1 : -1, afk: !!(F & 16), boost: !!(F & 32), slow: !!(F & 64), ready: !!(F & 128), stam: d.getUint8(o + 13) / 255, dph: d.getUint8(o + 14) / 255, sn: d.getUint8(o + 15), st: d.getUint16(o + 16, true) / 1000, rel: r ? (r - 1) / 100 : null, done: !!(k & 1), auto: !!(k & 2), h: d.getUint8(o + 20) / 50, rolls: d.getUint8(o + 21), ack: d.getUint16(o + 22, true) }); }
+  return s;
+}
+// buttons: which way, what is held, what was just pressed, and how long the shot button was held (for a fair green)
+export function packInput(seq, x, z, held, pressed, at) { const a = new ArrayBuffer(9), d = new DataView(a); d.setUint8(0, 2); d.setUint16(1, seq & 65535, true); d.setInt8(3, Math.round(x * 127)); d.setInt8(4, Math.round(z * 127)); d.setUint8(5, held); d.setUint8(6, pressed); d.setUint16(7, at == null ? 65535 : Math.min(65000, Math.round(at * 1000)), true); return a; }
+export function unpackInput(u) { if (u.byteLength !== 9 || u[0] !== 2) return null; const d = new DataView(u.buffer, u.byteOffset, 9), at = d.getUint16(7, true); let x = d.getInt8(3) / 127, z = d.getInt8(4) / 127; const m = Math.hypot(x, z); if (m > 1) { x /= m; z /= m; } return { seq: d.getUint16(1, true), x, z, held: d.getUint8(5) & 127, pressed: d.getUint8(6) & 127, at: at === 65535 ? null : at / 1000 }; }
+// a move, ready to send: players become seat numbers, private notes stay home
+const r3 = v => Math.round(v * 1000) / 1000;
+export function packState(m, s) { if (!s) return null; const o = {}; for (const k in s) { const v = s[k]; if (k === 't' || k === 'aiRel' || k === 'judged' || /^r\d/.test(k)) continue; if (typeof v === 'number') o[k] = r3(v); else if (typeof v === 'string' || typeof v === 'boolean') o[k] = v; else if (Array.isArray(v)) o[k] = v.map(r3); else if (v && v.i != null && m.P[v.i] === v) o[k] = { i: v.i }; } return o; }
+export function openState(m, o) { if (!o) return null; const s = { ...o }; for (const k in s) if (s[k] && typeof s[k] === 'object' && !Array.isArray(s[k])) s[k] = m.P[s[k].i]; return s; }

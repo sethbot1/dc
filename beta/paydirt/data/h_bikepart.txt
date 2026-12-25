@@ -1,0 +1,81 @@
+Wheel	wheels
+Pedal	pedals
+Seat	saddle
+Handlebar	handlebars
+Chain
+Brake	brakes
+Tyre	tire|tyres|tires
+Gears	gear
+Bell
+Frame
+Spokes	spoke
+Lights	light
+Basket
+Inner tube
+Reflector	reflectors
+Crank	cranks
+Fork	forks
+Mudguard	mudguards|fender|fenders
+Brake lever	brake levers
+Brake pads	brake pad
+Kickstand
+Rim	rims
+Hub	hubs
+Derailleur	front derailleur|rear derailleur
+Grips	grip|handlebar grips
+Cassette
+Sprocket	sprockets
+Chainring	chainrings
+Valve
+Stem
+Seat post	seatpost
+Cables	cable|brake cable
+Suspension
+Axle
+Bottom bracket
+Headset
+Freewheel
+Cog	cogs|cogwheel
+Shifter	shifters|gear shifter
+Crossbar	top tube
+Down tube
+Seat tube
+Head tube
+Seat stay	seatstay
+Chain stay	chainstay
+Training wheels	stabilisers
+Water bottle holder	bottle cage
+Horn
+Pannier	panniers|pannier rack
+Rack
+Disc brake	disc brakes|rotor
+Caliper	calipers
+Quick release
+Ball bearings	bearings|bearing
+Dropout	dropouts
+Nipple	spoke nipple
+Toe clip	toe clips
+Cleat	cleats
+Chain guard	chainguard
+Streamers
+Battery
+Motor
+Brake hood	brake hoods
+Handlebar tape	bar tape
+Drop bars
+Jockey wheel
+Clip-in pedals
+Speedometer	bike computer
+Lock
+Puncture	puncture patch
+Skewer
+Crank arm
+Rim tape
+Cable housing
+Seat clamp
+Dynamo
+Pegs
+Child seat
+Banana seat
+Tubeless valve
+Belt drive

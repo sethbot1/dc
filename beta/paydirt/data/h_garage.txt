@@ -1,0 +1,152 @@
+Car
+Tools
+Bike	bicycle
+Hammer
+Lawnmower
+Screwdriver
+Ladder
+Paint	paint cans
+Boxes
+Toolbox
+Rake
+Shovel	spade
+Freezer
+Wrench	spanner
+Saw
+Oil
+Tyres	tires
+Workbench
+Nails
+Screws
+Drill
+Gas can	petrol can
+Hose
+Garage door
+Motorcycle
+Spider	cobwebs
+Christmas decorations
+Sports equipment
+Broom
+Wheelbarrow
+Garden fork
+Shears
+Hedge trimmer
+Leaf blower
+Strimmer	weed whacker
+Chainsaw
+Axe
+Pliers
+Hacksaw
+Chisel
+File
+Sandpaper
+Sander
+Circular saw
+Table saw
+Jigsaw
+Router
+Vise
+Clamp
+Tape measure
+Spirit level	level
+Crowbar
+Mallet
+Sledgehammer
+Pickaxe
+Nuts and bolts
+Washers
+Duct tape
+Wd-40
+Glue
+String	rope
+Extension cord
+Jumper cables	jump leads
+Car jack
+Air compressor
+Pressure washer
+Bucket
+Sponge
+Car wax
+Antifreeze
+Windshield washer fluid
+Snow shovel
+Snow blower
+Sled
+Skis
+Golf clubs
+Basketball
+Football
+Skateboard
+Scooter
+Camping gear	tent
+Cooler
+Barbecue	grill
+Propane tank
+Charcoal
+Garden chairs
+Plant pots
+Compost	soil
+Fertilizer
+Seeds
+Weedkiller
+Watering can
+Secateurs	pruning shears
+Trowel
+Gloves
+Safety goggles
+Ear defenders
+Welder
+Welding mask
+Soldering iron
+3d printer
+Lathe
+Drill press
+Band saw
+Angle grinder
+Rivet gun
+Nail gun
+Staple gun
+Socket set
+Torque wrench
+Allen key	hex key
+Stud finder
+Multimeter
+Wire strippers
+Light bulbs
+Batteries
+Flashlight	torch
+Fuse box
+Water heater	boiler
+Washing machine
+Dryer
+Recycling bin
+Trash can
+Mousetrap
+Mouse
+Wasps' nest
+Old toys
+Old furniture
+Exercise bike	treadmill
+Dumbbells
+Punching bag
+Ping pong table
+Dartboard
+Drum kit
+Old computer
+Vhs tapes
+Vinyl records
+Suitcases
+Wine
+Fishing rod
+Kayak
+Surfboard
+Canoe
+Go-kart
+Tractor
+Start-up company
+Dead body
+Mystery key
+Plumb bob
+Spokeshave
+Adze
+Scythe

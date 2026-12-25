@@ -1,0 +1,167 @@
+Eggs
+Pancakes
+Cereal
+Bacon
+Toast
+Waffles
+Oatmeal	porridge
+Bagel
+Sausage
+Yogurt
+Fruit
+Muffin
+Croissant
+French toast
+Omelette
+Donut	doughnut
+Hash browns
+Orange juice
+Coffee
+Banana
+Granola
+Smoothie
+Ham
+Breakfast burrito
+English muffin
+Cinnamon roll
+Biscuits and gravy
+Eggs benedict
+Milk
+Tea
+Avocado toast
+Grits
+Fried egg
+Scrambled eggs
+Poached egg
+Boiled egg
+Pop-tart
+Breakfast sandwich
+Baked beans
+Black pudding
+Tomato
+Mushrooms
+Crepe
+Danish	danish pastry
+Scone
+Crumpet
+Jam
+Peanut butter
+Butter
+Honey
+Syrup
+Marmite
+Vegemite
+Nutella
+Cream cheese
+Lox	smoked salmon
+Kippers
+Quiche
+Frittata
+Shakshuka
+Huevos rancheros
+Chilaquiles
+Congee	jook
+Miso soup
+Rice
+Natto
+Dosa
+Idli
+Upma
+Poha
+Paratha
+Puri
+Chole bhature
+Ful medames	ful
+Labneh
+Simit
+Menemen
+Borek	burek
+Manakish
+Churros
+Pain au chocolat
+Brioche
+Baguette
+Pastel de nata
+Youtiao
+Baozi	bao
+Dim sum
+Soy milk
+Pho
+Nasi lemak
+Roti canai
+Kaya toast
+Silog	tapsilog
+Pandesal
+Champorado
+Arepa
+Gallo pinto
+Mangu
+Ackee and saltfish
+Johnnycake
+Corned beef hash
+Scrapple
+Spam
+Taylor ham	pork roll
+Steak and eggs
+Chicken and waffles
+Beignet
+Coffee cake
+Banana bread
+Zucchini bread
+Breakfast pizza
+Cold pizza
+Leftovers
+Protein shake
+Protein bar
+Granola bar
+Weetabix
+Cheerios
+Frosted flakes
+Lucky charms
+Froot loops
+Corn flakes
+Muesli
+Chia pudding
+Overnight oats
+Acai bowl
+Cream of wheat
+Cottage cheese
+Grapefruit
+Melon
+Berries
+Kedgeree
+Full english	fry-up
+Bubble and squeak
+Fried bread
+White pudding
+Potato farl	tattie scone
+Laverbread
+Haggis
+Dutch baby
+Popover
+Monkey bread
+Bear claw
+Kringle
+Strata
+Migas
+Eggy bread
+Soft boiled egg with soldiers	egg and soldiers
+Syrniki
+Blini
+Kasha
+Skyr
+Smorrebrod
+Knackebrod
+Cold cuts
+Medialunas
+Tamales
+Atole
+Bubur ayam
+Khao tom
+Jianbing
+Cong you bing	scallion pancake
+Mandazi
+Akara
+Injera
+Fit-fit
+Msemen

@@ -1,0 +1,1543 @@
+Rose	rose bush|rose flower|the rose genus|Rosa
+Grass
+Palm tree
+Pine	pines|the pine genus|Pinus
+Oak	Quercus|oak tree|oaks|the oak genus
+Palm
+Orange
+Potato	spud|tater|tattie|potato plant|Solanum tuberosum
+Violet
+Quince	quince tree|Cydonia oblonga
+Lily
+Poinsettia	Christmas star|Euphorbia pulcherrima
+Maize	corn|corn plant|maize plant|Zea mays|Z. mays
+Tomato	garden tomato|Lycopersicon lycopersicum|Solanum lycopersicum|tomato plant|Lycopersicon esculentum|love apple
+Bamboo	Bamboideae|Bambsoideae|Bambuk|Bambusoideae
+Bean
+Pomegranate	pomegranate tree|Punica granatum|anar
+Sweet potato	Ipomoea batatas
+Cassava	Manihot Esculenta|manioc|cassava plant|mandioca
+Avocado	avocadoes|avocados|alligator pear|avocado pear|Persea americana
+Birch	birches|birch tree|the birch genus|birch trees|Betula
+Pineapple	ananas|anana|Ananas comosus
+Peanut	goober|Arachis hypogaea|earthnut|ground nuts|monkey nut|Peanuts, raw|pindar|groundnut|peanuts
+Willow	sallow|osier|Salix
+Pomelo	pummelo|Citrus maxima|pommelo|shaddock
+Maple	maple tree|maples|maple trees|Acer
+Cashew	cashew tree|Anacardium occidentale
+Clove	Syzygium aromaticum|Zanzibar red head
+Onion	Allium cepa|onion plant|Allium cepa L.
+Barley	barley plant|Hordeum vulgare
+Cactus	cactus family|Cactaceae
+Orchid	Orchidaceae|orchids
+Tulip	tulips|Tulipa
+Daisy
+Sunflower
+Daffodil
+Ivy
+Cherry blossom
+Fern
+Poppy
+Lavender
+Dandelion
+Date palm	Phoenix dactylifera
+Taro	dasheen|godere|kalo|Olhuala|Colocasia esculenta
+Lemon	Citrus ×limon|lemon tree|Citrus x limon
+Eggplant	mad apple|aubergine|brinjal|eggfruit|guinea squash|melongene|purple cucumber|white eggplant|Solanum melongena
+Coriander	cilantro|Coriandrum sativum
+Ginger	Zingiber officinale|ginger root
+Fig	common fig|fig plant|Ficus carica
+Strawberry	strawberries|Fragaria × ananassa|Fragaria ananassa ex|garden strawberry|strawberry plant
+Okra	lady's finger|gumbo|ladyfinger|ladies' finger|ocra|okra plant|Abelmoschus esculentus
+Chickpea	cece|ceci|chana|chick pea plant|garbanzo|chickpeas|chola|bengal gram|kabuli chana
+Broccoli	Brassica oleracea italica|Brassica oleracea var. italica
+Oat	oats|common oat|Avena sativa
+Tamarind	Tamarindus indica|Tamarindus indic
+Cranberry	cranberries|fox-musked blueberry|Vaccinium subg. Oxycoccus
+Jackfruit	jack tree|Artocarpus macrocrapon|jackfruit tree|nangka Tree|Artocarpus heterophyllus
+Liquorice	Glycyrrhiza glabra
+Soybean	soybeans|soy|soya|Glycine max|soy bean plant|soy plant|soya bean plant|soybean plant
+Turmeric	medicinal plant|turmeric plant|Indian saffron|Curcuma longa
+Garlic	garlic plant|allium sativum|hardneck garlic|softneck garlic
+Buckwheat	buckwheat plant|Fagopyrum esculentum
+Lentil	lentil plant|Lens culinaris
+Almond	Prunus dulcis|almond tree|Prunus amygdalus
+Mandarin orange	mandarine|tangerina|mandarin|Citrus reticulata
+Sorghum	Jowar|milo|Sudan Grass|Sorghum bicolor
+Watermelon	Citrullus lanatus
+Lychee	litchi|Litchi chinensis
+Cucumber	gherkin plant|hard green cumplant|Cucumis sativus
+Fennel	Foeniculum vulgare
+Chicory	Cichorium sylvestre|common chicory|Cichorium intybus
+Anise	the anise plant|Pimpinella anisum
+Papaya	Carica papaya|pawpaw|papaw|paw paw
+Sesame	sesame plant|Sim sim|Sesamum indicum
+Chestnut	Castanea|chestnuts
+Rosemary	Rosmarinus officinalis|Salvia rosmarinus
+Soursop	Brazilian pawpaw|graviola|guyabano|Prickly custard apple|Annona muricata
+Mangosteen	mangostan|Garcinia mangostana
+Peach	peach tree|peachtree|Prunus persica
+Amaranth	bitter-weed|fox tail|ivy weed|pigweed genus|pigweeds|thorny weed|albus|amaranths|tulle
+Rye	the rye plant|Secale cereale
+Millet
+Lily of the valley	Mary's tears|Convallaria major|muguet|May bells|Our Lady's tears|Convallaria majalis
+Wheat
+Flax	common flax|fibre flax|Linum usitatissimum
+Fenugreek	Trigonella foenum-graecum|sickle-fruit fenugreek
+Pistachio	pistachio tree|Pistacia vera
+Pear	pear tree|Pyrus|pear trees|pear genus
+Pea	Pisum sativum|pea plant|peas
+Grapefruit	Citrus paradisi|grapefruit plant|grapefruit tree|Citrus x paradisi
+Breadfruit	Artocarpus altilis|bread fruit|breadfruit tree|breadnut|dugdug
+Jerusalem artichoke	Canadian sunflower|earth apple|lambchoke|sunchoke|sunroot|topinambour|topinambur|Helianthus tuberosus
+Lime
+Juniper	junipers|the juniper genus|Juniperus
+Common sunflower	sunflower|Helianthus annuus
+Basil	Ocimum basilicum
+Cumin	cheese cumin|cumin plant|Roman caraway|Roman cumin|spice caraway|spice cumin|Cuminum cyminum
+Rambutan	ramboostan|Nephelium lappaceum
+Spruce	Picea
+Cabbage	Brassica oleracea capitata|Brassica oleracea convar. capitata|Brassica oleracea var. capitata
+Horseradish	horseradish plant|Armoracia rusticana
+Radish	Raphanus sativus
+Caraway	caraway plant|meridian fennel|Persian cumin|wild caraway|Carum carvi
+Fir	Abies
+Cauliflower	Brassica oleracea botrytis|Brassica oleracea Cauliflower group|cauliflower plant|Brassica oleracea var. botrytis
+Jasmine	Jasminum
+Jujube	Chinese dates|Chinese jujube|common jujuba|Ziziphus jujube|Ziziphus jujuba
+Parsley	garden parsley|Petroselinum crispum
+Loquat	Chinese plum|Japanese plum|Japanese medlar|Eriobotrya japonica
+Lettuce	Lactuca sativa
+Parsnip	Pastinaca sativa
+Spinach	spinach plant|Spinacia oleracea
+Blackcurrant	cassis|black currant|Ribes nigrum
+Asparagus	asparagus plant|garden asparagus|sparrow grass|wild asparagus|Asparagus officinalis
+Calabash	bottle gourd|calabash gourd|opo squash|white-flowered gourd|Lagenaria siceraria
+Carob	carob tree|locust bean|locust-tree|St John's-bread|Ceratonia siliqua
+Ricinus	castor bean|castor bean plant|castor oil plant|castorbean plant|Ricinus communis
+Beech	the beech genus|Fagus
+Dill	Anethum graveolens
+Marjoram	knotted Marjoram|majorana hortensis|Origanum maiorana|Origanum majorana|sweet Majoram|sweet marjoram|sweet marjoram oil
+Mung bean	green gram|maash|moong bean|Vigna radiata
+Alder	Alnus|alder genus
+Alfalfa	lucerne|Medicago sativa
+Oregano	wild marjoram|Origanum vulgare
+Sorrel	common sorrel|garden sorrel|Rumex acetosa
+Nerium	sweet-scented oleander|oleander|Nerium oleander
+Bitter orange	Citrus aurantium|bigarade orange|Citrus x aurantium|marmalade orange|sour orange|Seville orange
+Elm	elms|Ulmus
+Chives	Allium schoenoprasum|wild chives|cives|Spanish garlic
+Larch	the Larches|Larix
+Clover	clovers|shamrock|shamrocks|trefoil|trefoils|Trifolium
+Honeysuckle	honeysuckles|the honeysuckle genus|Lonicera
+Lemon balm	balm|balm mint|bee balm|common balm|Melissa officinalis
+Citron	Citrus medica
+Caper	Capparis spinosa|caper bush|Flinders rose
+Kohlrabi	Brassica oleracea var. caulo-rapa|Brassica oleracea var. gongylodes|Calarabi|Gongylodes|Gongylodes Group|Knolkhol|Kohl rabi|Kolrabi|Turnip cabbage
+Hazel	Corylus
+Safflower	Carthamus tinctorius
+Tarragon	Artemisia dracunculus
+Foxtail millet	German millet|green foxtail|Hungarian millet|Italian millet|Setaria italica
+Garden cress	Lepidium sativum
+Watercress	yellowcress|Nasturtium officinale
+Sweet chestnut	Castanea sativa|Spanish chestnut
+Teak	teak tree|teaktree|Tectona grandis
+Rutabaga	turnip|swede|neep|Yellow rutabagas|Brassica campestris var. napobrassica|Brassica napus subsp. rapifera|Brassica napus rapifera
+Sugar beet	Beta vulgaris subsp. vulgaris
+Valerian	common valerian|Valeriana officinalis
+Quinoa	Quinua|Chenopodium quinoa
+Peppermint	Mentha x piperita|Mentha piperita
+Chayote	pear squash|Sicyos edulis
+Pigeon pea	tur|gungo peas|pigeonpea|red gram|Cajanus cajan
+Brussels sprout	Brassica oleracea gemmifera|Brussel Sprouts|Brussels sprouts|Brassica oleracea var. gemmifera
+Peony	peonies|Paeonia
+Shallot	Allium ascalonicum
+Pepper
+Hyacinth	Hyacinthus
+Venus flytrap	Dionaea muscipula
+Camphora officinarum	camphorwood|camphor laurel|camphor tree|Cinnamomum camphora
+Redcurrant	red currant|Ribes rubrum
+Chervil	French parsley|garden chervil|Anthriscus cerefolium
+Longan	dragon's eye|lungan|Dimocarpus longan
+Hornbeam	hornbeam genus|Carpinus
+Edelweiss	Leontopodium nivale|Leontopodium alpinum|Leontopodium nivale ex
+Sisal	Agave sisalana
+Common wheat	Triticum aestivum
+Spelt	dinkel wheat|hulled wheat|Triticum spelta
+Wasabi	Japanese horseradish|Wasabia japonica|Eutrema japonicum
+Kumquat	citrus fruit|cumquat
+Beetroot	Beta vulgaris subsp. vulgaris Conditiva Group|garden beet|red beet|table beet|beet
+Wax gourd	Cucurbita hispida|Benincasa cerifera|ash gourd|ash pumpkin|Benincasa hispida|tallow gourd|white gourd|winter gourd|winter melon
+Key lime	C. aurantifolia|Citrus × aurantifolia|Citrus aurantiifolia
+Sea buckthorn	Hippophae rhamnoides
+Catnip	cat-mint|catswort|catmint|Nepeta cataria
+Proso millet	Panicum miliaceum
+Bergamot orange	Citrus bergamia|Cláudio|Laranjeira bergamota
+Menyanthes	bogbean|Menyanthes trifoliata
+Guarana	Paullinia cupana|guarana plant
+Sumac	sumacs|Rhus
+Rhamphospermum nigrum	black mustard|Brassica nigra
+Hellebore	Christmas-rose|hellebores|Helleborus
+Cowpea	Vigna unguiculata unguiculata cultivar group|Vigna unguiculata
+Spearmint	common mint|garden mint|lamb mint J|mackerel mint|Mentha spicata
+Chard	Beta vulgaris L. subsp. vulgaris var. vulgaris|Beta vulgaris var. cicla|Beta vulgaris vulgaris var. vulgaris|swiss chard|Beta vulgaris subsp. vulgaris Flavescens Group|Beta vulgaris cicla
+Cryptomeria	Japanese cedar|sugi|Cryptomeria japonica
+White mustard	Sinapis alba
+Tansy	bitter buttons|Tanacetum vulgare
+Kaffir lime	makrut lime|Mauritius papeda|porcupine orange|Thai bai makrut|Thai lime|Citrus hystrix
+Roselle	Hibiscus sabdariffa
+Cherimoya	cherimoyer|Annona cherimola
+Minima
+Lovage	wild celery|Levisticum officinale
+Ajwain	Carum, Ajowan|Trachyspermum ammi
+Paper mulberry	Broussonetia papyrifera
+Triticale
+Saguaro	Cereus giganteus|Arizona giant cactus|giant cactus|saguaro cactus|Carnegiea gigantea
+Açaí palm	Cabbage palm|Multistemmed assai palm|Palisade palm|Euterpe oleracea|Euterpe gonorrea
+Brazil nut	Brazil-nut tree|Bertholletia excelsa
+Pearl millet	Cenchrus americanus
+Curry tree	Murraya koenigii|Bergera koenigii|curry leaves
+Rhubarb	Rheum rhabarbarum|garden rhubarb
+Peyote	Lophophora williamsii
+Pecan	Carya illinoensis|Carya illinoiensis|sweet pecan|Carya illinoinensis
+Abacá	Musa textilis
+Blue spruce	Colorado blue spruce|Colorado spruce|Picea pungens
+Douglas fir	Oregon pine|Douglas spruce|Columbian pine|Pseudotsuga taxifolia|Pseudotsuga douglasii|Pseudotsuga menziesii
+Rafflesia arnoldii	corpse lily|R. arnoldi|Rafflesia arnoldi
+Durum wheat	Triticum turgidum|macaroni wheat|pasta wheat|Triticum durum
+Eruca sativa	Eruca vesicaria subspecies sativa|roquette|rugula|arugula|rucola|colewort|Eruca vesicaria subsp. sativa
+Rhamphospermum arvense	field mustard|Sinapis arvensis|Brassica kaber|charlock|charlock mustard|corn mustard|kaber mustard|wild mustard
+Anemone hepatica	liverwort|pennywort|liverleaf|common hepatica|Hepatica hepatica|kidneywort|Hepatica nobilis
+Cormus domestica	service tree|sorb tree|true service tree|Sorbus domestica
+Patchouli	pachouli|patchouly|Pogostemon cablin
+Tamarillo	Solanum betaceum
+Rooibos	rooibos red tea|Aspalathus linearis
+Spartium	Spartium juncea|weaver's broom|rush broom|Spanish broom|Spartium junceum
+Sweet pea	Lathyrus odoratus|sweet pea 'Millennium'
+Privet	Ligustrum
+Calamansi	× Citrofortunella microcarpa|calamondin|calamondin orange|Citrus × mitis|× Citrofortunella mitis|Citrus × microcarpa
+Water caltrop	bat nut|buffalo nut|devil pod|ling nut|mustache nut|singhara nut|Jesuit's nut|horn nut|water chest nut
+Valeriana locusta	feldsalat|fetticus|field salad|lamb's lettuce|mâche|nut lettuce|rapunzel|Valerianella locusta|corn salad
+Pistia	Nile Cabbage|Shellflower|Water Lettuce|Pistia stratiotes
+Blueberry	Vaccinium sect. Cyanococcus|Vaccinium Cyanococcus
+Salak	Snake-fruited palm|Snake-skinned fruit|Snake palm|Bali salak palm|Salak palm|Snake fruit|Salacca zalacca
+Lima bean	Phaseolus lunatus
+Summer savory	Satureja hortensis
+Vitellaria	Shea butter tree|shea tree|shi tree|Vitellaria paradoxa
+Clementine	Citrus ×clementina|Citrus x clementina|Moroccan clementine|Citrinos × clementina
+Bok choy	bok choy plant|Brassica chinensis|Brassica rapa Pak Choi Group|Pak choi|Shanghai Green|Brassica rapa subsp. chinensis
+Cardoon	Cynara cardunculus
+Timothy	common cat's tail|meadow cat's tail|Phleum pratense|Timothy-grass
+Ackee	Ayee|Achee|Blighia sapida
+Napa cabbage	Brassica rapa subsp. pekinensis|Chinese cabbage|Chinese leaf|Pe tsay|pe-tsai|petsai|wombok
+Cantaloupe	cantaloupe plant|rockmelon|sweet melon|Cucumis melo var. cantalupensis
+Honey locust	thornless honey locust|honeylocust|honey shuck|thorny honeylocust|thorny locust|Gleditsia triacanthos
+Pansy	Viola ×wittrockiana|pansies
+Kenaf	Deccan hemp|ibišek konopovitý|Java jute|Hibiscus cannabinus
+Jalapeño	jalapeno pepper|Capsicum annuum ‘Jalapeño’
+Banana
+Elecampane	elfdock|horse-heal|large scabious|Inula helenium
+Paubrasilia	Paubrasilia echinata
+Daylily	day lilies|day lily|daylilies|Hemerocallis
+Teff	Annual bunch grass|Williams' lovegrass|Eragrostis tef
+Finger millet	Ragi|Obulo|African Millet|Coracan|Natcheny|Oburo|Eleusine coracana
+Job's tears	adlay|Chinese pearl barley|coixseed|tear grass|Coix lacryma-jobi
+Ragweed	ragweeds|Ambrosia
+Manchineel	Manchineel, Manchioneel|Hippomane mancinella
+Einkorn	Triticum monococcum
+Wild rice	Zizania
+Johnson grass	great millet|Johnsongrass|Sorghum halepense
+Adzuki bean	azuki bean|Vigna angularis
+Savoy cabbage	Brassica oleracea var. sabauda|Cabbage, green, raw
+Guar	Cyamopsis tetragonoloba
+Populus × canescens	grey poplar
+Yuzu	Citrus × junos|yudzu|yuja|yuzu tree
+Tangerine	dancytangerine|Citrus tangerina
+Cicely	Myrrhis odorata
+Crithmum	rock samphire|Crithmum maritimum
+Anemonoides ranunculoides	buttercup anemone|yellow anemone|yellow wood anemone|Anemone ranunculoides
+Hickory	hickory tree|Carya
+Hesperocyparis macrocarpa	Monterey Cypress|Cupressus macrocarpa
+Musk strawberry	Hautbois Strawberry|Fragaria moschata
+Winged bean	Psophocarpus tetragonolobus
+Jojoba	Simmondsia chinensis
+Damson	Prunus insititia
+Emmer	Farro|Hulled wheat|Triticum dicoccum
+Muntingia	strawberry tree|Jamaican cherry|Muntingia calabura
+Raffia palm	Raphia
+Black cardamom	Amomum subulatum|Bengal cardamom|big cardamom|brown cardamom|greater cardamom|hill cardamom|Indian cardamom|Nepal cardamom|winged cardamom
+Fitzroya	Alerce|Patagonian Cypress|Fitzroya cupressoides
+Jack pine	scrub pine|grey pine|Pinus banksiana
+Streptocarpus sect. Saintpaulia	Saintpaulia
+Trifoliate orange	Citrus trifoliata
+Rabelera holostea	Alsine holostea|addersmeat|greater stitchwort|Stellaria holostea
+Lamprocapnos	Lamprocapnos spectabilis
+Convolvulus soldanella	Sea Bindweed|Calystegia soldanella
+Tomatillo	Physalis ixocarpa|Physalis philadelphica
+Intermedia
+Winter savory	Satureja montana
+Spanish moss	old man's beard|black moss|Florida moss|grey beard|long moss|old man’s whiskers|vegetable horsehair|Tillandsia usneoides
+Lolium pratense	meadow fescue|Festuca pratensis
+Tangelo	Citrus ×tangelo
+Longleaf pine	Pinus palustris
+Tussilago	coltsfoot|Tussilago Farfarus|Tussilago farfara
+Vachellia tortilis	umbrella thorn|Acacia tortilis
+Blue agave	agave azul|tequila agave|Agave tequilana
+Daikon	long white radish|mooli|Raphanus sativus subsp. acanthiformis|Raphanus sativus var. longipinnatus|white radish
+Taiwania	Taiwania cryptomerioides
+Valeriana rubra	devil's beard|fox's brush|Jupiter's beard|kiss-me-quick|red valerian|spur valerian|Centranthus ruber
+Rosa pimpinellifolia	Burnet Rose|Rosa spinosissima
+Asparagus bean	Chinese long bean|long-podded cowpea|snake bean|Yard-long bean|yardlong bean|long string bean|Vigna unguiculata sesquipedalis|Vigna unguiculata subsp. sesquipedalis
+Grains of paradise	Aframomum melegueta
+Gac	cochinchin gourd|gac melon|red melon|spiny bitter gourd|sweet gourd|Momordica cochinchinensis
+Lapageria	Lapageria rosea
+Canary grass	Phalaris canariensis
+Roemeria argemone	Prickly Poppy|Papaver argemone
+Cayenne pepper	aleva|bird pepper|Capsicum annuum 'Cayenne'|Capsicum annuum var. acuminatum|cow-horn pepper|Guinea spice|long Cayenne|red hot chili pepper|red pepper
+Habanero	Capsicum chinense ‘Habanero’|habanero chili|habanero pepper
+Coulter pine	big-cone pine|Pinus coulteri
+Mopane	Colophospermum mopane
+Erysimum cheiri	wallflower|Cheiranthus cheiri L.
+Mānuka	tea tree|broom tea-tree|manuka myrtle|New Zealand teatree|Leptospermum scoparium
+Tetragonia tetragonioides	New Zealand spinach|Tetragonia tetragoniodes|Tetragonia tetragonoides
+Carolina Reaper	Capsicum chinense 'Carolina Reaper'
+Witch-hazel	the Witch-hazels|Hamamelis
+Pinus armandii	Armand pine|Chinese White Pine|Pinus armandi
+Robusta
+Yacón	Smallanthus sonchifolius
+Collard	collards|Brassica oleracea viridis|Collard greens|Brassica oleracea var. viridis
+Callitropsis nootkatensis	Chamaecyparis nootkatensis|Nootka Cypress|Xanthocyparis nootkatensis|Cupressus nootkatensis
+Western white pine	silver pine|California mountain pine|Pinus monticola
+Granny Smith	Granny Smith apple|Malus domestica 'Granny Smith'
+Rosmarinus	Salvia subg. Rosmarinus
+Aloidendron dichotomum	Quiver tree|Aloe dichotoma
+Hierochloe odorata	buffalo grass|sweet grass|sweetgrass|manna grass|bison grass|holy grass|Mary’s grass|seneca grass|vanilla grass
+Paeonia × suffruticosa	tree peony
+Platycodon	balloon flower|Platycodon grandiflorus
+Coleus scutellarioides	Coleus blumei|painted nettle|Solenostemon scutellarioides|coleus|Plectranthus scutellarioides
+White sapote	Casimiroa edulis
+Pōhutukawa	iron tree|New Zealand Christmas tree|pohutukawa tree|Metrosideros excelsa
+Serenoa	scrub palmetto|Sabal serrulata|saw palmetto|Serenoa repens
+Washingtonia filifera var. robusta	Mexican cotton palm|Mexican fan palm|Mexican washingtonia|Skyduster|Thread palm|Washingtonia robusta
+Boldo	Peumus boldus|árnica
+Piri piri	piripiri|African bird's eye|Capsicum frutescens ‘Piri Piri’|peri-peri|pili pili
+Cherry tomato	Lycopersicon esculentum var. cerasiforme|Lycopersicon lycopersicum var. cerasiforme|Solanum lycopersicum var. cerasiforme
+Wall Pennywort	navelwort|penny-pies|Umbilicus rupestris
+Fraser fir	Abies Fraseri
+Golden Delicious	Malus domestica 'Golden Delicious'
+Greengage	Prunus domestica ssp. italica var. claudiana|Prunus domestica subsp. italica
+Juncus gerardii	blackgrass|black needle rush|saltmarsh rush|Juncus gerardi
+Hierochloe
+Megathyrsus maximus	Guinea grass|Panicum maximum
+Acer tataricum subsp. ginnala	Amur Maple|Acer ginnala
+Persian lime	Citrus latifolia|Tahiti lime tree|Bearss lime|Tahiti lime|Persian lime tree
+Pringlea	Kerguelen cabbage|Pringlea antiscorbutica
+Raphanus sativus	Raphanus sativus sativus|Raphanus sativus var. radicula|Raphanus sativus var. sativus
+Genipa americana	Huito
+Tabasco pepper	Capsicum frutescens 'Tabasco'|Capsicum frutescens cv. Tabasco
+Hesperocyparis lusitanica	Mexican cypress|Cupressus lusitanica
+Loganberry	Rubus × loganobaccus
+Coleus amboinicus	Plectranthus amboinicus
+Gai lan	Chinese broccoli|Chinese kale|kai-lan|kailan|Brassica oleracea alboglabra|Brassica oleracea var. alboglabra
+Grumichama	Eugenia brasiliensis
+American ginseng	Panax quinquefolius
+Yareta	Azorella compacta
+Celeriac	celery root|Chesnik|knob celery|turnip-rooted celery|Apium graveolens var. rapaceum
+American chestnut	Castanea dentata
+Callitris pancheri	Callitropsis araucarioides|Neocallitropsis pancheri
+Xerochrysum bracteatum	Strawflower|Helichrysum bracteatum
+Pineberry	Fragaria virginiana × chiloensis|Fragaria × ananassa
+Mirabelle plum	Prunus domestica subsp. syriaca|Prunus domestica subspecies syriaca|Prunus domestica syriaca|Prunus domestica var. cerea
+Lemon basil	Ocimum africanum
+Sorghum × drummondii
+Malva trimestris	rose mallow|annual mallow|regal mallow|Lavatera trimestris
+Atemoya	Annona × atemoya
+Elodea densa	Brazilian elodea|Brazilian waterweed|Egeria densa|large-flowered waterweed
+Romaine lettuce	cos lettuce|Lactuca sativa longifolia|Lactuca sativa var. longifolia
+Dolomiaea costus	Saussurea costus
+Chrysanthemum × morifolium
+Lysimachia foemina	Anagallis foemina
+Lysimachia minima	Anagallis minima
+Mountain papaya	Vasconcellea cundinamarcensis|Vasconcellea pubescens
+Ullucus	Ullucus tuberosus
+Magnolia × soulangeana	Magnolia x soulangeana|saucer magnolia|tulip magnolia
+Western larch	Larix occidentalis
+Caribbean pine	Pinus caribaea
+Pattypan squash	Cucurbita pepo var. clypeata
+Coconut tree	coconut|coconut palm|cocoanut|Cocos nucifera|coconut palm tree
+Pentanema britannica	British yellowhead|meadow fleabane|Inula britannica
+Fuji	Fuji apple|Malus domestica var. Fuji
+Kentucky coffeetree	Gymnocladus dioicus
+Black-eyed pea	black-eyed bean|black-eyes bean|Blackeye pea|Vigna unguiculata subsp. unguiculata|Vigna unguiculata unguiculata
+Kei apple	Kayaba|D. afra|Dovyalis caffra|Kai apple|Kau apple|Umkokola|Dovyalis afra
+Pangium	football fruit|rowal|Pangium edule
+Mangelwurzel	Beta vulgaris subsp. vulgaris Crassa Group|Beta vulgaris var. crassa|fodder beet|mangel beet|mangold|mangold wurzel
+Cynanchica pyrenaica	Asperula cynanchica
+Chrysalidocarpus lutescens	Butterfly palm|Golden areca palm|Golden cane palm|Golden feather palm|Yellow butterfly palm|Dypsis lutescens
+Knobcone pine	Pinus tuberculata|Pinus attenuata
+Tupelo	Nyssa
+Armenian cucumber	Cucumis melo var. flexuosus
+Gracilis
+Potentilla pusilla	Potentilla neumanniana
+Libidibia coriaria	Caesalpinia coriaria
+Acanthophippium	Acanthephippium|Acanthophippium (original spelling)
+Sweet corn	pole corn|sugar corn|Zea mays Saccharata Group
+Buddha's hand	fingered citron|Citrus medica var. sarcodactylis
+Datura innoxia	Prickly datura|sacred datura|Datura inoxia
+Michelia	Magnolia sect. Michelia
+Soleirolia	Soleirolia soleirolii
+Fraxinus mandschurica	Fraxinus mandshurica
+Scrophularia oblongifolia	Scrophularia umbrosa
+Coleus barbatus	Brazilian boldo|false boldo|Plectranthus barbatus
+Mesosphaerum suaveolens	chan|pignut|Dorado azul|bukumbar|Hyptis suaveolens
+Philesia	Philesia magellanica
+Aloe aristata	Aristaloe aristata
+Oxydendrum	Oxydendrum arboreum
+Sapele	Entandrophragma cylindricum
+Pulasan	Nephelium ramboutan-ake
+Jaffa orange	Shamouti orange|Citrus × sinensis ʽJaffa’
+Muenchhusia moscheutos	rose mallow|crimsoneyed rosemallow|Hibiscus moscheutos
+Rapini	ruvo kale|Wild Turnip|broccoletti|broccoli raab|Broccoli Rabe|raab|Brassica rapa subsp. sylvestris
+Goldenseal	Hydrastis canadensis
+Convolvulus silvaticus	Calystegia silvatica|Calystegia sylvatica|Large Bindweed
+Bird's eye chili	bird eye chili|bird's chili|Capsicum annuum 'Bird's Eye'|Thai chili
+Myoga	Zingiber mioga
+Leyland cypress	× Cupressocyparis leylandii|× Cuprocyparis leylandii|× Hesperotropsis leylandii|Callitropsis × leylandii|Cupressus × leylandii
+Papuacedrus	Papuacedrus papuana
+Cephalotaxus harringtonii	Cephalotaxus harringtoniana|Cephalotaxus harringtonia
+Grandiflora
+Bicolor
+Gesho	Blinkblaar|Shiny-leaf buckthorn|Rhamnus prinoides
+Flat peach	doughnut peach|Prunus persica f. compressa|Prunus persica var. platycarpa|Saturn peach|Prunus persica 'Saturn'
+Lanaria	Lanaria lanata
+Tree onion	Egyptian onion|walking onion|Allium × proliferum
+Cymbopogon martinii	geranium grass|ginger grass|palmarosa grass|rusha grass|Cymbopogon martini
+Heptapleurum arboricola	dwarf umbrella tree|Schefflera arboricola|Lekusku lakaska
+Oreomecon radicata	Papaver radicatum
+Anemonoides apennina	Anemone apennina
+Jovibarba globifera	Rolling hen-and-chicks|Sempervivum globiferum
+Honeydew	Inodorus Group|honeydew melon|Cucumis melo var. inodorus|honeymelon
+Philodendron bipinnatifidum	Thaumatophyllum bipinnatifidum
+Coleus rotundifolius	Plectranthus rotundifolius
+Petermannia	Petermannia cirrosa
+Khorasan wheat	Oriental wheat|Triticum turgidum × polonicum|Triticum turgidum ssp. turanicum|Triticum turanicum
+Carex hartmaniorum	Gartan Mother's Lullaby|Carex hartmanii
+Dacryodes edulis	African plum|Bush butter tree|Bush pear|Butterfruit|Pachylobus edulis
+Babaco	Carica ×heilbornii var. pentagona|Vasconcellea ×heilbornii
+Oreomecon alpina	Papaver alpinum
+Betula davurica	Betula dahurica
+Fe'i banana	Musa troglodytarum
+Valeriana dentata	Valerianella dentata
+Curtisia	Curtisia dentata
+Celtuce	Lactuca sativa angustana|Lactuca sativa var. angustana|qingsun|wosun
+Williams pear	Williams|Bartlett|Bartlett pear|Williams Christ|Williams' bon chrétien pear|Pyrus communis 'Williams Bon Chrétien'|Williams' bon chrétien
+Potentilla incana	Potentilla arenaria
+Vachellia leucophloea	Acacia leucophloea
+Anemarrhena	Anemarrhena asphodeloides
+Idesia	Idesia polycarpa
+Tripidium ravennae	Hardy pampas grass|Italian sugarcane|Ravenna grass|Saccharum ravennae
+Sudachi	Citrus sudachi
+Sea beet	Beta vulgaris subsp. maritima
+Ligusticum scoticum	Scots Lovage|Ligusticum scothicum
+Anemonoides blanda	windflower|Balkan anemone|Grecian windflower|Greek anemone|winter windflower|Anemone blanda
+Betula utilis subsp. albosinensis	Chinese red birch|Betula albosinensis
+Idiospermum	ribbonwood|Idiospermum australiense
+Petunia × atkinsiana	Petunia x atkinsiana
+Hesperocyparis guadalupensis	Cypress|Cupressus guadalupensis
+Golden samphire	Limbarda crithmoides
+Veronica sect. Hebe	Hebe
+Sandersonia	Christmas Bells|Sandersonia aurantiaca
+Dracaena angolensis	Sansevieria cylindrica
+Zephyranthes formosissima	Sprekelia
+Haworthiopsis attenuata	Haworthia attenuata
+Chukrasia	Indian mahogany|Chukrasia tabularis
+Chamaenerion latifolium	Epilobium latifolium|dwarf fireweed|Chamerion latifolium
+Ridolfia	Ridolfia segetum
+Jostaberry	Ribes ×nidigrolaria|Ribes × nigridolaria
+Bryophyllum	Kalanchoe sect. Bryophyllum
+Heliconia psittacorum	Heliconia psittacorum webus
+Hesperocyparis goveniana	Callitropsis goveniana|Gowen Cypress|Cupressus goveniana
+Table mountain pine	hickory pine|prickly pine|Pinus pungens
+Aria latifolia	broad-leaved whitebeam|Sorbus latifolia
+Pyrus × bretschneideri
+Red Delicious	Malus domestica 'Red Delicious'
+Jonathan	Malus domestica var. Jonathan
+Coleogyne	Coleogyne ramosissima
+Chamaebuxus alpestris	shrubby milkwort|Polygaloides chamaebuxus
+Vachellia karroo	Sweet thorn|Acacia karroo
+Pterospora	Pterospora andromedea
+Mongongo	manketti tree|mongongo nut|mongongo tree|Schinziophyton rautanenii
+Miscanthus × giganteus
+Lava cactus	Brachycereus nesioticus
+Burchellia	Burchellia bubalina
+Pseudofumaria lutea	yellow corydalis|Corydalis lutea
+Clematis armandii	Clematis armandi
+Actinorhytis	Calappa palm|Actinorhytis calapparia
+Torrey pine	Santa Rosa Island pine|Pinus torreyana
+Kimjongilia	Begonia × tuberhybrida 'Kimjongilia'
+Ulmus × hollandica
+Amygdalus	Prunus subg. Amygdalus
+Cox's Orange Pippin	Cox|Cox Orange|Russet Pippin|Malus domestica 'Cox's Orange Pippin'
+Prune plum	zwetschge|Prunus domestica subsp. domestica
+Senegalia pennata	Acacia pennata
+Neltuma glandulosa	honey mesquite|Prosopis glandulosa
+Neltuma affinis	Prosopis affinis
+Vachellia xanthophloea	Fever tree|Acacia xanthophloea
+Utricularia ochroleuca
+Forsythia × intermedia	border forsythia
+Scilla sect. Chionodoxa	Chionodoxa
+Dactylorhiza majalis subsp. baltica	Dactylorhiza baltica
+Coeliopsis	Coeliopsis hyacinthosma
+Da Hong Pao	The king of tea|Camellia sinensis var. sinensis cv. Dahongpao
+Tieguanyin	Camellia sinensis cv. Tieguanyin|Camellia sinensis var. sinensis cv. 'Tieguanyin'
+Bouteloua dactyloides	Buffalo Grass|Buffalograss|Buchloe dactyloides
+Bambusa spinosa	Bambusa blumeana
+Rangpur lime	Citrus × limonia|lemandarin|Sylhet lime|Rangpur
+Richetia faguetiana	Yellow meranti|Shorea faguetiana
+Malva setigera	Rough marsh mallow|Althaea hirsuta
+Setchellanthus	Setchellanthus caeruleus
+Komatsuna	Brassica rapa var. perviridis|Japanese mustard spinach|mustard spinach
+Chamaenerion dodonaei	Epilobium dodonaei
+Miconia crenata	Siete cueros|Clidemia hirta|Clidemia hierta
+Hablitzia	Hablitzia tamnoides
+Salicornia perennis	Perennial Glasswort|Sarcocornia perennis
+Sanicula epipactis	Hacquetia epipactis
+Dictyosperma	Princess palm|Common princess palm|Hurricane palm|Round Island hurricane palm|Dictyosperma album
+Scotch bonnet	Capsicum chinense 'Scotch Bonnet'
+Hesperocyparis macnabiana	Cupressus macnabiana
+Abobra	Abobra tenuifolia
+Eddoe	eddo|Colocasia antiquorum
+Plains coreopsis	calliopsis|garden tickseed|golden tickseed|Coreopsis tinctoria
+Malus floribunda	Japanese crab apple|Japanese crabapple|Japanese flowering crab apple|Japanese flowering crabapple|Malus x floribunda
+Saint Helena olive	Nesiota elliptica|St Helena olive
+Jupunba abbottii	Abarema abbottii
+Vachellia flava	Salam|Acacia ehrenbergiana
+Neltuma pallida	Prosopis pallida
+Wiliwili	Erythrina sandwicensis
+Strobilanthes alternata	redivy|Hemigraphis alternata
+Worsleya	Worsleya rayneri
+Haworthiopsis fasciata	zebra plant|zebra haworthia|Haworthia fasciata
+St. Augustine grass	buffalo grass|centipede grass|buffalo turf|Saint Augustine Grass|Stenotaphrum secundatum
+Cenchrus longisetus	Pennisetum villosum
+Cenchrus alopecuroides	Pennisetum alopecuroides
+Kabosu	Citrus sphaerocarpa
+Meyer lemon	Citrus ×meyeri
+Etrog	Citrus medica var. ethrog
+Mizuna	Japanese mustard greens|kyona|spider mustard|water greens|Brassica rapa subsp. nipposinica
+Kale	Brassica oleracea L. var. viridis L.|Brassica oleracea var. sabellica
+Ammandra	Ammandra decasperma
+Streptosolen jamesoni	arbusto de la mermelada|marmalade bush|Streptosolen jamesonii
+Serrano pepper	Capsicum annuum ‘Serrano pepero‘
+Sinowilsonia	Sinowilsonia henryi
+Sedum cespitosa	Sedum caespitosum
+Sedum rubrotinctum	Pork and Beans|Jelly bean plant
+Hesperocyparis sargentii	Sargent cypress|Cupressus sargentii
+Manoao	silver pine|Manoao colensoi
+Pseudotaxus	White-berry yew|Pseudotaxus chienii
+Enhalus	Enhalus acoroides
+Lasimorpha	Lasimorpha senegalensis
+Pallida
+Australis
+Tomentosa
+Pygmaea
+Elegans
+Ulmus minor 'Atinia'	English Elm
+Pluot	apriplum|plumcot|Prunus salicina×Prunus armeniaca
+Abarema cochliocarpos	Abarema cochliacarpos
+Cordeauxia	Cordeauxia edulis
+Acaciella angustissima	Prairie acacia|Acacia angustissima
+Dermatophyllum secundiflorum	Calia secundiflora
+Snow pea	Mange tout|snap pea|Pisum sativum var. macrocarpon|Pisum sativum var. macrocarpum|Pisum sativum var. saccharatum|Pisum sativum subsp. sativum convar. axiphium
+Shiso	Perilla frutescens crispa|tía tô|Perilla frutescens var. crispa
+Muscari subg. Leopoldia	Leopoldia
+Urceolina amazonica	Eucharis amazonica
+Witsenia	Bokmakierie's tail|Witsenia maura
+Haworthiopsis coarctata	Haworthia coarctata
+Discyphus	Discyphus scopulariae
+Sporobolus schoenoides	Crypsis schoenoides
+Wallisia cyanea	Tillandsia cyanea
+Alphonso mango	Aapoos|Hafoos|Hapuz|Mangifera indica ‘Alphonso’|Alphonso
+Scaphium affine	Sterculia lychnophora
+Entelea	whau|Entelea arborescens
+Zhacai	Brassica juncea subsp. tsatsai|zha cai
+Ouret lanata	mountain knotgrass|Aerva lanata
+Koenigia polystachya	Persicaria wallichii
+Salicornia fruticosa	Sarcocornia fruiticosum|Sarcocornia fruticosa
+Echites panduratus	Fernaldia pandurata
+Quercus phillyreoides	Quercus phillyraeoides
+Carpentaria	carpentaria palm|Darwin palm|Carpentaria acuminata
+Aphandra	Tagua palm|Aphandra fiber|Natalia's aphandra|Aphandra natalia
+Tamala borbonia	Persea borbonia
+Saigon cinnamon	Cinnamomum loureirii|Cinnamomum loureiroi
+Convolvulus × dubius	Hairy Bindweed|Calystegia × pulchra
+Hesperocyparis bakeri	Baker's cypress|Cupressus bakeri
+Tinda	Praecitrullus fistulosus
+Nechamandra	Nechamandra alternifolia
+Bognera	Bognera recondita
+Pothoidium	Pothoidium lobbianum
+Holochlamys	Holochlamys beccarii
+Callopsis	Callopsis volkensii
+Brunonia	Brunonia australis
+Belgian endive	chicory|Cichorium intybus var. foliosum|witloof
+Rosa 'Peace'	Peace|Gioia|Gloria Dei|Madame A. Meilland|Mme A. Meilland|Rosa 'Madame A. Meilland'|Rosa 'Mme A. Meilland'
+Aronia prunifolia	purple chokeberry|Aronia x prunifolia
+Senegalia ataxacantha	flame thorn|flame-pod acacia|Acacia ataxacantha
+Phanera vahlii	Bauhinia vahlii
+Mentha longifolia var. asiatica	Mentha asiatica
+Yucca × schottii
+Amana edulis	Tulipa edulis
+Arachnitis	Arachnitis uniflora
+Phalaenopsis subg. Ornithochilus	Ornithochilus
+Zephyranthes subg. Habranthus	Habranthus
+Dinema	Dinema polybulbon
+Phaenosperma	Phaenosperma globosum
+Hierochloe australis	Hierochloe australis (optional spelling)
+Jarava ichu	Stipa ichu
+Ptaeroxylon	Ptaeroxylon obliquum
+Cleome hassleriana	Tarenaya hassleriana
+Tatsoi	Brassica narinosa
+Choy sum	Brassica rapa var. parachinensis|Yu Choy
+Black radish	Raphanus sativus var. niger|Raphanus sativus subsp. niger
+Eudianthe coeli-rosa	Silene coeli-rosa
+Parodia leninghausii	Parodia lenninghausii
+Ashitaba	Angelica keiskei
+Devil's club	devilsclub|Oplopanax horridus
+Hymenosporum	Native Frangipani|Hymenosporum flavum
+Petagnaea	Falsa sanicola|Petagnaea gussonei
+Halerpestes cymbalaria	Seaside crowfoot|Ranunculus cymbalaria
+Myrica cerifera	Morella cerifera
+Sabal gretheriae	Sabal gretherae
+Matoke	Amatooke|Ebitooke|Ekitooke|Ekitookye|Igitoki|Matooke|Musa acuminata AAA Group Mutika/Lujugira Subgroup
+Lanxangia tsaoko	Lanxangia tsao-ko
+Athrotaxis laxifolia	Athrotaxis x laxifolia
+Oriental melon	Chamoe|Chamoe melon|Cucumis melo Makuwa Group|Cucumis melo var. makuwa|Korean melon|Makuwa melon|Oriental sweet melon
+Hanabusaya	Hanabusaya asiatica
+Hieracium piloselloides	Pilosella piloselloides
+Sageretia theezans	Sageretia thea
+Conference pear	Conference|Pyrus communis ‘Conference’
+Neltuma nigra	black mesquite|Prosopis nigra
+Neltuma caldenia	caldén|Prosopis caldenia
+Senegalia nigrescens	knob thorn|Acacia nigrescens
+Orobanche picridis-hieracioidis	Orobanche picridis
+Syringa × chinensis	Chinese lilac
+Thymus citriodorus	lemon thyme|citrus thyme
+Coleus esculentus	kaffir potato|Livingstone potato|Plectranthus esculentus
+Dracaena hanningtonii	Sansevieria ehrenbergii
+Scilla lilio-hyacinthus	Scilla liliohyacinthus
+Polygonatum × hybridum
+Haworthiopsis limifolia	Fairies Washboard Haworthia|Haworthia limifolia
+Dragon's mouth	Arethusa bulbosa
+Waling-waling	Vanda sanderiana
+Pelliciera	Pelliciera rhizophorae
+Ceratiola	Ceratiola ericoides
+Ornithostaphylos	Ornithostaphylos oppositifolia
+Rhododendron kanehirai	Rhododendron kanehirae
+Njangsa	Ricinodendron heudelotii
+Sporobolus michauxianus	prairie cordgrass|Spartina pectinata
+Oloptum miliaceum	Piptatherum miliaceum
+Lachnagrostis filiformis	Agrostis avenacea
+Saccharum sinense	Saccharum sinensis|Saccharum x sinense
+Koshihikari	Oryza sativa subsp. japonica 'Koshihikari'
+Kohekohe	Dysoxylum spectabile
+Hyuganatsu	Citrus tamurana
+Amanatsu	Natsumikan|Citrus natsudaidai
+Daidai	Citrus × aurantium var. daidai|Citrus × daidai
+Kitaibelia	Kitaibela
+Sabdariffa radiata	Rose Mallow|Hibiscus radiatus
+Canacomyrica	Canacomyrica monticola
+Myrica pensylvanica	Morella pensylvanica|northern bayberry
+Vonitra crinita	Dypsis crinita
+Poblano	Chile poblano|Capsicum annuum ‘Poblano’
+Magnolia sumatrana var. glauca	Magnolia blumei
+Goeppertia ornata	Calathea ornata
+Hillebrandia	Hillebrandia sandwicensis
+Marrow	Cucurbita pepo pepo|Cucurbita pepo subsp. pepo
+Pericallis × hybrida	cineraria|Senecio cruentus|Florist's Cineraria
+Acanthocladium	Acanthocladium dockeri
+Iceberg lettuce	Lactuca sativa var. capitata|crisphead
+Chrysanthemum pacificum	Ajania pacifica
+Afromorus	Morus mesozygia
+Rosa × odorata
+Bosc pear	Bosc|Kaiser Alexander|Beurre Bosc|Pyrus communis ‘Calebasse Bosc’
+Brachystegia tamarindoides	Brachystegia glaucescens
+Vachellia tomentosa	Acacia tomentosa
+Piliostigma thonningii	Bauhinia thonningii
+Chamaecytisus triflorus	Cytisus hirsutus
+Erythrina mulungu	Erythrina verna
+Streblorrhiza	Streblorrhiza speciosa
+Nepeta × faassenii	catmint|Faassen's catnip
+Amianthium	Amianthium muscitoxicum
+Fritillaria ussuriensis	Fritillaria usuriensis
+Calanthe tankervilleae	Chinese ground orchid|Phaius tancarvilleae|nun's orchid|nun's-hood|swamp orchid|P. tankervilleae|Phaius tankervilleae
+Iris albertii	Iris alberti
+Ida	Sudamerlycaste
+Lysimachia borealis	starflower|Trientalis borealis
+Archaeamphora	Archaeamphora longicervia
+Lysimachia monelli	Anagallis monelli
+Primula meadia	Dodecatheon meadia
+Elingamita	Elingamita johnsonii
+Lecythis pisonis	Pachylecythis pisonis
+Passiflora gibertii	Passiflora giberti
+Atuna excelsa subsp. racemosa	Atuna racemosa
+Sporobolus pumilus	meadow hay|salt hay|salt marsh hay|saltmeadow cordgrass|Spartina patens
+Japonica rice	Oryza sativa subsp. japonica|sinica rice|Oryza sativa japonica
+Tripidium arundinaceum	Saccharum arundinaceum
+Rubroshorea johorensis	Shorea johorensis
+Adenaria	Coralito o Guayabilla|Adenaria floribunda H.B.K.|Adenaria floribunda
+Facheiroa bahiensis	Leocereus bahiensis
+Setiechinopsis	Setiechinopsis mirabilis
+Cynanchica aristata	Asperula aristata
+Stephanotis volubilis	Dregea volubilis
+Strumpfia	pride of big pine|Strumpfia maritima
+Funastrum clausum	Sarcostemma clausum
+Plerandra elegantissima	Dizygotheca elegantissima|false aralia|Schefflera elegantissima
+Psammogeton involucratus	wild celery|radhuni|Trachyspermum roxburghianum
+Oreomecon dahliana	Papaver dahlianum
+Vonitra utilis	Dypsis utilis
+Syagrus weddelliana	Lytocaryum weddellianum
+Ocotea cuneifolia	Ocotea raimondii
+Convolvulus occidentalis	Calystegia occidentalis
+Lycopersicon	Solanum sect. Lycopersicon
+Magnolia yarumalense	Magnolia yarumalensis
+Sedum adolphi	Sedum nussbaumerianum
+Valeriana eriocarpa	Valerianella eriocarpa
+Hydrangea febrifuga	Chinese Quinine|Dichroa febrifuga
+Carpenteria	Carpenteria californica
+Pothos paiei	Pedicellarum paiei
+Oreostylidium	Oreostylidium subulatum
+Doellingeria scabra	edible aster|Aster scaber
+Centaurea americana	American basketflower|Plectocephalus americanus
+Trema tomentosum	Trema tomentosa
+Trema micranthum	Jamaican nettletree|Trema micrantha
+Pink ivory	purple ivory|red ivory|Phyllogeiton zeyheri
+Chamaecrista aldabrensis	Cassia aldabrensis
+Neltuma velutina	Prosopis velutina
+Strombocarpa pubescens	Prosopis pubescens
+Laburnum × watereri	golden-chaintree|goldenchain tree|Voss's Laburnum
+Field pea	Austrian winter pea|dun pea|grey-brown pea|Kapucijner pea|Pisum sativum subsp. arvense
+Ramonda heldreichii	Jankaea heldreichii|Jancaea heldreichii
+Syringa × persica	Persian lilac|Syringa x persica
+Mentha × gracilis
+Dracaena pinguicula	Sansevieria pinguicula
+Tripladenia	Tripladenia cunninghamii
+Iris × hollandica
+Vanilla × tahitensis	V. tahitensis
+Haworthiopsis bruynsii	Haworthia bruynsii
+Dracula benedictii	Dracula benedicti
+Zephyranthes robusta	Habranthus robustus Herb.|Habranthus robustus
+Papilionanthe Miss Joaquim	Vanda 'Miss Joaquim'|Papilionanthe teres × hookeriana|Vanda teres × hookeriana|Singapore orchid|Vanda teres × Vanda hookeriana
+Heliamphora ionasi	Heliamphora ionasii
+Primula hendersonii	Dodecatheon hendersonii
+Arctostaphylos rubra	Arctous rubra
+Lecythis zabucajo	Pachylecythis zabucajo
+Hylandia	Hylandia dockrillii
+Hitchcockella	Hitchcockella baronii
+Puya × berteroniana
+Carex krauseorum	Carex krausei
+Campeiostachys dahurica	Campeiostachys dahuricus|Elymus dahuricus
+Guarea cedrata	bosse|light guarea|Nigerian pearwood|light bossé|scented guarea|Trichilia cedrata|Leplaea cedrata
+Synoum	Synoum glandulosum
+Searsia leptodictya	Rhus leptodictya
+Citrange	Citrus ×insitorum
+Hassaku	Hassaku orange|Citrus hassaku
+Rubroshorea macrophylla	Light red meranti|Shorea macrophylla
+Hugueninia tanacetifolia	Descurainia tanacetifolia
+Lacinato kale	black kale|cavolo nero|dinosaur kale|Italian kale|Tuscan cabbage|Tuscan kale|Brassica oleracea var. palmifolia
+Gaudium laevigatum	Australian myrtle|Leptospermum laevigatum
+Accara	Accara elegans
+Drosera tomentosa	Drosera hirtella|Drosera parvifolia|Drosera montana
+Sabulina verna	Minuartia verna
+Sabulina stricta	Minuartia stricta
+Nepenthes × hookeriana
+Bitterroot	Lewisia rediviva
+Agdestis	Agdestis clematidea
+Calyptridium umbellatum	Cistanthe umbellata
+Pollichia	Pollichia campestris
+Pelecyphora sneedii	Escobaria sneedii
+Pelecyphora minima	Escobaria minima
+Mirabella estevesii	Cereus estevesii
+Ortegocactus macdougallii	Cochemiea macdougallii
+Gynochthodes officinalis	Morinda officinalis
+Marlothiella	Marlothiella gummifera
+Clematis zeylanica	Naravelia zeylanica
+Oreomecon lapponica	Papaver lapponicum
+Vonitra nossibensis	Dypsis nossibensis
+Mezilaurus itauba	Mezilaurus ita-uba
+Camphora septentrionalis	Cinnamomum septentrionale
+Convolvulus macrostegius	Calystegia macrostegia
+Convolvulus collinus	Calystegia collina
+Convolvulus purpuratus	Calystegia purpurata
+Dragon's Breath	Capsicum chinense ‘Dragon’s Breath’
+Magnolia urraoense	Magnolia urraoensis
+Monoon fragrans	Fragrant Ashok|Polyalthia fragrans
+Saxifraga × urbium	London pride
+Wurfbainia villosa	Amomum villosum
+Picea × lutzii	Lutz's Spruce
+Protarum	Protarum sechellarum
+Otoglyphis factorovskyi	Aaronsohnia factorovskyi
+Valeriana graciliflora	Fedia graciliflora
+Campanula zoisii	Campanula zoysii
+Helichrysum panormitanum subsp. melitense	Maltese everlasting|Helichrysum melitense
+Evax pygmaea	Filago pygmaea
+Calendula maritima	Calendula suffruticosa subsp. maritima|sea marigold|trailing calendula
+Rosa 'KORbin'	Iceberg|Schneewittchen|Fée des Neiges|Rosa 'Fee des Neiges'|Rosa 'Schneewittchen'|Rosa ICEBERG
+Crataegus jonesae	Crataegus jonesiae
+Marasca cherry	Prunus cerasus var. marasca
+Senegalia modesta	Amritsar Gum|Acacia modesta
+Hydrochorea acreana	Abarema acreana
+Jupunba barbouriana	Abarema barbouriana
+Senegalia visco	Acacia visco
+Senegalia tenuifolia	Tocino|Ara a Gato|Acacia tenuifolia
+Phanera scandens	Lasiobema scandens; Bauhinia scandens|Bauhinia scandens
+Entada elephantina	Eland's wattle|Elephant's root|Elephantorrhiza elephantina
+Fillaeopsis	Fillaeopsis discophora
+Kudzu	Japanese arrowroot|Chinese arrowroot|Pueraria thomsonii
+Pueraria phaseoloides	Neustanthus phaseoloides
+Catjang	Vigna unguiculata cv-gr. Biflora|Vigna unguiculata cylindrica|Vigna unguiculata group biflora|Vigna unguiculata subsp. biflora|Vigna unguiculata subsp. cylindrica
+Scutellarioideae	Scutellariodeae
+Verbena bipinnatifida	Dakota verbena|prairie verbena|southwestern mock vervain|Glandularia bipinnatifida
+Tabebuia roseo-alba	Tabebuia roseoalba
+Hemianthus callitrichoides	Micranthemum callitrichoides
+Pseudodictamnus acetabulosus	Ballota acetabulosa
+Mentha × villosa
+Zataria	Zataria multiflora
+Lilium apertum	Nomocharis aperta
+Dracaena arborescens	Sansevieria arborescens|arborescent sansevieria
+Dracaena bagamoyensis	Sansevieria bagamoyensis
+Dracaena stuckyi	Sansevieria stuckyi
+Dracaena masoniana	Sansevieria masoniana
+Vanda miniata	Ascocentrum miniatum
+Trimezia northiana	Neomarica northiana
+Urceolina × grandiflora	Amazon lily|Eucharis ×grandiflora
+Narcissus × medioluteus
+Narcissus pallidulus	Narcissus cernuus
+Devogelia	Devogelia intonsa
+Iris kerneriana	Iris haussknechtii
+Muscari subg. Pseudomuscari	Pseudomuscari
+Haworthiopsis scabra	Haworthia scabra
+Tulista kingiana	Haworthia kingiana
+Pabstiella aveniformis	Acianthera aveniformis
+Dendrobium geminatum	Dendrobium triflorum
+Laelia gouldiana
+Bulbophyllum weddelii	Bulbophyllum weddellii
+Hemipilia graminifolia	Orchis graminifolia|Ponerorchis graminifolia
+Langloisia	Great Basin langloisia|Langloisia setosissima
+Rhododendron × duclouxii	Rhododendron x duclouxii
+Populus × tomentosa
+Microdesmia rigida	Licania rigida
+Viola lutea subsp. calaminaria	Viola calaminaria
+Euphorbia inconstantia
+Munroa pulchella	Dasyochloa
+Mexican weeping bamboo	Otatea acuminata
+Karawata multiflora	Aechmea multiflora
+Wittmackia bicolor	Aechmea bicolor
+Bolboschoenus fluviatilis	Scirpus fluviatilis
+Cyperus grayoides	Cyperus grayoides (misspelling)|Cyperus grayioides
+Thinopyrum acutum	Elymus athericus
+× Festulolium
+Sorghum × almum
+Smodingium	Smodingium argutum
+Iyokan	Citrus iyo
+Palestinian sweet lime	mita-nimbu|sweet lime|Citrus limettioides
+Ponkan	poongan|santra|suntara|Citrus poonensis
+Aetoxylon	Aetoxylon sympetalum
+Pakaraimaea	Pakaraimaea dipterocarpacea
+Rubroshorea leprosula	Light red meranti|Shorea leprosula
+Rubroshorea stenoptera	light red meranti|Shorea stenoptera
+Pentacme contorta	White lauan|Shorea contorta
+Hopea longifolia	Hopea utilis
+Malva olbia	Lavatera olbia
+Ludwigia sedioides	Ludwigia sedoides
+Terminalia januariensis	Terminalia januarensis
+Circaea × intermedia
+Echinopsis tegeleriana	Lobivia tegeleriana
+Gomphrena vermicularis	Blutaparon vermiculare
+Bohemian knotweed	Reynoutria bohemica|Reynoutria x bohemica
+Gilmania	Gilmania luteola
+Centrostegia	Centrostegia thurberi
+Silene jenisseensis	Silene jenisseiensis|slender catchfly|Silene jeniseensis
+Kimnachia	Kimnachia ramulosa
+Cylindropuntia spinosior	Cylindropuntia imbricata subsp. spinosior
+Grusonia parishiorum	Grusonia parishii
+Deppea splendens	Csapodya splendens
+Daucus pumilus	Pseudorlaya pumila
+Leaf celery	Apium graveolens var. secalinum|Chinese celery|Nan Ling celery
+Oreomecon pygmaea	Papaver pygmaeum
+Quercus edithiae	Cyclobalanopsis edithae|Quercus edithiae (unjustified emendation)|Quercus edithae
+Curly birch	Betula pendula var. carelica
+Chrysalidocarpus oropedionis	Dypsis oropedionis
+Vonitra perrieri	Dypsis perrieri
+Vonitra antanambensis	Dypsis antanambensis
+Chrysalidocarpus arenarum	Dypsis arenarum
+Chrysalidocarpus decipiens	Manambe palm|Dypsis decipiens
+Dransfieldia	Dransfieldia micrantha
+Wendlandiella	Wendlandiella gracilis
+Tamala palustris	Persea palustris
+Convolvulus malacophyllus	Calystegia malacophylla
+Convolvulus stebbinsii	Calystegia stebbinsii
+Camonea umbellata	Merremia umbellata
+Scarlet eggplant	Gilo|Solanum gilo
+Solanum umbelliferum var. xanti	Solanum xanti
+Vitelotte	Solanum tuberosum ‘Vitelotte Noire’
+Facing heaven pepper	Capsicum annuum var. conoides ‘Chao Tian Jiao’|Capsicum annuum ‘Chao Tian Jiao’
+Dudleya caespitosa	sea lettuce|coast dudleya|coast lettuce|coast liveforever|Dudleya cespitosa
+Aichryson × aizoides	youth and old age|youth and old age plant
+Petrosedum ochroleucum	Sedum ochroleucum
+Goeppertia orbifolia	Calathea orbifolia
+Hesperocyparis forbesii	Cupressus forbesii
+Pinyon pine	Pinus subsect. Cembroides
+Larix gmelinii var. olgensis	Larix olgensis
+Bristlecone pine	Pinus subsect. Balfourianae
+Cornus × unalaschkensis	Alaskan bunchberry|western bunchberry|western cordilleran bunchberry
+Hydrangea pottingeri	Hydrangea chinensis
+Broussaisia	Broussaisia arguta
+Begonia gracilis	Begonia graciliss
+Triglochin scilloides	Lilaea scilloides
+Philodendron goeldii	Thaumatophyllum spruceanum
+Philodendron xanadu	Thaumatophyllum xanadu
+Roussea	Roussea simplex
+Trimeris scaevolifolia	Lobelia scaevolifolia
+Ravenella exigua	Campanula exigua
+Dicerothamnus rhinocerotis	Elytropappus rhinocerotis
+Feddea	Feddea cubensis
+Chrysanthemum zawadzkii	Chrysanthemum zawadskii
+Ulmus minor subsp. canescens	Ulmus canescens
+Paratrophis insignis	Morus insignis
+Rosa 'Eden'	Eden|MEIviolin|Pierre de Ronsard|Rosa 'Pierre de Ronsard'
+Rosa 'Queen Elizabeth'	Queen Elizabeth|The Queen Elizabeth Rose
+Urostigma	banyan|banyan tree|Ficus subg. Urostigma
+Eriobotrya bengalensis	Rhaphiolepis bengalensis
+Hedlundia thuringiaca	mountain ash|Sorbus pinnatifida|German service-tree|oakleaf mountainash|Pyrus pinnatifida|Sorbus thuringiaca|Sorbus x thuringiaca
+Malaisia	Burny Vine|Fire Vine|Malaisia scandens
+Mutsu	Crispin|Malus domestica ‘Mutsu’
+Aport	Malus domestica 'Aport'
+Doyenné du Comice	Comice|Pyrus communis ‘Comice’
+Potentilla diversifolia	mountain meadow cinquefoil
+Gleditsia × texana	Gleditsia x texana
+Vachellia schaffneri	Acacia schaffneri
+Punjuba josephi	Abarema josephi
+Vachellia planifrons	Umbrella Thorn|Acacia planifrons
+Erythrostemon mexicanus	Caesalpinia mexicana
+Neltuma kuntzei	Prosopis kuntzei
+Senegalia lowei	Acacia plumosa
+Vachellia albicorticata	Acacia albicorticata
+Indigofera tsiangiana	Indigofera linnaei
++ Laburnocytisus 'Adamii'
+Astragalus lentiginosus var. iodanthus	Astragalus iodanthus
+Proboscidea althaeifolia	Proboscidea altheifolia
+Verbena tenera	Glandularia pulchella
+Utricularia chiribiquitensis	Utricularia chiribiquetensis
+Chrysothemis melittifolia	Nautilocalyx melittifolius
+Pseudodictamnus mediterraneus	Grecian horehound|Ballota pseudodictamnus
+Coleus australis	cockspur flower|little spurflower|spurflower|Plectranthus parviflorus
+Stachydeoma	Stachydeoma graveolens
+Dracaena eilensis	Sansevieria eilensis
+Yucca desmetiana	Yucca de-smetiana
+Odontostomum	Hartweg's doll's-lily|Odontostomum hartwegii
+Trimezia candida	Neomarica candida
+× Doritaenopsis	Dtps.
+Phragmipedium × richteri
+Dipterostemon	Dichelostemma capitatum
+Arthropodium cirratum	New Zealand rock lily|Arthropodium cirrhatum|renga lily
+Allium eduardii	Allium eduardi
+Nothoscordum × borbonicum
+Herpolirion	Herpolirion novae-zelandiae
+Dendrolirium lasiopetalum	Eria lasiopetala
+× Brassocattleya
+Stigmatodactylus amplexicaulis	Acianthus amplexicaulis
+Haworthiopsis longiana	Haworthia longiana
+Tulista marginata	Haworthia marginata
+Myrosmodes nervosa	Aa nervosa
+Bulbophyllum odontopelatum	Bulbophyllum odontopetalum
+Bulbophyllum johannulii	Bulbophyllum johannuli
+Restrepia aspasicensium	Restrepia aspasicensis
+Vanda coelestis	Rhynchostylis coelestis
+Entomophobia kinabaluensis	Coelogyne entomophobia
+Hemipilia joo-iokiana	Ponerorchis joo-iokiana
+Elythranthera emarginata	Caladenia emarginata
+Erica mackayana	Erica mackaiana
+Stenanthera conostephioides	Astroloma conostephioides
+Dracophyllum milliganii	Dracophyllum milligani
+Primula latiloba	Dodecatheon dentatum
+Lucuma pachycalyx	Pouteria pachycalyx
+Needhamiella	Needhamiella pumilio
+Rhododendron minus var. minus	Rhododendron carolinianum
+Moquilea pyrifolia	Licania pyrifolia
+Hydnocarpus alpina	Hydnocarpus alpinus
+Longetia	Longetia buxoides
+Festuca masatierrae	Podophorus
+Trisetum wolfii	Graphephorum wolfii
+Karawata saxicola	Aechmea saxicola
+Sporobolus × townsendii	Spartina townsendii
+Eduandrea	Eduandrea selloana
+Carex talbotii	Carex berggrenii
+Carex borealipolaris	Kobresia sibirica
+Epicharis densiflora	Dysoxylum densiflorum
+Pistacia × saportae
+Chorilaena	Chorilaena quercifolia
+Guarea thompsonii	Leplaea thompsonii
+Koji orange	Bingyul|Kōji|Citrus leiocarpa
+Atalantia buxifolia	Severinia buxifolia
+Citrangequat	Citrus × georgiana
+Rough lemon	Citrus × jambhiri
+Valencia orange	Citrus sinensis ‘Valencia’
+Rubroshorea uliginosa	Shorea uliginosa
+Richetia gibbosa	Yellow Meranti|Shorea gibbosa
+Rubroshorea dasyphylla	Shorea dasyphylla
+Rubroshorea pauciflora	Dark red meranti|Shorea pauciflora
+Rubroshorea smithiana	Shorea smithiana
+Melhania ebenus	St Helena ebony|Trochetiopsis ebenus
+Cravenia panduriformis	Hibiscus panduriformis
+Chaetogastra grossa	Tibouchina grossa
+Miconia subseriata	Leandra subseriata
+Eugenia wurdackii	Calycorectes wurdackii
+Cuphea elegans	Cuphea melvilla
+Eucalyptus × tetragona
+Gaudium myrsinoides	Leptospermum myrsinoides
+Gaudium trinervium	Leptospermum trinervium
+Eucalyptus gregoryensis	Eucalyptus gregoriensis
+Nepenthes × cincta
+Koenigia × fennica
+Nepenthes rowaniae	Nepenthes rowanae
+Calyptridium monandrum	Cistanthe monandra
+Phytolacca dodecandra	Sarcoca dodecandra
+Trianthema triquetrum	Trianthema triquetrum (orthographic variant)|Trianthema triquetra
+Exomis microphylla	Exomis
+Gomphrena radicata	Iresine radicata|Iresine scirpoides|Lithophila scirpoides|Lithophila radicata
+Oxytheca parishii	Acanthoscyphus parishii
+Escobaria robbinsiorum	Escobaria robbinsorum
+Pediocactus bradyi subsp. winkleri	Pediocactus winkleri
+Pelecyphora tuberculosa	Escobaria tuberculosa
+Pelecyphora macromeris	Coryphantha macromeris
+Stenocactus ochoterenianus	Stenocactus ochoterenanus
+Rapicactus subterraneus	Turbinicarpus subterraneus
+Atriplex plebeja	Atriplex plebeia
+Echinocereus barthelowianus	Echinocereus barthelowanus
+Micropuntia	Micropuntia pulchella
+Echinopsis camarguensis	Soehrensia camarguensis
+Cynanchica rupicola	Asperula rupicola
+Eumachia montana	Psychotria expansa
+Pteleocarpa	Pteleocarpa lamponga
+Apocynum × floribundum	western dogbane
+Ichtyoselmis	Ichtyoselmis macrantha
+Berberis oiwakensis	Mahonia oiwakensis|Chinese Hollygrape
+Eriocapitella vitifolia	Grape Leaf Anemone|Grape Leaf Windflower|Anemone vitifolia
+Balaka insularis	Solfia
+Lepidorrhachis	Little Mountain palm|Moorei Palm|Lepidorrhachis mooreana
+Vonitra dransfieldii	Dypsis dransfieldii
+Macapuno	Kopyor coconut|Makapuno|Cocos nucifera ‘Makapuno’
+Convolvulus subacaulis	Calystegia subacaulis
+Convolvulus longipes	Calystegia longipes
+Nicotiana × sanderi	Nicotiana sanderae
+Ipomoea heptaphylla	Ipomoea wrightii
+Piquillo pepper	Capsicum annuum ‘Piquillo’
+Goeppertia picturata	Calathea picturata
+Roscoea cautleyoides	Roscoea cautleyoides (unjustified emendation)|Roscoea cautleoides
+Hesperocyparis glabra	Smooth Arizona Cypress|Cupressus glabra
+Pinus × hakkodensis	Pinus parviflora × Pinus pumila
+Valeriana extincta	Valerianella affinis
+Fuertesia	Fuertesia domingensis
+Begonia scharffiana	Begonia scharffii
+Citron melon	Citrullus afer
+Potamogeton × angustifolius
+Leptosyne maritima	Coreopsis maritima
+Macrolearia lyallii	Olearia lyallii
+Leucanthemum × superbum	Leucanthemum x superbum|Shasta daisy
+Ravenella griffinii	Campanula griffinii
+Porterella	Porterella carnosula
+Herodotia haitiensis	Herodotia
+Gaillardia × grandiflora	Gaillardia x grandiflora
+Eupatorina	Eupatorina sophiifolia
+Ulmus 'Densa'
+Ulmus 'Androssowii'
+Trema lamarckianum	Trema lamarckiana
+Potentilla clevelandii	Horkelia clevelandii
+Rosa 'Ingrid Bergman'	Ingrid Bergman
+Rosa 'Elina'	Elina|Peaudouce
+Hedlundia minima	least whitebeam|lesser whitebeam|Sorbus minima
+Prunus 'Kanzan'	Prunus 'Kwanzan'|Cerasus serrulata ‘Kanzan’|Prunus lannesiana ‘Sekiyama’
+Geum radiatum	Sieversia radiata
+King of the Pippins	Golden Winter Pearmain|Reine de Reinettes|Malus domestica 'King of the Pippins'
+Senega curtissii	Appalachian milkwort|Polygala curtissii
+Senega africana	Polygala africana
+Senegalia sakalava	Acacia sakalava
+Gilbertiodendron diphyllum	Pellegriniodendron diphyllum
+Acacia glaucicaesia	Acacia glaucocaesia
+Vachellia haematoxylon	Acacia haematoxylon
+Acacia neobrachycarpa	Acacia brachycarpa|Acacia brachycarpa Pedley (1969)
+Strombocarpa strombulifera	Prosopis strombulifera
+Inga flexuosa	Inga micheliana
+Ormocarpopsis nitida	Peltiera
+Pseudalbizzia buntingii	Albizia buntingii
+Zygocarpum dhofarense	Ormocarpum dhofarense
+Calpocalyx ngouiensis	Calpocalyx ngouniensis
+Platymiscium parviflorum	Platymiscium pleiostachyum
+Chamaecytisus wulfii	Cytisus wulfii
+Ougeinia	Desmodium oojeinense
+Green pea	Pisum sativum sativum|Pisum sativum subsp. sativum
+Astragalus aboriginorum	Astragalus aboriginum
+Verbena gooddingii	southwestern mock vervain|Goodding verbena|Glandularia gooddingii
+Rhinanthus osiliensis	Saaremaa yellow rattle|Rhinanthus oesilensis
+Veronica pimeleoides	Hebe pimeleoides
+Angkalanthus	Angkalanthus oligophylla
+Condea emoryi	Hyptis emoryi
+Coleus argentatus	Plectranthus argentatus
+Monardella robisonii	Monardella robinsonii
+Agave demeesteriana	Agave de-meesteriana
+Agave × arizonica
+Cyanixia	Cyanixia socotrana
+Brassia keiliana	Ada keiliana
+Eremiolirion	Eremiolirion amboense
+Urceolina candida	Eucharis candida
+Acanthophippium bicolor	Acanthephippium bicolor|Jug Flower Orchid
+Acanthophippium javanicum	Acanthephippium javanicum
+Babiana hypogaea	Babiana hypogea
+Iris × robusta
+Haworthiopsis pungens	Haworthia pungens
+Duthiastrum	Duthiastrum linifolium
+Pabstiella alligatorifera	Acianthera alligatorifera
+Dockrillia cucumerina	Dendrobium cucumerinum
+Elephant garlic	Allium ampeloprasum var. ampeloprasum
+Ophrys × arachnitiformis
+Zephyranthes atamasca	Zephyranthes atamasco
+Oncidium praetextum	Gomesa praetexta
+Oncidium longicornu	Gomesa longicornu
+Neobathiea grandidierana	Neobathiea grandidieriana
+Lepanthes × stenosepala
+Coelogyne bracteosa	Dendrochilum longifolium
+Hemipilia gracilis	Amitostigma gracile|Ponerorchis gracilis
+Diuris semilunulata	Diuris semilunilata
+Elythranthera brunonis	Elythranthera brunosis|purple enamel orchid|Caladenia brunonis
+Platanthera unalascensis	Piperia unalascensis
+Coelogyne cobbiana	Dendrochilum cobbianum
+Coelogyne glumacea	Dendrochilum glumaceum|Hay-scented Orchid
+Coelogyne magna	Dendrochilum magnum
+Cyanicula aperta	Caladenia aperta
+Cyanicula ashbyae	Caladenia ashbyae
+Cyanicula nikulinskyae	Esperance china orchid|Granite china orchid|Philippa's china orchid|Caladenia nikulinskyae
+Oncidium auricula	Grandiphyllum auricula
+Imbiriba alvimii	Eschweilera alvimii
+Impatiens wilsoni	Impatiens wilsonii
+Changiostyrax	Changiostyrax dolichocarpa|Changiostyrax dolichocarpus
+Populus × acuminata	Populus x acuminata
+Salix ernestii	Salix ernesti
+Moquilea vasquezii	Licania vasquezii
+Salix serpillifolia	Salix serpyllifolia
+Xylosma hawaiensis	Xylosma hawaiiensis
+Hypericum × inodorum
+Coelachyrum burttii	Apochiton
+Festuca incurva	Psilurus
+Aira elegans	Aira elegantissima
+Tridentopsis mutica	Tridens muticus
+Wittmackia sulbahianensis	Aechmea sulbahianensis
+Rokautskyia caulescens	Cryptanthus caulescens
+Bakerantha caerulea	Hechtia caerulea
+Pseudaraeococcus parviflorus	Araeococcus parviflorus
+Sporobolus cynosuroides	Salt reedgrass|Spartina cynosuroides
+Coleataenia abscissa	cutthroat grass|Panicum abscissum
+Wallisia lindeniana	blue torch|Linden's airplant|Tillandsia lindenii
+Carex davidi	Carex davidii
+Reedia	Reedia spathacea
+Baumea acuta	Machaerina acuta
+Urochloa nigropedata	Brachiaria nigropedata
+Stadtmannia	Stadmania
+En.wikipedia.org	Blighia welwitschii
+Arytera littoralis	Arytera litoralis
+Pentaceras australis	Pentaceras australe
+Jabara	Citrus jabara|Jyabara
+Tachibana orange	Citrus × tachibana
+Papeda	Citrus subg. Papeda|Citrus subgenus Papeda
+Rhamnoneuron	Wikstroemia balansae|Rhamnoneuron balansae
+Rubroshorea ovata	Dark red meranti|Shorea ovata
+Rubroshorea bullata	Dark red meranti|Shorea bullata
+Rubroshorea flemmichii	Shorea flemmichii
+Richetia multiflora	Shorea multiflora
+Richetia balanocarpoides	Yellow meranti|Shorea balanocarpoides
+Shorea tumbugaia	Shorea tumbuggaia
+Hibiscus hastatus	Tahiti hibiscus|Talipariti hastatum
+Borodinia laevigata	Boechera laevigata
+Alyssum artvinense	Alyssum artwinense
+Syzygium gerrardi	Syzygium gerrardii
+Melaleuca comboynensis	Callistemon comboynensis
+Backhousia leptopetala	Choricarpia leptopetala
+Harmogia	Harmogia densifolia
+Micromyrtus flava	Corynanthera flava
+Kjellbergiodendron	Kjellbergiodendron celebicum
+Aggreflorum longifolium	Leptospermum madidum
+Eucalyptus comitae-vallis	Comet Vale mallee|Cowcowing mallee|Eucalyptus brachycorys
+Terminalia triptera	Terminalia nigrovenulosa
+Nepenthes × sharifah-hapsahii
+Nepenthes × bauensis
+Nepenthes × trichocarpa
+Delosperma bosserianum	Delosperma bosseranum
+Cylindropuntia fosbergii
+Echinocereus ferreirianus	Echinocereus ferreiranus
+Salicornia blackiana	Sarcocornia blackiana
+Salicornia pacifica	glasswort|Pacific swampfire|pickleweed|Sarcocornia pacifica
+Arthroceras subterminale	Arthrocnemum subterminale
+Mammillaria perezdelarosae	Mammillaria bombycina perezdelarosae|Mammillaria bombycina subsp. perezdelarosae
+Fleroya ledermannii	Abura|Mitragyna ledermannii
+Lasianthus rhinophyllus	Lasianthus rhizophyllus
+Maragogipe Coffee	Coffea arabica var. maragogype
+Froriepia subpinnata	Froriepia
+Dobsonfly	Corydalinae
+Anemonoides lancifolia	Anemone lancifolia
+Quercus margarettae	Quercus margaretta
+Myrica caroliniensis	bayberry|evergreen bayberry|pocosin bayberry|southern bayberry|Morella caroliniensis
+Quercus × turneri
+Betula minor	Betula x minor
+Quercus × crenata	Quercus × hispanica|Quercus x crenata
+Dwarf beech	Fagus sylvatica var. suentelensis
+Chrysalidocarpus carlsmithii	Dypsis carlsmithii
+Cyphosperma voutmelensis	Cyphosperma voutmelense
+Jubaeopsis caffra	Pondoland palm|Cape palm|Kaffir palm|Jubaeopsis afra
+Alseodaphnopsis hainanensis	Alseodaphne hainanensis
+Camphora bodinieri	Cinnamomum bodinieri
+Hass avocado	Bilse avocado|Persea americana ‘Hass’
+Lennoaceae	Lennooideae
+Convolvulus tuguriorum	Calystegia tuguriorum
+Ipomoea × multifida
+Bintje	Solanum tuberosum ‘Bintje’
+Siling labuyo	Filipino bird's eye|labuyo|labuyo chili|mouse-dropping chili|wild chili|Capsicum frutescens ‘Siling Labuyo’
+Hungarian wax pepper	Capsicum annuum ‘Hungarian Wax’
+Chile de árbol	Capsicum annuum ‘De Arbol’
+Polyalthiopsis verrucipes	Polyalthia verrucipes
+Paeonia daurica subsp. wittmanniana	Paeonia wittmanniana
+Myriophyllum mattogrossense	Myriophyllum mattogrossensis|Myriophyllum matogrossense
+Kalanchoe × poincarei
+Astilbe Arendsii Group	Astilbe × arendsii|Astilbe x arendsii
+Saxifraga × arendsii	mossy saxifrage|Saxifraga Mossy Group
+Sedum alfredii	Sedum alfredi
+Sempervivum × giuseppii	roof houseleek
+Costus elegans	Costus malortieanus
+Pseudotsuga menziesii var. lindleyana	Pseudotsuga lindleyana
+Valeriana arkansana	Valerianella palmeri
+Valeriana vesicaria	Valerianella vesicaria
+Begonia solimutata	Begonia soli-mutata
+Arum × sooi
+Alocasia micholitziana	taxonya edi ji yang tenar
+Cavea tanguensis	Cavea
+Rhamnus × intermedia
+Frangula caroliniana	Rhamnus carolinianus (misspelling)|Rhamnus caroliniana
+Helxine	Soleirolia
+× Sorbaronia
+Rosa 'Abraham Darby'	Abraham Darby|AUScot|Candy Rain|Country Darby tree
+Rosa 'Ispahan'	Ispahan
+Rosa 'Bonica 82'	Bonica|Bonica 82|MEIdomonac
+Rosa 'La France'	La France
+Malus × micromalus	Malus x micromalus
+Rosa 'Double Delight'	Double Delight|Rosa 'ANDeli'
+Rosa 'Graham Thomas'	Graham Thomas|Ausmas|Lemon Parody
+Ralls Janet	Jennett|Genet|Never Fail|Neverfail|Ginet|Rock Rimmon|Ralls|Geneton|Geniton
+D'Anjou	Anjou|Beurré d'Anjou|Anjou pear|d'Anjou pear|Pyrus communis 'D'Anjou'|green Anjou pear|green d'Anjou pear
+Shipova	× Sorbopyrus irregularis
+Senegalia ankokib	Acacia ankokib
+Vachellia zapatensis	Acacia zapatensis
+Senegalia caraniana	Acacia caraniana
+Vachellia bucheri	Acacia bucheri
+Albizia lucida	Albizia lucidior
+Chamaecytisus spinescens	Cytisus spinescens
+Lathyrus formosus	Vavilovia
+Acanthophippium mantinianum	Mantin's Acanthephippium|Acanthephippium mantinianum
+Anguloa × ruckeri
+Cattleya × elegans
+Phalaenopsis × leucorrhoda
+Bulbophyllum sillemianum	Bulbophyllum sillenianum
+Thelymitra irregularis
+Planchonella malaccensis	Pouteria malaccensis
+Salix 'Chrysocoma'
+Festuca floribunda	Dielsiochloa
+Amphicarpum muehlenbergianum	Amphicarpum muhlenbergianum
+× Elyhordeum
+× Aegilotriticum
+Citrofortunella	x Citrofortunella
+Harpephyllum caffrum	wild plum|Kaffir date|Kaffir plum|Harpephyllum afrum
+Laraha	Curaçao orange|Citrus aurantium subsp. currassuviencis
+Brassicoraphanus	Brassica sativus|Raphanobrassica
+Nozawana	Brassica rapa var. hakabura
+Meriania mutisii	Centronia mutisii
+Miconia bicolor	Tetrazygia bicolor
+Eucalyptus × conjuncta
+Eucalyptus mackintii	Eucalyptus mackintyi
+Nepenthes × ventrata
+Nepenthes × trusmadiensis
+Cherleria obtusiloba	Minuartia obtusiloba
+Nepenthes × alisaputrana
+Nepenthes × kinabaluensis
+Nepenthes × pyriformis
+Consolea corallicola	Consolea millspaughii subsp. corallicola
+Gynochthodes trimera	Morinda trimera
+Hexasepalum teres	Diodella teres
+Whitesloanea	White-Sloanea
+Apteranthes munbyana	Caralluma munbyana
+Apium graveolens dulce	celery|Apium graveolens var. dulce
+Clematis subg. Naravelia	Naravelia
+Akebia longeracemosa	Akebia longiracemosa
+Guajillo chili	mirasol chili|Capsicum annuum ‘Guajillo’
+Magnolia × loebneri	Magnolia x loebneri
+Lonicera × bella	Lonicera x bella
+Begonia × hiemalis	elatior begonia|Reiger begonia
+Yubari King	Cucumis melo ‘Yubari King’
+Andicolea	Loricaria
+Jalantzia	Vernoniopsis|Vernoniopsis Humbert
+Nymphoides macrospermum	Nymphoides macrosperma
+Ornduffia parnassiifolia	Ornduffia parnassifolia
+Zyzyxia	Zyzyxia lundellii
+Eatonella	Eatonella nivea
+Phalacroseris	Phalacroseris bolanderi
+Lachanodes	She cabbage tree|Lachanodes arborea
+Benitoa	Benitoa occidentalis
+Eastwoodiella	Campanula californica
+Ravenella sharsmithiae	Sharsmith's harebell|Campanula sharsmithiae
+Cyanea asplenifolia	Cyanea aspleniifolia
+Cyanea st.-johnii	St John's rollandia
+Takhtajaniantha tau-saghyz	Scorzonera tau-saghyz
+Dracopis	Rudbeckia amplexicaulis
+Miyamayomena koraiensis	Aster koraiensis
+Rubus repens	Dalibarda
+Emmenosperma alphitonioides	Emmenosperma alphitonoides
+Potentilla californica	Horkelia californica
+Rosa 'Heritage'	Heritage
+Rosa 'Mister Lincoln'	Mister Lincoln
+Rosa 'Garden Party'	Garden Party
+Rosa 'Papa Meilland'	Papa Meilland
+Rosa 'New Dawn'	New Dawn
+Rosa 'Gertrude Jekyll'	Gertrude Jekyll
+Spiraea × cinerea
+× Amelasorbus
+Photinia × fraseri
+Rowan	mountain-ash|the rowan subgenus|Sorbus subg. Sorbus
+Prunus rufoides	Prunus dielsiana
+Senega lewtonii	Polygala lewtonii
+Senega nana	Polygala nana
+Senega nuttallii	Polygala nuttallii
+Senega ambigua	Polygala ambigua
+Monnina fosbergii	Pteromonnina fosbergii
+Mezoneuron kauaiense	Uhiuhi|Mezoneuron kavaiense
+Poissonia hypoleuca	Coursetia hypoleuca
+Vachellia kirkii	Acacia kirkii
+Osodendron altissimum	Albizia altissima
+Entada rangei	Elephantorrhiza suffruticosa
+Phanera ornata	Bauhinia ornata
+Dermatophyllum gypsophilum	Sophora gypsophila
+Leobordea adpressa	Lotononis adpressa
+Lonchocarpus vallicola	Terua vallicola
+Lathyrus gorgoni	Lathyrus gorgonii|Lathyrus gorgonei
+Snap pea	Sugar snap pea|Pisum sativum Macrocarpon Group
+Astragalus lineatus	Astragalus grammocalyx
+Angkalanthus oligophylla	Angkalanthus
+Castilleja pallida	Castilleja caudata
+Justicia triloba	Anisacanthus trilobus
+Anisomeles ajugacea	Teucrium ajugaceum
+Pseudodictamnus undulatus	Ballota undulata
+Strobilanthes sinuata	Hemigraphis repanda
+Otostegia integrifolia	Rydingia integrifolia
+Saccocalyx saturejoides	Saccocalyx
+Eau de Cologne mint	Mentha citrata
+Coleus neochilus	Plectranthus neochilus
+Salvia garipensis	Salvia gariepensis
+Strobilanthes integrifolius	Strobilanthes integrifolia
+Monardella breweri subsp. lanceolata	Monardella lanceolata
+× Brassolaeliocattleya
+Silvorchis aurea	Vietorchis aurea
+× Astroworthia bicarinata
+Urceolina astrophiala	Eucharis astrophiala
+Kniphofia × praecox
+Iris × fulvala
+Iris nelsonii
+Phaius stenocentron	Phaius fragilis
+Acianthera beyrodtiana	Pleurothallis beyrodtiana
+Epidendrum spathatum	Epidendrum embreei
+Stigmatodactylus elegans	Acianthus elegans
+Acianthera barthelemyi	Pleurothallis barthelemyi
+Acianthera denticulata	Pleurothallis denticulata
+Habenaria yueana	Habenaria yuana
+Dendrobium × usitae
+Phalaenopsis × intermedia
+Phalaenopsis × veitchiana
+Phalaenopsis × rolfeana
+Gymnadenia × chanousiana
+Bulbophyllum majus	Bulbophyllum major
+Maxillaria obtusa	Trigonidium obtusum
+Maxillaria subrepens	Trigonidium acuminatum
+Pterostylis psammophila	Pterostylis psammophilus
+Pterostylis daintreeana	Pterostylis daintreana
+Bulbophyllum pinelianum	Bulbophyllum pachyrachis
+Calochilus richiae	Calochilus richae
+Gongora ilense	Gongora ilensis
+Dryadella simula	Dresslerella simula
+Bletia corallicola	Basiphyllaea corallicola
+Hemipilia tominagae	Ponerorchis tominagai|Ponerorchis tominagae
+Karma montana	Trichosalpinx montana
+Thelymitra × dentata	Thelymitra xdentata
+Thelymitra × merraniae
+Thelymitra × truncata	truncate sun orchid
+Thelymitra × macmillanii
+Thelymitra × chasmogama
+Coelogyne cootesii	Dendrochilum cootesii
+Coelogyne javieriana	Dendrochilum javieriense
+Caladenia × cala
+Caladenia × triangularis
+Cyanicula fragrans	fragrant china orchid|Caladenia fragrans
+Maxillaria crassifolia	Heterotaxis sessilis
+Maxillaria uncata	Christensonella uncata
+Crepidium purpureiflorum	Crepidium rheedei subsp. purpureiflorum
+Androstoma empetrifolium	Androstoma empetrifolia
+Symplocos ecuadorica	Symplocos globosa
+Styphelia humifusa	Cranberry Heath|Astroloma humifusum
+Styphelia pallida	kick bush|Astroloma pallidum
+Styphelia foliosa	Astroloma foliosum
+Norantea brasiliensis	Schwartzia brasiliensis
+Eubotrys racemosus	swamp doghobble|Eubotrys racemosa
+Pycnandra filipes	Leptostylis gatopensis
+Pouteria howeana	Planchonella howeana
+Styphelia ericoides	Leucopogon ericoides
+Salix × fragilis	brittle willow|crack willow
+Hymenopus conferruminatus	Licania conferruminata
+Moquilea salicifolia	Licania salicifolia
+Beyeria lechenaultii	Beyeria leschenaultii
+Parinari argenteo-sericea	Parinari argenteosericea
+Tritaxis glabella	Dimorphocalyx glabellus
+Notoleptopus	Notoleptopus decaisnei
+Viola helena	Viola helenae
+Phyllanthus raiateaensis	Glochidion moorei
+Euphorbia thouarsiana	Euphorbia thuarsiana
+Festuca salzmannii	Narduroides
+Oedochloa ecuadoriana	Echinolaena ecuadoriana
+Urochloa trichopus	African liverseed grass|bushveld signal grass|herringbone grass|white buffalo grass|Urochloa mosambicensis
+Oplismenus burmannii	Wavy-Leaf Basketgrass|Oplismenus burmanni
+Carex uncinata	Uncinia uncinata
+Typha × argoviensis
+Wittmackia pernambucentris	Aechmea pernambucentris
+Karawata gustavoi	Aechmea gustavoi
+Leptochloa crinita	Trichloris crinita
+Tillandsia malzinei	Vriesea malzinei
+Wittmackia froesii	Aechmea froesii
+Wittmackia tentaculifera	Aechmea tentaculifera
+Ronnbergia tonduzii	Aechmea tonduzii
+Tillandsia heliconioides	Vriesea heliconioides
+Rokautskyia fernseeoides	Cryptanthus fernseeoides
+Rokautskyia exaltata	Cryptanthus exaltatus
+Rokautskyia leuzingerae	Cryptanthus leuzingerae
+Hoplocryptanthus regius	Cryptanthus regius
+Rokautskyia roberto-kautskyi	Cryptanthus roberto-kautskyi
+Bakerantha lundelliorum	Hechtia lundelliorum
+Greigia vanhyningii	Greigia van-hyningii
+Wittmackia canaliculata	Aechmea canaliculata
+× Tritordeum
+Carex × abitibiana
+Carex multifolia	Carex atroviridis
+Carex glomerata	Carex glomerabilis
+Cyperus acutiusculus	Cyperus spectabilis
+Cyperus urbani	Cyperus urbanii
+Piptochaetium avenaceum	Stipa avenacea
+Baumea arthrophylla	Machaerina arthrophylla
+Baumea articulata	Machaerina articulata
+Setaria brigalow	Paspalidium caespitosum
+Disakisperma dubium	Leptochloa dubia
+Schoenus ligulatus	Schoenus ligulata|Strap veldrush|Tetraria ligulata
+False orange	Oxanthera
+Campnosperma zeylanicum	Campnosperma zeylanica
+Banganapalle	Benishan|Mangifera indica 'Banganapalli'|Bangina palli
+Allophylus timoriensis	Allophylus marquesensis
+Schinus venturi	Schinus venturii
+Citrus × floridana
+Citrus × amblycarpa
+Shonan Gold	Citrus ‘Shōnan Gold’
+Kishu mikan	Citrus kinokuni|Cherry Orange
+Lumia	Citrus ×lumia
+Grewia renistipulata	Eleutherostylis
+Cistus × purpureus
+Grewia picta	Grewia aldabrensis
+Anthoshorea farinosa	Shorea farinosa
+Rubroshorea splendida	Shorea splendida
+Rubroshorea dispar	Shorea dispar
+Richetia cuspidata	Shorea cuspidata
+Rubroshorea pallidifolia	Shorea pallidifolia
+Abutilon × hybridum
+Androcalva tatei	Commersonia tatei
+Alcea tabrisiana	Alcea grossheimii
+Ayenia flexuosa	Byttneria flexuosa
+Horovitzia	Carica cnidoscoloides
+Morisonia hastata	Cynophalla hastata
+Borodinia perstellata	Nevada rockcress|Braun's rockcress|Boechera perstellata
+Odontarrhena lesbiaca	Alyssum lesbiacum
+Odontarrhena chondrogyna	Alyssum chondrogynum
+Odontarrhena troodi	Alyssum troodi
+Eugenia phillyraeoides	Syzygium phyllyraeoides
+Syzygium revolutum	Syzygium cyclophyllum
+Melaleuca linearifolia	Callistemon linearifolius
+Melaleuca pearsonii	Callistemon pearsonii
+Melaleuca pityoides	Callistemon pityoides
+Psidium claraense	Myrtus claraensis
+Syzygium glaucum	Eugenia glauca
+Myrcia peduncularis	Calyptranthes peduncularis
+Miconia secunpastazana	Leandra pastazana
+Xylonagra	Xylonagra arborea
+Eucalyptus globulus subsp. pseudoglobulus	Eucalyptus pseudoglobulus
+Gaudium jingera	Leptospermum jingera
+Gaudium coriaceum	Leptospermum coriaceum
+Leptospermopsis erubescens	Leptospermum erubescens
+Gaudium subglabratum	Leptospermum subglabratum
+Gaudium multicaule	Leptospermum multicaule
+Gaudium blakelyi	Leptospermum blakelyi
+Aggreflorum brachyandrum	Leptospermum brachyandrum
+Syzygium ingens	Acmena ingens
+Eucalyptus trivalva	desert mallee|Victoria Spring mallee|Eucalyptus trivalvis
+Gaudium semibaccatum	Leptospermum semibaccatum
+Leptospermopsis fastigiata	Leptospermum fastigiatum
+Gaudium sericatum	Leptospermum sericatum
+Aggreflorum anfractum	Leptospermum anfractum
+Nepenthes × harryana
+Calyptridium roseum	rosy pussypaws|Cistanthe rosea
+Sclerocactus johnsonii subsp. erectocentrus	Sclerocactus erectocentrus
+Stoeberia gigas	Ruschianthemum gigas
+Boholia	Boholia nematostylis
+Tabernaemontana donnell-smithii	huevos de caballo|Stemmadenia donnell-smithii
+Vincetoxicum shaanxiense	Biondia chinensis
+Vincetoxicum tsaii	Belostemma yunnanense
+Frerea	Frerea indica
+Ischnolepis graminifolia	Ischnolepis
+Solenandra brachycarpa	Exostema brachycarpum
+Coprosma autumnalis	kanono|raurēkau|Coprosma grandifolia
+Psydrax livida	Psydrax lividus
+Tembusu	Fagraea fragrans|Cyrtophyllum fragrans
+Vincetoxicum auritum	Pentastelma
+Urceola polymorpha	Aganonerion
+Vincetoxicum diplostigma	Diplostigma canescens
+Obolaria	pennywort|Virginia pennywort|Obolaria virginica
+Astropanax barteri	Schefflera hierniana
+Astropanax mannii	Schefflera mannii
+Heptapleurum insigne	Schefflera insignis
+× Fatshedera	×Fatshedera lizei
+Merrilliopanax alpinus	Tetrapanax tibetanus
+Gymnospermium albertii	Gymnospermium alberti
+Quercus × alvordiana	Quercus x alvordiana
+Quercus urbani	Quercus urbanii
+Myrica rivas-martinezii	Morella rivas-martinezii
+Betula × purpusii	Betula × murrayana
+Weeping beech	Fagus sylvatica f. pendula
+Linospadix monostachyos	Walking stick palm|Linospadix monostachya|Linospadix monostachyus
+Syndiclis lotungensis	Potameia lotungensis
+Camphora philippinensis	Cinnamomum philippinense
+Damburneya parvissima	Aiouea parvissima
+Convolvulus spithamaeus	low bindweed|Calystegia spithamaea
+Lycianthes mozinoana	Lycianthes moziniana
+Beaucarnea glassiana	Calibanus glassianus
+Solanum umbelliferum var. glabrescens	Solanum parishii
+Solanum tuberosum Group Phureja	Solanum phureja
+Ratte potato	Solanum tuberosum ‘Ratte’
+New Mexico chile	Capsicum annuum 'New Mexico group'|Green chile|Hatch chile|New Mexico chile pepper|New Mexico chili|Red chile
+Fresno chile	Capsicum annuum 'Fresno'|Fresno chile pepper|Fresno pepper
+Pequin pepper	piquín pepper|Capsicum annuum ‘Chile Pequin’
+Goniothalamus salicina	Goniothalamus salicinus
+Guatteria grandiflora	Guatteria anomala
+Mischogyne elliotiana	Mischogyne elliotianum
+Dennettia	Uvariopsis tripetala
+Xylopia le-testui	Xylopia letestui
+Señorita banana	Musa acuminata ‘Señorita’
+Dwarf Cavendish banana	Musa acuminata ‘Dwarf Cavendish’
+Hesperocyparis pygmaea	Mendocino Cypress|Cupressus pygmaea
+Valeriana ozarkana	Valerianella ozarkana
+Viburnum stellato-tomentosum	Viburnum stellatotomentosum
+Philodendron adamantinum	Thaumatophyllum adamantinum

@@ -1,0 +1,138 @@
+Elephant
+Car
+Truck	lorry
+Rock	boulder
+Anvil
+Weights	dumbbell|barbell
+Whale
+Piano
+Gold	gold bar
+Train
+Ship	boat
+House
+Plane	airplane
+Brick	bricks
+Fridge	refrigerator
+Safe
+Tank
+Lead
+Bus
+Washing machine
+Planet	earth
+Sofa	couch
+Bowling ball
+Anchor
+Metal	iron
+Building	skyscraper
+Wardrobe
+Rhino
+Hippo
+Suitcase	luggage
+Backpack	school bag
+Cement	concrete|bag of cement
+Engine
+Bookcase	bookshelf
+Mountain
+Cannonball	cannon
+Sledgehammer	hammer
+Tree	log
+Statue
+Dinosaur
+Steel
+Sumo wrestler
+Bed
+Horse
+Cow
+Bear	polar bear
+Oven	stove
+Dishwasher
+Bath	bathtub
+Pool table
+Toilet
+Manhole cover
+Wrecking ball
+Crane
+Bulldozer	digger
+Tractor
+Forklift
+Kettlebell
+Stone	stonehenge
+Tombstone	gravestone
+Marble	marble statue
+Osmium
+Uranium
+Tungsten
+Mercury
+Platinum
+Neutron star
+Black hole
+Sun
+Moon
+Jupiter
+Car battery	battery
+Paving slab
+Railway sleeper
+Girder	steel beam
+Generator
+Motorbike
+Caravan
+Shopping bags	shopping
+Watermelon
+Pumpkin
+Turkey
+Sack of potatoes	potatoes
+Textbook	dictionary|encyclopedia
+Bucket of water	water
+Wet clothes	wet towel
+Snow	wet snow
+Armour	suit of armour
+Chainmail
+Thor's hammer	mjolnir
+Big ben
+Liberty bell
+Eiffel tower
+Statue of liberty
+Great pyramid	pyramid
+Bridge
+Submarine	aircraft carrier
+Titanic
+Rocket
+Mammoth
+Moose
+Ox
+Gorilla
+Walrus
+Your mum	your mom|yo mama
+My heart	heart|heavy heart
+Guilt	responsibility
+Eyelids	tired eyelids
+Sleeping child	toddler
+Metal music	heavy metal
+Rain	heavy rain
+Breathing	heavy breathing
+Traffic	heavy traffic
+Sleeper	heavy sleeper
+Cast iron pan	cast iron skillet
+Dutch oven
+Sewing machine
+Printer	photocopier
+Old tv	crt tv|tv
+Grand piano
+Double bass
+Tuba
+Drum kit
+Amplifier
+Vault door
+ATM	cash machine
+Gun safe
+Church bell
+Obelisk
+Easter island head	moai
+Shipping container
+Kiln
+Lathe
+Millstone
+Atlas stone
+Medicine ball
+Shot put
+Tractor tyre

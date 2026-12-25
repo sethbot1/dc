@@ -426,14 +426,17 @@ in vec3 vt;in vec4 vl;in vec3 vw;out vec4 o;
 void main(){vec4 c=texture(tex,vt);float f=floor(vl.w*255.+.5);
  if(alpha>.99&&c.a<.5)discard;
  float s=pow(.8,(1.-vl.x)*15.),b=pow(.86,(1.-vl.y)*15.);
- vec3 li=skyc*s*day+vec3(1.,.76,.48)*b*1.3;
+ // warm sunlight on the sides that face it, cool violet on the rest, and slow cloud shadows
+ vec3 N=normalize(cross(dFdx(vw),dFdy(vw)));float su=max(dot(N,sund),0.),cs=.5+.5*sin(vw.x*.035+time*.05+sin(vw.z*.028+time*.03)*2.2);
+ vec3 sl=mix(vec3(.74,.78,1.04),vec3(1.16,1.05,.86),smoothstep(.12,.3,su)*mix(.55,1.,smoothstep(.25,.45,cs)));
+ vec3 li=skyc*s*day*mix(vec3(1.),sl,smoothstep(.55,.95,s)*min(day*1.4,1.))+vec3(1.,.7,.38)*b*1.4;
  if(f==5.||f==6.)li=vec3(1.25);
- li=max(li,vec3(.03,.035,.05));li=min(li,vec3(1.2));
+ li=max(li,vec3(.03,.035,.05));li=min(li,vec3(1.35));
  if(flat_>.5)li=vec3(flat_-.5);
  vec3 col=c.rgb*li*vl.z;
  float a=1.;
  if(f==3.||f==4.){vec3 v=normalize(cam-vw);float fr=pow(1.-abs(v.y),3.);
-   vec3 h=normalize(v+sund);float sp=pow(max(h.y,0.),180.)*day*s*2.;
+   vec3 wn=normalize(vec3(sin(vw.x*1.3+time*1.1)*.06+sin(vw.x*3.1+vw.z*2.3+time*1.9)*.035,1.,cos(vw.z*1.5+time)*.06+sin(vw.z*3.7-vw.x*1.7+time*2.2)*.035));vec3 h=normalize(v+sund);float sp=smoothstep(.35,.6,pow(max(dot(h,wn),0.),160.))*day*s*1.3;col=mix(col,vec3(.08,.42,.5)*(.25+.75*day)*s,.35);
    col=mix(col,fogc*.9*s,fr*.6)+vec3(1.,.95,.85)*sp;a=mix(.6,.92,fr);}
  if(alpha<.99&&f!=3.&&f!=4.)a=c.a*alpha;
  float d=length(vw-cam);float fg=1.-exp(-pow(d/fogd,2.));
@@ -904,9 +907,10 @@ function buildVM(lit){VM.n=0;const h=held(),s=(lit>>4)*17,b=(lit&15)*17,sw=Math.
 // ---------- frame ----------
 let fov=1.25,rdist=TCH.on?90:150,sens=.0024,EV=null,dbg=false,tgtLine=null;
 function setU(pr,u){for(const k in u){const loc=pr.u[k];if(loc==null)continue;const v=u[k];if(v.length===16)gl.uniformMatrix4fv(loc,false,v);else if(v.length===3)gl.uniform3fv(loc,v);else if(v.length===4)gl.uniform4fv(loc,v);else gl.uniform1f(loc,v)}}
-function render(){const W_=cv.width,H_=cv.height;gl.viewport(0,0,W_,H_);const asp=W_/H_;const e=env();EV=e;
-  let eye=eyePos();eye[1]+=Math.abs(Math.sin(P.bob))*.04;const bs=camBasis(P.yaw,P.pit);
-  if(P.third){const r=ray(eye[0],eye[1],eye[2],-bs.f[0],-bs.f[1],-bs.f[2],4.2),dd=r?Math.max(.4,r.t-.25):4;eye=[eye[0]-bs.f[0]*dd,eye[1]-bs.f[1]*dd,eye[2]-bs.f[2]*dd]}
+let STG=null;
+function render(){const W_=cv.width,H_=cv.height;if(!STG)STG=INK.stage(gl,"story");STG.begin(W_,H_);gl.viewport(0,0,W_,H_);const asp=W_/H_;const e=env();EV=e;
+  let eye=FCAM?FCAM.eye.slice():eyePos();if(!FCAM)eye[1]+=Math.abs(Math.sin(P.bob))*.04;const bs=FCAM?camBasis(FCAM.yaw,FCAM.pit):camBasis(P.yaw,P.pit);
+  if(P.third&&!FCAM){const r=ray(eye[0],eye[1],eye[2],-bs.f[0],-bs.f[1],-bs.f[2],4.2),dd=r?Math.max(.4,r.t-.25):4;eye=[eye[0]-bs.f[0]*dd,eye[1]-bs.f[1]*dd,eye[2]-bs.f[2]*dd]}
   const camW=gB(Math.floor(eye[0]),Math.floor(eye[1]),Math.floor(eye[2]))===7,camL=gB(Math.floor(eye[0]),Math.floor(eye[1]),Math.floor(eye[2]))===16;
   const proj=persp(fov+(P.sprint?.08:0)+(P.ride?.12:0),asp,.06,700),V=view(eye,bs.f,bs.r,bs.u),VP=mul(proj,V);CR_=bs.r;CU_=bs.u;
   let fogc=e.hor,fogd=rdist*.78*(1-RAIN*.3);if(camW){fogc=[.05,.2,.38].map(v=>v*Math.max(.25,e.day));fogd=14}if(camL){fogc=[.9,.35,.05];fogd=2.5}
@@ -934,9 +938,12 @@ function render(){const W_=cv.width,H_=cv.height;gl.viewport(0,0,W_,H_);const as
   for(let i=vis.length-1;i>=0;i--){const s=vis[i];if(s.wn){gl.bindVertexArray(s.wvao);gl.drawElements(gl.TRIANGLES,s.wn,gl.UNSIGNED_INT,0)}}
   gl.depthMask(true);gl.disable(gl.BLEND);gl.enable(gl.CULL_FACE);
   // held item
-  if(!P.third&&!P.dead){const lit=gL(Math.floor(P.x),Math.floor(P.y+1.5),Math.floor(P.z));if(buildVM(lit)){gl.clear(gl.DEPTH_BUFFER_BIT);const pj=persp(1.2,asp,.01,10);gl.disable(gl.CULL_FACE);setU(progT,{vp:pj,cam:[0,0,0],alpha:1,fogd:999});
-    gl.bindBuffer(gl.ARRAY_BUFFER,VM.vbo);gl.bufferData(gl.ARRAY_BUFFER,VM.u.subarray(0,VM.n*28),gl.STREAM_DRAW);gl.bindVertexArray(VM.vao);gl.drawElements(gl.TRIANGLES,VM.n/4*6,gl.UNSIGNED_INT,0);gl.enable(gl.CULL_FACE)}}
-  gl.bindVertexArray(null);return{camW,camL}}
+  if(!FCAM&&!P.third&&!P.dead){const lit=gL(Math.floor(P.x),Math.floor(P.y+1.5),Math.floor(P.z));if(buildVM(lit)){gl.depthRange(0,.01);const pj=persp(1.2,asp,.01,10);gl.disable(gl.CULL_FACE);setU(progT,{vp:pj,cam:[0,0,0],alpha:1,fogd:999});
+    gl.bindBuffer(gl.ARRAY_BUFFER,VM.vbo);gl.bufferData(gl.ARRAY_BUFFER,VM.u.subarray(0,VM.n*28),gl.STREAM_DRAW);gl.bindVertexArray(VM.vao);gl.drawElements(gl.TRIANGLES,VM.n/4*6,gl.UNSIGNED_INT,0);gl.enable(gl.CULL_FACE);gl.depthRange(0,1)}}
+  gl.bindVertexArray(null);
+  // the sun's place on the screen, for the light shafts
+  {const f=sund[0]*bs.f[0]+sund[1]*bs.f[1]+sund[2]*bs.f[2],x=(sund[0]*bs.r[0]+sund[1]*bs.r[1]+sund[2]*bs.r[2])/(f*tw),y=(sund[0]*bs.u[0]+sund[1]*bs.u[1]+sund[2]*bs.u[2])/(f*tanH);STG.end(.06,700,[x*.5+.5,y*.5+.5,asp,f>.1&&!camW&&!camL?Math.min(1,(f-.1)*2)*e.dayf*(1-RAIN)*(sund[1]>-.05?1:0):0],fogd)}
+  return{camW,camL}}
 // ---------- icons ----------
 let ICON=null,ICONPOS={},ICONURL="";
 function buildIcons(){const ids=[];for(let i=1;i<NB;i++)if(BD[i]&&BD[i].tl&&![40,59,60,7,16,5].includes(i)&&!(i>=52&&i<=55)&&i!==56&&i!==41)ids.push(i);for(const k in IT_)ids.push(+k);
@@ -1182,4 +1189,18 @@ function mini(c){const g=c.getContext("2d"),w=c.width,h=c.height;const sk=g.crea
   for(let k=1;k<4;k++)cub(0,3,k,"#b49a70","#6b5a45","#4f4132");for(const[i,j,k]of[[0,3,4],[-1,3,4],[0,2,4],[1,3,4],[0,4,4],[0,3,5]])cub(i,j,k,"#a3b893","#7f9a6a","#5e7a4c");
   g.fillStyle="#fff";g.font="900 30px 'DM Sans',sans-serif";g.textAlign="left";g.lineWidth=5;g.strokeStyle="rgba(0,0,0,.45)";g.strokeText("3D",14,h-16);g.fillText("3D",14,h-16)}
 const stats=()=>{const z=dcS();return z};
-return{open:openDC,close:closeDC,get isOpen(){return isOpen},mini,stats,pcok:PCOK,_dbg:()=>({P,get W(){return W},get MOBS(){return MOBS},get INV(){return INV},get ui(){return ui},get Q(){return Q_},set Q(v){Q_=v},set TOD(v){TOD=v},get TOD(){return TOD},setB,spawnMob,giveOrDrop,openUI,closeUI,breakAt,get SEC(){return SEC},get dirtyN(){return dirtyN},get ST(){return ST},get tgt(){return tgt},keys,saveWorld,VIL,VC,GOL,get fps(){return fps},sunDir,useBlock,rightAct,leftClick,set locked(v){locked=v},get locked(){return locked},get mouseL(){return mouseL},set mouseL(v){mouseL=v},topY,get VESPAS(){return VESPAS},set rain(v){rainOn=v},get TEX(){return{TEXDATA,TNAMES,ICON}},step(n){const e=env();for(let i=0;i<n;i++){T+=.05;updPlayer(.05);updInteract(.05);updMobs(.05,e.day);updItems(.05);updPart(.05);updProj(.05);quests(.05)}},get mine(){return mine}})}})();
+// the intro's camera crew: real game, scripted shots, on a copy of the save (see js/22-intros.js)
+let FCAM=null;
+const film={k:"dc",cv:()=>cv,ok:false,ready:()=>film.ok,
+ // the world loads behind the opening titles; open() then picks it up where it stands
+ pre(){film.ok=false;film.on=1;film.p=openDC().then(()=>{if(!film.on||!loaded)return;cancelAnimationFrame(raf);running=false;uiEl().innerHTML="";uiEl().className="dcui";film.ok=true}).catch(e=>console.error(e))},
+ load(){film.sv=[TOD,P.third,P.x,P.y,P.z,RAIN];RAIN=0},
+ shot(i){TOD=[.16,.2,.565,.565][i]??.3;film.a=0},
+ run(dt,i,q){T+=dt;const V=VIL,gy=(x,z)=>Math.max(SEA+1,topY(x,z)),L_=(e,a)=>{const d=[a[0]-e[0],a[1]-e[1],a[2]-e[2]];FCAM={eye:e,yaw:Math.atan2(-d[0],-d[2]),pit:Math.atan2(d[1],Math.hypot(d[0],d[2]))}};const vx=V[0],vz=V[1],h=gy(vx,vz);
+  if(i===0){const x=vx+46-q*34,z=vz+16-q*12;L_([x,gy(x,z)+lerp(3,7,q),z],[vx-6,h+5,vz])}
+  if(i===1){const a=.4+q*1.1;L_([vx+Math.cos(a)*26,h+lerp(20,13,q),vz+Math.sin(a)*26],[vx,h+3,vz])}
+  if(i>1){const s=sunDir(),l=Math.hypot(s[0],s[2]),x=START[0]-s[0]/l*14,z=START[2]-s[2]/l*14;L_([x,gy(x,z)+6+q*3,z],[x+s[0]*60,gy(x,z)+9+s[1]*46,z+s[2]*60])}
+  updMobs(dt,1);updPart(dt);fxTick(dt);meshR=rdist+24;remesh(8,FCAM.eye[0],FCAM.eye[1],FCAM.eye[2],48*48);render()},
+ off(){film.on=0;FCAM=null;if(film.sv){[TOD,P.third]=film.sv;RAIN=film.sv[5];film.sv=null}}},
+ openAfter=()=>{const p=film.p,held=film.ok;film.p=null;film.ok=false;if(!p)return openDC();if(!held)return p;running=true;openUI("pause");lastT=performance.now();raf=requestAnimationFrame(frame)};
+return{film,open:openAfter,close:closeDC,get isOpen(){return isOpen},mini,stats,pcok:PCOK,_dbg:()=>({P,get W(){return W},get MOBS(){return MOBS},get INV(){return INV},get ui(){return ui},get Q(){return Q_},set Q(v){Q_=v},set TOD(v){TOD=v},get TOD(){return TOD},setB,spawnMob,giveOrDrop,openUI,closeUI,breakAt,get SEC(){return SEC},get dirtyN(){return dirtyN},get ST(){return ST},get tgt(){return tgt},keys,saveWorld,VIL,VC,GOL,get fps(){return fps},sunDir,useBlock,rightAct,leftClick,set locked(v){locked=v},get locked(){return locked},get mouseL(){return mouseL},set mouseL(v){mouseL=v},topY,get VESPAS(){return VESPAS},set rain(v){rainOn=v},get TEX(){return{TEXDATA,TNAMES,ICON}},step(n){const e=env();for(let i=0;i<n;i++){T+=.05;updPlayer(.05);updInteract(.05);updMobs(.05,e.day);updItems(.05);updPart(.05);updProj(.05);quests(.05)}},get mine(){return mine}})}})();

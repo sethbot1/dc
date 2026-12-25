@@ -1,0 +1,127 @@
+Rain
+Snow
+Sun	sunny
+Wind	windy
+Cloudy	clouds
+Storm
+Thunder	thunderstorm
+Hail
+Fog
+Tornado
+Hurricane
+Lightning
+Blizzard
+Sleet
+Mist
+Drizzle
+Typhoon
+Cyclone
+Heatwave
+Humid	humidity
+Frost
+Overcast
+Flood
+Drought
+Shower
+Breeze
+Gale
+Monsoon
+Rainbow
+Hot
+Cold
+Ice
+Freezing rain
+Acid rain
+Dust storm
+Sandstorm
+Snowstorm
+Dust devil
+Waterspout
+Smog
+Haze
+Dew
+Squall
+Gust
+Polar vortex
+El nino
+La nina
+Cold front
+Warm front
+High pressure
+Low pressure
+Anticyclone
+Partly cloudy
+Clear
+Flurry
+Downpour	pouring
+Cloudburst
+Microburst
+Derecho
+Haboob
+Sirocco
+Mistral
+Foehn	fohn
+Chinook
+Santa ana winds
+Bora
+Zephyr
+Trade wind
+Jet stream
+Nor'easter
+Supercell
+Black ice
+Rime	hoarfrost
+Graupel
+Thundersnow
+Virga
+Diamond dust
+Sun dog	parhelion
+Moonbow
+Fogbow
+Ball lightning
+Heat lightning
+St elmo's fire
+Fire whirl	firenado
+Pea souper
+Scotch mist
+Indian summer
+Cold snap
+Big freeze
+Whiteout
+Avalanche
+Muggy
+Dry
+Wet
+Mild
+Warm
+Chilly
+Freezing
+Scorching
+Stormy
+Foggy
+Misty
+Drizzly
+Superstorm
+Bomb cyclone
+Atmospheric river
+Storm surge
+Hurricane-force wind
+Willy-willy
+Williwaw
+Harmattan
+Khamsin
+Shamal
+Simoom
+Levanter
+Tramontana
+Katabatic wind
+Snow squall
+Ice storm
+Ground blizzard
+Dry thunderstorm
+Raining cats and dogs
+Raining frogs
+Aurora
+Mackerel sky
+Petrichor
+Sun shower

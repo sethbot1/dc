@@ -1,0 +1,125 @@
+Math	maths|mathematics
+Science
+English
+History
+Art
+Geography
+Pe	physical education|gym
+Music
+Biology
+Chemistry
+Physics
+Spanish
+French
+Computer science	computing|ict|it
+Drama	theatre
+German
+Religious education	re|religious studies
+Social studies
+Economics
+Psychology
+Business	business studies
+Philosophy
+Latin
+Literature	english literature
+Language arts
+Reading
+Writing
+Spelling
+Algebra
+Geometry
+Calculus
+Trigonometry
+Statistics
+Pre-calculus
+Sociology
+Politics	government|civics
+Law
+Design and technology	dt|wood shop|shop
+Cooking	home economics|home ec|food technology
+Textiles	sewing
+Photography
+Media studies
+Film studies
+Dance
+Health	pshe
+Driver's ed	driving
+Astronomy
+Environmental science
+Earth science	geology
+Anatomy
+Physiology
+Anthropology
+Archaeology
+Engineering
+Robotics
+Programming	coding
+Electronics
+Graphic design
+Architecture
+Accounting
+Finance	personal finance
+Marketing
+Entrepreneurship
+Journalism
+Creative writing
+Public speaking	speech|debate
+Yearbook
+Italian
+Portuguese
+Russian
+Chinese	mandarin
+Japanese
+Korean
+Arabic
+Hebrew
+Dutch
+Swedish
+Welsh
+Irish
+Gaelic
+Greek	ancient greek
+Classics	classical civilisation
+Sign language	asl
+Ethics
+Theology
+Logic
+Further maths
+Mechanics
+World history
+Us history
+European history
+Art history
+Music theory
+Band	orchestra
+Choir
+Study hall
+Homeroom
+Citizenship
+Agriculture
+Auto shop
+Metalwork	welding
+Ceramics	pottery
+Drawing
+Painting
+Handwriting
+Phonics
+Library
+Recess	break
+Lunch
+Forensic science
+Marine biology
+Microbiology
+Biochemistry
+Astrology
+Alchemy
+Potions
+Defence against the dark arts
+Home room
+Swimming
+Meteorology
+Linguistics
+Criminology
+Leisure and tourism
+Childcare
+Cosmetology

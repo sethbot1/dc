@@ -1,0 +1,2558 @@
+English language	English|eng	1,2,3,4,7,14,17,18,19,21,23,25,32,38,40,43,44
+Spanish language	esp|spa|Spanish|Castilian|Castilian language	2,13,25,34
+Japanese language	日本語|jpn|Nihongo|日文|Japanesic|Japanese
+French language	French|fra|fre	1,2,3,6,9,29,35
+C	C programming language|C language
+Python	Python (computer language)|Python (computing)|Python (lang)|Python (language)|Python (Programming Language)|Python (programming)|Python (scripting language)|Python (software)|Python.org
+German language	deu|ger|German	5,6,8,9,16,29,35,39
+Russian language	rus|Russkiy|Russkiy yazyk|Russian	5
+Latin	Latina|Latin language|Latinum|lat
+Hindi	Hindi language|Modern Standard Hindi	1,14,45
+Esperanto	Esperanto language|epo
+Greek language	eliniká|ελληνικά|Elliniká|Ellinikí glóssa|Eλληνική γλώσσα|Eλληνικὴ γλῶττα|Hellenikè glõtta|Greek	2,3,4,5,8,9,10,11,15,19,23,26,28,30,31,41
+Persian language	fārsi|Farsi language|Farsic-Caucasian Tat|Farsic–Caucasian Tat|Persian	5,14,20,24,27,37,38
+Arabic	ara|Arabic language|Arabian|Arabian language	7,10,13,15,18,20,23,32,33,37,38,40
+Hebrew language	Ivrit|Iwrit|heb|Hebrew	23
+Tamil language	tam|Tamil	1,7,17,18,21,32
+Sanskrit	Samskrta|Samskrtam|Sanſcrit|Sanskrit language|skt|Sunscrit|san	1
+Chinese language	Chinese languages|Chinese	12,21
+HTML	Hyper Text Markup Language|HyperText Markup Language	4
+Italian language	Italiana|ita|Italian	9,35
+Urdu	Hindustani|Urdu language|Oordoo|urd	1,2,3,4,14,36
+Korean language	kor|Korean	2,3,5,7,12
+Dutch language	Netherlandish language|ned|Netherlandic|Netherlandish|Netherlandic language|dut|nld|Dutch	6,8,29
+Portuguese language	Portuguese|por	1,12,13
+Basque language	Euskara|baq|eus|Basque	6,13
+Irish language	Gaelic|Gaeilge|Irish Gaelic|gle|Irish	4
+JavaScript	ECMAScript|Java Script
+Bengali language	Bengali|Bangla language|ben|Bangla	1
+Catalan language	Valencià|Valencian|Algherese|Català|East Iberian|Alguerés|Catalan-Valencian-Balearic|cat|Catalan	6,9,13
+C++	cpp
+Afrikaans	African language|Afrikaans language|afr	17,44
+Yiddish	Yiddish language|Yidish|Ashkenazish language|Idish|Judaeo-German|Judeo-German|Yidish Taytsh|Yidish-Taitsh|Ashkenazish	2,3,4,5,6,8,10,11,16,17,19,23,29,31,34,35,39
+Telugu language	Telugu|Andhra bhasha|Telungu|Tenugu	1
+Ancient Greek	Old Greek|Old Greek language|grc|Ancient Greek language
+Turkish language	Anatolian Turkish|Istanbul Turkish|Türkçe|Turkish of Turkey|tur|Turkish	15,41
+Aramaic	Aramaic languages
+Welsh language	Cymraeg|Gymraeg|British|Cambrian|Cambric|British language|Cymric|Cambrian language|Cambric language	4,34
+Polish language	pol|Polish	16
+Hungarian language	Magyar|Magyar language|Modern Hungarian|Modern Hungarian language|hun|Hungarian	10,11,22,39,42
+Indonesian language	Bahasa|bahasa Indonesia|ind|Indonesian	18
+Old English	ang|ango|Anglo-Saxon|Englisc|Ænglisc|Anglisc|Anglo-Saxon language|Old English language
+Java	java programming language
+Tagalog language	tgl|Tagalog	25
+Occitan language	Provençal|Langue d'oc|Langues d'oc|lenga d'òc|Occitanic|Occitanic languages|Provençal language|Occitan|oci	6,9,13
+Mandarin Chinese	Guanhua|cmn|官話|官话|Mandarin	7,12,18,21,25,43
+Malayalam	Malayalam language|mal	1
+Albanian language	Shqip|Albanian
+Vietnamese language	vie|tiếng Việt|Vietnamese	12
+Finnish language	Suomi|Nuclear Finnish|Nuclear Finnish languages|fin|Finnish	5,31,36
+Romanian language	Roumanian|Românește|Moldovan|Moldovan language|Daco-Romanian|Daco-Romanian language|Română|Roumanian language|Rumanian	10,11,22
+Ukrainian language	Ukrainska|Ukrainian|ukr	2,3,5,10,11,16,22,28
+Swahili	swa|Kiswahili|Swahili (macrolanguage)|Swahili language	6,32
+Scots language	sco|Scotch|braid Scots|Lallans|Lowland Scots|Scots Leid|Scots	4
+PHP	PHP Hypertext Preprocessor|PHP programming language|Hypertext Preprocessor|Personal Home Page
+Georgian language	Gruzinski|Georgic|Kartuli|Kartuli ena|Kharthuli + Imeruli|Georgian	5,15,20,26,30
+Swedish language	Svenska|swed1254|swe|Swedish	31
+Armenian language	Armenian|arm|hye|Hayeren	2,5,6,8,10,11,15,16,19,20,23,26,30,33,34,37,41
+Proto-Indo-European language	PIE|ine-pro|PIE language|Proto-Indo-European
+Malay language	Malay macrolanguage|Malay-Indonesian|Malay–Indonesian|msa|may|Malay	7,18,21,33,40,43
+Pashto	Pashtu|Pashto language|Pashtun|Pashtun language|Pushto|Pushto language|Pushtoo	1,2,3,14,20,24,38
+Scottish Gaelic	Gaelic|Gaelic language|Gaidhlig|Scots Gaelic|Scots Gaelic language|Scottish Gaelic language|gla	2,3,4,19
+Cantonese	zh-yue|Cantonese language|Yue|Yüeh|Cantonese dialect|Standard Cantonese|Yue-Yu|Yue-Yuu	7,12,43
+Thai language	Central Thai|Siamese language|tha|Siamese|Thai	7
+Amharic		23,40
+Punjabi language	Panjabi|Panjabi language|Punjabi	1,2,3,4,7,12,13,14,17,19,21,24,32,38
+Czech language	Český|Bohemian language|Čeština|ces|cze|Bohemian|Czech
+Romansh language	Romanche|Romanche language|Romansch|Romansch language|Romontsch|Rumantsch|Rumantsch language|Rumantsh|Rumantsh language	35
+Afroasiatic languages	afa|Afrasan|Afrasan languages|Afrasian|Afrasian languages|African-Asiatic|African-Asiatic languages|Afro Asiatic|Afro-Asiatic languages
+Kannada	Kanarese|Kannada language	1
+Maltese language	Maltese|Il-lingwa Maltija|lingwa Maltija|Malti	2,3,4,19
+Mongolian language	Mongol|Khalka|mon|Mongolian	12
+Lithuanian language	Lithuanian|Lietuvių|lit	16
+Serbian language	Srpski|srp|Serbian	22,42
+Nahuatl	Nawatl|nah|Mexican|Aztec|Aztec language|Mexican language|Mexicano|Mexicano language|Nahuatl language
+Danish language	dan|South Scandinavian|Danish	8
+Azerbaijani language	Azeri|Azerbaijani|Azerbaijani Turkic|Azerbaijani Turkic language|Azerbaijani Turkish|Azeri Turkish|aze	2,5,8,11,15,20,24,26,27,28,30,33,37
+Akkadian language	akk|Old Babylonian language|Old Babylonian|Akkadian
+Toki Pona	the language of good|Tokipona|tok
+Assembly language	assembly|asm|assembler language|assembly code
+Breton language	Brezhoneg|bre|Breton	6
+Sumerian language	Emesal|Emegir|Udgalnun|sux|Sumerian
+Marathi language	Devanagri|Marathi	1
+Egyptian language	Ancient Egyptian|ancient Egyptian language|Egyptian (ancient)|Egyptian-Coptic|egy|Egyptian
+SQL	Structural Query Language|Structured Query Language
+Bulgarian language	Bŭlgarski|bul|Bulgarian	5,10,11,15,22,41
+Norwegian language	Norwegian	36
+Belarusian language	Belarusian|Bielorusian language|Belarussian language|Byelorussian|Belorussian|White Russian|Bielaruskaja|Belarus language|Belarusan	2,3,5,11,16
+Khmer language	Khmer|Cambodian language|Central Khmer
+Sinhala language	Sinhala|Sinhalese|Helabasa|Singhalese language|Sinhalese language|sin
+Kazakh language	Qazaq|Qazaq language|Qazaqşa|Kazakh	5,8,11,12,15,20,27,28,30
+Māori language	te reo|te reo Māori|reo Māori|Maori|mao
+Coptic language	cop|Coptic Egyptian|Coptic
+Cornish language	Curnoack|Kernewek|Kernowak|Kernowek|Kernuack|Modern Cornish|cor|Cornish	4
+Icelandic language	Icelandic|Iſlandic tongue|Íslenska
+CSS	CSS3|Cascading Style Sheets|CSS 1|CSS 2|CSS 3|CSS1|CSS2|Cascading Style Sheet
+Galician language	Galician|glg	13
+Uzbek language	Uzbek	27
+Estonian language	North Estonian|North Estonian language|Northern Estonian|Northern Estonian language|est|ekk|Estonian
+Hindustani language	Hindi-Urdu|Hindostani|Hindustani	1,7,14
+Quechuan languages	Quichua|runa simi|Quechua	34
+Burmese language	Myanmar language|Burmese|bur|mya
+Hawaiian language	haw|ʻŌlelo Hawaiʻi|Hawaiian	2
+LaTeX	latex-project.org|LᴬTᴇX|The LaTeX Project
+Xhosa language	Xosa|isiXhosa|xho|Xhosa	17,44
+Manx language	glv|Gaelic|Gaelg|Gailck|Manks|Manks language|Manx Gaelic|Manx
+Shona language	Karanga|Chino|chiKaranga|chiManyika|chiRozwi|chiShona|chiSwina|chiUngwe|chiZwina	44
+Low German	Low Saxon|Nedderdüütsch|Neddersassich|Platt-Deutsch|Plattdeutsch|Plattdietsch|Plattduitsch|Plattduitsk|Plattdütsch	8
+Nepali language	nep|Nepal|Nepalese|Gorkhali|Nepali	1,45
+Romani language	Gypsy|Roma|Gipsy|Romany|rmy|romanes|rom|Rroma|Rromani	8,10,16,22,31,36,39
+Latvian language	Lettish|Latviešu|Lettish language|lav|Latvian
+Gujarati language	Guzrattee|Gujarati	1
+C Sharp	Microsoft Java|C♯|CSharp
+Old Norse	Old Nordic|Old Scandinavian|non	31,36
+Hausa language	Hausa
+Croatian language	Hrvatski|hrv|Croatian	9,10,22,39,42
+Ainu language	Ainu (Japan)|ain|Aunu|Ainu	5
+Serbo-Croatian	BCS|BHS|BCMS|Bosnian-Croatian-Montenegrin-Serbian|Bosnian-Croatian-Serbian|Serbian-Croatian-Bosnian|Serbo-Croat|Serbo-Croat-Bosnian|Serbo-Croatian language	22,42
+Macedonian language	Makedonski|Slavic Macedonian|Slavomacedonian|mac|mkd|Macedonian	22,41
+Slovene language	Slovenian|Slovenian language|Slovenščina|Slovenski|slv|Slovene	2,3,8,9,17,34,39,42
+Luxembourgish	ltz|Luxembourgeois|Luxembourgish language|Lëtzebuergesch|Luxembourg language|Luxemburgish|Luxemburgish language	6,8,29
+Gothic language	Gothic|got	5,9,11,13
+Fortran
+Somali language	Somali|Af Soomaali, Somali	32
+Navajo language	Navaho|Diné bizaad|Naabeehó bizaad|Navah language|Navajo	2
+Manchu language	Manchoo|Manchoo language|Manchurian|Manchurian language|mnc|Manchu	5,12
+Kurdish language	Kurdi|Kurdish dialects|Kurdish|Kurdish languages|kur	15,20,26,30,33,37
+Slovak language	Slovakian|slk|slo|Slovakian language|slovenčina|slovenský|Slovak	10,11,22
+Javanese language	jav|Javanese	7,18,21
+Dari	Afghan Farsi|Afghan Persian|Dari language|Eastern Farsi|Eastern Persian|fa_AF	24
+Malagasy language	mlg|Malagasy
+Zulu language	isiZulu|zul|Zulu	17
+XML	eXtensible Markup Language
+Yoruba language	Yoruba|Èdè Yorùbá
+Guarani language	Guarani dialects|grn|Avañe'ẽ|guarani	34
+Haitian Creole	Haitian language|Haitian Creole language
+Tigrinya language	Tigrigna|Tigrinja|Tigrinya alphabet|Tigrinya	40
+BASIC	BASIC programming language|Symbolic Instruction Code
+Uyghur language	Uyghur|Eastern Turkish|Uighur|Uighur language	12,15,24,27,28
+Tok Pisin	New Guinea Pidgin|tpi
+Odia language	Oriya|Oriya language|ori|Odia	1
+Syriac language	Syrian language|syc|Classical Syriac|Leššānā Suryāyā|Syriac Aramaic|Kthobonoyo|Middle Aramaic|Syriac	15
+Faroese language	Faeroese|Faeroese language|Føroyskt|Føroyskt mál|Modern Faroese|fao|Faroese
+Tajik language	Tadjik|Tadzhik|Tadjik language|Tadzhik language|Tajik Persian|Tajiki|Tajiki language|Tajiki Persian|Tajik	24,27,28
+Pali	Pali language|Magadhan	1
+Rusyn language	Carpatho-Ruthenian|Rusnak|Ruski|Rusin|Carpatho-Ruthene|Carpatho-Ruthene language|Carpatho-Ruthenian language|Rusin language|Rusîn'skyj	10,11,16,22,42
+Lua	Lua language
+Cebuano language	Cebuan language|ceb|Cebuano	25
+Bhojpuri language	bho|Bhojpuri	1,45
+Sindhi language	Sindhi	1,14
+Papiamento	Papiamentu|pap
+Avestan	Zend|Avestan language|Old Bactrian	20,24,27
+Old Church Slavonic	Ohrid Folios|Old Church Slavonic language|Old Slavonic|Old East Slavic
+Konkani language	kok|Konkani (macrolanguage)|Konkani	1
+Assamese language	Asamiya|Asamiya language|Asomiya|Axomiya|Axomiya language|Assamese	1
+Greenlandic language	kal|Kalaallisut|Greenlandic Eskimo|Greenlandic Eskimo language|Greenlandic Inuit language|Greenlandic Inuktitut|Greenlandic Inuktitut language|Kalaallisut language|Greenlandic
+Pascal	Pascal programming language|ISO 10206|ISO 7185|ISO/IEC 10206
+Wolof language	Wolof|wol
+Tatar language	Tartarian|Kazan Tatar language|Qazan Tatar language|Volga Tatar|Volga Tatar language|Tatar	5
+Abkhaz language	Abkhazian|Abkhazian language|Abxaz|Abxaz language|apsshwa|Apsua byzshwa|Аԥсуа бызшәа|аԥсшәа|Abkhaz	5,15,26,33,37
+Inuktitut	Inuktut	3
+Cherokee language	chr|Tsalagi|Tsalagi Gawonihisdi|Cherokee	2
+Ruby	Ruby language|Ruby programming language
+Ladin language	lld|lln|Ladin	9
+Sardinian language	sardu|Sardinian	2,4,8,9,19
+Dzongkha	Dzongkha language|Ngalopkha language|dzo	1
+Chechen language	Chechen	5,15,26,28
+Venetian language	Vèneta|Venetan|Venetan language|Vèneto|Wider Venetian|Wider Venetian language|vec|Venetian	9,10,34,42
+Lao language	Laotian|Laotian language|Lao
+Fula language	Fulani|Fulah|Bagirmi dialect|Ful language|Fulah language|Fulani language|Fulbe language adlam|Fulde language|Fulfulde dialect
+Maldivian language	Dhivehi|Dhivehi language|Divehi|Maldivian	1
+Kashubian language	csb|Cassubian|Cassubian language|Kaszëbsczi|Kashubian	2,3,16
+Kyrgyz language	Kirghiz|Kirgiz|Kirghiz language|Kirgiz language|Kyrgyz	12
+Neapolitan language	Neapolitan|Continental Southern Italian|Napulitano|nap|Intermediate Southern Italian|Continental South Italian|Continental South Italo-Romance|Continental Southern Italo-Romance|Intermediate South Italian	9
+Perl	Pearl|Perl/CGI|Practical Extraction and Reporting Language
+Kashmiri language	Koshur|Kashmiri	1,14
+Turkmen language	tuk|Turkmen	14,20,24,27
+Oromo language	Galla|Oromoo|Afaan Oromo|Afaan Oromoo|Oromiffa|Oromo	32
+Bavarian language	Austro-Bavarian|Austro-Bavarian language|Boarisch|Boirisch|bar|Bavarian	8,39
+Sicilian language	Siciliano|Sicilianu|Siculo|scn|Sicilian	9
+Ossetian language	Ossete|Ossetic|Ossetic language|oss|Ossetian	5,15,26
+Montenegrin language	cnr|Crnogorski|Montenegrin
+Igbo language	Ibo|Igbo
+Livonian language	Liv language|Liv|Līvõ kēļ|Rāndakēļ|Livonian
+Wu Chinese	Ngu language|Nguyoeh language|Nguyoeq language|Wu language|wuu	12
+Corsican language	cos|Corsican	6,9
+Klingon language	Klingon|Klingon (artificial language)|Klingon (conlang)|Klingon (constructed language)|Klingonese|tlh|tlhIngan Hol
+Adyghe language	Adighe|Adygei|West Circassian|ady|Adyghe	5,15,23,33
+Chuvash language	chv|Çăvaşla|Chuvash	5,11,27,28
+Sorbian languages	Wendish|Lusatian|Lusatian Sorbian|Sorbian language|Wendic|Wendic language|wen|Sorbian	8,16
+Yakut language	Sakha|Saxa|Yakutian|Saqa|sah|Yakut	5
+Aromanian language	Vlach|Arumanian|Arumanian language|Macedo-Aromanian language|Macedo-Romanian|Macedo-Romanian language|Macedo-Vlach|Macedo-Vlach language|roa-rup	41
+Avar language	ava|Avar|Avaric|Avaric language|Caucasian Avar|Caucasian Avar language	5,26,30
+Aragonese language	Aragonese	13
+Crimean Tatar language	crh|Crimean language|Crimean|Crimean Tatar	5,10,11,15,27
+Interlingua	Interlingua (IALA)
+Silesian language	szl|Silesian dialect|Upper Silesian|Silesian	16
+Balochi language	Baluchi|Baluchi language|bal|Balochi	14,20,24
+Kabardian language	Kabardino-Circassian|East Circassian|kbd|Kabardian-Circassian|Kabardian	2,5,8,15,33
+Abaza language	abq|Abaza	5,15
+Santali language	Santal|Santhal language|Santhali|Santhali language|sat|Santali	1,45
+Lisp	ISO/IEC 13816|JIS X 3012|Lisp (programming language)|List Processor
+MATLAB	Matrix Laboratory
+COBOL	Common Business-Oriented Language
+Volapük	Volapük nulik	8
+Bislama	Bichelamar|Bislama language	6
+Lingala	Ngala|Lingala language
+Norman language	Normand|nrm|nrf|fr-x-nrm|Norman French|Normaund|Nouormand|Norman
+Ilocano language	Iloko|Ilokano language|ilo|Iloco|Ilokano|Ilocano	25
+Hakka Chinese	Hakka|Hakka dialects|Hakka dialect|Hakka language|Hakkafa|Kejia|hak	12,18,43
+Tsonga language	Changana|Shangana|Shangani|Xitsonga|xiChangana|xiShangana|tso|Tsonga	17,44
+Ottoman Turkish	Ottoman|ota|Ottoman language|Ottoman Turkish language
+Aymara language	Aimara language|Aymara languages|Caranga language|Aymara|aym
+Sylheti language	syl|Syloti|Sylhetti|Sylhetia language|Sylhetti language|Syloti language|Sylheti	1,2,3,4,7,9,19,21,38
+Tulu language	tcy|Tulu	1
+Franco-Provençal	Arpitan|Arpitan language|Francoprovençal|Francoprovençal language|Romand|frp|Romand language|Franco-Provençal language	6,9,35
+West Frisian language	fry|Frisian|Frysk|West Lauwers Frisian|West-Frysk|Westerlauwers Fries|Westerlauwersk Frysk|Western Frisian|West Frisian
+Acehnese language	Aceh language|Achinese|ace|ISO ace|Acehnese	18
+Egyptian Arabic	ECA|Arabic dialect of Egypt|Masri|Colloquial Egyptian|colloquial Egyptian language|Egyptian Arabic language|Egyptian Colloquial Arabic|Egyptian colloquial language|Egyptian dialect
+Venda language	ven|Venda	17,44
+Lojban	jbo
+Ada	Ada programming language
+Tocharian languages	Agnean-Kuchean|Arśi-Kuči|Kuchean-Agnean|Tokharian|Tokharian languages|Tocharian
+Karelian language	krl|Karelian	5
+Kalmyk Oirat	Kalmuk|European Kalmyk|Kalmik|Kalmik Elut|Kalmyk language|Kalmyk of the Volga|Kalmyk Oirat language|Modern Kalmyk|Western Mongolian	5
+Mirandese language	Mirandese|mwl
+American English	U.S. English|AmE|English (United States)|United States English|en_US|AmEng|USEng|English (United States of America)|English of the United States of America	2
+Etruscan language	Etruscian|ett|Etruscan
+RSS	Really Simple Syndication|RDF Site Summary|Rich Site Summary
+R	GNU R|GNU S|R language|R programming language
+Machine code	machine language
+Meitei language	Meetei|Manipuri|Kanglei-lon|Meetei Manipuri|Meetei-lon|Meitei-lon|Meiteilon|Meithei|mni	1
+Walloon language	Walloon	2,6,29
+Asturian language	Asturianu|Bable|ast|Asturian	13
+Alemannic German	gsw|Alemannic	6,8,9,35,39
+Tahitian language	reo tahiti|tah|Tahitian	6
+Khakas language	Xakas|Hyrgys|kjh|Khakas	5
+Mansi languages	Mansi language|Vogul|Mansi	5
+Chamorro language	Chamorro	2
+Bashkir language	bashkort|bak|bash|Bashkir	5,11,28
+Zaza language	Dimili|Dimli|Dimli (macrolanguage)|Kirdki|Kirmanjki|Kirmanjki (macrolanguage)|Zaza|Zazaki|diq	8,15
+Marshallese language	Marshallese	2
+Boro language	Boro|Bodo|Bodo (India)|Bodo language|Bodo/Boro|Boro language (India)|brx|बर'|बोड़ो	1
+Khanty languages	Khanty|Ostyak|kca|Khanty language|Xanty language	5
+Sundanese language	Sunda|Sundanese	7,18,21
+Friulian language	fur|Friulian	9,10
+Maithili language	mai|Maithili	1,45
+Hittite language	hit|Ḫattuša Hittite|Hitite language|Hittite proper|Hittite
+Waray language	war|Waray-Waray|Lineyte-Samarnon|Waray (Philippines)|Waray-Waray language|Winaray|Waray	25
+Picard language	pcd|Picard	6,29
+Kinyarwanda	Ki-Nyarwanda|Rwandan|Rwanda|Ikinyarwanda|Ikinyarwanda language|Kinyarwanda language|Nyarwanda|Nyarwanda language|Ruanda language
+Kongo language	Kikongo|Kongo
+Dogri language	Pahari language|Dogari|Dugari|Duggari|Dogri	1,14
+Geʽez	Ge'ez language|Geez|gez|Giʻiz	40
+Brahvi language	Brahui language|brh|Brahui|Brahvi	14,20,24
+Koine Greek	Alexandrian dialect|common Attic|Ecclesiastical Greek|Hellenistic Greek|Koinè|Patristic Greek
+Phoenician language	phn|Phoenician
+Interslavic	Interslavic language|Medžuslovjansky|Slovianski
+Bambara language	Bamana|Bambara|Masaba script|Bamanankan
+Lak language	Lakk|lbe|Lak	5
+Kumyk language	kum|Kumyk	5
+Twi-Fante language	Akan|Akan language|Fante language|Twi language|aka|Twi-Fante
+Modern Greek	Modern Greek language	41
+Nynorsk	Norwegian Nynorsk|Neo Norwegian|New Norwegian|nno|Norwegian Nynorsk language	36
+Lombard language	lombard|lombart|lumbaart|lumbart|lmo	9,35
+Tswana language	Tswana|Bechuana|Sechuana|Setswana	17,44
+Visual Basic	Classic Visual Basic
+Nogai language	nog|Nogay|Nogay language|Nogai	5
+Gaulish	Gallic
+Chukchi language	Chukot|ckt|Ləɣ'orawetl'at|Chukchi	5
+Chagatai language	chg|Chaghatay|Chaghatay language|Old Uzbek|Old Uzbek language|Chagatai
+Mazanderani language	Tabari|Tabari language|mzn|Mazanderani	20
+Kiribati language	Kiribati|gil|Gilbertese language|I-Kiribati|Kiribatese|Taetae ni Kiribati|Gilbertese
+Awadhi language	awa|Awadhi	1,45
+Ingrian language	Izhorian|Ingrian	5
+Haskell	Haskell programming language
+Anatolian languages	Anatolian
+Buginese language	Bugis|Buginese|Bugis language|Bugisnese language|bug	18
+Hiri Motu	Hiri|Pidgin Motu|Police Motu
+Samoan language	Samoan	19
+Ligurian language	Lìgure|lij|Ligurian	6,9
+Kanuri language	Kanuri
+Nenets languages	Yurak|yrk|Yurak languages|Nenets	5
+Old Prussian language	Prussian|Prūsiskai|Prussian language|prg|Old Prussian	5,16
+Vulgar Latin
+Middle English	enm|Middle English (1100–1500)	4
+Sango language	sag|Sangho|Sango
+Pennsylvania Dutch language	Pennsylvania Dutch|Amish High German|Pennsylvania German|Amish language|Pennsylvania German language|Pennsylvanian language|Pennsylvanisch|Pennsylvanisch Deitsch|pdc	2
+Gagauz language	gag|Gagauz dili|Gagauzian language|Gagauz
+Aleut language	ale|Aleut	2
+Southern Min	Min Nan|Minnan|Bân-lâm-gú|Banlam|Banlam language|Banlamgu|Banlamue|Min Nan Chinese|nan	7,12,18,21,25,43
+Banjarese language	Banjarese|Banjar language|bjn|Banjar	18
+Herero language	Otjiherero|Herero
+Go	Go programming language|golang|Google Go
+Quenya	qya
+Dalmatian language	Dalmatian|dlm
+Votic language	Vote|Vod|Vod language|Vodian|Vodian language|vot|Vot language|Vote language|Votian	5
+Sotho language	Sotho|Southern Sotho|Sesotho	17
+Mingrelian language	Mingrelian|Margali|Margaluri|Megrel|Megrelian|Megrelian language|Megruli|xmf	26
+Magahi language	Bihari Magahi|Magahi Bihari|Magahi	1
+Prolog	Programming in Logic
+Bokmål	nob|Norwegian Bokmål|bokmaal|nb-no	36
+Newar language	Nepal Bhasa|Nepal Bhasa language|Newāh Bhāy|Newah Bhaye|Newari|Newari language|Pahri language|new|Newar	1,45
+Tuvan language	Tuvan|tyv|Tuvin|Tuvinian|Tuvinian language|Tyvan	5,12
+Tetun language	Belu|Teto|Belo|tet|Tetun|Fehan|Tettum|Tetum language|Tetun Belu	18,19
+Palauan language	pau|Palauan	2
+Southern Ndebele language	South Ndebele|Transvaal Ndebele|Southern Ndebele	17
+Northern Sotho	Sepulana|Northern Sotho language|nso|pedi|sepedi|Transvaal-Sotho	17
+Ido	Ido language
+Piedmontese language	Piemontese|pms|Piedmontese	9
+Cree language	Kree|Cree–Montagnais–Naskapi|Eenou Ayimūn|Eeyou Ayimūn|Iyiniu-Ayamiwin|Iyiyiu-Ayamiwin|cre|Cree|ᐃᔨᔨᐤ ᐊᔨᒧᐎᓐ'	3
+Kikuyu language	Gikuyu|Kikuyu|Gĩgĩkũyũ|Gikuyu language|kik	32
+Saterland Frisian language	Sater Frisian|Saterfriesisch|Saterlandic|stq|Saterland Frisian	8
+British English	BrE|Commonwealth English|English (United Kingdom)|Oxford English|UK English|United Kingdom English|en_GB|en-uk
+Scratch	scratch.mit.edu
+American Sign Language	ASL|Ameslan|ASLic|Visual American Sign Language	2,3
+Laz language	Laze|Chanuri|lzz|Laz	15,26
+Yue Chinese	Cantonese|Yue|yueh|zh-yue	7,12,43
+Standard Chinese	简体中文|繁體中文|Mandarin|Chinese|Guanhua|MSM|Huayu|Standard Mandarin|Guoyu	7,12,18,21,25,43
+Rust	Rust language|Rust programming language|Rustlang
+North Frisian language	Nordfriisk|Friisk|Northern Frisian|frr|North Frisian	8
+Norn language	nrn|Norn	4
+HTML5	HTML 5
+Luganda	Ganda|Oluganda|lug
+Zhuang languages	Chuang|Zhuang	12
+Polabian language	Drevanian|Drevanian language|Drevanian-Polabian|Drevanian-Polabian language|Lüneberg Wendish|Lüneberg Wendish language|pox|Polabian	8,16
+Fijian language	Na Vosa Vakaviti|fij|Fijian
+Lhasa Tibetan	bod|Tibetan language|Standard Tibetan|Tibetan	1,12,45
+Gan Chinese	gan|Gon|Gon ua|Kan	12
+Elamite language	Hatamtite|elx|Elamite
+Kotlin
+Burushaski	Brushaski|Burúśaski|Burushaski language|Burusho|ISO bsk|bsk	1,14
+Old French	fro|Old French language
+Svan language	Svane|Svanuri|Svanuri + Lashkhuri|sva|Svan	26
+Swazi language	Swazi|Swati|siSwati|ssw	17
+Fiji Hindi	hif
+Extremaduran language	Extremeño|ext|Estremeñu|Extremaduran	13
+Komi-Permyak language	Permyak|Permyak language|koi|Komi-Permyak	5
+Rajasthani languages	Rajasthani|Rajasthani language	1,14
+Samogitian language	bat-smg|Samogitian dialect|sgs|Samogitian
+Niuean language	Niuean|niu
+Mapudungun	Araucanian|arn|Chedungun|Chilidugu|Chilidungu|Chilidungún|General language of Chile|General language of the Kingdom of Chile|Mapuche language	34
+Limburgish	Limburgan|Limburgian|Limburgish language|lim|Limburgan language|Limburgian language|Limburgic|Limburgic language	8,29
+Ewe language	Eʋe|Eʋegbe|Èwegbe|Ewe
+Udmurt language	Udmurt|Votyak|udm	5
+Buryat language	Buriat|bua|Buriat language|Bargu-Buryat|Buryat-Mongolian|Buryat	5,12
+Kabyle language	Kabylian|Taqbaylit|kab|Kabyle
+Madurese language	Madura|Madura language|Madurese	7,18,21
+Tuvaluan language	Tuvalu|tvl|Tuvaluan
+Rutul language	Rutulian|rut|Rutul	5,30
+Classical Chinese	Wenyan|Literary Chinese|lzh|Wen yan wen|zh-classical
+Unified Modeling Language	UML|UML diagram
+Karakalpak language	Qaraqalpaq|kaa|Karakalpak	5,15,24,27,28
+Northern Sámi	Davvisaami|Davvisamegiella|Davvisami|North Sami|Northern Saami	31,36
+Afar language	Adal|’Afar Af|Afaraf|Qafar|Afar	40
+Altai languages	Altay|Gorno-Altai|Gorno-Altay|Oirot|Altai	5
+Southern Sámi	åarjelsaemien gïele|åarjelsaemiengïele|South Sámi|Southern Saami|Southern Sami language|sma	31,36
+Old East Slavic	OES|Common Eastern Slavic|Common Russian|Old East Slavic language|Old Russian|Old Russian language|orv
+Rapa Nui language	Rapanui|Rapanui language|Vananga rapa nui|rap|Pascuan|Pascuense|Rapa Nui
+Church Slavonic	Old Slavonic|Church Slavic|Church Slavic language|Old Church Slavonic|Old Slavic|chu	5,10,11,16,22,42
+Prakrit
+Evenki language	Tungus|Solon|Solon language|Tungus language|evn|Evenki	5,12
+Gilaki language	Gilaki|glk	20
+Okinawan language	ryu|Central Okinawan|Uchinaaguchi|Uchināguchi|ʔucināguci|Okinawan
+Inari Sámi language	Inari Saami|smn|Inari Sami
+Old Persian	peo|Ariya|Old Persian language	20
+Sranan Tongo	Surinamese|Sranan|srn|Sranantongo|Surinaams|Surinamese Creole|Surinamese tongue|Taki Taki
+Kapampangan language	Pampangan|amánung sísuan|Pampangan language|Pampango|pam|Kapampangan	25
+Min Chinese	Min|Miin
+Valencian language	Valencian dialect|Valencian	13
+Talysh language	tly|Talysh	20,30
+JSON	JavaScript/Handling JSON|JavaScript Object Notation
+Fon language	fon
+Tongan language	Tonga (Tonga Islands)|Tonga dialect|Tongan	3,19
+Iñupiaq language	Alaskan Inuit|Inupiaq|Inupiat|Inupiat language|Iñupiatun|ipk	2,3
+Bishnupriya Manipuri	Bishnupriya|bpy|Bishnupriya Manipuri language	1
+Chhattisgarhi language	Chhattisgarhi	1
+Sogdian language	Sogdian	12
+Swift	Apple Swift|Swift (Apple programming language)|Swift language|Swift programming language|Swift.org|Swiftlang
+Marwari language	Merwari|Rajasthani|Jaiselmer|Marawar|Mārwāṛī	1,14,45
+ALGOL	ALGO rithmic L anguage
+Meänkieli	fit|Tornedalen Finnish	31
+Middle Persian	Pahlavi|Pehlevi|Middle Persian language|Pārsīg|Pārsīk	20
+Comorian languages	Comorian language|Comorian
+Central Kurdish	Kurdish (Sorani)|Soranî|Sorani dialect|Sorani Kurdish|ckb	20,37
+Tarifit	Rifian Berber|Rifian language|Tarifect|Tarifiyt|Tharifith|Tmaziɣt|Rif|Riffian|Rif Berber
+Balinese language	Bali|Balinese	18
+Komi language	Komi-Zyryan language|Komi	5
+Haryanvi language	Haryani|Bangaru|Bangru|Haryanavi|Rangri|Haryanvi	1,14
+Ugaritic	uga|Ugaritic language
+ActionScript	AS3
+Alsatian dialect	Alemannic Alsatian|Alsatian Alemannic German|gsw-fr|Alsatian
+Mon language	Mon|Peguan language|mnw
+Dungan language	Dungan	28
+Scheme	Scheme (programming language)
+Naʼvi language	Navi|Na'vi language|Naʼvi|Lìʼfya leNaʼvi
+Chewa language	Nyanja|Chinyanja|Chichewa|Chewa
+Shilha language	Chleuh|Tachelhit|Shilha|Schleuh|Tachelhit language|Tashelhit language|shi|Tashelhit
+Jamaican Patois	Jamaican|Patois|Jamaican Creole|Jamaican Creole English|Jamaican Patwa|Jumiekan Patwa|Patwah|jam
+Hiligaynon language	hil|Ilongo|Hiligayan|Ilonggo|Hiligaynon	25
+Saraiki language	Siraiki|Seraiki|skr|Saraiki	1,14,38
+TeX
+Mooré	mos|Moshi|Moré|Moore language|Mossi language|Mossi
+Oscan language	Oscan
+Nganasan language	Aram|Tavgi|nio|Nganasan	5
+Kven language	fkv|Kven Finnish|Kven	36
+Luwian language	Luvian|Luwian
+Tabasaran language	Tabassaran|Tabasaran	5
+Proto-Germanic language	Common Germanic|gem-pro|PGmc|Ur-Germanic|Proto-Germanic
+Mari language	Cheremis|Cheremis language|chm|Mari	5
+Nauruan language	Nauru|Naouru language|Nauruan
+Kurmanji	Kurdish (Kurmanji)|Kurmancî|Kurmanji Kurdish|Northern Kurdish|kmr	15,20,30,33,37
+Latgalian language	Latgalīšu|ltg|Latgalian	5
+Ripuarian language	Ripuarian dialects|Ripuarian Franconian|Ripuarisch Platt|Ripuarian	8,29
+Tokelauan language	Tokelau|tkl|Tokelauan
+Lule Sámi	smj|Lule Saami|Lule Sami language	31,36
+Tat language	Tati|Muslim Tat|Caucasian Persian|Caucasian Tat|Crimean Tat|Tati Persian|Zuhun Tati|ttt|Tat	5,20,23,30
+Lydnevi
+Luri language	Lori language|Luri	20
+AWK
+Linear A	Lina|Linear A Script
+GNU Octave	OCTAVE
+Chavacano	Zamboangueño|cbk|Chabacano|Chabacano language|Chavacano language|Zamboangueño language	25
+Tuareg languages	Tamashek|Tuareg
+Upper Sorbian language	Upper Sorbian|Hornjoserbsce|Hornjoserbšćina|Wendish|hsb	8
+Erzya language	Erzya-Mordvin|Erzyan language|myv|Erzyan|Erzya	5
+Ket language	Yenisei Ostyak language|Yenisey-Ostyak|Ket	5
+Kildin Sámi	Kildin Saami|Kildin Sami language|sjd	5
+Angika	Angika language|anp	1,45
+Pangasinan language	pag|Pangasinese|Pangasinan	25
+Ubykh language	uby|Ubykh	15
+Provençal dialect	Provençal language|Provençal Occitan|Provence Occitan|Provençal	6
+Biblical Hebrew	Ancient Hebrew|Judaean|Judahite|Classical Hebrew|Ivrit Miqra'it|language of Canaan|Leshon ha-Miqra|hbo
+Smalltalk
+Selkup languages	Ostyak Samoyed|Selkup language|Selkup	5
+Basic English	Simple English
+Vedic Sanskrit	pre-Classical Sanskrit|sa-vaidika|Vedic language|vsn|Vedic
+Ojibwe language	Odawa|Ojibway|Chippewa|Ojibwa|Otchipwe|Anishinaabemowin|Ojibwa language|Ojibway language|Ojibwemowin	2,3
+Choctaw language	Choctaw|cho	2
+Khoekhoe language	Khoekhoe|Hottentot|Nama|Damara|Khoekhoegowab language|Nama language	17
+Objective-C	Obj-C programming language|Objc|Objective C programming language|Obj-C
+Koryak language	Nymylan|Koryak	5
+Scala	Scala programming language
+Logo
+Nivkh languages	Gilyak|Amuric|Nivkh	5
+French Sign Language	LSF|FSL	6
+Old High German	OHG|goh|Old High German language
+Gondi language	Gōndi|Koytor	1
+Brainfuck	Brainf***|brainf**k|Brainf*ck|brainfsck|branflakes
+Parthian language	Parthian
+Dolgan language	Dolgan|dlg	5
+Moksha language	Moksha-Mordvin|mdf|Mokshan|Mokshan language|Moksha	5
+Lezgian language	Lek|Lezgin|Lezgi|Lezgian	5,30
+Enets language	Enets|Yenisey|Yenisei|Enets languages|Yenisey languages|Yenisei languages	5
+Yucatec Maya language	Yukatek Maya|yua|Yucatec Mayan|Maaya|Maya language|Yucatec|Yucateco|Yucatec Maya
+Mandinka language	Mandingo|Mandingo language|Mandinka
+Karaim language	kdr|Lashon Kedar|Karaim	16
+Mizo language	lus|Lushai|Mizo	1
+Even language	Ewen|Orich|Lamut|Ilqan|Even|eve	5
+Gallo language	Galo|Gallo	6
+Moroccan Arabic	Darija|Moroccan Arabic language|Moroccan Vernacular Arabic|ary|Moroccan Darija
+Pontic Greek	pnt|Pontiaka|Pontian Greek|Pontic	2,3,5,15,26,28,30,41
+Qashqai language	Ghashghai|Ghashghayi|Qashqa'i|Qashqayi	20
+Solresol	Langue Musicale Universelle
+APL	A Programming Language|APL (language)|APL programming language|APL programming language family|APL\360|Array Processing Language|X3J10
+Illyrian language	Illyrian|Illyrian languages
+Early Middle Japanese	Chūko-Nihongo|Late Old Japanese
+Swiss German	gsw	35
+Newspeak
+Dyula language	Dioula|Dyula|Dioula language|Dioula, Dyula|dyu|Jula language
+Wakhi language	Wakhi|wbl	12,14,24
+Ruthenian language	Early Middle Ukrainian|Early Ruthenian|High Ruthenian|Late Middle Ukrainian|Late Ruthenian|Lithuanian-Russian|Lithuanian-Slavonic|Middle Ukrainian|Old Belarusian
+Australian English	au-en|AuE|AuEng|AusE|AusEng|en_AU|enau|Strine	19
+D	D language|D programming language|Dlang
+Aranese	Aranese dialect|Aranese language	13
+Modern Standard Arabic	arb|MSA|MWA|Standard Arabic|Modern Arabic|Modern Literary Arabic|Modern Written Arabic	7,23,33,37,38,40
+Bemba language	IchiBemba|Chibemba|Bemba (Zambia)|Cibemba|Bemba
+Lower Sorbian language	Dolnoserbšćina|Dolnoserbski|dsb|Lower Sorbian	8
+Skolt Sámi	Skolt Saami|Skolt Sami language|sms	5,36
+Braj Bhasha	Braj|Braj Bhakha|Brij Bhasha	1
+Khasi language	kha|Khāsi|Khasi bhasa|Khasi bhasha|Khasi dialect|Khasi tongue|खासी|খাসি	1
+Salar language	Salar	12
+Eastern Min	Min Dong|Mindong|Ming-deng|cdo|Min Dong Chinese|Ming-deng language	7,12,43
+Aghul language	Agul|Aghulic|Aghulic languages|Agul language|agx|Aghul	5
+Cumbric	Cumbric language|xcb
+Tcl	Tool Command Language
+Sindarin	sjn
+Wymysorys	Vilamovian|wym|Vilamovian language|Wilamowicean|Wilamowicean language|Wymysorys language	16
+Cheyenne language	chy|Cheyenne	2
+Western Armenian	Arevmdahayeren|Arewmtahayerên|Western Armenian language|hyw	15,33
+Seychellois Creole	Kreol|Seselwa|Seselwa Creole French|Seychelles Creole|crs
+Tigre language	Tigre	40
+Tshiluba language	Luva|Luba-Lulua|Western Luba|Bena-Luba|Ciluba|Luba-Kasai language|Shiluba|Tshiluba|Luba-Kasai
+Nanai language	gld|Gold language|Hezhen language|Nanai	5,12
+Ingush language	inh|Ingush	5
+Kirundi	Rundi|Ikirundi|Ki-Rundi
+Garo language	A·chikku|Garo	1
+Bactrian language	Bactrian	12,27
+Pictish language	xpi|Pictish
+Balti language	Balti	1,14
+Shan language	shn|Tai Yai|Shan
+TypeScript
+Old Turkic	Old Turkish|Old Turkic language|otk	15,27
+Thracian language	Thracian
+Indus script	Indus|Harappan script|Inds
+Proto-Slavic language	Common Slavic|Common Slavonic|Proto-Slavonic|Proto-Slavic
+Asturleonese language	Astur-Leonese|Astur-Leonese language|Asturian-Leonese-Cantabrian|Asturo-Leonese|Asturleonese	13
+Kotava	avk|Kotava language
+Twi	Twi language
+Old Irish	Early Irish|goídelc|Old Gaelic|Old Gaelic language|Old Irish language|sga
+Wolfram Mathematica	mma|Mathematica
+Northern Ndebele language	Ndebele|Matabele|isiNdebele|isiNdebele saseNyakatho|nde|North Ndebele|Sindebele|Zimbabwean Ndebele|Northern Ndebele	44
+Phrygian language	xpg|Phrygian
+XSLT	Extensible Stylesheet Language Transformations|XSL Transformations
+Istro-Romanian language	Istro Romanian|Rumârește|Vlășește|ruo	42
+Leonese language	Leonese
+Lingua Franca Nova	LFN|elefen
+Tumbuka language	tum|Chitumbuka|Tumbuka	44
+Hurrian language	Hurrian
+Ladakhi language	Ladakhi	1,12
+Soninke language	Maraka|Azer|Serakhulle|Soninke
+Shughni language	Shughni-Bajuvi language|Shughni	24
+West Flemish	vls|West Flemish Language|West-Vlaams|West-Vlams|West-Vloams|Western Flemish	6,29
+Khowar	Patu|Arnia|Chitrali language|Qashqari language	14
+New Zealand Sign Language	NZSL|New Zealandian Sign Language|nzs
+Andalusi Romance	Mozarabic|Mozarabic language
+Punic language	Carthaginian|Carthaginian language|Phoenicio-Punic|Phoenicio-Punic language|xpu|Punic
+Shor language	cjs|Kuznets Tatar|Shor	5
+Canadian English	English (Canada)|en_CA	3
+Yaghnobi language	yai|sughdi zivok|Yagnobi|yaqhnobi zivok|Yaghnobi
+Lakota language	Teton|lkt|Teton Sioux|Lakhota|Lakota	2,3
+Taiwanese Hokkien	Taiwanese|Taigi|Taigu|Formosan Chinese|Tai-oan-oe|Tai-uan-ue|Taigir|Taioanese|Taioanoe
+Tsakhur language	Caxur|Tsakhur	5,30
+Pite Sámi	Pite Saami|Pite Sami language|sje	31,36
+Vandalic language	Vandalic
+Jèrriais	Jersey French|jer|nrf-je
+Wiki markup	wikicode|wiki syntax|wiki language|wikitext
+Algerian Arabic	arq|Magherbi Arabic
+Ter Sámi	sjt|Ter Saami|Ter Sami language	5
+British Sign Language	BSL	4
+Hassaniya Arabic	Maure|Hassani|Hassaniya|Hassaniyya|Hassaniyya Arabic|Klam El Bithan|mey
+PostScript
+Zeelandic	zea|Zeelandic language
+Suret language	Assyrian|Chaldean|Assyrian language|aii|Eastern Syriac|Neo-Syriac|Assyrian Neo-Aramaic|Suret	15,20,26,33,37
+Tausug language	tsg|Tausug|bahasa Sūg|Joloano language|Sūg language|Suluan labguage|Suluk language	7,18,25
+Akkala Sámi	sia|Akkala Saami|Akkala Sami language	5
+Tlingit language	Lingít|tli|Tlingit	2,3
+Sarikoli language	Sarikoli	12,14
+Tofa language	Karagas|Karagas language|Tofalar language|Tofalar|kim|Tofa	5
+Cook Islands Māori	Rarotongan|rar|Maori Kuki Airani|Te reo Ipukarea
+Bhili language	Bhil dialect|Bhilla|Bhilodi|Bhili	1
+Istriot	Bumbaro|Eîstriota|Eîstrioto|Faʃanìʃ|Galiʃaneʃ|Istriot language|Ruvignìʃ|Siʃanìʃ|Valìʃe	42
+PowerShell	Microsoft Shell|Monad Shell|MSH|Power Shell|PowerShell Core|PWSH|Windows PowerShell
+Standard Generalized Markup Language	ISO 8879|SGML
+Markdown	M↓
+Prekmurje Slovene	Prekmurian|Wendish|Eastern Slovene|Prekmurje dialect	2,3,39
+Old Saxon	Old Low German
+Judeo-Arabic	Judeo-Arabic dialects|Judeo-Arabic languages|Judaeo-Arabic
+Dinka language	din|Dinka
+VBScript	VBS|Microsoft Visual Basic Scripting Edition|VBScript Programming|Visual Basic Script
+VHDL	VHSIC Hardware Description Language
+Hill Mari language	Western Mari|mrj|Hill Mari	5
+Urum language	Urum|Greek Tatar	11,26,41
+Palatine German dialects	Palatine Dutch|Pakatinate German dialect group|Palatinate German dialect|Palatinate German language|Palatine German|Palatine German language|Pälzisch|Pälzisch language|Pfaelzisch	6,8
+Chulym language	Chulim|clw|Chulim language|Chulym-Turkic|Chulym	5
+Võro language	Voro|fiu-vro|Võro dialect
+Veps language	vep|Vepsian|Vepsian language|Veps	5
+Interlingue	Occidental|Interlingue (Occidental)|Interlingue language
+Megleno-Romanian language	Meglenitic|Megleno Romanian|Meglenorumunština|Meglinitic|Moglenitic|roa-ruq|ruq	10,15,41
+Central Atlas Tamazight	Tamazight|Atlasic|tzm
+Umbrian language	Umbrian	9
+Dart	ECMA-408|Google Dart
+Limbu language	Limbu	1,45
+Clojure
+Udi language	Udi|udin muz	5,26,30
+OCaml
+Erlang
+Galatian language	xga|Galatian
+Lydian language	Lydian
+Surzhyk	Surzhyk dialect|Suržyk|Suržyk dialect	5,11
+Mycenaean Greek	gmy
+Malaysian Malay	ms-my|Standard Malay/Bahasa Melayu Baku|Malaysian language/Bahasa Malaysia|Standard Malay	7
+Krymchak language	Chagatai|Dzhagatay|Judeo-Crimean Tatar|Krimchak|jct|Krymchak	5,11
+Pirahã language	myp|Pirahã
+Champenois language	Champenois dialect|Champenois	6,29
+Kokborok	Kokborok language	1
+Äynu language	Paris|Ainu|Aini|Abdal|Abdal language|Aini language|Ainu (China)|Ejnu|Ejnu language	12
+Gulf Arabic		20,37,38
+Ume Sámi	Ume Saami|sju|Ume Sami language	31,36
+Nicaraguan Sign Language	ISN|Idioma de Señas de Nicaragua|ncs
+Shina language	Shina	1,14
+Sasak language	Lombok language|Sasak	18
+Italian Sign Language	ISL|LIS|ise	9
+Laki language	Lekî|lki|Laki	20,37
+Rohingya language	Rohingyalish|Rohingya
+Edo language	Bini|Bini language|Edo
+Forth
+Eblaite language	Eblan|Paleo Syrian|Eblaite
+Gheg Albanian	Geg|Gegnisht|aln|Gheg	22
+Crimean Gothic
+Visual Basic for Applications	VBA
+Urartian language	Urartean|Urartian Hieroglyphic|Urartian
+Eyak language	eya|Eyak	2
+Kʼicheʼ language	K’iche’|Quiché|K’iche’ language|quc|Kʼicheʼ
+Dargwa language	dar|Dargin|Khjurkili|Dargwa	5
+Pitkern	Pitcairnese|Norfuk / Pitkern|pih|Pitcairn-Norfolk|Pitkern language|Pitkern-Norfuk
+Umbundu	South Mbundu language|Umbundu language
+Mesopotamian Arabic	acm|Iraqi Arabic	20,33,37
+Hattic language	Hattic|Hattian|Proto-Hittite|xht
+Old Javanese	Kawi language|Kevinese language|Old Javanese language|Kawi	18
+Hindko	Hindko language|Hindko languages	1,14,24
+Low Saxon		8
+Livvi-Karelian language	Olonets|olo|Livvi|Livvi Karelian|Livvi language|Livvikovian|Livvikovian language|Olonecian|Olonecian language	5
+Sherpa language	xsr|Sherpa	1,12,45
+Slovio
+Khazar language	Khazaric|Khazaris|zkz|Khazar
+Bikol languages	Bicol|Bicol languages|Bicolano|Bikolano|Bikol	25
+Ho language	Ho Munda|Ho jagar|Ho jagara|Kol language|Kolha language|Larka Kol	1
+Eiffel	Eiffel (programming language)|Eiffellang|Eiffel lang
+Lycian language	Lycian A|Lycian
+Swabian German	Swabian	8
+Ndonga	Ndonga dialect|Ndonga Oshiwambo
+Kwanyama	Cuanhama|Kwanyama dialect|Kwanyama Oshiwambo|Oshikwanyama
+Nuosu language	Liangshan Yi|Northern Yi|Sichuan Yi|Nosu|Nuosu	12
+Nostratic languages	Nostratic
+Proto-Celtic language	Common Celtic|Proto-Celtic
+Central Bikol	Bikol Central|Central Bicol language|Central Bikol language|bcl	25
+Norfuk language	Norfuk|Norfolk|Norf'k|Norfolk English|Norfolk Island Creole|Norfolkese	19
+Tunisian Arabic	Tunisian|Tunisian Darija|aeb
+Apache Groovy	Groovy
+Ithkuil	Elartkha|Ilaksh|Malëuţřait
+Middle High German	MHG|gmh
+Southern Altai language	Altai|Altai language|Oyrot language|Oyrot|Oirat|alt|Southern Altai	5
+Achomi language	Lari|Kilari|Khodmoni|Larestani|Achomi	20,38
+Common Lisp
+B	B (programming language)
+SPARQL	Simple Protocol RDF Query Language|SPARQL Protocol and RDF Query Language|SPARQL Query Language
+Silbo Gomero	Canary Whistle|el silbo	13
+Sed	stream editor
+Entity–relationship model	ERD|ERM|EAR model|EAR modeling|entity-attribute-relationship model|entity-attribute-relationship modeling|entity-relationship modeling|ER diagram|ER model
+Classical Arabic	literary Arabic
+Karachay-Balkar	Karachay-Balkar language|krc	5
+Xiang Chinese	Xiang|Hsiang|Hunanese|Sionglish|Xiang language	12
+Garhwali language	Garhwali	1
+Kumaoni language	Kumauni|Kumaoni	1
+Sikkimese Bhutia language	Sikkimese|Bhutia|Denjongka|Denzongke|Denzongpeke|Dranjoke|Drendzongke|Drenjongke|Sikkimese language	1
+Betawi language	Batavian Javan Creole|Batavian language|Betawi Javan Creole|bew|Jakartan Javan Creole|Betawi	18
+Kamas language	Kamassian|Kamas-Koibal|Kamassic|Kamas	5
+Lepontic language	xlp|Lepontic
+Dothraki language	Dothraki
+Cape Verdean Creole	Kabuverdianu|kea|Kriolu|Cape Verde Portuguese|Cape Verdean Portuguese
+Celtiberian language	Northeastern Hispano-Celtic|Northeastern Hispano-Celtic language|xce|Celtiberian
+Frankish language	Old Franconian|Old Franconian language|Old Frankish|Old Frankish language|Old High Franconian|Old High Franconian language|Frankish
+Fala language	Xalimego|Xalimego language|fax|Fala	13
+Mundari language	Munda|Kera|Naguri|unr|Hasada|Mundari-Kili|Tamaria|Mundari	1
+Simula
+Julia	Julia programming language|JuliaLang|The Julia Language
+Gambas
+Ludic language	Ludian|Ludian language|Ludic	5
+PL/I
+ABAP	ABAP/4|Advanced Business Application Programming|Allgemeiner Berichts Aufbereitungs Prozessor
+Moghol language	Mogol|Mogul|Mongul|Mogholi|Mongolen|mhj|Moghol	20,24
+Chittagonian language	ctg|Chittagonian
+Itelmen language	Kamchadal|Itelmen	5
+Minangkabau language	Bahaso Minang|Baso Minang|Baso Minangkabau|min|Minangkabau	7,18,21
+Katharevousa
+Cham language	Cham
+Iban language	Iban Coastal Dayak|Sea Dayak|Sea Dyak|iba|Iban	7,18,43
+Amis language	ami|Amis
+Makassarese language	Makasar|Makassarese|Makasar language|Makassar language|Standard Makassar|Makassar	18
+Domari language	Domari	15
+Kimbundu	North Mbundu language|Mbundu language
+Lepcha language	Lepcha|Róng|Lepcha Róng|Róngring	1,45
+Nihali language	Nahali|nll|Nihali	1
+Anglo-Norman language	Anglo-Norman French|xno|Anglo-Norman
+Zuni language	Shiwi'ma|Zuñi|zun	2
+Muscogee language	mus|Creek|Creek (language)|Muscogee	2
+Loglan
+Venetic language	xve|Venetic
+F Sharp	F♯|FSharp
+Maple
+Kurukh language	Oraon|Urang|Kurukh|Kurukh bhasha|Kurukhi|Kurux|Oraon language|Oraoni|Uranw	1
+Tosk Albanian	Toskërishtja|als|Tosk	41
+Austrian German	Austria/Language|AustriaLanguage|Austrian accent|Austrian Dialect|Austrian German language|Austrian language|Austrian Standard German|österreichisches Deutsch|de_AT	39
+Siberian Tatar language	Siberian Tatar	5,15
+Beja language	Bedawi|Bedja|Badāwīyä|Bedauye|Bedawiye|Bedawiyet|Bedwi|Bedya|bej	40
+Banyumasan dialect	Banyumas|Ngapak|Banyumas Javanese|jv-x-bms|map-bms|Banyumasan	18
+Hazaragi dialects	Hazaragi dialect|Hazargi|Hazaragi	14,24
+Khalaj language	Arghu|Turkic Khalaj|klj|Khalaj	20
+Yonaguni language	Yonaguni
+Archi language	Peripheral Lezgic|Peripheral Lezgic language|Archi	5
+Khorasani Turkic	Khorasani Turkish	20
+Latino sine flexione	Interlingua|LsF|Peano’s Interlingua
+Gorani language	Gurani|Hawrami|Gorani Kurdish|Gurani language|Gorani	20,37
+Dagbani language	Dagbani|dagb|dag|Dagbanli language|Dagbanli
+Tsez language	Tsez|Dido	5,26
+Maasai language	Maa|Masai|Maa language|Maasai, Masai|mas|Maasai	32
+Tsakonian Greek	Tsakonian language|Tsakonian	41
+Lorrain language	mis-x-Q671198|Lorrain	6
+Atayal language	Tayal|tay|Atayal
+Plautdietsch	pdt|Mennonite Low German|Plautdietsch language	3
+Nias language	nia|Nias	18
+Middle French	frm|Middle French language
+XPath	XML Path Language
+Bats language	Batsi|Batsaw|Batsb|Batsbi|Tsova-Tush|Bats	26
+Fang language	Fang (Equatorial Guinea)|Fang
+Arbëresh language	Arbëreshë Albanian|Arbërisht|aae|Italo-Albanian|Arbëresh	9
+Turbo Pascal
+Taa language	!Xoo|!Xoon|Tsasi|Taa|Xóõ language
+Carolinian language	Saipan|cal|Saipan Carolinian|Saipan Carolinian language|Saipan lauguage|Southern Carolinian|Carolinian	2
+Bai language	Baic|Bai languages|Baic language|Baic languages|Bai	12
+Kalasha language	Kalasha|Kalash|Kalash language	14
+Cia-Cia language	Cia-Cia	18
+Pecheneg language	Pecheneg
+Cuman language	Cuman
+Blackfoot language	Siksika|Siksikáíitsi'powahsini|Blackfoot	2,3
+Faliscan language	xfa|Faliscan
+Amorite language	Amorite
+Gã language	gaa
+Haida language	Xaad kil|X̱aadas Kíl|Xaat Kil|X̱aayda Kil|hai|Haida	2,3
+Burgundian language	Burgundian	6
+Tarantino dialect	it-x-tara|roa-tara|Taranto dialect|Cataldian|Cataldian dialect|Tarantino	9
+Bundeli language	Bundeli	1
+Jin Chinese	Jinyu|Jin language|Jinnish|Jinyu Chinese|Jinyu language|Jin	12
+Meadow Mari language	Eastern Mari|mhr|Meadow-Eastern Mari|Meadow Mari	5
+Khinalug language	Khinalug|Khinalig|Khinalugh|Xinalug|Xinalugh	30
+BCPL	Basic Combined Programming Language
+PL/SQL	Procedural Language/Structured Query Language
+Sentinelese language	Sentinel|Sentinelese	1
+Mauritian Creole	Mauritian|mfe|kreol morisien|kreol morisyen|morisien|morisyen
+Dholuo	Luo|Luo (Kenya and Tanzania)	32
+Mandaic language	Mandāyì|Raṭnā|Mandaic	20,37
+Soqotri language	socotri|Socotri langugage|Soqotri
+Mehri language	Mehri|Mahri languages
+Kusunda language	Kusanda|Mihaq|Mihaq language|kgg|Kusunda	45
+Scilab
+Standard German	High German|SHG|Written German|Standard High German
+Seto dialect	Seto	5
+Mohawk language	Kanien’kéha|Kanyen'kéha|Mohawk	2,3
+Alyutor language	Alyutor|Alutor|Alutor language	5
+Yola dialect	Forth and Bargy dialect|Forth and Bargy language|Yola language|Yola
+Median language	Median|Old Kurdish language
+Shawiya language	Shawiya|shy|Tachawit
+Doteli	Doteli language|dty	45
+Object Pascal
+Rotokas language	Rotokas
+Black Speech
+Hokkien	nan-hbl|Quanzhang dialects
+Gorontalo language	gor|Gorongtalo|Guarantala|Gunongtello|Holontalo|Hulontalo|Bahasa Gorontalo|Bahasa Hulontalo|Gorontalo	18
+Hadza language	Hatsa|Hazane|hts|Hadza
+Khwarezmian language	Chorasmian|Chvarezmian|Khwarezmian	12,27
+Hunnic language	Hunnic
+Bulgar language	Bolgarian|Bolğar|Bulghar|Volga Bolgar|Old Chuvash language|Bulgar
+Make
+QBasic
+ABC	ABC programming language|JSON
+Western Yugur language	Saryg Yughur language|West Yugur|Western Yughur|Yellow Uyghur|Neo-Uygur|Yellow Uygur|ybe|Western Yugur	12
+Scythian languages	Scythian-Sarmatian|Scytho-Sarmatian languages|Scythian
+Modern Hebrew	Israeli (Modern) Hebrew|Israeli Hebrew|Modern (Israeli) Hebrew	23
+Karenic languages	Karen languages|Karenic
+Miꞌkmaq language	mic|Micmac|Mi'kmaq language|Migmao|Migmaw|Mikmaq|Mikmaw|Miꞌkmaq	2,3
+Central Alaskan Yupʼik	Central Alaskan Yup'ik language|Central Alaskan Yupik|Central Yup'ik language|Central Yupik|Yugtun|Yugtun dialect|esu	2
+Khandeshi language	Khandesi|Khandeshi	1
+Kemi Sámi	Kemi Saami|Kemi Sami language|sjk
+Alutiiq language	Pacific Gulf Yupik|Alutiiq	2
+Serer language	Serer-Sine|Serer
+Palaic language	Palaic
+Slovincian language	AZLW-SLV|Slovincian	16
+Rexx	Restructured Extended Executor
+MathML	Mathematical Markup Language
+Bunun language	bnn|Bunun
+Levantine Arabic	Eastern Arabic|Shami|apc|Greater Syrian|Levantine|šāmi|Syro-Lebanese|Syro-Lebanese Arabic|Syro-Palestinian	15,23,33
+Jeju language	Jejueo|Jeju|Jeju dialect|Jejuan language|Jejueo language|jje|Jejuan
+Silesian German language	Silesian|Lower Silesian|sli|Schlasian|Silesian German	8,16
+Shelta	Cant|Gamin|Tarri|Gammon|Seiltis|Sheldrü|Shelorü|Shelta language	4
+German Sign Language	GSL|gsg	8,29
+Lanna language	nod|Phayap|Kam Meuang|Kham Chiang|Lao Chiang|Northern Thai|Northern Thai language|Tai Yuan|Lanna
+Siwi language	Siwa|Siwi|Siwa language
+Paiwan language	pwn|Payuan|Paiwan
+Seediq language	Truku|Taroko|Kari Sediq|Kari Seediq|Kari Seejiq|trv|Seediq
+Warao language	Guarao|Guarauno|Warrau|Warabí|wba|Warao
+Wayuu language	Guajiro|guc|Wayuu
+Hmong language	Mong|Hmong	12
+Badaga language	bfq|Badaga	1
+Elixir
+XQuery
+ML
+Jingpo language	Kachin|Chingp'o|Jinghpaw|Jingpho|Jingpho language|Jingpo	1,12
+Processing	p5|Proce55ing
+Kolami	Northwestern Kolami|Kolami language|Kolava	1
+Uilta language	Orok language|Orok|Uilta	5
+Varieties of Arabic	Arabic dialects|Arabic language family|Arabic languages|Arabic varieties|dialects of Arabic
+Proto-Norse language	Proto-Scandinavian|Proto-Scandinavian language|Proto-Norse
+Ecclesiastical Latin	Church Latin|Liturgical Latin|Latinitate ecclesiae
+Chuukese language	Trukese|Trukese language|Chuukese
+VisiCalc
+Medieval Latin	Low Latin
+Krio language	kri|Sierra Leonean Creole|Krio
+Andalusi Arabic	Andalusian Arabic	13
+Interglossa
+Guernésiais	Dgernesiais|Guernsey French|Guernsey Norman|nrf-GG
+Scottish English	Scottish Standard English
+Oirat language	Western Mongolian|xal|Oyrat|Eleuth|Elut|Kalmyk-Oirat|Oirat-Kalmyk|Oirat	5,12
+Zenaga language	Amazigh Zenaga language|Zenaga
+Sassarese language	Sassarese Corsican|Sassarese Sardinian|Sassaresu|Tatarezu|Turritanu|sdc|Sassarese	9
+Bukharian language	Bukharic|Bukhori|Bukhori dialect|Bukharian	2,23,24,27
+Garifuna language	Garífuna
+Andi language	Andi	5
+Teochew Min	Chiuchow|Chaoshan|Swatow|Die-ziu-ue|Teochew
+XSL	Extensible Stylesheet Language
+WebAssembly	WASM|WebASM
+Apache Ant	Ant
+Curonian language	Curonian
+Carian language	Carian
+Ancient Macedonian language	Macedonian dialect|Macedonian Greek|Macedonian language|Greek Macedonian|xmk|Ancient Macedonian
+Classical Armenian	Grabar|Krapar|Liturgical Armenian|Old Armenian|xcl
+Spanglish		2
+Zermelo–Fraenkel set theory	set theory|Zermelo-Fraenkel axioms|Zermelo-Fraenkel set theory|ZF set theory|ZF theory
+AutoIt
+Guanche language	gnc|Guanche
+Merya language	Merya	5
+Lozi language	loz|Lozi	17,44
+Yaeyama language	Yaeyama
+Kodava language	Kodava	1
+Acholi dialect	Acoli|Acooli|Atscholi|ach|Gang|Shuli|Luo|Acholi
+Sudovian language	Sudovian	16
+Kumzari language	Kumzari dialect|Kumzari	20
+Mator language	Mator|Motor
+Ovambo language	Oshiwambo|Ovambo
+Rhaetic	Raetic language|Raetic
+Valyrian languages	Valyrian
+Atikamekw language	Atihkamekw|Atikamek|Atikamekw Nehiromowin|Attikamek|Attimewk|Tete de Boule|atj|Atikamekw	3
+Cimbrian language	Cimbrian	9
+Hopi language	Hopi	2
+Venedic language	Wenedyk|Venedic
+High Icelandic	Hafronska|Haislenska
+Gujari	Gojri language|Gujari language	1,14
+Rangpuri language	Deshi|Rajbanshi language|Deshi language|Kamtapuri language|rkt|Rangpuri	1
+Dacian language	Dacian
+Verilog	IEEE 1364|Verilog HDL
+Fur language	Fur
+Old Chinese	Archaic Chinese	12
+Messapic language	Iapygian|Iapygian language|Messapian language|Messapic|cms|Messapian
+Lombardic language	Lombardic|Langobardic|Langobard|Lombard
+Sandawe language	sad|Sandawe
+Standard Moroccan Amazigh	zgh|Standard Moroccan Tamazight
+Proto-Turkic language	Proto-Turkic
+Web Services Description Language	WSDL
+Assembler	assembly program
+WebGL	Web Graphics Library
+Novial	nov
+Afshar dialect	Afshari|Afshar language	15,20,24,33
+Poitevin–Saintongeais	Poitevin-Saintongeais|Poitevin-Saintongese	6
+Xibe language	Sibe|Sibo|Sibe language|Sibo language|sjo|Xibo language|Xibe	12
+Udege language	Udege|Udeghe language|Udekhe language|Udihe|Udihe language	5
+Maninka language	Malinke|Eastern Maninka|Manenkan|Maninka
+Chakma language	ccp|Chakma	1
+Cypriot Arabic	Cypriot Maronite Arabic
+Hinuq language	Hinuq|gin|Ginux|Ginux language|Hinukh|Hinukh language|Hinux|Hinux language|Ginukh	5
+Koro language	Koro|Koro (India)	1
+Chadian Arabic	Shua|Turku|WSA|Baggara Arabic|Suwa Arabic|West Sudanic Arabic|Western Sudanic Arabic|Shuwa
+Middle Low German	MLG|gml|Middle Saxon
+Láadan	Encodings (in Native Tongue)|laad1235|Langlish|ldn|xn--ladan-xqa
+Purépecha language	Purépecha|Tarascan|Tarasco|P'urhépecha|Phorhe|Phorhepecha|tsz
+Övdalian	Dalecarlian|Elfdalian|Övdalsk|Övdalską|ovd	31
+Nagpuri language	Sadri|Sadani|Sadari|Nagpuri	1,45
+Tai Lue language	Tai Lue|Xishuangbanna Dai|Dai Lue|Tai Lü language|Tai Lü	12
+Mende language	Mende
+Pu–Xian Min	Xinghua|Puxian|cpx|Beông-dā̤-uā|Henghua|Hing-hua̍ language|Hing-hua̍-gṳ̂|Hinghua|Hinghwa	12
+Khitan language	Kitan|Khitan	12
+Kaqchikel language	cak|Cakchiquel|Kaqchikel (Guatemala)|Kaqchikel (Mexico)|Kaqchikel
+Siculo-Arabic	Sicilian Arabic
+Louisiana French	frc	2
+FreeBASIC	fbc
+Portuñol	Portunhol
+Yapese language	yap|Yapese
+AppleScript
+Zapotec languages	Zapotec language|Zapotec
+Maguindanao language	Maguindanaoan|Maguindanaon|Maguindanao	25
+Pig Latin	en-x-piglatin|Igpay Atinlay
+Russenorsk		5,36
+Isan language	Isan|lo-TH|tts|Īsān dialects|Īsān Lao|Northeastern Thai|Thai Lao
+Dogon languages	Kado|Kaado|Dogon
+Lambadi	Lamani|Banjara|Banjari|Gormati|Gorboli|Gourmati|Lubhani	1
+Munji language	Munji	24
+Sidama language	Sidamo|sid|Wdd Manni Qoqqowu Mangisite Odoo|Sidama
+Ormuri	Baraki|Ormur|Bargista|Ormui|Ormuri dialect|Ormuri language|Urmuri|oru	14,20,24
+Auslan	Australian Sign Language|asf	19
+Japanese Sign Language	JSL|Nihon Shuwa
+Lebanese Arabic	Lebanese|Lebanese dialect|Lebanese language|lebnēne|lubnāniyy|ʿarabe lebnēne|ʿarabiyy lubnāniyy
+Brithenig
+Central Siberian Yupik language	Akuzipigestun|Bering Strait Yupik|Siberian Yupik language|Yoit language|Yuit language|Central Siberian Yupik	2,5
+Emilian language	Emigliàn|Emilian dialects|Emiliano|egl|Emilian	9
+Miskito language	Mískito
+Kerinci language	Incoung|Rencong|Incoung language|Incung|Incung language|Krinci|Krinci language|Rencong language|Rinci	7,18
+Northern Min	Min Pei|Maing-ba|Maing-ba language|Mâing-bă̤-ngṳ̌|Min Bei|Min Bei Chinese|Northern Min language	12
+Ulch language	Ulch|Olcha|Ulcha language	5
+Zig	Zig language|Zig programming language|Ziglang
+Negidal language	neg|Negidal	5
+Bagri language	Bagri	1
+Simlish
+Aquitanian language	xaq|Aquitanian
+Iberian language	ancient Iberian language|xib|Iberian
+Wallisian language	wls|East 'Uvean|Lea faka'uvea|Wallisian	6
+Zarma language	Djerma|Dyerma|Zabarma|Zerma|Adzerma|Dyabarma|Dyarma|Zarbarma|Zarmaci
+Komering language	Kumoring|Basa Kumoring|Kumoring language|Komering	18
+Tonga language	Tonga|Zambezi|Chitonga	44
+Akhvakh language	Akhvakh dialects|Akhvakh languages|Akhvakhic|Akhvakhic dialects|Akhvakhic language|Akhvakhic languages|Akhvakh	5
+Turoyo language	Syriac|Surayt|Suryoyo|West Syriac|Turoyo|Turabdinian	15,33
+Pashayi languages	Pashai|Pashayi	24
+Libyan Arabic	Sulaimitian Arabic
+Mediterranean Lingua Franca	Lingua Franca|Sabir
+Galician–Portuguese	Galaic-Portuguese|Galician-Portuguese|Medieval Galician|Medieval Galician-Portuguese|Medieval Galician–Portuguese|Medieval Portuguese|Old Galician|Old Galician-Portuguese|Old Galician–Portuguese
+Bourne shell	/bin/sh
+Wireless Markup Language	WML
+Yurok language	Yurok	2
+Apabhraṃśa	Apabhramsha
+Middle Chinese
+Dangme language	Adangme|Adangme language|Dangme
+Racing flags
+Knaanic language	Knaan|Canaanic|czk|Judaeo-Czech|Judeo-Slavic|Leshon Knaan|Knaanic
+Efik language	Efik
+OpenCL	Open Computing Language
+Réunion Creole	Reunionese Creole|Créole Réunionnais|Kréol laRényon|Kréol Rényoné	6
+South Estonian	Võro-Seto	5
+Oroch language	Oroch	5
+Modern English	New English
+Tiv language	Tiv
+Kui language	Kui (India)|Kui	1
+Adja language	Aja|Aja language|Adja
+Yami language	Tao|Tao language|Yami
+Ashkun language	Ashkun|Askunu language	24
+Folkspraak	Folksprak
+Aklanon language	Aklanon|Malaynon|Aklan|Malaynon language|Aklanon languages|Akeanon|Aklan language|Aklan languages|Inakeanon	25
+Unserdeutsch	Rabaul Creole German|Unserdeutsch language
+Dagur language	Daur language|Daur|Dagur	12
+Kituba language	Kituba
+Caló language	Calo|Iberian Romani|Calo Iberian|rmq	13
+Llanito	Yanito	13
+Saho language	Saho	40
+Idiom Neutral
+GraphQL
+Bagheli language	Bagheli	1
+Balkan Turkish language	Balkan Gagauz Turkish|Balkan Turkish|Rumelian Turkish|Balkan Gagauz	15
+Adûnaic	Númenórean
+Tangut language	Tangut	12
+Moabite language	Moabite
+Tai Nuea language	Chinese Shan language|Dehong Dai language|Tai Kong language|Tai Le language|Tai Mau language|Tai Na language|Tai Nüa language|Tai Nüa|Tai Nuea	12
+Seri language	Cmiique iitom|sei|Seri
+Sabaic	Sabaean language|Sabaean
+Nheengatu	Nheengatu language|Nhengatu|yrl
+Proto-Human language	Proto-World language|Proto-Human
+XUL	ZOOL|XML User Interface Language
+Kipchak language	Qypchaq|Kipchak
+Proto-Greek language	Proto-Hellenic|Proto-Greek
+Visual FoxPro	Microsoft Visual FoxPro
+Modula-2
+Gayo language	gay|Gayo	18
+Judeo-Persian	Dzhidi|Judæo-Persian|jpr	5,20,23,24,27,30
+Taíno language	Taino|tnq	2
+Tupi language	Tupinambá|Old Tupi|Ancient Tupi|Classical Tupi|Tupi
+Gen language	Gen
+Moriori language	rrm|Ta Rē Moriori|Moriori
+Vala
+Old Frisian
+Petri net
+Akabo dialect	Aka-Bo language|Aka-Bo	1
+Meshchera language	Meshchyora|Meshchera|Meshcherian|Meshcherian language|Meshchyora language|Meshchyorian language|Meshchyorian	5
+Muromian language	Muromanian|Muroma|Muroma language|Muromanian language|Muromian	5
+Simulink
+Gwichʼin language	Gwichʼin|Gwich'in language|Gwitch'in|Gwitch'in language|Kuchin language|Kutchin language|Loucheux language|Takudh language|Tukudh language	2,3
+Tamasheq language	tsk|Tamashek|Tafaghist|Tamachen|Tamashek language|Tamashekin|taq|Tomachek|Tamasheq
+Rejang language	Rejang	18
+Ammonite language	Ammonite
+Kabiye language	Kabye|Kabiyé|Cabrai|Cabrais|Kabɩyɛ|Kabye language|kbp
+G-code
+Common Intermediate Language	CIL|MSIL
+JScript
+Ishkashimi language	isk|Škošmi Zəvůk|Ishkashimi	24
+Inuinnaqtun		3
+Finland Swedish	Fenno-Swedish
+Muisca language	Chibcha language|Mosca language|Muysc cubun|Muysca language|Chibcha|Muisca
+Ibibio language	ibb|Ibibio
+Kalina language	Kari'nja|Carib language|Kali'na|Galibi Carib|Carib	6
+Makhuwa language	Emakhuwa language|Macua language|Makua language|Makhuwa
+Toda language	Tuda|Todi|Toda	1
+Mexican Spanish	Chicano Spanish|mejicano|Mexican Spanish language|mexicano|es_MX|Mexican Spanish dialects
+Komi-Zyryan language	Komi-Zyrian|kpv|Komi-Zyrian language|Komi-Zyryan	5
+International Sign	Gestuno|International Sign Language
+Danish Sign Language
+Aari language	Aari
+Chipewyan language	Dene Suline|Chipewyan	3
+Adele language	Adele
+French Guianese Creole	gcr|French Guianan Creole|Guianese Creole|Guianan Creole	6
+Southern Kurdish	sdh	20,37
+Romagnol	Romagnol language|Romagnolo|Rumagnòl|rgn	9
+Alabama language	Alibamu|akz|Alabama	2
+Miyakoan language	Irabu language|Iravcï language|Miyako language|Miyakoan|Miyako-go|Miyako-hogen|Miyakogo|Myaaku-futsu|Myaakufutsu
+Trasianka	Belarusian-Russian mixed language|Belarusian-Russian mixed speech|belaruska-raseyskaya zmeshanaya gavorka|belarusko-russkaya smeshanaya rech|raseyska-belaruskaya zmeshanaya gavorka|Russian-Belarusian mixed language|Russian-Belarusian mixed speech|russko-belaruskaya smeshanaya rech|Tras'anka	5,11
+Ili Turki language	ili|Ili Turki	12
+Parachi language	Parāčī|prc|Parachi	24
+Limousin dialect	Limousin	6
+YAML	.yml|YAML Ain't Markup Language|Yet Another Markup Language
+Susu language	Susu
+Vai language	Liberian|Gallinas|vai
+Rukai language	dru|Rukai
+Achi language	Achi’
+Samaritan Hebrew	Samaritan|‘Ivrit|smp	23
+Middle Irish	mga
+Yurats language	Yurats	5
+Ahom language	Ahom	1
+Baure language	Baure
+Kajkavian	Kajkavian language|Kajkavica|Kajkavščina|Kajkavština|kjv|Kajkavian dialect	42
+AutoHotkey	AHK|Auto Hot Key|Auto Hotkey
+Judaeo-Georgian	Judeo-Georgian|Gruzinic	23,26
+Swiss Standard German	Hochdeutsch|Schweizer Hochdeutsch|Swiss High German|de_CH	35
+Sioux language	Sioux	2,3
+Blissymbols	Semantography|Blis|zbl|Bliss|world language|Bliss Symbolics|Bliss Symbols|Blissymbolics|World Writing
+Sirenik language	Old Sirenik|Sirenik Eskimo language|Sirenik Yupik|Sireniki Yupik|Sirenikskiy|Sirenik	5
+Baoulé language	Baule|Baoule|Bawule|bci
+Toba Batak language	Batak Toba|Batak Toba language|Toba Batta|Toba language|bbc|Toba Batak	18
+Pohnpeian language	Ponapean|Pohnpeian
+Lingua ignota
+Cocos Malay	Cocos Islands Malay|coa|Cocos Islands language	19
+Mandar language	Mandarese|Mandarese language|Mandar	18
+Standard ML	SML
+Rakhine language	Arakanese language|rki|Arakanese|Rakhine	1
+Tasmanian languages	Aboriginal Tasmanian languages|Tasmanian	19
+ǀXam language	ǀxam Kaǃkʼe|ǀXam	17
+Meroitic language	Kushite|Meroitic
+Kangri language	Kangri	1
+Westron	Adûni|Common Language|Common Speech|Sôval Phârë
+Pisidian language	Pisidian	15
+Naxi language	Naxi	12
+Leco language	Burua|Leko|Rik'a|lec|Leco
+Tzeltal language	Tzeltal
+Sass	syntactically awesome style sheets
+Boo
+Yao language	Yao
+Judeo-Tat	Bik|Cuhuri|Dzhuhuric|Hebrew Tat|Jewish Tat|Judaeo-Tat|Judaeo-Tatic|Judeo-Tatic|Juhuri	2,3,5,8,23,30
+Washo language	Washoe|Wá꞉šiw ʔítlu|was|Washo	2
+Yevanic	Karæo-Greek|Judæo-Greek|Judeo-Greek|Karaitika|Romaniote|Romaniyot|Yevanic language|Yevanitika	23
+Huizhou Chinese	Hui|Huizhou dialect|Huizhou|Hui dialect|Hui language|Huizhou language	12
+Bono dialect	Abron|abr|Bono Twi|Brong|Bono
+Written vernacular Chinese	baihua|Standard Written Chinese|байхуа
+L-system
+Jurchen language	Jurchen	5,12
+Extensible Application Markup Language	XAML
+Bima language	Bima	18
+Yugh language	Yug|Yugh	5
+Buduq language	Budukh language|Budukh|Buduq	30
+Old Japanese	ojp
+Michif	French Cree language|Mechif language|Metchif language|Metif language|Michif language|Michif-Cree language|Mitchif language	2,3
+Walser German	Walser|Wallisertitsch|Walsertysk	9,35,39
+Selonian language	Selian|Selonian
+Plankalkül
+Semigallian language	xzm|Zemgalian|Zemgalian language|Semigallian
+Singlish	Colloquial Singaporean English	21
+Old Novgorod dialect	Old Novgorodian
+Qʼeqchiʼ language	Kekchi|Q'eqchí'|Q’eqchi’ language|Qʼeqchiʼ
+Hainanese	Hái-nâm-jî|Hái-nâm-oe|Hhai3 nam2 ue1|Qióng yǔ	7,21
+Gutnish	Gotlandic|Gotländska|Gutamål|Gutiske|Gutnic|Gutniska|Modern Gutnish	31
+Puquina language	Pukina|Puquina
+Ongota language	Birale|Birayle|bxe|Ongota
+Tsou language	tsu|Tsou
+Puyuma language	Pinuyumayan|pyu|Puyuma
+Saisiyat language	SaySiyat|xsy|Saisiyat
+Afrihili	afh|the Afrihili language
+Arvanitika	Arvanitic|Arvanitika Albanian|Arvanitic language|Arvanitika language|aat	41
+Azerbaijani Sign Language	AİD|AzSL	30
+Guinea-Bissau Creole	Crioulo|Guinea-Bissau Creole Portuguese|Guinea-Bissau Kriyol|Kriol|Upper Guinea Creole|Upper Guinea Crioulo|Guinensi|Kiriol|pov
+Santa language	Dongxiang language|Dongxiang|Santa	12
+Comanche language	Comanche	2
+Yemeni Arabic
+Judeo-Berber language	Judeo-Berber	23
+Nzema language	Tana language|Appolo|Nzima|Appolo language|Nsima language|Nzima language|Nzema
+Mentawai language	mwv|Mentawai	18
+Tuscan dialects	Tuscan dialect|Tuscan language|Tuscan	9
+Kangean language	Kangean|Kangeanese|Kangeanese language|Kangeanic	18
+Eteocretan language	ecr|Eteocretan
+Gurung language	Gurung	45
+Karay-a language	Hiraya|Harayan language|Kinaray-a|krj|Karay-a	25
+Katë language	Kati|Kati language|Kamkata-vari|Kamkata-vari language|Kamkata-viri language|Katë|Kativiri|Kativiri language|Kamkata-viri	14,24
+Kannauji language	Kanauji|Kannauji	1
+Maranao language	Lanaoan language|Maranao	25
+Mewari language	Mewari	1
+Nobiin	Nobiin language
+Sukuma language	Sukuma
+Edomite language	Edomite
+Tzotzil language	tzotzil
+Tshangla language	Tshangla	1,12
+CoffeeScript
+Tuamotuan language	pmt|Pa‘umotu|Pa‘umotu language|Tuamotuan	6
+Tobian language	Tobian
+Hani language	Hani	12
+Godoberi language	Ghodoberi|gdo|Godoberi	5
+Kunigami language	Kunigami dialect|Northern Okinawan language|Yanbaru Kutuuba|xug|Kunigami
+Proto-Semitic language	Proto-Semitic
+Extended Backus–Naur form	EBNF
+Neo-Latin	Modern Latin|New Latin
+Common Brittonic	British|Brittonic|British language|Brythonic|Common Brythonic|Old Brittonic|Old Brythonic
+Magadhi Prakrit
+IBM RPG	Report Program Generator|RPG
+INTERCAL
+C shell	csh|csh.1|csh(1)|tcsh
+Mathcad
+Deccani language	Deccani|Dakhini|Daknī|Deccani dialect|Deccani Hindi|Deccani Urdu|Dakhanī	1
+Basaa language	Basa (Cameroon)|Basaa
+Dogrib language	Dogrib|Tlicho|Tlicho Yatii|dgr	3
+Verlan
+Chʼol language	Chol|Ch’ol language|Chʼol
+Abanyom language	Abanyom
+Eurasiatic languages	Eurasiatic
+Dené–Caucasian languages	Dené–Caucasian
+Altair BASIC
+Malvi language	Malvi	1
+Pannonian Rusyn	Ruthenian|Rusyn|rsk|Pannonian Rusyn language	22,42
+Putonghua	zh-cn|Mandarin|Chinese (China)	12
+Cappadocian Greek	Cappadocian Greek (Greece)|Cappadocian Greek language	15,41
+Fuyu Kyrgyz language	Fu-yü Gïrgïs|Jilijisi|Manchurian Kirghiz|Oyrot|Fuyu Kyrgyz
+Marquesan language	Marquesan
+Korku language	Korku	1
+Demotic Greek	Demotic Greek language|Dimotiki
+Omani Arabic	Omani Hadari Arabic	38
+Yidgha language	ydg|Yidgha	14
+Middle Dutch	dum
+Lingwa de Planeta	LdP|Lidepla
+Neo language	Neo
+Europanto
+International Code of Signals	ICS
+Talossan language	tzl|Talossan
+Wao Terero	Aushiri|Sabela|Auca|Auka|Wao|Auishiri|Huao|Huaorani|Ssabela
+Eastern Yugur language	East Yugur|Shira Yughur|Eastern Yugur	12
+Judeo-Italian dialects	Judeo-Italian|Giudeo-Italiano|Italkian|Judaeo-Italian|Judæo-Italian languages|Judeo-Italian language varieties|itk	9
+Tiwi language	tiw|Tiwi	19
+Caribbean Hindustani
+Kryts language	Kryts	30
+Luba-Katanga language	Kiluba|Luba-Shaba|lub|Luba-Katanga
+Mangareva language	Mangarevan language|Mangareva	6
+Sonsorolese	Sonsorol|Sonsorolese language
+Uab Meto language	Dawan|Dawan language|aoz|Uab Meto	18
+Nigerian Pidgin	Vernacular|NPE|Pidgin|Pijin|Naijá|Naija pidgin
+Nuer language	Nuer
+Judeo-Provençal	Judæo-Occitan|Shuadit language|Shuadit
+Lokono language	Arawak|Arawak language|arw|Lokono	6
+Hack
+Torwali language	Torwali	14
+Jarawa language	Jarawa (India)|Jarawa	1
+Algherese dialect	Algherese Catalan|Algherese	9
+Lemnian language	Lemnian
+Onge language	Önge	1
+Dyirbal language	Jirrbal|Jirubal|Dyirbal	19
+Nukuoro language	Nukuoro
+Wolaytta language	Wolaita language|Wolaitta language|Wolayttattuwa|Wolaytta
+Anāl language	Namfau language|Anāl|Namfau	1
+Khwarshi language	Inkhokvari|Khvarshi|Inkhokvari language|Khvarsh|Khvarsh language|Khvarshi language|Khvarshi-Inkhoqwari|Khvarshi-Inkhoqwari language|Khvarshin	5
+Saka language	Sakan|kho|Sakan language|Saka	12,27
+Tsat language	Tsat	12
+Lisu language	Lisu	12
+Botlikh language	Botlikh	5
+Hunzib language	Hunzib	5,26
+Samaritan Aramaic	Samaritan|Arāmît|Samaritan Aramaic language	23
+Old Gutnish	Old Gotlandic
+Proto-Indo-Iranian language	PII|Proto-Indo-Iranian
+Kerek language	Kerek	5
+Visual J Sharp	J#
+Motu language	Motu
+Kosraean language	Kusaiean|Kusaiean language|kos|Kosraean
+Ladder logic
+X3D	.x3dv|.x3dbz|.x3dvz|.x3dz
+Old Spanish	Mediaeval Castilian|Mediaeval Spanish|Medieval Castilian|Medieval Spanish|Old Castilian|Old Spanish language|osp
+Web Ontology Language	OWL
+Berta language	Wetawit language|Berta
+Malbolge
+Wiyot language	Wishosk|Wiyot	2
+Judeo-French	Tsarfatit|Zarphatic language|Zarphatic	6
+Hachijō language	Aogashima|Hachijo|Aogashima dialects|Aogashima language|Hachijo dialects
+Qʼanjobʼal language	Kanjobal|Q'anjob'al|Q’anjob’al language|Qʼanjobʼal
+Bc	Basic Calculator|UNIX bc
+Frainc-Comtou	Franc-Comtois	6
+Abinomn language	Foya|Baso|Avinomen|bsa|Abinomn	18
+Malto language	Malto|Sauria Paharia	1
+Yazghulami language	Yazgulyam language|yah|Yuzdami zevég|Yazghulami|Yazgulyam
+Nuristani Kalasha language	Waigali language|Waigali|Nuristani Kalasha	24
+Hunsrik	Hunsrückisch|Katharinensisch|Riograndenser Hunsrickisch|Riograndenser Hunsruckisch|hrx
+Old Dutch		6,8,29
+Yahgan language	Jagan|Yamana|Háusi Kúta|Iakan|Yagán|Yagankuta|Yaghan language|Yahgan|yag	34
+Zande language	Zande (individual language)|Zande
+Gallurese	Gallurese dialect|Gallurese Sardinian|Gallurese Corsican	9
+Dhundari language	Dhundhari|Jaipuri|Dhundari	1
+Makonde language	Kimakonde|Chimakonde|Makonde
+Louisiana Creole	fransé|fransé kasé|gomo|kouri-vini|kréyòl la Lwizyàn|kréyòl Lwizyàn|Louisianian Creole	2
+Plains Indian Sign Language	Hand Talk|PISL|Plains Sign Language|Plains Sign Talk|psd	2,3
+Spanish Sign Language	LSE|SSL|ssp	13
+Dameli language	Dameli	14
+Nadsat	guffawing|a malenky bit sad|appy polly loggy|droogs|eggiweg|get one in the yarbles|horrorshow|malchick|malenky
+Algonquin language	Algonkin|Algonkin language|alq|Anicinabemowin|Anicinabemowin language|Algonquin	3
+Bashkardi language	Bashkardi	20
+Ro language
+Argobba language	Argobba
+Manding languages	Mandingo|nqo|nko|Manding
+Pijin	pis|Pijin language|Solomon Islands Pidgin|Solomon Islands Pidgin English|Solomon Islands Pijin|Solomon Pijin
+Basque–Icelandic pidgin	Basque-Icelandic pidgin
+OpenJDK	jdk|Oracle OpenJDK
+Nimadi language	Nimadi	1
+Chinook Jargon	chn|chinook lelang|chinook wawa|chinuk wawa|lelang|wawa	2,3
+Ayapa Zoque	Tabasco Zoque|Ayapaneco
+Páez language	Paes|Paez|Nasa Yuwe|pbb
+Harari language	Harari
+Numidian language	nxm|Old Libyan|Numidian
+Lusitanian language	Lusitanian
+Balearic Catalan	Balearic dialect|Balearic	13
+Høgnorsk	High Norwegian|nn-hognorsk
+Halbi language	Halabi|Halbi	1
+Kamba language	Kamba (Kenya)|Kekamba language|Kikamba language|Kamba	32
+Futunan language	East Futunan|Faka futuna|Fakafutuna|Futunian|Futunan	6
+Nǁng language	N/u|Nǀuu|Nǁng	17
+Classic Maya language	Classical Maya|Classic Maya
+Igala language	Igala
+Fante dialect	Fanti|Fante
+Tundra Yukaghir language	Northern Yukaghir|ykg|Tundra Yukaghir	5
+Awjila language	Awjilah|Awjilah-Foqaha|Awjila
+Yuchi language	Euchee|Tsoyaha|yuc|Yuchi	2
+Chamalal language	Chamalal	5
+Monguor language	Tu language|Monguor	12
+Karbi language	Karbi	1
+Judeo-Moroccan Arabic	Judeo-Moroccan	23
+Squeak
+Clipper
+GW-BASIC
+Mam language	Tacaneco|Mam
+Oberon
+Netwide Assembler	NASM
+Mandailing Batak language	btm|Mandailiang|Mandailiang language|Mandailing language|Saro Mandailing|Mandailing Batak	18
+Less
+Bouyei language	Bouyei	12
+Bezhta language	Bechitin|Bechitin language|Bejila|Bejila language|Bexita|Bexita language|Bezheta|Bezheta language|Bezhita	5,26
+Musi language	mui|Musi Malay|Musi	18
+Whitespace	Heeree
+LOLCODE
+Ahtna language	Ahtena|Ahtena language|Copper River language|Mednovskiy language|aht|Ahtna	2
+X86 assembly language	AT&T syntax|16-bit x86 assembly programming|32-bit x86 assembly programming|64-bit x86 assembly programming|Intel assembly|Intel assembly syntax|Intel syntax|X86 asm|X86 assembly
+BBCode	Bulletin Board Code
+A+	A (programming language)|A plus programming language
+SCUMM	Script Creation Utility for Maniac Mansion
+Chuj language	Chuj
+Chʼortiʼ language	Chorti|Ch’orti’ language|Chʼortiʼ
+Farefare language	Frafra language|Gurene|Frafra|Farefare
+SNOBOL
+East Low German	Eastern Low German
+Tartessian language	Tartessian
+Wa language		12
+Najdi Arabic
+Sudanese Arabic
+Pomeranian language	Central Lechitic|Central Lechitic dialects|Central Lechitic language|Pomeranian
+Tregami language	Tregami	24
+Classical Nahuatl	Classical Nahuatl language
+Warlpiri language	Warlpiri	19
+Naukan Yupik language	Naukan Yupik	5
+ǃKung languages	!Xun|Ju-Kung|Northern Khoisan|!Kung	17
+Bonan language	Bao'an|Gansu Bonan|Ma ni skad ci|Manikacha|Bonan	12
+Lincos language	lingua cosmica|Lincos
+Proto-Esperanto	Pra-Esperanto
+Anyin language	Agni|Agni language|Agny language|Anyi language|Anyin
+Upper Saxon German	sxu|Upper Saxon	8
+Kavalan language	ckv|Kavalan
+Central Asian Arabic	Uzbeki Arabic|Afghanistan-Uzbekistan Arabic	24,27
+Colonia Tovar dialect	Colonia Tovar German|Colonia Tovar
+Kelantan–Pattani Malay	mfa|Pattani|Kelantan Malay|Kelantan-Pattani-Terengganu Malay|Kelantanese Malay|Pattani Malay|Yawi|Kelantan-Pattani Malay	7
+Kallawaya language	Callahuaya|Callawalla|Kallawaya
+Dylan
+Saurashtra language	Sourashtra language|Sourashtras languagae|Sourashtra|Saurashtra	1
+Sumbawa language	Samawa|Sumbawa	18
+N'Ko language	NKo|nqo
+Vlax Romani language	rmy|Vlax Romani	3,4,5,6,8,9,10,11,13,16,31,34,36,41
+Finnish Romani language	rmf|Kalo|Finnish Kalo language|Finnish Romani|Kalo Finnish Romani|Kalo language|Finnish Kalo
+Lomavren language	Lomavren
+Svelte	sveltejs
+Gun language	Goun|Egun|Gun-Alada|Gun-gbe|Gungbe|guw|Gun
+Kharia language	Kharia	1
+Shoshoni language	Shoshoni	2
+Ulithian language	Ulithian
+Rotuman language	Rotuman
+Primitive Irish	Archaic Irish
+Arapaho language	Arapahoe|arp|Arapaho	2
+Hixkaryana language	Hixkaryána
+Central Min	Min Zhong Chinese|Min Zhong kineski|Min Zhong	12
+Algerian Saharan Arabic	aao|Saharan Arabic
+Bagvalal language	Bagvalal	5
+Proto-Uralic language	Proto-Uralic
+Xincan languages	Xinca|Xincan
+Rhine Franconian dialects	Rhenish Franconian|Rhenish Franconian languages|Rhine Franconian	6,8
+CLU	CLU (programming language)
+African Romance	Afroromance|African Latin
+QuickBASIC	Microsoft BASIC Professional Development System|Microsoft QuickBASIC	2
+Transact-SQL	T-SQL
+Jewish Babylonian Aramaic	tmr|Talmudic Aramaic	23
+Synchronized Multimedia Integration Language	SMIL
+DocBook
+Apalaí language	Apalai
+Batak Simalungun language	Simalungun|bts|Simalungun language|Simelungan|Simelungan language|Simalungun Batak|Batak Simalungun	18
+Shauraseni Prakrit	Sauraseni Prākrit|Shauraseni language|Shauraseni
+Westphalian language	wep|Westfälisch|Westfalish|Westphalian dialects|Westphalian	8
+Car language	Car Nicobarese|Car	1
+KornShell	ast-ksh|ksh|ksh93
+Ren'Py	rpy
+Abau language	Abau	18
+Mara language	Lakher|Mara reih|Tlosai language|Mara	1
+Kpelle language	Kpelle
+Haxe
+Magar language	Magar	1,45
+Taiwanese Mandarin	Biāozhǔn Guóyǔ|Guóyǔ|Kuo-yü|Standard Guoyu|Táiwān Huáyǔ|zh_TW|cmn-Hant-TW|cmn-TW|zh_Hant_TW
+Bahrani Arabic	Baharna Arabic|abv|abh|Saudi Arabic
+Achang language	Longchuan Achang|Achang	12
+Mura language	Bhũrai-ada|Bohuarai-arasé|Mura
+Gawar-Bati language	Gawar-Bati	14,24
+Kanakanavu language	Kanakanabu|Kanakanabu language|xnb|Kanakanavu
+Mòcheno language	mhn|Mocheno	9
+Anufo language	Chakosi|Anufɔ|Chakosi language|cko|Anufo
+Thao language	ssf|Thaw a lalawa|Thao
+Sakizaya language	Sakizayan|szy|Sakizaya
+Opucikwar	A-Pucikwar|A-Pucikwar language|Pujjukar	1
+Finnish Sign Language	Suomalainen Viittomakieli|fse
+Seneca language	Seneca	2
+Korean Sign Language	KSL|kvk
+Icelandic Sign Language	icl
+Prasun language	Prasuni|Vasi-vari|Wasi-wari language|Wasi-weri|Wasi-wari|Prasun	24
+Bribri language	Bribri-wak|Bribriwak|Bri Bri|Bribri
+Nuxalk language	Bella Coola|Nuxálk	3
+Yenish language	Yeniche|yec|Yeniche language|Yenish	6,8,35,39
+Annobonese Creole	Annobonese|Annobonese language|Fa d'Ambu
+Gawri language	Kalami|Bashkarik|Garwi|Garwi language|Kalam Kohistani|Kalami language|Gawri	14
+Hawaiian Pidgin	HCE|Pidgin|Hawai'i Creole English|Hawai'i Pidgin|Hawai‘i Creole|Hawaian Creole English|Hawaiian creole English|Hawaiian Pidgin English|ōlelo paʻi ʻai	2
+Macanese Patois	Dóci Língu di Macau|Macaense|Macanese language|Macao Creole Portuguese|Macau Creole Portuguese|Makista|Patuá|mzs|Macanese	12
+Miranda
+Ibanag language	Ibanak|Ybanag|Ibanag	25
+Lean	Lean prover
+Mopan language	Mopán Maya|Mopan Maya language|Mopan
+Nafusi language	Nafusi
+OpenGL Shading Language	GLSL|GLslang
+Racket	DrRacket|DrScheme|PLT Scheme
+Sora language	Sabar language|Sabara language|Saonras language|Saora language|Saura language|Savara language|Sawaria language|Shabari language|Swara language	1
+Rapa language	ray|Rapa	6
+Kuvi language	Kuwi|Kuvi	1
+Minoan language	Keftiu|omn|Minoan	41
+Carbon	carbon-lang|Carbon language|Carbon programming language|Carbonlang
+Eteocypriot language	ecy|Eteocypriot
+Palula language	Phalura|Palula	14
+Vivaro-Alpine dialect	Vivaro-Alpine	6
+Written Chinese	Chinese|written Chinese language
+Tyap	Morwa|Kagoro|Gworok|Attakar|Fantswam|Kacecere|Kafanchan|Sholyio|Takad
+Noric language	Eastern Celtic|Eastern Celtic language|nrc|Noric
+Tem language	Cotocoli|Kotokoli|Tém
+Temne language	Timne|Temne
+Tindi language	Tindi	5
+Occam
+Tzʼutujil language	Tz'utujil|Tz’utujil language|Tzʼutujil
+Woleaian language	Woleaian
+Bilen language	Bilin|Bilen|byn|Blin language|Blin	40
+Dhofari Arabic
+Guugu Yimithirr language	Guguyimidjir|Guugu Yimidhirr|Guugu Yimithirr	19
+Khuzdul	Dwarfish|Dwarvish
+Karata-Tukita language	Karata|Karata language|Karata-Tukita	5
+Abidji language	Abidji
+Abé language	Abbay (Ivory Coast)|Abbey (Ivory Coast)|Abé|Abè (Ivory Coast)
+Old Georgian	oge|enay kartuli|Old Georgian language|ႤႬႠჂ ႵႠႰႧႳႪႨ
+Chữ Hán	chữ nho|Hán tự|Hán văn|Hán-Việt|Sino-Vietnamese characters
+Slavonic-Serbian	Slaveno-Serbian|Slavoserbian	22
+Microsoft Small Basic	Small Basic
+Befunge
+Cython
+Shehri language	Ehkili|Jibbāli|Jibbali language|Shehri
+Stata
+ALGOL 60	ALGOrithmic Language 1960
+Rebol	Relative Expression-Based Object Language
+Job Control Language	JCL
+Yuracaré language	Yuracar|Yuracare|Yurakar|Yurakare|Yurucare|Yurújare|Yurujuré|yuz
+ALGOL 68	ALGOrithmic Language 1968
+East Frisian Low Saxon	Eastern Frisian	8
+Ngaju language	Dayak Ngaju|Ngaju	18
+Itzaʼ language	Itzá|Itzaj
+Accelerated Mobile Pages	AMP|Accelerated Mobile Pages Project|amphtml
+Old Azeri	Azeri|Azari|Old Azeri language
+Judaeo-Portuguese	Jewish-Portuguese|Judaeo-Lusitanic|Judeo-Portuguese
+Lacandon language	Lacandon
+Kapingamarangi language	Kapingamarangi
+Ixil language	Ixil
+Ebira language	Ebira
+Huichol language	Huichol
+Tének language	Huastec language|Téenek|tének
+Amami languages	Amami–Tokunoshima languages|Amami
+Riksmål	nor|Norwegian Riksmål|Riksmaal
+Pinghua Chinese	Ping Chinese|Pinghua	12
+Central Tibetan	Ü-Tsang|Central Tibetan language|Dbus	1,12,45
+Western Lombard dialects	Western Lombard
+Komi-Yazva language	Yazva|Komi-Yodz|Komi-Yodz language|Komi-Yodzyak|Komi-Yodzyak language|Komi-Yazva	5
+Huave language	Wabe|Ombeayiiüts|Umbeyajts|Huave
+Ollari language	Pottangi Ollar Gadaba language|Salur Ollar Gadaba language|Ollari	1
+Aimaq dialect	Aimaq language|Aimaqi|Aimaq	24
+Saaroa language	Lha'alua|sxr|Saaroa
+Adamorobe Sign Language	AdaSL|Mumu kasa|ads
+Dahalo language	Dahalo	32
+Bamum language	Bamun|Bamoun language|Bamun language|Shü Pamom|Bamum
+Enochian	Angelical|Language of Angels|Celestial Speech|First Language of God-Christ|Holy Language
+Araona language	aro|Araona
+Balkan Romani	Balkan Romani language|rmn	22
+Nawat language	Náhuat|Nicarao|Pipil|Pipil language|Nawat
+South African Sign Language	SASL|sfs	17
+Oroqen language	Oroqen	12
+Duala language	Diwala language|Douala language|dua|Dualla language|Dwala language|Dwela language|Duala
+Ao language	njo	1
+Dahalik language	Dahlak|dlk|Dahaalik|Dahalik	40
+Gullah language	Gullah|Geechee|gul|Sea Island Creole English	2
+Irula language	Iruliga|Irula	1
+Polari		4
+Bissa language	Bisa|Bissagiella|Bissa
+Forro Creole	Santome|Forro|Crioulo santomense|Forro language|Sãotomense
+Maba language	Maban|Maba (Chad)|Mabang|Bura Mabang|Maba
+Surjapuri language	Surjapuri	1
+Sakapultek language	Sacapulteco|Sakapultek
+Semai language	sea|Semai	7
+Kassite language	Kassite
+Nafanan language	Nafaara language|Nafanan|Nafana|Nafaara|Nafaanra
+Mường language	Muong
+Fanagalo		17,44
+Nim	Nimrod|Nim programming language
+Solidity
+Pemon language	aoc|Pemon
+Kalanga language	Ikalanga|TjiKalanga|Kalanga	44
+Akabea	Aka-Bea language|Aka-Bea	1
+Rushani language	Badakhshani|Roshani|Rushani-Khufi|Rushani	24
+Oʼodham language	Pima|Papago|Tohono O'odham|Akimel O'odham|O'odham language|ood|Papago-Pima|O'odham|Oʼodham	2
+Jordanian Arabic
+Baṭḥari language	Baṭḥari
+Obolo language	Andoni|Obolo
+Teda language	Tedaga|Teda
+Ewondo language	Ewondo
+Old Egyptian language	Old Egyptian
+Sipakapa language	Sipacapense|Sipakapa
+Nupe language	Nupe-Nupe-Tako|Nupe
+Kuy language	Kuay|Kuy
+Air Tamajeq language	Tayart Tamajeq|Air Tamajeq
+Tai Dam language	Black Tai|Tai Dam	12
+Southern Thai language	sou|Southern Thai
+Kawésqar language	alc|Qawasqar|Kawésqar
+Southern Yukaghir language	Forest Yukagir language|Southern Yukaghir	5
+Akha language	Akha	12
+Western Neo-Aramaic	Square Aramaic Alphabet|Siryon	33
+Sa'idi Arabic	Upper Egyptian Arabic
+Hadiyya language	Hadiyya
+Awngi language	Awngi
+West Galindian language	Galindan|Galindian language|Galindian|West Galindian
+Visual J++	Microsoft Visual J++
+Jarai language	Jarai
+Massachusett language	Wampanoag|Wôpanâak|Massachusett	2
+Snap!	BYOB|Construye tus propios bloques
+Oz	Oz (programming language)
+Icon
+Ḥarsusi language	Harsusi
+Kutenai language	Kootenai|Kootenay|Ksanka|Ktunaxa|kut|Kutenai	2,3
+Laal language	gdm|Laal
+Metafont
+Old Nubian	Old Nubian alphabet|Old Nubian language
+Angkola language	Angkola Batak|Anakola|Anakola Batak|Anakola language|akb|Angkola	18
+Northern Altai language	Northern Altai languages|Northern Altay|atv|Northern Altai	5
+CPL	Cambridge Programming Language|Combined Programming Language
+XSL Formatting Objects	XSL-FO
+Printer Command Language		2
+Araki language	Araki
+Peano arithmetic
+Pakpak language	btd|Dairi language|Dairi Batak|Pakpak	18
+Sokna language	Sawknah|Amazigh Sokna language|Sokna
+Yerkish
+Awakatek language	Aguacateco|Awakatek
+Lencan languages	Lenca|Lencan
+Pure Data
+Proto-Iranian language	Proto-Iranian
+Nabataean Aramaic	Nabataean
+Kanembu language	Kanembu
+Huilliche language	Huilliche
+Ghomara language	Ghomara
+Jju language	Kaje language|Jju
+Ghotuo language	Otuo|Otwa|aaa|Ghotuo
+Guna language	Cuna|Guna|Colombia Kuna|Colombia Kuna language|Kuna (Colombia)|Kuna (Panama)|Kuna language|Panama Kuna|Kuna
+Indus Kohistani language	Abasin Kohistani|Maiyã|Maiya language|Indus Kohistani	14
+Guosa
+East Frisian language	East Frisian
+Kichwa language	Quichua|Colombia-Ecuador Quechua IIB|Kichwa|quechua|Northern Quichua
+Tujia language	Tujia	12
+Slavomolisano	Molise Croatian|Molise Slavic|Slavomolisano dialect|svm	9
+West Polesian	West Polesian language	11
+Tharu languages	Tharuic languages|Tharu	1,45
+Tamahaq language	Tahaggart Tamahaq|Tamahaq (Algeria)|Tamahaq (Libya)|Tamahaq
+Northwest Arabian Arabic	Eastern Egyptian Bedawi Arabic|Bedawi Arabic	23,33
+Dakota language	Dakota	2,3
+Kwasio language	Kwasio
+Quebec Sign Language	fcs|LSQ	3
+Russian Sign Language	RSL|Russkii Zhestovyi Yazyk|Russkij Žestovyj Âzyk	5
+Dharug language	Dharuk|Sydney|Eora|Iyora|Dharug	19
+Portuguese Sign Language	LGP|psr
+Batak Karo language	btx|Karo language|Karo Batak|Batak Karo	18
+Hupa language	Hoopa-Chilula|Hupa	2
+Hän language	Han	2,3
+Babuza language	bzg|Babuza
+Manado Malay	Manado	18
+Makasae language	Makasai|Makasae
+Lahu language	Lahu	12
+Ambonese Malay	abs|Ambonese creole|Ambonese creole language|Ambonese language|Ambonese	18
+Ceylon	Eclipse Ceylon
+Niuafoʻou language	Niuafo'ou
+Nkore language	Runyankole|Nkole|Nyankole|Nyankore|Orunyankole|Orunyankore|Runyankore|Nkore
+Emacs Lisp	Elisp
+Brunei Malay	Bruneian Malay	43
+Moken language	Moken
+Bole language	Bole
+Hakha Chin	Haka Chin|Hakha Chin language|Hakha–Chin	1
+Sangsari language	Sangisari|Sangsari	20
+Khortha language	Eastern Magahi|Khortha dialect|Khortha
+Semnani language	Semnani-Biyabuneki|Semnani	20
+Iraqw language	Iraqw
+Lunda language	Lunda
+Caucasian Albanian language	Aghwan|Caucasian Albanian
+Old Welsh	Hen Gymraeg|Old Welsh language|owl
+ASN.1	Abstract Syntax Notation One
+Jamaican English	Jamaican Standard English
+Maʼanyan language	Ma'anyan language|Maanjan|Maanyak Dayak|Maanyan|Maʼanyan|mhy	18
+Tonkawa language	tqw|Tonkawa	2
+Judaeo-Catalan	Calatanic|Catalanic|Qatalanit
+Chokwe language	Chokwe
+Iu Mien language	Iu Mien	2,6,12
+Ronga language	Ronga	17
+Tehuelche language	Tehuelche	34
+West Uvean language	Fagauvea|West Uvean	6
+Uspantek language	Uspanteco|Uspanteko|Uspantek
+Zaghawa language	Beria|Bera|Zaghawa
+War language	War-Jaintia|Jaintian War language|Sylheti Oor language|War	1
+Pa'O language	blk|Pa'O people|Pa'O
+Afade language	Afaɗə|Afade
+Surigaonon language	Surigaonon	25
+Senhaja de Srair language	Senhaja De Srair
+Akatek language	Akateko language|Western Kanjobal|Akateko|Akatek
+Basay language	byq|Basay
+Chickasaw language	Chickasaw	2
+Zermelo–Fraenkel set theory with the axiom of choice	ZFC set theory|ZFC theory|ZFC|Zermelo–Fraenkel set theory with choice
+AspectJ
+AutoLISP
+Maharashtri Prakrit	Māhārāṣṭri Prākrit|Maharashtri	1
+Selkʼnam language	ona|Ona language|Selk'nam|Shelknam|Selkʼnam	34
+Old Uyghur	Old Uyghur language|Türk tili|Türki
+Jakaltek language	Jakaltek|Jakalteko|Popti'
+MetaPost
+Raku	Perl 6|Perl6
+Game Maker Language
+Geography Markup Language	GML|Geography Mark-Up Language|ISO 19136:2007
+Business Process Execution Language	BPEL|BPEL4WS|WS-BPEL
+Old Norwegian	Norwegian Norse
+Pitjantjatjara dialect	Pitjantjatjara language|pjt|Pitjantjatjara	19
+Kott language	Kott
+Mikasuki language	Hitchiti-Mikasuki language|Miccosukee language|Mikasuki	2
+Kurmali language	Kurmali|Kudmi|Kudmali language|kyw|Kudmali
+Kansai dialect
+Server Side Includes	SSI|Server-parsed HTML|SHTML
+Proto-Balto-Slavic language	Proto-Balto-Slavic
+Dargin languages	Dargwa|Dargic|Dargic languages|Dargwa languages|Dargwic|Dargwic languages|Dargin	5
+E-Prime	E′
+Elm
+Jambi Malay	Djambi language|Jambi Malay language|jax|bahaso Jambi	18
+Daza language	Daza-kara|Dazaga language|Dazaga-kara|Daza
+Chontal Maya language	Tabasco Chontal|Acalan|Yoko ochoco|Chontal Maya
+Palembang language	Palembangese|Baso Palembang|Palembang Musi|Palembangese language|mui-plm|Palembang dialect|Palembang	18
+Fataluku language	Fataluku
+Kam language	Kam	12
+Singularity	Microsoft Singularity
+Limbo
+Glosa
+Rarámuri language	Ralámuli|Rarámuri|Tarahumara language|Tarahumara
+Abenaki language	abe|Abnaki|Wôbanakiôdwawôgan|Abenaki	2,3
+Estonian Swedish
+Kota language	Kota (India)|Kota	1
+Adamic language	Adamic
+Hinglish		1,4
+Tartu dialect	Tartu language|Tartu
+Soga language	JE.16|Lusoga language|soga1422|xog|Soga
+Duruwa language	Parji|Duruwa	1
+Caddo language	Caddo	2
+Maore dialect	Mahorais|Maore Comorian|Shimaore|Mahoran|Mahoran dialect|Maore	6
+Purgi language	Purki|Burig|PurigSkad|Purik-Sham-Nubra|Purik|Purgi	1
+Dagaare language	Southern Dagaare|Dagara|dga|Dagaare
+Erromintxela language	Erromintxela	6
+Itonama language	Sihni Pandara|ito|Itonama
+Turkish Sign Language	TID|tsm	15
+Juba Arabic	Arabi Juba|Pidgin Arabic|Southern Sudan Arabic|Sudanese Creole Arabic
+Dutch Sign Language	DSL|NGT|SLN|Sign Language of the Netherlands|dse
+Brazilian Sign Language	Libras|LSCB|bzs|LGB|LSB|Brazilian Cities Sign Language
+Western Apache language	Western Apache	2
+Mulgi dialect	Mulgi language|Mulgi
+Satawalese language	Satawalese
+Cayuga language	Cayuga	2,3
+Ndyuka language	Aukan|Businenge Tongo|Eastern Maroon Creole|Nenge|Aukaans|Ndyuka tongo|Okanisi|Okanisitongo|Ndyuka	6
+Badeshi	Badeshi language	14
+Ticuna language	Tikuna|Ticuna
+Bésɨro	Besïro|Chiquitano|Tarapecosi|cax
+Sinte Romani	Manuš|Sintitikes|rmo|Serbisk	22,42
+Google Apps Script	GAS
+Kunama language	Kunama	40
+Poqomam language	Poqomam
+Vedda language	Veddah|ved|Vedda
+Pazeh–Kaxabu language	Pazeh|Kaxabu-Pazeh|Pazih|pzh|Pazeh-Kaxabu|Pazeh–Kaxabu
+Wolfram Language	Wolfram|Mathematica|Mathematica language
+Ambala language	Ambala Ayta|Ambala	25
+Lushootseed	Puget Sound Salish|Lushootseed language|Puget Salish|Skagit-Nisqually	2
+Urak Lawoiʼ language	Urak Lawoi'
+Tsamai language	Tsamai
+Austral language	aut|Reo Tuha'a pae|Austral	6
+Delaware languages	Lenape|Lenape languages|del|Delaware	2
+Niçard dialect	Niçard|Nissart	6
+Pyu language	Pyu (Myanmar)|Pyu
+Sidetic language	Sidetic	15
+Siculian	Sicel
+Osage language	osa|Osage	2
+Logudorese Sardinian	src|Logudorese dialect|Logudorese	9
+Tsafiki language	Colorado|Tsachila language|Tsafiki|Tsachila
+Tektitek language	Tektiteko, Tectiteco, Teco|Tektitek
+She language	She	12
+Siltʼe language	Silt'e|Selti language|Silt'e language|Siltʼe|Selti
+Masbatenyo language	Masbateño language|Masbatenyo|Masbateño	25
+Volscian language	Volscian
+Middle Egyptian language	Classical Egyptian|Middle Egyptian
+Tasawaq language	Tasawaq
+Yele language	Yélî Dnye|yle|Yele
+Milyan language	Lycian B|Milyan
+Learning English
+Tawellemmet language	Tawallammat Tamajaq|Tawellemmet|Tawəlləmmət|Tahoua
+Alur language	Alur dialect|Alur
+Bura language	Bura-Pabir|Bura
+Munsee language	umu|Munsee	2,3
+Massa language	Masana|Massa
+Busa language	Odiai|Busa
+Ghadamès language	Ghadames
+Namibian Black German
+Bariba language	Baatonum|Bariba
+Bagirmi language	Bagirmi
+Old Korean	oko|Old Sillan|Silla|Sillan|Old Korean language
+Siraya language	fos|Siraya
+Kwadi language	Kwadi
+Gandhari language	Gāndhārī
+Khmu language	Khmu	12
+Turbo C++	Borland Turbo C++|tcc
+Jaqaru language	Jaqaru
+S
+Microsoft BASIC
+Auregnais	Alderney French|Aoeur'gnaeux|Aurignais|Aurigniais
+Philistine language	Ancient Palestinian language|Palestinian language|Philistine
+Blitz BASIC	Monkey|Blitz2D|BlitzBasic|BlitzMax|BlitzPlus
+Kaingang language	Kaingang
+Modula
+SuperCollider
+Artificial Intelligence Markup Language	AIML
+Guambiano language	Namoi Wam|Namtrik|Guambiano
+Abaknon language	Inabaknon|Abaknon	25
+Beothuk language	Bethuck|Bethuk|Beothuk	3
+Alas language	Alas Batak|Batak Alas|Alas	18
+Ese Ejja language	Ese'jja language|Ese Ejja
+Bari language	Karo|Barian|Kutuk|Karo language|Barian language|Beri language|Kutuk language|bfa|Bari
+Bube language	Bubi|Bubi language|Bube
+Tweants dialect	Twents|Tweants
+M3U	.m3u8
+Neolatino Romance
+Ale language	Gawwada language|Gawwada|Ale
+Proto-Armenian language	Proto-Armenian
+Anuta language	Anuta
+Kasena language	Kassem|Kasena|Kasem language|Kassem language|Kassena|Kassena language|xsm|Kasem
+NetLogo
+Tlapanec language	Tlapanec
+Contemporary Latin	Living Latin
+Sichuanese dialects	Sichuanese (language)|Sichuanese Mandarin|Szechwanese|Sichuanese	12
+Kubachi language	Kubachi	5
+Ardhamagadhi Prakrit	Jain Prakrit
+Chiwere language	Chiwere|Báxoje-Jíwere-Nyútʼachi|Iowa-Oto language|Iowa-Otoe-Missouria|Iowa-Otoe-Missouria language|Iowa language|Ioway language|Iowa–Otoe–Missouria	2
+Pengo language	Pengo	1
+Avatime language	Sia|Afatime|Sideme|Avatime
+ꞋAreꞌare language	'Are'are|'Are'are language|ꞋAreꞌare
+Banat Bulgarian dialect	Banat Bulgarian language|Banat Bulgarian	10,22
+Parya language	Tajuzbeki|Parya	27
+Catalan Sign Language	LSC|Catalonian Sign Language|csc	13
+Swedish Sign Language	STS|SSL|Svenskt Teckenspråk|swl	31
+Karuk language	Karok|Araráhih|Ararahih'uripih|kyh|Karuk	2
+Argentine Sign Language	LSA|Argentinean Sign Language|aed	34
+Belizean Creole	Belize Kriol English|Belizean Kriol
+Awajún language	Aguaruna language|Aguaruna|Awajún
+Amdang language	Biltine language|Amdang
+Adjuvilo
+Bartangi language	Bartangi-Roshorvi language|Bartangi
+Petjo	Peco' Creole|Pecok|Petjo language|Petjok	18
+Shompen language	Shom Peng|sii|Shompen	1
+Dhatki	Dhati language|Dhatki language|Dhatti language|Thari language	1,14
+Pulaar language	Pulaar
+Angolar Creole	Angolar language|Angolar
+Crow language	Apsaalooke|Apsáalooke aliláau|Crow	2
+Mercury	Mercury programming language
+Arrernte language	Upper Arrernte language|Arrernte	19
+Principense Creole	Principense language|Principense
+Palenquero
+Luhya language	Luyia|Luhia|Oluluyia|Luhya	32
+Rocq	Coq|The Coq proof assistant|The Rocq Prover	6
+Tolai language	ksd|Kuanua|Tinata Tuna|Tolai
+Kristang language	Malaccan Creole Portuguese|mcm|Cristan|Cristão|Linggu Mai|Papia|Papia Kristang|Portugis|Portugues di Melaka	7,21
+Scandoromani	Scandoromani language|Tattare language	31,36
+Guyanese Creole	Guyanese Creole English|Creolese
+Wagdi	Wagdi language	1
+J	J Language|J Programming Language
+Mozabite language	Tumzabt|Mozabite
+High-Level Shader Language	High-level shading language|HLSL
+Mazatecan languages	Mazatec|Mazatec Huautla|Mazatecan
+Caml	Categorical Abstract Machine Language
+Kwangali language	Kwangari language|Kwangali
+Puluwat language	Puluwat|Puluwatese
+Poqomchiʼ language	Pokomchi language|Poqomchi'
+Sui language	Suī	12
+Pukapukan language	Pukapuka|Pukapukan
+Yagua language	Yagua
+Kikai language	kzg|シマユミタ|Kikai
+Proto-Italic language	Proto-Italic
+Aikanã language	Huari|Wari|Tubarão|Corumbiara|Uari|Kolumbiara|tba|Aikanã
+Rade language	Ede language|Rhade language|Rade
+Slavey language	Slave (Athapascan)|Slave language|Slavey	3
+Jalaa language	Cen Tuum|Centuum|cet|Jalaa
+Yoron language	Yoron-Ryukyuan|yox|Yoron
+Middle Welsh	Cymraeg Canol
+Kinnauri language	Kinnauri	1
+Mokilese language	Mwoakilloan|Mokilese
+Chamicuro language	Chamicuro
+Tày language	Tho|Tay
+South Picene language	South Picene	9
+Ushoji language	Ushojo|Ushoji	14
+Bateri language	Bateri	14
+South Jutlandic	South Jutish|Synnejysk
+Tayap language	Gapun|Taiap|Taiap language|Tayap mer|gpn|Tayap
+Goguryeo language	Koguryo|Koguryoic|Koguryoan|Old Koguryo|Goguryeo
+Toraja-Saʼdan language	Toraja-Sa'dan|Toraja-Sa’dan language|Toraja-Saʼdan	18
+Camunic language	Camunic
+Late Egyptian language	Late Egyptian
+Tojolabʼal language	Tojolabal|Tojolab'al language|Tojolabʼal
+CLIPS	C Language Integrated Production System
+Shihhi Arabic	Shehhi Arabic	38
+Kuot language	Panaras|Panaris|kto|Kuot
+Hutterite German	Hutterisch|Tirolean	2,3
+Qeltu Mesopotamian Arabic	Maslawi|Maslawi Arabic|Maslawi dialect|Moslawi|Moslawi Arabic|Moslawi dialect|Mosul Arabic|North Mesopotamian Arabic	15,33,37
+Judeo-Tripolitanian Arabic		23
+Judeo-Iraqi Arabic		23,37
+Yokuts language	Mariposa|Yokutsan|yok|Yokuts	2
+Kiowa language	kio|Kiowa	2
+Abua language	Abua
+Berom language	Berom
+Graeco-Armenian languages	Graeco-Armenian
+Io
+Old Swedish	Medieval Swedish|mis-x-Q2417210
+Shenwa language	Chenoua|Western Algerian Berber language|Shenwa
+Paishachi	Paiśāchī|Paiśāchī Apabhraṁśa|Paisaci|Paisaci Prakrit
+QML	Qt Meta-object Language
+Sened language	Sened
+Kanbun	kanbun kundoku
+Cayubaba language	Cayubaba|Cayuvava language|Cayuwaba|Kayuvava|cyb|Cayuvava
+Tutong language	Tutong	43
+Ivatan language	Ivatan	25
+Yakan language	Yakan	25
+TECO	Tape Editor and COrrector|Text Editor and COrrector
+Microsoft Macro Assembler	MASM
+Paradox	Borland Paradox|Corel Paradox|Corel Paradox 8|Paradox 8|Paradox Database 8
+Self
+PL/M	PL/M-86
+Khorezmian Turkic	Khorezm Turkic language|Khorezmian Turkic language
+Modelica
+Osing language	Using|Using Javanese|Using language|Osing	18
+Bantik language	Bantik	18
+Middle Korean	Middle Korean language|okm
+Sena language	Mabarwe|Manyika Chibarwe language|Chibarwe|Sena
+SQLAlchemy
+Old Occitan	pro|Old Provençal
+Z notation	ISO 13568
+Innu language	Moe|Innu|Innu-aimun language|Montagnais|Montagnais language|Innu-aimun	3
+Bassari language	Bassari-Tanda|Oniyan|Bassari
+Stellingwarfs dialect	Stellingwerfs|Stellingwarfs
+Alumu language	Alumu-Tesu|aab|Alumu
+Turkish bird language	kuş dili|Turkish bird
+Yana language	Yanan|Yanan language|ynn|Yana	2
+Proto-Dravidian language	Proto-Dravidian
+Yalë language	Yale
+Nyamwezi language	Nyamwezi
+Kalašma language	Kalasmaic|Kalašma
+Dhimal language	Dhimal	45
+Esan language	Esan
+Globish	Globish (Nerrière)
+Bijago language	Bidyogo|Bijago
+Idoma language	Idoma
+Izon language	Izon
+Libido language	Mareqo|Libido
+M4	UNIX m4
+AMOS	AMOS BASIC|AMOS BASIC programming language|AMOS Pro|AMOS Professional|Easy AMOS
+Chinantecan languages	Chinantec|Chinantecan
+Simeulue language	Simalur language|Simolol language|Simeulue	18
+General Language	Lingua Geral
+Armeno-Kipchak language	Armenian-Kipchak|Armenian-Qypchak language|Armeno-Kipchak|Armeno-kiptchak|Armenian-Qypchak	10,11,16
+Saramaccan language	Saamáka|Saramaccan	6
+Taʽizzi-Adeni Arabic	Southern Yemeni Arabic|Ta'izzi-Adeni Arabic
+Gedeo language	Gedeo
+Awutu language	Awutu|Efutu language|Efutu
+Arcaicam Esperantom		29
+Lavukaleve language	Lavukaleve
+Taiwan Sign Language	TSL|tss|Taiwanese Sign Language
+Southern Uzbek language	Afghan Uzbek|Afghan Uzbek language|uzs|Southern Uzbek	24
+Forest Nenets language	Forest Nenets	5
+Fox language	Sauk-Fox|Meskwaki|Meskwaki-Kickapoo|Meskwaki-Sauk-Kickapoo|Mesquakie|Mesquakie language|Mesquakie-Kickapoo|Mesquakie-Sauk-Kickapoo|Sac and Fox and Kickapoo	2
+Old Anatolian Turkish	Old Anatolian Turkic
+Sambahsa	Sambahsa-Mundialect
+Inuvialuktun		3
+Zaum
+Wolio language	Wolio	18
+Zoroastrian Dari language	Gabri|Dari language|Behdināni|Dari language (Zoroastrian)|Gabri language|Gabrōni|Gavrŭni|Zoroastrian Dari	20
+Movima language	Mowi:maj|mzp|Movima
+Mampruli language	Mamprusi|Mampelle|Mampruli
+Logba language	Logba
+Myene language	Myene
+Ngas language	Angas language|Ngas
+Nara language	Nara	40
+Sanglechi language	Dargi|Sanglich|sgy|Sanglechi	24
+Savosavo language	Savosavo
+Pnar language	Nor|Khasic|Khasic languages|Jaintia language|Jaintia Puri Nor Language|Jaintian language|Jaintian Nor language|languages of Sylhet|Sylheti aboriginal language	1
+Bahau language	Bahau Mahakam|Bahau	18
+Pingelapese language	Pingelapese
+Shabaki language	Shabak|Shabaki	37
+Terêna language	Terêna
+Abellen language	Abellen Ayta|Ayta Abenlen|Abellen	25
+Atakapa language	Ishakkoy|Yukhiti Kóy|aqp|Atakapa	2
+Dobrujan Tatar	Tatarşa|Dobruja Tatar|Romanian Tatar|Tatar language spoken in Romania	10,11,15
+Bangka Malay	Bangka language|Bangkanese|Bangka	18
+Lun Bawang language	Putoh|Lundayeh|Adang (Murut)|Lun Bawang	7,18,43
+Meru language	Kimeru|Meru	32
+Koyra Chiini language	Koyra Chiini Songhay|Western Songhay|Koyra Chiini
+South Azerbaijani language	Turki|Turkic|azb|Azerbaijani Turkish|Azeri Turkish|South Azerbaijani	15,20
+Baduy language	Badui|Badui language|Baduy	18
+Crystal	Crystal Lang|Crystal Language
+Chitimacha language	Čitimaaša|Sitimaxa|ctm|Chitimacha	2
+Mru language	Mro language|Mru
+Bora language	Bora
+Cofán language	Cofan|con|A’ingae|Kofán
+Rinconada Bikol language	Rinconada|bto|Rinconada Bikol	25
+Gumuz language	B'ega|Gumuz
+Idaʼan language	Idahan|Bedaro language|Ida'an language|Ida'an|Idaʼan	7
+Akakhora	Aka-Kora language|Aka-Kora	1
+Sambal language	Sambali|Zambal language|Sambal	25
+Arta language	atz|Arta	25
+Urhobo language	Urhobo
+Inform
+North Picene language	North Picene
+DOT	Graphviz DOT language|DOT language
+Toto language	Toto	1
+Miami–Illinois language	Miami|Illinois|Miami language|Miami-Illinois language|Myaamia|mia|Miami-Illinois|Miami–Illinois	2
+Xamtanga language	Agawinya language|Khamtanga language|Xamtanga
+Anêm language	Anem|anz
+Yaqui language	Hiaki|yaq|Yoem Noki|Yoeme|Yaqui
+Sekele language	!O!ung language|Northern Ju|Northwestern !Kung|Vasekela Bushman language|Vasekele|ǃʼOǃKung|Sekele
+Arikara language	Arikara	2
+Judeo-Yemeni Arabic		23
+Ouargli language	Tagargrent|Wargli language|Wargli|Ouargli
+Khams Tibetan	Khams Tibetan language|khg	12
+Judeo-Tunisian Arabic
+Asa language	Aasáx|Asa
+Gros Ventre language	ats|Atsina|A'ani|A'aninin|Gros Ventre	2
+Ayoreo language	Ayoreo
+Daasanach language	Daasanach	32
+Angami language	Angami Naga|Angami	1
+Burji language	Bhumji|Burji	32
+Proto-Austronesian language	Proto-Austronesian
+Von Neumann–Bernays–Gödel set theory	NBG
+Communicating sequential processes	CSP
+Proto-Basque language	Proto-Basque
+BETA	chhattisgarhi
+Andoa language	Andoa (Ecuador)|Andoa (Peru)|Andoa
+Canichana language	Canesi|Joaquiniano|caz|Canichana
+ROOT	BLUE
+Hobyot	Hobyot language|Hobi|Habyot|Hewbyót|Weyheybyot
+Cocama language	Cocama-Cocamilla|Cocama
+Middle Armenian	Cilician Armenian
+C++/CLI	C++/Common Language Infrastructure
+Web
+JOVIAL
+Campidanese Sardinian	Campidanese dialect|Campidanese	9
+Khün language	Khün
+Koya language	Koya	1
+Early New High German	Early Modern High German
+Euphoria	Robert Craig
+GNU Guile	GEL|Guile|GNU Extension Language
+Piet
+Enggano language	Enggan language|Enggano	18
+Nung language	Anong|Nung
+Bumthang language	Bumthangkha|Bumthang
+Achagua language	Achagua|Achawa language|Achawa
+Abui language	Abui	18
+Ajië language	Ajie	6
+English as a second or foreign language	ESOL|EAL|ESL|EFL|English as a foreign language|English as a second language|English as an additional language|English for speakers of other languages|English language learning
+Belait language	Belait	43
+Eastern Bolivian Guaraní dialect	Eastern Bolivian Guarani|Tapiete	34
+Late Middle Japanese
+Jutlandic	Jutish|jut|Jysk|Jutlandic dialect
+Bengkulu Malay	Bencoolen|Bengkulan|Bengkulu language|Bengkulu	18
+Dendi language	Dendi (Benin)|Dendi
+Old Tibetan	Antic Tibetan|Imperial Tibetan|Medieval Tibetan
+Bulu language	Bulu
+Mescalero-Chiricahua language	Mescalero-Chiricahua Apache|Chiricahua language|Mescalero language|Mescalero-Chiricahua Apache language|Mescalero-Chiricahua	2
+Kaska language	Danezāgé' (Kaska)|kkz|Kaska	3
+Carpathian Romani	Central Romani|rmc|Romungro Romani
+Bushi language	Shibushi|buc|Kibosy|Kibushi|Bushi	6
+Kadazandusun language	Kadazan Dusun|dtp|Central Dusun|Dusun Bundu-Liwan language|Kadazandusun	7
+ReStructuredText	.rst|reStructuredText format|reStructuredText markup file|reST
+Hmar language	Hmar	1
+Nuu-chah-nulth language	Nuuchahnulth|Nuu-chah-nulth	3
+Sirionó language	Siriono|srq
+Tolaki language	Tolaki	18
+Drehu language	Dehu|Drehu	6
+Mariveleño language	Magbukun Ayta|Bataan Ayta|Mariveleño	25
+Wayana language	Wayana	6
+Proto-Japonic language	Proto-Japanese|Proto-Japanese–Ryukyuan|Proto-Japanic|Proto-Japonic
+Ngäbere	Guaymi language|Guaymí
+Gonja language	Gonja
+Simplified Technical English	ASD-STE100 Simplified Technical English
+Embu language	Kiembu|Embu	32
+Kambaata language	Kambaata
+Konda language	Konda-Dora|Konda	1
+Csound
+Kalinago language	Island Carib|crb|Island Carib language|Kalinago
+Greenlandic Norse	Greenlandic|Greenlandic Norse language
+Dalecarlian language	Dalecarlian dialects|Dalecarlian	31
+Záparo language	Zaparo Asụsụ|Záparo
+Harappan language	Indus Valley Language|Harappan
+Kaitag language	Kajtak language|Kaytag|Kaytak|Kaytak language|Kaitag	5
+Shumashti language	Shumashti	24
+Bozo language	Bozo
+Irish Sign Language	ISL|isg
+Chinese Sign Language	CSL|Chinese Sign|ZGS	12
+Norwegian Sign Language	NTS|NSL|Norwegian SL	36
+Austrian Sign Language	ASL|ÖGS|asq	39
+Afro-Seminole Creole
+Tagish language	Tā̀gish|Tāgizi Dene|tgx	3
+Rohirric	Rohanese
+Jicarilla language	Jicarilla Apache|Jicarilla	2
+Koyukon language	koy|Koyukon	2
+Balaibalan	Bala-i-Balan|Bâleybelen|Balibilen
+Palawa kani		19
+Mảng language	Mang	12
+Teso language	Teso|Ateso	32
+Bantoanon language	Asi language|Calatravanhon language|Odionganon language|Sibalenhon language|Simaranhon language|Bantoanon	25
+Tayo Creole	Tayo language|Tayo	6
+Enga language	Enga
+Dan language	Gio|Gyo|Gio-Dan|Yacouba|Yakubasa|Yaoba|Dan
+Clean
+Chagossian Creole
+Loma language	Loma (Liberia)|Loma
+Negerhollands	Negro-Dutch
+Tai Dón language	White Tai|Tai Blanc|Tai Kao|Tai Lai|Táy Khao|Thái Tráng|Tai Dón	12
+Minyanka language	Mamara Senoufo|Minyanka
+Mazahua language	Mazahua
+Denglisch
+MUMPS	Multi-User Multi-Programming System
+Cg	C for Graphics|NVIDIA Cg
+Ntcham language	Basari|Ntcham
+Shabo language	Chabu|Mikeyir|sbf|Shabo
+Bintulu language	Bintulu	7
+Toba Qom language	Toba|Qom language|Toba Qom	34
+Sigulai language	Sikhule language|Sikule language|Sikule|Sigulai	18
+Hehe language	Hehe
+Sümi language	Sema|Sumi Naga|Sumi	1
+Sorkhei language	Sorkhei-Aftari|Sorkhei	20
+Hiw language	Hiw
+Mpur language	Amberbaken|Kebar|Amberbaken language|Dekwambre|Ekware|akc|Mpur	18
+Kiga language	Chiga|cgg|Kiga
+Mortlockese language	Mortlockese
+Asháninka language	Ashaninka
+Iranian Persian	Iranian language|Western Persian|Fârsi-ye Irâni|Western Farsi|Iranian dialect	20
+Jinja	jinja2
+Lasgerdi language	Lasgerdi	20
+Aer language	Aer	14
+Allar language	Chatan|Allar	1
+Aiton language	Tai Aiton language|Aiton	1
+Peninsular Arabic	Arabian Peninsula Arabic|Southern Arabic
+Mono language	Mono (USA)|Mono	2
+Gusii language	Kisii|Ekegusii|Gusii	32
+Rama language	Rama language, Rma|Rama
+Adai language	Adai	2
+Iñapari language	Iñapari
+Mochoʼ language	Mocho
+Ho-Chunk language	Ho-Chunk|Winnebago language|Winnebago	2
+Wanetsi	Tarino|Chalgari|Tsalgari|Vanechi|Wanechi|Waneci dialect|wne|Tareeno	14
+Omagua language	Omagua
+Mandan language	Mandan	2
+Taushiro language	Pinchi|Pinche|trr|Taushiro
+Adnyamathanha language	yura ngarwala|Adnyamathanha	19
+Powhatan language	Kitikowaamak|Kitikowamak|Virginia Algonquian|pim|Powhatan	2
+Protocol Buffers	Protobuf
+OpenAPI Specification	Swagger Specification|OpenAPI
+Ngambay language	Sara|Gamba|Mbaye|Mbay|Gambaye|Gamblai|Mbai|Ngambai|Sara Ngambai
+Trumai language	Ho Kod Ke|Tramalhy|tpy|Trumai
+Navarro-Aragonese	Old Aragonese|Old Navarro-Aragonese	13
+Kulina language	Culina language|Kulina|Culina
+Duanoʼ language	Duano	7,18
+Awa Pit language	Awa-Cuaiquer|Quaiquer|Awa Pit
+Oorlams Creole	Oorlams	17
+Kalkoti language	Kalkoti	14
+Assiniboine language	Assiniboin|Assiniboine	3
+Torres Strait Creole		19
+Standard Basque	euskera batúa
+Arhuaco language	Arhuaco
+Naso language	Teribe language|Teribe|Naso
+Tokodede language	Tukudede|Tocod|Tocodede language|Tocodede|Tokodede
+Vestinian language	Vestinian
+Wali language	Wala|Wala language|Waale|Waali language|Wali
+Tuscarora language	Ska꞉rù꞉ręʼ|Skarò˙rə̨ˀ|tus|Tuscarora	2,3
+Turkana language	Turkana	32
+Old Tamil	Ancient Tamil|Old Tamil language|oty	1
+Derung language	Dulong|Rawang|Drung|Trung|Derung	12
+Jewish Neo-Aramaic dialect of Urmia	Lishan Didan	20,23,30
+Bantawa language	An Yüng|Bantaba|Bantawa Dum|Bantawa Yong|Bantawa Yüng|Bontawa|Kirawa Yüng|Bantawa	1,45
+Masalit language	Masalit|Kanaa Massara
+Alaba-Kʼabeena language	Alaaba language|Alaba-K’abeena language|Allaaba language|Halaba language|Wanbasana|Alaba-K’abeena|Alaba-Kʼabeena
+Abun language	Yimbun|Anden|Karon Pantai|Manif|kgr|A Nden|Abun	18
+Iazychie
+Waiwai language	Waiwai
+Adjukru language	Adioukrou|Adyukru|Adiukru|Adjukru
+Anii language	Basila|Anii
+Bankon language	Bankon
+Bassa language	Bassa
+Bilua language	Mbilua|Bilua
+Moselle Romance
+Achterhooks	Achterhoeks
+Mochica language	Pescadora|Mochika|Muchic|Muchik|omc|Yunga language|Muchik language|Pescadora language|Yunca language
+Ural-Volga Turki	Old Tatar literary language|Volga Turki|Old Bashkir|Old Bashkir language|Old Tatar language|Old Tatar
+Callaecian language	Gallaecian language|Gallaecian|Callaecian
+Kunza language	Lipe|Cunza|Atacameño|Ckunsa|Likanantai|Ulipe|kuz|Kunza
+Klamath language	Klamath|kla|Klamath Modoc|Klamath-Modoc language|Lutuamian|Modoc language|Modoc-Klamath	2
+Uru language	Uru
+Natchez language	Na·šceh|ncz|Natchez	2
+Gafat language	Gafat
+British Latin	British Romance|British Vulgar Latin
+Karakhanid language	Khaqan (Qaghan) language|Khaqani Turkic|Qara-Qan Uyghur|Qara-Qan Uyghur language|Karakhanid
+En language	Nung Ven
+Pamona language	Poso language|Pamona	18
+Ternate language	Ternate	18
+PureBasic
+Pike
+IDL	Interactive Data Language
+Murui Huitoto language	Murui Huitoto
+Be languages	Lingao|Ong Be language|Ong Be	12
+Iquito language	Amacacore|Hamacore|Ikito|Iquita|Puca-Uma|Quiturran|Iquito
+Andoque language	Andoque
+Bolinao language	Bolinao	25
+C-HTML
+MusicXML	Music Extensible Markup Language|Music XML|uncompressed MusicXML
+Text Encoding Initiative	TEI|XML-TEI
+Bussa language	Bussa
+Kamëntšá language	Camsa|Camsa language|Kamëntšá|Kamsá|Kamsá language|kbh
+Chut languages	Sach|Chut language|Chut
+Mongo language	Lomongo|Mongo-Nkundu|Mongo
+AUI	language of space
+Bunak language	Bunak	18
+Bench language	Bench
+Abon language	Abon
+Aché language	Ache
+Iaai language	Iaai	6
+Kickapoo language	Kickapoo	2
+Kposo language	Ikposo|Kposo
+Candoshi-Shapra language	Murato|Candoshi|Candoxi|Kandoshi|Kandozi-Chapra|cbu|Candoshi-Shapra
+Cheq Wong language	Chewong|Cheq Wong	7
+Tambora language	xxt|Tambora	18
+Bhadarwahi language	Bhadarwahi|Bhadravahi|Bhadarvahi|Bhaderwahi|Bhadrawahi language|Bharervahi|Bhadrawahi	1
+AsciiDoc	AsciiDoc language
+Orang Seletar language	Orang Seletar	7,21
+Asumbuo language	Asumboa language|Asumboa|Asumbuo
+Temuan language	Temuan	7
+Kedah Malay	Kedah-Perak-Perlis-Penang Malay	7
+Duri language	Duri	18
+Proto-Mayan language	Proto-Mayan
+Kelabit language	Apo Duat|Kalabit|Kerabit|Kelabit	7,18
+Kendayan language	Kendayan|Kanayatn Dayak|Kanayatn language|Kanayatn	18
+TOML	Tom's Obvious, Minimal Language|Tom's Own Markup Language
+Tammari language	Tammari|Ditammari
+Chipaya language	Chipaya
+Guro language	Kwendre|Guro|Kweni|Gouro
+Ekpeye language	Ekpeye
+Atong language	Atong (India)|A'tong	1
+Yalunka language	Yalunka
+E language	Wuse	12
+Kafa language	Kaffa language|Kefa language|Kafa
+Gurmantche language	Gourmanchema|Gourmanchema language|Gurmantche
+Koyraboro Senni	Koyraboro Senni Songhai|ses
+Qimant language	Qimant
+Lafofa languages	Tegem–Amira|Lafofa
+Melanau language	Melanau
+Jangil
+Coastal Kadazan language	Coastal Kadazan dialect|Coastal Kadazan	7
+Sisaala language	Sisaala
+Ifugao language	Ifugao
+Moré language	Moré|Itene language|Itene
+Jopara	Yopará|Guaranish|Guarañol
+Medieval Hebrew	Ivrit Rabanit|Ivrit Rabbanit|Ivrit Shel Yamei HaBenaiim|Ivrit Shel Yameyi HaBenayim|Ivrit shel Yammei HaBennayim|Ivrit shel Yemmey HaBennayim|Rabbinic Hebrew|Rabbinical Hebrew
+Deyah language	dun|Dusun Deyah|Deyah	18
+Koraga language	Koraga
+Czechoslovak language	Czechoslovak
+Kissi language	Kissi
+Leizhou Min	Leizhou Min Chinese	12
+ǂKxʼaoǁʼae	=/Kx'au//'ein|ǂKxʼauǁʼein
+Balanta languages	Balanta language|Balanta
+Bru language	Baru|Brou|Bruu|B'ru
+Konso language	Khonso|Konso
+Angevin dialect	Angevin	6
+Function block diagram
+Berbice Creole Dutch	Berbice Dutch Creole
+Holikachuk language	Holikachuk	2
+Juǀʼhoan language	Ju/'hoan|Jul'hoan|Juǀʼhoansi
+Chilean Sign Language	LSCh|csg
+Maltese Sign Language	LSM|mdl
+Deg Xinag language	Degexit'an|Deg Xinag	2
+Emberá languages	Chocó|Embera language|Embera
+Rekhta
+Cabécar language	Cabecar
+Dawoodi language	Domaaki|Domaa language|Domaaki language|Dumaki language|Dawoodi	14
+Khwe language	Kxoe|Khoe|Khoe language|Khwedam language|Kxoe language|xuu|Khwe
+Uropi
+Lipan language	Lipan Apache|Lipan	2
+Hadauti language	Hadothi|Hadoti|Harauti|Haroti|Hadauti	1
+Tariana language	Tariano|Tariana
+Meriam language	Able Able|Meriam Mir|Miriam-Mir|Mœyam|Mœyamau Ya|Meriam	19
+Batek language	Batek	7
+Hlai language	Hlai	12
+Wyandot language	Wyandot	2,3
+Oksapmin language	Oksapmin
+Onondaga language	Onondaga	2,3
+Pichinglis	Fernando Po Creole English|Fernandino|Pichi|Equatorial Guinea Pidgin
+Shawi language	Chawi|Balsapuertino|Cahuapa|Chayabita|Chayahuita language|Chayawita|Chayhuita|Kanpunan|Paranapura
+Mambae language	Mambae|Mambai language (Timor)|Manbae|Mambai
+Lucumí language	Lucumi
+Mankanya language	Mankanya
+Mafa language	Mafa
+Lomwe language	Lomwe|ELomwe
+Nubi language	Ki-Nubi|Nubi Arabic|Nubi	32
+Ari language	aac|Ari
+Cocoliche
+DRAKON
+Saint Lucian Creole
+Antiguan and Barbudan Creole	Antigua and Barbuda Creole English|Leeward Caribbean Creole|Leeward Caribbean Creole English|Raw back
+Selayar language	Selayar	18
+Tetserret language	Tetserret
+Lamba language	Lamba
+Melpa language	Meldpa|Meldpa language|Melpa
+Angloromani	Angloromani language	4
+Maay Maay	Mai-Mai language|Maay-Maay language
+Curry
+Curl
+Wapishana language	Wapishana
+Brunei Bisaya language	Brunei Bisaya	7,43
+Sawi language	Savi language|Savi|Sawi	24
+Pumé language	Pume|Yaruro language|Yaruro
+Tapieté dialect	Tapiete	34
+Peskotomuhkati–Wolastoqey language	Malecite-Passamaquoddy language|Maliseet–Passamaquoddy|Peskotomuhkati-Wolastoqey|pqm|skicinuwatuwewakon|skicinuwi-latuwewakon|Wəlastəkwey|Wolastoqey|Malecite-Passamaquoddy	2,3
+Saek language	Saek
+Yine language	Piro language|Yine
+Tacana language	Tacana
+Kamayo language	Kinadi language|Mandaya language|Kamayo	25
+Kogi language	kauguiañ|kogui|Kogui language|Kogi
+Mamanwa language	Mamanwa	25
+Gogo language	Gogo
+Takuu language	Takuu
+Bakumpai language	Bakumpai	18
+Datalog
+Namonuito language	Namonuito
+Yilan Creole	Hanxi|Kankei|Hanhsi Atayal|Kangke no ke|Kangke Yilan Creole|ycr|Yilan Vernacular Japanese|Yilan Creole Japanese
+Gurara language	Gourara|Gurara
+Siwu language	Siwu
+Shilluk language	Shilluk
+Rwanda-Rundi	Rwanda-Rundi language
+Parkari Koli language	Parkari language|Parkari Koli	14
+Soddo language	Kistane|Aymälläl language|Soddo Gurage|Soddo
+Wandala language	Wandala
+Yukpa language	Yuco|Yukpa
+Bakatiʼ language	Bekati'|Riuk Bekati'|Bakati’	18
+Banggai language	Banggai|Banggainese	18
+Lotha language	Lotha Naga|Lotha	1
+Luvale language	Luvale
+Rendille language	Rendille	32
+Huarijio language	Guaraijio|Varijio|Warihio|Huarijio
+Aka language	Yaka (Central African Republic)|Aka
+Archaic Egyptian language	Pre-Old Egyptian|Archaic Egyptian
+Moloko language	Moloko
+Bangime language	dba|Bangime
+Welsh Romani language	Welsh-Romani|rmw	4
+Telerin	Lindárin
+Blockly	Google Blockly
+Waxiang Chinese	Waxianghua	12
+Akacari	Akachari|Akachari language|Cari language|Chariar|aci|Kari|Sare|Cari|Aka-Cari language	1
+Kalaw Lagaw Ya	Kala Lagaw Ya|Kalau Lagau Ya	19
+Liburnian language	Liburnian|xli	42
+Khoemana	Kora|Cape Khoe|Korana language|Korana	17
+Akajeru	Jeru|Aka-Jeru language|Aka-Jeru	1
+Nyoro language	Nyoro
+Brokskat language	Brokpa|Brokskat	1
+Fingallian	Fingal dialect|Fingalian language|Fingallian language|Fingalian
+Silla language	Silla|Sillian language|Sillan
+Akarbale	Akar-Bale language|Akar-Bale	1
+Bena language	Bena (Tanzania)|Bena
+Eranadan language	Aranadan language|Eranadan|Ēṟanāṭan|Malappuram Bhasha|Mapla Bhasha|aaf|Aranadan	1
+Hadhrami Arabic	Hadrami Arabic	7,18,21,32,43
+Tokunoshima language	Toku-no-Shima language|tkn|Tokunoshima
+Bonda language	Remo|Bondo|Remosam|Bonda	1
+Arabela language	Arabela
+Hayes AT command set	+++ATH0|AT command|AT command set|AT commands|Hayes AT|Hayes Command Set|Hayes compatibility|Hayes compatible|Init string
+Mewati language	Mewati	1
+Ajem-Turkic	Ajami Turkic|Ajami Turkish
+Pa-Hng language	Baheng|Pa-Hng	12
+Chicomuceltec language	Chicomuceltec
+Aequian language	Aequian
+Alanic language	Alanian|Alanian language|Alanic
+Bade language	Bade
+Baekje language	Baekje
+FoxPro
+Dumi language	Dumi	45
+Tidikelt language	Tidikelt Tamazight|Tidikelt
+Paniya language	Paniya	1
+Gwandara language	Gwandara|Kwandara language
+Sedang language	Sedang
+Amdo Tibetan	adx|Amdo Tibetan language	12
+Yankunytjatjara dialect	Yankuntjatjara language|Yankunytjatjara language|Yankunytjatjara	19
+Sunwar language	Sunwar|Kiranti-Kõits|Koinch|Koincha|Kõits Lo|Mukhiya|Sunuvār|sunuwar|jenticha	45
+Deni language	Deni|Dani
+Dimasa language	Dimasa	1
+Äiwoo language	Ayiwo|Äiwoo
+Porome language	Kibiri|Kibiri-Porome language|prm|Porome
+Pawnee language	Pawnee	2
+Potawatomi language	Pottawatomie|Bodéwadmimwen,|Potawatomi	2,3
+Zaiwa language	Aci|Aji|Azi|Atshi|Atsi|Atsi-Maru|Atzi|Szi|Tsaiva	12
+Tunica language	Tonica|Luhchi Yoroni|Yuron|tun|Tunica	2
+Ahanta language	Ahanta
+Aguna language	Awuna|Aguna
+Abure language	Abure
+Acheron language	Acheron
+Atsam language	Cawai|Tsam|Atsam
+Pará Arára language	Para Arara
+Dirasha language	Dirasha
+Manda language	Manda	1
+Naiki language	Southeastern Kolami|Naiki	1
+Benga language	Benga
+Bangala language	Bangala
+Classical Japanese	Classical Japanese language
+Language of the birds
+Biblical Aramaic
+Buddhist Hybrid Sanskrit	Buddhist Sanskrit|Mixed Sanskrit
+Goaria language	Goaria	14
+Neo-Aramaic dialect of Hertevin	Hertevin|Hertevin language	15
+Luilang language	Ketangalan|kae|Ketagalan language|Ketagalan|Luilang
+Andaqui language	Andaqui
+Tugurt language	Temacine Tamazight|Oued Righ|Oued-Righ Berber|Amazigh Tugurt language|Tugurt
+Ambulas language	Abelam language|Ambulas|Abelam
+Timucua language	tjm|Timucua
+CICS	Customer Information Control System|KICS
+Q Sharp
+Turbo Basic	PowerBASIC
+Paeonian language	Paeonian
+Tontemboan language	Tontemboan	18
+Xârâcùù	Xaracuu language	6
+Dciriku language	Diriku|Gciriku language|Gciriku|Dciriku
+Temiar language	Temiar	7
+Factor
+Maclisp
+Modula-3	Modula3
+PowerBASIC	Turob Basic
+Molbog language	Molbog	7,25
+HP-GL	HP-GL/2|HPGL|Hewlett-Packard Graphics Language	2
+Texinfo	GNU Texinfo
+Achuar–Shiwiar language	Maina|Jivaro|Shiwiar|Shiwiar language|Achuar|Achuar–Shiwiar
+OpenOffice Basic	OOoBasic|StarBasic|StarOffice Basic
+Shipibo–Konibo language	Shipibo-Konibo|Shipibo-Conibo|Shipibo–Konibo
+Mbukushu language	Thimbukushu language|Mbukushu
+Anaang language	Anaang
+Biatah language	Biatah Bidayuh|Biatah	7,18
+Sona	Sona language
+Bonggi language	Bonggi	7
+Bungku language	Bungku	18
+Baraba Tatar dialect	Baraba|Baraba dialect|Baraba Tatar	5
+ArchiMate
+Three-address code
+1894 Esperanto reform project	Reformed Esperanto
+Middle Mongol	Middle Mongolian language|Middle Mongolian
+Systems modeling language	Modeling language for systems|SysML v1|Systems Modeling Language v1|Systems modeling
+Kishtwari language	Kishtwari	1
+Yolmo language	Helambu Sherpa|Helambu Sherpa language|Hyolmo language|Lamjung-Melamchi Yolmo language|Yolmo	45
+Cuyonon language	Cuyonon	25
+Barbareño language	Barbareño	2
+Max	Max/MSP
+Madiya language	Abujmaria language|Madiya|Abujmaria|Maria language|Maria	1
+Karel	Karel the Robot
+UCSD Pascal
+Ekari language	Ekagi language|Mee language|Ekari	18
+Transmission voie-machine	track-to-train transmission|TVM-300|TVM430
+Mwani language	KiMwani|Mwani
+Madí language	Madi|Jamamadi|Kapana|Kanamanti|Yamadi|Canamanti|Yamamadi|Yamamandi
+Raga language	Hano|Raga
+Palikúr language	Palikur	6
+Ten'edn	Maniq language|Mos language|tnz|Tonga (Thailand)	7
+Yeꞌkuana language	Maquiritari|Ye'kuana language|Yekuana|Yeꞌkuana
+Bontoc language	Bontok|Bontoc
+Boruca language	Bronka|Boruca
+Chuwabu language	Chuabo|Chuwabo|Cuwabo|Etxuwabo|Chuwabu
+Ngizim language	Ngizim
+Northern Zaza	Kirmanjki|kiu|Kirmancki|So-bê|Zonê ma	15
+Proto-Kartvelian language	Common Kartvelian|Proto-Kartvelian
+Kensiu language	Kensiu	7
+Kintaq language	Kintaq	7
+Mojo	Mojo Lang|Mojo language|Mojo programming language
+Cipu language	Cipu|Western Acipa
+Esimbi language	Age|Bogue|Aage|Isimbi|Mburugam|Simpi|Esimbi
+Simple Knowledge Organization System	Sistema simple de organización del conocimiento|SKOS|Albumen paper
+Hamer language	Hamer-Banna|amf|Hamer
+Homshetsi dialect	Hamshen|Homeshetsma|Homshetsi
+Ik language	Ngulak|Icetot|Icietot|Teuso|Teuth
+Inga Kichwa	Inga Language|Inga
+Kemak language	Ema|Kemak	18
+Kusaal language	Kusaal
+Yurí language	Yuri
+Cora language	Cora
+Ancient Cappadocian language	Ancient Cappadocian
+Omurano language	Maina|Mayna|Humurana|Numurana|Roamaina|Umurano|omu|Omurano
+Baltic Romani	Baltic Romani language|rml	5,11,16
+Plains Apache language	Kiowa Apache|Plains Apache	2
+Baka language	Bakaka language|Baka (East Region Cameroon)|Bibaya language|bkc|Kaa language|Baka
+Damin		19
+Israeli Sign Language	ISL|isr|Shassi	23
+Kata Kolok	Bengkala Sign Language|Bali Sign Language|Balinese Sign Language|bqy	18
+Mongolian Sign Language	MSL|msr
+Tundra Nenets language	Tundra Nenets	5
+Denaʼina language	Tanaina|Dena'ina language|Tanaina language|tfn|Dena'ina|Denaʼina	2,3
+Iranun language	Iranun
+Thai Sign Language	TSL|Modern Standard Thai Sign Language|MSTSL|tsq
+Ukrainian Sign Language	Ukrayinska Zhestova Mova|USL|UZhM|ukl	11
+Kankanaey language	Kan2aey|Kankana-ey|Kankana-ey language|Kankanaëy|kne|Kankanay language	25
+Jicaquean languages	Tolan languages|Jicaquean
+Romanid
+Jedek language	Jedek	7
+Old Hindi	ISO ohi|Old Urdu|Old Hindustani
+Orkhon Turkic	Gokturk|Old Turkic proper|Orkhon Turkic language
+Romániço
+Atlantean language	Atlantean
+Valarin
+Paicî language	Paici	6
+Gyalrong languages	Jiarong|East Gyalrongic|Jiarong languages|rGyalrong|Rgyalrong languages|Gyalrong	12
+Oneida language	Oneida	2,3
+Tobelo language	tlb|Tobelo	18
+Buhid language	Buhid	25
+Habun language	Habun|Habu
+Kom language	Kom|Bamekon language|Bikom language|bkm|Ekom language|Etang language|Kom (Cameroon)|Nkom language
+Naskapi language	nsk|Naskapi	3
+Australian Kriol	Australian Kriol language|Kriol	19
+Lobi language	Lobi
+Indi language	Mag-Indi Ayta|Mag-indi language|Mag-indi|Indi	25
+High Level Assembly	HLA|High Level Assembler
+Javindo	Javindo language|Krontjong	18
+BLISS
+Shö language	Asho Chin language|Asho language|Shö
+Sulka language	sua|Sulka
+Tangkhul language	Tangkhul Naga (India)|Tangkhul	1
+Tboli language	T'boli|Tagabili	25
+Mursi language	Mursi
+Itsekiri language	Isekiri|Itsekiri
+Nawdm language	Nawdm|Losso|Losso language|Nawdum
+Rabha language	Rabha	1
+Thakali language	Thakali	45
+Manglish	Malaysian pidgin English	7,18
+Birhor language	Birhor	1
+Resígaro language	Resigaro
+Saʼban language	Sa'ban language|Sa'ban|Saʼban	7,18
+Semelai language	Semelai	7
+Wounaan language	Woun Meu|Wounaan
+Vitu language	Vittu|Vitu
+Gtaʼ language	Didayi|Gata'|Gataq language|Gta'|Gataq	1
+Penrhyn language	Mangarongaro|Penrhynese|pnh|Tongareva|Tongareva language|Penrhyn
+Jahai language	Jehai language|Jahai	7
+Kangjia language	Kangjia	12
+Adzera language	Adzera|azr|adz
+Alorese language	Alor|Alorese	18
+Narom language	Narom	7
+Sivandi language	Sivandi	20
+Manggarai language	Manggarai	18
+Ashtiani language	Ashtiani	20
+Qabiao language	Laqua|Pubiao-Qabiao|Qabiao	12
+Wagiman language	Wageman|Wagiman	19
+Soo language	Soo
+Okinoerabu dialect cluster	Oki-No-Erabu|Oki-no-Erabu language|Okinoerabu language|okn|Okinoerabu
+Hajong language	Hajong	1
+Agutaynen language	Agutaynen	25
+Buglere	Buglere language
+Chopi language	Chopi
+Karai-karai	Karekare|Kerekere|Karaikarai|Karekare language|Kerrikerri
+Karajá language	Karajá
+ǂʼAmkoe language	ǂHua|ǂHȍã|ǂHoan|ǂHûân|ǂ’Amkoe
+Coahuilteco language	Coahuilteco
+Walmajarri language	Walmajarri	19
+Tanema language	Tanema
+Khufi language	Khufi
+Taeʼ language	Tae'	18
+Dusun Witu language	Witu|duw|Dusun Witu	18
+Taita language	Taita	32
+Mentonasc dialect	Mentonasc	6
+Mocoví language	Mocovi|Moqoit (Mocovi)	34
+Mongondow language	Bolaang Mongondow language|Mongondow	18
+Soyot language	Soyot-Tsaatan|Soyot	5
+Chaura language	Chowra|Sanenyo|Chaura	1
+Akakede	Aka-Kede language|Aka-Kede	1
+Mwotlap language	Motlav|Mwotlap
+Tirahi language	Tirahi	24
+Pintupi dialect	Pintupi language|Pintupi-Luritja|Pintupi	19
+Vagla language	Vagla
+Tikopia language	Tikopia
+Timbisha language	Panamint|Timbisha	2
+Gola language	Gola
+Old Aramaic	Old Aramaic (up to 700 BCE)|Ancient Aramaic (up to 700 BCE)
+Zhang-Zhung language	Zhang Zhung|Zhangzhung
+Yimas language	Yimas
+Bowili language	Tuwuli|Bowili
+Zou language	Yos|Zou|Jou|Zomi|Zome|Zohâm|Zou Chin	1
+QB64
+Margi language	Marghi Central|Margi
+Yedina language	Buduma|Yedina
+Koch language	Koch	1
+Bahing language	Bahing	45
+Ata language	Ata|Pele-Ata language|Pele-Ata
+Basketo language	Basketo
+Komo language	Komo (Sudan)|Komo
+Plains Cree language	Plains Cree	3
+Ixcatec language	Xjuani|Xwja|Ixcatec	19
+Amal language	aad|Amal
+El Molo language	Dehes language|Elmolo language|Fura-Pawa language|Ldes language|El Molo	32
+Burmeso language	Taurap|bzu|Burmeso	18
+Touo language	Touo
+Kurumba languages	Kannada Kurumba|Jennu Kurumba|Kurumba language	1
+Brokkat language	Brokkat
+Arutani language	Arutani
+Baiso language	Bayso language|Baiso
+Panare language	E'ñapa Woromaipu|Panare
+Burunge language	Burunge
+Zumaya language	Zumaya
+Macushi language	Macushi
+Thavung language	Aheu|Thavung
+Namuyi language	Namouyieg|Namuzi|Namuyi	12
+Gbandi language	Bandi language|Bandi|Gbandi
+Bawm language	Bawm Chin|Bawm	1
+Proto-Afroasiatic language	PAA|Proto-Afro-Asiatic|Proto-Afro-Asiatic language|Proto-Afroasiatic
+Kebu language	Akebu|Kebu
+Chʼoltiʼ language	Ch’olti’ language|Ch’olti’|Chʼoltiʼ
+Taiwanese Hakka
+Kazukuru language	Kazukuru
+Universal Networking Language	UNL
+Bikya language	Bikya
+Old Arabic	pre-classical Arabic|Proto-Arabic
+Ajawa language	Ajawa
+Chuvan language	Chuvantsy|Chuvan
+Massep language	Massep	18
+Basap language	Basap	18
+Cupeño language	Cupeño	2
+Old Polish	Old Polish language
+COMAL
+A Sharp
+Danwar language	Dhanwar (Nepal)|Dhanwar|Danwar|Dhanwar Rai language|Dhanwar Rai	45
+Tombulu language	Tombulu	18
+Tonsea language	Tonsea	18
+Korandje language	Kwaranje|Korandje
+Trans-Zab Jewish Neo-Aramaic	Hulaula|Hulaula language	23
+Arawá language	Arawa|Aruá (Amazonas State)
+Koroshi dialect	Koroshi	20
+Yoke language	Pauwi|Pauwi language|Yoke	18
+Mano language	Mano
+Daba language	Daba
+FLOW-MATIC	B-0|Business Language version 0
+Mohican language	Mahican language|Mahican|Mohican	2
+Noongar language	Nyunga|Noongah|Noonga|Nyungah|Nyungar|nys|Noongyar|Nyggngah|Nygoonah	19
+Kwakʼwala	Kwakiutl|Kwakwala	3
+Morori language	Marori language|Moaraeri language|Morori	18
+Muna language	Muna	18
+Nasal language	Nasal	18
+Nayini language	Nayini	20
+Gooniyandi language	Gooniyandi|Guniyandi language|Guniyandi	19
+Tolowa language	Chetco language|tol|Tolowa	2
+Guahibo language	Guahibo
+Query by Example
+Sebat Bet Gurage language	Sebat Bet Gurage
+Jah Hut language	Jah Hut	7
+XBL	Extensible Binding Language|Extensible Bindings Language|XML Binding Language
+Lio language	Lio	18
+Bit language	Buxinhua|Bit	12
+Bongo language	Bongo
+Paku language	Bakau|pku|Paku	18
+South Oran and Figuig Berber	Figuig
+Vaeakau-Taumako language	Pileni|Vaeakau-Taumako
+Nyah Kur language	Nyahkur|Nyah Kur
+Classical Mongolian	Classical Mongolian language|cmg	5,12
+Arin language	Arin
+Assan language	Assan
+IDEF	ICAM Definition|ICAM Definition Languages|Integration Definition
+Busuu language	Busuu
+Badyara language	Badyara
+Biafada language	Biafada
+Paumarí language	Paumari|Purupuru language
+Classical Tibetan	xct
+Cavineña language	Cavineña
+Tangale language	Tangale
+Kalenjin languages	Kalenjin language|Kalenjin	32
+Shuar language	Shuar
+Agariya language	Agoria|Agaria|Agharia|Agariya	1
+Baima language	Baima	12
+Northern Yukian language	Northern Yukian|Yuki language|Yukian|Yukian language|Yuki	2
+Shakespeare Programming Language	SPL|Shakespeare
+Luiseño language	Luiseno	2
+Tongva language	Gabrielino|Gabrielino-Fernandeño|Tongva	2
+Mandeali	Mandeali language	1
+Jakun language	Jakun	7
+Kol language	Kol (Papua New Guinea)|kol
+Adonara language	Adonara	18
+Sinclair BASIC
+Cèmuhî language	Camuhi|Camuki|Cemuhi	6
+Dusun Malang language	duq|Dusun Malang	18
+Kambera language	Sumba|Kambera	18
+Mualang language	Mualang	18
+Mav̋ea language	Mafea|Mavea
+Bah-Biau Punan language	Punan Bah-Biau|Bah-Biau Punan	7
+Bonggo language	Bonggo	18
+Budong-Budong language	Tangkou|Budong-Budong	18
+Chepang language	Chepang	45
+Himyaritic language	Himyaritic
+Khamti language	Lik-Tai script|Hkamti|Khamti Shan|Khandi Shan|Tai Khamti|Khamti	1
+Suri language	Tirma-Chai language|Tirmaga-Chai Suri|Suri
+Embaloh language	Maloh|Embaloh	18
+Proto-Berber language	Proto-Berber
+Gbaya languages	Baja languages|Gbaya language family|Gbaya macrolanguage|Gbea languages|Gbeya languages|Gbaya
+Vandu language	Red Gelao language|Red Gelao|Vandu	12
+Lamaholot language	Solor|Lamaholot	18
+Lanoh language	Lanoh	7
+Wichí Lhamtés Nocten		34
+Sambalpuri language	Kosli|Kosali language|Koshali|spv|Sambalpuri	1
+Kajuk language	Ekajuk|Akajuk|Akajo|Ekajuk language|Kajuk
+Samnorsk
+Defaka language	Defaka
+ScratchJr	Scratch Junior
+Indo-Pacific languages	Indo-Pacific
+Characteristica universalis
+Dizin language	Dizin
+Galoli language	Galolen|Galoli-Talur|Galoli	18
+Halkomelem	Halkomelem language|Halq̓eméylem|hən̓q̓əmin̓əm̓|Hul̓q̓umín̓um̓	3
+Ika language	Ika
+Isoko language	Isoko
+Hanunoo language	Hanunóo|Hanunuo	25
+Inor language	Ennemor|Inor
+CLISP	GNU clisp
+Integer BASIC

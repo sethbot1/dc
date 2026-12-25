@@ -1,0 +1,90 @@
+Vacuum cleaner	vacuum|hoover
+Mop
+Broom	brush
+Bleach
+Sponge
+Cloth	cloths|rag
+Duster	feather duster
+Bucket
+Soap
+Water
+Washing machine
+Dishwasher
+Disinfectant
+Paper towels	kitchen roll|paper towel
+Dustpan	dustpan and brush
+Detergent	washing powder|laundry detergent
+Toilet brush
+Rubber gloves	gloves
+Spray	cleaning spray
+Washing up liquid	dish soap|dishwashing liquid
+Polish	furniture polish
+Window cleaner	glass cleaner|windex
+Wipes	wet wipes|antibacterial wipes
+Vinegar
+Baking soda	bicarbonate of soda
+Squeegee
+Scrubbing brush	scrub brush
+Steam cleaner	steam mop
+Toilet cleaner
+Air freshener	febreze
+Robot vacuum	roomba
+Microfibre cloth	microfiber cloth
+Towel	tea towel
+Bin bags	trash bags|bin bag
+Dryer	tumble dryer
+Fabric softener
+Stain remover
+Carpet cleaner
+Carpet shampoo
+Limescale remover
+Drain cleaner
+Oven cleaner
+Lemon	lemon juice
+Steel wool	wire wool
+Scourer
+Magic eraser
+Toothbrush	old toothbrush
+Lint roller
+Plunger
+Pressure washer
+Hose
+Rake
+Leaf blower
+Duct tape
+Newspaper
+Ammonia
+Borax
+Salt
+Toothpaste
+Iron
+Ironing board
+Hot water
+Bin	trash can
+Ladder
+Apron
+Swiffer
+Chamois leather
+Coca-cola
+Ketchup
+Cleaner	maid
+Mr clean	mr muscle
+Cif
+Dettol
+Lysol
+Clorox
+Domestos
+Flash
+Pledge
+Fairy liquid
+Fly swatter
+Mothballs
+Descaler
+Beeswax
+Grout pen
+Razor blade
+Cotton buds
+Vacuum bags
+Hairdryer
+Squirt bottle	spray bottle
+Elbow grease
