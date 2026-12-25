@@ -1,0 +1,114 @@
+Swim
+Sunbathe
+Go to the beach	beach
+Eat
+Sleep
+Sightseeing
+Take photos
+Shopping	shop
+Read	read a book
+Relax
+Explore
+Drink
+Fly	go on a plane
+Ski
+Go to a museum	museum
+Visit family
+Surf
+Hike
+Buy souvenirs
+Go to a theme park
+Camping
+Dance
+Eat ice cream
+Go out for dinner	restaurant
+Stay in a hotel
+Build a sandcastle
+Snorkel
+Scuba dive
+Boat trip
+Cruise
+Road trip
+Go to the pool
+Get a tan
+Get sunburnt
+Send postcards
+Try local food
+Learn the language
+Get lost
+Rent a car
+Ride a bike
+Climb a mountain
+Go on safari
+Horse riding
+Kayak
+Jet ski
+Parasail
+Bungee jump
+Skydive
+Zip line
+Fish
+Play cards
+Play golf
+Play volleyball
+Spa	get a massage
+Go to a concert
+Go to a club
+Party
+Karaoke
+Visit a castle
+Visit a church
+Visit a zoo
+Visit an aquarium
+Go to a market
+Haggle
+Go to a waterfall
+Visit ruins
+Guided tour
+Bus tour
+Walk
+Get braids
+Get a henna tattoo
+Get a tattoo
+Watch the sunset
+Stargaze
+See the northern lights
+Dog sledding
+Snowboard
+Build a snowman
+Ice skate
+Hot air balloon ride
+Helicopter tour
+Ride a camel
+Ride an elephant
+Swim with dolphins
+Whale watching
+Feed the pigeons
+Collect shells
+Play in the arcade
+Mini golf
+Crazy golf
+Water park
+Casino
+See a show
+Wine tasting
+Cooking class
+Volunteer
+Backpack	hitchhike
+Couchsurf
+Exchange money
+Overpack
+Lose luggage
+Miss the flight
+Argue with family
+Fall in love
+Get married
+Propose
+Steal the hotel towels
+Reserve a sunbed
+Get food poisoning
+Get seasick
+Wear socks and sandals
+Wear a hawaiian shirt
+Do nothing
+Check work emails

@@ -1,0 +1,268 @@
+London Underground	London Underground Limited|LUL|the Tube|the Underground|London
+Moscow Metro	Moscow subway|Moskovskiy Metropoliten|Moskovskoye Metro|Moscow	3
+Paris Metro	Métro de Paris|Paris	6
+Baku Metro	Baku
+New York City Subway	New York Subway|NYC Subway|New York City	4
+Saint Petersburg Metro	St Petersburg Metro|Saint Petersburg	3
+São Paulo Metro	Metrô|São Paulo	9
+Prague Metro	Pražské metro|Prague
+Kyiv Metro	Metro in Kyiv|Kyiv
+Beijing Subway	Beijing	1
+Berlin U-Bahn
+Warsaw Metro	metro in Warsaw|Warsaw
+Delhi Metro	Delhi metro rail|Delhi	5
+Almaty Metro	Almaty
+Madrid Metro	Metro de Madrid|Madrid	8
+Tbilisi Metro	Tbilisi
+Shanghai Metro	Shanghai	1
+Istanbul Metro	Istanbul
+Rome Metro	Rome	7
+Helsinki Metro	Helsingin metro|Helsinki
+Pyongyang Metro	Pyongyang
+Athens Metro	Athens
+Budapest Metro	Budapesti metro|Metró Budapest|Budapest
+Mass Rapid Transit	MRT Singapore
+Brussels Metro	Brussels
+Minsk Metro	Minsk
+Dubai Metro	Dubai
+Stockholm Metro	Stockholms tunnelbana|Stockholm
+Yerevan Metro	Yerevan
+Tashkent Metro	Tashkent
+Kazan Metro	Kazan	3
+Milan Metro	metro milano|metropolitana di Milano|metropolitana milanese|Milan	7
+MTR	Mass Transit Railway	1
+Munich U-Bahn
+Vienna U-Bahn	U-Bahn Wien|Vienna metro
+Barcelona Metro	Metro de Barcelona|Barcelona	8
+Washington Metro	Metro|Metro Rail|DC metro|DC subway|Washington Metro Rail|Washington	4
+Docklands Light Railway	DLR
+Glasgow Subway	SPT Subway|Fo-rèile Ghlaschu|The Clockwork Orange|Glasgow
+Tehran Metro	Tehran	11
+Oslo Metro	Lørenbane|Oslo subway|Oslo T-bane|Oslo Tunnelbane|Oslo Underground|Rapid transit in Norway|T-bane|T-banen|Oslo
+Copenhagen Metro	Copenhagen
+Yekaterinburg Metro	Yekaterinburg	3
+Amsterdam Metro	Amsterdam
+Novosibirsk Metro	Novosibirsk	3
+Bucharest Metro	Bucharest
+Cairo Metro	Cairo subway|المحلة Metro|Cairo
+Seoul Metropolitan Subway	Seoul Metro|Seoul Subway|Sudogwon Metro|Seoul Metropolitan	10
+Lisbon Metro	Lisbon
+Sofia Metro	Sofia
+Buenos Aires Underground	Buenos Aires Metro|Buenos Aires Subte|Subte de Buenos Aires|Buenos Aires
+Guangzhou Metro	Guangzhou	1
+Taipei Metro	MRT|Taipei Mass Rapid Transit|Taipei Mass Rapid Transit System|Taipei MRT|Taipei MRT System|Taipei Rapid Transit System|台北捷運|Taipei	12
+Nizhny Novgorod Metro	Nizhny Novgorod	3
+Mexico City Metro	Mexico City Subway|Mexico City
+Tokyo subway	Tokyo Metro	2
+Kharkiv Metro	Kharkiv
+Samara Metro	Kuybyshev Metro|Samara	3
+Dnipro Metro	Dnipro
+Chicago "L"	Chicago Metro|Chicago El|Chicago Elevated|Chicago Elevated Rail|Chicago Subway	4
+Santiago Metro	Santiago Trains|Santiago
+Rotterdam Metro	Rotterdam
+Lyon Metro	Metro de Lyon|Lyon	6
+Hamburg U-Bahn	U-Bahn Hamburg
+Ankara Metro	Ankara
+Montreal Metro	Métro de Montréal|Montreal
+Tokyo Metro	Tokyo Chikatetsu|Tokyo Metro Co., Ltd.|Tokyo	2
+Turin Metro	Metropolitana di Torino|Turin	7
+Shenzhen Metro	Shenzhen	1
+Marseille Metro	Metro de Marseille|Marseille	6
+Osaka Metro	Osaka Municipal Subway|Osaka rapid transit|Osaka	2
+Seville Metro	Seville	8
+Rio de Janeiro Metro	Metro do Rio de Janeiro|Rio de Janeiro	9
+Nanjing Metro	Nanjing	1
+Mumbai Metro	Bombay Metro|Mumbai Metro Rail|Mumbai	5
+Toronto subway
+Kolkata Metro	Calcutta Metro|Kolkata	5
+Naples Metro	Metropolitana di Napoli|Naples	7
+Rennes Metro	Métro de Rennes|Rennes	6
+Bilbao Metro	Metro Bilbao|Bilbao	8
+Bay Area Rapid Transit	BART	4
+Nuremberg U-Bahn
+Kyoto Municipal Subway	Kyoto City Subway|Kyoto Municipal	2
+Busan Metro	Busan Subway|Busan	10
+Toulouse Metro	Toulouse	6
+SkyTrain	Vancouver Skytrain
+Catania Metro	Catania	7
+Lille Metro	Lille	6
+Genoa Metro	Metropolitana di Genova|Genoa	7
+Los Angeles Metro Rail	LA Metro Rail|LACMTA rapid transit|Los Angeles rapid transit|Los Angeles subway|Metro Rail	4
+Thessaloniki Metro	Thessaloniki
+Wuhan Metro	Wuhan	1
+Hanoi Metro	Hanoi
+BTS Skytrain	BTS|Green Line|Skytrain|BTS Green Line
+Nagoya Municipal Subway	Nagoya Municipal	2
+İzmir Metro	İzmir
+Tianjin Metro	Tianjin	1
+Lausanne Metro	Metro of Lausanne|Lausanne
+Chongqing Rail Transit	CRT	1
+Doha Metro	Doha
+Sydney Metro	Rapid transit in Sydney|Sydney
+Federal District Metro	Federal District	9
+Mecca Metro	Mecca
+Riyadh Metro	Riyadh of Saudi Arabia Public Transport Project|Riyadh
+Algiers Metro	Algiers
+Daegu Metro	Daegu Metropolitan Subway|Daegu	10
+Metrovalencia	Rapid transit in Valencia|Valencia metro|Valencia rapid transit	8
+Xi'an Metro	Xi'an	1
+Hangzhou Metro	Hangzhou	1
+MRT	Metropolitan Rapid Transit
+Changsha Metro	Changsha	1
+Palma Metro	Palma	8
+Fukuoka City Subway	Fukuoka City	2
+Caracas Metro	Caracas Subway|Caracas
+Adana Metro	Adana
+Chengdu Metro	Chengdu	1
+Sapporo Municipal Subway	Sapporo Municipal	2
+Kobe Municipal Subway	Kobe City Subway|Kobe Municipal	2
+PATH	Hudson & Manhattan Railroad|Port Authority Trans-Hudson	4
+Santo Domingo Metro	Santo Domingo
+Gwangju Metro	Gwangju	10
+Chennai Metro	Chennai	5
+Dalian Metro	Dalian	1
+Daejeon Metro	Dajeon Metropolitan Transit|Daejeon	10
+Sendai Subway	Sendai	2
+Kaohsiung Metro	Kaohsiung Mass Rapid Transit|Kaohsiung Rapid Transit|KMRT|Kaohsiung	12
+Lima and Callao Metro	Lima Metro|Metro de Lima|Metro Lima|Lima and Callao Subway|Metro de Lima y Callao|Lima and Callao
+Porto Metro	Metro do Porto|Porto
+Yokohama Municipal Subway	Yokohama Subway|Yokohama Municipal	2
+Shenyang Metro	Shenyang	1
+Ho Chi Minh City Metro	HCMC Metro|Saigon Metro|Ho Chi Minh City
+Harbin Metro	Harbin	1
+Zhengzhou Metro	Zhengzhou Subway|Zhengzhou	1
+Namma Metro	Namma	5
+Ürümqi Metro	Ürümqi	1
+Incheon Subway	Incheon	10
+Kunming Metro	Kunming Rail Transit|Kunming	1
+Medellín Metro	Medellín
+Jakarta MRT	Jakarta Mass Rapid Transit|JKT MRT|MRT JKT|MRTJ
+Brescia Metro	Metropolitana di Brescia|Brescia	7
+Belo Horizonte Metro	Belo Horizonte	9
+Metrorail	Miami Metrorail	4
+Panama Metro	Panama
+Fuzhou Metro	Fuzhou	1
+Suzhou Metro	Suzhou Rail Transit|Suzhou	1
+Porto Alegre Metro	Porto Alegre	9
+Changzhou Metro	Changzhou	1
+Nanning Metro	NNRT|Nanning Rail Transit|Nanning	1
+Metro-2	D6	3
+Ningbo Rail Transit	Ningbo Metro	1
+Baltimore Metro SubwayLink	The Metro|Baltimore Metro|Metro Subway|Metro SubwayLink	4
+Nanchang Metro	Nanchang	1
+Foshan Metro	FMetro|Foshan	1
+Recife Metro	Recife	9
+Wuxi Metro	Wuxi	1
+Hefei Metro	Hefei	1
+Guiyang Metro	Guiyang	1
+Shijiazhuang Metro	SJZ Metro|Shijiazhuang	1
+Isfahan Metro	Isfahan	11
+Lucknow Metro	Lucknow	5
+Toei Subway	Tokyo Municipal Subway|Toei	2
+Macau Light Rapid Transit	Macau Light Rail Transit	1
+Lahore Metro	Lahore
+Qingdao Metro	Qingdao	1
+Jinan Metro	Jinan	1
+Xuzhou Metro	Xuzhou	1
+Dhaka Metro Rail	Dhaka Metro
+Lanzhou Metro	Lanzhou	1
+Jaipur Metro	Jaipur	5
+Kryvyi Rih Metrotram
+Staten Island Railway		4
+Tren Urbano		4
+Xiamen Metro	Amoy Transit Rail|AMTR|Xiamen	1
+Tabriz Metro	Tabriz	11
+Hohhot Metro	Hohhot	1
+CTrain	C-Train
+Belgrade Metro	Beogradski metro|Belgrade
+Hyderabad Metro	L&T Hyderabad Metro|Hyderabad	5
+Dongguan Rail Transit	DGRT	1
+Mashhad Metro	Mashhad Urban Railway|Mashhad	11
+Vilnius Metro	Vilnius
+Quito Metro	Quito
+MBTA subway		4
+Taoyuan Metro	Taoyuan Mass Rapid Transit System|Taoyuan	12
+Las Vegas Monorail	MGM Grand-Bally's Monorail	4
+Salvador Metro	Salvador	9
+Astram Line		2
+Alicante Tram	TRAM Metropolità d'Alacant	8
+RTA Rapid	RTA Rapid Transit	4
+Shiraz Metro	قطار شهری شیراز، ایران|Shiraz	11
+Luoyang Subway	Luoyang Rail Transit|Luoyang	1
+Manila Metro Rail Transit System
+Astana Light Metro	Tarlan Astana|Astana Light
+Fortaleza Metro	Metrofor|Metropolitan of Fortaleza|Metropolitano de Fortaleza|Fortaleza	9
+Ahmedabad Metro	MEGA|Gujarat Metro Rail|Gujarat Metro Rail Corporation (GMRC) Ltd|MetroLink Express Gandhinagar and Ahmedabad|Ahmedabad	5
+Riga Metro	Riga
+Kochi Metro	Kochi	5
+Taichung MRT	Taichung Mass Rail Transit|Taichung Metro|Taichung Metropolitan Area MRT System	12
+Pune Metro	Pune	5
+Nantong Rail Transit	Nantong Metro	1
+Taiyuan Metro	Taiyuan	1
+Nagpur Metro	NMRCL|Nagpur Metro Rail|Nagpur	5
+Muni Metro	Muni	4
+Orlyval		6
+Shaoxing Metro	Shaoxing Rail Transit|Shaoxing	1
+Málaga Metro	Metro de Malaga|Metro of Malaga|Málaga	8
+Chelyabinsk Metrotram	Chelyabinsk Metro	3
+MetroLink	Metro North|Metro West|Dublin Metro
+Skyline	Honolulu High-Capacity Transit Corridor Project|Honolulu Metro	4
+CDGVAL		6
+Omsk Metro	metro Omsk|Omsk	3
+SEPTA Metro	Philadelphia metro|SEPTA	4
+Valencia Metro	Valencia
+Agra Metro	Agra	5
+Vienna Stadtbahn	Wiener Stadtbahn
+Los Teques Metro	Los Teques
+Bogotá Metro	Bogotá
+Noida Metro	Noida	5
+Jinhua Rail Transit	Jinhua Metro	1
+Kanpur Metro	Kanpur	5
+Green Line	Green Line (MBTA)|MBTA Green Line	4
+MiniMetro	Metro of Perugia	7
+Réseau express métropolitain	REM
+Krasnoyarsk Metrotram	Krasnoyarsk Metro	3
+Metro Bratislava	Bratislava Metro
+Brussels premetro	premetro of brussels
+Busan–Gimhae Light Rail Transit	BGL|Busan-Gimhae Light Rail Transit	10
+Jakarta LRT	Jakarta Light Rapid Transit
+Ui–Sinseol Line	Ui-Sinseol Line	10
+Danhai LRT	Vermilion line|Danhai light rail	12
+New Taipei Metro	New Taipei MRT|NT Metro|New Taipei	12
+Palembang LRT	Palembang Light Rapid Transit
+Jabodebek LRT	Greater Jakarta Light Rapid Transit|Greater Jakarta LRT|Jabodebek Light Rapid Transit
+MARTA rail		4
+Wuhu Rail Transit	Wuhu Metro	1
+T	T (SEPTA Metro)|SEPTA Subway–Surface Trolley Lines|Subway-Surface Lines	4
+Chennai Mass Rapid Transit System		5
+Patna Metro	Patna	5
+Jeddah Metro	Jeddah
+Abidjan Metro	Abidjan
+Kawasaki Municipal Subway	Kawasaki Longitudinal Rapid Railway|Kawasaki Municipal	2
+Antwerp Pre-metro
+Nippori–Toneri Liner	Nippori-Toneri Liner	2
+Bhoj Metro	Bhopal Metro|Bhoj	5
+Meerut Metro	Meerut	5
+Karaj Metro	Karaj	11
+Navi Mumbai Metro	Navi Mumbai	5
+Casablanca Metro	Casablanca metro (project)|Casablanca
+Tel Aviv Metro	Gush Dan Mass-Transit System – Metro|MetroTLV|Tel Aviv Subway|Tel Aviv
+Indore Metro	Indore	5
+Osaka Municipal Subway	Osaka Subway|Osaka Municipal	2
+Ahvaz Metro	Ahvaz	11
+Ulaanbaatar Metro	Ulaanbaatar
+Córdoba Metro	Córdoba
+Cluj-Napoca Metro	Cluj-Napoca
+Beach Pneumatic Transit		4
+Medina Metro	Medina
+Sochi Light Metro	Sochi Light	3
+Surat Metro	Surat	5
+Ufa Metro	Ufa	3
+Qom Urban Railway	Qom Metro	11
+Bali Metro	Bali MRT|Bali
+Klang Valley Mass Rapid Transit	Mass Rapid Transit
+Rostov Metro	Rostov	3
+Night Tube
+Xining Metro	Xining	1
+Alexandria Metro	Alexandria
+Guilin Rail Transit	Guilin Metro	1

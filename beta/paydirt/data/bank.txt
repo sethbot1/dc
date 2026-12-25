@@ -1,0 +1,1300 @@
+European Central Bank	ECB	3
+World Bank	World Bank, WB	1
+Federal Reserve	FRS|Fed|Federal Reserve System	1
+Bank of England	Governor and Company of the Bank of England	2
+Asian Development Bank	ADB	19
+Deutsche Bank	German Bank|Deutsche Bank AG	3
+HSBC	Bital|Hong Kong and Shanghai Banking Corporation|HSBC Bank USA|HSBC Holdings plc	2
+Goldman Sachs	Goldman|Goldman Sachs & Co. (US)|Goldman Sachs and Co.|GSCO|The Goldman Sachs Group|The Goldman Sachs Group, Inc.	1
+Bank of America	BoA|BofA|Bank of America Corporation|BAC	1
+International Bank for Reconstruction and Development	IBRD	1
+JPMorgan Chase	JPMC|Bank of the Manhattan Company|JPMorgan Chase & Co.|JP Morgan|JPM|JP Morgan Chase|JPMorgan	1
+Grameen Bank		29
+UBS	UBS AG|UBS Group AG	11
+European Bank for Reconstruction and Development	EBRD	2
+Barclays	Barclays Bank|Barclays (United Kingdom)|Barclays PLC	2
+Credit Suisse	Credit Suisse First Boston|Credit Suisse AG|Credit Suisse Group|Credit Suisse Group AG|Schweizerische Kreditanstalt	11
+Industrial and Commercial Bank of China	ICBC|Industrial and Commercial Bank of China Limited	4
+International Development Association	IDA	1
+African Development Bank	AfDB|African Development Bank Group
+Investment banking	investment bank
+Morgan Stanley	Morgan Stanley & Co.|MorganStanley	1,2
+People's Bank of China	PBOC|中国人民银行	4
+Lehman Brothers	Lehman Brothers Holdings Inc.	1
+Wells Fargo	Wells Fargo Bank|Wells Fargo & Company|International company|WFC	1
+Sberbank	PJSC Sberbank|Sberbank of Russia	9
+Deutsche Bundesbank	Bundesbank|Bank of Germany|BBk|BuBa|Bundesbank (Deutschland)|German Central Bank|GFB|German Federal Bank	3
+Central Bank of Russia	CBR|Bank of Russia|Central Bank of the Russian Federation	9
+Asian Infrastructure Investment Bank	AIIB	4
+Citibank	Citi|National City Bank of New York|Citibank, N. A.|Citibank, N.A.	1
+Reserve Bank of India	RBI	5
+ING Group	ING|ING GROEP N.V.	14
+BNP Paribas	Banque Nationale de Paris|BNP Paribas S.A.	7
+Bank of Japan	BOJ|Nippon Ginkō	8
+Islamic Development Bank	IDB
+State Bank of India		5
+Commerzbank	CBK|COBA|CBKA|Commerz- and Disconto-Bank|Commerz- and Privat-Bank|Commerz- and Privatbank|Commerzbank Aktiengesellschaft|CZB|Commerzbank AG	3
+Bank of Israel
+Central Bank of Azerbaijan	CBA
+Swiss National Bank	SNB	11
+Crédit Agricole	Crédit Agricole S.A.|Credit Agricole Group	7
+UniCredit	UniCredit Group|UniCredito Group|UniCredito Italiano	12
+Bank of France		7
+Standard Chartered	Standard Chartered Bunk|Standard Chartered Yeah|Standard Chartered plc	2
+Sveriges Riksbank	Riksbank	23
+New Development Bank	NDB|BRICS Bank|BRICS New Development Bank|New Development Bank BRICS|New Development Bank, NDB	4
+China Construction Bank		4
+BBVA	Bilbao Vizcaya Argentaria Bank|Banco Bilbao Vizcaya Argentaria	6
+Bank of Estonia
+Bank of Canada		10
+Revolut	revolut.com
+Banca Monte dei Paschi di Siena	MPS|BMPS|Monte dei Paschi di Siena|Banca Monte dei Paschi di Siena S.p.A.	12
+National Bank of Poland	NBP|Narodowy Bank Polski	16
+Agricultural Bank of China	ABC	4
+Hungarian National Bank	MNB|Magyar Nemzeti Bank
+Bank of Spain	Banco de España	6
+National Bank of Ukraine	NBU	21
+Austrian National Bank	Oesterreichische Nationalbank	26
+Silicon Valley Bank	SVB	1
+ICICI Bank	ICICI|ICICI Bank Limited	5
+Bank of Italy	Banca d'Italia|Bankitalia	12
+Danmarks Nationalbank		25
+Bank of Albania	Central Bank of Albania
+Bank of Latvia	Latvijas Banka|National Bank of Latvia
+Rabobank	Coöperatieve Boerenleenbank|Coöperatieve Rabobank U.A.	14
+Commonwealth Bank	CBA|CommBank|Commonwealth Bank Australia|Commonwealth Bank of Australia|Commonwealth Bank of Australia, Head Office|Commonwealth Trading Bank|ASX.CBA	15
+Royal Bank of Scotland	RBS|Royal Bank of Scotland (United Kingdom)|The Royal Bank of Scotland plc	2
+Bank of Montreal	BMO|BMO Bank of Montreal|BMO Financial Group	10
+ABN AMRO	ABN AMRO Bank N.V.|ABN AMRO Capital|ABN Amro Holding|ABN AMRO Holding N.V.	14
+Nordea	Nordea Bank AB (publ)|Nordea Bank Abp	24
+Central Bank of Armenia
+National Bank of Romania	BNR|Banca Națională a României	27
+Banco Santander	Santander|Banco Santander S.A.|Grupo Santander	6
+SEB Group	SEB|Skandinaviska Enskilda Banken AB (publ)|SEB Bank|Scandinavian Individual Bank|Skandinaviska Enskilda Banken|Skandinaviska Enskilda Banken (SEB)	23
+Royal Bank of Canada	RBC|RBC Financial Group|RBC Royal Bank|RBC Wealth Management	10
+HDFC Bank	PayZapp	5
+Bank of Slovenia
+Danske Bank	Danske Bank A/S	25
+De Nederlandsche Bank	Dutch Bank|Dutch central bank	14
+National Bank of Slovakia
+National Bank of Belgium	NBB|Banque nationale de Belgique|Belgische Nationalbank|Nationale Bank van België	22
+Croatian National Bank
+Bank Indonesia	Bank of Indonesia	28
+National Bank of Georgia	NBG|Georgian National Bank|Central Bank of Georgia
+Bulgarian National Bank	BNB
+Fannie Mae	Federal National Mortgage Association	1
+Swedbank	FSB|FöreningsSparbanken|Swedbank AB	23
+Bank of Finland	Finlands Bank|Suomen Pankki	24
+Bank of Korea	BOK
+Bank of Lithuania	Central Bank of the Republic of Lithuania|Lietuvos bankas
+National Bank of Serbia
+Central Bank of Iran	CBI|Bank Markazi|BMJII|BMJIIRTH|Central Bank of Islamic Republic of Iran|Central Bank of the Islamic Republic of Iran
+OTP Bank
+PrivatBank		21
+Itaú Unibanco	Itaú Unibanco Holding S.A.	17
+Freddie Mac	Federal Home Loan Mortgage Corporation	1
+Central Bank of the Republic of Turkey	CBRT|Central Bank of the Republic of Türkiye|Central Bank of Turkey|Republican Central Bank of Turkey	13
+Toronto-Dominion Bank	TD Bank Group	10
+Central Bank of Bosnia and Herzegovina
+Central Bank of Brazil		17
+Dresdner Bank		3
+Barings Bank	Baring Brothers	2
+Alfa-Bank		9
+MUFG	Mitsubishi UFJ Financial Group, Inc.|Mitsubishi UFJ Financial Group	8
+Mizuho Financial Group	Mizuho Financial Group, Inc.	8
+Czech National Bank	Česká národní banka
+Central Bank of West African States	BCEAO
+X.com
+Central Bank of Cyprus
+Scotiabank	Bank of Nova Scotia|Banque Scotia|Scotiabank INC|Scotiabank (Bank of Nova Scotia)	10
+Banco de Portugal	Bank of Portugal|Central Bank of Portugal
+Reserve Bank of Australia	RBA	15
+Central Bank of Malaysia	Bank Negara Malaysia
+Norges Bank
+Bank of Greece		20
+Bank of Thailand	BOT
+State Bank of Vietnam	SBV
+National Bank of Kazakhstan
+National Bank of North Macedonia	National Bank of the Republic of Macedonia
+Washington Mutual
+DBS Bank	DBS|DBS Bank Limited|DBS Bank Ltd.
+ANZ	ANZ Bank|ANZ Banking Group|ANZ Group Holdings Ltd|AUSTRALIA AND NEW ZEALAND BANKING GROUP LIMITED|ANZ Group Holdings Limited|Australia and New Zealand Banking Group	15
+Bank of Central African States	BEAC|Banque des États de l'Afrique Centrale|Central African States Development Bank
+Bank of Ireland	Bank of Ireland Group plc
+Bank of Communications		4
+Dexia		7,22
+Bank of Scotland	Bank of Scotland plc	2
+PKO Bank Polski	PKO BP|Bank PKO BP|Powszechna Kasa Oszczędności Bank Polski	16
+Saxo Bank	SXSI|Saxo Bank A/S	25
+Bank of Baroda	BoB|The Bank of Baroda, Limited	5
+National Bank of the Republic of Belarus
+Central Bank of Argentina	BCRA|Banco Central de la Republica Argentina
+Inter-American Development Bank	Interamerican Development Bank	1
+Central Bank of Egypt
+Handelsbanken	Svenska Handelsbanken|Svenska Handelsbanken AB|SVENSKA HANDELSBANKEN AB - SVEX|Svenska Handelsbanken AB (publ)|SVEX	23
+Fortis Group	Fortis	22
+Central Bank of the Republic of China	CBC|Central Bank of China|Central Bank of Taiwan	18
+Central Bank of Ireland
+Reichsbank		3
+Central Bank of Iceland	Seðlabanki Íslands
+Paytm		5
+Westpac	WBC|Western Pacific|Westpac Banking Corp|Westpac Banking Corporation|ASX.WBC	15
+OCBC Bank	Oversea-Chinese Banking Corporation
+CaixaBank	CAIXABANK SA	6
+Bank Leumi	Bank Leumi Leisrael|Bank Leumi Le- Israel B.m.
+Ottoman Bank	Imperial Ottoman Bank	13
+Punjab National Bank	PNB	5
+Chase Bank	Chase Manhattan Bank|JP Morgan Chase Bank NA|JPMorgan Chase Bank, N.A.	1
+Nomura Holdings	Nomura Holdings, Inc.	8
+Axis Bank	Axis Bank Limited|Axis Bank Ltd|UTI Bank	5
+PNC Financial Services	PNC	1
+KfW	Credit Institute for Reconstruction|KfW Bankengruppe	3
+Bangladesh Bank		29
+State Bank of the USSR	Gosbank|USSR State Bank
+South African Reserve Bank	Reserve Bank|SARB
+Bank of Maharashtra
+Bank of India	BOI|The Bank of India, Limited	5
+National Australia Bank	nab|National Australia Bank Limited|National Australia Bank Ltd	15
+Bank Hapoalim	Bank Hapoalim B.M.
+Central Bank of Malta
+Lloyds Bank	Lloyds|Lloyds Bank plc|Lloyds TSB|Lloyds Banking Group	2
+Macquarie Group	Macquarie Bank|Macquarie Group Ltd|ASX.MQG	15
+Da Afghanistan Bank
+Bank of Mexico	Central Bank of Mexico
+Central Bank of the Democratic People's Republic of Korea	CBDPRK
+Saudi Central Bank	SAMA|Saudi Bank Agency
+Federal Reserve Bank of New York	FRBNY|New York Fed	1
+Bank of Tanzania	BoT
+National Bank of Greece	NBG|NATIONAL BANK OF GREECE SA|Ιδιοκτητης  Π.Μ Σαλλας	20
+Canadian Imperial Bank of Commerce	CIBC|Canadian Imperial Bank of Commerce (CIBC)	10
+Bankia		6
+NatWest Group	RBS Group|Royal Bank of Scotland Group	2
+Northern Rock	Rock|Northern Counties|Northern Rock Building Society	2
+Alpha Bank	Alpha Bank S.A.	20
+Canara Bank		5
+National Bank of Cambodia
+Bank Al-Maghrib	Bank Al Maghreb
+Nepal Rastra Bank	NRB
+T-Bank	TCS|Tinkoff Credit Systems|Tinkoff Bank	9
+Bangko Sentral ng Pilipinas	BSP|Central Bank of the Philippines	19
+Nordic Investment Bank	NIB	24
+Central Bank of Cuba
+National Bank of Moldova	NBM|BNM|Banca Națională a Moldovei
+Monetary Authority of Singapore	MAS
+Ziraat Bank	Agricultural Bank|Agricultural Bank of the Republic of Turkey|Ziraat Bankası	13
+Maybank
+Hang Seng Bank		4
+United Overseas Bank	UOB|UOB Group
+SMBC Group	SMFG|Sumitomo Mitsui Financial Group|Sumitomo Mitsui Financial Group, Inc.	8
+Bank Norwegian	Bank Norwegian AS|Norwegian Finans Holding|Norwegian Finans Holding ASA
+DZ Bank		3
+Banco Sabadell	Sabadell|Banc Sabadell|BANCO DE SABADELL, S.A.|Bank Sabadell|BSAB|Sabadell Group|Sabadell Bank|Banco Sabadell S.A.	6
+Banco Bradesco	Bradesco|Banco Bradesco S.A.	17
+State Bank of Pakistan	SBP
+Reserve Bank of New Zealand	RBNZ|Te Putea Matua
+Hong Kong Monetary Authority	HKMA	4
+Central Bank of Nigeria	CBN
+Bank of the Republic	Banco de la Republica
+Central Bank of Kosovo
+Central Bank of Iraq
+CIMB	CIMB Group|CIMB Group Holdings Berhad|CIMB Bank Berhad|Cimb Group Holdings Bhd.
+Rothschild & Co	Paris Orleans|Rothschild ＆ Co	7
+Rossiya Bank	Bank Rossiya|Bank of Russia	9
+NatWest	National Westminster Bank Plc|NatWest Bank|National Westminster Bank	2
+LGT Group	LGT Private Banking
+China Merchants Bank		4
+Indian Bank		5
+Central Bank of Luxembourg
+Banco Comercial Português	BCP|Banco Comercial Português S.A.|Millennium BCP
+Bank of Uganda	Central Bank of Uganda|Federal bank of Uganda|National Bank of Uganda
+Central Bank of Bahrain
+Central Bank of Uzbekistan	Central Bank of the Republic of Uzbekistan
+National Bank of Ethiopia
+MUFG Bank	Bank of Tokyo Mitsubishi UFJ|MUFG Bank, Ltd.	8
+N26	N26 Bank AG|N26 Bank GmbH|N26 Bank SE	3
+Central Bank of Kenya
+Central Bank of Sri Lanka	CBSL|Central Bank of Ceylon
+Bank of the Republic of Haiti	National Bank of Credit Haiti|National Bank of the Republic of Haiti|Republic Bank of Haiti
+Eurobank Ergasias	EFG Eurobank Ergasias|Eurobank Ergasias SA|Eurobank Holdings SA|Eurobank|Eurobank ιδιοκτησια  Π.Μ  (ΣΑΛΛΑΣ )	20
+VEB.RF	Vnesheconombank	9
+Allianz Trade	Euler Hermes	7
+İşbank	Türkiye İş Bankası A.Ş.|Türkiye İş Bankası A.Ş. (İşbank)|Türkiye İş Bankası|İş Bankası	13
+Bangkok Bank	Bangkok Bank Public Company Limited|Bangkok Bank Public Co., Ltd.
+Bank of Cyprus
+Kotak Mahindra Bank	Kotak	5
+Ulster Bank		2
+J.P. Morgan & Co.	JP Morgan|J P Morgan	1
+Sumitomo Mitsui Banking Corporation	SMBC	8
+Allied Irish Banks	AIB|AIB Bank|AIB Group|AIB Group plc|Allied Irish Banks Limited AIB Group|Allied Irish Banks plc|Allied irish banks plc (AIB)
+Piraeus Bank	Piraeus Bank Group|Winbank	20
+Bank of Ghana	BOG
+Eastern Caribbean Central Bank	ECCB
+National Bank of Tajikistan
+Reserve Bank of Zimbabwe
+Bank of Taiwan	BOT	18
+Bank Polska Kasa Opieki	Bank Pekao S.A.|Bank Pekao|Bank Polska Kasa Opieki – Spółka Akcyjna	16
+Brunei Darussalam Central Bank	AMBD|Autoriti Monetari Brunei Darussalam|Monetary Authority of Brunei Darussalam
+Central Bank of Lesotho
+National Bank of the Kyrgyz Republic
+HBOS	HBOS plc	2
+Banca Transilvania	BANCA TRANSILVANIA S.A.|BTRL	27
+National Bank of Angola	Banco Nacional de Angola
+China CITIC Bank		4
+Bank of Mongolia	Mongolbank
+Central Bank of Syria
+Bank of the Republic of Burundi
+Bank of Algeria
+Allahabad Bank		5
+Postal Savings Bank of China	Postal Savings Bank of China Co., Ltd.|PSBC	4
+Export–Import Bank of the United States	EXIM|Export-Import Bank of Washington|Export-Import Bank of the United States	1
+Bank of Botswana
+Central Bank of Curaçao and Sint Maarten	Bank of the Netherlands Antilles|Centrale Bank van Curaçao en Sint Maarten
+Central Bank of Chile
+Berenberg Bank	Bankhaus Joh. Berenberg, Gosler & Co. KG|Joh. Berenberg, Gossler & Co. KG	3
+Central Bank of the Congo	Central Bank of Congo
+Central Bank of Kuwait
+Banco Español de Crédito	Banesto	6
+Kasikornbank	Kasikorn Bank|Kasikornbank Public Company Limited|Kasikornbank Public Co., Ltd.
+Habib Bank Limited	Habib Bank|HBL Pakistan
+National Bank of Canada		10
+HypoVereinsbank	Unicredit Bank|Unicredit Bank GmbH	3
+Shanghai Pudong Development Bank		4
+Bankinter	Bankinter, S.A.	6
+Medici Bank
+First Republic Bank		1
+Bank of Amsterdam		14
+Kookmin Bank	KB Financial Group|KB Financial Group Inc.|KB Kookmin Bank
+National Bank of Liechtenstein	Liechtensteinische Landesbank AG|LLB|Liechtensteinische Landesbank
+Banco Ambrosiano		12
+Union Bank of India		5
+Central Bank of Turkmenistan
+Central Bank of Montenegro
+Bank of Eritrea
+National Bank of Rwanda
+Bank of Zambia	BoZ
+Banque du Liban
+Central Bank of the Dominican Republic	Banco Central de la República Dominicana
+Central Bank of Myanmar
+Reserve Bank of Malawi
+Central Bank of Venezuela
+Central Bank of Barbados
+Qatar Central Bank
+China Development Bank	China Development Bank Corpration	4
+Central Bank of the United Arab Emirates
+Clydesdale Bank	Clydesdale Bank plc	2
+Metrobank	Metropolitan Bank and Trust Company	19
+Ally Financial	Ally Financial Inc.|GMAC|GMAC Financial Services|GMAC Inc.|General Motors Acceptance Corporation	1
+Caixa Econômica Federal	Caixa	17
+La Caixa	Caixa d'Estalvis i Pensions de Barcelona|La Caixa Foundation|Fundación "la Caixa"|Fundació “la Caixa”|Fundació La Caixa	6
+Oschadbank	State Savings Bank of Ukraine	21
+Banco Popular Español	Banco Popular Español, S.A.|Spanish Popular Bank	6
+QNB Group	Qatar National Bank
+Indian Overseas Bank	IOB	5
+Maldives Monetary Authority
+State Bank of the Russian Empire
+Bank of Cape Verde
+Shinhan Bank
+Central Bank of the Bahamas
+Central Bank of Costa Rica
+Central Bank of Yemen
+Erste Bank Polska	Bank Zachodni WBK|Santander Bank Polska	16
+Central Bank of Jordan
+Bank of Jamaica
+Central Bank of Madagascar
+Central Bank of the Republic of Guinea
+Central Bank of Honduras
+Bank Austria	UCBA|UniCredit Bank Austria|Unicredit Bank Austria AG	26
+UCO Bank
+Zurich Cantonal Bank	Zurcher Kantonalbank	11
+Public Bank Berhad	Public Bank Bhd.
+Federal Bank	Federal Bank Ltd	5
+Banco Macro	Macro Bank
+Bank Central Asia	BBCA|BCA Bank|BCA Indonesia|PT Bank Central Asia Tbk.|Bank Central Asia Tbk.	28
+Bancolombia	Bancolombia Group|Bancolombia SA
+Bank Mandiri	BMRI|Bank Mandiri (Persero)|PT Bank Mandiri (Persero) Tbk|PT Bank Mandiri Tbk|Bank Mandiri (Persero) Tbk.	28
+Siam Commercial Bank	SCB|Bank of Siam|Ngân hàng thái|Ngân hàng xiêm|Siam Bank|Siam Commercial Bank Public Company Limited|The Siam Commercial Bank Public Co., Ltd.|Thanakhan Thai Phanit
+OP Financial Group	OP Andelslag|OP Cooperative|OP Osuuskunta|OP-Pohjola|OP-Pohjola osk	24
+Halkbank	Halk Bankası|Türkiye Halk Bankasi A.S.|Türkiye Halk Bankasi A.S. (HALKBANK)	13
+Dubai Islamic Bank	DIB
+Central Bank of Libya	CBL
+Standard Bank	Standard Bank Group|Standard Bank of South Africa Limited|The Standard Bank of South Africa
+Jyske Bank	Jyske Bank A/S	25
+Truist	BBT|BB&T Corporation|Branch Banking and Trust Company|Truist Financial	1
+Erste Group	Erste Group Bank|Erste Group Bank AG	26
+Mediobanca	Mediobanca - Banca di Credito Finanziario	12
+Bank of Somaliland	Somaliland Central Bank
+Bank of Beijing	Bank of Beijing Co., Ltd.	4
+Bank of the South
+Central Bank of the Gambia
+Central Bank of Tunisia		30
+Banco Central de Timor-Leste
+Bank of Namibia	BoN
+Cayman Islands Monetary Authority
+Central Bank of Aruba
+Central Bank of Oman
+Woori Bank	Hanvit Bank|Peace Bank
+Creditanstalt	Credit-Anstalt	26
+Reserve Bank of Fiji	RBF
+Central Bank of Solomon Islands
+Central Bank of Samoa
+Bank of Guatemala
+Central Bank of Eswatini
+Bank of Mauritius
+Central Bank of Suriname	CBvS|Centrale Bank van Suriname
+Vietnam Bank for Agriculture and Rural Development	Agribank Vietnam|Agribank
+Triodos Bank	Triodos|Triodos Bank NV	2,3,6,14,22
+Saudi National Bank	National Commercial Bank
+Bandhan Bank	Bandhan Bank Limited	5
+Nubank	Nu Pagamentos S.A.	17
+Bank Melli Iran	Bank Melli|Melli Bank|Melli Bank Of Iran|National Bank of Iran
+Banco Nacional Ultramarino	BNU
+Bank of East Asia	The Bank of East Asia, Limited	4
+National Bank of Egypt
+Alior Bank	Alior Bank SA	16
+Emirates NBD	Emirates National Bank of Dubai
+HSBC Hong Kong	Hong Kong and Shanghai Banking Corporation|HSBC|HBAP|The Hongkong and Shanghai Banking Corporation	4
+Glitnir	Glitnir Bank|Glitnir banki|Glitnir.is
+VakıfBank		13
+Andhra Bank
+Bayerische Landesbank	BLBB|BayernLB	3
+Landesbank Baden-Württemberg	LBBW	3
+Absa Group	1986/003934/06|Absa Bank|ABSA Group Limited
+African Central Bank	African Central Bank, ACB
+Central Bank of Belize
+Administration of the Patrimony of the Apostolic See	APSA|Patrimony of the Holy See
+Central Bank of Bolivia	Bank of the Bolivian Nation|Bolivian Central Bank
+Central Bank of Nicaragua	BCN
+Central Reserve Bank of Peru
+Monetary Authority of Macao		4
+Bank of Sierra Leone
+Central Bank of Ecuador	Banco Central del Ecuador
+Bank of Guyana	BoG
+Export–Import Bank of China	Export-Import Bank of China|Exim Bank of China	4
+National Reserve Bank of Tonga
+Bank of South Sudan
+Bank of Mozambique
+Federal Reserve Bank of Chicago	Chicago Fed|FRB Chicago	1
+Central Bank of Liberia
+KeyBank	KeyCorp	1
+Belarusbank
+IDBI Bank	IDBI|IDBI Bank Limited|IDBI Ltd|Industrial Development Bank of India|आई.डी.बी.आई बैंक	5
+BCP Group	BCP|Banque Populaire du Maroc|Banque Centrale Populaire|Crédit Populaire du Maroc
+SunTrust	SunTrust Banks	1
+Bank of North America		1
+IndusInd Bank		5
+Banco de Oro	BDO Unibank|BDO Unibank, Inc.|BDO	19
+Vietcombank	VCB
+Syndicate Bank		5
+Brazilian Development Bank	BNDES	17
+Central Bank of Sudan	Bank of Sudan
+Eurasian Development Bank	EDB
+Banque de l'Indochine	Banque d'Indochine|Indo-Suez	7
+Central Bank of Uruguay
+Bank of the Lao P.D.R.
+Central Bank of Seychelles	Banque centrale des Seychelles|Labank santral Sesel
+Central Bank of Trinidad and Tobago
+MBank	BRE Bank	16
+National Bank for Agriculture and Rural Development		5
+Central Bank of Mauritania
+CAF – Development Bank of Latin America and the Caribbean	Andean Development Corporation|CAF bank|Corporación Andina de Fomento (CAF)
+French Development Agency	AFD|Agence française de développement	7
+Bank of Papua New Guinea
+Fifth Third Bank	5/3|5/3 Bank|Fifth Third Union Trust Co.|Fifth Third Union Trust Company	1
+Coutts	Coutts & Co.	2
+Federal Reserve Bank of Atlanta	Atlanta Fed	1
+Bank for Investment and Development of Vietnam	BIDV
+Caixa Geral de Depósitos	Caixa Geral de Depósitos (CGD)
+Bank Lombard Odier & Co	Lombard|Lombard Odier|Lombard, Odier & Cie|Odier & Cie avec Darier, Hentsch & Cie	11
+Komerční banka	Komerční banka, a.s.
+Groupe Caisse d'Épargne	Caisse d’épargne	7
+Nexi	ICBPI|Nexi Group|Nexi S.p.A.	12
+Ecobank Group	Ecobank Transnational Inc.|Ecobank
+Karnataka Bank	Karnataka Bank Limited
+South Indian Bank		5
+Íslandsbanki	Íslandsbanki hf.
+Arab Bank
+Banco de Chile	Bank of Chile
+Russian Agricultural Bank	Rosselkhozbank	9
+Credit Bank of Moscow	MKB|Moskovsky kreditny bank	9
+State Export-Import Bank of Ukraine	Ukreximbank	21
+Citizens Financial Group	Citizens Bank|Citizens Financial Group, Inc. (Providence, RI)	1
+USAA	United Services Automobile Association|United States Army Automobile Association	1
+Ueno Bank	ueno
+Industrial Bank of Korea	Industrial Bank of Korea (IBK)
+AMP Limited	AMP Society|AMP Bank|AMP Financial Services|Amp ltd|Australian Mutual Provident Society	15
+Garanti BBVA	Garanti Bankası|Garanti Bank	13
+Československá obchodní banka	Československá obchodní banka, a. s.|ČSOB|Czechoslovak Commercial Bank
+Oriental Bank of Commerce
+Issuing bank
+Comerica	Comerica Incorporated|Comerica, Inc.	1
+Huntington Bancshares	Huntington Bank|Huntington National Bank|Huntington Bancshares Incorporated|Huntington Bancshares, Inc.	1
+Banco Espírito Santo
+Vijaya Bank
+Corporation Bank		5
+Helaba	Hessische Landesbank - Girozentrale|Landesbank Hessen-Thüringen|Landesbank Hessen-Thüringen Girozentrale	3
+National Bank of Panama
+Royal Monetary Authority of Bhutan
+Central Bank of Manchou	the central bank of Manchukuo
+Austro-Hungarian Bank	Oesterreichisch-ungarische Bank|Austrian-Hungarian Bank
+Central Bank of Paraguay
+Banco BPI	BPI|BPI Lisboa (Portugal)|BPI Lisbon|Portuguese Investment Bank
+Central Reserve Bank of El Salvador	Banco Central de Reserva de El Salvador
+Korea Development Bank	KDB
+Bank Millennium		16
+Central Bank of Somalia
+Reserve Bank of Vanuatu
+Central Bank of the Comoros
+Pictet Group		11
+Federal Reserve Bank of San Francisco	FRB San Francisco|San Francisco Fed	1
+Central Bank of São Tomé and Príncipe
+Federal Reserve Bank of Philadelphia	FRB Philadelphia|Philadelphia Fed|Philly Fed	1
+Stockholms Banco	Palmstruch Bank|Palmstruch's Bank	23
+Arion Bank	New Kaupthing|Arion banki hf.
+Banque et caisse d'épargne de l'État	BCEE
+Bank of North Dakota	BND	1
+Swiss Bank Corporation		11
+State Bank of Hyderabad		5
+M&T Bank	M&T|M&T Bank Corporation|Manufacturers and Traders Trust Company	1
+ING Bank Śląski	ING Bank Śląski S.A.	16
+NLB Group	Nova Ljubljanska banka
+Banque Misr
+Russo-Chinese Bank	Russo-Asiatic Bank|Sino-Russian Righteousness Victory Bank
+Banco BPM	BPM Bank	12
+First Abu Dhabi Bank	First Abu Dhabi Bank P.J.S.C.|FAB
+Nedbank
+Bank Negara Indonesia	BNI|Bank Negara Indonesia (Persero)|BBNI|PT Bank Negara Indonesia (Persero) Tbk|State Bank of Indonesia|Bank Negara Indonesia (Persero) Tbk.	28
+Banco Safra		17
+Sumitomo Mitsui Trust Holdings	Chuo Mitsui Trust Holdings|Sumitomo Mitsui Trust Holdings, Inc.|Sumitomo Mitsui Trust Group	8
+BRD – Groupe Société Générale	BRD (Romania)|BRD SocGen|BRD - Société Générale	27
+Akbank		13
+Icesave dispute
+Banco Santander Chile
+DenizBank		13
+Norddeutsche Landesbank	Nord/LB|Norddeutsche Landesbank Girozentrale	3
+Bank of Chōsen	Bank of Korea|Chosŏn Ŭnhaeng|Bank of Joseon
+Bermuda Monetary Authority	BMA
+Central Bank of Djibouti
+Taiwan Cooperative Bank		18
+Bank of the Philippine Islands	BPI	19
+International Investment Bank	IIB	9
+Federal Reserve Bank of Boston	FRBB|Boston Fed	1
+Karur Vysya Bank	KVB	5
+Halyk Bank	Halyk|Halyk Bank Kazakhstan|JSC Halyk Bank|Halyk Bank of Kazakhstan
+Nykredit	Nykredit A/S	25
+Emporiki Bank	Commercial bank of Greece|Emporike Trapeza tes Hellados|Emporiki Trapeza	20
+Raiffeisen	Raiffeisen Switzerland Cooperative|Raiffeisen Group Switzerland|Raiffeisen Switzerland	11
+Tatra Banka	Tatra bank|Tatra banka, a.s.
+Parex Bank	AS Parex banka
+Bank of Hamburg	Hamburger Bank	3
+Desjardins Group	Caisse Pop|Caisses Populaires Desjardins|Mouvement Desjardins	10
+Bharatiya Mahila Bank	Bhartiya Mahila Bank	5
+Mitsui Bank	The Mitsui Bank, Ltd.	8
+Bank of New Zealand	BNZ|Bank of New Zealand (BNZ)
+City Union Bank	CUB|The Kumbakonam Bank Limited	5
+Dhanlaxmi Bank	Dhanalakshmi Bank	5
+Peasants' Land Bank	Peasant Land Bank
+Santander Brasil	Banco Santander (Brasil)	17
+Bank of Ceylon
+Yapı Kredi	Yapı ve Kredi Bankası	13
+Al Baraka Group	Albaraka|Albaraka Türk|Albaraka Türk Katılım Bankası A.Ş|Al Baraka Banking Group
+Bank Islam Malaysia	Bank Islam Malaysia Berhad|Bank Islam Malaysia Bhd.
+Caja Madrid		6
+Hong Leong Bank	HONG LEONG BANK BERHAD|Hong Leong Bank Bhd.
+Commercial International Bank	CIB|Commercial International Bank (CIB)
+Kutxabank	Kutxa Bank	6
+First Bank of Nigeria	FBN|First Bank Nigeria Limited|First Bank Nigeria ltd
+Unicaja	Fundación Unicaja	6
+CEC Bank	CEC|Casa de Economii şi Consemnaţiuni	27
+Banca Comercială Română	BCR	27
+Hamburg Commercial Bank		3
+Anglo Irish Bank	IBRC
+SBI Shinsei Bank		8
+Philippine National Bank	PNB	19
+Attijariwafa Bank
+Banca Popolare di Milano	BPM|Bipiemme|Popular Bank of Milan	12
+National Bank of the Republic of Abkhazia	Bank of Abkhazia
+Imperial Bank of Persia	Bānk-e Šāhī|Bank-e Shahi
+Palestine Monetary Authority	PMA|Palestinian Monetary Authority
+Commercial Bank of Ethiopia	CBE
+Monzo	Monzo Bank|Monzo Bank Limited|Monzo Bank Ltd	2
+Transnistrian Republican Bank
+Federal Reserve Bank of Cleveland	Cleveland Fed|FRB Cleveland	1
+Federal Reserve Bank of Richmond	FRB Richmond|Richmond Fed	1
+Airtel Payments Bank	My airtel|Airtel Payments Bank Limited
+Federal Reserve Bank of Minneapolis	FRB Minneapolis|Minneapolis Fed	1
+Banco de la Nación Argentina	BNA|Bank of the Argentine Nation
+Federal Reserve Bank of Dallas	Dallas Fed|FRB Dallas	1
+Aichi Bank		8
+BPER Banca	BPER|BPER Banca S.p.A.	12
+Belfius	Belfius Bank and Insurance|Dexia Bank Belgium	22
+MUFG Union Bank	Union Bank|MUFG Union Bank, N.A|Union Bank of California|UnionBank	1
+UBI Banca	Union of Italian Banks|UBI Bank	12
+Banca Mediolanum		12
+Banco di Roma		12
+First Investment Bank	Fibank
+Halifax	Halifax Bank|Halifax Building Society	2
+Disconto-Gesellschaft		3
+Bank Saderat Iran	Export Bank Of Iran|Iran Saderat Bank|Saderat Bank
+Banque Internationale à Luxembourg	International Bank in Luxembourg
+Latvijas Krājbanka
+Banco Itaú		17
+United Bank for Africa	UBA|UBA Group|United Bank for Africa PLC
+Banco de Venezuela	BDV|Bank of Venezuela
+GTCO Group	gt bank|gtbank.com|Guaranty Trust Bank|Guaranty Trust Holding Company
+Abanca	ABAN|Abanca Corporacion Bancaria,|Abanca Corporacion Bancaria, S.A.	6
+Banco Pastor		6
+National Bank of Kuwait	NBK|NBK Group
+Ak Bars Bank		9
+Yasuda / Fuji Bank	Fuji Bank	8
+Uralsib	Uralsib Bank	9
+Yokohama Specie Bank
+BAWAG PSK	BAWAG	26
+Citadele Banka	Citadele
+Bank of Java	Javasche Bank	14
+Davivienda	Banco Davivienda
+Silvergate Bank	Silvergate Capital	1
+Slovenská sporiteľňa	SLSP|Slovenská sporiteľňa, a.s.|SLSP, a.s.
+National Bank of Uzbekistan	NBU
+Zuger Kantonalbank		11
+Taipei Fubon Bank		18
+Cathay United Bank	CUB	18
+Mega International Commercial Bank	Mega Bank|ICBCTWTP|ICBCUS33|MEGA ICBC|Mega International Commercial Bank Co., Ltd.	18
+Banque Cantonale Vaudoise	BCV	11
+Privredna Banka Zagreb	PBZ
+M. M. Warburg & Co.	M. M. Warburg & CO KGaA	3
+Houlihan Lokey	Houlihan Lokey, Inc.	1
+Kansallis-Osake-Pankki	The National Joint Stock Bank|Kansallispankki	24
+Bank Shahr	City Bank Of Iran|Shahr Bank
+Kapital Bank
+Metro Bank	MetroBank|Metro Bank PLC	2
+Bank deutscher Länder
+Federal Reserve Bank of Kansas City	FRB Kansas City|FRBKC|Kansas City Fed	1
+Staatsbank der DDR	GDR State Bank
+Bank of Prussia	Preussische Bank	3
+Federal Reserve Bank of St. Louis	Federal Reserve Bank of Saint Louis|FRB St. Louis|St. Louis Fed	1
+GLS Bank		3
+Institut d'émission d'outre-mer		7
+Luminor Bank	Luminor Bank AS
+Cassa Depositi e Prestiti	CDP|Cassa Depositi e Prestiti S.p.A.|CDP Group|CDP S.p.A.	12
+TD Canada Trust	TD Bank	10
+Standard Chartered Hong Kong
+Kazkommertsbank
+BNP Paribas Fortis	Fortis Bank|Fortis Banque	22
+Unibanco		17
+UniCredit Bank Russia	CJSC IMB|Closed Joint Stock Company UniCredit Bank|International Moscow Bank|ZAO International Moscow Bank|ZAO UniCredit Bank	9
+Bank of New York		1
+Basellandschaftliche Kantonalbank	BLKB	11
+Westminster Bank		2
+FinecoBank	FinecoBank Banca Fineco S.p.A.	12
+Banca Intesa	Banca Intesa Beograd
+Central Cooperative Bank
+Amen Bank		30
+United Bank Limited	UBL|United Bank
+Webster Bank	First Federal Savings of Waterbury	1
+Bank Danamon	Bank Danamon Indonesia|Bank Danamon Indonesia Tbk.|BDMN|PT Bank Danamon Indonesia Tbk.|Danamon of Indonesia	28
+Sanpaolo IMI		12
+Middle East Bank	khavare miyane
+Bank of Palestine	BoP|Bank Filasṭīn
+United Coconut Planters Bank	UCPB|Cocobank
+ADCB	Abu Dhabi Commercial Bank PJSC|Abu Dhabi Commercial Bank
+ABLV Bank	AB.LV|ABLV Bank, AS|Aizkraukles Banka
+Bank Handlowy w Warszawie	Citi Handlowy|Bank Handlowy	16
+Bank of Åland	Bank of Åland Plc	24
+Bank Saint Petersburg	BSPB	9
+Sovcombank		9
+Česká spořitelna	CSAS|Czech Savings Bank|Česká spořitelna, a.s.
+Askari Bank	Askari Bank Limited|Askari Bank Ltd
+Banco Azteca
+Woori Financial Group
+Novo Banco	novobanco
+Bankwest	Bank of Western Australia|R&I Bank|Agricultural Bank of Western Australia|Rural and Industries Bank of Western Australia	15
+CSB Bank	CSB Bank Limited	5
+DSK Bank	State Savings Bank
+CBH Bank		11
+Bank BPH	Bank Przemysłowo-Handlowy	16
+ProCredit Bank		3
+Alleanza Securitas Esperia	Allsecures	12
+NongHyup Bank	NH Bank
+Council of Europe Development Bank		7
+Land Bank of Taiwan	LBOT	18
+Mercedes-Benz Bank	Mercedes-Benz Bank AG	3
+Basler Kantonalbank	Basel Cantonal Bank|BKB	11
+Liberbank		6
+Freedom Holding	Freedom Finance	9,21
+Brown Brothers Harriman & Co.	BBH	1
+Banque Rothschild
+Graubündner Kantonalbank	Grisons Cantonal Bank	11
+Migros Bank		11
+Luzerner Kantonalbank		11
+Land Bank of the Philippines	LBP|LANDBANK	19
+Faisal Islamic Bank of Egypt	Bank Fayṣal al-Islāmī al-Miṣrī
+Meezan Bank
+Bank of Kigali
+Chang Hwa Bank	CCB|CHB|Chang Hwa Commercial Bank|Chang Hwa Commercial Bank, Ltd.	18
+CTBC Bank	CTB|Chinatrust Commercial Bank|CTBC|CTBC Bank Co., Ltd.|CTCB	18
+Bank SinoPac	Bank SinoPac Co., Ltd.	18
+Bank of Kaohsiung	Bank of Kaohsiung Co., Ltd|BOK	18
+Sony Bank	Sony Bank Incorporated	8
+Caribbean Development Bank
+Banco del Giro
+Capitec Bank
+Andbank
+Jio Payments Bank	Jio Payments Bank Limited
+Caixa Catalunya		6
+Suez Canal Bank
+Banca Popolare di Sondrio	BPS|Banca Popolare di Sondrio Società Per Azioni	12
+BGL BNP Paribas	Banque Générale du Luxembourg|General Bank of Luxembourg
+ForteBank	ABC Bank|Alliance Bank|Forte Bank|Temirbank
+QNB Turkey	QNB Bank Anonim Şirketi|QNB Finansbank|Finansbank|QNB	13
+Delta Asia Financial Group	Banco Delta Asia	4
+BankNordik	Bank Nordik|Føroya Banki
+Hope & Co.	Hopes|Hopes of Amsterdam|Hopes of Rotterdam	14
+Investec	Investec PLC|Investec group	2
+HSBC Bank Turkey	HSBC Bank A.Ş.|HSBC Turkey	13
+Banka Kombëtare Tregtare	BKT
+Norinchukin Bank		8
+Santander Consumer Bank	Santander|Santander Consumer Bank (Germany)	3,12
+Diamond Bank	Diamond Bank Nigeria Plc.
+E.SUN Commercial Bank	E.Sun Financial	18
+Banca Carige	Banca Carige Group|Carige Bank	12
+Credito Emiliano	Credem|Credem Banca|Gruppo Bancario Credito Emiliano - Credem	12
+Nefco	Nordic Environment Finance Corporation
+State Bank of Indore
+Nugan Hand Bank		15
+Itaú	Banco Itaú Corpbanca
+Van Lanschot Kempen	Familie van Lanschot|F. van Lanschot|Van Lanschot	14
+Banca Commerciale Italiana	BCI|COMIT	12
+Banco de Crédito e Inversiones	BCI|Banco BCI|Bank of Credit and Investments|Banco de Crédito e Inversiones (Bci)
+Banque Zitouna	Zitouna Bank	30
+Union Bank of Nigeria
+Imperial Bank of India		5
+Banco de Bogotá	Banco de Bogotá S.A|Bank of Bogota
+Bank Alfalah	Bank Alfalah Limited
+Bank of Calcutta	Bank of Bengal
+ProCredit Holding	ProCredit Holding AG & Co. KGaA|Procredit Group	3
+Banca March	March Bank	6
+Idea Bank		16
+LHV Pank	LHV|Lõhmus, Haavel & Viisemann|LHV Bank AS
+Bank Pocztowy		16
+Bank AL Habib	Bank AL Habib Limited|Al Habib Bank
+Aktia Bank	Aktia Bank plc|Aktia	24
+Renaissance Capital		9
+Siam City Bank
+Banca Românească		27
+Bank of Valletta
+Bank of the City of Buenos Aires	Banco Ciudad, Buenos Aires|Banco Ciudad de Buenos Aires
+Banrisul	Banco do Estado do Rio Grande do Sul	17
+Bunq	bunq B.V.|bunq.com	14
+Renaissance Credit		9
+Foreign Trade Bank of the Democratic People's Republic of Korea	Foreign Trade Bank of the D.P.R. of Korea|Joson Trade Bank
+TD Bank		1
+Tesco Bank	Tesco Personal Finance Group Limited	2
+The 77 Bank		8
+Türk Ekonomi Bankası	TEB|Turkish Economy Bank	13
+Artsakhbank
+Shanghai Commercial and Savings Bank	SCSB|The Shanghai Commercial & Savings Bank, Ltd.	18
+DekaBank	Deka|Deka Bank|DEKABANK DEUTSCHE GIROZENTRALE|DekaBank GmbH|DekaGroup|Deutsche Girozentrale Deutsche Kommunalbank	3
+Faisal Islamic Bank of Sudan	Bank Fayṣal al-Islāmī al-Sūdānī|بنك فيصل الإسلامي السوداني
+Aargauische Kantonalbank	AKB|Aargauer Kantonalbank	11
+Landesbank Berlin Holding	LBB|Landesbank Berlin	3
+Agrani Bank		29
+Banque cantonale neuchâteloise	BCN	11
+Banco Angolano de Investimentos	BAI
+Banque cantonale du Jura	BCJ	11
+Ascory Bank	Varengold|Varengold Bank|Varengold Bank AG|Varengold Wertpapierhandelsbank	3
+Banque Cantonale de Genève	Geneva Cantonal Bank	11
+Banco Etcheverría		6
+Suvarna Sahakari Bank	Shree Suvarna Sahakari Bank	5
+Seven Bank	7-Bank	8
+Alternative Bank Switzerland	Alternative Bank Schweiz	11
+Arab Israel Bank
+Rastriya Banijya Bank	RBB|Rastriya Banijya Bank Ltd
+Yhdyspankki	SYP|Union Bank of Finland|Suomen Yhdyspankki	24
+Bank of Dalian		4
+Ibercaja Banco	IBER|IBERCAJA|Ibercaja Banco S.A.	6
+Şekerbank		13
+Qred	Qred Bank AB	23
+Thurgauer Kantonalbank	TKB	11
+Lakshmi Vilas Bank	Laxmi Vilas Bank	5
+S. Bleichröder		3
+Taishin International Bank	TSIB|TSBank	18
+Development Bank of Southern Africa
+China CITIC Bank International		4
+Oldenburgische Landesbank	OLB Bank	3
+U.S. International Development Finance Corporation	DFC|Development Finance Corporation|IDFC|International Development Finance Corporation	1
+C. Hoare & Co	Hoare's Bank|Hoare's Bank of Fleet Street, London	2
+Compagnia dei Bardi
+Union Bank of Taiwan	UBOT|Union Bank of Taiwan Co., Ltd.	18
+Business Development Bank of Canada	BDC	10
+West African Development Bank	BANQUE OUEST AFRICAINE DE DEVELOPPEMENT|WADB / BOAD
+Agricultural Development Bank of China	ADBC	4
+Chime		1
+M. A. Rothschild & Söhne		3
+India Post Payments Bank		5
+Kutxa		6
+Bank Islam Brunei Darussalam
+Banque Internationale Arabe de Tunisie	Arab International Bank of Tunisia	30
+MEVAS Bank
+HSBC Bank	HBCN|HSBC Bank (China) Company Limited|HSBC China|HSBC Bank (China)	4
+FHB Mortgage Bank
+Bank of Baden	Badische Bank	3
+Banca Rasini		12
+Ukrsibbank	UKRSIBBANK BNP Paribas Group	21
+Laurentian Bank of Canada	Montreal City and District Savings Bank	10
+Kiwibank
+GCB Bank	GCB|GCB Bank Limited|Ghana Commercial Bank|Ghana Commercial Bank Ltd
+Bank of Industry and Mine	BIM Bank|BIM Bank Of Iran|Industry And Mine Bank Of Iran
+Berner Kantonalbank	banque cantonale bernoise|BCBE|BEKB	11
+Sydbank	Sydbank A/S	25
+DCB Bank		5
+Dillon, Read & Co.		1
+Faysal Bank
+Fidelity Bank Nigeria	Fidelity Bank Plc
+The Co-operative Bank	Co-operative Bank PLC	2
+Ukrsotsbank	UniCredit Bank Ukraine	21
+Banca Sella Group	Banca Sella|Sella Bank	12
+Banco di Sicilia	Bank of Sicily	12
+Crédit du Nord		7
+CIH Bank
+First National Bank	FNB
+Geniki Bank	Genike Trapeza|Geniki Trapeza	20
+Nanyang Commercial Bank	NCB|Nanyang Commercial Bank, NCB	4
+IKB Deutsche Industriebank		3
+Banco Patagonia	Patagonia Bank
+Banco Hipotecario	Mortgage Bank of Argentina
+Arab Tunisian Bank	ATB	30
+Bank of the West	BancWest	1
+Banca Ifis		12
+Banka Poštanska štedionica	Poštanska štedionica
+Banque Commerciale du Maroc
+BH Bank	Banque de l'Habitat	30
+BMCI	Morocco Bank of Commerce and Industry
+Banque Nationale Agricole	National Agricultural Bank	30
+Compartamos Banco	Compartamos Banco ICR
+Comptoir national d'escompte de Paris		7
+Yorkshire Bank		2
+Arab African Internatıonal Bank	AAIB
+Všeobecná Úverová Banka	Všeobecná úverová banka, a.s.|VÚB|VÚB Bank|VÚB, a.s.
+Banco Santander Portugal
+Banco de Comércio e Indústria
+Banesco
+Bank Ochrony Środowiska		16
+Bank of Bahrain and Kuwait
+Banque de Tunisie		30
+National Development Bank	BGK|Bank Gospodarstwa Krajowego	16
+Bancorex	Banca Romana De Comert Exterior Bancorex SA	27
+Legiobanka	Bank of Czechoslovak Legions in Prague
+Banque de l'Afrique occidentale	CBAO|Bank of West Africa
+Dai-Ichi Bank	First National Bank|Daiichi Kokuritsu Ginko|Daiichi Bank	8
+Laboral Kutxa
+EVO Banco	EVO Bank	6
+Wafabank
+Banca Civica		6
+BNP Paribas Bank Polska	Bank BGŻ BNP Paribas|BGŻ BNP Paribas	16
+Cathay Bank		1
+Rietumu Banka	AKCIJU SABIEDRĪBA "RIETUMU BANKA"
+Azov-Don Commercial Bank	Azov-Don Commerce Bank
+Société Tunisienne de Banque		30
+Agrobank
+Master Bank		9
+Novikombank		9
+Russian Bank for Foreign Trade
+ASB Bank	ASB Information Centre|Auckland Savings Bank
+Agricultural Bank of Greece	ATE Bank|ATEbank	20
+Bank of the Ryukyus		8
+Östgöta Enskilda Bank	Ostgoeta Enskilda Bank	23
+Alternatif Bank	ABank	13
+Arab Bank for Economic Development in Africa	BADEA|A.B.E.D.I.A.|Sudan.
+Banque Nagelmackers	Bank Nagelmackers	22
+Canadian Bank of Commerce		10
+Ahli United Bank	Kuwait Finance House B.S.C. (c)
+Export–Import Bank of Thailand	Export-Import Bank of Thailand
+Close Brothers Group	Close Brothers|Close Brothers Group plc	2
+Standard Chartered Korea
+BLOM Bank
+Laxmi Sunrise Bank	Sunrise Bank|Sunrise Bank Ltd|Sunrise Bank Limited
+Sense Bank		21
+Russian National Commercial Bank		9,21
+Sonali Bank	Sonali Bank PLC	29
+Maib	Moldova Agroindbank
+Central American Bank for Economic Integration	BCIE|CABEI|Banco Centroamericano de Integración Económica
+Fidor Bank	Fidor|Fidor Bank AG|Fidorbank	3
+Stifel		1
+Salt Bank	Idea Bank|Idea Bank (Romania)|Romanian International Bank|SaltBank	27
+Appenzeller Kantonalbank	APPKB	11
+First Chicago Bank	First Chicago NBD|First National Bank of Chicago	1
+Banca dello Stato del Cantone Ticino	Banca dello Stato|BancaStato	11
+Bank Syariah Indonesia	BSI|BBSI	28
+S-Bank	S-Pankki	24
+Azad Hind Bank
+Depfa Bank
+Banco Unión
+Targobank		3
+Glarner Kantonalbank	GLKB	11
+Banco del Estado de Chile	Banco del Estado|BancoEstado|State Bank of Chile
+Noda		2
+Official Credit Institute		6
+Hrvatska poštanska banka	HPB|Croatian Postal Bank
+ICA Banken		23
+ICBC Turkey	Tekstilbank|ICBC Turkey Bank	13
+Security Bank	Security Bank Corporation	19
+Export–Import Bank of the Republic of China	Export-Import Bank of the Republic of China	18
+British International Investment	Colonial Development Corporation|Commonwealth Development Corporation|CDC Group
+Sümerbank		13
+BRAC Bank	BRAC Bank PLC	29
+COTA Bank	COTA Commercial Bank	18
+King's Town Bank	King's Town Bank Co., Ltd.|KTB	18
+Bank Sparhafen Zürich		11
+Mirabaud Group	Mirabaud|Mirabaud & Cie	11
+Overseas Private Investment Corporation	OPIC	1
+NRW.Bank		3
+Bank of China	Bank of China (Macau)	4
+Islami Bank Bangladesh		29
+Hokkaido Takushoku Bank	The Hokkaido Takushoku Bank, Ltd.	8
+Novacaixagalicia	NCG|Nova Caixa Galicia|NOVACAIXAGALICIA BANCO	6
+Bordier & Cie	Bordier	11
+Grupo Caja Rural	caja rural|Asociación Española de Cajas Rurales|Caja Rural Group	6
+Isle of Man Bank
+Banco Hipotecario del Uruguay
+Development Bank of Japan	Kabushiki-gaisha Nippon-seisaku-tōshi-ginkō	8
+Caixa de Pontevedra	Provincial savings bank of Pontevedra	6
+SpareBank 1 Nord-Norge	Sparebanken Nord-Norge
+Sparebanken Vest
+WeBank	WeBank Co., Ltd.	4
+Banco do Nordeste	Banco do Nordeste do Brasil|BNB|Banco do Nordeste (Brazil)|Banco do Nordeste do Brasil, Fortaleza|Bank of Northeast of Brazil|Brazil -- Banco do Nordeste|Brazil -- Banco do Nordeste do Brazil|Brazil -- Bank of Northeast of Brazil|Bank of the Northeast	17
+Development Bank of the Philippines		19
+East African Currency Board
+Da-Qing Bank	Ta-Ching Government Bank
+CajaSur	Caja de Ahorros y Monte de Piedad de Córdoba|Caja Sur	6
+Shengjing Bank		4
+TT Hellenic Postbank		20
+Roskilde Bank		25
+De Volksbank	Volksbank|The People's Bank|De Volksbank N.V.	14
+Friesland Bank		14
+Banco Montepio	Caixa Económica Montepio Geral|CEMG
+St.George Bank	St George Bank	15
+MTS Bank		9
+Ionian Bank	Ionian and Popular Bank of Greece|Ionian and Popular Bank	20
+Banco di Sardegna	Bank of Sardinia	12
+Bank Cler	Coop Bank	11
+Chiyu Banking Corporation	Chiyu Banking Corporation Limited	4
+Belagroprombank
+Oberbank		26
+Exim Bank of India	Exim Bank|Export Import Bank of India|EXIM Bank India	5
+FNB Corporation	First National Bank	1
+Fibabanka		13
+Tunisian Saudi Bank	Stusid Bank	30
+Hatton National Bank	HNB
+Seylan Bank
+Banco di Napoli		12
+Priorbank
+Algemene Bank Nederland	ABN Bank	14
+Post Office Savings Bank	PostBank
+Amsterdamsche Bank		14
+Bank Brussels Lambert	BBL|Bank Brussel Lambert	22
+National Bank of New Zealand
+VP Bank	VP Bank Group|VP Bank Ltd
+Veneto Banca	Veneto Bank	12
+Kincheng Banking Corporation		4
+Argenta	Argenta Group	22
+Interbank
+ACLEDA Bank
+Banque Nationale de Paris		7
+Banque Nationale pour le Commerce et l'Industrie		7
+CFG Bank
+Nepal Investment Mega Bank	Nepal Investment Bank|Nepal Investment Bank Ltd|Nepal Investment Bank Limited
+UnionBank	UBP|Union Bank of the Philippines|UnionBank (Philippines)|Union Bank of the Philippines, Inc.|UnionBank (Pilipinas)
+CMB Wing Lung Bank	Wing Lung Bank	4
+Nederlandse Waterschapsbank	Nederlandse Waterschapsbank N.V.|NWB Bank	14
+Banco de Brasília	Bank of Brasilia	17
+Banco de Occidente Credencial	Western Bank|Banco de Occidente
+Bank Asya		13
+Bank Maskan	Maskan Bank|Maskan Bank Iran
+Bank of Khyber
+Nordbanken		23
+Santander México	Banco Santander México, S.A.
+Bank Polski SA	Bank of Poland	16
+United Reserve Bank	Federal Reserve Bank of China
+Credins Bank
+Bank of Kyoto		8
+Bank Tabungan Negara	Bank Tabungan Negara (Persero)|BBTN|PT Bank Tabungan Negara (Persero) Tbk|Bank Tabungan Negara (Persero) Tbk.	28
+Vilnius Land Bank	Vilna Land Bank|Wilno Land Bank
+Banco de Valencia		6
+Urner Kantonalbank	UKB	11
+Sareb		6
+Società Generale Immobiliare		12
+Bank Respublika
+PNB Banka	Norvik Banka, AS
+Aloqabank
+KredoBank		21
+International Industrial Bank		9
+Raiffeisen Bank	Raiffeisen|Aval|Raiffeisen Bank Aval	21
+Finance and Credit		21
+Albaraka Türk	Albaraka Türk Participation Bank	13
+Apple Bank	Apple Bank for Savings	1
+Crelan	Landbouwkrediet|Crédit agricole	22
+Banco Caboverdiano de Negócios	Banco Cabo-Verdiano de Negocios
+Banco Internacional de São Tomé e Príncipe
+Banco Itaú Argentina
+Finnish Workers' Savings Bank	Suomen Työväen Säästöpankki	24
+CIMB Niaga	BNGA|PT Bank CIMB Niaga Tbk|Bank CIMB Niaga|Bank CIMB Niaga Tbk.	28
+Byblos Bank
+Bank of Queensland	BOQ|BANK OF QUEENSLAND LIMITED.	15
+Banque Internationale du Bénin
+Budapest Bank
+Bendigo and Adelaide Bank	BENDIGO AND ADELAIDE BANK LIMITED|Bendigo Bank	15
+Butterfield Bank	NTB|The Bank of N.T. Butterfield & Son Limited
+Chinabank	China Bank|China Banking Corporation	19
+Commercial Bank of Ceylon	CBC|ComBank
+De Surinaamsche Bank
+ABii National
+Russtroybank		9
+Everest Bank	Everest Bank Ltd|Everest Bank Limited
+Taesong Bank
+VPBank	Ngân hàng TMCP Việt Nam Thịnh Vượng|Vietnam Prosperity Joint-Stock Commercial Bank
+Asahi Shinkin Bank		8
+Bank OZK	Bank of the Ozarks	1
+Banco Nacional de Bolivia	National Bank of Bolivia
+PPF Banka
+Rupali Bank	Rupali Bank PLC	29
+Polaris Bank Limited	Skye Bank
+Bank Makramah	Summit Bank
+TSB Bank	Trustee Savings Bank|TSB Bank PLC|TSB	2
+Umpqua Holdings Corporation	Umpqua Bank|Columbia Banking System, Inc|Columbia Bank	1
+UniCredit Bulbank
+Deutsche Kreditbank	Deutsche Kreditbank AG|DKB|DKB AG	3
+Sal. Oppenheim	Sal. Oppenheim Jr. & Cie. AG & Co. KGaA	3
+BSI Ltd	BSI|Banca della Svizzera Italiana	11
+Bayerische Hypotheken- und Wechsel-Bank		3
+KfW IPEX-Bank		3
+Banco Atlántico	SabadellAtlántico	6
+Banco Gallego	Banco Gallego, S.A.|Banco Gallego, Sociedad Anónima	6
+HBL Microfinance Bank	First Micro Finance Bank
+Frost Bank	Cullen/Frost|Cullen/Frost Bankers	1
+Fubon Bank	Fubon Bank (Hong Kong)	4
+Golomt Bank
+Greenwich Savings Bank		1
+HSBC Bank Egypt	HSBC Bank Egypt SAE
+BRE Bank
+KakaoBank
+Banco Central Hispano	BCH|Banco Central Hispanoamericano	6
+Bank of Azad Jammu and Kashmir
+Premier Bank
+SEB banka	Akciju sabiedriba "LATVIJAS UNIBANKA"|Latvijas Unibanka|SEB Latvijas Unibanka|SEB Unibanka|Unibanka
+United Nations Federal Credit Union		1
+Bank Massad
+Post Bank of Iran
+365.bank	365 banka|365.bank, a. s.|365tka
+Rizal Commercial Banking Corporation	RCBC
+China Power Investment Corporation		4
+SNS Bank	SNS|SNS Bank N.V.	14
+Länderbank		26
+Banque cantonale de Fribourg	BCF|FKB|Freiburger Kantonalbank	11
+First Boston		1
+Tourism Bank
+İlbank	İller Bankası	13
+JS Bank
+Schaffhauser Kantonalbank	SKB|Kantonalbank Schaffhausen|SHKB	11
+Schwyzer Kantonalbank	SZKB	11
+ICBC Argentina
+Hodge Bank	Julian Hodge Bank
+Kumari Bank	Kumari Bank Ltd|Kumari Bank Limited
+Banco de Desenvolvimento de Angola
+Banque cantonale du Valais		11
+Ljubljanska banka
+Millennium bim
+Nabil Bank	Nabil Bank  Ltd|Nabil Bank Limited
+MBH Bank
+Norddeutsche Bank		3
+Access Bank plc	Access Bank
+Hungarian Development Bank
+BBVA Perú
+Bergens Privatbank
+Dhaka Bank	Dhaka Bank PLC	29
+Fürstlich Castell'sche Bank		3
+Bankhaus Lampe		3
+Bank of Bremen	Bremer Bank	3
+Taichung Bank	Taichung Commercial Bank Co., Ltd.|Taichung Commercial Bank	18
+Spar- und Leihkasse Bucheggberg		11
+HSBC Bank Taiwan	HBTW|HSBC Bank (Taiwan) Limited|HSBC Taiwan|HSBC Bank	18
+Nederlandsch-Indische Handelsbank	NIH|Merchant Bank of the Dutch East Indies|Netherlands India Commercial Bank|Nationale Handelsbank	14,28
+National Bank of Yugoslavia
+Plata Basin Financial Development Fund
+Investitionsbank Berlin		3
+Landwirtschaftliche Rentenbank	Rentenbank	3
+KGI Bank	Cosmos Bank|KGI Commercial Bank Co., Ltd.|KGI Commercial Bank	18
+Banque Commerciale pour l'Europe du Nord – Eurobank	BCEN-Eurobank	7
+Russian Assignation Bank
+Cajastur		6
+Bank of Toronto		10
+Monobank	mono	21
+Abacus Federal Savings Bank	Abacus Bank	1
+African Bank Limited
+Arbuthnot Latham	Arbuthnot Banking Group	2
+Cham Bank
+Kerala Grameena Bank
+Simple	BankSimple	1
+SpareBank 1 SMN	SpareBank 1 Midt-Norge
+Trade and Development Bank	PTA Bank
+Sparebanken Sør
+Allen & Company	Allen & Co. Inc.|Allen & Co. LLC|Allen & Company LLC	1
+Central Bank of the Turkish Republic of Northern Cyprus
+Bank of Danzig	Bank von Danzig
+Central Reserve Bank of China
+Andorran Financial Authority	AFA|Andorran National Institute of Finance|ANIF
+State Bank of Morocco	Banque d'Etat du Maroc
+Croatian Bank for Reconstruction and Development	HBOR
+Ostsächsische Sparkasse Dresden		3
+Sparkasse Leipzig		3
+Caja Castilla-La Mancha		6
+Caja de Guadalajara	Logotipo	6
+Unnim		6
+Caja General de Ahorros de Canarias	Caja Canarias	6
+Fundación Caja Cantabria	Caja Cantabria	6
+Stadtsparkasse München	Munich Savings Bank	3
+Hamburger Sparkasse	Haspa	3
+ESAF Small Finance Bank	ESAF Microfinance	5
+A-Bank	ABank|Accent-Bank	21
+Bank of Saxony	Sächsische Bank zu Dresden	3
+Castle Bank & Trust
+BinckBank		14
+AMRO Bank		14
+Urbo Bankas
+Anglo-Austrian Bank	Anglobank|Anglo-Oesterreichische Bank	26
+Niederösterreichische Escompte-Gesellschaft		26
+Wiener Bankverein		26
+Bank Windhoek
+Bayerische Notenbank
+Bavarian State Bank	Bayerische Staatsbank	3
+Berliner Handels-Gesellschaft		3
+Degroof Petercam	Bank Degroof Petercam	22
+CKB Banka	Crnogorska komercijalna banka
+Chinese Soviet Republic National Bank
+Dime Community Bank	Dime Savings Bank of Williamsburgh	1
+EFG Bank European Financial Group		11
+Eritrean Investment and Development Bank
+Federal Financing Bank		1
+Rawbank
+Aberystwyth and Tregaron Bank	Banc y Ddafad Ddu	2
+Saham Bank
+Yien Yieh Commercial Bank		4
+Credito Artigiano		12
+Credito Valtellinese		12
+Belgazprombank
+Union Bancaire pour le Commerce et l'Industrie		30
+Proton Bank		20
+Hollandsche Bank-Unie		14
+Delen Private Bank		22
+Prussian State Bank	Preussische Staatsbank
+Vdk bank		22
+Rotterdamsche Bank		14
+Banca Privada d'Andorra
+Kreditbanken		23
+Finansbanken	Bank of Copenhagen	25
+Générale de Banque	Société générale de banque|Generale Bank	22
+Banca Popolare di Vicenza	BPVi	12
+BNG Bank	Bank Nederlandse Gemeenten	14
+Banca di Roma	UniCredit Banca di Roma	12
+Rothschild banking family of France		7
+Banque de Développement du Mali	Mali Development Bank
+UNI Financial Cooperation	Credit Union Acadian Ltd.	10
+Crédit Agricole Italia	Cariparma|Cassa di Risparmio di Parma e Piacenza S.p.A.|Cassa di Risparmio di Parma S.p.A.|Crédit Agricole Cariparma|CRParma	12
+Technobank
+GH Bank	Government Housing Bank
+NMB Bank Nepal	NMB Bank|NMB Bank Limited|NMB Bank Ltd
+Global IME Bank Limited	Global IME Bank Ltd|Global IME Bank
+Nepal SBI Bank	Nepal SBI Bank Ltd|Nepal SBI Bank Limited
+Prime Commercial Bank	Prime Commercial Bank Ltd|Prime Commercial Bank Limited
+Sanima Bank	Sanima Bank Limited|Sanima Bank Ltd
+WSFS Bank		1
+WesBanco	WesBanco Bank|WesBanco Bank, Inc.	1
+Fio Banka	Fio banka, a.s.|Fio, burzovní společnost, a.s.
+Banco Occidental de Descuento	BOD
+Banco de Poupança e Crédito	Savings and Credit Bank
+Bancomext
+Bancpost		27
+Bank Muamalat	BMI|Bank Muamalat Indonesia	28
+Bank Rakyat
+Bank of Khartoum
+Bank of New Brunswick		10
+BGZ Bank	BGŻ|Bank Gospodarki Żywnościowej	16
+CrediaBank	Attica Bank|Credia Banking S.A.|Bank of Attica|Credia Bank	20
+Getin Bank		16
+Getin Noble Bank		16
+Bank of Dongguan		4
+Chōsen Industrial Bank	Chosen Shokusan Ginko|Shokugin|Industrial Bank of Korea
+Nippon Kangyo Bank	Hypothec Bank of Japan, Ltd.|Japan Hypothec Bank|Nihon Kangyō Ginkō
+New York Savings Bank Building	New York Savings Bank	1
+Al Ahli Bank of Kuwait
+Housing and Development Bank
+Sparekassen Sjælland		25
+ING	ING Bank|ING Bank Turkey|ING Turkey|Oyak Bank|Oyakbank|ING Türkiye	13
+Techcombank	TCB
+Bank of Isabella II	Banco de Isabel II	6
+Unistream		9
+Absolut Bank		9
+Banka Baltija
+Bank Eskhata
+Rafidain Bank
+Vostochny Bank	Orient Express Bank	9
+Nobles' Land Bank
+Moscow Narodny Bank		9
+First Ukrainian International Bank	FUIB|PUMB	21
+Prominvestbank		21
+Ukrgasbank	UGB	21
+China State Bank	The China State Bank, Limited
+ANZ Bank New Zealand	ANZ National|ANZ National Bank|ANZ New Zealand
+Tokai Bank		8
+Dünya Katılım	Dünya Participation Bank	13
+Balad Bank	Bank Balad
+Al Taqwa Bank
+BBVA Provincial	Banco Provincial
+BanRegio	Banco Regional de Monterrey
+Banco Banespa	State Bank of Sao Paulo	17
+Banco Industrial de Venezuela
+Podgorička banka	Societe Generale bank Montenegro
+MDM-Bank		9
+MagNet Bank	HBW Express Takarékszövetkezet
+Vancity	Vancouver City Savings Credit Union	10
+Caja de Ingenieros	Caixa d'Enginyers	6
+Banco Master		17
+Bank-e-Millie Afghan	Afghan National Bank|Shirkat-i-Ashami Milli Afghan
+Banner Bank		1
+Banque de Tunisie et des Emirats		30
+Birleşik Fon Bankası		13
+Bowery Savings Bank		1
+Nordea Bank Polska		16
+Chemung Canal Trust Company		1
+Cosmos Co-operative Bank	The Cosmos Co-operative Bank Ltd.|Cosmos Bank	5
+Liro Bank	Lippmann Rosenthal|Lippmann, Rosenthal & Co (LIRO)|LIRO|Sarphatistraat|LIRO (Lippmann, Rosenthal & Co Sarphatistraat)	14
+Tangerine Bank	ING Direct Canada|Tangerine	10
+Mega Bank Nepal	Mega Bank Nepal Ltd|Mega Bank Nepal Limited
+Starling Bank	Starling Bank Limited	2
+Equa bank
+Moneta Money Bank	MONETA Money Bank, a.s.|GE Capital Bank, a.s.|GE Money Bank, a.s.|MONETA Bank
+Amagasaki Shinkin Bank		8
+Former Sanhe Bank	Former  Sanwa Bank Takao Branch|Former Samuel Samuel & Co. LTD|Former Sanjūshi Ginkō|Former Sanjushi Ginko Takao Branch	18
+Tadhamon Bank	T.I.I. Bank|Tadhamon International Islamic bank
+Marcuard & Co.	Marcuard & Cie	11
+Prabhu Bank	Kist Bank Limited|Prabhu Bank Ltd|Prabhu Bank Limited
+Banco BMG		17
+Caixa Rural Galega		6
+Nederlandsch-Indische Escompto Maatschappij		28
+Industrial Bank of Kuwait
+Khan Bank	Khan Bank LLC|Khan Bank of Mongolia
+State Bank of Saurashtra
+Women's Development Bank
+Tonga Development Bank	TDB
+CalBank
+Reisebank		3
+Umweltbank	Umweltbank AG	3
+BMW Bank	BMW Bank GmbH	3
+Berlin Hyp		3
+Norisbank		3
+Agra Bank	Agra and United Service Bank Limited
+Russian Regional Development Bank		9
+Kuwait International Bank
+The National Bank	The National Bank TNB	3
+UniCredit Bank Romania		27
+Bank of San Fernando	Banco de San Fernando	6
+Banco Caixa Geral
+Exim Banca Românească	Banca Românească|Exim Bank Romania|EximBank Romania|Export-Import Bank of Romania	27
+First Interstate BancSystem	First Interstate|First Interstate Bank	1
+Banco Económico	BESA|Banco Espirito Santo Angola
+Banco Português de Negócios	BPN
+Hancock Whitney	Hancock Bank|Whitney Bank	1
+Absa Bank Mozambique
+Sbanken
+BAC Credomatic	BAC|Banco de América Central Credomatic S.A.
+Banco BICE
+Banco Hispano Americano		6
+Silkbank	Silkbank Limited
+Sportbank		21
+Acba Bank
+InecoBank
+Crédit Foncier d'Algérie et de Tunisie		7
+HSBC UK	HSBC UK Bank|HSBC UK Bank plc|HSBC UK RFB Limited|HSBC UK RFB plc	2
+Mekong Housing Bank
+ProvidusUnity Bank Limited	Providus Bank Limited
+Shahjalal Islami Bank	Shahjalal Islami Bank Limited
+Sai Gon Joint Stock Commercial Bank	SCB Vietnam|Saigon Joint Stock Commercial Bank
+First Security Islami Bank PLC	First Security Islami Bank Limited	29
+Naranja X	Naranja|Naranja Compañía Financiera|Naranja Compañía Financiera S.A.U|Tarjeta Naranja|Tarjeta Naranja S.A.U|Tarjetas Regionales S.A.
+Sainsbury's Bank		2
+Sharjah Islamic Bank
+Bankhaus Reuschel & Co.		3
+GFH Financial Group	Gulf Finance House
+Deutsche Notenbank	DNB
+Popular, Inc.	Popular|Banco Popular|Popular Bank|Banco Popular de Puerto Rico|BPPR	1
+Republic Bank	Republic Financial Holdings Ltd.
+Orient Commercial Joint Stock Bank	OCB|Oricombank
+People's United Financial	People's United Bank|People's United Financial, Inc.	1
+PSBank	PSB|Philippine Savings Bank
+Bank Yahav
+Postbanken
+Banistmo
+Janata Bank	Janata Bank Limited|Janata Bank PLC	29
+HSBC Bank Uruguay
+Alpian	Alpian SA	11
+Commercial Bank of Australia		15
+Asia United Bank	AUB	19
+Imperial Bank of Canada		10
+Al-Amanah Islamic Bank	AAIIBP	19
+Optima bank		20
+Kwangtung Provincial Bank
+Emlak Kredi Bank	Emlak participation bank	13
+Türk Ticaret Bankası	TTB|Türkbank	13
+Pamukbank		13
+National Investment Bank	NIB
+Kanbawza Bank	KBZ Bank|Kanbawza Bank Ltd
+K&H Bank	K&H|Kereskedelmi es Hitelbank
+Liberty Bank	Liberty
+SACOMBANK	Saigon Shoshin Bank|Saigon Thuong Tin Bank
+National Industrial Bank of China
+Navy Federal Credit Union	Navy Federal	1
+Nepal Bangladesh Bank	Nepal Bangaladesh Bank|Nepal Bangaladesh Bank Ltd|Nepal Bangladesh Bank Ltd
+Soneri Bank
+OneWest Bank		1
+Clientis Caisse d'Epargne CEC		11
+Anadolubank		13
+CRDB Bank	CRDB Bank Plc
+Dutch-Bangla Bank	DBBL|Dutch-Bangla Bank Limited
+Hauck & Aufhäuser	H. Aufhäuser	3
+Hoerner Bank		3
+Bankhaus Spängler		26
+Sparebanken Møre
+Herstatt Bank	Bankhaus I. D. Herstatt of Cologne|I. D. Herstatt KGaA.	3
+Rahn+Bodmer	Rahn & Bodmer	11
+Rothschild Bank		11
+Stadsbank van Lening, Amsterdam	Stadsbank van Lening	14
+Banque Lambert	Bank Lambert	22
+People's Bank
+Pubali Bank	Pubali Bank Limited	29
+National Bank of Haiti
+Bank of Industry	BOI
+Banque de l'Algérie		7
+LfA Förderbank Bayern		3
+Thüringer Aufbaubank	TAB	3
+Social Islami Bank
+Eastern Bank	Eastern Bank (Bangladesh)	29
+Alif Bank	Alif Capital
+Raisin Bank		3
+National Bank of the Kingdom of Italy	National Bank in the Kingdom of Italy
+S. M. von Rothschild		26
+Sicilcassa		12
+Südtiroler Sparkasse – Cassa di Risparmio di Bolzano	Cassa di Risparmio di Bolzano S.p.A.	12
+Caja Navarra	CAN|Caja de Ahorros de Navarra|Fundación Caja Navarra	6
+Uzum	Uzum company
+South Tyrolean Raiffeisen Group		12
+Banque Havilland
+Sparekassen Bikuben		25
+SpareBank 1 Nordmøre	SpareBank 1 Nordvest|Sparebanken Nordvest
+Cultura Sparebank
+Bank Polski
+Farmers Bank of China		18
+Banco del Bienestar
+Banque de Madagascar	Banque de Madagascar et des Comores
+National Bank of Czechoslovakia
+Bank of Brussels		22
+Nordic Development Fund
+Mengjiang Bank	Bank of Mengchiang|Bank of Mengjiang|Mengchiang Bank

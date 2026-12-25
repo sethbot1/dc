@@ -1,0 +1,132 @@
+Stamps	stamp
+Coins	coin
+Cards	trading cards|baseball cards|football cards
+Pokemon cards	pokémon cards
+Toys	action figures|figurines
+Shoes	sneakers|trainers
+Books
+Rocks	stones|crystals
+Shells	seashells
+Art	paintings
+Records	vinyl|vinyl records
+Comics	comic books
+Cars	classic cars
+Antiques
+Dolls	barbies
+Stickers
+Watches
+Money
+Jewellery	jewelry
+Postcards
+Magnets	fridge magnets
+Model trains	trains
+Toy cars	hot wheels|model cars
+Lego
+Teddy bears	beanie babies|soft toys|plushies
+Wine
+Video games	retro games
+Cds	music
+Dvds	films|movies|blu-rays
+Autographs
+Fossils
+Butterflies	insects|bugs
+Badges	pins|enamel pins
+Keyrings	keychains
+Bottle caps	bottle tops
+Funko pops	funko pop
+Spoons	teaspoons
+Guns	weapons
+Swords	knives
+Marbles
+Mugs	cups
+Perfume
+Makeup
+Hats	caps
+Handbags	bags
+Ties
+Snow globes
+Maps
+Magazines	newspapers
+Photos	photographs
+Ornaments	porcelain|china|figurine
+Teapots
+Plates
+Thimbles
+Buttons
+Feathers
+Leaves	pressed flowers
+Plants	house plants|succulents
+Seeds
+Cats
+Guitars	instruments
+Football shirts	shirts|jerseys|football jerseys
+T-shirts	band t-shirts
+Tickets	ticket stubs|concert tickets
+Programmes	football programmes
+Trophies	medals|war medals
+Memorabilia	sports memorabilia|movie memorabilia
+Beer mats	coasters|beer cans|beer bottles
+Beer glasses	shot glasses
+Whisky	whiskey
+Cigars	cigarette cards|matchboxes|lighters
+Pens	fountain pens
+Erasers
+Pencils
+Stationery	notebooks
+Phone cards
+Phones	old phones
+Cameras
+Typewriters
+Radios
+Clocks
+Furniture
+Musical boxes	music boxes
+Masks
+Skulls	bones|taxidermy
+Minerals	gemstones|gems
+Meteorites
+Sand	jars of sand
+Sea glass
+Banknotes	bank notes
+Tokens
+Poker chips
+Dice
+Board games
+Jigsaws	puzzles
+Yu-gi-oh cards
+Magic the gathering cards	magic cards
+Marvel figures
+Star wars figures	star wars toys
+Warhammer	warhammer miniatures
+Tamagotchis
+Pez dispensers	pez
+Happy meal toys	kinder egg toys
+Cereal box toys
+License plates	number plates
+Road signs
+Garden gnomes	gnomes
+Rubber ducks
+Lunch boxes
+Barbed wire
+Train numbers	trainspotting
+Air sickness bags	sick bags
+Do not disturb signs
+Hotel soaps	hotel toiletries
+Sugar packets
+Napkins
+Milk bottles
+Toby jugs
+Fabergé eggs	faberge eggs
+First editions	first edition books
+Stuffed animals
+Nfts
+Bitcoin
+Debts	taxes|debt
+Dust
+Garbage	rubbish
+Rainwater
+Data
+Evidence
+Belly button fluff
+Toenails	toenail clippings
+Teeth

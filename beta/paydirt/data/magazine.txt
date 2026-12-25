@@ -1,0 +1,4389 @@
+Forbes	Forbes magazine	1
+Time	Time Magazine	1
+The Wall Street Journal	WSJ|The Journal|The Wall Street journal. Eastern edition|Wall Street journal (Eastern ed.)
+Playboy	Playboy magazine
+Billboard	Billboard.com	1
+The Economist		2
+Nature	Nature (Lond.)|Nature Magazine|nature.com
+Rolling Stone	rollingstone.com|Rolling Stone Magazine|RS Magazine	1
+Vogue	American Vogue|Vogue USA	1
+The World Factbook	CIA World Factbook|CIA World Fact Book|CIA World Factbook (Online)|The World Factbook (Online)|World Fact Book
+Der Spiegel	Spiegel	4
+National Geographic	Nat Geo|National Geographic Magazine
+Science	Science Magazine|Sci. (N. Y., N. Y.)|science.org|sciencemag.org/
+The New Yorker	New Yorker magazine	1
+The Hollywood Reporter	THR|hollywoodreporter.com	1
+Newsweek	newsweek.com	1
+People's Daily	Rénmín Rìbào	5
+Entertainment Weekly	EW.com	1
+Fortune	Fortune CNET Tech review|Fortune magazine	1
+Scientific American	SciAm
+People	People Magazine|People Weekly	1
+The Lancet
+Cosmopolitan	Cosmo|Cosmopolitan Magazine	1
+Weekly Shōnen Jump	Shōnen Jump|WSJ|Shounen Jump|Weekly Shounen Jump	6
+France Football		3
+Reader's Digest		1
+Penthouse	Penthouse Magazine	1
+Stanford Encyclopedia of Philosophy	SEP
+Life	Life magazine	1
+Maxim		1
+NME	New Musical Express|NME. New musical express	2
+Wired	Wired magazine|Wired News|Wired.com	1
+Academic Ranking of World Universities	ARWU|Shanghai Ranking|Shanghai Academic Ranking of World Universities
+Scopus	SciVerse Scopus|Scopus (Amsterdam)|scopus.com
+Pitchfork	Pfork|Pitchfork review|Pitchfork Media|Pitchfork.com|pitchforkmedia.com	1
+Bloomberg Businessweek	Business week|BusinessWeek
+QS World University Rankings
+Harper's Bazaar	Harper's Bazar
+Elle	Elle Magazine
+The Atlantic	The Atlantic Monthly	1
+Stern		4
+Empire	Empire UK	2
+The Watchtower	The Watchtower Announcing Jehovah's Kingdom
+Vanity Fair		1
+Hustler	Hustler Magazine	1
+Sports Illustrated		1
+Punch	Punch, or the London Charivari	2
+FHM	F or H im M agazine|For Him Magazine (FHM)
+GQ	Apparel Arts|Gentlemen's Quarterly|Gentlemen's World|GQ Magazine|GQKorea	1
+Marie Claire	Marie Claire IT	3,8
+Annalen der Physik	Annalen der Physik und Chemie|Wiedemanns Annalen
+Politico	Politico magazine|politico.com	1
+The Astrophysical Journal	Ap.J.|Astrophys. J.
+GameSpy	Cat ING	1
+Proceedings of the National Academy of Sciences of the United States of America	PNAS|National Academy of Sciences. Proceedings|PNAS / National Academy of Sciences|Proc. Natl. Acad. Sci. U.S. A.|Proc. Natl. Acad. Sci. U.S.A.|Proceedings of the National Academy of Sciences
+Weekly Shōnen Sunday	WSS|Shonen Sunday|Shounen Sunday|Weekly Shounen Sunday
+Aftonbladet
+U.S. News & World Report	U S News & World Report|U.S.News and World Report|US News|usnews.com
+Amazing Stories	Amazing Science Fiction Stories
+The BMJ	British medical journal|bmj.com|Prov Med Surg J|Provincial Medical and Surgical Journal|Assoc Med J.|Association Medical Journal|Br Med J
+Le Monde diplomatique	Le Diplo|Le Monde diplo
+Mad	Mad Magazine	1
+Game Informer	Game informer magazine|GameInformer	1
+Foreign Policy		1
+Esquire	Esquire (New York, N.Y.)|Esquire Magazine|esquire.com	1
+Kerrang!	Kerrang! Legends	2
+TV Guide	TV Guide Magazine|tvguidemagazine.com	1
+India Today	indiatoday.in|India Today Fact Check	9
+Cahiers du Cinéma		3
+Philosophical Transactions of the Royal Society	Phil. Trans.|Phil. Trans. R. Soc.|Philosophical Transactions
+New Scientist		2
+Q		2
+The New England Journal of Medicine	N Engl J Med|nejm.org|New Eng J Med.
+PC Gamer	pcgamer.com|www.pcgamer.com	1
+Analog Science Fiction and Fact	Analog|Astounding Science Fiction
+Electronic Gaming Monthly	EGM|EGM2|egmnow.com	1
+Glamour	Glamour of Hollywood|Glamour UK	1
+Edge	Edge Magazine|Edge Online
+New York	Vulture (blog)|New York (magazine)	1
+Weekly Shōnen Magazine	WSM|Shonen Magazine|Shounen Magazine|Weekly Magazine
+China Daily	Zhongguo Ribao|chinadaily.com.cn	5
+Awake!	Consolation|The Golden Age
+The Spectator		2
+Slant Magazine
+Global Times	globaltimes.cn|Huanqiu Shibao|Huanqiu Wang|huanqiu.com	5
+Vice	Vice Magazine|Vice News
+Paris Match		3
+DJ Mag	Jocks|DJ Magazine	2
+RPM		10
+Times Higher Education	THE|The Times higher education supplement
+Sight and Sound	Sight & Sound magazine BFI|Sight & Sound: The international film magazine	2
+JAMA	Jour. A.M.A.|The Journal of the American Medical Association
+Melody Maker	Melody Maker Magazine	2
+Journal des sçavans	Journal des Savants
+Foreign Affairs		1
+Men's Health
+Physical Review	Phys Rev|Physical Review (Series 1 and 2)|Physical Review (Series I)|Physical Review (Series II)|Physical Review 1893-1969|Physical Review 1893–1969|Physical Review Series 1|Physical Review Series 2|Proceedings of the American Physical Society
+Weird Tales
+The Advocate	The Los Angeles Advocate	1
+PC World	PCWorld|Pcworld.com
+Kicker	Der Kicker|Kicker Sportmagazin	4
+PLOS One	P L o S One
+World Soccer
+Novy Mir	Novyĭ Mir|Новый мир
+Spin		1
+The Saturday Evening Post	United States Saturday Post	1
+AVN	AVN Magazine|Adult Video News	1
+Action Comics
+Harper's Magazine	Harper's|Harper's Monthy Magazine	1
+Computer and Video Games	CVG|C&VG|C+VG	2
+The Astronomical Journal
+Zootaxa
+Astronomy & Astrophysics	A&A|A&A Supplement Series|Astronomy and Astrophysics Suppl.|Astronomy and Astrophysics Supplement Series|Astronomy and Astrophysics, Suppl. Ser.	3
+Nintendo Power		1
+Focus	Focus Magazine|focus.de	4
+Sovremennik	Современник
+Harvard Business Review		1
+The New York Review of Books	New York Review|NYBooks.com|NYR|NYRB|NYREV	1
+Time Out
+National Review	NRO|National Review Online	1
+The Ring	Ring magazine	1
+Publishers Weekly		1
+Nakayoshi
+Signal
+Playgirl	playgirl.com	1
+The New Republic	TNR
+Annals of Mathematics	Ann. Math.
+Slate	Slate Magazine|Slate.com	1
+L'Illustration	L'Illustration, Journal Universel	3
+Attitude	Attitude Magazine	2
+Mathematical Reviews
+GamePro	G+	1
+PCMag	PC magazine|PC Mag	1
+Blender		1
+Guitar World		1
+Jump Square	JUMP SQ
+The Nation		1
+Spirou	French: Le Journal de Spirou|Spirou magazine
+Physical Review Letters	PRL|Phys Rev Lett
+Pro Wrestling Illustrated		1
+Newtype
+Mojo	Classic Rock
+Acta Mathematica
+MIT Technology Review	Technology Review
+Journal of the American Chemical Society	J. Am. Chem. Soc|J. Amer. Chem. Soc.|JACS
+The Magazine of Fantasy & Science Fiction
+Astronomische Nachrichten	Astronomical Notes
+Radio Times	BBC Radio Times
+Paste	Paste Magazine	1
+Monthly Afternoon	Afternoon KC|Gekkan Afternoon|Afternoon
+Nouvelle Revue Française	NRF|La Nouvelle Revue française	3
+Monthly Notices of the Royal Astronomical Society	MNRAS|Royal Astronomical Society. Monthly Notices
+Almanach de Gotha
+Computer Gaming World	CGW	1
+Asimov's Science Fiction	Asimov's
+The Gentleman's Magazine	Gent. Mag.
+New Left Review	NLR	2
+Nature Communications	Nat Commun
+Filmfare
+Cell
+Ogoniok	Ogonek|Ogonyok	14
+Revue des deux Mondes	Hommes et Mondes|Nouvelle Revue des Deux Mondes|RDDM
+Monthly Shōnen Ace	Gekkan Shōnen Ace|Shōnen Ace
+London Review of Books	LRB	2
+Harvard Law Review	Harv. L. Rev.
+XXL	Bretman Rock|Harpie’s Lady|XXLckci
+Jacobin	Jacobin Magazine|Jacobinmag|jacobinmag.com	1
+Galaxy Science Fiction	Galaxy|Galaxy Magazine
+Bessatsu Shōnen Magazine	Bessatsu Shounen Magazine
+Young Ace
+Popular Science	PSM|Popular Science Monthly|PopSci	1
+Railway Gazette International		2
+Loudwire	loudwire.com
+ZbMATH Open	Zentralblatt MATH
+Federal Register	Fed Register|Fed. Reg.|Fed. Regist.
+Animage
+TechRadar	techradar.com	2
+Popular Mechanics	PopMech	1
+DownBeat	Down Beat
+Interview		1
+Freedom in the World
+Métal Hurlant	Heavy Metal
+Uncut
+Mind
+The Journal of Organic Chemistry
+Alternative Press		1
+Teen Vogue
+Mathematische Annalen	Math. Ann.|Math. Annal.
+Retro Gamer		2
+Weekly Young Magazine	Young Magazine|WYM
+Weekly Young Jump	Shukan Young Jump|Shuukan Young Jump|WYJ|Young Jump
+The Intercept	theintercept.com	1
+Consequence	Consequence of Sound	1
+Vorwärts
+The Signpost	The Wikipedia Signpost
+Gramophone
+Pilote
+Monato	ISSN 0772-456X
+Macworld		1,2
+Tel Quel		3
+Flight International
+Reason	Reason Magazine|Reason.com|ReasonTV	1
+L'Année sociologique
+American Economic Review
+Scientific Reports	Sci Rep .
+Bulletin of the Atomic Scientists
+Locus	Locus Magazine|locusmag.com
+Dragon	Dragon Magazine
+Look Back	ルックバック
+Molla Nasraddin	Mulla Nasreddin|Mullah Nasreddin|Molla Nasreddin	12
+Sports Illustrated Swimsuit Issue	SI: Swimsuit Issue|Sports Illustrated Swimsuit
+Ms.	Ms. (magazine)
+Harper's Weekly	Harper's Weekly, A Journal of Civilization	1
+M3	M3 magazine|M3.se|Mobile Maxi Magazine|M3 publication|Tidningen M3|M3 digital world|M3 (Stockholm)
+Ultra Jump
+Ribon
+Dabiq
+Stereogum	stereogum.com	1
+Crelle's Journal	Crelle|Journal for Pure and Applied Mathematics|Journal für die reine und angewandte Mathematik
+Angewandte Chemie	Angew. Chem.
+Nature Physics
+Neue Zeitschrift für Musik
+Cashbox	Cash Box|Cashbox Magazine|US Cash Box	1
+Skeptical Inquirer	The Zetetic	1
+The American Historical Review	AHR|Am. Hist. Rev.
+Icarus
+Ibis	International Journal of Avian Science
+InfoWorld	The Intelligent Machines Journal
+Chemical Reviews
+The Times Literary Supplement	TLS|TLS, the Times literary supplement|TLS. Times literary supplement
+L'Officiel	L'Officiel Paris
+Don Balón		7
+Music Week	Music & Video Week|Record & Tape Retailer|The Record Retailer and Music Industry News	2
+CoroCoro Comic
+Dengeki Daioh	Monthly Comic Dengeki Daioh
+Organic Syntheses
+Hana to Yume		6
+Current Biology	Curr. Biol.	1
+Proceedings of the Royal Society	The Royal Society
+Sky & Telescope	Sky Publishing
+Geo
+Die Gartenlaube	The Gazebo|Die Gartenlaube – Illustriertes Familienblatt|Die Gartenlaube: Illustriertes Familienblatt|Die Gartenlaube: Illustrirtes Familienblatt
+Classic Rock	Mojo|Classic Rock Magazine|Team Rock|TeamRock
+ZooKeys
+Evening
+Linux Journal		1
+Mother Jones
+Inc.	Inc Magazine|Inc.com	1
+Ladies' Home Journal		1
+Seventeen	Seventeen Magazine|seventeen.com
+Complex Networks	Complex Gaming|Complex magazine and guide|Complex Media, Inc.|Complex	1
+Pif Gadget		3,7
+Look	Look magazine
+Photoplay	Photoplay Magazine
+Cosmoglotta	Kosmoglott	16
+Kirkus Reviews
+Comic Yuri Hime
+Morning	Weekly Morning
+Shōnen Jump+	Jump +|Jump Plus|Shonen Jump +|Shounen Jump +|Shounen Jump Plus
+Good! Afternoon		6
+Alem-i Nisvan	Women's World
+Music & Media	Eurotipsheet
+Rudé právo
+Bravo		4
+Le Point		3
+XBIZ		1
+Out	Out (magazine)|out.com	1
+Vsesvit
+Thrasher	Thrasher Magazine
+Têtu		3
+The Journal of Chemical Physics	J Chem Phys
+Monthly Review
+Philosophical Magazine	Phil Mag|Philos. Mag.
+Christianity Today		1
+Die Weltbühne	Weltbühne
+Physics Today
+Commentary		1
+Good Housekeeping		1
+Argosy	Argosy All-Story Weekly|The Golden Argosy
+Ainu Times
+Official U.S. PlayStation Magazine	OPM	1
+Sounds		2
+Vibe		1
+American Journal of Sociology	AJSoc|Am J Sociol
+V Jump
+Big Comic Spirits
+Journal of Biological Chemistry	JBC|J Biol Cherm|J. Biol. Chem.|J. biol. chem. (Print)
+Mother Earth
+The Gardeners' Chronicle	Horticulture week|Gard. Chron.	2
+The Sporting News	TSN	1,7
+W	W Magazine
+Caixin	Caixin Media Company Ltd.|caixin.com|Caixin Media	5
+Goodbye, Eri	Sayonara Eri
+Computerworld		1
+Otechestvennye Zapiski
+The Escapist	escapistmagazine.com|The Escpaist
+American Journal of Physics	Am J Phys
+Psychology Today		1
+Ciao
+Guangming Daily	Enlightenment Daily	5
+Shimbun Akahata	Akahata	6
+2000 AD	2000A.D.	2
+The Beano
+Les Temps modernes	Temps Modernes
+Gay Times		2
+Nasha Niva
+Vulture	vulture.com	1
+ChemComm	Chemical Communications
+The American Mathematical Monthly
+Official Nintendo Magazine	Nintendo official magazine	13
+Monthly Shōnen Jump
+Allure	Allure Magazine	1
+Collier's	Once a Week|Collier's Once a Week|Collier's Weekly|Collier's: The National Weekly|Collier's magazine
+PlayStation: The Official Magazine	Playstation|Playstation Magazine|PTOM	1
+Genes, Brain and Behavior	G2B|Genes Brain Behav.
+The American Conservative	TAC	1
+2600: The Hacker Quarterly	2600 Magazine	1
+Kono Light Novel ga Sugoi!	This Light Novel is Amazing!	6
+Organometallics
+Big Comic Original
+Autosport
+Linux Magazine	Linux Pro Magazine
+New Youth	Qingnian|Xin Qingnian|Xinqingnian (Xin Qingnian)|La Jeunesse
+Ebony
+Computer Games Magazine	Computer Games Strategy Plus|Strategy Plus, Inc.
+Curtis's Botanical Magazine	Bot. Mag.|Botanical Magazine|Curtis's bot. mag.
+Organic Letters	Org. Lett.
+Pure and Applied Chemistry		1
+Autocar
+Journal des débats
+InStyle
+Grazia
+¡Hola!		7
+Dazed	Dazed & Confused	2
+SFX	SFX collection
+V	V magazine
+The National Interest		1
+Linux Format
+Next Generation	NextGen|Next Generation Magazine|Next-Gen	1
+Nature Medicine	Nature Medicine、Nat. Med.
+Comp Ace
+Monthly Comic Alive	Comic Alive|Gekkan Comic Alive
+Monthly Dragon Age	Dragon Age
+Weekly Shōnen Champion	WSC|Shōnen Champion|Shounen Champion|Weekly Shounen Champion|Shuukan Shounen Champion|Shūkan Shōnen Champion
+Monthly Shōnen Sirius	Monthly Shounen Sirius|Shonen Sirius|Shounen Sirius
+Jeune Afrique	Jeune Afr|Jeune Afrique (Paris, France : 1980)|jeuneafrique.com	3
+Heavy Metal
+Kultura	Kultura Paryska
+All About Jazz	AAJ|allaboutjazz.com
+Der Eigene		4
+Nyugat
+Reviews of Modern Physics
+Burda Style	Burda
+Sur
+L'Année épigraphique
+United States Reports	U.S. Reports
+The China Quarterly
+The Auk	The Auk: Ornithological Advances
+Comptes rendus de l'Académie des Sciences	C. R. Acad. Sci.|C. r. hebd. séances Acad. sci.|CRAS
+MedRxiv	MedArXiv
+Kinema Junpo	Kinejun
+Die Aktion
+Maclean's	macleans.ca|Maclean's Magazine	10
+Ad Age	Advert Age|Advertising age
+GamesTM	Games TM	4
+Econometrica
+Comptiq
+LaLa
+Discover	Discover Magazine
+Washington Blade		1
+Car and Driver	Car and Driver magazine	1
+Fast Company	FastCompany	1
+Phrack		1
+BBC Music Magazine
+Journal of Egyptian Archaeology
+The Journal of Philosophy
+Journal de Mathématiques Pures et Appliquées
+Kvant	Kvant review
+National Geographic Traveler
+Accounts of Chemical Research	Acc. Chem. Res.
+Inorganic Chemistry
+The Hockey News		10
+Clash	Clash Magazine
+El Gráfico	Revista El Grafico
+La Civiltà Cattolica		8
+La Ondo de Esperanto
+High Times		1
++972 Magazine
+The Fader		1
+Screen International	Screen Daily|Screendaily
+The New York Times Magazine		1
+Paper	Paper magazine
+Science Advances	Sci Adv|ScienceAdvances
+Monthly Sunday Gene-X	Sunday GX|Gekkan Sunday Gene-X
+Sho-Comi	Shōjo Comic
+Bessatsu Friend	Friend
+Young Animal
+Asuka	Gekkan Asuka|Monthly Asuka
+Physical Chemistry Chemical Physics	PCCP|PCCP. Physical chemistry chemical physics
+Outlook	Outlook Magazine|Outlook (Indian magazine)|Outlook India|Outlook Publishing|Outlook Publishing (India)|Outlook Publishing (India) Private Limited|outlookindia.com	9
+LWN.net	LWN|Linux Weekly News
+Spartacus International Gay Guide
+Women's Wear Daily	WWD|wwd.com
+The Diplomat	The Diplomat Magazine|thediplomat.com	1
+Advanced Materials
+Drowned in Sound	drownedinsound.com	2
+Journal asiatique
+Liebigs Annalen	Justus Liebigs Ann. Chem.|Justus Liebigs Annalen der Chemie|Ann.|Liebigs Annalen der Chemie
+Tetrahedron
+Mycologia
+Nature Climate Change	NCC
+Emu	Austral Ornithology|Emu - Austral Ornithology
+Publications of the Astronomical Society of the Pacific	Publ. Astron. Soc. Pac.|PASP
+Gamereactor		4,11
+Ver Sacrum
+OK!	OK! Magazine	2
+Exclaim!		10
+Dengeki Maoh	Dengeki Maō
+La Esperantisto	Esperantisto
+Us Weekly	US Magazine|usmagazine.com
+Journal of Natural Products
+Auto Bild	Auto Bild Eesti	4
+American Sociological Review
+Auto Motor und Sport
+Le Monde illustré	Le Monde Illustré, Miroir du Monde
+Restaurant
+Vokrug sveta
+Panorama in Interlingua
+Play	The UK's Best Unofficial PlayStation Magazine!	2
+Creem	Creem magazine
+Vreme
+PlayStation Official Magazine – UK	OPM|Official UK PlayStation 2 Magazine|Official UK PlayStation Magazine|PlayStation Official Magazine - UK
+Popular Electronics
+Margaret	Māgaretto
+Journal of Political Economy	JPE
+The Musical Times
+The Musical Quarterly
+ELife	elifesciences.org
+The Century Magazine	Century|The Century Illustrated Monthly Magazine|The century magazine Scribner's monthly
+Unknown
+Prospect	Prospect Magazine	2
+Chess Informant
+Biographical Memoirs of Fellows of the Royal Society	Biogr. Mem. Fellows R. Soc.
+The Weekly Standard		1
+Top Gear	BBC Top Gear|BBC Top Gear magazine|BBC TopGear|BBC TopGear magazine|Top Gear magazine|TopGear magazine	2
+Whole Earth Catalog	WEC
+The Source		1
+Planet Stories
+Playbill	Playbill.com	1
+Red Flag	Hongqi	5
+The American Magazine
+Granta	Granta Books	2
+Hot Press
+Archiv für slavische Philologie
+Burhani-Hagigat
+Nature Biotechnology
+Champion Red
+Bessatsu Margaret
+Monthly Shōnen Magazine	Monthly Shounen Magazine
+Big Comic
+Betsucomi
+Notices of the American Mathematical Society	American Mathematical Society. Notices|AMS Notices|Notices of the AMS
+Tragovi: Journal for Serbian and Croatian Topics	Tragovi
+Toons Mag		11
+Adweek	Ad Week
+Globes	The Whistle
+4Players	4P|4p.de|4players.de	4
+The Quietus	thequietus.com	2
+McClure's	McClure's Magazine
+Communications of the ACM	CACM|Commun. ACM
+The Paris Review		1
+MusicOMH	musicomh.com
+The Wire		2
+Nature Genetics	Nat Genet
+Tetrahedron Letters
+Nature Nanotechnology
+The Journal of Asian Studies
+Physikalische Zeitschrift
+Applied Physics Letters
+Musica e dischi
+Gaffa
+Botanical Journal of the Linnean Society	Bot. J. Linn. Soc
+Annales. Histoire, Sciences Sociales	Annales d'Histoire Economique et Sociale|Annales d’histoire sociale|Annales. Economies, sociétés, civilisations|Mélanges d’histoire sociale
+White Dwarf
+Nucleic Acids Research	NAR|Nucl Acids Res
+CounterPunch
+Rock Hard
+Mixmag		2
+Journal of Vertebrate Paleontology	JVP|J. Vertebr. Paleontol.
+Acta Palaeontologica Polonica
+Esperanto
+Chip		4
+Animation Magazine	Animation
+Panorama
+Crash
+Far Eastern Economic Review
+Corriere dei Piccoli	Il Corriere dei Piccoli|Il Corrieri dei Piccoli
+Nano Letters	Nano Lett.
+Record Mirror
+PLOS Biology
+PeerJ	PeerJ Life & Environment|PeerJ, Inc.
+Taxon		15
+American Scientist	American Scientists|AmSci	1
+The Quarterly Journal of Economics	QJE
+The Comics Journal	TCJ	1
+Muscle & Fitness	Joe Weider's muscle & fitness	1
+American Journal of Botany	Am. j. bot.
+Nuclear Physics
+Blackwood's Magazine	Blackwood’s Edinburgh Magazine	2
+The Tatler
+Journal of Chemical Education
+British Chess Magazine
+El Jueves
+Linus
+Consumer Reports	CRO|Consumer Reports magazine|ConsumerReports.org	1
+Modern Electrics		1
+Biblioteka Dlya Chteniya	BDCh|Library for Reading (journal)
+Phytotaxa
+Journal of Applied Physics
+Private Eye	The Eye	2
+All the Year Round
+Byzantinische Zeitschrift
+Wonder Stories	Science Wonder Quarterly	1
+Library Journal	American Library Journal	1
+Tempo	TEMPO.CO
+Sanmao	Adventures of Sanmao
+Niva	Нива (журнал)
+If	If, Worlds of Science Fiction|Worlds of If
+Science Fiction World
+Interzone
+The King of Blaze	God of Fire|Fire King|Huo Wang|Huowang
+Chandamama	Chandamama India Limited|Chandamama India Ltd	9
+Smash Hits	Smash Hits Magazine|Smash Hits Monthly
+Revolver	Revolver Magazine
+UNESCO Courier	Courr Unesco|Le Courrier de l'Unesco|The courier
+Motor Trend	Motor Trend Magazine|MotorTrend|MotorTrend Magazine|motortrend.com
+Nature Immunology	Nature Immunology、Nat. Immunol.
+Monthly Shōnen Sunday	Gessan|Get the Sun
+Cookie
+Garo	Gekkan Manga Garo|Monthly Manga Garo
+Kiss
+Rumiyah
+Betty Irabor
+Journal of Ornithology
+Molecular Biology and Evolution	MBE|Mol Biol Evol
+Wenhui Bao	Wenhui Daily|Wen Hui Bao	5
+Topolino		8
+The Week		2
+The Harvard Crimson	The Crimson	1
+Science Illustrated
+Oskolki	Fragments
+The Yellow Book	The yellow book, an illustrated quarterly
+Fraser's Magazine	Longman's Magazine
+Journal of Zoology	J Zool|Proceedings of the Zoological Society of London
+Quarterly Review	Q Rev|Quarterly Rev.
+Journal of Personality and Social Psychology	JPSP|Personality & Social Psychology
+Journal of the Chemical Society	J. Chem. Soc.|J. Chem. Soc., London
+Nature Chemical Biology	Nature Chemical Biology、Nat. Chem. Biol.
+Oecologia
+Analysis
+Nature Methods
+Journal of Human Evolution		15
+Studia Mathematica
+American Journal of Mathematics
+The American Naturalist	Am. Nat.|The American Naturaliste
+Physics Letters
+Berliner Illustrirte Zeitung
+National Lampoon
+Positif		3
+Fliegende Blätter		4
+Severny Vestnik
+School Library Journal	SLJ
+Biblical Archaeology Review	Biblical Archeology Review|Biblical Archaeology Review (The)
+Konkret		4
+Artforum	Art Forum|Art Forum International|Artforum Int.|Artforum International|Artforum International Magazine|Artforum Media, LLC	1
+GameStar	gamestar.de|GS.de|MeinMMO	4
+I-D	i-D Magazine	2
+Casabella	Casabella Continuità|Casabella Costruzioni|Costruzioni Casabella|La casa bella	8
+Hyper		13
+China Today
+Época
+The Science of Nature	Naturwissenschaften
+Big Comic Superior		6
+Guerin Sportivo
+Monthly Comic Blade
+Black Belt
+Politikin Zabavnik
+Dengeki G's Magazine
+The Journal of Physical Chemistry A	JPCA|J. Phys. Chem. A
+Neues Volk
+Develop
+American Journal of Archaeology	AJA
+Journal of Homosexuality
+The Philosophical Review
+PLOS Genetics
+Maximum Rocknroll	MRR|Maximum Rock 'n' Roll|Maximum Rock & Roll|MaximumRocknroll|maxrnr	1
+The New York Times Book Review	Book review|TBR|NYTBR|Times book review
+Your Sinclair	Your Spectrum
+Playmen
+Travel + Leisure	Travel & leisure
+Details
+Journal of Geophysical Research	JGR|J. Geophys. Res.
+The Burlington Magazine	Burlington|The Burlington Magazine for Connoisseurs|Burlington Magazine Art Bulletin
+Household Words
+The Face
+European Journal of Organic Chemistry	Eur. J. Org. Chem.
+Manga Action	Weekly Manga Action
+Nezavisne novine
+Terrorizer
+L'Esprit Nouveau
+Veja	Vejas Rio
+The Germ
+Total Film
+GP Racing	F1 Racing	7
+Itsudatte My Santa!
+The English Historical Review
+Kangura
+Bulletin of the American Mathematical Society	Bull., New Ser., Am. Math. Soc.|Bulletin (new series) of the Amer. Math. Soc.
+Nylon
+PC Zone	PCZ
+Make	makezine.com	1
+Smithsonian	Smithsonian magazine|smithsonianmag
+Charlie Mensuel	Charlie
+Hara-Kiri
+Rabotnitsa	The Woman Worker	12
+The Moving Picture World
+Manga Time Kirara
+Young King OURs
+Comic BomBom	Comic Bom Bom|Comic Bon Bon|Comic BonBon
+Biological Abstracts
+The Line of Best Fit		2
+Shanghai Daily	SHINE|Shine.cn
+Chemical & Engineering News	C and EN|C&EN: Chemical and Engineering News|Chem Eng News
+Dr. Dobb's Journal		1
+Bummi
+The Irrawaddy
+Esprit	Revue Esprit
+Myōjō
+Biology Letters	Biol. Lett.
+Je sais tout
+Queerty
+Nature Geoscience
+European Physical Journal
+Nature Cell Biology	Nature Cell Biology、Nat. Cell Biol.
+Nature Reviews Genetics
+Synthesis
+Poetry	Poetry Magazine	1
+American Psychologist
+Molecular Phylogenetics and Evolution	Mol Phylogenet Evol|Mol. Phyl. Evol.
+The Zoological Record	Record of Zoological Literature|Zool. rec. (Lond.)
+Annales de chimie et de physique
+Helvetica Chimica Acta
+Fundamenta Mathematicae	Fund. Math.
+American Songwriter		1
+The American Journal of Psychiatry	Am J Psychiatry
+Zoological Journal of the Linnean Society	Linnean Society. Zoological Journal|Zool J Linn Soc
+Nature Materials
+Nature Chemistry
+Nature Photonics
+Chemical Physics Letters
+Ornithological Applications	Condor|Bulletin of the Cooper Ornithological Club|Condor (Los Angel. Calif.)
+Antiwar.com
+QST
+Southern Literary Messenger		1
+Omni
+Bunte		4
+Filologicheskie Zapiski
+Valori plastici
+C't	c't – magazin für computertechnik|c’t magazin|computing today|Magazin für Computertechnik	4
+Zzap!64	Zzap!64/Amiga	2
+Chemical Science
+Oikos
+PLOS Pathogens	P L o S Pathogens
+Analytical Chemistry
+Circulation
+Vestnik Evropy	Вѣстникъ Европы
+Arbeiter-Illustrierte-Zeitung
+Guitar Player
+McCall's	The Queen|McCall's Magazine|McCall's Magazine - The Queen of Fashion|McCall's Magazine—The Queen of Fashion|The Queen of Fashion
+Domus		8
+Expo	expo.se
+Psychological Bulletin
+T'oung Pao
+Journal of Anatomy
+Black Mask
+Revista de Occidente
+Langmuir	ACS Journal of Surfaces and Colloids
+Edinburgh Review
+Rizospastis
+Fangoria	Gorezone
+Godey's Lady's Book	The Lady’s Book|Godey's lady's book and magazine|Godey's magazine and lady's book|Godey’s Magazine	1
+Epoch
+Ecology
+Russkaia starina	Russkaya Starina
+Ostara	Osthara
+Le Palamède		3
+Yank, the Army Weekly	Yank
+International Times
+Mladina
+New In Chess	New in chess magazine
+The Journal of Hellenic Studies	JHS
+Science News	ScienceNews
+SciELO	scielo.org|Scientific Electronic Library Online
+Pediatrics
+Boxoffice Pro	Box Office
+Cinefantastique	CFQ
+Historische Zeitschrift
+Antiquity	Antiquity Papers
+The Banker
+Nature Reviews Cancer
+Doctor Who Magazine		2
+Neko Majin
+Dumbarton Oaks Papers
+Condé Nast Traveler	Condé Nast's traveler
+Syn otechestva
+Soviet Woman	Sovetskaya zhenshchina	12
+Arabian Business	Arabian business.com|arabianbusiness.com
+Seitō	Bluestocking	6
+Amazing Stories Quarterly		1
+Infinity Science Fiction	Infinity	1
+Please Take My Brother Away!	兄に付ける薬はない!
+Ultramarine Magmell	Magmel of the Sea Blue|Gunjō no Magmell
+Woman's Day		13
+Acta Physica Polonica
+Redbook	Red Book|Redbook Magazine|The Red Book Magazine
+Chūō Kōron	Chuokoron
+Suomen Kuvalehti
+Flex	Joe Weider's flex	1
+Gala	gala.fr	3
+HobbyConsolas		7
+Skeptic	Skeptic Magazine	1
+European Journal of Ecology
+Chronicle of the Catholic Church in Lithuania
+Nova Generatsiia	New Generation|Nova Heneratsiia	12
+Saikyō Jump	Saikyou Jump
+Weekly Young Sunday
+Business Jump
+Manga Time Kirara Carat
+Manga Time Kirara Forward
+Shōnen Sunday S	Shonen Sunday Super|Shounen Sunday Super
+Harta	Fellows!
+Monthly Comic Gene	Comic Gene
+Dengeki G's Comic		6
+Be Love
+Arkivoc	A R K I V O C
+Wrestling Observer Newsletter	WON	1
+China Youth Daily	China Youth Online|Zhongguo qing nian bao|Zhongguo Qingniao Bao
+Al-Monitor		1
+Uncle Scrooge
+Wirtschaftswoche	WIWO|wiwo.de	4
+Athenaeum
+Emma		4
+Diva	Diva Magazine
+Lire	Lire Magazine	3
+Knack	knack.be/
+Imagination		1
+IZM
+BrooklynVegan	Brooklyn Vegan|brooklynvegan.com
+L'Égyptienne
+Die BIF	BIF|Blätter Idealer Frauenfreundschaft|BIF – Blätter Idealer Frauenfreundschaft
+Physics Reports
+Nature Neuroscience
+Nature Reviews Molecular Cell Biology
+Journal of Mammalogy	J. mammal.	1
+Journal of the ACM	JACM|Association for Computing Machinery. Journal
+JazzTimes	Jazz Times
+Nature Structural & Molecular Biology	Nat Struct Mol Biol
+Polyhedron
+Systematic Botany
+American Political Science Review
+Applied Linguistics
+Evolution	International Journal of Organic Evolution
+Biometrika
+Zeitschrift für Physik
+Psychological Review
+Scando-Slavica
+Journal of Natural History	J. Nat. Hist. (London)|ISSN 1464-5262
+Problems of Philosophy	Voprosy Filosofii
+Nature Reviews Neuroscience
+Journal of Mathematical Physics	J. Math. Phys.
+Journal de Trévoux
+Kew Bulletin	Kew Bull.
+Shirahime-Syo: Snow Goddess Tales	Shirahime-Syo
+Commonweal		1
+Neue Rundschau	Die neue Rundschau
+Monocle
+Science and Technology of Advanced Materials	STAM	6
+Weekly Playboy	Shūkan Playboy|Shūpure|WPB|週刊プレイボーイ
+Molecules
+Living Reviews in Relativity
+Journal of High Energy Physics	JHEP
+Computer Bild
+Problems of Peace and Socialism	WMR|World Marxist Review
+Columbia Journalism Review	CJR
+Krytyka Polityczna
+Total Guitar
+Revue Archéologique
+An An	Anan
+Runner's World
+Jet	get Jet mag|GetJetMag|Jet magazine|jetmag.com|my Jet story|myjetstory.com
+Journal of Avian Biology
+Concilium	Concilium: International journal of theology
+Acta Arithmetica
+Acta Crystallographica	Acta Crystallogr
+Première	premiere.fr
+Rock Sound	Rock Sound magazine
+Sinclair User		2
+Record Collector		2
+The Journal of Physical Chemistry B	JPCB
+Game Developer
+Open Mathematics	Central European Journal of Mathematics
+Environmental Health Perspectives	EHP online|Environ Health Perspect
+La Jeune Belgique
+Chemistry of Materials
+Jane's Defence Weekly
+Fossil Record	Foss. Rec.|Fossil Rec.|Fossil Record (FR)
+PLOS Computational Biology	PLOS CB|PLoS Comp Biol|PLoS Comput Biol
+Aviation Week & Space Technology	Aviation Week|AWST Network
+Acta Ornithologica
+Annales de Gergonne
+International Affairs	International Affairs (London. 1944)|International Affairs (Oxford)
+Sega Saturn Magazine		2
+Literary Review
+Numéro
+Essence		1
+Journal of Medicinal Chemistry
+Journal of Chromatography A	Journal of Chromatography|J. Chrom. A|J. Chromatogr. A
+Russkoye Bogatstvo
+Veidas
+Hypatia
+Dungeon	Dungeon Magazine
+International Journal of Systematic and Evolutionary Microbiology	Int J Syst Evol Microbiol
+Partisan Review		1
+Vremya
+Physics World
+Journal of Historical Review
+Hit Parader
+Journal of Botany, British and Foreign	Journal of botany
+Kuso Miso Technique
+Oprah Daily	Oprah Magazine|O, The Oprah Magazine	1
+Journal of Indo-European Studies	JIES
+Dalton Transactions
+Voprosy Istorii	Вопросы истории|Questions of History
+The Journal of Experimental Biology	Journal of Exp Biol
+Isis	Journal of the History of Science Society
+Past & Present
+Dengeki Bunko Magazine
+Goth
+The Studio
+Przekrój
+Full Circle	Full Circle Magazine
+El Temps	Eltemps.cat	7
+Comic LO
+Al-Manār
+The Architectural Review
+LaIsha
+Road & Track		1
+Oktyabr
+Archaeology		1
+New Worlds	New Worlds Science Fiction|New Worlds SF|Novae Terrae
+Science & Vie	Science et vie	3
+Soldier of Fortune		1
+TV Sorrisi e Canzoni		8
+PhytoKeys
+Eco.mont
+Semana	Semana (Colombia)
+Amiga Format
+Analytical Review
+Beyond Fantasy Fiction
+Vedem
+Burton's Gentleman's Magazine	...and Monthly American Review|Burton's Magazine	1
+The Bulletin	Bulletin Newspaper Co.|Bulletin with Newsweek|Sydney Bulletin	13
+Ellery Queen's Mystery Magazine	Ellery Queen Mystery Magazine
+Astronomy	Ast	1
+Mathematics Magazine
+Payam-e-Zan
+Military Technical Courier	Vojnotehnički glasnik
+Motion Picture Herald	Exhibitors Herald (1915–18)
+Select
+Servet-i Fünun	ثروت فنون
+Soviet Screen	Sovetsky ekran
+The American Mercury
+Kulloja
+Azerbaijan gadini	Sharg gadini|Azərbaycan qadını
+Lak-lak	Lek-Lek
+Neurology
+COM
+Monthly Comic Rex	Gekkan Comic Rex|Comic Rex
+Monthly Big Comic Spirits	Gekkan! Spirits
+Dragon Age Pure
+Dengeki Comic Gao!	Gekkan Dengeki Comic Gao!|Monthly Dengeki Comic Gao!
+Behar
+Saturday Review	Saturday Review of Literature	1
+New Zealand Listener	Listener|NZ Listener
+Science-Fiction Plus
+Neural	Neural magazine	8
+Forbes India		9
+LEF
+Bustle	Bustle Magazine|bustle.com
+Journal of Cosmology and Astroparticle Physics	JCAP
+National Institutional Ranking Framework
+Billboard Argentina	Billboard Awards Argentina
+Jiefang Daily	Liberation Daily	5
+I Avgi
+Murzilka
+À Suivre
+Politique étrangère
+Vijenac	Vienac
+Eppo
+TBO		7
+Comic Yuri Hime S		6
+Looming
+Mademoiselle	Mademoiselle Magazine	1
+Gai pied	Gai pied hebdo	3
+Words Without Borders		1
+Aeon	Aeon Media Group Ltd	2
+Fotogramas
+Brain: A Journal of Neurology	Brain
+QX	Queer Xtra
+Die Freundin
+Shinchō
+The Ladder	Ladder, The
+L'Artiste		3
+Lippincott's Monthly Magazine	Lippincott's Magazine
+Decibel
+Melodic	Melodic.net
+Global Change Biology
+Mammalian Species
+Analytica Chimica Acta
+Batman: The Man Who Laughs
+Batman R.I.P.
+Chemistry Letters
+Chemische Berichte	Ber.|Ber. Dtsch. Chem. Ges.|Chem. Ber.
+The Review of Economic Studies
+Shojo Beat		1
+Action Comics 1	Action Comics No. 1|Action Comics Vol 1 1
+American Journal of Psychology	AJP
+Small
+North American Review
+Journal of Paleontology	J. Paleontol.
+Monumenta Serica
+Behavioral and Brain Sciences	Behav Brain Sci
+The Botanical Register	Bot. Reg.
+The Mathematical Gazette
+Geology
+Physics-Uspekhi	Uspekhi Fizicheskikh Nauk|Advances in Physical Sciences
+Foundations of Physics
+Classical and Quantum Gravity	CQG
+Advanced Functional Materials
+Publications of the Astronomical Society of Japan	PASJ|Publ Astron Soc Jpn|Publications of Astronomical Society of Japan
+Transactions of the American Mathematical Society	American Mathematical Society. Transactions
+Chemical Society Reviews
+Energy & Environmental Science
+Resident Advisor	ra.co|residentadvisor.net
+Proceedings of the USSR Academy of Sciences	Dokl Akad Nauk SSSR|Doklady Akademii Nauk SSSR|ISSN 0002-3264
+Nature Ecology & Evolution	2397-334X|Nat Ecol Evol
+Dialektikê	Dialektikê. Cahiers de typologie analytique
+The One I Love	Watashi no Sukinahito
+Nebelspalter		16
+Illustrierter Beobachter		4
+Allgemeine Zeitung des Judentums
+ACE	Advanced Computer Entertainment	2
+Argia		7
+Trains
+Town & Country	Home Journal|The National Press
+ARTnews	Art News|Hyde's Weekly Art News	1
+Moskvityanin	Moscovian|Moskvitianin
+Utne Reader
+Famiglia Cristiana
+In Touch Weekly	In touch
+MCV/Develop	MCV|Market for Home Computing and Video Games	2
+Min Áigi
+Wizard	Wizard: The Comics Magazine|Wizard: The Guide to Comics	1
+Geobios
+CKM	Cool Kind of Men
+Lingvo Internacia	Lingvo Internacia (periodical)
+Progress of Theoretical and Experimental Physics	PTEP	2
+Journal of Near Eastern Studies
+Acta Astronomica
+Acta Botanica Brasilica	Acta Bot. Brasil.
+American Journal of Philology
+Journal of Ecology
+ViVi
+PSM3	PlayStation 3 Magazine
+Feral Tribune
+Boys' Life	Boys' Life Magazine
+Car	Car Magazine	2
+Shoxx
+Commodore User
+Fruits
+Golf Digest		1
+History Today	HistoryToday
+Den Danske Mercurius
+Trouser Press		1
+Bijdragen tot de Taal-, Land- en Volkenkunde
+The Journal of Physical Chemistry C	JPCC
+Wallpaper
+¡Cu-Cut!
+Transworld Skateboarding	TWS
+Femina		3
+Film Journal International		1
+Paese Sera		8
+Vozhyk
+Quaderni Rossi
+Urania
+Shūkan Bunshun
+Compute!
+Electronic Games
+Film Comment
+Journal of Financial Economics
+Intelligence
+PLOS Medicine	PLOS Med.
+Journal of Palestine Studies	JPS
+The Journal of Japanese Studies
+Journal of Chromatography B	J. Chromatogr. B
+Annals of the New York Academy of Sciences	Ann. N.Y. Acad. Sci.|New York Academy of Sciences. Annals
+Gothic & Lolita Bible	Lolita|Gothic
+Naturen		11
+Oz		2,13
+Biochemical Journal	Biochem J
+The Cornhill Magazine
+Language Learning
+Kansan Uutiset
+Macromolecules
+ACS Nano
+Judge		1
+L'Assiette au Beurre		3
+Neva
+Urd		11
+The EMBO Journal	E M B O Journal
+Journal of Cell Biology	JCB|J Cell Biol
+Monthly Weather Review
+Zenit
+Oriental Heroes
+AARP: The Magazine	AARP magazine	1
+Al-Arabi
+Epigraphia Indica
+Revue des Études Arméniennes
+Annals of Physics	AOP|Ann. Physics
+Engineering News-Record		1
+Journal of Economic Literature
+The Indian Antiquary
+Osnova	Foundation
+Humo
+Inspire
+Qiushi
+Madame Figaro
+La Vérité	The Truth
+Amiga Action
+Ash-Shiraa	Al-Shiraa
+Ay Qap
+British Vogue	Vogue|Brogue|Vogue UK	2
+La Ilustración Española y Americana		7
+Science Fiction Quarterly
+Bon Appétit
+Nylænde	Nylænde Tidsskrift for kvindernes sag	11
+Now	Now Toronto|NowToronto|nowtoronto.com	10
+Ghost Stories
+Marvel Science Stories
+Washington Monthly
+Acta Paediatrica	Acta Paediatrica Scandinavica
+American Journal of Biological Anthropology	AJBA
+Augustinianum
+Emerging Infectious Diseases	EID|Emerg. Infect. Dis.
+Zaban-e Zanan
+Convorbiri Literare
+Beeton's Christmas Annual
+Level
+British Journal of Photography	BJP	2
+The American Review: A Whig Journal
+Computerra	computerra.ru|Kompjutierra|Kompyuterra	14
+Just Listen to the Song
+The American Spectator	spectator.org	1
+The Libertarian Forum
+Sovetish Heymland
+The Official Marvel Graphic Novel Collection		14
+Stuff	Stuff.tv	1
+Das Deutsche Mädel
+Bulletin of the British Ornithologists' Club	BOC Bulletin|Bull. B.O.C.|Bull. Brit. Orn. Club
+Cobalt	Colbalt
+Fungal Biology
+CA	CA (journal)|CA: A Bulletin of Cancer Progress|CA: A Cancer Journal for Clinicians
+Heart
+European Journal of Taxonomy	Eur. J. Taxon.|EJT
+Supplementum Epigraphicum Graecum	SEG
+Europe Échecs
+Expert
+Fakty ta Komentari	fakty.ua|Fakty i Kommentarii
+Journal of Molecular Biology	JMB|J Mol Biol
+Chacha Chaudhary
+Better Homes and Gardens	BH&G
+Zoologica Scripta
+ArtReview	Art review
+Respekt
+Photo		3
+Deutsche Entomologische Zeitschrift	DEZ|Berliner Entomologische Zeitschrift|Dtsc. Entomol. Z.|DEDEZ|Dtsch. entomol. Z.
+Liberty
+IEEE Spectrum
+Virus Bulletin
+Zhurnal Dlya Vsekh
+Proceedings of the American Philosophical Society	Proc. Am. Phil. Soc.
+Love
+Mot Dag		11
+Times Higher Education–QS World University Rankings
+La Gaceta Literaria		7
+El Museo Universal		7
+Al-Munir
+Deutsche Medizinische Wochenschrift	DMW|Deutsche Med. Wochenschr.|Dtsch Med Wochenschr|Dtsch Med Wschr
+Nature Reviews Immunology
+Nature Reviews Drug Discovery	Nat Rev Drug Discov|Nature reviews. Drug discover
+Nature Reviews Gastroenterology & Hepatology
+Nature Reviews Clinical Oncology
+Claridade
+British Birds	The British Birds Charitable Trust
+Air International
+Catalonia Today		7
+British Journal of Psychiatry	Br J Psychiatry
+Monthly Ikki	Ikki|Gekkan Ikki
+Aria
+Magazine Special
+Manga Time Kirara Max
+Monthly Magazine Z	Magazine-Z
+Comic Beam	Monthly Comic Beam
+LaLa DX		6
+Hong Kong Free Press	HKFP	5
+Communist International	Communist International (magazine)
+Prog
+Dar al-Islam
+The Journal of Nuclear Medicine	JNM|J.Nucl.Med.
+Woman's Era
+Kommunistka	Communist Woman	12
+Konstantiniyye
+Monthly Shōnen Rival	Monthly Shounen Rival|Shōnen Rival|Shounen Rival
+American Journal of Epidemiology
+Bessatsu Hana to Yume
+ChuChu
+Journal of Machine Learning Research	J Mach Learn Res|JMLR	9
+You
+Journal of Controversial Ideas	JCI
+Xinmin Evening News	Xinmin Wanbao	5
+People's Liberation Army Daily	Jiefangjun Bao|PLA Daily|解放軍報|PLA Daily Newspaper	5
+Aldrichimica Acta
+Xinhua Daily	Xinhua Ribao
+Annals of Improbable Research	AIR
+Record World	US Record World	1
+L'Écho des savanes		3
+Tehelka		9
+Laut.de		4
+G Magazine	G Online
+Siegessäule
+Yuri Shimai
+Physique magazine	beefcake magazine
+The Harvard Lampoon	Lampoon
+USSR in Construction
+Deutsche Rundschau
+Les Lettres Françaises
+Eurozine	eurozine.com
+American Journal of Science	AJS|Am. J. Sc.|Am. j. sci. (1880)|American Journal of Science. [Fifth Series]
+Notes and Queries
+Hototogisu		6
+Australian Journal of Zoology	Aust. J. Zool.
+Green Anarchy
+Tablet	Tablet Magazine|tabletmag.com	1
+Dezeen	dezeen.com	2
+ORDO	Ordo Yearbook
+Preslia
+Quanta Magazine		1
+Journal of Organometallic Chemistry
+Bulletin of the Chemical Society of Japan	Chemical Society of Japan. Bulletin
+Canadian Journal of Chemistry
+Analyst	system analyst|Analyst (London. 1877)
+The Economic Journal	Economic Journal (Oxford)
+391	391 (magazine)
+Quillette	Quillette Magazine	13
+Inorganic Syntheses	Inorganic Syntheses Series
+Australian Journal of Botany
+Creepy
+Teenage Mutant Ninja Turtles	TMNT|Eastman and Laird's TMNT|Mirage Comics|Mirage TMNT Comics|TMNT Mirage Comics
+Josie and the Pussycats
+Hitman
+Nuovo Cimento	Il Nuovo cimento
+Inventiones Mathematicae
+Biological Journal of the Linnean Society	Linnean Society. Biological Journal
+Nauka i Zhizn
+Monatshefte für Mathematik	Monatshefte fuer Mathematik
+European Journal of Physics
+Slavic Review	Slavic Rev
+Journal of Abnormal Psychology	J Abnorm Psychol
+Fluide Glacial		3
+Geophysical Research Letters
+Journal of the Optical Society of America	J Opt Soc Am
+Journal of the American Society for Premodern Asia	American Oriental Society. Journal|Journal of American Oriental Society|The Journal of the American Oriental Society
+Proceedings of the American Mathematical Society	American Mathematical Society Proceedings|Proceedings of the AMS
+Revue historique
+Neuron
+International Journal of American Linguistics	IJAL
+International Journal of Middle East Studies
+More Fun Comics	New Fun Comics|New Fun: The Big Comic Magazine	1
+Les Inrockuptibles	Inrocks|Inrockuptibles|Les Inrocks|lesinrocks.com	3
+Palaeogeography, Palaeoclimatology, Palaeoecology	Palaeo3	15
+Rap-Up
+Physical Review B	PRB|Phys Rev B|Physical review B (PRB)
+Al-Daie	Montly Al-Da'i,|Ad-Daiee|Al-Da'i
+Lúdas Matyi
+Illustrirte Zeitung
+Non-no
+El Croquis	Croquis
+Architectural Digest
+Shape	Shape Magazine
+Die Schwalbe		4
+Inprecor	inprecor.fr
+Banzai!
+The Knickerbocker	The Knickerbacker|The Knickerbocker Magazine
+CosmoGirl		1
+Europe
+Krisis		4
+Modern Drummer		1
+GamesMaster
+Pollstar
+The Chinese Repository
+Lethaia
+Palaeontology
+Annals of Anatomy	Anatomischer Anzeiger|Annals of Anatomy - Anatomischer Anzeiger
+Journal of Ethnopharmacology
+L'Histoire		3
+România Literară
+Afisha	afisha.ru	14
+Annals of Internal Medicine	Ann Int Med|Ann Intern Med
+The Journal of Physical Chemistry Letters	JPCL
+Les Maîtres de l'Affiche		3
+South African Journal of Science	S. Afr. j. sci.
+Dawn Bible Students Association
+BMC Cancer
+Acta Sociologica
+Biochemistry	Biochemistry (Easton)
+Austral Ecology
+S-F Magazine	SF Magazine
+Blast		1,2,10
+Sămănătorul
+Journal of Chemical & Engineering Data
+Dengeki Hime
+La Caricature
+Ciak	Ciak Magazine	8
+Club International
+Duzhe	Readers
+Novi Plamen
+Filmmaker	Film Maker|Filmmaker Magazine
+First Things	First Things magazine|FirstThings.com
+Track & Field News		1
+The Geographical Journal	Geogr. J.
+Caucasian Review of International Affairs	Caucasian Journal of European Affairs
+Svet kompjutera
+Tiempo	Tiempo de Hoy	7
+The War Cry
+Molecular Systems Biology		4
+Eerie
+Robb Report
+New Masses		1
+Cancer Cell
+Daedalus
+Economic and Political Weekly	EPW
+Forum Geometricorum
+Hermes	Hermes - Zeitschrift fur Klassische Philologie|Hermes: Bulletin for Classical Philology
+Journal of Animal Ecology
+Game.EXE
+Adskaya Pochta
+Speculum: A Journal of Medieval Studies	Speculum: a Journal of Mediaeval Studies|Speculum
+Lui
+Phytochemistry	ISSN 0031-9422
+Hinduism Today
+International Chess Magazine
+La Vie Parisienne		3
+Istorichesky Vestnik
+Old Moore's Almanack
+Strana Igr	Gameland
+Hesperia
+Old Master Q
+NS-Frauen-Warte
+Nation Europa	Nation und Europa
+Journal of Women's History
+Znamya
+Teknisk Ukeblad	tu.no
+Reflex
+Al-Waqa'i' al-Misriyya	Al-Waqāʾiʿ al-Miṣriyya|Vekâyi-i Mısriyye|Veḳāʾiʿ-i Mıṣriyye
+Albania
+Free Inquiry
+Gatra	Gatra magazine
+History Workshop Journal	HWJ
+Psyche	Psyche (Camb. Mass.)|Psyche: A Journal of Entomology
+Nature Reviews Urology
+Igromania	Igromania.ru
+Dølen		11
+Genome Research
+Functional Ecology
+Biao Ren	Biao Ren: Blades of the Guardians|Blades of the Guardians|Hyoujin: Blades of the Guardians|Biao Ren Manhua|Biaoren Manhua
+Tierra y Libertad		7
+Bungei Shunjū	Bungeishunjū
+Organic Process Research & Development
+PLOS Neglected Tropical Diseases	Plos Negl. Trop. Dis.|Plos Neglect. Trop. Dis.|PLOS NTDs
+Revista de Filología Española	RFE
+Shiroi Heya no Futari
+American Alpine Journal	AAJ
+The Walking Man
+ACM Computing Surveys	ACM Comp. Surveys|ACM Comput. Surv.|Computing Surveys|CSUR
+The Journal of Economic History	J. Econ. Hist.
+GigaScience	academic.oup.com/gigascience|Gigascience journal
+Under One Person	Yi Ren Zhi Xia
+TVyNovelas
+LeMan
+Revue philosophique de la France et de l'étranger
+Socialist Standard
+Aperture		1
+Famous Fantastic Mysteries
+Architectural Record	developmental records	1
+Entrepreneur
+Life & Style
+Sızıntı
+Ljubljanski zvon
+Booklist	ALA Booklist	1
+Mercurio Peruano
+Modern Review
+Motion Picture Magazine	Motion Picture|The Motion Picture Story Magazine
+Motion Picture News		1
+American Journal of Public Health	AJPH
+Cell Reports
+Behavioral and Brain Functions	BBF|Behav. Brain Funct.
+Vanitha
+Tattwabodhini Patrika
+Scientific Detective Monthly	Amazing Detective Stories|Amazing Detective Tales
+Superman vs. The Amazing Spider-Man: The Battle of the Century	Superman vs. the Amazing Spider-Man
+Compositio Mathematica
+Micromanía		7
+Archiv Orientální
+Tebeosfera	Cultura gráfica
+Novosti
+Carn
+Champak		9
+CartaCapital
+Al-Urwah al-Wuthqa
+Water, Air, & Soil Pollution
+The Crisis
+Pearson's Magazine	Pearson's|Pearson's Magazine (UK)
+Fantastic Universe		1
+The Monthly
+DIY	This Is Fake DIY
+The Journal of Infectious Diseases	J Infect Dis
+Zoomorphology
+Acta Orientalia Academiae Scientiarum Hungaricae	Acta Orientalia
+The Dial
+The Pall Mall Magazine		2
+Family Circle
+Radio & Records	R&R
+Radio News	Radio Amateur News
+Russian Life
+Satellite Science Fiction		1
+American Anthropologist
+Syn og Segn
+Decanter
+Dhaka Courier
+The London Magazine
+Women's Health	Women's Health Magazine
+Żagiew
+Blanco y Negro		7
+Quattroruote
+InformationWeek
+Frontiers in Ecology and the Environment
+Gemaga	Gamaga|Beep! MegaDrive Magazine|Gamemaga
+High Society		1
+Punk
+Indian Journal of Medical Research
+Breast Cancer Research and Treatment
+Dagny
+Royal Society Open Science
+European Heart Journal
+Ecology and Evolution	Ecol Evol
+Forza Milan!		8
+Idun	Idun (magazine)
+Journal of Physics A	Journal of Physics A: Mathematical & General
+Der Wahre Jacob		4
+Die Dame		4
+Revista de Girona
+Xbox World	Xbox World 360
+Cell Research
+Poedjangga Baroe
+Nyonin Geijutsu
+Woman's Home Companion	Women's Home Companion
+October
+Bulletin de la Société Géologique de France	Bull. Soc. géol. Fr.|ISSN 0037-9409
+Literární noviny
+Gazette du Bon Ton	La Gazette du Bon Ton
+Flash Art
+Minotaure
+Russian Mind	Russian Thought|Russkaya mysl
+Philosophy Now
+L'Asino
+Dengeki hp
+Nintendo Gamer	[N]Gamer
+Film Culture
+World Literature Today	Books Abroad
+Salut les copains		3
+Monthly Comic Zero Sum	Gekkan Comics Zero-Sum
+Dragon Magazine
+Marquis		4
+Interviú		7
+Habl al-Matin		17
+Oggi
+Hawaa
+The Blind Man		1
+Groklaw	groklaw.net
+Gunzo
+The Little Review
+Nikkei Asia	Nikkei Asian Review	6
+Cancer Research	Cancer Res
+Journal of Morphology	J. morphol. (1887)
+Nature Reviews Microbiology
+Journal of Pharmacology and Experimental Therapeutics	J. Pharmacol. Exp. Ther.|JPET
+Oncogene
+Monthly Comic Garden
+Nature Reviews Rheumatology
+Diabetes
+Nature Reviews Endocrinology
+Aravot
+Al-Hilal
+Yanhuang Chunqiu		5
+Nuevo Mundo		7
+Nature Astronomy	NatAs
+Swimming World	Swimming world and junior swimmer|swimmingworldmagazine.com|Swimming World Magazine	1
+Tsiskari
+Aku Ankka
+America	America Magazine|America: The National Catholic Review
+Another Magazine
+Asiaweek	Asia Week
+The New Voice of Ukraine	NV.ua
+Flowers	Gekkan flowers
+Super Jump
+Chirality
+Bioorganic & Medicinal Chemistry Letters	Bioorg Med Chem Lett
+Grand Jump
+Comic Earth Star	Comic Earth
+Monthly Comic Flapper	Comic Flapper|Monthlu Comic Flapper
+American Journal of Obstetrics and Gynecology	AJOG
+Canadian Medical Association Journal	CMAJ
+Wings
+Criterion
+PalZ	Pal. Zeitschr|PALAEONTOL Z|Palaeontologische Zeitschrift|Palaontol. Z.|Palaontologische Zeitschrift
+Crack	Crack Magazine
+Dagens Juridik
+Petit Comic		6
+Cocohana	Chorus
+Tehzeeb-e-Niswan	Tahzeeb-e-Niswan
+Ameghiniana
+American Journal of Physical Anthropology	AJPA|Am. J. Phys. Anthropol.
+Al-Kifah
+The Journal of Neuroscience
+American Museum Novitates	AM MUS NOVIT
+Zeitschrift für Ostmitteleuropa-Forschung	Journal of East Central European Studies|Zeitschrift fuer Ostmitteleuropa-Forschung
+Demokraatti	Demari|Suomen sosialidemokraatti|Uutispäivä Demari
+The Film Daily
+International Review of the Red Cross	International Review of Red Cross
+International Railway Journal
+Strange Tales	Strange Tales (vol. 1)
+Superman/Batman
+Wimmen's Comix	Wimmin's Comix
+Africultures		3
+¡Alarma!
+Le Magasin pittoresque	The picturesque magazine
+Profil		11
+Perlentaucher	perlentaucher.de	4
+Gay Krant
+Barazoku
+Fugues	Fugues Magazine	10
+My.Kali
+Frontline		9
+The Fortnightly Review
+Story Teller	Story Time
+Jakin
+Zarya of the Dawn
+Shirakaba
+BMEzine	bmezine.com
+Bungakukai
+American Thinker	americanthinker.com	1
+Organic Reactions
+The Wilson Journal of Ornithology	Wilson bulletin|Wilson j. ornithol.
+Erkenntnis
+Chemistry: A European Journal	Chemistry|Chem. Eur. J.|Chemistry – A European Journal|Chemistry—A European Journal
+Bulletin of the American Astronomical Society	BAAS|Bulletin - American Astronomical Society|Bulletin of the AAS
+Deutsche Mathematik
+Analytical Biochemistry	0003-2697
+Annals of Statistics	Ann Stat
+Fjölnir
+Nuovi Argomenti
+De Gids		15
+Talanta
+Revue de métaphysique et de morale
+Communications in Mathematical Physics
+Bentley's Miscellany
+Zvezda		12
+The Yale Review
+Inverse	Inverse magazine|inverse.com	1
+Journal of Labor Economics	JOLE
+Journal of Number Theory
+Quarterly Journal of Austrian Economics
+Annals of Botany	Ann Bot|Annals of Botany. London
+Journal für praktische Chemie
+Sociology
+Arkiv för nordisk filologi
+The Middle East Journal
+BioScience
+Blumea
+Pikara Magazine		7
+Them	them.us
+Mythlore
+International Journal of Plant Sciences	Int. J. Pl. Sci.
+The Russian Review	Russ Rev|Russian Review (The)
+Ardea	ISSN 0373-2266
+Akim
+1984		1
+Annual Review of Earth and Planetary Sciences
+BioSystems
+Willdenowia
+Zeitschrift der Deutschen Morgenländischen Gesellschaft	Journal of the German Oriental Society|ZDMG
+The International Journal of Psychoanalysis	International journal of psycho-analysis
+The Quarterly Review of Biology	Q. rev. biol.
+Annual Review of Astronomy and Astrophysics	ARAA
+Flash Comics
+IEEE Transactions on Information Theory
+Advances in Mathematics
+Journal of Physics: Condensed Matter
+Cretaceous Research	ISSN 0195-6671
+Developmental Psychology
+The Bryologist
+The Future of Children
+Bazmavēp
+Bibliothèque universelle de Genève
+Environmental Research
+Chemistry World
+Physica
+Journal of Differential Geometry	J. Differ. Geom.|J. Differential Geometry
+Zeitschrift für Physikalische Chemie	Zeitschrift fuer Physikalische Chemie
+Copeia
+Paleontological Journal	Paleontologičeskij žurnal|ISSN 0031-0301	12
+Brain Research
+Green Chemistry
+Feddes Repertorium	Feddes Repert.
+Israel Journal of Mathematics
+Journal of the Bombay Natural History Society	J. Bombay Nat. Hist. Soc.|JBNHS
+Journal of Symbolic Logic
+The Indian Forester
+Journal of Physical Organic Chemistry
+The Journal of Geology	J. geol.
+Noûs
+Proceedings of the Academy of Natural Sciences of Philadelphia	Proc. Acad. Nat. Sci. Phila.|Proc. Acad. Nat. Sci. Philadelphia
+International Journal of Greenhouse Gas Control
+Nature Reviews Cardiology
+Flore des Serres et des Jardins de l'Europe	Fl. Serres Jard. Eur.
+Gartenflora
+The American Journal of Cardiology
+Quaternary Science Reviews	ISSN 0277-3791
+Annales des Sciences Naturelles	Ann. Sci. Nat.|Annales des Sciences Naturelles (Paris)|Annls. Sci. nat.
+Archiv für Naturgeschichte	Arch. Naturgesch.
+Proceedings of the Royal Irish Academy
+Shonen Jump
+Journal of Materials Chemistry	JMC|J. Mater. Chem.
+Neuropsychopharmacology
+Progress of Theoretical Physics
+Ornithology
+Nationen		11
+Titanic
+The Railway Magazine
+Arts & Architecture	Arts + architecture|California arts & architecture
+Spex
+Kapital	Capital
+Korea	DPR Korea|Democratic People's Republic of Korea
+11 Freunde	11 Freunde – Magazin für Fußballkultur
+Za Rulem
+La Revue politique et littéraire	Revue bleue|Revue des cours littéraires
+English Woman's Journal		2
+291
+The Horn Book Magazine		1
+The Ecologist
+Newsweek Polska	Newsweek Poland
+Sound & Vision	Stereo Review
+La Revista Blanca
+Raw
+Elsevier Weekblad	EW Magazine|Elsevier Magazine
+Amtix
+Spurk
+Nordic Labour Journal
+The Scientist	the-scientist.com	1
+Psychologies		3
+American Renaissance	AmRen	1
+Globus
+Megami Magazine
+Bloomberg Markets
+Evo
+Cicero		4
+Journal of the Association for Information Science and Technology	J Am Soc Inf Sci Technol|J Assoc Inf Sci Technol|JASIST
+Zeitschrift für celtische Philologie	ZCP|Zeitschrift fuer celtische Philologie
+HaOlam HaZeh	This World|ha-ʻOlam ha-zeh.
+Rinascita
+Dushu
+Hörzu
+Searchlight	Searchlight Magazine	2
+Camera Notes
+Princess	Gekkan Princess
+Baltimore Saturday Visiter
+Proceso	proceso.com.mx|Revista Proceso
+Bamahane	Bamahaneh
+The American Scholar
+Dissent	Dissent Magazine	1
+Journal of the History of Ideas
+European Journal of International Law
+Philosophy of Science
+Biomacromolecules
+Journal of Chemical Theory and Computation
+Journal of Political Ideologies	JPI|J. Political Ideol.
+Acta Scientiarum Mathematicarum
+ACS Catalysis
+Cancer	Cancer (journal)
+Acta Oncologica	Acta Radiologica Oncology
+British Journal of Cancer	B J C
+Academy of Management Journal
+Journal of the National Cancer Institute	J Natl Cancer Inst|JNCI|JNCI: Journal of the National Cancer Institute|National Cancer Institute. Journal
+Bulletin of the American Society of Overseas Research	American Schools of Oriental Research. Bulletin
+ChemBioChem
+Environmental Science & Technology
+Mathematische Zeitschrift
+New Journal of Physics	NJP
+Blood	Blood (Journal)
+FRÖSI	Fröhli|Fröhlich sein und singen
+Slam	SLAM Magazine	1
+Serra d'Or		7
+Jasad
+Qantara.de	Qantara
+Jazz Magazine		3
+European Journal of Inorganic Chemistry
+Le Naturaliste Canadien	Canadian Naturalist|Nat. can.|Naturaliste Canadien, Le	10
+Gazeta Express
+Suomenmaa
+GameFan	Diehard GameFan Magazine
+Breiz Atao		3
+Chicago	Chicago Magazine
+Gwalarn
+The Sneaker
+Acta Chimica Slovenica
+Journal of Agricultural and Food Chemistry	J Agric Food Chem
+Yoga Journal		1
+Cambio16	Cambio 16	7
+BBC Science Focus	Focus|BBC Focus|Science Focus Journal
+The Rambler
+Scientia	Scientia; rivista di scienza
+Cladistics		2
+Iceland Review
+Euromoney
+Sport Bild	Sportbild
+Clinical Cancer Research
+Acta Mathematica Hungarica
+Journal for General Philosophy of Science
+American Journal of Primatology
+Journal of English and Germanic Philology	J E G P|JEGP
+Daerpies Dierie
+La Clef du cabinet des princes de l'Europe
+Bioconjugate Chemistry
+Historical Biology
+Theoretical Economics
+Journal of Research of the National Institute of Standards and Technology	Journal of Research of NIST
+The Jewish Quarterly Review	Jewish Quarterly Review (The )
+Apollon
+Knar Haykakan	Armenian Lyre
+ST Format
+Back to Godhead
+Mammal Review
+Bibliothèque de l'École des Chartes	Bibl Ec Chartes
+The Anatomical Record	Anat Rec (Hoboken)|Anat. rec. (Hoboken, N.J. : 2007)|Anatomical record (Hoboken, N.J. : 2007)
+Mankind Quarterly	Mank. Q.	1
+Frontiers in Psychology	Front Psychol
+Acta Chemica Scandinavica	Acta Chem Scand
+Muqarnas
+Journal des économistes
+L'Aérophile	French aeronautics and aviation journal
+La Ronda
+Monthly Magazine	The Monthly Magazine; or, British Register
+Moulin rouge
+Nichane
+Kontinent
+Alpine Journal
+Iskusstvo Kino	Iskusstvo Kino (Art of Cinema)	14
+Krasnaya Nov
+Letopis
+Food & Wine	Food and Wine Magazine
+Film Threat		1
+Historisk Tidsskrift
+Journal for the History of Astronomy
+The Journal of Modern History
+Historia Mathematica
+Fritt Folk		11
+Frank Leslie's Illustrated Newspaper	Frank Leslie's|Leslie's|Leslie's Illustrated Weekly|Leslie's Weekly
+Kringsjaa		11
+Flying	Flying magazine
+Kadokawa Gempak Starz	Art Square Group|Gempak|Gempak Starz
+Philosophical Transactions of the Royal Society B	Philos. Trans. R. Soc. B, Biol. Sci.|Philosophical Transactions B|Philosophical transactions. Biological sciences
+Cell Stem Cell
+Journal of Experimental Medicine	J Exp Med
+Znanie – Sila	Knowledge Is Power|Znanie Sila	14
+The Ukrainian Week	Ukraïnsʹkij tiždenʹ
+Družina
+Applied and Environmental Microbiology	AEM
+Melancholic Princess
+Egypt Today	masr alyoum
+Machine Learning
+Bedi Kartlisa
+Journal of Chemical Information and Modeling	JCIM
+Entropy
+Journal of Applied Ecology
+Journal of Wildlife Management
+Under the Banner of Marxism
+Acta Archaeologica
+Antiguo Oriente
+The Ravages of Time	Huo Feng Liao Yuan|HFLY
+Acta Philosophica Fennica
+Biophysical Journal	Biophys J
+Présence Africaine		3
+The American Journal of Clinical Nutrition	Am J Clin Nutr.|Am. J. Clin. Nutrit.|Journal of Clinical Nutrition
+Smena
+Russkaya Beseda
+Russky Arkhiv
+Novyi Satirikon	Satirikon
+Regards
+Amateur Photographer
+All My Darling Daughters	Ai Subeki Musume-tachi
+Classical Philology
+New Phytologist	New phytol.
+The Journal of American History	J. Am. Hist.
+Zoosystematics and Evolution	ZSE
+Littérature
+Artistic Japan	Le Japon artistique
+Liahona
+Paidika
+Revue des Études Juives
+American Heritage		1
+Automobile	Automobile Magazine
+Avon Science Fiction and Fantasy Readers	Avon Fantasy Reader	1
+Back Issue!
+Banipal
+Farmand		11
+Fact	FACT Magazine	2
+Famous Monsters of Filmland		1
+Kaizō
+Autotrader Group	Auto Trader|Auto Trader Group|Auto Trader Group plc|auto trader uk|autotrader|autotrader uk|Autotrader Ltd	2
+Monthly Shōnen Champion	Monthly Shounen Champion
+Kelley Blue Book	Blue Book|KBB	1
+Sápmelaš
+Loaded		2
+Sayidaty
+The Boy's Own Paper
+Burrn!
+CERN Courier
+Veckorevyn
+Voice of Jihad
+Time Prisoners	Bloodivores|Shíkōng qiútú
+Acta Societatis Botanicorum Poloniae
+American Journal of Human Genetics	AJHG
+The Armenian Review		1
+Townhall	Townhall Media|Townhall.com	1
+Songlines
+St. Nicholas	St. Nicholas Magazine
+Super Science Stories
+The Examiner
+City Journal
+Startling Stories
+Imaginative Tales	Space Travel
+PC Format
+Světozor
+The Chap-Book
+The Freethinker
+Mir Fantastiki	Mirf|mirf.ru	14
+Camera Mainichi
+Gość Niedzielny
+Gândirea	Gîndirea
+Mongolia		7
+El Motín		7
+Publications Mathématiques de l'IHÉS
+American Journal of International Law	AJIL|Am. J. Int’l L.
+Giganto Maxia	Gigantomachia
+Bulletin de la Société préhistorique française	Bulletin de la Société préhistorique de France
+The Illustrated Weekly of India
+The Liberator		1
+The Popular Magazine
+The Scientific Monthly
+Gerarchia
+Time and Tide
+Systematic Entomology
+Communication Arts	CommArts	1
+Tales of Wonder
+Cycling Weekly
+Vogue Italia	Italian Vogue	8
+Annali di Matematica Pura ed Applicata
+Climate Policy
+Radar Online	RadarOnline.com	1
+Fornvännen	Journal of Swedish Antiquarian Research|Fornvännen (KVHAA)
+Acta Obstetricia et Gynecologica Scandinavica
+JJ
+Debonair
+Dengeki PlayStation
+Ray Gun	Raygun|Ray Gun Magazine|Raygun Magazine
+All About Accounting
+The Savoy
+The Westminster Review	Breeches Review
+Women's Feature Service
+La Codorniz		7
+Subaru
+Samtiden		11
+Zanan	Zanan magazine	17
+Ming Pao Monthly		5
+The Young Companion	Liangyou
+Genome Biology	Genome Biol
+Geological Magazine	Geol. mag.
+PC Engine Fan
+Gamest
+Da Vinci
+Revue Biblique
+Word Ways
+Physical Review A	PRA|Phys Rev A (Coll Park)
+British Journal of Ophthalmology	Br. J. Ophthalmol.
+Annals of Oncology	Ann Oncol|Annals of Oncology (Dordrecht)
+Science Bulletin	Chinese Science Bulletin|Sci Bull (Beijing)
+Geometry & Topology
+Philosophical Transactions of the Royal Society A
+Pronto		7
+Estudios Franciscanos
+Journal of Clinical Investigation	J Clin Invest
+Journal of Clinical Oncology	J Clin Oncol
+Journal of Physical Education	J Phys Educ|Journal of Physical Education (Maringá)|Revista da Educação Física (UEM)
+DRUM
+Der Teutsche Merkur
+Die Wehrmacht
+PlayStation Official Magazine – Australia	Official PlayStation Magazine	13
+Free China Journal	自由中國半月刊
+Korea Today	New Korea
+The Games Machine		2,8
+The Blood-Horse		1
+Nesf El Donya
+A Muvra		3
+Acta Entomologica Musei Nationalis Pragae
+Hawar
+Turkish Left	Türk Solu
+Critica fascista
+Environmental Toxicology and Chemistry
+Sign Systems Studies
+Ecological Economics
+Journal of Biblical Literature
+Nacional
+Fædrelandet
+Měsačne pismo k rozwučenju a wokřewjenju
+Loutkář
+MicroMega
+L'Art Moderne
+Le Ménestrel		3
+Revue des études byzantines	Rev Etud Byz
+Il Baretti
+Il Vittorioso
+Cavall Fort		7
+Radio-Electronics
+Nebula Science Fiction
+Martín Fierro
+Motor Sport	Brooklands Gazette|Motor Sport Magazine	2
+Helhesten
+Monthly Comic Avarus
+People en Español
+Nickelodeon Magazine
+The Theosophist
+SF Site	sfsite.com
+Bessatsu Shōnen Sunday
+Shonqar
+HaKarmel	Ha-Carmel|Ha-Karmel
+Cine21
+Korean Woman
+Moj mikro
+Kalima
+The Feminist Art Journal		1
+Popteen
+Death to the World	DTTW
+Jazzwise
+The National Law Journal		1
+Le Guide musical
+L'Univers illustré
+SpaceNews	Space News|spacenews.com
+Jus Suffragii
+Akhtar
+JAMA Neurology
+Bianco e Nero
+Science Translational Medicine
+Comic Cune
+The Journal of Nervous and Mental Disease	J. Nerv. Ment. Dis.
+JAMA Psychiatry	Archives of General Psychiatry|Arch Gen Psychiatry
+Morbidity and Mortality Weekly Report	Morb Mortal Wkly Rep
+Nature Reviews Nephrology
+Monthly Film Bulletin
+Mean Machines
+Your Commodore
+Shenzhou Xueren	China Scholars Abroad	5
+Light: Science & Applications	Guang: Kexue Yu Yingyong|Light Sci Appl	5
+Etchmiadzin
+Mishpacha	Mishpacha Jewish family weekly
+Metronome	Metronome magazine
+Kritik
+Horison	Horison magazine
+Radiology
+European Journal of Medicinal Chemistry
+Sylph
+Comic Gum
+European Journal of Human Genetics	Eur. J. Hum. Genet.
+American Journal of Physiology	Am J Physiol
+Medical Hypotheses	Med. Hypotheses
+Young Animal Arashi
+Journal of Parasitology
+Molecular Psychiatry
+Obstetrics & Gynecology
+Eye
+Revista Bohemia	Bohemia
+Grihalakshmi		9
+Comic Bunch	Weekly Comic Bunch
+Young Champion	YoungChampion
+June
+Monthly Comic Zenon
+Bayan Yanı
+Feel Young
+Humanities and Social Sciences Communications	Palgrave Commun.|Palgrave Communications
+Nature Sustainability
+SCImago Institutions Rankings	SIR|scimagoir
+International Journal of Transgender Health	IJTH|Int. J. Transgend. Health
+A Nasty Boy
+Bezbozhnik		12
+The European Conservative
+Irshad-e Naswan
+Al-Asma'i	al-Aṣmaʿī|الاصمعي
+Al-Imam	Majalah al-Imam
+H-Soz-Kult	H-Soz-u-Kult|hsozkult.de|Humanities – Sozial- und Kulturgeschichte
+Feminist Africa
+Zoologische Mededelingen	Zool. meded.|Zool. Mededel.|Zoologische Mededelingen Leiden
+Methods in Ecology and Evolution
+Journal of Integer Sequences
+Hits	Hits Daily Double	1
+Critique
+Alternatives économiques		3
+La Nature
+The Michigan Daily		1
+Cœurs Vaillants
+Hebdomada Aenigmatum
+Superman's Pal Jimmy Olsen
+Hate
+The Dandy
+Korrespondent
+Private	Private magazine
+Organiser		9
+Der Kreis	The Circle	16
+Freshmen
+Instinct		1
+On Our Backs
+Butt	Butt magazine	15
+Black Inches
+Zero		7
+Badi
+Destroyer	Destroyer Magazine
+Physique Pictorial	Physique Photo News	1
+Lesbian Feminist Circle	The Circle
+Off Our Backs	oob	1
+The New Monthly Magazine	The New Monthly – January to October 1882
+Amstrad Action		2
+Corsaren
+Khatabala	Chatabala|Xatabala	12
+The Negro Worker	The International Negro Workers’ Review,
+Journal of the Atmospheric Sciences
+Bass Player		1
+The Legend of Korra: Turf Wars	Turf Wars
+Araragi
+Bungei
+Betty Bossi	Betty Bossi AG|Betty Bossi SA|Betty Bossi Verlag|BettyBossi|bettybossi.ch	16
+Advanced Synthesis & Catalysis
+Der Jude
+Bach-Jahrbuch
+Watsonia
+Australian Journal of Chemistry	Aust. J. Chem.
+Australian Mammalogy
+Heterocycles
+Management Information Systems Quarterly	M I S Quarterly|MIS Quarterly|MISQ
+Cell Metabolism
+Journal of Consulting and Clinical Psychology
+Historische Sprachforschung	Historical Linguistics
+International Journal of Mass Spectrometry
+La Voce
+Forumopera.com	Forum Opéra
+Agalma
+Bulletin of the American Museum of Natural History	Bull. Am. Mus. Nat. Hist.|Bulletin of the AMNH
+Canadian Journal of Zoology
+Malacologia
+Philosophia Africana
+The Public Domain Review	PDR|publicdomainreview.org	2
+Reactor	Tor.com
+Annual Review of Genetics
+The Smart Set
+De Correspondent	The Correspondent|decorrespondent.nl	15
+Boston Journal of Natural History
+Behavioral Ecology and Sociobiology
+The Canadian Entomologist	Can. entomol.
+Schizophrenia Bulletin	Schizophr Bull
+Arbeit - Bewegung - Geschichte	Arbeit – Bewegung – Geschichte
+Applied Organometallic Chemistry
+Journal of Peace Research	JPR
+Solar Physics	Sol. Phys.|Solar Phys.|SoPh
+Trends in Analytical Chemistry	TrAC|TrAC Trends in Analytical Chemistry
+EPL	[Europhysics letters]
+Parnasso
+Bitter Winter		5
+Journal of Catalysis
+Journal of Economic Perspectives
+Journal of Monetary Economics
+Blyttia
+The Dark Tower
+Sensation Comics
+Charmed	Charmed (comics)
+Astrophysics and Space Science	Astrophys. Space Sci.
+Astrobiology
+Plant Systematics and Evolution	Pl. Syst. Evol.
+Global Frequency
+Journal of Experimental and Theoretical Physics	JETP|Sov Phys JETP|Soviet Phys. JETP|Soviet Physics JETP|Zh. Eksp. Teor. Fiz.|Zh. Eksperim. i Teor. Fiz. Pis'ma v Redaktsiyu
+Journal of the American Mathematical Society	American Mathematical Society. Journal|J. Amer. Math. Soc.
+Physics of Plasmas
+Planetary and Space Science
+The Monist
+Analytical and Bioanalytical Chemistry	Fresenius' Journal of Analytical Chemistry
+Synthese
+ChemPhysChem
+Proceedings of the Royal Society B	Proceedings. Biological sciences
+Carbon
+The American Journal of Economics and Sociology
+Journal of the American Statistical Association	American Statistical Association. Journal
+Pacific Affairs
+Etnograficheskoe Obozrenie	Etnograficeskoe Obozrenie|Etnograficheskoye Obozreniye|Etnografiia|Sovetskaia Etnografia
+African Economic Outlook
+Comic Cavalcade
+Computer
+Dansk Botanisk Arkiv	Res Botanicae Danicae
+Journal of Molecular Structure	J. Molec. Struct.
+Jordan Journal of Mechanical and Industrial Engineering
+Astronomy Reports
+American Quarterly
+Annales de la Société entomologique de France	Ann. Soc. entomol. Fr.|ISSN 0037-9271|Societe Entomologique de France. Annales
+Annals of Probability
+Aquatic Botany
+Astronomy & Geophysics	A&G|News and reviews in astronomy & geophysics
+Australasian Plant Pathology	Australas. Pl. Pathol.|Australas. Plant Pathol.
+Duke Mathematical Journal
+Signale für die musikalische Welt
+Meddelelser om Grønland	Medd. Grønl.|Monographs on Greenland
+The New York Review of Science Fiction
+Climatic Change
+Nature Reviews Neurology
+Journal of Chemical Ecology	J. Chem. Ecol.
+Anatolian Studies	Anatol. Stud.
+Journal of Educational Psychology
+Journal of Fluid Mechanics
+Monumenta Nipponica
+Botaniska Notiser	Bot. not.
+On the cultivation of the plants belonging to the natural order of Proteeae
+International Security
+Absolute Batman
+Artificial Organs
+Polar Record
+Archivos do Museu Nacional	Arch. Mus. Nac. (Rio de J.)|Arq. Mus. Nac. Rio de Janeiro|Arquivos do Museu Nacional|ISSN 0365-4508|Arquivos do Museu Nacional Rio de Janeiro
+Psychological Science	Psychol Sci
+Journal of the Straits Branch of the Royal Asiatic Society	J. Straits Branch Roy. Asiat. Soc
+Chinese Physics B
+Journal of Combinatorial Theory
+Journal of the Geological Society	Geological Society Journal
+Leonardo	Leonardo & Leonardo Music Journal|Leonardo (Oxford)
+International Organization		2
+Recueil des Travaux Chimiques des Pays-Bas
+Études Celtiques
+Rhodora
+Russian Chemical Reviews	Uspekhi Khimii
+Social Text
+Journal of Climate	J. Clim.|JCLI
+Molecular Cell	Mol Cell
+Nanoscale
+New Journal of Chemistry
+Physica Scripta	PhST|PhyS
+Physical Review E	Phys Rev E
+The Journal of Insectivorous Plant Society
+Kant-Studien
+Cancer Epidemiology, Biomarkers & Prevention
+The American Midland Naturalist	Am. midl. nat.|Amer. Midl. Naturalist
+Mondo Sonoro		7
+Molecular Ecology
+Wulfenia
+Zeitschrift für Naturforschung B	Zeitschrift fuer Naturforschung B
+Lingua
+Ichthyology & Herpetology	Ichthyol. Herpetol.
+Xinjiang Daily	XJ Daily|Xinjiang Ribao
+Sichuan Daily	scdaily.cn
+Sovetsky Soyuz	Советский Союз
+Aktueller Software Markt	ASM
+Autozeitung	Auto-Zeitung
+Il Male
+Washington Report on Middle East Affairs	WRMEA
+Journal amusant		3
+Al-Machriq	al-Mashriq
+Agit 883	Agit 883 56 51
+Red Herring		1
+Hylli i Dritës
+Games for Windows: The Official Magazine	Games for Windows|GFW Magazine	1
+VVV
+Van Nu en Straks	Van Nu en Straks (magazine)
+Pucchigumi
+Hillman Periodicals		1
+Planète
+Filosofický časopis
+Képi Blanc
+The Journal of Belarusian Studies	Journal of Byelorussian studies|The Journal of Belorussian Studies
+The Strad
+Viz		2
+Resurgence & Ecologist	Resurgence
+Autoweek
+Chemometrics and Intelligent Laboratory Systems
+ACS Chemical Biology	ACS Chem Biol
+British Journal of Clinical Pharmacology	Br J Clin Pharmacol.
+AX
+Les Soirées de Paris		3
+Shōjo Friend
+Acta Zoologica
+Jewish World Review
+Maayan
+Dacia Literară
+Wine Spectator		1
+Lacerba
+Š	Š nuoraid magasiidna
+Orer
+Living Blues
+Journal of the Royal Statistical Society
+Journal of Medical Internet Research	J Med Internet Res|JMIR|JMIR. Journal of medical internet research	10
+Journal of Quaternary Science	JQS. Journal of quaternary science
+Journal of Qur'anic Studies
+Journal of Vision	J Vis|JOV
+Journal of the American Dental Association	American Dental Association. Journal|J. Am. Dent. Assoc.
+Journal of the History of Philosophy
+BMC Biology
+Administrative Science Quarterly	ASQ|Adm. Sci. Q.	1
+Anticancer Research
+International Journal of Cancer	Int J Cancer
+Academy of Management Review
+American Philosophical Quarterly
+Chemical Research in Toxicology	Chem. Res. Toxicol.
+Bo Bedre	Månedsmagasinet Bo bedre
+Atmospheric Chemistry and Physics	ACP|Atmos. Chem. Phys.
+Journal of Evolutionary Biology
+Beilstein Journal of Nanotechnology	BJNANO|BJON
+Bilanz		16
+Bilim ve Teknik
+Biochemical and Biophysical Research Communications
+Biochemical Pharmacology
+Baseball America		1
+Orkus
+Merkur
+Britské listy
+Frieze	Frieze.com
+Rue Morgue	Rue Morgue magazine	10
+Meteoritics & Planetary Science
+The Funnies	New Funnies
+Monde	Monde (review)	3
+Marxism Today
+British Journal of Pharmacology	BJP|Br J Pharmacol|Concise Guide to PHARMACOLOGY
+Freiheit		1
+Comic High!
+Bryn Mawr Classical Review	BMCR
+Contrepoints		3
+Defense News		1
+Galatasaray
+Internazionale		8
+Left Class Revolution	PCR|SCR|FalceMartello|HammerSickle|Sinistra Classe Rivoluzione|Revolutionary Communist Party|Partito Comunista Rivoluzionario	8
+Giochi per il mio computer		8
+Airliner World		2
+Visão
+Schweizer Monat		16
+Art & Project		15
+Botteghe Oscure
+Anales de Química
+Gateavisa
+Vinduet
+Aging Cell
+El Víbora		7
+Rockdelux		7
+Fate	Fate Magazine	1
+Feiz ha Breiz		3
+Other Worlds, Universe Science Fiction, and Science Stories	Other Worlds Science Stories|Other Worlds
+Quaderni piacentini		8
+SciFiNow	Scifi now
+Studi sul Settecento Romano
+The Motor		2
+Your Computer		2
+Datamation
+Annals of Science
+Ecography
+Osiris
+German Economic Review
+Indogermanische Forschungen
+The Journal of Finance
+Info-14
+Journal of Contemporary History
+Socialist Review
+The London Philatelist
+Amerika		1
+Lumír
+Mayo Clinic Proceedings	Mayo Clin Proc|Proc. Mayo Clin.
+Allergy
+Nouvelle École
+ACS Applied Materials & Interfaces
+Boletín de la Real Academia de la Historia
+Transition
+Nations and Nationalism
+Personality and Individual Differences	PAID
+Joystick
+L'Architecture d'Aujourd'hui	AA : l'architecture d'aujourd'hui|Archit Aujourdhui
+Quaternary International	ISSN 1040-6182
+Musée des familles	Musée des familles- modes vraies
+National Journal	Natl J (Wash)
+New York Rocker
+Revue d'histoire ecclésiastique
+Numen
+Teleskop	Telescope
+Se og Hør	seher.no/
+Iskra
+Mir Bozhiy	Sovremennyy mir
+Le Mouvement socialiste		3
+Uralsky Sledopyt	Ural Pathfinder
+Shura	Shura (magazine)|شورا
+Filmjournalen	Film-journalen
+Origami Warriors
+Fung Wan	Wind and Cloud
+Genes & Development
+Nordic Historical Review
+Natural History	Nat. hist.|Natural History Magazine	1
+Popoli	Popoli e Missioni	8
+Arqueología Mexicana
+Agricultural History
+Archaeologia Polona
+Bulletin de l'Institut Français d'Archéologie Orientale
+Journal of Physical and Chemical Reference Data
+The Mariner's Mirror
+Korsaren		11
+Zhenskii vestnik
+Panjebar Semangat
+Inside United		2
+Prevention	Prevention Magazine	1
+73	73 Amateur Radio Today|73 Magazine	1
+Africa Confidential
+African Business
+Air Enthusiast
+Akhbar Al-Adab
+Al-Jamia	al-Jāmiʿa
+Choson Yesul
+European History Quarterly
+Forest and Stream		1
+Diez Minutos		7
+Saima
+Free Software Magazine
+Future Science Fiction and Science Fiction Stories	Future Combined with Science Fiction|Future Fiction|Science Fiction Stories|Future Science Fiction	1
+Studies in Mycology
+Journal of World History
+Norwegian Archaeological Review
+Dzvin	Дзвін (Dzvin)
+Budilnik
+American Archivist
+Los Deportes		7
+You Shou Yan	Youshouyan|Fabulous Beasts|有兽焉
+Sburătorul	Zburătorul
+Archiv der Pharmazie
+Lambda Nordica
+The Seven Mirrors' Stories	Legendary Tales of the Ancient Mirrors
+Down to Earth	DTE|D2E	9
+EE Times	Electronic Engineering Times
+Ecology and Law
+Electrician and Mechanic	Bubier's Popular Electrician
+Pinky
+Non-Human	Fei Ren Zai|Fei Rren Zai|Feirenzai|Nonhuman|Myth of Chinese Monsters|Deviant|Fei Jan Zoi|Fei Ren Zoi|Fei Yan Joi
+Physical Review X	PRX|Phys. Rev. X
+Homeopathy	British Homoeopathic Journal
+L'Enseignement mathématique	Enseignement Mathematique
+Oud Holland
+Acta Geologica Polonica
+Mathematics of Computation	Math. Comp.
+Biological Conservation
+ChemSusChem
+ChemMedChem
+Journal of the American College of Cardiology	JACC|American College of Cardiology. Journal|J Am Coll Cardiol
+Crystal Growth & Design
+Molecular Pharmaceutics
+Energy & Fuels
+Electrochimica Acta	Electrochim Acta
+Journal of Electroanalytical Chemistry
+Vairas
+Industrial & Engineering Chemistry Research
+International Journal of Molecular Sciences	1422-0067|Int J Mol Sci
+Journal of Proteome Research	J Proteome Res
+Tinkle		9
+Sääʹmođđâz
+Screw
+American Antiquity
+Nova Religio
+Nova et Vetera	Nova et Vetera (French Edition)
+Biometrics
+Popular Photography	Pop Photo|Popular photography & imaging	1
+The Economic History Review	Economic History Society Review
+The Journal of Physiology	J Physiol
+Pchelovodstvo
+Rodina
+Roman-Gazeta
+Russkoye Slovo		14
+Optics Express
+World Psychiatry
+Vsemirnaya Illyustratsiya
+Pink
+Japan
+Samurai Legend
+Nejishiki
+Geographical Review
+Toxicon	ISSN 0041-0101
+Patma-Banasirakan Handes
+Linear Algebra and Its Applications
+Aequationes Mathematicae
+BMC Evolutionary Biology	BMC Evol Biol
+Fox Spirit Matchmaker	Enmusubi no Youko-chan|Hu Yao Xiao Hong Niang|Hu Yao Xiao Hongniang|Huyao Xiao Hongniang|Huyaoxiaohongniang
+Soul Buster	Soul Buster: Shousei Ran
+Pediatric Allergy and Immunology
+Eurosurveillance	Euro Surveill|Euro surveillance
+Scientific Data	Sci Data
+The Journal of Military History	JMH|Journal of the American Military Foundation|Journal of the American Military Institute|Military Affairs
+Microbiology	Journal of General Microbiology
+Marine Drugs
+Transactions of the American Philological Association	TAPA|American Philological Association. Transactions|T. Am. Philol. Assoc.
+Molecular Plant Pathology
+European Respiratory Journal
+Le Voleur
+Drita
+American Cinematographer
+Pelit
+Faktum
+American Jewish Year Book	AJYB
+Oyungezer
+Varlyq	Varliq	17
+Cosmode	COStume MODE Magazine
+The Australian Women's Weekly	The Weekly|Women's Weekly	13
+Bangadarshan
+Billiken	Revista Billiken
+The Englishwoman's Review
+Lemon People
+Inter Football Club	Fenomeno Inter	8
+La Licorne
+Nippon Camera
+Los Angeles	lamag.com|Los Angeles magazine	1
+Marmnamarz
+Saturn
+Schön!	Schön! Magazine
+Shinkigen
+Blue Book	The Monthly Story Blue Book Magazine|Blue Book Magazine|Blue Book of Fiction and Adventure|Bluebook|Bluebook for Men
+Brave Words & Bloody Knuckles		10
+Figyelő
+C-lehti
+CQ Amateur Radio	CQ magazine|CQ: The Radio Amateur's Journal
+Mirabella
+Lecciones y Ensayos	Revista Lecciones y Ensayos
+Comparative Cytogenetics
+Acta Musicologica
+Modern Screen
+Mondo 2000	High Frontiers|Reality Hackers
+Munsey's Magazine	Munsey's|Munsey's Weekly
+Musical America
+NGC Magazine
+Occidental Observer	theoccidentalobserver.net	1
+True Detective	True Detective Mysteries	1
+Týden
+Umran	Umran Dergisi
+Video Boy
+Voskhod
+African Journal of Ecology
+American Behavioral Scientist
+Annual Review of Sociology
+Biology & Philosophy
+Commentarii Mathematici Helvetici
+Differential Equations
+Spiritpact	Spirit Pact
+A. Merritt's Fantasy Magazine
+Urb
+Southern Living
+Spare Rib
+The Yale Law Journal	YLJ
+Stardust
+Super-Science Fiction
+Tales of Magic and Mystery
+Kaogu	Archaeology|Archaeology: Kaogu
+Chervonyi Shliakh	Chervony Shliakh
+Club	Club magazine
+Danesh
+Nama-i Farhangistan
+Illustreret Nyhedsblad		11
+Indrajal Comics	Indrajal	9
+Al-Muqtataf	Jarīda ʿilmiyya wa-ṣināʿiyya|al-muktataf
+Büyük Doğu
+Is Google Making Us Stupid?
+Karagöz
+Penguen
+Nexos	nexos.com.mx
+The Jewish Quarterly
+Tricontinental
+Vikatan Group	Ananda Vikatan
+House & Garden	House & Garden magazine
+Telos		1
+The American Prospect	TAP|The Prospect	1
+The Field
+The Lone Hand		13
+European Journal of Archaeology
+Shokufeh		17
+Ukrainian Botanical Journal	Ukrajins'kyj Botaničnyj Žurnal|Ukrayins'k. Bot. Zhurn.
+Happie Nuts
+Sharaf	Sharaf (magazine)	17
+Cinemanía
+European Journal of Clinical Nutrition
+Tumor Biology	Tumour Biology	2
+All Hands
+Televi-Kun
+Texas Monthly	Texas Monthly Magazine|Texas Monthly Press|TexasMonthly
+The Art Journal
+The Baffler
+The Black Cat		1
+The Bookman
+The Bookseller	Bookseller (London)	2
+Oriental Stories	Magic Carpet Magazine
+Outing
+Personal Computer Games
+The Chess Monthly	American Chess Monthly|The chess monthly : an American chess serial
+The Chronicle of Philanthropy
+The Friday Times
+Apu
+The Pearl
+The Skinny
+The Thrill Book
+The Woman's World
+Girlfriend		13
+Giornale de' Letterati
+Tiger Beat		1
+Time for Kids
+Tit-Bits
+The Freeman	Ideas on Liberty|The Freeman: Ideas on Liberty	1
+Nouvelles Annales de Mathématiques
+Cosmopolis	Cosmopolis: An International Monthly Review
+Dav
+Annual Review of Psychology
+Journal of Lesbian Studies
+The Delineator
+Al Majalla	Al Majalla Magazine|The Majalla
+Playboy Indonesia
+Prabasi
+Prabodhanam
+Comet
+Putnam's Magazine		1
+Sananda
+The Accounting Review
+Cardiovascular Research
+Aboriginal History	Aboriginal History Journal
+Dekorative Kunst
+Jonaki
+Der Orchideengarten	Orchideengarten	4
+Zoosystema
+Journal of Roman Archaeology	JRA
+Real Simple
+Vuelta
+Simpsons Illustrated		1
+L'Écho de la timbrologie
+Destino	Destino magazine	7
+Letras Libres
+Foreign Trade of the DPRK
+Inked
+Modern Sketch
+Manchete
+Presença
+Revista Illustrada
+El Socialista
+ACS Omega
+Das Taublatt
+European Journal of Political Research
+Feminism & Psychology
+Transgender Studies Quarterly	TSQ|TSQ: Transgender Studies Quarterly
+Bothalia: African Biodiversity & Conservation	Bothalia
+Foundations of Chemistry	Found. Chem.
+Revue suisse de Zoologie	RSZ|Rev. suisse zool.|Swiss Journal of Zoology
+Scientia Marina
+Science of the Total Environment	Sci. Total Environ.
+EMBO Molecular Medicine
+Crustaceana		15
+Acarologia	Acaralogia
+Check List	Check List: the Journal of Biodiversity Data
+Carcinogenesis
+MacLife	Mac/Life|MacAddict
+Horse & Hound		2
+Revista do Instituto Histórico e Geográfico Brasileiro	Rev Inst Hist Geogr Bras
+The Fern Bulletin	Fern Bull.|Fern Bulletin; a Quarterly Devoted to Ferns
+Journal of Hymenoptera Research	JHR|J. Hymenopt. res.
+Shūkan Shinchō
+J-14		1
+Journal of Experimental Botany
+Toxicological Sciences	Toxicol Sci|ToxSci
+Vesmír
+L'Illustration Européenne
+Dianshizhai Pictorial
+Bulletin of the American Meteorological Society	American Meteorological Society. Bulletin
+Muzykalnaya Akademiya	Musical Academy|Sovetskaya Muzyka|Soviet Music|Sovyetskaya Muzyka	12
+MedChemComm	Med. Chem. Commun.
+Journal of Heredity	J. hered.
+The Country Gentleman
+SS-Leitheft
+Hertha
+Friday
+Animedia
+China Pictorial	People's Pictorial|Renmin Huabao
+B's Log
+Fire!!
+Der Querschnitt
+Spremnost
+Sound on Sound
+Tekhnika Molodezhi		12,14
+Estudis Romànics	Estud Rom (Barcelona)
+Sekai		6
+ARCHE Pachatak
+PC Games	PCGames|pcgames.de	4
+Taiyō
+Shōjo Club	Shōjo kurabu
+Monthly Arcadia	Arcadia magazine
+XONE	X360
+Arrissalah	al-Risālah
+Litwa
+Bertoldo
+The Philosophical Quarterly
+Journal of Immunology
+Voici		3
+XLR8R
+ANALOG Computing	A.N.A.L.O.G.
+Acta Zoologica Bulgarica
+Il Becco Giallo		8
+Zoologischer Anzeiger	Zool Anz|Zoologischen Anzeiger
+Chess Review
+Revista Chilena de Historia Natural	RCHN
+Comics Buyer's Guide		1
+Computational Linguistics
+Donna Moderna
+Journal of the Franklin Institute	Franklin Institute. Journal|J. Franklin Inst.
+African Invertebrates	ISSN 1618-5556
+The Journal of Theological Studies	JTS
+Physiological Entomology
+Vlasta
+Krahu i shqiponjës
+The Galaxy
+Allgemeine deutsche Musikzeitung
+Journal for Geoclimatic Studies
+Swing Journal
+World Affairs
+The Wipers Times
+Luceafărul
+New Internationalist
+Landfall
+Keel ja Kirjandus
+Il Giornalino		8
+L'Avventuroso
+L'Uomo Vogue	Men's vogue	8
+La Settimana Enigmistica
+Little White Lies
+Karaoğlan
+Socialist Register
+The Literary Digest
+Hans
+International Journal of Environmental Research and Public Health	IJERPH|Int J Environ Res Public Health
+International Relations
+Jerusalem Studies in Arabic and Islam
+Lesbian Tide
+Souffles-Anfas	Anfas|Souffles
+Spain and the World		2
+Revista Oficial Nintendo		7
+The Lady's Magazine
+Cosmic Stories and Stirring Science Stories	Cosmic Stories
+Dynamic Science Fiction
+Kvinden & Samfundet
+Ozy Media	OZY|ozy.com	1
+Süddeutsche Monatshefte		4
+Futura	Futura SF magazine
+Official Gazette The Bahamas
+Novy LEF	New LEF|The New Left Front of the Arts|Novyi LEF
+Feminal
+Jangal
+Demokracija
+Popeye
+Asahigraph	Asahi gurafu
+Revista Contemporánea		7
+Addis Standard
+IO Donna
+Histopathology
+Journal of Neurology, Neurosurgery and Psychiatry
+Monthly Action	Gekkan Action
+Food and Chemical Toxicology	Food Chem. Toxicol.
+Open Medicine
+Journal of Applied Mathematics and Mechanics	ZAMM
+Nature Machine Intelligence	Nat Mach Intell
+Ally Sloper's Half Holiday
+Chitralekha		9
+WWE Magazine	World Wrestling Entertainment raw magazine	1
+Bezbozhnik u Stanka
+Aeroplane	Aeroplane monthly|Aeroplane Magazine
+Alula
+American Journalism Review		1
+Amiga Power
+Comunicar	Media Education Research Journal
+Nuestro Cinema		7
+Collection of the Materials for Description of Places and Tribes of the Caucasus
+Aydede
+Türk Yurdu
+American Journal of Clinical Oncology
+Bioorganic & Medicinal Chemistry
+Current Medicinal Chemistry
+Journal of Nutrition	J. Nutr.
+Radiation and Environmental Biophysics
+Gynecologic Oncology	GYNECOL ONCOL
+Human Reproduction
+Comi Digi +	Comi Digi COMICS	6
+Comic Kairakuten	Kairakuten
+Nature Microbiology
+Medical Physics
+Istok
+Menopause
+Pediatric Research
+Rejuvenation Research
+Medical Journal of Australia	MJA|Med J Aust
+The Brussels Times	BxlConnect
+Al-Fatihin Magazine	Al-Fatihin
+American Affairs	American Affairs journal|AmericanAffairsJournal.org
+Signos Magazine	Signos	7
+Der Kampf
+Cinema Express
+Annals of Human Genetics
+Annals of Surgery	Ann. Surg.
+Monthly Comic Ryū
+Biological Psychiatry	Biol Psychiatry
+Journal of Astrophysics and Astronomy	J. Astrophys. Astron.
+Pramana
+WomanSpirit
+Senki	Battle Flag
+Nordic Journal of Botany	Nord. J. Bot.|Nordic J. Bot.
+Journal of Systematics and Evolution	JSE|J. Syst. Evol.
+LGBT Health
+Fantasy Book		1
+Experimental & Molecular Medicine	Korean Journal of Biochemistry
+İslam Mecmuası
+Trangviksposten
+Artemis
+Sharq		17
+Joule
+Ateist
+Dork
+Kanun-i Esasi	The Ottoman Constitution of 1876
+International Journal of Geometry	Int. J. Geom.
+Open Astronomy
+Stribodh	Stri Bodh	9
+Journal of Soft Computing in Civil Engineering
+The Catholic World Report
+Eurasian Humanities Studies
+Shanghai Manhua	The Shanghai Sketch
+Waiguo Zhexue	Foreign Philosophy
+Harijan
+AMU Journal	Aligarh Muslim University Journal|AMU Journal Magazine|AMU Journal Newsletter|amujournal.com
+Yoru no Funsui		6
+First Monday
+Peckhamia
+Revista de la Asociación Geológica Argentina	Revista de la Asociacion Geologica de Argentina
+Bogoslovni vestnik	Theological Quarterly
+Scripta Geologica		15
+Komei Shimbun		6
+European Journal of Entomology	EJE
+L'Estampe Moderne		3
+Rheinisches Museum für Philologie	RhM
+Star Spangled War Stories
+The Stanford Daily
+Pulgarcito
+Le Petit Français illustré		3
+Le Journal de Mickey	The Journal Of Mickey
+Superman's Girl Friend, Lois Lane
+O Tico-Tico
+Crime Does Not Pay
+Kodomo no kuni	Kodomo no kuni (children's magazine)
+Compact		4
+Revue des études slaves
+Le Débat	Debat
+Pardon
+Mandate
+Curve
+Anything That Moves
+Playguy
+Männer		4
+One Institute	One|One, Inc.	1
+Bear Magazine	Bear
+Common Lives/Lesbian Lives	CL/LL
+The Body Politic		10
+Garçonne	Garçonne (magazine)
+DNA
+Girlfriends
+Die Freundschaft
+Metro Weekly	MetroWeekly
+Sabujpatra	Sabuj Patra
+Shūkan Gendai	wgen.kodansha.ne.jp
+Verdens Gang		11
+The Space Gamer
+Goldmine	Goldmine Magazine|Goldmine: The Record Collector's Marketplace
+Baba Shamal		17
+Caretas
+Pikker		12
+L'Italiano
+Le Nouveau Magazine Littéraire	Le Magazine Litteraire
+Is This Tomorrow	Is This Tomorrow: America Under Communism!
+Shakmagia
+La Plume		3
+MA
+Havana Times
+Historical Materialism
+Biochimica et Biophysica Acta	BBA|Biochim. Biophys. Acta
+Economics Letters
+Aquila	Aquila (journal)
+Középiskolai Matematikai és Fizikai Lapok
+Canadian Journal of Physics	Can. J. Physics
+Annals of Mathematical Statistics	Ann. Math. Stat.
+Annual Review of Biochemistry
+African Zoology
+Journal of Crustacean Biology
+Integrative Biology
+Journal of Cellular Physiology
+Journal of Biogeography
+Annual Review of Economics
+Journal of the European Economic Association	European Economic Association. Journal
+International Journal of Modern Physics
+Mic	mic.com|PolicyMic	1
+Taki's Magazine
+Vikerkaar
+Ganadabi		9
+Archives of Biochemistry and Biophysics	Arch Biochem Biophys
+Dutch Birding
+Chemosphere
+Tane maku Hito
+Allgemeine Literatur-Zeitung
+Le Gorafi	legorafi.fr	3
+The Nautilus	Nautilus (Philadelphia)|Nautilus (Sanibel)|The Nautilus (malacological journal)
+Australian Systematic Botany
+Portugaliae Acta Biologica	ISSN 0874-9035|Portugalia Acta Biologica
+Austral Entomology	Aust. J. Entomol.|Australian Journal of Entomology
+Journal of International Economics
+Language Problems and Language Planning
+Annals of the Entomological Society of America	Ann. Entomol. Soc. Am.|Annals - Entomological Society of America|Entomological Society of America. Annals
+Annual Review of Ecology, Evolution, and Systematics
+Entomologist's Monthly Magazine	Ent. Mon. Mag.|Entomol. mon. mag.
+Journal of Environmental Economics and Management	JEEM
+Pacific Journal of Mathematics	Pacific J. Math.
+Rethinking Marxism
+Scientometrics
+The Coleopterist
+Tijdschrift voor Entomologie	Netherlands Journal of Entomology|Tijdschr. entomol.|TvE
+Journal of Public Economics
+Carnivorous Plant Newsletter	Carniv. Pl. Newslett.|ISSN 0190-9215
+Ondarock
+Quosego
+Familia	Familia (literary magazine)
+Modern Physics Letters A	Mod. Phys. Lett. A
+The British Journal of Sociology
+Environmental Chemistry	Environ Chem
+American Mineralogist	AMM|ammin|misocam
+Nanotechnology
+Le Grand Continent		3
+Vagant		11
+Overland Monthly
+Metal.de		4
+Nightstalkers
+Metrologia
+Methods in Enzymology
+The Amazing Screw-On Head
+Bird Study
+Kalle Anka & C:o
+Celestial Mechanics and Dynamical Astronomy	Celest Mech Dyn Astr
+Applied Physics A
+Hooker's Journal of Botany and Kew Garden Miscellany	Hooker's J. Bot. Kew Gard. Misc.
+Biosensors and Bioelectronics
+The Adventures of Freddy Lombard
+The Halfling's Gem
+Twilight: The Graphic Novel
+Technotise
+Biochemical Systematics and Ecology
+Nuytsia
+American Journal of Agricultural Economics
+International Journal of Theoretical Physics
+Insectes Sociaux
+Journal of Applied Polymer Science
+General Relativity and Gravitation
+The Astronomy and Astrophysics Review
+New Astronomy
+Annals of the Missouri Botanical Garden	Ann. Missouri Bot. Gard.|Ann. Mo. Bot. Gard.|Missouri Botanical Garden. Annals
+Muy Interesante	Gccc
+Iranshenasi	Iran Shenasi
+Journal of Algebra
+Ethics
+American Journal of Psychotherapy
+The Biological Bulletin	Biol. bull.
+Japanese Journal of Applied Physics	Japanese Journal of Applied Physics Part I|Jpn J Appl Phys
+Brittonia
+Ambio	AMBIO: A Journal of the Human Environment
+Chromatographia
+Coordination Chemistry Reviews
+Current Organic Chemistry
+Food Chemistry	Food Chem.
+Batman Family
+Journal of Chemometrics
+Red
+Theoretical and Mathematical Physics
+Affilia
+Alzheimer Disease and Associated Disorders
+American Indian Quarterly
+Communications on Pure and Applied Mathematics
+Computer Physics Communications
+Crell's Annalen
+Current Anthropology
+Discrete Mathematics
+Journal of Mass Spectrometry
+Atari Force
+The Physics Teacher
+The Review of English Studies
+The Zoologist
+Annals of Philosophy	Ann. Phil.|Annals of philosophy (Ann. Philos. Mag. Chem.)
+Arkiv för Matematik	Arkiv foer Matematik
+Asian Journal of Mathematics		5
+Environmental Earth Sciences
+EMBO Reports
+Evolutionary Anthropology
+Experimental Mathematics
+Flora Malesiana	Flora Malesiana Bulletin
+Geometriae Dedicata	Geom. Dedicata
+The Sociological Review
+Telopea
+Big Cheese
+Cellular and Molecular Life Sciences	Cell Mol Life Sci
+The Etude
+Archiv für Molluskenkunde
+Journal of Gender Studies
+Metal Forces	metalforcesmagazine.com
+Sylwan
+The Losers
+Zeitschrift für anorganische und allgemeine Chemie	Journal of inorganic and general chemistry|ZAAC
+Gazzetta Chimica Italiana
+Astronomy Letters
+Botanisk Tidsskrift	Bot. tidsskr.
+The Superman Family
+Geometric and Functional Analysis
+Global Library of Women's Medicine
+Grey Room
+International Mathematics Research Notices	Int. Math. Res. Not.
+Absolute Martian Manhunter
+Absolute Superman
+Absolute Wonder Woman
+Journal of Refugee Studies
+Journal of Linguistics
+Journal of Systematic Palaeontology	J SYST PALAEONTOL
+Journal of the European Mathematical Society	JEMS|European Mathematical Society. Journal|J. Eur. Math. Soc.
+Journal of the Royal Society of Western Australia
+Crux Mathematicorum
+Weather, Climate, and Society
+Human Rights Quarterly
+Journal of Japanese Botany	J. Jap. Bot.|J. Jpn. Bot.|Journ. Jap. Bot.
+La Belgique Horticole	Belgique horticole
+Journal of American Folklore
+Journal of Nuclear Materials
+Journal of Transport Geography
+Dendrochronologia
+Precambrian Research
+Linguistica Uralica
+Mycological Progress	Mycol. Progr.
+Annual Review of Microbiology
+Journal of Ancient History	Vestnik drevneĭ istorii
+Weatherwise
+Journal of Heterocyclic Chemistry
+Journal of Recreational Mathematics
+Journal of Radioanalytical and Nuclear Chemistry
+Journal of Topology
+Organic and Biomolecular Chemistry	Org. Biomol. Chem.
+Polish Journal of Chemistry	Pol. J. Chem.|Roczniki Chemii
+Rapid Communications in Mass Spectrometry	RCM. Rapid communications in mass spectrometry
+Revue d'Histoire littéraire de la France
+Revue thomiste
+Soft Matter
+Weather and Forecasting
+Zeitschrift für Naturforschung C	Zeitschrift fuer Naturforschung C
+Proceedings of the Entomological Society of Washington	Proc. Entomol. Soc. Wash.
+Nano Today
+Nature Protocols
+Botanical Magazine	Bot. Mag.|Shokubutsugaku zasshi
+Journal of Plant Research	J. Pl. Res.
+Journal of the London Mathematical Society	London Mathematical Society. Journal
+The Ramanujan Journal
+Journal of Theoretical Biology	J. Theor. Biol.
+Reports on Progress in Physics
+Journal of Cleaner Production	J. Clean. Prod.
+Gondwana Research
+American Heart Journal	Am. Heart J.
+Phytologia
+The World of the Orient	Shidnij Svit
+Computational and Theoretical Chemistry
+Anales de la Universidad de Chile	An. Univ. Chile|Anales Univ. Chile
+Harvard Papers in Botany	Harvard Pap. Bot.
+Svensk Botanisk Tidskrift	Svensk Bot. Tidskr.
+Blitz
+Macmillan's Magazine
+Mathematical Proceedings of the Cambridge Philosophical Society
+Mechademia	Mechademia Second arc
+Oceanic Linguistics
+Optics Letters	Opt Lett
+PALAIOS
+Journal des Museum Godeffroy	J. Mus. Godeffroy
+Women & Health
+Zeitschrift für Naturforschung A	Zeitschrift fuer Naturforschung A
+Flowering Plants of Africa	Fl. Pl. Africa
+Heredity
+Signs	Signs: Journal of Women in Culture and Society
+Aquatic Microbial Ecology
+Chinese Annals of History of Science and Technology	CAHST|中国科学技术史（英文）
+Fyren
+Al Liamm
+Frauen und Film
+IX
+Merian
+Casus Belli
+MikroBitti
+Zoetrope: All-Story	Zoetrope
+Egg
+032c
+Different Worlds
+Anarchy: A Journal of Desire Armed	Anarchy	1
+Bitch
+Lucifer	Luzifer	2
+Tennis
+Danica ilirska	Danica
+Über Land und Meer	Über Land und Meer (Over Land and Sea)|Ueber Land und Meer	4
+PlayStation Magazine	PSM
+PlayStation World	PSW|PSW. Playstation world
+Gırgır
+The Progressive	progressive.org|The Progressive Magazine
+Starlog
+Magi-Cu
+HP/De Tijd
+Nuestro Tiempo		7
+Page 6	New Atari User|Page 6 Atari User
+Encounter
+CCM Magazine	CCM
+Architects' Journal
+Amiga Computing
+Amusement Today		1
+A10 – new European architecture	A10 new European architecture
+Newsletter for Birdwatchers
+Nintendo La Rivista Ufficiale
+Faust
+Huisgenoot
+The New-England Magazine
+Taiwan Review
+Acta Informatica	Acta Inf.
+International Journal of Applied Mathematics and Computer Science
+Zeitschrift für katholische Theologie	Z. kathol. Theol.
+Justice
+Bessy
+Jedermann sein eigner Fussball
+Clinical Anatomy	Clin Anat.
+Developmental Dynamics
+La Llumanera de Nova York
+Baseball Digest		1
+Beaux Arts Magazine		3
+Econometric Theory
+Cigar Aficionado		1
+Antichthon
+Archiv für Begriffsgeschichte	Archiv fuer Begriffsgeschichte
+Retfærd
+Aarbøger for nordisk oldkyndighed og historie	Aarboeger for Nordisk Oldkyndighed og Historie
+Lebns Fragn
+The Christian Century
+Journal of Cheminformatics	J Cheminform|JChemInf
+Journal of Experimental Social Psychology
+Journal of Internal Medicine	JIM|J. Intern Med.
+Journal of International Money and Finance
+Journal of the American Ceramic Society	JACS|American Ceramic Society. Journal|J Am Ceram Soc|JACerS
+Journal of the Evangelical Theological Society	Evangelical Theological Society. Journal
+Koedoe
+Language Documentation & Conservation
+Boreas
+Yale Literary Magazine
+Acta Physiologica	Acta Physiologica Scandinavica|Skandinavisches Archiv Für Physiologie
+Meteorologische Zeitschrift	Metz	16
+Die Tat
+The Journal of Pathology
+Analyse & Kritik	Analyse & Kritik (academic journal)
+The FASEB Journal	FASEB J
+Antimicrobial Agents and Chemotherapy	Antimicrob Agents Chemother|Antimicrob Agents Chemother (Bethesda)
+Archiv für das Studium der neueren Sprachen und Literaturen
+Lung Cancer
+Total!
+Circus
+Computer Gamer
+Wiener Schachzeitung
+Boston Review
+Datenschleuder
+Edda. Scandinavian Journal of Literary Research	Nordisk Tidsskrift for Litteraturforskning|Scandinavian Journal of Literary Research|Edda
+Romantic Times	Romantic times bookclub	1
+Russia in Global Affairs
+Réalités
+La Traca
+Juice		4
+Jane's Intelligence Review
+Jazz Forum
+The Egoist
+British Critic	The British Critic, A New Review
+The Catholic World
+Cité Libre		10
+Classica		3
+Chitra Chinta	চিত্ৰ চিন্তা
+Fun
+HM	Heaven's metal|HM Magazine
+International Socialism
+Börsenblatt	Weekly magazine for the German book trade|Börsenblatt für den deutschen Buchhandel	4
+Camera		16
+Capital	Capital.de
+Il Vernacoliere
+Centaurus
+Journal of Applied Physiology
+Conservation Biology
+Cryptologia
+Men's Fitness	Joe Weider's men's fitness	1
+Jolie
+Khandaniha		17
+Queen		2
+Håndslag
+Norsk Retstidende
+Dos Fraye Vort
+Golf Magazine	GOLF.com
+Official Dreamcast Magazine	Dreamcast	1
+Palaeontologia Electronica
+The Cryosphere
+Eagle
+The Penny Magazine		2
+Hot Vidéo
+In These Times	In These Times Magazine	1
+Istoé
+Ichnos	ISSN 1042-0940
+Albina Românească
+O Pasquim
+Solaria
+South Polar Times
+The Month
+Anime Insider	Anime invasion
+The Barnes Review		1
+EWeek	PC Week
+Clinical Science
+Deutsches Ärzteblatt	Dtsch Arztebl
+Diversity and Distributions
+Biology of the Cell
+Ecology Letters
+Swiss Medical Weekly	Swiss Med Wkly
+FEBS Letters
+Mathematische Nachrichten
+German Law Journal	GLJ
+Disease Models & Mechanisms	DMM
+Glossa	Glossa: a journal of general linguistics
+Carnets Geol.	Carnets de Géologie|Carnets de Géologie -Notebooks on Geology|Carnets Geologie|ISSN 1634-0744|Notebooks on Geology
+Juke Blues
+Shōjo Sekai
+The American Philatelist	Am Philat
+Autoreview
+Acoustical Physics	Soviet Physics Acoustics
+Nouvelles Questions Féministes
+Sandesh
+Schizophrenia Research
+Scripta Theologica
+Systematic Biology
+Teaching Philosophy
+Technology and Culture
+Göttinger Miszellen
+Journal of Statistical Physics
+Erdkunde
+Yunost	Unost
+La Revue musicale
+Chinese Journal of Physics	CJP
+Frontiers in Pharmacology
+Journal of the Science of Food and Agriculture
+Psycho-Oncology
+Parasite
+ACS Chemical Neuroscience
+ACS Combinatorial Science	Journal of combinatorial chemistry
+ACS Medicinal Chemistry Letters
+Animal Behaviour
+Archives de sciences sociales des religions
+Archives of Virology
+Modern Philology
+Mycoscience
+Phytomedicine
+Polar Research
+L'Opinion publique
+L'ŒIL
+La Belle Assemblée		2
+Renewable and Sustainable Energy Reviews
+Revue neurologique	Rev. Neurol.|Rev. Neurol. (Paris)
+Imago Mundi
+Strekoza
+Truten
+International Literature	Internatsionalnaya Literatura
+Molodaya Gvardiya
+Nash Sovremennik		14
+La Stratégie
+Trečias frontas
+Shakhmaty v SSSR		14
+Dacia
+Gutenberg-Jahrbuch
+Drug Metabolism and Disposition
+Journal of Cuneiform Studies
+Chinese Hero: Tales of the Blood Sword	Chinese Hero|Zhong Hua Ying Xiong|Jhōnghuá Yīngsíong
+The FEBS Journal	FEBS J
+Developmental Cell
+Flacăra
+Historia: Zeitschrift für Alte Geschichte	Journal of Ancient History|Revue d’Histoire Ancienne|Rivista di Storia Antica|Zeitschrift für Alte Geschichte|Historia
+Reflexe	Reflexe. Časopis pro filosofii a teologii
+Nuova Rivista Storica
+Linien
+New African
+Nie
+The Idler
+Best Motoring
+Atomic Data and Nuclear Data Tables
+Minerva
+Shigaku zasshi
+Zhivopisnoe obozrenie
+Shōnen Star
+All You		1
+Ackermann's Repository	The Repository of Arts|Ackermann’s Repository of Arts|Ackermann’s
+Action Stories
+Adventure	Adventure (magazine)
+Aera	AREA
+African Communist
+Ain al-Yaqeen
+Ainslee's Magazine	Ainslee's
+Akhand Jyoti
+All About Space
+Central Asian Survey
+Galileu
+Scream Magazine		11
+Formosa Magazine
+Game World Navigator	NIM|GWN|Navigator igrovogo mira|nim.ru	14
+Gatopardo
+Gear	Gear (New York, N.Y.)	1
+Gemma
+Revista Mexicana de Astronomía y Astrofísica
+Journal of the Siam Society	Journal the Siam Society|The Journal of the Thailand research society
+Iranian Studies		2
+Harvard Journal of Law & Technology	Harvard JoLT
+The Journal of Popular Culture
+Integrative Cancer Therapies
+Water Research
+Agricultural History Review
+European Physical Journal H
+The Modern Language Journal
+Journal of the American Academy of Religion	JAAR
+Journal of Human Reproductive Sciences
+Asian Ethnology
+Rivista Storica Italiana
+Parasitology Research
+Journal of Plant Physiology	J. Plant Physiol.
+Journal of Cold War Studies
+Journal of Genocide Research
+Journal of Interdisciplinary History
+Late Imperial China
+Warlord	Wushen|Wu Shen|Wargod
+Journal of the American Society for Mass Spectrometry	American Society for Mass Spectrometry. Journal
+Genetics	Genetics (Austin, Tex.)
+Pacific Historical Review
+Revue d'Histoire de la Pharmacie
+Molecular and Cellular Biology
+Stroke	Stroke Journal
+Vesy
+All Saints Street	All Saints Street (Manhua)|All Saints Street (Webcomic)|1031 Wàn Shèng Jiē|1031 Banseigai|1031 Bansei Gai|All Saints Street: 1031|1031 All Saint's Street	5
+AIDS
+Journal of Holistic Nursing
+Eastern Western Monthly Magazine
+Easy Finder
+Editor & Publisher	E&P	1
+El Zulia ilustrado
+Electronics World	Wireless World|Electronics World magazine
+Differences
+Journal of Medical Virology	J Med Virol
+Papéis Avulsos de Zoologia	ISSN 0031-1049|Pap. Avulsos Zool.
+Hepatology
+European Sociological Review
+Toxins	Toxins (Basel)|Toxins (journal)
+Current Zoology
+Acta Astronautica
+Analecta Bollandiana	Analecta Bollandiana (Brussels)
+Dialectica
+Beilstein Journal of Organic Chemistry	BJOC
+Molecular & Cellular Proteomics	MCP
+Chemical Physics
+ChemCatChem	Chemical Catalysis Catalytical Chemistry
+ChemPlusChem
+Combinatorica
+Contraception
+Agricultural Economics
+Journal of Labelled Compounds and Radiopharmaceuticals
+Revue économique
+Novoye Slovo
+Osvobozhdeniye
+Nöjesguiden
+Fortean Times		2
+American Journal of Human Biology
+Phytopathologia Mediterranea
+Discover Nano	Nanoscale Research Letters	2
+Polymer
+Revue Noire		3
+The European Journal of Contraception & Reproductive Health Care	Eur. J. Contracept. Reprod. Health Care
+The Journal of Allergy and Clinical Immunology	J Allergy Clin Immunol
+The Journals of Gerontology
+Pro knigi
+Rabocheye Delo
+Rada	Advice|Council|Rada (newspaper)
+Sports Car International
+Sovetskoe Foto
+Sine-Fono	Cine-Phono
+The Philosopher
+The Liberal		2
+Philosophical Studies
+Philosophy and Phenomenological Research
+Theoria	Theoria: A Swedish Journal of Philosophy
+Veterinary Parasitology
+Vetus Testamentum
+Journal of Diplomacy and International Relations
+World Politics
+Vsyakaya vsyachina	Всякая всячина
+The Adventures of Tongpoo
+Amandla
+Journal of Archaeological Science
+Lraber Hasarakakan Gitutyunneri
+The Archaeological Journal
+Annals of Allergy, Asthma & Immunology
+Cancer Cytopathology
+Plant Biology	Plant Biology (Stuttgart)
+SIAM Journal on Applied Mathematics
+Documenta Mathematica
+Chronos Ruler	Jikan no Shihaisha
+Regulatory Toxicology and Pharmacology
+Journal of Wildlife Diseases
+Journal of Eukaryotic Microbiology	ISSN 1066-5234
+Acta Physica Sinica	Chinese Journal of Physics|Wuli Xuebao|物理学报
+Norwegian Journal of Entomology
+The China Review
+Information, Communication & Society	Inf Commun Soc
+School Shock	Chu Feng B.E.E
+Le Film français		3
+Les Cahiers du Sud	Cahiers du Sud
+Germinal
+Maal og Minne
+Sensors	SENSORS (BASEL)
+Soccer America	SoccerAmerica
+Azizah
+Farmers Weekly
+American Rifleman	The Rifle|Arms and the Man|Shooting and Fishing
+Americas Quarterly
+AméricaEconomía	America Economia
+Anandamela	Anonodomela
+Anarcho-Syndicalist Review		1
+AneCan
+Antic
+Exame
+Arab Observer
+Asian Scientist
+Aspen	Aspen: The Magazine in a Box
+Australasian Post		13
+Bayreuther Blätter		4
+Birth Control Review
+The European Magazine	The European Magazine and London Review
+Everybody's Magazine	Everybody's
+Fanfare
+Femmes du Maroc
+Fiamuri Arbërit
+Labor Notes	Labor Notes (organization)	1
+La Clochette		3
+Kalki
+L'Officiel Hommes
+L'Ymagier
+Balshavik	Balšavik
+Labour Monthly		2
+Le Follet
+Left and Right: A Journal of Libertarian Thought
+Lesbian Connection
+Scribner's Magazine	Scribner's
+Majid
+Manga Burikko
+Rose al Yusuf	Rūz al-Yūsuf|Roz Al-Yosef
+Mayfair	Mayfair magazine
+Meccano Magazine
+Scribner's Monthly		1
+Seura
+Bite Back
+Bizarre
+Broadcasting & Cable	B&C|B+C|Broadcasting|Broadcasting+Cable
+Brutus
+CQ ham radio
+Cadence	Cadence Magazine
+Filament	Filament magazine
+Geographical	Geogr Mag|Geographical magazine
+The Girl's Own Paper	The Girl's Own Annual
+Oho!
+The Chinese Journal of International Politics
+Annales Zoologici	Annales Zoologici, Warszawa
+Metal Edge
+Moment	Moment Magazine
+Muslim Girl
+My Weekly
+Neo	NEO Awards
+New Humanist	Humanist|The Literary Guide and Rationalist Review|Watts's Literary Guide
+New Zealand Woman's Weekly
+No Compromise
+Vate	Vate (magazine)
+Nuts
+Observator Cultural
+Top-Notch Magazine
+Tops in Science Fiction
+Tung Padevat
+Uncanny Stories
+Verve
+Vox		15
+Vs.
+Weekly Manga Goraku
+Weekly Manga Times
+Digital Medievalist		2
+Economica
+Sodobnost	Sodobnost: revija za književnost in kulturo
+Advances in Difference Equations		2
+African Journal of Reproductive Health
+African Journal of Traditional, Complementary and Alternative Medicines
+American Journal of Kidney Diseases
+American Journal of Political Science	AJPS
+The American Journal of Pathology
+Arthritis & Rheumatology	Arthritis & Rheumatology (Malden)
+BMC Medicine	BMC Med
+The All-Story Magazine	All-Story Weekly|All-Story|All-Story Cavalier Weekly	1
+China News Analysis
+Energies
+Environmental Philosophy		1
+Labour Economics
+The Silver Guardian
+Varlık
+Evil or Live
+Batman: War on Crime
+Nordic Journal of Human Rights
+Tidsskrift for Rettsvitenskap
+Firearms News	Shotgun News
+Tilt
+Tokyo Puck
+Tunivisions
+Bisaya Magasin
+Sporting Life
+Sportstar
+Sunset	Sunset Magazine	1
+Svikmøllen
+Swathi	Swathi weekly
+TV Week		13
+Talk		1
+Punto y Hora de Euskal Herria		7
+Punisher Kills the Marvel Universe
+Matematicheskii Sbornik
+Siberian Mathematical Journal
+Vértice		7
+Cinemaya
+Cleo		13
+Cocorico		3
+Sebilürreşad
+Carteles
+Fantastic Novels
+I Love Mama
+Nicola	nicola (magazine)|nocola
+Shehbal	Şehbal|شهبال
+Cem	Djem
+Diyojen
+International Socialist Review
+Invariance
+Hey
+Popular 1 Magazine	Popular 1	7
+Elemente der Mathematik
+Journal of Islamic Studies	Journal of Islamic Studies (Oxford)
+Koakuma Ageha
+Jewish Review of Books
+Tekniikan Maailma
+Talvar		4
+The Batman Adventures: Mad Love
+Gotham by Gaslight
+Oil & Gas Journal
+Once a Week
+Open Your Eyes
+Russian Mathematical Surveys	Uspekhi Matematicheskikh Nauk
+Quarterly Journal of Mathematics
+Popular Computing Weekly
+Star	Star Magazine
+Super Play
+Monitor
+The One
+The Scots Magazine		2
+Tibetan Review
+Amazing Stories Annual
+CanCam
+Guns & Ammo		1
+Canadian Alpine Journal	CAJ	10
+Cawaii!
+Dandelion
+Golconda Patrika
+Grub Street Journal
+Hamdard Naunehal
+Hanako
+Handes Amsorya
+Ettela'at Haftegy	Ettelaat Haftegi
+Iran-e-Farda	Īrān-i fardā|Iran Farda	17
+Bética		7
+Majlis	Majles
+Hermes o Logios	Hermes ho Logios
+Neue Juristische Wochenschrift	Neue Jurist Wochenschr|NJW
+Comparative Biochemistry and Physiology A
+Journal of Human Nutrition and Dietetics
+Teen	Teen magazine
+Teikoku Bungaku		6
+The American Home
+The American Interest		1
+The American Jewess
+The Believer
+The Black Flame		1
+The Body Issue
+PC PowerPlay
+Opera
+Opera News		1
+Orunodoi
+Outdoor Life
+Outside	Outside Magazine|Outside Online	1
+Pahal
+Parents	Parents Magazine|parents.com
+Phoenix
+Piauí
+The Court and Society Review		2
+The Engineer
+The Occidental Quarterly
+The Opal
+The Shian Kian Weekly Review
+For Men
+The Transatlantic Review
+The United States Magazine and Democratic Review	Democratic Review|The United States Democratic Review
+The Witch's Tales
+This Week in Palestine
+Genesis
+Gente
+Tohoku Mathematical Journal	Tohoku math. j
+Two Complete Science-Adventure Books
+Review of Economic Dynamics
+Dadzis
+Cooking Light
+Crawdaddy
+Cricket: A Weekly Record of the Game	Cricket
+Cycle World
+Vogue China
+Dance Magazine	Dance|Dancemagazine
+Yazhou Zhoukan	Asia Weekly|yzzk.com
+Prantik
+Journal of Separation Science
+British Journal of Psychology
+Energy Policy
+Academic Pediatrics	Ambulatory Pediatrics
+Přítomnost
+The Lawyer		2
+Press Gazette	UK Press Gazette|UKPG|pressgazette.co.uk
+The Globalist
+Planetary Report
+Pnai Plus	pplus
+Poet Lore		1
+Positive News		2
+Prabuddha Bharata	Awakened India
+Rīgas Laiks
+Saras Salil
+Saturday Night	Saturday Night Magazine|Toronto Saturday Night	10
+Western Story Magazine
+Journal of Money, Credit and Banking
+Plant Pathology
+British Journal of Social Psychology
+AAPG Bulletin
+ACM Transactions on Database Systems	ACM TODS|TODS
+ACM Transactions on Multimedia Computing, Communications, and Applications	TOMCCAP
+AORN Journal
+Acta Mathematica Sinica	Acta mathematica Sinica. English series
+Acta Numerica
+Delayed Gratification
+Dengeki Nintendo	Dengeki Nintendo for Kids
+Environmental Microbiology
+European Journal of Protistology	Europ. J. Protistol.
+Tel Aviv
+Notizie degli scavi di antichità
+Public Archaeology
+Railway Age	Railroad Age Gazette (1908–1909)|Railway Age Gazette (1910–1917)
+Ramparts		1
+Revista 22
+Revista de Libros	revistadelibros	7
+Kroonika
+Ubuntu User		4
+Procycling
+Russky Newsweek	Russki Newsweek|Newsweek Russia|Russian Newsweek	4
+Estonian Literary Magazine
+Karogs
+Who		13
+Motor-Kritik	Klein-Motor-Sport
+The World of Interiors
+Worlds of Tomorrow
+YM
+Cuadernos para el Diálogo		7
+ACS Sustainable Chemistry & Engineering
+O Cruzeiro
+O Malho
+Journal of Abbasid Studies	JAS
+Revista Autismo
+Klaxon	Klaxon (magazine)|Revista Klaxon
+Sábado
+Allt om Historia		15
+Fokus
+Transgender Health	Transgend Health
+Penthouse Comix		7
+Triunfo		7
+Questions féministes
+CD-Action	CDA
+Environmental Research Letters	ERL
+Europe-Asia Studies
+Evolution and Human Behavior
+Fire Safety Journal
+Fishery Bulletin	Fish. bull.|Fish. bull. (Wash. D. C.)
+Global Policy
+Anales del Jardín Botánico de Madrid	Anales Jard. Bot. Madrid
+Quick Japan
+Rockin'On Japan
+Monthly Chosun
+Edinburgh Philosophical Journal	Edinburgh Philosophy Journal
+Kingu
+Indagationes Mathematicae
+Fungal Diversity
+Swiss Journal of Economics and Statistics		2
+Archives of Biological Sciences
+Archaeometry
+Advanced Science	Adv Sci (Weinh)
+Krytyka
+Commons	Commons Journal|Spil'ne|Commons: Journal of Social Criticism
+Al-Katib al-misri	Al-Katib al-misri (magazine)
+Which?		2
+Autonomic Neuroscience: Basic and Clinical	Autonomic neuroscience
+Biology	Biology (Basel)
+Journal of Physics B	J. Phys. B
+Cureus	Cureus Journal of Medical Science
+Zoosystematica Rossica
+Das Pfennig-Magazin
+Ribon Original
+Datum
+Anesthesia & Analgesia
+Atari Age
+Environmental Science & Technology Letters	Environ Sci Technol Lett
+Gnomon
+Birth Defects Research
+Janus	pre-Aurora
+Soen
+Climate and Development
+Acta Botanica Islandica	Acta Bot. Isl.
+L'Esquella de la Torratxa		7
+Deadline		2
+Flora Montiberica	Flora Montiber.
+Arkkitehti	Arkitekten|Arkkitehti-lehti|Finnish Architectural Review
+Euterpe
+Brazilian Journal of Physics	Revista Brasileira de Fisica
+Kotiliesi
+Art jove		7
+Vindicación Feminista		7
+Zeitschrift für Katalanistik
+Norsk Sjakkblad		11
+Veien frem		11
+Pestrý týden
+Analytical Methods
+Cell Death & Differentiation
+Catalysis Science & Technology
+Environmental Sciences Europe
+The Poetry Society
+European Journal of Cancer	EJC
+Cancer Letters
+International Journal of Quantum Chemistry
+Langenbeck's Archives of Surgery
+European Archives of Psychiatry and Clinical Neuroscience
+Da'wat al-Haqq
+Women's World	Kadınlar Dünyası|In English: Women's Magazine
+Advances in Nutrition	Adv. Nutr.
+Revista Chilena de Entomología	Rev. Chilena Entom.
+Revista de Biología Tropical
+MycoKeys	ISSN 1314-4057
+Politisk Revy
+Arijský boj	Arian Fight
+People's Medical Publishing House	PMPH	5
+CommonWealth Magazine	cw.com.tw|Tian Xia Magazine|Tianxia Magazine
+Gairm
+Norsk Barneblad		11
+Sudden Weekly
+4-Koma Nano Ace
+Beautiful Lady & Television	B.L.T.
+Front
+Pflügers Archiv: European Journal of Physiology	Pflügers Archiv|European Journal of Physiology
+Clinical Pharmacology & Therapeutics	Clin Pharmacol Ther.
+Nature Energy
+Der Humorist
+Der Israelit
+Der Ziegelbrenner		4
+Die Brennessel
+Nintendo Dream
+Official PlayStation Magazine	Official PlayStation Magazine Ireland
+Džuboks
+Du
+Cracked		1
+FORVM
+Psychopharmacology	Psychopharmacologia|Psychopharmacology (Berl)
+Lecture Notes in Computer Science	0302-9743|LNCS|Springer Lecture Notes in Computer Science|Springer Series 558|Springer Series-ID 558
+Czech Historical Review	ČČH|Český časopis historický
+Shashin Shūhō
+Opzij		15
+JoVE	Journal of Visualized Experiments|journal of visualised experiments
+Fujin Kōron
+Fujin Gahō	Illustrated Women’s Gazette|Women’s Illustrated
+Uchusen
+Shōjo no tomo
+Shōjo Gahō
+Majallat Al Azhar	al-Azhar
+Theological Studies
+Études
+ABC
+Cinema Nuovo
+Amica
+Bonn Zoological Bulletin	Bonn zool. bull. (Print)|BzB
+Journal of Fish Biology
+Journal of Zoological Systematics and Evolutionary Research
+Black & White
+Candido		8
+Fakel
+Chagurin
+Kurmancî
+Classe Operaia
+International Journal of Speleology	IJS
+Acta Radiologica	Acta Radiologica - Series Diagnosis
+Ecological Entomology
+Journal of Invertebrate Pathology
+Cronaca Bizantina
+Meggendorfer-Blätter
+France Dimanche		3
+The Guardian
+360
+Games
+Art in America		1
+Alfabeta
+Biblioteca Italiana	Bibltca ital.	8
+Femeia
+Nova srpska politička misao
+Serbian Literary Herald	Srpski književni glasnik
+Start	Start (Yugoslav magazine)
+Grazia India	Grazia
+The Poster
+I Treni	i Treni Oggi	8
+Metropolitan Magazine	Metropolitan|Macfadden's Fiction-Lover's Magazine
+Hot Doc
+Hia
+Chakmak
+Grandhalaya Sarvaswam	Grandhalaya Sarvasvam|Grandhaalaya Sarvaswam	9
+Arc-voltaic		7
+Progress in Energy and Combustion Science
+Troços		7
+Arabica	Arabica: Journal of Arabic and Islamic Studies
+Il Mondo
+L'Audace
+L'Illustrazione Italiana
+La Rivoluzione Liberale
+La Verità
+Limes	Limes magazine	8
+Taiwan Church News	Taiwan Church News Network|TCNN
+Gazette of the National Museum of Bosnia and Herzegovina	Glasn. Zemalj. Mus. Bosni Herceg.|Glasn. Zemelj. Mus. Bosni Herceg.|Glasnik Zemaljskog muzeja BiH
+Spiked	sp!ked	2
+Shakhmatny Bulletin
+La Salamandre	Revue Salamandre	16
+The Problemist		2
+Teknikens Värld
+National Police Gazette	Police Gazette
+Le Tintamarre		3
+Himal Khabarpatrika	हिमाल खबरपत्रिका
+The Royal Magazine
+Trend
+Chi
+Volksstimme
+Saraswati
+Ars
+Hrvatski vojnik
+Dziennik Wileński
+Chess Magazine
+Jaque
+Odigitis
+International Journal of Obesity
+Rodriguésia
+Linglong	Ling Long
+The Home	The Home: an Australian quarterly|The Home: the Australian journal of quality	13
+VideoGames & Computer Entertainment
+The Philatelic Record
+The Stamp-Collector's Magazine
+Gael
+KO Magazine
+Hutchings' Illustrated California Magazine		1
+Dynamic Science Stories
+Loud and Quiet
+Kinfolk	Kinfolk magazine	1
+Ha-Shaḥar	HaShakhar|Morgenröthe
+Heretica
+Hiidenkivi
+Me Naiset
+Tulva
+Miracle Science and Fantasy Stories
+Out of This World Adventures
+La Petite Illustration
+Rote Revue	Profil	16
+Le Timbre-Poste
+The Ladies' Journal
+Keesing's Record of World Events	Archiv der Gegenwart|Keesing's contemporary archives
+Nea Estia	Nea Hestia
+Ad-Diya	al-Ḍiyāʾ
+Ladies' Magazine
+Il Fischietto
+Clinical Breast Cancer
+Current Cancer Drug Targets
+Israel Medical Association Journal	IMAJ|Israel journal of medical sciences
+JAMA Internal Medicine	JAMA IM|JAMA Intern Med
+Systems Biology in Reproductive Medicine
+Barcelona Cómica		7
+Suara Hidayatullah
+La Ilustración Guatemalteca
+Anis al-Jalis
+The Lady's Realm
+Experimental Physiology
+Clinical Toxicology	Clin Toxicol
+Läkartidningen
+Pharmacological Reviews
+Toxicology
+Clinical Oncology
+Journal of Cancer Research and Clinical Oncology	Zeitschrift für Krebsforschung
+Dianzi Youxi Ruanjian
+Manorama Weekly
+Gath
+Los Angeles Review of Books	LA Review of Books|LARB|lareviewofbooks.org
+El Be Negre
+Environmental Communication
+Vell i Nou		7
+Stylist	Stylist Magazine
+La Violeta de oro		7
+UHU
+Videogaming Illustrated	Videogaming & computergaming illustrated
+Nübao	Chinese Girls' Progress|Neu shyuebaw|Nü hsüeh-pao|Nü xue bao|Nü xuebao|Nü-pao|Nyǔ sywé-bàu
+La Campana de Gràcia		7
+Al Thaqafa	Al-Thaqāfah
+Ami Magazine	Ami
+Audrey
+Islamica Magazine
+East Week		5
+Zoologia	Zoologia (Curitiba)
+Klingen
+La Dona Catalana		7
+Zoo Weekly
+20 Ans
+Royal Almanac
+Hvedekorn
+Weekly Asahi Geinō
+Soviet Philatelist	Sovetskii Filatelist|Sovetskii Kollektsioner|Soviet Collector
+Le Cri de Paris		3
+Hikmet
+Mlad Borec
+Current Oncology
+JAMA Dermatology
+Gastroenterology	Excerpta medica. Section 48, Gastroenterology
+Aesthetic Surgery Journal
+Medicinal Chemistry Research
+Molecular Cancer Research
+Advanced Drug Delivery Reviews	Adv Drug Deliv Rev
+Aging	Aging (Albany NY)
+Expert Review of Anticancer Therapy
+Journal of Food Composition and Analysis
+Journal of Investigative Dermatology
+Journal of the International Phonetic Association	International Phonetic Association. Journal|Journal of the IPA
+Prostate Cancer and Prostatic Diseases	Prostate Cancer Prostatic Dis.
+Japanese Journal of Clinical Oncology
+Pain
+Journal of Speech, Language, and Hearing Research
+Journal of Thoracic Oncology	J. Thorac. Oncol.
+EP Europace	Europace|Europace (London, England)
+Cancer and Metastasis Reviews	Cancer metastasis reviews
+Cancer Prevention Research
+Current Topics in Medicinal Chemistry	Curr Top Med Chem
+Harefuah
+Manga Time	Manga Time Jumbo
+Comic Valkyrie	Comic Valkyrie Web
+Petit Flower
+Seraj al-Akhbar	Sirāǧ al-aẖbār
+Atpūta
+The Messenger
+The New American		1
+Desnivel
+Rimon–Milgroim	Milgroim
+Revue Illustrée
+The Indian Medical Gazette
+Journal of Perinatology
+Intervirology
+Pediatric Critical Care Medicine
+Al-Maʿrifa	Al-Maʿrifa (magazine)
+Das Kunstblatt	Kunstblatt
+Journal of Clinical Pathology	Molecular Pathology : MP
+Journal of the American Academy of Child and Adolescent Psychiatry	J Am Acad Child Adolesc Psychiatry
+Leukemia
+Medicina Internacia Revuo	MIR
+Journal of Integrative and Complementary Medicine	J Altern Complement Med|Journal of Alternative & Complementary Medicine
+Placenta
+Zoo Biology
+Surgical and Radiologic Anatomy
+Food and Nutrition Bulletin
+Systematic Parasitology
+Voice of Youth Advocates
+WCW Magazine		1
+Biser
+Anna
+The Socialist Woman	Coming Nation|Progressive Woman
+Black Orpheus
+Dainik Bangla
+Brittle Paper
+Programming Historian	programminghistorian.org
+Effe
+Medieval Worlds
+Güleryüz	Güleryüz magazine
+Al-Bayan	Al-Bayan (journal)
+La Federación		7
+Az-Zuhur	Al-Zuhūr|Az-zouhour
+Vitaya	Vitaya Magazine
+Kill Screen	Kill Screen Mag|Kill Screen Magazine
+Diabetes Care
+Little Folks
+American Journal of Translational Research
+Annual Review of Nutrition
+Manga Life
+Autism
+British Journal of Dermatology
+Chest	CHEST Journal
+Climacteric
+Clinical Infectious Diseases	Clin Infect Dis
+El Triangle		7
+Giornale delle Dame e delle Mode di Francia
+Journal of Genetics	J Genet
+Teenage Mutant Ninja Turtles Adventures	Teenage Mutant Ninja Turtles Adventures comic|TMNT Adventures|Archie TMNT Adventures|Archie TMNT Adventures Comics|Archie TMNT Comics|TMNT Adventures Archie Comics|TMNT Adventures comic|TMNT Archie Comics
+Journal of Biosciences
+AIPC Magazine	Associazione italiana piante carnivore magazine
+Zhupel	Bugbear|Joupel|Jupel
+Science Fiction Studies
+Qandisha
+Papeles de Son Armadans		7
+Fremmedarbejderbladet	The Foreign Worker Journal|Foreign Workers' Paper
+Nuestra Raza
+Meiroku zasshi
+Archiv for Mathematik og Naturvidenskab
+Current Science
+South African Journal of Botany
+Infantry	Infantry magazine	1
+Cabinet des Modes	Cabinet des Modes ou les Modes Nouvelles|Le Journal de la Mode et du Gout|Magasin des modes
+The Pacific Monthly	Sunset, the Pacific Monthly	1
+Onze Roeping
+Mirror Media	MirrorMedia|mirrormedia.mg
+Resimli Ay
+Revolution and Church
+Communications Biology	2399-3642|Commun. Biol.
+Communications Physics	Journal of Physics Communications
+Superinteressante
+Young You	COMIC Crimson
+For Mrs.
+Azerbaijan Journal of Educational Studies
+Azeri Turk
+Ruh al-Qudus	Ruh al-Qudus (magazine)
+Bachtrack
+Mayura
+Sakhi
+New Japan's Herald		6
+Sovremenost
+Al-Hurriya	Al-Hurriya (magazine)|al-Ḥurriyya
+Filosofia, ara!
+Ma'arif
+Akhbare Islamia
+Yadgar	Yadgar (magazine)	17
+Din Dunia
+Hiwar	Al-Hiwar
+Ženské listy
+Sharafat	Sharafat (magazine)
+Lavender Woman		1
+HOSI Wien	HOSI|Homosexual Initiative Vienna|Homosexuelle Initiative Wien
+Nowruz
+Swiss Journal of Palaeontology	ISSN 1664-2376|Swiss J Palaeontol
+Damqatum
+Hong Kong Studies
+Zoological Science
+Derevenskiy Bezbozhnik
+IQ		2
+Vogue Ukraine	Vogue UA
+Lotus	Lotus (magazine)|magazine of Lotus
+Lehran
+Branching Out
+Análisis Filosófico
+Notornis
+Al Nadhir
+Ruznama-yi Millati		17
+Institute of National Remembrance Review	Review
+Detective Comics 27
+BMC Ecology and Evolution	ISSN 2730-7182
+Giant-Size X-Men	Giant-Size X-Men #1|Deadly Genesis!|Giant-Size X-Men Vol 1 1|Second Genesis
+U17 Comics	U17|Yao Qi|Yaoqi|You Yao Qi|YouYaoQi|U17.com|U17 Manhua
+Transvestia	Travestia|Tranvestia	1
+After These Messages... We'll Be Right Back!
+Psychologs
+WHYNOT	Wainao
+Unknown Orator	Невідомий оратор
+VOU		6
+The Indian Ladies' Magazine
+Trends
+EMBnet
+Marine Ornithology
+Contributions to Zoology
+Journal of Arabic and Islamic Studies
+Journal of Renewable and Sustainable Energy
+Ars Mathematica Contemporanea
+Bioinformatics
+Berkeley Studies	Berkeley Newsletter
+Chinese Physics Letters
+Electronic Transactions on Numerical Analysis
+Tiedonantaja
+Carnet Bleu		6
+Grüüne
+Annual Review of Environment and Resources	Annu Rev Environ Resour
+R&R	"new" Radio & Records
+Ingeniøren	Engineering Weekly
+Al-Ahram Hebdo
+L'Usine nouvelle		3
+La Revue du mois
+Ad Valvas
+Yale Daily News	YDN	1
+Das Plakat
+Annales de pomologie belge et étrangère
+Chinese Physics C	Chin. Phys. C|Gaoneng Wuli yu He Wuli|High Energy Physics and Nuclear Physics
+Ticks and Tick-Borne Diseases
+Reporteri
+The Daily Tar Heel		1
+Comic Cuts		2
+Schweizer Illustrierte		16
+Trinca		7
+Merry Pictures
+Swarajya	Swarajya Magazine|swarajyamag.com	9
+Al Bawaba
+Narodni list
+Business Today		9
+Tekniikka&Talous	Insinööriuutiset|Tekniikka & talous: teollisuuden uutislehti|Tekniikka ja talous: teollisuuden uutislehti|Tekniikka ja Talous
+The West China Missionary News	TWCMN|WCMN
+Le Desk	ledesk.ma
+The War Illustrated	The War Illustrated (1914-1919)|The War Illustrated (1914)
+The Illustrated War News	IWN|The Illustrated War News (1914)
+Panchjanya		9
+Týždeň
+La Recherche
+16	16 Magazine
+La Lectura		7
+Annales de Géographie	Ann. géogr.
+Hrvatsko slovo
+Africa	Africa (Roma)
+American Way
+168 Óra
+Revue de Synthèse		3
+Dear+
+Men
+G-men
+Siren		10
+Blue	(Not only) blue
+Bound & Gagged
+Sinister Wisdom
+El Shad
+Conditions
+Amazones d'Hier, Lesbiennes d'Aujourd'hui
+Optimist
+OutSmart
+Manshots
+Das 3. Geschlecht		4
+Dykes & Gorgons
+O Lampião da Esquina
+Digdarshan
+Svjetlo riječi
+Zeitschrift für Malakozoologie	Z. Malakozool.
+Vi Menn
+Pyton
+Gazeta Lwowska
+Mihr	Mehr
+Illustreret Folkeblad		11
+Arbejderen	Dagbladet Arbejderen
+Familie Journal	Familie Journalen|Illustreret Familie Journal
+Ir
+Telva		7
+Causeur		3
+Journal des dames et des modes		3
+Communications Earth & Environment
+Inhumans vs. X-Men
+All-Flash	All-Flash Quarterly
+The Legend of Korra: Ruins of the Empire	Ruins of the Empire
+Rat Queens		1
+Der Freund
+Kolo
+Closer	Closer (UK edition)
+Chronicles of Chaos		10
+Physics	Physics Magazine
+Africa Yearbook
+Journal of Economic Theory	JET
+IEEE Software
+The Review of Economics and Statistics
+Die Musikforschung	Musikforschung
+Journal of Physics
+Studia Etymologica Cracoviensia
+The Unz Review	unz.org	1
+Music Y
+Film Quarterly
+Nafeh		17
+Jogaku zasshi
+AlterNet	alternet.org
+Nuclear Instruments and Methods in Physics Research	NIM A
+International Journal of Primatology
+American Imago
+Fabula
+Physik Journal	Physikalische Blätter
+Experimental Cell Research	Exp Cell Res
+Strange Horizons	strangehorizons.com
+Moskva
+Arbeidermagasinet	Magasinet For Alle	11
+Annual Review of Immunology
+Annual Review of Medicine
+Annual Review of Physiology
+Annual Review of Pharmacology and Toxicology
+IEEE Transactions on Software Engineering
+Journal of Thermal Analysis and Calorimetry
+Catalysis Letters
+Mass Spectrometry Reviews
+Viva	Viva magazine|Viva Dutch magazine
+Qidian	Qidian Chinese Network|Qidian Chinese website|Qidian Novels|Qidian.com|Gijeomjungmun|Gijeomjungmun Chinese website|Gijeomjungmun Network|Gijeomjungmun website|Gijeomjungmunmang	5
+Irish Naturalists' Journal
+Journal of Econometrics
+Plant Ecology	Plant Ecol.|Vegetatio
+Plant Physiology
+Third Text
+Journal of Animal and Feed Sciences	J. Anim. Feed Sci.
+Annual Review of Biophysics
+Australian Entomologist
+Computer Music Journal	CMJ
+The Entomologist's Record and Journal of Variation	Entomol. rec. j. var.
+Linguistic Inquiry
+Physics of Fluids
+European Journal of Mass Spectrometry
+Applied Physics Express
+Mnemosyne	Mnemosyne. A Journal of Classical Studies
+Monthly Correspondence	Monatliche Correspondenz
+Monatshefte für Chemie	Monatshefte fuer Chemie
+The Spinoff	thespinoff
+Sister-hood	Sisterhood
+Mosaic	Mosaic magazine|mosaicmagazine.com
+Alle Kvinners Blad	Alle Kvinner	11
+DW B	DWB|Dietsche Warande & Belfort|Dietsche Warande en Belfort	15
+Chemisches Zentralblatt
+Bella Caledonia
+The Journal of Chemical Thermodynamics
+Chemiker Zeitung
+Measurement Science and Technology
+Archive for Rational Mechanics and Analysis
+Akai tori
+Republik	republik.ch	16
+The 405		2
+Journal of the Physical Society of Japan	J. Phys. Soc. Jpn.|Physical Society of Japan. Journal
+Ériu
+Annales Henri Poincaré	Annales de l'I.H.P. Physique théoriqu
+CSI
+Journal of Sports Economics
+Canadian Journal of Mathematics
+Applied Spectroscopy Reviews
+Asia Major
+Quiver		1
+Open Chemistry	Central European Journal of Chemistry
+Bulletin de la Société Sciences Nat
+Bulletin de la Société Chimique de France
+Bulletin des Sociétés Chimiques Belges
+Bulletin of Volcanology
+Carbohydrate Research
+Carbohydrate Polymers
+Hellboy: The Right Hand of Doom
+Asterix Conquers Rome
+Bobo
+A Beautiful Sunset
+Louis Riel	Louis Riel: A Comic-Strip Biography
+Journal of the Acoustical Society of America	Acoustical Society of America. Journal|J. Acoust. Soc. Am.
+Himal Southasian	Himal
+Persoonia
+Thermochimica Acta
+Medicinal Research Reviews
+Journal of Physics G
+Open Physics	Central European Journal of Physics
+Low Temperature Physics
+Circulation Research
+Advanced Engineering Materials
+Algorithmica
+Proceedings of the Royal Society of Queensland	Proc. R. Soc. Queensl.
+Progress in Electromagnetics Research	Electromagnetic Waves
+Communications in Theoretical Physics	Communicational in Theoretical Physics
+Chronobiology International
+Organization Studies	Organ. Stud
+IEEE Journal of Quantum Electronics
+Anthropos
+Zoologicheskii Zhurnal	Zool. zh.|Zoologičeskij žurnal|Zoologicheskii Zurnal|Zoologicheskiy zhurnal
+Journal of Alloys and Compounds
+Nonlinear Oscillations
+Cambridge Journal of Economics
+Rossiyskaya arkheologiya	Rossijskaja arheologija|Sovetskaya arkheologiya|Росси́йская археоло́гия
+Münster Journal of Mathematics
+Synlett
+Annual Review of Cell and Developmental Biology
+19th-Century Music	Nineteenth Century Music
+ACM Computing Reviews	Computing reviews
+Critical Reviews in Analytical Chemistry
+Journal of Analytical Atomic Spectrometry
+No Future for You
+Weird Science-Fantasy
+Weird Science
+IEEE Transactions on Control Systems Technology	IEEE Trans Control Syst Technol
+Mickey Mouse Adventures
+Business & Information Systems Engineering	Wirtschaftsinformatik|Wirtschaftsinformatik (Wiesbaden)
+European Journal of Information Systems
+Information Processing Letters	Inf. Process. Lett.
+Monatsschrift für die Geschichte und Wissenschaft des Judenthums
+Spider-Man Unlimited
+Acta Entomologica Serbica
+African Affairs	Journal of the African Society|Journal of the Royal African Society
+Algebra i Logika
+Aligarh Institute Gazette
+All-Negro Comics
+Black Kiss
+Cherry
+Communications in Contemporary Mathematics
+Cortex
+Deadpool
+Discrete & Computational Geometry	Discrete Comput. Geom.
+Fighting American
+Secret Origins
+PangPond
+Young Romance
+International Journal of Hydrogen Energy
+Proceedings of the IEEE	Proc. IRE|Proceedings of the IRE
+Journal of Power Sources
+Journal of Applied Electrochemistry
+Frontiers of Physics	Frontiers of Physics in China
+Earth and Planetary Science Letters	EPSL
+Electrophoresis
+The Western Australian Naturalist	The Naturalist|West Australian Naturalist
+Astérisque
+Annales scientifiques de l'École normale supérieure
+Annual Review of Analytical Chemistry
+Archiv der Mathematik
+Archive for History of Exact Sciences
+Archive for Mathematical Logic
+Armor	The Cavalry Journal
+IEEE Journal of Selected Topics in Quantum Electronics
+Basic and Applied Social Psychology
+Behavioral Ecology
+Space Science Reviews
+BioEssays
+Biological Chemistry
+Entomologisk Tidskrift	ISSN 0013-886X
+Environmental Monitoring and Assessment
+Environmental Values
+Ergodic Theory and Dynamical Systems
+European Psychologist
+Flora of Taiwan
+Forktail
+Games and Economic Behavior
+Genomics
+SIAM Journal on Numerical Analysis
+SIAM Journal on Scientific Computing
+SIAM Journal on Discrete Mathematics
+Science & Society
+Science-Gossip
+Screen
+Senses of Cinema
+Studies in Second Language Acquisition
+Tectonophysics
+Camera Obscura
+Canadian Journal of Earth Sciences
+Journal of Cinema and Media Studies	Cinema Journal
+Journal of Conchology	J. conchol.
+Regional Studies
+Illinois Journal of Mathematics
+Health Education Research
+Journal of American Studies
+Journal of Comparative Psychology
+Journal of Computational Physics
+Journal of Conflict Resolution
+Journal of Contemporary Asia
+Journal of Democracy
+Journal of Economic Growth
+Journal of Educational and Behavioral Statistics
+Journal of Experimental Psychology
+Journal of Film and Video
+Journal of Graph Theory
+Queensland Agricultural Journal
+Review of Environmental Economics and Policy
+Superman Red/Superman Blue	Superman Red and Blue
+Tits & Clits Comix
+Western Comics
+Science, Technology, & Human Values	ST&HV|STHV
+Zeitschrift für Papyrologie und Epigraphik	Zeitschrift fuer Papyrologie und Epigraphik
+Zeitschrift für die Neutestamentliche Wissenschaft
+Alcheringa	Australasian Journal of Palaeontology
+Proceedings of the Russian Academy of Sciences	Proceedings of the Academy of Sciences|Doklady Akademii Nauk|Doklady Biological Sciences|ISSN 0869-5652
+Sesinho
+Botany
+Geophysical Journal International
+Groups, Geometry, and Dynamics
+Novosti Sistematiki Vysshikh Rastenii	Novosti Sist. Vyssh. Rast.
+International Journal of Mathematics
+International Political Science Abstracts
+Phytochemical Analysis
+Polymer Bulletin
+Physical Review D	Phys. Rev. D
+Absolute Green Lantern
+Absolute Flash
+Rick and Morty Presents
+Experimental and Applied Acarology
+Annual Review of Fluid Mechanics
+Bogoslovska smotra
+Papahou: Records of the Auckland Museum	Papahou|Records of Auckland Museum|Records of the Auckland Museum|Rec. Auckland Mus.
+Annual Review of Entomology	Ann. Rev. Entomol.
+Geological Society of America Bulletin	GSA Bulletin
+Journal of Modern African Studies
+Journal of Molecular Evolution	ISSN 0022-2844
+Journal of Near-Death Studies
+Journal of Obstetric, Gynecologic, & Neonatal Nursing	JOGN nursing|J Obstet Gynecol Neonatal Nurs.
+Journal of Southeast Asian Studies
+Journal of Strategic Studies
+Journal of the British Interplanetary Society	JBIS
+Journal of the Royal Astronomical Society of Canada	J. R. Astron. Soc. Can.|JRASC
+Knowledge Organization	International Classification|Knowl. Organ.
+Land Economics
+Absolute Catwoman
+DC x Sonic the Hedgehog
+Middle Eastern Studies
+International Journal of Medicinal Mushrooms
+JACC: Cardiovascular Interventions
+JACC: Cardiovascular Imaging
+Sydowia	Sydowia: an international journal of mycology
+New Journal of Botany	New J. Bot.
+Primate Conservation
+Portugaliae Mathematica
+Proceedings of the Natural History Society of Brünn	Verh. Naturf. Vereins Brünn
+Public Opinion Quarterly	POQ
+Word	Word (New York)
+Journal of Atmospheric and Solar-Terrestrial Physics
+American Annals of the Deaf
+Hypertension in Pregnancy
+IEEE/ACM Transactions on Networking	I E E E - A C M Transactions on Networking
+Iran: Journal of the British Institute of Persian Studies	IRAN
+Wiley Interdisciplinary Reviews: Computational Molecular Science
+Environmental and Resource Economics	ERE
+Advanced Energy Materials
+The Lichenologist	Lichenologist, The
+Antarctic Science
+Karstenia	ISSN 0453-3402|Karstenia: the mycological journal
+L'Homme	Homme
+History Ireland
+Edinburgh Journal of Botany	Edinburgh J. Bot.
+Journal of Applied Crystallography	J. Appl. Cryst.
+Journal of Biomolecular NMR
+Journal of Computational Chemistry
+Journal of Inorganic Biochemistry
+The Journal of Law and Economics
+Journal of Solid State Chemistry
+Journal of Raptor Research	J. raptor res. (Online)
+Journal of Structural Biology	ISSN 1047-8477
+Macromolecular Rapid Communications
+Pharmacology & Therapeutics
+Photo District News
+Dieđut	Dieđot
+Synthetic Communications	Synth. Commun.
+Syria
+The Mineralogical Record
+Theoretical Chemistry Accounts
+Critical Reviews in Toxicology	CRC Critical Reviews in Toxicology|Crit Rev Toxicol
+Arkiv för Zoologi	Ark. zool.
+Geological Journal
+The Pharmacogenomics Journal
+Advances in Applied Mathematics
+Bioscience, Biotechnology, and Biochemistry
+Translation Studies
+Muelleria	Muelleria : An Australian Journal of Botany
+Miscellanea Entomologica
+Mélanges de l'École française de Rome	Mélanges d archéologie et d histoire
+Journal of the Burma Research Society
+Advances in Geometry
+Brain Structure and Function	Brain Struct Funct
+Addisonia
+Solid State Ionics
+Communications in Algebra
+Journal of Planning History
+Graphs and Combinatorics
+Journal of Differential Equations
+Journal of Functional Analysis
+Journal of Mathematical Analysis and Applications
+Annales de Paléontologie	Ann. Paleontol.
+Knowledge Management Research & Practice
+Nature Arabic Edition
+Nature China
+Molecular Physics
+Irish Birds
+The Victorian Naturalist	Victorian nat.
+Journal of Baltic Studies
+Origins of Life and Evolution of Biospheres
+International Journal of Thermophysics
+European Journal of Cardio-Thoracic Surgery
+Mathematika
+Sámi Dieđalaš Áigečála
+Ukrainian Chemistry Journal	Soviet Progress in Chemistry|Ukrainian Chemical Journal|Ukrainskii Khimicheskii Zhurnal
+The American Statistician
+Folklore and Ethnography Collection
+Journal d'Analyse Mathématique
+Šumarski list
+American Fern Journal
+Order
+Revista Brasileira de Biologia	ISSN 0034-7108
+Marine Ecology Progress Series	MEPS
+Mathematical Notes	Russian Academy of Sciences. Mathematical Notes
+Michigan Mathematical Journal
+Modern Asian Studies
+Mycotaxon
+Myrmecological News	MN (journal)
+Numerische Mathematik
+Organization & Environment	O&E
+Pakistan Journal of Botany	Pakistan J. Bot.
+Der Naturforscher
+Flore du Cambodge, du Laos et du Viêtnam	ISSN 0071-5867
+Journal of Materials Chemistry C	JMCC|J Mater Chem C Mater Opt Electron Devices
+Lecture Notes in Mathematics
+Neues Jahrbuch für Geologie und Paläontologie	NGJPA
+Acta Zoologica Cracoviensia	Acta Zool. Cracov.
+Flora Neotropica
+Quarterly Journal of Science	Q. Jl Sci. Lit. Arts
+Collectanea Mathematica
+Discrete Applied Mathematics
+Field & Laboratory	Field & Lab.
+Flore de la Nouvelle-Calédonie
+Gayana Botánica	Gayana, Bot.
+Molecular Biology of the Cell	Cell Regulation
+MCN	MCN (journal)
+Fibonacci Quarterly
+Flavour and Fragrance Journal
+International Journal of Radiation Oncology, Biology, Physics	IJROBP|Red Journal
+Science Immunology	Sci Immunol
+Science Robotics
+Malakozoologische Blätter	Dr. Ludwig Pfeiffers malakozoologische Blätter|Malak. Bl.|Malak. Blatt.
+Frontiers for Young Minds
+Croatian Political Science Review	Politicka Misao: casopis za politicke nauke|Politicka Misao
+Nature Catalysis
+Nature Biomedical Engineering	Nat Biomed Eng
+RSC Medicinal Chemistry
+Garm
+Guizhou Daily		5
+Äpy
+Coronet		1
+Allgemeine Bauzeitung

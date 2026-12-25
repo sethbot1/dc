@@ -1,0 +1,195 @@
+Red
+Blue
+Green
+Yellow
+Purple
+Orange
+Pink
+Black
+White
+Brown
+Gray	grey
+Turquoise
+Violet
+Gold
+Silver
+Cyan
+Magenta
+Teal
+Indigo
+Maroon
+Beige
+Lavender
+Navy	navy blue
+Burgundy
+Lime	lime green
+Peach
+Cream
+Tan
+Crimson
+Coral
+Salmon
+Mint
+Lilac
+Aqua
+Scarlet
+Mauve
+Olive
+Bronze
+Fuchsia
+Khaki
+Ivory
+Sky blue
+Baby blue
+Royal blue
+Dark blue
+Light blue
+Dark green
+Light green
+Forest green
+Emerald	emerald green
+Hot pink
+Baby pink
+Mustard
+Charcoal
+Periwinkle
+Chartreuse
+Ruby
+Sapphire
+Cerulean
+Plum
+Rose
+Rose gold
+Copper
+Amber
+Ochre
+Terracotta
+Rust
+Burnt orange
+Burnt sienna
+Sienna
+Umber
+Burnt umber
+Sepia
+Taupe
+Ecru
+Off-white
+Eggshell
+Pearl
+Champagne
+Cobalt	cobalt blue
+Azure
+Ultramarine
+Prussian blue
+Midnight blue
+Electric blue
+Powder blue
+Steel blue
+Cornflower	cornflower blue
+Duck egg blue
+Tiffany blue
+Sage
+Jade
+Seafoam	sea green
+Pistachio
+Avocado
+Moss
+Hunter green
+British racing green
+Kelly green
+Neon green
+Neon pink
+Neon yellow
+Lemon
+Canary yellow
+Saffron
+Marigold
+Apricot
+Tangerine
+Vermilion
+Cardinal
+Carmine
+Cerise
+Raspberry
+Strawberry
+Cherry
+Wine
+Merlot
+Oxblood
+Puce
+Mahogany
+Chestnut
+Chocolate
+Coffee
+Mocha
+Caramel
+Cinnamon
+Hazel
+Auburn
+Ginger
+Blonde
+Platinum
+Ash
+Slate
+Gunmetal
+Jet black
+Ebony
+Onyx
+Amethyst
+Orchid
+Heliotrope
+Wisteria
+Thistle
+Mulberry
+Aubergine	eggplant
+Grape
+Tyrian purple
+Byzantium
+Vantablack
+Gamboge
+Viridian
+Celadon
+Verdigris
+Malachite
+Isabelline
+Fallow
+Fulvous
+Wenge
+Xanadu
+Smaragdine
+Glaucous
+Feldgrau
+Eburnean
+Zaffre
+Alizarin
+Madder
+Cochineal
+Bistre
+Buff
+Fawn
+Camel
+Sand
+Wheat
+Flax
+Linen
+Bone
+Alabaster
+Snow
+Ghost white
+Mikado yellow
+Razzmatazz
+Macaroni and cheese
+Tumbleweed
+Wild watermelon
+Skobeloff
+Phthalo blue
+Phthalo green
+Gainsboro
+Rebecca purple
+Papaya whip
+Dodger blue
+Living coral
+Millennial pink
+Mummy brown
+Scheele's green
+Yinmn blue

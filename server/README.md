@@ -77,6 +77,33 @@ Go to `https://seth-macmini51.tail9d6271.ts.net/admin`. Any username works, and 
 - **Saves:** every player's older saves (one kept each hour, plus any time a save goes down). **Restore this**
   puts one back, and the player's open game loads it within a minute. The save it replaced is kept too.
 
+## Il Campetto online
+
+The streetball game plays online through this same server, at `/ws/hoops` (a WebSocket, so Tailscale Funnel needs no extra
+setup). There is nothing to install: `ws.js`, `hoops.js` and `hoops-sim.js` come with the normal update.
+
+- **The match runs here, not in the players' browsers.** Browsers only send buttons, so an edited game can't score, move
+  the ball or change a result. `hoops-sim.js` is the game's own rules, built from `beta/hoop-src/` by `beta/hoop-src/build.sh`. Never
+  edit it by hand, and rebuild it whenever the engine changes, so both sides play by the same rules.
+- **Rooms:** 1v1 to 3v3, uneven sides allowed, up to 8 people (the rest watch). Bots can fill empty spots and take over for
+  anyone who leaves or stops playing. Private rooms show in the list with a lock and need their code.
+- **Ranked:** everyone starts at 1000 Elo. The queue looks within about 100 Elo first and widens every second; after
+  ten seconds it takes anyone. Leaving a ranked game counts as a loss. A dropped connection has 20 seconds to come back.
+- **Cost:** about 1% of one processor core per match and 4 KB a second per player (measured on the development PC).
+- **Database:** `hoop_elo` (ratings) and `hoop_games` (ranked results), backed up with everything else.
+- **Testing at home:** start the server with `HOOPS_GUESTS=1` and `PORT=8790`, and open the game from `http://localhost` or
+  a home network address. It then plays on that server without accounts. Never set `HOOPS_GUESTS` on the real one.
+
+## La Sbandata online
+
+The drift game's rooms run on this same server at `/ws/drift` (`drift.js`, nothing to install).
+
+- **Rooms:** two to four drivers. Private rooms show in the list with a lock and need their four-letter code.
+- **Each car is driven in its own player's browser.** The server passes positions around about 20 times a second, starts
+  everyone together and sorts the finishing table. Because a score comes from the browser, it never feeds a leaderboard.
+- **Slow finishers** have 25 seconds after the first car is home. Leaving mid-race takes you out of the table.
+- **Testing at home:** the same `HOOPS_GUESTS=1` and `PORT=8790` as above.
+
 ## Community features (beta for now)
 
 - **Feedback:** the 💬 button sends bugs and ideas to the **Feedback** list on the admin page. Press Done to clear one.

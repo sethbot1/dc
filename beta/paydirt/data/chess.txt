@@ -1,0 +1,3185 @@
+Benjamin Franklin	Franklin|Poor Richard|The First American|Richard Saunders|Ben Franklin|Silence Dogood	3
+Bobby Fischer	Boby Fischer|Robert James Fischer	3
+Magnus Carlsen	Magnus Øen Carlsen|Sven Magnus Øen Carlsen	22
+Garry Kasparov	Garik Kimovich Weinstein|Garry Kimovich Kasparov|Gary Kasparov|Гарри Кимович Каспаров	1,2,28
+Viswanathan Anand	Vishwanathan Anand	7
+Vladimir Nabokov	Vladimir Sirin|Nabokov|V. Sirin|Vl. Sirin|Vladimir Vladimirovich Nabokov|Wladimir Nabokoff-Sirin	2,3
+Anatoly Karpov	Anatoly Yevgenyevich Karpov	1,2
+Mikhail Tal	Mihails Tāls|Mikhail Nekhemievich Tal	1,20
+Boris Spassky	Boris Vasilievich Spassky|Boris Vasselievich Spassky	1,2,4
+Marcel Duchamp	Duxiang|Rrose Sélavy|Rose Selavy|Henri Robert Marcel Duchamp|Marcel Duchamp- Villon|Marsel Dushan|R. Mutt	3,4
+Sergei Prokofiev	Serge Prokofieff|Serge Prokofiev|Serge Sergevitch Prokofieff|Sergei Sergeyevich Prokofiev|Sergej Prokofjev|Sergej Sergeevič Prokofʹev|Sergey Prokofiev|Sergiusz Prokofiew	1,2
+Emanuel Lasker		5
+Alexander Alekhine	Alexander Aleksandrovich Alekhine|Alexander Alexandrovich Alekhine	1,2,4
+José Raúl Capablanca	J. R. Capablanca	29
+Mikhail Botvinnik	Mikhail Moiseyevich Botvinnik	1,2
+Boris Becker	Boris Franz Becker	5
+Aleister Crowley	Therion|Edward Alexander Crowley|H.D. Carr|Master Therion	6,11
+Tigran Petrosian	Petrosian, Tigran Vartanovich|Tigran Vartanovich Petrosian	1,14
+Vladimir Kramnik	Vladimir Borisovich Kramnik	1,2
+Max Euwe	Machgielis Euwe	15
+Wilhelm Steinitz	Steinitz|William Steinitz	3,19,21
+Gukesh Dommaraju	D. Gukesh|Dommaraju Gukesh|Gukesh D	7
+Judit Polgár	Polgar Judit	9
+Bonar Law	Andrew Bonar Law	6
+Ding Liren	Ting Li-žen	8
+Hikaru Nakamura	Nakamura Hikaru|Christopher Hikaru Nakamura|GM Hikaru|GMHikaru|中村 光	3
+Veselin Topalov	Veselin A. Topalov|Veselin Aleksandrov Topalov|Veselin Alexandrov Topalov	26
+Vasily Smyslov	Vasily Vasilyevich Smyslov	1,2
+Sergey Karjakin	Sergei Aleksandrovich Karjakin|Sergei Aleksandrovich Karyakin|Sergey Alexandrovich Karjakin|Sergey Karyakin	2,10
+Paul Morphy	Paul Charles Morphy	3
+Siegbert Tarrasch		5
+Nona Gaprindashvili		1,13
+Fabiano Caruana	Fabiano Luigi Caruana	3,18
+Demis Hassabis	Hassabis|Sir Demis Hassabis	6
+Susan Polgar	Polgar Zsuzsanna|Zsuzsa Polgar	3,9
+Levon Aronian	Levon Grigori Aronian	3,5,14
+Viktor Korchnoi	Viktor Lvovich Korchnoi	1
+Ian Nepomniachtchi	Nepo|Ian Alexandrovich Nepomniachtchi|lachesisQ|Nepomniachtchi, Ian|Yan Aleksandrovich Nepomnyashchy	2
+Robert Robinson	Sir Robert Robinson	6,11
+Paul Keres		1,5
+Ruslan Ponomariov	Ruslan Olegovich Ponomariov|Ruslan Olehovych Ponomariov	10
+Hou Yifan	Yifan Hou	8
+François-André Danican Philidor	Philidor|Andre Danican Philidor|F.D. Philidor|François André Philador	4
+Alexandra Kosteniuk	Aleksandra Konstantinovna Kostenyuk|Alexandra Konstantinovna Kosteniuk	2
+Alexander Khalifman	Alexander Valeryevich Khalifman	2
+Javokhir Sindarov	Javohir Sindarov
+Adolf Anderssen	Karl Ernst Adolf Anderssen	5
+Ju Wenjun		8
+Maia Chiburdanidze	Čiburdanidze, Maya (Majja Grigorʹevna)	1,13
+Rustam Kasimdzhanov
+Vasyl Ivanchuk	Vassily Ivanchuk|Vasyl Mychajlovyč Ìvančuk|Vasyl Mykhaylovych Ivanchuk|Vasyliy Ivanchuk	1,10
+Boris Gelfand		1,24
+Anna Muzychuk	Anna Olehivna Muzychuk	10
+David Bronstein	David Bronshteyn|David Ionovich Bronshteyn|David Ionovich Bronstein	1
+Koneru Humpy	Humpy Koneru|Koneru Hampi	7
+Shakhriyar Mamedyarov	Shahriyar Hamid oghlu Mammadyarov	23
+Aron Nimzowitsch	Aaron Nimzovich	2
+Viktor Dyk		16,17,21
+Peter Leko		9
+Teimour Radjabov	Teimour Boris oghlu Radjabov	23
+R Praggnanandhaa	Praggnanandhaa Rameshbabu|Rameshbabu Praggnanandhaa|Praggnanandhaa	7
+Vera Menchik	Vera Francevna Menchik|Vera Francevna Menchik-Stevenson|Vera Francevna Mencikova	6,16,17
+Nigel Short	Nigel David Short	6,11
+Mikhail Chigorin		2
+Vytautas Landsbergis		1
+Antoaneta Stefanova	Antoaneta Andonova Stefanova	26
+Bent Larsen	Jørgen Bent Larsen
+Alexander Grischuk	Alexander Igorevich Grischuk	2
+Efim Bogoljubow	Efim Bogolyubov|Efim Dmitriyevich Bogoljubov|Efim Dmitriyevich Bogoljubow|Efim Bogoljubov	1,2,5
+Zhu Chen		8
+Henry Thomas Buckle		6,11
+Alireza Firouzja		4
+Michael Adams	Mickey Adams	6
+Samuel Reshevsky	Samuel Herman Reshevsky	3,12
+Savielly Tartakower		2,4,12
+Carmen Kass		1
+Kirsan Ilyumzhinov	Kirsan Nikolaevich Ilyumzhinov|Kirsan Nikolayevich Ilyumzhinov	1,2
+Xie Jun		8
+Anish Giri	Anish Kumar Giri	2,15
+Anna Ushenina	Anna Yuriyivna Ushenina	10
+Jan Timman	J.H. Timman|Jan Hendrikus Timman	15
+Frank Marshall	Frank James Marshall	3
+Johannes Zukertort	Johannes Hermann Zukertort|J. H. Zukertort	5
+Peter Svidler	Pyotr Veniaminovich Svidler	1,2
+Mariya Muzychuk	Mariya Olehivna Muzychuk	10
+Quique Setién	Enrique Setién Solar	25
+Richard Réti		16,21
+Akiba Rubinstein	Akiba Kiwelowicz Rubinstein	2,12
+Lyudmila Rudenko	Lyudmila Vladimirovna Rudenko	1
+Gata Kamsky		3
+Ruy López de Segura	Rodrigo Lopez de Segura|Ruylopez de Sigura	25
+Elisaveta Bykova	Elisaveta Ivanovna Bykova|Elisabeth Bykova	1
+Wesley So	Wesley Barbossa So	3
+Alexander Morozevich	Alexander Sergeyevich Morozevich	2
+Miguel Najdorf		2,12,30
+Howard Staunton		6,11
+Xu Yuhua		8
+Nodirbek Abdusattorov
+Arpad Elo	Elo|Arpad Emmerich Elo	3,9
+Natan Sharansky	Anatoly Sharansky|Anatoly Shcharansky	1,24
+László Szabó		9
+Simen Agdestein	Agdestein, Simen	22
+Olga Rubtsova	Olga Nikolaevna Rubtsova	1,2
+Viktorija Čmilytė-Nielsen	Viktorija Cmilyte	1
+Svetozar Gligorić
+Louis-Charles Mahé de La Bourdonnais		4
+Efim Geller	Efim Petrovich Geller	1,2
+Kateryna Lagno	Ekaterina Aleksandrovna Lagno|Ekaterina Lagno|Yekaterina Aleksandrovna Lagno|Kateryna Lahno	2,10
+Alexei Shirov		20,25
+Harika Dronavalli	Dronavalli Harika|Elegance_Riks	7
+Tan Zhongyi		8
+Robert Hübner	Robert Huebner	5
+E. M. Antoniadi	Eugène Michel Antoniadi	4
+Yuri Averbakh	Yuri Lvovich Averbakh|Yury Lvovich Averbakh	1,2
+Nana Alexandria		1,13
+Carl Schlechter		9,19
+Ferenc Erkel		9
+Vugar Gashimov	Vugar Gasim oghlu Hashimov|Vugar Hashimov	23
+Reuben Fine		3
+Tania Sachdev		7
+Jean-Christophe Yoccoz		4
+Philip Marlowe		3
+Maxime Vachier-Lagrave	MVL	4
+Milan Vidmar		21
+Pentala Harikrishna	Harikrishna Pendyala|Pendyala Harikrishna	7
+Pia Cramling	Pia Ann Rosa-Della Cramling	27
+Lord Dunsany	Edward J Moreton Drax Plunkett Dunsany|Edward John Moreton Drax Plunkett|Edward Plunkett, 18th Baron of Dunsany	6
+Salomėja Zaksaitė
+Aleksandra Goryachkina	Aleksandra Yuryevna Goryachkina|Goryachkina, Aleksandra	2
+Mark Taimanov	Mark Evgenievich Taimanov	1,2
+Jan-Krzysztof Duda		12
+Wei Yi		8
+Wolfgang von Kempelen		9,19
+Salo Flohr	Salomon Mikhailovich Flohr	1,16,17
+Giovanni Girolamo Saccheri		18
+Friðrik Ólafsson	Fridrik Olafsson
+Arjun Erigaisi	Erigaisi Arjun	7
+George Atwood		6,11
+Richárd Rapport		9
+Yasser Seirawan		3
+Andor Lilienthal		1,9
+Étienne Bacrot	Bacrot	4
+Pavel Eljanov		10
+Dmitry Jakovenko	Dmitry Olegovich Jakovenko|Dmitry Olegovich Yakovenko|Dmitry Yakovenko	2
+Nana Dzagnidze		13
+Leinier Domínguez	Leinier Dominguez Perez	3,29
+Arkady Dvorkovich	Arkady Vladimirovich Dvorkovich	1,2
+Divya Deshmukh		7
+Vaishali Rameshbabu	Ramesh Babu Vaishali|Vaishali R	7
+Wang Hao		8
+Eros Riccio		18
+Daniil Dubov	Daniil Dmitrievich Dubov|Daniil Dmitriyevich Dubov	2
+Alexander Beliavsky	Alexander Genrikhovich Beliavsky|Oleksandr Genrìchovyč Bìljavs‘kyj	1,10
+Pal Benko	Pal Charles Benko	3,9
+Elina Danielian		14
+Bibisara Assaubayeva	Bibisara Asaubaeva|Bibisara Asaubayeva
+Sofia Polgar	Zsofia Polgar	9
+Sam Loyd	Samuel Loyd	3
+Gioachino Greco		18
+Vlastimil Hort		5,16,17
+David Navara		17
+Alisa Galliamova	Alisa Mikhailovna Galliamova|Alisa Mikhaylovna Gallyamova|Alisä Ğällämevä	2
+Natalia Pogonina	Natalia Andreevna Pogonina|Natalya Andreyevna Pogonina	2
+Lei Tingjie		8
+Janusz Korwin-Mikke	Janusz Ryszard Korwin-Mikke	12
+Daniel Naroditsky	Danya Naroditsky|Daniel Aaron Naroditsky	3
+Evgeny Bareev	Evgeny Ilgizovich Bareev|Yevgeny Ilgizovich Bareyev	1,2
+Joseph Henry Blackburne	Joseph Blackburne	6
+Isaac Boleslavsky		1
+Dmitry Andreikin	Andreikin, Dmitry|Dmitry Vladimirovich Andreikin	2
+Nino Khurtsidze		1,13
+Dawid Janowski	Dawid Markelowicz Janowski|David Markelovich I︠A︡novskiĭ|David Janowski	2,3,4,12
+Vladimir Akopian		3,14
+Lajos Portisch		9
+Vidit Gujrathi	Vidit Santosh Gujrathi	7
+Evgeny Tomashevsky	Evgeny Yuryevich Tomashevsky	1,2
+Pedro Damiano
+Pokimane	Poki|Imane|Imane Anys
+Anna Cramling	Anna Cramling Bellón	27
+Rudolf Spielmann		19
+Nana Ioseliani	Nana Mikhailovna Ioseliani	1,13
+Monika Soćko		12
+Harry Nelson Pillsbury		3
+Géza Maróczy	Maróczy Géza	9
+Valentina Gunina		2
+Gideon Ståhlberg		27
+Luis Ramírez de Lucena
+Florencio Campomanes
+Alexander Kotov	Alexander Alexandrovich Kotov	1
+Bu Xiangzhi		8
+Alexey Dreev	Aleksey Sergeyevich Dreyev|Alexey Sergeyevich Dreev	1,2
+Frans G. Bengtsson	Frans Gunnar Bengtsson|Frans Bengtsson	27
+Ivan Cheparinov		26
+László Polgár	Polgar Laszlo	9
+Evgeny Alekseev	Evgeny Vladimirovich Alekseev|Yevgeny Vladimirovich Alekseyev	2
+Almira Skripchenko		4
+Sarasadat Khademalsharieh	Sara Khadem|Sarasadat Khadem al-Sharieh	25
+Raymond Roussel		4
+Tatiana Kosintseva	Tatiana Anatolyevna Kosintseva|Tatyana Anatolyevna Kosintseva	2
+Jacob Aagaard		6
+Isidor Gunsberg	Isidor Arthur Gunsberg	6,9
+Paolo Boi		18
+Lilit Mkrtchian		14
+Nikita Vitiugov	Nikita Kirillovich Vitiugov|Vitiugov, Nikita	2
+Ulf Andersson		27
+Lev Polugaevsky		1
+Wang Yue	Yue Wang	8
+John Nunn	John D. M. Nunn|John Denis Martin Nunn	6,11
+Parimarjan Negi		7
+George Salmon		6
+Natalia Zhukova	Natalia Oleksandrivna Zhukova|Natalya Aleksandrovna Zhukova|Natalya Zhukova	10
+Alexandre Deschapelles		4
+Tim Krabbé		15
+Semyon Alapin	Semyon Zinovyevich Alapin	2
+Karen Asrian		14
+Alexander Rueb		15
+Vincent Keymer		5
+Borislav Ivkov
+Vladislav Artemiev	Vladislav Mikhailovich Artemiev	2
+Alexandra Botez	Alex Botez|Alexandra Valeria Botez|missbotez	3
+Hans Niemann	Hans Moke Niemann|Hans M Niemann	3
+Edward Lasker		3,5
+Arkadij Naiditsch		5,20
+Jacques Mieses	Jacques Jacob Mieses	5,6
+Lionel Kieseritzky	Lionel Adalbert Bagration Felix Kieseritzky|Lionel Kieseritzki	2,5
+Helge Ingstad	Helge Marcus Ingstad	22
+Stuart Conquest		6
+Radosław Wojtaszek		12
+Sergei Movsesian		1,13,14,17
+Henry Bird	Henry E. Bird|Henry Edward Bird	6,11
+Abu Bakr bin Yahya al-Suli
+Ottó Bláthy	Ottó Titusz Bláthy	9
+Nihal Sarin		7
+Baadur Jobava		13
+Oldřich Duras		16,17,21
+Joël Lautier		4
+Gabriel Sargissian	Gabriel Eduardi Sargissian	14
+Ashot Nadanian		1,14
+Zurab Azmaiparashvili		1,13
+Zhansaya Abdumalik
+Jeff Sarwer	Jeffrey William Sarwer
+Bella Khotenashvili	Bela Khotenashvili	1,13
+Padmini Rout	Padmini Raut	7
+Ahmed Adly
+Alina Kashlinskaya	Alina Anatolyevna Kashlinskaya	2,12
+Irina Levitina	Irina Solomonovna Levitina	1,3
+Marie Sebag	Marie Rachel Sebag	4
+Irina Krush	Irina Borisivna Krush	1,3
+Artur Yusupov	Artur Mayakovich Yusupov	2,5
+Elisabeth Pähtz	Elisabeth Paehtz	5
+Zhao Xue		8
+Ljubomir Ljubojević
+Sonja Graf		3,5
+Giovanni Leonardo Di Bona		18
+Yu Yangyi		8
+Zoltán Almási		9
+Alessandro Salvio		18
+András Adorján		9
+Alexander McDonnell		6
+Ekaterina Kovalevskaya		2
+Lev Alburt	Lev Osipovich Alburt	1,3,10
+Nurgyul Salimova		26
+Levy Rozman	GothamChess	3
+Lê Quang Liêm
+Gunay Mammadzada	Gunay Mammadzade|Günay Vüqar qızı Məmmədzadə	23
+Henry Dudeney	Henry Ernest Dudeney	6
+Johann Löwenthal	Joachim Löwenthal|Johann Jacob Löwenthal	6,9
+Richard Teichmann		5
+Alla Kushnir	Alla Shulimovna Kushnir	1,2,24
+Nadezhda Kosintseva	Nadezhda Anatolyevna Kosintseva	2
+Vasja Pirc		21
+Oscar Panno	Oscar Roberto Panno	30
+Louis Paulsen		5
+Friedrich Sämisch	Friedrich Saemisch|Fritz Saemisch	5
+Luděk Pachman		5,16,17
+Augustus II of Brunswick	Augustus II|August der Jüngere|Auguste II Herzog von Braunschweig-Wolfenbüttel	5
+Ketevan Arakhamia-Grant	Ketevan Arakhamia	6,13
+Alexander Kazantsev	Alexander Petrovich Kazantsev|Alexander Petrovitch Kazantsev|Alexandr Kazancev	1,2
+Alexander Onischuk	Alex Onischuk	3,10
+Rashid Nezhmetdinov	Rashid Gibiatovich Nezhmetdinov|Rashid Gibyatovich Nezhmetdinov|Rashid Nezmetdinov	1
+Legall de Kermeur		4
+Szymon Winawer	Szymon Abramowicz Winawer	12
+Ossip Bernstein	Osip Samoylovich Bernshteyn|Ossip Samoilovich Bernstein	2,4,10
+Jennifer Shahade		3
+Ivan Sokolov		15
+Emil Sutovsky	Emil Sutovskiy	1,24
+Anna Zatonskih		3
+Dinara Saduakassova	Dinara Saduakasova
+Valery Salov		2
+Phiona Mutesi
+Ernst Grünfeld	Ernest Franz Grünfeld|Ernest Grünfeld|Ernst Franz Grünfeld	19
+Carl Jaenisch	Carl Ferdinand von Jaenisch|Carl Friedrich Andreyevich von Jaenisch	2
+Arianne Caoili	Arianne Bo Caoili	14
+Hoang Thanh Trang	Thanh Trang Hoang	9
+Zdenko Kožul		28
+Tony Miles	Anthony Miles|Anthony John Miles	6
+Vladimir Fedoseev	Fedoseev, Vladimir|Vladimir Fedosejev|Vladimir Vasilyevich Fedoseev|Vladimir Vasilyevich Fedoseyev	2
+Yelena Dembo	Yelena Vladimirovna Dembo	2
+William Davies Evans		6
+Giulio Cesare Polerio	Giuliò Poleriò	18
+Manuel Márquez Sterling		29
+Mohammed Al-Modiahki	Mohammed Ahmed Al-Modiahki
+Jaan Ehlvest		3
+Sir George Thomas, 7th Baronet	George Allen|George Thomas|George Thomas, 7th Baronet|Sir George Alan Thomas|George Alan Thomas	6,11
+Lázaro Bruzón		3,29
+Ernst Falkbeer	Ernst Karl Falkbeer	9,21
+Andrey Esipenko	Esipenko, Andrey	2
+Nazí Paikidze	Nazí Paikidze-Barnes	3,13
+Conel Hugh O'Donel Alexander	Hugh Alexander|C. H. O'D. Alexander	6
+Ilya Smirin		1,24
+Vladimir Malakhov	Vladimir Nailyevich Malakhov	2
+Nino Batsiashvili		13
+Arnold Denker	Arnold Sheldon Denker	3
+Gennadi Sosonko	Genna Sosonko|Gennadi Borisovich Sosonko	1,15
+Vladimir Bagirov	Vladimir Konstantinovich Bagirov	1,20
+Aryan Tari	Tari, Aryan	22
+Abhimanyu Mishra	Abhi Mishra	3
+Alexander Ipatov		10
+MoistCr1tikal	Charles White|Big Moist|BigMoistCr1TiKaL|BluntSmoker420|Charles Christopher White|Charles Christopher White Jr.|Charles White Jr.|Genghis Swan|penguinz0	3
+Peng Zhaoqin	Zhaoqin Peng	8,15
+Jean Dufresne		5
+Viktor Knorre	Viktor Karlovich Knorre	2
+Adolf Albin
+Daniel Fridman		1,2,5
+Philipp Stamma	Fathallah|Phillip Stamma
+Suat Atalık
+Krishnan Sasikiran		7
+Dan Harrington		3
+Erich Eliskases	Erich Gottlieb Eliskases	5,19,30
+Maxim Matlakov	Matlakov, Maxim|Maxim Sergeevich Matlakov	2
+Zahar Efimenko	Zakhar Yefymenko	10
+Ernesto Inarkiev		2
+Nijat Abasov	Nidjat Abassov|Nijat Azad oglu Abasov	23
+Grigory Levenfish	Grigory Yakovlevich Levenfish	1
+Anton Korobov		10
+Laurent Fressinet		4
+Anna Rudolf		9
+Miroslav Filip		16,17
+Sergei Tiviakov	Sergej Tiviakov	2,15
+Manuel Aaron		7
+Pierre Charles Fournier de Saint-Amant		4
+Jorden van Foreest		15
+Mikhail Gurevich		1
+Lubomir Kavalek		3,16,17
+Boris Kostić	Bora Kostić|Borislav Kostic
+Harry Golombek		6
+Boris Gulko	Boris Franzevich Gulko	1,3
+Pietro Carrera		18
+Folke Rogard	Bror Axel Folke Per Rogard	27
+Kira Zvorykina	Kira Alekseyevna Zvorykina	1,2
+Smbat Lputian	Smbat Gariginovich Lputian	14
+Robert Byrne	Robert Eugene Byrne	3
+Kenneth Rogoff	Kenneth Saul Rogoff|Ken Rogoff	3
+Kirill Alekseenko	Alekseenko, Kirill|Kirill Alexeyevich Alekseenko	2
+Ashot Anastasian		1,14
+Sergei Rublevsky		1,2
+Alex Yermolinsky		1,3
+Mark Dvoretsky	Mark Izrailevich Dvoretsky|Mark Izrailovich Dvoretsky	2
+Aleksej Aleksandrov	Aleksey Aleksandrov|Aleksey Gennadyevich Aleksandrov|Alyaksyey Alyaksandraw
+Sopiko Guramishvili		13
+Bob Ferguson	Robert Watson Ferguson	3
+Lucie Delarue-Mardrus	Lucy Delarue-Mardrus	4
+Bassem Amin	Basseem Amin
+Alfred Hrdlicka		19
+Ekaterina Atalik	Ekaterina Polovnikova|Yekaterina Lvovna Atalik	2
+Andrei Volokitin		10
+Daniel Harrwitz		5
+Curt von Bardeleben	Curt Carl Alfred von Bardeleben	5
+Tassilo von Heydebrand und der Lasa		5
+Wolfgang Unzicker		5
+Max Lange		5
+Wolfgang Uhlmann		5
+Charles II of Brunswick	Karl II.|Karl II, Duke of Brunswick
+Gregory Kaidanov		3,10
+Dana Reizniece-Ozola		1,20
+Marco Girolamo Vida		18
+Joel Benjamin	Joel Lawrence Benjamin	3
+Sultan Khan	Mian Sultan Khan|Mir Sultan Khan	6,7
+Elena Donaldson-Akhmilovskaya	Elena Akhmilovskaya|Elena Donaldson	3
+Zoltán Ribli		9
+István Bilek		9
+Semka Sokolović-Bertok	Semka Sokolović	28
+Stuart Milner-Barry	Philip Stuart Milner-Barry|Sir Philip Stuart Milner-Barry	6
+Li Chao		8
+Evgeniy Najer	Evgeniy Yuryevich Najer|Yevgeny Yuryevich Nayer	2
+Eva Moser		19
+Liviu-Dieter Nisipeanu		5
+Alexander Petrov	Alexander Dmitrievich Petrov	2
+Alexey Troitsky	Alexey Alexeyevich Troitsky	1,2
+George Koltanowski		3
+Peter Heine Nielsen
+Roman Dzindzichashvili	Roman Yakovlevich Dzindzichashvili	3,24
+Eugene Znosko-Borovsky		2,4
+Pyotr Romanovsky	Peter Arsenievich Romanovsky|Pyotr Arsenyevich Romanovsky|P.A. Romanovskii|Petr Arsenevich Romanovskii|Peter Romanovsky	1,2
+István Csom		9
+Larry Christiansen	Larry Mark Christiansen	3
+Fedir Bohatyrchuk		1,2,10
+Artashes Minasian		14
+Héctor Rossetto		30
+Salome Melia		13
+Alexander Moiseenko	Olexandr Moiseenko	10
+Oliwia Kiołbasa		12
+Shen Yang		8
+Predrag Nikolić		15
+Vadim Milov		1,24
+Rafael Vaganian	Rafael Artemovich Vaganian	1,14
+Dorsa Derakhshani
+Cristina Adela Foișor
+Walter Browne	Walter Shawn Browne	3
+Parham Maghsoodloo	Maghsoodloo, Parham
+Kiril Georgiev	Kiril Dimitrov Georgiev	26
+Igor Bondarevsky	Igor Zakharovich Bondarevsky	1,2
+Vladislav Tkachiev		1,2,4
+Mateusz Bartel		12
+Zhu Jiner	Jiner Zhu	8
+Meri Arabidze		13
+Olga Girya	Olga Aleksandrovna Girya|Olga Alexandrovna Girya	2
+Leonid Volkov	Leonid Mikhailovich Volkov	1,2
+Atousa Pourkashiyan
+Georg Marco		19
+Tatiana Zatulovskaya	Tatyana Yakovlevna Zatulovskaya	1,2,24
+Subbaraman Vijayalakshmi		7
+Ignatz Kolisch	Ignatz von Kolisch|Ignaz von Kolisch	9,21
+Leonid Stein	Leonid Zakharovich Stein	1
+Ľubomír Ftáčnik		16
+Rudolf Charousek	Rezső Charousek	9
+Johann Baptist Allgaier	Johann Allgaier	19
+Utut Adianto	Drs. Utut Adianto|Utut Adianto Wahyuwidayat
+William Lombardy	William James Joseph Lombardy|William James Lombardy	3
+Rauf Mamedov		23
+Gyula Breyer		9
+Sergei Zhigalko
+Ruan Lufei		8
+Boško Abramović
+Jan Hein Donner	Hein Donner|J.H. Donner|Johannes Hendrikus Donner	15
+Henrique Mecking	Henrique Costa Mecking|Mequinho
+Francisco Vallejo Pons		25
+Genrikh Kasparyan		1,2,14
+Alexander Motylev	Alexander Anatolyevich Motylev|Motylev, Alexander	2
+David Antón Guijarro		25
+Nelly Aginian		14
+Chantal Chaudé de Silans		4
+Tigran L. Petrosian	Tigran Levoni Petrosian|Tigran Levonovitch Petrossian	14
+Roberto Grau	Cac|Roberto Gabriel Grau	30
+Evgeny Sveshnikov	Evgeny Ellinovich Sveshnikov	2,20
+Nick de Firmian	De Firmian, Nick|Nicholas Ernest de Firmian	3
+Gyula Sax		9
+Edgard Colle	Edgar Colle
+Wordsworth Donisthorpe		6
+Andrei Sokolov	Andrei Yurievich Sokolov	1,2,4,20
+Sam Shankland	Samuel L. Shankland|Samuel Shankland	3
+Deysi Cori	Deysi Cori T|Deysi Cori Tello|Deysi Estela Cori Tello
+Péter Ács		9
+Polina Shuvalova	Polina Sergeevna Shuvalova	2
+Isaac Kashdan		3
+Larry Evans	Evans|Larry Melvyn Evans	3
+Victor Bologan	Viktor Bologan|Viorel Bologan
+Loek van Wely	Ludovicus Franciscus Antonius Maria van Wely	15
+Noam Elkies	Noam D. Elkies|Noam David Elkies	3
+Lela Javakhishvili		13
+Tatev Abrahamyan	Abrahamyan Tatev	3
+Ivan Bukavshin	Ivan Aleksandrovich Bukavshin|Ivan Alexandrovich Bukavshin	2
+Sergei Shipov	Sergei Yurievich Shipov|Sergey Yuryevich Shipov	2
+Johann Berger		19
+Karol Irzykowski	Karol Irzikowski	12
+Viacheslav Ragozin	Viacheslav Vasilyevich Ragozin	1
+Rustem Dautov	Rustem Hazitovich Dautov	1,2,5
+Vasilios Kotronias
+Oleg Romanishin	Oleg Mikhailovich Romanishin	10
+Florin Gheorghiu
+Boris Avrukh	Boris Leonidovich Avrukh	3,24
+Gedeon Barcza		9
+Győző Forintos		9
+Eugene Torre	Eugenio Torre
+Luke McShane	Luke James McShane	6
+Rani Hamid
+Amos Burn		6
+Ana Matnadze	Ann Matnadze Bujiashvili	13,25
+Varuzhan Akobian		3,14
+Yury Shulman	Yuri Shulman	3
+Mišo Cebalo		28
+Berthold Englisch		19,21
+Boris Verlinsky	Boris Markovich Verlinsky	1,2
+Josif Dorfman		1,4,10
+Carlos Torre Repetto
+Domenico Lorenzo Ponziani		18
+Vladas Mikėnas	Vladas Ivanovich Mikenas	1
+Vladimir Makogonov	Vladimir Andreevich Makogonov|Vladimir Andreyevich Makogonov	1,23
+Leonardus Nardus	Leonardus Nardus Salomon|Leonardus Salomon|Leonardus Salomonson|Leo Nardus	15
+Israel Albert Horowitz	Al Horowitz|I. A. Horowitz	3
+Guo Qi		8
+Csaba Balogh	Balogh Csaba	9
+Vladimir Tukmakov	Vladimir Borisovich Tukmakov	1,10
+Ni Hua		8
+Jacobus de Cessolis		18
+Evgeny Agrest	Evgenij Agrest	1,2,27
+Carissa Yip	Carissa Shiwen Yip	3
+Carolina Luján	María Carolina Luján	30
+Clarice Benini		18
+Amin Tabatabaei	Mohammad Amin Tabatabaei|Seyyed Mohammad Amin Tabatabaei
+Bruno Parma
+Alberto David		18
+Aleksander Delchev		26
+Alexander Shabalov	Alexander Anatolyevich Shabalov	1,3,20
+Tiger Hillarp Persson	Tiger Christopher Robin Hillarp-Persson	27
+Jonathan Penrose		6,11
+Leonid Yudasin		1,24
+Vantika Agrawal		7
+Ivan Šarić		28
+Robert Hovhannisyan	Robert Ararati Hovhannisyan	14
+Faustino Oro		30
+Paul Rudolf von Bilguer	Paul Rudolph von Bilguer	5
+Alexander Areshchenko		10
+Jana Bellin		6,16,17
+Abhijeet Gupta		7
+Irving Chernev		3
+Bernhard Horwitz		5,6
+Gustav Neumann	Gustav Richard Ludwig Neumann	5
+Jon Ludvig Hammer	Hammer, Jon Ludvig|Jon Ludvig Nilssen Hammer	22
+Daniel Cámpora		30
+Karl Schorn	Carl Schorn	5
+Hermann Pilnik	Herman Pilnik	5,30
+Zhang Zhong
+Levan Pantsulaia		13
+Alexander Graf		5
+Elena Sedina		18
+Alisa Marić
+Alexandr Fier	Alex Fier
+Maxim Rodshtein		1,2,24
+Herman Steiner		3
+Zoltan Sarosy		9
+Alexei Fedorov
+Viktor Kupreichik	Viktor Davidovich Kupreichik	1
+Aloyzas Kveinys		1
+Lajos Asztalos	Ljudevit Astaloš	9
+Jānis Klovāns		1,20
+Aravindh Chithambaram	Aravind Chithambaram|Aravindh Chithambaram Veerappan|Chithambaram Aravindh	7
+Arturo Pomar	Arturo Pomar Salamanca	25
+Irina Bulmaga
+Yuniesky Quesada	Yuniesky Quesada Perez|Yuniesky Quezada Pérez	29
+Nicolas Rossolimo		4
+André Bjerke	Bernhard Borge|Jarl André Bjerke	22
+André Chéron		4
+Ticia Gara		9,24
+Julio Bolbochán		30
+Iivo Nei	Ivo Nei	1
+Jan Foltys		16,17
+Markus Ragger		19
+Boris Alterman		1,10,24
+Ferenc Berkes		9
+Jackson Showalter	Jackson Whipps Showalter	3
+Petar Trifunović
+Aleksandar Matanović
+Erald Dervishi
+Dibyendu Barua		7
+Larissa Volpert	Larisa Ilinichna Volpert|Larissa Ilinichna Volpert	1,2
+Aaron Alexandre		4,5,6,11
+Milunka Lazarević
+Boris Chatalbashev		26
+Vladimir Potkin	Vladimir Alekseyevich Potkin	2
+Serafino Dubois		18
+Igor Kurnosov	Igor Dmitriyevich Kurnosov	2
+James Mason		3,6
+Laura Unuk
+Lev Psakhis	Lev Borisovich Psakhis	1,24
+Gadir Guseinov	Qadir Huseynov|Qədir Hüseynov	2,23
+Constantin Lupulescu
+Julio Granda	Julio Ernesto Granda Zuniga
+Matthias Blübaum	Matthias Bluebaum	5
+Vitaly Tseshkovsky	Vitaly Valeryevich Tseshkovsky	1,2
+Raymond Keene	Raymond D. Keene|Raymond Dennis Keene	6,11
+Surya Shekhar Ganguly	Surya Sekhar Ganguly	7
+Alexander Chernin	Alexander Mikhailovich Chernin	1,9,10
+Carlos Guimard	Carlos Enrique Guimard	30
+Yuri Balashov	Yuri Sergeyevich Balashov	1,2
+Lajos Steiner
+Evgenij Ermenkov	Evgenij Petkov Ermenkov	26
+Volodar Murzin	Volodar Arturovich Murzin	2
+Samuel Sevian	Sam Sevian	3
+Soumya Swaminathan	Swaminathan Soumya	7
+Yury Dokhoian	Yury Rafaelovich Dokhoian	1,2
+Qin Kanying		8
+Yağız Kaan Erdoğmuş
+Adolf Schwarz		9
+Igor Kovalenko	Igor Viktorovich Kovalenko|Ihor Kovalenko|Ihor Viktorovych Kovalenko	10,20
+Andrija Fuderer
+Rusudan Goletiani		3
+Claudia Amura	Claudia Noemi Amura	30
+Donald Byrne		3
+Carl Mayet	Karl Mayet	5
+David Baramidze		1,5,13
+Jan Gustafsson		5
+Misha Mengelberg		15
+Aynur Sofiyeva	Ainur Sofieva|Aynur Mammadiyya qizi Sofiyeva	23
+Dragan Šolak
+Endre Steiner		9
+Milko Bobotsov	Milko Georgiev Bobotsov	26
+Zviad Izoria		3,13
+Milan Matulović
+Samuel Boden	Samuel Standidge Boden|Samuel Standige Boden	6
+Murray Chandler	Murray Graham Chandler
+Eduard Gufeld	Eduard Yefimovich Gufeld	1
+Zaven Andriasian		14
+Eltaj Safarli		23
+Miguel Illescas	Miguel Illescas Córdoba	25
+Zoltan Gyimesi		9
+Ildikó Mádl		9
+Jon Speelman	Jon S. Speelman|Jonathan Simon Speelman	6
+Pavel Tregubov	Pavel Vladimirovich Tregubov	2,4
+Konstantin Landa	Konstantin Yuryevich Landa	1,2
+Anatoly Lein	Anatoly Yakovlevich Lein	1,3
+Walter Arencibia	Walter Arencibia Rodriguez	29
+Albin Planinc
+Alexei Barsov		1
+Olaf Barda	Olaf Martinius Barda	22
+Krunoslav Hulak		28
+Květa Eretová	Květa Jeništová	16,17
+Ratmir Kholmov	Ratmir Dmitrievich Kholmov	1,2
+Vladislav Kovalev	Uladzislaw Kavalyow|Uladzislaw Uladzimeravich Kavalyow|Vladislav Kovalyov|Vladislav Vladimirovich Kovalev|Vladislav Vladimirovich Kovalyov
+Jóhann Hjartarson
+Giambattista Lolli	Giambatista Lolli	18
+Sanan Sjugirov	Sanan Vyacheslavovich Syugirov	2
+Inna Gaponenko	Inna Yanovska|Inna Yanovska-Gaponenko	10
+Hans Kmoch		3,19
+Anita Gara		9
+Horatio Caro		6
+Igors Rausis		1,17,20
+Benjamin Blumenfeld		1,2
+József Szén		9
+Dawid Przepiórka		2,12
+Bojan Kurajica
+Vadim Zvjaginsev	Vadim Zviagintsev	2
+Gildardo García
+Maria Kursova		2,14
+Nisha Mohota		7
+Vladimirs Petrovs		20
+Jovanka Houska		6,11
+Regina Pokorná	Regina Theissl-Pokorná	16,19
+Enrico Paoli		18
+Bukhuti Gurgenidze		13
+Nidjat Mamedov		23
+George Walker		6,11
+Hans Berliner	Hans Jack Berliner	3
+Fred Yates	Fred Dewhirst Yates|Frederick Yates	6,11
+Bartosz Soćko		12
+Nodirbek Yakubboev
+Dina Belenkaya	Dina Vadimovna Belenkaya	2,24
+Konstantin Sakaev	Konstantin Rufovich Sakaev	2
+Sergei Azarov	Sergei Nikolayevich Azarov|Syarhey Azaraw|Syarhyey Azaraw|Syarhyey Mikalayevich Azaraw
+Rubén Felgaer		30
+Alexey Suetin	Aleksey Stepanovich Suetin|Alexey Stepanovich Suetin	1,2
+Thomas Wilson Barnes		6
+Juan Manuel Bellón López		25,27
+Sabina-Francesca Foisor	Sabina Foisor	3
+Stavroula Tsolakidou
+Thai Dai Van Nguyen	Van Nguyen	17
+Alexey Sarana	Aleksey Sarana	2
+Jorge Cori	Jorge Cori Tello|Jorge Moisés Cori|Jorge Moisés Cori Tello
+Yochanan Afek	Yohanan Afek	24
+Hermanis Matisons		2,20
+Esteban Canal		18
+Eduardas Rozentalis		1
+Nataliya Buksa	Nataliia Buksa|Nataliya Ihorivna Buksa	10
+Alexander Donchenko	Alexander Anatolyevich Donchenko	2,5
+Levente Lengyel		9
+Farid Abbasov		23
+Curt Hansen
+Jeffery Xiong		3
+Nils Grandelius	Nils Axel Grandelius	27
+Leonid Shamkovich	Leonid Aleksandrovich Shamkovich	1,3
+Michael Basman	Michael John Basman	6
+Fenny Heemskerk	Fenna Heemskerk	15
+Algimantas Butnorius		1
+Zeinab Mamedyarova	Zeinab Hamid qizi Mamedyarova	23
+Ray Robson		3
+Nguyễn Ngọc Trường Sơn	Ngoc Truong Son Nguyen|Ngoc Truongson Nguyen
+Johan van Hulst	Johan Willem van Hulst	15
+Ulviyya Fataliyeva		23
+Yuzvendra Chahal	Yuzvendra Singh Chahal	7
+Sabrina Vega	Sabrina Vega Gutierrez	25
+Anna-Maria Botsari
+H. J. R. Murray	H.J.R. Murray|Harold James Ruthven Murray|Harold Murray	6
+Enrique Irazoqui		25
+Árpád Vajda		9
+Werner Hug
+Marmaduke Wyvill		6
+Alexander Wittek		19
+Johanna Rasmussen	Johanna Maria Baltensberger Rasmussen|Johanna Maria Baltensperger Rasmussen
+Tatjana Lematschko		26
+Sergey Fedorchuk		10
+Ilya Rabinovich		1,2
+Josef Kling		6
+Emil Schallopp		5
+Lidia Semenova	Lidia Kostjantynivna Semenova	1,10
+Dragoljub Velimirović
+Duško Pavasovič
+Klaus Junge		5
+Ludwig Bledow	Ludwig Erdmann Bledow	5
+Anna Sharevich		3
+Yehuda Gruenfeld		24
+Ye Jiangchuan		8
+Jakob Rosanes		5
+Paul Felix Schmidt	Paul Felix Gustav Schmidt	2,3,5
+Barbara Hund		5
+Thomas Bowdler		6,11
+Valentina Kozlovskaya	Valentina Yakovlevna Kozlovskaya	1,2
+Elisabeta Polihroniade
+Alexander Goldin		2,3
+Eero Böök
+Emanuel Berg		27
+Olga Alexandrova		10,25
+Camilla Baginskaite	Kamile Baginskaite	1,3
+Agnieszka Brustman		12
+Gösta Stoltz		27
+Diego Flores		30
+Konstantin Lerner	Konstantin Zaivelevich Lerner	10
+Yuri Razuvaev	Yuri Sergeyevich Razuvaev|Yury Sergeyevich Razuvayev	1,2
+Illia Nyzhnyk	Illia Ihorovych Nyzhnyk|Illya Nyzhnyk	10
+Edvīns Ķeņģis		20
+Irisberto Herrera		25,29
+John Owen		6,11
+Alexey Sokolsky	Aleksei Pavlovich Sokol'skij|Alexey Pavlovich Sokolsky	1,2
+Karl Robatsch		19
+Vladimir Savon	Vladimir Andreyevich Savon	10
+Eva Repková		16
+Ercole del Rio	Domenico Ercole del Rio	18
+Yoshiharu Habu	Habu Yoshiharu
+Batkhuyag Munguntuul	Batkhuyagiin Möngöntuul
+Viktor Gavrikov	Viktor Nikolaevich Gavrikov	1
+Jovana Rapport	Jovana Vojinović
+Moshe Czerniak		12,24
+Hichem Hamdouchi	Hicham Hamdouchi	4
+Tamir Nabaty		24
+Max Weiss	Miksa Weisz	9,19
+Robert Kempiński		12
+Vera Nebolsina	Vera Valeryevna Nebolsina	1,2
+Vasif Durarbayli	Vasif Durarbəyli	23
+Henri Grob
+Sergey Dolmatov	Sergey Viktorovich Dolmatov	1,2
+Arshak Petrosian		1,14
+Arthur Bisguier	Arthur Bernard Bisguier	3
+Bogdan Śliwa		12
+Joanna Dworakowska		12
+Maritza Arribas Robaina		29
+Evgeniya Doluhanova	Evgeniya Grigorivna Doluhanova	10
+Daniel Yanofsky	Abe Yanofsky|Daniel Abraham Yanofsky	12
+Joshua Waitzkin	Josh Waitzkin	3
+Adhiban Baskaran	Adhiban B.|Baskaran Adhiban	7
+Bartłomiej Macieja		12
+Iván Morovic	Iván Eduardo Morovic|Iván Eduardo Morovic Fernández|Iván Morovic Fernández
+George Henry Mackenzie		3
+Ivan Ivanišević
+Saidali Iuldachev
+Valentina Borisenko	Valentina Mikhaylovna Borisenko	1,2
+Hristos Banikas	Christodoulos Banikas|Chrístos Baníkas|Hristodoulos Banikas
+Gregory Serper		1,3
+Teodora Injac
+Anna Akhsharumova		3
+Michał Krasenkow		12
+Georgi Tringov	Georgi Petrov Tringov	26
+Vasil Spasov		26
+Lembit Oll
+Juan Corzo		25,29
+Shrook Wafa
+William Hartston	William Roland Hartston	6
+Mitra Hejazipour		4
+Jonathan Mestel	Andrew Jonathan Mestel	6,11
+David Howell	David Wei Liang Howell	6
+Monica Calzetta Ruiz		25
+Ognjen Cvitan		28
+Andrea Botez	Andrea Cecilia Cristina Botez	3
+Zenón Franco Ocampos	Zenon Franco
+Mary Bain	Mary Weiser Bain	3
+Eduardo Iturrizaga	Eduardo Patricio Iturrizaga Bonelli	25
+Emory Tate	Emory Andrew Tate II|Emory Andrew Tate Jr.	3
+Huang Qian	Qian Huang	8
+Dimitrios Mastrovasilis	Dimitris Mastrovasilis
+Erik Andersen
+Hannes Stefánsson	Hannes Hlífar Stefánsson
+Roberto Cifuentes	Roberto Cifuentes Parada	15
+Aldo Zadrima
+Raunak Sadhwani		7
+Ketino Kachiani	Ketino Kachiani-Gersinska	5,13
+William Lewis		6,11
+Katarina Beskow	Anna Katarina Beskow	27
+Dragoljub Čirić	Dragoljub M Ćirić|Драгољуб Ћирић
+Emilio Córdova	Emilio Cordova Daza
+Dagnė Čiukšytė
+Gennady Kuzmin	Gennady Pavlovich Kuzmin|Hennadii Kuzmin|Hennadii Pavlovych Kuzmin|Hennadiy Kuzmin	1,10
+Giovanni Vescovi	Giovanni Portilho Vescovi
+Paulino Frydman		2,12,30
+Klaus Darga	Klaus Viktor Darga	5
+Lothar Schmid	Lothar Maximilian Lorenz Schmid|Lothar Maximilian Schmid	5
+Kurt Richter	Kurt Paul Otto Joseph Richter	5
+Evgenij Miroshnichenko	Jewgeni Miroschnitschenko	10
+Ante Brkić		28
+Paul Saladin Leonhardt		5
+Berthold Lasker		5
+Corina Peptan	Corina-Isabela Peptan
+Albéric O'Kelly de Galway	Albéric Ecuyer O’Kelly de Galway
+Rudolf Swiderski		5
+Kacper Piorun		12
+László Bárczay		9
+Lenka Ptáčníková		16,17
+Alexander Zaitsev	Alexander Nikolayevich Zaitsev	1,2
+Michele Godena		18
+Timur Gareyev	Timur Gareev	3
+Zhou Jianchao		8
+Lev Gutman		5
+Ehsan Ghaem Maghami
+Emanuel Schiffers		2
+Zuzana Hagarová	Zuzana Stockova
+Hans Ree		15
+Gilberto Hernández Guerrero
+Henry Ernest Atkins		6
+Mihai Șubă		25
+Nikola Padevsky	Nikola Bochev Padevsky	26
+Yakov Estrin	Yakov Borisovich Estrin	1,2
+Mario Bertok		28
+Mato Damjanović		28
+Jan Smeets		15
+Vlastimil Babula		16,17
+Mary Ann Gomes		7
+Hrant Melkumyan		14
+Nigel Davies		6,24
+Francesc Vicent		25
+Jana Jacková		17
+Anatoly Vaisser	Anatoli Vaisser	1,4
+Ralf Åkesson		27
+Vladimir Baklan		10
+Lodewijk Prins		15
+Arthur Dake	Arthur William Dake	3,12
+Mona May Karff	Mona M. Karff	2,3
+Eesha Karavade		7
+María Teresa Mora		29
+Heikki Westerinen	Heikki Markku Julius Westerinen
+Hugh Alexander Kennedy		6,11
+Igor Miladinović
+Iván Faragó		9
+Ben Finegold	Benjamin Philip Finegold	3
+Karen Movsziszian	Karen Movsisyan|Karen Movsisjan	1,5,14
+Paula Wolf-Kalmar		19
+Mustafa Yılmaz
+Gawain Maroroa Jones	Gawain Christopher Bernard Jones|Gawain Jones	6
+Borislava Borisova		26,27
+Irene Kharisma Sukandar	Irene Sukandar|Irine Kharisma|Irine Kharisma Sukandar|Irine Sukandar
+Kübra Öztürk	Ozturk Orenli, Kubra
+Melissa Greeff
+Erik Lundin	Erik Ruben Lundin	27
+Nikolai Grigoriev		1,2
+Andrei Istrățescu		4
+Aleksander Wojtkiewicz	Aleks Wojtkiewicz	1,12
+Karel Treybal		17
+Miguel Quinteros		30
+Viorel Iordachescu
+Leonid Kubbel	Leonid Ivanovich Kubbel	1,2
+Julio Kaplan	Julio Argentino Kaplan Pera	30
+Gilberto Milos
+Karina Ambartsumova		2
+John Cochrane		6
+Yuriy Kuzubov		10
+Joop van Oosterom		15
+Romain Édouard		4
+Tigran Gharamian	Tigran Gharamyan	4,14
+Sándor Takács		9
+Mark Hebden	Mark Lesland Hebden	6
+Martha Fierro	Martha Lorena Fierro Baquero
+Anna M. Sargsyan		14
+Elias Stein		15
+István Abonyi		9
+Maxim Dlugy	Maxim Alexandrovich Dlugy	1,2,3
+Mobina Alinasab
+Khanim Balajayeva		23
+Charles Henry Stanley	Charles H. Stanley	3,6
+Yuliia Osmak	Iulija Vladislavivna Osmak|Iulija Osmak	10
+Gordey Kolesov	Gordey Yevgenyevich Kolesov	2
+Carlo Cozio		18
+Cecil Valentine De Vere		6
+Amir Bagheri
+Yuriy Kryvoruchko	Yuriy Hryhorovych Kryvoruchko	10
+Jørn Sloth
+Michael Roiz		2,24
+Mona Khaled	Khaled Mona
+Alexander Ilyin-Genevsky	Alexander Fyodorovich Ilyin	1,2
+Viktor Láznička		17
+Yona Kosashvili		24
+Vladimir Antoshin	Vladimir Sergeyevich Antoshin	1,2
+Vereslav Eingorn		1,10
+Ildar Ibragimov	Ildar Rifkatovich Ibragimov|İldar İbrahimof	1,2,3
+Martyn Kravtsiv	Cayse	10
+Augustus Mongredien		6
+Zhao Jun		8
+Georgy Lisitsin	Georgy Mikhailovich Lisitsin	1,2
+Dmitry Svetushkin
+David Vincent Hooper	David Hooper|Hooper, David	6
+Nino Gurieli		1,13
+Anton Demchenko	Anton Aleksandrovich Demchenko	1,2
+Kurt Hugo Schneider	KHS	3
+Karina Cyfka	Karina Szczepkowska|Karina Szczepkowska-Horowska	12
+Bachar Kouatly		4
+Kornél Havasi		9
+Antonio Medina García	Antonio Medina	25
+Eugène Rousseau		4
+Jean Taubenhaus		4
+Anton Kovalyov	Anton Kovaliov|Anton Kovalov	30
+Bodhana Sivanandan		6
+Abraham Kupchik		3
+Awonder Liang		3
+Rafael Leitão
+Bogdan Lalić		28
+Alice Lee		3
+Erwin l'Ami		15
+Kjetil Aleksander Lie	Kjetil A. Lie	22
+Kaido Külaots
+Lisa Lane	Marianne Elizabeth Lane Hickey|Marianne Hickey	3
+Sebastian Bogner		5
+Edith Keller-Herrmann	Edith Herrmann|Edith Keller	5
+Julian Hodgson		6
+Vladimir Chuchelov
+Harriet Hunt	Harriet Vaughan Hunt	6
+André Diamant
+Albert Becker		19,30
+Axel Bachmann	Axel Bachmann Schiavo	5
+Pavel Kotsur
+Alexander Riazantsev		2
+Mária Ivánka		9
+Essam El-Gindy	Essam El-Gendy
+Rune Djurhuus		22
+Christopher Lutz		5
+Robin van Kampen		15
+Wilhelm Hanstein		5
+Khosro Harandi
+Pablo Ricardi		30
+Maria Kouvatsou
+Torkil Nielsen
+Helgi Ólafsson
+Jonathan Rowson		6
+Alexander Baburin	Aleksandr Baburin|Aleksandr Yevgenyevich Baburin|Alexander Evgenyevich Baburin	1,2
+Carl Ahues	Carl Oscar Ahues	5
+Zsuzsa Verőci		9
+Thomas Luther		5
+Georg Meier		5
+Carl Carls		5
+Sophie Milliet		4
+Hans Tikkanen	Hans Christian Tikkanen	27
+Leif Øgaard		22
+Xu Yuanyuan		8
+Oscar Blumenthal	Oskar Blumenthal	5
+Charles Jaffe		3
+Gisela Kahn Gresser		3
+François-Nicolas-Benoît Haxo		4
+Elena Tairova		2
+Yuliya Shvayger		10,24
+Victor Ciocâltea
+Krystyna Hołuj-Radzikowska	Krystyna Radzikowska-Holuj|Krystyna Radzikowska	12
+Laura Rogule		20
+Ivan Popov	Ivan Vladimirovich Popov	2
+Leó Forgács		9
+Nemo Zhou	akaNemsko|Nemo Qiyu Zhou|Qiyu Zhou
+Andrei Kharlov	Andrei Vasilyevich Kharlov|Andrey Vasilyevich Kharlov	2
+Borki Predojević
+Branko Damljanović
+Helgi Grétarsson	Helgi Áss Grétarsson
+Mario Monticelli		18
+Valentina Golubenko		2,28
+Igor Zaitsev	Igor Arkadyevich Zaitsev|Igor Arkadyevich Zaytsev	1,2
+G. S. Carr	George Shoobridge Carr|George Shoobridge Carr，G. S. Carr	6
+Ivan Radulov		26
+Evgeni Vasiukov	Evgeni Andreyevich Vasiukov	2
+Samuel Rosenthal		4,12
+César Boutteville		4
+Berge Østenstad	Berge Oestenstad|Ostenstad, Berge	22
+Jonathan Tisdall	Tisdall, Jonathan D	3,22
+Eric Hansen		3
+Jonny Hector		27
+Keith Arkell	Keith Charles Arkell	6,11
+Margarita Voyska	Margarita Voiska	26
+Vlatko Kovačević		28
+Govhar Beydullayeva		23
+Jules Arnous de Rivière	Jules Arnous-Rivière	4
+Maurice Ashley		3
+Svetlana Petrenko		1
+Xu Jun		8
+Agadmator	Antonio Radić	28
+Vladimir Burmakin		2
+Guillermo García González	Guillermo Garcia Gonzales	29
+Gerardo Barbero	Gerardo Fabián Barbero	30
+Emre Can
+Ken Whyld	Kenneth Whyld	6
+Mladen Palac		28
+Daniel Dardha
+Vasik Rajlich	Václav Rajlich|Vasik G. Rajlich	3,17
+Slim Bouaziz
+Alina l'Ami	Alina Moţoc
+Vladimir Georgiev		26
+Olga Zimina		2,18
+Robert Fontaine		4
+Géza Nagy		9
+John Fedorowicz	John Peter Fedorowicz	3
+Ian Rogers
+Merab Gagunashvili		13
+Vladimir Epishin		2
+Vadim Malakhatko		10
+Eugene Delmar		3
+Sandipan Chanda	Chanda Sandipan	7
+Sébastien Feller		4
+Namig Guliyev		23
+Betül Cemre Yıldız	Betül Cemre Yıldız Kadıoğlu
+Jacob Sarratt		6
+Mark Bluvshtein
+Adriana Nikolova	Adriana Kostadinova Nikolova|Адриана Николова	26
+Ediz Gürel
+Adrian Mikhalchishin	Adrian Bogdanovič Michal‘čišin|Adrian Bohdanovych Mikhalchishin	1,10
+Šarūnas Šulskis
+Georgy Agzamov	Georgy Tadzhikhanovich Agzamov	1
+Oscar Chajes		3,19
+Samuel Lipschutz	Solomon Lipschutz|S. Lipschütz	3
+Christian Bauer		4
+Daniël Noteboom		15
+Nava Starr	Nava Gordon|Nava Shterenberg	1,20
+Nino Maisuradze		4,13
+Grigoriy Oparin	Grigoriy Alekseyevich Oparin	2,3
+Salem Saleh	Salem Abdul Rahman Saleh|Salem Abdulrahman Mohamed Saleh
+Deimantė Cornette	Deimante Daulyte|Deimante Daulyte-Cornette	4
+Irina Chelushkina	Irina Cheluskina	1,10
+Mihail Marin
+Vladimir Malaniuk	Vladimir Pavlovich Malaniuk	1,10
+Marina Brunello		18
+Turkan Mamedyarova	Turkan Hamid qizi Mamedyarova|Turkan Mamedjarova	23
+Sandro Mareco	Sandro Fabio Mareco	30
+Maxime Lagarde		4
+Bogdan-Daniel Deac
+Pouya Idani
+Haik Martirosyan	Haik M. Martirosyan|Haik Mikaeli Martirosyan	14
+Muhammad ibn Ammar	Ibn Ammar
+Aleksandar Inđić
+Mai Narva
+David Paravyan	David Arturovich Paravyan	2
+Normunds Miezis		20
+Martin Severin From	Martin Severin Janus From
+Efstratios Grivas
+François Le Lionnais		4
+Tamaz Gelashvili		13
+Raúl Sanguineti		30
+Ventzislav Inkiov		26
+Jaime Sunye Neto
+Bilel Bellahcene		4
+Petar Genov		26
+Atanas Kolev	Atanas Ivanov Kolev	26
+Paul Johner
+Andrew Soltis	Andrew Eden Soltis	3
+Vladimir Alatortsev	Vladimir Alexeyevich Alatortsev	1
+Joseph Gallagher	Joseph Gerald Gallagher	6
+Yannick Pelletier
+Julius Perlis		19,21
+Hans Johner
+Vincent Grimm		9
+Hans Fahrni
+Włodzimierz Schmidt		12
+Alexander Ivanov	Aleksandr Ivanov|Aleksandr Vladimirovich Ivanov|Alexander Vladimirovich Ivanov	1,3
+Joaquim Durão
+Ladislav Prokeš		16,17
+Tomi Nybäck
+Cecil Purdy	Cecil John Seddon Purdy
+Gertrude Baumstark		5
+Leonid Gofshtein		1,24
+Elshan Moradi	Elshan Moradi Abadi|Elshan Moradiabadi	3
+Benjamin Bok		15
+Manuel Golmayo Torriente	Manuel Golmayo y de la Torriente	25,29
+Arturs Neikšāns		20
+Dariusz Świercz		3,12
+Semyon Furman	Semyon Abramovich Furman	1
+Zurab Sturua		13
+Vasily Panov	Vasily Nikolayevich Panov	1,2
+Sergey Volkov	Sergey Viktorovich Volkov	2
+Zbyněk Hráček		16,17
+Wolfgang Heidenfeld		5
+Stepan Levitsky	Stepan Mikhaylovich Levitsky	1,2
+Iweta Rajlich		12
+Stefan Kindermann	Stefan Emanuel Sylvester Kindermann	19
+Wilhelm von Kügelgen	Wilhelm Georg Alexander von Kügelgen|Wilhelm van kugelgen	2,5
+Hanna Ereńska-Barlo		12
+Zhang Pengxiang		8
+Theodor von Scheve		5
+Karel Opočenský		16,17
+Carl August Walbrodt		5
+Rudolf Teschner		5
+Eric Lobron		5
+Marsel Efroimski		24
+Aleksandr Lenderman	Alex Lenderman	3
+Adriaan de Groot	A.D. de Groot|Adriaan Dingeman de Groot|Adrianus Dingeman de Groot	15
+Aivars Gipslis		20
+Sergio Mariotti		18
+Friso Nijboer		15
+Alexander Tolush	Alexander Kazimirovich Tolush	1
+Ján Plachetka
+James Tarjan	James Edward Tarjan	3
+Johannes Minckwitz		5
+Margeir Pétursson
+Gersz Salwe		2,12
+Vera Jürgens		5
+Ludwig Rellstab		5
+Karsten Müller		5
+Klaus Bischoff		5
+Ekaterina Korbut	Ekaterina Valerievna Korbut	2
+Jacek Gdański		12
+Lara Stock		5,28
+John L. Watson	John Watson|John Leonard Watson	3
+Karel Skalička		16,17,30
+Benito Villegas	Benito Higinio Villegas|Benito Higinio Villegas Castellanos	30
+Edith Holloway	Edith Martha Holloway	6
+Ortvin Sarapu	Mr Chess|Ortvin Sarapuu
+Erich Zepler	Erich Ernst Zepler	5
+Paul van der Sterren		15
+Marta Litinskaya-Shul	Marta Ivanivna Litynska	1,10
+Paulette Schwartzmann		2,4,30
+Igor Efimov	Igor Borisovich Yefimov|Igor Yefimov	1,13,18
+Olexandr Bortnyk	Olexandr Mykolaiovych Bortnyk	10
+Salo Landau		15
+Alfonso Ceron		25
+József Pintér		9
+Stanislav Bogdanovich	Stanislav Eduardovich Bogdanovich	10
+Jonathan Hawkins		6
+Manuel León Hoyos
+Iván Salgado López		25
+Karel Hromádka		16,17
+Anton Filippov
+Anupama Gokhale		7
+Dražen Marović		28
+Anatoly Lutikov		1,2
+Sulaiman Al-Fahim	Sulaiman Abdul-Karim Mohammed Al-Fahim
+Artur Kogan	Arthur Kogan	24
+Paulius Pultinevičius
+Viktor Erdős		9
+Isaac Rice	Isaac Leopold Rice|Isaac L. Rice	3,5
+Lorentzos Mavilis
+Alon Greenfeld		24
+Rasmus Svane		5
+John Emms	John Michael Emms	6
+Sergey von Freymann		1,2
+Darmen Sadvakasov
+Jeremy Silman		3
+Krikor Mekhitarian	Krikor Sevag Mekhitarian
+Shohreh Bayat
+Edmar Mednis	Edmar John Mednis	3
+Tõnu Õim
+Rafał Antoniewski		12
+Catharina Roodzant	Toos Roodzant	15
+Khayala Abdulla		23
+Iva Videnova	Iva Videnova-Kuljasevic	26
+Kevin Spraggett
+Yair Kraidman		24
+Kirill Shevchenko		10
+Shamsiddin Vokhidov
+Vitali Golod		1,24
+Jacobo Bolbochán		30
+John W. Collins	Jack Collins|John William Collins|John William	3
+Kaarle Ojanen	Kaarle Sakari Ojanen
+Dimitri Reinderman		15
+Willard Fiske	Daniel Willard Fiske	3
+Ilir Seitaj
+Braslav Rabar		28
+Farrukh Amonatov
+Mircea Pârligras
+Paweł Czarnota		12
+Dragoljub Minić
+Dmitry Gurevich	Dmitry Borisovich Gurevich	1,2,3
+Daniela Nuțu-Gajić	Daniela Nutu|Daniela Silvia Nuțu
+Aydin Suleymanli		23
+Aleksandra Maltsevskaya		2
+Erik Blomqvist		27
+Erika Belle		15
+Alejandro Ramírez	Alejandro Ramírez Álvarez	3
+Andy Woodward		3
+Ilaha Kadimova		23
+M. R. Lalith Babu	Musunuri Rohit Lalit Babu|Musunuri Rohit Lalith Babu|M. R. Babu Lalith	7
+Daniel Gormally	Daniel William Gormally|Danny Gormally	6
+Daniël Stellwagen		15
+Fedor Duz-Khotimirsky	Fedir Duz-Khotymyrskyi|Fedir Ivanovych Duz-Khotymyrskyi|Fedor (Fyodor) Ivanovich Duz–Khotimirsky	1,2
+Octávio Trompowsky
+Yrjö Rantanen	Yrjo A. Rantanen
+Phạm Lê Thảo Nguyên
+Rodolfo Tan Cardoso
+Kenny Solomon	Kenneth Solomon|Kenneth T. Solomon|Kenneth Terence Solomon
+Mahammad Muradli		23
+Alberto Mario Giustolisi	Alberto Giustolisi	18
+Andreas Dückstein		19
+John van der Wiel		15
+Ioannis Nikolaidis
+Alexandre Dgebuadze
+Arsen Yegiazarian		14
+Grzegorz Gajewski		12
+Vladislav Nevednichy		1
+Wang Pin	Pin Wang	8
+Nenad Petrović		28
+Pablo Zarnicki		30
+Piers Bohl		2,5,20
+Petar Popović
+Valery Chekhov	Valery Alexandrovich Chekhov	2
+Joey Bizinger	Ikurru|Joseph Bizinger|The Anime Man
+Jean-Marc Degraeve		4
+Evgeny Postny		24
+Klaudia Kulon	Klaudia Teresa Kulon	12
+Li Ruofan		8
+Joaquín Gutiérrez	Joaquin Gutierrez Mangel
+Danyyil Dvirnyy		18
+Berna Carrasco	Berna Carrasco Araya
+Liu Shilan	Shilan Liu	8
+Emir Dizdarević	Емир Диздаревић	28
+Rinat Jumabayev
+Giorgi Bagaturov		1,13,14
+Carlos Bielicki		12,30
+Čeněk Kottnauer		6,17
+Szidonia Vajda		9
+Ludwig Ahgren	Ludwig|aircoots|Dubbin|Ludwig Anders Ahgren|Ludwig VODs|ludwig7|Ludwin|Ludwin Clips|Mogul Mail	3
+Beth Harmon	Elizabeth Harmon	3
+Aleksandr Rakhmanov		2
+Evgeny Romanov	Evgeny Anatolyevich Romanov	2
+Karolina Fortin	Karolina Styczyńska	12
+Samvel Ter-Sahakyan		14
+Marina Makropoulou	Marina Pogorevici
+Róża Herman	Róża Maria Herman	12
+Kateřina Němcová		3,16,17
+Jolanta Zawadzka		12
+S. P. Sethuraman	Sethuraman Panayappan|Sethuraman Panayappan Sethuraman|S.P. Sethuraman	7
+Katarina Blagojević	Katarina Jovanović|Katarina Jovanović-Blagojević
+Maria Manakova	Mariya Borisovna Manakova	2
+Hjörvar Steinn Grétarsson
+Lilit Galojan		14
+Mikhail Antipov	Mikhail Aleksandrovich Antipov	2
+Jan F. Esser	Dr. J. F. S. Esser|Izak Esser|Johannes Esser|Johannes Fredericus Samuel Esser	15
+Dmitrij Kollars		5
+Maia Lomineishvili		1,13
+Gaioz Nigalidze		13
+Benjámin Gledura		9
+Bruce Pandolfini		3
+Matthew Sadler	Matthew David Sadler	6
+Valery Loginov	Valery Lagunov|Valery Aleksandrovich Loginov	1,2
+Antanas Gustaitis
+Elizbar Ubilava		1,13,25
+Murtas Kazhgaleyev
+Nikolai Krogius	Nikolai Vladimirovich Krogius|Nikolay Vladimirovich Krogius|Николай Владимирович Крогиус	2
+Jens Enevoldsen	Jens Evald Enevoldsen-Elsing
+Aleksander Miśta		12
+Aldo Haïk		4
+Igor Glek	Igor Vladimirovich Glek	2,5
+Friedrich Amelung	Friedrich Ludwig Balthasar Amelung	2,5
+Arman Pashikian		14
+Johann Hermann Bauer		17,19
+Igor Ivanov	Igor Vasilyevich Ivanov	1
+Siranush Andriasian		1,14
+Alexey Selezniev	Aleksey Sergeyevich Seleznyov	1,2,4
+Shadi Paridar
+Karthikeyan Murali	Murali Karthikeyan	7
+Wang Lei		8
+Anastasia Bodnaruk	Anastasia Mikhailovna Bodnaruk|Anastasiya Mikhaylovna Bodnaruk	2
+Barış Esen
+Eileen Betsy Tranmer		6
+Vlastimil Jansa		16,17
+Slim Belkhodja		4
+Jesús Díez del Corral		25
+Masha Klinova	Masha Jarmolinskaya|Masha Vladimirovna Yarmolinskaya|Masha Yarmolinskaya	24
+Igor Novikov	Igor A. Novikov|Igor Oleksandrovych Novikov	1,3,10
+Silvia Collas	Silvia Alexieva	4
+Mark Tseitlin		1,24
+Rainer Knaak	Rainer Fritz Albert Knaak	5
+Mikhail Umansky	Mikhail Markovich Umansky	2
+Arthur Dunkelblum		12
+Darja Kapš
+Marcus Kann		19,21
+Paul Lipke		5
+Svetlana Prudnikova	Svetlana Aleksandrovna Prudnikova	2
+Alain C. White	A. C. White|A.C.White|Alain White|Alain Campbell White	3
+Guðmundur Sigurjónsson	Gudmundur Sigurjonsson
+László Vadász		9
+Frode Urkedal	Frode Olav Olsen Urkedal|Urkedal, Frode Olav Olsen	22
+Erik van den Doel		15
+Zoltán Varga		9
+Adam Kuligowski		12
+Jens Kristiansen
+Jacek Tomczak		12
+Corry Vreeken	Maria Cornelia Vreeken	15
+Emil Josef Diemer	Emil Diemer|Emil Joseph Diemer	5
+Ibragim Khamrakulov	Ibraguim Khamrakulov|Ibrohim Hamroqulov	25
+Leif Erlend Johannessen	Leif Johannessen|Johannessen, Leif Erlend	22
+Tal Shaked		3
+Zvonko Stanojoski
+Friedrich Baumbach	Fritz Baumbach	5
+Carl Göring	Goering	5
+Kazimierz Makarczyk		2,12
+Dennis Wagner		5
+Maaja Ranniku		1
+Ljuba Kristol	Ljuba Danielovna Kristol	1,24
+Wilhelm Cohn		5
+Joseph Plachutta		19
+Igor Khenkin		5
+Helmut Pfleger		5
+Hans-Joachim Hecht	Hajo	5
+Georges Renaud		4
+Tamar Khmiadashvili		13
+Glenn Flear	Glenn Curtis Flear	6
+Borislav Milić
+Victor Kahn		2,4
+Ziaur Rahman
+Michael Stean	Michael Francis Stean	6
+Dmitry Kokarev	Dmitry Nikolayevich Kokarev	2
+Max Pomeranc		3
+Goran Dizdar		28
+Robert Zelčić		28
+Hans Olav Lahlum		22
+Elvira Berend	Él'vīra Sakhatova|Elvira Bayakhmetovna Berend	1
+Kamil Dragun		12
+Aidyn Guseinov		1,23
+Anne Haast		15
+Valeriy Neverov		1,10
+Vidmantas Mališauskas
+Max Judd		3
+Daniele Vocaturo		18
+János Flesch		9
+António Fernandes
+Vasily Yemelin		2
+Gil Popilski		24
+Darcy Lima	Darcy Gustavo Machado Vieira Lima
+Ilya Shumov	Ilya Stepanovich Shumov	2
+Johan Salomon	Salomon, Johan	22
+William Watson	William Nicholas Watson	6,11
+Boris Grachev	Boris Pavlovich Grachev	2
+Brigitte Burchardt		5
+Meelis Kanep
+Maurice Raizman		4
+Victor Mikhalevski		24
+Alexander Huzman	Alex Huzman	1,24
+Sergey Erenburg		2,3,24
+Davor Palo
+Irina Berezina		1
+Nikolas Theodorou	Nikolaos Theodorou
+Aleksandr Galkin	Aleksandr Aleksandrovich Galkin|Alexander Galkin	2
+Peter Biyiasas
+Jeroen Piket		15
+Jesse February	Jesse Nikki February
+P. V. Nandhidhaa	Pallathur V Nandhidhaa|Pallathur Venkatachalam Nandhidhaa|Nandhidhaa P V	7
+Tea Lanchava		1,13,15
+Bhakti Kulkarni	Kulkarni Bhakti	7
+Fernando Peralta		30
+Edhi Handoko
+Edward Winter		6
+Kamil Mitoń	Kamil Wojciech Mitoń	12
+Andrey Zhigalko
+Marc'Andria Maurizzi	Marc Andria Maurizzi	4
+Anastasia Avramidou
+Olga Badelka	Olga Badelko|Volha Badelka
+Petra Papp		9
+Nicolaas Cortlever		15
+Pranav V	Pranav Venkatesh	7
+Giorgi Giorgadze	Giorgi Gel Giorgadze	1,13
+Haije Kramer		15
+Denise Frick	Denise Bouah
+Nieves García Vicente		25
+Luís Galego
+Valentí Marín		25
+Tünde Csonkics		9
+Đào Thiên Hải	Dao Thien Hai
+Mikhail Kobalia		2
+Elena Köpke	Elena Lewuschkina	5
+Svetlana Matveeva	Svetlana Vladislavovna Matveeva	2
+James Plaskett	Harold James Plaskett	6
+Jón Loftur Árnason	Jón L. Árnason
+Leon Luke Mendonca	Mendonca, Leon Luke	7
+Yulian Radulski	Julian Radulski	26
+Māris Krakops		20
+Theodor Ghițescu
+Elmārs Zemgalis	Elmer Zemgalis	3,20
+Péter Prohászka		9
+Batchimeg Tuvshintugs		3
+Eline Roebers		15
+Jan Smejkal		16,17
+Jesús Nogueiras		29
+Ivar Bern		22
+Denis Lazavik	Dzianis Lazavik
+Slavko Cicak		27
+Gennadij Timoscenko	Gennady Timoshchenko|Gennadi Timoshchenko	2
+Vitaly Chekhover	Vitalij Chekhover|Vitaly Aleksandrovich Chekhover|Vitaly Alexandrovich Chekhover	1,2
+Frederik Svane		5
+Andria Dadiani		2,13
+Maxim Turov	Maksim Vladimirovich Turov	2
+Mijo Udovčić
+Julia Lebel-Arias		4,30
+Maria Velcheva	Maria Nikolaeva Velcheva	26
+Hovhannes Gabuzyan		14
+Robert Markuš
+Maria Albuleț	Maria Albuleț-Pogorevici|Maria Pogorevici
+Olga Menchik	Olga Rubery	6,17
+Al-Adli	Al-Adli ar-Rumi
+Celso Golmayo Zúpide		25,29
+Colin McNab	Colin Anderson McNab	6
+Li Shilong		8
+André Muffang		4
+Samay Raina		7
+Jan Adamski		12
+Fiona Steil-Antoni
+Julio Becerra Rivero	Julio Becerra	3,29
+Khayala Isgandarova	Hayala Iskenderova|Hayal Batur	1,23
+Margareta Teodorescu	Margareta Andreescu
+Elena Fatalibekova	Elena Abramovna Fatalibekova|Yelena Abramovna Fatalibekova	1,2
+David Shengelia	Davit Shengelia	13
+Narmin Kazimova		23
+Cerdas Barus
+Wu Mingqian		8
+Ingrid Larsen
+Medina Warda Aulia
+Torbjørn Ringdal Hansen	Hansen, Torbjorn R|Torbjørn R. Hansen	22
+Kirill Stupak
+William Addison	Bill Addison|William Grady Addison	3
+Guliskhan Nakhbayeva	Güliskhan Nakhbaeva
+Liudmila Belavenets	Liudmila Sergeyevna Belavenets|Lyudmila Sergeyevna Belavenets	1,2
+Raimundo García		30
+Kateryna Dolzhykova	Kateryna Oleksandrivna Dolzhykova|Kateryna Oleksandrіvna Dolzhikova	10
+Igor Lysyj	Igor Ilich Lysy|Igor Ilyich Lysyj	2
+Verica Nedeljković
+Vasily Omelianski	Omeljanskij, Omeliansky, Omelyansky|Vasily L. Omelianski|Vasily Leonidovich Omelianski|Vasily Leonidovitch Omelianski|Vasily Omeliansky	1,2
+Dragoljub Jacimović
+An Yangfeng	Yanfeng An	8
+Róbert Ruck		9
+Karen H. Grigoryan	Karen Grigoryan	14
+Roman Prymula		17
+Alan Pichot		30
+Abdulla Gadimbayli	Abdulla Gedimbejli|Abdulla Qədimbəyli	23
+Rowena Mary Bruce	Dew|Rowena Mary Dew	6,11
+Tomas Laurušas
+Nikola Karaklajić
+Frank Anderson	Frank Ross Anderson
+Antonia Ivanova	Antonia Petrova Ivanova	26
+George H. D. Gossip	George Gossip|G.H.D. Gossip|George Hatfeild Dingley Gossip	3,6
+Artyom Timofeev	Artyom Valeryevich Timofeyev	2
+Tomasz Markowski		12
+Sune Berg Hansen
+Vladimir Liberzon	Vladimir Mikhailovich Liberzon	1,24
+Yaniet Marrero López		29
+Maria Gevorgyan		14
+Aryan Chopra		7
+Ilmārs Starostīts		20
+George Alcock MacDonnell
+Gavriil Veresov	Gavriil Nikolayevich Veresov|Haŭryla Vierasaŭ	1
+Johan-Sebastian Christiansen	Christiansen, Johan-Sebastian	22
+Karel Traxler		17
+Carl Hamppe		19
+Ye Rongguang		8
+Elijah Williams		6
+Gia Nadareishvili		1,13
+Vesna Rožič	Rozic
+Pontus Carlsson		27
+Silvio Danailov		26
+Stellan Brynell		27
+Viesturs Meijers		20
+Vladimir Belov	Vladimir Sergeyevich Belov	2
+Luka Lenič
+Ján Markoš
+Venka Asenova		26
+Ramachandran Ramesh	R. B. Ramesh	7
+Sopiko Khukhashvili		13
+Vesna Caselotti	Vesna Caselotti (Mišanović)
+Carlos Garcia Palermo	Carlos Horacio García Palermo	18,30
+Levan Aroshidze		13
+Max Romih		18
+Levon Babujian		14
+Walter Parratt	Sir Walter Parratt	6,11
+Anjelina Belakovskaia		3
+Georgy Borisenko	Georgy Konstantinovich Borisenko	1
+Rudolf von Gottschall	Rudolf Gottschall	5
+Gisela Fischdick		5
+Marta Michna		5,12
+Bernat Fenollar	Mossèn (Bernat de) Fenollar
+Ehrhardt Post		5
+János Balogh		9
+Matthias Wahls		5
+Oskar Naegeli
+Éva Karakas		9
+Zigurds Lanka		20
+Yakov Neishtadt	Yakov Isaevich Neishtadt	1,2,24
+Jens Beutel		5
+Miroslav Katětov		16,17
+Rachel Crotto		3
+Sergey Urusov	Prince Sergey Semyonovich Urusov	2
+Fliura Khasanova
+Zoya Schleining		5
+Zuzana Cibičková	Zuzana Borosova
+Roman Slobodjan		5
+Frédéric Lazard		4
+Suzana Maksimović
+Vladimir Zagorovsky	Vladimir Pavlovich Zagorovsky	2
+Jaan Eslon		27
+Lev Aronin	Lev Solomonovich Aronin	1
+Georg Klaus		5
+Hans Bouwmeester		15
+Marian Wróbel		12
+Alexander Fritz		5
+Jana Krivec
+Jørgen Møller	Jorgen Moeller
+Abram Rabinovich	Abram Isaakovich Rabinovich	1,2
+Helgi Dam Ziska
+Ludwig Engels		5
+Jan Kotrč		16,17
+Felipe El Debs	Felipe de Cresce El Debs
+Regina Gerlecka		12
+Reefat Bin-Sattar
+Erika Sziva		15
+Jacqueline Piatigorsky	Jacqueline Rebecca Louise Piatigorsky|Jacqueline Rebecca Louise de Rothschild	3,4
+Anna Hahn		3,20
+Anatoly Ufimtsev
+Gösta Danielsson		27
+Beniamino Vergani		18
+Yaacov Zilberman		1,24
+Tatjana Fomina		1
+Łukasz Cyborowski		12
+Dragoljub Janošević
+Pouria Darini
+Marin Bosiočić		28
+Tornike Sanikidze		13
+Isaías Pleci		30
+Elena Zaiatz	Elena Evgenievna Zaiatz|Elena Zayatz|Yelena Zayats	1,2
+Ennio Arlandi		18
+Tatiana Kononenko	Tatyana Kononenko|Tatyana Sergeyevna Kononenko|Tetiana Kononenko|Tetiana Serhiivna Kononenko|Tetyana Kononenko	10
+Yuri Vovk		10
+Piotr Bobras		12
+Antonio Carrizo	Antonio Carrozzi Abascal	30
+Ramón Rey Ardid		25
+Stefano Tatai		18
+Jakhongir Vakhidov	Jahongir Vakhidov|Jahongir Vahidov
+Cristóbal Henríquez Villagra	Cristobal Guillermo Henriquez Villagra
+Cemil Can Ali Marandi
+Carsten Høi
+Thal Abergel		4
+Aryam Abreu Delgado	Aryam Abreu	29
+Aleksandr Volodin
+Piotr Murdzia		12
+Alexandr Predke	Alexandr Aleksandrovich Predke	2
+Gersz Rotlewi	Georg  A. Rotlewi|Georg Rotlewi|Gersz A. Rotlewi|Hersz A. Rotlewi|Hersz Rotlewi	2,12
+Vladimir Okhotnik		1,4,10
+Sam Palatnik		1,3,10
+Sébastien Mazé		4
+Albert Hodges	Albert Beauregard Hodges	3
+Ding Yixin		8
+Henri Rinck		4
+Henrik Danielsen
+Lu Shanglei		8
+Luca Shytaj	Iart Luca Shytaj	18
+Bobby Cheng	Bobby Sky Cheng
+Charles Wreford-Brown		6,11
+Susan Lalic	Susan Kathryn Lalic	6,11
+Giovanna Arbunic Castro	Brunilda Giovanna Arbunic Castro|Giovanna Brunilda Arbunic Castro|Giovanna Arbunic
+Anastasiya Karlovich		10
+Nataša Bojković
+Gulrukhbegim Tokhirjonova		3
+Judith Fuchs		5
+Damian Reca		30
+Shayesteh Ghaderpour	Shayesteh Ghader Pour
+Alexander Lastin	Aleksandr Nikolayevich Lastin	2
+Mauricio Flores Ríos	Mauricio Flores
+Kıvanç Haznedaroğlu
+Ivana Maria Furtado		7
+Felix Blohberger		19
+Alik Gershon		1,24
+Rakhil Eidelson	Rakhil Solomonovna Eidelson
+Aleksander Sznapik		12
+Nino Kirov		26
+Alonso Zapata	Alonso Zapata Ramirez
+Rodrigo Vásquez Schroeder	Rodrigo Rafael Vásquez Schroder|Rodrigo Vásquez|Rodrigo Vásquez Schroder
+James Mortimer	James Henry Gerard Mortimer	3
+Joanna Worek		12
+Jonathan Arnott	Jonathan William Arnott	6
+Anna-Maja Kazarian		15
+Srđan Darmanović
+Zsóka Gaál		9
+Gad Rechlis		24
+Elmar Magerramov		23
+Dora Trepat de Navarro		30
+Nikola Spiridonov		26
+Tüdeviin Üitümen	T. Ujtumen
+Alexey Vyzmanavin	Aleksey Borisovich Vyzhmanavin|Alexey Borisovich Vyzmanavin	1,2
+Julia Demina	Yuliya Viktorovna Dyomina	2
+Velimir Ivić
+Dmitry Bocharov	Dmitry Sergeyevich Bocharov	2
+Nutakki Priyanka		7
+Gulnar Mammadova	Gulnar Marfat qizi Mammadova	23
+Herman Claudius van Riemsdijk		15
+Homayoon Toufighi	Tamijani Homayoon Tofighi
+Sheila Jackson	Sheila A Jackson	6,11
+Morteza Mahjoub	Morteza Mahjoob|Morteza Mahjoob Zardast
+Romanas Arlauskas
+Temur Kuybokarov
+Dorian Rogozenco	Dorian Rogozenko
+Katerina Rohonyan	Kateryna Rohonyan	10
+Edith Baird	Edith Elina Helen Winter-Wood|Edith Elina Helen Winter-Wood Baird|Mrs. William James Baird|Edith Elina Helen Baird	6
+Mariam Mkrtchyan		14
+Ihor Samunenkov		10
+Luben Spasov	Liuben Spassov	26
+Thomas Rayner Dawson		6
+Candela Francisco	Candela Belén Francisco Guecamburu	30
+Peter Wells	Peter Kenneth Wells	6
+Mihail Saltaev		1
+Inga Charkhalashvili		13
+Adolf Georg Olland	Adolf Olland	15
+Bardiya Daneshvar
+Leya Garifullina		2
+Manuel Apicella		4
+Weaver W. Adams	Weaver Warren Adams	3
+Katarzyna Toma		12
+Marta Bartel		12
+Ludomir Benedyktowicz	Ludomir Ludwik Dominik Benedyktowicz	2,12
+Levente Vajda
+Einar Gausel	Einar Johan Gausel	22
+Spyridon Skembris
+Stelios Halkias
+Max Marchand		15
+Gennadi Zaichik		1,3,13
+Peter Michalik		17
+Giorgio Porreca		18
+Ioannis Papaioannou
+Sergey Grigoriants	Sergey Mikhailovich Grigoriants	2
+Francisco Santos	Francisco Santos (swimmer, born 1962)
+Nico Georgiadis
+Rohini Khadilkar		7
+Eliška Richtrová	Eliška Klímová|Eliška Richtrová-Klímová	16,17
+Andrzej Filipowicz		12
+Genrieta Lagvilava
+Román Torán Albero	Roman Toran	25
+Mikhail Ulibin	Mikhail Vitalyevich Ulibin	1,2
+Robert Hess	Robert Lee Hess	3
+Yuri Shabanov	Yuri Fedorovich Shabanov|Yury Fyodorovich Shabanov	1,2
+Niina Koskela	Niina Sammalvuo	22
+Henryk Friedman		12
+Azer Mirzoev		23
+Mohamed Haddouche
+Bhagyashree Thipsay	Bagyashree Sathe Thipsay|Bhagyashree Sathe Thipsay	7
+Robert Gwaze
+Slavoljub Marjanović
+Hiroe Nakai	Nakai Hiroe
+Esther Epstein	Esther Danilovna Epstein	1,3
+Hanna Marie Klek		5
+Sergey Makarichev	Sergei Yuryevic Makarichev|Sergey Yuryevich Makarychev|Sergei Makarichev	1,2
+Daniel King	Daniel J. King|Daniel John King	6
+Rucha Pujari		7
+Mert Erdoğdu	Aziz Mert Erdoğdu
+Aman Hambleton
+Toms Kantāns		20
+Lisandra Teresa Ordaz Valdés	Lisandra Ordaz|Lisandra Ordaz Valdes	29
+Nargiz Umudova		23
+Edward Löwe	Eduard Loewe	6,11
+Ludmila Aslanian		1,2,10,14
+Manuel Petrosyan		14
+Jaime Santos Latasa		25
+Yuri González Vidal		29
+Zirka Frometa	Zirka Frometa Castillo	29
+Angela Borsuk		1,10,24
+Michael Wilder		3
+Stojan Puc
+Valeriy Aveskulov		10
+Povilas Vaitonis
+Larry Kaufman	Lawrence C. Kaufman|Lawrence Charles Kaufman|Lawrence Kaufman	3
+Alexander Konstantinopolsky	Aleksandr Markovich Konstantinopol'skiï|Alexander Markovich Konstantinopolsky	1
+Ernest Pogosyants	Ernest Levonovich Pogosyants	1
+Rudolf Loman	Rudolf Johannes Loman	15
+Jacob Murey	Jacob Isaacovich Murey|Yaacov J. Murey	4,24
+Alexander Roshal	Aleksandr Borisovich Roshal|Alexander Borisovich Roshal	1,2
+Robert Wade	Robert Graham Wade	6
+Tom Wedberg		27
+Vahap Şanal
+Mads Andersen
+Maksim Chigaev	Chigaev, Maksim	2
+Jonas Buhl Bjerre	Jonas Bjerre
+Valentin Iotov	Valentin Yotov|Valentin Lyubomirov Iotov|Valentin Lyubomirov Yotov	26
+Mikhail Rychagov		1
+Ariel Sorín		30
+Albert Salomon Anselm von Rothschild	Albert Salomon Anselm Freiherr von Rothschild|Albert Salomon baron von Rothschild|Albert Salomon von Rothschild	9
+Miodrag Todorčević		4
+Krum Georgiev	Krum Ivanov Georgiev	26
+Stefano Rosselli del Turco		18
+John K. Shaw	John Shaw	6
+Nikolaus Stanec		19
+Alexander Flamberg		2,12
+Ivan Nemet
+Gyula Makovetz		9
+Comins Mansfield		6
+Amédée Gibaud	Aime Gibaud	4
+Aristide Gromer		4
+Orestes Rodríguez Vargas		25
+Hrvoje Stević		28
+Milan Vukić
+Lars Karlsson		27
+Albert Kapengut	Albert Zinovievich Kapengut	3
+Sabino Brunello		18
+Svein Johannessen		22
+Juzefs Petkēvičs	Jusefs Petkevich	1,12,20
+Natalia Khoudgarian		2
+Slobodan Martinović
+Wang Yu		8
+Wu Shaobin		8
+Nastassia Ziaziulkina	Nastassia Alyakseeўna Ziaziulkina
+Kruttika Nadig	Nadig Kruttika	7
+Miklós Bródy		9
+Margareta Mureșan
+Milan Vukcevich	Milan R Vukcevich|Milan Radoje Vukčević|Milan Rodoje Vukcevich	3
+Hugo Spangenberg	Hugo Hernán Spangenberg	30
+Vsevolod Rauzer	Vsevolod Alfredovich Rauzer	1,2
+Käty van der Mije-Nicolau	Cathy van der Mije|Alexandra van der Mije	15
+Vladimir Simagin		1,2
+Tigran Kotanjian	Tigran Kotanian	14
+Movsas Feigins	Movša Feigins	20
+Waltraud Nowarra		5
+Wolfgang Pietzsch		5
+Heinrich Wagner		5
+Bella Gesser	Bella Igla	24
+Philipp Meitner		19
+Arthur Napoleão dos Santos	Artur Napoleão|Artur Napoleão dos Santos|Arturo dos Santos
+Martin Krämer	Martin Kraemer	5
+Rumiana Gocheva	Rumiana Hristova Bojadjieva-Gocheva	26
+Vitaly Kunin	Vitaly Leonidovich Kunin	5
+Jan Michael Sprenger	Jan Sprenger	5
+Tatiana Melamed		1,5,10
+Niclas Huschenbeth		5
+Božidar Ivanović
+Ludwig Rödl		5
+Arik Braun		5
+Georg Kieninger		5
+Zbigniew Doda		12
+Petra Feibert	Petra Feustel	5
+Jilin Zhang		8
+Burkhard Malich		5
+Gerald Abrahams		6
+Yge Visser		15
+Richard Griffith	Richard Clewin Griffith	6,11
+Tal Baron	Tal Bar on	24
+Paul Motwani		6
+Ralf Lau		5
+Theodor Lichtenhein		3
+Vladimir Bron	Vladimir Akimovich Bron	1,2,10
+Johan Hellsten		27
+Bojan Vučković
+Soledad Gonzalez de Huguet		30
+Erich Cohn		5
+Osmo Kaila	Osmo Ilmari Kaila
+Erwin Voellmy
+Agnes Stevenson	Agnes Bradley Lawson|Agnes Lawson-Stevenson	6
+Karol Piltz		12
+Vincenz Hruby	Vincenc Hruby	17,21
+Fritz Riemann		5
+Vitaly Halberstadt		4,10
+Abraham Tolentino	Abraham "Bambol" N. Tolentino|Abraham N. Tolentino
+Leonid Kritz		5
+Alphonse Goetz		4
+Bohor Hallegua	B. Hallegua	4
+Igor-Alexandre Nataf	Igor Nataf	4
+Dejan Antić
+Avetik Grigoryan		14
+Matthieu Cornette		4
+Juraj Nikolac		28
+Olga Babiy	Olga Olehivna Babiy|Olha Kalinina	10
+Ana Srebrnič
+Tamaz Giorgadze		13
+Lūcijs Endzelīns		20
+Andrey Filatov	Andrey Vasilievich Filatov|Andrey Vasilyevich Filatov	1,2
+Marat Dzhumaev
+David Smerdon
+Gunnar Friedemann		2
+Juan Carlos González Zamora
+Julen Luis Arizmendi Martínez		25
+Natalia Zdebskaya	Natalia Leonidovna Zdebskaia|Natalia Zdebskaja|Natalia Zdebska	10
+Anastasia Savina	Anastasiya Sergeyevna Savina|Anastasiya Savina	2
+Paweł Blehm		12
+Geurt Gijssen	Gērts Geisens	15
+Keti Tsatsalashvili		13
+Karl Gottlieb von Windisch		5,9
+Antonio Sacconi		18
+Dejan Bojkov	Deyan Bozhkov	26
+Darryl Johansen	Darryl Keith Johansen
+Reynaldo Vera González-Quevedo	Reynaldo Vera	29
+Alexander Rustemov		2
+Ni Shiqun		8
+José Martínez Alcántara	José Martínez|José Eduardo Martínez|José Eduardo Martínez Alcántara
+Alina Bivol		2
+Tamás Bánusz		9
+Fernando Braga	Fernando Alberto Braga	18,30
+Mikheil Mchedlishvili	Micheil Mtschedlischwili	13
+Salvador Alonso		30
+Irina Turova	Irina Iosifovna Turova|Irina Slavina	2
+Gong Qianyun		8
+Gu Xiaobing		8
+Csaba Horváth		9
+Max Warmerdam		15
+Deep Sengupta		7
+Sarah Papp	Sarah Hoolt	5
+Olav Sepp
+Andrew Tang		3
+Luis Paulo Supi
+Cécile Haussernot		4
+Gyula Kluger		9
+Victor Palciauskas	Vytautas Victor Palciauskas	3
+Kiprian Berbatov		26
+Hrvoje Bartolović		28
+Shahenda Wafa
+Irina Semenova	Irina Gevorgyan
+Janelle Mae Frayna
+Dražen Sermek
+John O'Hanlon		6
+Krystyna Dąbrowska		12
+Ghazal Hakimifard
+Oluwafemi Balogun	Oluwafemi Daniel Balogun
+Jacob Bernstein		3
+Jean Hébert
+Natalia Straub		5,10
+Yuri Drozdovskij		10
+Viacheslav Dydyshko		1
+Stefán Kristjánsson
+Milda Lauberte		20
+Mykhaylo Oleksiyenko	Mikhailo Oleksienko	10
+Stanislav Savchenko		1,10
+Jana Schneider		5
+Daria Voit	Daria Pustovoitova|Daria Stanislavovna Voit	2
+Teodor Regedziński		12
+Anna Kantane	Anna Iwanow	12
+Tatjana Vasilevich		2,10
+Zhang Xiaowen		8
+Ruth Haring	Ruth Inez Haring|Ruth Orton	3
+Cristhian Cruz Sánchez	Cristhian Cruz
+Diana Baciu
+Tunde Onakoya
+Sergey Smagin	Sergey Borisovich Smagin	1,2
+Ferdinand Hellers		27
+Peter Potemkine	Peter Petrovich Potemkine	2,4
+Francisco José Pérez		25,29
+Shojaat Ghane
+Andreas Heimann		5
+Andreas Ascharin		2,5
+Subbaraman Meenakshi		7
+Ayan Allahverdiyeva		23
+Anya Corke	Anya Sun Corke	6,8
+Nikola Sedlak
+Ernő Gereben		9
+Miyoko Watai
+Iozefina Păuleț	I. Păulet|Iozefina Werle	15
+Meruert Kamalidenova
+Paweł Jaracz		12
+Denis Khismatullin	Denis Rimovich Khismatullin	2
+Mark Diesen	Mark Carl Diesen	3
+Cemil Aghamaliyev	Cemil Ağamaliyev	23
+Vugar Rasulov	Rəsulov Vüqar Ural oğlu	23
+Marc Narciso Dublan	Marc Narciso i Dublan	25
+Vincenzo Castaldi	Castaldi, Vincenzo	18
+Petr Hába		16,17
+Karoly Honfi		9
+Jeremy Gaige		3
+Ildar Khairullin	Ildar Amirovich Khayrullin	2
+Valerij Popov	Valerij Sergeyevich Popov|Valery Sergeyevich Popov|Valery Popov	2
+Jan Werle		15
+Yaroslav Zherebukh	Yaroslav Volodymyrovych Zherebukh	3,10
+Bharath Subramaniyam		7
+Soňa Pertlová		17
+Josef Rejfíř		16,17
+Olita Rause		1,20
+Anatoly Bannik	Anatolij Bannik|Anatoly Alexandrovich Bannik	1,5,10
+Alvise Zichichi		18
+María Berea de Montero	María Angélica Berea	30
+Ilze Bērziņa		20
+Krzysztof Bulski		12
+Aleksey Grebnev		2
+Péter Dely		9
+Roman Dehtiarov		10
+Mika Karttunen
+Athanasios Mastrovasilis
+Luben Popov	Lyuben Stoyanov Popov|Luben Popow	26
+Beatriz Marinello	Beatriz Mansilla Marinello	3
+Božidar Đurašević	Bozidar Durasevic
+Vladimir Dimitrov		26
+Július Kozma		16
+Andrew Weaver	A J Weaver|A.J. Weaver|Andrew J Weaver|Andrew John Weaver
+Konstantin Chernyshov	Konstantin Valeryevich Chernyshov	1,2
+Leopold Mitrofanov	Leopold Adamovich Mitrofanov	1,2
+Lora Yakovleva	Lora Grigoryevna Yakovleva	1,2
+Mesgen Amanov
+Alexei Bezgodov	Alexei Mikhailovich Bezgodov	1,2
+Dragan Barlov
+Camila Colombo	Camila Colombo Seré
+Gustaf Nyholm	Gustav Nyholm	27
+Coen Zuidema		15
+Mikuláš Maník
+Rosendo Balinas Jr.
+József Horváth	Horváth József	9
+André Lombard
+Karlis Ozols	Karlis Aleksandrs Ozols|Karlis Alexander Ozols	2,20
+Mihaela Sandu
+Ardiansyah	Haji Ardiansyah
+Avital Boruchovsky		24
+Juan Mario Gomez Esteban		25
+Boris Savchenko	Boris Vladimirovich Savchenko	2
+Constantin Ionescu
+Jayshree Khadilkar	Jayshree Khadilkar Pande	7
+Marcin Kamiński		12
+Vladimir Karasev	Vladimir Karasyov	1,2
+Giorgi Kacheishvili	Georgy Kacheishvili	13
+Henrijeta Konarkowska-Sokolov	Henryka Konarkowska	12
+Pavel Ponkratov	Ponkratov, Pavel	2
+Allan Stig Rasmussen
+Michael Rohde		3
+Marcel Sisniega Campbell
+Aleksa Striković
+Spencer G. Lucas	Spencer George Lucas|S. G. Lucas	3
+Jaroslav Šajtar		16,17
+Robert Kuczyński		12
+Simon Williams	Simon Kim Williams	6
+Alberto Foguelman		30
+Melikset Khachiyan		3,14
+Héðinn Steingrímsson	Hedinn Steingrimsson
+Eleazar Jiménez		29
+Zhao Zong-Yuan		8
+Mohamed Tissir
+Mähri Geldiýewa	Mahri Geldiyeva	1
+Miss Fatima	Ghulam Fatima	6
+Oleg Korneev	Oleg Anatolyevich Korneev|Oleg Anatolyevich Korneyev	2
+Anna Zozulia
+Anthony Kosten	Anthony Cornelis Kosten|Anthony C. Kosten	4,6
+Anthony Santasiere	Anthony Edward Santasiere	3
+Anastasia Sorokina
+Zehra Topel
+Firuza Velikhanli		23
+Ottomar Ladva
+Markas Luckis		30
+Jaime Emma		30
+Bianca de Jong-Muhren	Bianca Muhren	15
+Mirjana Marić		3
+Liang Chong		8
+Wojciech Moranda		12
+Volodymyr Onyshchuk		10
+Aarthie Ramaswamy		7
+Abhijit Kunte		7
+Alexandra Obolentseva		2
+Amon Simutowe
+Alexandru Tyroler		16
+Viktor Gažík
+Lance Henderson de La Fuente		25
+Robert Hartoch	Robert Gijsbertus Hartoch|Rob Hartoch	15
+Susanto Megaranto
+Lexy Ortega		18,29
+Omar Almeida Quintana		29
+Urii Eliseev	Yuri Eliseev|Urii Mikhailovich Eliseev|Yuri Yeliseyev	2
+Celia Baudot de Moschini		30
+Abhimanyu Puranik		7
+Neuris Delgado Ramírez
+Zhai Mo		8
+Petar Velikov		26
+Niaz Murshed
+Evgeny Gleizerov		1,2
+Grigory Sanakoev	Grigory Konstantinovich Sanakoev|Grigory Konstantinovich Sanakoyev	2
+Predrag Ostojić
+John Roycroft		6
+Igor Štohl
+Nathan Divinsky	Nathan Joseph Harry Divinsky
+Yevgeniy Vladimirov	Evgeny Vladimirov
+Nikolay Minev	Nikolaev Minev	3,26
+Jonathan Westerberg		27
+Oscar De La Riva Aguado		25
+Daniil Yuffa	Daniil Aleksandrovich Yuffa	2,25
+Veronika Exler		19
+Sabrina Latreche
+Gulmira Dauletova
+Dawid Daniuszewski		2,12
+Anda Šafranska		1,4,20
+Ram Soffer		24
+Franciscus Kuijpers	Frans Kuijpers|Franciscus Antonius Kuijpers	15
+Georg Mohr
+Sergey Belavenets	Sergey Vsevolodovich Belavenets	1,2
+Alexander Kevitz		3
+Alexander Evenson		2,10
+Alvis Vītoliņš	Alvis Vitolinsh	1,20
+Eugène-Louis Lequesne		4
+Amador Rodríguez Céspedes		25,29
+Ela Pitam	Ella Pitam	24
+Josef Krejcik	Josef Emil Krejcik	19
+Edwin Bhend
+Wulff-Dieter Heintz		5
+Albert Clerc		4
+Arnaud Hauchard		4
+Jan Rusinek		12
+Sipke Ernst		15
+Martin Mrva		16
+Jiří Štoček		16,17
+Abram Blass	Moshe Aba Blass	12,24
+Tibor Károlyi		9
+Gergely Antal		9
+Indira Bajt	Indira Babataeva
+Gábor Kállai		9
+Dávid Bérczes		9
+Mariano Castillo	Mariano Castillo Larenas
+Yisrael Zinger	Israel Zinger|Yisrael Raul Zinger	24
+Taleb Moussa	Moussa Taleb
+Wen Yang		8
+Pepita Ferrer Lucas		25
+Silvino García Martínez		29
+Aimen Rizouk
+Antonina Dragašević	Antonina Georgieva	26
+Mónika Grábics		9
+Fricis Apšenieks		1,20
+Jorge Rubinetti	Jorge Alberto Rubinetti	30
+Carlos Maderna	Carlos Hugo Maderna	30
+Luis Piazzini		30
+Nafisa Muminova
+Nguyễn Thị Mai Hưng
+John Wisker		6,11
+Iepe Rubingh	Iepe	15
+Nóra Medvegy		9
+Maximilián Ujtelky		9,16
+Falko Bindrich		5
+Horst Rittner	Horst Robert Rittner	5
+Carl Kockelkorn		5
+Max Bezzel	Max Friedrich William Bezzel	5
+Jürgen Dueball	Juergen Dueball	5
+Heinz Lehmann		5
+Alexander Wagner	Aleksander Wagner	12
+Reinhart Fuchs		5
+Friedl Rinder		5
+Tibor Flórián		9
+Heinz Liebert		5
+Karl Gilg		5
+Monika Müller-Seps	Monika Gabriela Müller-Seps|Monika Gabriela Seps|Monika Seps
+Anni Laakmann	Anni Katharina Laakmann	5
+Alexander Cunningham	Alexander Cunningham of Block|Cuningamius|Cunningamius	6
+Christian Gabriel		5
+Gerhard Hund	Gerhard F. Hund|Gerhard Friedrich Hund	5
+Jörg Hickl		5
+Ernst Heilmann		5
+Ángel Martín González		25
+Hermann Helms		3
+Holger Norman-Hansen
+Ioan-Cristian Chirilă	Ioan Chirilă|Cristian Chirilă|Cristian-Ioan Chirilă
+Alfred Brinckmann		5
+Mikhail Tseitlin	Mikhail Semyonovich Tseitlin	1,5
+Fabian Doettling	Fabian Döttling	5
+Gerald Hertneck		5
+Luc Winants
+Lothar Vogt		5
+Abdullah Al Rakib
+Herbert Heinicke		5
+Henri Weenink	Henri Gerard Marie Weenink	15
+Frederick Deacon	Frederick Horace Deacon	6
+Imre Balog		9
+Walter John		5
+Brian Reilly	Brian Patrick Reilly
+Rodrigo Flores	Rodrigo Flores Álvarez
+Ion Gudju
+Moritz Porges		17,21
+Moriz Henneberger
+Valery Filippov	Valeri Filippov	1,2
+Daniel Alsina Leal		25
+Samuel Gold		9
+Watu Kobese
+Ignatz von Popiel	Ignatz Popiel|Ignacy Popiel	10,12,21
+Hans Müller		19
+Hugo Süchting		5
+Jan Schulz		16,17
+Zoltán von Balla		9
+Jan Willem te Kolsté		15
+Aleksandras Machtas	Aleksandras Ziselis Machtas	24
+Stanisław Kohn		12
+Ádám Horváth		9
+Attila Grószpéter		9
+Jerzy Lewi	Wiktor Jerzy Lewi	12
+Walter Grimshaw		6
+Wilfried Paulsen		5
+Sebastian Siebrecht		5
+Bernhard Gregory		2,5
+Yosef Porat	Yosef Porath	5,24
+Károly Sterk		9
+Nikola Djukić	Nikola Đukić
+Mary Gilchrist	Mary Dinorah Gilchrist	6
+Štěpán Žilka		17
+Marisa Zuriel		30
+Ayah Moaataz
+Katrīna Amerika	Katrīna Šķiņķe	20
+Nikolai Riumin		1,2
+Miloš Perunović
+William John Donaldson	John W. Donaldson|John Donaldson	3
+David Pritchard	David Brine Pritchard|D.B. Pritchard	6
+Nicolas Giffard		4
+David Levy	David Neil Laurence Levy	6
+Walter Henneberger
+Wally Henschel		5
+Pierre Ghestem		4
+Davaadembereliin Nomin-Erdene	Nomin-Erdene Davaademberel	9
+Sarhan Guliev		23
+Jonathan Sarfati	Jonathan D. Sarfati|Jonathan David Sarfati
+Ilya Kan	Ilya Abramovich Kan	1,2
+Rolands Bērziņš		20
+Arthur Kaufmann		19
+Ricardo Calvo	Jose Ricardo Gomez Calvo|Ricardo Calvo Minguez	25
+Vladimir Petkov		26
+Alexander Kochyev	Alexander Vasilyevich Kochyev	2
+Rogelio Antonio Jr.
+Bernardo Roselli	Bernardo Roselli Mailhe
+Eugene Nalimov	Yevgeny Viktorovich Nalimov	2
+Kamran Shirazi		4
+Edith Soppe		30
+Vladimir Nenarokov	Vladimir Ivanovich Nenarokov	1,2
+Valeri Beim		19
+Sergey Kudrin		3
+Darko Anić		4
+Francisco Trois
+Ilya Maizelis	Ilya Lvovich Maizelis	1,2
+Imre König		6,9
+Gerardo Budowski		5
+Jiří Lechtýnský		16,17
+Grace Alekhine	Grace Norton Eisler Peeke Freeman Alekhine|Grace Norton Wishaar	3,4,6
+Patrick Wolff	Patrick Gideon Wolff	3
+Yelena Ankudinova	Yelena Petrova|Yelena Anatolyevna Ankudinova|Yelena Anatolyevna Petrova	1
+Werner Golz		5
+Stuart Rachels		3
+Neil McDonald		6
+Ruben Gunawan	Ruben Muljadi Gunawan
+Enver Bukić
+Robert Cvek		17
+Anton Smirnov
+S. L. Narayanan	Narayanan S. L.|Narayanan Sunilduth Lyna|Sunilduth Lyna Narayanan	7
+Lucas van Foreest		15
+Paul Velten		4
+Bjørn Nielsen
+Machteld van Foreest		15
+Chris de Ronde		15,30
+David Graham Baird		3
+David Norwood	David Robert Norwood	6
+Greg Hjorth	Gregory Hjorth
+Eugênio German
+Inna Koren	Inna Izrailov	1,3
+Tuduetso Sabure
+Dinara Wagner	Dinara Dordzhieva|Dinara Mergenovna Dordzhieva|Dinara Mergenovna Wagner	2,5
+Jennifer Yu	Jennifer R. Yu	3
+Farida Arouche
+Dragiša Blagojević
+Johanna Paasikangas-Tella	Johanna Paasikangas
+Alvar Alonso Rosell		25
+Asela de Armas Pérez	Acela de Armas|Acela de Armas Perez	29
+Marta García Martín	Marta García	25
+Javier Ochoa de Echagüen	Francisco Javier Ochoa de Echagüen	25
+Houshang Mashian	Yaacov Mashian
+Ignatius Leong		8
+Martín Lorenzini		30
+Paul List		2,5,6
+Dina Kagramanov
+Sachini Ranasinghe	S. D. Ranasinghe
+Lisa Schut		15
+Fiona Sieber		5
+Karen Grigorian	Karen Ashotovich Grigorian	1
+Tea Gueci		18
+Alexander Tsvetkov		26
+Bernhard Kagan		5
+Gert Ligterink		15
+Kazimierz Plater		12
+Kazybek Nogerbek
+Beloslava Krasteva		26
+Elham Amar	Abdulrauf, Elham	22
+Vlasta Maček		28
+Ulvi Bajarani	Ülvi Bacarani|Ülvi İlqar oğlu Bacarani	23
+Alexandru Segal	Alexandru Sorin Segal
+Rudolf Marić
+Ronen Lev		24
+Alexander Fishbein	Alex Fishbein|Alexander G. Fishbein|Alexander Gregory Fishbein	2,3
+Yuanling Yuan
+Nukhim Rashkovsky		1,2
+Jan Kleczyński Sr.	Jan Kleczyński	2,12
+Anthony Saidy		3
+Rudik Makarian		2
+Diane Savereide		3
+Elena-Luminița Cosma
+Gabriela Olărașu	Gabriela Olăraşu-Stanciu|Gabriela Stanciu|Gabriela Stanciu-Olăraşu
+Geetha Narayanan Gopal	Gopal G.N.|Gopal Geetha Narayanan	7
+Sarai Sanchez Castillo	Sarai Carolina Sanchez Castillo
+Li Min Peng	Peng Li Min	10
+Asma Houli
+Benjamin Arvola Notkevich	Notkevich, Benjamin Arvola	22
+Bart Michiels
+Petar Drenchev	Petar Nikolov Drenchev	26
+Axel Rombaldoni		18
+Atanas Kolarov		26
+Sergey Galdunts		1,14
+José González García
+Tadeusz Cymański		12
+Beata Zawadzka	Beata Kądziołka	12
+Alua Nurman	Alua Nurmanova
+Andrey Selivanov	Andrey Vladimirovich Selivanov	1,2
+Alexander Goloshchapov		10
+Stewart Haslinger	Stewart Gavin Haslinger	6
+Milan Vidmar Jr.	Milan Vidmar
+Alexander Koblencs		1,20
+Pavel Blatný		16,17
+François Fargère		4
+Joanna Majdan-Gajewska		12
+Alfonso Romero Holmes		25
+Josep Tolosa	Josep Tolosa i Carreras	25
+Evgeniy Solozhenkin		2
+Josef Přibyl		16,17
+Liang Jinrong		8
+Lin Weiguo		8
+Margareta Perevoznic
+Nilufar Yakubbaeva
+Gisela Harum		19
+Edith Michell	Edith Mary Ann Michell	6
+Frederic Friedel	Frederic Alois Friedel	5
+Ernst Brasche	Ernst Conrad Otto Brasche|Ernst Konrad Otto Brasche	2
+Wang Zili		8
+Tamāra Vilerte		1,20
+Isakas Vistaneckis		1,24
+Anastasiia Hnatyshyn		10
+Roman Shogdzhiev	Roman Savrovich Shogdzhiev	2
+Alexander Zubarev	Aleksandr Zubarev|Aleksandr Vladimirovich Zubarev|Oleksandr Volodymyrovych Zubariev|Oleksandr Zubariev|Oleksandr Zubaryev	10
+Gary Lane	Gary William Lane
+Salome Reischer		19
+Vladimir Dobrov	Vladimir Vladimirovich Dobrov	2
+Sergey Zagrebelny		1
+Vanik Zakaryan		1,14
+Bessel Kok		15
+Konstantin Aseev		2
+Yusnel Bacallao Alonso		29
+Kārlis Bētiņš		2,20
+Carlos Cuartas	Carlos Enrique Cuartas Bedoya
+Julia Movsesian	Julia Kochetkova|Yuliya Kochetkova	1,2,17
+CDawgVA	Connor Colquhoun|Connor Dawg Voice Actor|Connor Marc Colquhoun|ConnorDawg	6
+Savitha Shri Baskar	Savitha Shri B|Savitha Shri	7
+Félix Izeta Txabarri		25
+Gerald Frank Anderson		6
+José Joaquín Araiza
+Shimon Kagan		24
+Eugene Perelshteyn		3
+Nicholas Pert	Nick Pert	6
+Robert Aghasaryan		14
+Natalia Konopleva	Natalia Viktorovna Konopleva	1,2
+Jerzy Kostro		12
+Boris Kreiman		3
+Josef Kupper
+Miguel Cuéllar	Miguel Cuéllar Gacharná
+Józsa Lángos		9
+René Letelier
+Throstur Thorhallsson
+Miguel Farré Mallofré		25
+Maria Fominykh	Maria Formynik|Maria Vladimirovna Fominykh	1,2
+Dan Zoler		24
+Mihail-Viorel Ghindă
+Mirosława Litmanowicz		12
+Nina Høiberg
+Oksana Vozovic		10
+Pauline Guichard		4
+Paunka Todorova		26
+Pavel Smirnov	Pavel Aleksandrovich Smirnov	2
+William McCrum
+Mario Napolitano		18
+Sissa	Sessa
+Valeriane Gaprindashvili		13
+Tamara Golovey		1,3
+Hasan Abbasifar
+Nilüfer Çınar Çorlulu	Nilüfer İpek Çınar
+Aleksey Goganov		2
+Max Illingworth
+Triin Narva
+Josep Oms Pallise	Josep Oms i Pallise	25
+Jordi Magem Badals	Jordi Magem	25
+Sergey Kasparov	Sergei Vladimirovich Kasparov	1
+Izidor Gross		28
+Andrey Makarov	Andrei Makarov|Andrey Mikhailovich Makarov|Andrey Mikhaylovich Makarov	1,2
+Eduard Mnatsakanian	Edward Mnatsakanyan	14
+Lhamsuren Myagmarsuren	Lkhamsuren Myagmarsuren|Lkhamsürengiin Myagmarsüren
+Michał Olszewski		12
+Menachem Oren	Mieczysław Chwojnik	12,24
+Pascal Charbonneau
+Jure Škoberne
+Ingūna Erneste		20
+Tsegmediin Batchuluun	Tsegmed Batchuluun
+Ron Henley	Ronald Watson Henley	3
+Alisa Melekhina		3
+Jakob Vang Glud
+Károlyné Honfi	Lujza Honfi-Gurszky	9
+Adham Fawzy
+Ádám Kozák	Kozák Ádám	9
+Lorenzo Lodici		18
+Stanislaus Sittenfeld		2,4,12
+Lena Glaz	Ilana David Glaz	24
+Federico Perez Ponsa		30
+Wang Jue		8
+Aydan Hojjatova		23
+Burak Fırat
+Shant Sargsyan		14
+Vojtěch Plát		17
+Christopher Repka
+Fidel Corrales Jimenez		3,29
+Román Hernández Onna		29
+Vlad-Cristian Jianu
+Valentin Dragnev		19
+Zdravko Milev	Zdravko Milev Milev	26
+Mahmood Lodhi
+Ilya Gurevich	Ilya Mark Gurevich	3
+Toshiyuki Moriuchi	Moriuchi Toshiyuki
+Chen Zude		8
+Theo van Scheltinga		15
+Frank De La Paz Perdomo		29
+Lars Bo Hansen
+Jules Moussard		4
+Mikael Agopov
+Võ Thị Kim Phụng	Thi Kim Phung Vo
+Krzysztof Jakubowski		12
+Jesús de la Villa		25
+Yakov Vilner		1,10
+Federico Manca		18
+Maria Leconte	Maria Nepeina-Leconte	4
+Cao Sang	Sang Cao
+Artur Popławski		12
+Robert Crépeaux		4
+Christian Langeweg	Christiaan Gerrit Langeweg|Kick Langeweg	15
+Florian Jenni
+Dirk van Foreest	D. van Foreest	15
+Abraham Baratz		4
+Rudy Douven		15
+Hu Ronghua		8
+Chris Ward	Christopher Geoffrey Ward	6
+Salme Rootare	Salme Maasikas	1
+Lessing J. Rosenwald	Lessing Julius Rosenwald	3
+Leonard Barden	Leonard William Barden	6,11
+Leonardas Abramavičius		1
+Marina Guseva	Marina Romanko|Marina Korneva	1,2
+Maurice Fox
+Meir Rauch		24
+Sahaj Grover		7
+Sam Sloan	Samuel Howard Sloan	3
+Zhou Weiqi		8
+Viktor Tietz		16,17,19
+Vinay Bhat	Vinay Subrahmanya Bhat	3
+Walter Cruz	Walter Oswaldo Cruz
+Wang Rui		8
+Alicja Śliwicka		12
+Nikoletta Lakos		9
+Luis Argentino Palau		30
+Arnold van Foreest	Arnold Engelinus van Foreest	15
+Leili Pärnpuu
+Bill Hook	William E. Hook	6
+Mohammed Al-Sayed	Mohamad Naser Al Sayed
+Neelotpal Das		7
+Éric Prié		4
+Mladen Muše		5,28
+Ado Kraemer		5
+Michael Prusikin		1,5,10
+Karl Helling		5
+Heinrich Reinhardt		5,30
+Hermann von Gottschall		5
+Berthold Koch
+Max Blümich		5
+Klaus Klundt		5
+Hans Moritz von Brühl	Johann Moritz Bruhl|John Bruhl|John Maurice, Count of Brühl|Hans Moritz Graf von Brühl	5
+Günther Möhring	Guenther Moehring	5
+Marius Manolache
+Bela Badea	Béla Takács
+Thomas Pähtz		5
+Walther von Holzhausen		5
+Gerhard Pfeiffer		5
+Roeland Pruijssers		15
+Helmut Krausser		5
+Gennadij Fish		5
+Emil Anka	Emil Jozsef Anka	9
+Faiq Hasanov		1,23
+Paul Michel		5,30
+Artur Hennings		5
+Wouter Spoelman		15
+Siegfried Reginald Wolf		17,19
+Zoltán Medvegy		9
+Heinrich Wolf		19
+Arnold Aurbach		4,12
+Wilhelm Orbach		5
+Arvid Kubbel	Arvid Ivanovich Kubbel	1,2
+Jan Kleczyński Jr.	Jan Kleczyński	12
+Johannes Kohtz		5
+Katrin Aladjova	Katrin Aladjova-Kusznirczuk	26
+Roland Schmaltz	Hawkeye	5
+Oswaldo Zambrana	Osvaldo Zambrana
+Melanie Lubbe	Melanie Ohme	5
+Orla Hermann Krause
+Max Harmonist		5
+William Fairhurst	William Albert Fairhurst	6,11
+Norman Macleod	Norman Alasdair Macleod	6
+Amina Mezioud
+Eva Aronson	Eva Karolina Aronson	3
+Alexander Bagrationi		10,24
+Denis Kadrić
+Mariola Woźniak	Mariola Anna Woźniak	12
+Christine Flear		4
+Tomáš Oral		16,17
+Gert Jan Timmerman		15
+Antonín Novotný		17
+William Ewart Napier		3,6
+Alexander Berelowitsch	Aleksandr Leonidovich Berelovich|Alexander Berelovich	1,10
+Tunç Hamarat		19
+Hieronim Czarnowski	Hieronim Ignacy Czarnowski	2,12
+Abraham Speijer		15
+Karl Wilhelm Rosenkrantz		1,2,5,20
+Andrzej Mikołaj Dera	Andrzej M. Dera|Andrzej Dera	12
+Abram Khasin	Abram Iosifovich Khasin	1,2
+Philipp Schlosser		5
+Johannes Metger		5
+Józef Żabiński		12
+Anatol Tschepurnoff	Anatoly Chepurnov	2
+Oskar Antze		5
+Enamul Hossain
+Pertti Lehikoinen	Pertti Ilari Lehikoinen
+Baldur Möller
+David Gurgenidze		1,13
+Krisztián Szabó		9
+Davide Marotti		18
+Vincenzo Nestler		18
+Juan Iliesco	Juan Traian Iliesco	30
+Alexander Stripunsky		3,10
+Simon Webb		6
+Michel Roos	Michel Adolphe Roos	4
+Denis Marion	Marcel Défossé
+Gilles Andruet		4
+Gilles Mirallès		4
+Krzysztof Pytel		4,12
+Ludmila Saunina	Ludmila Feodorovna Saunina|Lyudmila Fyodorovna Saunina	1,2
+Armand Blackmar	A. E. Blackmar|A. Noir|Armand E. Blackmar|Armand Edward Blackmar	3
+Ivo Donev		19
+Antonios Pavlidis
+Filiz Osmanodja		5
+Jeanne D'Autremont	Jeanne Marie Nancy de Martel	4
+Josef Noa	Joseph Noa	9
+Alfred Beni		19
+Tigran Nalbandian	Tigran Vaanovich Nalbandian	14
+Renier Vázquez Igarza	Renier Vazquez	25
+Viktoria Baškite	Viktoria Bashkite|Viktorija Baškytė
+Tamara Klink	Tamara Girkiyan-Klink|Tamara Kogan	1,2,5
+Olga Semenova Tyan-Shanskaya	Olga Izmajlovna Semenova Tyan-Shanskaya	1,2
+Federico Norcia		18
+Michel Caillaud		4
+Anthony Ker	Anthony Fergus Ker
+John Morrison	J. S. Morrison|J.S. Morrison|John Stuart Morrison
+Karen Zapata	Lidia Karen Zapata Campos
+Georgios Makropoulos
+Celso Golmayo Torriente		25,29
+Viktorija Ni	Viktoria Ni	3,20
+Guillermo Vázquez	Guillermo Vázquez Colmán
+Duncan Suttles		3
+Djakhangir Agaragimov		23
+Francesco Rambaldi		4,18
+Upi Darmayana Tamin
+Julia Ryjanova		2
+Magesh Chandran Panchanathan		7
+Jorge Szmetan		30
+Alexandr Kharitonov	Aleksandr Alekseevich Kharitonov|Alexandr Sergeevich Kharitonov|Aleksandr Kharitonov	1,2
+Vladimir Raičević
+Fred Reinfeld		3
+Jean-Luc Chabanon		4
+Irina Zakurdjaeva	Irina Vyacheslavovna Zakurdjaeva|Irina Zakurdyaeva	2
+Samy Shoker
+Iuri Akobia		1,13
+George Botterill	George Steven Botterill	6
+Aleksandr Shimanov	Alex Shimanov	2
+Sopio Gvetadze	Sofio Gvetadze	13
+Ivy Claire Amoko	Amoko Ivy Claire|Ivy Amoko
+Goretti Angolikin
+Camille De Seroux
+Viktoria Radeva		26
+Alfred Kreymborg	Alfred Francis Kreymborg	3
+Tatiana Grabuzova		1,2
+Inga Khurtsilava		13
+Edward Chamier		4
+Konstantine Shanava		13
+John Grefe	John Alan Grefe	3
+Chaim Janowski		2,12
+Dov Zifroni		24
+Alexander Moroz		1,10
+Trần Tuấn Minh
+Brian Kelly
+J. Deepan Chakkravarthy	Deepan Chakkravarthy	7
+Nadya Ortiz
+Yosra Alaa El Din	Yosra Alaa
+Liana Aghabekian		14
+Tatiana Berlin		1
+Ingrid Dahl		22
+Charlize van Zyl
+Olga Gutmakher	Olga Vasiliev	24
+Martina Kořenová	Martina Holoubková	17
+Elizaveta Solozhenkina	Elizaveta Evgenievna Solozhenkina	2
+Constanze Jahn		5
+Hayat Toubal
+Hans Duistermaat	J. J. Duistermaat|J.J. Duistermaat|Johannes Jisse Duistermaat	15
+John Washington Baird		3
+Jordanka Belić	Jordanka Belić MIčić|Jordanka Mičić	5
+Jiří Pelikán		17,30
+Aryan Gholami
+Josefine Safarli	Josefine Heinemann|Josefine Səfərli	5
+Ingrid Aliaga Fernández	Ingrid Aliaga
+Maria Horvath		19
+László Gonda		9
+Tunveer Mohyuddin Gillani	Fide master
+Ernst Rojahn	Ernst Andreas Rojahn	22
+Louis Eisenberg		3,10
+Yuriy Ajrapetjan		10
+Boshra Al-Shaeby	Alshaeby Boshra
+Zahira El Ghabi
+Teresa Canela Giménez		25
+Lanita Stetsko	Lanita Igorevna Stetsko
+Clara Faragó	Klára Faragó	9
+Gabriela Antova		26
+Thomas Ernst		27
+Lu Miaoyi		8
+Luka Budisavljević
+Jan Šubelj
+Joara Chaves
+Lea Nudelman		1,24
+Mária Porubszky-Angyalosiné	Mária Porubszky	9
+Aksel Bu Kvaløy		22
+Katarzyna Adamowicz		12
+Witold Balcerowski		12
+Zsuzsa Makai	Suzana Makai	9
+Ragnar Hoen		22
+Mircea-Sergiu Lupu		4
+Mher Hovhannisyan	Mher Hovhanisian
+Ovidiu-Doru Foișor	Ovidiu Foișor
+María del Pino García Padrón		25
+Jozef Boey	Josef Boey|Jozef Martin Boey
+Bjørn Brinck-Claussen
+Carlos Matamoros Franco
+Max Blau
+Manuel Rivas Pastor		25
+Michail Brodsky	Mikhaïl Brodski|Mikhaïlo Brodskyï|Mykhajlo Brodskyj	1,10
+Bernardo Wexler		30
+Susanna Gaboyan		14
+Tykhon Cherniaiev	Tihon Chernyaev	10
+Dan Cramling		27
+Guy Mazzoni		4
+Robert Bellin		6
+Stefka Savova		26
+Péter Lukács		9
+Tyler1	T1|big tonka t|Tyler Steinkamp|Loltyler1|Loltylerr1	3
+David Gavrilescu	Gavrilescu, David
+Georgy Geshev		26
+Mikhail Golubev	Mikhail Vladimirovich Golubev|Mykhailo Holubiev|Mykhailo Volodymyrovych Holubiev|Mykhaylo Holubyev	1,10
+Uzi Geller		24
+Jaime Alexander Cuartas	Jaime Cuartas
+Michalina Rudzińska		12
+Mukhiddin Madaminov
+Lazar Zalkind	Lazar Borisovich Zalkind	1,2
+Hiong Liong Tan	Tan Hoan Liong
+Gennadij Ginsburg	Gennadi Ginsburg	1,5,10
+Alexander Kovchan	Alexander Anatolyevich Kovchan	10
+Ignacy Nowak		12
+Jan Ambrož		16,17
+Jean-Claude Letzelter		4
+Siranush Ghukasyan	Ghukasyan Siranush	14
+Srećko Nedeljković
+Petr Velička		16,17
+Afruza Khamdamova
+Andrei Maksimenko	Andrii Maksymenko	10
+Alojzije Janković		28
+Denis Yevseev	Denis Sergeevich Evseev	1,2
+Jordan Ford	Jordan Matthew Ford	3
+Stepan Popel	Stephan A. Popel	3
+Jesse Kraai		3
+Josip Rukavina		28
+Marcin Tazbir		12
+Marinus Kuijf	Rini Kuijf	15
+Małgorzata Wiese-Jóźwiak		12
+Stefan Witkowski		12
+Suzanne Dehelly		4
+William Schlumberger		4
+Ted Hsu	Theodore Hsu	3
+Béla Berger
+Vlatko Bogdanovski
+Umida Omonova
+Václav Finěk		17
+Giovanni Martinolich		18
+Marjona Malikova
+Vladimir Lazarev		2,4
+Oleg Neikirch		13,26
+Peicho Peev	Peicho Chonev Peev	26
+Boris de Greiff	Boris de Greiff Bernal
+Romuald Grabczewski		12
+Josefa Gurfinkel	Josefa Alexandrovna Gurfinkel|Yuzefa Aleksandrovna Gurfinkel|Yuzefa Gurfinkel|Yuzefa Isaakovna Gurfinkel	1,2
+Oganes Danielian	Hovhannes Danielyan	14
+Lasha Janjgava		1,13
+Marcin Dziuba		12
+Milan Draško
+Radosław Jedynak		12
+Ludmila Zaitseva	Liudmila Zaitseva|Ludmila Georgievna Zaitseva	1,2
+František Zíta		16,17
+Mary Rudge		6
+Rufat Bagirov	Rıfat Bağırov	23
+Guðfríður Lilja Grétarsdóttir	Gudfridur Lilja Gretarsdottir
+Jacek Bednarski	Jacek Bogusław Bednarski	12
+David Arutinian	David Gareginovich Arutinian	13
+Arturo Reggio		18
+Petra Krupková	Petra Movsesjanova	16,17
+Marek Vokáč		16,17
+Dimitris Anagnostopoulos
+Guntars Antoms		1,20
+Subramanian Arun Prasad	Arun Prasad Subramanian	7
+Giuseppe Mifsud Bonnici	Ġoġo
+Vasanti Khadilkar	Vasanti Khadilkar Unni	7
+Spyridon Kapnisis	Spiridon Kapnisis
+Nonna Karakashyan		1,2
+Dimitri Komarov	Dmitry Danilovich Komarov|Dmytro Danilovich Komarov|Dimitri Danilovich Komarov	10
+Tim Harding	SCOTT ALISHA|T. D. Harding|Timothy David Harding	6
+Evgeny Pigusov		1,2
+Bator Sambuev		2
+Tatiana Stepovaya		1,2
+Tuulikki Laesson
+Daan Brandenburg		15
+Veniamin Sozin		1,2
+Swati Ghate		7
+Dimitri Tyomkin		24
+Teodors Bergs		1,20
+Isaac Lipnitsky	Isaac Lipnitski|Isaac Oskarovich Lipnitski|Isaac Oskarovich Lipnitsky|Isaak Lipnitski|Isaak Oskarovich Lipnitsky	1,10
+Vitaly Teterev		1
+Từ Hoàng Thông
+Michael Feygin	Mikhail Aleksandrovich Feigin	5
+David Friedgood		6
+Bartłomiej Heberla		12
+Valter Heuer		1
+Goran Čabrilo
+Yuri Kruppa	Jurij Kruppa	1,10
+Mária Grosch		9
+Pavlina Chilingirova	Pavlina Angelova	26
+Jacques François Mouret		4
+Ludvig Collijn		27
+Jaime Lladó Lumbera		25
+Nguyễn Anh Khôi
+Ma Qun		8
+Zeng Chongsheng		8
+Elaine Pritchard	Elaine Zelia Pritchard	6,11
+David García Ilundáin		25
+Josep Manuel López Martínez	José Manuel López|José Manuel López Martínez	25
+Leo Zobel		16
+Matej Šebenik
+Raymond Weinstein		3
+Rita Gramignani		18
+Chen De		8
+Władysław Litmanowicz	Abram Wolf	12
+Giorgi Margvelashvili		13
+Albert Fox		3
+Isan Reynaldo Ortiz Suárez	Isan Ortiz|Isan Ortiz Suárez|Isan Reynaldo Ortiz	29
+Dragutin Šahović
+Gabriel Schwartzman		3
+Miron Sher	Miron Naumovich Sher	1,2,3
+Tereza Štadler
+Stefan Erdélyi		9
+Leonid Yurtaev	Leonid Nikolayevich Yurtaev	1
+Yuri Yakovich	Yury Rafailovich Yakovich	1,2
+Artur Jakubiec		12
+Aage Vestøl		22
+Adrian Hollis	A. S. Hollis|Adrian S. Hollis|Adrian Swayne Hollis	6,11
+Adrián García Conde		6
+Alexander Beaufort Meek		3
+Anna Jakubowska	Anna Gasik	12
+David Forsyth
+Catarina Leite	Catarina Leite Oralova
+Max Fuller	Maxwell Leonard Fuller|Maxwell Fuller
+Rimma Bilunova	Rimma Ivanovna Bilunova|Rimma Kalinkina|Rimma Kazmina	1,2
+Boris Katalymov	Boris Nikolaevich Katalymov|Boris Katalimov	1
+Anđelija Stojanović	Andelija Stojanovic|Анђелија Стојановић
+Alexander Panchenko	Aleksandr Nikolayevich Panchenko|Alexander Nikolayevich Panchenko	1,2
+Slavko Dedić
+Tanguy Ringoir
+Antonio Rico		25
+Salvador Guerra Rivera		25
+Vladimir Hamițevici
+Abdelrahman Hesham
+P. Iniyan	Pa Iniyan	7
+Stamatis Kourkoulos-Arditis
+Nikita Meshkovs	Nikita Meskovs	20
+Francesc de Castellví i de Vic		25
+Narcís Vinyoles
+Leon Livaić		28
+György Szilágyi		9
+Darius Zagorskis
+Nina Hrušková-Bělská		16,17
+Aleksandr Dronov	Aleksandr Surenovich Dronov	1,2
+Axel Smith		27
+Daan de Lange	Daan Jacobus Siegfried de Lange	22
+Jorge Viterbo Ferreira
+Jerguš Pecháč
+Rolando Illa		3,29,30
+José Luís Fernández García	Jose L. Fernandez	25
+William Norwood Potter	William Potter	6,11
+Noël Studer
+Carlos Daniel Albornoz Cabrera		29
+Manuel Larrea	Gustavo Manuel Larrea Llorca
+Bodda Pratyusha		7
+Ali Farahat	Ali Frhat
+Samuel Schweber		30
+Baira Kovanova	Baira Sergejewna Kowanowa	2
+Roza Lallemand		4
+Clara Friedman		24
+Kristian Stuvik Holm	Holm, Kristian Stuvik	22
+Jalo Aatos Fred	Aatos Fred
+Roland Ekström		27
+Alexandre Lesiège	Alexandre Le Siege
+Luis Marcos Bronstein	Luis Bronstein	30
+Philip Short	Philip M. Short|Philip Michael Short
+Attila Czebe		9
+Ladislav Alster		16,17
+Lawrence Trent		6,11
+Philip Walsingham Sergeant	Philip W. Sergent	6
+Emma Guo
+Levon Ashotovich Grigorian		1,14
+Suchart Chaivichit
+Paul Journoud		4
+Peng Xiaomin		8
+Povilas Tautvaišas		3
+Pravin Thipsay	Pravin Mahadeo Thipsay|Praveen Thipsay	7
+Ruth Cardoso	Ruth Volkl Cardoso
+Vladimir Feldman		1
+Wu Wenjin		8
+Victor Soultanbeieff		2
+William H. K. Pollock	William Henry Krause Pollock|William H.K. Pollock	6
+António Antunes	António Antunes Ferreira
+José Sanz Aguado		25
+Miguel Albareda Creus		25
+Alejandra Guerrero Rodríguez	Alejandra Guerrero
+Alexey Kim	Alexei Kim|Alexei Eduardovich Kim|Alexey Eduardovich Kim	2
+Andrés Rodríguez Vila
+Anna Warakomska		12
+Anzel Solomons	Anzel Laubscher
+Lars Monsen		22
+Shukhrat Safin
+Luciana Morales Mendoza
+Fouad El Taher
+Milan Velimirović
+Mirosław Grabarczyk		12
+Oleg Krivonosov	Oleg Valerevich Krivonosov	1,20
+William Winter		6
+Ronen Har-Zvi		24
+Alexander Shakarov		1,23
+Solomon Rosenthal		1,2
+Ara Minasian		14
+Willi Schlage		5
+Rainer Buhmann		5
+Eduard Dyckhoff		5
+Stefan Mohr		5
+Philipp Hirschfeld		5
+Ekaterina Borulya		5
+Wilhelm Ernst		5
+Alois Wotawa		19
+Jerzy Konikowski		5,12
+Paul Baender		5
+Florian Handke		5
+Otto Benkner		5
+Martin Christoffel
+Vasily Papin	Vasily Viktorovich Papin	2
+Lucas Brunner
+Martin Kreuzer		5
+Friedrich Köhnlein		5
+Leon Schwartzmann		4,12
+Samuel Factor		3,12
+Amos Pokorný		16,17
+Veronika Schneider		9
+Aleksandr Levin	Aleksandr Mitrofanovich Levin	1,2
+Raj Tischbierek		5
+Eckhard Schmittdiel		5
+Lutz Espig		5
+Uwe Bönsch		5
+Dimitrij Bunzmann	Dimitri Bunzmann	5
+Peter Enders		5
+Oscar Gelbfuhs		19
+Fernand Gobet		6
+Dolfi Drimer	Dolphi Drimer
+Johannes Giersing	Johannes Hjalmar Giersing
+Max Fleissig	Fleissig Gambit	19
+Maxim Sorokin		1,2,30
+Aramis Alvarez Pedraza	Aramís Álvarez	29
+Adrien Demuth		4
+Rita Varnienė		1
+Tibor Fogarasi		9
+Bela Tóth		9,18
+Bernhard Fleissig		19
+Zsigmond Barász		9
+Heleen Van Arkel-de Greef	Heleen de Greef	15
+John William Schulten		3,5
+Christophe Léotard		4
+Abram Gurvich	Abram Solomonovich Gurvich	1,2
+Moritz Lewitt		5
+Alexander Gerbstmann	Aleksandr Gerbstmann|Aleksandr Herbstman|Aleksandr Osipovich Gerbstman|Alexandr Gerbstmann|Aleksandr Gerbstman	1,2
+František Treybal		16,17
+Joseph Cukierman	Josef Cukierman	4
+Cherubino Staldi		18
+Oscar Blum		4
+Gabriele Just		5
+Tarvo Seeman
+Twan Burg		15
+Paul van Herck
+Murray Campbell
+Cemil Gülbaş
+Christian Poulsen
+Sergey Ivanov	Sergei Ivanov|Sergey Vladimirovich Ivanov	1,2
+Richard Twiss		6,11
+Ľudovít Lačný
+Nguyễn Đức Hòa	Nguyen Duc Hoa
+Ognjen Jovanić		28
+Ioannis Papadopoulos
+Izaak Appel		12
+Sue Maroroa		6,11
+Wolfgang Hasenfuss	Wolfgang Hazenfuss	2,5,20
+Anne Sunnucks	Patricia Anne Mothersill|Patricia Anne Sunnucks	6
+Arnon Goldfinger		24
+Hendrika Timmer	Rie Timmer	15
+Arthur Wijnans	Arthur Joseph Wijnans	15
+Maurice Wertheim		3
+Gert Schnider		19
+Volf Bergraser		4
+Gina Lynne LoSasso	Gina Finegold|Gina L. Finegold|Gina Langan|Gina Linn|Gina Lynne Langan	3
+Kiran Manisha Mohanty		7
+Ori Kobo		24
+Sam Collins
+Arthur Ssegwanyi
+Paula Andrea Rodriguez Rueda
+Mirai Aoshima
+Virginijus Grabliauskas		1
+Gyuláné Krizsán-Bilek	Edit Láng, Krizsán Gyuláné, Istvánné Bilek|Ģulāne Križāna-Bileka	9
+Stefan Đurić	Stefan Duric|Stefan Djuric
+Boris Maliutin		2
+Alfreda Hausner		19
+Shushanna Sargsyan		14
+George Kramer	George Mortimer Kramer	3
+Mehak Gul
+Hannelore Jörger-Weichert	Hannelore Weichert	5
+Ursula Liebert	Ursula Höroldt, Ursula Altrichter	5
+Teresa Leyva
+František Schubert		16,17
+Vittorio Torre		18
+Gaguik Oganessian	Gagik Hovannishian	1,14
+Marc Santo-Roman		4
+Jakob Meister	Yakov Gotlibovich Meyster|Yakov Meister|Yakov Meyster	1,2
+Jean-Noël Riff		4
+Gerard Oskam	Gerard Cornelis Adrianus Oskam	15
+Lara Schulze		5
+Laura Stoeri
+Svitlana Demchenko
+Julia Alboredo
+Zala Urh
+Péter Székely		9
+Irina Kryukova	Irina Viktorovna Kryukova	1,2
+Emil Richter		16,17
+Emil Zinner		16,17
+Wan Yunguo		8
+Xu Xiangyu		8
+Evgeny Zanan		2,24
+Carla Heredia Serrano	Carla Heredia
+Dhyani Dave		7
+Diego Di Berardino	Diego Rafael Di Berardino
+Diptayan Ghosh		7
+Emil Kemény		3,9
+Matteo Gladig		18
+Gábor Papp		9
+Evgeny Shtembuliak		10
+Julien Song		4
+Francesco Sonis		18
+Jesper Søndergaard Thybo	Jesper Søndergård Thybo
+Roman Vidonyak		5
+Bruce Rind		3
+Buenaventura Villamayor
+C. C. MacApp	Carroll Mather Capps	3
+Aleksandra Kislova	Aleksandra Vladimirovna Kislova	1,2
+David Enoch		12,24
+Włodzimierz Jastrzębski		12
+Haukur Angantýsson
+Olivér Mihók		9
+Jan-Christian Schröder	Jan-Christian Schroeder	5
+Elina Groberman		3
+Annie Wang		3
+Yerisbel Miranda Llanes		29
+Ekaterini Pavlidou
+Rafael Blanco	Rafael Blanco Estera	29
+Juliane Hund	Juliane Meyer	5
+Gülümser Öney
+Asghar Golizadeh
+Helen Milligan		6
+Beatriz Alfonso Nogue		25
+Javiera Belén Gómez Barrera
+Damaris Abarca	Damaris Abarca Gonzalez
+Jorge Gómez Baillo		30
+Imre Korody	Imre Koródy Keresztély	9
+Oleiny Linares Nápoles		29
+Roberto Luis Debarnot	Roberto Debarnot	30
+Edgar Walther
+Dénes Boros		9
+Berta Krezberg		1
+Vaidas Sakalauskas
+Lina Nassr
+Moishe Lowtzky	Mojzesz Lowcki	2,10,12
+Vitālijs Samoļins		20
+Olga Ignatieva	Olga Mikhailovna Ignatieva	1,2
+Jacques Davidson		15
+Janusz Szpotański		12
+Walter Ader Hausman	Walter Ader	16
+Åke Stenborg		27
+João de Souza Mendes
+Isabelle Choko		4
+Mamikon Gharibyan		14
+Margareth Olde
+Ivan Zemlyanskii		2
+Mustafa Ahmed Bakali
+Ido Gorshtein		24
+Gergana Peycheva		26
+Gleb Dudin		2
+Juliana Sayumi Terao	Juliana Terao
+Jussara Chaves
+Vanessa Feliciano	Vanessa Feliciano Ebert
+Sergio Barrientos	Sergio E Barrientos|Sergio Esneider Barrientos Chavarriaga
+Leonardo Costa		5
+Vesmina Shikova		26
+Wiktor Balcarek		12
+Yannick Gozzoli		4
+Yu Shaoteng		8
+Zbigniew Pakleza		12
+Prithu Gupta		7
+Marianne Stoffels	Marianne Waegemans-Stoffels
+Rashad Babaev	Babayev Rəşad İlyas oğlu	23
+Anna Gershnik	Anna Segal	3,24
+Børge Andersen
+Toni Lazov
+Bengt-Eric Hörberg	Beng Eric Horberg|Bengt Hörberg	27
+Emilis Melngailis	Emīls Melngailis	1,20
+Börje Jansson		27
+Cecile van der Merwe
+Ingeborg Kattinger		19
+Ružica Milosavljević
+Sieghart Dittmann		5
+Eddie Scholl	Eddy Scholl	15
+Natacha Benmesbah		4
+Liam Vrolijk		15
+Ruth Donnelly		3
+Natalia Kowalska		12
+Fernando Canon	Fernando Canon Faustino y Alumno
+Elena Partac	Elena Pîrțac
+Elżbieta Kowalska		12
+Everaldo Matsuura
+Fatos Muço
+Gergely-Andras-Gyula Szabó
+Grażyna Szmacińska		12
+Raset Ziatdinov	Raset Ziatdinow	1,3
+Rita Kas	Rita Kas-Fromm	5,9
+Stepanka Mayer	Stepanka Vokralova	5,16,17
+Lovina Sylvia Chidi	Lovinia Sylvia Chidi	5
+Ramón Mateo
+Bill Robertie	William Gerard Robertie	3
+Péter Horváth		9
+Ivan Schitco	Schitco, Ivan
+Murad Abdulla		6
+Barbara Pernici		18
+Franciszek Borkowski		12
+Eldar Gasanov		10
+Edward Gerstenfeld		12
+Tian Tian		8
+Arseniy Nesterov	Arseniy Yurievich Nesterov	2
+Rakshitta Ravi		7
+Gordana Marković
+Izaak Towbin		12
+Jean-Pierre Le Roux		4
+Savva Vetokhin		2
+Anna Shukhman		2
+Ilia Balinov	Ilija Balinow	19,26
+Barbara Jaracz	Barbara Grabarska	12
+Masoud Mosadeghpour
+Evgenija Ovod		2
+Jurij Zezulkin
+Józef Gromek		12
+Kateřina Čedíková		17
+Kim Commons		3
+Lubov Zsiltzova-Lisenko	Liubov Lysenko-Zhyltsova	1,10
+Maka Purtseladze		13
+Edith Charlotte Price		6
+Tihomil Drezga		28
+Alessandra Riegler		18
+Rey Enigma	rey enigma come pepinos 8000|pepigma	25
+Alin Berescu	Alin Mile Berescu
+Yaacov Bleiman		24
+Juan Borges Matos	Juan Borges Mateos	29
+Ion Bălănel
+Samuil Vainshtein		1,2
+Andrey Vovk		10
+Vladimir Vuković		9,28
+Dominik Horvath		19
+Jean-Luc Seret		4
+Sina Movahed
+Işık Can
+Vladimir Gurevich	Volodymyr Hurevych|Vladimir Yakovlevich Gurevich	1,10
+Momchil Nikolov		26
+Yasuharu Ōyama
+Ennio Contedini		18
+Dennis de Vreugt		15
+Siniša Dražić
+Fernando Silva	Fernando Ribeiro da Silva
+Natalia Eremina		1,20
+Valerij Zhuravliov	Valerij Ivanovich Zhuravliov	1,20
+Oleksandr Zubov	Oleksandr Zoubov|Alexander Zubov	10
+Živilė Šarakauskienė
+Shamima Akter Liza	Akter Liza Shamima|Shamima Akter
+Miklós Bély		9
+Andrei Belozerov		2
+Irén Hönsch		9
+Robert Hyatt	Bob Hyatt|R. Hyatt|R. M. Hyatt|Robert M. Hyatt|Robert Morgan Hyatt	3
+Hermann Clemenz	Hermann Karl Eduard Clemenz	2
+Georgy Arzumanian	Georgy Arsumanjan|Georgii Arzumanian	14
+Izak Aloni		1,12,24
+Babakuli Annakov		3
+Katrine Tjølsen		22
+Paweł Teclaf		12
+Monika Tsõganova		1
+Svetlana Zainetdinova		1
+Iolo Ceredig Jones		6
+Albert Simonson	Albert Charles Simonson	3
+Jānis Kļaviņš		1,20
+Georgy Ilivitsky	Gieorgij Iliwicki	1
+Mikhail Kantardzhiev		26
+Bernard Cafferty		6
+Ilga Kļaviņa		1,20
+Milorad Knežević
+Igor Platonov		1,10
+Milko Popchev	Milko Popčev	26
+Bertus Enklaar	Bert Enklaar	15
+Dušan Rajković
+Ilmar Raud		30
+Vija Rožlapa		1,20
+Iosif Rudakovsky	Iosif Iosifovich Rudakovsky	1,10
+Sarma Sedleniece		1,20
+Aleksandr Sergeyev	Aleksandr Sergeyevich Sergeyev	1,2
+Yuri Solodovnichenko	Youri Solodovnitchenko	10
+Julius du Mont		6
+Leopold Hoffer	L. Hoffer	6
+Gabriel del Río	Salvador Gabriel Del Rio Angelis	25
+Jiří Fichtl		16,17
+Hillar Kärner		1
+Octav Troianescu	Octavio Troianescu
+Matthew Turner		6
+Oleg Chernikov	Oleg Leonidovich Chernikov	1,2
+Géza Füster		9
+Marek Hawełko		12
+James Howell	James Clifford Howell	6,11
+Alexander Cherniaev	Aleksandr Chernyayev|Aleksandr Sergeevich Cherniaev|Aleksandr Sergeyevich Chernyayev|Alexander Sergeevich Cherniaev	1,2
+Fabien Libiszewski		4
+Raphael Falk	Raphael Alexandrovich Falk	2
+Georgy Timoshenko	Georgi Timochenko	1,10
+Mircea Pavlov
+Eino Heilimo
+Václav Klaus Jr.	Vaclav Klaus	17
+Gunnar Gundersen
+Sverre Heim	Heim, Sverre	22
+Sarkis Bohosjan	Sarkis Bokhossian	26
+Ernest Klein	Ernest Ludwig Klein	6,19
+Conrad Holt	Conrad William Holt	3
+Bedrich Formánek
+Velimir Kalandadze		1,13
+Daniil Lintchevski	Daniil Lvovich Lintchevski	2
+Xavier Vila Gazquez		25
+Annett Wagner-Michel		5
+Alexis Cabrera	Alexis Gianko Cabrera Pino	25,29
+Giang Nguyen	Giang Thu Nguyen
+Boris Khanukov		5,10
+Hovik Hayrapetyan		14
+Tatiana Shadrina		1,2
+Kevin Goh Wei Ming	Goh Wei Ming
+Hiram Cox	Captain Hiram Cox	6
+Johan Barendregt	J. Barendregt|J.T. Barendregt|Johan Teunis Barendregt	15
+Andrey Baryshpolets		10
+Allan Nilsson		27
+Boban Bogosavljević
+Mikhail Yudovich	Mikhail Mikhailovich Yudovich	1,2
+Nikolai Zubarev	Nikolay Zubarev|Nikolay Mikhaylovich Zubarev	1,2
+Leonid Yarosh	Leonid Vladimirovich Yarosh	1,2
+Johannes Türn		1
+Remo Calapso		18
+Herman Suradiradja
+Saša Martinović		28
+Igor Naumkin	Igor Gennadyevich Naumkin	1,2
+Zara Nakhimovskaya		1,20
+Zbigniew Szymczak		12
+Andrei Shchekachev		1,2,4
+Arne Zwaig		22
+Aaron Summerscale	Aaron Piers Summerscale	6,11
+Alexey Root	Alexey Wilhelmina Root|Alexey Rudolph	3
+Oliver Barbosa
+Sriram Jha		7
+Max Walter		16
+Rodwell Makoto
+Juraj Druska
+Luis Engel		5
+Aram Hakobyan		14
+Gergely Kántor	Kántor Gergely	9
+Valery Kazakouski	Valeriy Kazakovskiy
+Leandro Krysa		30
+Lê Tuấn Minh	Tuan Minh Le
+Michał Matuszewski		12
+Arman Mikaelyan		14
+Luca Moroni	Luca Moroni Jr.|moro182	18
+Antonius van der Linde		15
+Bragi Thorfinnsson	Bragi Þorfinnsson
+Davit Benidze		13
+Deivy Vera Sigueñas
+Pauli Perkonoja
+José Carlos Ibarra Jeréz	José Carlos Ibarra|José Ibarra|José Ibarra Jerez	25
+Svend Hamann
+Ana Filipa Baptista	Ana Filipa Neto Sintra Baptista
+Nguyễn Thị Thanh An
+Trần Thanh Tú	Thanh Tu Tran
+Espen Agdestein		22
+Slaheddine Hmadi
+Nikita Petrov		2
+Fy Antenaina Rakotomaharo	Fy Rakotomaharo
+Pablo Salinas Herrera	Pablo Salinas
+Anastasiya Rakhmangulova	Anastasiya Andreevna Rakhmangulova|Nastya Rakhmangulova	10
+Elizaveta Malakhova		10
+Amir Zaibi
+Wilfried Lange		5
+Martin Petrov		26
+August Eller		1
+Sulennis Piña Vega		29
+Claude Hugot		4
+Alfred Christensen	Alfred August Christensen
+Nino Khomeriki		13
+Amelia Hernández	Amelia Hernández Bonilla
+Imed Abdelnabbi
+Abdimalik Abdisalimov	Abdusalimov Abdumalik
+Mehrdad Ardeshi
+Vugar Asadli	Vuqar Esedli|Vüqar Əsədli	23
+Saparmyrat Atabayev
+Bai Jinshi		8
+Evandro Amorim Barbosa
+Thomas Beerdsen		15
+Daria Charochkina		2
+Marija Petrović
+James Macrae Aitken		6
+Iman Hasan Al-Rufaye	Eman Hassane Al-Rufei|H M Al-Rufaye Iman|Iman Hasan Mohammed Al-Rufaye
+Michel Benoit		4
+Elena Lukauskienė		1
+Marija Šibajeva
+Olivier Renet		4
+Francesco Scafarelli		18
+Lawrence Day	Lawrence Alexander Day
+Jonathan Levitt		6
+Otto Junge	Carlos Otto Junge	5
+Paul Magriel	Paul David Magriel Jr.	3
+Josef Lokvenc		19
+Diego Valerga		30
+Harry Schüssler		27
+Grigory Helbach	Hellbach	1,2
+Leontxo García	Leontxo Olasagasti Gartzia	25
+Sergey Kalinitschew	Sergei Leonidovich Kalinichev|Sergey Kalinichev	2,5
+Bettina Trabert		5
+Li Zunian		8
+Kurt Dreyer		5
+Liu Wenzhe		8
+Otto Zimmermann
+Martin Dreyer	Martin Paul Dreyer|Martin Р Dreyer
+Otto Borik		5
+Larry Parr		3
+Leho Laurine	Leo Laurentius	27
+Louis Betbeder Matibet		4
+Mark Paragua	Mark Callano Paragua
+Olga Sukhareva	Olga Mikhailovna Sukhareva	1,2
+Nathan Birnboim		24
+Nguyễn Anh Dũng	Anh Dung Nguyen|Dung Anh Nguyen
+Norman T. Whitaker	Norman Tweed Whitaker|Norman Whitaker	3
+Volodymyr Grabinsky	Vladimir Grabinsky	10
+Robert Henry Barnes		6
+Roy Turnbull Black		3
+Samuel Mieses		5
+Samuel Tinsley		6
+Sharon Ellen Burtman		3
+Shinsaku Uesugi
+Suneetha Wijesuriya	Suneetha Godigamuwage Wijesuriya
+Wong Meng Kong
+Xiu Deshun		8
+Zelman Kleinstein		24,30
+David Lariño Nieto	David Lariño	25
+Pablo San Segundo Carrillo		25
+Aleksandra Lach		12
+Anna Styazhkina	Anna Vyacheslavovna Styazhkina	2
+Aleksandar Colovic	Aleksandar Colovik
+Bernal González Acosta
+Stephen Francis Smith		6
+Frode Elsness		22
+Andrei Deviatkin	Andrey Alekseyevich Davyatkin|Andrey Devyatkin	2
+Marany Meyer
+Marc Krasner	French chess player	4
+Alexander Finkel		24
+Abram Model	Abram Yakovlevich Model	1,2

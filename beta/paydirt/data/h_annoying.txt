@@ -1,0 +1,124 @@
+Mosquito	mosquitoes
+Fly	flies
+Traffic	traffic jam
+Alarm clock	alarm
+Siblings	little brother|brother|sister|little sister
+Ads	adverts|youtube ads|commercials
+Slow internet	slow wifi|bad wifi|no wifi
+Noise	loud noises
+Slow walkers	slow people
+Loud chewing	chewing|people eating loudly
+Crying baby	crying babies|babies
+Snoring
+Homework
+People
+Spam	spam emails|junk mail
+Queues	long lines|waiting|waiting in line
+Stubbing your toe	stubbed toe
+Phone calls	cold callers|telemarketers|scam calls
+Neighbours	loud neighbours|neighbors|noisy neighbors
+Car alarm	car alarms
+School
+Work
+Politicians	politics
+Rain
+Itch	mosquito bite|itching
+Dripping tap	leaky faucet
+Low battery	phone dying
+Hiccups
+Children	kids
+Boss
+Barking dog	dog barking
+Wasps	wasp
+Paper cut
+Stepping on lego	lego
+Wet socks
+Taxes	tax
+Bad drivers	tailgating|road rage
+Delayed train	train delays|delays
+Cookies pop-up	cookie banners|pop-ups|pop-up ads
+Group chats	notifications
+Passwords	forgetting your password|forgotten password
+Software updates	updates|windows update
+Captcha
+Printer	printers|printer jams
+Slow computer	computer crashing
+Buffering
+Spoilers
+Talking in the cinema	people talking during movies
+Being late	late people|lateness
+Interruptions	being interrupted|interrupting
+Mansplaining
+Know-it-alls	know it all
+Show-offs	bragging
+Influencers
+Small talk
+Mondays	monday
+Mornings	getting up early
+Losing your keys	lost keys|losing things
+Tangled headphones	tangled wires
+Flat tyre	flat tire
+Parking	parking tickets|parking ticket
+Roadworks	road works
+Speed cameras
+Cyclists
+Pigeons
+Seagulls
+Sand	sand in your shoes
+Splinter	splinters
+Cold	runny nose|blocked nose|having a cold
+Headache
+Hay fever	allergies
+Pimple	pimples|spots
+Hangnail
+Food stuck in your teeth
+Sunburn
+Static	static shock
+Squeaky door	squeaky shoes|squeaking
+Car horn	honking
+Sirens
+Drilling	construction noise|construction work
+Vuvuzela	recorder
+Nails on a chalkboard
+Sniffing
+Pen clicking
+Knuckle cracking
+Foot tapping
+Humming	whistling
+Repeated questions	are we there yet
+Baby shark
+Songs stuck in your head	earworm|song stuck in my head
+Crazy frog
+Minions
+Jar jar binks
+Donkey
+Navi
+Clippy
+Autocorrect
+Siri	alexa
+Automated phone menus	being on hold|hold music
+Meetings	pointless meetings
+Reply all emails	emails
+Packaging	plastic packaging
+Itchy label	clothing tags
+Cling film	plastic wrap
+Fitted sheet
+Umbrella breaking
+Shopping trolley with a wobbly wheel
+Self-checkout	unexpected item in bagging area
+Receipts
+Loose change
+Crumbs in bed
+Cold toilet seat	no toilet paper
+Hair in food	hair in the shower
+Doorbell
+Salespeople	door-to-door salesmen
+Bills
+Inflation
+Laggy games	lag
+Campers
+Losing	losing a game
+Microtransactions
+Cliffhangers
+Plot holes
+This game

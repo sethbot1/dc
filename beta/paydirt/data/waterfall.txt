@@ -1,0 +1,1457 @@
+Niagara Falls	Niagra Falls|Niagara	2,4,6
+Iguazu Falls	Iguazu	12
+Victoria Falls	Mosi-oa-Tunya|Mosi-o-Tunya|Mosi-oa-Tunya / Victoria Falls|Victoria	9
+Angel Falls	Kerepakupai Vená|Salto Ángel|Kerepakupai Merú|Parakupá Vená|Angel	2
+Rhine Falls	Rheinfall|Schaffhausen falls on the Rhie|Rhine
+Dettifoss		1
+Gullfoss		1
+Boyoma Falls	Boyoma
+Tugela Falls	Tugela	10
+Jog Falls	Jog	5
+Yosemite Falls	Yosemite	2
+Seljalandsfoss		1
+Khone Phapheng Falls	Khone Phapheng
+Kaieteur Falls	Kaieteur
+Livingstone Falls	Livingstone
+Goðafoss		1
+Reichenbach Falls	Reichenbach
+Skógafoss		1
+Krimml Waterfalls	Krimml
+Murchison Falls	Kabalega Falls|Murchison
+Kegon Falls	Kegon	8
+Huangguoshu Waterfall	Huangguoshu	16
+Ouzoud Falls	Ouzoud
+Augrabies Falls	Augrabies|Ankoerebis	10
+Cascata delle Marmore
+Jägala Waterfall	Jägala
+Blue Nile Falls	Tis Abay|Blue Nile
+Guaíra Falls	Guaíra	12
+Keila Falls	Keila Waterfall|Keila
+Glymur		1
+Epupa Falls	Epupa
+Svartifoss	Basalt Waterfall|Black Fall	1
+Ban Gioc–Detian Falls	Thác Bản Dốc|Ban Gioc–Detian	16
+Kalandula Falls	Kalandula
+Seven Sisters Waterfall	Sju Systrene|Syv Søstrene|Seven Sisters	3
+Maletsunyane Falls	Maletsunyane
+Dudhsagar Falls	Dudh Sagar Waterfall|Dudhsagar	5
+Kalambo Falls	Kalambo	9
+Gocta Cataracts	Gocta Waterfall
+Ruacana Falls	Ruacana
+Selfoss		1
+Valaste Falls	Valaste Waterfall|Valaste
+Kravica	Kravica waterfalls|Vodopad Kravica
+Dynjandi	Fjallfoss	1
+Aldeyjarfoss		1
+Kuang Si Falls	Kuang Si
+Vinnufossen		3
+Shivanasamudra Falls	Cauvery Falls|Shivanasamudra	5
+Vøringsfossen		3
+Churchill River	Churchill	4
+Nachi Falls	Nachi	8
+Staubbach Falls	Staubbach|Staubbachfall
+Öxarárfoss	Oxarafoss	1
+Sutherland Falls	Sutherland	6
+Multnomah Falls	Multnomah	2
+Njupeskär
+Venta Rapid
+Trümmelbach Falls	Trümmelbach
+Horsetail Fall		2
+Erskine Falls	Erskine	7
+Smolare Falls	Smolare
+Yumbilla Falls	Yumbilla
+Hogenakkal Falls	Hogenakkal	5
+Ófærufoss		1
+Háifoss		1
+Ramnefjellsfossen	Ramnefjellfossen|Utigardsfossen	3
+Düden Waterfalls	Katarraktes|Düden	20
+Inga Falls	Inga
+Ngonye Falls	Sioma Falls|Ngonye	9
+Mutarazi Falls	Mutarazi
+Shiraito Falls	Shiraito	8
+Oloʻupena Falls	Oloʻupena	2
+Uchan-su		17
+Låtefossen		3
+Mardalsfossen		3
+Hukou Waterfalls	Huanghe Hukou Pubu National Park|Hukou	16
+Hraunfossar		1
+Vettisfossen		3
+Trollhättan Falls	Trollhättefallen|Trollhättan
+Maria Cristina Falls	Maria Cristina	14
+Chitrakote Falls	Chitrakoot Falls|Chitrakote	5
+Shifen Waterfall	十分瀑布|Shifen
+Huka Falls	Huka	6
+Kivach Falls	Kivach waterfall|Kivach
+High Force		11
+Agua Azul		19
+Gavarnie Falls	Gavarnie	15
+Caracol Falls	Caracol	12
+Mongefossen		3
+Laja Falls	Laja
+Tequendama Falls	Tequendama
+Rusumo Falls	Rusumo
+Dry Falls	Dry	2
+Athirappilly Falls	Athirappilly|Athirappilly Water Falls|Athirappilly Waterfalls	5
+Korab Falls	Korab
+Baatara gorge waterfall
+Horseshoe Falls	Canadian Falls|Horse Shoe Falls|Horseshoe	2,4,7,10,11
+Smallwood Reservoir		4
+Athabasca Falls	Athabasca	4
+Cascades de Karfiguéla	Cascades de Banfora
+Shaki Waterfall	Shaki
+Pagsanjan Falls	Cavinti Falls|Pagsanjan	14
+Churchill Falls	Grand Falls|McLean Falls|Hamilton Falls|Churchill	4
+Nevada Fall		2
+Browne Falls	Browne	6
+Saint Anthony Falls	Falls of Saint Anthony|Falls of St. Anthony|St. Anthony Falls|Saint Anthony	2
+Steinsdalsfossen		3
+Montmorency Falls	chute Montmorency|Montmorency	4
+Powerscourt Waterfall	Powerscourt
+Kjelfossen		3
+Lofoi Falls	Chute de la Lafoi|Lofoi
+Ripon Falls	Jinja Falls|Ripon
+Shōmyō Falls	Shomyo-daki|Shōmyō	8
+Nohsngithiang Falls	Mawsmai Falls|Seven Sisters Waterfalls|Nohsngithiang	5
+Palaruvi Falls	Palaruvi	5
+Paulo Afonso Falls	Paulo Afonso	12
+Howick Falls	Howick	10
+Hengifoss		1
+Langfossen		3
+Álafoss		1
+Bridalveil Fall		2
+American Falls	American	2
+Triberg Waterfalls	Triberg
+Hafragilsfoss		1
+Tagbo Falls	Tagbo
+Thomson's Falls	Thomson's
+Faxi	Vatnsleysufoss	1
+Wli waterfalls
+Dunn's River Falls	Dunn's River
+Purakaunui Falls	Purakaunui	6
+Yellala Falls	Chutes Yelala|Ielala Falls|Yellala
+Gitgit Waterfall	Gitgit
+Eas a' Chual Aluinn		11
+Eternal Flame Falls	Eternal Flame	2
+Hierve el Agua		19
+Apsley Falls	Apsley	7
+Wallaman Falls	Wallaman	7
+Teerathgarh Falls	Tiratgarh Falls|Teerathgarh	5
+Cuquenan Falls	Kukenan Falls|Cuquenan
+Pitsusköngäs	Bihčosgorži|Pihtsusköngäs
+Yellowstone Falls	Yellowstone	2
+Trou de Fer	Iron Hole	15
+Gouina Falls	Chutes de Gouina|Gouina
+Vernal Fall	Vernal Falls	2
+Röthbachfall	Röthbach Waterfall
+Skakavac	Skakavac Waterfall
+Hundru Falls	Hundru	5
+Hopetoun Falls	Hopetoun	7
+Agaya Gangai		5
+Vantawng Falls	Vantawng	5
+Irupu Falls	Irupu	5
+Bambarakanda Falls	Bambarakanda	13
+Barron Falls	Barron	7
+Florence Falls	Karrimurri|Karrimurra|Florence	7
+Virginia Falls	Virginia	4
+Kjosfossen		3
+Baker's Falls	Baker's	13
+Hjálparfoss		1
+Geli Ali Beg Waterfall	Geli Eli Beg Waterfall|Geli Ali Beg
+Gadelsha Falls	Ibragimovsky Waterfall|Gadelsha
+Havasu Falls	Havasu	2
+Fukuroda Falls	Fukuroda	8
+Kintampo waterfalls
+Barnafossar		1
+Rjukan Falls	Rjukanfossen|Rjukan	3
+Glandieu Fall	Waterfall of Glandieu	15
+Boti Falls	Boti
+Morsárfoss		1
+Bøsdalafossur
+Dassam Falls	Dassam	5
+Ravana Ella	Ravana Falls	13
+Kakolat Falls	Kakolat	5
+Davis Falls	Davis
+Tully Falls	Tully	7
+Tolmer Falls	Tolmer	7
+Barkana Falls	Barkana	5
+Engstligen Falls	Engstligen
+Tinago Falls	Tinago	14
+La Paz Waterfall	La Paz|Catarata La Paz|La Paz Waterfall, Costa Rica
+Gokak Falls	Gokak	5
+Carbet Falls	Carbet	15
+Systrafoss		1
+Laton Waterfall	Laton	18
+Karera waterfalls	Chutes de la Karera|Chutes Musagara|Kagera Waterfalls|Chutes de la Kagera
+Aberdeen Falls	Aberdeen	13
+Tortum Waterfall	Tortum	20
+Pliva Waterfall	Plivski vodopad|Pliva
+Fulmer Falls	Fulmer	2
+Tres Hermanas Falls	Tres Hermanas
+Bridal Veil Falls	Iris Falls|Luna Falls|Bridal Veil	2,4,6,10,15
+Raysko Praskalo	Heavenly Sprinkler
+Nohkalikai Falls	Ka Likai|Nohkalikai	5
+Vasudhara Falls	Vasudhara	5
+Abe Great Falls	Abe Great	8
+Kunchikal Falls	Kunchikal	5
+Otodome Falls	Otodomenotaki|Otodomenotaki Falls|Otodome	8
+Khandadhar Falls	Khandadhar Falls, Sundagarh|Khandadhar	5
+Soochipara Falls	Soochipara	5
+Bomburu Ella		13
+Belmore Falls	Belmore	7
+Tinuy-an Falls	Tinuy-an	14
+Bopath Ella Falls	Bopath Ella	13
+Purling Brook Falls	Purling Brook|Purlingbrook Falls	7
+Twin Falls	Gungkurdul|Twin	2,4,7
+Chilnualna Falls	Chilnualna Fall|Chilnualna	2
+Ebor Falls	Ebor	7
+Tarawera Falls	Tarawera	6
+Unchalli Falls	Lushington Falls|Unchalli	5
+Elakala Falls	Elakala	2
+Cascata del Toce
+Wapta Falls	Wapta	4
+Margoon Waterfall	Margun|Margoon	18
+Awhum Waterfall	Awhum
+Chisimba Falls	Chishimba Falls|Chisimba	9
+Takakkaw Falls	Takakkaw	4
+Fagrifoss		1
+Jim Jim Falls	Jim Jim	7
+Agbokim Waterfalls	Agbokim
+Manavgat Waterfall	Manavgat	20
+Celilo Falls	Celilo	2
+Helmcken Falls	Helmcken	4
+Edessa Waterfalls	Waterfalls Park, Edessa|Edessa
+Štrbački buk
+Döda fallet
+El-Ourit Waterfalls	El-Ourit
+Mekedatu	Mekedaatu	5
+La Fortuna Waterfall	Catarata Fortuna|La Fortuna
+Barehipani Falls	Barehipani	5
+Pykara		5
+Dhuandhar Falls	Dhuandhar	5
+Thusharagiri Falls	Thusharagiri	5
+Pilj Waterfall	Pilj
+Thi Lo Su Waterfall	Nam Tok Thi Lo Su|Thi Lo Su
+Thalaiyar Falls	Thalaiyar	5
+Cauldron Snout	Caldron Snout	11
+Cumberland Falls	Little Niagara|Cumberland	2
+Ryūzu Falls	Ryūzu	8
+Āniwaniwa Falls	Rainbow Falls|Āniwaniwa	6
+Pandav Falls	Pandav	5
+Chachai Falls	Chachai	5
+Farin Ruwa Falls	Farin Ruwa
+Gljúfrafoss	Gljúfrabúi|Glufrafoss	1
+Albion Falls	Albion	4
+Devon Falls	Devon	13
+Illilouette Fall	Illilouette Falls	2
+Morans Falls	Morans	7
+Dolgoch Falls	Dolgoch	11
+Grey Mare's Tail, Moffat Hills	Grey Mare's Tail	11
+Bow Falls	Bow	4
+Hebbe Falls	Hebbe	5
+Vaipō Waterfall	Vaipō	15
+Derna waterfalls
+Kapachira Falls	Kapichira Falls|Kapachira
+Torc Waterfall	Torc Mountain|Torc
+Russell Falls	Russell Falls, Tasmania|Browning Falls|Russell	7
+Djur-Djur	Vodospad Dzhur-Dzhur	17
+Sipisopiso	Sipisopiso Waterfall
+Kitsiputous
+Mōkau Falls	Mōkau	6
+Webster's Falls	Webster's	4
+Þjófafoss		1
+Hirni Falls	Hirni	5
+Don Falls	Don
+Félou Falls	Chutes du Félou|Félou
+Ilya Muromets Waterfall	Rakkibetsu-taki|Ilya Muromets
+Qorlortorsuaq
+Chavuma Falls	Chavuma	9
+San Rafael Falls	San Rafael
+Lisbon Falls	Lisbon	10
+Savica	Savica Falls
+Cachoeira da Fumaça		12
+Cascate del Varone	Varone Falls
+Mac-Mac Falls	Mac-Mac	10
+Berlin Falls	Berlin	10
+Mirusha waterfalls	Mirusha Waterfals|Ujëvarat e Mirushës|Miruša Waterfalls
+Alamere Falls	Alamere	2
+Kynrem Falls	Kynrem	5
+Steall Waterfall	An Steall	11
+Kepler Cascades		2
+Lodh Falls	Lodh	5
+Ramboda Falls	Ramboda	13
+Falls of Clyde		11
+Tinkisso Falls	Tinkisso
+Falls of Bruar	Falls of the Bruar	11
+Jonha Falls	Gautamdhara Falls|Jonha	5
+Jōren Falls	Jōrennotaki|Jōrennotaki Falls|Jōren	8
+Shasui Falls	Shasuino Taki|Shasui	8
+Kuntala Waterfall	Kuntala	5
+Dunhinda Falls	Dunhinda	13
+Hayato Great Falls	Hayato Great	8
+Duf Falls	Duf
+Lewis Falls	Lewis	2
+Great Falls	Great Falls of the Missouri River|Great	2
+Falls of Glomach	Fall of Glomach	11
+Stalheimsfossen		3
+Crescent Falls	Crescent	4
+Langshiang Falls	Langshiang	5
+Rajat Prapat		5
+Diyaluma Falls	Diyaluma waterfall|Diyaluma	13
+Gibbon Falls	Gibbon	2
+Bloomfield Falls	Bloomfield	7
+Josephine Falls	Josephine	7
+Tahquamenon Falls	Tahquamenon	2
+Humboldt Falls	High Falls|Humboldt	6
+Amicalola Falls	Amicalola	2
+Falls of Foyers		11
+Comet Falls	Comet	2
+Myra Falls	Myra
+Ulaan Tsutgalan Waterfall	Orkhon Waterfall|Ulaan Tsutgalan
+Shypit		17
+Cautley Spout		11
+Vattaparai Falls	Vattaparai	5
+Mambilima Falls	Johnston Falls|Johnstone Falls|Luapula falls|Mambilima	9
+Misol Há		19
+Peričnik Falls	Peričnik
+Kundalila Falls	Kundalila	9
+Sipi Falls	Sipi
+Lumangwe Falls	Lumangwe	9
+Mambatuta Falls	Mambatuta	9
+Pistyll Rhaeadr		11
+Basaseachic Falls	Cascada Basaseachic|Basaseachic	19
+Urriðafoss		1
+Gurara Waterfalls	Gurara Fall|Gurara
+Della Falls	Della	4
+Sakaleona Falls	Sakaleona
+Kolešino Falls	Kolešino
+Hannoki Falls	Hannoki	8
+Boka
+Erin-Ijesha Waterfalls	Olumirin waterfalls|Erin-Ijesha
+Denmark Strait overflow	Greenland Pump|North Atlantic Circulation Pump|Denmark Strait cataract
+Cascate del Serio
+Madhabkunda Waterfall	Madhabkunda
+Rinka Falls	Rinka
+Chatterbox Falls	Chatterbox	4
+Galboda Ella	Galboda Falls	13
+Upper Mesa Falls	Upper Mesa	2
+Nugget Falls	Nugget	2
+Tirparappu Waterfalls	Thirparappu Waterfalls|Tirparappu	5
+Raneh Falls	Raneh	5
+Rajrappa		5
+Kanangra Falls	Kanangra	7
+Mystic Falls	Mystic	2
+Cohoes Falls	Cohoes	2
+Sanaghagara Waterfall	Sanaghagara	5
+Suruli Falls	Suruli	5
+Camaya Falls	Camaya	14
+St. Clair's Falls	St. Clair's	13
+Cola de Caballo	Cascada Cola de Caballo	19
+Monkey Falls	Monkey	5
+Siruvani Waterfalls	Siruvani	5
+Stoney Creek Falls	Stoney Creek	7
+McLean Falls	McLean	6
+Swallow Falls	Rhaeadr Ewynnol|Rhaeadr y Wennol|Swallow	11
+Wannon Falls	Wannon	7
+Turner Falls	Turner	2
+Christine Falls	Christine	2
+Staircase Falls	Staircase	2
+Silver Strand Falls	Silver Strand	2
+Elabana Falls	Elabana	7
+Dinner Falls	Dinner	7
+Narada Falls	Narada	2
+Makahiku Falls	Makahiku	2
+Hiʻilawe Waterfall	Hiilawe Falls|Hiʻilawe	2
+Keoti Falls	Keonti Falls|Keoti	5
+Janet's Foss		11
+Teviot Falls	Teviot	7
+Kiliyur Falls	Kiliyur	5
+Shoshone Falls	Canadian Falls|Shoshone	2
+Aysgarth Falls	Aysgarth	11
+Tamarind Falls	Tamarind
+Ribbon Fall		2
+Wailua Falls	Wailua	2
+Akiu Great Falls	Akiu Falls|Akiu Otaki|Akiu Great	8
+Amboli, Sindhudurg	Amboli	5
+Bishop Falls	Bishop	5
+Lone Creek Falls	Lone Creek	10
+Sarp Falls	Sarpsfossen|Sarpefossen|Sarp	3
+Seerenbach Falls	Seerenbachfälle|Seerenbach
+Tvindefossen		3
+Mandraka Falls	Chutes Mandraka|Mandraka
+Bujagali Falls	Bujagali
+Hinulugang Taktak		14
+Abbey Falls	Abbe Falls|Abbi Falls|Abbey	5
+Mumbuluma Falls	Mumbuluma	9
+Talnikovy Waterfall	Talnikovy
+James Bruce Falls	James Bruce	4
+Barrakunda Falls	Barrakunda
+Sankai Falls	Sankai no Taki|Sankai	8
+Kabwelume Falls	Kabweluma Falls|Kabwelume	9
+Basaltic Prisms of Santa María Regla		19
+Mickiewicz Falls	Wodogrzmoty Mickiewicza|Mickiewicz
+Magod Falls	Magod	5
+Ubbalamadugu Falls	Tada Falls|Ubbalamadugu	5
+Vazhachal Falls	Vazhachal	5
+Yuntai Mountain		16
+Nervión Waterfall	Nervión
+Snoqualmie Falls	Snoqualmie	2
+Harajiri Falls	Harajiri no Taki|Harajiri	8
+Lady Alice Falls	Lady Alice	6
+McWay Falls	McWay	2
+Overlander Falls	Overlander	4
+Devil's Punch Bowl	Devil's Punch Bowl (Hamilton, Ontario)	4
+Eastatoe Falls	Eastatoe	2
+Ozone Falls	Ozone	2
+Badaghagara Waterfall	Badaghagara	5
+Zapata Falls	Zapata	2
+Cane Creek Falls	Cane Creek	2
+Chasm Falls	Chasm	2
+Yuhi Falls	Yūhino Taki|Yuhi	8
+Panchghagh Falls	Panchghagh	5
+Etropole Waterfall	Etropole waterfall “Varovitets”|Etropole
+Kutladampatti Falls	Kutladampatti	5
+Namtok Si Dit	Nam Tok Sidit
+Waterwheel Falls	Waterwheel	2
+Lehamite Falls	Lehamite	2
+Snow Creek Falls	Snow Creek	2
+Virginia Cascades		2
+Issaqueena Falls	Issaqueena	2
+Cheeyappara Waterfalls	Cheeyappara	5
+Union Falls	Union	2
+Mitchell Falls	Mitchell	2
+Blum Basin Falls	Blum Basin	2
+Emperor Falls	Emperor	4
+Bahuti Falls	Bahuti	5
+Catrake Force		11
+Milmilgee Falls	Milmilgee	7
+Millstream Falls	Millstream	7
+Ayyanar Falls	Ayyanar	5
+Namtok Kaeng Sopha	Kaeng Sopha waterfall
+Huilo-Huilo Falls	Huilo-Huilo
+Usri Falls	Usri	5
+Angel's Staircase Falls	Angel's Staircase	4
+Wahkeena Falls	Wahkeena	2
+Firehole Falls	Firehole	2
+Limunsudan Falls	Limunsudan	14
+Latourell Falls	Latourell	2
+Ethipothala Falls	Ethipothala	5
+Gauthiot Falls	Chutes Gauthiot|Gauthiot
+Gürlevik Waterfalls	Gürlevik	20
+Murray Falls	Murray	7
+Chaudière Falls	Chutes de la Chaudière|Chaudière	4
+Sadni Falls	Sadni	5
+Hickory Nut Falls	Hickorynut Falls|Hickory Nut	2
+Rawan Ella		13
+Yarrbilgong Falls	Yarrbilgong	7
+Crypt Falls	Crypt	4
+Salto Grande
+Kune Falls	Kune	5
+Purwa Falls	Purwa	5
+Kamieńczyk Falls	Wodospad Kamieńczyka|Kamieńczyk Waterfall|Kamieńczyk
+Mount Shuksan Waterfalls	Mount Shuksan	2
+Sulphide Creek Falls	Sulphide Creek	2
+Cotter Force		11
+Pistyll y Llyn		11
+Daggs Falls	Daggs	7
+Van Trump Falls	Van Trump	2
+Herbert River Falls	Herbert River	7
+Bilbrough Falls	Bilbrough|Goomoolahra Falls	7
+Jelovarnik
+Little Kyll
+Tyssestrengene		3
+Kempty Falls	Kempty	5
+Bliha Falls	Skok|Bliha Skok waterfall|Bliha Waterfall|Bliha
+Changbai Waterfall	Changbai	16
+Sable Falls	Sable	2
+Lower Ghaghri Falls	Lower Ghaghri	5
+Nafakhum Waterfall	NgafaKhong|Nafa-khum|Nafakhum
+Gluggafoss	Merkjarfoss	1
+Joranda Falls	Joranda	5
+Kongou Falls	Kongou
+Szklarki Falls	Karkonosze - Szklarki|Szklarka Waterfall|Szklarki
+Dindefelo Falls	Dindefelo
+Månafossen		3
+Sathodi Falls	Sathodi	5
+Blackwater Falls State Park	Blackwater Falls	2
+Mahamanina Falls	Mahamanina
+Owen Falls	Owen
+Pissing Mare Falls	Pissing Mare	4
+Rainbow Falls	Waianiwaniwa|Rainbow	2,4,6
+Rianbavy Falls	Rianbavy
+Granni Waterfall	Granni	1
+Hällingsåfallet
+Nanataki Falls	Nana Taki|Nanataki	8
+Diaoshuilou Falls	Diaoshuilou Waterfall|Diaoshuilou	16
+Pančava Waterfall	Pančavský vodopád|Pančava
+Saltos del Monday
+Sunwapta Falls	Sunwapta	4
+Hottai Falls	Hottai no Taki|Hottai	8
+Devil's Throat, Iguazu Falls	Garganta del Diablo|Devil's Throat|Devil's Throat, Iguazu	12
+Litlanesfoss		1
+Mānoa Falls	Mānoa	2
+Matsirga waterfalls	Kabyek Tityong|River Wonderful
+Rupse Falls	Rupse
+Hum Hum Waterfall	Hum Hum
+Henrhyd Falls	Sgwd Henrhyd|Henrhyd	11
+Siklawa Falls	Siklawa
+Skakavac Waterfall	Skakavac
+Queen Mary Falls	Queen Mary	7
+Blencoe Falls	Blencoe	7
+Ellenborough Falls	Ellenborough	7
+Kmeťov
+Akaa Falls	Akaah Falls|Akaa
+Bowen Falls	Bowen Fall|Hineteawa|Lady Bowen Falls|Bowen	6
+Buckley Falls	Buckleys Falls|Buckley	7
+Weeks Falls	Weeks	2
+Triplet Falls	Triplet	7
+Moravian Falls	Moravian	2
+Marymere Falls	Marymere	2
+Franklin Falls	Franklin	2
+Hooker Falls	Hooker	2
+Berdeen Falls	Berdeen	2
+Upper Whitewater Falls	Upper Falls|Whitewater Falls|Upper Whitewater	2
+Chedoke Falls	Chedoke	4
+Karkat Waterfall	Karkat	5
+Sunset Falls	Sunset	2
+Blue Hole Falls	Blue Hole	2
+Steavenson Falls	Steavenson	7
+Saint Anne Falls	Chute Sainte-Anne|Saint Anne	4
+Kumbakkarai Falls	Kumbakkarai	5
+Mantayupan Falls	Mantayupan	14
+Wapama Falls	Wapama	2
+Tueeulala Falls	Tueeulala	2
+Nigretta Falls	Nigretta	7
+Sai Yok Noi Waterfall	Sai Yok Noi Waterfalls|Nam Tok Sai Yok Noi|Sai Yok Noi
+Duduma Waterfalls	Duduma	5
+Telhar		5
+Crabtree Falls	Crabtree	2
+Linville Falls	Linville	2
+Ojos del Caburgua
+Jurong Falls	Jurong
+Elgin Falls	Elgin	13
+Fish Creek Falls	Fish Creek	2
+Sherman Falls	Sherman	4
+Cullasaja Falls	Cullasaja	2
+High Shoals Falls	High Shoals	2
+Glassmine Falls	Glassmine	2
+Ki-a-Kuts Falls	Ki-a-Kuts	2
+Kaaterskill Falls	Kaaterskill	2
+Depot Creek Falls	Depot Creek	2
+Göksu Waterfall	Göksu	20
+Royal Arch Cascade		2
+Gatha Falls	Gatha	5
+Bow Glacier Falls	Bow Glacier	4
+Ulakkai Aruvi Waterfalls	Ullakaarvi|Ulakkai Aruvi	5
+Silverband Falls	Silverband	7
+Surprise Creek Falls	Surprise Creek	7
+Tinaroo Falls	Tinaroo	7
+Kakabeka Falls	Kakabeka	4
+Cascada de Gujuli	Goiuri|Gujuli
+Chuvisco Falls	Chuvisco	12
+Horsetail Falls	Horse Tail Falls|Horsetail	2
+Sydney Falls	Sydney	2
+Kautz Creek Falls	Kautz Creek	2
+Kearneys Falls	Kearneys	7
+Manthokha Waterfall	Menthokha Waterfall|Manthokha
+Skrikjofossen		3
+Rideau Falls	Rideau	4
+Voievodyn waterfall	Voyevodyn waterfall	17
+Hurkalo		17
+Devil's Appendix	Nant Clogwyn y Geifr	11
+Keyhole Falls	Keyhole	4
+Alexandra Falls	Alexandra	4
+Bekhal Waterfall	Bekhal Spring|Bekhal
+Pokiok Falls	Pokiok	4
+Turtleback Falls	Turtleback	2
+McGalliard Falls	McGalliard	2
+Cikaso Waterfall	Cikaso
+Brontë Waterfall	Brontë Waterfalls|Brontë	11
+Rockhouse Falls	Rockhouse	2
+Anna Ruby Falls	Anna Ruby	2
+High Falls	High	2
+Nunobiki Falls	Nunobiki	8
+Yōrō Falls	Yōrō Waterfall|Yōrō	8
+Chunchanakatte Falls	Chunchanakatte	5
+Ma'in Hot Springs	Hammamat Ma'in
+Styggforsen
+Lamadaya
+Laxapana Falls	Laxapana	13
+Meenmutty Falls	Meenmutty Falls, Thiruvananthapuram|Meenmutty	5
+Palouse Falls	Palouse	2
+Tanougou Falls	Tanougou
+Cascade Blanche		15
+Fitzroy Falls, New South Wales	Fitzroy Falls, New South Wales, Australia|Fitzroy Falls	7
+Kettle Falls	Kettle	2
+Loufoulakari Falls	Chutes de la Loufoulakari|Loufoulakari waterfalls|Loufoulakari
+Pathrakadavu Waterfalls	Pathrakadavu	5
+Shalmash Falls	Shalmash	18
+Pathampuzha		5
+Bird Woman Falls	Bird Woman	2
+Wonotobo Falls	Wonotobo|Wonotobo Vallen
+Marble Rocks		5
+Bassin Bleu	Bassin Bleu (Jacmel)
+Riandahy Falls	Riandahy
+Tower Fall		2
+Hörschbach	Hörschbach (Murr)
+Elephant Waterfalls	Elephant
+Fudō Falls	Fudo no Taki|Fudō	8
+Yasu Falls	Yasu no Taki|Yasunotaki Falls|Yasu	8
+Matsumi Falls	Matsumi no Taki|Matsumino Taki|Matsumi	8
+Wahclella Falls	Wahclella	2
+Owu Waterfalls	Owu
+Dhani Waterfall	Dhani Noseri Waterfall|Dhanni Waterfall|Dhani
+Pulo do Lobo
+Jadipai Waterfall	Jadipai
+Bogatha Waterfall	Telangana Nayagara Jalapatham|Telangana Niagara|Bogatha	5
+Kopren Waterfall	Kopren
+Zhenetskyi Huk	Huk	17
+Boyana Waterfall	Boyana
+Aruvikkuzhi Waterfalls	Aruvikkuzhi	5
+Brooks Falls	Brooks	2
+Popinolashki waterfall
+Koćuša
+Puʻukaʻoku Falls	Puʻukaʻoku	2
+Staburadze	Staburags
+Wairere Falls	Wairere	6
+Šútovský vodopád
+Siri Waterfall	Siri
+Waihilau Falls	Waihilau	2
+Toranmal		5
+White Drin Waterfall	White Drin
+Yutaje Falls	Yutaje
+Wangi Falls	Wangi	7
+Elephant Falls	Elephant	5
+Chumi Gyatse Falls	Domtsang waterfalls|Dongzhang waterfalls|chu mik gya tsa|Chumi Gyatse	5
+Jeongbang Waterfall	Jeongbang Pokpo|Jeongbang
+Yikpa Falls	Yikpa
+Scott Falls	Scott	2
+Tannery Falls	Tannery	2
+Panther Creek Falls	Panther Creek	2
+Wagner Falls	Wagner	2
+Benham Falls	Benham	2
+Key Falls	Key	2
+Arethusa Falls	Arethusa	2
+Agate Falls Scenic Site		2
+Darnley Cascade		4
+Manabezho Falls	Manabezho	2
+Miners Falls	Miners	2
+Princess Falls	Princess	4
+Walker Falls	Walker	2
+Bond Falls	Bond	2
+Still Brook Waterfall	Still Brook	4
+Burgess Falls	Burgess	2
+Phu Fa waterfall
+Hagi Falls	Hagi	8
+Williamsport Falls	Williamsport	2
+Corbin Creek Falls	Corbin Creek	2
+Fairy Falls	Fairy	2,6
+Little River Falls	Little River	2
+Dick's Creek Falls	Dick's Creek	2
+Eagle Falls	Eagle	2,7
+Salt Creek Falls	Salt Creek	2
+Munising Falls	Munising	2
+Karlovsko Praskalo
+Volio Waterfall	Volio
+Cristal Falls	Cristal	12
+Salto del Nilahue
+Nooksack Falls	Nooksack	2
+Nawadaha Falls	Nawadaha	2
+Roaring Fork Falls	Roaring Fork	2
+Shell Falls	Shell	2
+Hidden Falls	Hidden|Hidden Falls (Hanging Rock, North Carolina)	2
+Tory's Falls	Tory Falls|Tory's	2
+Lower Cascades		2
+Døndalen
+Fruitland Falls	Fruitland	4
+Smith Falls	Smith	2
+Boundary Falls	Boundary	4,7
+Ashlu Falls	Ashlu	4
+Vaideki Falls	Vaideki	5
+Laughing Whitefish Falls State Park	Laughing Whitefish Falls Scenic Site	2
+Cascade Falls	Cascade	2
+Tchupala Falls	Tchupala	7
+Toms Creek Falls	Toms Creek	2
+Setrock Creek Falls	Setrock Creek	2
+Mynach Falls	Mynach	11
+Lake Trahlyta Spillway		2
+Holcomb Creek Falls	Holcomb Creek	2
+Moul Falls	Moul	4
+Rainy Lake Falls	Rainy Lake	2
+Courthouse Falls	Courthouse	2
+Alger Falls	Alger	2
+Manido Falls	Manido	2
+Mazama Falls	Mazama	2
+Mill Falls	Mill	4
+Borer's Falls	Borer's	4
+Window Falls	Window	2
+Upper Cascades		2
+Twister Falls	Twister	2
+Washboard Falls	Washboard	4
+Connestee Falls and Batson Creek Falls	Connestee Falls and Batson Creek	2
+Coomera Falls	Coomera	7
+DeSoto Falls	DeSoto	2
+Wells Creek Falls	Wells Creek	2
+Amsel Falls	Amselfall|Amsel
+Kbal Chhay Waterfall	Kbal Chhay
+Sliding Rock		2
+Bahia Falls	Bahia	12
+Kattimannap Qurlua	Wilberforce Falls	4
+Pir Ghaib Waterfall	Pir Ghaib
+Reversing Falls	Reversing	4
+Burhan-bulak falls
+Dzhurynskyi	Waterfall Chervonohorod	17
+Broken Falls	Broken	2
+ʻŌpaekaʻa Falls	'Opaeka'a	2
+25 Fontes Falls	25 Fontes
+Abaga Falls	Abaga	14
+Abshir-Ata Waterfall	Abshir-Ata
+Agoyán	Agoyán waterfall
+Pearl Shoal Waterfall	Pearl Shoal	16
+Andriamamovoka Falls	Andriamamovoka
+Barskoon Waterfall	Barskoon
+Bawa Falls	Bawa	10
+Charpa Falls	Charpa	5
+Curug Cipendok
+Dingmans Falls	Dingmans	2
+Dip Falls	Dip	7
+Hamilton Pool Preserve		2
+Gerit Waterfall	Gerit	18
+Dawson Falls	Dawson	4
+Abshar Dogholu	Dogholoo Waterfall	18
+Shahandasht Waterfall	Ābshār-e Malek Bahman|Malek Bahman Waterfall|Shahandasht	18
+Bisheh Waterfall	Bisheh	18
+Shevi Waterfall	Ābshār-e Talleh Zang|Shavi Waterfall|Talleh Zang Waterfall|Shevi	18
+Aruvikkuzhy Falls	Aruvikkuzhy	5
+Bechler Falls	Bechler	2
+Metlako Falls	Metlako	2
+Minyon Falls	Minyon	7
+Bonita Falls	Bonita	2
+Similkameen Falls	Similkameen	4
+Salmon Creek Falls	Salmon Creek	2
+Kīpū Falls	Kīpū	2
+Kalhattigiri Falls	Kalhatti Falls|Kalhattigiri	5
+Fiumelatte	Fiumelaccio
+Ntumbachushi Falls	Ntumbacushi|Ntumbacusi|Ntumbachushi	9
+Eyipantla Falls	Eyipantla	19
+Kailasakona Falls	Kailasakona	5
+King George VI Falls	King George VI
+Krushuna Falls	Krushuna
+Muthyala Maduvu	Muthyalamaduvu	5
+Ninai Falls	Ninai	5
+Nuranang Falls	Jang Falls|Nuranang	5
+Topoljski Buk	Veliki buk|Krčić waterfall
+Orinduik Falls	Orinduik	12
+Keralamkundu Waterfalls	Keralamkundu	5
+Dabhosa Waterfalls	Dabhosa	5
+Amritdhara Falls	Amritdhara	5
+Schleierfall
+Bushkill Falls	Bushkill	2
+Cataract Falls	Cataract	2
+Mürrenbach Falls	Mürrenbachfall|Mürrenbach
+Aigualluts
+Jiao Lung Waterfall	Jiao Lung
+Grüner See
+Mutumuna Falls	Mutumuna	9
+Hallamölla
+Wufengqi Waterfall	Wufengqi
+Wainui Falls	Wainui	6
+Fossá
+Sahasrakund Waterfall	Sahastrakund Waterfall|Sahasrakund	5
+Kaluđerski Skokovi
+Godchinamalaki Falls	Godchinamalaki	5
+Sangan Waterfall	Sangan	18
+Sentinel Fall	Sentinel Falls	2
+Shirabad Waterfall	Shir-Abad Waterfall|Shirabad	18
+Kvernufoss		1
+Itiquira Falls	Itiquira	12
+Lady Barron Falls	Lady Barron	7
+Penchalakona		5
+Petites Chutes de la Lukaya
+Ras al-Helal
+Richtis Gorge
+Piran waterfall	Rijab waterfall	18
+Ncandu Falls	Ncandu	10
+Lichtenhain Waterfall	Lichtenhain
+Kurokuma Falls	Kurokuma no Taki|Kurokuma	8
+Bloody Falls	Bloody Fall|Bloody	4
+Sanjō Falls	Sanjō	8
+Senga Falls	Senga	8
+Reiårsfossen		3
+Namekawa Great Falls	Namegawa Great Falls|Namekawa Great	8
+Chagama Falls	Chagama no Taki|Chagama	8
+Atera Seven Falls	Atera Seven	8
+Biryong Falls	Biryong
+Sajikot Waterfall	Saji Kot Waterfall|Sajji Kot Waterfall|Sajjikot Waterfall|Sajikot
+Shuvolong Waterfall	Shuvolong Waterfalls|Shuvolong
+Chotok Waterfalls	Chota Chotok|Moola Chotok Waterfalls|Chotok
+Blederija
+Bandeira Waterfall	Bandeira
+Humbert Falls	Humbert
+Sedudo Waterfall	Sedudo
+Namaste Falls	Namaste jharana|Namaste jharna|Namaste Waterfall|Namaste
+Yuntan Waterfall	Yuntan
+Wulai Waterfall	Wulai
+Narva Falls	Narva Waterfall|Narva
+Wachirathan Falls	Nam Tok Wachirathan|Vachiratharn waterfall|Wachirathan
+Patalpani Waterfall	Patalpani	5
+Hardraw Force		11
+Rjoandefossen		3
+Perunthenaruvi Falls	Perunthenaruvi	5
+Delaneys Falls	Delaneys	7
+Millaa Millaa Falls	Millaa Millaa	7
+Cascate Nardis
+Thousand Foot Falls	Thousand Foot
+Tufton Hall Waterfall	Tufton Hall Waterfalls|Tufton Hall
+Siklawica Falls	Siklawica
+Aber Falls	Rhaeadr Fawr|Aber	11
+Edith Falls	Edith	7
+Hunlen Falls	Hunlen	4
+Toba Waterfall and Arsen Okrojanashvili Cave Natural Monument
+Anachadikuthu Waterfalls	Anachadikuthu	5
+Jhari Falls	Buttermilk Falls|Jhari	5
+Noori waterfall
+Umbrella Waterfall	Umbrella
+Shinjuku Niagara Falls	Shinjuku Niagara	8
+Horsetrough Falls	Horsetrough	2
+Lower Snake Falls	Lower Snake|Lower Snake Falls (Burlington, Ontario)	4
+Sisters of Mary Falls	Sisters of Mary	4
+Hemlock Falls	Hemlock	2
+Bear Creek Falls	Bear Creek	2
+Promontory Falls	Promontory	4
+Katahdin Falls	Katahdin	2
+Dyment Falls	Dyment	4
+Becky Branch Falls	Becky Branch	2
+Rathna Ella		13
+Blaeberry Falls	Blaeberry	4
+Ridge Falls	Ridge	4
+Log Hollow Falls	Falls in Log Hollow|Falls on Log Hollow Creek|Log Hollow	2
+Upper Stevens Creek Falls	Upper Stevens Creek	2
+Ada-Hi Falls	Ada-Hi	2
+Lafarge Falls	Lafarge	4
+High Shoals Creek Falls	High Shoals Creek	2
+Pandavgad Falls	Pandavgad	5
+Upper Princess Falls	Upper Princess	4
+Bull Cove Falls	Bull Cove	2
+Quarry Falls	Quarry	4
+Swiftcurrent Falls	Swiftcurrent	4
+Whiteoak Creek Falls	Whiteoak Creek	2
+Kanim Falls	Kanim	2
+Denny Camp Falls	Denny Camp	2
+Middle Twin Falls	Middle Twin	2
+Lower Sanatorium Cascade		4
+Great Conglomerate Falls	Great Conglomerate	2
+Canterbury Falls	Canterbury	4
+McNeilly West Falls	McNeilly West	4
+Grand Cascade		4
+Upper Twin Falls	Upper Twin	2
+Upper Hopkins Cascade		4
+Springs Falls	Spring Falls|Springs	4
+Wall Falls	Wall	4
+Puddicombe Falls	Puddicombe	4
+Fantastic Falls	Fantastic	2
+McDiarmid Falls	McDiarmid	4
+Cedar Rock Falls	Cedar Rock	2
+Pywiack Cascade		2
+Deer Falls	Deer	2
+Samuel Cascade		4
+West of Fifty Upper Cascade		4
+East Glover's Falls	East Glover's	4
+McNeilly Falls	McNeilly	4
+Tallman East Falls	Tallman East	4
+Lower Little Falls	Lower Little	4
+High Falls on the Oswegatchie River	High Falls	2
+Catawba Falls	Catawba	2
+Lewis Road East Falls	Lewis Road East	4
+Asbestos Falls	Asbestos	2
+Cliffview Falls	Cliffview	4
+Namtok Kaeng Song	Kaeng Song waterfall
+Ammons Creek Falls	Ammons Creek	2
+Big Heart Falls	Big Heart	2
+Billy Green Falls	Billy Green	4
+Upper Sanatorium Falls	Upper Sanatorium	4
+West of Fifty Lower Falls	West of Fifty Lower	4
+Asbestos Creek Falls	Asbestos Creek	2
+Lower Beckett Falls	Lower Beckett	4
+Erland Falls	Erland	4
+Upper Beckett Falls	Upper Beckett	4
+Grindstone Cascade		4
+Hermitage Cascade		4
+Lower Westcliffe Falls	Lower Westcliffe	4
+Westcliffe Falls	Westcliffe	4
+East Iroquoia Falls	East Iroquoia	4
+Greensville Falls	Greensville	4
+Ancaster Heights Falls	Ancaster Heights	4
+Piney Creek Falls	Piney Creek	2
+Dundas Falls	Dundas	4
+Cane Creek Cascades		2
+East Twin Falls	East Twin	2
+Depot Valley Falls	Depot Valley	2
+Denlow Falls	Denlow	4
+Drift Falls	Drift	2
+Nellie Falls	Nellie	2
+Tallman West Falls	Tallman West	4
+Smalls Falls	Smalls	2
+Jones Road Falls	Jones Road	4
+Quaking Aspen Falls	Quaking Aspen	2
+Buttermilk Falls	Buttermilk	4
+Waterfall on West Prong Hickey Fork		2
+Veever's Falls	Veever's	4
+Glover's Falls	Glover's	4
+Coon Creek Falls	Coon Creek	2
+West Vinemount Falls	Vinemount West Falls|West Vinemount	4
+Pond Falls	Pond	4
+Whinnimic Falls	Whinnimic	2
+West Iroquoia Falls	West Iroquoia	4
+Upper Comet Falls	Upper Comet	2
+Waterfalls of the North Fork Cascade River Valley		2
+Otter Falls	Otter Creek Falls|Otter	2
+Scenic Falls	Scenic	4
+Stephanie Falls	Stephanie	4
+Bad Branch Falls	Bad Branch	2
+Sydenham Falls	Sydenham	4
+Kings Creek Falls	Kings Creek	2
+Butedale Falls	Butedale	4
+Upper Weeks Falls	Upper Weeks	2
+Snake Falls	Snake|Snake Falls (Burlington, Ontario)	4
+Lewis Road West Falls	Lewis Road West	4
+Sweet Falls	Sweet	5
+Kitekite Falls	Kitakita Falls|Kitekite	6
+Cherokee Falls	Cherokee	2
+Samandere Waterfall	Samandere	20
+Heritage Falls	Heritage	4
+Little Falls	Little|Little Falls (Hamilton, Ontario)	4
+Middle Vinemount Falls	Middle Vinemount	4
+Mineral Springs Falls	Mineral Springs	4
+BX Falls		4
+Vinemount East Falls	Vinemount East	4
+East of Fifty Falls	East of Fifty	4
+Betsey's Rock Falls	Betsey's Rock	2
+Weir's Falls	Weir's	4
+Lower Fruitland Falls	Lower Fruitland	4
+Dillon Falls	Dillon|Dillon Falls (Deschutes County, Oregon)	2
+Centennial Falls	Centennial	4
+Shaver Falls	Shaver	4
+Feature Show Falls	Feature Show	2
+Helton Creek Falls	Helton Creek	2
+Green Lake Falls	Green Lake	2
+Ferguson Falls	Ferguson	4
+Madison Creek Falls	Madison Falls|Madison Creek	2
+Lower Hopkins Cascade		4
+Caledonia Cascade		2
+Lower Quarry Cascade		4
+Dewitt Falls	Dewitt	4
+Springhill Falls	Springhill	4
+Betzner Falls	Betzner	4
+Wy'east Falls	Wy East Falls|Wy'east	2
+Arctomys Falls	Arctomys	4
+Tip Toe Falls	Tip Toe	2
+Fifty Road Cascade		4
+Upper Shaver Falls	Upper Shaver	4
+Lava Island Falls	Lava Island	2
+Walupt Creek Falls	Walupt Creek	2
+Old Dundas Road Falls	Old Dundas Road	4
+Memorial Falls	Memorial	2
+Sankenbach Waterfalls	Sankenbachfälle|Sankenbach
+Berkelah Falls	Berkelah
+Mountview Falls	Mountview	4
+Foss River Falls	Foss River	2
+Little Rock Chapel Falls	Rock Chapel Falls|Little Rock Chapel	4
+Glendale Falls	Glendale|Glendale Falls (Hamilton, Ontario)	4
+Ramona Falls	Ramona	2
+Middle Quarry Cascade		4
+Progreston Falls	Progreston	4
+Little Davis Falls	Little Davis	4
+Alexander Falls	Alexander	4
+Carrington Falls	Carrington Falls, New South Wales|Carrington Falls, New South Wales, Australia|Carrington	7
+Aripara Falls	Aripara	5
+Big Rock Falls	Big Rock
+Bou Sra Waterfall	Bousra Waterfall|Bu Sra Waterfall|Busra Waterfall|Bou Sra
+Bogomila Falls	Bogomila
+Borov Kamak
+Bracklinn Falls	Bracklinn	11
+Cheonjeyeon Waterfalls	Cheonjeyeon
+Bride's Pool		16
+Burney Falls	Burney	2
+Cascada de Texolo		19
+Amoskeag Falls	Amoskeag	2
+Kanching Falls	Kanching
+Thur waterfalls	Thurwasserfälle
+Kitashōji Falls	Kita-Shōji Falls|Shōji Falls|Kitashōji	8
+Steven's Falls	Steven's	4
+Rjukandefossen	Rjukandefoss	3
+Rapides du Cheval Blanc		4
+Kinzelyuk Waterfall	Kinzelyuk
+Hunderfossen		3
+Hog's Back Falls	Hog's Back	4
+Kjeragfossen		3
+Petrohué Waterfalls	Saltos de Petrohué|Petrohué
+Nyambwezi Falls	Nyambwezi	9
+Owharoa Falls	Owharoa	6
+Pandavkada Falls	Pandavkada	5
+Pochera Falls	Pochera	5
+Meshebashi Waterfall	Meshebashi
+Aga Falls	Aga
+Fall Creek Falls	Fall Creek	2
+Toccoa Falls	Toccoa	2
+Factory Falls	Factory	2
+Falls of Divach	Divach Falls	11
+Malanda Falls	Malanda	7
+Hyatung Falls	Hyatung
+Steinerne Renne
+Salto del Penitente
+Lakkom Falls	Lakkam Waterfalls|Lakkom	5
+Asiyab Kharabeh	Asiyab Kharabeh Waterfall	18
+All Saints Waterfalls	All Saints
+Coulonge Chutes		4
+Gordale Scar		11
+Cheonjiyeon Waterfall	Cheonjiyeon Pokpo|Cheonjiyeon
+Vermafossen		3
+Ryūsō Falls	Ryūsō	8
+Sukil waterfalls		17
+Pará Falls	Salto Para|Pará
+Mallalli Falls	Mallalli	5
+Mallela Theertham		5
+Marmala Waterfall	mar mala waterfall|Marmala	5
+Colonial Creek Falls	Colonial Creek	2
+Skakavitsa Waterfall	Skakavitsa
+Tjaynera Falls	Tjaynera	7
+Feather Falls	Feather	2
+Sruth in Aghaidh an Aird
+Lillaz Falls	Lillaz waterfalls|Lillaz
+Risang Waterfall	Risang
+Rogie Falls	Falls of Rogie|Rogie	11
+Saffold Dam		2
+Whangārei Falls	Otuihau Falls|Otuihau Whangarei Falls|Whangārei	6
+Xiao Wulai Waterfall	Xiao Wulai
+Nanatsu Falls	Nanatsu	8
+Fukiware Falls	Fukiware	8
+Naso Falls	Naso no Shirataki|Naso	8
+Yonako Falls	Yonako	8
+Paloor Kotta Falls	Paloor Kotta	5
+Polzen Waterfalls	Polzen
+Jhor waterfall
+Wilczki Falls	Wilczka Waterfall|Wilczki
+Västanåfallet
+Soni Falls	Soni
+Tarsus Waterfall	Tarsus	20
+Tchimbélé
+Pachal waterfall
+Thoseghar Waterfalls	Thoseghar	5
+Tin Mine Falls	Tin Mine	7
+Triple Falls	Triple	2
+Burgbach Waterfall	Burgbach
+Grand Galet Falls	Langevin Falls|Langevin waterfall|Grand Galet	15
+Niagara Fall		15
+Phurlijharan		5
+Blanche Marie Falls	Blanche Marie Vallen|Blanche Marie
+Canyon Falls	Canyon	2
+Paradise River waterfalls		2
+Terraced Falls	Terraced	2
+Neela Sandh Waterfall	Neela Sandh
+Katoomba Falls	Katoomba	7
+Leichhardt Falls	Leichhardt	7
+Changey Falls	Changey	5
+Ajora Falls	twin water falls|Ajora
+Sita Falls	Sita	5
+Isollaz Falls	Isollaz Waterfall|Isollaz
+Wah Kaba Falls	Wah Kaba	5
+Fuller Waterfalls	Fuller
+Tequendamita Falls	Tequendamita
+Weeping Wall		2
+Adyanpara Falls	Adyanpara	5
+Llovizna Falls	Llovizna
+Wollomombi Falls	Wollomombi	7
+Tiger Falls	Tiger	5
+Yerköprü Waterfall	Yerköprü	20
+Rehala Falls	Rehala	5
+Magwa Falls	Magwa	10
+Maniava waterfall		17
+Rusyliv Falls	Rusyliv Waterfalls|Rusyliv	17
+Koosalli Waterfalls	Koosalli Water Falls|Koosalli	5
+Nelson Falls	Nelson	7
+Hanna-Urak Waterfall	Hanna-Urak
+Jarogo Waterfall	Jarogo Banda Waterfall|Jarogo
+Ruby Falls	Ruby	2
+Obosomase Waterfalls	Obosomase Water falls|Obosomase
+Ochkhomuri Waterfall Natural Monument
+River Abasha Waterfall Natural Monument
+Itanda Falls	Itanda
+Rochester Falls	Rochester
+Willamette Falls	Willamette	2
+Podgórna Falls	Wodospad Podgórnej|Podgórna Waterfall|Podgórna
+Sopotnia Wielka Falls	Sopotnia Wielka
+Nang Rong Waterfall	Nam Tok Nang Rong|Nang Rong
+Cascata dos Anjos
+Tumpak Sewu Waterfall	Tumpak Sewu Waterfalls|Tumpak Sewu
+Fettjeåfallet
+Khoiyachora Waterfall	Khoiyachora
+Englishman River Falls Provincial Park		4
+Güney Waterfall	Güney	20
+Maningory Falls	Maningory
+Gates of Hell
+Thommankuthu		5
+Hanumana Gundi Falls	Hanumanagundi Falls|Soothanabbi Falls|Hanumana Gundi	5
+Penglai Waterfall	Penglai Pubu|Penglai
+Kumbhavurutty Waterfalls	Kumbhavurutty	5
+Agasthiyar Falls	Agasthiyar	5
+Akashiganga Waterfalls	Akashiganga water falls|Akashiganga	5
+Dhzurla		17
+Holovkinskoho waterfall	Vodospad Holovkins’koho|Golovkinskogo waterfall	17
+Hūnua Falls	Hūnua	6
+Tegenungan Waterfall	Tegenungan
+Dugarwadi waterfall		5
+Wongalee Falls	Wongalee	7
+Dhua Kund	Dhuah Koonde	5
+Inglis Falls	Inglis	4
+Lodore Falls	Rhaeadr Derwennydd|Lodore	11
+Falls of Kirkaig	Eas Chirceig	11
+Browns Falls	Browns	7
+Ohtamış Waterfall	Ohtamış	20
+Tatlıca Waterfalls	Tatlıca	20
+Jasper Creek
+Low Force		11
+Haruru Falls	Waitangi Falls|Haruru	6
+Höllbachgspreng
+Henriques waterfall		12
+Pailón del Diablo	Cascada el Pailón del Diablo(dueño el walter)
+Nojian Waterfall	Nojian	18
+Yakhi Waterfall	Yakhi	18
+Chinda Falls	Chindanotaki|Chindanotaki Falls|Chinda	8
+Clifty Falls State Park		2
+Crystal Cascades		7
+Aira Force		11
+Bandaje Falls	Bandaje	5
+Catherine Falls	Catherine	5
+Moss Force		11
+Sitting Bull Falls	Sitting Bull	2
+Falls of Shin	Shin Falls	11
+Juanacatlán Falls	Juanacatlán	19
+Kaigal Water Falls	Kaigal Water	5
+Kamuiwakka Falls	Kamuiwakka	8
+Katary Falls	Katary	5
+Rappu Falls	Rappu
+Reedy River Falls Historic Park and Greenway	Reedy River Falls Park	2
+Königshütte Waterfall	Königshütte
+Scale Force		11
+Ivanovsky Waterfall	Ivanovsky
+Orekhovsky
+Polikarya
+Deserted River	Deserted	4
+Kisdon Force		11
+Culnaskiach Falls	Culnaskiach	11
+Davies Creek Falls	Davies Creek	7
+Deer Leap Falls	Deer Leap	2
+Dog Falls, Glen Affric	Dog Fall|Dog Falls	11
+Iris Falls	Iris	2
+Piedra Volada	Piedra Volada Falls	19
+Popokvil Waterfalls	Povokvil Waterfalls|Popokvil
+Areekkal Waterfalls	Areekkal	5
+Kawasan Falls	Kawasan	14
+Khudger Waterfall	Khudger
+Asik-Asik Falls	Asik-Asik	14
+Watson Falls	Watson	2
+Dadieshui Waterfall	Dadieshui	16
+Epol Falls	Epol	14
+Falls of Falloch		11
+Falls of Lora		11
+Falls of Tarf		11
+Gibraltar Falls	Gibraltar	7
+Kota Tinggi Waterfalls	Kota Tinggi
+Lower Mesa Falls	Lower Mesa	2
+Mae Surin Falls	Nam Tok Mae Surin|Mae Surin
+Cascade de Sillans		15
+Brudesløret		3
+Svøufallet		3
+Black Lake Falls	Black Lake
+Snarumselva	Kaggefoss	3
+Bukhtivets	Bukhtivets Waterfall	17
+Probiy	Yaremche	17
+Mahua Waterfall	Mahua
+Goritsa Waterfall	Ovcharchenski Waterfall|Goritsa
+Melincourt Falls	Melincourt	11
+Murrays Fall
+Acomat Falls	Acomat	15
+Devkund Waterfall	Devkund	5
+Hajra Falls	Hazara Falls|Hajra	5
+Qələbin Waterfall	Gelebin Waterfall|Qələbin
+Mamirli waterfall	Mamirli Waterfall (Azerbaijan)
+Espeland Falls	Espelandsfossen|Espeland	3
+Kvinnefossen		3
+Silverthread Falls	Silverthread	2
+Todke waterfall	Todake jharna|Todke falls|Todke jharna
+Waitangi Falls	Waitangi Waterfall|Waitangi	6
+Asenema Waterfall	Asenema
+Haipa Waterfall	Haipa
+Kparia Waterfalls	Kparia
+Narchyang waterfall
+Simba waterfall
+Ituchan Waterfall	Ituchan
+Hellefossen		3
+Coutrallam Falls	Courtallum|Coutrallam Main Falls|Kutralam water falls|Kuttalam|Coutrallam	5
+Spokane Falls	Spokane	2
+Spout of Garnock	Garnock Spout	11
+Tallulah Gorge	Tallulah Dome	2
+Talofofo Falls	Talofofo	2
+Te Rere o Kapuni	Dawson Falls	6
+Vajrapoha Falls	Vajrapoha	5
+Wadsworth Falls State Park		2
+Jandyan Waterfall	Jandyan
+Adonis Baths
+Banjhakri Falls and Energy Park	Banjhakri falls and park	5
+Berloi Waterfall	Berloi
+Fantail Falls	Fantail	6
+Mokoroa Falls	Mokoroa	6
+Omeru Falls	Omeru	6
+Caño Paujil	Caño Paujil, Caquetá
+Devathura Falls	Devathura	13
+Nabegataki Falls	Nabe Falls|Nabegataki	8
+Toketee Falls	Toketee	2
+Thoovanam Waterfalls	Thoovanam Falls|Thuvanam Waterfalls|Thoovanam	5
+Ndaba rock
+Materuni Waterfalls	Materuni
+Jhorjhori Waterfall	Jhorjhori
+Alakola Ella		13
+Chajian Waterfall	Chajian
+Kootenai Falls	Kootenai	2
+Sharplin Falls	Sharplin	6
+Wentworth Falls	Wentworth	7
+Saut-Mathurine
+Agnes Falls	Agnes	7
+Poulaphouca
+Elbow Falls	Elbow	4
+Calf Creek Falls	Calf Creek	2
+Cascate del Rio Verde	Riserva naturale guidata Cascate del Verde
+Karkabud Waterfall	Gor Waterfall|Abshar-e Gor|Abshar-e Karkabud|Karkabud	18
+Fula Rapids
+Vchelka	Vchelka Waterfall	17
+Ithaca Falls	Fall Creek Falls|Ithaca	2
+El Salto	El Salto de Ciénega de González	19
+Pindimedu Waterfalls	Pindimedu	5
+Kozhippara Waterfalls	Kozhippara Falls|Kozhippara	5
+Tuirihiau Falls	Tuirihiau	5
+Kameiwa cave	Nōmizo Falls	8
+Helena Falls	Helena	6
+Dhuppani Waterfall	Dhuppani
+Shahasradhara Waterfall	Shahasradhara
+Amiakhum Waterfall	Amiakhum
+Mukhura Waterfall Natural Monument
+Paulina Creek Falls	Paulina Falls|Paulina Creek	2
+Katiki Waterfalls	Katiki falls|Katiki	5
+Doğançay Waterfall	Doğançay	20
+Falls of Dochart		11
+Manjhar Kund		5
+Penedo Furado	Waterfall Penedo Furado
+Cascata do Poço do Bacalhau
+Sissu Falls	Sissu	5
+Chernytskyi	Chernytskiy	17
+Kamianka waterfall		17
+Fairy Pools	Lòin nan Sìthichean|Glumagan nan Sìthichean	11
+Matang Tubig		14
+Lamo waterfall
+Gandahati Waterfall	Gandahati	5
+Aluoja Falls	Aluoja
+Telun Berasap Falls	Telun Berasap
+Šištica waterfall
+Eas Mòr, Minginish	Eas Mòr	11
+Hunnas Falls	Hunnas	13
+Ibini Ukpabi	Arochukwu Long Juju Slave Route|Long Ju-ju'
+Indian Falls, New York	Indian Falls	2
+Jemez Falls	Jemez	2
+Geroldsau Waterfall	Geroldsau
+Gertelbach Falls	Gertelbach-Wasserfälle|Gertelbach
+Hasenbach
+Hanakāpīʻai Falls	Hanakāpīʻai	2
+Cascada del Vino
+Hiji Falls	Hiji	8
+Huluganga Falls	Huluganga	13
+Chiling Waterfalls	Chiling
+Clamshell Falls	Clamshell	7
+Conwy Falls	Rhaeadr y Graig Lwyd|Conwy	11
+Amitabh Bachchan Falls	Amitabh Bachchan	5
+Babsko Praskalo
+Barrington Brown Falls	Barrington Brown
+Bonnington Pavilion		11
+Canim Falls	Canim	4
+Reekie Linn		11
+Ka Likai		5
+Kadamaian Falls	Kadamaian Waterfall|Kadamaian
+Kalhatti Falls	Kalhatty Falls|Kalhatti	5
+Kataldhar Lonavla		5
+Kembé Falls	Kembé
+Koilighugar Waterfall	Koilighugar	5
+Koprišnica Falls	Koprišnica
+Hivjufossen		3
+Jumog Waterfall	Jumog
+Sungai Pandan Waterfall	Sungai Pandan
+Dukes Creek		2
+Dangar Falls	Dangar	7
+Dights Falls	Dights	7
+Doane's Falls	Doane's	2
+Eas Mòr, Mull	Eas Mòr	11
+Eas Mòr, Glen Brittle	Eas Mor	11
+Eas a' Bhradain		11
+Eas a' Chrannaig		11
+Numa Falls	Numa	4
+Panther Falls	Panther	4
+Plodda Falls	Plodda	11
+Pot Falls	Pot
+Punch Bowl Falls	Punch Bowl	2
+Miriadua Falls	Miriadua waterfalls|Miriadua
+Aruu Falls	Aruu
+Benne Hole Falls	Benne Hole	5
+Cascade du rouget		15
+Easan Dubh		11
+Espelandsfossen		3
+Fallbach Waterfall	Fallbach
+Falls of Cruachan		11
+Falls of Drumly Harry		11
+Falls of Moness		11
+Falls of the Braan		11
+Flume Gorge		2
+Norrforsen
+Glen Falls	Glen Falls, New York|Glen	2
+Grainger Falls	Grainger	6
+Boundary Falls, Waterdown	Waterdown|Grindstone Creek in Waterdown|Grindstone Falls|Smokey Hollow Falls|Great Falls	4
+Ffrwd Fawr	Ffrwd Fawr Waterfall	11
+Looking Glass Falls	Looking Glass	2
+Spitter Waterfall	Spitter
+Liffey Falls	Liffey	7
+Madhe Ghat		5
+Madonna Falls	Madonna	6
+Hemmed-in Hollow Falls	Hemmed-in Hollow	2
+Mackenzie Falls	McKenzie Falls|Mackenzie	7
+Valursfossen		3
+Moore Cove Falls	Moore Cove	2
+Noccalula Falls Park		2
+Oneonta Gorge		2
+Tarakihi Rapids		6
+The Sinks		2
+Royalston Falls	Royalston	2
+Waitoru Falls	Waitoru	6
+Seven Falls	Seven	2
+Shivganga Falls	Shivganga	5
+Shoshoko Falls	Shoshoko	2
+Niagarakely
+Fossen		3
+Fishhawk Falls	Fishhawk	2
+Dengdeng waterfall
+Voltaire Falls	Chutes Voltaire|Voltaire	15
+Bap Teng Kang Waterfall	Bap Teng Kang	5
+Badri Falls	Badri	5
+Tumwater Falls	Tumwater	2
+Ilomska waterfalls
+Lundbreck Falls	Lundbreck	4
+Fautaua Valley
+Rock Island State Park		2
+K50 Waterfall	K50
+Rutor Falls	Rutor
+Balaka Falls	Balaka	7
+Kairak falls	Kairak waterfall
+Matakil Falls	Matakil
+Karekare Falls	Karekare	6
+Thunder Creek Falls	Ninety-Foot Falls|Thunder Creek	6
+Lucas Creek Waterfall	Lucas Creek	6
+Oakley Creek Falls	Oakley Creek waterfall|Oakley Creek	6
+Mayanka Waterfalls	Mayanka
+Waitākere Falls	Waitākere	6
+Waitangi Stream Cascade		6
+Kurundu Oya Falls	Kurundu Oya Ella Waterfall|Kurundu Oya Waterfall|Kurundu Oya	13
+Panimur		5
+Mohini waterfall
+Kamalo Falls	Kamalo
+Abairo Falls	Abairo
+Sirnapally Waterfalls	Sirnapally	5
+Spahats Creek Falls	Spahats Creek	4
+Spencer Gorge Conservation Area	Spencer Gorge/Webster's Falls Conservation Area	4
+St Nectan's Kieve		11
+Tanque Verde Falls	Tanque Verde	2
+The Hermitage, Dunkeld	The Hermitage	11
+Thottikallu		5
+Thudugala Ella	Thudugala Ella waterfall	13
+Toldi Falls	Toldi	12
+Uisge Ban Falls	Uisage Ban Falls|Uisge Ban	4
+Valentine Falls	Valentine	7
+Victoria Falls, Wester Ross	Victoria Falls	11
+Whiskeytown Falls	Whiskeytown	2
+Mae Ya Waterfall	Nam Tok Mae Ya|Mae Ya
+Golden Waterfall	Golden
+Vazhvanthol Waterfalls	Vazhvanthol	5
+Kwasitchewan Falls	Kwasitchewan	4
+Mingo Falls	Mingo	2
+Ananui Falls	Ananui	6
+Colonnade Falls	Colonnade	2
+Cascata del Serpente
+Ōkiritoto Falls	Ōkiritoto	6
+Nistowiak Falls	Nistowiak	4
+Pistyll Cain		11
+Louise Falls	Louise	4
+Brihaspati Kund		5
+Valara		5
+Gürleyik Waterfall	Gürleyik	20
+Wei Sawdong Falls	Wei Sawdong	5
+Shingrai Waterfall	Shingrai
+Beauchamp Falls	Beauchamp	7
+Kattikkayam Waterfalls	Kattikkayam Falls|Kattikkayam	5
+Taughannock Falls	Taughanic Falls|Taughannock	2
+Niasar Waterfall	Niasar	18
+Gates of Haast		6
+Roaring Billy Falls	Roaring Billy	6
+Bear falls	Medvezhiy waterfall
+Big Shymbulak falls
+Čeveljuša
+Ogawa Falls	Ogawa	8
+Zingsiam Saitar Waterfall	Zingsiam Saitar Waterfalls|Zingsiam Saitar
+The Cascades		6
+Toroanui Falls	Toroanui	6
+Paraua Rapids		6
+Yabba Falls	Yabba	7
+Manalar Waterfalls	Manalar	5
+Dunsinane Falls	Pundalu Oya Falls|Dunsinane	13
+Gayatri Waterfalls	Gayatri	5
+Tsenku Waterfall	Chenku Waterfall|Tsenku
+Tangle Falls	Tangle	4
+Aruvikkachal Waterfalls	Aruvikkachal	5
+Chelavara Falls	Chelavara	5
+Becky Falls	Becka Falls|Becky Falls Ancient Woodland Park|Becky	11
+Gaganachukki and Bharachukki Falls	Gaganachukki Falls|Gaganachukki and Bharachukki	5
+Rearguard Falls	Rearguard	4
+Sirimane Falls	Sirimane	5
+Newell Falls	Newell	7
+Vajrai Waterfall	Vajrai	5
+Risco waterfall
+Parikunda Waterfall	Parikunda
+Tinap Saitar Waterfall	Tinap Saitar
+Mill Creek Falls	Mill Creek	2
+Damtua Waterfall	Damtua
+Dyserth Waterfall	Dyserth	11
+Ullim Falls	Ullim
+Movran	Veliki Movran
+Lingjiao Waterfall	Lingjiao
+Chingri Waterfall	Chingri Jhorna|Chingri
+The Rain Vortex	HSBC Rain Vortex
+Surathali Falls	Surathali Ella|Surathali	13
+Oniore Waterfall and Toba First Cave Natural Monuments
+Noori Chamb		5
+Siar Baba Waterfall	Siar Baba	5
+Dokarichanchara	Dokrichanchara	5
+Grande Cascade de Tendon		15
+Grand Rapids	Grand Rapids (Athabasca River)	4
+Valanjanganam Falls	Ninnumullipara|Valanjanganam	5
+Osprey Falls	Osprey	2
+Nuorilang Waterfall	Nuorilang	16
+Raggaschlucht
+Rijuk Waterfall	Rijuk
+Haugfoss	Haugfossen, Simoa	3
+Mount Damper Falls	Mt Damper Falls|Mount Damper	6
+Barberville Falls	Barberville	2
+Dabbe Falls	Dabbe Falls, Sagara|Dabbe	5
+Mānāwaiopuna Falls	Mānāwaiopuna	2
+Pokali waterfall
+Taoshan Waterfall	Taoshan
+Kanthanpara Waterfalls	Kanthanpara	5
+Mukkha Fall		5
+Maria Jiray Falls	Maria Jiray
+Wildcat Falls	Wildcat	2
+Pego do Inferno	Cascata do Pego do Inferno
+Koraiyar Falls	Koraiyar	5
+Kotla Waterfalls	Kotla Waterfall Bagh AjK|Kotla

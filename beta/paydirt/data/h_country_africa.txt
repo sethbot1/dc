@@ -1,0 +1,54 @@
+Egypt
+South Africa
+Nigeria
+Kenya
+Morocco
+Ethiopia
+Madagascar
+Ghana
+Algeria
+Tunisia
+Libya
+Somalia
+Sudan
+Uganda
+Tanzania
+Zimbabwe
+Congo	democratic republic of the congo|drc|dr congo
+Cameroon
+Senegal
+Rwanda
+Angola
+Zambia
+Mali
+Chad
+Niger
+Namibia
+Botswana
+Mozambique
+Ivory Coast	cote d'ivoire
+Sierra Leone
+Liberia
+Gambia	the gambia
+South Sudan
+Malawi
+Eritrea
+Mauritius
+Seychelles
+Togo
+Benin
+Burkina Faso
+Guinea
+Gabon
+Burundi
+Republic of the Congo	congo-brazzaville
+Central African Republic
+Mauritania
+Lesotho
+Eswatini	swaziland
+Djibouti
+Equatorial Guinea
+Guinea-bissau
+Cape Verde	cabo verde
+Comoros
+Sao Tome and Principe

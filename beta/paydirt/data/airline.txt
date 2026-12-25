@@ -1,0 +1,2639 @@
+Lufthansa	DLH|Deutsche Lufthansa|Deutsche Lufthansa AG|Deutsche Lufthansa Aktiengesellschaft|Lufthansa German Airlines	4
+British Airways	British Airways plc|BAW	2
+Turkish Airlines	DHY|THY|Türk Hava Yolları|Türkiye Devlet Hava Yolları	9
+Air France	Cie Nationale Air France|Société Aerienne Francaise d'Affretement|Société Air France, S.A.|AFR|Compagnie Nationale Air France	7
+VietJet Air	VietJet|VietJet Airline|VietJet Airlines|VietJet Aviation Joint Stock Company|VJC
+United Airlines	United|Continental|Boeing Air Transport|UAL|United Air Lines, Inc.|United Airlines, Inc.|Varney Air Lines	1
+KLM	K.L.M. Royal Dutch Airlines|KLM Airlines|Koninklijke Luchtvaart Maatschappij (KLM)|Koninklijke Luchtvaart Maatschappij N.V.|Koninklijke Luchtvaart Maatschappij
+Delta Air Lines	Delta Airlines|Delta|DAL|Delta Air Lines, Inc.	1
+Aeroflot	Aeroflot - Russian Airlines|Aeroflot - Russian International Airlines|PJSC Aeroflot|PJSC Aeroflot – Russian Airlines	6
+Ryanair	Ryanair Holdings|RYR	24
+Emirates	Emirates Group|Emirates Airline|Emirates Airlines|Fly Emirates
+Norwegian Air Shuttle	Norwegian|NOZ|Norwegian Air Shuttle ASA	21
+American Airlines	AAL|AMR Corporation|American Air Lines|American Airlines Group|American Airlines, Inc.|American Airways	1
+Bamboo Airways	BAV
+Qantas	QFA|Qantas Airways Limited|Qantas Airways Ltd|Qantas Airways	17
+Air Canada	ACA|Trans-Canada Air Lines	11
+Malaysia Airlines	MAS|Malaysia Airlines Berhad|Malaysian Airline System Berhad	19
+Qatar Airways	Qatar Airways Company|Qatar AW|QATARI|QTR
+Singapore Airlines	SIA|Singapore Airlines Group|Singapore Airlines Limited|Singapore Airlines Ltd.|Singapore AL
+Austrian Airlines	Austrian|AUA|Austrian Airlines AG
+Etihad Airways	ETD|Etihad
+Air India	AIC	5
+Iberia	IBE|Iberia Airlines|Iberia holdings|Iberia Lineas Aereas de Espana|Líneas Aéreas de España	8
+Scandinavian Airlines	SAS|SAS Scandinavian Airlines|Scandinavian Airlines System|Scandinavian Airlines, SAS	16,21
+Thai Airways International	THA|THAI|Thai Airways International Public Co., Ltd.|Thai Airways	15
+Japan Airlines	JAL	13
+EasyJet	EasyJet Airline Company Limited|easyJet plc	2
+Swiss International Air Lines	Swiss|SWR|Swiss Air|Swiss Air Lines|Swiss Airline|Swiss Airlines|Swiss International Air Lines AG|Swiss International Airlines	14
+Vietnam Airlines	Vietnam Air|Vietnam Airline|Vietnam Airlines Company Limited|HVN
+Finnair	FIN|Aero|Aero O/Y|Aero Osakeyhtiö|Aero Oy|Finnair airlines|Finnair airways|Finnair Oyj|Finnair Plc
+Korean Air	KAL|Korean Air Lines|Korean Air Lines Co., Ltd.|Korean Airlines	20
+Air China	CCA|Air China Limited	3
+Czech Airlines	CSA|Czechoslovak Airlines|České aerolinie|Československé aerolinie|CSA Czech Airlines|CSA Czechoslovak Airlines|CSA-LINES|Czech Airlines a.s.|Czech Airlines CSA
+All Nippon Airways	ANA|All Nippon Airways Co.|ANA Airlines|Zennikkū	13
+LOT Polish Airlines	LOT|Polskie Linie Lotnicze "LOT" S.A.
+Cathay Pacific	CPA|Cathay|Cathay Pacific Airlines|Cathay Pacific Airlines Limited	3
+Alitalia	Alitalia – Società Aerea Italiana|Alitalia – Società Aerea Italiana S.p.A.|Alitalia Societa Aerea Italiana SpA|AZA	10
+South African Airways	SAA
+Air New Zealand	ANZ|AIZ|Air New Zealand Limited|Air New Zealand Ltd
+Pan Am	Pan American World Airways|PAA|PanAm|Pan American Airways|Pan American World|Pan American World Airways Inc.	1
+Virgin Atlantic	VIR|Virgin Airlines|Virgin Atlantic Air|Virgin Atlantic Airline|Virgin Atlantic Airlines|Virgin Atlantic Airways Limited	2
+China Eastern Airlines	CES|China Eastern|China Eastern Airlines Corporation	3
+Southwest Airlines	Southwest|Southwest Airlines Co.	1
+Ethiopian Airlines	Ethiopian|ETH
+Aer Lingus	EIN	24
+Wizz Air	Wizz Air Hungary|W6|Wizz Air Hungary Airlines Ltd.|WZZ
+Brussels Airlines	DAT|BEE-LINE|HR3
+EgyptAir	MSR|Egypt Air|United Arab Airlines	18
+Azerbaijan Airlines	J2|AHY|AZAL
+China Airlines	CAL|Dynasty|China Air
+AirBaltic	BTI|A/S Air Baltic Corporation|Air Baltic|AS Air Baltic Corporation
+TAP Air Portugal	TAP Air|TAP Airlines|Transportes Aéreos Portugueses, S.A.|TAP|Air Portugal|TAP Portugal
+Aegean Airlines	Aegean|AEE|A3|Aegean Airlines S.A.|Aeroporia Aigaiou
+China Southern Airlines	CSN|China Southern|China Southern Airlines Co., Ltd.	3
+Asiana Airlines	AAR|ASIANA|Asiana Airlines Inc.|Asiana Cargo|Seoul Airlines	20
+Germanwings	4U|GWI	4
+Air Berlin	Air Berlin PLC & Co. Luftverkehrs KG|airberlin|airberlin.com	4
+AirAsia	AirAsia Berhad	19
+El Al	ELY|EL AL Israel Airlines Ltd.
+Kenya Airways	Kenya Airways Ltd
+Avianca	Avianca S.A.
+Croatia Airlines	CTN|Croatia Airlines Ltd.
+Alaska Airlines		1
+IndiGo		5
+Nauru Airlines	Air Nauru|Our Airline
+Pakistan International Airlines	PIA|Pakistan International|PIA Pakistan International
+Adria Airways	ADR|Adria Airways d.d.|Inex Adria|Inex Adria Airways|Inex-Adria Aviopromet
+Jet Airways	Jet Air|Jet Airlines|Jet	5
+SriLankan Airlines	ALK|Sri Lankan Air|Sri Lankan Airline|Sri Lankan Airlines|SriLankan Air|SriLankan Airline
+Air Serbia	ASL|Air SERBIA a.d. Beograd|AirSERBIA
+Garuda Indonesia	Garuda Indonesia (Persero)|Garuda Indonesia (Persero) Tbk.|GIAA|PT Garuda Indonesia (Persero) Tbk.|Garuda|KLM Interinsulair Bedrijf|Garuda Air|Garuda Airline|Garuda Airlines	12
+Vueling	VLG|Vueling Air|Vueling Airline|Vueling Airlines|Vueling Airlines S.A.	8
+Belavia	B2|BRU|Belavia - Belarusian Airlines
+US Airways	US Airways, Inc.|USAir	1
+TAROM	Transporturile Aeriene Române|Romanian Air Transport|TAROM Air
+S7 Airlines	SBI|S7|OJSC Siberia Airlines|PJSC Siberia Airlines|Siberia Airlines|ОАО "Авиакомпания "Сибирь"	6
+Icelandair	ICE|Iceland Air|Iceland airlines|Iceland Airways
+Bulgaria Air	LZB
+Philippine Airlines	PAL|Philippine Air Lines
+Flydubai	Dubai Aviation Corporation|FDB|Flydubai air|FlyDubai Airlines|FlyDubai airways
+Air Astana	KZR
+Air Malta	AMC|Air Malta plc
+Saudia	SVA|Saudi Air|Saudi Airlines|Saudia Airlines
+Air Europa	AEA|Air Europa Líneas Aéreas, S.A.U.	8
+EVA Air	EVA|Eva Airways
+Royal Jordanian	RJA|Royal Jordanian Airlines
+Pegasus Airlines	PGT|Pegasus Hava Taşımacılığı A.Ş.	9
+Malév Hungarian Airlines	Malev
+Continental Airlines		1
+JetBlue	Jet Blue|JetBlue Air|JetBlue Airlines|JetBlue Airways	1
+Eurowings	EWG|Eurowings GmbH	4
+Air Koryo	Chosŏn Minhang
+Northwest Airlines	NWA|Northwest Airlines Corp.|Northwest Airways|Northwest Orient Airlines	1
+Lion Air	Lion Mentari Airlines	12
+Iran Air	IRA|Iran Airlines|Iran Airways|Iran national airlines|Iranair|Iran Air Tour	23
+Oman Air	OMA|Oman Airline
+Uzbekistan Airways	UZB|Oʻzbekiston havo yoʻllari|UZBEK|Uzbekistan Air|Uzbekistan Airline
+Air Mauritius	Air Mauritius Limited
+Aeroméxico	Aerovías de México, S.A. de C.V.
+Swissair	S.A. Suisse pour la Navigation Aérienne|Schweizerische Luftverkehr|Schweizerische Luftverkehr-AG|Swiss Air Transport Company Limited	14
+Air Arabia	G9|ABY
+Air Transat	TSC|Air Transat A.T. Inc.	11
+Gulf Air	GFA|Gulf Airlines|Gulf Airways|Gulfair
+Aerolíneas Argentinas	Argentine Airlines
+Copa Airlines	Copa|Compañía Panameña de Aviación|Compañía Panameña de Aviación, S.A.
+Ukraine International Airlines	UIA|UUA|Ukraine International|Ukraine Air|Ukraine Airline|Ukraine Airlines|Ukraine International Air	22
+Kuwait Airways	KAC|Kuwait AW|Kuwait National Airways
+ITA Airways	ITA - Italia Trasporto Aereo|ITA - Italia Trasporto Aereo S.P.A.|Italia Trasporto Aereo|Italia Trasporto Aereo S.p.A.|ITA	10
+Frontier Airlines	F9|FFT	1
+Virgin Galactic		1
+Middle East Airlines	MEA|Middle East|Middle East Airlines – Air Liban S.A.L.|Middle East Airlines Air Liban SAL|Middle East Airlines - Air Liban
+Spirit Airlines	Spirit|NKS|ICAO: NKS|Spirit Air|Spirit Airlines, Inc.	1
+Spanair	JKK|Spanair S.A.	8
+Air India Express		5
+Trans World Airlines	TWA|Trans World Airlines, Inc.|Trans World Airlines, TWA|TWA Trans World Airlines	1
+Arkia	Arkia Airlines|Arkia Israel Airlines|Arkia Israeli Airlines|Arkia Israeli Airlines Ltd|AIZ
+Air Moldova
+Hawaiian Airlines	Hawaiian Air	1
+LATAM Airlines	LAN|LAN Airlines|LAN Chile
+Virgin Australia	Virgin Blue|Virgin Australia Air|Virgin Australia Airline|Virgin Australia Airlines Pty Ltd.|Virgin Blue Air|Virgin Blue Airline|Virgin Blue Airlines	17
+Rossiya Airlines	Rossiya Airlines Joint-Stock Company|Rossiya	6
+Turkmenistan Airlines	T5|TUA|Türkmenhowaýollary|Туркменские авиалинии
+Royal Air Maroc	RAM
+WestJet	West Jet|West Jet Air|West Jet Airline|West Jet Airlines|WestJet Air|WestJet Airline|WestJet Airlines|WestJet Airlines Limited|WJA	11
+Go First	GoAir	5
+Air Greenland	Gronlandsfly|Greenlandair	16
+Nepal Airlines	Royal Nepal Airlines
+Montenegro Airlines	MGX|Montenegro Airlines a.d.
+Estonian Air	AS Estonian Air
+Kingfisher Airlines		5
+Air Algérie	CAT|DAH|Compagnie Air Transport|Air Algeria|Air Algerie SpA|CGTA|CGTA Air Algerie|Compagnie Generale de Transports Aeriens
+Condor	Condor Flugdienst GmbH|CFG|Condor Airlines|Condor Flugdienst	4
+Georgian Airways	A9|Airzena|Georgian Air|Georgian Airlines|TGZ
+Transavia	TRA|Transavia.com
+Cathay Dragon	Dragonair|HDA|Cathay Dragon 國泰港龍|Hong Kong Dragon Airlines|Hong Kong Dragon Airlines Limited|Hong Kong Dragon Airlines Ltd
+Atlantic Airways	FLI
+British Midland International	BMI - British Midland|Bmi (airline)|British Midland Airlines|British Midland airways|British Midland Airways Ltd|British Midland Ltd.|British Midland plc|British Midland Airways Limited	2
+Jetstar	JST|Jetstar Airways	17
+Shanghai Airlines	Shanghai Air|CSH	3
+Flybe	BEE|British European|Flybe Airlines|Flybe Airlines inc|Flybe airshorts united kingdom|Flybe Airways|Flybe Group PLC|Jersey European Airways	2
+Luxair	LGL|Luxair - Société Luxembourgeoise de Navigation|Luxair S.A.
+Iraqi Airways
+Biman Bangladesh Airlines	Biman|BBC|Bangladesh Airlines|Biman Bangladesh
+SpiceJet		5
+Royal Brunei Airlines	RBA|Royal Brunei
+Air Austral	Reunion Air Service	7
+Blue1	Air Botnia|Blue1 Oy
+Fiji Airways	Air Pacific
+Sabena	Belgian Corporation for Air Navigation Services
+Armavia
+LATAM Airlines Brasil	LATAM Brazil|TAM Airlines|TAM Lineas Aereas|TAM Linhas Aereas|LATAM Brasil
+Hainan Airlines	CHH|HNA|Hainan Airlines Company Limited|Hainan Airways	3
+Tunisair	TAR
+SunExpress	Sun Express|Sun Express Air|SunExpress Air|SunExpress Airline|SXS	9
+Transaero	Transaero Airlines	6
+Air Namibia	Air Namibia (Pty) Limited|Air Namibia Limited
+Ural Airlines	Ural|U6|SVR|Ural Air|Ural Airline|Ural Airlines OJSC	6
+Edelweiss Air	EDW|Edelweiss Air AG	14
+Avion Express	Nordic Solutions Air Services
+Afriqiyah Airways	AAW|8U
+Bangkok Airways	Bangkok Air|Bangkok Airways Public Company Limited|Bangkok Airways Public Co., Ltd.	15
+Cargolux	Cargolux Airlines International|Cargolux Airlines International S.A.|Cargolux S.A.
+Jet2.com	EXS|Jet2	2
+Yeti Airlines	Yeti Airlines Domestic Pvt. Ltd.
+Air Tanzania	ATC
+Lao Airlines	Lao Air|Lao Airways
+Madagascar Airlines	Air Madagascar
+SilkAir	Silk Air|Silk Air Limited|Silk Air Private Limited|SilkAir Limited|SilkAir Private Limited
+AtlasGlobal	Atlas Global|Atlasglobal Airlines|Atlasjet	9
+Air Dolomiti	DLA|AIR DOLOMITI L.A.R.E. S.p.A|Air Dolomiti S.p.A.	10
+Airblue	ABQ|Air Blue
+Smartwings	Travel Service|Travel Service Airlines|Travel Service, a.s.
+Hong Kong Airlines	Hong Kong Air|Hong Kong Airlines Ltd	3
+Allegiant Air	Allegiant	1
+Air Seychelles
+Air Nostrum	Air Nostrum Lineas Aereas del Mediterraneo SA|Iberia Regional|ANE	8
+Air One	Air One S.p.A.	10
+Air Zimbabwe	Air Rhodesia
+Buddha Air	Buddha Air Pvt. Ltd
+Azul Brazilian Airlines	AZU|AZUL|Azul Airlines|Azul Linhas Aéreas Brasileiras S/A|Azul Linhas Aéreas
+Germania	Germania Air|Germania Airlines|Germania Airways	4
+Lauda Air
+Niki	flyNiki|Niki Airline
+Monarch Airlines		2
+Drukair	Druk Air|Drukair - Royal Bhutan Airlines|Drukair – Royal Bhutan Airlines|Drukair — Royal Bhutan Airlines|Drukair Corporation Limited|Royal Bhutan Airlines
+Shenzhen Airlines	Shenzhen Air|CSZ	3
+Cebu Pacific	CEB|5J|Cebu Airlines|Cebu Pacific Air|Cegnes Airlines|Cegnes Pacifes
+Nok Air		15
+Air Cairo	MSC	18
+Scoot	TGW
+Martinair	Martinair airlines|Martinair Cargo
+Arik Air	Arik
+Cyprus Airways	CYP|Cyprus Airways (Public) Ltd.
+Indonesia AirAsia	CMPP|AirAsia Indonesia|PT AirAsia Indonesia Tbk|PT Indonesia AirAsia Tbk|AirAsia Indonesia Tbk	12
+Aerosvit Ukrainian Airlines	AEW|Aerosvit|Aerosvit Airlines	22
+TransAsia Airways	TNA|Foshing Airlines|Revival Airlines
+Sichuan Airlines	CSC|Sichuan|3U|Sichuan Air|Sichuan Airlines Co., Ltd.	3
+KLM Cityhopper	NLM|Nederlandse Luchtvaart Maatschappij
+Jazeera Airways	Jazeera|Jazeera Air|Jazeera Airlines
+Utair	UTA|UTair Air|UTair Airline|UTair Airlines|UTair Aviation	6
+Pacific Airlines	Jetstar Pacific Airlines
+Olympic Airlines
+Kam Air	KMF|KamAir
+Air Niugini	Air Niugini Limited
+Interflug
+Virgin America	Virgin Airlines	1
+Nouvelair	LBT|Nouvelair Airline|Nouvelair Limited Company
+Air Tahiti Nui	THT	7
+XiamenAir	Xiamen|Xiamen Air|Xiamen Airline|CXA|Xiamen Airlines	3
+Ariana Afghan Airlines	AFG|Ariana Afghan Airlines Co. Ltd|Aryana Airlines
+FedEx Express	FDX|FEDEX|Fed Ex Air|Fed EX Express|Fed Ex Express Air|Fedex air	1
+Olympic Air	Olympic Air S.A.|OAL
+Thomas Cook Airlines	Fly Thomas Cook|Thomas Cook Flights|Thomas Cook Fly	2
+British Overseas Airways Corporation	BOAC|British Overseas Airways Corporation (BOAC)	2
+Cubana de Aviación	Cubana|Cubana de Aviación S.A.
+Varig	VRG|VARIG – Viação Aérea Rio-Grandense S.A.|Varig Brasil|VARIG S.A.|Viação Aérea Rio-Grandense
+Mahan Air	IRM|W5|Mahan Airlines	23
+Wow Air	WOW Airlines
+AIX Connect	Air India Connect	5
+Air France Hop	HOP	7
+TUI fly Deutschland	X3|TUI|TUI fly|TUI fly Air|TUI fly Airline|TUIfly Air|TUIfly Airline|TUIfly	4
+Israir	ISR|6H|Israir Air|Israir Airways|Israir Airlines
+Tyrolean Airways	Austrian Arrows
+Helvetic Airways	2L|OAW|Odette Airways	14
+Air Tahiti		7
+B&H Airlines	BON|B&H Airlines d.o.o.
+RwandAir	RwandAir Limited|RwandAir Express|RwandAir S.A.R.L
+Gol Linhas Aéreas	Gol Air|Gol Air Transport|Gol Transport Air|Gol Transportes Aereos|VRG Linhas Aéreas S.A. - Grupo GOL|Gol Linhas Aéreas Inteligentes
+Blue Air
+Syrian Airlines	SyrianAir|SYR
+Carpatair	Carpatair S.A.
+Loganair		2
+Albanian Airlines	Albanian Airlines MAK Sh.p.k
+JetLite	Air Sahara|Jet Lite India	5
+Yakutia Airlines		6
+Volotea	VOE|V7	8
+Air Atlanta Icelandic	Air Atlanta
+TUI fly Netherlands	Arkefly|TUI Airlines Nederland
+Tajik Air
+MIAT Mongolian Airlines	MIAT|MIAT Mongolian
+Canadian Airlines	Canadian Airlines International Ltd.|Canadian Airlines International	11
+Air Cambodia	Cambodia Angkor Air
+Yemenia	Yemen Airways
+TUI Airways	Thomson Airways|TUI UK	2
+Sudan Airways	Sudan AW
+HK Express	Hong Kong Express Airlines|Hong Kong Express Airways|Hong Kong Express Airways Limited	3
+Norwegian Long Haul	Norwegian Air International	21
+Metrojet	Kogalymavia|Kolavia	1,6
+Red Wings Airlines	RWZ	6
+Azores Airlines	S4|Azores Air|SATA Internacional|SATA International|RZO
+Air Macau	Air Macau Company Limited	3
+Air Burkina	Air Burkina SA|Air Volta
+Air Corsica	CCM|CCM Airlines|Compagnie Aérienne Corse Méditerranée S.A.E.M.|Compagnie Corse Méditerranée|Corsican Airlines|Cumpagnia Aerea Corsa Mediterrania	7
+Aigle Azur	Aigle Azur Transports Aeriens|Lucas Aigle Azur|Lucas Aviation|Société Aigle Azur Transports Aériens|Aigle Azur (1970)	7
+AJet	AnadoluJet|Anadolu Jet	9
+Tigerair	Tiger Airways Singapore|Tiger Airways Singapore Pte Ltd|Tiger Airways
+Aircalin	Air Caledonie International|Societe Aircalin	7
+Air Iceland Connect	Flugfélag Íslands|Air Iceland
+Batik Air	Batik Air Indonesia	12
+Sriwijaya Air		12
+Cabo Verde Airlines	TCV
+Mexicana de Aviación	Mexicana|Compañía Mexicana de Aviación, S.A. de C.V.
+Lufthansa CityLine	CityLine	4
+Volga-Dnepr Airlines	VDA|Russian cargo airline Volga-Dnepr|Volga Dnepr	6
+Corsair International	Corsair|CRL|Corsair Airlines|Corsair S.A.|Corsairfly|Corse Air International	7
+Lucky Air		3
+Tatarstan Airlines		6
+UPS Airlines	UPS|UPS Air|UPS Air Cargo|5X	1
+Enter Air	Enter Air Spolka z.o.o.|E4|ENT
+Vistara	VTI	5
+Air Albania
+TAAG Angola Airlines	2007 TAAG Angola Airlines crash|Air Angola|Air Transport Division|Angola Air|Angola Airlines|DTA|TAAG Air Angola
+Helios Airways
+AirMozambique	LAM|LAM Air|LAM Airlines|LAM Airways|LAM Mozambique|Linhas Aéreas de Moçambique|LAM Mozambique Airlines
+Tianjin Airlines	GCR|Tianjin Air|Tianjin Airline	3
+Air Botswana	Air Botswana Corporation
+Air Busan		20
+Smartavia	Nordavia|Aeroflot-Nord|JSC Nordavia|JSC Nordavia-RA|Nordavia Air|Nordavia Airlines|Nordavia Airways	6
+TUI fly Belgium	JAF|Jetairfly|TUI Airlines Belgium
+Antonov Airlines		22
+Volaris	Volaris Air|Volaris Airline|Volaris Airlines
+Small Planet Airlines	Small Planet Airlines UAB|FlyLAL Charters	4
+Corendon Airlines	CAI	9
+LATAM Airlines Argentina	Lan Air|Lan Argentina|LATAM air|LATAM airlines
+CityJet	BCY	24
+Lufthansa Regional		4
+AirAsia X	AirAsia X Berhad|AirAsia X Bhd.	19
+Lufthansa Cargo	German Cargo	4
+Batik Air Malaysia	MXD|Malindo Airways Sdn Bhd	19
+Blue Panorama Airlines	Blue Panorama|Blue Panorama Airlines S.p.A.	10
+Air Do	Hokkaido International Airlines	13
+Daallo Airlines
+Pobeda	Aviakompaniya Pobeda OOO|Pobeda Airlines|Pobeda Airlines Limited Liability Company	6
+Mandarin Airlines	Mandarin|MDA
+Juneyao Air	Juneyao Airlines|Jixiang Airlines|Juneyao Airways|Shanghai Jixiang Airlines	3
+Flynas	KNE|Nas Air|Flynas Company
+Air Hong Kong	AHK Air Hong Kong Limited	3
+Jeju Air	JJA|7C|JejuAir	20
+Eastern Air Lines	EAL|Eastern Airlines|Eastern AL	1
+Air Vanuatu	AVN
+Widerøe	WIF|Widerøe Air|Widerøe Airline|Widerøe Flyveselskap|Widerøe’s Flyveselskap	21
+Skymark Airlines		13
+Aero Mongolia
+Atlas Air	GIANT|GTI|Atlas Air Worldwide Holdings|5Y|Atlas Air Worldwide|Atlas Air, Inc.|AtlasAir	1
+Beijing Capital Airlines	Capital Airlines|Deer Jet Airlines|CBJ	3
+AirTran Airways	AirTran|AirTran Airways Inc.|ValuJet	1
+Flybmi	BMI Regional|British Midland Regional|British Midland Regional Limited	2
+Darwin Airline	Etihad Regional	14
+Belle Air
+Binter Canarias	IBB|Binter|Binter Canarias S.A.|BinterCanarias	8
+Sun Country Airlines		1
+Indian Airlines		5
+British European Airways	BEA|BEA British European Airways|British European Airways Corporation	2
+Orient Thai Airlines	Orient Thai Airlines Co., Ltd.	15
+Air Italy	ISS|AIR ITALY S.p.A	10
+Caribbean Airlines	BWA|Caribbean Airlines Limited
+Nordica	NAG|NAgroup|Nordic Aviation Group
+Shandong Airlines	Shandong|Shandong Air	3
+Swiftair	Swiftair S.A.	8
+Spring Airlines		3
+Sky Airline	Sky Air
+Air Malawi
+Air Rarotonga
+Trinity Airways	Hansung Airlines|T'way Airline|T'way Airlines|T’way Air|TWB	20
+BA CityFlyer		2
+Air Mekong
+Okay Airways		3
+Ansett Australia		17
+Mango
+Welcome Air
+Conviasa
+Norwegian Air UK	NUK|Norwegian UK	2
+Iceland Express
+Caspian Airlines	CPN|CASPIAN	23
+Kulula.com
+Norwegian Air Sweden	NSW|D8|NSZ
+EasyJet Switzerland	EZS	14
+Libyan Airlines	Libyan Arab Airlines
+Jubba Airways
+TUI fly Nordic	TUIfly Nordic	16
+Freebird Airlines	Freebird Airways|Hürkuş Havayolu Taşımacılık ve Ticaret A.Ş.|FHY|Freebird Air	9
+Saratov Airlines		6
+Avianca Ecuador	Avianca|2K|AeroGal|Aerolineas Galapagos S.A. Aerogal
+Air Calédonie	Transpac Airlines	7
+Air Caraïbes	AirCaraibes	7
+Adam Air	DHI|ADAM SKY|PT. Adam SkyConnection Airlines	12
+Jordan Aviation	R5|JAV|Jordan Air|Jordan Airlines|Jordan Airways
+Portugália Airlines	Portugalia
+Air Åland
+Donavia	Aeroflot-Don	6
+NordStar	Taimyr Air Company	6
+Aer Arann	REA|Stobart Air	24
+Neos	NOS|Neos Airline|Neos S.p.A.	10
+SCAT Airlines	PLL SCAT Air Company|VSV
+Eritrean Airlines
+Bahamasair	Bahamasair Holdings Limited
+BAL Bashkirian Airlines		6
+Nordwind Airlines	Nordwind Airlines LLC	6
+XL Airways France		7
+Yamal Airlines		6
+Jazz Aviation	Jazz|Jazz Air|Air Canada Jazz|JZA	11
+Joon	Joon Airlines	7
+ASL Airlines Belgium	TNT Airways	24
+American Eagle	AmericanEagle	1
+Citilink	Citilink Indonesia	12
+Xizang Airlines	Tibet Airlines	3
+Norwegian Air Norway	NAN	21
+European Air Charter	BUC|Bulgarian Air Charter|H6
+Cayman Airways		2
+Surinam Airways	Surinam Air|Surinam Airline|Surinam Airway
+Challenge Airlines	C.A.L. Cargo Airlines|CAL Cargo|CAL Cargo Airlines Ltd.|Challenge Airlines IL
+Thai AirAsia		15
+Iran Aseman Airlines	IRC|Aseman|Aseman Airlines|Iran Aseman|Iran Aseman Air	23
+Silk Way Airlines	Silk Way|Silk Way Air|Silk Way Airline
+Alliance Air		5
+Firefly	FlyFirefly Sdn Bhd	19
+Nordic Regional Airlines	Flybe Finland Oy|Flybe Nordic|Nordic Regional Airlines Oy|NORRA
+Safi Airways	Safi Airways Co
+Transavia France	France Soleil|Transavia France S.A.S.|TVF|Transavia Airlines S.A.S.|Transavia.com France	7
+Thai Smile	Thai Smile Airways	15
+Trigana Air	Trigana Air Services|Trigana Air Service	12
+Gazpromavia	Gazprom Avia	6
+Alrosa	Alrosa Mirny Air Enterprise|ALROSA Air Company	6
+OpenSkies	BA OpenSkies	7
+LATAM Airlines Colombia	LATAM Airways|LATAM Airlines|Aerovías de Integración Regional S.A.|AIRES|LAN Colombia|LATAM Colombia
+Sundor	Sun d'Or International Airlines
+Primera Air Scandinavia	Primera Air	16
+Tunisair Express	TUX
+Hi Fly	Hi Fly Air|Hi Fly Airlines|Springjet|SPRINGJET, S.A.
+Aurigny	Aurigny Air Services Limited|Aurigny Air Services	2
+Augsburg Airways	Interot Airservice	4
+SkyWest Airlines	United Express	1
+AeroLogic		4
+Norse Atlantic Airways	FlyNorse|N0|NBT|Norse Atlantic	21
+Boliviana de Aviación	BOA
+Jetstar Asia	Jetstar Asia Airways
+Cimber Sterling		16
+Sterling Airlines	Sterling Airlines A/S	16
+US-Bangla Airlines
+C.A.I. First	Alitalia Express	10
+TUS Airways
+Sunwing Airlines		11
+EgyptAir Express		18
+Wamos Air	Air pullmantur|Wamos|Wamos Air Spain|Wamos Airline|Wamos Airlines	8
+Emirates SkyCargo
+LATAM Airlines Perú	LAN Peru|LATAM Airways|LATAM Perú|LATAM Peru Airlines|LATAM Peru Airways
+Dana Air	Dana
+Chengdu Airlines		3
+Iberia Express		8
+ASL Airlines France	5O|ASL France|Europe Airpost|FPO|Intercargo Service|InterCiel Services|L'Aeropostale	7
+Onur Air	Onurair	9
+Sunclass Airlines	Thomas Cook Airlines Scandinavia|VKG	16
+Air Kiribati	Air Kiribati Limited
+Air Arabia Maroc	MAC|3O
+Air Finland	Oy Air Finland Ltd.
+Air Nigeria
+Airlinair		7
+SkyEurope	SkyEurope Airlines
+Hamburg International		4
+EuroAtlantic Airways	MMZ|EA Airways|EuroAtlantic|EuroAtlantic Airlines
+Jettime	Jet Time	16
+Bhutan Airlines	Tashi Air|Tashi Air Pvt. Ltd
+Wind Jet		10
+Air Côte d'Ivoire	VRE
+Air Inuit	AIE|3H	11
+Viva	Aeroenlaces Nacionales, S.A. de C.V.|Viva Aerobus|VivaAerobus
+Air Kyrgyzstan	Kyrgyzstan Air Company
+Level		8
+AirBridgeCargo	Air Bridge Cargo|Air Bridge Cargo Airlines|Air Bridge Cargo Airlines LLC|AirBridgeCargo Airlines	6
+SmartLynx Airlines	LATCHARTER AIRLINES|SmartLynx Airlines, SIA
+Urumqi Air		3
+China United Airlines		3
+Clickair		8
+Interjet	ABC Aerolíneas, S.A. de C.V.|Interjet air|Interjet airlines|Interjet airways
+FlyLAL-Lithuanian Airlines	flyLal
+Norwegian Air Argentina	NAA
+SalamAir
+Horizon Air	Horizon Air Industries|QXE	1
+DAT	DTR|Danish Air Transport	16
+Maldivian
+Air Sinai		18
+Palestinian Airlines		18
+Vietnam Air Services Company
+Shaheen Air
+Peach Aviation	Peach	13
+Somon Air	SMR
+Angara Airlines		6
+Air Jamaica
+Imperial Airways	Speedbird	2
+VLM Airlines	flämische Lufttransportgesellschaft|Vlaamse Luchttransportmaatschappij	2
+Kuban Airlines	OAO Kuban Airlines	6
+Airlink	Airlink (Pty) Ltd.|Airlink Ltd.|FlyAirlink
+Japan Transocean Air	JTA	13
+Envoy Air	American Eagle Airlines|American Eagle operated by Envoy Air|Envoy Air Inc.|Envoy Airlines	1
+LATAM Airlines Ecuador	LATAM|LATAM Airlines|LAN Ecuador|LATAM Air Ecuador
+Air Comet		8
+BH Air	BGH|8H|Balkan Holidays Air|BH Air Ltd.
+Aerogaviota
+PrivatAir		14
+AirBorneo	MASwings	19
+AMC Airlines		18
+Rex Airlines	Regional Express|Regional Express Airlines|REGIONAL EXPRESS HOLDINGS LIMITED|REX Regional Express	17
+Azur Air	Katekavia	4,6
+Bmibaby		2
+Eurolot
+Air China Cargo		3
+Brit Air	Brittany Air International	7
+ABX Air	ABX|ABEX|Airborne Express	1
+JAT	JAT Yugoslav Airlines|Jat Airways
+Samoa Airways	Polynesian Airlines
+Azimuth	A4|Azimuth Airlines|AZO	6
+Vladivostok Air		6
+China Northwest Airlines		3
+Windrose Airlines		22
+Norwegian Air International	NAI	24
+Air Seoul		20
+SATA Air Açores	SATA|SATA Air|SATA Airlines|SAT
+Dubrovnik Airline
+Solaseed Air	Pan Asia Airlines|Skynet Asia Airways|Solar Seed Air	13
+Régional	Regional Compagnie Aerienne Europeenne	7
+Sky Airlines		9
+Philippines AirAsia	AirAsia Philippines
+Tigerair Australia	Tiger Airways Australia	17
+QantasLink		17
+Saha Airlines		23
+LATAM Airlines Paraguay	LATAM|LATAM Airways Paraguay|LATAM Paraguay|TAM Paraguay|Transportes Aereos del Mercosur S.A
+J-Air		13
+Alitalia CityLiner	CYL	10
+Nigeria Airways
+Air Canada Rouge		11
+AirAsia Zest	AirAsia ZEST Airways, Inc.|Zest Airways
+Air Inter	Air France Europe|Air Inter Europe|Lignes Aériennes Intérieures	7
+Eastar Jet		20
+Lauda	Laudamotion|LDM|Amira Air|LAUDA MOTION
+Jin Air	JNA|Jin Air Co. Ltd	20
+Suparna Airlines	Yangtze River Express	3
+SN Brussels Airlines	SBNA
+Titan Airways		2
+Crossair	Crossair (aerolinie)|Crossair AG	7,14
+Swiss Global Air Lines	Swiss European Air Lines	14
+DELAG	Deutsche Luftschifffahrts AG|Deutsche Luftschifffahrts Aktiengesellschaft	4
+LTU International	LTU|Lufttransport-Unternehmen	4
+Moldavian Airlines
+Aloha Airlines	Trans-Pacific Airlines	1
+InterSky		4
+MNG Airlines		9
+Myanmar Airways International	Myanmar Airways|Myanmar Airways International Co Ltd
+Solomon Airlines
+Hokkaido Air System	HAC	13
+Porter Airlines		11
+Discover Airlines	Eurowings Discover|4Y|EW Discover GmbH|OCN	4
+Braniff International Airways	Braniff|Braniff Airways|Braniff Airways, Inc.|Braniff International	1
+National Airlines	Murray Air|National Air Cargo|National Air Cargo Group|National Airlines (N8)	1
+Karthago Airlines
+Aurora		6
+China Cargo Airlines		3
+West Air	China West Air	3
+Hebei Airlines		3
+Air Belgium	Air Belgium (2016-2025)
+FlyOne	FIA|5F|FLY ONE
+Starlux Airlines	Starwalker|SJX|STARLUX Airlines Co., Ltd.
+Flyadeal
+PBair		15
+Eastern Airways		2
+Fuji Dream Airlines		13
+Singapore Airlines Cargo	SQC|SIA Cargo|Singapore Air Cargo
+Kalitta Air	K4|CKS|American International Airways|CONNIE	1
+TAME	TAME Air|TAME Airline|TAME Airlines|TAME EP Linea Aerea del Ecuador
+IrAero		6
+Loong Air	CDI Cargo Airlines|Zhejiang Loong Airlines|Zhejiang Loong Airlines Co Ltd	3
+Grand China Air		3
+Sky Express	SEH	6
+Atlant-Soyuz Airlines	Moscow Airlines	6
+VIM Airlines	VIM|VIM Air|VIM Airline	6
+Orenair		6
+Flash Airlines		18
+United Express		1
+Air Japan	Air Japan, Co.,Ltd.	13
+Wings Air	Wings Abadi	12
+Cham Wings Airlines
+Air Ivoire	Societe Nouvelle Air Ivoire
+Air Uganda	UGA|U7
+America West Airlines	America West|America West Airlines, Inc.|AmWest	1
+Air Méditerranée		7
+Air North	Yukon's Airline	11
+Airkenya Express
+White Airways	White Air|White Airline|White Airlines|White colored by you|White coloured by you
+Merpati Nusantara Airlines	Merpati Nusantara|PT Merpati Nusantara Airlines	12
+Air Kazakhstan
+Contact Air	Contactair	4
+Asky Airlines
+Blue Dart Aviation		5
+KrasAir		6
+Air Thanlwin	Yangon Airways
+Lufthansa Italia	Lufthansa Italia S.p.A	4
+Air Antilles		7
+Uni Air	UIA|B7|UNI Airways
+Avianca Brasil	O6|Avianca Brazil|OceanAir|Oceanair Linhas Aéreas S/A
+SkyWork Airlines	Sky Work Airlines	14
+Austral Líneas Aéreas	Austral|Cielos del Sur S.A.
+PNG Air	TOK|Airline Papua New Guinea|Airlines of PNG|Airlines Papua New Guinea|Airlines PNG|BALUS|Milne Bay Air
+Batavia Air		12
+Donbassaero	Donbassaero Airlines	22
+Voepass	PTB|2Z|Passaredo Linhas Aereas|Passaredo Transportes Aereos S.A.|Voepass Linhas Aéreas
+Amazon Air		1
+Silk Way West Airlines
+Riyadh Air	Riyadh International Airlines|RXI
+EgyptAir Cargo		18
+Nippon Cargo Airlines	Nippon Cargo|Nippon Cargo Airlines Company Limited	13
+MASkargo	Malaysia Airlines Cargo Sdn. Bhd.|Malaysia Airlines Kargo|MAB Kargo Sdn Bhd|MAB Kargo	19
+Air Lituanica
+Thai Lion Air	Thai Lion Mentari Co., Ltd.	15
+Precision Air	Precision Air Services|Precision Air Services Plc
+Ellinair
+Chongqing Airlines		3
+Comair	Comair Limited	1
+French Bee	French Blue	7
+Arajet	Dominican Wings
+Albawings
+South African Express	SA Express|South African Express Air|South African Express Airways
+Raya Airways	Transmile Air Services	19
+PSA Airlines		1
+RusLine		6
+Air Armenia
+Bek Air	Z9|BEK|BEKAIR
+Kish Air	Kish Airlines|Kish Airways|kish	23
+AirAsia Japan		13
+Eznis Airways	EZA
+West Caribbean Airways	WCA
+Agni Air
+Air Arabia Egypt		18
+1time	NEXT TIME|RNX|1T|one time!|1time Airline
+Air Slovakia
+Air Panama
+MAT Macedonian Airlines
+Indochina Airlines	Hãng Hàng không Đông Dương
+West Air Sweden	West Atlantic Sweden
+Air VIA
+Dniproavia		22
+Cargojet	Cargojet Airways|Cargojet Canada|Cargojet Inc.	11
+Turan Air
+Nile Air	NIA	18
+Balkan Bulgarian Airlines
+Aeroméxico Connect	Aerolitoral
+African Express Airways
+Atlas Blue
+Tara Air	Tara Air Pvt. Ltd.
+Air America		1
+OLT Express Germany	OLT Ostfriesische Lufttransport GmbH	4
+Avies
+Poste Air Cargo	Mistral Air|Mistral Airline	10
+Air Changan	Chang'an Airlines	3
+Southern Air	Southern Air Inc.	1
+Mesa Airlines		1
+KM Malta Airlines
+9 Air	9 Air Company Limited|9Air|9air.com	3
+Viva Air Colombia	Fast Colombia|Fast Colombia S.A.S.|VivaColombia
+ASL Airlines Hungary	ASL Hungary|Farnair Hungary
+Malawi Airlines
+Vanilla Air	AirAsia Japan|Vanilla Air Inc.	13
+Regent Airways	RGE|REGENT
+Play	Play Airlines
+Winair	Windward Islands Airways
+SkyUp Airlines	SQP|SkyUp	22
+La Compagnie	La Compagnie Boutique Airline	7
+Air Peace
+Skyline Express	Azur Air Ukraine|UTair-Ukraine|Skyline Express Airlines	22
+Domodedovo Airlines		6
+JAL Express		13
+Donghai Airlines		3
+ATRAN		6
+Sun-Air of Scandinavia		16
+Nextjet	Nextjet Airline
+Buraq Air
+One-Two-Go Airlines		15
+Dalian Airlines		3
+PLUNA	Primeras Líneas Uruguayas de Navegación Aérea|Primeras
+Joy Air	JOY	3
+Fiji Link	Pacific Sun|Fiji Airlines Limited
+Alexandria Airlines		18
+STP Airways	STP|Sao Tome & Principe Airways|8F
+Air Bishkek
+Braathens ASA	Braathens S.A.F.E. Air Transport|Braathens SAFE|Braathens	21
+StarFlyer	Star Flyer Inc.	13
+First Air	Bradley Air Services	11
+Maya Island Air
+Fly540
+Simplifly Deccan	Air Deccan	5
+Mauritania Airlines	Mauritania Airlines International
+Air Bagan
+ASL Airlines Ireland	ASL Ireland	24
+Ukrainian-Mediterranean Airlines	UM Airlines	22
+Air Marshall Islands
+Air Memphis		18
+Airfast Indonesia		12
+Astra Airlines
+Buffalo Airways		11
+Janet		1
+Jetstar Japan	Jetstar Japan Co., Ltd.	13
+Camair-Co	Cameroon Airlines|Cameroon Airlines Corporation
+Aero Contractors	Aero|Aero Contractors Company of Nigeria Limited
+SonAir
+Aria Air		23
+Peruvian Airlines	Peruvian Air
+Avior Airlines
+XL Airways Germany		4
+MyAir	MyAir.com	10
+Air Canada Express		11
+Bahrain Air
+CEIBA Intercontinental
+Star Perú
+Air Montenegro	2Montenegro|To Montenegro a.d|ToMontenegro
+Blue Islands	Rockhopper|Le Cocq's Airlink
+Trans Maldivian Airways
+Avia Traffic Company
+Iberojet	Evelop Airlines	8
+RAF-Avia
+China Express Airlines		3
+China Postal Airlines	Zhōngguó Yóuzhèng Hángkōng	3
+FlyArystan
+Breeze Airways	Moxy Airways	1
+Avianca El Salvador
+Virgin Express
+Tigerair Mandala	Mandala Airlines	12
+China Northern Airlines		3
+Jet4you
+Polar Air Cargo	Polar Air Cargo, Inc.	1
+SprintAir	Sprint Air
+Ikar	Ikar Airlines	6
+Henan Airlines	KPA|KUN PENG|Kunpeng Airlines	3
+JALways		13
+Avianca Perú	T0
+Taban Air		23
+Ibex Airlines	IBEX Airlines Co., Ltd.	13
+Union de Transports Aériens	UTA|UTA French Airlines	7
+Pacific Southwest Airlines	PSA	1
+Pelita Air	Pelita Air Service	12
+Bluebird Airways	BBG
+Air Chathams	Air Chathams Limited
+Air Sénégal International
+PopulAir	Amapola Flyg
+Air Mandalay
+Air Vallée		10
+Airnorth		17
+Cebgo	South East Asian Airlines|Tigerair Philippines
+Eurofly		10
+Ada Air	ADE|Adalbanair
+Tailwind Airlines		9
+Aero Caribbean	Empresa Aerocaribbean SA|Aerocaribbean
+AeroSur
+Toumaï Air Tchad	Tchadia Airlines
+AirExplore	Air Explore|AirExplore, s. r. o.
+Air Alps	AAA-Air Alps Aviation|Air A!ps|KLM Alps
+Aserca Airlines	Ser|Aero Servicios Carabobo|Aero Servicios Carabobo Airlines|Aserca Airlines C.A.
+Aviaco	AYC|Aviación y Comercio S.A.	8
+Maersk Air		16
+Colgan Air	CJC|9L|COLGAN	1
+Air Creebec		11
+Novair
+Cairo Aviation		18
+Rostvertol	JSC Rostvertol	6
+Bellview Airlines	Bellview
+Berjaya Air		19
+Smartwings Hungary	Travel Service Hungary
+Mihin Lanka
+Air ACT	ACT Airlines|ACT Airlines INC|ACT Havayollari A.S.|MyCargo Airlines	9
+Qantas Freight		17
+Akasa Air		5
+Hunnu Air	Hunnu Airlines
+Eurowings Europe	Eurowings Europe Ltd.|Eurowings Malta|EWL|E6
+Flyr	Flyr AS	21
+Avelo Airlines	Avelo|Xtra Airways	1
+ATA Airlines		1,23
+SBA Airlines	SBA|Santa Barbara|Santa Barbara Airlines|Santa Barbara Airlines C.A
+Thomsonfly		2
+Air Costa		5
+Ruili Airlines		3
+Qingdao Airlines		3
+Thai AirAsia X		15
+Dobrolet	Dobrolet LLC|Dobrolet Airlines	6
+Fuzhou Airlines		3
+Copa Airlines Colombia	Aero Republica|Aero Republica S.A.|AeroRepublica|AeroRepublica S.A.|Copa Airlines
+Centralwings
+Indonesia AirAsia X		12
+Thai VietJet Air	TVJ	15
+Chair Airlines	Germania Flug|Germania Flug AG|CSW|chair	14
+Congo Airways
+Japan Air Commuter		13
+Corendon Dutch Airlines	CND
+Meridiana	Alisarda S.p.A|Meridiana fly|Meridiana fly S.p.A|Meridiana S.p.A.	10
+Air Manas
+Pamir Airways	PIR
+Flyplus		18
+Iran Airtour	Iran Airtour Airlines	23
+Valuair
+Delta Connection	DeltaConnection	1
+Kunming Airlines		3
+Orbest Orizonia Airlines	Orbest Orizonia	8
+Royal Air Maroc Express
+Interair South Africa
+Air Burundi
+Wizz Air Ukraine		22
+Trans Air Congo
+Air Florida	PALM|FLA	1
+Novoair
+Air Libya	TLR|7I
+Air Bucharest
+GMG Airlines
+Air Mali	CAM|Compagnie Aerienne du Mali
+Air Mauritanie	MRT|MIKE ROMEO
+Airphil Express	PAL Express
+LASER Airlines	Línea Aérea de Servicio Ejecutivo Regional
+Eagle Air
+Flying Tiger Line		1
+Astraeus Airlines	Astraeus	2
+Petroleum Air Services		18
+ExpressJet	ExpressJet Airlines	1
+Indonesian Aerospace	Dirgantara Indonesia|IAe|Industri Pesawat Terbang Nusantara|IPTN|Lembaga Industri Penerbangan Nurtanio|LIPNUR|PT Dirgantara Indonesia (Persero)	12
+Birgenair		9
+IZair	İzmir Airlines	9
+Hewa Bora Airways
+AlMasria Universal Airlines	AlMasria Airlines	18
+Aeroperú
+Cirrus Airlines	Cirrus Airlines Luftfahrtgesellschaft mbH|Cirrus Technik	4
+Lotus Air		18
+AB Aerotransport	ABA|Aktiebolaget Aerotransport
+Globus Airlines	Globus	6
+Baboo		14
+ANA Wings		13
+AlbaStar	Alba Star S.A.|LAV	8
+Cyprus Turkish Airlines	Cyprus Turkish Airlines Limited
+PenAir		1
+Safair
+Endeavor Air	Delta Connection|Endeavor Air, Inc.|Express Airlines I|Northwest Express Airlines|Pinnacle Airlines	1
+Bearskin Airlines	Bearskin Lake Air Service LP	11
+Wataniya Airways
+Buta Airways
+Avianca Cargo
+Bluebird Nordic	Bluebird Cargo
+Twin Jet		7
+British Caledonian	BCAL|British Caledonian Airways	2
+First Choice Airways		2
+Associated Aviation
+Kazakhstan Airlines
+KrasAvia		6
+Airest
+Air Premia		20
+Royal Flight		6
+Flair Airlines		11
+Go2Sky
+City Airways		15
+SF Airlines	SF Air	3
+Aruba Airlines
+Great Lakes Airlines	GLA|Great Lakes Aviation|LAKES AIR	1
+Calm Air	Calm Air International	11
+Canadian Pacific Air Lines	CPC|CPAL|EMPRESS|Canadian Pacific|Canadian Pacific Airlines|CP Air	11
+NAM Air		12
+FlySafair
+Jambojet
+Compagnie Africaine d'Aviation	CAA|DBP|flyCAA
+Zipair Tokyo	ZIPAIR	13
+EasyJet Europe	EJU|EasyJet
+Tchadia Airlines	Chadian Airlines
+JetSmart
+Sky Angkor Airlines	Skywings Asia Airlines
+GX Airlines	Air Guilin Company Limited|Guangxi Airlines|Guangxi Beibu Airlines|Guangxi Beibu Gulf Airlines	3
+Pulkovo Aviation Enterprise		6
+Eurocypria Airlines	Eurocypria Airlines Limited
+Virgin Samoa	Polynesian Blue
+LC Perú	LC Busre
+Tristar Air		18
+Ryukyu Air Commuter	Ryukyu Air Commuter Co., Ltd.	13
+Somali Airlines
+Compass Airlines		1
+Aviastar-TU		6
+Jet Asia Airways		15
+Moskovia Airlines	Gromov Air	6
+SunExpress Deutschland		4
+Felix Airways	Al Saeeda
+SAT Airlines		6
+Phuket Air		15
+Al Naser Wings Airlines	Al-Naser Airlines
+Finncomm Airlines	Finnish Commuter Airlines Oy
+Flyglobespan		2
+Braathens Regional Aviation	Malmö Aviation|Braathens Regional|Braathens Regional Aviation AB
+Gabon Airlines
+Sita Air
+United Airways
+Ak Bars Aero		6
+Polar Airlines		6
+Guinea Ecuatorial Airlines
+Kyrgyzstan Airlines	JSC National Air Carrier "Kyrgyzstan Airlines"
+Dagestan Airlines	South East Airlines	6
+Aéropostale	Compagnie générale aéropostale	7
+Air Express Algeria
+Hapag-Lloyd Flug	Hapagfly	4
+Susi Air	Asi Pudjiastuti Aviation	12
+Kabo Air
+Air Bashkortostan		6
+Air Guyane Express	Air Guyane Express SP	7
+Air Saint-Pierre	SPM	7
+Andes Líneas Aéreas
+Eastern Australia Airlines		17
+Amakusa Airlines	AMAKUSA AIRLINES CO., LTD.	13
+Virgin Australia Regional Airlines	Skywest Airlines	17
+Antrak Air	Antrak
+TMA Cargo	N2|TMA|TANGO LIMA|Trans Mediterranean Airways SAL
+Air Nippon	Air Nippon Co.,Ltd	13
+Imair Airlines
+Midwest Airlines	Midwest Express Airlines	1,18
+Belair	Belair Airlines|Belair Switzerland	14
+Aero Airlines
+DHL International Aviation ME	DHL Aviation EEMEA B.S.C.(c)|SNAS/DHL
+Aeromar	Transportes Aeromar, S.A. de C.V
+Saga Airlines		9
+XL Airways UK	XL Airways	2
+Far Eastern Air Transport	FAT|FAT Taiwan Inc.
+Quantum Air	AeBal|Aerolíneas de Baleares	8
+ADC Airlines	ADC Airlines Nigeria|Aviation Development Company|Aviation Development Company plc
+Asia Pacific Airlines		1
+Aeropostal Alas de Venezuela	Aeropostal
+Linjeflyg	Linjeflyg AB
+Ukraine Air Alliance		22
+Hemus Air
+Badr Airlines
+Republic Airways	RPA|BRICKYARD|Republic Airline	1
+Central Mountain Air		11
+Budapest Aircraft Service	BASe|BASe Airlines
+Mas Air	MasAir|MasAir Cargo Mexico
+Up
+Aeroitalia	Аероиталија	10
+LATAM Cargo Chile	LAN Cargo|LAN Cargo S.A.
+I-Fly		6
+Blue Wing Airlines
+Borajet		9
+Aloha Air Cargo	Aeko Kula Inc.	1
+Bering Air		1
+Lynx Air	Enerjet	11
+Xpress Air	Xpressair	12
+Spring Japan	Spring Airlines Japan	13
+TezJet Airlines	TezJet Air Company
+Melilla Airlines		8
+Privilege Style		8
+HiSky
+Continental Micronesia	Continental Air Micronesia	1
+Sky Alps	SkyAlps	10
+VietJet Qazaqstan	QAZ|Qazaq Air
+Cape Air		1
+Slovak Airlines
+Avianca Costa Rica	LACSA|Líneas Aéreas Costarricenses|Líneas Aéreas Costarricenses S.A.
+Air Dilijans	Armenia Aircompany
+Clic Air	EasyFly
+Braathens Regional Airways	BRAAB|Braathens Regional Airways AB|Golden Air|Braathens Regional
+National Jet Express	Cobham Aviation Services Australia	17
+Danube Wings
+World Airways	WOA	1
+DAT LT	Danu Oro Transportas|Danu oro transportas Lietuvos|DOT LT
+Africa World Airlines	AWA|Africa World Airlines Limited
+Itek Air	Itek Air, Ltd
+Línea Aérea Amaszonas	Amaszonas Linea Aerea
+Great Wall Airlines		3
+PMTair
+Sol Líneas Aéreas
+Eswatini Airlink	Airlink Swaziland|Swaziland Airlink
+V Australia		17
+Polet Flight	Polet Airlines	6
+TANS Perú
+Aviacon Zitotrans		6
+Med-View Airline
+AIS Airlines
+Abaeté Linhas Aéreas	Abaeté Linhas Aéreas S/A
+Island Air	Island Air (Hawaii)	1
+Alliance Airlines		17
+Nasair
+Orbest
+Izhavia	Izhavia (airline)	6
+WebJet Linhas Aéreas Econômicas	WebJet Linhas Aereas
+Athens Airways
+Uganda Airlines	UGA|Uganda Airlines Corporation
+Bhoja Air
+New Central Airservice	New Central Airlines	13
+Omni Air International	OAE	1
+Japan Asia Airways		13
+Air Moorea		7
+Air Kasaï
+CanJet	CanJet Airlines	11
+Deruluft	Deutsch-Russische Luftverkehrs A.G.|Russian-German Society of Air Communications
+Hello	Hello AG	14
+Par Avion	Airlines of Tasmania	17
+Canadian North		11
+LADE	LADE Argentina|Líneas Aéreas del Estado (LADE)
+Aerocondor
+Aeroflot-Cargo		6
+Hapag-Lloyd Express	Hapag-Lloyd Executive|Hapag-Lloyd Express GmbH|HLX|HLX com|HLX.com	4
+Air Afrique
+Virgin Australia Airlines	Pacific Blue Airlines
+Mann Yadanarpon Airlines	Mann Yatanarpon Airlines
+Himalaya Airlines	H9
+Wingo	Wingo (virtual airline)
+Lloyd Aéreo Boliviano	LAB
+West Atlantic UK		2
+Cambodia Airways
+21 Air		1
+FlyBosnia
+Air Senegal	SZN
+Cavok Air	CAVOK Airlines	22
+FlyEgypt	FlyEgypt Air|FlyEgypt Airlines|FlyEgypt Airways	18
+Armenia Airways
+Fly Baghdad
+TAP Express
+Lanmei Airlines
+NyxAir
+Star Air		5,12
+Spirit of Manila Airlines	Astro Air
+Myanmar National Airlines
+Mauritania Airways
+Ukraine Air Enterprise		22
+Air Bissau
+Lauda Europe	BEAUFORT|Lauda|Lauda Air Europe Limited|LDA|Lauda Europe Ltd
+ULS Airlines Cargo		9
+Kartika Airlines		12
+Cargoair	Cargo Air
+FlyOne Armenia	FIE|3F
+Samara Airlines		6
+Air Georgian	Air Georgian Limited|GGN	11
+Air Nunavut		11
+Afrijet Airlines
+LATAM Cargo Brasil	TAM Cargo|ABSA Cargo Airline
+Viva Macau	VIVA Macau Airlines	3
+Aviavilsa
+Mingalar Aviation Services	Air KBZ|Mingalar
+Asian Wings Airways
+Spantax	Spantax S.A.	8
+Tiara Air	Tiara Air Aruba
+Tunisavia
+Air Labrador	Newfoundland Airways	11
+Vnukovo Airlines		6
+OLT Express
+Oriental Air Bridge	ORC|Nagasaki Airways	13
+VASP	Viação Aérea São Paulo S/A|VSP|Sao Paulo Air Ways|VASP Viação Aérea São Paulo
+Jade Cargo International		3
+Australian Airlines		17
+TRIP Linhas Aéreas
+Comores Aviation International
+Qeshm Air		23
+Mýflug
+Syphax Airlines
+Golden Myanmar Airlines
+C.A.I. Second	Volare|Volare Airlines	10
+Lao Central Airlines
+Transporte Aéreo Militar	TAM|TAM Bolivia|Military Air Transport Company
+China Eastern Yunnan Airlines	China Yunnan Airlines	3
+Comlux	UComlux Aruba	14
+Lao Skyway	Lao Air
+Luftfahrtgesellschaft Walter	LGW	4
+Senegal Airlines	Groupe Air Senegal
+Silver Airways		1
+NetJets	Executive Jet Aviation|Netjets Aviation	1
+Georgian International Airlines
+Trade Air
+Kavminvodyavia		6
+CemAir	CemAir (Pty) Ltd|CemAir Ltd
+ABS Jets
+Ghadames Air Transport
+World Cargo Airlines	Gading Sari|AsiaCargo Express|Pos AsiaCargo Express	19
+Avianca Guatemala	Aviateca
+Aviogenex
+MexicanaClick
+Hi Fly Malta
+Smartwings Poland	Travel Service Poland
+Rubystar Airways	Ruby Star (airline)|Ruby Star
+New Gen Airways		15
+Paramount Airways		5
+Kosova Airlines
+Skyways	Skyways Express
+Royal Wings	Royal Wings Airline
+Armenian International Airways
+Abelag Aviation	AAB
+Air Bourbon	Air Comores International	7
+Air Hamburg		4
+Avanti Air		4
+Chanchangi Airlines	Chanchangi
+ASG Business Aviation
+Sverigeflyg
+KD Avia		6
+Air Madrid	Air Madrid Líneas Aéreas S.A.|DRD	8
+Itavia	Aerolinee Itavia|Società di Navigazione Aerea Itavia	10
+Bestair		9
+Deutsche Luft Hansa	DLH|Deutsche Lufthansa|Luft Hansa|Lufthansa
+FaroeJet
+Air Timor
+Islas Airways		8
+LIAT	LIA|Leeward Islands Air Transport|Leeward Islands Air Transport - LIAT|LIAT (1974) LTD|LIAT airlines
+Angola Air Charter
+Asia Cargo Airlines	Tri-MG Intra Asia Airlines	12
+Trump Shuttle	Trump Airlines	1
+Blue Wings		4
+Cameroon Airlines
+Aerosucre	Aerosucre S.A.
+Aero Africa
+Aero Asia International	Aero Asia
+Central Connect Airlines
+DBA	Deutsche BA|Deutsche BA Luftfahrtgesellschaft|Flydba	4
+Air Djibouti
+Aer Lingus Regional		24
+Manx2
+Chalk's International Airlines		1
+Palestine Airways
+Siem Reap Airways	Angkor Airways|Siem Reap Airways International Co., Ltd|Siem Reap Airways International
+Heli Air Monaco
+Cobalt Air	Cobalt
+Aurela
+City Airline	SDR
+GetJet Airlines
+Azal Avia Cargo
+Hex'Air		7
+JC International Airlines
+Orange2Fly
+Air Antwerp
+Coral Sun Airways	Coral Sun Airways Ltd
+Alpi Eagles		10
+Australian airExpress	Australian air Express	17
+MyWay Airlines
+World2Fly	2W|WFL	8
+Zoom Airways
+AirTanker Services	ATS|AirTanker|AirTanker Services Limited	2
+GullivAir
+Korongo Airlines
+Karun Airlines	Iranian Naft Airlines	23
+Sky Georgia	Georgian National Airlines
+Wizz Air UK	W9|WUK	2
+Aviastar		12
+US Airways Express		1
+TransAVIAexport Airlines	Transavia Export|Transavia Export Airlines
+Chalair Aviation		7
+InterCaribbean Airways
+Atlantis Armenian Airlines	Atlantis European Airways
+Auric Air
+Greater Bay Airlines	Donghai Airlines
+Direktflyg
+Shuttle America		1
+Mid East Jet
+Corendon Airlines Europe	CXI
+Czech Connect Airlines
+First Nation Airways	FirstNation Airways
+Vision Airlines	Vision Air	1
+Interavia Airlines		6
+Best Air
+TonleSap Airlines
+Southwind Airlines	STW|2S	9
+MyTravel Airways	MyTravel Airways UK	2
+Ala Littoria		10
+Tarco Aviation	Tarco Air
+Centrum Air	C6|MFX
+Smartwings Slovakia	Travel Service (Slovakia)
+Overland Airways
+USA3000 Airlines	Brendan Airways, LLC|USA 3000	1
+Omskavia		6
+Swiftair Hellas	Mediterranean Air Freight
+PAL Express	GAP|2P
+Hermes Airlines
+Aerolínea de Antioquia	Antioquia|ADA Colombia|ADA S.A.S.
+Pacific Coastal Airlines	Pacific Coastal	11
+748 Air Services
+Perimeter Aviation		11
+Air Vietnam
+AirZeta		20
+Braathens Regional Airlines	BRA|BRA (airline)|BRA Braathens Regional Airlines
+Wizz Air Bulgaria	8Z|WVL
+Norlandair
+Nolinor Aviation		11
+Ayit	Ayit Aviation and Tourism
+Piedmont Airlines	Henson Airlines|Piedmont AL	1
+WestJet Encore		11
+Air Urga	URGA International Joint Stock Aviation Company	22
+Magnicharters
+Stobart Air		24
+Flight West	Flight West Airlines	17
+Gambia Bird
+Indonesia Air Transport		12
+Star Aviation
+TransNusa	TransNusa Aviation Mandiri|TransNusa Air Services	12
+Atlantic Southeast Airlines	ASQ|CANDLER|ACEY	1
+GB Airways		2
+LaMia	LMI|LaMia (Bolivia)|LaMIa Airlines|Linea Aerea Merida Internacional de Aviacion
+Z Air	Medicair NV dba EZAir
+East Air
+KF Cargo	Kelowna Flightcraft Air Charter	11
+Insel Air	Insel|Insel Airlines|Insel Airways
+ItAli Airlines	ItAli Airlines S.p.A.	10
+Laker Airways		2
+Sharp Airlines		17
+Mega Maldives	MEGA Maldives Airlines
+Aviaenergo		6
+Avianca Group	Avianca Holdings|Avianca Taca	2
+Canaryfly		8
+Yanair		22
+Bali Air	Bali International Air Service	12
+Alidaunia		10
+Ghana International Airlines
+Ted		1
+Pantanal Linhas Aéreas	Pantanal Linhas Aereas Sul-Matogrossenses
+East African Airways	EAA|EAAC
+Gomelavia
+Nova Airways
+Summit Air	Goma Air	11
+Simrik Airlines
+KoralBlue Airlines		18
+Albatros Airways
+Lufttransport		21
+Livingston Energy Flight	Livingston	10
+Motor Sich Airlines		22
+Royal Khmer Airlines	RKA
+New Axis Airways	Axis Airways|Axis French Airlines|Sinair	7
+Allied Air
+Air Wales		2
+Aklak Air		11
+Private Wings	PWF|8W|Private Wings Flugcharter GmbH	4
+Hamburg Airways		4
+Air Service Gabon
+Air Sweden	Air Sweden Aviation AB
+Air Guinée	Compagnie Nationale Air Guinee
+Slok Air International
+Russian Sky Airlines		6
+Skytrans Australia	Skytrans Airlines|SmartLynx Australia	17
+African Safari Airways	Africa Safari Air
+Air Lithuania
+Arrow Air		1
+Centurion Air Cargo		1
+Aéro-Service
+Dalavia		6
+Mission Aviation Fellowship	MAF
+Shanxi Airlines		3
+Harbour Air	Harbour Air Seaplanes	11
+Aeromist-Kharkiv		22
+Aeroput
+Aerovías DAP
+Styrian Spirit	Styrian Airways GmbH & Co KG
+Aeropelican	Aeropelican Air Services	17
+Eastern Airlines	Dynamic Airways|Dynamic International Airways|Eastern Airlines, LLC	1
+AOM French Airlines	AOM|AOM-Minerve S.A.	7
+Air Adriatic
+China Xinhua Airlines		3
+TruJet	Turbo Megha Airways Pvt Ltd	5
+SereneAir	Serene Air
+Western Global Airlines		1
+Rayani Air		19
+Air Cargo Global
+Bravo Airways		22
+Great Dane Airlines	GDE	16
+FlyNordic
+Niger Airlines
+Wizz Air Abu Dhabi
+Estafeta Carga Aérea	Estafeta Cargo
+Air Mediterranean
+Vietravel Airlines
+KlasJet	KlasJet, UAB
+GainJet
+Bural	Buryat Airlines	6
+Animawings
+OTT Airlines		3
+Swoop		11
+Scandinavian Airlines Connect	SAS Connect|SAS Ireland|Scandinavian Airlines Ireland	24
+Air Century	Air Century, C x A
+Chukotavia		6
+Air Zaïre	AZR
+Evergreen International Airlines		1
+Freedom Air
+Rotana Jet
+LATAM Cargo Colombia	LANCO
+Air Scotland		2
+Astral Aviation
+Omega Aerial Refueling Services		1
+Eswatini Air
+Air Somalia
+Belau Air
+Kamchatka Air Enterprise	PTK|PETROKAM|Petropavlovsk-Kamchatsky Air Enterprise	6
+IRS Airlines	IRS Airlines Limited
+Deutsche Zeppelin-Reederei	DZR	4
+Djibouti Airlines
+Dutch Antilles Express
+Sundair	SDR	4
+CityLine Hungary
+Rovos Air
+YAK-Service	AKY	6
+South Airlines		22
+Lufthansa City Airlines	City Airlines|LHX	4
+Nolisair	Nationair	11
+RusAir	AtlasJet	6
+Proflight Zambia	Proflight Commuter Services
+Global Airlines		2
+Sun PhuQuoc Airways	SPA|9G|SPQ
+Sunrise Airways
+Kan Air		15
+Palair	3D|PMK|Palair Macedonian Airlines
+Air Congo	RDC|4H|Air Congo S.A.
+Air Haifa	airHaifa
+Khors Air		22
+PAL Airlines	Provincial Airlines	11
+Wilderness Air	Sefofane Air Charters
+European Aviation Air Charter		2
+Everts Air		1
+Federal Air
+SATENA
+Cargolux Italia		10
+Wasaya Airways		11
+Qatar Amiri Flight
+Air Tindi		11
+CommuteAir	CommutAir	1
+Equatorial Congo Airlines	ECAir
+Divi Divi Air
+President Airlines
+Grozny Avia	Groznyy Avia	6
+Icar Air
+Air – Transport Europe	Air Transport Europe
+Ravn Alaska	Era Alaska	1
+Royal Falcon	Royal Falcon Airlines
+Air Class Líneas Aéreas
+Aer Arann Islands		24
+Bismillah Airlines
+Loftleiðir	Icelandic Airlines
+Ararat International Airlines
+Sevenair Air Services	Aerovip|Sevenair|Aero VIP
+Northwestern Air	Northwestern Air Lease Ltd	11
+Hooters Air		1
+Fly Air		9
+Tarhan Tower Airlines		9
+Venezolana	RAVSA
+GoJet Airlines	GoJet Airlines LLC	1
+Komiaviatrans		6
+Air Sunshine		1
+Chautauqua Airlines	Chautauqua Airlines, Inc.	1
+Kenn Borek Air		11
+West Wind Aviation	WEW	11
+Avialeasing	Avialeasing Aviation Company
+Air 26
+Kalstar Aviation	KLS	12
+Avianova		6
+Aviacsa	Aldo Rogelio Equihua
+Avioimpex	M4|AXX|IMPEX
+Air Luxor
+Zimex Aviation		14
+Gorkha Airlines	Gorkha Airlines Pvt. Ltd.
+Intira Airlines	Business Air	15
+Jetconnect
+Continental Express		1
+Avianca Honduras	Avianca
+Ewa Air		7
+V Air
+EcoJet	ECO|8J|EcoJet Airline
+Panair do Brasil	PAB|Panair|BANDEIRANTE|NYRBA do Brasil
+China Xinjiang Airlines		3
+Copenhagen AirTaxi	CAT|Copenhagen Air Taxi	16
+St Barth Commuter	Saint Barth Commuter	7
+Air Ukraine		22
+ASL Airlines Switzerland	Farnair Switzerland|ASL Airlines Switzerland AG	14
+Luftverkehr Friesland-Harle	LFH	4
+Blue Line		7
+ValuJet Airlines
+Perm Airlines		6
+Varig Logística	VARIGLOG
+Sibaviatrans		6
+Nationwide Airlines
+Northern Air Cargo	NAC	1
+Medavia
+Air Atlantis
+Air West
+Air Wisconsin		1
+Air Batumi
+Air Europe		2,10
+Air Fiji
+Air Gabon	AGN
+Air Gambia
+Air Corridor
+Deutsche Luft-Reederei	DLR|Aero Lloyd AG	4
+Nightexpress		4
+Air Comet Chile
+Airlines Tonga
+Amerer Air
+British United Airways	BUA|BUA British United Airways	2
+European Air Transport Leipzig	BCS	4
+Air Southwest		2
+Air Paradise International		12
+Aeronáutica
+Air Link		17
+Yeongnam Air		20
+Manchuria Aviation Company	Manchukuo National Airways
+Brindabella Airlines		17
+Marsland Aviation
+Miami Air International		1
+Angkor Airways	Angkor Airways Corporation
+Tyrolean Jet Services	TJS
+Ándalus Líneas Aéreas		8
+Robin Hood Aviation
+Cargoitalia		10
+Pascan Aviation		11
+Avianca Cargo México	Aerounion - Aerotransporte de Carga Union
+Talofa Airways
+Bassaka Air	Bassaka Air Limited|Bassakaair
+Real Tonga	REALtonga
+Tian Jiao Airlines	Tianjiao Airlines|Genghis Khan Airlines	3
+Air Guilin	Air Guilin Company Limited	3
+Aero Dili
+UVT Aero	UVT	6
+Sunday Airlines
+Fly All Ways
+Plus Ultra Líneas Aéreas	PUE	8
+Jiangxi Air		3
+Azman Air	Azman
+Vologda Aviation Enterprise	Vologda Air Company	6
+Vildanden		21
+West Coast Air	WESTCOAST AIR	11
+Bingo Airways
+Flybondi	Flybondi.com
+Kosmos Airlines		6
+Japan Air System	JAPAN AIR SYSTEM CO.,LTD; JAS|Japan Domestic Airlines|JAS Japan Air System|JDA Japan Domestic Airlines	13
+Air Leisure		18
+Super Air Jet		12
+Presidential Flight	Abu Dhabi Amiri Flight|Presidential Flight (UAE)
+Dexter Air Taxi	Air Management Group	6
+Mount Cook Airline
+Galaxy Airlines	Galaxy Airlines (Japan)	13
+Bees Airline		22
+SANSA
+Air Volga		6
+SkyTaxi
+Skyservice Airlines	Skyservice	11
+AmericanConnection		1
+North American Airlines		1
+Aero Rent		6
+Alada
+Trans Australia Airlines	TAA	17
+Fly Jinnah
+UTair Express		6
+Fly Georgia	FlyGeorgia
+Global Airways	Global Aviation
+RED Air
+Deutsche Lufthansa	Deutsche Lufthansa (DDR)
+Turku Air	Turku Air Oy
+Cygnus Air	Regional Líneas Aéreas|Gestair Cargo	8
+Lviv Airlines		22
+African International Airways
+Eagle Aviation France	Eagle Aviation	7
+Skytraders	Skytraders Pty Ltd	17
+SmartLynx Airlines Estonia	SmartLynx Airlines|SmartLynx Airlines Estonia OÜ
+Denim Air
+Partnair		21
+La Costeña	6Y
+Aero Tropical	Air Tropical
+MAVIAL Magadan Airlines		6
+AirAsia Cambodia
+La Nationale	Nationale Regionale Transport
+Air Gemini
+Benin Golf Air
+Cronos Airlines
+Solinair	SOP
+St. Petersburg–Tampa Airboat Line	SPT Airboat Line|St. Petersburg-Tampa Airboat Line	1
+Total Linhas Aéreas
+Trans Executive Airlines	TransAir	1
+Oasis Hong Kong Airlines		3
+DHL Air UK	DHL Air|DHL Air Ltd.	2
+Transafrik International
+Trans European Airways	TEA
+Air Tropiques
+CargoLogicAir		2
+Voyageur Airways	Voyageur Airways Limited	11
+RUTACA Airlines	Rutas Aéreas Compañía Anónima
+Maldivian Air Taxi
+Karat		6
+Fine Air		1
+YTO Cargo Airlines		3
+DETA Air
+Aerocon
+Skippers Aviation		17
+Severstal Avia	Severstal Aircompany|Severstal Air Company	6
+Air Canada Jetz	ACA	11
+Viking Airlines
+Air Europa Express	Aeronova|Aeronova, S.L.U.	8
+Payam Air		23
+Sosoliso Airlines	Sosoliso Airlines Limited
+Air Deccan		5
+East-West Airlines		5,17
+Antinea Airlines	Algerian airline
+Lions Air		14
+Mack Air
+Cabo Verde Express
+Inter Island Airways		1
+Tropic Air
+SAS Braathens		21
+Air Nelson
+Fly Jamaica Airways
+Trans Anguilla Airways
+Slovak Government Flying Service
+Air Alsie		16
+Compagnie des Messageries Aériennes	CMA	7
+China Flying Dragon Aviation		3
+Mesaba Airlines	Mesaba Aviation	1
+West Air Luxembourg
+Transavia Denmark	Transavia Denmark ApS|Transavia.com Denmark	16
+LAPE	Lineas Aereas Postales Espanolas|Spanish Postal Airlines	8
+Viasa	JSC Venezuelan International Airways|Venezolana Internacional de Aviación S.A.
+RAK Airways
+Ghana Airways
+Hughes Airwest		1
+K-Mile Air		15
+Irtysh Air
+Pan Européenne Air Service		7
+Servant Air		1
+Tandem Aero
+Northeast Airlines	Boston-Maine Airways	1,3
+SGA Airlines	SGA|Nok Mini	15
+Inter Airlines		9
+Trek Airways
+Vincent Aviation
+Smart Aviation Company		18
+Austrojet
+Azza Air Transport	Azza Transport
+Bukovyna Airlines		22
+Bakhtar Afghan Airlines	Bakhtar Alwatana
+Transportes Aéreos Guatemaltecos	TAG Airlines
+Thomas Cook Airlines Belgium
+Futura International Airways		8
+SaudiGulf Airlines	Saudigulf
+People's	People's Viennaline|PEV	14
+Air Alpes		7
+LTE International Airways		8
+Riau Airlines	Riau Air	12
+Scanair		16,21
+Yuzhmashavia	Yuzmashavia	22
+Shanghai Airlines Cargo		3
+Grandstar Cargo		3
+Midex Airlines
+Euro-Asia Air
+Qanot Sharq	QNT
+U Airlines		15
+Bravo Air Congo
+Libyan Arab Air Cargo	LCR|Libac|Libyan Air Cargo
+Eaglexpress		19
+TransBrasil
+Aero Lloyd	Aero Lloyd Flugreisen GmbH & Co|Aero-Lloyd Luftverkehrsgesellschaft mbH	4
+Zhongyuan Airlines		3
+German Airways	WDL Aviation|Westdeutsche Luftwerbung	4
+Aircraft Transport and Travel	AT&T	2
+Air Atlanta Europe
+Air Holland
+Air Poland
+Air Polonia
+Air Siam		15
+Grant Aviation		1
+Air Littoral	LIT	7
+Armenian Airlines
+Gemini Air Cargo		1
+Happy Air		15
+ACM Air Charter		4
+Zoom Airlines	Zoom Airlines Inc.	11
+Air Transport International	Air Transport International, Inc.	1
+Atlas Atlantique Airlines	Atlantique Air Assistance	7
+Arab Wings	Air Arabia Jordan
+Norse Air
+Alyemda
+Aerovista	Aerovista Aircraft Leasing
+Aero California
+Aero Cóndor	Aero Condor Peru
+Daily Air	Daily|DAC
+Ecuato Guineana	Ecuato Guineana de Aviación (EGA)|EGA
+Aeronaut
+Aerostar Airlines	Aerostar	22
+Champion Air		1
+Air Orient		7
+Avensa	Aerovias Venezolanas Sociedad Anonima|Henry Lord Boulton
+AVE.com
+FMI Air
+Cambodia Bayon Airlines
+Saurya Airlines
+2nd Arkhangelsk United Aviation Division		6
+Air Pegasus	PPL	5
+My Indo Airlines		12
+Ryanair UK		2
+AB Aviation
+FlyDamas
+Air Travel	Air Travel (airline)	3
+Coast Air		21
+Color Air		21
+Airstars		6
+Sky Wings Airlines	Sky Wings
+Ernest Airlines	Ernest S.p.A.	10
+Viva Air Perú	VivaAir.com
+CAAC	CAAC Airlines	3
+Parata Air	Fly Gangwon|Fly Yangyang	20
+Enimex
+Ibom Air
+Aurora Airlines
+FlyMontserrat		2
+Fly Hellas
+Eram Air		23
+Air Leap	Air Large European Aviation Project AB
+Afrique Airlines
+Air Choice One	Air Choice One Airlines	1
+Livingston Compagnia Aerea		10
+Azzurra Air		10
+Inversija
+Amsterdam Airlines	Amsterdam Air
+Sultan Air		9
+Finist'air		7
+Orient Airways	Orient Airways Ltd.
+PAWA Dominicana	Pan Am World Airways Dominicana
+Shirak Avia
+Aero-Dienst	ADN	4
+Air Cargo Germany	ACG|ACG Air Cargo Germany	4
+Bremenfly		4
+Air New Zealand Link
+Alaska Central Express		1
+Ameristar Jet Charter	Ameristar Air Cargo, Inc.	1
+Asia Airways	Asia Airways Tajikistan
+Bonza		17
+Kurdistan Airlines
+CityBird
+Trans States Airlines		1
+East Star Airlines		3
+Sobelair	Société Belge des Transports par Air SA
+Pelican Air Services
+AirQuarius Aviation
+Avio Linee Italiane		10
+Asia Atlantic Airlines		15
+Minoan Air
+Moçambique Expresso
+Nordic Global Airlines
+ASL Airlines Spain	PAN Air|Pan Air Líneas Aéreas|PAN Air Líneas Aéreas S.A.	8
+Gandalf Airlines		10
+Línea Turística Aereotuy
+Royal Bengal Airline
+RoyalJet	Royal Jet
+Semeyavia
+Marabu	MBU|Marabu Airlines
+Wizz Air Malta	W4|WMT
+Illich-Avia	Ilyich-Avia	22
+Kazaviaspas
+Interlink Airlines
+Moldaeroservice
+SkyLink Arabia
+SkyAir	Sky Capital Airlines Ltd|Sky Capital Cargo
+Sky Regional Airlines		11
+Tulpar Air		6
+Copterline	Copter Action|Copter Action Oy|Copterline Oy
+Air Samarkand	ООО Sam Air
+Air Zermatt		14
+Gambia Airways
+Era Aviation		1
+Crimea Air		6
+Air Cargo Carriers		1
+Hawkair		11
+Isles of Scilly Skybus		2
+EuroAir
+EastIndo		12
+R1 Airlines	R1 Airlines Ltd.	11
+Gambia International Airlines
+Air Livonia
+Air Ontario	ONT|Air Ontario Inc.|ONTARIO	11
+Pskovavia		6
+Cougar Helicopters	Cougar Helicopters Incorporated	11
+Bristow Helicopters	Bristow Helicopters Limited	2
+Alsie Express		16
+Vyborg		6
+Club Air		10
+Lauda Air Italy		10
+Latavio	Latvian Airlines|Latvijas Aviolīnijas
+Quikjet Airlines	Quikjet Cargo	5
+Zambia Airways
+Zambian Airways	Q3|MBN|Mines Air Services Limited|Roan Air|ZAMBIANA
+ZanAir	ZanAir Limited
+Helitt Líneas Aéreas		8
+Barents AirLink
+Seaborne Airlines		1
+Aerolimousine		6
+Maroomba Airlines		17
+BRA Transportes Aéreos
+Center-South	Centre-South	6
+Chim-Nir Aviation
+FitsAir	ExpoAir
+Centre-Avia	Centre-Avia Airlines	6
+Cielos Airlines
+EUjet		24
+Air Atlantique		2,7
+Flight Alaska	Yute Air	1
+Florida West International Airways		1
+Villa Air	VILLA AIR FLYME|FlyMe
+Gatari Air Service		12
+BB Airways
+R Airlines		15
+China Southwest Airlines		3
+Executive Airlines		1
+Air Canada Tango		11
+Aeroflot-Plus		6
+Vanair
+Líneas Aéreas Privadas Argentinas	LAPA
+Wings Aviation
+Dubai Royal Air Wing	Dubai Air Wing|Dubai Airwing|Dubai Royal Airwing|Royal Air Wing|Royal Airwing
+Eastern SkyJets
+European Coastal Airlines
+Civair
+TAT European Airlines		7
+Mokulele Airlines		1
+Imperial Air Cargo
+Nouvelle Air Affaires Gabon
+Hellas Jet
+Wuhan Airlines		3
+Holidays Czech Airlines
+FlyMe
+United Nations Humanitarian Air Service	UN Humanitarian Air Service|UNHAS|United Nations Humanitarian Air Services
+Sayakhat Airlines	Sayakhat|Sayakhat Air Company
+SVG Air
+Maximus Air	Maximus Air Cargo
+Air Ceylon
+Serviços Aéreos Cruzeiro do Sul	Cruzeiro do Sul
+Kalitta Charters		1
+Ladeco	Línea Aérea Del Cobre
+Propair	Propair Inc.	11
+Sol Linhas Aéreas	Sol Linhas Aéreas Ltda.
+Wright Air Service	WRF|8V|WRIGHT FLYER	1
+Sempati Air	SSR|SPIROW	12
+Interisland Airlines
+Trans Nation Airways
+Kazan Air Enterprise		6
+Slovenian Spirit	Styrian Airways GmbH & Co KG
+Aviaprad		6
+DHL Ecuador	TransAm|Aero Express del Ecuador - Trans A
+Zagros Airlines		23
+Zip		11
+Brava Linhas Aéreas	Brava Linhas Aéreas Ltda.
+MAYAir
+Tasman Cargo Airlines		17
+Turkuaz Airlines		9
+LUKoil-Avia		6
+Halcyonair	Halcyonair - Cabo Verde Airways
+Sama	Sama Airlines|Sama LelTayaran Company Limited
+Transwede Airways	Transwede|Transwede Airways AB
+Airtransse		13
+Alas Uruguay
+Meraj Airlines		23
+Al Maha Airways
+Air Arabia Jordan
+TAR Aerolíneas	TAR México
+Monacair
+British Airways World Cargo
+Afghan Jet International	AJA|Afghan Jet International Airlines|flyaji.com
+SCADTA	Colombian-German Air Transport Society
+City Star Airlines		2
+LagunAir		8
+Tasair		17
+Global Supply Systems		2
+Jetstar Hong Kong		3
+Sunstate Airlines	Qantas Link	17
+SeaPort Airlines	SeaPort Airlines, Inc.	1
+AeroBratsk		6
+L'Avion		7
+Pacific Wings	Pacific Wings Airline	1
+Amerijet International		1
+Bravo Airlines		8
+Heli Malongo Airways
+Eos Airlines	eos|Eos Airlines, Inc.	1
+Cosmic Air
+Bin Air		4
+FLN Frisia Luftverkehr	FLN FRISIA-Luftverkehr GmbH Norddeich	4
+Air Central		3,13
+American Overseas Airlines	American Export Airlines	1
+Kayala Airline
+European Air Transport	EAT|European Air|European Air Transport N.V./S.A.	4
+Safiran Airlines		23
+Air Norway		21
+Aero Benin
+Air One Nine Company
+ARP 410 Airlines		22
+Civil Air Transport	CAT	3
+Wimbi Dira Airways
+DHL Aero Expreso
+Republic Express Airlines		12
+Abu Dhabi Aviation	AXU
+Ad Astra Aero		14
+Elysian Airlines
+Angel Air	Angel Airlines	15
+Tor Air
+New York Air		1
+Flyant		8
+Egoli Air
+Executive Aerospace
+Phoebus Apollo Aviation
+Íslandsflug
+Arcus-Air		4
+Jetalliance	Jetalliance Flugbetriebs GesmbH
+Eagle Airways
+Afrinat International Airlines
+SkyStar Airways		15
+Air2there	air2there.com
+Canada 3000		11
+Aerocardal
+Aerogem Aviation
+Aerolíneas Sosa	Aerososa
+Royal Phnom Penh Airways
+Sierra Leone Airways	Sierra National Airlines
+Air Alsace	Air Lorraine	7
+Africa's Connection STP
+Volaris Costa Rica
+Faucett Perú	Compañía de Aviación Faucet
+Air Jordan	Air Jordan of the Holy Land
+Int'Air Îles
+Air India Cargo		5
+AirSWIFT	T6|ATX
+Bergen Air Transport	Bergen Air Transport (1998)|Bergen Air Transport AS	21
+NHV Group	Noordzee Helicopters Vlaanderen|Noordzee Helikopters Vlaanderen
+AZALJet
+Colorful Guizhou Airlines		3
+Lufthansa Group	LHG	4
+MCA Airlines
+Avianca Express
+FlyViking		21
+Air Horizont
+Sepehran Airlines		23
+AtlasGlobal Ukraine	Atlasglobal UA	22
+Alpha Star Aviation	AlphaStar Aviation
+Turpial Airlines
+Aero K		20
+Air Arabia Abu Dhabi	3L|ADY
+Bestfly Cabo Verde	Binter Cabo Verde|Transportes Interilhas de Cabo Verde|Binter CV
+Diexim Expresso	Diexim Expresso Aviaçao
+Seagle Air
+AirSial	SIF
+Transaviabaltika
+Air21		1
+Air BC		11
+Feeder Airlines
+Air Nova		11
+Aerochaco
+Aerolíneas Mas	Aerolíneas Mas, C x A
+Afric Aviation
+AfricaOne	Africa One
+Air Equator
+Air Kokshetau
+Toki Air		13
+Berkut Air
+SkyBahamas Airlines	SBM|Q7|Sky Bahamas|TROPICAL SKY|SkyBahamas
+BETA Cargo
+Sky Aviation		12
+Constanta Airline	Constanta Airlines	22
+Filair
+Okada Air
+Airlines of New South Wales	Air New South Wales|Air NSW	17
+Alisarda		10
+Askari Aviation
+Air Pink
+Aviolet
+Heston Airlines
+Sunwest Aviation		11
+Alajnihah Airways	Alajnihah Air Transport|Libyan Wings airlines
+Almaty Aviation
+National Airways Corporation	NAC|NTN|NAC Operations|NATCHAIR
+Abakan-Avia	"Royal Flight"	6
+Azmar Airlines
+Interstate Airlines
+Key Lime Air		1
+Johnsons Air
+Samarkand Airways
+Airmark Indonesia		12
+MAP Linhas Aéreas
+SAM Colombia	Sociedad Aeronáutica de Medellín
+Air Anka		9
+Pan American-Grace Airways	PGI|Panagra|PNQ	1
+Aerovis Airlines		22
+Aero Nomad Airlines
+Jet Express
+Blu-express
+Navegación y Servicios Aéreos Canarios	Naysa	8
+RVL Aviation		2
+Regional Cargo	RegionalCargo|Regionalcargo Holdings, S.A. de C.V.
+Sky Srpska
+Trans Guyana Airways	TGY
+USA Jet Airlines		1
+UTair Cargo		6
+Uni-Top Airlines		3
+Heliswiss		14
+Asman Airlines
+Big Sky Airlines		1
+OzJet	OzJet Airlines	17
+Manx Airlines
+Danish Air Lines	DDL|DDL Det Danske Luftfartselskab|Det Danske Luftfartselskab A/S|Det Danske Luftfartselskab	16
+Keewatin Air		11
+North Cariboo Air	North Cariboo Flying Service	11
+FAI rent-a-jet	FAI rent-a-jet AG	4
+Gum Air
+TUM AeroCarga
+Max Air	MaxAir
+Deccan 360		5
+Travira Air		12
+Helijet	Helijet International Inc	11
+Erickson Inc.	Erickson Air-Crane|Erickson Air-Crane Incorporated|Erickson Incorporated	1
+CHC Helicopter	Canadian Helicopter Corporation	11
+Alrosa-Avia		6
+Jatayu Airlines		12
+Zambezi Airlines
+Guna Airlines
+Petra Airlines
+Proteus Airlines		7
+Royal Air Cambodge	Air Cambodge
+Royal Tongan Airlines
+Scibe Airlift
+Servivensa
+Southern Airways	Southern AW	1
+Mali Air Express
+K2 Airways
+One Air		2
+European Cargo		2
+Balair		14
+Allegheny Airlines	ALLEGHENY	1
+Al Jaber Aviation
+Avolar	Avolar Aerolíneas
+Cargo B Airlines
+CMA CGM Air Cargo		7
+Djibouti Air
+Regional Paraguaya
+Wings of Lebanon
+Blue Sky	Blue Sky Airlines
+Transportes Aéreos Bolivianos
+Khyber Afghan Airlines	KHY
+Trans Air Benin
+Adlair Aviation		11
+British South American Airways	BSAA
+Fly Yeti	Yeti Airways
+Cinnamon Air
+Imperial Japanese Airways	Japan Airways
+Deraya Air Taxi		12
+Express Freighters Australia		17
+Emery Worldwide Airlines	Emery Worldwide	1
+Equaflight
+Vensecar Internacional	Vensecar Internacional Compañia Anonima
+Aero Continente	Nuevo Continente
+Western Airlines	WAL|WESTERN|Western Air Express|Western Air Lines	1
+Air Liberté	Air Lib	7
+Hellenic Imperial Airways
+Med Airways
+Freedom Airlines		1
+Impulse Airlines		17
+JetGo	JetGo Australia	17
+Air East		1
+Air Midwest	AMW	1
+Balkh Airlines	BHI
+Dornier Aviation Nigeria	Aiep
+Hageland Aviation Services		1
+Integra Air		11
+KD Air		11
+King Island Airlines		17
+Kivalliq Air		11
+Nobil Air
+Pronto Airways	Pronto Airways LP	11
+Puma Air
+SETE Linhas Aéreas
+Orca Airways		11
+Van Air Europe
+TAM Aviação Executiva
+TEAM Linhas Aéreas	TEAM Linhas Aéreas Ltda.
+Taquan Air		1
+Wings of Alaska		1
+Syrian Pearl Airlines
+Vostok Aviation Company	Vostok Airlines	6
+Air Leasing Cameroon
+Airwaves Airlink
+British Gulf International Airlines	British Gulf International Company LTD.
+Weststar Aviation	Weststar Aviation Services	19
+BWIA West Indies Airways	BWIA West Indies Airways Ltd.
+Yerevan-Avia
+British Airways Ltd		2
+Jet-2000		6
+Skol Airlines		6
+Punto Azul
+Karinou Airlines
+Lynden Air Cargo		1
+Maersk Air Cargo	Star Air (Denmark)|Star Air	16
+MK Airlines
+Metrojet Ltd	Metrojet	3
+Samoa Air
+Malert
+ALMA de México
+Air California	Air California/AirCal	1
+Nature Air
+Icaro Air
+Ryan International Airlines		1
+Aeronaves TSM
+Republic Airlines		1
+CFRNA	CIDNA|International Air Navigation Company|Compagnie Internationale de Navigation Aérienne	7
+Tomsk Avia		6
+MDLR Airlines		5
+Jett8 Airlines
+Continental Connection	Continental Express	1
+Northwest Airlink		1
+Boston-Maine Airways		1
+Elbrus-Avia		6
+Kazair West
+Harlequin Air		13
+Fly Guam
+Air Australia		17
+Air Aruba
+Girjet		8
+Air Express Sweden
+Wardair		11
+Sylt Air	AWU|7E	4
+Air Charter International	Air Charter|Societé Aérienne Française d'Affrètements	7
+Akdeniz Airlines		9
+Air Harrods		2
+Ankair		9
+Air Nippon Network		13
+Korean National Airlines		20
+Korea Express Air		20
+Pronair		8
+AirUK	Air UK	2
+Jagson Airlines	Jagson Group	5
+People Express Airlines	PEOPLExpress	1
+Justice Prisoner Air Transportation System	Con Air|ICE Air|JPATS	1
+Air Andaman		15
+Italy First		10
+AirClass Airways		8
+Swazi Express Airways
+Aero Trasporti Italiani	Aero Trasporti Italiani Flight 460|ATI Aero Trasporti Italiani	10
+Aeroperlas	Aerolíneas Islas de Las Perlas
+Casa Air Service
+Thai Sky Airlines		15
+Malaysia–Singapore Airlines	MSA|Malaysia-Singapore Airlines	19
+Channel Express		2
+Astar Air Cargo		1
+Nordic Regional
+South Sudan Supreme Airlines	South Supreme Airlines
+XplorAsia Airways	Maris Arlanda Airways|PUTANG INA KA Airways
+Air Croatia
+Avianca Argentina
+Libyan Wings
+Air Oceania	Air Loyauté
+Flymojo	Flymojo, Fly Mojo Sdn Bhd	19
+Level Europe	Anisec Luftfahrt
+DART Ukrainian Airlines	Dart	22
+Lumiwings	L9|LWI
+Texel Air
+Fastjet Tanzania
+Latin American Wings	Latin American Wings (LAW)
+National Airways Ethiopia	National Airways Ethiopian
+Siam Air		15
+FlyPelican		17
+Regional Air	Regional Air Services
+Air Next		13
+Jota Aviation		2
+Taron Avia
+Mordovia Airlines		6
+Canada Jetlines	Jetlines	11
+SKYhigh Dominicana
+China National Aviation Holding	Air China Group	3
+Anda Air		22
+AirX Charter
+Passion Air
+Fly Angola
+Central Airlines		3
+Electra Airways
+JetLink Express
+ALM Antillean Airlines	Air ALM|Antilliaanse Luchtvaart Maatschappij|ALM
+Air China Inner Mongolia		3
+FlyPersia		23
+Romavia
+Air Efata	Efata Papua Airlines|EIJ	12
+National Airways Cameroon
+Delta Air Transport	DAT|DAT Belgian Regional Airlines
+JetSmart Argentina	Alas del Sur Líneas Aéreas
+Terra Avia
+ALK Airlines
+LIFT	LIFT Airline
+Falkland Islands Government Aviation Service	Falkland Islands Government Air Service|FIGAS
+Jhonlin Air Transport		12
+Aerofan		8
+Air Asturias		8
+Air Dream
+Air Maldives
+Go Fly		2
+FlyBig		5
+Aer Lingus UK		2
+Sky Prime Aviation
+Atyrau Airways
+Berniq Airways	BNL
+Astrakhan Airlines		6
+Dan-Air	Dan Air Services|Dan Air Services Limited|Dan-Air London	2
+BQB Líneas Aéreas
+Bemidji Airlines		1
+Binter Mediterráneo		8
+Thai Airways Company	Thai Airways	15
+Amjet Executive	Amjet Executive SA
+Air Onix		22
+Chuvashia Airlines		6
+Sky Lease Cargo	SkyLease Cargo	1
+Lugansk Airlines		22
+North Central Airlines		1
+Nurman Avia		12
+OKI Air International	OKI Air Group
+P.C. Air		15
+Air Niger
+Air Panamá Internacional
+Air Universal
+Air West Coast
+Al Anwa Aviation	Al Anwa
+Al Wafeer Air
+Alas Nacionales	Alas Nacionales, S.A.
+Albarka Air
+Ameriflight	AMF|A8|AMFLIGHT	1
+Mint Airways		8
+Atlantic Airlines de Honduras
+New Pacific Airlines	Northern Pacific Airways	1
+Air Ocean Airlines		22
+Flandre Air		7
+Star Airways
+Ultra Air
+Sundt Air		21
+TAC Colombia
+Transair Sweden
+Hispania Líneas Aéreas		8
+Norfolk Air		17
+Eastern Air Express	ATX Air Services|Hillwood Airways	1
+SATA	SA de Transport Aerien	14
+Ocean Airlines	Bresciair	10
+Alexandair
+Click Airways
+Manunggal Air Service	Manunggal Air	12
+MenaJet
+Asian One Air	GT Air|Mimika Air	12
+Moscow Airways		6
+Naganagani
+Bavaria Germanair		4
+Macedonian Airlines
+MHS Aviation		19
+Citylink	Citylink Airlines|CTK – CiTylinK
+Kullaflyg
+Silver Air		1
+Flightline		2
+Avial NV		6
+Landsflug
+Aerolínea Lanhsa	Lanhsa Airlines
+LyddAir		2
+LANSA	Lineas Aéreas Nacionales S. A.
+Líneas Aéreas Paraguayas	LAP
+MIBA Aviation
+MJET
+MacRobertson Miller Airlines		17
+Makalu Air
+Safarilink Aviation
+BermudAir
+Red Sea Airlines		18
+Air São Tomé and Príncipe	Linhas Aéreas de São Tomé e Príncipe, Lda
+East African Safari Air
+Air Bangladesh
+Air Togo
+Air Astra	ATR|Astra Airways Limited
+Pacific Royale Airways		12
+PauknAir		8
+Qatar Executive
+RegionAir
+Republicair
+SkyJet Airlines	SkyJet
+Starline.kz
+Starlink Aviation		11
+Tafa Air
+Thai Air Cargo		15
+Transportes Aéreos da Índia Portuguesa	TAIP
+Fly Cham
+Solar Air		15
+Cimber	CIM|Cimber A/S|Cimber Air	16
+New England Airlines		1
+Northern Thunderbird Air		11
+Phoenix Aviation
+Malift Air
+German Cargo	GCS|German Cargo Services	4
+Exin
+Ukrainian Cargo Airways		22
+Orbit Express Airlines	Orbit Air Cargo	9
+Mars RK		22
+Linus Airways		12
+Aladia Airlines	Aladia
+Air People International		15
+Nefteyugansk United Airline Transportation Company		6
+Seaboard World Airlines		1
+Southern Winds Airlines	Southern Winds
+OFD Ostfriesischer Flugdienst	OFD|OLT|East Frisian Flight Service|OFD Ostfriesischer-Flug-Dienst|Ostfriesischer-Flug-Dienst	4
+Sky Gates Airlines		6
+Grand Canyon Airlines		1
+ACES Colombia	Aerolineas Centrales de Colombia|Colombian Central Airlines
+Aerolíneas Internacionales
+Air Van	Air Van Airlines
+Air Bleu		7
+Air Tungaru
+Saudia Cargo
+Aerotranscargo	Aerotrans Cargo
+Khalifa Airways
+Aircraft Leasing Services	ALS – Aircraft Leasing Services
+Fly Lappeenranta
+SUM Air		20
+Wingo xprs
+Air Excel
+SAETA
+Air Mikisew		11
+Tiko Air
+2nd Sverdlovsk Air Enterprise		6
+Barrier Air	Great Barrier Airlines
+Guyana Airways
+FlyNonstop		21
+Australian National Airways		17
+RAM Cargo	Royal Air Maroc Cargo
+Slick Airways		1
+Fischer Air	air FISCHER
+Boutique Air		1
+Aerocóndor Colombia	AeroCondor
+Caribair
+Birdy Airlines
+Penas Air		12
+LTU Austria
+ArGo Airways
+Worldways Canada		11
+Pawan Hans	Pawan Hans Limited	5
+Belle Air Europe
+Jupiter-Avia
+Wayraperú
+Med Airlines
+Fly Linhas Aéreas
+KAPO Avia		6
+Líneas Aéreas Azteca
+KNILM	Royal Dutch Indies Airways
+Kenmore Air	Kenmore Air Harbor, Inc.	1
+Veteran Avia
+Vertir Airlines
+Aerodavinci	Aero Davinci
+ABC Air Hungary	AHU
+AirNet	AirNet Express	1
+British Asia Airways		2
+Cambodia Airlines
+DHL de Guatemala	DHL
+Feel Air		21
+Gestair	Gestair Group	8
+EAS Airlines
+Ecuatoriana de Aviación	Ecuatoriana
+Rio Linhas Aéreas
+Pacific East Asia Cargo Airlines
+European 2000 Airlines
+Fil-Asian Airways
+Coastal Air	Coastal Air (Tanzania)|Coastal Aviation
+Hola Airlines	Baleares Link Express SL	8
+Royal Swazi National Airways	Royal Eswatini National Airways
+Instone Air Line		2
+Necon Air
+JeTran Air
+TAF Linhas Aéreas
+Pel-Air	Pel-Air Aviation|Pel-Air Aviation Pty Ltd	17
+Silverjet		2
+Ishtar Airlines
+Jordan International Air Cargo
+Juba Air Cargo
+AirNow		1
+Air 2000		2
+Alkan Air		11
+Allegiance Air
+Arctic Sunwest Charters		11
+Frontier Flying Service		1
+Keystone Air Service	Keystone Air Service Ltd	11
+Luzair
+Morningstar Air Express		11
+Omni Aviation	Omni - Aviação e Tecnologia|Omni – Aviação e Tecnologia
+Pat Bay Air	Pat Bay Air / Sandpiper Air Ltd.	11
+Sabah Air	Sabah Air Aviation	19
+Seair Seaplanes		11
+Olympic Aviation
+Island Express Air		11
+Solenta Aviation
+Thunder Airlines		11
+Transwest Air	ABS|4T|9T	11
+Arkaim		6
+Baikal Airlines	X3|BKL|BAIKAL	6
+Atlantic Airlines
+Deccan Charters	Deccan Charters, Bangalore	5
+Western Air	WESTERN|Western Air Limited|WST
+Air Odisha		5
+World Atlantic Airlines		1
+Țiriac Air
+Sideral Linhas Aéreas	Sideral Air Cargo
+Intercontinental de Aviación
+Lynx Air International		1
+Zagrosjet	Zagrosjet  زاگرۆس جێت
+Luxor Air		18
+First Flying	First Flying Co., LTD.	13
+Luxaviation Group	Luxaviation
+New Japan Aviation	New Japan Aviation Co.,LTD.	13
+Flying Enterprise		16
+Air Union		7
+Tower Air		1
+Toa Airways		13
+Höga Kusten Flyg
+Virgin Sun Airlines		2
+Buzz		2
+Air Andorra		8
+North-Wright Airways	North Wright Air	11
+British Mediterranean Airways		2
+Conair of Scandinavia	Conair	16
+Bluebird Aviation
+KLM UK		2
+Odessa Airlines		22
+Alania Airlines		6
+Volare Airlines		22
+Blue Bird Aviation
+Mid Airlines
+New Mexico Airlines		1
+TESIS Aviation Enterprise		6
+Britannia Airways		2
+Grossmann Jet Service	G-JET
+Mid Express Tchad
+Skymaster Airlines
+Suckling Airways		2
+Air Columbus
+Air Commerz		4
+Air Foyle HeavyLift		2
+Air Rum
+Business Aviation
+Velvet Sky
+V Bird	V Bird Airlines|VBird
+Air Exel
+VistaJet	VistaJet Holding SA
+Aero Flight		4
+Rossair Executive Air Charter
+Independence Air		1
+Triangle Aviation Solutions	Aero Contractors	1
+Caucasus Airlines
+Aerolíneas de Guinea Ecuatorial
+Aeroland Airways
+Norwegian Air Lines	DNL|Det Norske Luftfartselskap	21
+Skybus Airlines		1
+TAM Cargo	TAM Express
+East Horizon Airlines	EHN
+Eagle Atlantic Airlines
+Manang Air
+Zimbabwe flyafrica.com
+Palau Pacific Airways
+Star Marianas Air	Star Marianas
+Air Carnival		5
+Golden Rule Airlines
+Zooom Air	Zoom Air	5
+Air Dabia
+Air Philip
+Air Highnesses
+Veca Airlines
+Air Costa Rica
+Fastjet Zimbabwe
+Paranair
+Pan Pacific Airlines	Astro Air International
+Condor Syndikat
+Mahogany Air
+Express Air Cargo
+Air Spain		8
+Jonair
+Pouya Air	Pouya Air Cargo	23
+LJ Air	LongJiang Airlines	3
+Atlantis	Atlantis Airlines	4
+Vanilla Sky	Vanilla Sky Airlines
+Taftan Airlines		23
+Jasmin Airways
+GCA Airlines	GCA|9A|Gran Colombia de Aviación
+Olympus Airways
+Air Regional		12
+Union Airways
+Holiday Europe
+Aerostan
+VG Airlines
+Albatros Airlines	Aerolíneas Albatros
+Skywise	Skywise Airlines
+Rada Airlines
+Hi Air	HGG	20
+Region Avia	Region Avia Airlines	6
+Aeronica
+Aerolift
+CHC Helikopter Service		21
+ASTA Linhas Aéreas
+Aden Airways
+Aeroasis
+Aeroméxico Travel
+Aerovías
+Air Alfa		9
+Air Alpha Greenland
+Air Anglia		2
+Air Flamenco		1
+Air Freight NZ
+Air Guadeloupe		7
+Air Indus
+Flying Finn	Flying Finn Airways|Flying Finn Ltd|Flyingfinn
+Cronus Airlines
+OWG		11
+Volaris El Salvador
+AfriJet	Afrijet Business Service
+Grodno Aviakompania
+Sky Mali
+Ur Airlines
+Itapemirim Transportes Aéreos	ITA Transportes Aéreos
+United Nigeria Airlines
+Air Atlas Express
+Voronezhavia	Voronezh Avia	6
+Pars Air		23
+Avia Express
+Airborne Express		1
+Evolavia		10
+Australia Asia Airlines		17
+Auvia Air		12
+Aviaarktika
+Calafia Airlines	AEREO CALAFIA|CALAFIAAIRLINES
+Baires Fly
+Strategic Airlines Luxembourg
+Zapolyariye	Zapolyarye	6
+Tuva Airlines		6
+Tepper Aviation	Tepper Aviation, Inc.	1
+Audeli Air		8
+Lina Congo
+NLM CityHopper
+Norfolk Island Airlines
+Northern Air
+Norway Airlines	Norway Airlines A/S	21
+Oasis Airlines		8
+Eirjet	EIR	24
+Air Max Africa
+Aircruising Australia		17
+Al-Dawood Air	Al Dawood
+Al Rais Cargo
+Alpine Air Express		1
+Altair Airlines		1
+Sky Cana
+Continental Airways		6
+SKS Airways		19
+Compass Cargo Airlines
+MYAirline	MYM|Z9	19
+ETF Airways
+Donaldson International Airways		2
+Wien Air Alaska	NCA|Northern Consolidated Airlines|Wien Alaska Airways	1
+Airhub Airlines	GJM
+KLM Interinsulair Bedrijf	KLM Intersulair Bedrijf	12
+Westair Aviation
+Champagne Airlines	CPH	7
+Indonesian Airlines		12
+Air France KLM Martinair Cargo		7
+Limitless Airways
+Medallion Air
+Mid Pacific Air		1
+Midway Airlines		1
+ModiLuft		5
+Mustique Airways
+Chrono Aviation		11
+Network Aviation		17
+Nex Aviation		24
+Boğaziçi Hava Taşımacılığı		9
+Kang Pacific Airlines
+Kato Airline	Kato Air	21
+Heli Air Services	Heli Air|Heli Air Services JSC
+Mondair
+Kyokushin Air		13
+LOT Charters
+Koryak Air Enterprise	Koryakavia	6
+Lebanese International Airways	LIA|LIA Lebanese International Airways
+Liberia Airways
+Maldives Airways
+SADELCA
+SAEREO
+SNAS Aviation
+Sabang Merauke Raya Air Charter		12
+Scenic Airlines		1
+Cabo Flight Center	Señor Air
+Marathon Airlines
+Fly Lili
+Lulutai Airlines
+BA Euroflyer		2
+BeOnd
+Dirgantara Air Service		12
+Lignes Aériennes Congolaises	LAC
+De Kroonduif		12
+Challenge Aero		22
+Pacific Air Lines		1
+Pacific Island Air	Pacific Island Seaplanes
+Pan African Airlines
+Pan Am Express
+Peach Air		2
+Premier Executive Transport Services		1
+RUS Aviation	RUS Aviation FZE
+Universal Air
+Servicios Aéreos Profesionales	SA Profesionales|SAP Group
+Shree Airlines
+Sierra Pacific Airlines	Sierra Pacific	1
+Sky Gabon
+Southern Air Charter	Southern Air Charters
+Starways		2
+IAero Airways	Swift Air|Swift Air, LLC	1
+Tikal Jets Airlines
+Transwisata Prima Aviation		12
+U-Land Airlines
+Uganda Air Cargo	Uganda cargo|Uganda Air Cargo Corporation
+Ultimate Jet	Ultimate Air Shuttle	1
+Union Aéromaritime de Transport	UAT	7
+Silk Avia	Silk Avia LCC|Silkavia
+Trans Air Cargo Service
+Lanexang Airways International	LaneXang|LaneXang Airways
+Dauair		4
+Fly Air41 Airways
+Sol del Paraguay
+Noble Air		9
+MAT Airways
+Komiinteravia		6
+Direct Fly
+Rheintalflug
+Air Turquoise		7
+White Eagle Aviation
+SAS Cargo Group
+BonairExpress	Bonaire Express
+Air Cess
+Excalibur Airways		2
+Fly 6ix	Fly 6ix Airline
+Amazon Prime Air	Prime Air
+NetherLines
+KLM West-Indisch Bedrijf
+Meridian Airways
+Eurojet Airlines		7
+ANA & JP Express		13
+Aeris	Aeris Charter Airline	7
+Aero Ejecutivos	Aeroejecutivos
+Aeromexpress
+Africa West Airlines	Africa West
+Air Saguenay		11
+Hinduja Cargo Services		5
+Crescent Air Cargo		5
+JSX	formerly known as JetSuiteX	1
+Go!		1
+European Air Express	EAE	4
+British International Helicopters		2
+Columbia Helicopters		1
+Hélity Copter Airlines	Hélity	8
+Rhein-Neckar Air	RNA Rhein-Neckar Air GmbH	4
+Glenorchy Air
+Global Air
+Globe Jet
+Grafair
+Gryphon Airlines
+TAESA Lineas Aéreas	Transportes Aéreos Ejecutivos, SA
+HeavyLift Cargo Airlines		2,17
+Helicol
+Northeast Bolivian Airways	NEBA
+Pacific Western Airlines	PWA	11
+Pet Airways		1
+Regional Airlines	Regional	7
+Jämtlands Flyg
+Royal Aviation	Royal Airlines	11
+Aerotucán
+Southern Airways Express		1
+Emerald Airways		2
+My Freighter Airlines
+Ibertrans Aérea		8
+AeroLyon	Aero Lyon	7
+Aeropro		11
+Megantara Air		12
+Capital Airlines	Pennsylvania Central Airlines	1
+Aria	Aria airline	7
+Overseas National Airways	ONA	1
+Emerald Airlines		24
+Khozu Avia
+Noar Linhas Aéreas	Noar Linhas Aéreas S/A
+Minerve		7
+Samair
+Westair Benin
+Airwork
+Filipinas Orient Airways	Fairways
+Sparrow Aviation	Flyglinjen
+Silverback Cargo Freighters
+Gadair European Airlines		8
+Gama Aviation		2
+Artsakh Air
+British Airtours		2
+Continent		6
+Dolphin Air	FDN|FLYING DOLPHIN|Flying Dolphin Airlines|Santa Cruz Imperial Airlines
+Minerva Airlines		10
+MiniLiner		10
+EuroManx
+Harmony Airways		11
+Highland Express Airways		2
+Highland Airways		2
+Vayudoot		5
+Tortug' Air	Tortug'Air S.A.|Tortug’Air
+Uair
+Comoro Islands Airline
+Enkor		6
+Euralair		7
+British Eagle	British Eagle International Airlines	2
+Empire Airlines	CFS	1
+Delta Express		1
+Club World London City	British Airways Limited	2
+CHC Airways
+Canadian Regional Airlines		11
+Capital Cargo International Airlines		1
+Compañía Aeronáutica Uruguaya	Compañía Aeronáutica Uruguaya S.A.
+Congo Airlines
+IFL Group	IFL Group Inc., Gulf & Caribbean Cargo|Contract Air Cargo	1
+Cretan Airlines
+National Airways Gabon
+Plaza Servicios Aéreos		8
+Delta Private Jets		1
+Direct Aero Services
+Dominicana de Aviación	Dominicana
+Easy Link Aviation	Easy link
+Express.Net Airlines		1
+ThaiJet	ThaiJet Airways	15
+Formosa Airlines	Yung Shing Airlines
+Gulf Traveller
+Viva Air		8
+Hamburg Airlines	Hamburg AL	4
+Gabon Express
+Kaya Airlines
+Island Airlines		1
+West Atlantic	West Atlantic Group
+Kalahari Express Airlines
+Kampuchea Airlines
+Alta Flights		11
+Aviaexpress
+Brock Air Services		11
+Jet America Airlines		1
+Korek Airlines
+Lionair
+Nakina Air Service	Nakina Air Service Ltd.	11
+Naturelink Aviation	Naturelink
+PGA Express
+Simmons Airlines	Simmons AL	1
+Sky Bishkek
+Skyline Airways
+West Coast Airlines		1
+Swanberg Air		11
+Tahmid Air
+Vancouver Island Air		11
+Warbelow's Air Ventures		1
+Slovakian Airlines
+Chabahar Airlines		23
+Mesopotamia Air
+Petro Air
+Mais Linhas Aéreas
+Avioquintana
+Avient Aviation	AV AVIA
+BA Connect		2
+Layang Layang Aerospace		19
+Whitejets	Whitejets Transportes Aéreos|Whitejets Transportes Aéreos Ltda.
+Zhejiang Airlines		3
+Zuliana de Aviación
+Air Guinea Cargo
+Sólyom Hungarian Airways
+Líneas Aéreas Entre Ríos	LAER|Línea Aérea de Entre Ríos
+Sunways	SWY|Sunways Airlines A.B.	9
+Global Aviation and Services Group	Global Air Transport
+Bavaria Fluggesellschaft	Bavaria	4
+Futura Gael		24
+Toho Air Service		13
+Mekong Airlines
+Saicus Air		8
+Rossair	Rossair (Australia)	17
+DutchBird
+Air Sofia
+Viaggio Air
+Namibia Commercial Aviation
+Aviast Air		6
+Timor Air
+Prince Edward Air		11
+Vuelos Internos Privados	VIP Ecuador
+Air Annobón
+Paninternational		4
+Elite Airways		1
+Surf Air		1
+Société Générale des Transports Aériens	Farman Airlines|Lignes Aeriennes Farman|SGTA	7
+Hornbill Skyways		19
+Crystal Thai Airlines		15
+TransGlobal Airways
+Aerotur-KZ Airlines	Aerotur Air
+Falcon Air
+Líneas Aéreas Suramericanas	Líneas Aéreas Suramericanas - LAS Cargo
+Bouraq Indonesia Airlines		12
+German Wings		4
+MacAir Airlines	MacAir Airlines Pty Ltd	17
+British United Air Ferries	British Air Ferries|BUAF	2

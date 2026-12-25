@@ -1,0 +1,93 @@
+Money	cash|dollar|ten dollars|bills|coins
+Keys	key
+Phone
+Candy	sweets
+Ring	wedding ring|diamond ring
+Chocolate
+Gum	chewing gum
+Wallet
+Gold
+Lottery ticket	winning lottery ticket
+Credit card	bank card
+Concert ticket	tickets|ticket
+Headphones	airpods|earphones|earbuds
+Note	love note|letter
+Diamond	diamonds
+Snack
+Photo	old photo
+Tissue	tissues
+Gift card	voucher
+Lip balm	chapstick
+Mint	mints
+Pen
+Watch
+Lighter
+Cookie
+Necklace	jewellery|jewelry
+Glasses	sunglasses
+Puppy
+Kitten
+Phone number
+Bus ticket	train ticket
+Id	driving licence|driver's license
+Passport
+Receipt
+Hair tie
+Gloves
+USB stick
+Toy car	toy
+Lucky charm	four leaf clover
+Treasure map
+Magic wand
+Genie lamp
+Hamster
+Frog
+Winning scratch card	scratch card
+Car keys	ferrari keys
+Cheque	check
+Bitcoin
+Sandwich
+Burger
+Pizza	slice of pizza
+Chicken nugget	chicken nuggets
+French fry	fries
+Peanuts
+Penknife	swiss army knife
+Playing card	ace of spades
+Pokemon card	charizard
+Marble
+Shell	seashell
+Conker
+Button
+Safety pin
+Paperclip
+Plaster	band-aid
+Painkillers	aspirin
+Hand warmer
+Hand sanitizer
+Remote control	tv remote
+Mr. bean's teddy
+The one ring	one ring
+Tiny dinosaur
+Mouse
+Another pocket
+Torch	flashlight
+Compass
+Whistle
+Yo-yo
+Harmonica
+Dice
+Guitar pick
+Golf tee
+Tape measure
+Teaspoon
+Earring
+Tooth
+Movie ticket	cinema ticket
+Festival wristband
+Fortune cookie
+A poem
+Seeds
+Pebble	stone
+String
+Hole

@@ -1,0 +1,145 @@
+Dog
+Cat
+Fish	goldfish
+Hamster
+Rabbit
+Bird	parrot
+Guinea pig
+Snake
+Horse
+Turtle
+Lizard
+Tortoise
+Mouse
+Rat
+Budgie	parakeet
+Gerbil
+Ferret
+Spider	tarantula
+Chicken
+Frog
+Pony
+Gecko
+Bearded dragon
+Chinchilla
+Iguana
+Hedgehog
+Hermit crab
+Canary
+Cockatiel
+Cockatoo
+Macaw
+Lovebird
+Finch
+Duck
+Goat
+Pig	micro pig
+Sheep
+Cow
+Donkey
+Llama
+Alpaca
+Chameleon
+Corn snake
+Ball python	python
+Boa constrictor	boa
+King snake
+Axolotl
+Newt
+Salamander
+Toad
+Tree frog
+Pacman frog
+Betta fish	betta|siamese fighting fish
+Guppy
+Tetra
+Angelfish
+Koi
+Clownfish
+Seahorse
+Snail
+Shrimp
+Crab
+Crayfish
+Starfish
+Jellyfish
+Sea monkeys
+Ants
+Stick insect
+Praying mantis
+Cockroach
+Beetle	stag beetle
+Cricket
+Butterfly
+Caterpillar
+Millipede
+Scorpion
+Bees
+Worm
+Leech
+Sugar glider
+Degu
+Squirrel
+Chipmunk
+Skunk
+Raccoon
+Fox
+Fennec fox
+Monkey	capuchin
+Marmoset
+Chimpanzee
+Sloth
+Wallaby
+Capybara
+Mini donkey
+Peacock
+Goose
+Pigeon
+Dove
+Crow
+Raven
+Owl
+Falcon
+Hawk
+Emu
+Ostrich
+Quail
+Mynah
+Toucan
+African grey
+Crocodile
+Alligator
+Caiman
+Monitor lizard
+Blue-tongued skink	skink
+Leopard gecko
+Crested gecko
+Anole
+Uromastyx
+Tegu
+Terrapin	red-eared slider
+Tiger
+Lion
+Cheetah
+Ocelot
+Serval
+Bear
+Wolf
+Otter
+Kinkajou
+Genet
+Bat
+Opossum
+Possum
+Rock	pet rock
+Tamagotchi
+Neopet
+Hippo
+Zebra
+Camel
+Reindeer
+Buffalo
+Octopus
+Puffer fish
+Stingray
+Shark

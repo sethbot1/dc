@@ -3,12 +3,12 @@
 // ---------- casino ----------
 // sound effects, all made on the fly with Web Audio (no files)
 const SFX=(()=>{function ctx(){if(S.mute)return null;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();if(AC.state==="suspended")AC.resume();return AC}catch(e){return null}}
-  let NB=null;const noise=a=>{if(!NB){NB=a.createBuffer(1,a.sampleRate*2,a.sampleRate);const d=NB.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1}return NB};
+  let NB=null,api={};const noise=a=>{if(!NB){NB=a.createBuffer(1,a.sampleRate*2,a.sampleRate);const d=NB.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1}return NB};
   function tone(f,d,type="sine",vol=.08,when=0,f2){const a=ctx();if(!a)return;const t=a.currentTime+when,o=a.createOscillator(),g=a.createGain();o.type=type;o.frequency.setValueAtTime(f,t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+d);
-    g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+.008);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g).connect(a.destination);o.start(t);o.stop(t+d+.03)}
+    g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+.008);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g).connect(api.out||a.destination);o.start(t);o.stop(t+d+.03)}
   function hiss(d,freq,q,vol,when=0,type="bandpass",att=.004){const a=ctx();if(!a)return;const t=a.currentTime+when,s=a.createBufferSource(),f=a.createBiquadFilter(),g=a.createGain();s.buffer=noise(a);f.type=type;f.frequency.value=freq;f.Q.value=q;
-    g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+att);g.gain.exponentialRampToValueAtTime(.0001,t+d);s.connect(f).connect(g).connect(a.destination);s.start(t,Math.random());s.stop(t+d+.03)}
-  return{tone,hiss,
+    g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+att);g.gain.exponentialRampToValueAtTime(.0001,t+d);s.connect(f).connect(g).connect(api.out||a.destination);s.start(t,Math.random());s.stop(t+d+.03)}
+  return Object.assign(api,{ctx,out:null,tone,hiss,
     card(){hiss(.08,2600,.7,.22);hiss(.05,5200,1.2,.1,.025)},
     flip(){hiss(.07,3400,1,.18);tone(1200,.03,"triangle",.025)},
     shuffle(){for(let i=0;i<14;i++)hiss(.05,2400+Math.random()*1800,.9,.12,i*.045)},
@@ -23,7 +23,7 @@ const SFX=(()=>{function ctx(){if(S.mute)return null;try{AC=AC||new(window.Audio
     bell(){[0,.32,.64].forEach(w=>{tone(1480,.5,"sine",.09,w);tone(2960,.25,"sine",.03,w);tone(740,.4,"triangle",.03,w)})},
     trumpet(){[392,523,659,784,659,784].forEach((f,i)=>tone(f,i===5?.5:.16,"sawtooth",.035,i*.15))},
     hoof(v=1){hiss(.045,420,2.2,.16*v,0,"bandpass",.002);tone(85,.05,"sine",.07*v,0,55)},
-    crowd(d=2.5,vol=.1){hiss(d,1300,.35,vol,0,"bandpass",d*.35);hiss(d,700,.5,vol*.7,.05,"bandpass",d*.4)}}})();
+    crowd(d=2.5,vol=.1){hiss(d,1300,.35,vol,0,"bandpass",d*.35);hiss(d,700,.5,vol*.7,.05,"bandpass",d*.4)}})})();
 // money in and out of the casino. A bet leaves your cash when placed; what it pays comes back.
 // Net winnings count as Duecks made (like market profit), so they move Laurels too.
 /* kPay: see 01-hoisted.js */

@@ -1,0 +1,2207 @@
+BBC	British Broadcasting Corporation|Beeb	1
+The New York Times	Times|NY Times|NYT|The Sunday Times|Gray Lady|N Y Times|New-York Daily Times|NYTimes|The Paper of Record	2
+The Guardian	Manchester Guardian|The Grauniad|Guardian.co.uk|Guardian newspaper	1
+The Washington Post	washingtonpost.com|WaPo|washpost	2
+The Times	Daily Universal Register|London times|The Thunderer|The Times (London, England)|The Times newspaper|The Times of London|The Times Online|thetimes.com|Times (UK)	1
+The Wall Street Journal	WSJ|The Journal|The Wall Street journal. Eastern edition|Wall Street journal (Eastern ed.)
+Voice of America	VoA|The Voice of Radical America	2
+Charlie Hebdo		3
+Le Monde	lemonde.fr	3
+Pravda		5
+Los Angeles Times	LAT|L.A. Times|latimes.com	2
+The Daily Telegraph	Telegraph|The Sunday Telegraph|Daily Telegraph and Courier|Telegraph.co.uk|The Telegraph Newspaper|The Torygraph	1
+Financial Times	FT.com|The Financial Times, FT	1
+Le Figaro	Figaro|lefigaro.fr	3
+The Times of India	timesofindia.indiatimes.com|TOI|India Times|indiatimes.com|The Bombay Times and Journal of Commerce	6
+The Independent	independent.co.uk	1
+USA Today		2
+Chicago Tribune	The Chicago Daily Tribune|The Chicago Sunday Tribune|Chi. Trib.|Chic. Trib.|Chic. Tribune|Chicagotribune|Chicagotribune.com	2
+Daily Mail		1
+The Hollywood Reporter	THR|hollywoodreporter.com	2
+NRK	Norsk rikskringkasting|Norwegian Broadcasting Corporation	11
+Newsweek	newsweek.com	2
+Variety	Variety.com|Variety (magazine)|Variety (New York, N.Y.)|Variety (newspaper)|Variety: The International Entertainment Weekly|Weekly Variety	2
+People's Daily	Rénmín Rìbào	13
+BBC News	News BBC	1
+The Sun	The Sun (UK)|The Sun (United Kingdom)|thesun.co.uk	1,2
+Frankfurter Allgemeine Zeitung	FAZ|faz.net|Frankfurter Allgemeine	4
+IGN	Imagine Games Network|IGN Entertainment, Inc.|IGN.com|Internet Generation Network|www.ign.com|IGN com|IGN Entertainment	2
+Süddeutsche Zeitung	sueddeutsche.de|sz.de	4
+El País		7
+Die Welt	WELT|Welt/N24	4
+HuffPost	Huffington Post|huffingtonpost.com|huffpost.com|Huff Post|HuffPo|HuffPost Pollster	2
+New York Post	nypost.com|Evening Post|New-York Evening Post|NY Post	2
+Haaretz	Imprensa	9
+RIA Novosti	RIAN|ria.ru	5
+NPR	National Public Radio, Inc.|National Public Radio|NPR National Public Radio|npr.org	2
+The Hindu	thehindu.com	6
+The Jerusalem Post	JPost.com|Palestine Post	9
+The Observer	London Observer|Sunday Observer
+Daily Mirror	mirror.co.uk|The Mirror	1
+Corriere della Sera	Corriere.it|Il corriere della sera	8
+La Repubblica	The Republic|repubblica.it	8
+Bild	Bild-Zeitung	4
+NME	New Musical Express|NME. New musical express	1
+The Sunday Times		1
+Hindustan Times		6
+The Asahi Shimbun	Asahi Shinbun	10
+Libération	liberation.fr|Libé	3
+News of the World		1
+Völkischer Beobachter		4
+Neue Zürcher Zeitung	Neue Zuercher Zeitung|NZZ|nzz.ch|Zürcher Zeitung	17
+Die Zeit	Zeit	4
+L'Équipe	www.lequipe.fr/|http://www.lequipe.fr/|lequipe.fr/	3
+The Yomiuri Shimbun	Yomiuri	10
+The Boston Globe	The Globe|Boston Daily Globe|bostonglobe.com	2
+Novaya Gazeta	New Gazette|New Newspaper|Novaâ Gazeta|Novaia Gazeta|Novaja Gazeta|novayagazeta.ru	5
+Izvestia		5
+The London Gazette	The Gazette|Oxford Gazette	1
+La Gazzetta dello Sport		8
+ABC News	ABC World News|ABCNews|Abcnews.com|abcnews.go.com|American Broadcasting Company News	2
+Hürriyet	hurriyet.com.tr	14
+L'Osservatore Romano
+Marca	marca.com	7
+Daily Express	The Express	1
+Zaman		14
+Politico	Politico magazine|politico.com	2
+Toronto Star	The Star|thestar.com
+El Mundo		7
+The Indian Express	indianexpress.com	6
+Der Stürmer	Stürmer
+La Stampa	Gazzetta Piemontese|lastampa.it	8
+Aftonbladet		12
+South China Morning Post	SCMP|scmp.com	13
+Komsomolskaya Pravda		5
+Kommersant		5
+Le Monde diplomatique	Le Diplo|Le Monde diplo
+The Sydney Morning Herald	SMH|smh.com.au|Sydney Herald
+NBC News	NBCNews	2
+New York Daily News	Daily News|Daily News of New York City|NY Daily News|nydailynews.com|NYDN	2
+San Francisco Chronicle	Chronicle|S. F. Chronicle|SF Chronicle|sfchronicle.com	2
+The Irish Times
+Dagens Nyheter	Dagens Nyeter	12
+Official Journal of the European Union	OJEU
+WikiTribune	Wiki TRIBUNE|wikitribune.com	1
+The A.V. Club	A. V. Club|avclub.com|The A. V. Club|The A.V. Clud
+Jyllandsposten	Jyllands-Posten|Morgenavisen Jyllands-posten
+The Village Voice		2
+Yedioth Ahronoth		9
+Der Tagesspiegel	Tagesspiegel	4
+L'Humanité	Huma|Humanité|L'Huma	3
+Verdens Gang	vg.no	11
+Die Tageszeitung	Tageszeitung|taz	4
+The Times of Israel	TOI|timesofisrael.com	9
+China Daily	Zhongguo Ribao|chinadaily.com.cn	13
+The Washington Times	TWT|washingtontimes.com	2
+Acta Diurna
+The Straits Times	Straits Times annual|straitstimes.com/
+The Globe and Mail
+Le Parisien	Le Parisien libéré|leparisien.fr	3
+CNET	cnet.com	2
+Granma
+Paris Match		3
+The Standard	London Evening Standard|Evening Standard	1
+Chicago Sun-Times		2
+The Moscow Times	TMT	5,16
+Mainichi Shimbun		10
+ABC	ABC (Spain)|ABC.es|Diario ABC|Diario ABC S.L	7
+Global Times	globaltimes.cn|Huanqiu Shibao|Huanqiu Wang|huanqiu.com	13
+Business Insider	Insider Inc.|businessinsider.com	2
+Le Canard enchaîné		3
+The Christian Science Monitor	Csmonitor	2
+Al-Ahram	الاهرام
+Frankfurter Rundschau	fr.de	4
+The Chosun Ilbo	Chosŏn Ilbosa|Chosun Daily|chosun.com|Chosunilbo	15
+Cumhuriyet
+The Scotsman		1
+Rodong Sinmun	Rodong Shinmun|Worker's Newspaper
+Acta Apostolicae Sedis	AAS
+The Australian	The Weekend Australian
+Melody Maker	Melody Maker Magazine	1
+New York World	The World	2
+Gazeta Wyborcza	wyborcza.pl|Wyborcza
+The New Zealand Herald	NZH|NZ Herald
+Clarín	Clarin newspaper|Diario Clarin|Clarin.com
+La Nación		7
+TechCrunch	Tech Crunch|techcrunch.com
+De Volkskrant	Volkskrant	16
+The Illustrated London News	ILN	1
+Helsingin Sanomat	hs.fi/
+Svenska Dagbladet	SvD	12
+The Epoch Times		2
+De Telegraaf	Dagblad De Telegraaf|N.V. Dagblad De Telegraaf	16
+The Nikkei	Nikkei Asian Review|Nihon Keizai Shimbun	10
+Der Angriff
+Aftenposten	The Evening Post|Aftenpoſten|aftenposten.no	11
+Neues Deutschland		4
+Krasnaya Zvezda		5
+Mundo Deportivo	El Mundo Deportivo	7
+The Age	Melbourne Age|Sunday Age
+The New York Times International Edition	International herald tribune|INYT|The International New York Times	2
+La Vanguardia	La Vanguardia Española	7
+Milliyet		14
+The Korea Times	The Times of Korea	15
+The Economic Times	economictimes.indiatimes.com	6
+L'Unità		8
+Maariv		9
+Dagbladet		11
+Israel Hayom	Israel Today|israelhayom.com|Yisrael Hayom	9
+Ukrainska Pravda	pravda.com.ua|Ukrainian Truth
+The Seattle Times	Seattle Daily Times	2
+Bangkok Post
+Le Soir	Le Soir de Bruxelles
+The Hill		2
+The Forward	Forverts|The Jewish Daily Forward|forward.com|The Forward - פֿאָרווערטס
+Dawn	Dawn Pakistan|Dawn.com
+Oslobođenje	Oslobođenje (Sarajevo)|Oslobodjenje|oslobodjenje.ba
+Rossiyskaya Gazeta	rg.ru	5
+Berliner Zeitung	BLZ	4
+Der Standard
+The New Statesman	NewStatesman|The Stagger	1
+Vox	Project X|Vox.com	2
+Diario AS	As.com	7
+Le Nouvel Obs	L'Obs|Le Nouvel observateur|Nouvel Obs	3
+The Philadelphia Inquirer	The Inquirer	2
+Diario Frontera
+Il Popolo d'Italia	Popolo d'Italia
+National Post	nationalpost.com
+Postimees	Edasi
+The Japan Times	Nippon Times|Japan times. Weekly international edition|japantimes.co.jp|The Japan Times and Advertiser|The Japan Times and Mail	10
+Daily Star	Daily Star (United Kingdom)|Daily Star UK|DailyStar	1
+Handelsblatt	handelsblatt.com	4
+La Gazette		3
+Stars and Stripes		2
+Irish Independent
+The Korea Herald		15
+New-York Tribune		2
+Västerbottens Folkblad	folkbladet.nu/	12
+The Daily Wire	dailywire.com	2
+The Sankei Shimbun	Sankei News|sankei.com	10
+Die Presse	diepresse.com
+The Onion	Onion, Inc.	2
+Dainik Bhaskar		6
+Ukrinform	National News Agency of Ukraine
+L'Express	Express|lexpress.fr	3,17
+The Statesman	thestatesman.com/	6
+Miami Herald		2
+Literaturnaya gazeta		5
+Wiener Zeitung
+Morgunblaðið	mbl
+20 minutos	20minutos.es
+El Periódico	El Periódico de Cataluña|El Periódico de Catalunya|elperiodico.cat|elperiodico.com	7
+Arab News
+Russia Beyond	rbth.com|Russia Beyond the Headlines	5
+De Standaard	standaard.be	16
+JoongAng Ilbo	joonang ilbo|中央日報|The Joong-ang Ilbo|중앙일보	15
+The Dong-A Ilbo	동아일보|東亞日報	15
+La Croix		3
+Dainik Jagran		6
+Nezavisimaya Gazeta
+Kronen Zeitung	Krone|Neue Kronen Zeitung
+Houston Chronicle	houstonchronicle.com	2
+Politika
+Le Temps		3,17
+Apple Daily	appledaily.com|www.no.com	13
+Asharq Al-Awsat	aš-Šarq al-Awsat
+Kathimerini	Ē Kathēmerinē|Kathēmerinē|Ηē Kathēmerinē
+Federal Register	Fed Register|Fed. Reg.|Fed. Regist.
+Herald Sun	Herald-Sun news-pictorial|Sunday Herald Sun
+Il Messaggero	ilmessaggero.it	8
+The Jakarta Post
+Västerbottens-Kuriren		12
+Lenta.ru	Lenta	5
+Expressen	expressen.se|Foto Expressen	12
+Boston Herald		2
+Moskovskij Komsomolets		5
+Ouest-France		3
+Shen Bao	Shun Pao
+Les Echos		3
+The New York Herald	New York Daily Herald	2
+Eesti Ekspress
+Global Voices	Global Voices Online	16
+Rzeczpospolita
+El Tiempo	El Tiempo (Colombia)
+Ettela'at
+Folha de S.Paulo	Folha de São Paulo|Folha de S. Paulo	18
+The Minnesota Star Tribune	Minneapolis Tribune|Daily Star|The Sunday Journal|Minneapolis Journal|Minneapolis Daily Star|Minneapolis Star|Minneapolis Star Tribune|startribune.com|Star Tribune	2
+Vorwärts
+The Baltimore Sun	The Sun|baltimoresun.com	2
+Malayala Manorama	Manorama	6
+NEXTA
+The Signpost	The Wikipedia Signpost
+International Business Times	IB Times|IBTimes
+The Telegraph	The Telegraph (India)	6
+Le Petit Journal	Le Petit Journal (newspaper)	3
+Consequence	Consequence of Sound	2
+Le Petit Vingtième
+Junge Freiheit		4
+Avanti!
+The Dallas Morning News	DMN|Morning News, Dallas	2
+Népszabadság
+Politiken
+Times of Malta	timesofmalta.com|The Sunday Times of Malta
+O Globo		18
+Deccan Chronicle		6
+The New York Observer	The Observer|N. Y. Observer|N.Y. Observer|Observer.com	2
+Iltalehti
+Il manifesto		8
+Kobe Shimbun	kobe-np.co.jp/	10
+Berliner Morgenpost		4
+Gibraltar Chronicle
+Boletín Oficial del Estado	BOE|Bol Of Estado Gac Madr Spain|Official State Gazette	7
+Middle East Eye	MEE
+M3	M3 magazine|M3.se|Mobile Maxi Magazine|M3 publication|Tidningen M3|M3 digital world|M3 (Stockholm)	12
+Kyiv Post	Kiïv post|KyivPost
+Tuttosport		8
+Aušra
+Delo
+Daily NK		15
+The Mercury News	San Jose News|San Jose Mercury|San Jose Mercury News	2
+Berlingske	Berlingske Tidende
+Borba	Борба
+Daily Worker	Worker	2
+Deccan Herald		6
+Tampa Bay Times	St. Petersburg Times|sptimes.com|Tampa Bay Newspaper|tampabay.com	2
+Post- och Inrikes Tidningar		12
+Neue Rheinische Zeitung
+Newsday	newsday.com
+Junge Welt		4
+Tehran Times	tehrantimes.com
+The Daily Courant
+Journal officiel de la République française	JORF|Official Journal of the French Republic	3
+The Kyiv Independent
+The Daily Dot	dailydot.com	2
+Berria		3,7
+Aamulehti
+Die Rote Fahne
+New York Herald Tribune		2
+Hankook Ilbo	Han'guk Ilbosa	15
+Hufvudstadsbladet	Husis|Höblan|Huvudstadsbladet|HBL
+Korea JoongAng Daily		15
+Sabah		14
+Detroit Free Press	Freep	2
+Hamshahri
+VentureBeat	Venture Beat|venturebeat.com
+Trud		5
+Rudé právo
+The Morning Post		1
+The St. Petersburg Times
+Novoye Vremya
+Pittsburgh Post-Gazette	Post-Gazette	2
+The Herald	Glasgow Advertiser|Glasgow Herald|Herald Scotland	1
+EITB	Basque Radio Television|EITB Basque Radio Television|EITB EUSKAL IRRATI TELEBISTA|EITB Radio Televisión Pública Vasca|eitb.eus|eitb24	7
+NRC	NRC.nl|Handelsblad NRC|NRC Handelsblad	16
+De Morgen
+Gulf News
+Morgenbladet		11
+Il Giornale		8
+La Razón		7
+L'Aurore
+Metro	Metro UK|Metro.co.uk	1
+Il Sole 24 Ore		8
+Morning Star	Daily Worker	1
+New Straits Times	nst.com.my
+Daily News and Analysis	DNA|Zee News|DNA India	6
+Toronto Sun
+Ilta-Sanomat	Iltasanomat
+Russkiy Mir Foundation	Russkyi mir	5
+Out	Out (magazine)|out.com	2
+Die Gartenlaube	The Gazebo|Die Gartenlaube – Illustriertes Familienblatt|Die Gartenlaube: Illustriertes Familienblatt|Die Gartenlaube: Illustrirtes Familienblatt
+Õhtuleht	SL Ohtuleht
+RBK Group	RBK|RBC journal|RBC Information Systems	5
+The Hankyoreh	hani.co.kr|Hankyoreh News|한겨레	15
+Taipei Times
+Večernje novosti	Вечерње новости
+Večernji list
+Diena
+El Universal	Universal|El Universal (Mexico)|eluniversal.com.mx
+El Espectador
+Politico Europe	politico.eu
+Vancouver Sun	The Sun|The Sun (Vancouver)|The Weekend Sun
+San Francisco Examiner	SF Examiner	2
+The National	National News	1
+The Denver Post	denverpost.com	2
+Diário de Notícias
+Shimbun Akahata	Akahata	10
+Eesti Päevaleht
+An-Nahar
+France-Soir		3
+Ta Nea
+Guangming Daily	Enlightenment Daily	13
+Xfire
+Ávvir		11
+Kuensel
+The Big Issue		1
+Nasha Niva
+Caixin	Caixin Media Company Ltd.|caixin.com|Caixin Media	13
+Dagsavisen	Arbeiderbladet	11
+Het Parool		16
+Público	Public Social Communication|Público Comunicação Social (Portugal)|Público Comunicação Social, S.A.	7
+Trouw		16
+Philippine Daily Inquirer	Inquirer|inquirer.net|Philippine Inquirer
+Vedomosti		5
+Corriere dello Sport	Corriere dello Sport ‒ Stadio	8
+Zëri i Popullit
+Autosport
+Rheinische Zeitung	Rhinelander Gazette (Rheinische Zeitung)
+China Times
+Blic	blic.rs
+La Dépêche du Midi	ladepeche.fr	3
+Liberty Times	LTN|自由時報企業股份有限公司|自由時報
+The Gazette	Montreal Gazette|The Gazette (Montreal)
+Cherokee Phoenix		2
+Blick	blick.ch	17
+Washington Examiner	D.C. Examiner|Washington D.C. Examiner	2
+Berliner Tageblatt
+Slobodna Dalmacija
+Kodima		5
+The Arizona Republic	The Daily Republican|Arizona Republican|AZ Central|AZCentral	2
+Barron's
+The West Australian	The West|thewest.com.au/|West Australian Times|Western Australian Times
+Yeni Şafak		14
+Prothom Alo	The Daily Prothom Alo
+Trybuna Ludu
+The Cambodia Daily
+Westdeutsche Allgemeine Zeitung	WAZ|Westdeutsche Allgemeine	4
+De Tijd
+Lidové noviny
+El Comercio	El Comercio (Peru)|elcomercio.pe|Empresa Editora El Comercio S. A.
+Algemeen Dagblad	AD Amersfoortse Courant|AD De Dordtenaar|AD Groene Hart|AD Haagsche Courant|AD Rivierenland|AD Rotterdams Dagblad|AD Utrechts Nieuwsblad	16
+Kayhan
+Danas	danas.rs
+Journal des débats
+New York Journal-American	New York American|New York Evening Journal|New York Journal	2
+The Gazette of India		6
+O Estado de S. Paulo	Estadão|O Estado de S.Paulo|O Estado de São Paulo	18
+The Nation	nationthailand.com
+Polityka
+Arutz Sheva	Channel 7|INN|Arutz 7|inn.co.il|Israel National News|israelnationalnews.com	9
+Sovetsky Sport		5
+Şalom		14
+Al-Hayat
+Anandabazar Patrika	Ananda Bazar Patrika|Aanandabazaar Patrikaa|Anandabazaar Patrika|Anandbazar Patrika	6
+The Austin Chronicle		2
+The Fader		2
+Deseret News	Deseret Morning News	2
+Los Angeles Daily News	Los Angeles Daily	2
+Al-Quds Al-Arabi	alquds.co.uk	1
+Göteborgs-Posten	gp.se	12
+Washington Blade		2
+Women's Wear Daily	WWD|wwd.com
+Sözcü		14
+Terciman	Perevodchik|Tercüman|Terdzhiman|Tarjumān
+Thairath
+Expresso
+PinkNews	Pink News	1
+Koha Ditore
+Le Charivari		3
+The Tribune	tribuneindia.com	1,6
+Algemeiner Journal	algemeiner.com|The Algemeiner	2
+Davar		9
+La Jornada	jornada.com.mx
+Azat Artsakh
+Akinchi	Ekinci|Əkinçi|Ekinchi
+Bombay Samachar		6
+Il Mattino	ilmattino.it	8
+Sydsvenskan	Sydsvenska Dagbladet	12
+Correio da Manhã		18
+Dnevni avaz	Avaz|avaz-roto press|avaz.ba|Bosanskohercegovački politički dnevnik|Bošnjački avaz
+Amar Desh	Daily Amar Desh
+Gorkhapatra
+Winnipeg Free Press
+Bergens Tidende		11
+Magyar Nemzet
+Rheinische Post	RP Online|rp-online.de
+The Kathmandu Post
+La Presse	La Presse.ca|La Presse+|lapresse.ca|lapresse+|Presse	3
+To Vima
+Narodne novine
+The Diplomat	The Diplomat Magazine|thediplomat.com	2
++972 Magazine		9
+LWN.net	LWN|Linux Weekly News
+Luxemburger Wort
+Le Petit Parisien
+The Plain Dealer	Cleveland Plain Dealer|Cleveland.com	2
+Seattle Post-Intelligencer	P-I|Post-Intelligencer|Seattle P-I|Seattle P.I.|Seattlepi.com	2
+Marianne
+Excélsior	Meksika gazeto
+The Graphic	Graphic: An Illustrated Weekly Newspaper
+Ta Kung Pao	L'Impartial|Da Gong Bao|Dagongbao|takungpao.com
+Welt am Sonntag		4
+Amrita Bazar Patrika		6
+L'Ami du peuple		3
+Courrier International	Courrier inter	3
+Kleine Zeitung
+DV	Dagblaðið Vísir|dv.is
+Ekstra Bladet	Ekstrabladet
+Novi list
+Le Nouvelliste		17
+The Conversation	theconversation.com
+The Buffalo News	Buffalo Evening News	2
+Hürriyet Daily News	Hürriyet Daily News and Economic Review|Turkish Daily News
+The Mail on Sunday		1
+Kesari		6
+The Baltic Times
+Lietuvos rytas
+Business Standard		6
+The New Indian Express	newindianexpress.com	6
+Nova Makedonija
+The Courier-Mail	The Courier|Moreton Bay Courier
+Amar Ujala		6
+The Indianapolis Star	Indianapolis Journal|Indy Star|IndyStar|The Indianapolis Journa	2
+Limonka
+Kompas	Harian Kompas|Kompas e-Paper|Kompas.id
+Le Moniteur Universel
+The Musalman
+Népszava
+Eleftherotypia	Eleutherotypia
+Sport Express		5
+Globes	The Whistle	9
+Daily Record		1
+La Voix du Nord	La Voix du Nord SA	3
+Le Vingtième Siècle	Le XXe Siecle
+La Voz de Galicia		7
+L'Est Républicain		3
+Kantipur
+Le Devoir	Devoir
+Svalbardposten		11
+The Liberator		2
+Wprost
+The Star	thestar.com.my|Star Online|staronline|thestaronline	14
+Gara		7
+Posta		14
+Ming Pao	Ming Pao Daily News	13
+La Libre Belgique
+Adresseavisen	Adressa|Trondhjems Adresseavis	11
+Mediapart	mediapart.fr	3
+4Players	4P|4p.de|4players.de	4
+Weekly World News		2
+SWI swissinfo	SWI swissinfo.ch|Swissinfo|swissinfo.ch	17
+Kono Manga ga Sugoi!
+Der Spiegel	Spiegel|SPON|Spiegel Online	4
+The Guardian Weekly
+The Kansas City Star	KC Star	2
+The San Diego Union-Tribune	sandiegouniontribune.com|Sign On San Diego|SignOnSanDiego.com|U-T San Diego|utsandiego.com	2
+The Province	Sunday Province
+Le Journal du Dimanche	JDD|Journal du Dimanche	3
+Heti Világgazdaság	HVG
+The Sacramento Bee		2
+The Oregonian	Daily Oregonian|Morning Oregonian|The Sunday Oregonian|The Weekly Oregonian	2
+The Salt Lake Tribune	sltrib.com	2
+Khaleej Times
+Hartford Courant	courant.com|The Hartford Daily Courant	2
+El Diario Vasco		7
+Navbharat Times		6
+Rajasthan Patrika		6
+The Jewish Chronicle	Jewish Chronicle Ltd	1
+Adevărul
+Pester Lloyd
+Akşam
+Orlando Sentinel	orlandosentinel.com|Orlando Sentinel Star	2
+National Catholic Reporter	NCR	2
+Jutarnji list
+Hamodia		9
+LA Weekly	Los Angeles Weekly	2
+The Philippine Star	Philstar.com
+The Pakistan Times
+La Tribune		3
+Wenhui Bao	Wenhui Daily|Wen Hui Bao	13
+Chicago Reader	Reader	2
+Sud Ouest	sudouest.fr	3
+Pajhwok Afghan News
+International Herald Tribune	Herald Tribune|I.H.T
+Panzerbär
+The Canberra Times
+Egemen Qazaqstan	Egemen Kazakhstan|Egemen Ķazaķstan|Sovereign Kazakhstan|Sovereign Qazaqstan
+Hamburger Abendblatt	abendblatt.de	4
+Het Laatste Nieuws	HLN
+Midi Libre	midilibre.fr/	3
+Fréttablaðið
+Azadliq
+Tribune de Genève	La Tribune de Geneve|TdG|tdg.ch/	17
+The Harvard Crimson	The Crimson	2
+B.T.
+Avui		7
+Äripäev
+Resmi Gazete	T.C. Resmî Gazete|Official Gazette of the Republic of Turkey	14
+Indian Opinion
+The Sunday Telegraph	Daily telegraph|Sunday Telegr.
+TOLOnews
+The Electronic Intifada	electronicintifada.net	2
+Jamanak		14
+La Prensa	La Prensa, Argentina
+Página 12
+L'Orient–Le Jour	L'Orient Today|L'Orient-Le Jour
+Radikal		14
+National Enquirer		2
+Gazeta.Ru	Gazeta	5
+The Daily
+Türkiye	Turkey Newspaper	14
+Eleftheros Typos
+Daily Chronicle
+Kyunghyang Shinmun	경향신문	15
+Pobjeda
+Tongnip sinmun
+Arbeiter-Zeitung		2
+Record		2
+Sakala
+Egunkaria	Euskaldunon Egunkaria	7
+Avante!
+Gazzetta del Sud
+United Daily News	UDN
+Dagens industri
+Die Weltwoche		17
+Chunichi Shimbun		10
+The Daily News
+Marmara		14
+The Pennsylvania Gazette
+La Bougie du Sapeur	Bougie du sapeur	3
+Chicago Daily News		2
+Lianhe Zaobao	zaobao.com
+The Star-Ledger	Newark Star Ledger|Newark Star-Eagle|Sunday Star-Ledger	2
+Calgary Herald	calgaryherald.com
+Dienas Lapa
+Ságat		11
+Billboard Brasil	Billboard Brazil	18
+La Fronde		3
+Tokyo Nichi Nichi Shimbun		10
+Makedonia	Macedonia
+Tygodnik Powszechny
+Vanguard	Vanguard news|Vanguard & b. Lagos|Vanguard Newspaper|Vanguard (Nigeria)
+Shanghai Daily	SHINE|Shine.cn
+The Sydney Gazette	Sydney Gazette and New South Wales Advertiser
+ABC Color
+Belfast Telegraph		1
+The Korea Daily News	Daehan Maeil Shinbo|Daehan Maeil Sinbo
+Heraldo de Aragón	heraldo.es/	7
+New York World-Telegram	New York Telegram|New York World-Telegram & Sun	2
+Reference News	Cankao Xiaoxi
+The Express Tribune	tribune.com.pk
+Dernières Nouvelles d'Alsace	DNA|dna.fr|Les Dernières Nouvelles d'Alsace	3
+Ara	Diari ARA	7
+Vjesnik
+The Phnom Penh Post
+Tokyo Shimbun		10
+Nikkan Sports	Nikkan-Spo
+Al-Ittihad	The Union|صحيفة الاتحاد	9
+Dagbladet Information	Information
+Mid-Day	mid-day.com	6
+Avvenire	Avvenire Nuova Editoriale italiana s.p.a.	8
+El Observador	envio a noticias a quien corresponda
+Irish Examiner	The Examiner|The Cork Examiner
+El Correo		7
+Dolomiten
+Il Fatto Quotidiano		8
+Giornale di Sicilia		8
+El Mercurio	El Mercurio (Chile)
+El Punt		7
+Taiwan News	taiwannews.com.tw|China News(1949~1999)
+Le Gaulois		3
+Kauno diena
+The Press	Christchurch Press|Christchurch Press Company Ltd|Press (Christchurch, N.Z.)
+Reforma	Diario Reforma
+L'Echo
+La Provence		3
+Paris-soir
+Allgemeine Zeitung		4
+Münchner Merkur	Merkur|Merkur.de|Muenchner Merkur	4
+Liverpool Echo
+EUobserver	eu observer|euobserver.com
+T-Online	t-online.de	4
+Al-Quds
+Neue Freie Presse
+Terra	Telefónica Comunicaciones Interactivas, S.A.|Telefónica Interactiva, S.A.|Terra Networks, S.A.|Terra.com.br|TV Terra|Portal terra	18
+Firstpost	First Post|firstpost.com	6
+The Daily Caller		2
+Cyprus Mail
+Gazzetta Ufficiale	Gazzetta Ufficiale della Repubblica Italiana|Official Gazette of the Italian Republic	8
+VnExpress	vnexpress.net
+20 minutes	20minutes.fr|vingt minutes	3
+Kurier
+Reichsgesetzblatt
+Bundesgesetzblatt	BGBl|Federal Law Gazette	4
+Detik.com	DetikNews|Detik
+Dagens Næringsliv		11
+The Bookmaker Ratings		5
+Birobidzhaner Shtern		5
+L'Action française		3
+Broadway Journal		2
+The Namibian
+Journal de Genève		17
+Lietuvos aidas
+Catholic Herald
+24sata	24 sata
+Hospodářské noviny
+Expansión		7
+Hakikat
+Dinakaran	tiṉakaraṉ	6
+Egin		7
+La Nueva España		7
+Western Mail	Wales on Sunday
+Udmurt dunne
+The Fiji Times
+Hadashot		9
+Evrensel
+Faro de Vigo		7
+Estia
+Saudi Gazette
+Göteborgs Handels- och Sjöfartstidning
+The Detroit News	detroitnews.com/
+Le Matin		17
+The Washington Star	Evening Star|The Daily Evening Star|Washington Evening Star|Washington Star-News	2
+Dina Thanthi		6
+Die Burger
+Dnevnik
+The Pall Mall Gazette		1
+Sunday People
+The Daily Talk
+Jornal de Angola
+El Mercurio de Valparaíso	El Mercurio - Valparaíso
+Prajavani		6
+International Times
+Votes for Women
+Oma Mua	Own Land
+Hindustan	Hindustan Dainik	6
+Eenadu		6
+Joson Inmingun
+Tokyo Sports	To-Spo	10
+Diario de Navarra		7
+Gazeta do Povo		18
+Vecherniy Brest	Вечерний Брест
+National Herald
+Takvim-i Vekayi	Teḳvīm-i Veḳāʿi|تقويم وقائع
+Brooklyn Eagle	The Brooklyn Daily Eagle	2
+The Daily Ittefaq	Ittefaq|Dôinik Ittefāk|ˈd̪ɔinik ˈit̪ːefak|দৈনিক ইত্তেফাক
+The Himalayan Times
+Kölner Stadt-Anzeiger	KStA	4
+Sme
+The News International
+Tages-Anzeiger	Tagi	17
+O Jogo
+The New Paper	New Paper (Singapore)
+The New York Sun		2
+Combat
+Klassekampen		11
+Rizospastis
+La DH Les Sports+	dh.be|dhnet.be|La Derniere Heure
+China Youth Daily	China Youth Online|Zhongguo qing nian bao|Zhongguo Qingniao Bao
+Het Nieuwsblad
+Il Foglio		8
+Journal de Paris
+Australian Financial Review	AFR|Fin Review|Financial Review
+Tidens Tegn		11
+Manchester Evening News	MEN|manchestereveningnews	1
+The Atlanta Journal-Constitution	The Atlanta Constitution|AJC|ajc.com|Atlanta Journal and Constitution|Journal-Constitution	2
+Gazzetta di Mantova	La Gazzetta di Mantova
+O Século	Jornal O Século|O Século (Portugal)
+Zvyazda	Zviazda|Звязда|Зьвязда
+La Tercera	Diario La Tercera
+Bhutan Times
+Le Dauphiné libéré		3
+Le Républicain Lorrain		3
+New-York Mirror	Ladies' literary gazette|New-York mirror, and ladies' literary gazette|The Evening Mirror|The Weekly Mirror
+Nice-Matin		3
+24 heures	24 heures Lausanne et région|Feuille d'avis de Lausanne	17
+Proekt	Project|agents.media|Agentstvo|Proekt media|proekt.media	5
+ThePrint	Print|theprint.in	6
+El Confidencial		7
+Wirtschaftswoche	WIWO|wiwo.de	4
+Olé	Ole newspaper
+VilaWeb	vilaweb.cat	7
+Buenos Aires Herald
+Al-Monitor		2
+G1	globo.com	18
+Infobae
+The Argus	Melbourne Argus
+Voice of Europe	VoE|Voice of Europe media platform
+ElDiario.es	El Diario	7
+Belgian Official Gazette	Belgisch Staatsblad|Moniteur Belge|Belgian official journal
+The Beijing News	bjnews.com.cn|Hsin King Pao|Xin Jing Bao	13
+IZM
+Caucasian Knot		5
+The Financial Express		6
+Umanità Nova
+The Athletic	Athletic Media Company	2
+Diário da República
+Glas Koncila
+Makor Rishon		9
+Fædrelandsvennen		11
+Hamburger Morgenpost		4
+Gazeta Polska
+Business Line	The Hindu Business Line|thehindubusinessline.com/	6
+Anchorage Daily News	ADN|adn.com|Alaska Dispatch News	2
+Télérama		3
+Lëtzebuerger Journal
+Shekulli
+Greater Kashmir	United Kashmir	6
+Diario 16		7
+Athens News
+Wayuunaiki
+Beijing Review		13
+Media Indonesia
+Haarlems Dagblad
+Krytyka Polityczna
+The Blade	Blade (Toledo, Ohio)|Toledo Blade	2
+An Phoblacht	anphoblacht.com	1
+This Day	This Day Live|ThisDay
+Kazakhstanskaya Pravda	Kazakhstan Pravda|Pravda Kazakhstan|Pravda Qazaqstan|Qazaqstan Pravda
+Jungle World		4
+Taraf
+Choson Sinbo	The People's Korea	10
+Honolulu Star-Advertiser	Honolulu Advertiser	2
+Nieuwsblad van het Noorden	NvhN	16
+Glas Srpske
+Udayavani
+Diari d'Andorra
+Biełarus	Belarus newspaper|The Belarusian|Белару́с	2
+Fakt	Fakt.pl
+El Nacional	elnacional|elnacional.com
+The Capital	Capital Gazette|Capital Gazette, Annapolis, Md.|The Capital (Maryland)	2
+Åbo Underrättelser
+Ålandstidningen	Åland|Tidningen Åland
+New York Amsterdam News	amsterdamnews.com|N.Y. Amsterdam News|The Amsterdam News	2
+Calcalist		9
+Belarus Today	Belarus Segodnya|SB. Belarus Segodnya|Sovetskaya Belorussiya – Belarus' Segodnya
+Saamana		6
+El Correo Gallego		7
+Kurir
+The Pioneer
+Glas Slavonije
+La República	larepublica.pe
+Milenio	Milenio Diario|Milenio Diario Jalisco|milenio.com
+Mint	livemint.com|Mint News	6
+Al Akhbar
+La Libre Parole		3
+Vasabladet
+Ottawa Citizen	Packet
+The Palm Beach Post	The Palm Beach post (1984)	2
+I Avgi
+Diari de Girona		7
+Dinamani		6
+İkdam
+South Wales Echo
+Milwaukee Journal Sentinel	Journal-Sentinel|jsonline.com	2
+El Peruano
+Russkie Vedomosti	Russkija vědomosti|Russkiye Vedomosti
+The Siasat Daily		6
+The Stage	Stage and television today|The Stage Media Company Limited	1
+Falastin	Filasṭīn|فلسطين
+Uma Leht
+Sudharma		6
+San Antonio Express-News	MySA|Express News|Express and News|San Antonio Express|San Antonio Express and News|San Antonio Express San Antonio News	2
+Brestskaya Gazeta
+El Moudjahid
+The New Arab	Al-Araby Al-Jadeed	1
+Culture and Life
+Punjab Kesari		6
+Daily Sabah		14
+Zakon i Pravosudiye
+Vrij Nederland		16
+Aufbau
+Pasaxon	Pasason|Passasson|Paxaxon
+Birmingham Mail	Birmingham Daily Mail|Birmingham Evening Mail|Black Country Mail|Black Country Evening Mail	1
+Woman's Journal	Woman's journal (Boston, Mass. : 1870)
+Azerbaijan	Azerbaycan (newspaper, 1918)
+Okaz
+Iveria	Iveria (newspaper)
+Sovet Ermenistani	Sovet Ermənistanı
+Hakimiyet-i Milliye		14
+Euromaidan Press
+The Daily Graphic	Graphic
+Sunday Mirror		1
+Mumbai Mirror		6
+Rabotnichesko delo
+Tageblatt
+Flensborg Avis
+Libero		8
+The Hokkaido Shimbun	Doshin	10
+The Day	Den
+Mladá fronta Dnes	MF DNES
+Badische Zeitung	badische-zeitung.de|Badischer Verlag	4
+Wen Wei Po	Wenweipo|wenweipo.com
+Republikein	Die Republikein
+The Cincinnati Enquirer	cincinnati.com|enquirer.com	2
+Jiefang Daily	Liberation Daily	13
+BirGün		14
+Financial Times Deutschland		4
+La Veu de Catalunya		7
+Il Piccolo
+Mitteldeutsche Zeitung	mz-web.de|MZ.de
+The i Paper	inews.co.uk|inews	1
+Levante-EMV		7
+NEWSru	Newsru.com	5
+Le Télégramme	letelegramme.fr/	3
+Kymen Sanomat	Kotkan Sanomat
+The New Times
+Le Journal de Montréal
+Correio Braziliense	correiobraziliense.com.br	18
+RTL		3
+Sing Tao Daily	Hsingtao Jihpao|Sing Tao Jih Pao|Sing1 dou2 jat6 bou3|Sīngdóu Yahtbou|Xīngdǎo Rìbào
+Metaratings	Meta cyberspor|metaratings.ru	5
+MetalSucks
+Prager Tagblatt	Pražský deník
+Index	Index.hu
+TheGuardian.com	Guardian|www.theguardian.com|guardian.co.uk	1
+Österreich	Österreich Zeitung
+El Norte de Castilla		7
+Riigi Teataja	State Gazette
+Chongnyon Jonwi
+Freedom	Freedom (London, England : 1886)	1
+Eurasianet	EurasiaNet, Inc.	2
+Denník N
+El Español	elespanol.com	7
+Dhaka Tribune
+Stavanger Aftenblad		11
+Acta Sanctae Sedis	ASS|Acta Sanctae Sedis in compendium redacta
+Monitorul Oficial
+Weekendavisen
+Mail & Guardian	The M&G
+L'Écho du Sud	Écho du Sud
+Jakarta Globe
+Magyar Hírlap
+La Opinión		2
+The Chronicle of Higher Education	chronicle.com	2
+Picture Post
+Het Financieele Dagblad	Financieele Dagblad	16
+Efimeris
+20 Minuten
+The Korea Economic Daily	Hankyung|Han'guk Kyŏngje Sinmunsa|Hankyung.com|TeenAsia	15
+Xinmin Evening News	Xinmin Wanbao	13
+Daily Monitor	English news paper|truth everyday, nation media
+Beeld
+Mersey Beat
+Nanfang Daily	Nan fang ri bao|Nanfang ribao|Southern daily
+Al Madina		9
+MONU	MONU – magazine on urbanism	16
+The Post	Dominion Post
+Mathrubhumi		6
+Al Watan
+Southern Metropolis Daily	Nanfang Dushi Bao
+Nuorttanaste		11
+Tz	Tz München	4
+Der Freitag	Freitag
+El Universo
+Feral Tribune
+Aajkaal	Sandhya Aajkaal	6
+Vechernyaya Moskva		5
+Abazashta
+Hong Kong Free Press	HKFP	13
+Vosges Matin		3
+Sakshi		6
+Den Danske Mercurius
+La Difesa della Razza	Difesa della razza|In Defense of Race|The Defense of the Race
+Večer
+Dibao	Tipao
+TelQuel
+Merkuriusz Polski Ordynaryjny	Merkuriusz Polski|Merkuryusz Polski|Merkuryusz Polski Ordynaryiny
+Sirp	Reede|Kultuurileht|Sirp ja Vasar
+HaZvi	הצבי
+Leeuwarder Courant		16
+Green Anarchy
+The Yorkshire Post	Yorkshire Post and Leeds Intelligencer	1
+Vijaya Karnataka		6
+Evenimentul Zilei
+Le Populaire		3
+Kol HaAm		9
+La Montagne		3
+Asbarez		2
+Dinamalar		6
+L'Indépendant		3
+Orange County Register	OC Register	2
+Southern Weekly	Nanfang Zhoumo
+El Periódico de Aragón		7
+Les Inrockuptibles	Inrocks|Inrockuptibles|Les Inrocks|lesinrocks.com	3
+L'Écho de Paris
+La Vérité	The Truth
+Diário de Pernambuco	Antiga Sede do Diário de Pernambuco	18
+La Solidaridad		7
+Comœdia	Comoedia
+El Economista
+RBK Daily		5
+Maalai Malar	Malai Malar	6
+Tulsa World	Tulsa Daily World|TulsaWorld|Tulsaworld.com	2
+Tuổi Trẻ	tuoitrenews.vn
+Nordlys		11
+Daily Nation
+Kurier Wileński
+Mandarin Daily News
+Vijesti	vijesti.me
+Dzerkalo Tyzhnia	zn.ua|Zerkalo Nedeli
+Arizona Daily Star	Arizona Star|AZ Daily Star|Azstarnet.com|La Estrella de Tucsón|ThisIsTucson|Tucson.com|Tucson.com, Arizona Star	2
+Nieuwe Rotterdamsche Courant	NRC	16
+Rahva Hääl
+El Diario La Prensa		2
+The Assam Tribune		6
+Chandrika		6
+Bashkortostan
+Emerging Infectious Diseases	EID|Emerg. Infect. Dis.
+Habertürk	Habertürk (newspaper)	14
+Daily Jang	No. 1 Daily
+Nya Åland
+Heroldo de Esperanto	Esperanto Herald
+The Des Moines Register	Register	2
+Las Vegas Review-Journal	reviewjournal.com|Review Journal Local	2
+Ana Sözü
+Bangladesh Pratidin
+Diario de Pontevedra		7
+New York Jewish Week	The Jewish Week
+Khabar Lahariya
+Navajivan Trust
+El Siglo Futuro		7
+The Suffragist		2
+Manila Standard	Manila standard today|Manila standard today (Makati City)|The Standard (Philippines)
+Youm7
+Holos Ukrayiny
+Kievskaia starina	Ukraine|Ukraina|Kievskaya starina|Kyivan Antiquity|Kyivan Past
+Malay Mail
+Bdnews24.com	bdnews24
+Birmingham Post	Birmingham Daily Post
+Malaysiakini
+Courante uyt Italien, Duytslandt, &c.	Current events from Italy, Germany, etc
+Bukhara-yi Sharif	Bukharai-ye-sharif
+Sin Po
+Stabroek News
+The Boston News-Letter
+Mshak
+Maharashtra Times		6
+Prabhat Khabar		6
+The Jordan Times
+Áššu
+Stockholms-Tidningen	Stockholmstidningen	12
+Právo
+El Debate		7
+The Chugoku Shimbun	中国新聞	10
+Augsburger Allgemeine		4
+Nemzeti Sport
+Primorski dnevnik
+The Advertiser	South Australian Advertiser|Adelaide Advertiser|Advertiser (Adelaide)
+Il Resto del Carlino	ilrestodelcarlino.it
+Corriere del Ticino		17
+El Sol		7
+Fyens Stiftstidende
+L'Unione Sarda		8
+Le Siècle		3
+Seikyo Shimbun	Seikyo Shinbun
+Xinhua Daily	Xinhua Ribao
+Quotidiano di Sicilia		8
+La Voz de Asturias		7
+Jornal do Brasil		18
+Le Journal
+Le National
+People's Liberation Army Daily	Jiefangjun Bao|PLA Daily|解放軍報|PLA Daily Newspaper	13
+Keskisuomalainen	Keski-Suomi|Ksml
+Journal de St.-Pétersbourg		5
+L'Intransigeant		3
+Paese Sera		8
+Prensa Libre	prensa libre guatemala|prensalibre|prensalibre.com
+The Samaja		6
+Rilindja	Newspaper Rilindja
+Kreuzzeitung	Neue Preussische Zeitung
+24 sata	24 hours
+Fakty ta Komentari	fakty.ua|Fakty i Kommentarii
+Norrköpings Tidningar		12
+Lokmat		6
+The Grayzone	Grayzone Project|The Gray Zone|thegrayzone.com
+Alger républicain
+The Business Times
+Libertad Digital	libertaddigital.news|esRadio|LibertadDigital	7
+BBC News Russian	BBC Russian Service	1,5
+Aftenbladet
+Daily Times
+Abendzeitung		4
+Jōmō Shimbun		10
+Universo Online	UOL|UOL BoaCompra	18
+Chastny Korrespondent	Chaskor.ru	5
+IDNES.cz	iDnes
+Otago Daily Times	ODT
+The Local	thelocal.com
+Hespress
+Mada Masr	madamasr.com
+TNW	The Next Web|thenextweb.com	16
+Maeil Business Newspaper		15
+Palestinian Information Center	PIC
+Mandiner	mandiner.hu
+Al-Masdar News	almasdarnews.com
+Diário Oficial da União		18
+The Belfast Gazette		1
+The Edinburgh Gazette		1
+Ryūkyū Shimpō		10
+Agderposten		11
+Kanpō	Kanpou|Official Gazette	10
+Falter
+Respekt
+Kul al-Arab		9
+Mémorial
+New York Press		2
+Unsere Zeit	UZ. Unsere Zeit
+Millî Gazete
+Hiwwe wie Driwwe
+Hrvatska riječ
+Passauer Neue Presse	PNP
+Saǥai Muittalægje		11
+New Vision	Voice of Uganda|Uganda Argus|Uganda Times
+Super Express
+Schlesische Zeitung		4
+La Nuova Sardegna		8
+Busan Ilbo	Pusan Ilbo	15
+Haratch		3
+Seoul Shinmun		15
+Andhra Prabha		6
+Új Szó
+Vatan		14
+Gazette van Detroit		2
+Rimjingang	Rimjin-gang
+Al-Ba'ath	Al-Baʻth
+Özgür Gündem
+Jam-e Jam	Jaam-e Jam
+Algemeen Handelsblad		16
+Koryo Ilbo	Lenin's Banner|Lenin Kichi|Sonbong|Kore Ilbo
+Racing Post	RacingPost|racingpost.com
+Gay Star News	gaystarnews.com	1
+Prager Presse
+Standart
+Gujarat Samachar	Lok Prakashan Limited	6
+Salzburger Nachrichten
+Turun Sanomat	TS.fi
+Billboard Türkiye		14
+National Catholic Register	ncregister	2
+L'Univers		3
+Navajo Times	Navajo Times Today|NavajoTimes	2
+Berita Harian
+Sportski žurnal
+St. Louis Post-Dispatch	St. Louis Dispatch	2
+The Red Bulletin
+Einkommende Zeitungen
+The Illustrated Police News
+El Diario	El Diario Bolivia
+Tidens Krav		11
+Utrinski vesnik
+Uusi Suomi
+Euzkadi		7
+Liberty		2
+Thai Post
+The Bangkok Recorder
+Cotidianul
+Al-Hayat al-Jadida
+HaBoker
+El Liberal		7
+Bangalore Mirror	Bengaluru Mirror	6
+Amigoe	Amigoe di Curacao
+Le Quotidien
+Mužyckaja prauda
+Les Nouvelles littéraires		3
+Fort Worth Star-Telegram	Star-Telegram	2
+La Nouvelle République du Centre-Ouest	La Nouvelle République|La NR|NRCO	3
+ADN
+Le Canadien
+Sportske novosti
+Al-Masry Al-Youm	masr-alyoum
+Hoy	Diario Hoy|Hoy.es	7
+Official Gazette of the Republic of Tunisia	al-Rāʾid al-Tūnisī|الرائد التونسي
+Kaleva
+Northern Bee
+Päivälehti
+Føringatíðindi
+Slobodna Bosna	Слободна Босна
+The Myanmar Times
+The Providence Journal	ProJo|Providence Journal-Bulletin	2
+Mercurius Hungaricus
+Tubantia	De Twentsche Courant Tubantia
+The Slovak Spectator
+Hessische/Niedersächsische Allgemeine	HNA	4
+Leidsch Dagblad	N.V. Leidsch Dagblad	16
+El Nuevo Día		2
+Västra Nyland
+Pittsburgh Tribune-Review	TribLive	2
+Länsi-Suomi
+Kvinnheringen		11
+Kristeligt Dagblad
+San Francisco Oracle	The Oracle of the City of San Francisco	2
+Hallands Nyheter
+Maaleht
+Het Vrije Volk	Vrije Volk
+The Civil and Military Gazette	The Civil and Military Gazette Limited|The Civil and Military Gazette Ltd
+Kerala Kaumudi	Kerala Kaumudi Daily	6
+Muzykalnaya Gazeta
+Maeil sinbo	Daily News|Maeil shinbo|Mainichi shinpō
+Açoriano Oriental
+Tasvîr-i Efkâr
+The Nelson Mail	The Nelson Evening Mail
+Trinidad and Tobago Guardian	Trinidad Guardian
+Altaposten		11
+Karjalan Sanomat
+Vesti		9
+The Punch	Punch newspaper|Punch Nigeria
+Amar Asom		6
+Asomiya Pratidin		6
+Ararad	Ararad Daily
+Birzhevyie Vedomosti
+Al Gomhuria
+El Salto		7
+Daily News Egypt
+Glas Istre
+The Film Daily
+Free Malaysia Today
+Hetq	Hetq Online
+Hind Samachar		6
+Diario de León		7
+Pakistan Observer
+Respublika	Golos Respubliki
+Janasadharan		6
+La Domenica del Corriere	Domenica del Corriere
+El Alcázar		7
+Daily Desher Katha		6
+Telangana Today		6
+Kyemon
+The New Voice of Ukraine	NV.ua
+Demokraatti	Demari|Suomen sosialidemokraatti|Uutispäivä Demari
+Al-Watwan	Al-Watwany|Echo des Comores / Al-watwany
+Austin American-Statesman	Austin American	2
+Nikkei Asia	Nikkei Asian Review	10
+Aravot
+Loksatta	loksatta.com/	6
+New York Daily Mirror	Mirror|Daily Mirror|New York Mirror	2
+Ádahooníłígíí		2
+A Noite
+Kyrgyz tuusu
+Kukmin Ilbo	The Kukmin Daily	15
+Shin Min Daily News
+El Horria - La Liberté	La Liberté|El Horria
+The Moscow News
+Premium Times
+Rodongja Sinmun
+State Gazette
+Erkin Qaraqalpaqstan	Free Qaraqalpaqstan
+Keijō nippō
+Ad-Dustour	Addustour
+Al-Waqa'i' al-Misriyya	Al-Waqāʾiʿ al-Miṣriyya|Vekâyi-i Mısriyye|Veḳāʾiʿ-i Mıṣriyye
+Al Riyadh	Alriyadh Newspaper
+Al Ghad	Alghad
+Arriba
+The Tennessean	Nashville Tennessean|The Tennessean (Nashville)
+Babel
+Shargh
+Khaosod	Khao Sod English|Khao Sod
+Borneo Bulletin	Borneo Bulletin Sunday|Borneo Bulletin Weekend
+Pudhari		6
+Housaper
+Turkestanskie vedomosti
+Gazeta do Rio de Janeiro
+Dagbladet Børsen
+Fagun
+Última Hora	Diario Última Hora
+Kauppalehti
+Samyukta Karnataka		6
+Santa Cruz Sentinel	Sentinel|Santa Cruz County Sentinel	2
+Svoboda		2
+Telefon Hírmondó	Telefon Hirmondo, circular telephone
+The Boston Post		2
+Libertatea
+Publick Occurrences Both Forreign and Domestick	Public Occurrences Both Foreign and Domestic
+Manawatū Standard
+Miami New Times		2
+No Cut News	Nocut News	15
+Novaya Zhizn
+Phoenix New Times	New Times	2
+The Pittsburgh Press
+Parole der Woche
+Taraggi	Täräqqi
+Blikk
+Juventud Rebelde
+Der Bund		17
+Segye Ilbo		15
+Lister	Farsunds Avis|Lister24	11
+Der Nordschleswiger
+Die Rheinpfalz		4
+Mittelbayerische Zeitung		4
+Oriental Daily News	on.cc
+La Liberté		17
+El Khabar
+Latvijas Avīze
+Leggo		8
+Dagblad van het Noorden	DvhN
+Güneş
+Hannoversche Allgemeine Zeitung	HAZ|Hannoversche Allgemeine|Haz.de
+B.Z.	B.Z. Berlin|bz-berlin.de	4
+Papua New Guinea Post-Courier
+Le Progrès		3
+Bisnis Indonesia	Bisnis.com
+The Paper	Pengpai|Thepaper|thepaper.cn
+Thüringer Allgemeine		4
+Gazet van Antwerpen
+El Watan
+Am730	am730.com.hk
+Kieler Nachrichten		4
+L'essentiel
+Akropolis
+L'Ora		8
+Bergensavisen		11
+Dagen		11,12
+Het Belang van Limburg
+Verslo žinios
+Libertà
+Diario de Barcelona	Diari de Barcelona	7
+El Heraldo
+Krónika
+DSL Sport
+Diario de la Marina
+Ukraїner
+Nettavisen	nettavisen.no	11
+Pakistan Today
+Lance!		18
+Ce soir		3
+Nationen		11
+Apsny
+Israel Post		9
+Magyar Idők	Magyar Nemzet
+WorldNetDaily	WND|wnd.com|World Net Daily	2
+The Egyptian Gazette
+Århus Stiftstidende
+Human Events		2
+Norske Intelligenz-Seddeler	Christiania Intelligentssedler|Nordske Intelligenz-Sedeler|Nordske Intelligenz-Sedler|Norske Intelligenz-Sedeler	11
+Teknisk Ukeblad	tu.no
+Khaama Press	Khaama|Khaama Press (KP)
+Sankei Sports	SANSPO.COM
+Sin Chew Daily	Sin Chew Jit Poh|Xīngzhōu Rìbào
+Sports Hochi		10
+Sports Nippon	Sponichi	10
+Federal Gazette		17
+Stuttgarter Zeitung		4
+Le Courrier	Courrier de Genève|Le Courrier de Genève	17
+Royal Gazette	Ratchakitchanubeksa|Royal Gazette of Siam|Siamese Royal Gazette|Thai Royal Gazette|Royal Gazette of Thailand
+Shizuoka Shimbun		10
+Le Révolté		17
+Fraye Arbeter Shtime	The Free Voice of Labor|Freie Arbeiter Stimme|פֿרייע אַרבעטער שטימע
+HK01	hk01.com|Hong Kong 01|Hong Kong01|Hongkong01	13
+L'Opinion		3
+Dagens Juridik
+BuzzFeed News	buzzfeednews.com	2
+Government Gazette	FEK|Government Gazette of the Hellenic Republic
+Arbetaren		12
+Official Journal of the European Communities	Official Journal of the European Community
+New Zealand Gazette	New Zealand Government Gazette
+Okdiario	Ok Diario	7
+Spurk
+Kapital	Capital
+Vitebskiy Kurier
+Moskauer Deutsche Zeitung		5
+Élet és Irodalom
+Azi
+Leipziger Volkszeitung	LVZ	4
+Zeitung vum Lëtzebuerger Vollek
+Bota Sot		17
+Il Gazzettino
+Haló noviny
+Vecherniy Bishkek	Vecherniy Frunze|Вечерний Бишкек|Кечки Бишкек
+El Siglo de Torreón	elsiglodetorreon.com.mx|Siglo de Torreón
+Dúgvan
+WOZ Die Wochenzeitung	WOZ	17
+Nederlands Dagblad	nd.nl
+Army Times		2
+De Limburger
+Business Recorder
+24 Chasa
+Munhwa Ilbo	Munhwa Ilbosa	15
+Szabadság
+Critica Sociale		8
+Prager Zeitung
+Życie Warszawy
+Portland Tribune		2
+El Diario Montañés
+Panorama
+Echorouk El Yawmi	Echourouk|Echorouk|Echorouk Al Yawmi|Echourouk Al Yawmi|Echourouk El Yawmi
+Glas javnosti
+Le Peuple
+Woxx
+Deutsche Zeitung in Norwegen		11
+Lucifer the Lightbearer
+Yoldash
+Spits	Sp!ts
+China Daily News
+Guangzhou Daily	Guangzhou Ribao	13
+The Sentinel
+The Evening News	The Evening News and Post
+The Public Domain Review	PDR|publicdomainreview.org	1
+Xinjiang Daily	XJ Daily|Xinjiang Ribao
+Aydınlık
+Pesti Napló
+Belaruskaya Gazeta
+Gazeta Express
+The Chicago Defender		2
+Rue89	rue89.com	3
+Nava Bharat		6
+The Mail		6
+Kwong Wah Yit Poh
+Antilliaans Dagblad
+Sichuan Daily	scdaily.cn
+Kozma Minin
+Het Volk		16
+Moldova Suverană
+La Segunda	Diario La Segunda|lasegunda.com
+Vårt Land		11
+ITromsø	itromso.no/|Bladet Tromsø	11
+The Jewish Press	JewishPress.com
+Keskipohjanmaa	Keski-Pohjanmaa
+Gazette de Lausanne		17
+Hallandsposten
+Land og Folk
+Makedoniya	Makedonia
+Dainik Janambhumi		6
+Khurzarin	Xurzærin
+Bashkimi
+Bhutan Observer
+L'Avenir	L'Avenir du Luxembourg
+Hari Bhoomi		6
+LaMerhav		9
+The Bismarck Tribune	Bismarck Semi-weekly Tribune|Bismarck Weekly Tribune|Bismark Tribune	2
+Moustique	Le Moustique
+De Locomotief	Semarangsch Nieuws en Advertentieblad.
+Oakland Tribune		2
+Upsala Nya Tidning	unt.se	12
+The Warsaw Voice
+Galicia Hoxe		7
+Gazeta Shqiptare
+Szabad Nép
+Beijing Youth Daily		13
+L'Alsace	L'Alsace-Le Pays	3
+Rech
+Serxwebûn
+The Republican	Springfield Republican|Republican (Springfield, Mass. Springfield ed.)|The Republican (Springfield, Massachusetts)
+Republika	Republika Online|Republika.co.id
+Tibet Times
+The Miami News	Metropolis|Daily News-Metropolis|Miami Daily News-Metropolis|Miami Metropolis	2
+Pikiran Rakyat
+Indonesia Raya
+Avadhnama		6
+The Citizen
+Janmabhumi		6
+Alik
+Jornal do Commercio		18
+La Nouvelle Vie Ouvrière	La Vie ouvrière	3
+La Petite Gironde		3
+Lapin Kansa
+Oyggjatíðindi
+Österbottens Tidning
+Philadelphia Daily News		2
+Phileleftheros
+Tamil Murasu
+Valeurs actuelles		3
+Stochos
+Diario Democracia
+Die Son
+Reformatorisch Dagblad
+Es-Sabah	al-Ṣabāḥ
+JydskeVestkysten	Jydske Vestkysten
+Staatscourant	Nederlandse Staatscourant
+Borgåbladet	bbl.fi
+SF Weekly	San Francisco Weekly	2
+Cœurs Vaillants
+Deepika		6
+Y Cymro
+Preußische Allgemeine Zeitung	OPB|PAZ|Das Ostpreussenblatt|Ostpreußenblatt
+Trybuna
+Volksblad
+Fædrelandet
+La Región		7
+Pravda Vostoka
+Slovo Kyrgyzstana	Слово Кыргызстана
+El Globo	Globo	7
+El Defensor de Granada		7
+Iran-e Now
+Hansŏng sunbo	Hanseong sunbo
+Infa-Kurjer
+Kıbrıs Postası
+Perfil
+People's World
+Gazeta Grodzieńska
+The Michigan Daily		2
+News Letter	Belfast News Letter
+The Revolution
+Under the Radar
+Varden		11
+Vientiane Mai	Viengchanmay
+Vartha Bharati	Varthabharathi
+Gazeta Sporturilor	Sportul|Sportul Popular
+Rjukan Arbeiderblad		11
+Hallingdølen		11
+The Irish News		1
+Lá	La Nua
+India Abroad
+Der Emes
+Kyym	Spark
+Národní listy
+The Munsif Daily		6
+Novy Vzglyad		5
+The Oklahoman	Daily Oklahoman	2
+Journal des Dames
+The Press Democrat	Santa Rosa Press Democrat	2
+The Shillong Times
+Global Finance	Global Finance Magazine
+Helsinki Times
+Lenins Weg
+Neatkarīgā Rīta Avīze
+Adyghe Maq	Adyge mak'
+Akhbar el-Yom
+Al-Musawar	Al-Muṣawwar|Al-Mussawar|Al-Mussawar Magazine
+La Française
+Flamman		12
+Rigasche Rundschau
+Dainik Agradoot		6
+Dainik Navajyoti		6
+The Charlotte Observer		2
+Dainik Gana Adhikar	Gana Adhikar	6
+Ghanaian Times	Guinea Press Limited
+An Claidheamh Soluis
+Gaelic Journal
+Ebela		6
+Namasthe Telangana	ఫణికుమార్  రేవంత్ CM	6
+Islamic Republican	Islamic Republic|Jomhouri Eslami|Jomhouri-e Eslami
+L'Eco di Bergamo
+Times of Eswatini	The Times of Swazieland|Times of Swaziland (Eswatini)|times.co.sz|Times of Swaziland
+Työmies
+Tidningar Utgifne Af et Sällskap i Åbo
+Ishig	Ishiq|Yšyq|İşıq
+Hamar Arbeiderblad		11
+Crimean chamber
+Al Nadwa
+Felesteen	Felestin|palestine newspaper
+The Gleaner	Jamaica Gleaner|The Daily Gleaner|The Gleaner index
+Negro World
+L'Indépendance Belge	L'Indépendant
+Induprakash
+Kansan Lehti
+Soerabaijasch Handelsblad
+Informer
+Kaukasische Post
+Kurier Litewski
+Diario del AltoAragón	Diario del Alto Aragón
+La Epoca	La Epoca (1875 - 1912)
+Washington City Paper	City Paper	2
+Qazaq	Kazak|Kazakh
+Havatzelet	Habazeleth|Chavacelet|Chabazeleth|Ha-Chabazeleth|Ha-Ḥabaẓẓelet|Ḥabaẓẓelet
+Iran
+Nowy Kurier Warszawski
+The Milli Gazette		6
+HaKarmel	Ha-Carmel|Ha-Karmel
+New Age	New Age BD
+Eswatini Observer	Swazi Observer
+Blitz
+The Lily		2
+Dagsposten		11
+Aztag	Azdak
+La Capital	La Capital, Rosario
+Madhyamam	Madhyamam Daily	6
+Hunchak		1,2,3,17
+Golos
+Groznensky Rabochy		5
+A Semana
+Letopis
+Arevelk
+Stockholms Dagblad		12
+Al-Hilal
+Al Jazirah
+The Armenian Weekly	Hairenik Weekly	2
+Dala-Demokraten		12
+Bande Mataram
+Bartaman		6
+Bauer und Arbeiter
+Blog del Narco	el pantera
+Borås Tidning	bt.se	12
+Boston Gazette
+Búsqueda	Revista Búsqueda
+Chicago American	Chicago Herald American	2
+The Hans India		6
+Yañı Dünya	Lenin Bayrağı|Yani dyunya|Yañı Dünya gazetası|Yañı Dünya gazeti
+Yeni Akit		14
+Navjivan
+Jewish Morning Journal
+Prajasakti	Prajashakti	6
+Voxeurop
+The Chenab Times
+România Liberă
+Sambad Prabhakar
+The San Francisco Call	The Call|Daily Call|Morning Call|Sunday Call|Daily Morning Call|San Francisco Daily Call|San Francisco Daily Morning Call|San Francisco Morning Call
+Sun Sentinel	SunSentinel|South Florida Sun-Sentinel	2
+Tarun Bharat		6
+The Brunei Times
+Latvijas Vēstnesis
+Nanyang Siang Pau
+Khabrain	Daily Khabrain
+Revalsche Post-Zeitung	Revalische Post-Zeitung
+Malaya	Malaya Business Insight, Ang Pahayagang Malaya
+Zadarski list
+Niyomiya Barta	Niyamiya Barta	6
+Obermosel-Zeitung
+Roll Call		2
+Rafu Shimpo	Los Angeles Japanese Daily News	2
+Resalat
+Jawa Pos	Djava-Post
+The Free Press Journal		6
+The Honolulu Advertiser	honoluluadvertiser.com
+La Presse de Tunisie
+Naftemporiki	Nautemporike|I Naftemporiki|Η Ναυτεμπορική
+Freie Presse		4
+Berliner Lokal-Anzeiger
+Blesk
+Ayandegan
+Neue Osnabrücker Zeitung	Neue OZ|NOZ	4
+Apogevmatini
+Il Tempo		8
+Corse-Matin		3
+St. Galler Tagblatt		17
+La Meuse	Sudinfo La Meuse
+Suomenmaa
+Le Bien Public		3
+L'Action Tunisienne
+La Dépêche tunisienne
+La Gazzetta del Mezzogiorno		8
+Il Giornale d'Italia	جورنال ديتاليا
+The Sacramento Union		2
+The London Paper
+Los Angeles Herald Examiner	Herald-Examiner|LAHExam|Wilt's paper	2
+Sunnmørsposten	Søndmørsposten	11
+NU.nl		16
+Heraldo de Madrid		7
+Göteborgs-Tidningen		12
+Sundsvalls Tidning		12
+Il Secolo XIX		8
+Qué!		7
+Le Quotidien d'Oran
+Le Soir d'Algérie
+Le Soleil	lesoleil.com
+Diario de Cádiz		7
+European Pravda	Jevropejska pravda|Yevropeiska pravda
+Ekipa
+Telex.hu
+Balistrad	A different perspective on Haiti and the world|Balistrad blog|Balistrad haiti|Balistrad media|Balistrad News|balistrad.com|Balistrade|Balustrad|Balustrade
+LabourStart		1
+Mondoweiss	mondoweiss.net
+Noticias Caracol	NoticiasCaracol|noticiascaracol.com|Noticiero Caracol
+Secolo d'Italia		8
+Telepolis	Heise Telepolis
+Annapurna Post
+Aujourd'hui
+Las Provincias		7
+As-Safir	Al-Safeer|Al-Safir
+Rocky Mountain News		2
+La Gaceta	gaceta.es	7
+Al-Dustour	Al-Dostor News|Al-Dustour News|Al-Dostor
+Visti	Visti VUTsVK
+Mir Fantastiki	Mirf|mirf.ru	5
+Deia	Editorial Iparraguirre, SA - Deia	7
+Agder Flekkefjords Tidende		11
+El Mundo Today		7
+Uthayan
+Berner Zeitung		17
+Basler Zeitung	Basler Newspaper	17
+Gotlands Allehanda		12
+Jönköpings-Posten	Jönköpingsposten|jp.se
+Diari Segre		7
+Kanagawa Shimbun		10
+El Imparcial		7
+De Correspondent	The Correspondent|decorrespondent.nl	16
+Novye Izvestia	Newizv	5
+Russky Invalid
+La Voz de la Mujer	feminista-anarquista
+Golos truda
+L'Endehors
+Pontevedra Viva		7
+Tuairisc.ie
+The Quint	thequint.com/	6
+Bangla Tribune
+Le Pays Réel
+RT en Français	RT France	3
+Sambad		6
+Kainuun Sanomat
+Aktuality.sk	Aktuality
+Plus jeden deň	Plus One Day
+Virallinen lehti	Officiella tidningen
+Malta Government Gazette
+Freedom's Journal		2
+Okinawa Times		10
+Grönköpings Veckoblad		12
+Vesteraalens Avis		11
+Firda Tidend		11
+Vakarų ekspresas	Evening Express|Western Express|Vakaru ekspres|Vakaru expres
+Volksstimme	Magdeburger Volksstimme
+Hong Kong Government Gazette	Gazette of Hong Kong Government|Hong Kong Gazette|The Hongkong Government Gazette
+Fletorja Zyrtare
+Tysvær Bygdeblad		11
+Vest-Telemark Blad		11
+Niva
+CTXT		7
+Le Jeudi
+Romsdals Budstikke		11
+Strandbuen		11
+Rana Blad		11
+Sur-e Esrafil
+B'Sheva	Besheva	9
+Przegląd Sportowy
+Lietuvos žinios
+Bratsberg-Demokraten
+Politis		3
+Berliner Journal	Ontario Journal
+GlobalPost
+Budapesti Hírlap
+The Northern Echo		1
+The New Orleans Bee	L'Abeille de la Nouvelle-Orléans|La Abeja de Nueva Orleans
+Al-Ahram Weekly
+El Cronista	El Cronista Comercial
+D'Lëtzebuerger Land
+Bremer Tageszeitung AG	Bremer Newspaper|Weser-Kurier	4
+Tercüman
+National-Zeitung		4
+Aachener Zeitung		4
+Argentinisches Tageblatt
+Heti Válasz
+De Stentor
+The Borneo Post
+Dnestrovskaya Pravda
+Börsen-Zeitung	Börsenzeitung
+Utusan Malaysia
+Yeni Asya
+Lūimā sēripos	Лӯима̄ сэ̄рипос
+Beijing Evening News		13
+Herald Malaysia	The Herald
+Brabants Dagblad		16
+Le Censeur		3
+Commonweal
+La Voz del Interior	La Voz
+Den Constitutionelle		11
+The Irish Press
+Valor Econômico		18
+Ajit
+Provinciale Zeeuwse Courant		16
+Nava Kaal	Nava Kal|Navakal|Nawa Kaal|Nawa Kal|नवा काळ	6
+Rapport
+The Navhind Times		6
+Yorkshire Evening Post
+Robotnik	The Worker|Robotnik (newspaper)
+Diário de Lisboa
+Super Deporte	Superdeporte
+Tal Cual
+The Critical Review	Annals of literature|The critical review, or, Annals of literature
+The Florida Times-Union		2
+Expres	Ekspres
+El Nuevo Herald		2
+Västerviks-Tidningen
+La Voz de Almería	lavozdealmeria.com/|lavozdealmeria.es/
+Limburgs Dagblad
+Mail Today		6
+Estado de Minas		18
+Faux Soir	Le Faux Soir
+Haïti Progrès		2
+Nor Haratch		3
+Sunday Graphic
+City Press
+Morgenblatt für gebildete Stände
+Dani	Naši dani|BH Dani|Bosanskohercegovački Dani|Дани
+Certeza
+The Hitavada		6
+Theekkathir
+Le Vif/L'Express
+Al HaMishmar
+British Gazette
+Cape Argus	The Argus
+Liberté
+El Ideal Gallego		7
+A Voz de Vilalba		7
+Nawa-i-waqt	Nawaiwaqt
+Bulletin de la Fédération jurassienne		3
+Gazeta de Transilvania	Gazeta Transilvaniei
+Khypar	Hypar	5
+The Morning Chronicle
+Diário Económico
+Den Neie Feierkrop	de Feierkrop
+Dainik Statesman		6
+Nasz Dziennik
+Alithia
+Kannada Prabha		6
+Sunday Observer
+The Southland Times
+Le Rénovateur
+La Cause du peuple
+Divya Bhaskar		6
+Sandesh		6
+Baltimore Afro-American	Afro-American newspaper|afro.com|The Afro-American	2
+Houston Press	houstonpress.com	2
+Hämeen Sanomat
+Ilkka
+Jansatta		6
+La Cuarta
+La Nouvelle Tribune
+La Vie	lavie.fr/	3
+La Vie Éco
+Le Journal de Mickey	The Journal Of Mickey
+Le Journal de Saône-et-Loire		3
+Le Maine libre		3
+Östgöta Correspondenten	Corren
+Folkets Dagblad Politiken
+El Día		7
+Y Byd
+Public Ledger	Philadelphia Public Ledger
+Sisa Journal		15
+The Shetland Times
+The Tablet
+De Gelderlander	Uitgeversmaatschappij De Gelderlander BV	16
+Deutsche Zentral-Zeitung
+Diario Sur	Sur	7
+The Rand Daily Mail
+Los Andes
+El Heddaf
+Monde	Monde (review)	3
+Jornal de Negócios
+New Yorker Staats-Zeitung	Staats-Zeitung|The Staats	2
+Contacto
+Courier de l'Égypte
+Daily Sketch	The Sketch	1
+Defense News		2
+Andhra Jyothi	Andhra Jyoti|Andhra Jyothy	6
+Isolezwe
+El Telegrama del Rif		7
+Taranaki Herald
+Friesch Dagblad		16
+Kosmo!
+Aujourd'hui Le Maroc
+Narodnaya Gazeta
+New Russian Word	Novoe russkoe slovo
+Peterburgskaya Gazeta
+Uryadovy Kuryer
+New Light of Myanmar	Global New Light of Myanmar
+Myanmar Alin
+Holas Radzimy
+Vaqaye-e Ettefaqiyeh	Vaqaye'e Ettefaqiye
+Takvim		14
+Western Daily Press		1
+Korotko Pro	Komsomolskaya Pravda in Ukraine|KP in Ukraine
+Aj		6
+The Modesto Bee	ModBee	2
+The Morning Telegraph	New York Morning Telegraph	2
+The Sphere
+The Timaru Herald
+The Una
+The Washington Daily News
+Trinidad Express Newspapers
+Troms Folkeblad		11
+Uusimaa
+Vanglaini	Bhanglaini
+Vijayavani	Vijaya Vani
+Kalantar		6
+Ostsee-Zeitung	Ostseezeitung	4
+Porsgrunns Dagblad		11
+Hordaland		11
+Dag og Tid		11
+Drammens Tidende		11
+Varingen		11
+Nidaros
+Jarlsberg Avis		11
+Tvedestrandsposten		11
+Haugesunds Avis		11
+Bygdeposten		11
+Arbeidets Rett		11
+Lofotposten		11
+Fjell-Ljom
+Trønder-Avisa		11
+Gjengangeren		11
+Kjøbenhavnsposten
+Ruijan Kaiku		11
+Sangbad Pratidin		6
+Kyzyl Tan	Qızıl tañ
+Siraj Daily		6
+The Stanford Daily
+For a Lasting Peace, for a People's Democracy!
+Asomiya Khobor
+The North East Times
+Expresso das Ilhas
+Bobruyskiy Kurier
+Buryad Unen
+Magadanskaya Pravda		5
+El Telégrafo
+El Anunciador
+Mooknayak
+Daily Pakistan
+Nuevo Mundo Israelita
+Dayton Daily News		2
+Decorah Posten		2
+The Northern Advocate
+Wairarapa Times-Age
+Donya-e-Eqtesad
+Droshak
+E-novine
+El Diario de Ferrol		7
+El Informador	El Informador - México|Informador|informador guadalajara|informador.com.mx
+Elaph		1
+Etelä-Saimaa
+Fedraheimen		11
+Folketanken		11
+Framtid i Nord		11
+Saima
+Free Society	The Firebrand	2
+General		6
+Gudbrandsdølen Dagningen	GD.no	11
+Guyana Chronicle
+Ha-Yom
+Haravgi
+El Araucano
+Agani Murutsxi		14
+Youxi Bao
+Hayastani Hanrapetutyun
+El Paso Times		2
+Kesknädal
+Lääne Elu
+Foinse
+Il Regio Dalmata – Kraglski Dalmatin
+Il Tevere
+Karavali Ale		6
+Janayugom		6
+Narodnaja Volya
+Belorusskaya Delovaya Gazeta
+Ganashakti		6
+Ganadabi		6
+Avrupa	Afrika
+Journal de la Corse	Giornale di Corsica
+Nordisk Tidende
+Morocco World News
+Deník	Deník.cz
+Jüdische Allgemeine		4
+Israel's Messenger
+Sekai Nippo		10
+The Daily Signal	dailysignal.com	2
+Nava Telangana		6
+Prameya		6
+Independence Evening Post
+Krakivs'ki Visti
+Khmer Times
+Ajan Suunta
+Harian Indonesia
+Le Radical
+Sloboden Pečat	Sloboden Pechat
+Opp		11
+Fokus
+Belorusskaya Lesnaya Gazeta
+České slovo	Svobodné slovo
+The Ukrainian Weekly
+Al-Jarida
+Al-Shorouk	Shorouk News
+Le Journal de Salonique	جورنال دوسالونيك
+Makedonsko delo
+Jornal A Tarde	A Tarde	18
+Dainik Asam		6
+The Morning Call	mcall.com|The Allentown Morning Call
+Ei Samay	Ei Samay Sangbadpatra	6
+Russian Wikinews	ru.wikinews.org|ruwikinews|ruWN
+Marc'Aurelio		8
+New Telegraph
+Colac Herald
+Northern Nigeria Gazette
+New Pittsburgh Courier	Pittsburgh Courier	2
+Diariong Tagalog
+Alamat Langkapuri
+Andhra Patrika		6
+Hazeta Slonimskaya
+Der Blatt
+Workers' Dreadnought	Women's Dreadnought|Workers dreadnaught
+Luxemburger Illustrierte	L'Illustré luxembourgeois
+The Sofia Echo
+Delhi Urdu Akhbar	Dehli Urdu Akhbar
+The Era
+Mangaluru Samachara
+Al-Bayan	Al Bayan Daily|Al Bayan Newspaper|Albayan (newspaper)|albayan.ae|albayan.com|albayannews
+Westport News
+Whanganui Chronicle	Wanganui Chronicle
+Workers' Daily	Gongren Ribao	13
+Zan
+Navshakti		6
+Córdoba	Diario Córdoba
+Extra		18
+O Liberal		18
+O Tico-Tico
+De Waarheid		16
+El Periódico Extremadura		7
+Kviris Palitra
+Dziennik Gazeta Prawna	DGP
+Relation aller Fürnemmen und gedenckwürdigen Historien
+Stockholms-Posten		12
+Têgeyştinî Rastî	Understanding the Truth
+Hindu Tamil Thisai	Hindu Tamil	6
+The Sunday Guardian		6
+De Indische Courant
+Israël	Israel newspaper|Isrāʾīl
+To Asty	Asty
+Viðskiptablaðið
+Yeniçağ		14
+La Lanterne
+Bali Post Media Group
+Honolulu Star-Bulletin
+The Bhutanese
+Valdres		11
+Khavar-e no
+Le Petit Marocain
+Lagos Daily News
+Gomelskaya Pravda
+Kievlyanin
+Las Vegas Sun		2
+La Mañana		7
+Assabah
+Sunderland Echo	Sunderland Daily Echo and Shipping Gazette|Sunderland Echo and Shipping Gazette	1
+Deshabhimani		6
+Nikkei Sangyo Shimbun		10
+Harakah	Harakahdaily
+Sovetskaya Litva	Sovietskaya Litva
+Se Korea Sinmun
+Prahaar		6
+7days	7 days
+Chicago Times		2
+Akron Beacon Journal	beaconjournal.com	2
+Al-Bilad
+Al Yaum
+Alo!	alo.rs
+Auckland Star	Auckland Evening Star
+Perú.21
+BelGazeta
+Bell's Life in London	Bell's Life in London and Sporting Chronicle
+Brasil de Fato		18
+Central Daily News
+Daily Herald	Daily Herald Press|dailyherald.com/|Daily Herald (Arlington Heights, Illinois)
+Daily Inqilab
+Itä-Häme
+İstanbul
+Prensa Obrera	prensaobrera.com|Workers' Press
+Deník N
+Región		7
+Hong Kong Commercial Daily		13
+Jaijaidin
+Jam-e-Jamshed
+Kashmir Times		6
+Candide		3
+Al-Ahed
+Diario de España		7
+Punya Nagari		6
+Naija News
+Roswell Daily Record		2
+Rozana Spokesman		6
+Sài Gòn Giải Phóng
+Salon Seudun Sanomat
+Samachar Darpan
+Samoa Observer	Sunday Samoan|Weekend Observer
+Savon Sanomat
+See Hua Daily News	Xīnhuá Rìbào
+Suara Karya
+Syd-Österbotten
+Teataja
+Telegram & Gazette	telegram.com	2
+The Birmingham News		2
+The Chronicle of Philanthropy
+The Dearborn Independent	The Ford International Weekly
+The Fresno Bee		2
+The Journal	TheJournal.ie
+Illustrated Daily News	Daily News|Los Angeles Daily News
+Vaba Maa
+Maaseudun Tulevaisuus
+Morgenposten		11
+Media Trust	Daily Trust
+Kosova Press
+Krishna Patrika
+The Kyoto Shimbun		10
+Kıbrıs
+La Voix du Luxembourg
+Leadership
+Leeds Mercury
+Al-Difa'	الدفاع
+Tō-Ō Nippō	Tōō Nippō|The Tōō Nippō Press	10
+Lyttelton Times
+Manab Zamin	Manabzamin
+Taiwan Times
+Maryland Gazette
+Miyazaki Nichinichi Shinbun	Miyanichi	10
+Montgomery Advertiser		2
+Morgen Freiheit	Morgn-frayhayṭ	2
+Mówią Wieki
+Nagaland Post	NagalandPost|nagalandpost.com	6
+Samakal	The Daily Samakal
+Narodnoye Slovo
+Nauvoo Expositor
+NZ Truth	Truth|New Truth & TV Extra|New Zealand Truth
+Omaha World-Herald	Evening World Herald|Evening World Herald (Omaha, Nebraska)|Omaha Daily Herald|Omaha Evening World|Omaha Herald|Omaha World-Her.|Omaha World-Herald (Nebraska)|Omaha.com|World Herald	2
+Chinese Mail	Wah Tsz Po
+Portland Press Herald	Press Herald|pressherald.com	2
+Punjabi Tribune		6
+Reading Eagle
+Richmond Times-Dispatch	Richmond Dispatch|The Times Dispatch	2
+The Malaysian Insider
+Journal de Malte
+El Eco de Tetuan
+The Evening World
+Al-Hoda	al-Hudā	2
+L'Union nationale des femmes	National Union for the Vote for Women
+La Côte		17
+Israeli		9
+El Colombiano
+Daily Al-Fazl	Al Fazl|Al-Fazl International|Alfazl|Alfazl International|Daily Alfazl|The Daily Alfazal
+Today	Today (Singapore)|Today Online|TODAYonline|todayonline.com
+Point24
+Der Landbote		17
+Neue Ruhr Zeitung	NRZ|Neue Rhein Zeitung.	4
+Basellandschaftliche Zeitung	bz - Zeitung für die Region Basel	17
+Berliner Börsen-Courier
+Kahoku Shimpō
+Die Neue Zeitung		4
+La Nuova Ferrara
+Liberazione
+Messaggero Veneto	Messaggero Veneto – Giornale del Friuli	8
+Koha Jonë
+Bieler Tagblatt		17
+Berliner Kurier	BZ am Abend	4
+Lübecker Nachrichten	ln-online.de|Lübecker General-Anzeiger|Lübecker Generalanzeiger|Luebecker Nachrichten	4
+Leicester Mercury
+Märkische Allgemeine	MAZ|Märkische Allgemeine Zeitung	4
+Komei Shimbun		10
+Headline Daily		13
+Sächsische Zeitung	Sächsische	4
+Westdeutsche Zeitung		4
+Ethnos
+Le Journal de Québec
+La Prensa Gráfica
+La Provincia Pavese
+Le Courrier français
+Skånska Dagbladet		12
+Gulf Daily News
+Il Giorno	QN Il Giorno	8
+Karjalainen
+L'Yonne républicaine
+L'Écho d'Alger		3
+The Montreal Star	Montreal Daily Star
+Bresciaoggi
+Giornale di Brescia	Il Giornale di Brescia	8
+Østlandets Blad		11
+Østlands-Posten		11
+Ringerikes Blad		11
+Harstad Tidende	ht.no	11
+Østlendingen		11
+Nerikes Allehanda	Närkes Allehanda	12
+Le Pays
+Ruhr Nachrichten	Ruhrnachrichten|ruhrnachrichten.de	4
+Paris Revolutions	Révolutions de Paris
+Schwäbische Zeitung		4
+Diario de Sevilla		7
+Gefle Dagblad	gd.se	12
+L'Arena
+Urban
+The Mercury	Hobart Mercury|Sunday Tasmanian
+Le Vélo
+Moskovskaya Pravda		5
+Nishinippon Shimbun		10
+Divaina
+Evansville Courier & Press	Evansville Courier|Courier & Press|The Courier & Press (Indiana)	2
+Finance
+Ya
+Sharaf	Sharaf (magazine)
+O Jornal		18
+Ulus		14
+Lakome.com	Lakome
+.ch	punkt.ch	17
+The Samaya		6
+Al-Massae
+Ad-Diyar
+Cameroon Tribune
+Il Post
+Andina
+Taiwan Daily News	Tâi-oân Ji̍t-ji̍t Sin-pò|Taiwan Nichi Nichi Shinpō|Taiwan Ri-Ri-Xin Bao|Taiwan Nichinichi Shinpō
+LB.ua	Left Bank (online edition)
+Obozrevatel	obozrevatel ua|obozrevatel.com|Обозреватель|обозреватель юа|OBOZ.UA|Oboz ua|Обоз юа|Обоз
+Sovetskaya Latviya
+BBC Persian	BBC Persian Service	1
+Aljazeera.com	Al Jazeera English|AlJazeera.net
+Arev
+City A.M.
+Czerwony Sztandar
+Fontanka.ru		5
+Le Progrès Egyptien
+Shanghai Morning Post		13
+Telegrafi
+The Commercial Appeal	Memphis Commercial Appeal|The Memphis Appeal	2
+The Peninsula
+Thinakaran
+Tønsbergs Blad	Tb.no|Tønsberg Blad	11
+Compact	Compact Mag|compactmag.com	2
+Ámbito Financiero
+Fria Tider	friatider.se
+Nordhordland		11
+Info-14
+The Free Press	TheFP|Common Sense	2
+Vzglyad	vz.ru	5
+JANJAN
+Virakesari
+Eskilstuna-Kuriren		12
+Barometern		12
+Nationaltidende
+Lindesnes		11
+Ha'ir
+Beijing Daily		13
+Nya Dagligt Allehanda	NDA
+Bohusläningen		12
+Watson	Newsportal watson|watson Actu|watson News|watson.ch	17
+Fyren
+Akita Sakigake Shimpō		10
+Etelä-Suomen Sanomat
+Sudan Tribune
+Grenda	grenda.no	11
+Militarnyi	MIL.IN.UA|Ukrainian Military Center|Ukrainian Military Portal
+Altinget.dk	Altinget
+Tribun News	tribunnews.com
+News.com.au
+Cinco Días
+BusinessWorld	Business world|Business world (Quezon City)
+Le Monde libertaire
+The Art Newspaper
+The Alarm
+New Directions for Women	New Directions for Women in New Jersey
+The North Star
+Le Libertaire
+Diken		14
+T24		14
+Dainik Tribune
+Strana.ua
+Osservatorio Balcani e Caucaso Transeuropa	OBC|OBC Transeuropa|OBCT|Osservatorio Balcani e Caucaso	8
+Oberhessische Presse		4
+Banglanews24.com
+BBC News Punjabi	BBC News Panjabi|BBC Punjabi|Punjabi BBC	6
+El Marino
+Observador
+Helsingør Dagblad
+Vejle Amts Folkeblad
+Crux
+The Siberian Times
+Ilgan Sports	The Daily Sports	15
+Zetland	zetland.dk
+Primorske novice
+Gaceta de Madrid		7
+Imprensa Nacional		18
+Government-General of Chōsen Gazette	Chōsen Sōtokufu Kanpō|Chŏson Ch'ongtokbu Kwanbo|Gazette of the Government-General of Chōsen|Gazette of the Government-General of Korea|Government-General of Korea Gazette|Joseon Chongdokbu Gwanbo
+Firda		11
+Avisa Nordland		11
+Firdaposten		11
+Fjordenes Tidende		11
+Change of Heart
+Gjesdalbuen		11
+The Rising Nepal
+Dolenjski list
+Życie
+The Jewish Journal of Greater Los Angeles	The Jewish Journal|Jewish Journal of Greater LA	2
+The European
+En Patufet	Patufet	7
+A-Z Luxemburger Illustrierte
+Billiken	Revista Billiken
+Sol	Nascer do Sol
+Chambers's Edinburgh Journal
+Göttinger Tageblatt	Eichsfelder Tageblatt	4
+Telen		11
+Budstikka		11
+Brønnøysunds Avis		11
+Hadeland		11
+Nye Troms		11
+Fjuken		11
+Volk en Vaderland
+Mac-Talla
+Literarishe Bleter	Literarisze Bleter|ליטערארישע בלעטער
+Lustige Blätter

@@ -1,0 +1,10 @@
+import { MOODS, BLOCKS } from '../data.js';
+import { panel, row, go } from '../ui/nav.js';
+import { mine, crew, LV } from './common.js';
+export const DIFF = [['Rookie', 'Pivello'], ['Regular', 'Del quartiere'], ['Star', 'Stella'], ['Legend', 'Leggenda']];
+export function open(E, el) {
+  const u = E.save.pu, L = E.L, K = Object.keys(MOODS); E.dress(null); const p = panel(L(['Pick-up', 'Partitella']), L(['Your court, your rules. First to the target, win by two.', 'Il tuo campo, le tue regole. Si arriva al punteggio, con due di scarto.']));
+  const cyc = (k, n, d) => { u[k] = (u[k] + d + n) % n; }; p.append(row({ l: L(['Players', 'Giocatori']), get: () => `${u.size + 1} v ${u.size + 1}`, set: d => cyc('size', 3, d) }), row({ l: L(['Rivals', 'Avversari']), get: () => (u.crew ? L(BLOCKS[u.crew - 1].crew) : L(['Surprise me', 'Sorpresa'])), set: d => cyc('crew', BLOCKS.length + 1, d) }), row({ l: L(['Play to', 'Si arriva a']), get: () => [11, 21][u.to], set: d => cyc('to', 2, d) }), row({ l: L(['Baskets', 'Canestri']), get: () => ['1 & 2', '2 & 3'][u.pts], set: d => cyc('pts', 2, d) }), row({ l: L(['Difficulty', 'Difficoltà']), get: () => L(DIFF[E.save.set.diff]), set: d => { E.save.set.diff = (E.save.set.diff + d + 4) % 4; } }), row({ l: L(['Court', 'Campo']), get: () => L(MOODS[K[u.mood]].n), set: d => { cyc('mood', K.length, d); clearTimeout(E.mt); E.mt = setTimeout(() => { if (E.name === 'pickup') E.mood(K[u.mood]); }, 280); } }), go(L(['Play', 'Gioca']), () => { E.store(); start(E); })); el.append(p); E.nav.bind(p, 6); E.view = 'menu'; E.mood(K[u.mood]);
+  return { back: () => { E.store(); E.open('menu'); } };
+}
+export function start(E) { const u = E.save.pu, lv = LV[E.save.set.diff], i = u.crew ? u.crew - 1 : Math.floor(Math.random() * BLOCKS.length), n = u.size + 1; E.play({ mode: 'pickup', mood: Object.keys(MOODS)[u.mood], teams: () => [mine(E, n, i), crew(E, i, n, lv)], to: [11, 21][u.to], pts: [[1, 2], [2, 3]][u.pts], lv, reward: w => (w ? 700 * [0.7, 1, 1.4, 1.9][E.save.set.diff] * (u.to ? 1.7 : 1) * (u.pts ? 0.7 : 1) : 120), again: () => start(E) }); }

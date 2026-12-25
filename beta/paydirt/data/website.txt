@@ -1,0 +1,2356 @@
+YouTube	youtube.com|www.youtube.com	1
+Wikipedia	Wikipedia, the free encyclopedia|Wiki|Wiki Pedia|wikipedia.com|wikipedia.org|www.wikipedia.com|www.wikipedia.org|The free encyclopedia	1
+ChatGPT	Chat generative pre-trained transformer|Chat GPT|Chatbot Generative Pre-trained Transformer|Chat.openai.com|Chat.openai.com/chat|Chatbot GPT|chatgpt.com|GPTChat|Generative Pre-trained Transformer
+Facebook	facebook.com|m.facebook.com|web.facebook.com|www.facebook.com|fb.com
+Instagram	Insta|the Gram|Instagram.com	1
+X	Twitter|twitter.com|Twitter/X|twttr|X (Twitter)|x.com|推特	1
+Reddit	reddit.com	1
+Netflix	Netflix.com|NFLX	1
+BBC	British Broadcasting Corporation|Beeb	2
+Roblox	Robot Blox|Boblox
+TikTok	Tik Tok	3
+Amazon	Amazon.com|Amazon.com, Inc.|AMZN	1
+Gmail	Google Mail|gmail.com|mail.google.com	1
+GitHub	github.com	1
+Telegram	Telegram Messenger|Telegram Portable|t.me
+National Basketball Association	NBA|BAA|Basketball Association of America|Nat'l Basketball Assn.|National Basketball Assn.	1,6
+English Wikipedia	enwiki|Wikipedia (English)|Wikipedia in English|en.wp|enwikipedia|wp:en|English-language Wikipedia|Wikipedia (en)|en.wikipedia.org
+Wayback Machine	Internet Archive|WBM|WayBackMachine|web.archive.org	1
+Google Maps	google.com/maps|google.maps|maps.google.com|Where 2 Technologies|Google Local	1
+Spotify	spotify.com
+Yahoo	Jerry and David's guide to the World Wide Web|yahoo.com	1
+LinkedIn	Linked In|linkedin.com	1
+Skype	Skype Technologies|SkypeOut|sPortable|Microsoft Skype
+Google Play	Google Play Store|Play Store|Android App Store
+Snapchat	Snap|Snapchat Android app
+EBay	eBay EU liaison office|eBay Inc.|eBay Inc. (San Jose, CA)|eBay.com	1
+IMDb	IMDb.com|Internet Movie Database	2
+PayPal	paypal.com	1
+CNN	CNN International|Cable News Network|CNN - Cable News Network|CNN News|CNN USA|CNN/U.S.	1
+Internet Archive	archive.org	1
+Google Translate	translate.google.com
+Guinness World Records	GWR|Guinness Book of World Records
+Forbes	Forbes magazine	1
+Time	Time Magazine	1
+Wikiquote	wikiquote.org|www.wikiquote.org
+The Washington Post	washingtonpost.com|WaPo|washpost	1
+Myspace	myspace.com	1
+Wikimedia Commons	Commons|commons wikimedia|commons.wikimedia.org|commonswiki|WikiCommons|Wikipedia Commons|www.commons.wikimedia.org
+The Times	Daily Universal Register|London times|The Thunderer|The Times (London, England)|The Times newspaper|The Times of London|The Times Online|thetimes.com|Times (UK)	2
+The Wall Street Journal	WSJ|The Journal|The Wall Street journal. Eastern edition|Wall Street journal (Eastern ed.)
+Wiktionary	Wiktionary, the free dictionary|wikt:|wiktionary.org|www.wiktionary.org
+Duolingo	duolingo.com
+Voice of America	VoA|The Voice of Radical America	1
+Wikisource	oldwikisource:|wikisource.org|www.wikisource.org|Project Sourceberg
+VK	vk.com|VKontakte	4
+MediaWiki	Media Wiki|Phase III software
+Oxford English Dictionary	NED|OED|OED Online|Oxford dictionary	2
+Polandball	Countryball|Countryballs
+OpenStreetMap	OSM|openstreetmap.org|osm.org|OSM project|OpenStreetMap project|Open Street Map	2
+Wikibooks	WFTP|wikibooks.org|Wikimedia Free Textbook Project|Wikimedia-Textbooks|WMTB|www.wikibooks.org
+Korean Wikipedia	ko.wikipedia.org|조선어 위키백과|kowiki|kowikipedia|kowp
+Persian Wikipedia	Farsi Wikipedia|fawikipedia|fa.wiki|fawp|fa.wikipedia.org
+Polish Wikipedia	pl.wikipedia.org|plwiki|plwikipedia|plwp|WP PL|wikipedia.pl
+Wikinews	Wikinews.org|www.wikinews.org
+Project Gutenberg	Gutenberg|gutenberg.org|Gutenberg Project	1
+Turkish Wikipedia	tr.wikipedia.org|trwiki|trwikipedia|trwp
+Cebuano Wikipedia	cebwp|cebwiki|cebwikipedia|ceb.wikipedia.org
+Microsoft Bing	Bing Search|www.bing.com|bing.com|Live Search|MSN Search|Windows Live Search|Bing	1
+Esperanto Wikipedia	eo.wikipedia.org|eowiki|eowikipedia|eowp|Esperanta Vikipedio|Esperantlingva Vikipedio|vikipedio|Vikipedio en Esperanto
+Wikidata	m.wikidata.org|wiki data|wikidata.org|wikidatawiki|www.wikidata.org|datawiki
+Billboard	Billboard.com	1
+Indonesian Wikipedia	id.wikipedia.org|idwiki|idwikipedia|idwp|wid|Wikipedia Indonesia|wpid
+St. Augustine, Florida	Saint Augustine|St. Augustine, FL|Saint Augustine, FL|Saint Augustine, Florida|St. Augustine	1
+ABS-CBN Corporation	Kapamilya|Ignacia|ABS-CBN|ABS-CBN Broadcasting Corporation|ABS-CBN Broadcasting|ABS-CBN Corporate|ABS-CBN Group|ABS-CBN, Inc.
+Finnish Wikipedia	fi.wikipedia.org|fiwiki|fiwikipedia|fiwp
+Catalan Wikipedia	Viquipedia|cawiki|cawikipedia|cawp|ca.wikipedia.org
+Google Gemini	Bard|Gemini AI|Google Bard|Gemini
+The Economist		2
+Pinterest	pinterest.com	1
+Rotten Tomatoes	RottenTomatoes|RottenTomatoes.com	1
+Vietnamese Wikipedia	viwiki|viwikipedia|viwp|vi.wikipedia.org
+Estonian Wikipedia	etwiki|etwikipedia|etwp|et.wikipedia.org
+Uncyclopedia		6
+Le Monde	lemonde.fr	5
+Blogger	Blogger beta|Blogger.com|Blogspot|blogspot.com|Google Blogger	1
+Serbian Wikipedia	SRWP|Serbian-language Wikipedia|sr.Wikipedia|Vikipedija na srpskom jeziku|Wikipedia (sr)|Wikipedia in Serbian|Википедија на српском|Википедија на српском језику|Википедија српског језика
+Hungarian Wikipedia	huwiki|huwikipedia|huwp|hu.wikipedia.org
+Flickr	flickr.com
+Danish Wikipedia	dawiki|dawikipedia|dawp|da.wikipedia.org
+Hebrew Wikipedia	hewiki|hewikipedia|hewp|he.wikipedia.org
+Czech Wikipedia	cswiki|cswikipedia|cswp|cs.wikipedia.org
+Nupedia	nupedia.com|www.nupedia.com
+Rolling Stone	rollingstone.com|Rolling Stone Magazine|RS Magazine	1
+PubMed	Public Medicine|PubMed.gov	1
+Bulgarian Wikipedia	bgwikipedia|bgwiki|bgwp|bg.wikipedia.org
+Romanian Wikipedia	ro.wikipedia.org|ro.wp|rowiki|rowikipedia
+Basque Wikipedia	eu.wikipedia.org|Euskara Wikipedia|euwiki|euwikipedia|euwp
+Tumblr	Tumblr, Inc.|tumblr.com	1
+Simple English Wikipedia	simplewiki|simplewikipedia|simplewp|simple.wikipedia.org
+Baidu	Baidu, Inc.|baidu.com|BIDU|Baidu Group	3
+Latin Wikipedia	la.wikipedia.org|lawiki|lawikipedia|lawp|Vicipaedia Latina
+JSTOR	Journal STORage|jstor.org	1
+Alibaba Group	Alibaba|1688.com|Alibaba Group (Cayman Islands)|ALIBABA GROUP HOLDING|Alibaba Group Holding Limited|Alibaba Group Holding Limited (Grand Cayman)|Alibaba.com|BABA	3
+Slovak Wikipedia	sk.wikipedia.org|skwiki|skwikipedia|skwp
+DMOZ	directory.mozilla|GNUHoo|Mozilla Directory|Netscape Open Directory|NewHoo|ODP|Open Directory Project|Directory of Mozilla|dmoz.org	1
+Google Books	books.google.com|Google Book Search|Google Print|GoogleBooks	1
+Los Angeles Times	LAT|L.A. Times|latimes.com	1
+Kazakh Wikipedia	kkwiki|kkwikipedia|kkwp|kk.wikipedia.org
+Greek Wikipedia	el.wikipedia.org|elwiki|elwikipedia|elwp
+Slovene Wikipedia	sl.wikipedia.org|slwikipedia|slwp|Slovenian Wikipedia|Slwiki
+Waray Wikipedia	Lineyte-Samarnon Wikipedia|war.wikipedia.org|warwiki|warwikipedia|warwp
+Coursera	coursera.org	1
+WorldCat	OCLC WorldCat|Open WorldCat|worldcat.org|WorldCatLibraries|WorldCatLibraries.org	1
+Vogue	American Vogue|Vogue USA	1
+TED	Ideas worth spreading|Technology, Entertainment and Design|Technology, Entertainment, Design|TED Conference|TED Conferences, LLC	1
+Hindi Wikipedia	Hindi-language Wikipedia|Wikipedia (hi)|Wikipedia in Hindi|hiwiki|hiwikipedia|hiwp|hi.wikipedia.org
+Viber	Rakuten Viber Messenger|Rakuten Viber	9
+Threads	Meta Threads|P92|Project 92|Threads, an Instagram app|threads.net
+Google+	G+	1
+Bengali Wikipedia	bn wikipedia|bn.wp|bnwiki|bnwikipedia|bn.wikipedia.org|Bangla Wikipedia
+Croatian Wikipedia	hrwiki|hrwikipedia|hrwp|hr.wikipedia.org
+SoundCloud	soundcloud.com|SoundCloud Global Limited & Co. KG.	7
+Urdu Wikipedia	urwiki|urwikipedia|urwp|ur.wikipedia.org
+Fandom	fandom.com|Wikia|Wikicities|Fandom powered by Wikia	1
+RT	Rossiya Segodnya|Russia Today|RT Media|RT.com|RTTV|Russia Today TV|RT network	4
+WeChat	Weixin
+Albanian Wikipedia	sqwiki|sqwikipedia|sqwp|sq.wikipedia.org
+Lithuanian Wikipedia	ltwiki|ltwikipedia|ltwp|lt.wikipedia.org
+Malay Wikipedia	mswiki|mswikipedia|mswp|ms.wikipedia.org
+International Standard Name Identifier	ISNI|ISO 27729|isni.org|ISO27729
+Tatar Wikipedia	ttwiki|ttwikipedia|ttwp|tt.wikipedia.org
+Grokipedia	grokipedia.com|grokpedia
+Arch Linux	Arch|Archlinux
+Claude	Anthropic’s Claude|Claude (language model)|Claude 2.1|Anthropic Claude|Claude - Anthropic|Claude 2|Claude AI|Claude Instant|claude.ai
+App Store	App Store (iPadOS)|com.apple.AppStore|Apple App Store|App Store (iOS)
+National Center for Biotechnology Information	US Center for Biotechnology Information|NCBI	1
+Thai Wikipedia	thwiki|thwikipedia|thwp|th.wikipedia.org
+BirdLife International		2
+The Independent	independent.co.uk	2
+ArXiv	archiv.org|LANL preprint archive|arXiv.org|ArXiv (identifier)	1
+Moodle
+Georgian Wikipedia	kawiki|kawikipedia|kawp|ka.wikipedia.org
+Encyclopedia of Life	EOL|Encyclopedia of Life, EOL|eol.org
+Last.fm	Last FM	2
+Galician Wikipedia	Galipedia|glwiki|glwikipedia|glwp|gl.wikipedia.org
+Latvian Wikipedia	lvwiki|lvwikipedia|lvwp|lv.wikipedia.org
+Armenian Wikipedia	hywiki|hywikipedia|hywp|Ուիքիփետիա|Վիքիպեդիա Վիքիպեդիա Ազատ Հանրագիտարան|hy.wikipedia.org
+Wikivoyage	Wikivoyage.org|wvoy:|www.wikivoyage.org
+Google Scholar	scholar.google.com
+AllMusic	AMG|allmusic.com|All Music Guide	1
+Agence France-Presse	AFP	5
+Facebook Messenger	Messenger|Facebook Chat
+Google Street View	Street View|Streetview|Google Streetview|Stanford CityBlock Project
+Serbo-Croatian Wikipedia	shwiki|shwikipedia|shwp|sh.wikipedia.org
+Afrikaans Wikipedia	afwiki|afwikipedia|afwp|af.wikipedia.org
+Integrated Taxonomic Information System	itis	1
+USA Today		1
+4chan	4chan.org|4channel
+Uzbek Wikipedia	uzwiki|uzwikipedia|uzwp|uz.wikipedia.org
+Box Office Mojo	boxofficemojo.com|boxofficemojo	1
+Metacritic	metacritic.com|www.metacritic.com
+MusicBrainz	musicbrainz.org|Music Brainz|Open Music Encyclopedia	1
+Discogs	discogs.com	1
+Signal	signalapp|Signal Messenger
+Al Jazeera Arabic	Jazeera|JSC|Al Jazeera Satellite Channel|Al-Jazeera|Al-Jazīrah|Aljazeera
+Chicago Tribune	The Chicago Daily Tribune|The Chicago Sunday Tribune|Chi. Trib.|Chic. Trib.|Chic. Tribune|Chicagotribune|Chicagotribune.com	1
+JTBC	Joongang Tongyang Broadcasting Company
+Tamil Wikipedia	ta.wikipedia|TAWP|tawiki|ta.wikipedia.org
+Wikitravel	wikitravel.org	1
+PubMed Central	PMC|PubMedCentral
+Google AdSense	AdSense
+AllMovie	All Movie Guide|allmovie.com|allmovieguide	1
+Macedonian Wikipedia	mkwiki|mkwikipedia|mkwp|mk.wikipedia.org
+Egyptian Arabic Wikipedia	Egyptian Wikipedia|arzwiki|arzwikipedia|arzwp|arz.wikipedia.org
+Vimeo	Vimeo, Inc.|Vimeo, LLC|vimeo.com|Vimeo.com, Inc.	1
+XVideos	Xvideos.com
+The New Yorker	New Yorker magazine	1
+Google News	news.google.com	1
+Wikipedia community	Wikipedians
+Breton Wikipedia	brwiki|brwikipedia|brwp|br.wikipedia.org
+Telugu Wikipedia	tewiki|tewikipedia|tewp|te.wikipedia.org
+Welsh Wikipedia	cyWP|Wicipedia|cywiki|cywikipedia|cy.wikipedia.org
+Quora	Quora, Inc.|quora.com	1
+Variety	Variety.com|Variety (magazine)|Variety (New York, N.Y.)|Variety (newspaper)|Variety: The International Entertainment Weekly|Weekly Variety	1
+Newsweek	newsweek.com	1
+The Hollywood Reporter	THR|hollywoodreporter.com	1
+PubChem
+NRK	Norsk rikskringkasting|Norwegian Broadcasting Corporation
+Swahili Wikipedia	swwiki|swwikipedia|swwp|sw.wikipedia.org
+Malayalam Wikipedia	ml.wikipedia.org|mlwiki|mlwikipedia|mlwp
+Institut national de la statistique et des études économiques	Insee	5
+Japanese Wikipedia	jaw|Ja wikipedia|Japanese language Wikipedia|Japanese WP|jawiki|jawikipedia|jawp|Jp.wikipedia.org|jpwp
+Système universitaire de documentation	SUDOC-PS|SUDOC
+Wikimedia Incubator	incubatorwiki
+Airbnb	Airbnb, Inc.|airbnb.com	1
+Google Analytics	GA4|Google Analytics 4|Universal Analytics	1
+Union Cycliste Internationale	UCI|International Cycling Union
+Chechen Wikipedia	cewiki|cewikipedia|cewp|ce.wikipedia.org
+Chuvash Wikipedia	cvwiki|cvwikipedia|cvwp|cv.wikipedia.org
+ICQ	I SEE K-YOU|I SEEK YOU
+AOL	Tegic|America Online|AmericaOnline|AOL RED|aol.com	1
+MyHeritage	MyHeritage.com
+Translatewiki.net	twn|betawiki|translatewiki
+MedlinePlus	MedlinePlus Medical Encyclopedia|medlineplus.gov
+IGN	Imagine Games Network|IGN Entertainment, Inc.|IGN.com|Internet Generation Network|www.ign.com|IGN com|IGN Entertainment	1
+OnlyFans	Only Fans|onlyfans.com	2
+Google Docs	Docs|Documents|docs.google.com|docs.google.com/document|Google Documents
+Global Biodiversity Information Facility	GBIF|gbif.org
+Volapük Wikipedia	vo.wikipedia.org|vo.wiki|vowikipedia|vowp
+Irish Wikipedia	gawp|ga.wikipedia.org|gawiki|gawikipedia|Irish Gaelic Wikipedia|Vicipéid
+Bosnian Wikipedia	bswiki|bswikipedia|bswp|bs.wikipedia.org
+Asturian Wikipedia	astwiki|astwikipedia|astwp|ast.wikipedia.org
+Wikimapia	wikimapia.org	4
+Fortune	Fortune CNET Tech review|Fortune magazine	1
+People	People Magazine|People Weekly	1
+France 24	France vingt-quatre|France24|French International News Network	5
+Hulu	hulu.com	1
+Icelandic Wikipedia	Icelandic-language Wikipedia|is.wikipedia.org|Islenska Wikipedia|iswiki|iswikipedia|iswp|Wikipedia in Icelandic
+Vine		1
+Spanish Wikipedia	es.wikipedia.org|es.wikipedia|ESWIKI|esWP|Spanish language Wikipedia
+Sci-Hub		4
+AliExpress	Ali Express	3
+Temu	Temu shop|Temu.com|Team Up|Temo.name.ng
+HuffPost	Huffington Post|huffingtonpost.com|huffpost.com|Huff Post|HuffPo|HuffPost Pollster	1
+Burmese Wikipedia	Myanmar Wikipedia|mywiki|mywikipedia|mywp|my.wikipedia.org
+Truth Social	TruthSocial	1
+Cosmopolitan	Cosmo|Cosmopolitan Magazine	1
+ITunes Store	com.apple.MobileStore|iTunes Music Store	9
+Internet Broadway Database	IBDB|ibdb.com
+Javanese Wikipedia	jvwiki|jvwikipedia|jvwp|jv.wikipedia.org
+New York Post	nypost.com|Evening Post|New-York Evening Post|NY Post	1
+Wikifunctions	wikifunctions.org|Wikilambda|www.wikifunctions.org
+DeviantArt	deviantart.com|www.deviantart.com	1
+FishBase	fishbase.org
+Yiddish Wikipedia	yiwiki|yiwikipedia|yiwp|yi.wikipedia.org
+Incel	incels|AFC|involuntary celibate|love-shy|permavirgin|involuntarily celibate|blue-baller|incelibate
+Cantonese Wikipedia	Yue Chinese Wikipedia|yue.wikipedia.org|yuewiki|zh_yuewiki|zh_yuewikipedia|zh_yuewp|zh-yue.wikipedia.org
+Marathi Wikipedia	मराठी विकिपीडिया|विकिपीडिया मराठी|mrwiki|mrwikipedia|mrwp|mr.wikipedia.org
+World Digital Library		1
+XHamster	xhamster.com
+Find a Grave	Findagrave|F-a-G|FaG|Find A Grave cemetery|Find A Grave memorial|findagrave.net|findagrave.org	1
+Tinder
+Bluesky	bsky.app|bsky.social|Blue Sky|Blue Sky Social|Bluesky Social|blueskyweb|bsky|bsky social	1
+Diseases Database	diseasesdatabase.com
+Online Mendelian Inheritance in Man	OMIM|MIM|Mendelian Inheritance in Man|omim.org
+Scots Wikipedia	scowiki|scowikipedia|scowp|sco.wikipedia.org
+Southern Min Wikipedia	Holopedia|Min Nan Wikipedia|zh_min_nanwiki|zh_min_nanwikipedia|zh_min_nanwp|nan.wikipedia.org|nanwiki|nanwikipedia|nanwp
+Reader's Digest		1
+Kickstarter	Kickstarter, Inc.|Kickstarter.com	1
+Europeana	EDLnet|European Digital Library Network|europeana.eu	8
+RIA Novosti	RIAN|ria.ru	4
+Odnoklassniki	OK.ru	4
+Agar.io
+HBO Max	Max	1
+Kyrgyz Wikipedia	Kyrgyz WP|Kyrgyz-language Wikipedia|Wikipedia in Kyrgyz|ky.wikipedia.org|kywiki|kywikipedia|kywp
+Google Calendar
+Aragonese Wikipedia	anwiki|anwikipedia|anwp|an.wikipedia.org
+Historical Dictionary of Switzerland	DSS|HLS|DHS|Dictionnaire historique de la Suisse|Dizionario storico della Svizzera|e-HDS|e-HLS|eHDS|eHLS
+BIBSYS	bibsys.no
+Vevo	VEVO, LLC|VEVO.com
+Encyclopædia Iranica	Encyclopedia Iranica|iranicaonline.org
+Newgrounds	Newgrounds.io|Newgrounds inc.|newgrounds.com	1
+Anna's Archive
+LiveJournal	livejournal.com	4
+MSN	msn.com|The Microsoft Network|www.msn.com
+World Register of Marine Species	Worms
+EMedicine		1
+German Wikipedia	de wiki|dewiki|dewikipedia|dewp|German language Wikipedia|Wikipedia (de)|wikipedia.de|de.wikipedia.org
+Archive.today	archive.fo|archive.is|archive.li|archive.md|archive.ph|archive.vn
+Citizendium	citizendium.org
+The Jerusalem Post	JPost.com|Palestine Post
+Outlook.com	Outlook|HoTMaiL|Microsoft Hotmail|MSN Hotmail|Windows Live Hotmail
+Stanford Encyclopedia of Philosophy	SEP
+Midjourney		1
+NPR	National Public Radio, Inc.|National Public Radio|NPR National Public Radio|npr.org	1
+Tagalog Wikipedia	Filipino Wikipedia|tl.wikipedia.org|tlwiki|tlwikipedia|tlwp
+Sicilian Wikipedia	Siculu Wikipedia|scnwiki|scnwikipedia|scnwp|scn.wikipedia.org
+INaturalist	iNat|inaturalist.org	1
+Mathematics Genealogy Project	MGP
+Umbro	Umbro plc|Umbro AU	2,10
+CouchSurfing	Casey Fenton|Couch surf|Couch Surfing|Couchsurf|Couchsurfer|Couchsurfing International Inc.|couchsurfing.com	1
+Catalogue of Life	COL	8
+GameSpot	gamespot.com	1
+Orkut
+Apple TV	Apple TV+|AppleTV+|Apple TV Streaming	1
+PhpMyAdmin	PMA|The phpMyAdmin Project
+Occitan Wikipedia	ocwiki|ocwikipedia|ocwp|oc.wikipedia.org
+Luxembourgish Wikipedia	lb.wikipedia.org|lbwiki|lbwikipedia|lbwp|luxwiki
+Sputnik	Sputnik News	4
+International Plant Names Index	IPNI	2
+Mongolian Wikipedia	mnwiki|mnwikipedia|mnwp|mn.wikipedia.org
+Omegle	Omegle.com
+Knol
+Goodreads	Good reads|goodreads.com|www.goodreads.com
+Microsoft Store	Microsoft Store (digital)|Windows Store|MS Store
+Software as a service	on-demand software|SaaS
+Xkcd
+Brazzers	Manwin Brazzers	6
+Wired	Wired magazine|Wired News|Wired.com	1
+French Wikipedia	French WP|French-language Wikipedia|Wikipédia en français|Wikipédia francophone|Wikipedia in French|wp:fr|fr.wiki|frwikipedia|frwp
+BookCrossing	bookcrossing.com
+Dailymotion	dai.ly|Daily Motion|dailymotion.com	5
+WolframAlpha	wolframalpha.com|Wolfram Alpha
+Meta-Wiki	Meta|metawiki|Wikimedia Meta-Wiki
+Semantic Scholar	S2|semanticscholar.org	1
+Conservapedia	conservapedia.com
+On-Line Encyclopedia of Integer Sequences	OEIS|Online Encyclopedia of Integer Sequences
+Tajik Wikipedia	tgwiki|tgwikipedia|tgwp|tg.wikipedia.org
+Fediverse
+ChemSpider
+MS NOW	MSNBC|My Source, News, Opinion and The World|MSNOW	1
+Union List of Artist Names	JPG|Getty Union List of Artist Names|ULAN
+YouTube Premium	YTP|YouTube Red|YT Premium|YT Red
+Chinese Wikipedia	Wikipedia-zh|Mandarin Wikipedia|wikipediazh|wpzh|zh.wiki|zhwikipedia|zhwp|zh.wikipedia.org
+Russian Wikipedia	ruwiki|ruwikipedia|ruwp|ru.wikipedia.org
+L'Équipe	www.lequipe.fr/|http://www.lequipe.fr/|lequipe.fr/	5
+Chess.com		1
+Weibo	新浪微博|微博	3
+MobyGames	mobygames.com|Moby Games
+Postcrossing	postcrossing.com
+State Historical Museum	Central V.I. Lenin Museum|Former Central V.I. Lenin Museum|State Historical Museum in Moscow|State Historical Museum Moscow	4
+Open Library	OpenLibrary|openlibrary.org	1
+Shein	SHEIN kk|shein.com|Xīyīn|ZZKKO|希音	3
+ResearchGate	ResearchGate GmbH|facebook for research|researchgate.com|researchgate.net	7
+Ecosia	Ecosia search engine|ecosia.org|Ecosia GmbH	7
+Crimean Tatar Wikipedia	Vikipediya|crhwiki|crhwikipedia|crhwp|crh.wikipedia.org
+CNBC	Consumer News and Business Channel|CNBC/FNN	1
+Scopus	SciVerse Scopus|Scopus (Amsterdam)|scopus.com
+Wikispecies	Species.wikimedia.org|specieswiki|species:|www.species.wikimedia.org
+Pitchfork	Pfork|Pitchfork review|Pitchfork Media|Pitchfork.com|pitchforkmedia.com	1
+Bloomberg Businessweek	Business week|BusinessWeek
+TV.com	TV Tome
+Google Classroom	Classroom|classroom.google.com
+Anime News Network	animenewsnetwork.com|ANN	6
+YouPorn	youporn.com
+Crunchyroll	crunchyroll.com	1
+Line	LINE Messenger
+Lonely Planet	Lonely Planet Publications|Lonely Planet Roads Less Travelled	1,10
+Wikimania
+International Music Score Library Project	IMSLP|imslp.org|Petrucci Music Library	1
+Novaya Gazeta	New Gazette|New Newspaper|Novaâ Gazeta|Novaia Gazeta|Novaja Gazeta|novayagazeta.ru	4
+Google Sites	JotSpot|sites.google.com
+Marks & Spencer	M&S|Marks & Sparks|Marks & Spencer plc	2
+Harper's Bazaar	Harper's Bazar
+The Boston Globe	The Globe|Boston Daily Globe|bostonglobe.com	1
+Internet Adult Film Database	IAFD|iafd.com
+The Atlantic	The Atlantic Monthly	1
+MathWorld	mathworld.wolfram.com|Wolfram MathWorld
+15.ai
+Deadline Hollywood	Deadline|Deadline.com	1
+Bashkir Wikipedia	ba.wikipedia.org|bawiki|bawikipedia|bawp
+Bomis	Bomis, Inc.|bomis.com|www.bomis.com|در خواست کمک میخوام
+Sanskrit Wikipedia	sawiki|sawikipedia|sawp|sa.wikipedia.org
+Napster	Napster Inc	1
+ABC News	ABC World News|ABCNews|Abcnews.com|abcnews.go.com|American Broadcasting Company News	1
+Vanity Fair
+Hotmail	Microsoft Hotmail|MSN Hotmail|Outlook.com|Windows Live Hotmail
+Sports Illustrated		1
+Stack Overflow	stackoverflow.com
+Grindr
+Google Wave	Apache Wave
+Silesian Wikipedia	szl.wikipedia.org|szlwiki|szlwikipedia|szlwp
+Geographic Names Information System	GNIS	1
+Fossilworks	fossilworks.org
+DrugBank	drugbank.ca
+Rakuten	Rakuten Group|RAKUTEN GROUP, INC. (Tokyo)|Rakuten Kabushiki-gaisha|Rakuten Kabushiki-kaisha|Rakuten, Inc.|Rakuten Group, Inc	9
+Kannada Wikipedia	knwiki|knwikipedia|knwp|kn.wikipedia.org
+Italian Wikipedia	itWP|Wikipedia in italiano|itwiki|itwikipedia|it.wikipedia.org
+SCP Foundation	SCP|SCPF|SCP Wiki|SCPFS
+GQ	Apparel Arts|Gentlemen's Quarterly|Gentlemen's World|GQ Magazine|GQKorea	1
+Flags of the World	FOTW	6
+The Plant List	theplantlist.org
+Marca	marca.com	11
+Hattrick	Hattrick.org
+Google Video	Google Videos
+GameRankings	Game Rankings|gamerankings.com
+Shazam
+Library Genesis	LibGen|Library Genesis+	4,8
+Brave Search	search.brave.com
+Academia.edu	Academia	1
+DBpedia	dbpedia.org
+Newar Wikipedia	Newari Wikipedia|newwiki|newwikipedia|newwp|new.wikipedia.org|Nepal Bhasa Wikipedia
+Fauna Europaea	FaEu	7
+Baidu Baike	Baidu Encyclopedia|Baidu Wiki|Baidupedia|baike.baidu.com|百度百科	3
+Transfermarkt	transfermarkt.ch|transfermarkt.com|transfermarkt.de|www.transfermarkt.com	7
+Booking.com	Booking	2,8
+Eurogamer		2
+Flightradar24	flightradar|flightradar24.com|FR24
+Wattpad		6
+Minangkabau Wikipedia	Baso Minangkabau Wikipedia|minwiki|minwikipedia|minwp|min.wikipedia.org
+Samogitian Wikipedia	bat_smgwiki|bat_smgwikipedia|bat_smgwp|smgwiki|bat-smg.wikipedia.org
+Ask.fm	https://askfm.app
+Slack	chatly.io|Slack HQ|slack.com
+Yoruba Wikipedia	yowiki|yowikipedia|yowp|yo.wikipedia.org
+Ido Wikipedia	iowiki|iowikipedia|iowp|io.wikipedia.org
+Politico	Politico magazine|politico.com	1
+Urban Dictionary	urbandictionary.com
+Flipkart	Flipkart India Private Limited|Flipkart India Pvt. Ltd.|flipkart.com	12
+Animal Diversity Web	ADW|animaldiversity.org
+Lichess	lichess.org	5
+WikiHow	wikiHow, Inc.
+Google Images	Google Image Search|images.google.com
+SourceForge	sf.net|Source Forge|sourceforge.net
+South China Morning Post	SCMP|scmp.com	3
+Patreon	patreon.com	1
+Tencent QQ	k-you-k-you|KYOUKYOU|OICQ|OPEN-ICQ|OpenICQ|QICQ
+GameSpy	Cat ING	1
+Yandex Maps
+Great Russian Encyclopedia	Encyclopaedia Russica|Большая российская энциклопедия	4
+Tripadvisor	TripAdvisor, Inc.|Tripadvisor LLC	1
+FaceTime
+Microsoft Defender Antivirus	Defender|Microsoft AntiSpyware|Microsoft Defender antimalware platform|Windows Defender
+9gag		3
+Google Keep
+Trivago	trivago.com	7
+Sundanese Wikipedia	su.wikipedia.org|suwiki|suwikipedia|suwp
+Neapolitan Wikipedia	napwiki|napwikipedia|napwp|nap.wikipedia.org
+Wikiwand	wikiwand.com
+Wikiversity	wikiversity.org|www.wikiversity.org	1
+The Sydney Morning Herald	SMH|smh.com.au|Sydney Herald	10
+Google Play Music	Google Music|Music Beta
+XNXX	xnxx.com
+Taobao	moubao|Taobao Marketplace|taobao.com
+NBC News	NBCNews	1
+Panoramio	panoramio.com	11
+The Verge	theverge.com	1
+LibriVox	LibriVox Free Audiobook Collection|librivox.org
+Odysee
+DeepL Translator	DeepL	7
+Lombard Wikipedia	lmowiki|lmowikipedia|lmowp|lmo.wikipedia.org
+Bilibili	B Site|Mikufans|bilibili.com	3
+Ossetian Wikipedia	Ossetic Wikipedia|os.wikipedia.org|oswikipedia|os.wiki|oswp
+Norwegian (Bokmål) Wikipedia	no.wiki|Bokmål Wikipedia|nb.wikipedia.org|nbwikipedia|nbwp|Norwegian Wikipedia (Bokmål/Riksmål)|nowikipedia|nowp|Riksmål Wikipedia
+Hugging Face	Hugging Face Inc.	5
+World Flora Online	worldfloraonline.org|WFO
+Alemannic Wikipedia	gswwiki|gswwikipedia|gswwp|alswiki|alswikipedia|alswp|als.wikipedia.org
+Tropicos
+WikiWikiWeb	WardsWiki
+Google Arts & Culture	Google Art Project	1
+Delicious	delicious.com
+European Library	TEL
+New York Daily News	Daily News|Daily News of New York City|NY Daily News|nydailynews.com|NYDN	1
+Encyclopaedia Metallum	Metal Archives
+Esquire	Esquire (New York, N.Y.)|Esquire Magazine|esquire.com	1
+WikiTribune	Wiki TRIBUNE|wikitribune.com	2
+Proton Mail
+San Francisco Chronicle	Chronicle|S. F. Chronicle|SF Chronicle|sfchronicle.com	1
+TV Guide	TV Guide Magazine|tvguidemagazine.com	1
+Google Groups	groups.google.com
+The A.V. Club	A. V. Club|avclub.com|The A. V. Club|The A.V. Clud
+Digg	Digg, Inc.|Digg.com	1
+Apple Maps	Maps
+Game Informer	Game informer magazine|GameInformer	1
+Breitbart News	Breitbart|Breitbart News Network|breitbart.com	1
+Famitsu
+Polygon	Polygon.com
+RedTube
+India Today	indiatoday.in|India Today Fact Check	12
+Metapedia
+YouTube Kids	YT Kids
+Mac App Store	App Store (macOS)
+Nepali Wikipedia	Nepalese Wikipedia|newiki|newikipedia|newp|ne.wikipedia.org
+Google Buzz	Google Buzz service|Buzz by Google
+Musical.ly
+Windows Live	live.com
+Nynorsk Wikipedia	Norwegian Nynorsk Wikipedia|Norwegian Wikipedia (Nynorsk)|nnwiki|nnwikipedia|nnwp|nn.wikipedia.org
+Piedmontese Wikipedia	Piemontese Wikipedia|pmswiki|pmswikipedia|pmswp|pms.wikipedia.org
+RSSSF	Rec.Sport.Soccer Statistics Foundation
+Google Reader	Feed reader
+The Million Dollar Homepage	milliondollarhomepage.com
+Bandcamp	Bandcamp LLC|Bandcamp Ventures LLC|bandcamp.com	1
+Verdens Gang	vg.no
+Youku	Youku Inc.|Youku.com	3
+Yahoo Mail	Yahoo Mail Service|Yahoo.Mail	1
+The Times of Israel	TOI|timesofisrael.com
+Freenode	irc.linpeople.org|Open Projects Network
+PC Gamer	pcgamer.com|www.pcgamer.com	1
+The Big Cartoon DataBase	Bcdb|bcdb.com	1
+Figma	Figma (software)|figma.com	1
+Yakut Wikipedia	Sakha Wikipedia|sahwikipedia|sah.wiki|sahwp|sah.wikipedia.org
+Dilbert
+Haitian Creole Wikipedia	Haitian Wikipedia|htwiki|htwikipedia|htwp|ht.wikipedia.org
+Grammarly	Grammarly, Inc.|grammarly.com	1
+Gujarati Wikipedia	guwiki|guwikipedia|guwp|gu.wikipedia.org
+PlayStation Store	PSS|PS Store|PSN Store
+Virtual Console	VC service|Virtual Console service
+Kotaku	kotaku.com	1
+DistroWatch	distrowatch.com
+Lernu!	lernu.net
+China Daily	Zhongguo Ribao|chinadaily.com.cn	3
+Kaufland	Kaufland Stiftung & Co KG	7
+Microsoft Developer Network	MSDN|MSDN, Microsoft Developer Network
+CNET	cnet.com	1
+Craigslist	Craigslist (firma)|Craigslist Inc.|craigslist.org
+Pasporta Servo	Passport Service
+EBird
+MetroLyrics	metrolyrics.com
+IGoogle	Google IG|Google Personalized Homepage
+Edge	Edge Magazine|Edge Online
+Electronic Gaming Monthly	EGM|EGM2|egmnow.com	1
+GamesRadar+	GamesRadar|gamesradar.com|GR+	2
+Wookieepedia	Star Wars Wiki|starwars.fandom.com|starwars.wikia.com|Wookieepedia: The Star Wars Wiki
+W3Schools	w3schools.com
+Bellingcat	bell¿ngcat	8
+New York	Vulture (blog)|New York (magazine)	1
+WebCite	WebCitation.org
+Lithuanian National Radio and Television	LRT|Lietuvos nacionalinis radijas ir televizija
+Zulu Wikipedia	zuwiki|zuwikipedia|zuwp|zu.wikipedia.org
+GenBank
+Erzya Wikipedia	myv.wikipedia.org|myvwiki|myvwikipedia|myvwp|Erzyan Wikipedia
+Phabricator	phab
+RedNote	RED|XHS|小红薯|Xiaohongshu
+Foursquare City Guide	4sq|Foursquare app
+Similarweb	Similarweb.com	1
+Index Fungorum	Indexfungorum.org|Species Fungorum	2
+Giant Bomb	giantbomb.com|www.giantbomb.com|GiantBomb	1
+Tatoeba	Tatoeba.org|Tatoeba Project
+Chicago Sun-Times		1
+Slashdot	slashdot.org
+Business Insider	Insider Inc.|businessinsider.com	1
+Library of Catalonia	BNC|Biblioteca De Catalunya|National Library of Catalonia|bnc.cat	11
+West Frisian Wikipedia	Frysk Wikipedia|fywiki|fywikipedia|fywp|fy.wikipedia.org
+NetEase	NTES|163.com|https://www.163.com|NetEase, Inc.	3
+ERepublik
+WikiScanner	Wikipedia Scanner
+Wikibase	Help:Wikibase
+BuzzFeed	buzzfeed.com	1
+Adult Film Database	AFD|AFDB|adultfilmdatabase.com
+Slither.io	slither io
+Ruwiki	ruviki|alt.ruwiki.ru|ba.ruwiki.ru|ce.ruwiki.ru|cv.ruwiki.ru|ru.ruwiki.ru|ruwiki.ru	4
+PopMatters	popmatters.com	1
+Letterboxd	Letterboxd Vote|letterboxd.com
+Flora of North America	FNA|Fl. N. Amer.|Flora of North America North of Mexico|floranorthamerica.org
+YouTube Shorts	Shorts|YT Shorts
+Plants of the World Online	POWO	2
+Northern Sámi Wikipedia	Northern Saami Wikipedia|sewiki|sewikipedia|sewp|se.wikipedia.org
+Kick	Kick.com	10
+Hospitality Club		7
+Germplasm Resources Information Network	GRIN
+Turkmen Wikipedia	tk.wiki|tk.wikipedia.org|tkwikipedia|tkwp|tk wikipedia
+GitLab	Zoom|gitlab.com|Git Lab	1
+Men Going Their Own Way	Man Going His Own Way|MGTOW
+Naver	naver.com
+Parler		1
+Vice	Vice Magazine|Vice News
+The Moscow Times	TMT	4,8
+Echo of Moscow	Echo Moskvy|echo.msk.ru|Ekho Moskvy|radiostation Ekho Moskvy	4
+WikiFeet	wikifeet.com
+Anu – Museum of the Jewish People	ANU|Anu Diaspora Museum|Beit Hatfutsot|Museum of the Diaspora|Museum of the Jewish People|Nahum Goldmann Museum of the Jewish Diaspora|Museum of the Jewish People at Beit Hatfutsot
+Malagasy Wikipedia	mgwiki|mgwikipedia|mgwp|mg.wikipedia.org
+Entrez	NCBI resources
+Arabic Wikipedia	arawiki|arwiki|arwikipedia|arwp|wp ar|ar.wikipedia.org
+Destructoid	destructoid.com	1
+Encyclopedia Dramatica	Encyclopaedia Dramatica
+Deutsche Presse-Agentur	DPA|DPA Deutsche Presse-Agentur Gmbh|DPA German Press Agency|German News Agency|German Press Agency	7
+Frankfurter Rundschau	fr.de	7
+Google Trends	GoogleTrends|trends.google.com
+Aviation Safety Network	ASN	1
+Bitbucket	Atlassian Bitbucket|bitbucket.org
+MycoBank	mycobank.org
+Bayerischer Rundfunk		7
+LiveLeak	Live Leak	2
+JAMA	Jour. A.M.A.|The Journal of the American Medical Association
+Wapedia	wapedia.org|Wikipedia:Wapedia	7
+Agoda	Agoda.com
+William Hill	William Hill plc|williamhill.com	2
+Odia Wikipedia	Oriya Wikipedia|orwiki|orwikipedia|orwp|or.wikipedia.org
+Sindhi Wikipedia	sd.wikipedia.org|sdwiki|sdwikipedia|sdwp
+UniProt	UniProt Knowledge Base|uniprot.org|UniProtKB	1,2
+BitChute	Bit Chute Ltd.	1,2
+Medium	A Medium Corporation|medium.com	1
+Gab	Gab Social|gab.ai|gab.com	1
+Badoo	badoo.com
+BeReal
+Meduza	meduza.io|Медуза
+Bishnupriya Manipuri Wikipedia	Bishnupriya Wikipedia|bpywiki|bpywikipedia|bpywp|bpy.wikipedia.org
+Swedish Wikipedia	sv.wikipedia.org|svwiki|svwp|wp:sv|svwikipedia	1
+Dutch Wikipedia	Nederlandstalige Wikipedia|nlwiki|nlwikipedia|nlwp|wpnl|nl.wikipedia.org
+Engadget	engadget.com	1
+Imgur		1
+Men's Health
+VirusTotal		11
+TechCrunch	Tech Crunch|techcrunch.com
+Free Software Foundation Europe	FSF Europe|FSFE|fsfe.org|Free Software Foundation Europe e.V.	7
+Niconico	Nico Nico|Nico Nico Douga|Niconico, Inc.|nicovideo|nicovideo.jp	9
+Foreign Affairs		1
+OLX	dubizzle
+AlloCiné	allocine.com|allocine.fr|ScreenRush	5
+Uyghur Wikipedia	ug.wikipedia.org|ugwikipedia|ugwiki|ugwp
+Game Developer	Gamasutra|gamasutra.com|gamedeveloper.com	2
+1Up.com	1Up|1Up Network
+Z-Library	z-lib|ZLibrary
+Itch.io
+Technorati	technorati.com
+Cydia
+Zazaki Wikipedia	diq.wikipedia.org|diqwikipedia|diq.wiki|diqwp
+GeoNames	community geonames|geonames.org
+South Azerbaijani Wikipedia	azbwiki|azbwikipedia|azbwp|azb.wikipedia.org
+JD.com	Jingdong|360buy|Jingdong Mall	3
+Convention on the Conservation of Migratory Species of Wild Animals	CMS|Bonn Convention	7
+Social Science Research Network	SSRN
+Qwant
+Quechua Wikipedia	quwiki|quwikipedia|quwp|qu.wikipedia.org
+Scholarpedia
+Example.com	Example Domain|www.example.com|www.example.edu|www.example.net|www.example.org|example.edu|example.net|example.org	1
+De Volkskrant	Volkskrant	8
+Aftenposten	The Evening Post|Aftenpoſten|aftenposten.no
+PC World	PCWorld|Pcworld.com
+Google Alerts
+PLOS	plos.org|Public Library of Science	1
+Forvo
+Encyclopedia of Mathematics
+Google Shopping	Froogle|Google Product Search|Google Products	1
+International Film Festival Rotterdam	IFFR|Rotterdam Film Festival	8
+ResearcherID	Researcher ID|RID|Web of Science Researcher ID|WoS Researcher ID|WoS ResearcherID|WoS RID|Web of Science ResearcherID
+Xeno-canto
+The Numbers	Nash Information Services|Nash Information Services, LLC	1
+RationalWiki	Rational Wiki|rationalwiki.com|rationalwiki.org
+X.com
+Nintendo eShop	eShop
+Kashmiri Wikipedia	Kashmiri-language wikipedia|ks.wikipedia|Kswiki|Wikipedia (ks)|Wikipedia in Kashmiri|kswp|ks.wikipedia.org
+Assamese Wikipedia	aswiki|aswikipedia|aswp|as.wikipedia.org
+ScienceDirect	Science Direct|ScienceDirect (online service)|sciencedirect.com
+Paleobiology Database	PaleoBioDB|paleobiodb.org|PBDB
+Alpine Linux
+Homestuck
+Hessischer Rundfunk	Hessian Broadcasting Corporation|Hessian Radio|Hessischer Rundfunk (HR)|hr.de	7
+Library and Archives Canada	CAOONL|LAC|bac-lac.gc.ca|LAC-BAC|National archive of Canada	6
+R/place	Place
+Amharic Wikipedia	amwiki|amwikipedia|amwp|am.wikipedia.org
+Rutube	rutube.ru	4
+Google Labs
+EcuRed	Ecured.cu
+Enciclopedia Libre Universal en Español	Enciclopedia Libre|The Spanish Fork|Enciclopedia Universal en Español
+Google Search Console	Google Webmaster Tools	1
+The Age	Melbourne Age|Sunday Age	10
+Dagbladet
+Chatroulette	chatroulette.com
+Ukrainska Pravda	pravda.com.ua|Ukrainian Truth
+2channel	2ch|2ch.net|5ch|5ch.net
+CPAN	Comprehensive Perl Archive Network|MetaCPAN
+Codecademy	Codecademy, Inc.|codecademy.com	1
+Bollywood Hungama	IndiaFM	12
+Snopes	snopes.com|Urban Legends Reference Pages	1
+Kinopoisk	kinopoisk.ru|www.kinopoisk.ru	4
+Harper's Magazine	Harper's|Harper's Monthy Magazine	1
+GameFAQs		1
+Pixiv	pixiv.net	9
+GameTrailers	gametrailers.com	1
+DBLP	DataBase systems and Logic Programming|Digital Bibliography & Library Project|dblp computer science bibliography
+Directory of Open Access Journals	doaj.org|DOAJ	2
+Miniclip	Miniclip SA|Miniclip.com
+Internet Encyclopedia of Philosophy	IEP
+Foundational Model of Anatomy	FMA
+Buginese Wikipedia	Bugis Wikipedia|Ugi Wikipedia|bugwiki|bugwikipedia|bugwp|bug.wikipedia.org
+IQIYI		3
+Faroese Wikipedia	Føroysk Wikipedia|Fowiki|fowikipedia|fowp|fo.wikipedia.org
+Art+Feminism	Art and Feminism	1
+TopHit	Russian Music Charts	1
+Ars Technica	Ars|arstechnica.com|Arstechnica
+Structurae	structurae.de|structurae.net
+Autodoc	Buycarparts	7
+PlanetMath	planetmath.org
+Baike.com	Hudong|Douyin Baike|Hoodong|Toutiao Baike	3
+TV Tropes	Television Tropes & Idioms|This Very Wiki|TV Tropes Wiki|TVT|TVTropes|tvtropes.org
+Zalando	Zalando SE	7
+Babel Fish	Yahoo! Babel Fish
+Launchpad	launchpad.net
+Fedora Project	fedoraproject.org|getfedora
+Digital Spy		2
+Sohu	Sohu, Inc.|sohu.com|Sohu.com Inc.	3
+Rossiyskaya Gazeta	rg.ru	4
+Google Developers
+Joystiq	joystiq.com
+EdX	edx.org
+Genius	Genius Media Group Inc.|Genius.com|Rap Genius	1
+Musixmatch	musixmatch.com
+The Seattle Times	Seattle Daily Times	1
+EU Open Data Portal	data.europa.eu|EC Data Portal|EU ODP|European Commission Data Portal
+Vox	Project X|Vox.com	1
+OwnCloud
+Harvard Business Review		1
+Korean Movie Database	KMDb
+Pandora	Pandora Internet Radio|Pandora Media Inc|Savage Beast Technologies|Pandora.com	1
+World Football Elo Ratings	eloratings.net
+The New York Review of Books	New York Review|NYBooks.com|NYR|NYRB|NYREV	1
+Speedtest.net	Speedtest
+Encyclopaedia of Exoplanetary Systems	Extrasolar Planets Encyclopedia|The Extrasolar Planets Encyclopaedia
+SNAC	snaccooperative.org|Social Networks and Archival Context	1
+Low German Wikipedia	Low Saxon Wikipedia|Nedderdüütsch Wikipedia|Niederdeutsch Wikipedia|Plattdeutsch Wikipedia|Plattdüütsch Wikipedia|West Low German Wikipedia|ndswiki|ndswikipedia|ndswp
+Belarusian (Taraškievica) Wikipedia	Belarusian (Classical) Wikipedia|Belarusian Wikipedia (Classical)|Taraškievica Wikipedia|be-tarask|be-x-old|be_taraskwiki|be_taraskwikipedia|be_taraskwp|be_x_oldwiki
+Bebo	Bebo, Inc.
+Bwin	betandwin|bwin Interactive Entertainment|bwin Interactive Entertainment AG|bwin.com
+Santali Wikipedia	satwiki|satwikipedia|satwp|sat.wikipedia.org
+PeerTube
+Suno	Suno.ai
+Mail.ru		4
+Hyphanet	FUQID|Freenet
+Men.com	Men	1
+Today	today.com|NBC Today show|NBC Today show (television program)|The Today Show|Today (television program)|Today show (television program)
+NoFap	fapstinence|No Fap manospere|NoFap androsphere community
+Limburgish Wikipedia	Limburgian Wikipedia|Limburgic Wikipedia|limwiki|liwiki|liwikipedia|liwp|li.wikipedia.org
+Matrix	Matrix.org|matrix protocol
+Walloon Wikipedia	Walon Wikipedia|wawiki|wawikipedia|wawp|wa.wikipedia.org
+Bonsai Kitten	bonsaikitten.com
+MacTutor History of Mathematics Archive	mathshistory.st-andrews.ac.uk
+Neopets	neopets.com
+The Philadelphia Inquirer	The Inquirer	1
+Photobucket	Photo Bucket|photobucket.com	1
+Webmin
+LibraryThing	librarything.com
+Netvibes	netvibes.com	5
+Handelsblatt	handelsblatt.com	7
+Joost	joost.com
+Bing Maps	Live Search Maps|Microsoft Bing Maps|MSN Virtual Earth|Windows Live Local|Windows Live Maps	1
+Marxists Internet Archive	MIA|Marxists.org	1
+Know Your Meme	knowyourmeme.com|KnowYourMeme|KYM
+UseModWiki	UseMod
+DokuWiki
+Stars and Stripes		1
+A Declaration of the Independence of Cyberspace	Declaration of independence for cyberspace
+Rock Paper Shotgun	RPS|R, P, S|rockpapershotgun|Rock, Paper	2
+8chan	∞chan|8kun|infinitechan|8chan/kun
+The Criterion Collection		1
+GameRevolution	Game Revolution|gamerevolution.com
+Udemy	udemy.com	1
+Screen Rant	ScreenRant	6
+Yahoo News	news.yahoo.com
+Gizmodo	Gizmodo.com	1
+Atlas of the World's Languages in Danger
+ZooBank	zoobank.org
+About.com	About|Aboutdotcom	1
+1337x	1337x.to
+Worldometer	Worldmeters|Worldometers|Worldometers.info	1
+Pinduoduo	Pinduoduo Platform	3
+Kiva	Kiva Microfunds|kiva.org	1
+Banyumasan Wikipedia	map_bmswiki|map_bmswikipedia|map_bmswp|mapbmswiki|map-bms.wikipedia.org
+Substack	Substack Inc.|substack.com	1
+Epic Games Store	EGS|Epic Game Store|Epic Store
+Gagauz Wikipedia	gagwiki|gagwikipedia|gagwp|gag.wikipedia.org
+Tuta	Tutanota|Tuta Mail|Tutamail	7
+XING	New Work SE	7
+Udmurt Wikipedia	udm.wikipedia.org|udmwikipedia|udm.wiki|udmwp|wp:udm|w:udm
+BBC iPlayer	iPlayer
+CiteSeerX	CiteSeer|citeseerx.ist.psu.edu
+Google Sheets	Sheets|docs.google.com/spreadsheets|Google Spreadsheets|sheets.google.com|Spreadsheets
+Yelp	Yelp Inc|Yelp Incorporated|Yelp.com	1
+The Summer Hikaru Died	Hikaru ga Shinda Natsu
+Bang Bros	Bangbros|BangBros.com	1
+Falcon Entertainment	falconstudios.com	1
+Radio France		5
+Diaspora
+Dutch Low Saxon Wikipedia	Nedersaksisch Wikipedia|nds-nl.wikipedia.org|nds_nlwiki|nds_nlwikipedia|nds_nlwp
+Bavarian Wikipedia	bar.wikipedia.org|barwiki|barwikipedia|barwp
+Mathematical Reviews
+Mashable	mashable.com
+Aromanian Wikipedia	roa_rupwiki|roa_rupwikipedia|roa_rupwp|roa-rup.wikipedia.org
+Axios	AXIOS Media|Axios Media Inc.	1
+Ubisoft Connect	Ubisoft Game Launcher|Uplay
+Pashto Wikipedia	Pashtu Wikipedia|pswiki|pswikipedia|pswp|ps.wikipedia.org
+Fnac	Fédération nationale d'achats|Fédération nationale d'achats des cadres	5
+Ensembl genome database project	Ensembl|ensembl.org	2
+EPPO Code	Bayer Code
+Google Fonts	Google Web Fonts
+KulturNav	kulturnav.org
+Portuguese Wikipedia	Lusophone Wikipedia|Portuguese-language Wikipedia|pt.wikipedia.org|ptwiki|wp:pt|ptwikipedia|ptwp
+Disqus	disqus.com	1
+Deletionpedia	Deletionpedia v1
+Freebase	freebase.com
+Wizarding World Digital	pottermore.com
+CPanel
+Astronomy Picture of the Day	APOD|apod.nasa.gov
+Store norske leksikon	SNL|GNE|GNE-dig|snl.no|Great Norwegian Encyclopedia
+Udacity	udacity.com	1
+FeedBurner	feedburner.com
+Galaxy Zoo	galaxyzoo.org
+Ukrinform	National News Agency of Ukraine
+Perseus Digital Library	PERSEUS|Perseus Hopper|Perseus Project	1
+Netlog
+The Hidden Wiki
+Mubi	The Auteurs|MUBI, Inc.|Mubi.com	2
+Google Finance
+IndieWire	indiewire.com	1
+Interpedia	Inter pedia
+Softpedia	softpedia.com
+Sputnikmusic	Sputnik|Sputnik Music|sputnikmusic.com
+One red paperclip	Kyle MacDonald|oneredpaperclip.com
+Fars News Agency	Farsnews|farsnews.com
+The Daily Wire	dailywire.com	1
+Geographic Names Server	Geographic Names Data|GEOnet Names Server|GNS NGA|NGA Gazetteer|NGA Geonames|NGA GNS|GNS|Geographic Names Database|GNDB
+Oryx	Oryx (OSINT blog)|Oryxspioenkop	8
+Gan Wikipedia	ganwiki|ganwikipedia|ganwp|Gan Chinese Wikipedia|gan.wikipedia.org
+Viva Engage	Yammer	1
+Scottish Gaelic Wikipedia	gdwiki|gdwikipedia|gdwp|gd.wikipedia.org
+Astrophysics Data System	ADS|NASA Astrophysics Data System|NASA-ADS|SAO Astrophysics Data System|SAO/NASA Astrophysics Data System	1
+Trello	trello.com	1
+Tulu Wikipedia	tcywiki|tcywikipedia|tcywp|tcy.wikipedia.org
+Sky-Map.org	WikiSky|WikiSky.org
+Tmall	Taobao Mall|Tian Mao|Tianmao|Tmall app|Tmall.com	3
+Character.ai	c.ai|Character AI
+Goatse.cx	Goatse
+Heartstopper
+Change.org	Change	1
+Yahoo Answers	Y!A
+BelAmi	belamionline.com|Bel Ami
+Eastern Punjabi Wikipedia	Eastern Panjabi Wikipedia|Gurmukhi Wikipedia|pa.wikipedia.org|Panjabi Wikipedia|pawiki|pawikipedia|pawp|Punjabi WIkipedia|Punjabi Gurmukhi Wikipedia
+Australian Plant Name Index	APNI
+Naked News		6
+Māori Wikipedia	miwiki|miwikipedia|miwp|mi.wikipedia.org
+Extremaduran Wikipedia	extwiki|extwikipedia|extwp|ext.wikipedia.org
+ProQuest	ProQuest LLC	1
+Stradivarius	Stradivarius Espana|Stradivarius España, S.A.	11
+Fleshlight		1
+Flora of China	FOC|Fl. China.	3
+ARKive	ARKive - Images of Life on Earth|arkive.org	2
+Choral Public Domain Library	ChoralWiki|cpdl.org	1
+Galaxy Store	Samsung Apps|Samsung Galaxy Store
+Identi.ca
+Google Notebook
+Europass
+StumbleUpon	stumbleupon.com	1
+Amazon Music	Amazon MP3|Amazon Prime Music|music.amazon.com
+Edmodo	edmodo.com	1
+Jamendo	jamendo.com
+Project Euler	projecteuler.net
+MIT Technology Review	Technology Review
+GeoCities	Beverly Hills Internet|Yahoo! GeoCities	9
+20 minutos	20minutos.es
+Tower of God	TOG|Sin-ui Tap|Sinui Tap|Tower of God Manhwa|Tower of God Webcomic|Tower of God Webtoon
+Judaeo-Spanish Wikipedia	Judeo-Spanish Wikipedia|Ladino Wikipedia|ladwiki|ladwikipedia|ladwp|lad.wikipedia.org
+AllGame	AGG|All Game Guide|allgame.com	1
+Salon	Salon Media Group|Salon.com	1
+Internet Off-Broadway Database	IOBDB|Lortel Archives|www.IOBDB.com	1
+OpenCritic	opencritic.com
+The Daily Beast	thedailybeast.com
+PCGamesN	pcgamesn.com
+Archive of Our Own	AO3|archiveofourown.org
+The New Grove Dictionary of Music and Musicians	Grove Music Online|A Dictionary of Music and Musicians|The New Grove Dictionaryen|Oxford Music Online|Grove Dictionary of Music and Musicians
+Shōsetsuka ni Narō	Let's Become a Novelist|syosetu.com|Syosetu|Shosetsuka ni Narou|Shousetsuka ni Narou|Syosetsu	9
+BioRxiv	biorxiv.org|bioRxiv.org : the preprint server for biology|bioRχiv	1
+Huawei AppGallery	AppGallery	3
+Lemmy	LemmyNet
+Western Punjabi Wikipedia	Punjabi Wikipedia|Pakistani Panjabi Wikipedia|West Punjabi Wikipedia|Western Panjabi Wikipedia|pnbwiki|pnbwikipedia|pnbwp|Punjabi Shahmukhi Wikipedia|pnb.wikipedia.org
+Windows Live Mail
+Bhojpuri Wikipedia	bhwiki|bhwikipedia|bhwp|bh.wikipedia.org
+Alumniportal Deutschland
+Wolof Wikipedia	wo.wikipedia.org|wowiki|wowikipedia|wowp
+Maithili Wikipedia	mai.wikipedia.org|maiwiki|maiwikipedia|maiwp
+Friendster	Amigos, Inc.
+PlayStation Home
+Organized Crime and Corruption Reporting Project	OCCRP	8
+Barcode of Life Data System	BOLD|BOLD Systems|Barcode of Life Data Systems
+Ynet	YnetNews|YnetNews.com
+MDN Web Docs	MDC|MDN|Devmo|Mozilla Developer Center|Mozilla Developer Network
+Hill Mari Wikipedia	Western Mari Wikipedia|mrjwiki|mrjwikipedia|mrjwp|mrj.wikipedia.org
+Daum	daum.net
+Radio Times	BBC Radio Times
+Foodpanda	foodpanda.com	7
+Yahoo Search		1
+Red Book of Endangered Languages	UNESCO Atlas of the World's Languages in Danger
+Khmer Wikipedia	kmwiki|kmwikipedia|kmwp|km.wikipedia.org
+BreadTube	LeftTube
+Internet Speculative Fiction Database	ISFDB|isfdb.org	1
+Plena Ilustrita Vortaro de Esperanto	Nova Plena Ilustrita Vortaro de Esperanto|PIV|Plena Ilustrita Vortaro|vortaro.net
+Fiverr	Fiverr International
+Goal	Goal.com|https://www.goal.com/	2
+Whonamedit?	Whonamedit? - A dictionary of medical eponyms|whonamedit.com|Who Named It?
+Project Runeberg	runeberg.org
+Rediff.com	Rediff	12
+Cell
+Lenta.ru	Lenta	4
+Melon	Melon Radio|melon.com
+Gallica	gallica.bnf.fr	5
+Herald Sun	Herald-Sun news-pictorial|Sunday Herald Sun	10
+La Croix		5
+Fashion Model Directory	FMD|FashionModelDirectory.com|The Fashion Model Directory (FMD)
+Ukrainian Independent Information Agency	UNIAN.NET|UNIAN
+Douban	Beijing Douwang Technology Co. Ltd.|douban.com	3
+XDA Developers	XDA|XDA Devs
+Press Trust of India	PTI|The Press Trust of India Limited	12
+Banglapedia	Bengalipedia
+FloraBase		10
+HanCinema	hancinema.net
+ElgooG	Google mirror
+Busuu	Busuu Ltd|busuu.com
+MyAnimeList	MAL|My Anime List|MyAnimeList Co., Ltd.|MyAnimeList, LLC|MyAnimeList.net	9
+Everipedia	IQ.wiki
+The Register	El Reg	2
+Electronic System for Travel Authorization	ESTA	1
+Indonesia Stock Exchange	IDX|XIDX
+Iranian Students' News Agency	ISNA|Isna News|isna.ir
+Zomato	Zomato Media|Zomato Media Private Limited|Zomato Private Limited|zomato.com.admin	12
+Interim Register of Marine and Nonmarine Genera	IRMNG
+Lezgian Wikipedia	Lezgi Wikipedia|Lezgin Wikipedia|lez.wikipedia.org|lezwikipedia|lezwiki|lezwp
+Social Blade	socialblade
+1xBet
+Cyworld
+Joy of Satan Ministries	JoS
+Rusyn Wikipedia	Ruthene Wikipedia|Ruthenian Wikipedia|ruewiki|ruewikipedia|ruewp|rue.wikipedia.org
+Interlingua Wikipedia	iawiki|iawikipedia|iawp|ia.wikipedia.org
+Russia Beyond	rbth.com|Russia Beyond the Headlines	4
+Tuvan Wikipedia	Tuvinian Wikipedia|tyvwiki|tyvwikipedia|tyvwp|tyv.wikipedia.org
+Immortal Regiment		4
+Komi Wikipedia	kvwiki|kvwikipedia|kvwp|kv.wikipedia.org
+Freerice	freerice.com
+Stormfront	stormfront.org
+Rambler	rambler.ru	4
+Trust Café	Trustcafé
+Moltbook
+AvaTrade	AvaTrade company
+Wu Wikipedia	Wuu Wikipedia|wuuwiki|wuuwikipedia|wuuwp|Wu Chinese Wikipedia|wuu.wikipedia.org
+Asia Times	Asia Times Online	3
+Tibetan Wikipedia	bowiki|bowikipedia|bowp|bo.wikipedia.org
+Corsican Wikipedia	Corsipedia|cowiki|cowikipedia|cowp|co.wikipedia.org
+Maltese Wikipedia	mtwiki|mtwikipedia|mtwp|mt.wikipedia.org
+Mazanderani Wikipedia	Mazandarani Wikipedia|Tabari Wikipedia|mznwiki|mznwikipedia|mznwp|mzn.wikipedia.org
+Shopee
+Satellaview	BS-X|Nintendo Satellaview
+Ozon	Ozon Holdings|Ozon Holdings PLC	4
+Vinted	Vinted Marketplace
+Ukrainian Wikipedia	ukwiki|ukwikipedia|ukwp|uk.wikipedia.org
+Intellipedia		1
+The Baltimore Sun	The Sun|baltimoresun.com	1
+Beatport	Beatport.com	1
+Boston Herald		1
+BoardGameGeek	BGG|Board Game Geek|Boardgame Geek|boardgamegeek.com	1
+The Minnesota Star Tribune	Minneapolis Tribune|Daily Star|The Sunday Journal|Minneapolis Journal|Minneapolis Daily Star|Minneapolis Star|Minneapolis Star Tribune|startribune.com|Star Tribune	1
+Abkhaz Wikipedia	Abkhazian Wikipedia|abwikipedia|abwiki|abwp|ab.wikipedia.org
+Folha de S.Paulo	Folha de São Paulo|Folha de S. Paulo
+Cleverbot	Clever bot|cleverbot.com
+Renren	renren.com	3
+Natalie	Natalie (website)|natalie.mu	9
+ProPublica	Pro Publica|PRO PUBLICA, INC.|propublica.org	1
+Rate Your Music	RateYourMusic|RateYourMusic.com|Sonemic|RYM	1
+Pixabay	pixabay.com	7
+Kink.com	Kink|Cybernet Entertainment|Cybernet Entertainment LLC	1
+Behance	behance.com|behance.net
+Indiegogo	indiegogo.com	1
+The Signpost	The Wikipedia Signpost
+International Business Times	IB Times|IBTimes
+Eastern Min Wikipedia	cdowiki|cdowikipedia|cdowp|Min Dong Wikipedia|cdo.wikipedia.org
+Google Code Jam
+TMZ	TMZ.com	1
+TechRadar	techradar.com	2
+NEXTA
+Japanese Movie Database	JMDb|Nihon Eiga Dētabēsu	9
+Popular Mechanics	PopMech	1
+Rakuten Viki	Viki	1
+NNDB	nndb.com|Notable Names Database
+OpenSea		1
+Hi5	hi5.com
+Kylie Cosmetics	KylieCosmetics.com	1
+YouTube TV	utube tv|YouTube TV subscription|YT TV|YTTV	1
+Tencent Video	WeTV	3
+Karakalpak Wikipedia	Qaraqalpaq Wikipedia|kaawiki|kaawikipedia|kaawp|kaa.wikipedia.org
+Consequence	Consequence of Sound	1
+Polymarket
+Grooveshark
+Chaturbate	Chaturbate.com	1
+LanguageTool		7
+Max	Max (app)|Max (messenger)	4
+Meadow Mari Wikipedia	mhr.wikipedia.org|mhrwiki|mhrwikipedia|mhrwp|Eastern Mari Wikipedia
+Malayala Manorama	Manorama	12
+Indeed	Indeed Jobs|Indeed.com	1
+Stack Exchange	StackExchange|stackexchange.com|The Stack Exchange Network
+Venetian Wikipedia	vec.wikipedia.org|vecwiki|vecwikipedia|vecwp
+Curlie	Curlie.org
+Wiki Education Foundation	Wiki Education|wikiedu.org|Wiki Ed	1
+Global Voices	Global Voices Online	8
+Võro Wikipedia	fiu_vrowiki|fiu_vrowikipedia|fiu_vrowp|fiu-vro.wikipedia.org
+Wikipediocracy	wikipediocracy.com
+BFM TV		5
+The Intercept	theintercept.com	1
+FutureLearn	futurelearn.com	2
+The Insider	The Insider Russia|theins.ru|TheInsider	4
+Nahuatl Wikipedia	nahwiki|nahwikipedia|nahwp|nah.wikipedia.org
+Trove	trove.nla.gov.au	10
+World Checklist of Selected Plant Families	WCSP	2
+AlgaeBase	www.algaebase.org
+National Biodiversity Network	NBN|National Biodiversity Network Trust	2
+Lingua Libre	LiLi|lingualibre
+Biodiversity Heritage Library	BHL	1
+Angewandte Chemie	Angew. Chem.
+ImageShack	imageshack.us	1
+Macworld		1,2
+Deutsche Digitale Bibliothek	DDB	7
+Amazon Mechanical Turk	Mechanical Turk|Amazon’s Mechanical Turk|mturk.com
+Windows Live Spaces
+The Dallas Morning News	DMN|Morning News, Dallas	1
+EURES	European Employment Services
+Roundcube
+TiddlyWiki
+Redmine
+Kyiv Post	Kiïv post|KyivPost
+Middle East Eye	MEE
+I-mode
+M3	M3 magazine|M3.se|Mobile Maxi Magazine|M3 publication|Tidningen M3|M3 digital world|M3 (Stockholm)
+NASA Earth Observatory		1
+The Encyclopedia of Science Fiction	SFE|sf-encyclopedia.com
+Fandango Media	Fandango Media, LLC|Fandango.com|Fandango	1
+Croatian Encyclopedia
+Likee	LIKE|ادمان
+The Canadian Encyclopedia	TCE|Encyclopédie canadienne|L'Encyclopédie canadienne
+Ovi	Nokia Store|Ovi by Nokia
+Crunchbase		1
+Kaggle	kaggle.com	1
+Reptile Database	Reptile DB
+Handbook of the Birds of the World
+DC Universe	dcuniverse.com	1
+Coinmarketcap	CMC
+Acehnese Wikipedia	Aceh Wikipedia|acewikipedia|Wikipedia bahsa Aceh|acewiki|acewp|ace.wikipedia.org
+Avar Wikipedia	avwiki|avwikipedia|avwp|av.wikipedia.org
+Kalmyk Wikipedia	xalwiki|xalwikipedia|xalwp|Oirat Wikipedia|Oyrat Wikipedia|xal.wikipedia.org
+Kashubian Wikipedia	Cassubian Wikipedia|csbwiki|csbwikipedia|csbwp|csb.wikipedia.org
+Guarani Wikipedia	Vikipeta|gnwiki|gnwikipedia|gnwp|gn.wikipedia.org
+Libera Chat	Libera|Libera.Chat
+Bambara Wikipedia	bmwiki|bmwikipedia|bmwp|bm.wikipedia.org
+Wplace	wplace.live
+Zenodo	zenodo.org
+Microsoft Sway	Office Sway|Sway
+Old Church Slavonic Wikipedia	cu.wiki|cu.wikipedia.org|cuwikipedia|cuwp
+Ladin Wikipedia	lld.wikipedia.org|lldwiki|lldwikipedia|lldwp
+Google Drawings	Drawings|Drawing|docs.google.com/drawings|drawings.google.com|Google Drawing
+Grafana
+Kuaishou	Kwai|Gif Show|GifShow|Snack Video|quick hand|kuai.com|kuaishou.com|MULLEOR	3
+Weebly	weebly.com	1
+AccuWeather	AccuWeather Inc.	1
+Apple News	 News
+Ello	Ello.co	1,11
+Comic Book Resources	CBR|CBR.com	6
+Hell's Paradise: Jigokuraku	Jigokuraku|Jigoku Raku
+Summer Time Rendering	Summertime Render
+Yahoo Japan		9
+Takopi's Original Sin	Takopi no Genzai|Takopii no Genzai
+World Spider Catalog	WSC
+Komi-Permyak Wikipedia	Permiak Wikipedia|Komi Wikipedia|koi.wikipedia.org|koiwikipedia|koiwiki|koiwp
+Rappler	rappler.com
+Classical Chinese Wikipedia	lzh.wikipedia.org|lzhwiki|lzhwp|zh_classicalwiki|zh_classicalwikipedia|zh_classicalwp|Literary Chinese Wikipedia|zh-classical.wikipedia.org
+Hawaiian Wikipedia	hawwiki|hawwikipedia|hawwp|haw.wikipedia.org
+Etymonline	www.etymonline.com|Online Etymology Dictionary
+Infowars	Info Wars|infowars.com	1
+American Academy of Pediatrics	AAP|American Academy of Pediatrics Inc	1
+Allkpop	allkpop.com	1
+The Mercury News	San Jose News|San Jose Mercury|San Jose Mercury News	1
+Metacafe	Metacafe, Inc.|metacafe.com	1
+Hacker News	HackerNews|Startup News|y combinator news|ycombinator news|news.ycombinator.com
+VizieR	VizieR Catalogue Service	5
+TorrentFreak	torrentfreak.com
+Newsday	newsday.com
+Gaia Online	gaiaonline.com
+Issuu	Issuu Inc.|issuu.com	1
+Confluence
+Free On-line Dictionary of Computing	FOLDOC|foldoc.org|Free Online Dictionary of Computing
+The Daily Dot	dailydot.com	1
+The Kyiv Independent
+GoFundMe	gofundme.com	1
+BugGuide	bugguide.net	1
+ZDNET	zdnet.com	1
+Flipboard	flipboard.social|flipboard.com
+Hakka Wikipedia	hakwiki|hakwikipedia|hakwp|hak.wikipedia.org
+Encyclopedia of Triangle Centers
+LiveJasmin	livejasmin.com
+Encyclopedia of China	Zhongguo da baike quanshu
+Pixelfed
+Tampa Bay Times	St. Petersburg Times|sptimes.com|Tampa Bay Newspaper|tampabay.com	1
+FreeCodeCamp	Free Code Camp
+Preply
+Windows Phone Store
+Amazon Appstore	Amazon App Store
+Veps Wikipedia	Vepsian Wikipedia|vep.wikipedia.org|vepwiki|vepwikipedia|vepwp
+Mewe		1
+MetaMask	MetaMask Wallet|MetaMask Extension|MetaMask Browser Extension|MetaMask Crypto Wallet|MetaMask Plugin|MetaMask dApp Browser|MetaMask Web3 Wallet
+Sorani Kurdish Wikipedia	Central Kurdish Wikipedia|ckb wiki|Kurdish Wikipedia (Sorani)|Sorani Wikipedia|ckb.wikipedia.org|ckbwiki|ckbwikipedia|ckbwp
+Hausa Wikipedia	hawiki|hawikipedia|hawp|Wikipedia a harshen Hausa(ha.wikipedia)|ha.wikipedia.org|ha.Wikipedia(Hausa Wikipedia)
+Lingala Wikipedia	ln.wikipedia.org|lnwiki|lnwikipedia|lnwp
+Somali Wikipedia	so.wikipedia.org|sowiki|sowikipedia|sowp
+NASA Space Science Data Coordinated Archive	National Space Science Data Center|NSSDC|NSSDCA	1
+TweetDeck	X Pro
+Talysh Wikipedia	tlywiki|tly.wikipedia.org
+BBC Food		2
+Tehran Times	tehrantimes.com
+Mad pride
+Cyanide & Happiness	CAH|C&H
+Steemit
+Skyscanner	Skyscanner.net|skyscanner.ru|tianxun.com	2
+Expedia	expedia.com|Expedia app|Expedia Travel	1
+Romeo	Gay Romeo|GayRomeo|GayRomeo.com|Planet Romeo|PlanetRomeo|PlanetRomeo B.V.|PlanetRomeo.com
+BlaBlaCar	Bla Bla Car	5
+Pixlr	Pixlr Editor|pixlr.com
+Dictionary.com	Dictionary
+Yandex Taxi
+Nyaa Torrents	Nyaa|nyaa.si
+Sean Cody	seancody.com	1
+Blabbermouth.net		1
+Coupang	Coupang Corp. (Seoul)
+One America News Network	OAN|OANN|oann.com|One America News	1
+Moksha Wikipedia	mdfwiki|mdfwikipedia|mdfwp|mdf.wikipedia.org
+Karachay-Balkar Wikipedia	krcwiki|krcwikipedia|krcwp|krc.wikipedia.org
+Truecaller
+SlideShare	slideshare.net
+Romansh Wikipedia	Romanche Wikipedia|Romansch Wikipedia|Rumansh Wikipedia|rmwiki|rmwikipedia|rmwp|rm.wikipedia.org
+Friulian Wikipedia	Eastern Ladin Wikipedia|Friulan Wikipedia|Furlan Wikipedia|Vichipedie|furwiki|furwikipedia|furwp|fur.wikipedia.org
+Ripuarian Wikipedia	Colognian Wikipedia|Kölsch Wikipedia|Ripoarisch Wikipedia|Wikipedia of Ripuarian languages|ksh.wikipedia.org|kshwiki|kshwikipedia|kshwp
+Ligurian Wikipedia	lijwiki|lijwikipedia|lijwp|lij.wikipedia.org
+BookTok
+Wish	ContextLogic|Wish.com	1
+VG247	VG24/7|vg247.com	2
+Plurk	plurk.com
+Tut.By
+Detroit Free Press	Freep	1
+Google Moon
+Justin.tv		1
+Linguasphere Observatory
+Musopen	Musopen.org	1
+BeWelcome	BeWelcome.org	5
+Degree Confluence Project	DCP|DegreeConfluenceProject
+Inc.	Inc Magazine|Inc.com	1
+Out	Out (magazine)|out.com	1
+4shared	4shared.com
+World Atlas of Language Structures	WALS
+Russkiy Mir Foundation	Russkyi mir	4
+Ning	Ning, Inc.
+SuicideGirls	Suicide Girls|suicidegirls.com	1
+CNET Download	Download.com
+Geni.com	Geni	1
+Qobuz		5
+Rossmann	Dirk Rossmann GmbH	7
+Museum of the Game	The Killer List of Videogames|KLOV
+Google Patents	Google Patent Search
+Yandex Search
+Konkani Wikipedia	gomwiki|gomwikipedia|gomwp|Goan Konkani Wikipedia|gom.wikipedia.org
+Cricinfo	espncricinfo.com	1
+DSpace	D Space|dspace.org
+MoinMoin
+Chessgames.com
+TWiki
+Soompi	Annual Soompi Awards|Soompi Music Chart|soompi.com	1,9
+Twilio	twilio.com	1
+EITB	Basque Radio Television|EITB Basque Radio Television|EITB EUSKAL IRRATI TELEBISTA|EITB Radio Televisión Pública Vasca|eitb.eus|eitb24	11
+YooMoney	Yandex.Money	4
+Yandex Music	Music.Yandex|Yandex.Music	4
+Razor 1911	RZR
+Box, Inc.	box.com|Box	1
+Google Flights	Flights	1
+Digikala	Digikala, Inc.
+Memory Alpha
+IFTTT	If This Then That|If This, Then That (IFTTT)|ifttt.com|ifttt.ai	1
+Shōnen Jump+	Jump +|Jump Plus|Shonen Jump +|Shounen Jump +|Shounen Jump Plus
+Arctic World Archive	AWA|Doomsday Archive|Doomsday Library
+Pocket Gamer	pocketgamer.biz|pocketgamer.com
+Yahoo Finance	finance.yahoo.com
+VentureBeat	Venture Beat|venturebeat.com
+MarineTraffic	MarineTraffic database|marinetraffic.com
+FamilySearch	Family Search|FamilySearch International|familysearch.org	1
+Lao Wikipedia	lowiki|lowikipedia|lowp|lo.wikipedia.org
+Xhosa Wikipedia	xhwiki|xhwikipedia|xhwp|xh.wikipedia.org
+HGTV	Home & Garden Television|Home, Lawn, and Garden Channel	1
+Bloody Disgusting
+BBC Online	bbc.com|BBCi|bbc.co.uk	2
+Kiwi Farms	CWCki Forums|Kiwifarms
+Desmos
+Buryat Wikipedia	bxrwiki|bxrwikipedia|bxrwp|bxr.wikipedia.org
+Kapampangan Wikipedia	Pampanga Wikipedia|Pampangan Wikipedia|Pampango Wikipedia|pamwiki|pamwikipedia|pamwp|pam.wikipedia.org
+Kinyarwanda Wikipedia	rw.wikipedia.org|Rwanda Wikipedia|Rwandan Wikipedia|rwwiki|rwwikipedia|rwwp
+VRChat	VRC
+TheWrap	The Wrap|thewrap.com	1
+Classical Syriac Wikipedia	Aramaic Wikipedia|arc.wikipedia.org|arcwikipedia|Syriac Wikipedia|arcwiki|arcwp
+Sinhala Wikipedia	si.wikipedia.org|Singhalese Wikipedia|Sinhalese Wikipedia|siwiki|siwikipedia|siwp
+Newsmax	Newsmax.com
+Balinese Wikipedia	Bali Wikipedia|banwiki|banwikipedia|banwp|ban.wikipedia.org
+Xbox Games Store	Xbox Live Marketplace|XGS|XLM
+Zooniverse	zooniverse.org
+LimeSurvey	PHPSurveyor
+NAFO	North Atlantic Fella Organisation|North Atlantic Fella Organization|North Atlantic Fellas Organisation|OFAN
+Hotels.com		1
+Swiggy		12
+SIKART	sikart.ch
+CNN-News18	CNN-IBN|CNNNews18|IBN Live|News18.com	1,12
+ČT24
+CBC News	Canadian Broadcasting Corporation News	6
+Softonic	softonic.com	11
+W	W Magazine
+Kavkaz Center	kavkazcenter.com	4
+The Canadian Press	Presse Canadienne	6
+Open Hub	Ohloh|openhub.net
+Apple Developer	ADC|Apple Developer Connection
+Australian Associated Press	AAP	10
+BoxRec	BoxRec.com	2
+Xfire
+Jew Watch	jewwatch.com	1
+Nasha Niva
+Google Sky
+Openclipart	OCAL|openclipart.org|Open Clip Art Library
+Stylus Magazine	stylusmagazine.com
+Mininova	Mininova B.V.|mininova.org
+Comscore	comScore Inc	1,8
+Linguee	linguee.com|linguee.de|linguee.fr|linguee.it|linguee.ru	7
+Sherdog	sherdog.com	1
+The Denver Post	denverpost.com	1
+Good Housekeeping		1
+Politico Europe	politico.eu
+Jewish Virtual Library	jewishvirtuallibrary.org	1
+Swedish Film Database	Svensk Filmdatabas|SFDb|svenskfilmdatabas.se
+International HapMap Project	HapMap Project
+Dagsavisen	Arbeiderbladet
+Taipei Times
+Jeuxvideo.com	JVC
+Mixi		9
+Caixin	Caixin Media Company Ltd.|caixin.com|Caixin Media	3
+Gitea	gitea.com
+500px	500px.com	6
+Miraheze	miraheze.org|Miraheze (website)	1
+Psychology Today		1
+Project Muse	Johns Hopkins University Press Project Muse|Many Users in Scholarly Exchange|Milton S. Eisenhower Library Project Muse	1
+HathiTrust	hathitrust.org|Hathi Trust|HathiTrust Digital Library	1,2
+AARP	American Association of Retired Persons	1
+Airliners.net
+Omeka	Omeka Classic|omeka.org
+Nate	nate.com
+Tiki Wiki CMS Groupware	Tiki|TikiWiki
+Mutopia Project	mutopiaproject.org
+EuroBillTracker	EBT|eurobilltracker.com
+Putin Must Go		4
+Excite	excite.com	1
+CTAN	Comprehensive TeX Archive Network|ctan.org
+WeTransfer	Collect by WeTransfer|We Transfer	8
+YIFY	YTS
+Drugs.com
+World History Encyclopedia	Ancient History Encyclopedia|ancient.eu
+TDV Encyclopedia of Islam	TDV İslâm Ansiklopedisi|TDVİA|Türkiye Diyanet Vakfı İslâm Ansiklopedisi|TDV Islamic Encyclopedia
+The Escapist	escapistmagazine.com|The Escpaist
+Shacknews	Chacknews|Gamerhub|shacknews.com
+Noblesse
+Mehr News Agency	Mehr News|Mehrnews|mehrnews.com
+Upper Sorbian Wikipedia	hsb.wikipedia.org|hsbwiki|hsbwikipedia|hsbwp
+Latgalian Wikipedia	ltgwiki|ltgwikipedia|ltgwp|ltg.wikipedia.org
+Público	Public Social Communication|Público Comunicação Social (Portugal)|Público Comunicação Social, S.A.
+Google Mars
+Amazon DynamoDB	DynamoDB
+Sardinian Wikipedia	scwiki|scwikipedia|scwp|sc.wikipedia.org
+Facebook Watch	Facebook Video	1
+Kongregate	kongregate.com	1
+Tongan Wikipedia	Tonga Wikipedia|towiki|towikipedia|towp|to.wikipedia.org
+Monmouthpedia	monmouthpedia.org	2
+Aymara Wikipedia	aywiki|aywikipedia|aywp|ay.wikipedia.org
+RuTracker.org	RuTracker	4
+Pocket	getpocket.com|Read It Later|Read It Later, Inc.
+Lak Wikipedia	lbewiki|lbewikipedia|lbewp|lbe.wikipedia.org
+Xtube		6
+Whitehouse.gov	White House|wh.gov	1
+Open Tree of Life	opentreeoflife.org
+Stripchat	stripchat.com
+Giphy	giphy.com
+Penny Arcade		1
+Roud Folk Song Index
+Photopea
+World's End Harem	Shūmatsu no Harem|Shuumatsu no Harem
+Venmo		1
+Pepper&Carrot	P&C|pandc|PepperCarrot|peppercarrot.com
+IONISx	ionisx.com	5
+TouchArcade
+Microsoft Academic	academic.microsoft.com	1
+Friendica	Friendika|mistpark	6
+Zhihu	zhihu.com|知乎	3
+Filmweb	filmweb.pl
+Ditton, Kent	Ditton	2
+Best Gore	Bestgore|BestGore.com|BG.com|XUPENLO
+Google Store		1
+Den of Geek		2
+HomoloGene
+Chinese Professional Baseball League	CPBL
+Inducks	inducks.org
+Greenlandic Wikipedia	Kalaallisut Wikipedia|kl.wikipedia.org|klwiki|klwikipedia|klwp
+FitGirl Repacks	FitGirl
+El Universal	Universal|El Universal (Mexico)|eluniversal.com.mx
+Tree of Life Web Project	ToL
+Everything2	E2|Everything 2|everything2.com
+IFixit	iFixit.com	1
+Open Food Facts	OpenFoodFacts|openfoodfacts.org|OFF	5
+OpenSeaMap	Open Sea Map|openseamap.org
+Allegro	Allegro sp. z o.o.|Allegro.eu S.A.
+Trussardi	Tru Trussardi|Trussardi jeans|trussardi.com
+FiveThirtyEight	fivethirtyeight.com|Five Thirty Eight	1
+BlackBerry World	BlackBerry App World
+Business Wire	BusinessWire	1
+Google Code Search
+Uriminzokkiri	uriminzokkiri.com
+Free Software Directory	FSD
+FilmAffinity	filmaffinity.com	11
+El Comercio	El Comercio (Peru)|elcomercio.pe|Empresa Editora El Comercio S. A.
+Qzone	Q-Zone|QQzone
+WikiTree	wikitree.com
+The Arizona Republic	The Daily Republican|Arizona Republican|AZ Central|AZCentral	1
+QuakeNet
+My Opera	My Opera Community
+Blick	blick.ch
+Gravatar	Globally Recognized Avatar|gravatar.com
+The Nation	nationthailand.com
+IBM Cloud Video	IBM Watson Media|Ustream|ustream.tv	1
+Colnect	Colnect Collectors Club Community
+AOL Mail	AOL.com E-Mail|AOL.com Email
+CodePlex	codeplex.com
+Rotten.com
+Minds	minds.com
+Bumble	Bumble App|Bumble Dating
+Freedb	freedb.org
+Liberty Times	LTN|自由時報企業股份有限公司|自由時報
+Arutz Sheva	Channel 7|INN|Arutz 7|inn.co.il|Israel National News|israelnationalnews.com
+Blic	blic.rs
+ModDB	Mod Database|Mod DB|moddb.com
+Gettr
+Latin Library	thelatinlibrary.com
+Aozora Bunko		9
+Liferea
+Webtoon	LINE Webtoon|Naver Webtoon|Webtoons|webtoon.com
+ASHRAE		1
+TVING
+Turnitin	iParadigms, LLC|turnitin.com	1
+Blued
+Aptoide	Aptoide app|Aptoide.com
+Bigtable	Big Table|Cloud Bigtable
+Surviv.io
+Hong Kong Movie Database	HKMDB|hkmdb.com|https://hkmdb.com
+Barron's
+Hromadske	Hromadske.TV
+CKAN	Comprehensive Knowledge Archive Network|CKAN project|ckan.org
+NASA Exoplanet Archive	Exoplanet Archive
+Code.org	CODE	1
+Google Answers
+Collider	Collider.com
+Homestar Runner	HSR|H*R|homestarruner.com|homestarrunner.com|HstarR
+Emojipedia	emojipedia.org
+O Estado de S. Paulo	Estadão|O Estado de S.Paulo|O Estado de São Paulo
+Mingrelian Wikipedia	xmfwiki|xmfwikipedia|xmfwp|xmf.wikipedia.org
+Dubsmash
+Banjarese Wikipedia	bjnwiki|bjnwikipedia|bjnwp|Banjar Wikipedia|bjn.wikipedia.org
+Stand News	StandNews|standnews.co.uk	3
+The Daily Stormer	dailystormer.lol	1
+PubPeer	pubpeer.com
+All About Jazz	AAJ|allaboutjazz.com
+Python Package Index	Cheese Shop|PyPI
+Google Bookmarks
+StatCounter	statcounter dot com|statcounter.com
+Google Books Ngram Viewer	GNV|Google Ngram Viewer
+Inuktitut Wikipedia	Inuinnaqtun Wikipedia|Inuktitun Wikipedia|Inuttitut Wikipedia|Inuttut Wikipedia|iuwiki|iuwikipedia|iuwp|iu.wikipedia.org
+Gilaki Wikipedia	glkwiki|glkwikipedia|glkwp|glk.wikipedia.org
+SkyscraperCity	skyscrapercity.com	8
+Dzongkha Wikipedia	dzwiki|dzwikipedia|dzwp|dz.wikipedia.org
+Kabyle Wikipedia	Kabylian Wikipedia|Taqbaylit Wikipedia|kabwiki|kabwikipedia|kabwp|kab.wikipedia.org
+Fiji Hindi Wikipedia	hifwiki|hifwikipedia|hifwp|hif.wikipedia.org
+Igbo Wikipedia	igwiki|igwikipedia|igwp|ig.wikipedia.org
+Manx Wikipedia	gv.wikipedia.org|gvwiki|gvwikipedia|gvwp
+Mirandese Wikipedia	mwl.wikipedia.org|mwlwiki|mwlwikipedia|mwlwp
+Have I Been Pwned?	haveibeenpwned.com|HIBP	10
+MedRxiv	MedArXiv
+Ingush Wikipedia	inhwiki|inhwikipedia|inhwp|inh.wikipedia.org
+Maldivian Wikipedia	Dhivehi Wikipedia|Divehi Wikipedia|dv.wikipedia.org|dvwiki|dvwikipedia|dvwp
+Windy	Windyty
+Wayuu Wikipedia	gucwiki|gucwp|guc.wikipedia.org
+EndNote
+TinyMCE	Tiny Moxiecode Content Editor
+Avibase	Avibase - the world bird database|The World Bird Database
+888casino	888 casino|888casino.com|Casino-on-Net	2
+Colt Studio Group	Colt|Colt Studios|coltstudiogroup.com	1
+Australian Faunal Directory
+Cree Wikipedia	cr.wikipedia.org|crwiki|crwikipedia|crwp
+The Cambodia Daily
+Crypto.com	MCO Malta DAX Limited
+Bitcoin Magazine	bitcoinmagazine.com
+Lifehacker	lifehacker.com	1
+Namuwiki	Namu wiki
+The Visual Novel Database	VNDB|vndb.org
+Microsoft Office Online	Microsoft Office Web Apps|MS Office Online|MS Office Web Apps|Office Web Apps|Office Online
+Zappos	Zappos Family|Zappos Family of Companies|Zappos.com|Zappos.com LLC|Zappos.com, Inc.	1
+LyricWiki	Lyrically|LyricWikia
+Lurkmore	Lurk|lurkmore.co|lurkmore.net|Lurkomorye|Russian Lurkmore|lurkmore.to	4
+Gamereactor		7
+Charter 97		4
+Tagged	tagged.com	1
+Call of Duty: Elite
+Maclean's	macleans.ca|Maclean's Magazine	6
+Tudou	Tudou, Inc.|Tudou.com	3
+Car and Driver	Car and Driver magazine	1
+LWN.net	LWN|Linux Weekly News
+Rockstar Games Social Club	Rockstar Social Club
+The Diplomat	The Diplomat Magazine|thediplomat.com	1
+Anobii
++972 Magazine
+SixDegrees.com	SixDegrees
+Ekşi Sözlük	eksisozluk.com|Sour Dictionary|sourtimes.org
+Phys.org		2
+BabelNet	babelnet.org
+Linux Documentation Project	LDP
+Momondo	Momondo A/S|momondo.com|momondo.dk
+Feedly		1
+PortableApps.com	Portable Apps
+PmWiki
+TVLine	TVLine.com	1
+The Black List
+Erowid	erowid.org	1
+Linktree	tr.ee
+Fast Company	FastCompany	1
+Vikaspedia
+GamesTM	Games TM	7
+PinkNews	Pink News	2
+Norsk biografisk leksikon	nbl.snl.no
+D23	D23 Expo|D23: The Official Disney Fan Club|d23.com|Disney D23	1
+The God of High School
+Qiwi	qiwi.com	4
+Drowned in Sound	drownedinsound.com	2
+BongaCams
+Uproxx	uproxx.com	1
+Women on Web	WoW|womenonweb.org|Woman on Web	6
+EA Play	EA Access
+Aparat	aparat.com
+Zhuang Wikipedia	Vahcuengh Wikipedia|zawiki|zawikipedia|zawp|za.wikipedia.org
+Tarantino Wikipedia	roa_tarawiki|roa_tarawikipedia|roa_tarawp|tarawiki|roa-tara.wikipedia.org
+Pennsylvania Dutch Wikipedia	Deitsch Wikipedia|pdcwiki|pdcwikipedia|pdcwp|Pennsylvania German Wikipedia|pdc.wikipedia.org
+Lower Sorbian Wikipedia	dsbwiki|dsbwikipedia|dsbwp|dsb.wikipedia.org
+Central Bikol Wikipedia	Central Bicol Wikipedia|bclwiki|bclwikipedia|bclwp|bcl.wikipedia.org
+Ilocano Wikipedia	Iloko Wikipedia|ilowiki|ilowikipedia|ilowp|Ilokano Wikipedia|ilo.wikipedia.org
+Udio
+Fula Wikipedia	Fulani Wikipedia|Fulfulde Wikipedia|ffwiki|ffwikipedia|ffwp|Fulah Wikipedia|ff.wikipedia.org
+Neocities	neocities.org
+Navajo Wikipedia	nvwiki|nvwikipedia|nvwp|nv.wikipedia.org
+Romani Wikipedia	Gipsy Wikipedia|Gypsy Wikipedia|rmy.wikipedia.org|rmywiki|rmywikipedia|rmywp|Romany Wikipedia
+Livvi-Karelian Wikipedia	olowiki|olowikipedia|olowp|olo.wikipedia.org
+Chavacano Wikipedia	Chavacano de Zamboanga Wikipedia|cbk_zamwiki|cbk_zamwikipedia|cbk_zamwp|cbk-zam.wikipedia.org
+North Frisian Wikipedia	frr.wikipedia.org|frrwiki|frrwikipedia|frrwp
+Mailfence	mailfence.com
+Cryptocat
+Tokopedia
+East StratCom Task Force	ESTF|East StratCom Team|EUvsDisinfo|ESCTF
+Radio Garden	radio.garden
+Glassdoor	glassdoor.com|Glassdoor, Inc.	1
+Kayak	kayak.com	1
+IT Army of Ukraine
+Lucas Entertainment	lucasentertainment.com	1
+Imperial Porcelain Factory, Saint Petersburg	Lomonosov|Imperial Porcelain Manufactory|Lomonosov Porcelain Factory|Petrograd State Porcelain Factory|Saint Petersburg Porcelain Factory|St Petersburg Porcelain Factory|Imperial Porcelain Factory	4
+Raging Stallion Studios	Raging Stallion|ragingstallion.com	1
+Plants for a Future	PfaF	2
+Scandinavian Runic-text Database	Rundata|Joint Nordic database for runic inscriptions|Samnordisk runtextdatabas|Scandinavian Runic-text Data Base
+European Nature Information System	EUNIS|European University Information Systems
+Tinkercad
+Mediazona	zona.media	4
+Israel State Archives	Ganzak ham-Medīnā
+Russian Basketball Federation	RFB	4
+BBC News Online	BBC News|bbc.com/news	2
+Retraction Watch	retractionwatch.com
+MusicOMH	musicomh.com
+FileHippo	FileHippo.com
+Google Friend Connect
+Angiosperm Phylogeny Website
+The Indianapolis Star	Indianapolis Journal|Indy Star|IndyStar|The Indianapolis Journa	1
+Globes	The Whistle
+Exclaim!		6
+TwitPic
+WebCrawler	webcrawler.com
+Naenara
+Health-EU portal
+Sport Express		4
+Hyves	hyves.nl
+IStock	iStock by Getty Images	6
+Meetup	Meetup.com	1
+4Players	4P|4p.de|4players.de	7
+Delfi	delfi.ee|delfi.lt|delfi.lv|rus.delfi.ee|rus.delfi.lv
+Miitomo
+Seattle Post-Intelligencer	P-I|Post-Intelligencer|Seattle P-I|Seattle P.I.|Seattlepi.com	1
+EBuddy	EBuddy XMS|ebuddy.com|eBuddy Chat|EverywhereMSN.com	8
+The Star	thestar.com.my|Star Online|staronline|thestaronline
+Mediapart	mediapart.fr	5
+Weekly World News		1
+SWI swissinfo	SWI swissinfo.ch|Swissinfo|swissinfo.ch
+Viadeo	JDN Viadeo	5
+WikiIslam
+Women in refrigerators	Women in Refrigerators Syndrome
+PhilPapers	philpapers.org
+Digital Library for Dutch Literature	DBNL	8
+Italki	italki.com
+R/wallstreetbets	WSB|/r/WSB|WallStreetBets	1
+United States National Agricultural Library	National Agricultural Library|NAL|National Library of Agriculture|US National Agricultural Library|USDA NAL|USDA National Agricultural Library	1
+Us Weekly	US Magazine|usmagazine.com
+XWiki
+Rudaw Media Network	Rudaw
+Futaba Channel	Futaba|2chan|2chan.net	9
+Tom's Hardware	tomshardware.com
+The Conversation	theconversation.com	10
+The Quietus	thequietus.com	2
+Doodle Champion Island Games	Doodle Champion Island Games Begin!
+MangaGamer	Manga Gamer	9
+Touken Ranbu	Tōken Ranbu|Wild Swords Dance
+Kompas	Harian Kompas|Kompas e-Paper|Kompas.id
+Medscape	medscape.com	1
+Quantified self
+RogerEbert.com
+Drudge Report		1
+Omniglot
+Web Gallery of Art	wga.hu
+Killing Stalking
+GlobalSecurity.org		1
+DailyMed	Daily Med	1
+Lulu.com	لولو|لولو.كوم|Lulu Press, Inc.	1
+Gamezebo	gamezebo.com
+Zeelandic Wikipedia	Zealandic Wikipedia|Zeeuws Wikipedia|zeawiki|zeawikipedia|zeawp|zea.wikipedia.org
+Berkman Klein Center for Internet & Society	BKC|Berkman Center for Internet & Society	1
+World	WLD|Worldcoin
+Nutaku	Comix harem	6
+AlphaBay	AlphaBay Market
+Encyclopedia Titanica
+Questia Online Library	Questia|questia.com	1
+Saterland Frisian Wikipedia	Sater Frisian Wikipedia|Saterlandic Wikipedia|stqwiki|stqwikipedia|stqwp|stq.wikipedia.org
+Prisma
+Norman Wikipedia	Normand Wikipedia|nrmwiki|nrmwikipedia|nrmwp|nrm.wikipedia.org
+Papiamento Wikipedia	Papiamentu Wikipedia|papwiki|papwikipedia|papwp|pap.wikipedia.org
+Tswana Wikipedia	Setswana Wikipedia|tnwiki|tnwikipedia|tnwp|tn.wikipedia.org
+Emilian-Romagnol Wikipedia	Emiliano Wikipedia|Emiliano-Romagnolo Wikipedia|Romagnolo Wikipedia|emlwiki|emlwikipedia|emlwp|Emiliano–Romagnolo Wikipedia|eml.wikipedia.org
+Plena Manlibro de Esperanta Gramatiko	PMEG|Complete Manual of Esperanto Grammar|La Plena Manlibro de Esperanta Gramatiko|Pomego|Plena Manlibro de Esperanta Gramatiko (website)
+Wikipedia Review	wikipediareview.com
+Bislama Wikipedia	biwiki|biwikipedia|biwp|bi.wikipedia.org
+Old English Wikipedia	ang.wikipedia.org|Anglo-Saxon Wikipedia|angwiki|angwikipedia|angwp
+Chewa Wikipedia	Chi-chewa Wikipedia|Chichewa Wikipedia|Chinyanja Wikipedia|Cinyanja Wikipedia|ny.wiki|Nyanja Wikipedia|Nyasa Wikipedia|nywikipedia|nywp
+International Image Interoperability Framework	IIIF|triple-I-F
+Franco-Provençal Wikipedia	frp.wikipedia.org|frpwiki|frpwikipedia|frpwp|Arpitan Wikipedia|Francoprovençal Wikipedia|Romand Wikipedia
+IslamQA.info	Islam Q&A|Islam QA|Islam Question & Answer|Islam Questions and Answers|IslamQA
+Cornish Wikipedia	Kernewek Wikipedia|Kernowek Wikipedia|kw.wikipedia.org|kwwiki|kwwikipedia|kwwp
+Joom	Joom Group
+Venda Wikipedia	ve.wikipedia.org|vewiki|vewikipedia|vewp
+Pseudo Harem	Giji Harem
+The Guy She Was Interested in Wasn't a Guy at All	Ki ni Natteru Hito ga Otoko Janakatta|Green Yuri|KiniOto
+Taobao Shangou	Eleme|ELEME Inc.	3
+Sotho Wikipedia	stwiki|Sesotho Wikipedia|st.wikipedia.org|stwikipedia|stwp
+Collins English Dictionary	Collins Dictionary
+PhpPgAdmin
+HAL	HAL (open archive)|HAL (Villeurbanne)|hal.archives-ouvertes.fr|hal.science|Hyper articles en ligne|open archive HAL	5
+Toons Mag
+Excélsior	Meksika gazeto
+Rapporteur	Euractiv
+WikiShia	wikishia.net
+Munzee	munzee.com
+Consumer Reports	CRO|Consumer Reports magazine|ConsumerReports.org	1
+REGNUM News Agency	regnum.ru	4
+Nimbuzz
+Rodovid	Rodovid.org
+ArchINFORM	archinform.net	7
+The Electronic Intifada	electronicintifada.net	1
+SkyscraperPage	SkyscraperPage.com
+Yahoo Maps		1,9
+Statista	statista.com	7
+Google Base
+FriendFeed	friendfeed.com
+CounterPunch
+Canoe.com	Canoe Divertissement|Canoe Jam!|canoe.ca
+Wheelmap.org
+Ballotpedia	ballotpedia.org	1
+Austria Press Agency	APA
+Monster.com	Monster|Monster Worldwide|Monster Worldwide, Inc.	1
+Ultimate Guitar	Ultimate-Guitar.com
+OkCupid	OkC	1
+Draugiem.lv	Draugiem
+SUSE Studio	susestudio.com
+GNU Savannah	Savannah	1
+Something Awful	Something Awful LLC.|somethingawful.com	1
+OpenDemocracy	OpenDemocracy.net	2
+DNA Data Bank of Japan	DDBJ	9
+BrowserChoice.eu
+GOOG-411	goog411
+Orlando Sentinel	orlandosentinel.com|Orlando Sentinel Star	1
+Der Spiegel	Spiegel|SPON|Spiegel Online	7
+Parade	PARADE magazine
+Resmi Gazete	T.C. Resmî Gazete|Official Gazette of the Republic of Turkey
+TOLOnews
+Gazeta.Ru	Gazeta	4
+SquirrelMail
+Pleroma	PleromaFE
+Chalo Chatu	Chalochatu.org
+Dribbble	dribbble.com
+Grand Comics Database	GCD|comics.org
+Google Latitude		1
+Koo	Koo (app)|Koo (social network)	12
+WhoSampled	whosampled.com
+IGDB	IGDB.com|www.igdb.com|Internet Game Database
+Postmodernism Generator
+Programming languages used in most popular websites
+We Heart It	weheartit.com
+Brainly
+Mixcloud	mixcloud.com	2
+Kotobank	kotobank.jp	9
+ESPN FC	ESPN SoccerNet|ESPNFC|espnfc.com|SoccerNet	1
+Chessmetrics
+Plex	Plex.tv
+Trac
+ReliefWeb	reliefweb.int
+CDDB
+Taimi	Taimi (app)
+The Week		2
+H2g2
+COBISS	COBISS.net|NUK/COBISS.SL|SIMACOB
+Path	Path.cool
+The Futon Critic	thefutoncritic.com
+Google Workspace Marketplace	G Suite Marketplace|Google Apps Marketplace
+Internetowa encyklopedia PWN	Online PWN Encyclopedia
+HLTV	Half-Life Television|Half life TV|HLTV.org
+Heavens-Above
+HotelsCombined	hotelscombined.com
+Video Games Chronicle	VGC|videogameschronicle.com	2
+Great Ukrainian Encyclopedia	VUE|Velyka ukraїns'ka encyclopedia|vue.gov.ua
+Nintendo Life	nintendolife.com	2
+GNE	GNUPedia
+InformNapalm	informnapalm.org
+RealClearPolitics	Real Clear Politics|RealClear Politics|realclearpolitics.com	1
+HotBot	hotbot.com
+Universe Today	universetoday.com	6
+Hartford Courant	courant.com|The Hartford Daily Courant	1
+Wikiloc	wikiloc.com	11
+Yahoo Music
+Mandatory	SuperHeroHype|CraveOnline|ComingSoon.net|CraveOnlin|CraveOnline Media, LLC|craveonline.com
+Yahoo Movies	movies.yahoo.com|Ymovies
+Ocado	Ocado Group plc	2
+Swazi Wikipedia	Siswati Wikipedia|Swati Wikipedia|sswiki|sswikipedia|sswp|ss.wikipedia.org
+HighBeam Research	highbeam.com	1
+PolitiFact	PolitiFact.com	1
+Reverso		5
+Tempo	TEMPO.CO
+Motor Trend	Motor Trend Magazine|MotorTrend|MotorTrend Magazine|motortrend.com
+The San Diego Union-Tribune	sandiegouniontribune.com|Sign On San Diego|SignOnSanDiego.com|U-T San Diego|utsandiego.com	1
+Facebook Platform	Facebook Blueprint
+Interlingue Wikipedia	Occidental Wikipedia|iewiki|iewikipedia|iewp|ie.wikipedia.org
+ID	iD Editor|OSM iD
+Iñupiaq Wikipedia	Inupiatun Wikipedia|Inupik Wikipedia|Inyupeat Wikipedia|Inyupiaq Wikipedia|Inyupiat Wikipedia|Inyupik Wikipedia|ikwiki|ikwikipedia|ikwp
+Lackadaisy	Lackadaisy Cats
+Ctrl+Alt+Del	CAD
+Oromo Wikipedia	om.wikipedia.org|omwiki|omwikipedia|omwp
+Pali Wikipedia	pi.wikipedia.org|piwiki|piwikipedia|piwp
+Shona Wikipedia	sn.wikipedia.org|snwiki|snwikipedia|snwp
+Kabardian Wikipedia	Kabardian Circassian Wikipedia|Karbadian Wikipedia|kbdwiki|kbdwikipedia|kbdwp|kbd.wikipedia.org
+Cherry Magic! Thirty Years of Virginity Can Make You a Wizard?!	Cheri Maho|Cherry Maho
+Adyghe Wikipedia	adywiki|adywikipedia|adywp|ady.wikipedia.org
+Tumbuka Wikipedia	tum.wikipedia.org|tumwiki|tumwikipedia|tumwp
+Pangasinan Wikipedia	pagwiki|pagwikipedia|pagwp|pag.wikipedia.org
+Tenor
+Tawawa on Monday	Getsuyōbi no Tawawa|Getsuyoubi no Tawawa|Monday Tawawa
+Forbidden Stories		5
+Twinkl	twinkl.ca|twinkl.ch|twinkl.cl|twinkl.co.id|twinkl.co.in|twinkl.co.ke|twinkl.co.nz|twinkl.co.th|twinkl.co.uk	2
+Olympic Channel	www.OlympicChannel.com
+Research Papers in Economics	IDEAS database|RePEc|repec.org
+Tezos	XTZ
+Unsplash	unsplash.com	6
+Farfetch		2
+OVD-Info	ovdinfo.org
+Cineuropa	cineuropa.org
+AmphibiaWeb
+Conrad Electronic	Conrad Electronic SE	7
+WOT Services	MyWOT.com|Web of Trust|WOT Web of Trust
+Fakku	fakku.net|Fakku, LLC	1
+France Bleu		5
+Quibi	NewTV|Quibi Holdings, LLC
+Google Blog Search
+Äripäev
+Korean Basketball League	KBL
+Vatican News
+Flora of Australia	Flora of Australia (series)
+Space.com	Space	1
+Rebel News	The Rebel|Rebel Media|rebelnews.com	6
+Theaterlexikon der Schweiz	TLS|DTS|LTS|Dictionnaire du theatre en Suisse|Dizionario teatrale svizzero|Lexicon da teater svizzer
+Zero Hedge	Tyler Durden|zerohedge
+Avito.ru	Avito	4
+Jihad Watch	jihadwatch.org	1
+Maximum Rocknroll	MRR|Maximum Rock 'n' Roll|Maximum Rock & Roll|MaximumRocknroll|maxrnr	1
+So.cl
+Teoma	teoma.com
+SourceWatch	Disinfopedia|disinfopedia.org|Source Watch|sourcewatch.org
+Travel + Leisure	Travel & leisure
+Mozilla Add-ons	addons.mozilla.org|AMO|UMO|Mozilla Update|Firefox Add-ons
+Gibraltarpedia	gibraltarpedia.org
+Lib.ru	Maksim Moshkow's Library	4
+TinEye	tineye.com	6
+Zagat	Zagat Guide|Zagat Survey
+Travis CI		7
+Légifrance	legifrance.gouv.fr	5
+China Internet Information Center		3
+Imeem	imeem.com
+Cut-the-Knot	CTK
+Veoh	veoh.com
+Cewe Group	Cewe|Cewe Stiftung & Co. KGaA	7
+LiveStation	LiveStation Ltd.|livestation.com
+PostSecret		1
+The WELL	well.com|Whole Earth 'Lectronic Link	1
+Encyclopedia Astronautica	astronautix.com
+MicroWiki	Micronations Wiki
+Terra	Telefónica Comunicaciones Interactivas, S.A.|Telefónica Interactiva, S.A.|Terra Networks, S.A.|Terra.com.br|TV Terra|Portal terra
+TeamXbox	teamxbox.com
+Claroline
+Blues Foundation		1
+CozyCot	cozycot.com
+Yahoo Sports
+ITunes Ping	Ping
+The Daily Caller		1
+Münchner Merkur	Merkur|Merkur.de|Muenchner Merkur	7
+A9.com	A9 search engine|Block View|BlockView
+Türkiye	Turkey Newspaper
+VnExpress	vnexpress.net
+Detik.com	DetikNews|Detik
+CD Baby	Audio & Video Labs, Inc.|CD Baby, Inc.|CDBaby.com	1
+United Daily News	UDN
+T-Online	t-online.de	7
+Taiwan News	taiwannews.com.tw|China News(1949~1999)
+Cloob	cloob.com
+Fossil
+Amino	Amino: Communities and Chats
+EUobserver	eu observer|euobserver.com
+Zen	Yandex Zen|Dzen	4
+L'Echo
+Flixster	Flixster, Inc.|flixster.com	1
+Firstpost	First Post|firstpost.com	12
+Europa	europa.eu
+WatchMojo	WatchMojo.com	6
+Zillow	zillow.com	1
+New York University Press	NYU Press	1
+Noggin
+Novy Chas
+Diia	Diya|Diia (Action)|Diia City|Дія|Держава і Я
+Snapdeal	snapdeal.com	12
+Songkick	Song Kick|songkick.com	2
+Project Rastko
+Greenstone	Greenstone Digital Library Software|GSDL|GSDLS|New Zealand Digital Library Software
+Digital Public Library of America	dp.la	1
+PressReader	NewspaperDirect|PressReader Inc.	6
+Investopedia	Investopedia, LLC.|investopedia.com
+Persée	persee.fr	5
+Autores.uy
+Toutiao	toutiao.com
+Traveloka
+BlueSpice
+National Film and Sound Archive	NFSA|National Film and Sound Archives|ScreenSound Australia|National Film and Sound Archive, Canberra|National Film and Sound Archive of Australia	10
+Baidu Maps	map.baidu.com	3
+Yr.no
+Kindle Direct Publishing	KDP|CreateSpace Independent Publishing Platform
+Culture.pl
+Trustpilot	account access som one|trustpilot.co.uk
+GroupMe	groupme.com
+Pastebin.com	Pastebin	1
+EuroparlTV
+Operabase
+Filmportal.de	Filmportal	7
+GameStar	gamestar.de|GS.de|MeinMMO	7
+Freelancer.com	Freelancer|FREELANCER LIMITED	10
+Google Person Finder	kayleen coker
+Estonica
+LessWrong	lesswrong.com|www.lesswrong.com|Less Wrong
+Where's George?	wheresgeorge.com	1
+Google Optimize
+Magnatune	Redmood, Inc. DBA Magnatune	1
+Viral Hit	How To Fight
+Digital Trends	digitaltrends.com
+Machinima, Inc.	Machinima.com	1
+Numbeo	Numbeo.com
+Brilliant	brilliant.org
+Kagi	Kagi Search	1
+Animation World Network	AWN|AWN.com
+Bleacher Report	Bleacher Report, Inc|bleacherreport.com
+Publons	publons.com
+Raqqa Is Being Slaughtered Silently
+Arena.ai	chat.lmsys.org|Chatbot Arena|LMArena|lmarena.ai|Arena	1
+Artmajeur		5
+Observation.org	Observado.org	8
+Outlook on the web	Exchange Web Connect|Outlook Web Access|Outlook Web App
+Yahoo Groups
+Spanner	Google Spanner
+Amazon Fresh
+Amazon Aurora	Aurora
+The Bookmaker Ratings		4
+Make	makezine.com	1
+Smithsonian	Smithsonian magazine|smithsonianmag
+Picard Wikipedia	pcdwiki|pcdwikipedia|pcdwp|pcd.wikipedia.org
+Tahitian Wikipedia	tywiki|tywikipedia|tywp|ty.wikipedia.org
+Catholic-Hierarchy.org
+Baidu Tieba	Tieba
+Ewe Wikipedia	ee.wikipedia.org|eewiki|eewikipedia|eewp
+Tok Pisin Wikipedia	tpi.wikipedia.org|tpiwikipedia|tpi.wiki|tpiwp
+Petal Maps
+Google Currents	Currents by G Suite|G+ for G Suite|Google+ for G Suite
+Kongo Wikipedia	Kikongo Wikipedia|kgwiki|kgwikipedia|kgwp|kg.wikipedia.org
+Kikuyu Wikipedia	ki.wikipedia.org|kiwiki|kiwikipedia|kiwp|Gikuyu Wikipedia
+Cam4	Cam 4|CAM4.com|cam4s|cams4
+The Order of the Stick	OotS
+Kirundi Wikipedia	rn.wikipedia.org|rnwiki|rnwikipedia|rnwp|Rundi Wikipedia
+Lojban Wikipedia	jbo.wikipedia.org|jbowiki|jbowikipedia|jbowp
+Luganda Wikipedia	lg.wikipedia.org|lgwiki|lgwikipedia|lgwp
+Viu	Streaming media of viu|Viu OTT|Viu.app|viu.com
+Twi Wikipedia	tw.wikipedia.org|twiwiki|twwiki|twwikipedia|twwp
+Cherokee Wikipedia	chr.wikipedia.org|chrwiki|chrwikipedia|chrwp
+Jamaican Patois Wikipedia	Jumiekan Patwa Wikipidia|jamwiki|jamwikipedia|jamwp|Jamaican Wikipedia|jam.wikipedia.org
+The Line of Best Fit		2
+Life Lessons with Uramichi Oniisan	Uramichi Oniisan
+Tetum Wikipedia	tet.wikipedia.org|Tetun Wikipedia|tetwiki|tetwikipedia|tetwp
+Hawar News Agency	ANHA|hawarnews.com
+Hily	Hily App
+MX Player	J2 Interactive Co., Ltd.
+Game Jolt	gamejolt.com
+Mango TV		3
+Walla! Communications	Walla! Communications Ltd
+MediaGoblin	GMG|GNU MediaGoblin|Media Goblin
+Eschmeyer's Catalog of Fishes	Catalog of Fishes
+GrassBase	GrassBase – The Online World Grass Flora	2
+The Global Lepidoptera Names Index	Lepindex
+Stake	Stake.com
+OpenDOAR	Directory of Open Access Repositories|opendoar.org
+Ecocrop
+Titan Media	titanmen.com	1
+Answers.com	Answers Corporation
+Aosdána
+Roller Coaster DataBase	RCDB|rcdb.com
+The Phnom Penh Post
+Nauruan Wikipedia	nawikipedia|nawp|Nauru Wikipedia|na.wikipedia.org|nawiki
+Akan Wikipedia	ak.wikipedia.org|akwiki|akwikipedia|akwp
+OneFootball	OneFootball GmbH|onefootball.com	7
+Veja	Vejas Rio
+PROSITE
+Canal Sur	Canal Sur Televisión	11
+OpenAlex	Open Alex|OpenAlex.org	1,6
+NK News	nknews.org
+Gawker	gawker.com	1
+BrooklynVegan	Brooklyn Vegan|brooklynvegan.com
+Io9
+MetaGer	MetaGer search engine|metager.org	7
+Appropedia	appropedia.org
+Stupidedia	stupidedia.org|www.stupidedia.org	7
+Mahara
+Chamilo	Chamilo LMS
+Science News	ScienceNews
+Antiwar.com
+ScienceDaily	sciencedaily.com|Science Daily
+Proteopedia
+Armor Games	Daniel McNeely|Armor Games Studios	1
+Knack	knack.be/
+The New York Sun		1
+Condé Nast Traveler	Condé Nast's traveler
+The Detroit News	detroitnews.com/
+CSS Zen Garden	csszengarden.com
+Buenos Aires Herald
+Community Research and Development Information Service	cordis.europa.eu|CORDIS
+Ameba
+Climate Action Tracker	CAT|climateactiontracker.org	7
+Wiser.org
+Funk		7
+NK.pl	Nasza-klasa.pl|pamiec
+Caucasian Knot		4
+ElDiario.es	El Diario	11
+IZM
+App.net	ADN|appdotnet
+China Youth Daily	China Youth Online|Zhongguo qing nian bao|Zhongguo Qingniao Bao
+VilaWeb	vilaweb.cat	11
+Douyin
+OpenFeint
+ShareChat		12
+Al-Monitor		1
+Internet Movie Firearms Database	imfdb.org|IMFDB
+Skyrock	Skyblog|Skyrock Blog|Skyrock.com	5
+Wirtschaftswoche	WIWO|wiwo.de	7
+G1	globo.com
+Infobae
+Pediatrics
+KKBox	kkbox.com
+Liberapay	liberapay.com	5
+Mail.com	Mail com
+Cryptome	cryptome.org	1
+Microsoft Start	Microsoft News|MSN News
+BioOne	bioone.org	1
+SciELO	scielo.org|Scientific Electronic Library Online
+Cricbuzz	cricbuzz.com	12
+ClinicalTrials.gov
+SmugMug	smugmug.com	1
+Sport1	DSF|Sport 1|Deutsches Sport-Fernsehen|Deutsches Sportfernsehen|Sport1 HD|Sport1.de	7
+Werner Icking Music Archive		7
+Stuff	Stuff (website)|Stuff co nz|Stuff.co.nz
+I Apologize campaign	I Apologize"
+Amazon China	Joyo|amazon.cn|Joyo Amazon|Joyo.com	3
+AnandTech	anandtech.com
+Kremlin.ru		4
+Expo	expo.se
+Lexico	ODO|Oxford Dictionaries|Oxford Dictionaries Online|Oxford Living Dictiononaries|OxfordDictionaries.com
+GameFront	gamefront.com
+HipHopDX	hiphopdx.com	1
+UpScrolled		10
+Proekt	Project|agents.media|Agentstvo|Proekt media|proekt.media	4
+Lostpedia
+Krugosvet		4
+ArtCyclopedia
+Voice of Europe	VoE|Voice of Europe media platform
+Boing Boing	BoingBoing|boingboing.net	1
+Freecode	Freshmeat
+Curiosity Stream	CuriosityStream|curiositystream.com
+HobbyConsolas		11
+3D Warehouse	Trimble 3D Warehouse
+Digital Photography Review	DPReview|dpreview.com|DPR	1
+Notpron	not pr0n|Notpr0n|notpron.com
+Atlas Obscura		1
+JibJab	JibJab Media Inc.|jibjab.com	1
+CollegeHumor	Dropout|College Humor|collegehumor.com|Dorkly	1
+Life.ru	Life News|Lifenews|Lifenews.ru|Life	4
+Ideogram
+YouTube Studio
+The Political Compass
+Trip.com		3
+Jmail	jmail.world
+Chess24	Chess24.com	7
+CNN Business	CNN Money	1
+LeetCode
+MSN Games	Internet Gaming Zone|MSN Games by Zone.com|MSN Gaming Zone|Zone.com
+Equestria Daily	equestriadaily.com
+AcFun	acfun.cn	3
+The Athletic	Athletic Media Company	1
+ThePrint	Print|theprint.in	12
+Vimeo Livestream	livestream.com|Livestream
+West Flemish Wikipedia	vlswiki|vlswikipedia|vlswp|vls.wikipedia.org
+Tela Botanica	Association Tela botanica Montpellier	5
+Wiki-Watch
+Pontic Wikipedia	Rumaiic Wikipedia|pntwiki|pntwikipedia|pntwp|Pontic Greek Wikipedia|pnt.wikipedia.org
+Woman's Day
+Abbywinters.com	Abbey winters|Abby winter|Abby winters|Abbywinters|Ainsley Veraa|Garion Hall
+MyFreeCams	MFC|MyFreeCams.com	1
+YouVersion	youversion.com
+Google Chrome App
+Google Vids	Vids
+Gothic Wikipedia	gotwiki|gotwikipedia|gotwp|got.wikipedia.org
+Terms of Service; Didn't Read	ToS;DR|tosdr.org
+Sinfest
+ComfyUI
+Novial Wikipedia	novwiki|novwikipedia|novwp|nov.wikipedia.org
+Airtable	airtable.com	1
+My Nintendo
+Girl Genius
+Monzo	Monzo Bank|Monzo Bank Limited|Monzo Bank Ltd	2
+Gorontalo Wikipedia	gorwiki|gorwikipedia|gorwp|gor.wikipedia.org
+Tsonga Wikipedia	ts.wikipedia.org|tswiki|tswikipedia|tswp
+Chamorro Wikipedia	ch.wikipedia.org|Chamoru Wikipedia|chwiki|chwikipedia|chwp
+Tigrinya Wikipedia	ti.wikipedia.org|Tigrigna Wikipedia|Tigrina Wikipedia|Tigrnia Wikipedia|tiwiki|tiwikipedia|tiwp
+Please Take My Brother Away!	兄に付ける薬はない!
+Bing Maps for Enterprise	Microsoft Virtual Earth|Bing Maps Platform
+Sylheti Wikipedia	Wikipedia|Sylheti|syl wiki|syl wp|syl.Wikipedia|syl.wp|Sylheti-language Wikipedia|sylwiki|Wikipedia (Sylheti)	1
+Southern Altai Wikipedia	altwiki|altwikipedia|altwp|Altai Wikipedia|alt.wikipedia.org
+Europe PubMed Central	Arsingoli|HielohitooEurope PMC|UKPMhC|Europa PMC|Europe PMC|EuropePMC|europepmc.org|UK PubMed Central|UKPMC	2
+Lunar and Planetary Institute	LPI|Lunar Science Institute (LSI)	1
+BookTube
+The Passport Index	Arton Capital Passport Index
+Invasive Species Compendium	ISC
+OpenCorporates	Open Corporates|opencorporates.com	2
+BacDive	Bacterial Diversity|the Bacterial Diversity Metadatabase
+Stuttgart Database of Scientific Illustrators 1450–1950	Stuttgart Database of Scientific Illustrators
+Thomann	Musikhaus Thomann	7
+S1 No. 1 Style	S1|S1 NO.1 STYLE|S1 Number 1 Style|S1 Number One Style	9
+Bloglines	bloglines.com
+American Birding Association	ABA	1
+GeneReviews
+Phoronix	Phoronix.com
+Deutsche Biographie	German Biography	7
+Siberian Wikipedia	ru_sibwiki
+Advent of Code	AdventofCode|adventofcode.com|AoC
+Azerbaijani Wikipedia	Azerbaijan Wikipedia|azwiki|azwikipedia|azwp|az.wikipedia.org
+Taringa!	Taringa.net
+Public Register of Travel and Identity Documents Online	PRADO
+Melodic	Melodic.net
+Google News Archive
+G-Market	Gmarket
+Smscoin	smscoin.net
+MSN Groups
+ReverbNation	Reverb Nation|Reverb Nation Music|ReverbNation Music|reverbnation.com	1
+Transporter Classification Database	TCDB|Transporter Classification Database (TCDB)
+Archive Team	ArchiveTeam|archiveteam.org
+Aviation Week & Space Technology	Aviation Week|AWST Network
+15min	15 min|15min.lt|Penkiolika minučių
+El Nacional	elnacional|elnacional.com
+56.com		3
+RTL		5
+Wikiwix	wikiwix.com
+Mozdev.org	mozdev
+Blackboard Learn	Blackboard|Blackboard Learning Management System|Blackboard Learning System
+NEWSru	Newsru.com	4
+Index	Index.hu
+Audiogalaxy	audiogalaxy.com
+British National Corpus	BNC
+New York Amsterdam News	amsterdamnews.com|N.Y. Amsterdam News|The Amsterdam News	1
+EHow	ehow.com
+Daily Kos	dailykos.com
+Elgg
+StudiVZ	MeinVZ	7
+MetalSucks
+Gamekult	Gamekult.com|GK.COM	5
+Apple Daily	appledaily.com.tw|tw.appledaily.com
+Thingiverse	thingiverse.com
+Tellonym		7
+Storify	Storify Inc.
+The New Times
+Gitee		3
+FetLife	Fet|fetlife.com
+TheGuardian.com	Guardian|www.theguardian.com|guardian.co.uk	2
+Hamichlol
+Nexus Mods	nexusmods.com|NexusMods
+Miiverse
+Zalo
+23snaps	23snaps.com	2
+SeaLifeBase		1
+Sketchfab	sketchfab.com|skfb.ly	1
+Traditional Knowledge Digital Library		12
+Centre Virtuel de la Connaissance sur l'Europe	CVCE
+Display!	Tsū|Display (social network)
+Gnus	Gnus Network User Services
+OKX	OKEx
+Baseball Reference	BRC|B-R.com|Baseball-Reference.com
+Jezebel	jezebel.com
+Voat	Voat Inc.|voat.co	1
+The Button	/r/thebutton|The Button (Reddit)
+Metamath	Metamath Proof Explorer|metamath.org
+Aircraft Owners and Pilots Association	AOPA	1
+American Motorcyclist Association	AMA	1
+Muz-TV		4
+ESPN.com		1
+Al-Maktaba al-Shamela	Shamela Library
+Miguel de Cervantes Virtual Library	Biblioteca Virtual Miguel de Cervantes	11
+Empas	empas.com
+About.me	about me	1
+Freesound	Freesound.org|The Freesound Project
+Manga Up!
+Quackwatch
+Lezhin Comics
+Yahoo Screen	Yahoo! View
+TechRepublic	techrepublic.com
+Blaze Media	TheBlaze|TheBlaze.com	1
+Archaeology		1
+Aeon	Aeon Media Group Ltd	2
+Amazon Relational Database Service	Amazon RDS
+Wii Shop Channel	Wii Shop|Wii Shopping Channel
+Microsoft Azure SQL Database	azure sql|Azure SQL Database|SQL Azure
+La República	larepublica.pe
+OpenProject
+The Meatrix	themeatrix.com
+KuGou	kugou.com
+38 North	38north.org	1
+Acclaimed Music	Acclaimedmusic.net
+4Gamer.net
+FlightGlobal	flightglobal.com|Flight Global
+The Babylon Bee		1
+The Arts Desk	theartsdesk|theartsdesk.com	2
+Listen to Wikipedia	L2W|listen.hatnote.com
+GetYourGuide	Get Your Guide|getyourguide.com	7
+Investing.com	Forexpros.com
+Online Encyclopedia of Mass Violence	massviolence.org
+The Harry Potter Lexicon
+Kijiji	Kijiji Canada|kijiji.ca	6
+Hardcore Gamer	Hardcore gamer magazine|hardcoregamer.com
+Dictionary of Irish Biography	DIB
+Britannica.com	Encyclopædia Britannica|Encyclopedia Britannica|Encyclopaedia Britannica Online|Encyclopedia Britannica Online
+DVD Talk	dvdtalk.com
+Click and Boat		5
+Aviasales	aviasales.ru	4
+Sweet Home
+Doctor Elise	Doctor Elise: The Royal Lady with the Lamp|Gekai Elise|Oegwauisa Ellije|Surgeon Elise
+Lookism
+Gowalla	Gowalla Incorporated|gowalla.com
+Metaratings	Meta cyberspor|metaratings.ru	4
+ComicBook.com	Comic Book|ComicBook|ComicBook.com, LLC	1
+Why Raeliana Ended Up at the Duke's Mansion	Kanojo ga Kōshaku-Tei ni Itta Riyū|그녀가 공작저로 가야 했던 사정
+TV Time	TVShow Time|tvtime.com
+Encyclopedia.com	HighBeam Encyclopedia
+Diigo	diigo.com
+Bulgarian Rock Archives
+MeatballWiki	meatballwiki.org
+Internet Chess Club	ICC|chessclub.com	1
+Linux.com
+Essence		1
+Eurasianet	EurasiaNet, Inc.	1
+El Español	elespanol.com	11
+Product Hunt	ProductHunt	1
+Amphibian Species of the World	ASW
+GPT Store
+Miestai.net	Forumas Miestai
+The New Arab	Al-Araby Al-Jadeed	2
+Filmin	Comunidad Filmin SL	11
+Googlefight
+Milwaukee Journal Sentinel	Journal-Sentinel|jsonline.com	1
+Dogmazic	dogmazic.net
+Te Ara: The Encyclopedia of New Zealand	The Encyclopedia of New Zealand
+Correio Braziliense	correiobraziliense.com.br
+Amazon SimpleDB
+Stage6	stage6.com
+Internet Movie Cars Database	IMCDb|imcdb.org
+Soso	soso.com	3
+The Palm Beach Post	The Palm Beach post (1984)	1
+The Capital	Capital Gazette|Capital Gazette, Annapolis, Md.|The Capital (Maryland)	1
+Resident Advisor	ra.co|residentadvisor.net
+Microsoft Online Services	Microsoftonline.com
+Road & Track		1
+Onet.pl	Onet|Grupa Onet|Grupa Onet S.A.
+San Antonio Express-News	MySA|Express News|Express and News|San Antonio Express|San Antonio Express and News|San Antonio Express San Antonio News	1
+Zulip
+Microsoft Classroom
+Invidious	invidious.io|invidious.us
+Digital Library of Mathematical Functions	Dlmf|NIST Handbook of Mathematical Functions
+Cheyenne Wikipedia	chywiki|chywikipedia|chywp|chy.wikipedia.org
+/pol/	Politically Incorrect
+Wiwibloggs	Wiwi Bloggs
+User Friendly	userfriendly.org
+Concerned
+Samoan Wikipedia	sm.wikipedia.org|smwiki|smwikipedia|smwp
+Sango Wikipedia	Sangro Wikipedia|sg.wikipedia.org|sgwiki|sgwikipedia|sgwp
+Iflix	iflix Ltd|iflix.com
+Swisscows	Hulbee|swisscows.ch
+Nimona
+Piled Higher and Deeper	PhD Comics
+Western Armenian Wikipedia	hyw|hywwiki|hyw.wikipedia.org
+Northern Sotho Wikipedia	nsowiki|nsowikipedia|nsowp|nso.wikipedia.org
+Voot		12
+Saraiki Wikipedia	skrwikipedia|skrwp|سیف اللہ بیقرار صدرسرائیکستان قومی موومنٹ|skr.wikipedia.org
+Pannonian Rusyn Wikipedia	rsk.wikipedia.org|rskwikipedia|rskwiki|rskwp
+Angika Wikipedia	anp.wikipedia.org
+Awadhi Wikipedia	awa.wikipedia.org|awawiki|awawikipedia|awawp
+Academic Dictionary of Lithuanian	Lietuviu kalbos zodynas
+KissAnime
+CodePen
+SVG-edit
+BASE	base-search.net|Bielefeld Academic Search Engine|BASE-Bielefeld Academic Search Engine	7
+Omio	Goeuro	7
+Ahmia	ahmia.fi
+Picasa Web Albums	PWA
+PORT.hu
+Be My Eyes
+Mobilizon
+Terrorgram	Terrorgram collective
+Common Sense Media	CSM|CommonSense Media	1
+JustWatch	justwatch.com	7
+GirlsDoPorn	GDP
+Svenskt biografiskt lexikon	Dictionary of Swedish Biography|Dictionary of Swedish National Biography
+Art & Architecture Thesaurus	AAT
+GOD TV	The GOD Channel	1
+Ici		5
+Norfuk Wikipedia	Pitcairnese Wikipedia|Pitkern Wikipedia|pih.wikipedia.org|pihwiki|pihwikipedia|pihwp|Norfolk Wikipedia
+Registry of Open Access Repositories	roar.eprints.org|ROAR
+Milenio	Milenio Diario|Milenio Diario Jalisco|milenio.com
+India TV		12
+AntWeb	antweb.org
+Idolator	idolator.com
+PlayStation Blog	PlayStation.Blog|PS Blog
+Klexikon
+Radiopaedia	radiopaedia.org
+Susning.nu	Susning
+Beall's List	scholarlyoa.com|Открытый научный доступ|Список Билла|Список счетов|Beall's list of predatory open access journals
+Discuz!	CDB|Crossday Bulletin
+Arizona Daily Star	Arizona Star|AZ Daily Star|Azstarnet.com|La Estrella de Tucsón|ThisIsTucson|Tucson.com|Tucson.com, Arizona Star	1
+Presseurop
+BBC Arabic		2
+FilesTube	filestube.com
+RocketMail	rocketmail.com
+Orange County Register	OC Register	1
+VGChartz	VG Chartz|vgchartz.com
+IEEE Spectrum
+Livemocha	livemochas.com	1
+AboutUs.com	AboutUs|AboutUs.org	1
+The Chronicle of Higher Education	chronicle.com	1
+Town & Country	Home Journal|The National Press
+Sporcle	sporcle.com
+LacusCurtius	LacusCurtius: Into the Roman World
+MusicMight	musicmight.com
+Marefa	almaerifaa.com
+Microsoft Academic Search	MAS	1
+Fakty ta Komentari	fakty.ua|Fakty i Kommentarii
+Delpher	delpher.nl
+RealClimate	realclimate.org
+BuddyPress
+UbuWeb	ubu.com	1
+Jōmō Shimbun		9
+Reference.com
+FantLab	Fantastic Laboratory|Fantasy lab|FantLab.ru|Laboratoria Fantastiki	4
+De Groene Amsterdammer	De Groene	8
+Universo Online	UOL|UOL BoaCompra
+Mandarin Daily News
+Goojje	goojje.com	3
+Chastny Korrespondent	Chaskor.ru	4
+Austrian Newspapers Online	ANNO|ANNO – AustriaN Newspapers Online|Anno (Austrian Newspapers Online)|ANNO Historische Zeitungen und Zeitschriften|ANNO — AustriaN Newspapers Online
+Raya
+Hello	Hello (social network)
+WIEM Encyklopedia
+43 Things	43things.com	1
+IDNES.cz	iDnes
+Soyjak.party	The Party|Sharty|snarky snappy|The 'arty
+Hespress
+Mada Masr	madamasr.com
+Adventure Gamers	adventuregamers.com
+NEODyS	Near Earth Objects Dynamic Site
+Houseparty
+Misskey
+BBC News Russian	BBC Russian Service	2,4
+Malaysiakini
+Pono	PonoMusic|ponomusic.com	1
+Ciao	Ciao.co.uk	7
+The Daily Star	The Daily Star (Lebanon)
+Ravelry		1
+Yubo
+Pikabu	Pikabu.ru
+The Local	thelocal.com
+TNW	The Next Web|thenextweb.com	8
+Libertad Digital	libertaddigital.news|esRadio|LibertadDigital	11
+La Prensa
+MyWikiBiz
+Redfin	Redfin Corporation|Redfin Powered by Rocket	1
+CyberLeninka	cyberleninka.ru	4
+Quartz	QZ.com	1
+Lemon8
+Newegg	Newegg Commerce|Newegg Commerce, Inc.	1
+Clean Clothes Campaign	Clean Clothes|Schone Kleren Campagne|CCC	8
+AtariAge
+National Digital Library of India	NDLI	12
+R/The Donald	The_Donald	1
+BookWalker	BOOK☆WALKER	9
+MacRumors	TouchArcade|macrumors.com
+MovieWeb	movieweb.com
+American National Biography	ANB|anb.org
+Agricultural Information Management Standards
+Electronic Text Corpus of Sumerian Literature	ETCSL	2
+Pexels	pexels.com
+The Grayzone	Grayzone Project|The Gray Zone|thegrayzone.com
+Gracenote	Gracenote, Inc.	1
+Dataverse	Dataverse network|The Dataverse Project
+Próspera	Caribbean Hong Kong|Próspera Zede
+OutRage!		2
+Gaydar		2
+Animator.ru		4
+Lang-8.com	Lang-8
+Youm7
+IslamOnline	islamonline.net
+Pheed	pheed.com
+Computerra	computerra.ru|Kompjutierra|Kompyuterra	4
+Marathonbet	marathonbet.com
+Mister Wong		7
+MP3.com
+Time Cube		1
+Tiny Mix Tapes	tinymixtapes.com
+Amazon S3 Glacier
+Metal Storm	metalstorm.ee
+Town of Salem	ToS
+AfterEllen	AfterEllen.com
+Queering the Map	queeringthemap.com	6
+Engineering News-Record		1
+Bon Appétit
+Box Office India	boxofficeindia.com
+Posteo		7
+Aleteia	aleteia.org	5
+OpenStax CNX	cnx.org|cnx.rice.edu|Connexions
+Klout	klout.com	1
+Exoplanet Data Explorer	exoplanets.org
+EyeEm	eyeem.com
+FlightAware	Flight Aware|flightaware.com	1
+Google Dictionary
+ArmeniaNow	armenianow.com
+Lik Sang
+Fotolog	Fotolog Inc.|fotolog.com
+HitFix	HitFix, Inc.	1
+Hollywood.com		1
+The Free Dictionary	TheFreeDictionary.com	1
+Channel 9
+Climate Central	climatecentral.org	1
+Codeforces
+Parcoursup		5
+GameDaily	gamedaily.com	1
+Historical Lexicon of the Principality of Liechtenstein	HLFL|historisches-lexikon.li
+The Gamer
+Alugha		7
+Palestinian Information Center	PIC
+OpenGameArt.org	Open Game Art
+WikiAfrica	wikiafrica.org
+LinguaLeo	lingualeo.com	4
+TV by the Numbers
+Hong Kong Free Press	HKFP	3
+The Astronomer's Telegram	ATel	6
+DeepStateMap.Live
+BandLab
+Visegrád 24
+BreachForums		1
+YouNow	www.younow.com|younow.com
+Têtes à claques	Tete a claques|tetesaclaques.tv	6
+Costume Designers Guild	CDG|Costume Designers Guild Awards	1
+Gfycat	gfycat.com
+Lingvist	lingvist.io
+NetEase Cloud Music	163.com Music|Cloud Village|NetEase Music|neteasemusic|music.163.com
+Pownce	pownce.com
+Mandiner	mandiner.hu
+Newsarama	newsarama.com
+ISketch	isketch.net
+RPM Fusion
+Al-Masdar News	almasdarnews.com
+Indigenous Tweets	indigenoustweets.com
+The Simpsons Archive	SNPP.com
+Sranan Tongo Wikipedia	Sranantongo Wikipedia|srnwiki|srnwikipedia|srnwp|Sranan Wikipedia|srn.wikipedia.org
+Match.com	Match|Match Dating	1
+Golf Digest		1
+Wayfair	Wayfair, Inc.|wayfair.com	1
+ALIWEB	aliweb.com
+Goo		9
+Aardvark
+Better Homes and Gardens	BH&G
+Ilbe Storehouse	Ilbe|Ilbe Garage|Ilbe Jeojangso|ilbe.com
+Las Vegas Review-Journal	reviewjournal.com|Review Journal Local	1
+The Des Moines Register	Register	1
+Tencent Weibo
+Classmates.com	Classmates
+DouYu	douyutv.com|douyu.com	3
+Lumo	Proton Lumo|Lumo by Proton|Lumo (AI assistant)|Lumo AI
+Tandem
+Europeana 1914–1918	Europeana 1914-1918
+CamSoda	Hot dog|camsoda.com	2
+Anna Lapwood	A. Lapwood|Lapwood, Anna
+Fijian Wikipedia	fjwiki|fjwikipedia|fjwp|fj.wikipedia.org
+MarketWatch	marketwatch.com|CBS MarketWatch|MarketWatch.com, Inc.	1
+Dinosaur Comics
+Kling AI	Kling AI Generator|Kling Video AI
+Irasutoya	Mifune Takashi|Takashi Mifune|Illust-ya|Illustration Shop|Irasuto-ya|irasutoya.com|Mifune Takeshita|Takeshita Mifune|いらすとや	9
+Atikamekw Wikipedia	Wikipedia in Atikamekw|atj.wikipedia.org|atjwikipedia|atj.wiki|atjwp|Wikipetcia
+Muck Rack	Muck Rack LLC|muckrack.com	1
+Atresplayer	Atresplayer Premium	11
+ZooPhobia
+Doteli Wikipedia	Wikipedia Doteli|dtywiki|dtywikipedia|dtywp|dty.wikipedia.org
+Fonbet		4
+Loss	Is this loss?|Loss.jpg
+Sakizaya Wikipedia	szywiki|szywikipedia|szywp|Wikipitiya|szy.wikipedia.org
+Xuexi Qiangguo		3
+Suckless.org
+Moroccan Arabic Wikipedia	ary.wikipedia.org|arywiki|Wikipedia in Darija
+Komering Wikipedia	kge.wikipedia.org
+Madurese Wikipedia	madwiki|madwikipedia|madwp|mad.wikipedia.org
+Naver Papago	Papago
+Bleeding Cool	Bleeding Cool News|bleedingcool.com
+Torrent Project
+Fake Taxi	faketaxi.com
+Meitei Wikipedia	mni WP|mniwiki|mniwikipedia|mniwp|mni.wikipedia.org
+Moroccan Amazigh Wikipedia	Standard Moroccan Amazigh Wikipedia|zghwiki|zgh.wikipedia.org
+Inari Sámi Wikipedia	smnwiki|smn.wikipedia.org
+Minecraft: Education Edition	Minecraft Education
+CrazyGames
+Workplace	Workplace by Facebook|Workplace from Meta
+DxOMark		5
+WordReference.com	WordReference
+Figshare	figshare.com
+Mercari	Merpay	9
+OpenHistoricalMap	OHM|Open Historical Map|OHM project|Open Historical Map project|OpenHistoricalMap project	1
+Mindat.org	Mindat.org: The Mineral and Locality Database|MinDat
+MuggleNet	MuggleNet Interactive|mugglenet.com
+Justia	justia.com	1
+IBM Quantum Platform	IBM Q Experience|IBM Quantum Experience
+Sarahah
+Diccionario biográfico español	DBE|Spanish Biographical Dictionary
+Kiddle	Kiddle search engine|Kiddle.co
+Encyclopedia of Korean Culture	EncyKorea
+Vot Tak
+Fur Affinity	FurAffinity	1
+IStories	Important Stories|IStories fonds|istories.media	4
+Australian Athletics	Athletics Australia	10
+Dictionary of Canadian Biography	biographi.ca|Dictionary of Canadian Biography online|DCB	6
+BugMeNot	Mr_.abhishek__2005
+Kanuri Wikipedia	kr.wikipedia.org|krwiki|krwikipedia|krwp
+Ndonga Wikipedia	ng.wikipedia.org|ngwiki|ngwikipedia|ngwp
+Pinkvilla
+Inside Edition
+The Library of Babel
+Getty Thesaurus of Geographic Names	Thesaurus of Geographic Names|TGN|Getty Thesaurus of Geographic Names On Line|Getty Thesaurus of Geographic Names Online|TGN On Line
+Vitis International Variety Catalogue	VIVC|vivc.de	7
+JetPunk		1
+Ocean Biodiversity Information System	OBIS|Ocean Biogeographic Information System

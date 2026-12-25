@@ -1,0 +1,3898 @@
+Colosseum	Coliseum|Flavian Amphitheater|Flavian Amphitheatre|Flavius amphitheatre|Roman Coliseum|Roman Colosseum|Amphitheatrum Flavium	5
+Camp Nou	Nou Camp|Estadi del Futbol Club Barcelona|Spotify Camp Nou	6
+Old Trafford	Manchester United Stadium|Old Trafford Stadium|Theatre of Dreams	1
+Maracanã Stadium	Estadio Jornalista Mario Filho|Maralrkeueoecana Stadium|Maracanã	4
+Bernabéu	Bernabeu Stadium|E.S.B|Estadio Santiago Bernabéu|Real Madrid Stadium|Santiago Bernabeu Stadium	6,26
+Allianz Arena	FIFA World Cup Stadium Munich|Fußball Arena München|Munich Football Arena	3
+Wembley Stadium	Wembley|New Wembley	1
+Anfield	Anfield Road|Anfield Stadium|Liverpool Stadium	1
+Emirates Stadium	Arsenal Stadium|The Emirates	1
+Stamford Bridge	The Bridge	1
+Stadio Olimpico	Olimpico Stadium|Olympic Stadium of Rome|Stadio Olimpico di Roma|The Olimpico	5,33
+Stade de France	SDF|société nationale d'économie mixte Grand stade|Stadium of France	8
+Rams Park	Ali Sami Yen Stadium|Ali Sami Yen Spor Kompleksi|nef Stadium|Türk Telekom Arena	18
+London Stadium	London Olympic Stadium|Olympic Stadium in London|Olympic Stadium London|London	1
+Luzhniki Stadium	Lenin Stadium|Central Lenin Stadium|Luzhniki	2
+Beijing National Stadium	Bird's Nest|Beijing National	17
+Villa Park	Aston Lower Grounds	1
+Krestovsky Stadium	Krestovsky stadium Saint Petersburg|Saint Petersburg Arena|Saint Petersburg Stadium|St. Petersburg Stadium|Stadium Krestovsky|Stadium Saint Petersburg Arena|Gazprom Arena|Krestovsky	2
+FNB Stadium	First National Bank Stadium|Soccer City|Soccer City Stadium|The Calabash|FNB	7
+Lukoil Arena	Spartak Arena|Spartak Stadium|Otkrytie Arena|Otkrytie Arena Stadium|Otkrytie Bank Arena|Stadium in Tushino|Stadium Otkrytie Arena	2
+Westfalenstadion	BVB Stadium Dortmund|Signal Iduna Park	3
+Goodison Park	Everton stadium	1
+St James' Park		1
+Ak Bars Arena	Football stadium Kazan Arena|Kazan Arena|Kazan Arena Football stadium|Kazan Arena stadium|New Rubin Kazan Stadium|Rubin Arena|Stadium Kazan Arena	2
+Estadio Azteca	Coloso de Santa Úrsula|El Coloso de Santa Úrsula|Estadio Banorte|Estadio Ciudad de México|Mexico City Stadium	12
+Arena AufSchalke	Arena of Schalke|Veltins-Arena	3
+Mineirão	Estádio Governador Magalhães Pinto|Governor Magalhães Pinto Stadium	4
+Hampden Park		1,31
+Lusail Stadium	Lusail Football Stadium|Lusail Iconic Stadium|Lusail International Stadium|Lusail
+White Hart Lane	The Lane	1
+Olympiastadion	Olympic Stadium in Munich|Munich Olympic Stadium	3
+Stade Vélodrome	Velodrome|Orange Velodrome|Cepac Velodrome	8
+King Power Stadium	Leicester City Stadium|King Power	1
+Rostov Arena	Rostov Arena Stadium|Rostov Levberdon Stadium|Stadium Rostov Arena	2
+Mordovia Arena	Mordovia Arena Stadium|Stadium Mordovia Arena|Stadium Yubileiny|Yubileiny stadium|Yubileiny stadium Saransk	2
+Volksparkstadion	FIFA World Cup Stadium, Hamburg|Hamburg Stadium|Hamburg SV Stadium|HSV Stadium|People's Park Stadium|Volkspark Stadium|Volksparkstadion Hamburg|Volksparkstadium	3
+MHPArena	Gottlieb-Daimler-Stadion|Mercedes-Benz Arena|MHP Arena|Neckarstadion|Stuttgart Arena	3
+Cape Town Stadium	DHL Stadium|Green Point Stadium|Cape Town
+Johan Cruyff Arena	Amsterdam ArenA|ArenA|Johan Cruijff Arena	10
+Arena Corinthians	Neo Química Arena	4
+Central Stadium	Stadium Yekaterinburg Arena|Yekaterinburg Arena|Yekaterinburg Arena Stadium|Yekaterinburg Central Stadium|Central Stadium Yekaterinburg|Central	2,23
+Juventus Stadium	Allianz Stadium Turin|Juventus	5
+Kaliningrad Stadium	Rostec Arena|Kaliningrad	2
+Solidarnost Samara Arena	Cosmos Arena|Samara Arena stadium|Samara Stadium|Stadium Samara Arena|Samara Arena	2
+Waldstadion	Deutsche Bank Park|Frankfurt Arena|Frankfurter Waldstadion|Waldstadion Frankfurt	3
+Khalifa International Stadium	Khalifa Stadium|Khalifa International
+BC Place
+Estádio Nacional Mané Garrincha	Estadio Nacional de Brasilia	4
+Parken Stadium	Telia Parken|Parken
+Stadion Narodowy	Kazimierz Gorski National Stadium|National Stadium Warsaw|Warsaw National Stadium	13
+Estádio Couto Pereira		4
+Selhurst Park		1
+Moses Mabhida Stadium	Moses Mabhida
+Volgograd Arena	Football stadium Vlogograd Arena|Stadium Vologograd Arena|Volgograd Football stadium|Vologograd Arena Stadium	2
+RheinEnergieStadion	Cologne Stadium|RheinEnergie Stadion	3
+SoFi Stadium	City of Champions Stadium|LA Stadium|LA Stadium at Hollywood Park|Los Angeles Stadium|Los Angeles Stadium at Hollywood Park|LA Olympic Stadium|2028 Stadium|SoFi	7
+Ernst-Happel-Stadion	Praterstadion
+Millennium Stadium	Principality Stadium|Stadiwm y Mileniwm|Millennium	1
+MetLife Stadium	New York Giants Stadium|New York Jets Stadium|Meadowlands Stadium|New Meadowlands Stadium|New York/New Jersey Stadium|MetLife	7
+Ellis Park Stadium	Ellis Park|Coca-Cola Park|Emirates Airline Park
+Castelão	Estadio Placido Aderaldo Castelo|Gigante da Boa Vista	4
+Free State Stadium	Free State
+Peter Mokaba Stadium	Peter Mokaba
+St Mary's Stadium	St Mary's	1
+Loftus Versfeld Stadium	Loftus Versfeld
+Gdańsk Stadium	Gdańsk Arena|Gdańsk	13
+Ramón Sánchez-Pizjuán Stadium	Estadio Ramon Sanchez Pizjuan|Pizjuan|Pizjuan Stadium|Ramón Sánchez-Pizjuán	6
+Nelson Mandela Bay Stadium	Nelson Mandela Bay
+Stadium 974	Doha Port Stadium|Ras Abu Aboud Stadium	25
+Mestalla Stadium	El Mestalla Stadium|Mestalla	6
+Estádio da Luz	Estádio do Sport Lisboa e Benfica|Stadium of Light|Benfica Stadium|S.L. Benfica Stadium|Stadium of Sport Lisboa e Benfica	11
+Parc Olympique Lyonnais	Grand Stade de Lyon|Groupama Stadium|OL Land|Stade de Lyon|Stade des Lumieres	8
+St. Jakob-Park		14
+Nizhny Novgorod Stadium	Footbol Stadium Nizhny Novgorod|Nizhny Novgorod Footbol Stadium|Stadium Nizhny Novgorod|Nizhny Novgorod	2
+Red Bull Arena	Leipzig Stadium|Zentralstadion	3
+AT&T Stadium	Cowboys Stadium|Jerry World|Dallas Stadium|AT&T	7
+Arena da Amazônia	Arena Amazonia	4
+Gillette Stadium	Boston Stadium|Gillette	7
+Ahmad bin Ali Stadium	Al-Rayyan Stadium|Ahmad bin Ali
+Melbourne Cricket Ground	MCG
+Education City Stadium	Education City
+Al Bayt Stadium	Al Bayt
+Estádio Beira-Rio	Beira-Rio Stadium|Estadio Jose Pinheiro Borda|Giant Stadium of Beira-Rio|José Pinheiro Borda Stadium	4
+Mbombela Stadium	Mbombela
+Royal Bafokeng Stadium	Royal Bafokeng
+Molineux Stadium	Molineux Football Stadium|Molineux Soccer Stadium|Molineux	1
+Celtic Park	Celtic Park Stadium	1,31
+Donbas Arena	Donbass Arena	22
+Tottenham Hotspur Stadium	New White Hart Lane|Tottenham Stadium|Tottenham Hotspur	1
+The Hawthorns		1
+Poznań Stadium	Municipal Stadium in Poznań|Enea Stadion|Poznań	13
+Panathenaic Stadium	Kallimarmaro|Panathenaiko stadio|Panathinaiko|Panathenaic	20
+Merkur Spiel-Arena	Düsseldorf Arena|Esprit Arena|LTU Arena|Merkur Arena|Merkur Spielarena	3
+Estadio Centenario		4,12,16
+BMO Field	Toronto Stadium
+Hard Rock Stadium	Dolphin Stadium|Joe Robbie Stadium|Hard Rock	7
+Maksimir Stadium	Stadion Maksimir|Maksimir
+Red Star Stadium	Marakana|Stadion Crvena zvezda|Stadion Marakana|Stadion Rajko Mitić|Rajko Mitić Stadium|Red Star
+Lumen Field	The Hawk|CenturyLink Field|Qwest Field|Seahawks Stadium	7
+Arrowhead Stadium	GEHA Field at Arrowhead Stadium|Kansas City Stadium|Arrowhead	7
+Arena Fonte Nova		4
+Stadion Wankdorf	Wankdorf|Stade de Suisse Wankdorf|Wankdorf Bern|Wankdorf Stadium|Wankdorf-Stadion	14
+Bet365 Stadium	The Britannia Stadium|Bet365	1
+Şükrü Saracoğlu Stadium	Fenerbahce Sukru Saracoglu Stadium|Saracoglu Stadium|Şükrü Saracoğlu	18
+Aviva Stadium	Lansdowne Road|Dublin Arena|Aviva
+De Kuip	Stadion 'Feyenoord|Stadion Feĳenoord|Stadion Feyenoord (De Kuip)	10
+Cardiff City Stadium	Stadiwm Dinas Caerdydd|Cardiff City	1
+Arena Pantanal	Arena Pantaloneta	4
+Stade Bollaert-Delelis	stade felix bollaert	8
+Arena da Baixada	Estádio Mário Celso Petraglia	4
+Reliant Stadium	NRG Stadium|Estadio NGR|Reliant	7
+Mercedes-Benz Stadium	New Atlanta Stadium|New Falcons Stadium|Mercedes-Benz	7
+Al Thumama Stadium	Al Thumama	25
+Wrocław Stadium	Municipal Stadium|Tarczyński Arena Wrocław|Wrocław	13
+Arsenal Stadium	Highbury|Highbury stadium|Arsenal	1,2
+Craven Cottage		1
+Lincoln Financial Field	The Linc	7
+Astana Arena
+Arena Lviv		22
+Estádio do Dragão	Estádio do FC Porto|Estádio do Futebol Clube do Porto|Estádio do Porto	11
+Stadio Luigi Ferraris	Stade Luigi-Ferraris|Stade Marassi	5
+Turf Moor		1
+Estadio Monumental	Antonio Vespucio Liberti Stadium|El Monumental Estadio|River Plate Stadium|The Monumental Stadium|Estadio Mas Monumental|Mas Monumental|Monumental Stadium, Buenos Aires	16,27
+Metalist Sports Complex	Metalist Oblast Sports Complex|Oblast Sports Complex Metalist|Metalist Stadium	22
+Niedersachsenstadion	AWD-Arena|FIFA World Cup Stadium Hannover|HDI-Arena|Lower Saxony Stadium|Stadium Hanover	3
+Letzigrund	Letzigrund-Stadion, Zürich	14
+Arena das Dunas		4
+Arena Pernambuco	Arena Cidade da Copa	4
+Stadio Renzo Barbera		5
+Elland Road		1
+Allianz Riviera		8
+Karaiskakis Stadium	Georgios Karaiskakis Stadium|Karaiskakis	20
+Atatürk Olympic Stadium	Olympic Stadium|Atatürk Olympic	18
+Swansea.com Stadium	Obafemi Awolowo Stadium|Stadiwm Liberty|Liberty Stadium|Swansea.com	1
+Nissan Stadium	International Stadium of Yokohama|Nissan Stadium (Yokohama)|International Stadium Yokohama|Nissan	7,9
+Helsinki Olympic Stadium	Helsinki Olympic
+Max-Morlock-Stadion	Frankenstadion|easyCredit-Stadion|Franken-Stadion|Grundig-Stadion|Max Morlock Stadium|Stadion Nürnberg|Städtisches Stadion|Victory-Stadium	3
+Stadio Artemio Franchi	Artemio Franchi Stadium|Franchi Stadium of Florence|Stadio Artemio Franchi Florence	5
+Levi's Stadium	49ers Stadium|San Francisco 49ers Stadium|San Francisco Bay Area Stadium|Santa Clara Stadium|Levi's	7
+Stade Louis II	Louis II Stadium
+Stadium de Toulouse	Stadium municipal de Toulouse|Stadium Municipal	8
+Falmer Stadium	American Express Community Stadium|Amex Stadium|Brighton Community Stadium|Falmer	1
+Stade Yves-du-Manoir	Stade de colombes|Stade du Matin|Stade Lucien choine|Stade Olympique de Colombes|Yves du Manoir Stadium	8
+Hillsborough Stadium	Hillsborough	1
+Carrow Road		1
+Estadio de La Cartuja	Estadio La Cartuja	6
+San Mamés Stadium	Athletic Stadium|Estadio San Mames|San Mames Barria|San Mamés	6
+Azadi Stadium	Aryamehr Stadium|Azadi
+Estadio Akron	Chivas Stadium|Estadio Chiva|Estadio Chivas|Estadio Omnilife|Omnilife Stadium	12
+Lilleküla Stadium	A Le Coq Arena|A.Le Coq Arena|A.Le.Coq Arena|Lillekuela Staadion|Lillekuela Stadium|Lilleküla Arena|Lillekula Staadion|Lilleküla
+Volkswagen Arena		3
+Estadio de la Cerámica	Ceramic Stadium|Ceramica Stadium	6
+King Baudouin Stadium	Jubilee Stadium|Heysel Stadium|Heizel Stadium|King Baudouin
+Stockholm Olympic Stadium	Stockholm Stadium|Stockholm Olympic	15
+Al Janoub Stadium	Al Wakrah Stadium|Wakra Stadium|Al Janoub
+Ibrox Stadium	Ibrox|Ibrox Stadium, 100-170 Edmiston Drive, Glasgow	1,31
+Nationalarenan	Friends Arena|Nationalarenan för fotboll|Strawberry Arena	15
+City Ground		1
+Dean Court	Vitality Stadium	1
+Estadio BBVA	"The Steel Giant el coloso deW la pastora"|Estadio BBVA Bancomer|Estadio de Futbol Monterrey|Leonel Gonzales Stadium|Monterrey Football Stadium|Estadio Monterrey	12
+Weserstadion	ABTS-Kampfbahn|Bremer Kampfbahn|IKE-Stadion|Weser-Stadion|Wohninvest Weserstadion	3
+BayArena		3
+Bramall Lane		1
+Stade de Genève	Stadium of Geneva	14
+United Center	Madhouse on Madison|The House that Jordan Built	7
+Twickenham Stadium	Estadio Twickenham|Twickenham	1
+Toše Proeski Arena	Philip II of Macedonia Arena
+Portman Road	Ivy Lane	1
+Stadion Poljud
+Stadio Renato Dall'Ara	Stadio Comunale|Stadio Dall'Ara	5
+Estádio José Alvalade	Alvalade XXI	11
+Wörthersee Stadion	Hypo-Arena
+Vicarage Road	The Vic|Vicarage Road Stadium	1
+Stade de la Beaujoire	Tribune|Beaujoire|La Beaujoire|Stade la Beaujoire Louis Fonteneau	8
+Soldier Field	Municipal Grant Park Stadium	7
+La Bombonera	Alberto J. Armando Stadium|Alberto José Armando Stadium|Boca Juniors Stadium|Camilo Cichero Stadium|La d de Davo Stadium	16,27
+Estadio Benito Villamarín		6
+Ewood Park		1
+Yankee Stadium	New Yankee Stadium|Yankee	7
+Boleyn Ground	Upton Park	1
+Stadio San Nicola		5
+Puskás Aréna	Ferenc Puskás Stadium|New Puskás Ferenc Stadium
+Stadio di Bergamo	Gewiss Stadium|Stadio Atleti Azzurri d'Italia	5
+Riverside Stadium	Riverside	1
+Croke Park
+The O2 Arena	North Greenwich Arena|The O2	1
+Jan Breydel Stadium	Jan Breydel
+Philips Stadion	PSV Stadion|Philips Sportpark	10
+Tofiq Bahramov Republican Stadium	Republican Stadium named after Tofiq Bahramov|Tofiq Bahramov Stadium|Tofiq Bahramov Republican
+Beşiktaş Stadium	Vodafone Arena|Beşiktaş JK Stadium|BJK Stadium|Vodafone Park|Beşiktaş	18
+Tivoli Stadion Tirol	Tivoli-Neu|Tivoli-Stadion
+MKM Stadium	Hull City Stadium|KC Stadium|Kingston Communications Stadium|KCOM Stadium|MKM	1
+Stadio Friuli	Dacia Arena|Friuli Stadium	5
+Toughsheet Community Stadium	Bolton Stadium|Macron Stadium|Reebok Stadium|University of Bolton Stadium|Toughsheet Community	1
+Fritz-Walter-Stadion	Betze|Betzenberg|Betzenberg Stadium|Betzenbergstadion|Fritz Walter Stadium	3
+Hrazdan Stadium	Hrazdan
+Boris Paichadze Dinamo Arena	Dinamo Arena
+Olympic Stadium	Amsterdam Olympic Stadium|Olympic	2,10,13
+Constant Vanden Stock Stadium	Émile Versé Stadium|Astrid Park|Lotto Park|Constant Vanden Stock
+Los Angeles Memorial Coliseum	Memorial Coliseum|LA Coliseum|Los Angeles Olympic Coliseum	7
+Coventry Building Society Arena		1
+Stade de la Mosson	Stade de la Mosson — Mondial98	8
+Estadio Nacional Julio Martínez Prádanos	Julio Martínez Prádanos National Stadium
+RCDE Stadium	Cornella-El Prat Stadium|Estadi Cornella-El Prat|Stage Front Stadium|RCDE	6
+Saitama Stadium 2002		9
+Estádio Olímpico Nilton Santos	Estádio Nilton Santos|Engenhão|Estádio Olímpico João Havelange	4,29
+Borussia-Park	Stadion im Borussia-Park|ista-Borussia-Park	3
+Anoeta Stadium	Estadio Anoeta|Estadio Municipal de Anoeta|Anoeta	6
+Windsor Park	National Football Stadium at Windsor Park|NFS at Windsor Park	1
+Estadio Riazor	Estadio de Abanca Riazor|Estadio de Riazor|Estadio Municipal de Abanca Riazor	6
+Ferencváros Stadion	Groupama Arena
+Rogers Centre	SkyDome
+Rhein-Neckar-Arena	Wirsol Rhein-Neckar-Arena|PreZero Arena|SNP Arena	3
+Augsburg Arena	FIFA U-20 Women's World Cup Stadium, Augsburg|FIFA Women's World Cup Stadium, Augsburg|Impuls Arena|SGL Arena|WWK Arena	3
+Estadio Gran Parque Central	Gran Parque Central Stadium
+Ullevi		15
+Daegu Stadium	Daegu World Cup Stadium|Daegu	19
+Estadio La Rosaleda	La Rosaleda Stadium	6
+Pride Park Stadium	iPro Stadium|Pride Park	1
+Dinamo Stadium	Dynama Stadium|Dinamo National Olympic Stadium|Dinamo	23,30
+Brick Community Stadium	BLUE WHITE Stadium|DW Stadium|JJB Stadium|Brick Community	1
+Balaídos Stadium	Balaidos|Estadio Municipal de Balaidos|Abanca Balaídos Stadium	6
+Podgorica City Stadium	Podgorica City
+The Oval	The Oval (Belfast)|The BetMcLean Oval	1
+Rheinpark Stadion
+Estadio Verónica Boquete de San Lázaro	Estadio Multiusos de San Lazaro	6
+Laugardalsvöllur
+Cairo International Stadium	Cairo Intl. Stadium|Cairo Stadium|Stadium of Cairo|Cairo International
+El Sadar Stadium	Estadio El Sadar|El Sadar	6
+Salt Lake Stadium	Vivekananda Yuba Bharati Krirangan|Yuba Bharati Krirangan|Salt Lake
+Caesars Superdome	Superdome|Louisiana Superdome|Mercedes-Benz Superdome|New Orleans Superdome	7
+Stadio Marcantonio Bentegodi	Bentegodi Stadium|M. Bentegodi Stadium|Marcantonio Bentegodi Stadium|Stadio Bentegodi|Stadio M. Bentegodi	5
+Estádio Municipal de Braga	Estádio de Braga|Estádio do Braga|Estádio do S.C. Braga	11
+Nagai Stadium	Yanmar Stadium Nagai|Nagai	9
+St Andrew's	Saint Andrews|St. Andrew's Stadium	1
+Giants Stadium	Meadowlands Stadium|Giants	7
+Stade Chaban-Delmas	Parc Lescure|Stade Jacques-Chaban-Delmas	8
+Vélodrome de Vincennes		8
+Stadio Ennio Tardini		5
+José Zorrilla Stadium	Estadio Nuevo Jose Zorrilla|José Zorrilla	6
+Narendra Modi Stadium	Motera Stadium|Narendra Modi
+Workers' Stadium	Beijing Workers' Stadium|Workers'	17
+Alfredo Di Stéfano Stadium	Di Stefano Stadium|Estadio Alfredo Di Stéfano|Alfredo Di Stéfano	6,26
+Estádio do Morumbi	Morumbi Stadium|Estádio MorumBIS	4
+Estadio Coliseum	Coliseum|Coliseum Alfonso Pérez|Coliseum of Getafe|Coliseum Stadium	6
+Koševo City Stadium	Asim Ferhatović Hase Stadium|Koševo City
+Madejski Stadium	Select Car Leasing Stadium|The Madstad|Madejski	1
+The Den	The New Den	1
+Brentford Community Stadium	Brentford Community	1
+White City Stadium	White City	1
+Roazhon Park	Lorient road stadium	8
+Vasil Levski National Stadium	Vasil Levski National
+Partizan Stadium	Stadion JNA|Stadion Partizan|Partizan
+National Stadium, Ta' Qali	Ta' Qali National Stadium
+Seoul World Cup Stadium	Seoul World Cup	19
+GSP Stadium	GSP
+Fortuna Arena	Eden|Eden Aréna|Sinobo Stadium|Stadion Eden|Synot Tip Arena
+Zimbru Stadium	Zimbru
+Borisov Arena	Barysaŭ-Arena
+De Grolsch Veste		10
+Estadi Mallorca Son Moix	Iberostar Estadi	6
+Koshien Stadium	Hanshin Koshien Stadium|Koshien	9
+Vazgen Sargsyan Republican Stadium	Republican Stadium after V. Sargsyan|Republican Stadium|Vazgen Sargsyan Republican
+Tórsvøllur
+Maine Road		1
+El Molinón	El Molinón-Enrique Castro Quini	6
+Estádio D. Afonso Henriques	D. Afonso Henriques Stadium	11
+Estadio Mario Alberto Kempes	Chateau Carreras Stadium|Estadio Olimpico Cordoba|Mario Alberto Kempes Stadium	16
+GelreDome		10
+Arena Kombëtare	National Arena Stadium|Air Albania Stadium
+Gran Canaria Stadium	Estadio Gran Canaria|Gran Canaria	6
+Olympisch Stadion	Kielstadion|Olympisch Stadion Antwerp
+Kashima Soccer Stadium	Ibaraki Prefectural Kashima Soccer Stadium|Kashima Soccer	9
+Gelora Bung Karno Stadium	GBK Stadium|Gelora Senayan Stadium|Gelora Bung Karno
+Stadium MK	Denbigh Stadium|stadiummk	1
+Jeonju World Cup Stadium	Jeonju World Cup	19
+Mini Estadi	Miniestadi	6
+Tokyo Dome	Big Egg|Tokyo Big Egg	9
+San Marino Stadium	Stadio Olimpico|Stadio Olimpico (Serravalle)|San Marino
+Stade Maurice Dufrasne	Sclessin|Stade de Sclessin
+State Farm Stadium	Cardinals Stadium|University of Phoenix Stadium|State Farm	7
+Bislett Stadium	Bislett Stadion|Bislett	21
+Suwon World Cup Stadium	Suwon World Cup	19
+Lanxess Arena	Kölnarena	3
+Estadio Martínez Valero	Patio del Hércules|Estadio Manuel Martínez Valero	6
+Allegiant Stadium	Las Vegas Dome|Las Vegas National Football League Stadium|Las Vegas NFL Stadium|Las Vegas Raiders Stadium|Las Vegas Stadium|Raiders Stadium|Vegas NFL Stadium|Allegiant	7
+National Indoor Stadium	Beijing National Indoor Stadium|National Indoor	17
+Ruhrstadion	rewirpowerSTADION|Vonovia Ruhrstadion|Rewirpower-Stadion	3
+Mewa Arena	Opel Arena|Coface Arena	3
+Miyagi Stadium	Q&A Stadium Miyagi|Miyagi	9
+Wukesong Arena	MasterCard Center|Wukesong Basketball Stadium|Cadillac Arena	17
+Lerkendal Stadion		21
+Lokomotiv Stadium	Lokomotiv Stadium (Moscow)|RZD Arena|Lokomotiv	2
+Bukit Jalil National Stadium	National Stadium, Bukit Jalil|Bukit Jalil National
+AFAS Stadion	AZ Stadion|Dirk Scheringa Stadion|DSB Stadion|Victorie Stadion	10
+Estadio Pocitos	Pocitos Stadium
+King Fahd Sports City Stadium	King Fahd Sports City
+Stade Josy Barthel	Stade Municipal
+Shanghai Stadium	Shanghai	17
+Dodger Stadium	Chavez Ravine|Dodgers Stadium|Dodger	7
+Sports Illustrated Stadium	Red Bull Arena|Red Bull Arena, New York Red Bulls|SI Stadium|Sports Illustrated	7
+Lang Park	Brisbane Stadium|Suncorp Stadium
+Denka Big Swan Stadium	Tohoku Electric Power Big Swan Stadium|Denka Big Swan	9
+Northwest Stadium	Commanders Field|FedEx Field|FedExField|Jack Kent Cooke Stadium|JKC Stadium|Northwest	7
+Ajinomoto Stadium	Tokyo Stadium|Ajinomoto	9
+Fenway Park	Fenway	7
+Wrigley Field	Cubs Park|Weeghman Park|Wrigley	7
+Estadio José Rico Pérez		6
+Murrayfield Stadium	BT Murrayfield Stadium|Murrayfield	1
+3Arena	Stockholmsarenan|Tele2 arena	15
+Plenitude Arena	Arena 92|Arena92|Paris La Défense Arena|U Arena|Arena 92 Nanterre La Défense	8
+Ford Field		7
+Ljudski vrt
+Vallecas Stadium	Campo de Futbol de Vallecas|Vallecas	6,26
+Teddy Stadium	Jerusalem City Football Stadium|Teddy Kollek Stadium|Teddy
+UD Almería Stadium	Estadio de los Juegos Mediterraneos|UD Almería	6
+Pittodrie Stadium	Pittodrie	1
+Stožice Stadium	Stožice
+Mendizorrotza Stadium	Mendizorroza Stadium|Mendizorrotza	6
+Nuevo Estadio de Los Cármenes	Estadio Nuevo Los Carmenes|Estadio Nuevo Los Cármeness	6
+Kirklees Stadium	Galpharm Stadium|John Smith's Stadium|McAlpine Stadium|Accu Stadium|Kirklees	1
+Millerntor-Stadion	Stade Millerntor	3
+Empower Field at Mile High	Broncos Stadium at Mile High|Invesco Field at Mile High|Mile High Stadiim|Sports Authority Field at Mile High	7
+Jawaharlal Nehru Stadium, Delhi	Nehru Stadium|Jawaharlal Nehru Stadium
+Camp de Les Corts		6
+Skonto Stadium	Skonto
+Shizuoka Stadium	Ogasayama Nature and Sports Park Stadium|Shizuoka	9
+Amerant Bank Arena	BB&T Center|Bank Atlantic Center|FLA Live Arena	7
+Stade de la Meinau		8
+Malmö Stadion		15
+Robert F. Kennedy Memorial Stadium	DC Stadium|District of Columbia Stadium|RFK Stadium|Robert F. Kennedy Memorial	7
+Dignity Health Sports Park	Home Depot Center|StubHub Center	7
+Amman International Stadium	Amman International
+Ipurua Municipal Stadium	Ipurua Municipal	6
+Ulsan Munsu Football Stadium	Ulsan Munsu Football	19
+Gwangju World Cup Stadium	Guus Hiddink Stadium|Gwangju World Cup	19
+Estádio Nacional	Jamor Sports Complex	11
+Estadi Comunal d'Andorra la Vella
+Toumba Stadium	PAOK Stadium|Toumba	20
+VEB Arena	Arena CSKA	2
+Ferenc Puskás Stadium	Ferenc Puskás
+Wankdorf Stadium	Wankdorf	14
+Ullevaal Stadion	Ullevål stadion	21
+Stadio Via del mare	Stadio Ettore Giardiniero	5
+Bank of America Stadium	Ericsson Stadium|Carolinas Stadium|Bank of America	7
+Las Ventas	Las Ventas bullring|Square Las Ventas|Square of Bulls Las Ventas	6,26
+Victoria Stadium, Gibraltar	Victoria Stadium	1
+Oracle Park	AT&T Park|Pac Bell Park|Pacific Bell Park|SBC Park	7
+Crasus Dome Oita	Kyushu Oil Dome|Ōita Bank Dome|Ōita Big Eye Stadium|Showa Denko Dome Oita|Ōita Stadium	9
+Lambeau Field	City Stadium|New City Stadium|The Frozen Tundra|The House That Lombardi Built|The Shrine of Pro Football	7
+Silesian Stadium	Silesian	13
+Comerica Park		7
+The Valley		1
+Georgia Dome		7
+Acrisure Stadium	Heinz Field|Steelers Stadium|Acrisure	7
+Estadio Malvinas Argentinas	Estadio Mundialista de Mendoza|Malvinas Argentinas Stadium	16
+Camping World Stadium	Citrus Bowl|Florida Citrus Bowl Stadium|Orlando Citrus Bowl|Camping World	7
+Bolshoy Ice Dome		2
+Raymond James Stadium	Raymond James	7
+Jeju World Cup Stadium	Jeju World Cup	19
+Butarque Stadium	Estadio Municipal de Butarque|Butarque	6
+Melbourne Rectangular Stadium	AAMI Park|Melbourne Rectangular
+Stadion Letná	AXA Arena|Generali Arena|Toyota Arena|epet Arena|Generali Česká pojišťovna Arena|Letna Stadium
+Ramat Gan Stadium	Ramat Gan
+Parkstadion		3
+Citi Field		7
+Dreisamstadion	badenova-Stadion|MAGE SOLAR Stadion|Schwarzwald-Stadion	3
+Bloomfield Road	Bloomfield Road Stadium	1
+Bilino Polje Stadium	Bilino Polje
+Marrakesh Stadium	Marrakesh
+Tianjin Olympic Centre	Tianjin Olympic Center Stadium	17
+Stadion, Malmö	Eleda Stadion	15
+Mohammed bin Zayed Stadium	Mohammed bin Zayed
+Estádio Algarve		11
+Pacaembu Stadium	Estadio do Pacaembu|Pacaembu	4
+Idrottsparken	Norrköpings idrottspark|Nya Parken|Östgötaporten|PlatinumCars Arena	15
+Incheon Munhak Stadium	Incheon Munhak Sports Complex|Incheon Munhak	19
+Estádio Municipal de Aveiro	Estádio Municipal de Aveiro – Mário Duarte	11
+Estadi Nacional	Andorra national stadium|Estadio Nacional de Andorra
+Estádio do Bessa		11
+Estádio Cidade de Coimbra		11
+Zayed Sports City Stadium	Sheikh Zayed Stadium|Zayed Sports City
+Milliy Stadium	Bunyodkor Stadium|Milliy
+M&T Bank Stadium	PSINet Stadium|Ravens Stadium|Ravens Stadium at Camden Yards|M&T Bank	7
+Anton Malatinský Stadium	Štadión Antona Malatinského|Anton Malatinský
+Mapei Stadium – Città del Tricolore	Stadio Citta del Tricolore|Stadio Giglio|Mapei Stadium - Città del Tricolore	5
+José Amalfitani Stadium	Estadio José Amalfitani|José Amalfitani	16,27
+Estadi Ciutat de València	City of Valencia Stadium|Ciudad de Valencia Stadium|Ciutat de Valencia Stadium|Stadium of the City of Valencia	6
+Ralph Wilson Stadium	Highmark Stadium|Buffalo Bills Stadium|New Era Field|One Bills Drive|Rich Stadium|Ralph Wilson	7
+Estadio Carlos Tartiere	El Tartiere|Estadio Municipal Carlos Tartiere|New Tartiere|Carlos Tartiere Stadium	6
+Mikheil Meskhi Stadium	Lokomotivi Stadium|Mikheil Meskhi
+Fratton Park		1
+Michigan Stadium	The Big House|Michigan	7
+Arena of Nîmes	Amphitheater of Nîmes|amphitheatre of Nîmes	8
+Campos de Sport de El Sardinero	Estadio El Sardinero	6
+National Stadium, Singapore	Singapore National Stadium|Stadium Nasional Baru Singapura (Malay)|The National Stadium
+Stadio Carlo Castellani	Carlo Castellani Stadium|Castellani Stadium	5
+Arena Khimki		2
+Bloomfield Stadium	Bloomfield
+Rudolf-Harbig-Stadion	DDV-Stadion|Glücksgasstadion|Ilgen-Kampfbahn|Ilgenkampfbahn|Stadion Dresden	3
+Stadio Artemio Franchi – Montepaschi Arena	Artemio Franchi Stadium (Siena)|Franchi Stadium of Siena|Montepaschi Arena|Stadio Artemio Franchi	5
+BJK İnönü Stadium	Inonu Stadium|BJK İnönü	18
+Polish Army Stadium	Polish Army	13
+EverBank Stadium	Alltel Stadium|Jacksonville Municipal Stadium|TIAA Bank Stadium|EverBank Field|EverBank	7
+Riverbank Arena		1
+National Stadium, Dhaka	Bangabandhu Stadium
+Stadio Mario Rigamonti	Mario Rigamonti Stadium|Rigamonti Stadium	5
+Inter.co Stadium	Exploria Stadium|Orlando City SC Stadium|Orlando City Stadium|Inter&Co Stadium|Inter.co	7
+Sydney Football Stadium	Allianz Stadium|Sydney Football
+Estádio Dr. Magalhães Pessoa	Estadio Magalhaes Pessoa|Estadio Municipal de Leiria|Magalhães Pessoa Stadium	11
+Almaty Central Stadium	Almaty Central
+Unipol Domus	Sardegna Arena	5
+Kim Il Sung Stadium	Kim Il Sung
+Francis Olympic Field	Francis Field, St Louis|Francis Olympic Stadium|St. Louis Olympic Field|St. Louis Olympic Stadium	7
+Shayba Arena		2
+PNC Park		7
+Stade Mohammed V	Mohammed V Athletic Complex|Mohammed V Stadium
+Štadión pod Dubňom	Štadión MŠK Žilina
+Ahmadou Ahidjo Stadium	Stade omnisports ahmadou-ahidjo|Stade Ahmadou Ahidjo|Ahmadou Ahidjo
+Jassim bin Hamad Stadium	Jassim bin Hamad	25
+T-Mobile Park	The Safe|Safeco Field	7
+Daejeon World Cup Stadium	Daejeon World Cup	19
+Great Strahov Stadium	Great Strahov
+Toyota Stadium	FC Dallas Stadium|Pizza Hut Park|Toyota Stadium FC Dallas|Toyota	7,9
+Estadio Metropolitano Roberto Meléndez	El metro.|La casa de la selección.
+Borg El Arab Stadium	Borg El Arab
+Estadio El Campín
+Neftçi Arena
+Central Dynamo Stadium	Dynamo Stadium (Moscow)|Central Dynamo	2
+Ashton Gate	Ashton Gate Stadium	1
+Citizens Bank Park		7
+Euroborg		10
+Hindmarsh Stadium	Hindmarsh
+Stade Michel d'Ornano	Stade d'orano	8
+Pakhtakor Central Stadium	Pakhtakor Markaziy Stadium|Pakhtakor Central
+Lucas Oil Stadium	Lucas Oil	7
+Centennial Olympic Stadium	Olympic Stadium|Atlanta Olympic Stadium|Centennial Olympic	7
+FedExForum	Fed Ex Forum|FedEx Forum	7
+Stanford Stadium	Stanford	7
+Commonwealth Stadium	The Brick Field at Commonwealth Stadium|Commonwealth
+Estadio Defensores del Chaco		32
+Tianhe Stadium	Tianhe	17
+Angel Stadium	Edison International Field|Angel Stadium of Anaheim|Angel	7
+Felix Houphouet Boigny Stadium	Stade Félix Houphouet Boigny|Felix Houphouet Boigny
+Tropicana Field		7
+Gradski vrt Stadium	Gradski vrt
+Huntington Bank Field	Cleveland Browns Stadium|FirstEnergy Stadium	7
+Historic Crew Stadium	Columbus Crew Stadium|Crew Stadium|Mapfre Stadium|Historic Crew	7
+Atahualpa Olympic Stadium	Olimpico Atahualpa Stadium|Estadio Olímpico Atahualpa|Atahualpa Olympic
+Coors Field		7
+Cotton Bowl	Fair Park Stadium	7
+Tynecastle Park	Tynecastle|Tynecastle Park Stadium|Tynecastle Stadium	1
+Estadio Jalisco	Coloso de la Calzada Independencia|Independencia Road Colossus|Jalisco Stadium	12
+Stadio Flaminio	Flaminio Stadium	5
+Easter Road	Easter Road Stadium|Leith San Siro	1
+Estadio Único Diego Armando Maradona	City of La Plata Stadium|Estadio Unico de La Plata|Estadio Unico Diego Maradona|Unique Diego Armando Maradona Stadium	16
+Hernando Siles Stadium	Estadio Hernando Siles|Hernando Siles
+Stade Auguste-Delaune	Stadium Auguste Delaune	8
+Gaddafi Stadium	Qadaffi Stadium|Gaddafi
+Adrar Stadium	Annar Adrar|Adrar
+King Saud University Stadium	KSU Stadium|King Saud University
+Allianz Stadion
+Estadio Chamartín	Chamartin Stadium	6,26
+Mandela National Stadium	Mandela National Stadium Namboole|Namboole national stadium|Namboole stadium|Mandela National
+Sammy Ofer Stadium	Haifa Municipal Stadium|The International Sammy Ofer Stadium|Sammy Ofer
+Estadio Corregidora	El Coloso del Cimatario|Estadio Corregidora de Querétaro|Corregidora Stadium	12
+Qemal Stafa Stadium	Qemal Stafa
+Franz Horr Stadium	Austria Arena|Franz-Horr-Stadion|Vienna football stadium|Vienna stadium|Generali Arena|Franz Horr
+Akhmat-Arena		2
+Johan Cruyff Stadium	Estadi Johan Cruijff|Johan Cruijff Stadium|Johan Cruyff	6
+Stadion An der Alten Försterei		3
+Stadio Angelo Massimino	Angelo Massimino Stadium	5
+Roker Park		1
+Stade Saint-Symphorien	Stade Municipal Saint-Symphorien	8
+Sheriff Arena	Sheriff Stadium
+Örjans Vall		15
+Olympia	Olympiastadion	15
+ADO Den Haag Stadium	ADO Den Haag Stadion|Bingoal Stadion|Cars Jeans Stadion|Kyocera Stadion|WerkTalent Stadion|ADO Den Haag	10
+Shenyang Olympic Sports Centre Stadium	Shenyang Olympic Sports Center Stadium|Shenyang Olympic Sports Centre	17
+Sydney Cricket Ground	SCG
+Arthur Ashe Stadium	Arthur Ashe	7
+Accra Sports Stadium	Estadio Ohene Djan|Ohene Djan Sports Stadium|Ohene Djan Stadion|Ohene Djan Stadium|Ohene Djan Sports|Accra Sports
+Elbasan Arena	Ruzhdi Bizhuta Stadium
+Hazza bin Zayed Stadium	Hazza bin Zayed
+Kauffman Stadium	Royals Stadium|Kauffman	7
+San Diego Stadium	Jack Murphy Stadium|Qualcomm Stadium|San Diego County Credit Union Stadium|SDCCU Stadium|San Diego	7
+Costa Rica National Stadium	Estadio Nacional de Costa Rica|Costa Rica National
+SeatGeek Stadium	Toyota Park|SeatGeek	7
+Oriole Park at Camden Yards	The Yard|Birdland|Camden Yards|The House that Cal Built	7
+Prince Abdullah Al-Faisal Sports City Stadium	Prince Abdullah Al Faisal Sports City
+Valley Parade	Coral Windows Stadium|Utilita Energy Stadium	1
+Stade du Pays de Charleroi
+Yokohama Stadium	Yokohama Baseball Stadium|Yokohama	9
+Mỹ Đình National Stadium	My Dinh National Stadium|Mỹ Đình National
+Karađorđe Stadium	Karađorđe
+Dnipro-Arena		22
+Loro Boriçi Stadium	Loro Boriçi
+Moulay Abdellah Sports Complex	Prince Moulay Abdellah Stadium
+Töölö Football Stadium	Finnair Stadium|Sonera Stadium|Telia 5G -areena|Töölö Stadium|Bolt Arena|Töölö Football
+Martyrs Stadium	Martyrs
+Paycor Stadium	PBS|Paul Brown Stadium|Paycor	7
+Deepdale	Deepdale Stadium	1
+Ayresome Park		1
+Kenilworth Road	Kenilworth Road Stadium	1
+Ghazi Stadium	Ghazi
+Suita City Football Stadium	Panasonic Stadium Suita|Suita Stadium|Suita City Football	9
+Stade Océane		8
+Estadio Heliodoro Rodríguez López	Estadio de Tenerife	6
+Valeriy Lobanovskyi Dynamo Stadium	Lobanovsky Dynamo Stadium|Valeriy Lobanovskyi Dynamo	22
+Busch Stadium	Busch Stadium III|New Busch Stadium|Busch	7
+Kadriorg Stadium	Kadriorg
+Abe Lenstra Stadion	Abe Lenstra Stadium	10
+Tannadice Park		1
+Viking Stadion	Lyse Arena	21
+Camp d'Esports d'Aixovall	Estadi Comunal d'Aixovall
+Pontiac Silverdome	Pontiac Metropolitan Stadium|Silverdome	7
+Whistler Olympic Park
+Arena do Grêmio	Arena of Gremio	4
+Sausalito Stadium	Estadio Sausalito|Sausalito
+Nationals Park	Nationals Baseball Park|Nats Park|Washington Nationals Park	7
+MSV-Arena	Schauinsland-Reisen-Arena	3
+Bosuilstadion	Bosuil Stadium
+Kaftanzoglio Stadium	Kaftanzoglio National Stadium|Kaftanzoglio	20
+Rice–Eccles Stadium	Rice–Eccles Olympic Stadium|Salt Lake City Olympic Stadium|Salt Lake Olympic Stadium|Rice–Eccles	7
+Hammadi Agrebi Stadium	Olympic Stadium of Hammadi Agrebi|Olympic Stadium of Radès|Hammadi Agrebi
+Stadio Brianteo	U-Power Stadium	5
+LFF Stadium	FK Žalgiris Home Stadium|LFF
+Khalifa bin Zayed Stadium	Sheikh Khalifa International Stadium|Khalifa bin Zayed
+Sporting Park	Livestrong Sporting Park|Children's Mercy Park	7
+Agia Sophia Stadium	OPAP Arena|Agia Sophia	20
+Hong Kong Stadium	So Kon Po Stadium|Hong Kong	17
+Saputo Stadium	Stade Saputo|Saputo
+Stade des Alpes		8
+Markazii Jumhuriyavii Stadium	Pamir Stadium|Markazii Jumhuriyavii
+Stadio Partenopeo	Ascarelli Stadium|Giorgio Ascarelli Stadium|Stadio Giorgio Ascarelli	5
+Liverpool Arena	Liverpool Echo Arena|Echo Arena Liverpool	1
+Brøndby Stadium	Brøndby Stadion|Brøndby
+Daikin Park	Astros Field|Ballpark at Union Station|Enron Field|Minute Maid Park	7
+Petco Park		7
+New York Stadium	New York	1
+Stade de l'Aube		8
+Thani bin Jassim Stadium	Al-Gharafa Stadium|Thani bin Jassim	25
+Abdullah bin Khalifa Stadium	Lekhwiya Sports Stadium|Abdullah bin Khalifa	25
+Estadio Carlos Belmonte		6
+Daugava Stadium	Daugava
+Oakwell	Oakwell Stadium	1
+Nou Mestalla	Nuevo Mestalla|New Mestalla Stadium|Nou Mestalla Stadium|Nuevo Mestalla Stadium	6
+Stadio Arechi	Arechi Stadium	5
+Dasharath Rangasala	Dashrath National Stadium|Dasarath Rangasala Stadium
+Estadio León	Guanajuato Stadium|Leon Stadium|Nou Camp|Nou Camp Stadium	12
+Nuevo Mirandilla	Estadio Ramón de Carranza|Estadio Nuevo Mirandilla	6
+Wildparkstadion		3
+Bahrain National Stadium	Bahrain National
+BMO Stadium	Banc of California Stadium|LAFC Stadium|Los Angeles FC Stadium|BMO	7
+Rio Olympic Velodrome	Barra Velodrome	4,29
+Fir Park		1
+Batumi Arena	AdjaraBet Arena|Batumi Stadium
+Hardturm	Hardturm stadium	14
+Sportpark Ronhof Thomas Sommer	Stadion am Laubenweg|Trolli Arena	3
+Nubank Parque	Allianz Parque	4
+Chase Field	The Snake Pit|BOB|Bank One Ballpark|The Aircraft Hanger	7
+Progressive Field	Jacobs Field|The Jake	7
+11 November Stadium	Estádio 11 de Novembro|11 November
+Stadio Armando Picchi	Armando Picchi Stadium	5
+Estadio Universitario	"El volcán"|Estadio de la UANL|estadio grande|Estadio Universitario de Monterrey|Estadio Universitario de Nuevo León	12
+Griffin Park		1
+Fadil Vokrri Stadium	Pristina City Stadium|Fadil Vokrri
+MCH Arena
+Arena Independência	Estadio Independencia	4
+National Stadium, Lagos	Lagos National Stadium	24
+Shah Alam Stadium	Shah Alam
+Borås Arena		15
+Providence Park	Civic Stadium|Jeld-Wen Field|Multnomah Field|Multnomah Stadium|PGE Park	7
+Stade Olympique de la Pontaise		14
+National Stadium	Kaohsiung National Stadium|National Stadium (Kaohsiung)|World Games Stadium|National
+Estadio Cuauhtémoc	Cuauhtemoc Stadium	12
+Lansdowne Road	Lansdowne Road Stadium
+Stadio Giuseppe Sinigaglia	Como stadium	5
+Foxboro Stadium	Schaefer Stadium|Sullivan Stadium|Foxboro	7
+Shell Energy Stadium	BBVA Compass Stadium|BBVA Stadium|PNC Stadium|Shell Energy	7
+Candlestick Park	Harney Stadium	7
+Waikato Stadium	Waikato
+Great American Ball Park	GABP|Great American Ballpark	7
+Adler Arena Skating Center	Sirius Arena	2
+Kensington Oval
+Hassanal Bolkiah National Stadium	Hassanal Bolkiah National
+Saparmurat Turkmenbashy Olympic Stadium	Ashgabat Olympic Stadium|Saparmurat Turkmenbashi Olympic Stadium|Olympic Stadium|Saparmurat Turkmenbashy Olympic
+Dolen Omurzakov Stadium	Spartak Stadium|Dolen Omurzakov
+Independence Stadium	Stadium Merdeka|Independence	7
+Addis Ababa Stadium	Addis Ababa
+Target Field		7
+Changlimithang Stadium	Changlimithang
+Aker Stadion		21
+Stade Auguste-Bonal	Stad Bonal|Stade de la Forge	8
+Hiroshima Big Arch		9
+Kalinga Stadium	Kalinga Sports Complex, Bhubaneswar|Kalinga
+Estadio Diego Armando Maradona	Estadio Argentinos Juniors|Diego Armando Maradona Stadium	16,27
+LoanDepot Park	Marlins Park	7
+Estadio Ciudad de los Deportes	Estadio azul|Estadio de la ciudad de deportes|Ciudad de los Deportes Stadium	12
+Estadio El Alcoraz	Alcoraz|El Alcoraz	6
+Doosan Arena
+Estadio Monumental David Arellano	campeonodromo|Estadio Monumental (Chile)
+Nemesio Diez Stadium	"La Bombonera"|Estadio Nemesio Díez|Estadio Nemesio Díez Riega|Nemesio Diez	12
+Nuuk Stadium	Nuuk
+El Cilindro	President Perón Stadium|Presidente Peron Stadium|Racing Club Stadium|Estadio El Cilindro|Estadio Presidente Perón	16
+Al Masry Club Stadium	Port Said Stadium|Al Masry Club
+New Laos National Stadium	Stadium Nasional New Laos|New Laos National
+Darius and Girėnas Stadium	Dariaus ir Girėno stadionas|Darius and Girėnas
+Malabo Stadium	Estadio de Malabo|Nuevo Estadio de Malabo|Malabo
+America First Field	Rio Tinto Stadium|RioT|Rio Tinto	7
+Asito Stadion	Erve Asito|Polman Stadion|Erve Asito-stadion	10
+Leoforos Alexandras Stadium	Apostolos Nikolaidis Stadium|Leoforos Alexandras	20
+Sparta Stadion Het Kasteel		10
+Stade de Tourbillon	Stade Tourbillon|Tourbillon Stadium	14
+İzmir Atatürk Stadium	Atatürk Stadium|İzmir Atatürk	18
+Al Nahyan Stadium	Al Nahyan
+Sitterstadion	AFG Arena|St. Gallen Stadion|kybunpark	14
+Moshood Abiola National Stadium	Abuja National Stadium|National Stadium Abuja|Abuja Stadium|Moshood Abiola National	24
+Japoma Stadium	Japoma Sports Complex|Japoma
+Aleppo International Stadium	Aleppo International
+Kuban Stadium	Kuban	2
+Stadion Balgarska Armia	Balgarska Armia Stadium
+Eyravallen	Behrn Arena	15
+TQL Stadium	WES|FC Cincinnati stadium|West End Stadium|TQL	7
+Stade du 5 Juillet	Stade 5 Juillet 1962
+Benjamin Mkapa Stadium	Benjamin Mkapa National Stadium|Benjamin Mkapa
+Maestranza	Plaza de toros de la Maestranza	6
+Stadion Galgenwaard	Galgenwaard|Galgenwaard Stadium	10
+Stade d'Angondjé
+Tunavallen		15
+Romssa Arena	Alfheim stadion	21
+Subaru Park	PPL Park|Talen Energy Stadium	7
+Thuwunna Stadium	Thuwunna Youth Training Center Stadium|Thuwunna
+Rizal Memorial Stadium	Rizal Memorial
+Baba Yara Stadium	Baba Yara Sports Stadium|Kumasi Sports stadium|Baba Yara
+Rate Field	The Cell|Comiskey Park II|Guaranteed Rate Field|New Comiskey Park|U.S. Cellular Field	7
+Estadio Gigante de Arroyito	Rosario Central Stadium|Gigante de Arroyito Stadium	16
+Kyocera Dome Osaka	Kyocera Dome|Osaka Dome	9
+Guangdong Olympic Stadium	Guangdong Olympic Center|Guangdong Olympic	17
+Netanya Stadium	Natanya City Football Stadium|Netanya City Football Stadium|The Diamond Stadium|Netanya
+Sydney SuperDome	Allphones Arena|Qudos Bank Arena|Sydney Super Dome|Acer Arena|Afterpay Arena
+Central Coast Stadium	Bluetongue Stadium|Central Coast
+Perth Rectangular Stadium	Loton Park|HBF Park|nib Stadium|Perth Rectangular
+Sultan Qaboos Sports Complex
+Rashid Stadium	Rashid
+Stade de Roudourou		8
+Stade Gaston Gérard		8
+Estadio El Teniente	Templo de Ilusiones
+Perth Stadium	Optus Stadium|Perth
+El Menzah Stadium	Stade El Menzah|El Menzah
+Yadegar-e Emam Stadium	Sahand Stadium|Yadegar-e Emam Stadium (Tabriz)|Yadegar-e-Emam Tabriz|Yadegar Emam Tabriz|Yadegar-e Emam
+Incheon Football Stadium	Incheon Football	19
+Al Salam Stadium	Al Salam
+Dr. Constantin Rădulescu Stadium	Stadionul Dr. Constantin Rădulescu|Dr. Constantin Rădulescu	23
+Pankritio Stadium	Pankritio	20
+Newlands Stadium	Newlands
+Estadio Brigadier General Estanislao López	Cementerio de los Elefantes, La pecera|Estadio Colon de Santa Fe|Brigadier General Estanislao Lopez Stadium|Estadio de Colon	16
+Leopold Sédar Senghor Stadium	Stade Leopold Senghor|Stade Léopold Sédar Senghor|Leopold Sédar Senghor
+Estadio Tecnológico	ITESM Stadium|Tecnologico Stadium	12
+Stade du Hainaut		8
+Meadow Lane	Meadow Lane Stadium	1
+Estadio Libertadores de América	Estadio de Independiente|Libertadores de América Stadium	16
+Racecourse Ground	Glyndŵr University Racecourse Stadium|Racecourse Stadium|Wrexham Racecourse|Y Cae Ras	1
+Estadio Olímpico Pascual Guerrero
+Estadio de Bata
+Tampere Stadium	Ratina Stadium|Tampere
+Dick's Sporting Goods Park	DSG Park	7
+Metallurg Stadium	Metallurg	2
+Stadio Pier Luigi Penzo	Stadio Pierluigi Penzo	5
+Huvepharma Arena	Ludogorets Stadium
+Başakşehir Fatih Terim Stadium	Başakşehir Stadyumu|Başakşehir Fatih Terim	18
+Stade du Moustoir	Stade Yves Allainmat	8
+Stadio Alberto Braglia		5
+Estadio Nuevo Colombino		6
+Stadio Ezio Scida		5
+Cornaredo Stadium	Stadio Cornaredo|Cornaredo	14
+Andrův stadion
+Charmilles Stadium	Stade des Charmilles|Charmilles	14
+Stadion Rujevica
+Åråsen Stadion		21
+Audi Field	D.C. United Stadium	7
+Hasely Crawford Stadium	Hasely Crawford
+Vélodrome National	Velodrome de Saint-Quentin-en-Yvelines	8
+Izu Velodrome		9
+Stade de Luxembourg	national stadium of Luxembourg
+Koning Willem II Stadion	Willem II Stadion	10
+Estadio Nueva Condomina		6
+Inter Miami CF Stadium	Drive Pink Stadium|DRV PNK Stadium|Chase Stadium|Inter Miami CF	7
+Stade Armand-Cesari	Armand Cesari Stadium	8
+Brann Stadion		21
+Rugby Park		1
+Stadion Grbavica
+Richmond Olympic Oval
+Henryk Reyman Municipal Stadium	Stadion Miejski in Krakow|Henryk Reyman Municipal	13
+Yanggakdo Stadium	Yanggakdo
+Qinhuangdao Olympic Sports Center Stadium	Qinhuangdao Olympic Sports Centre Stadium|Qinhuangdao Olympic Sports Center	17
+Alpensia Ski Jumping Stadium	Alpensia Ski Jumping Centre|Pyeongchang Ski Jumping Centre|Alpensia Ski Jumping	19
+Jaber Al-Ahmad International Stadium	Jaber Al-Ahmad International
+McDiarmid Park		1
+Providence Stadium	Providence
+Dens Park		1
+Si Jalak Harupat Stadium	Jalak Harupat Soreang Stadium|Si Jalak Harupat
+Astrodome	Harris County Domed Stadium|Houston Astrodome|Reliant Astrodome	7
+Fukushima Azuma Baseball Stadium	Azuma Baseball Stadium|Fukushima Azuma Baseball	9
+McMahon Stadium	McMahon
+HFC Bank Stadium	ANZ Stadium|National Stadium|Buckhurst Park|HFC Bank
+Western Sydney Stadium	Bankwest Stadium|CommBank Stadium|Western Sydney
+Alassane Ouattara Stadium	Alassane Ouattara
+Stade Olympique de Chamonix		8
+Krasnodar Stadium	Stadium FC Krasnodar|Krasnodar	2
+Suheim bin Hamad Stadium	Qatar SC Stadium|Suheim bin Hamad	25
+Recep Tayyip Erdoğan Stadium	Kasımpaşa Stadium|Recep Tayyip Erdoğan	18
+Prince Faisal bin Fahd Sports City Stadium	Prince Faisal bin Fahd Sports City
+U.S. Bank Stadium	New Minnesota Stadium|Vikings Stadium|U.S. Bank	7
+Cambuur Stadion	Cambuurstadion	10
+Stade Raymond Kopa		8
+Olimp-2		2
+Stade Jules Deschaseaux		8
+Nagyerdei Stadion	Debrecen Stadion
+Ganja City Stadium	Ganja City
+Civic Arena	Civic Auditorium|Mellon Arena|Pittsburgh Civic Arena|The Igloo	7
+Tsirio Stadium	Tsirio
+Audi Sportpark		3
+Stadion Kantrida
+Aarhus Stadium	Aarhus Atletion|Århus Stadion|Ceres Park & Arena|Aarhus
+Yamaha Stadium	Yamaha	9
+Helmántico Stadium	Estadio El Helmantico|Helmántico	6
+Estadio Hidalgo	The Hurricane|El Huracán|Gorda hilda	12
+Estadio José María Minella	José María Minella Stadium	16
+Polideportivo Cachamay
+Cuscatlán Stadium	Estadio Cuscatlan|Cuscatlán
+Estadio José Pachencho Romero	Estadio José Encarnación "Pachencho" Romero|Estadio José Encarnación Romero|Pachencho Romero
+Estadio San Juan del Bicentenario		16
+MAC3PARK Stadion	FC Zwolle Stadion|IJsseldelta Stadion|IJsseldeltastadion|MAC³PARK stadion	10
+Jernvallen		15
+Juba National Stadium	Juba Stadium|Juba National
+Franso Hariri Stadium	Franso Hariri
+Dalymount Park
+Jawaharlal Nehru Stadium	Fatorda Stadium|Jawaharlal Nehru
+Mount Smart Stadium	Go Media Stadium Mount Smart|Mt Smart Stadium|Mount Smart
+Stade de la Licorne		8
+Home Park	Home Park Stadium|Home Park, Plymouth	1
+Arles Amphitheatre	Arles Arena	8
+Alexandria Stadium	Alexandria
+Stadio Dino Manuzzi	Dino Manuzzi Stadium|Orogel Stadium|Orogel Stadium-Dino Manuzzi	5
+30 June Stadium	30 June
+Stadio Alberto Picco	Stadio Picco	5
+Gundadalur
+PayPal Park	Avaya Stadium|Earthquakes Stadium	7
+Anzhi Arena	Khazar Stadium|Anji Arena	2
+Thermoplan Arena		14
+Laoshan Velodrome		17
+Mizuho PayPay Dome Fukuoka	FUKUOKA PayPay Dome|PayPay Dome|Fukuoka Dome	9
+Morodok Techo National Stadium	Morodok Techo National
+Europa-Park Stadion	Stadion am Wolfswinkel	3
+Q2 Stadium	Austin FC stadium|Austin MLS stadium|McKalla Place Soccer Stadium|McKalla Place stadium	7
+Cegeka Arena	Cristal Arena|Luminus Arena
+L'Amitié Stadium	Friendship Stadium|Stade de l'Amitié|L'Amitié
+Stadio Adriatico – Giovanni Cornacchia	Stadio Adriatico	5
+Tehelné pole
+Banja Luka City Stadium	Gradski stadion|Banja Luka City
+Ashgabat Stadium	Ashgabat
+Goyang Stadium	Goyang	19
+Estadio La Portada
+Arosvallen		15
+Stanley Park Stadium	Stanley Park	1
+Panthessaliko Stadium	Panthessaliko	20
+4 August Stadium	Stade du 4 Aout|4 August
+Kupittaa Football Stadium	Veritas Stadion|Kupittaa Football
+Stade Gabriel-Montpied		8
+Forsyth Barr Stadium	Forsyth Barr
+Queen's Park Oval	Queen's Park Oval, Port of Spain
+King Abdullah II Stadium	King Abdullah Stadium|King Abdullah II
+Jalan Besar Stadium	Jalan Besar
+Grand Hamad Stadium	Grand Hamad	25
+Sharjah Stadium	Sharjah
+Parc des Sports	Parc des Sports, Annecy	8
+Nuevo Estadio Los Pajaritos		6
+Jakarta International Stadium	JIS|BMW Stadium|Jakarta International Football Stadium|JIS Stadium|Jakarta International
+Ninian Park	Parc Ninian	1
+Stade Marcel Picot		8
+Ali Sami Yen Stadium	Ali Sami Yen	18
+Estadio Elías Figueroa Brander
+Estádio Ilha do Retiro	Estádio Ilha do Retiro, Ilha do Retiro	4
+Stadion Woudestein	Woudestein|Stadion Stad Rotterdam Verzekeringen|Van Donge & De Roo Stadion	10
+Choctaw Stadium	Ameriquest Field in Arlington|Ballpark in Arlington|Globe Life Park in Arlington|Rangers Ballpark in Arlington|Choctaw	7
+Estadio Pedro Bidegain	Estadio Nuevo Gasometro|Nuevo Gasometro	16,27
+Voith-Arena		3
+Home Deluxe Arena	Benteler-Arena|Energieteam Arena|Paragon Arena|SC Paderborn 07 Arena	3
+Estadio Monumental Isidro Romero Carbo	Estadio Monumental Banco Pichincha
+Stadion Miejski	Białystok City Stadium	13
+Alamodome		7
+Arena Lublin		13
+Ammochostos Epistrofi Stadium	Ammochostos Epistrofi
+Gyumri City Stadium	Gyumri City
+Estadio Deportivo Cali
+Stadium of Domitian		5
+Tangier Grand Stadium	Tangier Grand
+Estadio Nuevo Arcángel		6
+Stadio Giovanni Zini		5
+Turner Stadium	Be'er Sheva Stadium|Beersheba Stadium|Toto-Turner Stadium|Turner Football Stadium|Ya'akov Turner - Toto Stadium|Yaakov Turner Toto Stadium Be'er Sheva|Turner
+Eintracht-Stadion		3
+Bielefelder Alm	SchücoArena|Stadion Alm	3
+Centennial Atatürk Stadium	Bursa Metropolitan Municipality Stadium|Timsah Arena|Centennial Atatürk	18
+Liebenauer Stadium	Arnold Schwarzenegger-Stadium|Merkur Arena|Liebenauer
+Ostseestadion	DKB-Arena	3
+Ludwigsparkstadion		3
+Lancaster Park	AMI Stadium|Jade Stadium
+De Adelaarshorst		10
+ScottsMiracle-Gro Field	Lower.com Field|New Crew Stadium	7
+Boundary Park		1
+Tripoli Stadium	Tripoli Stadium International|Tripoli
+Stade Francis-Le Blé		8
+Fez Stadium	Fez
+Stadionul Steaua		23,30
+Fortuna Sittard Stadion	Fortuna Stadion|Offermans Joosten Stadion|Trendwork Arena|Wagner & Partners Stadion	10
+Stadio Paolo Mazza	Mazza Stadium|Paolo Mazza Stadium	5
+Stadio Giuseppe Grezar		5
+Stadio Ciro Vigorito	Ciro Vigorito Stadium|Stadio Santa Colomba|Vigorito Stadium	5
+Stadion Aldo Drosina
+Hallenstadion	Messe Zürich	14
+Colovray Sports Centre	Centre sportif de Colovray	14
+Hidegkuti Nándor Stadion	Hidegkuti Nandor Stadium
+Makomanai Open Stadium	Makomanai Sekisui Heim Stadium|Makomanai Open	9
+Estadio Tomás Adolfo Ducó	Estadio de Huracan	16,27
+Hamad bin Khalifa Stadium	Al-Ahly Stadium|Hamad bin Khalifa	25
+Stade Pierre de Coubertin	Pierre de Coubertin Stadium|Salle pierre De Couber	8,14
+Princess Auto Stadium	IG Field|Investors Group Field|Winnipeg Stadium|Princess Auto
+Planet Group Arena	Artevelde stadium|Arteveldestadion|Ghelamco Arena
+Cluj Arena		23
+Pampeloponnisiako Stadium	National Stadium of Patras|Pampeloponnisiako	20
+Vikingskipet	Hamar Olympic Hall	21
+Carlos Dittborn Stadium	Carlos Dittborn
+Prince Mohamed bin Fahd Stadium	Mohamed bin Fahd Stadium|Prince Mohamed bin Fahd
+Caledonian Stadium	Tulloch Caledonian Stadium|Caledonian	1
+Hàng Đẫy Stadium	Hang Day Stadium|Hàng Đẫy
+Hubert H. Humphrey Metrodome	Metrodome	7
+Globe Life Field	New Rangers Ballpark	7
+Gabala City Stadium	Gabala City
+Ryavallen		15
+Dalga Arena
+Bouaké Stadium	Stade Bouake|Stade de la Paix|Bouaké
+Maktoum bin Rashid Al Maktoum Stadium	Maktoum bin Rashid Al Maktoum
+North Road, Manchester	North Road	1
+Kamuzu Stadium	Kamuzu
+Kirov Stadium	Kirov	2
+Stadion Juliska
+ASK Arena	Inter Arena|Shafa Stadium
+Stade Michel Moretti	Stade François Coty	8
+Estádio do Marítimo	Campo dos Barreiros|Estádio do Professor Marcelo Caetano|Estadio dos Barreiros|O Caldeirão	11
+Stade Bauer	Stade de Paris	8
+The Dome at America's Center	Edward Jones Dome|Trans World Dome	7
+Sankyo Frontier Kashiwa Stadium	Hitachi Kashiwa Soccer Stadium|Sankyo Frontier Kashiwa	9
+Kleanthis Vikelidis Stadium	Kleanthis Vikelidis	20
+Eduard Streltsov Stadium	Eduard Streltsov	2
+Atanasio Girardot Stadium	Estadio Atanasio Girardot|Atanasio Girardot
+Estadio General Pablo Rojas		32
+Rat Verlegh Stadion		10
+County Ground	County Ground, Swindon	1
+De Koel		10
+Coliseo GNP Seguros	Estadio Tres de Marzo	12
+London Road Stadium	London Road	1
+Estadio Doroteo Guamuch Flores	Estadio Mateo Flores
+Ramaz Shengelia Stadium	Ramaz Shengelia
+Allianz Field	Cloud City|Minnesota United FC Stadium	7
+Warner Park Sporting Complex
+Chornomorets Stadium	Chornomorets Central Stadium|Chornomorets Central Stadium (Odesa)|Chornomorets Stadium (Odesa)|Chornomorets	22
+Gigg Lane	JD Stadium	1
+Expo '70 Commemorative Stadium	Osaka Expo '70 Stadium|Expo '70 Commemorative	9
+Laura Biathlon & Ski Complex		2
+Stadio Renato Curi		5
+Stadion Z'dežele	Arena Petrol
+Niko Dovana Stadium	Niko Dovana
+Palacio Vistalegre		6,26
+Stadion u Nisy
+Estadio Neza 86		12
+Goffertstadion	McDOS Goffertstadion|Stadion de Goffert	10
+Antalya Stadium	Antalya Arena|Corendon Airlines Park|New Antalya Stadium|Antalya	18
+Şenol Güneş Sports Complex	Medical Park Stadium|New Trabzon Stadium|Papara Park	18
+Neo Phaliron Velodrome		20
+Nagano Olympic Stadium	Nagano Olympic	9
+Stadio Benito Stirpe	Stirpe Stadium|Benito Stirpe Stadium	5
+Estádio Vila Capanema		4
+Moi International Sports Centre	Moi International Sports Complex
+Ismailia Stadium	Ismailia
+Color Line Stadion		21
+Mandemakers Stadion		10
+Stade du Fort Carré		8
+Hüseyin Avni Aker Stadium	Hüseyin Avni Aker	18
+Singapore Indoor Stadium	Singapore Indoor
+Estadio Regional de Antofagasta
+Chichibunomiya Rugby Stadium	Prince Chichibu Memorial Rugby Stadium|Chichibunomiya Rugby	9
+Roumdé Adjia Stadium	Roumdé Adjia
+Suez Stadium	Suez
+Aspmyra Stadion		21
+South Tyrol Arena		5
+St. Jakob Stadium	Stadion St. Jakob|St. Jakob	14
+Arena Garibaldi – Stadio Romeo Anconetani		5
+Lawson Tama Stadium	Lawson Tama
+Stade Sébastien Charléty	Stade Charlety	8
+Markaziy Stadium	Markaziy Stadium Qarshi|Markaziy
+Buriram Stadium	i-mobile Stadium|New I-mobile Stadium|Chang Arena|Buriram
+Deodoro Stadium	Deodoro	4,29
+HaMoshava Stadium	Itztadion  HaMoshava|Itztadion  Petach-Tikva|Itztadion  Petah-Tikva|Itztadion  Petah-Tiqwa|Itztadion Eironi Petah-Tikva|Itztadion Petach-Tikvah|Itztadion Shlomo Bituach|Itztadion Shlomo Bituah|Itztadion Shlomo Bituakh
+R. Premadasa Stadium	R. Premadasa
+McLean Park	Sir Donald McLean Park
+Alexander Stadium	Alexander	1
+7 March Stadium	Stade 7 Mars|7 March
+Ice Cube Curling Center		2
+Thammasat Stadium	Thammasat Rangsit Stadium|Thammasat
+Lumpinee Boxing Stadium	Lumpinee Boxing
+Stadion Georgi Asparuhov	Gerena|Gerena Stadium|Georgi Asparuhov Stadium
+NHK Spring Mitsuzawa Football Stadium	Nippatsu Mitsuzawa Stadium|NHK Spring Mitsuzawa Football	9
+Jämtkraft Arena		15
+Bursa Atatürk Stadium	Bursa Atatürk	18
+Estádio das Antas		11
+Zerão	Zerão Stadium|Milton de Souza Corrêa Stadium	4
+Svangaskarð
+Štadión Pasienky
+Estadio Metropolitano de Madrid		6,26
+Naghsh-e Jahan Stadium	Naghsh-e Jahan
+Indira Gandhi Athletic Stadium	Sarusajai Stadium (Guwahati)|Sarusajai Stadium|Indira Gandhi Athletic
+Stadio Nereo Rocco		5
+De Meer Stadion		10
+Wuhan Sports Center	Wuhan Sports Centre	17
+Edgeley Park	Edgeley Park Stadium	1
+Estadio Corona	"El Templo del Desierto"|"La Casa del Dolor Ajeno"|"The Alien Pain House"|"The Desert's Temple"|Corona Stadium	12
+NV Arena
+Sumgayit City Stadium	New Sumgayit Stadium|Mehdi Huseynzade Stadium|Sumgayit City
+Estádio Cidade de Barcelos	Estadio do Gil Vicente	11
+Parkstad Limburg Stadion		10
+Estadio 23 de Agosto	23 de Agosto Stadium	16
+Estadio Las Gaunas		6
+Estadio Polideportivo de Pueblo Nuevo
+St Mirren Park		1
+Estadio Marcelo Bielsa	Coloso del Parque|El Coloso del Parque|Estadio Newell's|Marcelo Bielsa Stadium	16
+Estadio Metropolitano de Cabudare	Estadio Metropolitano de Fútbol de Lara
+Estadio Sergio León Chávez		12
+Rommel Fernández Stadium	Estadio Rommel Fernandez|Rommel Fernández
+DY Patil Stadium	DY Patil
+Firhill Stadium	Firhill Park|Firhill	1,31
+Hayward Field		7
+National Football Stadium	Galolhu National Stadium|National Football
+Mantinga Football Arena	Sūduva Stadium|ARVI Football Arena
+Spotland Stadium	Spotland	1
+Stadion Rote Erde		3
+Stadio San Filippo		5
+Adem Jashari Olympic Stadium	Stadiumi Olimpik Adem Jashari|Olympic Stadium Adem Jashari|Adem Jashari Olympic
+Estadio Monumental de Maturín
+Rosenaustadion		3
+The Dell		1
+São Januário	Estádio São Januário	4,29
+Konya Metropolitan Municipality Stadium	New Konya Stadium|Konya Büyükşehir Stadium|Konya Metropolitan Municipality	18
+Okurayama Ski Jump Stadium	Okurayama Ski Jump	9
+Energizer Park	Centene Stadium|CityPark|Saint Louis MLS stadium|St. Louis City SC stadium|St. Louis City stadium|St. Louis MLS stadium	7
+Independence Park	Independence Park Jamaica|Jamaica National Stadium|National Stadium Kingston
+Truist Park	New Atlanta Braves stadium|Sun Trust Park|SunTrust Park	7
+Estádio da Madeira		11
+Ion Oblemenco Stadium	Stadionul Ion Oblemenco|Ion Oblemenco	23
+Aalborg Stadium	Nordjyske Arena|Aalborg Portland Park|Aalborg
+Urartu Stadium	Banants Stadium|Urartu
+Sóstói Stadion	MOL Aréna Sóstó|Stadion Sóstói
+Estádio Urbano Caldeira		4
+Aliu Mahama Sports Stadium	Aliu Mahama Stadium|Tamale Sports Stadium|Aliu Mahama Sports
+Stadio Oreste Granillo		5
+Bruchwegstadion	Stadion am Bruchweg	3
+Stade du Ray	Stade Municipal du Ray	8
+Kadir Has Stadium	Kadir Has	18
+Merck-Stadion am Böllenfalltor	Stadion am Böllenfalltor	3
+Esbjerg Stadium	Blue Water Arena|Esbjerg
+Brisbane Road		1
+Haras El Hodoud Stadium	Haras El Hodoud
+Marienlyst Stadion		21
+Kalevi Keskstaadion	Kalev Central Stadium
+Kingsmeadow		1
+Friedrich-Ludwig-Jahn-Sportpark	Jahnsportpark	3
+Bairiki National Stadium	Reuben K. Uatioa Stadium|Bairiki National
+Estadio Ester Roa	Estadio Alcaldesa Ester Roa Rebolledo|Estadio Municipal de Concepción|Estadio Regional|Estadio Ester Roa Rebolledo
+Gwangyang Football Stadium	Gwangyang Football	19
+Dongdaemun Stadium	Stadium Dongdaemun|Dongdaemun	19
+Incheon Asiad Main Stadium	Incheon Asiad Stadium|Incheon Stadium|Incheon Asiad Main	19
+Sousse Olympic Stadium	Stade Olympique de Sousse|Sousse Olympic
+Stadio Euganeo		5
+26 March Stadium	Stade du 26 Mars|26 March
+Abbasiyyin Stadium	Al Abbassiyyine Stadium|Al−Abbasiyyin Stadium|Abbasiyyin
+Ankara 19 May Stadium	Ankara 19 Mayıs Stadium|Ankara 19 May	18
+Sree Kanteerava Stadium	Sree Kanteerava
+Lockhart Stadium	Lockhart	7
+Pancho Aréna
+Kobe Universiade Memorial Stadium	Kobe Universiade Memorial	9
+Ekimae Real Estate Stadium	Tosu Stadium|Ekimae Real Estate	9
+Nu Stadium	Miami Freedom Park|Miami MLS stadium|Nu Stadium at Miami Freedom Park	7
+Academy Stadium	Joie stadium|Academy	1
+Estádio dos Eucaliptos		4
+New Adana Stadium	New Adana	18
+Faisal Al-Husseini International Stadium	Faisal Al-Husseini International Stadion|Faisal Al-Husseini International
+Republican Stadium	Stadionul Republican|Republican
+Bonifika Stadium	Bonifika
+Ahmed Zabana Stadium	Zabana|Ahmed Zabana
+Dan Păltinișanu Stadium	Stadionul Dan Păltinișanu|Dan Păltinișanu	23
+Vale Park	Vale Park Stadium	1
+Sugathadasa Stadium	Sugathadasa
+Shenzhen Universiade Sports Centre	Longgang Stadium|Longgang Universiade Sports Centre|New Shenzhen Stadium|Shenzhen Universiade Centre	17
+Odense Stadium	Nature Energy Park|Odense Stadion|Odense
+Stade Jos Nosbaum
+Gangneung Gymnasium	Gangneung Curling Centre|Gangneung Indoor Ice Rink	19
+Sekondi-Takoradi Stadium	Sekondi-Takoradi
+Huanglong Sports Center	Zhejiang Yellow Dragon Sports Center	17
+Skënderbeu Stadium	Skënderbeu
+De Oude Meerdijk	JenS Vesting|Stadion Meerdijk|Unive Stadion	10
+Paloma Mizuho Stadium	Mizuho Athletic Stadium|Paloma Mizuho	9
+Franceville Stadium	Stade de Franceville|Franceville
+Estadio José Antonio Anzoátegui
+King Abdulaziz Sports City Stadium	King Abdulaziz Sports City
+ETO Park
+Estadio Ciudad de Lanús – Néstor Díaz Pérez	Estadio Ciudad de Lanus|La Fortaleza Granate|Estadio Ciudad de Lanús Néstor Díaz Pérez	16
+Kuopio Football Stadium	Kuopion keskuskenttä|Magnum Areena|Savon Sanomat Areena|Väre Areena|Kuopio Football
+Ruch Chorzów Stadium	Stadion Ruchu|Ruch Chorzów	13
+De Vijverberg		10
+Juan Ramón Loubriel Stadium	Juan Ramón Loubriel	7
+Antigua Recreation Ground
+Stadion Albert Flórián
+Estadio Ricardo Saprissa Aymá	La Cueva
+Estadio Municipal de Chapín		6
+Estadio Nuevo Vivero	Estadio Cívitas Nuevo Vivero	6
+Khazar Lankaran Central Stadium	Lankaran City Stadium|Khazar Lankaran Central
+Stadionul Național		23,30
+Prenton Park	Prenton Park Stadium	1
+Priestfield Stadium	Priestfield	1
+Limbe Stadium	Limbe Omnisport Stadium|Stade de Limbé|Limbe
+Shakhtar Stadium	Shakhtar	22
+AEK Arena – Georgios Karapatakis	AEK Arena - Georgios Karapatakis
+Dynamo Stadium	Dynamo	2,22
+Stadio Romeo Menti		5
+28 September Stadium	Stade du 28 Septembre|28 September
+Theodoros Kolokotronis Stadium	Asteras Tripolis Stadium|Theodoros Kolokotronis	20
+Bayil Arena	Bayil Stadium
+Neftyanik Stadium	BetBoom Arena|Neftyanik	2
+Stadion der Freundschaft	LEAG Energie Stadion	3
+Kings Park Stadium	Kings Park
+Józef Piłsudski Cracovia Stadium	Marshal Józef Piłsudski Stadium|Józef Piłsudski Cracovia	13
+Estádio do Arruda	Estádio José do Rego Maciel	4
+Geodis Park	Nashville Fairgrounds Stadium	7
+Right to Dream Park	Farum Park
+Bökelbergstadion		3
+Prince Moulay Abdellah Stadium	Prince Moulay Abdellah
+Estadio Padre Ernesto Martearena	Estadio Padre Martearena|Padre Ernesto Martearena Stadium|Father Ernesto Martearena Stadium	16
+Kras Stadion		10
+Na Stínadlech	Stadion Na Stinadlech
+Brita-Arena		3
+La Monumental	Plaza de Toros Barcelona	6
+Datenpol Arena	BSFZ-Arena|Bundesstadion Südstadt
+Estádio Serra Dourada	Serra Dourada Stadium	4
+Mardan Sports Complex		18
+MFF Football Centre
+Vejle Stadium	Vejle Stadion|Vejle
+Mong Kok Stadium	Mong Kok	17
+Władysław Król Municipal Stadium	Stadion ŁKS|Władysław Król Municipal	13
+Arnos Vale Stadium	Arnos Vale
+Gifu Nagaragawa Stadium	Gifu Nagaragawa	9
+Busan Gudeok Stadium	Busan Public Stadium, Gudeok Sports Complex|Busan Gudeok	19
+Texas Stadium	Texas	7
+Aloha Stadium	Aloha	7
+Centro Desportivo Olímpico – Estádio	Estadio Campo Desportivo	17
+Miloud Hadefi Stadium	Olympic Stadium of Oran|Miloud Hadefi
+Kuala Lumpur Stadium	KLFA Stadium|Kuala Lumpur
+Bogyoke Aung San Stadium	Bogyoke Aung San
+National Heroes Stadium	National Heroes
+Barys Arena
+Stade Omar Bongo
+Söderstadion		15
+Nordic Wellness Arena	Bravida Arena|Hisingen Arena	15
+Yerevan Football Academy Stadium	Football Academy Stadium (Yerevan)|Yerevan Football Academy
+Victoria Park, Dingwall	Global Energy Stadium|Victoria Park Stadium|Victoria Park	1
+Hamilton Stadium	Tim Hortons Field|Hamilton
+Kouekong Stadium	Bafoussam omnisports stadium|Kouekong
+Chengdu Sports Centre		17
+Trinidad Stadium	Compleho Deportivo Guillermo Prospero Trinidad|Guillermo Prospero Trinidad Stadium|Trinidad
+Deodoro Aquatics Centre		4,29
+Thống Nhất Stadium	Cong Hoa Stadium|Thống Nhất
+Gelora Bung Tomo Stadium	Stadion Gelora Bung Tomo|Gelora Bung Tomo
+Estadio Félix Capriles
+Sultan Ibrahim Stadium	Sultan Ibrahim
+Köpetdag Stadium	Köpetdag
+Ariake Urban Sports Park	livedoor URBAN SPORTS PARK	9
+Abbey Stadium	Abbey	1
+Bežigrad Stadium	Bežigrad
+Mika Stadium	Mika
+Estadio Único Madre de Ciudades		16
+Stade Bergeyre		8
+Estadio El Toralín		6
+Al-Seeb Stadium	Seeb Stadium|Al-Seeb
+Darrell K Royal–Texas Memorial Stadium	Darrell K Royal–Texas Memorial	7
+Eins Erzgebirgsstadion	Erzgebirgsstadion	3
+Cairo Military Academy Stadium	Cairo Military Academy
+Brunton Park		1
+Nelson Mandela Stadium	Baraki Stadium|Nelson Mandela
+Bazaly
+Stadion Varteks	Stadion Anđelko Herjavec
+Yurtec Stadium Sendai		9
+Estadio Municipal de Anduva	Municipal Stadium of Anduva	6
+Sportpark Eschen-Mauren
+Club Doncaster Sports Village	Keepmoat Stadium	1
+DAC Aréna	DAC Stadion|MOL Aréna
+Stade des Costières		8
+Memorial Stadium	Memorial	1,7
+Estadio Cartagonova		6
+Hiram Bithorn Stadium	Hiram Bithorn
+Antonio Aranda Stadium	Estadio Antonio Oddone Sarubbi|Antonio Aranda
+Hernán Ramírez Villegas Stadium	Estadio Hernan Ramirez Villegas|Hernán Ramírez Villegas
+André Kamperveen Stadion	National Stadium|Suriname Stadium|André Kamperveen Stadium
+Szusza Ferenc Stadion	Ferenc Szusza Stadium
+Estadio Monumental "U"	Monumental of Lima|Monumental U Stadium
+Estadio Juan Carmelo Zerillo	Juan Carmelo Zerillo Stadium	16
+National Sports Stadium	National Sports
+Zabeel Stadium	Za'abeel Stadium|Zabeel
+Lubin Stadium	Stadion Zagłębia Lubin|Lubin	13
+Estádio do Restelo		11
+Guldfågeln Arena		15
+Estadio Campeón del Siglo		28
+Kirani James Athletic Stadium	Grenada National Stadium|Kirani James Athletic
+Shahid Shiroudi Stadium	Shahid Shiroudi
+Gaziantep Stadium	Gaziantep Arena|Kalyon Stadium|Gaziantep	18
+Glanford Park		1
+Chelato Uclés National Stadium	Chelato Ulces National Stadium|Estadio Chelato Uclés|Estadio Tiburcio Carias Andino|Estadio Nacional Jose de la Paz Herrera|Chelato Uclés National
+Jardines del Hipódromo María Mincheff de Lazaroff Stadium	Jardines del Hipodromo|harwood 6417|Jardines del Hipódromo María Mincheff de Lazaroff	28
+Prince Mohammed Stadium	Prince Mohammed
+Stadio Libero Liberati	Libero Liberati Stadium	5
+Achter de Kazerne	AFAS Stadion KV Mechelen
+Carl-Benz-Stadion		3
+Stadium at Olympia		20
+Čukarički Stadium	Stadion Čukarički|Čukarički
+Campo de O'Donnell		6,26
+Rovaniemen keskuskenttä
+Stadion Schnabelholz
+BWT X Upper Austrian Arena	Keine Sorgen Arena
+Stadion Miejski im. Zdzisława Krzyszkowiaka	Zdzisław Krzyszkowiak Stadium	13
+Den Dreef
+Gerhard Hanappi Stadium	Gerhard-Hanappi-Stadion|Gerhard Hanappi
+New Tivoli	Tivoli	3
+Filbert Street	City Business Stadium	1
+Gürsel Aksel Stadium	Göztepe Gürsel Aksel Stadium|Gürsel Aksel	18
+Ebbets Field		7
+Giuseppe Dal Ben Ski Jumping Arena	Predazzo Ski Jumping Arena|Stadio del salto Giuseppe Dal Ben|Trampolino Giuseppe Dal Ben|Predazzo Ski Jumping Stadium	5
+Gocheok Sky Dome	Gocheok Dome	19
+Sør Arena	Sparebanken Norge Arena Kristiansand	21
+IAI Stadium Nihondaira	Outsourcing Stadium Nihondaira	9
+Estádio Palestra Itália		4
+Estádio Capital do Móvel	Estadio da Mata Real	11
+Snapdragon Stadium	Aztec Stadium|Bashor Field|Snapdragon	7
+19 May 1956 Stadium	19 May Stadium|May 19, 1956 Stadium|19 May 1956
+Kingsholm Stadium	Kingsholm	1
+Stadium Lille Métropole	Stade Lille-Metropole|Stade Nord Lille Metropole	8
+Ravenhill Stadium	Kingspan Stadium|Affidea Stadium|Ravenhill	1
+National Athletics Centre	Centro Nacional de Atletismo|Nemzeti Atlétikai Központ
+Stade de la Maladière		14
+Plaza de toros de La Malagueta	La Malagueta	6
+Plaza de Toros de Pamplona		6
+Seyni Kountche Stadium	Stade General Seyni Kountche|SGSK|Seyni Kountche
+Orlando Stadium	eSgodini|eSika Maminzela iSgodi|Orlando
+Cicero Stadium	Cicero
+Jinan Olympic Sports Center Stadium	Jinan Olympic Sports Center	17
+Estadio Domingo Burgueño
+Joseph Marien Stadium	Stade de La Butte|Joseph Marien
+Městský stadion	Městský stadion Ostrava|Městský Stadium
+Adams Park		1
+Yuexiushan Stadium	Yut Sau Shan Stadium|Yuexiushan	17
+Kassam Stadium	Kassam	1
+Swangard Stadium	Swangard
+Honor Stadium	Honor
+Estádio da Várzea
+Flamurtari Stadium	Flamurtari
+Falkirk Stadium	Falkirk	1
+Taieb Mhiri Stadium	Taieb Mhiri
+Philippine Sports Stadium	Philippine Stadium|Philippine Sports
+Stadion Plovdiv	Plovdiv Stadium
+Lahti Stadium	Salpausselän hiihtostadion|Lahden stadion|Lahti
+Estadio Agustín Tovar
+24 February Stadium	Stade 24 Fevrier 1956|24 February
+Pakansari Stadium	Pakansari
+Athlone Stadium	Athlone
+Leigh Sports Village	Leigh Sports Village Stadium	1
+Tuvalu Sports Ground
+Lemon Gas Stadium Hiratsuka	Shonan BMW Stadium Hiratsuka	9
+Perth Arena	Estadio RAC
+Manahan Stadium	Manahan
+CEFCU Stadium	Spartan Stadium|CEFCU	7
+Sanford Stadium	Between the Hedges|Sanford	7
+Punjab Stadium, Pakistan	Punjab Stadium
+Al-Merrikh Stadium	AlMerrikh Stadium|Al-Merrikh
+Charles Konan Banny Stadium	Charles Konan Banny
+National Stadium, Karachi	National Stadium
+Kazhymukan Munaitpasov Stadium	Kazhimukan Munaitpasov Stadium|Kazhymukan Munaitpasov
+Plough Lane	Cherry Red Records Stadium	1
+John F. Kennedy Stadium	Philadelphia Municipal Stadium|Sesquicentennial Stadium|John F. Kennedy	7
+Ekana Cricket Stadium	BRSABV Ekana Cricket Stadium|Ekana International Cricket Stadium|Ekana Sports City|Ekana Cricket
+Kaplakriki
+Selman Stërmasi Stadium	Selman Stërmasi
+Suphachalasai Stadium	Supachalasai Stadium|Suphachalasai
+New Administrative Capital Stadium	Egypt Stadium|Sports City Stadium|Misr Stadium|New Administrative Capital
+JAR Stadium	JAR
+Sarawak Stadium	Sarawak
+Stadion Pecara
+Burnden Park		1
+Haradski Stadium	Haradski stadyjon|Haradski
+Gresty Road	Alexandra Stadium	1
+Estádio Olímpico Pedro Ludovico		4
+Stadion Lazur	Lazur Stadium
+Tamme Stadium	Tamme
+Estadio El Plantío		6
+Navy–Marine Corps Memorial Stadium	Navy–Marine Corps Memorial	7
+Thunderdome Stadium	SCG Stadium|Yamaha Stadium|Thunderdome
+Estadio Metropolitano de Mérida
+Stadion Aleksandar Shalamanov	Stadion Slavia|Ovcha Kupel Stadium
+RSC Olimpiyskiy		22
+Arena Civica	Arena Civica Gianni Brera|Arena Gianni Brera	5
+Pohang Steel Yard	Pohang Football Stadium	19
+New Douglas Park	Fountain of Youth Stadium	1
+Omar Hamadi Stadium	Omar Hamadi
+Viborg Stadium	Evergi Viborg Arena|Viborg
+Estadio Anxo Carro	Estadio Ángel Carro	6
+Skagerak Arena		21
+Ombaka Stadium	Estádio Nacional De Ombaka|Ombaka National Stadium|Ombaka
+Estádio Fonte Nova		4
+Solitude	Solitude Stadium	1
+East End Park		1
+Stade Robert Diochon		8
+Estadio Alejandro Morera Soto	La Catedral del futbol de Alajuela
+Fukuda Denshi Arena	Chiba Soga Football Stadium	9
+Estadio Rodrigo Paz Delgado	La tasa Blanca del baño
+Arena Zabrze	Ernest Pohl Stadium	13
+NACK5 Stadium Omiya	Omiya Football Stadium	9
+Estadio Olímpico Metropolitano
+Sani Abacha Stadium	Sani Abacha	24
+Neman Stadium	Nioman Central Sport Complex|Neman
+Omladinski Stadium	Omladinski stadion|Omladinski
+GSZ Stadium	GSZ
+Estadio Municipal Álvarez Claro	Álvarez Claro Municipal Stadium	6
+Estadio Municipal de Santo Domingo		6
+Estádio do Bonfim		11
+Čair Stadium	Čair
+TEDA Soccer Stadium	TEDA Football Stadium|TEDA Soccer	17
+Huish Park		1
+Harvard Stadium	Harvard	7
+Widzew Łódź Stadium	Stadion Widzewa|Widzew Łódź	13
+Lavanttal-Arena
+Voždovac Stadium	Voždovac
+Saida Municipal Stadium	Saida International Stadium|Saida Municipal
+Estadio Reino de León		6
+Vahagn Tumasyan Stadium	Abovyan City Stadium|Vahagn Tumasyan
+Intility Arena	Vålerenga Stadion	21
+OmaSP Stadion
+Ergilio Hato Stadium	Ergilio Hato
+King Abdullah Sports City Stadium Buraydah	King Abdullah Sport City Stadium
+Kégué Stadium	Stade de Kegue|Kégué
+Stockhorn Arena	Visana Stadion	14
+Ilie Oană Stadium	Stadionul Ilie Oană|Ilie Oană	23
+Estadio de La Condomina		6
+Kuressaare linnastaadion
+Somhlolo National Stadium	Somhlolo National
+Mustapha Tchaker Stadium	Tchaker Stadium|Stade Mustapha Tchaker|Mustapha Tchaker
+Makario Stadium	Μακάρειο Στάδιο|Makario
+Amaan Stadium	Amaan
+Linzer Stadion
+Tan Sri Dato' Haji Hassan Yunos Stadium	Larkin Stadium|Tan Sri Dato' Haji Hassan Yunos
+Mogadishu Stadium	Mogadishu
+Roubaix Velodrome	vélodrome de Roubaix|Vélodrome André-Pétrieux	8
+RCA Dome		7
+Miyanomori Ski Jump Stadium	Miyanomori Ski Jump	9
+Twickenham Stoop	Twickenham Stoop Stadium	1
+Estádio Olímpico Monumental	Estadio Olimpico de Porto Alegre	4
+Bozsik József Stadion	Bozsik Stadion
+Randers Stadium	AutoC Park Randers|Cepheus Park Randers|Randers
+Gradski stadion	City Stadium Lovech|Lovech Stadium
+Alsancak Mustafa Denizli Stadium	Alsancak Stadium|Izmir Alsancak Stadium|Alsancak Mustafa Denizli	18
+Kiryat Eliezer Stadium	Kiryat Eliezer
+Reunification Stadium	Stade de la Reunification|Reunification
+Estadio Palogrande
+Fuladshahr Stadium	Foolad Shahr Stadium|Fuladshahr
+Stadion Ticha	Ticha Stadium
+Raiffeisen Arena
+Plaza de Toros de Valencia	Bullring of Valencia, Spain|Valencia concentration camp	6
+Stadium Gal		6
+Holstein-Stadion		3
+Jules Ottenstadion
+Modibo Kéïta Stadium	Stade Modibo Kéïta|Modibo Kéïta
+Estadio General Francisco Morazán	Estadio Francisco Morazan
+Sydney Entertainment Centre	Qantas Credit Union Arena|Sydney Sports and Entertainment Centre
+Stepanakert Republican Stadium	Khankendi Stadium|Stepanakert Republican
+Ohio Stadium	The Horseshoe|Ohio	7
+Kazhymukan Munaitpasov Stadium, Shymkent	Qazhymuqan Mungaytpasuly Stadium|Kazhimukan Munaitpasov Stadium
+Shakhter Stadium, Karaganda	Shakhtyor Stadium
+Al-Shaab Stadium	Al-Shaab
+Zozo Marine Stadium	Chiba Marine Stadium|Zozo Marine	9
+Ahmadu Bello Stadium	Ahmadu Bello	24
+Estadio Municipal Germán Becker
+Dubai International Cricket Stadium	Dubai Sports City Cricket Stadium|DSC Cricket Stadium|Dubai International Cricket
+Ghazl El Mahalla Stadium	Ghazl El Mahalla
+Abubakar Tafawa Balewa Stadium	Abubarkar Tafawa Balewa Stadium|Abubakar Tafawa Balewa	24
+Carisbrook
+Stora Valla		15
+Benghazi International Stadium	March 28 Stadium|Sports City Stadium'|Benghazi Stadium|ملعب بنغازي|Benghazi International
+Imam Reza Stadium	Imam Reza
+RDS Arena	RDS
+Meiji Jingu Stadium	Jingu Stadium|Meiji Jingu	9
+Azersun Arena
+Alpensia Cross-Country Skiing Centre and Alpensia Biathlon Centre	Alpensia Cross-Country Centre	19
+KR-völlur	Meistaravellir
+Aukštaitija Stadium	Aukštaitija
+Estadio Ramón Tahuichi Aguilera
+Rajadamnern Stadium	Rajadamnern
+Stade Municipal de Kintélé
+Hamz Stadium, Nakivubo War Memorial Grounds	Hams Stadium|Hamz Stadium|Nakivubo Grounds|Nakivubo War Grounds|Nakivubo War Memorial Grounds|Nakivubo Stadium
+Forum Horsens Stadium	CASA Arena Horsens|Arena Horsens|Forum Horsens
+The Hive Stadium	The Hive	1
+Wunna Theikdi Stadium	Wunna Theikdi
+Bryant–Denny Stadium	Alabama Stadium|Bryant Denny Stadium|Bryant–Denny	7
+Panaad Stadium	Panaad
+Stadio Tommaso Fattori		5
+Stade d'Oyem
+GIEKSA Arena	Stadion GKS	13
+15 October Stadium	Stadium 15 October|15 October
+Kópavogsvöllur
+Yud-Alef Stadium	Yud-Alef
+Estadio Francisco de la Hera		6
+Haladás Sportkomplexum
+Laurent Pokou Stadium	Laurent Pokou
+Levy Mwanawasa Stadium	Levy Mwanawasa
+Tolka Park
+Khalifa Sports City Stadium	Isa Town Stadium|Khalifa Sports City
+Shandong Provincial Stadium	Shandong Sports Stadium|Shandong Provincial	17
+Hassan II Stadium	Hassan II
+Legion Field		7
+Kardinia Park	Skilled Stadium|Baytec Stadium|GMHBA Stadium|Shell Stadium|Simonds Stadium
+Beijing Fengtai Stadium	Beijing Fengtai Sports Centre Stadium|Beijing Fengtai	17
+Al-Hamadaniah Stadium	ملعب 7 نيسان|7 April Stadium|Al-Hamadaniah
+Shenzhen Bay Sports Center		17
+Darul Makmur Stadium	Darulmakmur Stadium|Stadium Darul Makmur|Darul Makmur
+Darul Aman Stadium	Darul Aman
+Tahnoun bin Mohammed Stadium	Tahnoun bin Mohammed
+Sportpark Schoonenberg	Schoonenberg|711 Stadion|BUKO Stadion|Rabobank IJmond Stadion|Tata Steel Stadion|Telstar Station|Tata Steelstadion	10
+Ghadir Stadium	Ghadir
+Hang Jebat Stadium	Hang Jebat
+Nea Smyrni Stadium	Nea Smyrni	20
+Estádio Nacional do Chiazi
+Piotr Wieczorek Municipal Stadium	Stadion Piast|Piotr Wieczorek Municipal	13
+Tundavala Stadium	Tundavala National Stadium|Tundavala
+Stade Francis Le Basser		8
+Rambergsvallen		15
+Eskişehir Atatürk Stadium	Eskişehir Atatürk	18
+Preußenstadion		3
+Avnet Arena	MDCC-Arena	3
+Waldstadion an der Kaiserlinde	Waldstadion Kaiserlinde	3
+Stadio Pino Zaccheria		5
+Oleksiy Butovsky Vorskla Stadium	Oleksiy Butovskyi Vorskla Stadium|Oleksiy Butovsky Vorskla	22
+Grotenburg-Stadion		3
+Estadio Julio Humberto Grondona	Estadio Julio Grondona|Julio Humberto Grondona Stadium	16
+Estadio Osvaldo Domínguez Dibb	Estadio Ueno Osvaldo Domínguez Dibb	32
+Estadio Luis "Pirata" Fuente	"El Coloso del Fraccionamiento Virginia"|Estadio Luis de la Fuente|Luis "Pirata" Fuente Stadium	12
+Estadio Modelo Alberto Spencer Herrera
+Estádio Parque do Sabiá		4
+Stadio Partenio-Adriano Lombardi		5
+Bescot Stadium	Banks's Stadium|Bescot	1
+Robertson Stadium	Jeppesen Stadium|Robertson	7
+Estadio Victoria	Victoria Stadium	12
+Khartoum Stadium	Khartoum
+Yakubu Gowon Stadium	Yakubu Gowon	24
+Estadio Belvedere	Estadio del Liverpool de Uruguay|Belvedere Stadium
+Florian Krygier Municipal Stadium	Stadion Florian Kryger|Florian Krygier Municipal	13
+Pitbull Stadium	FIU Stadium|Riccardo Silva Stadium|Pitbull	7
+Wiklöf Holding Arena
+Estádio Nacional 12 de Julho
+Traktar Stadium	Traktor Stadium|Traktar
+Södertälje Fotbollsarena		15
+Sivas 4 September Stadium	Sivas 4 Eylül Stadium|Sivas 4 September	18
+Spiris Arena	Myresjöhus Arena|Växjö Arena	15
+Marin Anastasovici Stadium	Stadionul Marin Anastasovici|Marin Anastasovici	23
+Stade Léon-Bollée		8
+Thomas Robinson Stadium	Thomas Robinson
+Stadion Rođeni	Rođeni|Rodjeni Stadium|Stadion Vrapčići|Vrapčići Stadium|Rodeni Stadium|Arena Rodeni|Arena Rođeni|Arena Rodjeni|Rodeni
+Estádio António Coimbra da Mota		11
+Tengiz Burjanadze Stadium	Tengiz Burjanadze
+Thomond Park
+Huntington Bank Stadium	TCF Bank Stadium|Huntington Bank	7
+Sinhalese Sports Club Cricket Ground	Sinhalese Sports Club Ground
+Stadion Hristo Bonev	Hristo Bonev Stadium
+Stade Émile Mayrisch
+Pirelli Stadium	Pirelli	1
+Estadio José Nasazzi		28
+SKA SKVO Stadium	SKA SKVO	2
+Al-Sadaqua Walsalam Stadium	Kazma SC Stadium|Al-Sadaqua Walsalam
+Crown Ground		1
+Stadio Silvio Piola	Stadio Silvio Piola (Novara)	5
+Yanmar Hanasaka Stadium	Kincho Stadium|Nagai Ball Game Field|Yodoko Sakura Stadium|Yanmar Hanasaka	9
+Chernihiv Stadium	Yuri Gagarin Stadium|Yury Gagarin Stadium|Chernihiv	22
+Zvezda Stadium	Zvezda	2
+Stade Charles de Gaulle
+Atotxa Stadium	Atotxa	6
+Meadow Park		1
+Estadio Municipal de A Malata	A Malata|A Malata Municipal Stadium|Estadio da Malata|Municipal Stadium of A Malata	6
+Plaza de Toros de Melilla	Melilla bullring|bullring of Melilla	6
+Nicosia Atatürk Stadium	Nicosia Atatürk
+Yanmar Stadion	Almere City Football|Almere City Stadion|Mitsubishi Forkliftstadion|Yanmar Hanasaka Stadion	10
+AZAL Arena
+Soyu Stadium	Akita Yabase Athletic Field|Soyu	9
+Stadion Brügglifeld		14
+Töölön Pallokenttä	Töölö ball field
+Spartak Stadium	Spartak	2,22
+Taksim Stadium	Taksim	18
+Torpedo Stadium	Tarpieda Stadium|Torpedo	2
+Nou Estadi Castàlia		6
+Republican Spartak Stadium	Republican Spartak	2
+Stadion an der Bremer Brücke	Osnatel-Arena	3
+Antonis Papadopoulos Stadium	Antonis Papadopoulos
+Arto Tolsa Areena
+24 September Stadium	Estádio 24 de Setembro|24 September
+Daknamstadion
+Pappelstadion
+Omnisport Apeldoorn		10
+Vantelin Dome Nagoya	Nagoya Dome	9
+Indira Gandhi Arena	Indira Gandhi Indoor Stadium
+Rapid-Giulești Stadium	Rapid Arena|Stadionul Rapid-Giulești|Rapid-Giulești	23,30
+Welford Road Stadium	Welford Road	1
+Hanazono Rugby Stadium	Higashiosaka-shi Hanazono Rugby stadium|Kintetsu Hanazono Rugby Stadium|Hanazono Rugby	9
+Rugby Park Stadium	Rugby Park
+Stade Gaston-Petit		8
+Guldensporen Stadion
+Estadio Libertad Financiera		12
+Hisor Central Stadium	Central Stadium of Hisor City|Hisor Centraalstadion|Hisor Central
+MHSK Stadium	MHSK
+Bermuda National Stadium	Bermuda National	1
+Stadion pod Bijelim Brijegom	Bijeli Brijeg Stadium
+Plaza de Toros de Ronda	Ronda Bullring	6
+Stadion Lokomotiv	Lokomotiv Stadium
+Haugesund Stadion	Haugesund Sparebank Arena	21
+Herman Vanderpoortenstadion
+Sixfields Stadium	PTS Academy Stadium|Sixfields	1
+Lal Bahadur Shastri Stadium, Hyderabad	Fateh Maidan|Lal Bahadur Shastri Stadium
+Nouakchott Olympic Stadium	Olympic Stadium of Nouakchott|Nouakchott Olympic
+Onikan Stadium	Onikan	24
+Notre Dame Stadium	Notre Dame	7
+Helong Sports Center Stadium	Helong Sports Centre|Helong Stadium|Helong Sports Center	17
+Daren Sammy Cricket Ground	Beausejour Stadium
+Deutsches Stadion		3
+Cheonan Stadium	Cheonan	19
+Domžale Sports Park
+Estadio Romano		6
+20 August 1955 Stadium	Stade 20 Août 1955|20 August 1955
+Lansana Conté Stadium	Nongo Stadium|General Lansana Conté Stadium|Lansana Conté
+Porsche-Arena		3
+Estadio Nacional Soberanía	Soberanía National Baseball Stadium|Soberanía National Stadium|Estadio Nacional Dennis Martinez|Dennis Martínez National Stadium
+FFB Stadium	FFB
+Estadio Profesor Alberto Suppici	Estadio Suppici|Estadio Municipal Profesor Alberto Suppici|Suppici Stadium
+Sheikh Zayed Cricket Stadium	Sheikh Zayed Cricket
+Kigali Pelé Stadium	Stade Regional Nyamirambo|Kigali Pelé
+Theodoros Vardinogiannis Stadium	Theodoros Vardinogiannis	20
+Narva Kreenholm Stadium	Narva Kreenholmi Stadium|Narva Kreenholm
+Stade Municipal	Stade de Kadiogo	14
+Kingdome	King County Stadium	7
+Karbala International Stadium	Karbala Sports City|Karbala International
+Mile High Stadium	Bears Stadium|Mile High	7
+SKB-Bank Arena	Uralmash Stadium	2
+Estadio Jesús Bermúdez
+WakeMed Soccer Park	Sahlen's Stadium|Sahlen Stadium|SAS Soccer Park	7
+Olympic Green Hockey Field		17
+Croix Bleue Medavie Stadium	Moncton Stadium|Croix Bleue Medavie
+National Soccer Stadium, Apia	National Soccer Stadium
+Obafemi Awolowo Stadium	Obafemi Awolowo	24
+True BG Stadium	Leo Stadium|BG Stadium|True BG
+Takhti Stadium	Takhti Tehran|Takhti Stadium (Tehran)|Takhti
+Takebishi Stadium Kyoto	Nishikyōgoku Athletic Stadium	9
+Palestine Stadium	Palestine
+Pavlodar Central Stadium	Pavlodar Central
+Tony Bezzina Stadium	Tony Bezzina
+General Kazimierz Sosnkowski Municipal Stadium	Stadion Polonii Warszawa|General Kazimierz Sosnkowski Municipal	13
+Stade de Port-Gentil
+The Sevens Stadium	7he Sevens|The Sevens
+Mokhtar El Tetsh Stadium	Mokhtar El Tetsh
+Godswill Akpabio International Stadium	Godswill Akpabio International	24
+Mahamasina Municipal Stadium	Mahamasina Municipal
+Strömvallen		15
+Royal Oman Police Stadium	Royal Oman Police
+Quân khu 7 Stadium	Quân khu 7
+Hásteinsvöllur
+Barthélemy Boganda Stadium	Barthélemy Boganda
+Meteor Stadium	Stadium Meteor|Meteor	2,22
+Stade Omnisports Idriss Mahamat Ouya
+EPRU Stadium	EPRU
+Kapan Stadium	Gandzasar Stadium|Kapan
+Moulay El Hassan Stadium	Moulay El Hassan
+Zimpeto Stadium	Estadio do Zimpeto|Zimpeto
+Arena MRV		4
+Birsa Munda International Hockey Stadium	Birsa Munda International Hockey
+Estadi Olímpic de Terrassa		6
+Khalid ibn al-Walid Stadium	Homs Municipal Stadium|Khalid ibn al-Walid
+Trafalgar Park, Nelson	Trafalgar Park
+Hietalahti Stadium	Elisa Stadion|Hietalahti
+Sabah Al Salem Stadium	Subah al-Salem Stadium|Sabah Al Salem
+Shahid Dastgerdi Stadium	PAS Stadium|Shahid Dastgerdi
+JFE Harenokuni Stadium	Kanko Stadium|JFE Harenokuni	9
+Estadio Cerro del Espino		6
+Estadio Víctor Manuel Reyna		12
+Olympic Park Stadium	Olympic Park
+Elindus Arena	Regenboogstadion
+Bryne Stadion		21
+Stevens Stadium	Buck Shaw Stadium|Estadio Buck Shaw|Stevens	7
+Nippert Stadium	Nippert	7
+Fujairah Club Stadium	Fujairah Club
+Gò Đậu Stadium	Go Dau Stadium|Gò Đậu
+Green Park Stadium	Green Park
+Kymenlaakson Sähkö Stadion	Saviniemi
+TALCO Arena	Stadium Metallurg 1st District
+Fredrikstad Stadion		21
+Almondvale Stadium	Almondvale	1
+Stadion Schützenwiese		14
+Estadio José Dellagiovanna	Estadio Monumental de Victoria	16
+Parc y Scarlets		1
+Althawra Sports City Stadium	Ali Mohsen Al-Muraisi Stadium|Althawra Sports City
+Dietmar-Hopp-Stadion		3
+Roots Hall		1
+Dwight Yorke Stadium	Dwight Yorke
+Estádio de Pituaçu		4
+Egyptian Army Stadium	Mubarak International Stadium|Egyptian Army
+Estadio 15 de Abril	Estadio Union Santa Fe	16
+Alejandro Villanueva Stadium	Matute|Alejandro Villanueva
+Estadio Américo Montanini	Américo Montanini Stadium
+Estadio Feliciano Cáceres
+Freethiel Stadion	Freethiel
+Pedro Marrero Stadium	Estadio Pedro Marrero|Pedro Marrero
+Stayen	Daio Wasabi Stayen Stadium|Hell of Stayen|Staaienveld
+Stade Ange Casanova		8
+Estadio Nueva Balastera	La Balastera	6
+Claro Arena	Estadio San Carlos de Apoquindo
+Estádio de Laranjeiras	Estadio das Laranjeiras	4,29
+Broadfield Stadium	The Peoples Pension Stadium|Broadfield	1
+Denizli Atatürk Stadium	Denizli Atatürk	18
+Ernst-Abbe-Sportfeld		3
+Estadio Municipal de Pasarón	Pasarón Stadium	6
+Stade René Gaillard		8
+Estadio Jorge "El Mágico" González
+Poststadion		3
+Arena Condá		4
+Tiger Stadium	Death Valley|Tiger	7
+Stadio Is Arenas	Stadio Comunale Is Arenas	5
+Estadio Parque Artigas	Ultra Stadium Paysandú
+Stade Pater Te Hono Nui	Pater Te Hono Nui Stadium	8
+Alanya Oba Stadium	Alanya Oba	18
+Estádio de São Miguel	Estádio do Santa Clara	11
+Fazanerija City Stadium	Fazanerija City
+Varsity Stadium	Varsity Centre|University of Toronto Stadium|Varsity
+New Eskişehir Stadium	Eskişehir Arena|New Atatürk Stadium|New Eskişehir	18
+Estadio de Mongomo
+Osman Ahmed Osman Stadium	Osman Ahmed Osman
+Field Mill	One Call Stadium	1
+New Meadow		1
+Estadio Luis Franzini		28
+Prince Abdullah bin Jalawi Stadium	Prince Abdullah bin Jalawi Sports City|Prince Abdullah bin Jalawi
+Setsoto Stadium	Setsoto
+Estadio Alfredo Victor Viera	Estadio Viera	28
+Prince Saud bin Jalawi Sports City Stadium	Prince Saud bin Jalawi Sports City|Saud bin Jalawi Stadium|SBJ Stadium|Prince Saud bin Jalawi Stadium
+Estadio Garcilaso	Estadio Inca Garcilaso de la Vega
+El Hadj Hassan Gouled Aptidon Stadium	Stade du Ville|El Hadj Hassan Gouled Aptidon
+Hohe Warte Stadium	Casino-Stadion Hohe Warte|Hohe Warte
+Estádio Alfredo Jaconi		4
+Estadio George Capwell
+Čika Dača Stadium	Čika Dača
+Stadio Pier Cesare Tombolato		5
+Cross country and biathlon center Fabio Canal	Lago di Tesero Cross-Country Ski Stadium	5
+Jahnstadion Regensburg	Continental Arena|Arena Regensburg	3
+Jan Louwers Stadion		10
+Stadium of Philippopolis	Ancient stadium, Plovdiv|Rimski stadion|Plovdiv Roman Stadium|Antichen stadion
+Stadion Šubićevac	Šubićevac Stadium
+Alytus Stadium	Alytus
+Tovuz City Stadium	Tovuz City
+Stadio Comunale Bellinzona		14
+Stadion Beroe	Beroe Stadium
+New Sivas 4 September Stadium	Yeni Sivas 4 Eylül Stadyumu|New Sivas Stadium|New Sivas 4 September	18
+Belluna Dome	MetLife Dome|Seibu Dome	9
+Velodrom		3
+JYSK Park
+Mangueirão	Estádio Olímpico do Pará	4
+Estádio da Ressacada	Ressacada Stadium	4
+ZTE Arena
+Barbados National Stadium	Barbados National
+Steaua Stadium	Ghencea Stadium|Stadionul Steaua|Steaua	23,30
+Stadion Hristo Botev	the College|Hristo Botev Stadium
+Manuka Oval
+Kamil Ocak Stadium	Gaziantep Kamil Ocak Stadium|Kamil Ocak	18
+Košická futbalová aréna	KFA|Košice football arena
+Donostia Arena	Plaza de Toros de Illumbe	6
+Nyayo National Stadium	Nyayo National
+Eladio Rosabal Cordero Stadium	Estadio Eladio Rosabal Cordero|Eladio Rosabal Cordero
+Estadio Olímpico Patria
+Stadsparksvallen		15
+Percival Molson Memorial Stadium	Molson Stadium|Stade Molson|Stade Percival-Molson|Percival Molson Memorial
+Larbi Zaouli Stadium	Larbi Zaouli
+Campo de Ciudad Lineal		6,26
+Atlanta–Fulton County Stadium	Atlanta Stadium|Fulton County Stadium|Atlanta-Fulton County Stadium|Atlanta–Fulton County	7
+Estadio Arquitecto Ricardo Etcheverri	Estadio Arquitecto Ricardo Etcheverry|Estadio Ferrocarril Oeste|Ferro Carril Oeste Stadium	16,27
+Stadion Goce Delčev
+Oriel Park
+Avarua Tereora Stadium	National Stadium|Avarua Tereora
+Estadio Jorge Luis Hirschi	Estadio Uno|Estadio Estudiantes La Plata|Estadio Jorge Hirschi	16
+Estadio Bicentenario de La Florida
+Obed Itani Chilume Stadium	Francistown Stadium|Obed Itani Chilume
+Stade Pierre-Aliker	Stade d'Honneur de Dillon|Stade de Dillon|Stade municipal Pierre-Aliker	8
+Jamsil Baseball Stadium	Jamsil Baseball	19
+Žalgiris Stadium	Žalgiris Stadium, Vilnius|Žalgiris
+Štadión Lokomotívy	Lokomotiva Stadium
+Bucheon Stadium	Bucheon	19
+Københavns Idrætspark	Idrætsparken
+Campbelltown Sports Stadium	Campbelltown Stadium|Campbelltown Sports
+Copacabana Stadium	Copacabana	4
+Guangzhou Higher Education Mega Center Stadium	Guangzhou University Town Stadium|Guangzhou Higher Education Mega Center	17
+Stade Tata Raphaël	20 May Stadium|20th May Stadium|Father Raphael Stadium|King Baudouin Stadium|Stade du 20 Mai|Stade Roi Baudouin
+Estadio Parque Capurro		28
+Umm Salal Stadium	Umm Salal
+Stadion Wiener Neustadt
+Botswana National Stadium	Botswana National
+Estadio Saroldi	Estadio Parque Federico Omar Saroldi
+Saxton Oval	Saxton Field
+Petrosport Stadium	Petro Sport Stadium|Petrosport
+Pleiku Stadium	Pleiku
+Rawalpindi Cricket Stadium	Rawalpindi Cricket
+Riverfront Stadium	Cinergy Field|Riverfront	7
+Jinzhou Stadium	Dalian Jinzhou Stadium|Jinzhou	17
+Robina Stadium	Cbus Super Stadium|Skilled Park|Robina
+District Stadium, Chittagong	MA Aziz Stadium|District Stadium, Chattogram
+Stade Demba Diop
+Estadio Huachipato-CAP Acero	club real pollin estadio
+Linköping Arena	Arena Linköping	15
+Samen Stadium	emam reeza  Stadium|Samen
+Dura International Stadium	Dura International
+Duhok Stadium	Dohuk Stadium|Duhok
+Neyland Stadium	Neyland	7
+Yuvileiny Stadium	Yuvileiny	22
+Hiiu Stadium	Hiiu
+Parramatta Stadium	Parramatta
+Changchun Stadium	Changchun City Stadium|Changchun	17
+Qatar University Stadium	Qatar University	25
+Mandalar Thiri Stadium	Mandalarthiri Stadium|Mandalar Thiri
+Century Lotus Stadium	Century Lotus	17
+Zirka Stadium	Zirka	22
+Doha Stadium	Doha
+Headingley Cricket Ground	Emerald Headingley Cricket Ground|Headingley Carnegie Cricket Ground|Headingley Carnegie Cricket Stadium	1
+Chedly Zouiten Stadium	Chedly Zouiten
+Cleveland Stadium	Cleveland	7
+Churchill Park, Lautoka	Churchill Park
+Sheikh Mohamed Laghdaf Stadium	Sheikh Mohamed Laghdaf
+Carlisle Grounds
+Poprad Ice Stadium	Poprad Ice
+Al-Shamal Stadium	Al-Shamal
+Husky Stadium	Husky	7
+Stade de la Tuilière		14
+Bingu National Stadium	Bingu National
+Estadio Óscar Quiteño	Estadio Óscar Alberto Quiteño
+Mustapha Ben Jannet Stadium	Stade Mustapha Ben Jannet|Mustapha Ben Jannet
+Galen Center	GAP	7
+Frederic Kibassa Maliba Stadium	Stade Frederic Kibassa Maliba|Frederic Kibassa Maliba
+Avanhard Stadium	Avanhard Stadium, Uzhhorod|Avanhard	22
+Ďolíček
+Edion Peace Wing Hiroshima	Hiroshima Soccer Stadium	9
+Kunming Tuodong Sports Center	Tuodong Stadium	17
+Shanghai Indoor Stadium	Shanghai Indoor	17
+Bielsko-Biała Stadium	Stadion Miejski|Bielsko-Biała	13
+Chonburi Stadium	Chonburi Municipality Stadium|Chonburi
+Likas Stadium	Likas
+Stadion Kranjčevićeva
+Tuanku Abdul Rahman Stadium	Tuanku Abdul Rahman
+Yunak Stadium	Yunak
+De Geusselt		10
+Dalian Sports Centre Stadium	Dalian Sports Center|Dalian Sports Centre	17
+Estadio Fiscal de Talca	Estadio Bicentenario Iván Azócar Bernales
+Estádio Municipal Eng. Manuel Branco Teixeira	Estadio Municipal de Chaves	11
+Mountain America Stadium	Frank Kush Field, Mountain America Stadium|Sun Devil Stadium, Frank Kush Field|Mountain America	7
+Estadio Francisco Artés Carrasco		6
+Stadion Střelnice	Chance Arena
+Glasgow Green		1,31
+Štadión Sihoť	Štadión na Sihoti
+Štadión pod Zoborom
+Diekman Stadion		10
+Albertão		4
+22 May Stadium	May 22 Stadium|22 May
+Petaling Jaya Stadium	MBPJ Stadium|MPPJ Stadium|Petaling Jaya
+Arena Arda
+Victoria Road	Chigwell Construction Stadium	1
+Reichshofstadion
+Estadio Municipal Francisco Sánchez Rumoroso	Estadio Francisco Sanchez Rumoroso
+Estadio Morelos	"El Coloso del Quinceo"|"Quinceo neighborhood Colossus"|Morelos Stadium	12
+Kazimierz Górski Stadium	Kazimierz Górski	13
+Halchowk Stadium	Halchowk Rangasala|Halchowk
+Estadio Monumental Virgen de Chapi	Estadio Monumental de la UNSA|Estadio Monumental Virgen del Chapi|Arequipa Stadium
+Stadio Leonardo Garilli		5
+Three Rivers Stadium	Three Rivers	7
+Stadion der Weltjugend	Walter-Ulbricht-Stadion	3
+Tehtaan kenttä
+Stade Grimonprez-Jooris		8
+Haderslev Football Stadium	Sydbank Park|Haderslev Football
+Stade Nungesser		8
+Estadio Atilio Paiva Olivera
+Estadio Islas Malvinas	Islas Malvinas Stadium	16,27
+Estadio La Huerta	Estadio Dr. Nicolas Leoz	32
+Stelios Kyriakides Stadium	Pafiako Stadium|Stelios Kyriakides
+Lyngby Stadium	Lyngby Stadion|Lyngby
+Městský fotbalový stadion Srbská
+Estadio Luis Tróccoli		28
+Ukraina Stadium	Ukraina|Stadion Ukraina|Stadion Ukraina (Lviv)|Stadion Ukraine|Stadion Ukraine (Lviv)|Ukraina (Lviv)|Ukraina Stadium (Lviv)|Ukraine (Lviv)|Ukraine Stadium	22
+Otunba Dipo Dina International Stadium	Otunba Dipo Dina International	24
+Alcazar Stadium	Alcazar	20
+Sparbanken Skåne Arena	FFS Arena	15
+Ventspils Olimpiskais Stadions
+Estádio Brinco de Ouro		4
+Samuel Kanyon Doe Sports Complex
+Batimont Solar Park	Albertpark Diaz Arena|Diaz Arena|Versluys Arena|Albertpark
+Colchester Community Stadium	JobServe Community Stadium|Weston Homes Community Stadium|Colchester Community	1
+Saniat Rmel Stadium	Saniat Rmel
+Estádio do Rio Ave FC	Estádio dos Arcos	11
+Latvijas Universitātes stadions	Army Sports Club Stadium|ASK stadions|LU stadions|LU Stadium|University of Latvia Stadium
+Turners Cross
+Barradão		4
+Estadio Florencio Sola	Florencio Sola Stadium	16
+Intwari Stadium	Prince Louis Rwagasore Stadium|Intwari
+Stadion Ivaylo	Ivaylo Stadium
+Kocaeli Stadium	Kocaeli	18
+Underhill Stadium	Underhill	1
+Thiên Trường Stadium	Thiên Trường
+Kostanay Central Stadium	Kostanay Central
+Tsentralnyi Profsoyuz Stadion		2
+Falcon Alkoholfri Arena		15
+Gazovik Stadium	Gazovik	2
+Estádio da Serrinha		4
+Campo Pequeno Bullring	Campo Pequeno Lisboa|Praça de Touros do Campo Pequeno	11
+Jagodina City Stadium	Jagodina City
+Mladost Stadium	Stadion Mladost|Mladost
+Studenternas IP	SIP|Studan|Studenternas|Studenternas idrottsplats	15
+Stade Said Mohamed Cheikh
+Stade Linité	Stad Linité
+Tasos Markou Stadium	Paralimni Stadium|Tasos Markou
+Plaza de Toros México	Plaza Mexico|Plaza Mexico (Mexico)	12
+Ivan Laljak-Ivić Stadium	Stadion ŠRC Zaprešić|Ivan Laljak-Ivić
+Mersin Stadium	Mersin Arena|Mersin	18
+Khaled Bichara Stadium	El Gouna stadium|Khaled Bichara
+Stadion Stari plac
+AEL FC Arena		20
+Blundell Park		1
+King Peter I Stadium	Stadion Kralj Petar I|King Peter I
+Ala'ab Damanhour Stadium	Ala'ab Damanhour
+Franz Fekete Stadium	Alpenstadion|Franz Fekete
+Stadio San Vito-Gigi Marulla	Stadio San Vito	5
+Al-Hilal Stadium	Al-Hilal
+Seaview	Seaview Stadium	1
+Broadhurst Park		1
+Denden Stadium	Denden
+Tammelan Stadion
+Myyrmäen jalkapallostadion	ISS Stadion|Pohjola Stadion
+Lahden kisapuisto
+Samsun 19 May Stadium	Samsun New 19 Mayıs Stadium|Samsun Yeni 19 Mayıs Stadium|Samsun 19 Mayıs Stadium|Samsun 19 May	18
+Athens Olympic Velodrome	Olympic Velodrome	20
+Franklin's Gardens	cinch Stadium	1
+Donaustadion		3
+Comiskey Park		7
+BBBank Arena	Frankfurter Volksbank Stadion|PSD Bank Arena|Stadion am Bornheimer Hang	3
+Estadio Fernando Torres		6
+Stade de la Vallée du Cher		8
+Eryaman Stadium	Eryaman	18
+Palma Arena	Velòdrom Illes Balears	6
+Granåsen		21
+Estádio Orlando Scarpelli	Scarpelli|Orlando Scarpelli|Orlando Scarpelli Stadium	4
+Stade Ernest-Wallon		8
+Baltika Stadium	Baltika	2
+Bozsik Aréna
+Lynn Family Stadium	Lynn Family	7
+Alphamega Stadium	Limassol Arena|Alphamega
+Al Medina Stadium	Al Medina
+Lillie Bridge Grounds		1
+Okara Park	Semenoff Stadium|Toll Stadium
+Rize City Stadium	Yeni Rize Şehir Stadı|Rize City	18
+Stade Le Canonnier
+Sam Nujoma Stadium	Sam Nujoma
+Hardtwaldstadion		3
+Městský fotbalový stadion Miroslava Valenty
+Pratt & Whitney Stadium at Rentschler Field	Rentschler Field|Pratt & Whitney Stadium	7
+New Hatay Stadium	Hatay Arena|Hatay Stadium|New Hatay	18
+Städtisches Waldstadion	Ostalb Arena	3
+Mommsenstadion		3
+Sarpsborg Stadion		21
+Pori Stadium	Porin Stadion|Pori
+Akon Arena	flyeralarm Arena	3
+Essonne Stadium	Stade Robert Bobin|Essonne	8
+Changwon Stadium	Changwon	19
+Enyimba International Stadium	Aba Township Stadium|Enyimba International	24
+Estadio Centenario Ciudad de Quilmes	Estadio Centenario	16
+Hafezieh Stadium	Hafezieh
+Stadio Danilo Martelli		5
+Petr Atoyan Stadium	Petr Atoyan
+Siu Sai Wan Sports Ground		17
+Changwon Football Center		19
+Rakuten Mobile Saikyo Park Miyagi	Kobo Park Miyagi|Rakuten Life Park|Rakuten Life Park Miyagi|Rakuten Mobile Park Miyagi|Rakuten Seimei Park Miyagi|Miyagi Baseball Stadium	9
+Don Valley Stadium	Don Valley	1
+Teslim Balogun Stadium	Teslim Balogun	24
+Robert Champroux Stadium	Stade Robert Champroux|Robert Champroux
+Estadio El Cobre de El Salvador	Estadio El Cobre
+Estadio Olímpico	Pedro Arispe Olympic Stadium|Estadio Olimpico de Montevideo|Estadio Olimpico, Montevideo|Estadio Olmpico Pedro Arispe	28
+The New Lawn		1
+Ato Boldon Stadium	Ato Boldon
+Nnamdi Azikiwe Stadium	Nnamdi Azikiwe	24
+Gateshead International Stadium	Gateshead International	1
+Wedaustadion		3
+Chi Lăng Stadium	Chi Lăng
+Stade Numa-Daly Magenta	Stade Numa-Daly	8
+Tancheon Sports Complex	Seongnam Tancheon Sports Complex	19
+Beaver Stadium	Beaver	7
+Osaka Stadium	Osaka	9
+Kyle Field	Texas A&M Stadium	7
+Dinamo Samarkand Stadium	Dynamo Stadium|Dynamo Samarkand Stadium|Dinamo Samarkand
+Tampa Stadium	Tampa	7
+Ryan McBride Brandywell Stadium	Brandywell Stadium|Ryan McBride Brandywell
+Rohonci út	Rohonci Street Stadium
+Johannesburg Stadium	Johannesburg
+Broadwood Stadium	Broadwood	1
+Zaqatala City Stadium	Zaqatala City
+Maguwoharjo Stadium	Maguwoharjo
+Emirates Club Stadium	Emirates Club
+Bootham Crescent	KitKat Crescent	1
+Nuevo Pepico Amat	Estadio Municipal Nuevo Pepico Amat	6
+Teufaiva Sport Stadium	Teufaiva Sport
+Estadio Víctor Agustín Ugarte
+Semple Stadium	Semple
+California Memorial Stadium	California Memorial	7
+SKA Arena		2
+Việt Trì Stadium	Việt Trì
+Freshwater Stadium	Freshwater
+CSC Nika Stadium	CSC Nika	22
+Gavlevallen		15
+Akdeniz University Stadium	Akdeniz University	18
+Meneñ Stadium	Meneng Stadium|Meneñ
+Heristo Arena	Gerry Weber Stadion|OWL Arena	3
+Guangdong Provincial People's Stadium	Guangdong Provincial People's	17
+Rah Ahan-e Ekbatan Stadium	Ekbatan Stadium|Rah Ahan Stadium|Rah Ahan-e Ekbatan
+Edmond Machtens Stadium	Oscar Bossaert Stadium|Edmond Machtens
+Palaran Stadium	Stadion Utama Palaran|Palaran
+Stadionul Republicii		23,30
+Peristeri Stadium	Peristeri	20
+National Cricket Stadium	Queen's Park|National Cricket
+Stadion Allmend		14
+Stadion Rankhof		14
+Gamla Ullevi		15
+Hanghai Stadium	Zhengzhou Hanghai Stadium|Hanghai	17
+Centenary Stadium	Centenary
+Amadou Gon Coulibaly Stadium	Amadou Gon Coulibaly
+Nakhchivan City Stadium	Nakhchivan City
+Saoud bin Abdulrahman Stadium	Saoud bin Abdulrahman
+Barbourfields Stadium	Barbourfields
+U. J. Esuene Stadium	U. J. Esuene	24
+Sydney Showground Stadium	Spotless Stadium|Sydney Showground Main Arena|Giants Stadium|Engie Stadium|Skoda Stadium|Sydney Showground
+Enghelab Stadium	Enghelab
+Mourneview Park		1
+Trud Stadium	Trud	2
+Iqbal Stadium	Iqbal
+Estádio Rei Pelé		4
+Gelora Bandung Lautan Api Stadium	Gedebage Stadium|Gelora Bandung Lautan Api
+Lokomotiv Republican Sports Complex		22
+Opus Arena
+Estadio Sportivo Barracas	Sportivo Barracas Stadium	16,27
+Estadio Tierra de Campeones
+Nuevo Estadio de La Victoria	La Victoria|Nuevo La Victoria|La Victoria Stadium	6
+Atlant Stadium	Atlant
+Vitebsky Central Sport Complex	Viciebski Central Sport Complex
+Stade de la Libération		8
+Campos de Sports de Ñuñoa
+Sport toplumy	Balkanabat Stadium
+Casement Park		1
+Lluís Sitjar Stadium	Lluís Sitjar	6
+Stadion Střelecký ostrov
+De Vliert	Brainwash Stadion De Vliert|Stadion De Vliert|Timmermans Infra Stadion De Vliert	10
+Gdańsk Sports Center Stadium	MOSiR Stadium|Gdańsk Sports Center	13
+Estadio Alejandro Serrano Aguilar
+Estadio Miguel Grau	Estadio Miguel Grau (Piura)
+Estadio Insular		6
+Arena Barueri		4
+Parque de Jogos Comendador Joaquim de Almeida Freitas		11
+Dreiflüssestadion	Drei Flüsse Stadion	3
+Estádio Municipal de Arouca		11
+Excelsior Stadium	Excelsior	1
+Stadio Filadelfia		5
+Városi Stadion	Városi Stadion (Nyíregyháza, 1958)
+Oláh Gábor utcai Stadion	Stadion Olah Gabor Ut
+Ceahlăul Municipal Stadium	Stadionul Ceahlăul|Ceahlăul Municipal	23
+Estádio Heriberto Hülse		4
+Tripoli International Olympic Stadium	International Olympic Stadium Tripoli|Tripoli Olympic Stadium|Tripoli International Olympic
+Viljandi linnastaadion
+Stade Marcel-Tribut		8
+Fosshaugane Campus		21
+Estadio Santa Laura-Universidad SEK
+Manisa 19 May Stadium	Manisa 19 Mayıs Stadium|Manisa 19 May	18
+Beirut Municipal Stadium	Beirut Municipal
+Dire Dawa Stadium	Dire Dawa
+İzmit İsmetpaşa Stadium	İsmetpaşa Stadium|İzmit İsmetpaşa	18
+Stadio di Corso Marsiglia	Campo Juventus	5
+Yuanshen Sports Centre Stadium	Yuanshen Sports Centre	17
+Rod Carew National Stadium	Estadio Nacional de Panamá|Rod Carew National
+Yashar Mammadzade Stadium	Yashar Mammadzade
+Stadion am Gesundbrunnen	Plumpe	3
+Recreation Ground	Recreation Ground Aldershot|The EBB Stadium at the Recreation Ground	1
+Stadion am Bieberer Berg		3
+Atanasio Girardot Sports Complex
+Estádio do CD Aves	Estadio do CD das Aves	11
+Amigão		4
+Stade de la Frontière
+Estadio El Collao		6
+Cappielow		1
+Stadio Nicola Ceravolo		5
+Estadio Latinoamericano	david abrahan riquelme lopez|Latin American Stadium
+Estadio Monumental José Fierro	Estadio Jose Fierro	16
+Estadio Olímpico Benito Juárez		12
+Stadion an der Gellertstraße		3
+Estadio Eva Perón	Estadio Sarmiento de Junin|Eva Peron Stadium	16
+FK Obilić Stadium	FK Obilić
+Ecolog Arena	Gradski stadion Tetovo
+Stadion Branko Čavlović-Čavlek
+Stade Général Aboubacar Sangoulé Lamizana	Stade Municipal
+Sandefjord Arena	Komplett Arena|Komplett.no Arena|Release Arena|Jotun Arena	21
+Gjemselund Stadion		21
+Stadion HNK Cibalia
+Sam Boyd Stadium	Las Vegas Stadium|Las Vegas Silver Bowl|Sam Boyd Silver Bowl|Sam Boyd	7
+Anjalay Stadium	Stade Anjalay|Anjalay
+Arcul de Triumf Stadium	Arc de Triomphe Stadium|Arc de Triumf Stadium|Stadionul Arcul de Triumf|Arcul de Triumf	23,30
+Stadio Franco Ossola	Stadio del Littorio|Stadio di Masnago|Velodromo Luigi Ganna	5
+Veterans Stadium	Veterans	7
+Palais des Sports	Palais des sports de Grenoble|Palais des Sports Pierre Mendès France	8
+Bahir Dar Stadium	Bahir Dar
+WIRmachenDRUCK Arena		3
+Linkbelt Oval
+Fengtai Softball Field		17
+Lạch Tray Stadium	Lạch Tray
+Dr. Necmettin Şeyhoğlu Stadium	Yenişehir Stadium|Dr. Necmettin Şeyhoğlu	18
+Korman Stadium	Korman
+Estadio Caliente	Caliente Stadium|"La Perrera"|"The Dog Pound"|Estadio Caliente Xoloitzcuintles	12
+Stade Alphonse Massemba-Débat	Stade AMD
+Národný Atletický Štadión	SNP Stadium
+Futbal Tatran Arena	Štadión 1. FC Tatran Prešov
+Paavo Nurmi Stadium	Paavo Nurmi
+Huye Stadium	Stade Huye|Huye
+TP Mazembe Stadium	Nouveau Stade Mazembe|Stade TP Mazembe|TP Mazembe
+Taichung Intercontinental Baseball Stadium	Taichung Intercontinental Baseball
+Ashgabat Velodrome	Velodrome of Ashgabat
+Dunc Gray Velodrome
+Stade Georges-Chaumet	Stade de Baduel	8
+Sir Hubert Murray Stadium	Hubert Murray Stadium|Sir Hubert Murray
+Egnatia Arena	Rrogozhinë Stadium|Arena Egnatia
+Ali Sabah Al-Salem Stadium	Ali Al-Salem Al-Sabah Stadium|Ali Sabah Al-Salem
+Estadio Nueva España	Nueva España Stadium	16,27
+Glückauf-Kampfbahn		3
+Hayes Lane		1
+Stark's Park		1
+County Cricket Ground, Derby		1
+Stadion Lehen	Lehener Stadion
+Karl-Liebknecht-Stadion		3
+Kehrwegstadion	Kehrweg Stadion
+Gladsaxe Stadium	Gladsaxe
+Stade Amary Daou	Stade Amari Daou
+Govind Park
+Empire Stadium	Empire Stadium, Gżira|Empire
+Estádio José Gomes	Estádio da Reboleira	11
+Chahid Hamlaoui Stadium	Stade Mohamed Hamlaoui|Chahid Hamlaoui
+Kezar Stadium	Kezar	7
+Stadion Hartberg
+Estadio Andrés Quintana Roo	Andres Quintana Roo|Andres Quintana Roo Olympic Stadium|Estadio Olimpico Andres Quintana Roo	12
+Estádio Municipal 22 de Junho		11
+Estádio Municipal de Portimão		11
+Whaddon Road	The Abbey Business Stadium|The Jonny-Rocks Stadium	1
+Frans Heesen Stadion	Heesen Yachts Stadion	10
+Mountain Bike Centre	Olympic Mountain Bike Center|Olympic Mountain Bike Park	4,29
+Steigerwaldstadion		3
+Machida GION Stadium	Machida Athletic Stadium|Machida GION	9
+Sunpro Alwin	Alwin|Matsumotodaira Football Stadium	9
+Melløs Stadion		21
+Foolad Arena	Foolad Khuzestan Arena|Foolad Khuzestan Stadium
+Al-Minaa Olympic Stadium	New Minaa Stadium|Al-Minaa Olympic
+Mosaic Stadium	Mosaic
+Regional Sport Complex Brestsky	Brescki Regional Sport Complex|OSK Brestsky
+Victoria Ground		1
+Tychy Municipal Stadium	Tychy City Stadium|Tychy Municipal	13
+Nikos Goumas Stadium	Nikos Goumas	20
+Volodymyr Boyko Stadium	Illichivets Stadium|Volodymyr Boyko	22
+Stade Mayol		8
+Estadio Elías Aguirre
+Kopparvallen		15
+Estadio Contador Damiani	Estadio Jose Pedro Damiani|Estadio Las Acacias|Las Acacias Stadium|Jose Pedro Damiani Stadiumarol|José Pedro Damiani Stadium	28
+Scotstoun Stadium	Scotstoun	1,31
+Rotorua International Stadium	Rotorua International
+Poladi Stadium	Poladi
+Op Flohr Stadion
+Slavutych-Arena		22
+Rochester Community Sports Complex Stadium	Capelli Sport Stadium|PAETEC Park|Rochester Rhinos Stadium|Sahlen's Stadium|Marina Auto Stadium|Rochester Community Sports Complex	7
+Stadio Comunale	Municipal stadium of Chiavari|Stadio Comunale (Chiavari)	5,14
+Antalya Atatürk Stadium	Antalya Atatürk	18
+Nicaragua National Football Stadium	Nicaragua National Football
+Zemgale Olympic Center	ZOC|Zemgale Olympic Centre|Zemgales Olimpiskais centrs|Olympic Sports Center of Zemgale
+Etihad Park	New York City FC stadium|NYCFC stadium	7
+Estádio dos Aflitos		4
+Subotica City Stadium	Subotica City
+Highbury Stadium	Highbury	1
+Sincil Bank		1
+SMH Group Stadium	Proact Stadium|B2net Stadium|SMH Group	1
+Broadhall Way	The Lamex Stadium	1
+Estádio da Cidadela
+Plaza de Toros de Vista Alegre	Plaza de Toros de Bilbao	6
+Plaza de Toros de El Bibio		6
+Plaza de toros de Acho
+Plaza de Toros de Zaragoza	Zaragoza bullring|Mercy bullring|bullring of Zaragoza	6
+Arena Katowice		13
+Dalian Suoyuwan Football Stadium	Dalian Suoyuwan Football	17
+Östersund Ski Stadium	Östersunds skidstadion|Östersund Ski	15
+TSC Arena
+Plaza de toros de las Arenas	Les Arenes|Arenas de Barcelona|Centre comercial de les Arenas	6
+Aramco Stadium	Dammam Stadium|Khobar Stadium|Aramco
+Nouste Camp	Stade Nouste Camp	8
+Estadi Municipal de Can Misses		6
+Mimoun Al Arsi Stadium	Stade Mimoun Al Arsi|Mimoun Al Arsi
+RCAF Old Stadium	Royal Cambodian Armed Forces Stadium|RCAF Old
+Mario Camposeco Stadium	Estadio Mario Camposeco|Mario Camposeco
+Ulsan Stadium	Ulsan	19
+Dan Anyiam Stadium	Dan Anyiam	24
+Daegu Civic Stadium	Daegu Civic	19
+Osmanlı Stadium	Osmanlı Stadyumu|Osmanlı	18
+Kasakhi Marzik Stadium	Kasakhi Marzik
+Monumental Río Parapití
+Thamir Stadium	Thamir
+Zhongshan Soccer Stadium	Zhongshan Soccer
+Parque Palermo		28
+Mangaung Oval	Chevrolet Park
+Värendsvallen		15
+Verdão	Mixto Esporte Clube (demolido)|Estádio José Fragelli	4
+Estadio Municipal de La Cisterna	Estadio Municipal Sin Iluminacion
+Rakvere linnastaadion
+Williams–Brice Stadium	Williams Brice Stadium|Williams–Brice	7
+Surakul Stadium	Surakul
+Imarat Stadium	Imarat
+Estadio Mansiche	Mansiche Stadium
+Blakes Estate Stadium	Blakes Estate	1
+Box Bar Stadium	Box Bar
+Vivaldão		4
+Wagener Stadium	Wagener	10
+Afghanistan Football Federation Stadium	Afghanistan Football Federation
+Khalid bin Mohammed Stadium	Khalid bin Mohammed
+Lenin Stadium	Lenin	2
+Carl Ramos Stadium	Carl Ramos
+Eamonn Deacy Park
+Moss Lane	J. Davidson Stadium|Moss Lane Stadium	1
+Sultan Bilimkhanov Stadium	Stadion imeni Sultana Bilimkhanova|Sultan Bilimkhanov	2
+Gani Muratbayev Stadium	Gany Muratbayev Stadium|Gani Muratbayev
+Við Djúpumýrar	Djúpumýra Stadium
+Dubočica Stadium	Dubočica
+Qingdao Youth Football Stadium	Qingdao Youth Football	17
+Sanga Stadium by Kyocera	Kyoto Stadium	9
+JIT Recycle Ink Stadium	JIT Recycle Ink	9
+K's denki Stadium Mito		9
+Nusaý Stadium	Nisa-Çandybil Stadium|Nusaý
+Stade René Serge Nabajoth		8
+Víkingsvöllur	Vikin
+Sydney Olympic Park Hockey Centre
+Heinz-Steyer-Stadion		3
+Wulihe Stadium	Shenyang Wulihe Stadium|Wulihe	17
+Sir John Guise Stadium	Sir John Guise
+Stade de la Source		8
+1 November 1954 Stadium	1 November 1954
+Meknes Honor Stadium	Stade d'Honneur|Meknes Honor
+Sferisterio di Macerata		5
+Dalian People's Stadium	Dalian People's	17
+Lidl Arena		14
+Konya Atatürk Stadium	Konya Atatürk	18
+Cherkasy Arena	Central Stadium|Tsentralnyi Stadion (Cherkasy)	22
+Batakan Stadium	Balikpapan Stadium|Batakan
+FUS Stadium	Stade de FUS|FUS
+Estádio General Severiano		4,29
+ND Soft Stadium Yamagata		9
+Kenitra Municipal Stadium	Stade Municipal|Kenitra Municipal
+Wetherby Road	CNG Stadium	1
+Estádio de São Luís		11
+City Stadium SRC Slavija	Gradski SRC Slavija
+Development Area Stadium	Qingdao Tiantai Stadium|Development Area	17
+Lisbon University Stadium	Estadio Universitario de Lisboa|Lisbon University	11
+Rufaro Stadium	Rufaro
+Estadio de Lasesarre	Estadio Nuevo Lasesarre	6
+Nablus Football Stadium	Nablus Football
+Banadir Stadium	Banadir
+Stadionul Ion Oblemenco		23
+Highmark Stadium	New Highmark Stadium|Highmark	7
+JMA Wireless Dome	The Loud House|Carrier Dome|JMA Dome	7
+Zemun Stadium	Zemun
+Baltimore Memorial Stadium	Memorial Stadium|Memorial Stadium (Baltimore, Md.)|Memorial Stadium (Baltimore)|Memorial Stadium (historical)|Baltimore Memorial	7
+Xinhua Road Sports Center		17
+Malatya İnönü Stadium	Malatya İnönü	18
+Hong Kong Football Club Stadium	Hong Kong Football Club	17
+Perak Stadium	Perak
+Ebibeyin Stadium	Estadio de Ebebiyin|Estadio de Ebibeyín|Ebibeyin
+Maccabiah Stadium	Maccabiah
+Queen Elizabeth II Park
+Kiryat Shmona Municipal Stadium	Kiryat Shmona Municipal
+Estadio Jorge Basadre	Estadio Modelo
+Estadio La Granja	Curico Stadium|Estadio Curicó|La Granja Stadium
+Odi Stadium	Odi
+Estadio Ciudad de Tudela		6
+Hakob Tonoyan Stadium	Hakob Tonoyan City Stadium|Jubilee Stadium|Armavir City Stadium|Hakob Tonoyan
+Estádio Moisés Lucarelli		4
+Richmond Park
+Stade Lat-Dior
+Apia Park
+Arena Manawatu	Central Energy Trust Arena
+Bobby Dodd Stadium	Bobby Dodd Stadium at Historic Grant Field|Grant Field|Bobby Dodd	7
+Gelora 10 November Stadium	Gelora 10 November
+Aswan Stadium	Aswan
+Estádio do Mar		11
+Stadionul Giulești-Valentin Stănescu	Giulești-Valentin Stănescu Stadium	23,30
+Ismat Gayibov Stadium	Bakikhanov Stadium|Ismat Gayibov
+Stadion Trešnjica	Trešnjica Stadium
+20 Years of Independence Stadium	20 Years of Independence
+Al-Saada Stadium	Al-Saada
+Stade Alphonse Theis
+Hitachi Energy Arena	Iver Arena|Solid Park Arena|Swedbank Park	15
+Millenáris Sporttelep
+Leuna-Chemie-Stadion	Erdgas Sportpark|Leuna Chemie Stadium	3
+Baenão		4
+Starlight Stadium	Bear Mountain Stadium|Westhills Stadium|Starlight
+Sloka Stadium	Sloka
+Domnarvsvallen		15
+Brígido Iriarte Stadium	Brígido Iriarte
+Velodrome Humbert I		5
+Bukovyna Stadium	Bukovyna	22
+Bumi Sriwijaya Stadium	Bumi Sriwijaya
+Cape Coast Sports Stadium	Cape Coast Sports
+Montego Bay Sports Complex	Catherine Hall Sports Complex
+El-Kanemi Stadium	El-Kanemi	24
+City Stadium	Haradski stadyjon|City	7
+Estadio Alberto Gallardo
+Lokotrans Aréna	Městský stadion
+Kukës Arena	Zeqir Ymeri Stadium
+Serejão		4
+Manny Ramjohn Stadium	Manny Ramjohn
+Tuanku Syed Putra Stadium	Utama Negeri Stadium|Tuanku Syed Putra
+Spor Toto Akhisar Stadium	Akhisar Stadium|Spor Toto Akhisar	18
+Mohammed Al-Hamad Stadium	Mohammed Al-Hamad
+Shaanxi Province Stadium	Shaanxi Province	17
+Aka Arena	Hønefoss idrettspark	21
+Victor Tedesco Stadium	Victor Tedesco
+Hans-Walter-Wild-Stadion		3
+Estádio Nabi Abi Chedid		4
+Dyskobolia Grodzisk Wielkopolski Stadium	Dyskobolia Stadium|Dyskobolia Grodzisk Wielkopolski	13
+Colonel Lotfi Stadium	Colonel Lotfi
+8 May 1945 Stadium	Stade 8 Mai 1945|8 May 1945
+Javor Stadium	Ivanjica City Stadium|Javor
+Givat Ram Stadium	Hebrew University Stadium|Givat Ram
+Fredriksskans		15
+Sixways Stadium	Sixways	1
+Suzhou Olympic Sports Centre	Suzhou Industrial Park Sports Center	17
+Hocine Aït Ahmed Stadium	Hocine Aït Ahmed
+Ben M'Hamed El Abdi Stadium	Stade El Abdi|Ben M'Hamed El Abdi
+El Harti Stadium	Stade El Harti|El Harti
+Tulane Stadium	Tulane	7
+Colombo Cricket Club Ground
+FC Minsk Stadium	FC Minsk
+Adokiye Amiesimaka Stadium	Adokiye Amiesimaka	24
+Rwanda Cricket Stadium	Gahanga International Cricket Stadium|Rwanda Cricket
+La Ciudad del Fútbol		6
+Wibawa Mukti Stadium	Wibawa Mukti
+Stade Louis Dugauguez		8
+Metropolitan Stadium	Metropolitan	7
+Velódromo Alcides Nieto Patiño	Alcides Nieto Patiño Velodrome
+Sultan Muhammad IV Stadium	Sultan Mohammad IV Stadium|Sultan Muhammad IV
+Shenzhen Stadium	Shenzhen	17
+The Showgrounds, Sligo	The Showgrounds
+Frogner stadion		21
+Lekan Salami Stadium	Lekan Salami	24
+Estadio Balear	Estadi Balear	6
+Cheney Stadium	Cheney	7
+Štadión pod Čebraťom	Štadión MFK Ružomberok
+Toyota Field		7
+Tochigi Green Stadium	Tochigi Green	9
+Rabat Olympic Stadium	Olympic Stadium, Rabat|Prince Moulay Abdellah Olympic Annex Stadium|Rabat Olympic
+Dender Football Complex	Florent Beeckmanstadion
+Ménfői úti Stadion	Alcufer stadion|Alcuferstadion|Ménfői út
+George V Stadium	Stade George V|George V
+Stadio Comunale di Monigo	Stadio di Monigo	5
+First Horizon Park		7
+Na Litavce
+Südstadion		3
+Tevfik Sırrı Gür Stadium	Tevfik Sırrı Gür	18
+Za Lužánkami Stadium	Stadion Za Lužánkami|Za Lužánkami
+Coolidge Cricket Ground	Airport Cricket Ground|Stanford Cricket Ground|Sticky Wicket Stadium
+Velódromo de Anoeta	Antonio Elortza belodromoa	6
+Hong Kong Velodrome	Tseung Kwan O Velodrome	17
+Untersberg-Arena
+Všesportovní stadion
+Stadio Erasmo Iacovone		5
+Harjun stadion	Harju Stadium
+Savivaldybė Stadium	Šiauliai City Stadium|Savivaldybė
+Habib Bouakeul Stadium	Vincent Monréal Stadium|Habib Bouakeul
+The Sportsground	Dexcom Stadium
+ACA–VDCA Cricket Stadium	ACA–VDCA Cricket
+Gajayana Stadium	Gajayana
+Saturn Stadium	Saturn	2
+Veria Stadium	Veria	20
+Stade de Penvillers		8
+Consto Arena	Mjøndalen Stadion	21
+Cesana San Sicario		5
+Suez Canal Stadium	Suez Canal
+Abdurrahman Roza Haxhiu Stadium	Abdurrahman Roza Haxhiu
+Al Muharraq Stadium	Al Muharraq
+Şanlıurfa 11 April Stadium	Şanlıurfa 11 Nisan Stadium|Şanlıurfa GAP Stadium|Şanlıurfa 11 April	18
+First Community Stadium	Rice Stadium|First Community	7
+Estadio Dorados	Estadio Carlos González	12
+Jetisu Stadium	Zhetysu Stadium|Jetisu
+KAMAZ Stadium	KAMAZ	2
+Stadion Oosterpark	Oosterpark Stadion	10
+Stade Aline Sitoe Diatta
+Stadio del Conero		5
+Batistão	Estádio Lourival Baptista	4
+Elazığ Atatürk Stadium	Elazığ Atatürk	18
+New Malatya Stadium	Malatya Arena|New Malatya	18
+Stadion Radnik
+Silkeborg Stadium	Silkeborg Stadion|Mascot Park|Silkeborg
+Stadio Città di Arezzo		5
+York Lions Stadium	Pan Am and Parapan Am Athletics Stadium|York Lions
+People's Football Stadium	International Football Stadium|People's Football
+Stade de la Fontenette		14
+Sportpark Unterhaching	Generali Sportpark	3
+Lugogo Stadium	Lugogo Cricket Oval|Lugogo
+Majmaah Sports City Stadium	Prince Salman Bin Abdulaziz Sport City Stadium|Majmaah Sports City
+Estádio Presidente Vargas		4
+Stadionul Municipal	Olimpia Bălți Stadium|Stadionul Orășenesc
+Stadion an der Hafenstraße	Stadion Essen	3
+Manor Ground	Manor Ground, Plumstead	1
+Hänsch-Arena		3
+Olympia Park
+Yarmouk Stadium	Yarmouk
+Estadio General Santander	General Santander
+El Gigante de Alberdi	Estadio Gigante de Alberdi|Gigante de Alberdi|Julio Cesar Villagra Stadium|Estadio Julio César Villagra	16
+Estadio Alfonso Murube		6
+Stade Jean-Dauger		8
+George Odlum Stadium	Vieux Fort National Stadium|George Odlum
+Stade Aimé Giral		8
+Morenão		4
+Moss Rose	Leasing.com Stadium	1
+Stadio Matusa		5
+Estadio Municipal Juan Rojas		6
+Georg-Melches-Stadion	Stadion an der Hafenstraße|Stadion Rot-Weiss|Stadion Phönixstrasse	3
+Kingston Park		1
+Stade Gilbert Brutus		8
+Stade Abdoulaye Makoro Cissoko	Stade Abdoulaye Nakoro Cissoko
+Stade Babemba Traoré
+Estadio Manuel Murillo Toro
+Letná Stadion
+Bangalore Football Stadium	Bengaluru Football Stadium|Baengaluru Stadium|Bangalore Football
+Ivan Kušek Apaš City Stadium	Gradski stadion|Ivan Kušek Apaš City
+Stadion Neufeld		14
+Südweststadion		3
+BrewDog Stadium	Langtree Park|Langtree Park Stadium|Totally Wicked Stadium|BrewDog	1
+Stadion Milan Sredanović	Stadion Hajduk
+Čačak Stadium	Borac Stadium|Čačak
+Het Kuipje	't Kuipje
+Plaza de Toros de los Califas		6
+Istiqlol Stadium	Istiqlol
+King Salman International Stadium	King Salman Stadium|King Salman International
+Malšovická aréna	Hradec Králové Stadium
+Kumagaya Rugby Ground	Kumagaya Rugby Stadium	9
+The Cliff		1
+Ballymore Stadium	Ballymore
+Guangzhou Football Park	Guangzhou Evergrande Football Stadium	17
+Diyarbakır Stadium	Diyarbakır	18
+Estadio Municipal Nelson Oyarzún Arenas
+Stadio dei Marmi		5,33
+Metallurg Bekabad Stadium	Metallurg Stadium|Metallurg Bekabad
+Ben Hill Griffin Stadium	The Swamp|Ben Hill Griffin Stadium at Florida Field|Florida Field|Ben Hill Griffin	7
+Hellinikon Stadium	Hellinikon	20
+Daegu Baseball Stadium	Daegu Baseball	19
+Incheon SSG Landers Field	Incheon SK Happy Dream Park|Munhak Baseball Stadium	19
+Sajik Baseball Stadium	Sajik Baseball	19
+Gwangju Mudeung Stadium	Gwangju Mudeung	19
+Hanbat Baseball Stadium	Hanwha Park|Daejeon Hanbat Baseball Stadium|Hanbat Baseball	19
+Ahmed Bsiri Stadium	Stade Ahmed Bsiri|Ahmed Bsiri
+Bou Ali Lahouar Stadium	Bou Ali Lahouar
+Pars Shiraz Stadium	Pars Stadium|Pars Shiraz
+Deva Stadium	Deva	1
+Atlanta Silverbacks Park	Silverbacks Park	7
+Dell Diamond		7
+Halo Aerospace Stadium	Globe Arena|Halo Aerospace	1
+Roman Shukhevych Ternopil city stadium		22
+Estadio Abraham Paladino	Parque Abraham Paladino	28
+Chatsworth Stadium	Chatsworth
+Clarke Stadium	Clarke Park|Clarke
+Alfréd Hajós National Swimming Stadium	Alfréd Hajós National Swimming
+Mohamed Boumezrag Stadium	Stade Mohamed Boumezrag|Mohamed Boumezrag
+Aper Aku Stadium	Aper Aku	24
+Carter–Finley Stadium	Wayne Day Family Field at Carter–Finley Stadium|Carter–Finley	7
+Jordan–Hare Stadium	Jordan Hare Stadium|Jordan–Hare	7
+Estadio Regional de Chinquihue	Chinquihue Stadium|Puerto Montt Stadium|Estadio Bicentenario de Chinquihue
+Stade Dominique Duvauchelle		8
+Station Park, Forfar	Station Park	1
+David Abashidze Stadium	David Abashidze
+Central Stadium of Jonava	Jonava City Stadium
+League Park	Dunn Field	7
+Diósgyőri Stadion	DVTK Stadion
+Fallowfield Stadium	Fallowfield	1
+Falcon Stadium	Falcon	7
+Munaishy Stadium	Munayshy Stadium|Munaishy
+Estadio 25 de Noviembre
+Hiroshima General Ground Main Stadium	Coca-Cola West Hiroshima Stadium|Hiroshima General Ground Main	9
+Okzhetpes Stadium	Okzhetpes
+Walmart Park	Estadio de Béisbol Monterrey|Estadio Mobil Super	12
+Erosi Manjgaladze Stadium	Erosi Manjgaladze
+Stadion Zwickau		3
+Camp Randall Stadium	Camp Randall	7
+Danie Craven Stadium	Danie Craven
+Estadio Ruta de la Plata		6
+Stadion v Jiráskově ulici
+Busch Memorial Stadium	Busch Stadium|Busch Stadium II|Busch Memorial	7
+Klaipėda Central Stadium	Klaipėda City Stadium|Klaipėda Central
+Paloma Mizuho Rugby Stadium	Mizuho Rugby Stadium|Paloma Mizuho Rugby	9
+Tseung Kwan O Sports Ground		17
+Dr. Ir. Franklin Essed Stadion
+Hoima City Stadium	FUFA Rujumba Stadium Hoima|Hoima Sports Stadium|Hoima City
+Xiamen Egret Stadium	Xiamen Bailu Stadium|Xiamen Egret	17
+Oporowska Stadium	Stadion Oporowska|Oporowska	13
+Al Inbiâate Stadium	Stade Al Inbiaate|Al Inbiâate
+Nehru Stadium, Guwahati	Nehru Stadium
+Metalurh Stadium	Stadion Metalurh|Metalurh	22
+CSR Orhei
+Nova Gorica Sports Park
+Suyumbayev Stadion
+Acre Municipal Stadium	Acre Municipal
+Estadio Luis Alfonso Giagni		32
+Gold Coast Convention and Exhibition Centre
+Levadia Municipal Stadium	Levadia Municipal	20
+Fazisi Stadium	Fazisi
+Uhuru Stadium	Uhuru
+Parque Luis Méndez Piana		28
+Moor Lane	Peninsula Stadium	1
+Estadio Arsenio Erico		32
+80th Birthday Stadium	80th Birthday
+Estadio Charrúa		28
+Estadio Francisco Montaner		7
+Hangzhou Xiaoshan Sports Centre	Xiaoshan Sports Centre	17
+Heydar Aliyev Stadium	Imishli City Stadium named after Heydar Aliyev|Imishli City Stadium|Heydar Aliyev
+Regie Stadium	Stadionul Regie|Regie	23,30
+Zhongshan Sports Center Stadium	Zhongshan Sports Center	17
+Cashman Field		7
+Buxoro Arena
+Estádio Olímpico Regional Jacy Miguel Scanagatta	Estadio Olimpico Regional Arnaldo Busatto	4
+Faiyum Stadium	Fayoum Stadium|Faiyum
+G. M. C. Balayogi Athletic Stadium	Gachibowli Athletic Stadium|GMC Balayogi Athletic Stadium|GMC Balayogi Stadium|G. M. C. Balayogi Athletic
+Kazım Karabekir Stadium	Kazım Karabekir	18
+Estadio Municipal Lucio Fariña Fernández
+Bolu Atatürk Stadium	Bolu Atatürk	18
+New Clark City Athletics Stadium	New Clark City Athletics
+Dilijan City Stadium	Dilijan City
+Estadio Gasómetro	Viejo Gasometro|Estadio Viejo Gasometro	16,27
+Lake Placid Equestrian Stadium	Lake Placid Equestrian	7
+Estadio Universidad San Marcos
+Arlington Stadium	Arlington	7
+Stephen Keshi Stadium	Stephen Keshi	24
+Al-Madina Stadium	Al-Madina
+Çotanak Sports Complex		18
+Shovkat Ordukhanov Stadium	Shovkat Ordukhanov
+Hawassa Kenema Stadium	Hawassa International Stadium|Awassa Kenema Stadium|Hawassa Kenema
+Estádio Marcolino de Castro		11
+Estádio Municipal José Bento Pessoa		11
+Auestadion		3
+Georgios Kamaras Stadium	Georgios Kamaras	20
+Gradski stadion Štip
+Al-Hazem Club Stadium	Al-Hazem Club
+Sportpark Höhenberg		3
+Boubker Ammar Stadium	Stade Boubker Ammar|Boubker Ammar
+Stade Paul-Lignon		8
+Sports City Stadium	Sports City	25
+Forthbank Stadium	Forthbank	1
+Józef Piłsudski Stadium	Józef Piłsudski Municipal Stadium|Polonia Bydgoszcz Stadium|Józef Piłsudski	13
+Gemeentelijk Sportpark Kaalheide		10
+Estadio El Gigante del Norte	El Gigante del Norte Stadium	16
+Azadi Indoor Stadium	Azadi Indoor
+Sogdiana Stadium	Jizzax Markaziy Stadium|Markaziy Stadium|Sogdiana
+Balmoor Stadium	Balmoor	1
+Bangladesh Army Stadium	Bangladesh Army
+Bedok Stadium	Bedok
+Bingo Stadium	Bingo Athletic Stadium|Bingo	9
+Alkmaarderhout		10
+Gozo Stadium	Gozo
+ESV-Stadion	Tuja-Stadion	3
+Xanthi FC Arena	Pigadia Arena|Pigadia Stadium|Xanthi Arena|Xanthi FC Stadium|Xanthi Stadium	20
+Stadio Druso		5
+Timrå Isstadion	E.ON Arena|NHC Arena|Sydkraft Arena|SCA Arena	15
+Almeidão		4
+Stroitel Stadium	Budaŭnik Stadium|Stroitel
+Cathkin Park		1,31
+Botoșani Municipal Stadium	Stadionul Municipal|Botoșani Municipal	23
+Balıkesir Atatürk Stadium	Balıkesir Atatürk	18
+CCM Kirumba Stadium	CCM Kirumba
+Faurot Field	Faurot Field at Memorial Stadium	7
+Kurt-Wabbel-Stadion		3
+Chukchansi Park		7
+Espenmoos	Espenmoos Stadium	14
+White Eagle Municipal Stadium	Municipal Stadium, Legnica|White Eagle Municipal	13
+VfL-Stadion am Elsterweg		3
+Estadio Osvaldo Roberto		28
+Estádio da Gávea		4,29
+Zhastar Stadium	Jas Qanat Stadium|Zhastar
+Shoda Shoyu Stadium Gunma		9
+Helmy Zamora Stadium	Zamora Stadium|Helmy Zamora
+Central Park, Cowdenbeath	Central Park	1
+Stadion Hadzhi Dimitar	Hadzhi Dimitar Stadium
+Frasqueirão		4
+Lane Stadium	Worsham Field|Lane	7
+Mikuni World Stadium Kitakyushu	Kitakyūshū Stadium	9
+NTC Poprad
+Cistern of Aetius		18
+Henry Fok Stadium	Ying Tung Stadium|Henry Fok	17
+Cementos Progreso Stadium	Estadio Cementos Progreso|Cementos Progreso
+Vorwärts Stadium	Vorwärts-Stadion|Vorwärts
+Bruno-Plache-Stadion		3
+Gazi-Stadion auf der Waldau		3
+Stadion Metalac	Gornji Milanovac Stadium|Metalac Stadium
+Estadio Alfredo Beranger	El Teatro de Turdera|Alfredo Beranger Stadium	16
+Estadio Don León Kolbowski	Estadio Leon Kolbowski|Don León Kolbowski Stadium	16,27
+Estadio Eduardo Gallardón	Estadio de Los Andes|Eduardo Gallardón Stadium	16
+Estádio do Lumiar		11
+L&N Federal Credit Union Stadium	Cardinal Stadium|L&N Stadium|Papa John's Cardinal Stadium|L&N Federal Credit Union	7
+GKS Katowice Stadium	Stadion GKS Katowice|GKS Katowice	13
+Petar Miloševski Football Stadium	Stadion Tumbe Kafe|Petar Miloševski Football
+Somerset Park		1
+Stadion Stanovi
+El Bachir Stadium	Stade El Bachir, Mohammédia|El Bachir
+Stade Baréma Bocoum
+Estadio Departamental Libertad
+Gaylord Family Oklahoma Memorial Stadium	Memorial Stadium Oklahoma|Owen Field|Gaylord Family Oklahoma Memorial	7
+Yale Bowl		7
+Tinsulanon Stadium	Tinsulanonda Stadium|Tinsulanon
+Arena Pruszków	BGZ Arena	13
+Ayutthaya Province Stadium	Ayutthaya Province
+Chamazi Stadium	Chamazi
+Stadio Romeo Neri	Neri Stadium|Romeo Neri Stadium	5
+Estadio Almagro		16
+Avangard Stadium	Avangard	2
+Kerkyra Stadium	Kerkyra Municipal Stadium|Kerkyra	20
+Tomori Stadium	Tomori
+The Meadows, Edinburgh	The Meadows	1
+Tigray Stadium	Tigray
+MUSC Health Stadium	Blackbaud Stadium|MUSC Health	7
+Dasaki Stadium	Dasaki
+Štadión FK Senica
+ViOn Aréna	Štadión FC ViOn
+Kolos Stadium	Kolos	22
+Lucas Moripe Stadium	Lucas Masterpieces Moripe Stadium|Lucas Moripe
+Estádio do Café		4
+Sportplatz Rheinau
+Es Con Field Hokkaido	Es Con Hokkaido|Es Con F|Es Con Field	9
+Stade Mbappé Léppé	Stade Akwa
+Velo Sports Center	ADT Event Center	7
+Helsinki Velodrome	Mäkelänkatu 70|Pyöräilystadion
+Kuipke
+Stadion Františka Kloze
+Stadion NŠC Stjepan Spajić
+Stadion an der Kreuzeiche		3
+Celtnieks Stadium	Celtnieks
+Arima Velodrome
+Cheikha Ould Boïdiya Stadium	Stade de la Capitale|Stade Cheikha Ould Boïdiya|Cheikha Ould Boïdiya
+Concordia Stadium	Stadionul Concordia|Concordia	23
+Stadionul Nicolae Dobrin	Nicolae Dobrin Stadium	23
+Seongnam Sports Complex	Seongnam Stadium	19
+Shibe Park	Connie Mack Stadium	7
+Agege Stadium	Agege	24
+The Darlington Arena	Northern Echo Arena	1
+Zira Olympic Sport Complex Stadium	Zira Olympic Sport Complex
+Al Lang Stadium	Al Lang Field|Florida Power Park|Progress Energy Park|Al Lang	7
+Anghel Iordănescu Stadium	Anghel Iordănescu	23
+Wimbledon Stadium	Wimbledon Greyhound Stadium|Wimbledon	1
+Arnar Stadium	Arnar
+Estadio Ciudad de Vicente López	Estadio de Platense|Estadio Vicente Lopez|City of Vicente López Stadium	16
+Gayfield Park		1
+Wacker-Arena		3
+Stadion Krommedijk	De Krommedijk|GN Bouw Stadion|Matchoholic Stadion|Riwal Hoogwerkers Stadion|M-Scores Stadion	10
+Stadion De Braak	GS Staalwerken Stadion|Lavans Stadion|SolarUnie Stadion	10
+Old Tivoli		3
+Tsentralnyi Stadion	Central City Stadium|Central City Stadium (Mykolaiv)|Tsentralnyi Stadion (Mykolaiv)|Mykolaiv Central City Stadium	22
+Estadio Huancayo
+City Stadium, Penang	City Stadium
+Benina Martyrs Stadium	Martyrs of February Stadium|Benina Martyrs
+Trelawny Stadium	Trelawny
+Stadion am Brentanobad		3
+Shinnik Stadium	Shinnik	2
+Bezerrão		4
+Stade du Thillenberg
+Oțelul Stadium	Stadionul Oțelul|Oțelul	23
+Gelora Haji Agus Salim Sports Complex	Haji Agus Salim Sport Complex
+Shikoku Kasei Meglio Stadium	Kagawa Pref. Marugame Stadium|Kagawa Marugame Stadium|Shikoku Kasei Meglio	9
+Rubin Stadium	Rubin	2
+Estadio Feliciano Gambarte	Estadio Godoy Cruz	16
+Victoria Park	Victoria Ground|Victoria Park, Hartlepool	1
+Kemal Kaynaş Stadium	Kemal Kaynas Stadyum|Kemal Kaynaş	18
+Vanadzor City Stadium	Lori Stadium|Vanadzor City
+University of Botswana Stadium	University of Botswana
+Stadio Omobono Tenni		5
+Okinawa Athletic Park Stadium	Tapic Kenso Hiyagon Stadium|Okinawa Athletic Stadium|Okinawa Athletic Park	9
+Old Stadion		10
+Paikiasothy Saravanamuttu Stadium	Paikiasothy Saravanamuttu
+Novi Pazar City Stadium	Caizcoin Arena|Novi Pazar City
+Mayagüez Athletics Stadium	Mayagüez Athletics	7
+Meadowbank Stadium	Meadowbank Sports Centre|Meadowbank	1
+Penang State Stadium	Negeri Pulau Pinang Stadium|Penang State
+Ajinomoto Field Nishigaoka	Nishigaoka Soccer Stadium	9
+Parque Pereira
+Påskbergsvallen	Varberg Energi Arena	15
+Palmerston Park		1
+Queens Sports Club
+NRCA Stadium	NRCA	10
+Estadio Jaime Morón León
+Estadio José Rafael Fello Meza Ivankovich
+Invicta Ground		1
+Stade Marcel-Michelin	Parc des sports Marcel-Michelin	8
+Landhof		14
+Estadio Cacique Diriangén
+Larry Gomes Stadium	Larry Gomes
+Estadio Nacional Complutense		6,26
+Pinheirão		4
+Estadio Pedro Escartín		6
+Stade Charles-Ehrmann		8
+Stadio Arturo Collana		5
+Stadio Domenico Francioni		5
+Stadio Polisportivo Provinciale		5
+Stadio Sandro Cabassi		5
+ImmoAgentur Stadion	Casino-Stadion (Bregenz)
+Pokhara Rangasala	Pokhara Stadium
+Estadio Goyenola	Goyenola Stadium|Raúl Goyenola Stadium
+Inver Park	Inver Park Stadium	1
+Estadio Monumental Presidente Perón	Estadio Instituto Cordoba|Estadio Juan Domingo Peron|Estadio Monumental Alta Cordoba|Juan Domingo Perón Stadium	16
+KF Bashkimi Stadium	Milano Arena|Bashkimi 1947 Stadium|KF Bashkimi
+Smederevo Stadium	Smederevo City Stadium|Smederevo
+Plainmoor	Plainmoor Stadium	1
+Empire Field
+Plaza de Toros de Albacete	Albacete bullring	6
+Coliseum Burgos		6
+Plaza de Toros de Pontevedra	Praza de Touros de Pontevedra	6
+Plaza de Toros de La Ribera	Bullring of Logroño|plaza de toros de Logroño	6
+Estadi de la FAF
+Bashundhara Kings Arena	Home of Heroes|The Kings Arena
+Protective Stadium	Protective	7
+Estadio El Encanto	El Kraken|Estadio de Mazatlán	12
+Stadium of Delphi		20
+FCS Arena Schaffhausen	wefox Arena|Berformance Arena	14
+Naumachia of Augustus	Naumachia Augusti	5,33
+Bornova Aziz Kocaoğlu Stadium	Doğanlar Stadium|Bornova Stadium|Bornova Aziz Kocaoğlu	18
+Estadio Zorros del Desierto
+Mohamed Benhaddad Stadium	Mohamed Benhaddad
+Estádio Luso Brasileiro		4,29
+Stade Marcel-Deflandre		8
+Samuel Ogbemudia Stadium	Samuel Ogbemudia	24
+Chulalongkorn University Stadium	Chulalongkorn University
+Hjørring Stadium	Hjørring
+Gwangju Mudeung Baseball Stadium	Gwangju Mudeung Baseball	19
+Mokdong Baseball Stadium	Mokdong Baseball	19
+Meadowlands Sports Complex		7
+Haberfeld Stadium	Haberfeld
+Inni í Vika	Argir Stadium
+Hankyu Nishinomiya Stadium	Hankyu Nishinomiya	9
+Tamaz Stepania Stadium	Tamaz Stephania Stadium|Tamaz Stepania
+Suwon KT Wiz Park	Suwon Baseball Stadium	19
+Stade de la Rabine		8
+Guiyang Olympic Sports Center		17
+Estadio Arquitecto Antonio Eleuterio Ubilla
+Abubakar Umar Memorial Stadium	Abubakar Umar Memorial	24
+LaVell Edwards Stadium	Cougar Stadium|LaVell Edwards	7
+Kroger Field	Commonwealth Stadium|Kroger Field at C.M. Newton Grounds	7
+Isidoro Beaton Stadium	Isidoro Beaton
+Skarsjövallen	Markbygg Arena	15
+Estadio José Zorrilla		6
+Wad Madani Stadium	Wad Madani
+L'Anneau de Vitesse		8
+Leeds Road		1
+Vaslui Municipal Stadium	Stadionul Municipal|Vaslui Municipal	23
+Cliftonhill		1
+Estadio Nueva Chicago		16,27
+Zakhidnyi Stadium	Zakhidnyi	22
+Gjorče Petrov Stadium	Ǵorče Petrov Stadium|Gjorče Petrov
+James M. Shuart Stadium	James Shuart Stadium|James M. Shuart	7
+Al-Batin Club Stadium	Al-Batin Club
+Mandala Stadium	Mandala
+Brookshire Grocery Arena	Bossier City Arena|CenturyTel Center|CenturyLink Center	7
+Miejski Stadion Piłkarski Raków	Stadion Miejski	13
+Icahn Stadium	Icahn	7
+Ochilview Park		1
+New Plaza Stadium	New Plaza	17
+Gressbanen		21
+Esenyurt Necmi Kadıoğlu Stadium	Necmi Kadıoğlu Stadium|Esenyurt Necmi Kadıoğlu	18
+Prince Mohammed bin Salman Stadium	Prince Mohammed bin Salman
+Ängelholms IP		15
+Stade Pierre Brisson		8
+Estádio João Cardoso		11
+Stade Municipal de la Ville de Differdange
+Bobur Arena	Soghlom Avlod Stadium
+Spartan Stadium	Spartan	7
+Estadio Max Augustín
+Harapan Bangsa Stadium	Harapan Bangsa
+Stadio Plebiscito		5
+St George's Park National Football Centre	SGP|St George's Park	1
+Warri Stadium	Warri	24
+Stade du Tivoli
+Berkane Municipal Stadium	Stade Municipal de Berkane|Berkane Municipal
+Stadion Hrvatski vitezovi
+Talkatora Indoor Stadium	Talkatora Stadium|Talkatora Indoor
+Sylhet District Stadium	Sylhet District
+Oman Cricket Academy Ground	Al Emarat Cricket Stadium
+Center Parc Stadium	Turner Field|Centennial Olympic Stadium|Georgia State Stadium|Center Parc	7
+Estádio 1º de Maio	Estádio Primeiro de Maio	11
+Addis Ababa National Stadium	Addis Ababa National
+Berane City Stadium	Gradski stadion|Berane City
+Al Ahli Stadium	Al Ahli
+Vaught–Hemingway Stadium	Vaught–Hemingway Stadium at Hollingsworth Field|Vaught–Hemingway	7
+Stadion Ogosta	Ogosta Stadium
+Stadion Bonchuk	Bonchuk Stadium
+Ramdane Ben Abdelmalek Stadium	Ramadan Ben-Abdelmalek Stadium|Ramdane Ben Abdelmalek
+Kunshan Sports Centre Stadium	Kunshan Stadium|Kunshan Sports Centre	17
+Pyunik Training Centre	Pyunik Stadium
+Cebeci İnönü Stadium	Cebeci İnönü	18
+Saraburi Stadium	Saraburi
+Stadion Spartak	Spartak Stadium
+Dobsonville Stadium	Dobsonville
+Estadio Bautista Gargantini	autista Tragantini Stadium	16
+Stade Vélodrome de Rocourt
+Valparaiso Sporting Club
+Estádio Mauro Sampaio		4
+Estádio Olímpico Colosso da Lagoa		4
+Estádio Willie Davids		4
+Gargždai Stadium	Gargždai
+Gehaz El Reyada Stadium	Gehaz El Reyada
+Monnikenhuize		10
+King Zwelithini Stadium	King Zwelithini
+Vasermil Stadium	Vasermil
+Estadio Heraclio Tapia
+Estadio Municipal de La Pintana
+Estadio Salto del Caballo		6
+Estadio Sixto Escobar		7
+Hanga Roa Stadium	Estadio de Hanga Roa|Hanga Roa
+Estádio Ismael Benigno	es donde juega	4
+Estádio Kleber Andrade		4
+Estádio Municipal Adérito Sena
+Obolon Arena		22
+Jiangyin Sports Centre	Jiangyin Sports Center|Jiangyin Stadium	17
+Sirous Ghayeghran Stadium	Sirous Ghayeghran Arena|Sirous Ghayeghran
+Lukas Enembe Stadium	Papua Bangkit Stadium|Lukas Enembe
+Francisc von Neuman Stadium	Stadionul Francisc Neuman|Stadionul UTA|Stadionul Francisc von Neuman|Francisc von Neuman	23
+Municipal Stadium	Municipal	7
+Estadio Alvear y Tagle	Alvear y Tagle Stadium	16,27
+Stadion Lachen		14
+Autzen Stadium	Autzen	7
+Herzliya Municipal Stadium	Herzliya Municipal
+Grigory Fedotov Stadium	Grigory Fedotov	2
+Siliwangi Stadium	Siliwangi
+Lebak Bulus Stadium	Lebak Bulus Football Stadium|Lebak Bulus
+Estádio Luís Augusto de Oliveira		4
+Estádio Prudentão	Estadio Eduardo Jose Farah|Estadio Paulo Constantino	4
+Strokestown Road	Flancare Park
+Niue High School Oval
+Apollonio Stadium	Apollonio	5
+Asgiriya Stadium	Asgiriya
+Astra Stadium	Astra	23
+Stade Parsemain		8
+Illovszky Rudolf Stadion
+Slottsskogsvallen		15
+Gradska Plaža Stadium	Gradska Plaža
+Griffith Stadium	National Park|American League Park|Clark Griffith Park|Beyer's Seventh Street Park|Clark Griffith Stadium|Griffith	7
+Stadio Vanni Sanna		5
+Kostas Davourlis Stadium	Kostas Davourlis	20
+Fitzgerald Stadium	Fitzgerald
+Aggborough Stadium	Aggborough	1
+Al-Khader Stadium	Al-Khader
+Al-Shamal SC Stadium	Al-Shamal SC
+Mubarak Al-Aiar Stadium	Al Shabab Mubarak Alaiar Stadium|Mubarak Al-Aiar
+Razorback Stadium	Donald W. Reynolds Razorback Stadium|Razorback	7
+Jaber Al-Mubarak Al-Hamad Stadium	Al Salibikhaet Stadium|Jaber Al-Mubarak Al-Hamad
+Estadio Nuevo Monumental	Nuevo Monumental Stadium	16
+Stade de l'Épopée		8
+Stadio Teofilo Patini		5
+Trade Union Sport Palace	CEC Nagorny|KRK Nagorny|Nagorny|Nagorny Sports Palace|Nizhny Novgorod Sports Palace of Trade Unions|Culture and Entertainment Complex Nagorny	2
+Stade Pierre-Fabre	Stade Pierre-Antoine	8
+Raydale Park		1
+Næstved Stadium	Næstved Stadion|Næstved
+Ballymena Showgrounds		1
+Belle Vue, Rhyl	Belle Vue	1
+Bayview Stadium	Bayview	1
+Besa Stadium	Besa
+Giresun Atatürk Stadium	Giresun Atatürk	18
+FK Viktoria Stadion
+Rize Atatürk Stadium	Rize Atatürk	18
+Novye Khimki Stadium	Novye Khimki	2
+Bo Stadium
+Borough Briggs		1
+Kwara State Stadium	Kwara state stadium complex|Kwara State	24
+Brian Lara Cricket Academy	Brian Lara Stadium
+Malaysia National Hockey Stadium	Malaysia National Hockey
+Yunost Stadium	Junactva Stadium|Yunost	2
+Gander Green Lane	Borough Sports Ground|Gander Green Lane Stadium|Knights Community Stadium	1
+Ernst Grube Stadium	Ernst Grube	3
+Lionel Roberts Stadium	Lionel Roberts Park|Lionel Roberts	7
+Stadion Krimeja
+Tsentralnyi Stadium	Central Stadium|Tsentralnyi	22
+Port Vila Municipal Stadium	Port Vila Municipal
+Campo Pio XI		5,33
+Chengdu Longquanyi Football Stadium	Chengdu Longquanyi Football	17
+Ishin Me-Life Stadium	Ishin Memorial Park Stadium|Yamaguchi Ishin Park Stadium|Ishin Me-Life	9
+Yishun Stadium	Yishun
+Yumenoshima Stadium	Kōtō City Yumenoshima Stadium|Yumenoshima	9
+Estadio Parque Artigas Las Piedras
+Sauvosaaren Urheilupuisto
+Sportanlage Blumenau	Blumenau Stadium
+Ed Smith Stadium	Ed Smith	7
+Víctor Jara Stadium	Víctor Jara
+Slavko Maletin Vava Stadium	Stadion Slavko Maletin Vava|Slavko Maletin Vava
+Vila Olímpica Elzir Cabral		4
+Odsal Stadium	Odsal	1
+Champasak Stadium	Champasak
+Estádio da Curuzu		4
+Lacerdão		4
+Hersheypark Stadium	Hersheypark	7
+Kinnick Stadium	Iowa Stadium|Kinnick	7
+Simmons Bank Liberty Stadium	Liberty Bowl Memorial Stadium|Memphis Memorial Stadium|Simmons Bank Liberty	7
+Estádio do Fontelo		11
+Estádio da Tapadinha		11
+Fonte Luminosa	Estadio Fonte Luminosa	4
+Alfred-Kunze-Sportpark		3
+Estadi Municipal de Futbol de L'Hospitalet	Estadi La Feixa Llarga	6
+Estadio Fragata Presidente Sarmiento		16
+Estadio Gabino Sosa	Central Cordoba Stadium|Estadio de Central Cordoba|Gabino Sosa Stadium	16
+Estadio La Ciudadela	San Martin de Tucuman Stadium|Eva Peron "La Ciudadela"	16
+Estádio Lino Correia
+Estádio Mário Helênio	Estadio Municipal Radialista Mario Helenio	4
+Estádio Conde Rodolfo Crespi	Estadio Rua Javari	4
+Parque São Jorge	Estádio Parque São Jorge	4
+Coqueiros Stadium	Estadio dos Coqueiros|Coqueiros
+Estádio Bruno José Daniel		4
+Estadio Nuevo Mirador		6
+Las Llanas Stadium	Las Llanas Municipal Stadium|Las Llanas	6
+Gradski Stadion Kratovo
+Stadion Dr. Milan Jelić
+Stade Amédée-Domenech		8
+Cẩm Phả Stadium	Cẩm Phả
+Winnipeg Stadium	Canad Inns Stadium|Winnipeg
+Arena Nova
+Save Mart Center		7
+El Massira Stadium	Stade El Massira|El Massira
+Carlos Salazar Hijo Stadium	Estadio Carlos Salazar Hijo|Carlos Salazar Hijo
+Stade Hamuta		8
+Jinhua Stadium	Jinhua	17
+Arena Sozopol
+Pattani Province Stadium	Pattani Province
+Á Eiðinum	Vesturi á Eiðinum Stadium
+Zibo Sports Center Stadium	Zibo Sports Center	17
+Brawijaya Stadium	Brawijaya
+Vinh Stadium	Vinh
+Royal Thai Army Stadium	Thai Army Sports Stadium|Royal Thai Army
+The Trusts Arena	Trusts Stadium
+Drobeta-Turnu Severin Municipal Stadium	Stadionul Municipal|Drobeta-Turnu Severin Municipal	23
+Nickerson Field		7
+Stadio Guido Angelini		5
+Silviu Ploeșteanu Stadium	Stadionul Silviu Ploeșteanu|Stadionul Tineretului|Silviu Ploeșteanu	23
+Sultan Mizan Zainal Abidin Stadium	Sultan Mizan Zainal Abidin
+The Shay		1
+Konya Velodrome		18
+Fana Stadion		21
+Sahlen Field	Pilot Field|Coca-Cola Field|Downtown Ballpark|Downtown Buffalo Sports Complex|North AmeriCare Park	7
+Kino Sports Complex	TEP|Tucson Electric Park|Veterans Memorial Stadium	7
+Šiška Sports Park	Športni Park Ljubljana-Šiška|ŽSD Ljubljana Stadium|ŽAK Stadium
+Umuganda Stadium	Umuganda
+Vetch Field		1
+Green Stadium, Nof HaGalil	Green Stadium (old name)|Barel Stadium
+Stadion am Lotter Kreuz	connectM-Arena|FRIMO Stadion|PGW Arena|SolarTechnics-Arena|Sportpark am Lotter Kreuz	3
+Samia Suluhu Hassan Stadium	Samia Suluhu Hassan
+Estadio Independencia	Independencia
+Gwangju-Kia Champions Field	Gwangju Baseball Stadium	19
+Olympic City Stadium	Olympic Stadium in Tashkent|Olympisch Stadion (Tasjkent)|Olympic City
+Surdulica City Stadium	Efbet Stadium|Surdulica City
+Buffalo City Stadium	Basil Kenyon Stadium|Ragby Stadium|Buffalo City
+Louisville Slugger Field		7
+Silver Stadium, Lilongwe
+Ahmed Kaïd Stadium	Stade Ahmed Kaïd|Ahmed Kaïd
+Abed Hamdani Stadium	Stade Abed Hamdani|Abed Hamdani
+Brakni Brothers Stadium	Stade Freres Brakni|Brakni Brothers
+Stade René Pleven d'Akpakpa
+Stade Régional Saifoullaye Diallo
+Tahar Zoughari Stadium	ملعب زوڨاري طاهر|Tahar Zoughari
+Olympic Velodrome, Rome	Velodromo Olimpico	5,33
+Estadio Sherwin-Williams Beto Ávila	Beto Avila Baseball Stadium|Beto Avila Stadium|Estadio Beto Avila|Estadio de Beisbol Beto Avila	12
+Legends Field	CommunityAmerica Ballpark|Field of Legends|T-Bones Stadium	7
+Korakuen Stadium	Korakuen	9
+Veterans Memorial Stadium	Veterans Memorial	7
+Velòdrom d'Horta		6
+Stangmore Park		1
+Peñalolén Velodrome	Velódromo Peñalolén
+Armin-Wolf-Arena		3
+Tainan Municipal Baseball Stadium	Tainan Municipal Baseball
+Rakuten Taoyuan Baseball Stadium	Taoyuan International Baseball Stadium|Rakuten Taoyuan Baseball
+Stadio Giuseppe Moccagatta		5
+Všešportový areál	VSA
+Het Houten Stadion		10
+Cotroceni Stadium	Stadionul Cotroceni|Cotroceni	23,30
+Winter Stadium	Winter
+Dinamo-Yuni Stadium	Dinamo-Yuni
+Olympic Velodrome		19
+Sosan Stadium	Seosan Football Stadium|Sosan Football Stadium|Sosan
+Shamkir City Stadium	Shamkir City
+Estadio Guillermo Plazas Alcid
+Vélodrome Buffalo and Stade Buffalo	Vélodrome Buffalo	8
+Daegu Samsung Lions Park		19
+Raoul Illidge Sports Complex
+Rwang Pam Stadium	Rwang Pam	24
+Tun Abdul Razak Stadium	Tun Abdul Razak
+Umuahia Township Stadium	Umuahia Township	24
+Rashid Aushev Central Stadium	Rashid Aushev Central	2
+Mandala Krida Stadium	Mandala Krida
+Bako Kontagora Stadium	Minna Township Stadium|Bako Kontagora	24
+Hvidovre Stadium	Hvidovre Stadion|Hvidovre
+Estádio Municipal João Lamego Netto		4
+Stadio Carlo Speroni		5
+De Langeleegte		10
+Stadio Guido Biondi		5
+Baniyas Stadium	Baniyas
+Al-Ahmadi Stadium	Al-Ahmadi
+Al-Zawraa Stadium	Al-Zawraa
+Rostov-on-Don Palace of Sports		2
+Prince Abdulaziz bin Musaed Sports City Stadium	Prince Abdulaziz bin Musa'ed Sports City
+Manuel Felipe Carrera Stadium	Estadio Nicolás Royon|Estadio El Trébol|Manuel Felipe Carrera
+World Wide Technology Soccer Park	Anheuser-Busch Center|Anheusr Busch Center	7
+Yevlakh City Stadium	Yevlakh City
+Conson Stadium	Yizhong Sports Center|Qingdao Conson Stadium|Conson	17
+Lithuania National Stadium	Lithuania National
+Diyarbakır Atatürk Stadium	Diyarbakır Atatürk	18
+Stadion Schützenmatte	Schützenmatte	14
+Edgar Street		1
+Sarpugerði	Serpugerði Stadium
+Sevastopol Sports Complex		2,22
+Hohhot City Stadium	Hohhot City	17
+Love Street	St Mirren Park	1
+Edward Szymkowiak Stadium	Stadion Edwarda Szymkowiaka|Edward Szymkowiak	13
+Daur Akhvlediani Stadium	Daur Akhvlediani
+Szőnyi úti Stadion
+Gaz Metan Stadium	Stadionul Gaz Metan|Gaz Metan	23
+Estadio Jaraguay
+Trans-Sil Stadium	Stadionul Trans-Sil|Trans-Sil	23
+Singha Chiangrai Stadium	Singha Stadium|United Stadium of Chiangrai|Singha Chiangrai
+Lobatse Stadium	Lobatse Sports Complex|Lobatse
+Stadion Nikola Mantov	Nikola Mantov Stadium
+Stadion Stali Mielec		13
+Estadio Presbítero Bartolomé Grella	Bartolome Grella Stadium|Estadio Bartolome Grella|Presbyter Bartolome Grella Grella	16
+Ningineer Stadium	Ningineer	9
+Panetolikos Stadium	Panetolikos	20
+Stadion Eden
+MKO Abiola Stadium	MKO Abiola	24
+Melão		4
+Mokdong Stadium	Mokdong	19
+Mombasa Municipal Stadium	Mombasa Municipal
+Mutesa II Stadium	Muteesa II Stadium|Mutesa II
+Transcosmos Stadium Nagasaki	Nagasaki Athletic Stadium	9
+Nairobi City Stadium	Nairobi City
+People's Stadium, Seychelles
+Stadion im. Braci Czachorów	Stadion RKS Radomiak	13
+Sala Stadium	Sala
+Rudolf-Tonn-Stadion
+Stavanger Stadion		21
+Stadion Karađorđev park
+Jānis Daliņš Stadium	Jānis Daliņš
+Saïd Amara Stadium	13 April 1958 Stadium|Saïd Amara
+Stradey Park		1
+Stade Armandie		8
+Parc des Sports Aguiléra		8
+Estadio La Boutique	Estadio Boutique de Barrio Jardin|Estadio Francisco Cabases	16
+Estadio de Chacarita Juniors	Chacarita Juniors stadium	16
+Athletic Park, Wellington	Athletic Park
+Layer Road		1
+Estadio Refundación	Estadio 10 de Diciembre	12
+Estadio Panamericano, San Cristóbal
+Stadion Otoka	Otoka Stadium
+Jakobstads Centralplan
+Kiwitea Street	Freyberg Field
+Estadio Comandante Andrés Guacurarí	Comandante Andrés Guacurarí Stadium|Estadio Andres Guacurari	16
+Stadio Lungobisenzio		5
+Stadio Aci e Galatea	Aci e Galatea Stadium	5
+Estádio da Machava
+Estadio Roberto Natalio Carminatti		16
+Estadio Rogelio Livieres		32
+Hobro Stadium	DS Arena|Hobro
+AOK Stadion		3
+New Sakarya Atatürk Stadium	New Sakarya Stadium|New Sakarya Atatürk	18
+Seinäjoen keskuskenttä
+Sultan Agung Stadium	Sultan Agung
+City Stadium Gostivar	Gradski stadion Gostivar
+Loto-Tonga Soka Centre	Lototonga Football Complex|Loto-Tonga Soka Centrek
+Stade Germain Comarmond
+Maghrebi Unity Stadium	Stade de l'Unité Maghrébine|Maghrebi Unity
+Stadio Tre Fontane		5,33
+Stjörnuvöllur	Samsung völlurinn
+Campo Testaccio		33
+Castrén	Castrén Stadium
+Pensativo Stadium	Estadio Pensativo|Pensativo
+Széktói Stadion
+Stadion Ludowy		13
+Start Stadium	Start	2
+Marvin Lee Stadium	Marvin Lee
+Iradier Arena	Plaza de Toros de Vitoria-Gasteiz	6
+Santamaría Bullring
+Plaza de toros de Las Palomas		6
+Plaza de Toros La Glorieta	Plaza de toros de Salamanca|plaza de toros de La Glorieta	6
+Fuengirola Bullring	Bullring of Fuengirola	6
+Stadio Sergio Lanfranchi	Stadio XXV Aprile	5
+Stade Maurice Boyau		8
+Stade Raoul-Barrière	Stade de la Mediterranee	8
+Robert and Janet Vackar Stadium	H-E-B Park|RGVFC Stadium|Robert and Janet Vackar	7
+Kamaishi Recovery Memorial Stadium	Kamaishi Unosumai Memorial Museum|Kamaishi Recovery Memorial	9
+Estadio Banco Guayaquil	Estadio de Independiente del Valle
+Stadion Arnošta Košťála	Letní stadion (Summer stadium)
+Stadium at Nemea	Stadium of Nemea	20
+AGMK Stadium	Metallurg Stadium (Olmaliq)|AGMK
+Palais des Sports de Gerland	Lyon Sports Palace	8
+Stade Paul Julius Bénard		8
+Père Jégo Stadium	Stade Pere Jego|Père Jégo
+Romelio Martínez Stadium	Estadio Romelio Martínez|Romelio Martínez
+Estadio Jorge "Calero" Suárez
+Stade Marcel-Saupin		8
+Juan Francisco Barraza Stadium	Estadio Juan Francisco Barraza|Juan Francisco Barraza
+Mamadou Konaté Stadium	Stade Mamadou Konate|Mamadou Konaté
+Stade Francis-Turcan		8
+Estadio Román Suárez Puerta		6
+Wentworth Park	Wentworth Park greyhounds
+Reser Stadium	Parker Stadium|Reser	7
+Jinshan Sports Centre		17
+Shielfield Park		1
+Haig Avenue	Haig Avenue Stadium|The Pure Stadium	1
+Solnahallen		15
+Charles Mopeli Stadium	Charles Mopeli
+Stadio Luigi Zaffanella	Luigi Zaffanella Stadium	5
+Clementi Stadium	Clementi
+Xinzhuang Baseball Stadium	Xinzhuang Baseball
+University Stadium	Dreamstyle Stadium|University	7
+Gelora Delta Stadium	Gelora Delta
+Cetate Stadium	Stadionul Cetate|Cetate	23
+Norman Broaster Stadium	Norman Broaster
+Stair Park		1
+Stade Leburton
+Estadio 9 de Mayo
+Finn Park
+Minyuan Stadium	Minyuan	17
+Alumni Stadium	Boston College Stadium|Alumni	7
+Coetzenburg Stadium	Coetzenburg
+Estadio Príncipe Felipe		6
+Estadio Reales Tamarindos
+Călărășeuca Stadium	Călărășăuca Stadium|Călărășeuca
+Fiolent Stadium	Fiolent	22
+Paul Greifzu Stadium	Paul-Greifzu-Stadion|Paul Greifzu	3
+Naftovyk Stadium	Naftovyk	22
+Allegacy Federal Credit Union Stadium	BB&T Field|Groves Stadium|Truist Field at Wake Forest|Allegacy Federal Credit Union	7
+Eläintarha Stadium	Eläintarha sports field|Eläintarha
+Estadio Gonzalo Pozo Ripalda	Estadio Chillogallo
+Azlan Shah Stadium	Azlan Shah
+Prapor Stadium	Avanhard Stadium|Prapor	22
+UMMC Arena		2
+Qingdao Tiantai Stadium	Qingdao Tiantai	17
+Estádio José Maria de Campos Maia	Estádio Municipal José Maria de Campos Maia	4
+Arena Livyi Bereh		22
+Parc des sports de Marville	Stade Marville	8
+Cần Thơ Stadium	Cần Thơ
+Ninh Bình Stadium	Ninh Bình
+Kooi Stadion	Stadion058	10
+Yunist Stadium	Yunist Stadium (Chernihiv)|Yunist	22
+Shangcheng Sports Centre Stadium	Shangcheng Sports Centre	17
+Lagator Stadium	Lagator
+Linping Sports Centre Stadium	Linping Sports Centre	17
+Iwagin Stadium	Morioka Minami Park Stadium|Morioka Minami Stadium|Iwagin	9
+Fujieda Soccer Stadium	Fujieda Soccer	9
+Shiranami Stadium	Kagoshima Kamoike Stadium|Shiranami	9
+Petrokimia Stadium	Tri Dharma Stadium|Petrokimia
+Stade Lesdiguières		8
+Port Sudan Stadium	Stade Port Sudan|Port Sudan
+Yanji People's Stadium	Yanji People's	17
+Aluminium Stadium	Aluminium
+Adush Muça Stadium	Adush Muça
+Amon G. Carter Stadium	Amon Carter stadium|Amon G. Carter	7
+Bahtoo Stadium	Bahtoo Memorial Stadium|Bahtoo
+Thai-Japanese Stadium	Bangkok Youth Center|Thai-Japanese Bangkok Youth Center|Thai-Japanese
+Marchan Stadium	Stade de Marchan|Marchan
+Sham Shui Po Sports Ground		17
+Ranchers Bees Stadium	Ranchers Bees	24
+Železarnica Stadium	Avtokomanda Stadium|Železarnica
+Suruceni Stadium	Suruceni
+Stade Cardinal Malula	Stade 24 Novembre
+Stade de l'Unité	Stade de Virunga
+Stade de la Cavée Verte		8
+Estadio Revolución Mexicana		12
+Stadion Minyor	Minyor Stadium
+Stadio del Lido		14
+Stadio di Corso Sebastopoli		5
+Uyo Township Stadium	Uyo Township	24
+Skif Stadium	Skif	22
+Hirnyk Stadium	Zhovtneva Mine Stadium|Hirnyk Stadium, Kryvyi Rih|Hirnyk	22
+Helsingør Stadium	Helsingør Stadion|Helsingør
+Berrechid Municipal Stadium	Stade Municipal de Berrechid|Berrechid Municipal
+Bou Kornine Stadium	Stade Bou Kornine|Bou Kornine
+Sun Bowl	Sun Bowl Stadium|Sun Bowl Stadium- University of Texas El Paso|Sunbowl	7
+Stadion Gospin dolac
+Boujemaa Kmiti Stadium	Boujemaa Kmiti
+TDECU Stadium	John O'Quinn Field|John O'Quinn Field at TDECU Stadium|TDECU	7
+Luganville Soccer Stadium	Luganville Soccer
+Ayg Stadium	Ayg
+Bir Sherestha Shaheed Shipahi Mostafa Kamal Stadium	BSSSMK STADIUM|Bir Sherestha Shaheed Shipahi Mostafa Kamal
+Shaheed Dhirendranath Datta Stadium	Comilla Stadium|Shaheed Dhirendranath Datta
+Hungária körúti stadion
+Samson Siasia Sports Stadium	Samson Siasia Sports	24
+Stadionul Tudor Vladimirescu		23
+Shanxi Sports Centre Stadium	Shanxi Sports Centre	17
+Pakruojis Stadium	Pakruojis
+Arena Yerofey		2
+Perivolia Municipal Stadium	Perivolia Municipal	20
+Qazakh City Stadium	Qazakh City
+Majed Asad Stadium	Majed Asad
+Fanny Blankers-Koen Stadion		10
+Sandygate	Sandygate Road	1
+De Beers Diamond Oval
+Ali La Pointe Stadium	Ali La Pointe
+Douradão	Estádio Fredis Saldívar	4
+Hillsboro Stadium	Hillsboro	7
+Marschweg-Stadion		3
+Stadium Myjava
+Sultan Ismail Nasiruddin Shah Stadium	Sultan Ismail Nasiruddin Shah
+Tự Do Stadium	Independence Stadium|Tự Do
+Shahid Bahonar Stadium	Shahid Bahonar
+Hefei Olympic Sports Center Stadium	Hefei Olympic Sports Center	17
+Imam Khomeini Stadium	Imam Khomeini
+Jalingo City Stadium	Jalingo City	24
+Sick's Stadium	Sick's	7
+Acrisure Bounce House	The Bounce House|Bright House Networks Stadium|FBC Mortgage Stadium|Spectrum Stadium|The Bouncehouse	7
+Rob Ford Stadium	Centennial Park Stadium|Rob Ford
+Fargona Stadium	Fargona
+Franklin Field		7
+Fouad Chehab Stadium	Fouad Shehab Stadium|Fouad Chehab
+Í Fløtugerði	Fuglafjørdur Stadium
+Flagler Credit Union Stadium	GEO Group Stadium|FAU Stadium|Flagler Credit Union	7
+Galabank		1
+Sandnes Idrettspark		21
+Rudolf-Kalweit-Stadion		3
+Haarlem Stadion		10
+Kanchenjunga Stadium	Kanchenjunga
+Kanthaugen Freestyle Arena		21
+Mestský futbalový štadión	Mestský futbalový štadión Michalovce|Zemplin Stadium
+Fifth Third Stadium	Kennesaw State University Stadium|Fifth Third	7
+Khulna Divisional Stadium	Khulna Divisional
+Mito Shinkin Bank Stadium	Kasamatsu Stadium|Mito Shinkin Bank	9
+Al-Shabab Club Stadium	Al Shabab Stadium|Al-Shabab Club
+Estadio Municipal de San Felipe
+Estadio de Linarejos	Estadio Municipal de Linarejos	6
+Estadio de Vallehermoso		6,26
+Estádio Carlos Osório		11
+Estádio Carlos de Alencar Pinto	Vovozão	4
+Estádio Jonas Duarte		4
+Estádio Joia da Princesa		4
+ATCO Field
+Bannikov Stadium	Bannikov	22
+Paul-Grüninger-Stadion		14
+MCS Rukh		22
+Estádio Engenheiro Araripe	Estadio Engenheiro Alencar Araripe	4
+Nicolás Chahuán Nazar Municipal Stadium	Estadio Municipal Nicolas Chahuan|Nicolás Chahuán Nazar Municipal
+Kanchanaburi Province Stadium	Kanchanaburi Stadium|Kanchanaburi Province
+Stade Chapou		8
+Antel Arena		28
+El Alto Municipal Stadium	"El Panal" de Villa Ingenio|Estadio Municipal de El Alto|El Alto Municipal
+Slava Metreveli Central Stadium	Sochi Central Stadium|Slava Metreveli Central	2
+Estadio Racing Club	Alsina y Colón Stadium|Racing Club Stadium|Alsina and Colón Stadium	16
+Valga Keskstaadion
+Birkebeineren Ski Stadium	Birkebeineren Ski	21
+La Blancherie		14
+Hocine Rouibah Stadium	Rouibah Hocine Stadium|Hocine Rouibah
+Lyes Imam Stadium	Stade Imam Lyes de Médéa|Lyes Imam
+NBT Bank Stadium	Alliance Bank Stadium|NBT Bank	7
+Nouadhibou Municipal Stadium	Stade Municipal de Nouadhibou|Nouadhibou Municipal
+Estádio Municipal de Águeda		11
+Nariman Narimanov Stadium	Nariman Narimanov
+Karasai Stadium	Karasay Stadium|Karasai
+Estádio Raulino de Oliveira		4
+Estádio José Arcanjo		11
+Stade de l'Ill		8
+Scott Stadium	Scott	7
+Ararat Stadium	Ararat
+Jatidiri Stadium	Jatidiri
+Stadion Niedermatten		14
+Stadio Riviera delle Palme		5
+Abebe Bikila Stadium	Abebe Bikila
+Guru Nanak Stadium	Guru Nanak
+Hadejia Stadium	Hadejia	24
+Lafia Township Stadium	Lafia Township	24
+Langari Langarieva Stadium	Langari Langarieva
+Zuiderpark Stadium	Zuiderpark Stadion|Zuiderpark	10
+Agyeman Badu Stadium	Agyeman Badu
+Al-Markhiya Stadium	Al-Markhiya	25
+Al-Najma Club Stadium	Al-Najma Club
+Ligeti Stadion	Stadion Varosi Vac
+Cementarnica Stadium	Cementarnica Stadion|Cementarnica
+Stadio Pietro Barbetti		5
+Milan Puskar Stadium	Mountaineer Field|Mountaineer Field at Milan Puskar Stadium|Milan Puskar	7
+Lotto Thüringen Arena on the Rennsteig	Arena am Rennsteig|DKB-Ski-Arena Oberhof|Lotto Thüringen Arena am Rennsteig	3
+Balboa Stadium	Balboa	7
+Bashkim Sulejmani Stadium	Bashkim Sulejmani
+Bat Yam Municipal Stadium	Bat Yam Municipal
+Berakas Sports Complex
+Bert Sutcliffe Oval
+Doak Campbell Stadium	Bobby Bowden Field at Doak Campbell Stadium|Doak S. Campbell Stadium|Doak Campbell	7
+Jean Pădureanu Stadium	Stadionul Gloria|Jean Pădureanu	23
+Stadion der Freundschaft (Frankfurt (Oder))	Stadion der Freundschaft	3
+19 September Stadium	19 Eylül Stadium|19 September	18
+Estádio Louis Ensch	Louis Ensch Stadium	4
+Guzanli Olympic Complex Stadium	Agdam Olympic Complex Stadium|Aghdam Olympic Complex Stadium|Guzanly Olympic Complex Stadium|Quzanlı Olympic Complex Stadium|Guzanli Olympic Complex
+Centre Sportif de la Charrière		14
+Boland Park
+Brian Filipi Stadium	Brian Filipi
+Sardauna Memorial Stadium	Sardauna Memorial	24
+Inđija Stadium	Inđija
+Estadio Bellavista
+Arena do Jacaré		4
+Bukhungu Stadium	Bukhungu
+Valby Idrætspark
+Bunamwaya Stadium	Bunamwaya
+Moselstadion		3
+Krystal Stadium	Krystal Stadium, Kherson|Krystal	22
+Sonyachny Stadium	Soniachnyi|Soniachny|Soniachny Stadium|Soniachny Training Center|Soniachnyi Stadium|Soniachnyi Training Center|Sonyachny|Sonyachnyi|Sonyachnyi Stadium	22
+Gharm Stadium	Gharm
+Western Springs Bowl	AMI Bowl Western Springs
+Fred Taylor Park
+Estadio Alfredo Terrera	Alfredo Terrera Stadium	16
+ZA Oripri Stadium	Ichihara Seaside Stadium|ZA Oripri	9
+Folsom Field		7
+Zosimades Stadium	National Stadium of Ioannina|Zosimades	20
+Şagadam Stadium	Şagadam
+Estadio Hermanos Antuña		6
+Stadion Tuško Polje
+Pavol Demitra Ice Stadium	Trenčín Zimny Arena|Pavol Demitra Ice
+Halton Stadium	Halton	1
+Estádio Germano Krüger		4
+Estádio JK		4
+Estádio Nhozinho Santos		4
+Buca Arena		18
+Fehérvári úti Stadion	Stadion PFC|Stadion PSE
+Army Sports Club Stadium	Army Sports Club	22
+Lamia Municipal Stadium	Lamia Municipal	20
+Linzi Stadium	Linzi	17
+English Park
+Cooperage Ground
+Estadio El Sardinero		6
+Estadio José Manuel Moreno	Jose Manuel Moreno Stadium	16
+Estadio Municipal de Marbella	Estadio Municipal Antonio Lorenzo Cuevas|Estadio Municipal Utrera Molina	6
+Estádio Boca do Lobo		4
+Estádio Bento Freitas		4
+Estádio Nicolau Alayon		4
+Phosphate Stadium	Complexe OCP|Phosphate
+Norwood Oval
+Orange Walk People's Stadium	Orange Walk People's
+Stade de Sauclières		8
+Sillamäe Kalevi Stadium	Sillamäe Kalevi
+Police Stadium, Trebinje	Police City Stadium
+Newport Stadium	Newport	1
+Taylor Field	Mosaic Stadium at Taylor Field|Park de Young
+Ross–Ade Stadium	Ross Ade Stadium|Ross–Ade	7
+Mokri Dolac Stadium	Mokri Dolac
+SHI Stadium	High Point Solutions Stadium|HighPoint.com Stadium|Rutgers Stadium|SHI	7
+Ferry-Dusika-Hallenstadion
+Sportforum Chemnitz		3
+Ilaro Stadium	Ilaro	24
+Suzhou Sports Center		17
+Arena Botevgrad
+RSN Stadium	RSN
+Gies Memorial Stadium	Gies Memorial	7
+Estadio El Soto		6
+Stadio Bruno Benelli		5
+Panathinaikos F.C. New Stadium	Votanikos Stadium|Panathinaikos F.C. New	20
+Evgrapi Shevardnadze Stadium	Evgrapi Shevardnadze
+Bahrom Vafoev Stadium	Bahrom Vafoev
+Michie Stadium	Michie	7
+Milwaukee County Stadium	Milwaukee County	7
+Estádio João Hora de Oliveira		4
+Stadio San Francesco d'Assisi		5
+Estadio Iberoamericano	Estadio Bahia Sur|Estadio Iberoamericano Bahía Sur	6
+Tau Devi Lal Stadium	Tau Devi Lal
+Sugar Ray Xulu Stadium	Sugar Ray Xulu
+Sydney Olympic Park Athletic Centre
+Taoyuan City Stadium	Taoyuan City
+Thanh Hóa Stadium	Thanh Hóa
+United Park	Hunky Dorys Park|Head in the Game Park|O2 Park|Sullivan and Lambe Park|Weavers Park
+Gaelic Grounds
+Kristiansand Stadion		21
+Vallhall Arena		21
+Sportanlage Rheinwiese	Sportsplatz Rheinwiese
+Axis Bird Stadium	Tottori Bank Bird Stadium|Axis Bird	9
+Track and Field Sports Complex, Bandar Seri Begawan
+Tripoli Municipal Stadium	Tripoli Municipal
+Victoria Road, Port Talbot	Victoria Road	1
+Raila Odinga International Stadium	Talanta Sports Stadium|Raila Odinga International
+Sar-Tov Stadium	Sar-Tov
+Undir Mýruhjalla	Skala Stadium
+Sport Complex Podillia		22
+Omar Benrabah Stadium	Stade Dar El Beïda|Omar Benrabah
+Stade Lumumba
+Velodromo Paolo Borsellino		5
+Belfius Hockey Arena	Stade Justin Peeters
+De Baandert		10
+Freizeitpark Widau
+Stade Kashala Bonzola
+Hîncești Municipal Stadium	Stadionul Municipal|Stadionul Orășenesc Hîncești|Hîncești Municipal
+Stade de Beaumer
+New AS Roma Stadium	AS Roma Stadium|New AS Roma	5,33
+Buzău Municipal Stadium	Municipal Stadium in Buzău|Buzău Municipal	23
+Velódromo de la Bonanova	Velòdrom de la Bonanova	6
+Hachioji Velodrome		9
+Tirador	Tirador (velodrome)|Velòdrom de Tirador|Velódromo de Tirador|El Tirador	6
+Weiße Wiese		3
+Sportklub Stadium	Sportklub
+Mattamy National Cycling Centre	Milton Pan Am and Parapan Am Velodrome
+Pirita Velodrome
+Salyan Olympic Sport Complex Stadium	Salyan Olympic Sport Complex
+Sangju Civic Stadium	Sangju Civic	19
+Sapporo Atsubetsu Stadium	Sapporo Atsubetsu Park Stadium|Sapporo Atsubetsu	9
+Sheikh Amri Abeid Memorial Stadium	Sheikh Amri Abeid Memorial
+Næstved Arena	Arena Næstved
+Railway Stadium, Lahore	Railway Stadium
+Taha Ariffin Stadium	Sarawak State Stadium|Taha Ariffin
+Oerlikon Velodrome		14
+Changwon NC Park	Changwon Baseball Stadium	19
+Sportsman's Park		7
+Indira Gandhi Stadium	Indira Gandhi Stadium, Vijayawada|Indira Gandhi
+Riza Lushta Stadium	Riza Lushta
+Estadio Hugo Sotil	Hugo Sotil Stadium|Iván Elías Moreno Stadium
+Sloan Park	Cubs Park	7
+FNB Field	Riverside Stadium|Commerce Bank Park|Metro Bank Park	7
+Roberto Clemente Stadium	Roberto Clemente	7
+Recreation Park, Alloa	The Indodrill Stadium|Recreation Park	1
+St Tiernach's Park
+Rybnik Stadium	Rybnik municipal stadium|Rybnik	13
+UCD Bowl
+Ostfriesland-Stadion		3
+CSK Stadium	TSK stadion|CSK	2
+Akure Township Stadium	Akure Township	24
+Ivor Wynne Stadium	Ivor Wynne
+Huadu Stadium	Huadu Sports Centre|Huadu	17
+Mit Okba Stadium	Mit Okba
+Metallurg Stadium, Alaverdi	Metallurg Stadium|Alaverdi City Stadium
+Palace of Sporting Games	Sports palace Jekaterinburg	2
+Prince Sultan bin Abdulaziz Sports City Stadium	Prince Sultan bin Abdulaziz Sports City
+Lillestrøm Stadion		21
+Teladan Stadium	Teladan
+Riau Main Stadium	Riau Main
+Kaharudin Nasution Rumbai Stadium	Rumbai Sport Center|Kaharudin Nasution Rumbai
+Østerbro Stadium	Østerbro
+Aberdeen Sports Ground		17
+Estádio da Baixada		4
+Stadion Georgi Benkovski	Georgi Benkovski Stadium
+Shijingshan Stadium	Shijingshan	17
+Rodina Stadium	Rodina	2
+Weserstadion Platz 11		3
+Estadio Guillermo Soto Rosa
+Sibiu Municipal Stadium	Municipal stadium in Sibiu|Sibiu Municipal	23
+Laçi Stadium	Laçi
+Lewisohn Stadium	Adolph Lewisohn Stadium|City College Stadium|Lewisohn	7
+Links Park		1
+Vatani Stadium	Vatani
+Sour Municipal Stadium	Sour Stadium|Sour Municipal
+Łęczna Stadium	Stadion Górnika Łęczna|Łęczna	13
+Stadion Jožky Silného
+Stadion v Městských sadech
+Strømmen Stadion		21
+Utogrund		14
+RBC Stadion	Atik Stadion|Herstaco Stadion|MariFlex Stadion|Rosada Stadion|Stadion De Luiten|Vast & Goed Stadion	10
+Ob Jezeru City Stadium	Ob Jezeru City
+Paljor Stadium	Paljor
+Pantami Stadium	Pantami	24
+Park Island, Napier	Park Island Sports Hub|Park Island
+Petra Stadium	Petra
+Stadio Pio XII		5
+Wersestadion		3
+Radomir Antić Stadium	Radomir Antić
+Machadão		4
+Malmö IP		15
+Meiji Jingu Gaien Stadium	Meiji Jingu Gaien	9
+Merlo Field	Harry A. Merlo Field|Harry Merlo Field|Portland Pilots soccer stadium|University of Portland soccer stadium	7
+Fredericia Stadium	Monjasa Park|Fredericia New Stadium|Fredericia
+Kozhikode Corporation EMS Stadium	Municipal Corporation Stadium, Kozhikode|EMS Stadium|Kozhikode Corporation EMS
+Al-Najaf International Stadium	Najaf Stadium|Al-Najaf International
+Raatti Stadium	Raatti|Raatin stadion|Oulu Athletics Stadium|Oulu Stadium
+Stadion Sportowy Bruk-Bet Termalica	Stadion Bruk-Bet Termaliki	13
+Stadion Hoheluft		3
+Pod Vinicí
+Old Peter Mokaba Stadium	Pietersburg Stadium|Old Peter Mokaba
+Stadion Pleven	Pleven Stadium
+Naruto Athletic Stadium	Tokushima Naruto Stadium|Pocarisweat Stadium|Naruto Athletic	9
+Grand Prairie Stadium	Grand Prarie Cricket Stadium|Grand Prairie	7
+Quy Nhơn Stadium	Quy Nhơn
+Sportovní areál Drnovice	Drnovice Stadium
+Oosterenkstadion		10
+Vefa Stadium	Vefa	18
+Akita Sports Plus ASP Stadium	Akigin Stadium|Akita Sports Plus ASP	9
+Nykøbing Falster Idrætspark
+Slagelse Stadium	Slagelse Stadion|Slagelse
+Estadio Miguel Morales	Miguel Morales Stadium	16
+Westsachsenstadion		3
+Estadio Complejo Rentistas		28
+Ellenfeldstadion		3
+Estádio Municipal da Marinha Grande		11
+Jõhvi linnastaadion
+Stadio Mariotti		5
+Stadio Ernesto Breda	Ernesto Breda Stadium|Stadio Breda	5
+Stadio Marcello Melani		5
+Stadio Nicola De Simone	La Fossa dei Leoni	5
+Stadio Porta Elisa	Porta Elisa Stadium	5
+Kristiansund Stadion		21
+Stadion Oberwerth		3
+Donauparkstadion
+Estadio Claudio Chiqui Tapia	Estadio Barracas Central|Barracas Central Stadium|Claudio Tapia Stadium|Claudio Chiqui Tapia Stadium	16,27
+Estadio Ministro Brin y Senguel		16,27
+Stadio Enzo Ricci		5
+Estadio Edgardo Baltodano Briceño
+Üner Berkalp Stadium	Zafer Stadium|Morphou Municipal Stadium|Üner Berkalp Stadı|Zafer Stadı|Üner Berkalp
+Athlone Town Stadium	Athlone Town
+Stadio Silvio Appiani		5
+Stadionul Ion Moina		23
+Štadión Petržalka
+Shamrock Park		1
+Park Hall		1
+Stadio Gaetano Bonolis	Stadio Comunale di Piano d'Accio	5
+PCC-Stadion		3
+The Rock, Dumbarton	Dumbarton Football Stadium|The Rock|Bet Butler Stadium|C&G Systems Stadium|Cheaper Insurance Direct Stadium|Strathclyde Homes Stadium|The YOUR Radio 103FM Stadium|The Marbill Coaches Stadium	1
+Minami Nagano Sports Park Stadium	Minaminagano Sports Park Stadium|Nagano U Stadium|Minami Nagano Sports Park	9
+Netherdale	Nether Road, Gala Fairydean Football Stadium	1
+Ibercaja Stadium	Ibercaja	6
+Estadio Municipal de La Línea de la Concepción		6
+Plaza de toros La Montera		6
+Plaza de toros de El Puerto	Plaza de Toros|Real Plaza de Toros de El Puerto de Santa María	6
+Plaza de Toros, Calatayud	Bullring of Calatayud	6
+Plaza de Toros de Murcia	Plaza de toros de La Condomina	6
+Peace Stadium Connected by SoftBank		9
+Plaza de toros de San Roque	San Roque Bullring	6
+AIL Arena		14
+Azattyk Arena	Bishkek Arena|Бишкек Арена|Kyrgyzstan National Stadium
+Parc des Sports et de l'Amitié		8
+Edinburgh Rugby Stadium	Edinburgh Rugby	1
+Incheon Namdong Asiad Rugby Field	Namdong Asiad Rugby Field	19
+Tom Benson Hall of Fame Stadium	Fawcett Stadium|Tom Benson Stadium|Tom Benson Hall of Fame	7
+Casino Del Sol Stadium	Arizona Wildcats Stadium|Arizona Stadium|Casino Del Sol	7
+Chernihiv Arena	Chernigiv-Arena	22
+Bethlehem Soccer Stadium	Bethlehem Soccer	7
+Shamakhi City Stadium	Shamakhi City
+Zions Bank Stadium	Zions Bank	7
+MSU Soccer Park at Pittser Field	MSU Soccer Park	7
+Kalevi Aed
+Moulay Rachid Stadium	Moulay Rachid
+Stadionul Orășenesc
+Boudjemaa Souidani Stadium	Stade Souidani Boujemaa|Boudjemaa Souidani
+Sergio Torres Stadium	Sergio Torres
+Isparta Atatürk Stadium	Isparta Atatürk	18
+Stade Marcel-Verchère		8
+Messaoud Zeghar Stadium	Stade Messaoud-Zougar|Messaoud Zeghar
+José Gregorio Martínez Stadium	Estadio Jose Gregorio Martinez|José Gregorio Martínez
+Stade Louis Achille		8
+The African Unity Stadium	Stade de l'Unité Africaine|The African Unity
+Káposztás utcai Stadion	Stadion Varosi|Városi Stadion (Sopron)|Káposztás Street Stadium
+Hotto Motto Field Kobe	Kobe Sports Park Baseball Stadium	9
+Stade Wobi Bobo-Dioulasso	Stade Wobi|Stade Wobi de Bobo
+Wolmyeong Baseball Stadium	Gunsan Wallmyeong Baseball Stadium|Wolmyeong Stadium|Wolmyeong Baseball	19
+MOSiR Stadium	Motor Stadium|MOSiR	13
+Stadio Nuovo Romagnoli	Antonio Molinari Stadium|Molinari Stadium|Stadio Molinari|Stadio Selvapiana|Stadio Antonio Molinari	5
+G'uzor Stadium	G'uzor
+Palmer Stadium	Palmer	7
+Motoarena Toruń		13
+Bob Lucas Stadium	Wessex Stadium|Bob Lucas	1
+Masan Baseball Stadium	Masan Baseball	19
+Shahid Dr. Azodi Stadium	Shahid Dr. Azodi
+Herndon Stadium	Alonzo Herndon Stadium|Herndon	7
+Estadio Augusto César Sandino
+Campo Argentino de Polo	Argentine Polo Ground	16,27
+Kuwait National Stadium	Kuwait National
+Ivan Hlinka Stadion
+Cheongju Sports Complex	Cheongju Stadium	19
+Stadion Chernomorets	Chernomorets Stadium
+Choa Chu Kang Stadium	Choa Chu Kang
+Chungju Public Stadium	Chungju Stadium|Chungju Public	19
+City Oval
+Gjilan City Stadium	City Stadium|Gjilan City
+Zahir Pajaziti Stadium	City Stadium|Zahir Pajaziti
+Birmingham–Jefferson Convention Complex	Birmingham-Jefferson Convention Complex	7
+Sakarya Atatürk Stadium	Sakarya Atatürk	18
+Davis Wade Stadium	Scott Field|Davis Wade Stadium at Scott Field|Davis Wade	7
+Estadio de Béisbol Francisco I. Madero	Estadio Francisco I. Madero|Francisco I. Madero Stadium	12
+Estadio Federativo Reina del Cisne
+Larbi Benbarek Stadium	Stade Larbi Benbarek|Larbi Benbarek
+Al-Quwa Al-Jawiya Stadium	Al-Quwa Al-Jawiya
+Braehead Arena		1
+Valley Children's Stadium	Bulldog Stadium|Bulldog Stadium at Jim Sweeney Field|Valley Children's	7
+Cocodrilos Sports Park
+Mississippi Veterans Memorial Stadium	Mississippi Veterans Memorial	7
+Cooks Gardens
+Narodowy Stadion Rugby	National Rugby Stadium	13
+Orășenesc Stadium	Stadionul Dacia|Stadionul Orășenesc|Stadionul Orășenesc-Dacia|Orășenesc	23
+Stal Stadium	Stal	22
+Martin Stadium	Martin	7
+Gwardia Warsaw Stadium	Gwardia Warsaw	13
+Newtown Park
+Malé Sports Complex	Malé Kulhivaru Ekuveni
+Hietalahti Pesäpallo Stadium	Hietalahti baseball stadium|Hietalahti Pesäpallo
+Kajaanin jäähalli
+Jiangmen Stadium	Jiangmen	17
+Sandnes Stadion		21
+Stade de Moroni
+Complexo Desportivo Adega
+Uzbekistan Stadium	Uzbekistan Stadium (Yaypan)|Uzbekistan
+Phoenix Hill Football Stadium	Chengdu Phoenix Hill Football Stadium|Phoenix Hill Football	17
+National Stadium, Cardiff		1
+Estádio Hermínio Ometto	Estádio Doutor Hermínio Ometto	4
+Estádio Major José Levy Sobrinho		4
+Johanneshovs IP		15
+Tašmajdan Stadium	Tašmajdan
+Shahid Qasem Soleimani Stadium	Gostaresh Foolad Stadium|Bonyan Diesel Stadium|Shahid Qasem Soleimani Stadium (Tabriz)|Shahid Qasem Soleimani
+North Sumatra Stadium	North Sumatra Main Stadium|North Sumatra
+Kumamoto Suizenji Stadium	Suizenji Stadium|Kumamoto Suizenji	9
+Bliuminh Stadium	Bliuminh	22
+Henningsvær Stadion	Henningsvær stadium	21
+Hawaiians Stadium Iwaki	Iwaki Green Field|Iwaki Greenfield Stadium	9
+All Gainare Yajin Stadium	Chubu Yajin Stadium|All Gainare Yajin	9
+Yongchuan Sports Center		17
+Tonkocheyev Stadium	Tonkocheyev	22
+Suphan Buri Provincial Stadium	Suphanburi Municipality Stadium|Suphan Buri Provincial
+Nong Prue Stadium	Nongprue Stadium|Nong Prue
+Sydney Sports Ground
+Muzaffarabad Cricket Stadium	Muzaffarabad Cricket
+Dinamo-Auto Stadium	Dinamo-Auto
+Mizubayashi Athletic Field		9
+CPKC Stadium	Kansas City Current stadium|CPKC	7
+Akhisar Municipal Stadium	Akhisar Şehir Stadium|Akhisar Municipal	18
+Canada Games Stadium	Canada Games
+Estádio do Maxaquene	Maxaquene Stadium
+Horia Demian Sports Hall		23
+ŁKS Łomża		13
+Stade des Ponts Jumeaux		8
+Chaiyaphum Province Stadium	Chaiyaphum Province
+Olimpik Sports Complex		22
+The Gnoll		1
+Dr. Petrus Molemela Stadium	Seisa Ramabodu Stadium|Dr. Petrus Molemela
+Roskilde Idrætspark
+Zhuhai Stadium	Zhuhai Sports Center|Zhuhai	17
+Demang Lehman Stadium	Demang Lehman
+Malawati Stadium	Stadium Malawati|Malawati
+Stade du Schlossberg	Schlossberg Stadium	8
+Municipal stadium of Ait Melloul
+Estádio do Futebol Clube de Vizela		11
+Estádio Municipal 25 de Abril		11
+Captain Roop Singh Stadium	Roop Singh Stadium|Captain Roop Singh
+Siri Fort Sports Complex
+Tropical Park Stadium	Tropical Park	7
+Gelora Ratu Pamelingan Stadium	Gelora Ratu Pamelingan
+Infinity Park	Infinity Park Stadium	7
+Stadion Breite		14
+Confluence Stadium	Confluence	24
+Featherstone Field	Murdock Stadium	7
+Mtskheta Park
+Mokhtar Badji Stadium	Badji Moukhtar Stadium|Mokhtar Badji
+Stadion Bistritsa	Bistritsa Stadium
+Arvest Convention Center	Cox Business Center|Tulsa Assembly Center|Tulsa Convention Center	7
+Stadion Antonio Trenidat		10
+FirstBank Stadium	Dudley Field|Vanderbilt Stadium|FirstBank	7
+Mestský štadión Žiar nad Hronom
+DG Arena	Stari Ribnjak Stadium
+Green Pond Road	Green Pond Road Stadium	1
+Stade du Pairay
+Agsu City Stadium	Agsu City
+Yusuf Ziya Öniş Stadium	Yusuf Ziya Öniş	18
+Hussein Bin Ali Stadium	Hussein Bin Ali
+Department of Education Stadium	Department of Education
+Desouk Stadium	Desouk
+Diagoras Stadium	Diagoras	20
+Trinity Health Stadium	Dillon Stadium|Trinity Health	7
+Downing Stadium	Randall's Island Stadium|Triborough Stadium|Downing	7
+Drake Stadium	Bell Center|Drake	7
+Dunaújvárosi Stadion	Dunaferr Arena
+Fujiidera Stadium	Fujiidera	9
+Esp Stadium	Esp	14
+Estadio El Malecón		6
+Estadio Fiscal de Linares
+Haeju Stadium	Haeju
+Harbin International Convention and Exhibition Centre Stadium	Harbin Sports City Center Stadium|Harbin International Convention and Exhibition Centre	17
+MCC Grounds
+Marion Jones Sports Complex
+Estadio Guillermo Briceño Rosamedina
+Estadio Provincial Juan Gilberto Funes	Estadio Juan Gilberto Funes	16
+Estadio Merkatondoa		6
+Möslestadion		3
+Hougang Stadium	Hougang
+Long An Stadium	Long An
+Khao Kradong Stadium	Khao Kradong
+Ibn-e-Qasim Bagh Stadium	Old Fort Stadium|Ibn-e-Qasim Bagh
+Jamhuri Stadium	Jamhuri
+Pendik Stadium	Pendik	18
+Dumlupınar Stadium	Dumlupınar	18
+Albertsons Stadium	The Blue|Bronco Stadium|Smurf Turf|Albertsons	7
+Estádio Municipal Walter Ribeiro		4
+Kremin-Arena	FC Kremin Stadium	22
+Fargodome		7
+Fotbalový stadion Josefa Masopusta
+Stadion Lohmühle	Stadion an der Lohmühle	3
+Kaurialan kenttä
+Keenan Stadium	Keenan
+Kingfield Stadium	Kingfield	1
+Kinrara Academy Oval
+Komotini Municipal Stadium	Komotini Municipal	20
+Kitakami Sports Park Athletic Stadium	Kitakami Stadium|Kitakami Sports Park Athletic	9
+David Petriashvili Stadium	David Petriashvili
+Mynai Arena		22
+Ümraniye Municipality City Stadium	Ümraniye Belediyesi Şehir Stadium|Ümraniye Municipality City	18
+Estadio José Martín Olaeta	José Martín Olaeta Stadium	16
+Estadio Rubén Marcos Peralta	Estadio Municipal Ruben Marcos Peralta
+Estadio de La Victoria		6
+Estádio Bento de Abreu		4
+Estádio Castor Cifuentes		4
+Estádio Jayme Cintra		4
+Estádio Municipal Colosso do Tapajós	Estadio Jader Barbalho	4
+Estádio Marcelo Leitão
+Stade du Bram		8
+Jeju Stadium	Jeju Sports Complex|Jeju	19
+Jemal Zeinklishvili Stadium	Jemal Zeinklishvili
+Jericho International Stadium	Jericho International
+Jesse Owens Memorial Stadium	Jesse Owens Memorial	7
+Brăila Municipal Stadium	Stadionul Municipal|Brăila Municipal	23
+Jurong Stadium	Jurong
+Jurong West Sports and Recreation Centre	Jurong West Stadium
+Kalamata Municipal Stadium	Kalamata Municipal	20
+Estadi Olímpic Camilo Cano		6
+Stadion Todor Diev	Todor Diev Stadium
+Christie Park	Christie Park, Morecambe	1
+Estadio Antonio José de Sucre
+Pearse Stadium	Pearse
+Estadio Regional de Los Andes
+Morton Stadium	Morton
+Stade Fernand Weber	Stade Rue de Lenningen
+Indomilk Arena	Arena Indomilk|Benteng Taruna Stadium|Stadion Benteng Taruna
+Ugljevik City Stadium	Ugljevik City
+Police Academy Stadium	Police Academy
+Burgwall-Stadion		3
+Addu Football Stadium	Hithadhoo Zone Stadium|Addu Football
+Telšiai Central Stadium	Telšiai city stadium|Telšiai Central
+Abdelkader Chabou Stadium	Stade 19 mai 1956|Abdelkader Chabou
+Arena Częstochowa		13
+Pago Park Soccer Stadium	Pago Park Soccer	7
+Estadio Mundialista Luciana Aymar	Estadio Mundialista de Hockey|Luciana Aymar Stadium	16
+Boone Pickens Stadium	Lewis Field|Boone Pickens	7
+Estadio Kenny Sarracín
+Balkh Cricket Stadium	Balkh Cricket
+Halyk Arena
+MOIK Stadium	MOIK
+Ayub National Stadium	Ayub National
+Sportclub Arena		3
+Stade Municipal de Richard Toll
+Baycom Stadium	Amagasaki Memorial Park Stadium|Baycom	9
+Asiut University Stadium	Asiut University
+Stadio Mirabello		5
+Stade Joseph-Moynat		8
+Amin Abdelnour Stadium	Amin Abdelnour
+Trudovi Reservy Stadium	Trudovi Reservy	22
+Stadio Aragona		5
+Gimcheon Stadium	Gimcheon	19
+Gradiška City Stadium	Gradski stadion|Gradiška City
+Grigoris Lamprakis Stadium	El Paso|Grigoris Lamprakis	20
+Khimik Stadium	Khimik	2
+HaShalom Stadium	Al-Salam Stadium|HaShalom
+Kusanagi Athletic Stadium	Kusanagi Athletic	9
+Lake Tanganyika Stadium	Lake Tanganyika
+Lamport Stadium	Lamport
+Al-Fayhaa Stadium	Al-Fayhaa
+Al-Okhdood Club Stadium	Hathloul Stadium|Najran Stadium|Prince Hathloul Stadium|Al-Okhdood Club
+Rafic Hariri Stadium	Al Manara Stadium|Rafic Hariri
+Sharar Haidar Stadium	Al Karkh Stadium|Sharar Haidar
+Baharuddin Siregar Stadium	Baharoeddin Siregar Stadium|Baharuddin Siregar
+Baker Bowl		7
+Banqiao Stadium	Banqiao First Stadium|Banqiao
+Barikadimy Stadium	Barikadimy
+McLane Stadium	Baylor Stadium|McLane	7
+Clover Park	First Data Field	7
+Birchmount Stadium	Birchmount
+Broomfield Park		1
+Stadion SRC Mladost, Čakovec	Stadion SRC Mladost
+PAT Stadium	PAT
+Bogambara Stadium	Bogambara
+Borchert Field		7
+Boris Trajkovski Stadium	Boris Trajkovski
+Al-Bukiryah Club Stadium	Al-Bukiryah Club
+Estadio Municipal Santo Domingo		6
+Cairns Convention Centre
+Cajun Field	Cajun Field at Our Lady of Lourdes Stadium	7
+Campo de Altabix		6
+Kleinholz Stadion	Eisbahn Kleinholz	14
+Chandrasekharan Nair Stadium	Chandrasekharan Nair
+Stadion am Zoo		3
+Leimbachstadion		3
+Markéta Stadium	Markéta
+Skalna Klet
+Sokil Stadium	Sokil|Sokil (Stryi)|Sokil Stadium (Stryi)	22
+Guanggong International Cricket Stadium	Guanggong Cricket Stadium|Guanggong International Cricket	17
+Behnam Mohammadi Stadium	Behnam Mohammadi
+Shohada-ye Shahr-e Qods Stadium	Ghods City Martyrs Stadium|Qods City Martyrs Stadium|Qods Martyrs Stadium|Qods Stadium|Shahr-e Qods Stadium|Shahre Qods Stadium|Martyrs Stadium in Qods|Shohada Shahr-e-Qods Stadium|Shohada Stadium (Qods)
+Yuri Gagarin Stadium	Yuri Gagarin
+War Memorial Stadium	Civic Stadium|Grover Cleveland Stadium|Roesch Memorial Stadium|War Memorial|War Memorial Stadium (Buffalo, New York)	7
+Wutaishan Stadium	Wutaishan	17
+Yangsan Stadium	Yangsan	19
+Yio Chu Kang Stadium	Yio Chu Kang
+Young Pioneers Stadium	Young Pioneers	2
+Zayarthiri Stadium	Zayyarthiri Stadium|Zayarthiri
+Uhlenkrugstadion		3
+Kouvolan keskuskenttä
+GSE Stadium	GSE
+Estadio Francisco Zarco		12
+Estadio del Ejército
+Isidoro García Stadium	Isidoro García	7
+Xorazm Stadium	Xorazm
+Soevereinstadion
+Šilutė Stadium	Šilutė
+El Marg Stadium	El Marg
+Estádio Augusto Bauer		4
+Halliwell Jones Stadium	Halliwell Jones	1
+Galaxy Stadium	Jones Stadium|Jones AT&T Stadium|Galaxy	7
+Estádio Municipal Zinho de Oliveira		4
+Estádio Etelvino Mendonça		4
+Estádio Parque Santiago		4
+Wronki Stadium	Amica Wronki Stadium|Wronki	13
+Muhammadu Dikko Stadium	Muhammadu Dikko	24
+Aluminij Sports Park	Kidričevo Sports Park
+Noyemberyan City Stadium	Noyemberyan City
+Lendava Sports Park
+Stadion Kirovets		2
+Ceadîr-Lunga Stadium	Ceadîr-Lunga
+Estadio Municipal Roberto Bravo Santibáñez
+Estadio Monumental Chihuahua	Estadio Chihuahua	12
+Voldsløkka Stadion		21
+Caledonian Ground	The Caley
+Niederrheinstadion		3
+Concord Oval
+Dynamo Training Center	Dynamo Training Center in Koncha-Zaspa	22
+Estadio Armando Maestre Pavajeau
+Estadio Ciudad de Caseros	Estadio de estudiantes BA|Estudiantes de Buenos Aires Stadium|City of Caseros Stadium	16
+Estadio Colombino		6
+Estadio El Montecillo		6
+Estadio El Serpentario	Jose Nehin Stadium	16
+Estadio Ingeniero Hilario Sánchez		16
+Estadio Universitario BUAP	Estadio Olimpico de C.U.	12
+Estadio de Nervión		6
+Estádio Anacleto Campanella		4
+Eilenriedestadion	96 - DAS STADION|96-Stadion	3
+Estádio Municipal de Rio Maior		11
+Estadio Melgar	Estadio Mariano Melgar
+Estadio Excélsior
+Estadio Xalapeño	Stadium xalapeño	12
+Sulaymaniyah Stadium	Sulaymaniyah
+Estadio Municipal Guillermo Amor		6
+Gradski stadion Kičevo
+Stadion Banja Ilidža	Banja Ilidža
+Stadio Rubens Fadini		5
+Princess Sirindhorn Stadium	Princess Sirindhorn
+Stadium Perica-Pero Pavlović
+Pillars Stadium	Pillars	24
+Ismaïl Makhlouf Stadium	Stade Ismaïl Makhlouf|Ismaïl Makhlouf
+Polesye Stadium	Polesye
+Nitra Aréna
+Schoellkopf Field	Cornell University Stadium	7
+Abdelaziz Chtioui Stadium	Stade Abdelaziz Chtioui|Abdelaziz Chtioui
+Stade Albert Domec	Stade d'Albert Domec	8
+Ambergris Stadium	Ambergris
+Estadio Armando Dely Valdés
+Simeón Magaña Stadium	Estadio Simeón Magaña|Simeón Magaña
+Ryan Field	Dyche Stadium|Ryan Field (1926)	7
+Agustín Melgar Olympic Velodrome	Velódromo Olímpico Agustín Melgar	12
+Chandradimuka Stadium	Chandradimuka
+Mashynobudivnyk Stadium	Mashynobudivnyk	22
+Bajram Aliu Stadium	Bajram Aliu
+Krishnagiri Stadium	Krishnagiri
+Thalay Luang Stadium	Thung Thalay Luang Stadium|Thalay Luang
+Estadio General San Martín	General San Martín Stadium	16
+Charentsavan City Stadium	Charentsavan City
+Stade Georges Lefèvre	Stade Municipal Georges Lefèvre	8
+Headingley Rugby Stadium	Headingley|Headingley Stadium|Emerald Headingley|Emerald Headingley Rugby Ground|Emerald Headingley Rugby Stadium|Emerald Headingley Stadium|Emerald Stadium|Headingley Carnegie Rugby Stadium|Headingley Rugby	1
+Prince Hashim Stadium	Prince Hashim
+Estadio Municipal Los Arcos	Estadio Municipal de Los Arcos	6
+Serbian FA Sports Center
+Sunshine Coast Stadium	Stockland Park|Sunshine Coast
+Gjirokastra Stadium	Subi Bakiri Stadium|Gjirokastra
+Svanholm Park
+Thrissur Municipal Corporation Stadium	Thrissur Municipal Corporation
+Shanghai Velodrome		17
+Velodromo Sempione		5
+Brno Velodrome
+Taft Stadium	Taft	7
+Estadio Carlos Vega Villalba	Estadio Olímpico Carlos Vega Villalba	12
+Johnny Rosenblatt Stadium	Johnny Rosenblatt	7
+Smith's Ballpark	Franklin Covey Field|Franklin Quest Field|Spring Mobile Ballpark	7
+Toa Payoh Stadium	Toa Payoh
+Tokyo Bay NK Hall		9
+Toyama Stadium	Toyama Athletic Stadium|Toyama	9
+Tsuruoka Stadium	Tsuruoka Komagihara Stadium|Tsuruoka	9
+Ughelli Township Stadium	Ughelli Township	24
+Estadio Universidad Católica	Estadio Baquedano|Estadio Reina Victoria
+Chiayi City Municipal Baseball Stadium	Chiayi City Municipal Baseball
+Estadio Benito Juárez		12
+Estadio Doce de Octubre
+Inhulets Stadium	Inhulets	22
+Ahmad Yani Stadium	Ahmad Yani
+Türkmenabat Stadium	Türkmenabat
+Namibia Cricket Ground	National Cricket Stadium
+Ashitaka Park Stadium	Shizuoka Ashitaka Athletic Stadium|Ashitaka Park	9
+Vélodrome de Queen's Park	Vélodrome de Queen's Park, Verdun
+Sportima Arena
+ECC Sports Stadium	Sports Stadium|ECC Sports
+Stade Al Djigo	Stade Alassane Djigo
+Stade François Trausch
+Stade Général Eyadema
+Stade Municipal, Pétange
+Stade des Volcans	Stade Municipal de Vita Kabasha
+Omar Oucief Stadium	Stade Omar Oucief|Omar Oucief
+Sidi Bernoussi Stadium	Stade Sidi Bernoussi|Sidi Bernoussi
+Radstadion		3
+Skogsvallen		15
+Stadion Birkenwiese	Stadion Birkenwiese (Dornbirn)
+Stebonheath Park		1
+Geraint Thomas National Velodrome	Wales National Velodrome	1
+Usain Bolt Sports Complex
+Ratchaburi Stadium	Dragon Solar Park Stadium|Mitr Phol Stadium|Ratchaburi
+Stade de la Concorde
+Stade des Jeunes
+Edmund Szyc Stadium	Stadion Edmunda Szyca|Edmund Szyc	13
+Areni Stadium	Stadionul Areni|Areni	23
+Central Stadium of the Romanian National Football Centre	Stadionul Buftea	23
+Mircea Chivu Stadium	Stadionul Mircea Chivu|Mircea Chivu	23
+Nicolae Rainea Stadium	Nicolae Rainea	23
+ZELPO Aréna	Stadium Kolkáreň
+Estadio Nueva Esparta	Guaramare Stadium|Nueva Esparta Stadium
+Parque Kukulcán Alamo	Estadio De Beisbol Kukulkan|Estadio Kukulkan|Kukulkan Baseball Stadium|Kukulkan Stadium	12
+Waldstadion Homburg		3
+Klokke Stadion
+Stagg Field	Stagg Field, Chicago	7
+Ronaldão		4
+Roosevelt Stadium	Roosevelt	7
+Sagamihara Gion Stadium	Sagamihara Asamizo Park Stadium|Sagamihara Gion	9
+Sariwon Youth Stadium	Sariwon Youth
+Seals Stadium	Seals	7
+Chandigarh Hockey Stadium	Sector 42 Stadium|Chandigarh Hockey
+Serres Municipal Stadium	Serres Municipal	20
+Fort Grozny Autodrom	Fort Grozny	2
+Rivne Speedway Stadium	Mototrek Stadium, Rivne|Rivne Speedway	22
+The Diamond	The Diamond (Richmond, Virginia)	7
+Doha Sports Stadium	Doha Stadium|Doha Sports	25
+Sportpaleis Alkmaar		10
+Kenan Stadium	Kenan Memorial Stadium|Kenan	7
+Blacktown Baseball Stadium	Blacktown Baseball
+Bellville Velodrome	Techtonic Velodrome
+Braves Field	The Wigwam|National League Park|The Bee Hive	7
+Yokosuka Stadium	Yokosuka	9
+Përparim Thaçi Stadium	Përparim Thaçi
+Segiri Stadium	GOR Segiri|Segiri
+Sri Narong Stadium	Sri Narong
+Samut Sakhon Province Stadium	Samut Sakhon Province
+LECOM Park	McKechnie Field	7
+Rabemananjara Stadium	Rabemananjara
+Rabindra Sarobar Stadium	Lake stadium|Rabindra Sarobar
+Bidvest Stadium	Bidvest
+Whitehall Stadium	Whitehall
+OSiR Stadium	OSiR Stadium in Olsztyn|OSiR	13
+Twerton Park		1
+Estadio Carlos Miranda
+Frankenstadion Heilbronn		3
+Stadion im. Edwarda Jancarza	Edward Jancarz Stadium	13
+Richardson Stadium	Richardson Memorial Stadium|Richardson
+Estádio Joaquim Dinis
+Misurata Stadium	Misurata
+Kirkuk Olympic Stadium	Kirkuk Olympic
+Zaawia Stadium	Zaawia
+Vostok Stadium	Vostok
+Nova Bavaria Stadium	Helios Arena|Arsenal-Bavaria|Arsenal-Bavaria (Kharkiv)|Helios arena (Kharkiv)|Nova Bavaria|Nova Bavaria (Kharkiv)|Nova Bavaria Stadium (Kharkiv)	22
+Geolog Stadium	Geolog	2
+Baluan Sholak Sports Palace	Dvorets Sporta i Kultury imeni Baluana Sholaka|Baluan Sholak Palace of Culture and Sports
+Gurzelen Stadion		14
+Estadio Héroe de Nacozari		12
+Estadio Universitario Alberto "Chivo" Córdoba	Estadio Universitario Alberto Chivo Cordova	12
+Estadio Venustiano Carranza		12
+Estadio Marte R. Gómez	Villareal Anaya Stadium	12
+Estadio Plan de San Luis Potosí		12
+Lafort Arena		22
+Bailing Sport Park
+Estádio Sady Arnildo Schmidt		4
+Estádio ADC Parahyba		4
+Tianjin Tuanbo Football Stadium	Tianjin Tuanbo Football	17
+Energomash Stadium	Salyut Stadium|Energomash	2
+Anatoly Stepanov Stadium	Stadium of Anatoly Stepanov|Anatoly Stepanov	2
+JSC ZAZ Stadium	JSC ZAZ	22
+Oscar Vankesbeeck Stadion
+Estadio Daniel Villa Zapata
+Estadio Miguel Sancho	Miguel Sancho Stadium	16
+Estadio República de Italia	Republica de Italia Stadium|Republic of Italy Stadium	16
+Fikret Karabudak Stadium	Fikret Karabudak	18
+Kastrioti Stadium	Kastrioti
+Levita Stadium	Levita
+Liri Ballabani Stadium	Liri Ballabani
+Powers Field at Princeton Stadium	Princeton University Stadium|Powers Field at Princeton	7
+Shahid Derakhshan Stadium	Sabashahr Stadium|Shahid Derakhshan
+Abdullah Alkhalifa Alsabah Stadium	Mishref Stadium|Abdullah Alkhalifa Alsabah
+Mackay Stadium	Mackay	7
+Salt River Fields at Talking Stick		7
+Surat Thani Province Stadium	Surat Thani Stadium|Surat Thani Province
+Loni Papuçiu Stadium	Loni Papuçiu
+Stadion Rudolfa Labaje
+Stadionul Berceni		23
+Iuliu Bodola Stadium	Stadionul Iuliu Bodola|Iuliu Bodola	23
+Nogueirão		4
+Nha Trang Stadium	Nha Trang
+Oita Athletic Stadium	Oita Athletic	9
+Oshogbo Stadium	Oshogbo	24
+Park Avenue, Aberystwyth	Aberystwyth University Park Avenue|Park Avenue Stadium|Park Avenue	1
+Penrith Stadium	BlueBet Stadium|Penrith
+Perry Park, Brisbane	Perry Park Stadium|Perry Park
+Petah Tikva Municipal Stadium	Petah Tikva Municipal
+Við Løkin	Runavik Stadium
+Stade John Girardin		8
+Kolding Stadium	Kolding Stadion|Kolding
+Kuntz Memorial Soccer Stadium	Kuntz Stadium|Kuntz Memorial Soccer	7
+Mike A. Myers Stadium	Mike A. Myers Stadium and Soccer Field|Mike Myers Stadium|Texas Longhorns soccer stadium|Mike A. Myers	7
+Macau University of Science and Technology Sports Field		17
+Malaya Sportivnaya Arena
+Mayor Radhakrishnan Hockey Stadium	Mayor Radhakrishnan Stadium|Mayor Radhakrishnan Hockey
+McCulloch Stadium	McCulloch	7
+KSZO Municipal Sports Stadium	Miejski Stadion Sportowy "KSZO"|KSZO Municipal Sports	13
+Molepolole Stadium	Molepolole
+Nampo Stadium	Nampo
+Nehru Stadium, Pune
+Netaji Indoor Stadium	Netaji Indoor
+Yurcak Field		7
+Old Fredrikstad Stadion	Fredrikstad Stadion	21
+Plaza para todos de Maracaibo	Plaza de toros Monumental de Maracaibo
+Polytechnic Stadium	Polytechnic	22
+Princess Magogo Stadium	Princess Magogo
+RKS Skra Stadium	RKS Skra	13
+Stade Caroline Faye
+Campo de Rugby Las Terrazas		6
+Lokomotyv Stadium	Lokomotiv Stadium|Lokomotyv	22
+Skive Stadium	Skive Stadion|Skive
+Sportland Arena	A. Le Coq MiniArena
+Ness Ziona Stadium	Nes Tziona Stadium|Ness Ziona
+Stadion ŠRC Sesvete
+Estadio Martín Torres		32
+Valbjarnarvöllur
+Stadio Ettore Mannucci		5
+Stadio Franco Fanuzzi	Franco Fanuzzi Stadium	5
+Stadio Simonetta Lamberti		5
+Stadio Vincenzo Presti	Vincenzo Presti Stadium	5
+Stadio della Vittoria		5
+Colmar Stadium	Colmar	8
+Katerini Stadium	Katerini Municipal Stadium|Katerini	20
+Estadio Nuevo Francisco Urbano	Nuevo Francisco Urbano Stadium	16
+Estadio Lito Pérez	Estadio Municipal de Puntarenas|Olla Mágica
+Centro Tecnico Federale di Coverciano		5
+Las Victorias Stadium	Estadio Las Victorias|Las Victorias
+Gerald J. Ford Stadium	Gerald Ford Stadium|Gerald J. Ford	7
+Stadio Alfredo Viviani		5
+Ōmiya Velodrome	Omiya Keirin Velodrome	9
+Plaza de Toros Cañaveralejo	Arena Cañaveralejo|Cañaveralejo Bull Fighting Ring
+Vila Franca de Xira Bullring	Palha Blanco Bullring	11
+Bullring of Toledo		6
+Santa Cruz Bullring	Bullring of Santa Cruz de Tenerife	6
+Plaza de Toros Monumental de Aguascalientes		12
+Plaza de Toros de Jaén		6
+La Línea de la Concepción Bullring	La Linea bullring|Plaza de toros de La Línea de la Concepción	6
+Amar Hamam Stadium	Amar Hamam
+Visakha Stadium	Prince Stadium|Visakha
+Easi Arena
+Nisporeni Central Stadium	Nisporeni City Stadium|Nisporeni Stadium|Nisporeni Central
+NEOM Stadium	NEOM
+Al-Shorta Stadium	Al-Shorta
+Nazaré Bullring	Praça de Touros da Nazaré	11
+Skelly Field at H. A. Chapman Stadium	Tulsa University Stadium|Tulsa Hurricane football stadium|Skelly Field at H. A. Chapman	7
+Hornet Stadium	Fred Anderson Field at Hornet Stadium|Hornet	7
+Fritz-Grunebaum-Sportpark		3
+Saltergate		1
+SaberCats Stadium	Aveva Stadium|SaberCats	7
+Sardis Road		1
+Prince Turki bin Abdulaziz Stadium	Prince Turki bin Abdul Aziz Stadium|Prince Turki bin Abdulaziz
+Wiener Neustadt Arena	Arena Wiener Neustadt
+Jacques Lemans Arena
+Weidner Field		7
+City Football Station		9
+Gorodeya Stadium	Gorodeya
+Tiberias Football Stadium	Tiberias Municipal Stadium|Tiberias Football
+Stovky
+Casino Arizona Field		7
+Ibrox Park		1,31
+Við Stórá	Við Stórá Stadium
+Arena Coliseu Mateus Aquino	Coliseu do Sertão	4

@@ -1,0 +1,155 @@
+Reading
+Drawing
+Swimming
+Cooking
+Video games	gaming
+Football	soccer
+Painting
+Dancing
+Singing
+Running
+Fishing
+Photography
+Baking
+Gardening
+Cycling
+Knitting
+Hiking
+Writing
+Basketball
+Skateboarding
+Skiing
+Chess
+Camping
+Sewing
+Crocheting	crochet
+Yoga
+Going to the gym	working out|gym
+Playing guitar	guitar
+Playing piano	piano
+Travelling	traveling
+Shopping
+Watching tv	watching movies
+Surfing
+Golf
+Tennis
+Horse riding
+Climbing
+Martial arts	karate
+Collecting stamps	stamp collecting|philately
+Coin collecting	numismatics
+Collecting cards	pokemon cards
+Birdwatching	twitching
+Stargazing	astronomy
+Trainspotting
+Plane spotting
+Model trains	model railways
+Model building
+Lego
+Puzzles	jigsaw puzzles
+Crosswords
+Sudoku
+Board games
+Dungeons & dragons	d&d
+Warhammer
+Larping	larp
+Cosplay
+Magic tricks	magic
+Juggling
+Acting	theatre
+Poetry
+Journaling
+Scrapbooking
+Origami
+Calligraphy
+Pottery	ceramics
+Sculpting
+Woodworking
+Wood carving	whittling
+Metal detecting
+Rock collecting
+Fossil hunting
+Geocaching
+Urban exploring
+Kayaking
+Sailing
+Scuba diving
+Snorkelling
+Archery
+Paintball
+Airsoft
+Hunting
+Beekeeping
+Brewing	homebrewing
+Cheese making
+Wine tasting
+Candle making
+Soap making
+Jewellery making
+Embroidery
+Cross stitch
+Quilting
+Macrame
+Weaving
+Leatherworking
+Blacksmithing
+3d printing
+Coding	programming
+Robotics
+Electronics
+Ham radio
+Drones
+Rc cars
+Car restoration	fixing cars
+Motorcycling
+Karting
+Kite flying
+Bowling
+Darts
+Pool
+Poker
+Podcasting
+Youtube	making videos
+Streaming
+Blogging
+Djing
+Beatboxing
+Producing music
+Volunteering
+Meditation
+Learning languages
+Genealogy	family tree
+History reenactment	reenactment
+Antiquing
+Thrifting
+Bonsai
+Flower arranging	ikebana
+Flower pressing
+Taxidermy
+Aquascaping	fishkeeping
+Ant keeping
+Butterfly collecting
+Dog training
+Speedcubing	rubik's cube
+Speedrunning
+Lock picking
+Parkour
+Trampolining
+Competitive eating
+Extreme ironing
+Cup stacking
+Yo-yo
+Knife throwing
+Axe throwing
+Storm chasing
+Foraging
+Mushroom hunting
+Noodling
+Stone skipping
+Sandcastle building
+Ice sculpting
+Doll collecting
+Letterboxing
+Pen pals	letter writing
+People watching
+Napping	sleeping

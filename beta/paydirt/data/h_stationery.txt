@@ -1,0 +1,81 @@
+Pencil	pencils
+Pen	pens
+Eraser	rubber
+Ruler
+Pencil sharpener	sharpener
+Scissors
+Glue stick	glue
+Highlighter	highlighters
+Colored pencils	coloured pencils|colouring pencils
+Compass	compasses
+Protractor
+Felt tips	markers|felt-tip pens
+Calculator
+Sharpie	marker|permanent marker
+Tape	sellotape
+Stapler
+Whiteboard marker	dry erase marker
+Sticky notes	post-it notes
+Mechanical pencil
+Correction fluid	white-out|tippex|wite-out
+Crayon	crayons
+Set square
+Paper clip	paper clips
+Gel pens	gel pen
+Fountain pen
+Ink cartridge	ink cartridges
+Pencil lead	lead
+Pencil shavings
+Ballpoint pen	biro
+Red pen
+Blue pen
+Black pen
+Chewing gum	gum
+Broken pencil
+Hair tie	hair tie|hairband|hair bobble
+USB stick
+Hole punch
+Rubber bands
+Staples
+Stickers
+Washi tape
+Fineliner	fineliners
+Paintbrush
+Chalk
+Coins	money
+Keys
+Lip balm	chapstick
+Secret notes	note
+Phone
+Earphones	airpods|headphones
+Cheat sheet
+Novelty eraser
+Pen lids	pen lid
+Stencil
+Stylus
+Four-colour pen
+Erasable pen	frixion pen
+Scented markers
+Glitter
+Ink stains
+Badge	pin
+Rubik's cube
+Fidget spinner
+Hand sanitizer
+Plaster	band-aid
+Safety pin
+Toothpick
+Lint
+Key ring	keychain
+Bus pass
+Sweets	candy
+Nail file
+Charcoal
+Watercolour paints
+Dice
+Magnifying glass
+Ribbon
+Name label
+Index cards
+Divider
+Slide rule

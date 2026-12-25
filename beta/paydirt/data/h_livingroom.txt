@@ -1,0 +1,103 @@
+Sofa	couch
+TV	television
+Coffee table
+Rug	carpet
+Lamp
+Armchair	chair
+Cushion	pillow|throw pillow
+Remote	remote control
+Curtains
+Bookshelf	bookcase
+Fireplace
+Blanket	throw
+Books
+Picture frame	photo frame
+Painting
+Plant	houseplant
+Clock
+Window
+Vase
+Games console	xbox|playstation
+Speaker	speakers
+Candle
+Side table	end table
+Ottoman	footstool
+Recliner
+Blinds
+Mirror
+Magazine
+Ornament	ornaments
+Coasters
+Wifi router	router
+Light switch
+Light bulb
+Ceiling fan
+Soundbar
+Record player	turntable
+Vinyl	records
+Radio
+Telephone	landline
+Piano
+Beanbag
+Chandelier
+Dvd player
+Dvds
+Cat
+Dog
+Dog bed
+Cat tree
+Toys
+Board games
+Jigsaw puzzle	puzzle
+Aquarium	fish tank
+Heater	radiator
+Thermostat
+Air conditioner
+Extension cord	power strip
+Plug socket	outlet|power outlet
+Phone charger	charger
+Laptop
+Newspaper
+Tissues
+Trophy
+Globe
+Drinks cabinet
+Mantelpiece	mantel
+Fire poker	poker
+Log basket
+Doorstop
+Smoke alarm	smoke detector
+Family photos
+Photo album
+Slippers
+Tv stand
+Cabinet
+Sideboard
+Rocking chair
+Futon	sofa bed
+Loveseat
+Chaise longue
+Footrest
+Pouffe	pouf
+Nest of tables
+Grandfather clock
+Wallpaper
+Skirting board	baseboard
+Door
+Stairs
+Incense
+Diffuser
+Dust
+Loose change
+Crumbs
+Projector
+Knitting
+Sewing box
+Typewriter
+Chess set
+Telescope
+Snow globe
+Room divider
+Bean bag chair
+Streaming stick	roku|chromecast|fire stick
+Vr headset

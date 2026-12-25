@@ -1,0 +1,1158 @@
+IPhone 7	Apple iPhone 7	1
+IPhone	iPhone (1st generation)|iPhone (first generation)|iPhone (original)|iPhone, model A1203|A1203|iPhone 1|iPhone 2G	1
+Samsung Galaxy S4	S4|Galaxy S4|Galaxy S 4|Galaxy S IV|GT-I9500|GT-I9505|GT-I9505G|Samsung Galaxy S 4|SGS4	2
+IPhone 3GS	Apple iPhone 3GS	1
+Samsung Galaxy S7	S7|Galaxy S7|Samsung S7	2
+Samsung Galaxy S III	Galaxy S 3|SGS 3|Samsung Galaxy S3|Galaxy S III|Galaxy S3|Samsung Galaxy S 3|SGS3	2
+Samsung Galaxy S II	SGS2|Samsung Galaxy S 2|SGS 2|Galaxy S II|Galaxy S2|Samsung Galaxy S2	2
+Samsung Galaxy S5	S5|Galaxy S5|SGS5|SM-G900|klte|Samsung S5|Samsung Galaxy S V	2
+IPhone SE	iPhone SE (1st generation)	1
+Samsung Galaxy S	Samsung Galaxy S i9000t|GT-I9000|Samsung Galaxy S i9000|Samsung Galaxy S1	2
+IPhone 12	Apple iPhone 12	1
+IPhone 15		1
+Nexus 5	Hammerhead|LG D820|LG D821	5
+Samsung Galaxy S6	GS6|S6|SG6|Galaxy S6|GS 6|Samsung GS6|Samsung S6|SG 6|SGS6	2
+Samsung Galaxy S8	Galaxy S8|S8|Samsung S8|SM-G950F	2
+Nokia N95	N95-1|Nokia New 95	3
+IPhone 17	Apple iPhone 17	1
+IPhone 14	Apple iPhone 14	1
+IPhone 13	Apple iPhone 13|iPhone13	1
+Nexus One		4
+Nokia 5800 XpressMusic		3
+IPhone 11 Pro	iPhone Pro|iPhone11 Pro|iPhone11Pro|Apple iPhone 11 Pro|11 Pro	1
+IPhone 16	Apple iPhone 16	1
+Samsung Galaxy S9	S9|Galaxy S9|Samsung S9|SGS9	2
+Galaxy Nexus		2,12
+IPhone 15 Pro	15 Pro|Apple iPhone 15 Pro	1
+IPhone 13 Pro	Apple iPhone 13 Pro
+Samsung Galaxy S10	S10|Galaxy S10|SGS10	2
+Samsung Galaxy Note II	Galaxy Note 2|Galaxy Note II|Samsung Galaxy Note 2	2
+Nexus S	Nexus 2
+Nexus 4	LG-E960
+Samsung Galaxy Note	Samsung Galaxy Note 1|Samsung Galaxy Note N7000	2
+Nokia Lumia 800	Lumia 800	3
+IPhone 14 Pro	14 Pro|Apple iPhone 14 Pro	1
+IPhone Air	iPhone 17 Air|Apple iPhone Air|Apple iPhone 17 Air	1
+Nexus 6		13
+Samsung Galaxy Note 3	Galaxy Note 3|Galaxy Note III|SGN3|SM-N900|SM-N9005	2
+Samsung Galaxy S20	S20|Galaxy S20|Galaxy S11|Samsung Galaxy S11|Samsung S11|Samsung S20	2
+Nokia Lumia 920	Nokia Lumia 920 smartphone	3
+IPhone 18 Pro
+Samsung Galaxy Fold	Winner|Galaxy F|Galaxy Fold|Samsung Fold|Samsung Galaxy F|Samsung Galaxy Winner|Samsung Winner	2
+Nokia N8	N8	3
+Nokia N9		3
+Nokia 3230		3
+IPhone 16 Pro	Apple iPhone 16 Pro	1
+Nokia N73		3
+IPhone 17 Pro	Apple iPhone 17 Pro|17 Pro	1
+Nokia Lumia 610	Lumia 610	3
+Nokia Lumia 1020		3
+LG G2		5
+Nokia N82		3
+LG G4		5
+Pixel	Google Pixel phone|Google Pixel|1st-generation Pixel|Google Pixel (smartphone)|Google Pixel 1|Pixel 1|Pixel Phone|Pixel (1st generation)	4
+HTC One	HTC HTL22|HTC M7|HTC One 802d|HTC One 802t|HTC One 802w|HTC One J	4
+Sony Xperia Z		6
+Nokia N97		3
+IPhone 16e	Apple iPhone 16e	1
+IPhone Duo	iPhone Fold|iPhone Ultra	1
+LG G3	G3|LG-D855	16
+Samsung Galaxy Note 10	Galaxy Note 10|Galaxy Note10|Note 10|Note10|Samsung Galaxy Note10|Samsung Note 10|Samsung Note10	2
+Nokia Lumia 520		3
+Nokia Lumia 720		3
+Nokia N80		3
+Nokia 6630		3
+Nokia N70		3
+Samsung Galaxy Z Flip	Samsung Galaxy Note Flexible	2
+Samsung Galaxy Note 4	Galaxy Note 4|Note 4|Samsung SM-N910|SGN4	2
+Samsung Galaxy	I7500|Samsung i7500|Samsung i7500 Galaxy|Samsung Galaxy i7500	2
+Nokia E71		3
+Nokia Lumia 900		3
+Nokia Lumia 820	Lumia 820	3
+Nokia Lumia 710	Nokia 710|RM-803	3
+Nokia 5230		3
+Samsung Galaxy Ace		2
+HTC One X	HTC One X+|HTC One XL|One X	4
+Pixel 2	Google Pixel 2	4
+Nokia N72		3
+Nokia N71		3
+Nokia 7650		3
+OnePlus 2	OP2|One plus 2|OnePlus Two	11
+Nokia Lumia 930		3,7
+Xperia Play	Sony Ericsson Xperia Play	6
+Nokia Lumia 620		3
+Samsung Galaxy S4 Mini	Samsung GALAXY S4mini	2
+Nokia N93		3
+Nokia 5500 Sport		3
+Nokia 5700 XpressMusic		3
+Sony Ericsson Xperia X1	Sony Ericsson X1|SonyEricsson X1|SonyEricsson Xperia X1|Xperia X1	6
+Nokia 808 PureView		3
+Nokia Lumia 1520	Lumia 1520	3
+Pixel 5	Google Pixel 5
+Nexus 6P
+Samsung Galaxy Note Edge	Samsung SM-N915	2
+Samsung Galaxy S III Mini	Galaxy S III Mini|Galaxy S3 Mini|Samsung Galaxy S3 Mini|Samsung GT-I8190	2
+Nokia Lumia 510		3
+Samsung Galaxy Mini	Samsung Dart	2
+Nokia E90 Communicator		3
+Nokia Lumia 1320		3
+Samsung Galaxy Z Fold 3	Samsung Galaxy Note 22 Ultra|Samsung Galaxy W22|Samsung Galaxy Z Fold3	2
+Microsoft Lumia 640		7,10
+Pixel 3	Google Pixel 3
+Xiaomi Pocophone F1	Pocophone|Pocophone F1	8
+Samsung Galaxy A10	Galaxy A10|SM-A105|SM-A105F|SM-A105FN|SM-A105G|SM-A105M|SM-A105N	2
+Nokia E72		3
+Nokia Lumia 925		3,10
+Nokia N91	N91	3
+Nokia Lumia 625	Lumia 625	3
+Sony Xperia Z1		6
+Nokia N90		3
+Samsung Wave S8500		2
+Samsung Galaxy Z Flip 3	Galaxy Z Flip 3|Galaxy Z Flip3|Samsung Galaxy Z Flip3|Z Flip 3|Z Flip3	2
+Nokia Lumia 830		3
+Nexus 5X	LG Nexus 5X	5,12
+Microsoft Lumia 950		7,10
+HTC Desire HD	HTC Ace|HTC Inspire 4G|SoftBank 001HT	4
+Nokia 5530 XpressMusic		3
+Nokia E63		3
+LG Optimus G		5
+Samsung Galaxy Y		2
+Samsung Galaxy Gio		2
+Pixel 4	Google Pixel 4	12
+Nokia N85		3
+Nokia N92		3
+Nokia E50		3
+HTC Desire	A8181|HTC Bravo	4
+IBM Simon
+Samsung Galaxy Z Flip 4	Galaxy Flip 4|Galaxy Z Flip 4	2
+Microsoft Lumia 535	Lumia 535	3,10
+Nokia Lumia 630	RM-976|RM-977	3
+Nokia 6		3
+LG G6	G6|LGG6|LGUS997	5
+LG G5		5
+LG Optimus 2X	Optimus 2X	5
+Samsung Galaxy Ace 2		2
+Samsung Galaxy A55 5G	Galaxy A55|Galaxy A55 5G|Samsung Galaxy A55	2
+Moto X		14
+Nokia N96		3
+Motorola Droid	Motorola Milestone|Motorola Droid/Milestone	13
+HTC Sensation		4
+Sony Ericsson Xperia X10		6
+Nokia X		3,7
+Pixel 7	Google Pixel 7
+Sony Xperia Z2	DEXP Ixion ML150 Amper M	6
+IPhone 17e		1
+Nokia Lumia 530		3,7
+Pixel 6	Google Pixel 6
+Samsung Galaxy A50	A50|Galaxy A50|Samsung A50	2
+Samsung Galaxy A80	A80|Galaxy A80|Samsung A80	2
+Samsung Galaxy Beam i8530	Samsung Galaxy Beam	2
+HTC Touch Diamond	HTC P3700|O2 XDA Ignito|T-Mobile MDA Compact IV	4
+Samsung Galaxy S Advance	GT-I9070	2
+Sony Xperia Z Ultra		6
+Pixel 8	Google Pixel 8	12
+HTC One S		4
+HTC Magic		4
+Samsung Galaxy A12		2
+Samsung Galaxy A01	Galaxy A01	2
+Samsung Galaxy S5 Mini	Galaxy S5 mini|S5 mini	2
+Samsung Galaxy Alpha	Galaxy Alpha|SM-G850x	2
+Nokia 3		3,17
+Samsung Galaxy J7	Galaxy J7|Galaxy J7 (2015)|Galaxy J7 Duos|Samsung Galaxy J7 (2015)|Samsung Galaxy J7 Duos|Samsung J7|Samsung J7 (2015)	2
+Nokia Lumia 735		3
+BlackBerry Z10		15
+HTC Desire Z		4
+Samsung Ativ S		2
+Sony Xperia S		6
+Samsung i900 Omnia	Samsung SGH-i900	2
+Palm Pre
+Nokia E60		3
+Samsung i8910 Omnia HD	Omnia HD|Samsung i8910	2
+Samsung Galaxy Spica	Samsung Galaxy Portal|Samsung GT-I5700|Samsung I5700	2
+Samsung Galaxy A20	Samsung Galaxy Wide4	2
+Samsung Galaxy Young		2
+Sony Ericsson Xperia Arc		6
+Nokia 6210 Navigator		3
+Samsung Galaxy A71	SM-A715F|Galaxy A71|Samsung SM-A715F	2
+Samsung Galaxy Z Fold 4	Samsung Galaxy Note 23|Samsung Galaxy W23	2
+Samsung Galaxy A52	Galaxy A52|Samsung A52	2
+Xiaomi 11	Xiaomi Mi 11	8
+Samsung Galaxy A3	Samsung Galaxy A3 2015	2
+HTC One M9	HTC One	4
+Nokia 5		3
+Huawei P20	P20	9
+Samsung Galaxy A5	Samsung Galaxy A5 (2016)	2
+Microsoft Lumia 540		7,10
+Huawei P9	P9|EVA-L09	9
+Samsung Galaxy A53 5G	A53|A53 5G|A5360|Galaxy A53|Galaxy A53 5G|GalaxyA53|Samsung A53|Samsung A53 5G|Samsung Galaxy A53	2
+Samsung i5500		2
+Sony Xperia SP	HuaShan|Xperia SP	6
+Samsung Galaxy Mini 2	Samsung Galaxy Mini II	2
+Nokia N86 8MP		3
+Samsung Galaxy A54 5G	Galaxy A54|Samsung Galaxy A54	2
+LG Optimus Black		5
+Samsung Galaxy W	Galaxy W|I8150	2
+Samsung Galaxy Ace Plus	Galaxy Ace +|Galaxy Ace Plus	2
+Pixel 9	Google Pixel 9
+Ubuntu Edge
+Sony Ericsson P1		6
+Moto G	Motorola Moto G (1st generation)|Motorola Moto G	14
+Samsung Galaxy Core		2
+Redmi Note 9	Redmi 10X 4G	8
+Pixel 10	Google Pixel 10	12
+Samsung Galaxy A57 5G	Galaxy A57 5G|Samsung A57 5G	2
+Huawei P10	P10	9
+OnePlus 6T	A6010|A6013|One Plus 6T|OP6T	11
+Samsung Galaxy A40	A40|Galaxy A40|Samsung A40	2
+Samsung Galaxy A70	A70|Galaxy A70|Samsung A70	2
+Samsung Galaxy A73 5G	Galaxy A73|Galaxy A73 5G|Samsung Galaxy A73	2
+Nokia Lumia 505		3
+Samsung Galaxy Grand		2
+HTC Desire S		4
+Sony Xperia U	Xperia U	6
+LG Optimus	LG Optimus GT540	5
+Sony Xperia E	Nanhu	6
+Sony Xperia T		6
+LG Optimus L7	LG-P700|P700	5
+Nokia 5630 XpressMusic		3
+Sony Ericsson P990		6
+HTC Wildfire		4
+Nokia Lumia 928		3
+Samsung Galaxy A30	A30|Galaxy A30|Samsung A30	2
+Samsung Galaxy A15		2
+Sony Ericsson Xperia X2		6
+Sony Ericsson Xperia X10 Mini		6
+LG Optimus 4X HD		16
+LG Optimus L9		5
+Sony Xperia P	Xperia P	6
+Samsung Galaxy S4 Active		2
+LG G Flex		5
+OnePlus 8		11
+Pixel 4a	Google Pixel 4a
+Redmi Note 10	M2101K7AG|M2103K19G|Redmi Note 10 5G	8
+Microsoft Lumia 532		7,10
+Microsoft Lumia 435		7,10
+Sony Xperia M4 Aqua		6
+OnePlus 5	OP5|A5000|One Plus 5	11
+Xiaomi Mi 9		8
+Sony Xperia Z3	Xperia Z3	6
+Microsoft Lumia 650		7,10
+Sony Xperia Z5	Xperia Z5	6
+Samsung Galaxy J5	Galaxy J5|Galaxy J5 (2015)|Galaxy J5 Duos|Samsung Galaxy J5 (2015)|Samsung Galaxy J5 Duos|Samsung J5	2
+Samsung Galaxy A23	Galaxy A23	2
+HTC Hero	Dopod A6288|G2 Touch|T-Mobile G2|T-Mobile G2 Touch	4
+HTC HD2	Leo|HD2|HD2 Leo|HTC HD2 Leo|HTC Leo	4
+Xiaomi Mi 1		8
+HTC Titan		4
+Nokia C5-00	Nokia C5-00.2	3
+LG Optimus L3	LG-E400	5
+Samsung Galaxy Pocket		2
+Nokia 701		3
+Sony Ericsson Xperia X8		6
+LG Optimus G Pro		5
+Sony Ericsson Satio	Idou|Satio|Sony Ericsson U1	6
+Sony Xperia L		6
+Sony Xperia J		6
+LG Optimus One	KU3700|LG-KU3700|LG-P500|LG-SU370|Optimus One|SU370	5
+Samsung Omnia 7		2
+Huawei Ascend P6		9
+Samsung Galaxy Z Fold 6	Samsung Galaxy Fold 6|Samsung Galaxy Fold6|Samsung Galaxy Z Fold6	2
+Samsung Galaxy A25 5G	Galaxy A25|Galaxy A25 5G|Samsung Galaxy A25	2
+LG Optimus 3D		5
+Samsung Galaxy 3	Samsung Galaxy Apollo|Samsung i5800	2
+Samsung Galaxy A14	Samsung Galaxy A14 5G	2
+Samsung Galaxy A11		2
+Samsung Galaxy J	Samsung Galaxy J SGH	2
+Samsung Galaxy A17		2
+Samsung Galaxy A56 5G	Samsung Galaxy A56	2
+Samsung Galaxy A31	Galaxy A31	2
+LG G2 Mini		5
+Nokia XL		3,7
+Samsung Galaxy Z Fold 8		2
+Sony Xperia Z3 Compact	D5803	6
+Samsung Galaxy A03	Galaxy A03|Samsung A03	2
+Samsung Galaxy A13	Samsung Galaxy A13 5G	2
+Pixel XL	Google Pixel XL|Google Pixel XL smartphone|Google Pixel 1 XL|Pixel 1 XL	4
+Samsung Galaxy A90 5G	A90 5G|Galaxy A90|Galaxy A90 5G|Samsung A90|Samsung A90 5G|Samsung Galaxy A90	2
+Samsung Galaxy A8	Samsung Galaxy A8 (2018)	2
+Samsung Galaxy J6		2
+Samsung Galaxy A9	Samsung Galaxy A9 (2016)	2
+HTC One V		4
+Sony Xperia Tipo	Sony Ericsson Xperia tipo|Xperia tipo dual	6
+HTC Windows Phone 8X	Windows Phone 8X by HTC	4
+LG Prada 3.0	LG P940|LG Prada 3.0 P940|Prada 3.0	5
+Nokia 603		3
+Nokia 3660		3
+Samsung Galaxy A24	Galaxy A24|جالكسي إيه 24	2
+Samsung Galaxy Mega	Samsung Galaxy Mega 6.3	2
+Nokia Lumia 810		3
+LG Optimus Vu		5
+Samsung Galaxy Fame		2
+Samsung Galaxy Z Flip 6	Flip6|Samsung Galaxy Flip 6|Samsung Galaxy Flip6|Samsung Galaxy Z Flip6	2
+HTC Butterfly	HTC Droid DNA|HTC J Butterfly	4
+Samsung Galaxy Fit	Galaxy Fit	2
+HTC HD7		4
+Samsung Galaxy S Plus	J.la nbj1625	2
+HTC Touch HD		4
+HTC Legend		4
+Samsung Galaxy Z Fold 7	Samsung Galaxy Z Fold7	2
+Samsung Galaxy Ace 3		2
+Sony Xperia M	Xperia M	6
+Nokia Lumia 525		3
+Asus PadFone
+Samsung Galaxy Note 3 Neo	Galaxy Note 3 Neo	2
+Fire Phone
+IPhone 7 Plus	Apple iPhone 7 Plus	1
+LG V20		5
+Nokia 1		3
+Pixel 3a	Google Pixel 3a
+Redmi Note 7	Xiaomi Redmi Note 7	8
+HTC 10	HTC Perfume	4
+LG V10		5
+Samsung Galaxy J1	Galaxy J1|Galaxy J1 (2015)|Galaxy J1 Duos|Samsung Galaxy J1 (2015)|Samsung Galaxy J1 Duos|Samsung J1	2
+Samsung Galaxy A33 5G	Galaxy A33|Galaxy A33 5G|Samsung Galaxy A33	2
+HTC Windows Phone 8S	Windows Phone 8S by HTC|HTC 8S	4
+HTC Evo 3D		4
+Motorola Atrix 4G	Motorola Atrix	13
+Sony Ericsson Xperia Arc S	Xperia arc S	6
+Nokia 5233		3
+Xiaomi Mi 2		8
+Sony Ericsson Xperia Mini	Sony Ericsson ST15|Sony Ericsson ST15a|Sony Ericsson ST15i	6
+LG Optimus L5	LG Swift L5	5
+Sony Ericsson M600	M600i|M608c|Sony Ericsson M600i|Sony Ericsson M608c	6
+Nokia E6	Nokia E6-00	3
+Nokia Asha 501		3
+Sony Xperia V	Xperia V	6
+LG Optimus 7		5
+Samsung Galaxy A05	Galaxy A05	2
+Samsung Galaxy S4 Zoom	Galaxy S4 Zoom|Samsung S4 Zoom|SM-C101	2
+Sony Ericsson Xperia Ray	Sony Ericsson Xperia ray (ST18i)
+Samsung Galaxy Z Flip 7	Flip7|Samsung Galaxy Flip 7|Samsung Galaxy Flip7|Samsung Galaxy Z Flip7	2
+Samsung Galaxy A04	Galaxy A04	2
+Sony Xperia Z1 Compact	Xperia Z1 Compact	6
+Xiaomi 13		8
+Samsung Galaxy A41		2
+Samsung Galaxy A37 5G	Galaxy A37 5G|Samsung A37 5G	2
+Arirang
+Samsung Galaxy Ace 4		2
+Samsung Galaxy Core 2	Samsung Galaxy Core2	2
+LG G Flex 2	LG G Flex2	16
+Sony Xperia E1		6
+Moto E	Condor|Moto	13,14
+Sony Xperia XZ		6
+Redmi Note 5	Xiaomi Redmi Note 5	8
+Redmi Note 4	Redmi Note Four|Xiaomi Note 4|Xiaomi Note Four|Xiaomi Redmi Note 4|Xiaomi Redmi Note Four	8
+Samsung Galaxy J3	Samsung Galaxy J3 (2016)	2
+Samsung Galaxy A7	Samsung Galaxy A7 (2017)	2
+Nokia 2		3,17
+Xiaomi Mi 8	Mi 8|Mi8|Xiaomi Mi8	8
+OnePlus 7	Op 7	11
+Samsung Galaxy J8		2
+Redmi Note 3	Xiaomi Redmi Note 3	8
+Moto G4	Motorola Moto G4	14
+Huawei P8	P8	9
+Sony Xperia Z5 Premium		6
+Redmi Note 11	2201116SG	8
+Fairphone 2	FP2
+OnePlus X		11
+Samsung Galaxy S Duos	Galaxy S Duos|GT-S7562	2
+HTC Tattoo		4
+HTC Wildfire S		4
+HTC Desire C		4
+Samsung Galaxy Chat		2
+Sony Ericsson Vivaz	Sony Ericsson U5i	6
+Samsung Omnia W		2
+Sony Xperia neo L		6
+LG Optimus Vu II		5
+HTC Incredible S		4
+Samsung Galaxy A34 5G	Galaxy A34|Samsung Galaxy A34	2
+Nokia Lumia 822		3
+Samsung Galaxy R	Galaxy R|Galaxy Z|Samsung Galaxy Z	2
+Samsung Wave II S8530	GT-S8530|Samsung Wave II	2
+Pixel 9 Pro Fold	Google Pixel 9 Pro Fold	12
+Xiaomi 14		8
+Huawei U8800		9
+Samsung i8000 Omnia II	Samsung GT-i8000|Samsung Omnia 2|Samsung Omnia II|Samsung i8000	2
+Samsung Galaxy A16	Samsung Galaxy A16 5G	2
+Xiaomi Mi 10		8
+Samsung Galaxy Round	SM-G910S	2
+LG G Pro 2		5
+OnePlus 7T		11
+Samsung Galaxy M40	Galaxy A60|Samsung A60|Samsung Galaxy A60|Galaxy M40|Samsung M40	2
+LG Velvet		5
+Pixel 11	Google Pixel 11	12
+Oppo Find X9		18
+Samsung Galaxy A02		2
+Samsung Galaxy Z TriFold		2
+Samsung Galaxy M31		2
+Samsung Galaxy Win		2
+Nokia X2		3,7
+BlackBerry Passport		15
+Nokia Lumia 730		3,7
+Xiaomi Mi A1	Mi A1|Xiaomi A1	8
+Samsung Galaxy J7 Prime	Galaxy J7 Prime|J7 Prime|SM-G610|SM-G610F|SM-G610M|SM-G610Y	2
+Huawei Mate 9	Mate 9	9
+Nokia 7		3,17
+Nokia 6.1	Nokia 6 (2018)|Nokia 6 second generation	3
+Samsung Galaxy M20	Galaxy M20|Samsung M20	2
+Nokia 9 PureView		3
+Samsung Galaxy A8s	Galaxy A8s|Galaxy A9 Pro (2019)|Samsung Galaxy A9 Pro (2019)	2
+Nothing Phone 1	phone (1)
+Pixel 6a	Google Pixel 6a|GX7AS
+Microsoft Lumia 430		7,10
+BlackBerry Q10		15
+Sony Xperia acro S		6
+ZTE Blade V880	ZTE Blade
+Droid Incredible	HTC Droid Incredible	4
+Nokia N95 8GB		3
+Samsung S8000 Jet	Jet|Samsung S8000|GT-S8000|S8000|Samsung Jét|Samsung GT-S8000	2
+Pixel Fold	Google Pixel Fold
+Pixel 7a	Google Pixel 7a
+Samsung Galaxy A35 5G	Samsung Galaxy A35	2
+Pixel 8a	Google Pixel 8a
+Sony Xperia ZR		6
+Nokia E62		3
+Pixel 8 Pro	Google Pixel 8 Pro|husky/HK3|G1MNW|GC3VE	12
+Pixel 2 XL	Google Pixel 2 XL|LG-made Pixel 2 XL (taimen)|Pixel 2XL	5
+Droid Razr	Motorola DROID RAZR	14
+Motorola Defy	Defy|Motorola DEFY+ MB526	13
+LG GW620	LG Eve|LG InTouch Max	5
+Huawei Ascend W1		9
+HTC 7 Mozart		4
+Sony Xperia Sola	Xperia sola	6
+Xiaomi Mi CC9 Pro	Xiaomi Mi Not 10	8
+Pixel 9a	Google Pixel 9a
+HTC One Max		4
+LG Vu 3
+Redmi Note 12		8
+OnePlus 8T	OnePlus 8T+ 5G	11
+Poco X3	POCO X3 NFC|Xiaomi Poco X3	8
+LG Wing		5
+Xiaomi Mi 3		8
+Samsung Galaxy Z Flip 8		2
+Xiaomi Mi 4	Xiaomi Mi4	8
+Huawei P50		9
+Pixel 5a	Pixel 5a with 5G|Google Pixel 5a|Pixel 5a 5G
+Samsung Galaxy M32		2
+Sony Xperia M2		6
+Sony Xperia Z series
+Samsung Galaxy J2 Prime	Galaxy Grand Prime Plus|Galaxy J2 Ace|Galaxy J2 Prime|Samsung Galaxy Grand Prime Plus|Samsung Galaxy J2 Ace|Samsung Grand Prime +|Samsung Grand Prime Plus|Samsung J2 Ace|Samsung J2 Prime	2
+Xiaomi Mi MIX 2	Mi MIX 2|Mi MIX Two|Xiaomi Mi MIX Two|Xiaomi MIX 2|Xiaomi MIX Two	8
+Honor 8	FRD-L19|Huawei Honor 8	9
+Samsung Galaxy Grand Prime	SM-G530H	2
+Samsung Galaxy J2	Galaxy J2|Galaxy J2 (2015)|Galaxy J2 Duos|Samsung Galaxy J2 (2015)|Samsung Galaxy J2 Duos|Samsung J2|Samsung J2 (2015)	2
+Samsung Galaxy M10	Galaxy M10|Samsung M10	2
+Nokia 7 Plus	Nokia 7+	3
+LG G8 ThinQ	G8|LG G8	5
+Huawei Mate 20	Huawei Mate20|Mate 20|Mate20	9
+Redmi K20	Xiaomi Mi 9T|Xiaomi Redmi K20|Xiaomi Redmi Killer 20	8
+Samsung Galaxy J4	Samsung Galaxy J4 Core	2
+Xiaomi Mi A2	Mi 6X|Mi6X|Xiaomi Mi 6X|Xiaomi Mi6X	8
+Sony Xperia X		6
+Samsung Galaxy S6 Active	Galaxy S6 Active|S6 Active	2
+IPhone 6s Plus	iPhone6s Plus	1
+Huawei Honor 7		9
+LG Optimus Chat	LG Optimus chat L-04C	5
+Sony Ericsson W960
+HTC Evo 4G		4
+HTC Touch Dual		4
+HTC Touch Pro		4
+HTC Touch		4
+HTC Touch 3G		4
+Samsung Galaxy Xcover	GT-S5690|Samsung Galaxy Xcover 1	2
+Palm Centro
+Sony Ericsson Xperia Neo	Sony Ericsson MT15|Sony Ericsson MT15a|Sony Ericsson MT15i	6
+HTC 7 Trophy		4
+Nokia 600		3
+Samsung Galaxy M30s	Galaxy M30s|Samsung M30s	2
+HTC One Mini		4
+Xiaomi Mi MIX Alpha		8
+HTC Aria		4
+HTC 7 Pro		4
+Honor 8X	Huawei Honor 8X	9
+Redmi 8	Xiaomi Redmi 8	8
+Samsung Galaxy Star		2
+Pixel 10 Pro Fold	Google Pixel 10 Pro Fold
+Samsung Galaxy A36 5G	Galaxy A36|Samsung Galaxy A36	2
+Samsung Galaxy F62	Samsung Galaxy M62	2
+Samsung Galaxy A21s		2
+Samsung Galaxy M51		2
+Sony Xperia 1 III	Xperia 1 III	6
+Realme 7		21
+Huawei Mate 40	Huawei Mate40|Mate 40|Mate40	9
+Samsung Galaxy A10e		2
+Asus ZenFone 5	ASUS ZenFone 5 (2018)
+LG Optimus L4 II		5
+LG Gx		5
+Xiaomi Mi A3	Xiaomi Mi CC9e	8
+Honor 9	Huawei Honor 9 Premium|STF-AL00|STF-AL10|STF-L09|STF-TL10|Huawei Honor 9	9
+Samsung Galaxy J1 Ace Neo	Galaxy J1 Ace Neo|Galaxy J1 Ace VE|Samsung Galaxy J1 Ace VE|Samsung J1 Ace Neo|Samsung J1 Ace VE	2
+Samsung Galaxy C9 Pro		2
+Samsung Galaxy A9 Pro	Samsung Galaxy A9 Pro(2016)	2
+Samsung Galaxy M30	Galaxy A40s|Galaxy M30|Samsung A40s|Samsung Galaxy A40s|Samsung M30	2
+Samsung Galaxy A8 Star	Samsung Galaxy A9 Star	2
+Huawei Mate X	Mate X|MateX	9
+Sony Xperia 1	Xperia 1	6
+HTC U12+	HTC U12 Plus	4
+Redmi 5	Redmi Five|Xiaomi Redmi 5|Xiaomi Redmi Five	8
+Samsung Galaxy M13		2
+Samsung Galaxy Xcover 5		2
+Xiaomi 12	2201123G	8
+Samsung Galaxy M23 5G	Galaxy M23|Galaxy M23 5G|Samsung Galaxy M23	2
+HTC 7 Surround	HTC Surround|HTC T8788	4
+Siemens SX1
+LG Optimus Q	Cyon Optimus Q|LG-LU2300|LU2300	5
+Samsung Focus		2
+Sony Xperia ZL		6
+HTC First	Facebook Phone|HTC 1st|HTC Myst	4
+LG Optimus L5 II		16
+HTC Touch Pro2	HTC Fortress	4
+HTC TyTN II		4
+HTC Advantage X7500 series	HTC Advantage X7500	4
+HTC TyTN		4
+HTC S710		4
+HTC Touch Viva		4
+HTC S730		4
+HTC Touch Cruise		4
+HTC Wizard		4
+HTC Desire X		4
+BlackBerry Storm		15
+Sony Xperia Ion	Xperia ion	6
+HTC Radar		4
+Acer Liquid A1		20
+Huawei Ascend Mate		9
+LG Optimus Chic		5
+Huawei IDEOS	Huawei IDEOS U8150	9
+Neo 1973	GTA01
+Palm Pixi
+Huawei Sonic		9
+Sony Xperia Go		6
+Samsung Galaxy M14 5G	Samsung Galaxy M14	2
+Greenphone
+HTC Smart		4
+Sony Xperia 1 V	Xperia 1 V
+LG Quantum	C900	16
+HTC Butterfly S		4
+Huawei Mate 60	Mate60|Mate60 Pro	9
+Sony Xperia TX	Sony LT29i	6
+HTC Artemis	dopod P800|Era MDA Compact III|HTC P3300|HTC P3301|Orange SPV M650|T-Mobile MDA Compact III	4
+Huawei Mate XT	Huawei Mate XT Ultimate Design	9
+Oppo Find X8		18
+Xiaomi 15		8
+Samsung Galaxy Grand 2		2
+Sony Xperia 1 II		6
+Samsung Galaxy A20s	Galaxy A20s|Samsung A20s	2
+Samsung Galaxy A2 Core	Galaxy A2 Core|SM-A260|SM-A260F|SM-A260G	2
+Pixel 10a	Google Pixel 10a|G4H7L|GE1GQ|GV0BP
+Xiaomi Mi 10T	Redmi K30S Ultra	8
+Oppo Find X3		18
+Xiaomi Mi 11 Ultra	Mi 11 Ultra	8
+Samsung Galaxy A10s		2
+IPhone 13 mini	13 mini|Apple iPhone 13 mini	1
+Huawei Ascend Mate7	huawei mate 7	9
+Sony Ericsson Xperia X10 Mini pro	Sony Ericsson U20a|Sony Ericsson U20i	6
+LG G Pro Lite		5
+HTC One Mini 2		4
+Jolla	Jolla Phone J1|Jolla J1
+Xiaomi Mi 6	Mi 6|Mi6|Xiaomi Mi6	8
+Fairphone 3	FP3
+Samsung Galaxy On5		2
+HTC U11	muskie	4
+Honor 10	Huawei Honor 10	9
+ROG Phone	ASUS ROG Phone ZS600KL|ASUS ROG Phone
+Redmi Note 6 Pro	Xiaomi Redmi Note 6 Pro	8
+Samsung Galaxy M53 5G	Galaxy M53|Galaxy M53 5G|Samsung Galaxy M53	2
+Meizu MX4		19
+Freedom 251
+Sony Xperia X Performance		6
+Xiaomi Mi 4i	Mi 4i|Mi4i|Xiaomi Mi4i	8
+Samsung Galaxy M22		2
+Sony Xperia C4		6
+BlackBerry Priv	Priv	15
+Redmi Note 2	Xiaomi Redmi Note 2	8
+Sony Xperia M5		6
+Sony Xperia Z5 Compact		6
+OnePlus 10 Pro		11
+Sony Xperia 1 IV		6
+Sony Ericsson Live with Walkman	Sony Ericsson Live|Sony Ericsson WT19i	6
+Sony Ericsson Xperia Active		6
+Samsung Ativ Odyssey		2
+Motorola Photon	ISW11M|Motorola Photon 4G	13
+Droid Razr M	Motorola Droid Razr M	14
+Samsung i847 Rugby Smart	SGH-i847|Samsung Rugby Smart	2
+Samsung Infuse 4G		2
+HTC Blue Angel		4
+Sony Xperia miro	ST23a|ST23i	6
+Meizu M9		19
+Samsung Galaxy M54 5G	Samsung Galaxy M54	2
+Samsung Galaxy Xcover 2		2
+Motorola Backflip		13
+LG Optimus LTE	LG Nitro HD	5
+Realme 5	realme five	21
+Samsung BlackJack	Samsung SGH-i607	2
+Dell Venue Pro
+Sony Ericsson Xperia Mini Pro	Sony Ericsson SK17|Sony Ericsson SK17a|Sony Ericsson SK17i	6
+GeeksPhone Peak
+LG Optimus Zip		16
+Huawei Pura X		9
+Xiaomi Mi 11 Lite		8
+Pixel 11 Pro Fold	Google Pixel 11 Pro Fold	12
+Samsung Galaxy A07		2
+Oppo Reno14		18
+Samsung Galaxy M21		2
+Xiaomi Mi 10 Ultra	Xiaomi Mi 10 Extreme Commemorative Edition	8
+Oppo Reno15		18
+Xiaomi Mi 2A		8
+Xiaomi Mi 2S		8
+OnePlus 9		11
+Oppo Find N6		18
+Nokia Lumia 635		3,7
+HTC Desire Eye		4
+Redmi 1S	Xiaomi Hongmi 1S|Xiaomi Redmi 1S	8
+Xiaomi 11T		8
+Samsung Galaxy M52 5G		2
+Nokia 7.2		3,17
+Realme 5 Pro	realme five Pro|realme Q	21
+Sony Xperia XZ1	Sony Xperia XZ 1|Sony XZ 1|Sony XZ1|Xperia XZ 1|Xperia XZ1|XZ1	6
+Xiaomi Mi Note 2		8
+LG K10	LG K10 2017	5
+BlackBerry KeyOne	KEYone	15
+Moto Z	Lenovo Moto Z|Motorola Moto Z	13
+Samsung Galaxy On7		2
+Nokia 4.2		3
+Xiaomi Mi Max 2	Mi Max 2|Mi Max Two|Xiaomi Max 2|Xiaomi Max Two|Xiaomi Mi Max Two	8
+Xiaomi Mi MIX 2S		8
+Redmi 7	Xiaomi Redmi 7	8
+Nokia 2.1	Nokia 2 V	3,17
+Nokia 3.1		3
+Nokia 5.1		3
+Redmi 7A	Xiaomi Redmi 7A	8
+Honor 20	Huawei Honor 20	9
+Samsung Galaxy A60	A60|Galaxy A60|Samsung A60	2
+Xiaomi Mi A2 Lite	Mi A2 Lite|Redmi 6 Pro|Xiaomi Redmi 6 Pro	8
+Librem 5
+Xperia XZ2 Premium	Sony Xperia XZ 2 Premium|Sony Xperia XZ2 Premium|Xperia XZ 2 Premium|XZ 2 Premium|XZ2 Premium	6
+Redmi 3	Xiaomi Redmi 3	8
+Sony Xperia E3		6
+Sony Xperia XA		6
+Xiaomi Mi 5	Mi 5|Xiaomi Mi5	8
+BlackBerry Classic		15
+Microsoft Lumia 640 XL		10
+Redmi 2	Hongmi 2|Xiaomi Redmi 2	8
+Xiaomi Mi 4c		8
+Acer Liquid Metal	Acer Liquid MT	20
+ZTE Tania
+Samsung Galaxy SL	Samsung Galaxy S SCL|Samsung Galaxy S scLCD	2
+Samsung Galaxy Y Pro DUOS		2
+HTC Excalibur	HTC S620	4
+HTC Cavalier		4
+Meizu M8		19
+Samsung BlackJack II	Samsung SGH-i617	2
+Sony Ericsson Xperia Neo V		6
+HTC Sensation XL		4
+HTC Touch Diamond2	HTC Topaz	4
+HTC Max 4G		4
+Fujitsu Toshiba IS12T
+Samsung Omnia M		2
+Sony Xperia SL		6
+Motorola MPx200	MPx200	13
+HTC ChaCha		4
+HTC Explorer		4
+IPhone 15 Pro Max	15 Pro Max|Apple iPhone 15 Pro Max	1
+Fairphone 5	FP5
+Nokia 2.2		3,17
+Samsung Galaxy S24 Ultra	Galaxy S24 Ultra|S24 Ultra|Samsung S24 Ultra|Muse3	2
+Motorola Atrix 2		13,14
+Droid Pro		14
+Samsung Galaxy F04		2
+Samsung Galaxy A06	Galaxy A06|Samsung A06	2
+IPhone 16 Plus	Apple iPhone 16 Plus|16 Plus	1
+Samsung Galaxy F15 5G		2
+Xiaomi Mix Fold 2	Xiaomi Mi Mix Fold 2	8
+GeeksPhone Keon
+Nokia Asha 500		3
+Sony Xperia C		6
+Redmi A1		8
+OnePlus Nord	AC2003	11
+Honor 30		9
+Sony Xperia 5 II		6
+Redmi K40	Xiaomi Mi 11X	8
+Samsung Galaxy S21 Ultra		2
+Samsung Galaxy J4 Core		2
+Xiaomi 17		8
+LG Optimus L70	LG L70	16
+Sony Xperia C3		6
+IPhone 13 Pro Max	Apple iPhone 13 Pro Max	1
+Samsung Galaxy F52 5G	Samsung Galaxy F52	2
+Redmi 10		8
+Samsung Galaxy A03s		2
+Samsung Galaxy S Duos 3		2
+Fairphone 4	FP4
+LG Optimus L2		16
+HTC Desire 610		4
+Blackphone
+LG Optimus Slider		16
+Oppo N1		18
+Samsung Galaxy Pocket Plus		2
+Samsung Galaxy Y DUOS		2
+Samsung Galaxy A26 5G	Galaxy A26|Galaxy A26 5G|Samsung A26|Samsung A26 5G|Samsung Galaxy A26	2
+Sony Xperia XA1	Sony Xperia XA1 Dual|Xperia XA1	6
+Xiaomi Mi MIX		8
+Asus ZenFone 6	ASUS 6Z|ZenFone 6
+Samsung Galaxy C5	Galaxy C5	2
+Moto X4		14
+Huawei Nova		9
+HTC U Ultra		4
+Nokia Lumia 638		3
+Sony Xperia XZ Premium	Sony XZ Premium|Xperia XZ Premium|XZ Premium	6
+Sony Xperia XZ1 Compact	Sony XZ1 Compact|Xperia XZ1 Compact|XZ1 Compact	6
+Moto C	Motorola Moto C	14
+LG V50 ThinQ	LG V50	5
+Essential Phone	Essential PH-1|PH-1|Phone
+Xperia XZ2	Sony Xperia XZ 2|Sony XZ 2|Sony XZ2|Xperia XZ 2|Sony Xperia XZ2	6
+Nokia 7.1		3,17
+Samsung Galaxy J1 Nxt		2
+Samsung Galaxy C7		2
+Oppo Find X	Find X|FindX|Oppo FindX	18
+Redmi Go	Xiaomi Redmi Go	8
+Nokia 8.1	Nokia X7	3,17
+Xiaomi Mi 9 SE	Mi 9 SE	8
+LG V40 ThinQ		5
+Samsung Galaxy A6s		2
+Huawei Nova 3i	Huawei P Smart Plus	9
+Samsung Galaxy M33 5G	Galaxy M33|Galaxy M33 5G|Samsung Galaxy M33	2
+Huawei Honor 4C		9
+Samsung Galaxy Folder		2
+Redmi 10C		8
+Fairphone 1	FP1|FP1U
+Huawei Honor 6		9
+Huawei U8860 Honor	Huawei Honor|Huawei U8860	9
+Acer Liquid E		20
+Acer beTouch E110		20
+HTC Rezound		4
+Huawei Ascend P1		9
+Toshiba TG01
+Kyocera Echo
+LG VS740		5
+HP Pre 3
+HTC Raider 4G		4
+HTC Salsa		4
+Huawei Honor 5X	Honor 5X|Huawei GR5|Huawei GR5W	9
+Alcatel Idol 4	Alcatel Idol 4S
+IPhone 18 Pro Max
+Samsung Galaxy A18		2
+Meizu M3 Note		19
+Samsung Galaxy A27 5G		2
+Samsung Jack	Samsung SGH-i637	2
+Samsung Galaxy S 4G LTE	Droid Charge|Galaxy S Aviator|Galaxy S Lightray 4G	2
+Motorola Milestone XT720		13,14
+Treo 650
+Meizu M3S		19
+HP Elite x3
+Moto E3	Lenovo Moto E3	14
+Meizu M5		19
+Sony Xperia XA2	Xperia XA2	6
+Huawei P8 lite	Huawei P9 lite 2017|Huawei P8 Lite 2017	9
+Redmi Note 5A	Xiaomi Note 5A|Xiaomi Redmi Note 5A|Xiaomi Redmi Y1	8
+BlackBerry Z3		15
+Droid Maxx	Motorola Droid Ultra	14
+Xiaomi Redmi Pro	Redmi Pro	8
+Redmi K50		8
+HTC Desire 600	Desire 600	4
+Alcatel One Touch Fire
+Meizu MX3		19
+Acer Liquid Z5		20
+Asus Zenfone Max Pro M1	Zenfone Max Pro (M1)
+BlackBerry Z30		15
+Samsung Galaxy J5 Prime	Galaxy J5 Prime|Samsung J5 Prime	2
+HTC Touch2		4
+Droid X		13
+Oppo A18		18
+Sony Xperia XZs	Sony XZs|Xperia XZs	6
+Moto G5	Moto G5 Plus|Moto G5s|Moto G5s Plus	13
+Casio G'zOne Commando
+GeeksPhone One
+Meizu MX		19
+Redmi K60	Poco F5 Pro	8
+Sony Xperia 5 IV
+Samsung Galaxy J1 mini prime	Galaxy J1 mini prime|Galaxy V2|Samsung Galaxy V2|Samsung J1 mini prime|Samsung V2	2
+Redmi 9A	Redmi 9A Sport	8
+Redmi 9C	POCO C31	8
+LG Leon	LG Leon LTE	5
+Samsung Galaxy Mega 2		2
+Xiaomi Civi		8
+Sony Xperia XZ3	Sony XZ3|Xperia XZ3	6
+Samsung Wave 723	GT-S7230|GT-S7230B|GT-S7230E|GT-S7233E|Samsung S7230	2
+Treo 600
+BlackBerry Torch		15
+Samsung Epix	Samsung SGH-i907	2
+Aquos Phone SH-06D	SH-06D
+BlackBerry Key2		15
+Nokia 5.1 Plus		3,17
+Nokia 6.1 Plus		3,17
+Redmi	Xiaomi Redmi|Red Rice|Hongmi	8
+Redmi 6A	Xiaomi Redmi 6A	8
+Huawei P10 Lite	P10 Lite	9
+Xiaomi Mi 8 SE	Mi 8 SE	8
+Motorola RAZR i		13,14
+Samsung Galaxy S22 Ultra	Galaxy S22 Ultra|S22 Ultra|Samsung Galaxy S22 Ultra 5G	2
+Pixel 3 XL	Google Pixel 3 XL|Pixel 3XL
+Sony Xperia 1 VI	Xperia 1 VI
+Samsung Galaxy M34 5G	Galaxy M34|Galaxy M34 5G|Samsung Galaxy M34	2
+Redmi 10A	Redmi 10A Sport	8
+IPhone 14 Plus	Apple iPhone 14 Plus
+IPhone 14 Pro Max
+Samsung Galaxy J1 Ace	Galaxy J1 Ace|Samsung J1 Ace	2
+HTC Desire 310	Desire 310	4
+Samsung Galaxy Y Plus		2
+IPhone 15 Plus	Apple iPhone 15 Plus	1
+Nothing Phone 2	phone (2)
+Samsung Galaxy M35 5G	Galaxy M35|Galaxy M35 5G|Samsung Galaxy M35	2
+IPhone 16 Pro Max	16 Pro Max|Apple iPhone 16 Pro Max	1
+Droid Turbo		14
+Samsung Galaxy S III Neo	Galaxy S III Neo|Galaxy S3 Neo|Samsung Galaxy S3 Neo	2
+Fairphone 6	Fairphone (Gen. 6)|FP6
+Sony Xperia E4		6
+Nokia 1 Plus	Nokia 1.1 Plus	3
+Redmi K30	POCO X2	8
+Nokia 2.3		3
+Moto G8		14
+BlackBerry Leap		15
+ROG Phone II	Asus ROG Phone II|ROG Phone 2|ROG Phone Two
+Sony Xperia PRO		6
+BQ Aquaris E5
+Oppo R7		18
+Pixel 3a XL	Google Pixel 3a XL
+Redmi K30 Pro	POCO F2 Pro	8
+Samsung Z3		2
+Samsung Galaxy A22		2
+Huawei Nova 7		9
+Oppo F17 Pro	Oppo A93|Oppo Reno4 F|Oppo Reno4 Lite	18
+Samsung Galaxy M01		2
+Samsung Galaxy F41		2
+Sony Xperia 5 III	Xperia 5 III	6
+HTC One A9	Original:	4
+Huawei U8230		9
+Motorola Cliq	Motorola Dext Mb220|Motorola Dext|DEXT MB220	13
+HTC Desire SV	HTC One SV	4
+Acer CloudMobile S500	Acer S500|Acer CloudMobile	20
+Acer DX900		20
+Acer beTouch E130		20
+T-Mobile myTouch 4G		4
+Huawei Ascend P2		9
+I-mate 810-F
+Nokia 3620		3
+Nokia E73 Mode	Nokia E73	3
+Motorola Q	Moto Q	13
+Huawei Ascend D1		9
+Huawei Ascend G600		9
+HP Veer
+HTC Inspire 4G		4
+HTC Rhyme	HTC Bliss	4
+HTC Canary		4
+HTC One X+		4
+HTC Butterfly 3	J butterfly	4
+Huawei Honor 3C		9
+Samsung Galaxy J1 Mini	Galaxy J1 mini|Samsung J1 mini	2
+Realme 16	realme 16 series	21
+HTC HD Mini		4
+Huawei Ascend D Quad		9
+Xiaomi Redmi 3S	Redmi 3S	8
+Huawei G8	Huawei G7 Plus	9
+Toshiba g500
+Vertu Ti
+Acer neoTouch P400		20
+Dell Venue
+Droid 3		14
+Droid 4		14
+Droid Razr HD		14
+Sierra Wireless Voq
+Palm Pre 2
+Xiaomi Mi Note Pro		8
+Meizu PRO 5 Ubuntu Edition		19
+Pepsi P1
+Huawei Honor 6X	Honor 6X|Huawei 6X|Huawei GR5 2017|Huawei Mate 9 lite|Rongyao 6X	9
+Redmi 5A		8
+Xiaomi Mi 5s Plus		8
+Xperia XZ2 Compact	Sony Xperia XZ 2 Compact|Xperia XZ 2 Compact|XZ 2 Compact|XZ2 Compact|Sony Xperia XZ2 Compact	6
+Samsung Galaxy F22		2
+OnePlus 9 Pro		11
+Sony Xperia XA1 Ultra		6
+Huawei Nova 9		9
+Huawei Ascend W2		9
+Xiaomi Mi 1S	Mi 1S	8
+Huawei Y6	Honor 4A	9
+HTC Phoebus		4
+HTC Typhoon		4
+HTC Tornado		4
+HTC Startrek		4
+HTC Sonata		4
+Samsung Galaxy S25 FE	Galaxy S25FE|Samsung Galaxy S25FE|Samsung S25FE	2
+Sony Xperia E5		6
+Xiaomi Mi 5c		8
+Huawei Y5	Huawei Y560	9
+Redmi 4X	Redmi 4|Xiaomi Redmi 4|Xiaomi Redmi 4X	8
+Droid 2	Motorola Milestone 2|Motorola Droid 2	14
+Motorola Triumph		13,14
+Redmi 15	Xiaomi Redmi 15	8
+Acer Allegro		20
+IPhone 17 Pro Max	Apple iPhone 17 Pro Max|17 Pro Max	1
+Pixel 10 Pro XL	Google Pixel 10 Pro XL	12
+OnePlus 11	OnePlus 11 5G	11
+Samsung Galaxy Xcover 6 Pro	Galaxy Xcover 6 Pro	2
+Huawei Honor 3X	Honor 3X	9
+Samsung Galaxy J3 Pro		2
+Xiaomi Mi 10 Lite		8
+Redmi 9	POCO M2|POCO M2 Reloaded|Redmi 9 Prime	8
+LG G3 Stylus		5
+Poco F3		8
+Meizu 18		19
+Sony Xperia PRO-I
+Oppo F9		18
+Samsung Wave 3 S8600	Samsung GT-S8600|Samsung Wave III|Samsung Wave 3	2
+HTC ThunderBolt		4
+Lenovo IdeaPhone K900	IdeaPhone K900
+BlackBerry Porsche Design P'9981	Blackberry P9981	15
+Intel AZ210
+Nokia 8 Sirocco	TA-1005	3
+Moto G6	Motorola Moto G6	13
+Oppo F7		18
+Xiaomi Mi 5X		8
+Samsung Galaxy Xcover 4	Galaxy Xcover 4	2
+Moto G54 5G	Moto G54	14
+Xiaomi Mi 11i	Redmi K40 Pro+|Xiaomi Mi 11X Pro	8
+HTC Butterfly 2		4
+Moto G7		14
+HTC Desire 616
+HTC Desire 820		4
+Nothing Phone 2a/2a Plus	phone ( 2a )|Nothing phone ( 2a )
+Pyongyang Touch
+Samsung Galaxy F23 5G	Galaxy F23|Galaxy F23 5G|Samsung Galaxy F23	2
+Vivo X100
+Redmi Y1	Xiaomi Redmi Y1	8
+Redmi Note 5 Pro	Xiaomi Redmi Note 5 Pro	8
+PinePhone Pro
+Ninetology Black Pearl II	Fly IQ442 Miracle
+Redmi 12C	POCO C55|Xiaomi Redmi 12C	8
+Pixel 9 Pro	Google Pixel 9 Pro
+Poco X3 Pro		8
+Asus Zenfone Zoom ZX550	ZX551ML|ASUS ZenFone Zoom
+Sony Xperia 5 V
+Samsung Galaxy S25 Ultra	Galaxy S25 Ultra|Samsung S25 Ultra|S25 Ultra	2
+Samsung Galaxy S22+	Galaxy S22+|S22+	2
+Xiaomi 13T		8
+Xiaomi 12 Lite		8
+Redmi K70		8
+Redmi 12		8
+Honor 9X	Rongyao 9X	9
+Black Shark 2	Xiaomi Black Shark 2	8
+Oppo F1		18
+Nokia 6.2		3,17
+Realme X2 Pro		21
+Samsung Galaxy Folder 2		2
+Huawei P40 Pro		9
+Redmi S2	Redmi Y2|Xiaomi Redmi S2|Xiaomi Redmi Y2	8
+Xiaomi Mi 10 Pro		8
+Sony Xperia 10 II		6
+Realme 3	realme three	21
+Moto X Play		13
+Huawei P30 lite	Huawei Nova 4e	9
+Xiaomi Mi Note 3		8
+Samsung Galaxy M55 5G	Galaxy M55|Galaxy M55 5G|Samsung Galaxy M55	2
+Vivo X50
+Samsung Galaxy J3 Prime		2
+OnePlus 8 Pro		11
+Samsung Wave 525	GT-S5250|Samsung S5250	2
+Asus ZenFone 7
+Xiaomi Mi 10T Pro		8
+Sony Xperia 10 III		6
+Samsung REX		2
+LG Optimus 3D Max		5
+Samsung Wave Y		2
+Samsung Wave 575		2
+Acer X960		20
+Acer beTouch E120		20
+Acer beTouch E100/E101		20
+Acer neoTouch P300		20
+Acer neoTouch S200		20
+Motorola A3100		13
+HTC J		4
+LG Incite	LG CT810 Incite	5
+HTC Evo Shift 4G	The Evo Has an Alter Evo	4
+HTC Evo 4G LTE		4
+HTC Iris		4
+HTC Magician		4
+LG Optimus it		5
+Cat S60
+Nextbit Robin
+Redmi Note Prime	Redmi Note 1S 4G|Xiaomi Redmi Note 1S 4G|Xiaomi Redmi Note Prime	8
+HTC Desire 500	Desire 500|Desire 500 Dual Sim|HTC Desire 500 Dual Sim	4
+Meizu PRO 5		19
+Nüvifone A50	Garmin-ASUS Nüvifone A50
+Meizu M2		19
+HTC One X9		4
+Samsung Galaxy A08		2
+Xiaomi 15T Pro		8
+Xiaomi 17T Pro		8
+Oppo A16		18
+Redmi 15C		8
+Huawei Ascend G300		9
+Nokia 105 4G		3
+LG K series
+Realme C15		21
+Xiaomi 17T		8
+ZTE Axon 7	Axon 7
+Samsung Wave M	Samsung GT-S7250|Samsung Wave 725	2
+T-Mobile myTouch by LG	T-Mobile myTouch Q by LG	16
+Treo 180
+Treo 750
+Treo 700w
+Droid Bionic	Motorola Droid Bionic	14
+Sony Xperia X Compact		6
+Meizu MX6		19
+Meizu M3 Max		19
+Meizu PRO 6		19
+Meizu M3E	Blue Charm E|Meizu E	19
+HTC U Play	HTC UPlay	4
+LG isai Beat	LGV34	16
+Micromax Canvas 2 A110	Micromax A110 Canvas 2
+Xiaomi 14T Pro		8
+Sony Xperia ZL2		6
+Sony Xperia XA2 Ultra	Xperia XA2 Ultra	6
+Oppo R17		18
+T-Mobile myTouch 4G Slide		4
+Samsung Galaxy Duos		2
+Huawei GT3	Honor 7 Lite|Honor 5c	9
+Huawei P Smart 2019		9
+Huawei STREAM X GL07S		9
+BlackBerry Storm 2		15
+Samsung Galaxy A06 5G	Galaxy A06 5G|Samsung A06 5G	2
+Red Hydrogen One
+HTC Exodus
+Redmi Note 12S	Xiaomi Redmi Note 12	8
+Moto E4		13
+Honor 8 Pro	Huawei Honor 8 Pro	9
+Nokia C3		3,17
+Huawei Mate 80		9
+Samsung Galaxy S26 Ultra	Galaxy S26 Ultra|Samsung S26 Ulrra	2
+Pixel 6 Pro	Google Pixel 6 Pro
+Nothing Phone 3	phone (3)
+Infinix Note 60 Pro
+Meizu M5 Note		19
+Lenovo P2
+Xiaomi Mix Fold 4		8
+Honor Magic 6 Pro		9
+Samsung Galaxy Z Flip 7 FE		2
+Acer beTouch E400		20
+Alcatel One Touch 980
+ZTE Engage
+Pantech Vega Racer	IM-A760S|IM-A770K|IM-A775C|IM-A780L|Pantech Sky Vega Racer|Vega Racer|Sky Vega Racer
+BlackBerry Torch 9800		15
+Samsung Galaxy A17 5G		2
+Meizu M6s		19
+Meizu M3		19
+Oppo A53	Oppo A53 (2020)	18
+Honor 8A		9
+Redmi Note 9 Pro		8
+Nokia 1.4		3,17
+Sony Xperia Ace II
+Motorola Edge 20		13,14
+Honor Play 20
+Meizu M6 Note		19
+Xiaomi Mix Fold 3		8
+Redmi 5 Plus	Redmi Note 5|Xiaomi Redmi Note 5|Redmi Five Plus|Xiaomi Redmi 5 Plus|Xiaomi Redmi Five Plus	8
+Samsung Galaxy On8	Galaxy On8|Samsung On8	2
+Xiaomi Mi 8 EE	Xiaomi Mi 8 Explorer Edition	8
+Huawei Honor 7X	Honor 7X|Huawei 7X|Huawei Mate SE|Rongyao 7X	9
+Samsung Galaxy E series		2
+Oppo A73		18
+Redmi 4A	Xiaomi Redmi 4A	8
+Oppo A73s		18
+Samsung Wave 533		2
+Samsung Galaxy Xcover 7	Galaxy XCover7|Samsung Galaxy XCover 7 5G EE|Samsung Galaxy XCover 7 5G Enterprise Edition|Samsung Galaxy XCover 7 EE|Samsung Galaxy XCover 7 Enterprise Edition|SM-G556B|SM-G556B UD|SM-G556B/DS|SM-G556BU1	2
+Vivo X70	Vivo X70 Pro|Vivo X70 Pro+
+Vivo X80
+Redmi Note 9S	Xiaomi Redmi Note 9S	8
+Samsung Galaxy A50s		2
+Oppo Find X5		18
+Samsung Galaxy A05s	Samsung Galaxy F14|Samsung Galaxy M14	2
+Xiaomi Mi 10T Lite	Xiaomi Mi 10T Lite 5G	8
+Redmi Note 11 Pro		8
+Huawei Ascend G6		9
+HTC Desire 510		4
+Huawei Ascend Mate 2	Huawei Ascend Mate 2 4G	9
+Redmi 10 5G	Redmi Note 11E	8
+Oppo Reno		18
+Nokia X30		3,17
+Nokia C31		3,17
+Moto E22	E22i|Motorola E22i|Moto E22i|Moto E12	13
+Xiaomi 13 Lite		8
+Redmi Y3	Xiaomi Redmi Y3	8
+Vivo X90
+HTC Desire 601	Desire 601|HTC Desire	4
+Oppo Find N2		18
+Xiaomi 13 Pro		8
+Vivo V50	V50|Jovi V50
+CMF Phone 2 Pro
+Realme C11		21
+Redmi 9T	Redmi 9T Power	8
+OnePlus 12		11
+Huawei Mate 70		9
+Motorola Edge 50 Neo	Edge 50 Neo	13
+OnePlus 13		11
+Xiaomi Civi 3		8
+Samsung Galaxy S25+	Samsung Galaxy S25 Plus|S25+	2
+OnePlus Open		11
+Poco M5	Redmi 11 Prime	8
+Redmi Note 13		8
+Samsung Galaxy S24+	Galaxy S24+|S24+	2
+Oppo Find X7		18
+Sony Xperia 8		6
+Xiaomi Mi 8 Lite	Mi 8 Lite	8
+Moto E6	Motorola Moto E6	13
+Nokia C1		3,17
+Oppo Reno2	Oppo Reno 2	18
+Samsung Galaxy Avant		2
+Tecno Spark 4
+Xiaomi Mi 9 Pro	Xiaomi Mi 9 Pro 5G	8
+HTC Desire 620	Desire 620	4
+Meizu M1 Note		19
+Realme C1	c1	18,21
+InFocus M330	M330
+BQ Aquaris E4.5
+Sony Xperia XA1 Plus		6
+Huawei Nova Y61		9
+Redmi 13	Redmi 13 4G	8
+Realme X50 Pro		21
+Realme 6 Pro		21
+Nokia X10		3,17
+Nokia G10		3,17
+Oppo Reno4 Lite		18
+Realme 8		21
+Honor 50
+OnePlus Nord 2 5G	OnePlus Nord 2	11
+Oppo A12		18
+Moto G9	Moto G9 Play
+Realme Narzo 20 Pro		21
+Realme 6		21
+Realme 6i		21
+Moto E7
+Nokia 2.4		3,17
+Vivo V19
+Huawei Y9a		9
+Realme 7 Pro		21
+Huawei Mate 40 Pro	Huawei Mate40 Pro|Mate 40 Pro|Mate40 Pro	9
+Vivo X60
+Realme C12		21
+Realme Narzo 30 Pro		21
+Poco F4		8
+Acer Liquid Z630		20
+Huawei GR3	Huawei Enjoy 5S	9
+Asus ZenFone 8	ZenFone 8
+Xiaomi 13T Pro		8
+Oppo R9	Oppo F1 Plus	18
+Black Shark Helo
+Vivo X300 Pro
+Clicks Communicator
+Meizu 20 Infinity		19
+Motorola Edge 60 Pro		13

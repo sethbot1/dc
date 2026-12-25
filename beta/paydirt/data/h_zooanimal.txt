@@ -1,0 +1,137 @@
+Lion
+Elephant
+Giraffe
+Tiger
+Monkey
+Zebra
+Penguin
+Bear
+Gorilla
+Hippo	hippopotamus
+Rhino	rhinoceros
+Panda	giant panda
+Snake
+Flamingo
+Kangaroo
+Crocodile
+Seal	sea lion
+Polar bear
+Camel
+Chimpanzee	chimp
+Meerkat
+Lemur
+Leopard
+Parrot
+Alligator
+Otter
+Koala
+Orangutan
+Ostrich
+Cheetah
+Tortoise
+Turtle
+Lizard
+Red panda
+Jaguar
+Peacock
+Wolf
+Llama
+Owl
+Sloth
+Eagle
+Iguana
+Buffalo	bison
+Antelope
+Gazelle
+Warthog
+Porcupine
+Emu
+Tapir
+Anteater
+Armadillo
+Wallaby
+Komodo dragon
+Spider	tarantula
+Frog
+Poison dart frog
+Capybara
+Okapi
+Snow leopard
+Puma	cougar|mountain lion
+Lynx
+Ocelot
+Hyena
+Baboon
+Mandrill
+Marmoset
+Tamarin
+Gibbon
+Spider monkey
+Capuchin
+Macaw
+Toucan
+Cockatoo
+Vulture
+Condor
+Pelican
+Stork
+Crane
+Ibis
+Cassowary
+Rhea
+Kookaburra
+Shark
+Stingray
+Jellyfish
+Bat	fruit bat
+Aardvark
+Wildebeest	gnu
+Impala
+Kudu
+Oryx
+Eland
+Python
+Cobra
+Boa constrictor
+Chameleon
+Gecko
+Caiman
+Gharial
+Axolotl
+Platypus
+Echidna
+Wombat
+Tasmanian devil
+Binturong
+Fossa
+Coati
+Raccoon
+Skunk
+Beaver
+Walrus
+Manatee
+Dolphin
+Alpaca
+Yak
+Goat
+Donkey
+Pygmy hippo
+Naked mole rat
+Mongoose
+Serval
+Caracal
+Dhole
+Maned wolf
+Spectacled bear
+Sun bear
+Sloth bear
+Bongo
+Duiker
+Peccary
+Markhor
+Takin
+Secretary bird
+Shoebill	shoebill stork
+Hornbill
+Kiwi
+Puffin

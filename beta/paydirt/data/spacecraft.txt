@@ -1,0 +1,2493 @@
+Voyager 1	Mariner 77A|Mariner Jupiter/Saturn A|MJS 77A|Outer Planets A|Voyager 77-2|Voyager I|Voyager1	1
+International Space Station	Station Alpha|NA1SS|ISS	1,3,7,8
+James Webb Space Telescope	Webb Space Telescope|Webb Telescope|JWST|Next Generation Space Telescope|NGST	6
+Hubble Space Telescope	Hubble|Large Space Telescope|HST	6
+Voyager 2	Voyager II|Mariner 77B|Mariner Jupiter/Saturn B|MJS 77B|Outer Planets B|Voyager 77-3|Voyager2	1
+Sputnik 1	PS-1|Elementary Satellite 1|Object PS|Prosteishiy Sputnik|Prosteyshiy Sputnik-1|Satellite-1
+New Horizons	New Frontiers 1	1
+Mir	Mir space station
+Kepler space telescope	Kepler Space Observatory	1
+Rosetta	Rosetta space probe	3
+Pioneer 10	Pioneer F
+Skylab		1
+Pioneer 11	Pioneer G
+Space Shuttle Challenger	Challenger|Orbiter Vehicle 99|OV-099|OV099	1
+Phoenix	Phoenix lander|Phoenix Mars Lander|Phoenix Mars Mission
+Vostok 1		5
+Juno		2
+Perseverance	Percy|Mars rover Perseverance|Perseverance rover	1
+Spitzer Space Telescope	SST|SIRTF|Space Infrared Telescope Facility	2
+Sputnik 2	Prosteyshiy Sputnik 2
+Spirit	2003-027A|Mars Exploration Rover - A|Mars Exploration Rover Spirit|MER-2|MER-A|Spirit rover	2
+Mariner 10	Mariner '73|Mariner 73-2|Mariner 73J|Mariner Venus/Mercury 1973|Mariner Venus/Mercury 73|Mariner-J|PL-732A	2
+Luna 1	AMS Luna 1|Artificial Planet 1|E-1 No. 4|First Cosmic Ship|Lunik 1|Mechta|Ye-1 No. 4
+Dawn		2
+Space Shuttle Discovery	Discovery Space Shuttle|Orbital Vehicle 103|OV-103|OV103|Discovery	1
+MESSENGER		1
+Opportunity	2003-032A|Mars Exploration Rover Opportunity|MER-1|MER-B|Opportunity rover	2
+Curiosity	Mars Science Laboratory|Curiosity rover	1
+Luna 2	E-1 No. 7|Lunik 2|Second Soviet Cosmic Rocket|Ye-1A No. 7
+Space Shuttle Columbia	Orbiter Vehicle 102|OV-102|OV102|STS Columbia OV-102|Columbia	1
+Philae		3
+InSight	GEMS|Geophysical Monitoring Station|InSight Lander	1,2
+Space Shuttle Atlantis	Orbital Vehicle 104|OV-104|OV104|Atlantis	1
+Mars Orbiter Mission	MOM|Mangalyaan	9
+Space Shuttle Endeavour	Orbital Vehicle 105|OV-105|OV105|STS Endeavour OV-105|Endeavour	1
+Mariner 9	Mariner 71I|Mariner Mars '71|Mariner-I	2
+Chandra X-ray Observatory	CXO|Advanced X-ray Astrophysics Facility|AXAF
+Tiangong space station	CSS|Tiangong|China Space Station	4
+Mars Reconnaissance Orbiter	MRO	2
+Mars Express	MEX	3
+Mariner 4	Mariner C-3	2
+Chandrayaan-1	Chandrayaan I	9
+Explorer 1
+Parker Solar Probe	PSP|NASA Solar Probe|Solar Probe Plus
+Ingenuity	Ginny|JPL Mars Helicopter Scout|Mars Helicopter|Mars Helicopter Ingenuity|Mars Helicopter Scout|NASA - Ingenuity|Ingenuity Mars Helicopter	2
+Herschel Space Observatory	Herschel
+Mars Pathfinder	Pathfinder|Carl Sagan Memorial Station|MESUR Pathfinder|Sagan Memorial Station	1,2
+Gaia	Gaia mission	3
+Mars Science Laboratory	MSL	1
+Buran	OK-1.01|OK-1K|Orbiter 1K|Space Shuttle Buran
+Venera 7
+2001 Mars Odyssey	Mars Global Mapper|ARES|Mars Odyssey|MGM	2
+MAVEN	Mars Atmosphere and Volatile Evolution|Mars Scout 2
+OSIRIS-REx	New Frontiers 3|OSIRIS-APEX
+Tiangong-1	Heavenly Palace 1|Tiangong1	4
+Luna 9	Ye-6 No. 13
+Mariner 2	Mariner II|Mariner-Venus 1962	2
+Nancy Grace Roman Space Telescope	Joint Dark Energy Mission|JDEM|NGR Space Telescope|NGRST|Roman Observatory|Roman Space Telescope|Wide Field Infrared Survey Telescope|WFIRST	1
+Mars Global Surveyor	MGS	1
+Chang'e 4	Chang'e4	4
+Luna 3	E-2A No. 1|E-2A No.1
+Venus Express	VEx
+Magellan	VRM|Venus Orbiting Imaging Radar|VOIR|Magellan orbiter|Magellan spacecraft|Venus Radar Mapper	2
+Venera 1	Sputnik 8|Venera-1VA No.2
+Mars 2020	M2020|Mars 2020 Rover Mission|Mars2020	1
+Chandrayaan-2		9
+Mars 3		5
+Mariner 1		2
+Hayabusa2	Hayabusa 2	7
+Lunar Reconnaissance Orbiter	LRO	6
+SELENE	Kaguya|Selenological and Engineering Explorer	7
+Tianwen-1	2020 Chinese Mars Mission|Huoxing-1|HX-1|TW-1	4
+Salyut 1
+Hipparcos		3
+Soyuz 1		5
+Space Shuttle Enterprise	Orbital Vehicle 101|OV-101|OV101|Enterprise
+Venera 3
+Chang'e 5		4
+Wilkinson Microwave Anisotropy Probe	MAP|Explorer 80|Microwave Anisotropy Probe|MIDEX-2|WMAP	1
+Soyuz 11		5
+Luna 25	Luna-Glob Lander	8
+Chang'e 3		4
+Hayabusa	Mu Space Engineering Spacecraft C|MUSES-C	7
+Vostok 6		5
+Chang'e 1		4
+IRAS	Infrared Astronomical Satellite|IR Astronomy Satellite
+Luna 10	Lunik 10
+Transiting Exoplanet Survey Satellite	TESS|Explorer 95|MIDEX-7
+Jupiter Icy Moons Explorer	JUICE|Jupiter Icy Moon Explorer	3
+Ulysses	ISPM|Odysseus|International Solar Polar Mission|Ulysses Heliospheric Mission|Ulysses orbiter|Ulysses spacecraft	2
+Mariner 3		1
+Giotto
+Luna 16
+Solar and Heliospheric Observatory	SOHO|1995-065A|1995-065A SoHO|Solar Heliospheric Observatory	1,3
+Venera 9	4V-1 No. 660
+Venera 4	4V-1 No. 310
+Sputnik 3	3-y ISZ|3-y Sovetskiy ISZ|D No. 2|Object D
+Mars 2	M-71 No. 171
+Deep Impact	Deep Impact Flyby	2
+Mars Observer	Mars Observer; MO	2
+Fobos-Grunt	Phobos-Grunt
+Vostok 2		5
+Mars Polar Lander	Mars Surveyor '98 Lander	1,2
+Stardust		2
+Mariner 5		2
+Huygens	Huygens probe
+Luna 24
+Planck	COBRAS/SAMBA	3
+Vanguard 1	Vanguard I
+NEAR Shoemaker	NEAR|Near Earth Asteroid Rendezvous|Near Earth Asteroid Rendezvous - Shoemaker
+Mars Climate Orbiter	Mars Surveyor '98 Orbiter	1,2
+Shenzhou 5
+Wide-field Infrared Survey Explorer	WISE|NGSS|Explorer 92|Medium Explorer 6|MIDEX-6|NEOWISE|Next Generation Sky Survey|Wide-field Infrared Telescope|Wide-field Telescope	2
+Shenzhou 7
+Lunokhod programme	Lunokhod
+Emirates Mars Mission	Mars Hope
+Luna 21	Lunik 21
+Lunar Gateway	Gateway|DSG|Deep Space Gateway|LOP-G|LOPG|Lunar Orbital Platform Gateway	1,3,7
+Surveyor 3	Lunar Surveyor 3|Lunar Surveyor III|Surveyor III|Surveyor SC-3	1
+Akatsuki	PLANET-C|Venus Climate Orbiter	7
+Voskhod 2		5
+Venera 2	3MV-4 No.4
+Venera 8
+Luna 20
+Cosmic Background Explorer	COBE|Explorer 66	6
+Chang'e 2		4
+SMART-1		3
+Compton Gamma Ray Observatory	CGRO|Compton Observatory|Gammy Ray Observatory	6
+Tiangong-2	Tiangong2	4
+Omid
+Luna 17	LOK Luna 17|Lunik 17|E-8 No. 203
+Surveyor 1	Surveyor I|Surveyor SC-1	1
+Korabl-Sputnik 2	Sputnik 5	5
+Mercury-Redstone 3	Freedom 7	1
+Shenzhou 9
+Smart Lander for Investigating Moon	SLIM|Moon Sniper|Smart Lander for Investigating the Moon	10
+Europa Clipper	Europa Multiple-Flyby Mission	2
+Shenzhou 6
+Lucy		1
+Gemini 4	Gemini IV	1
+Mars 1
+Solar Orbiter	SolO|SolarOrbiter	1,3
+Venera 5	4V-1 No. 330
+Aryabhata	Aryabhatta	9
+CoRoT	Convection Rotation and Planetary Transits|Convection, Rotation et Transits planétaires	3,11
+Dong Fang Hong 1	China 1|PRC 1|Dong Fang Hong I
+Telstar 1	Telstar	1
+Mariner 8	Mariner Mars '71|Mariner-H	2
+Vostok 5		5
+Beagle 2	Mars Express Lander
+Shenzhou 10
+Gemini 3	Gemini III	1
+Gemini 5	Gemini V	1
+Venera 10
+Neil Gehrels Swift Observatory	Swift|Medium Explorer 3|Swift Gamma-ray Burst Mission|Explorer 84|Explorer LXXXIV|MIDEX-3|Swift Gamma-ray Burst Explorer	6
+Lunokhod 1	8EL No. 203|Device 8EL No. 203|Moonwalker 1
+Euclid	SPACE|DUNE|Dark Universe Explorer|Euclid (spacecraft)|Euclid ESA|Euclid telescope|Spectroscopic All Sky Cosmic Explorer
+Surveyor 5	Surveyor SC-5	1
+Surveyor 7	Surveyor SC-7	1
+Surveyor 6	Surveyor SC-6	1
+Luna 5
+Pioneer 1	Able 2|Pioneer Able	1
+Ranger 7
+Luna 15
+Lunar Orbiter 1	Lunar Orbiter I
+Luna 4
+Pioneer 4	Pioneer IV	2
+LADEE	Lunar Atmosphere and Dust Environment Explorer
+Mercury-Atlas 6	Friendship 7|Mercury-Atlas 6 (MA-6)	1
+Chang'e 6	CE-6	4
+Solar Dynamics Observatory	SDO|2010-005A	6
+Aditya-L1	ADIT	9
+Luna 13
+GALEX	Explorer 83|Galaxy Evolution Explorer|Small Explorer 7|SMEX-7	1
+Black Knight satellite conspiracy theory
+Fermi Gamma-ray Space Telescope	Fermi|GLAST|FGST|Gamma-ray Large Area Space Telescope	1
+Soyuz 3		5
+SpaceShipOne	Model 316|Scaled Composites Model 316 SpaceShipOne
+Psyche	Discovery 14	2
+Deep Space 1	DS1|DS-1	1
+Mars 6
+ESTCube-1
+Venera 11
+Gemini 1		1
+Spacelab
+Venera 6	4V-1 No. 331
+XMM-Newton	XMM|High Throughput X-ray Spectroscopy Mission|X-ray Multi-Mirror Newton	3
+Genesis		2
+Vostok 4		5
+LCROSS	LCROSS S-S/C|LCROSS Shepherding Spacecraft|Lunar Crater Observation and Sensing Satellite|S-S/C|Shepherding Spacecraft
+Vostok 3		5
+Gemini 7	Gemini VII	1
+Luna 14
+Gemini 12	Gemini XII	1
+Ranger 1		2
+Ranger 8
+Luna 12	Lunik 12
+Voskhod 1		5
+Salyut 4
+Ohsumi	Ōsumi
+Interstellar Boundary Explorer	Explorer 91|IBEX|SMEX 10
+Surveyor 4	Surveyor SC-4	1
+Surveyor 2		1
+Yinghuo-1		4
+Soyuz 9		5
+Lunar Orbiter 5	Lunar Orbiter V
+Luna 7
+Luna 8
+Mars 96		8
+Pioneer 0	Able 1	12
+Lunar Orbiter 4	Lunar Orbiter IV
+Venera 12	1978-086A
+Ranger 4
+Venera 13
+Lunar Prospector	Discovery 3
+Luna 11	Lunik 11
+Gemini 6A	Gemini VI-A	1
+Gemini 9A	Gemini 9AもしくはGemini IX-A|Gemini IX-A	1
+Shenzhou 8
+Soyuz TMA-08M		8
+Spektr-R	SRT|RadioAstron
+GOCE	Earth Explorer 1|Global Ocean Circulation Explorer	3
+Soyuz TMA-12		8
+Soyuz 2		5
+Soyuz MS-10	Soyuz MS10
+Luna 6	E-6 No.7
+Mars 4
+Lunar Orbiter 3	Lunar Orbiter III	1
+Mercury-Redstone 4	Liberty Bell 7	1
+Vega program
+Kosmos 482	4V-1 No. 671|Cosmos 482|V-72 No. 2
+ROSAT	ROentgen SATellite
+Salyut 7
+Luna 19
+Luna 18
+Salyut 3	Almaz 2
+Salyut 6
+Infrared Space Observatory	ISO
+Mars 5
+AstroSat		9
+Soyuz 10		5
+Soyuz 8		5
+Soyuz 7		5
+Soyuz 13		5
+Clementine	Deep Space Program Science Experiment|DSPSE
+Beresheet	Sparrow|B'reshit|Beresheet Moon Probe|Bereshit|Bereshit Moon Probe
+Shenzhou 11
+Lunar Orbiter 2	Lunar Orbiter II
+Deep Space 2	Scott|Amundsen|Mars Microprobe	2
+Ranger 9
+Landsat 7
+Mercury-Atlas 7	Aurora 7	1
+Mercury-Atlas 8	Sigma 7	1
+Zond 2
+Dragonfly	Titan Dragonfly	1
+Soyuz TMA-19M		8
+Soyuz TMA-09M		8
+Advanced Composition Explorer	ACE|Explorer 71
+NuSTAR	Explorer 93|SMEX-11|Nuclear Spectroscopic Telescope Array
+INTEGRAL	International Gamma-Ray Astrophysics Laboratory	1,3,8
+Uhuru	Explorer 42|X-ray Small Astronomical Satellite 1
+Astérix		11
+Korabl-Sputnik 1	Sputnik 4|Sputnik IV Crash Site	5
+Soyuz 23		5
+Soyuz TMA-11		8
+Soyuz 6		5
+Gaganyaan	ISRO Orbital Vehicle
+Sojourner	Microrover Flight Experiment	2
+Trace Gas Orbiter	TGO|ExoMars Orbiter|ExoMars Trace Gas Orbiter	3,8
+Ranger 2		2
+Ranger 5
+Zhurong	Zhu Rong (Mars Rover)|Zhurong (rover)	4
+Mars 7	3MP No.51P
+Kliper
+Nozomi		7
+Ranger 6
+Space Shuttle Pathfinder	Orbital Vehicle 98|OV-098|OV098|Pathfinder
+Upper Atmosphere Research Satellite	UARS	1
+Mercury-Atlas 9		1
+Tyazhely Sputnik	Sputnik 7|Tyazheliy Sputnik|Venera 1VA No.1
+Salyut 2
+International Ultraviolet Explorer	IUE|Explorer 57|SAS-D	1,3
+Cos-B	Celestial Observation Satellite B|COS-B Satellite Mission
+Yutu	Chang'e 3 Rover|Change3Rover|Yutu-1	4
+PLATO	PLAnetary Transits and Oscillations of stars
+Lunokhod 2
+Akari	Akari (Astro-F)|AKARI 500@399|ASTRO-F	7
+Luna 22
+Luna 23
+Soyuz TMA-13		8
+Soyuz TMA-14		8
+Soyuz 16		5
+Pioneer 2	Able 3	1
+Pioneer 3		1
+IKAROS		7
+Venera 15	4V-2 No. 860
+Venera 14
+Deep Space Climate Observatory	Triana|DSCOVR|GoreSat
+Zond 1
+Soyuz TMA-18M		8
+Soyuz TMA-20M		8
+TIROS-1	TIROS-A	1
+Soyuz TMA-16M		8
+Astron
+CHEOPS	Characterising Exoplanets Satellite
+Soyuz TMA-15		8
+Soyuz 12		5
+Soyuz 14		5
+Terra	EOS AM-1	6
+Soyuz MS-03		8
+Soyuz MS-01		8
+Soyuz MS-05		8
+Soyuz MS-08
+Shenzhou 12		4
+Soyuz TMA-5		8
+Ranger 3		2
+Zond 5
+LISA Pathfinder	SMART-2	3
+Vanguard TV-3	Vanguard Test Satellite F|Vanguard Test Vehicle 3|Vanguard Test Vehicle-Three|Vanguard TV3|Vanguard 1A
+Envisat		3
+Shenzhou 1
+Suisei	Planet-A	7
+Soyuz TMA-03M		8
+Soyuz TMA-11M		8
+Soyuz TM-31		8
+Soyuz TM-32		8
+Soyuz TMA-14M		8
+Soyuz TMA-05M		8
+Soyuz TMA-02M		8
+Manned Orbiting Laboratory	MOL	12
+Yohkoh	Solar-A	10
+Einstein Observatory
+Spektr-RG	SRG|Spectrum-X-Gamma|SXG|Spectrum + Röntgen + Gamma	8
+Soyuz TMA-9		8
+Soyuz TMA-6		8
+Soyuz TMA-17		8
+Soyuz MS-02		8
+Soyuz 15		5
+Soyuz MS-06
+Soyuz MS-07		8
+Soyuz MS-15		8
+Soyuz T-15		5
+Soyuz 37		5
+Soyuz 33		5
+Shenzhou 13
+Soyuz TMA-22		8
+Kosmos 954
+Jules Verne ATV	ATV-001|ATV-001 Jules Verne|Automated Transfer Vehicle 001	3
+Venera-17	Venera-D
+USA-193	L-21|NRO Launch 21|NROL-21
+Hiten	Celestial Maiden|Mu Space Engineering Spacecraft A|MUSES-A	10
+Schiaparelli EDM	Schiaparelli|EDM lander|EXOMARS 2016 EDM|Schiaparelli EDM lander	3,8
+Blue Ghost Mission 1	Blue Ghost 1|Blue Ghost M1|CLPS 7|Ghost Riders in the Sky|TO-19D|TO19D
+Explorer 2
+Zond 3
+Hera	Hera spacecraft	3
+Soyuz TMA-12M		8
+Soyuz TMA-01M		8
+Soyuz TMA-15M		8
+Soyuz TMA-04M		8
+Soyuz TMA-06M		8
+Soyuz TMA-13M		8
+Soyuz TMA-10M		8
+Reuven Ramaty High Energy Solar Spectroscopic Imager	Explorer 81|HESSI|High Energy Solar Spectroscopic Imager|RHESSI|SMEX-6	1
+BeppoSAX	BeppoSAX X-ray satellite
+Terrestrial Planet Finder	TPF	1
+Hinode	Solar Terrestrial Probe 2|Solar-B|STP 2	7
+TRACE	Explorer 73|SMEX-4|Transition Region and Coronal Explorer	1
+Soyuz TMA-21		8
+Soyuz 22		5
+Soyuz TMA-10		8
+GRACE and GRACE-FO	GRACE|Gravity Recovery and Climate Experiment	1
+Gravity Probe B	GP-B
+Pioneer 5	Able 4|Paddle-Wheel Satellite|Pioneer P-2	1
+Soyuz 27		5
+Soyuz MS-04		8
+Soyuz TMA-19		8
+Soyuz MS-09		8
+Soyuz TMA-16		8
+Soyuz 20		5
+Soyuz 7K-ST No.16L	Soyuz T-10-1|Soyuz T-10a	5
+Soyuz MS-11		8
+Soyuz MS-13
+Soyuz MS-16		8
+Soyuz TMA-20		8
+Rosalind Franklin	ExoMars rover|Rosalind Franklin rover
+Soyuz TMA-2		8
+Soyuz TMA-8		8
+Venera 16	4V-2 No. 861
+Soyuz TMA-7		8
+International Cometary Explorer	ICE|Explorer 59|IME-H|International Magnetospheric Study-H|International Sun-Earth Explorer-3|International Sun-Earth Explorer-C|ISEE-3|ISEE-C	6
+Phobos 2
+IM-1	Odie|CLPS-2|Odysseus|TO2-IM|Intuitive Machines-1	1
+Mikoyan-Gurevich MiG-105	MiG-105
+SCORE	Project SCORE
+Soyuz TMA-17M		8
+Soyuz TM-34		8
+Soyuz TMA-07M		8
+Suzaku	ASTRO-E2|ASTRO-EII	1,10
+Astronomical Netherlands Satellite	Astronomical Netherland Satellite|ANS
+Interface Region Imaging Spectrograph	IRIS|Explorer 94|Small Explorer 12|SMEX-12
+Kosmos 557	DOS-3|Cosmos 557
+Korabl-Sputnik 4	Sputnik 9	5
+Soyuz TM-11		5
+Soyuz TM-14		8
+Soyuz TM-13		5
+Soyuz T-8		5
+Soyuz MS-12		8
+Intermediate eXperimental Vehicle	IXV	3
+Soyuz TM-3		5
+Soyuz TMA-18		8
+Soyuz 24		5
+Soyuz MS-19	MS-19	8
+Soyuz MS-18		8
+Soyuz TMA-3		8
+Kosmos 133
+Soyuz TMA-4		8
+Luna E-1 No.1	Luna 1958A
+CONTOUR	Comet Nucleus Tour
+Lockheed Martin X-33	X-33
+Greenhouse Gases Observing Satellite	GOSat|Ibuki	7
+Vega 1
+Aqua	EOS PM-1|EOS-Aqua	1
+Azerspace-1/Africasat-1a	Africasat-1a|Azersat|Azerspace-1
+Elon Musk's Tesla Roadster	2018 CN41|2018-017A|5YJRE1A34A1000686|Elon's Tesla|Musk's Tesla Roadster|Tesla Roadster (spacecraft)|Tesla Roadster in space|Tesla Roadster of Elon Musk|Tesla Roaster and Starman
+Hitomi	NeXT|ASTRO-H|New X-ray Telescope	6,10
+Far Ultraviolet Spectroscopic Explorer	FUSE|Explorer 77|MIDEX-0
+Korabl-Sputnik 5	Sputnik 10	5
+Soyuz TM-6		5
+Soyuz TM-30		8
+Ptichka	Burya|OK-1.02|OK-2K|Orbiter 2K|Space Shuttle Ptichka
+Soyuz TM-12		5
+Soyuz MS-14
+Soyuz 25		5
+Soyuz MS-17		8
+Shenzhou 15		4
+Alouette 1	Alouette-A|S27-3|S27-A
+Mariner 7	Mariner Mars 69B	2
+Shenzhou 3
+Shenzhou 2
+Chang'e 5-T1	Chang'e 5 Flight Test Device|Chang'e 5 Test Vehicle
+Kosmos 359
+Sakigake	MS-T5
+Kosmos 96
+Bigelow Expandable Activity Module	BEAM
+Tianwen-2	ZhengHe	4
+Soyuz TM-9		5
+Soyuz TM-33		8
+AGILE	Astro-rivelatore Gamma a Immagini Leggero
+SPHEREx	MIDEX-9|Explorer 102	2
+EXOSAT	HELOS|X-ray Observatory satellite	3
+Solar Maximum Mission	SMM|SMMS|Solar Maximum Mission Satellite|SolarMax
+Rossi X-ray Timing Explorer	Explorer 69|RXTE
+Salyut 5	OPS-3
+Shenzhou 16		4
+Soyuz TM-5		5
+Altair	LSAM|Lunar Surface Access Module	1
+Soyuz TM-24		8
+Vanguard 2	Vanguard II
+Soyuz TM-22		8
+Soyuz TM-2		5
+Korabl-Sputnik 3	Sputnik 6	5
+Soyuz TM-7		5
+Explorer 3		2
+Kosmos 140
+Pioneer Venus Orbiter	Pioneer 12|Pioneer Venus 1|Pioneer Venus A|PVO
+Martian Moons eXploration	MMX	7
+Johannes Kepler ATV	ATV-002|ATV-002 Johannes Kepler|Automated Transfer Vehicle 002	3
+Kosmos 419
+Vega 2
+Wind	IPL|GGS/Wind|Global Geospace Science Wind|Interplanetary Physics Laboratory|ISTP/Wind	1
+Peregrine Mission One	CLPS TO2-AB|Peregrine 1|Peregrine Lunar Lander 1|Peregrine Lunar Lander flight 01|Peregrine Mission 1|TO2-AB
+Ikonos
+CloudSat	ESSP 4|P00-4	1
+RazakSAT
+Shenzhou 4
+Kosmos 1	Sputnik 11|DS-2 No.1
+Space Station Freedom
+Kosmos 21
+Venera 2MV-1 No.1
+Breakthrough Starshot
+Soyuz TM-29		8
+Soyuz TM-8		5
+Soyuz TM-21		8
+Soyuz TM-17		8
+Soyuz TM-15		8
+Extreme Ultraviolet Explorer	EUVE|Explorer 67
+Granat	1AS No. 420|Astron 2	5
+Mir-2
+Shenzhou 18
+Prospero	X-3
+Soyuz TM-10		5
+Soyuz TM-25		8
+Kosmos 186 and Kosmos 188	Kosmos 186	5
+Project West Ford	Project Needles
+Soyuz TM-27		8
+Soyuz TM-18		8
+Soyuz TM-20		8
+Soyuz TM-19		8
+Soyuz TM-23		8
+Nilesat
+Jupiter Icy Moons Orbiter	JIMO
+Soyuz TM-4		5
+Mars 1M
+Luna E-1 No.2	Luna 1958B
+Albert Einstein ATV	ATV-004|ATV-004 Albert Einstein|Automated Transfer Vehicle 004	3
+Phobos 1
+Mariner 6	Mariner Mars 69A	2
+CALIPSO	ESSP 3|ESSP3|PICASSO-CENA	1,11
+Explorer 4
+Mars 2MV-3 No.1	Sputnik 24
+Soyuz TM-28		8
+Soyuz TM-16		8
+Soyuz TM-26		8
+Tenma	ASTRO-B|Tenma X-ray Satellite Mission
+Kosmos 305
+Ariel 1	UK1|S51|S-51|1962 Omicron 1|International Ionosphere Satellite|UK 1	1
+Space Interferometry Mission	SIM|SIM PlanetQuest|SIM Lite Astrometric Observatory	1
+Shenzhou 17		4
+HALCA	Haruka|VLBI Space Observatory Programme|MUSES-B|VSOP	10
+Kvant-1
+Azur	GRS 1|GRS A
+Kwangmyŏngsŏng-2	Bright Star 2|Gwangmyeongseong-2|KMS-2|Lode Star 2
+Kosmos 300
+Kosmos 111
+Titan Saturn System Mission	TSSM
+Kosmos 496		5
+Venus Orbiter Mission	Indian Venusian orbiter mission|Shukrayaan-1|Venusian orbiter mission of India|ISRO's mission to Venus	9
+Kosmos 60
+Edoardo Amaldi ATV	ATV-003|ATV-003 Edoardo Amaldi|Automated Transfer Vehicle 003	3
+VERITAS		2
+Zond 6
+Advanced Land Observing Satellite	Daichi|Advanced Land Observation Satellite|ALOS	7
+Soil Moisture and Ocean Salinity	SMOS	3
+Zond 8
+Cosmos 1
+Saturn I SA-5	SA-5|Saturn-Apollo 5
+Orbiting Carbon Observatory	OCO|ESSP 5	1
+TerraSAR-X	TSX
+Zond 7
+Explorer 6	S-2|Able 3|Explorer VI	1
+Kosmos 27
+Chang'e 7		4
+DAVINCI	DAVINCI+|Discovery 15	6
+MOST	Humble space telescope|Microvariability and Oscillations of STars|MOST space telescope
+Small Astronomy Satellite 2	Explorer 48|SAS B|SAS-2|SAS2	1
+Pragyan	Chandrayaan-3 rover|Pragyan rover|Chandrayaan-2 rover	9
+Wide Field Infrared Explorer	WIRE|Explorer 75|SMEX-5	6
+Kwangmyŏngsŏng-3	Bright Star 3|Gwangmyeongseong-3|KMS-3|Lode Star 3
+Pioneer P-3	Atlas-Able 4|Pioneer X	1
+Landsat 5		1
+Soyuz T-1		5
+Kosmos 1074		5
+Luna E-1 No.3
+Kosmos 1408	Ikar No. 39L|Cosmos-1408
+Tianzhou 1
+Cygnus Orb-3	Orb-3|S.S. Deke Slayton|Cygnus CRS Orb-3
+IM-2	Athena|CLPS-3|Intuitive Machines-2	1
+Martin X-23 PRIME	X-23|Martin X-23A PRIME	12
+Danuri	KPLO|Korea Pathfinder Lunar Orbiter
+CAPSTONE
+Queqiao-1	Magpie Bridge|Queqiao relay satellite	4
+Explorer 49	Radio Astronomy Explorer-2|RAE-2|RAE-B	1
+Kosmos 2251
+Advanced Satellite for Cosmology and Astrophysics	ASCA
+Kalpana-1		9
+X-Ray Imaging and Spectroscopy Mission	ASTRO-H Successor|ASTRO-H2|X-ray Astronomy Recovery Mission|XARM|XRISM	1,7
+Explorer 11
+Submillimeter Wave Astronomy Satellite	SWAS|Explorer 74|SMEX-3	6
+Yutu-2	Jade Rabbit-2	4
+Pegasus
+Ørsted	Oersted
+Kosmos 1001		5
+Kosmos 573		5
+Kosmos 613		5
+Artemis	Advanced Relay and Technology Mission	3
+Mars 2M No.521	Mars 1969A
+Landsat 8	Landsat Data Continuity Mission
+Explorer 8
+Kosmos 670		5
+Aura	Aura satellite|EOS CH-1|EOS Chem-1|EOS Chemistry-1|EOS-Aura	1
+Kosmos 110
+QuickBird	QB 2|QuickBird 2
+Project Longshot
+Venera 2MV-2 No.1
+Venera 2MV-1 No.2	Sputnik 20
+Mars 2MV-4 No.1
+J002E3
+Kosmos 167
+Courier 1B		12
+Mars 1M No.1
+Soyuz TM-1		5
+Ariel 5	Ariel V|ArielV|PL-732B|UK 5|UK5	1
+Xuntian	CSST|Chinese Survey Space Telescope	4
+Hinotori	ASTRO-A	10
+CHIPS	CHIPSat|Explorer 82|UNEX-2|Cosmic Hot Interstellar Plasma Spectrometer
+High Energy Astronomy Observatory 1	1st High Energy Astrophysics Observatory|HEAO 1. GSFC. NASA|HEAO-1
+Ginga		10
+Odin
+Foton
+PROBA-2	PROBA2|Project for On-Board Autonomy 2
+OK-GLI	2M|BTS-002|Buran 0.02|Buran 2M|OK-ML-2|OK-ML2
+Kosmos 213		5
+BelKA
+Kosmos 656
+Battlestar Galactica
+Mars 1M No.2	Mars 1960B
+Kosmos 238		5
+Kosmos 638		5
+Mars MetNet	MetNet
+WRESAT
+Pluto Kuiper Express
+EnVision	EnVision (spacecraft)	3
+Bangladesh Satellite-1	BS-1|Bangabandhu 1|Bangabandhu Satellite-1|Bangabandhu1
+Explorer 35	AIMP-2|Anchored IMP-2|IMP-E|Interplanetary Monitoring Platform-E
+ADM-Aeolus	Aeolus|Atmospheric Dynamics Mission - Aeolus|Atmospheric Dynamics Mission – Aeolus|Earth Explorer 4
+GeoEye-1	GE01|GE1|OrbView 5
+PROBA-1	PROBA|Project for On-Board Autonomy 1
+Zond 4
+Kosmos 146	Cosmos-146
+Kosmos 1686
+Landsat 1	Earth Resources Technology Satellite|ERTS 1|ERTS-A	1
+Explorer 7	Explorer VII|NASA S-1a|S-1a	1
+Crew Dragon Endeavour	C206|Crew Dragon C206|Dragon C206|SpaceX Dragon C206|Endeavour	14
+Intelsat I	Early Bird
+Luna E-1A No.1
+IXPE	Explorer 97|Small Explorers 14|SMEX-14|Imaging X-ray Polarimetry Explorer
+ARIEL
+Solar Anomalous and Magnetospheric Particle Explorer	Explorer 68|SAMPEX|SMEX-1
+Belintersat-1
+Bharatiya Antariksh Station	Indian Space Station|ISRO space station|Bharatiya Antariksha Station
+High Energy Astronomy Observatory 3
+Koronas-Foton	Coronas|Koronas	8
+Hisaki	EXCEED|SPRINT-A	7
+Hakucho
+LARES	Laser Relativity Satellite
+Kosmos 212	Cosmos 212	5
+Kwangmyŏngsŏng-4	Bright Star 4|Gwangmyeongseong-4|KMS-4|Lode Star 4
+Kosmos 188	Cosmos 188	5
+Geosat
+Venus In Situ Explorer	VISE	1
+Russian Orbital Segment	ROS	8
+Astrobiology Field Laboratory
+San Marco 1	San Marco A
+Pioneer P-1		1
+McDonnell Douglas DC-X	DC-X|Delta Clipper	1
+Intasat
+Kosmos 672		5
+2.03	OK-2.03|OK-5K|Orbiter 5K|Shuttle 2.03|Orbiter 2.03
+2.02	OK-2.02|OK-4K|Orbiter 4K|Shuttle 2.02|Orbiter 2.02
+Elektron
+2.01	Baikal|OK-2.01|OK-3K|Orbiter 3K|Shuttle 2.01|Space Shuttle Baikal|Orbiter 2.01
+Kosmos 869		5
+Soyuz-T
+Soyuz-TM
+Mars Lander Mission	Mangalyaan 2|MOM-2|Mars Orbiter Mission 2
+Comet Interceptor
+Kosmos 1267
+Seasat	Seasat 1|Seasat A	1
+Pioneer P-31		1
+Pioneer P-30	Atlas-Able 5A|Pioneer Y	1
+Titan Mare Explorer	TiME	1
+IMAGE	Explorer 78|MIDEX-1	6
+Aeronomy of Ice in the Mesosphere	AIM|Explorer 90|SMEX 9|SMEX/AIM
+Paz	Paz (satellite)|Satélite Español de Observación SAR|SEOSAR
+Progress M-27M	Progress 59|Progress 59P	8
+Fast Auroral SnapshoT Explorer	FAST|Explorer 70|SMEX-2
+SMILE		3
+VSS Enterprise
+Soil Moisture Active Passive	SMAP	2
+Crew Dragon Endurance	C210|Crew Dragon C210|Dragon C210|SpaceX Dragon C210|Endurance	14
+Bulgaria 1300	Intercosmos 22
+Jason-1	EOS-ALT1|EOS-Altimetry	1,11
+Luna 26	Luna-Resurs O|Luna-Resurs-Orbiter	8
+Crew Dragon Resilience	C207|Crew Dragon C207|Dragon C207|SpaceX Dragon C207|Resilience	14
+South Asia Satellite	GSAT 9|SAARC satellite	9
+Iridium 33
+Luna E-3 No.1	Luna 1960A
+Luna E-3 No.2
+Vinasat-1
+Quantum Experiments at Space Scale	QSS|Micius|Mozi|Quantum Space Satellite|QUESS
+Tropical Rainfall Measuring Mission	TRMM	7
+ABRIXAS	A Broadband Imaging X-ray All-sky Survey
+Dark Matter Particle Explorer	Wukong|DAMPE
+Defense Meteorological Satellite Program	DMSP
+Explorer 5
+NISAR	NASA-ISRO Synthetic Aperture Radar	2,9
+CryoSat-2		3
+Viking
+Sina-1	Sinah 1
+TürkmenÄlem 52°E / MonacoSAT	MonacoSat|TürkmenÄlem 52E|TurkmenSat 1|TürkmenÄlem 52°E
+Luna 27	Luna-Resource 1 lander|Luna-Resurs 1 lander	8
+Soyuz MS		8
+Kosmos 2	Sputnik 12|1MS #1
+Europa Lander
+Soyuz 7K-OKS
+Cygnus OA-5	OA-5|Orbital Sciences CRS Flight 5|Orbital-5|S.S. Alan Poindexter|Cygnus CRS OA-5
+Georges Lemaître ATV	ATV-005|ATV-005 Georges Lemaître|Automated Transfer Vehicle 005	3
+Kosmos 434
+Kosmos 154
+HTV-1	HTV Demonstration Flight|HTV Technical Demonstration Vehicle	7
+Landsat 9
+Kosmos 4
+Vanguard 3	Magne-Ray satellite|Vanguard 3C|Vanguard III	1
+Kwangmyŏngsŏng-3 Unit 2	Bright Star 3-2|Gwangmyeongseong-3 Unit 2|KMS-3 2|KMS-3 Unit 2|Lode Star 3-2
+Pioneer H
+Mars 2M No.522	Mars 1969B
+Cygnus Orb-1	Orb-1|Orbital-1|Cygnus CRS Orb-1
+Göktürk-1	GK-1A|Göktürk-1A
+Space Shuttle Independence	Explorer|Space Shuttle Explorer|Independence
+Cygnus OA-4	OA-4|Orbital Sciences CRS Flight 4|S.S. Deke Slayton II|Cygnus CRS OA-4
+Explorer 17	Atmosphere Explorer-A	1
+ICESat	Ice, Cloud and Land Elevation Satellite	1
+Kosmos 3	2MS #1
+CSTS	ACTS|Advanced Crew Transportation System|Crew Space Transportation System
+VSS Unity	VSS Voyager
+TOPEX/Poseidon
+Rasad 1
+Kosmos 6
+Suomi NPP	J01|NPOESS Preparatory Project|Suomi National Polar-orbiting Partnership
+Einstein Probe	Aiyinsitan Tanzhen|Einstein Tanzhen
+Solar Radiation and Climate Experiment	SORCE
+DOS-2
+Near Earth Object Surveillance Satellite	NEOSSat
+VIPER	Volatiles Investigating Polar Exploration Rover	1
+Russian Orbital Station	ROSS|Russian Orbital Service Station
+Small Astronomy Satellite 3	SAS3|Explorer 53|SAS 3|SAS-C
+GSAT-8		9
+KITSAT-1	KITSAT A|Kitsat-OSCAR-23|KO-23|Uribyol-1
+Kosmos 605	Bion 1	13
+MaSat-1	Magyar Satellite
+Uranus Orbiter and Probe
+Solar Mesosphere Explorer		1
+Navid	Navid-e Elm-o San'at
+OSTM/Jason-2	Jason 2|Ocean Surface Topography Mission	1,11
+STSat-2C
+Europa Orbiter
+Mengtian experiment module	Mengtian Lab Module|Mengtian module	4
+Hakuto-R Mission 2	Resilience|Hakuto Mission 2|SMBC x HAKUTO-R Venture Moon|Hakuto-R M2
+Explorer 33	AIMP|IMP-D
+Soyuz 7K-T
+VentureStar
+Hakuto-R Mission 1	Hakuto-R M1
+Kosmos 57	Cosmos 57
+Cygnus OA-7	OA-7|Orbital ATK CRS-7|Orbital Sciences CRS Flight 7|Orbital-7|S.S. John Glenn|Cygnus CRS OA-7
+NEE-01 Pegaso	Pegaso|Ecuadorian Space Ship-01|NEE-01 Pegasus
+Kosmos 398
+Kosmos 379
+Noor	Nour 1|Noor-1
+Kosmos 47
+SARAL		9
+Kosmos 1402
+Kounotori 3	HTV-3	7
+Landsat 4		1
+Kosmos 8	DS-K-8 No.1|Sputnik 18
+Lunar Flashlight		2
+WINDS	Kizuna	7
+Luna E-6 No.2
+Cygnus Orb-2	Orb-2|Orbital Sciences CRS Orb-2|S.S. Janice Voss|Cygnus CRS Orb-2
+Lunar Module Eagle	Apollo 11 LEM|Apollo 11 LM|Apollo 11 Lunar Module|LM-5 Eagle|Lunar Module 5|Eagle	1
+Explorer 10	P-14|Explorer X	1
+Alouette 2	Alouette-B|ISIS-X|S27-4|S27-B
+Discoverer 1		12
+Cygnus OA-6	OA-6|Orbital Sciences CRS Flight 6|Orbital-6|S.S. Rick Husband|Cygnus CRS OA-6	1
+Space Capsule Recovery Experiment	SRE|SCRE|SRE-1	9
+Megha-Tropiques		9
+Glory		6
+QuikSCAT	NASA QuikSCAT|Quick Scatterometer|Quik-SCAT	1
+Türksat 4A
+Türksat 5A
+Ariane Passenger Payload Experiment	APPLE	9
+Luna E-8-5M No. 412	Luna E-8-5M No.412
+Kosmos 97	DS-U2-M No.1
+GSAT-17
+EROS	Earth Resources Observation Satellite
+European Retrievable Carrier	EURECA 1
+Gamma	Gamma-ray observatory|Gamma observatory	8
+Sentinel-5 Precursor	Sentinel 5P
+Space Variable Objects Monitor	SVOM
+NEO Surveyor	NEOS|Near-Earth Object Camera|Near-Earth Object Surveillance Mission|Near-Earth Object Surveyor Mission|NEO Surveillance Mission|NEOCam	2
+WT1190F	9U01FF6|UDA34A3|UW8551D|UWAIS
+Tiangong-3
+Luch	Altair|Gelios
+Hard X-ray Modulation Telescope	HXMT|Insight-HXMT
+Kosmos 690	Bion 2	13
+Kosmos 782	Bion 3	13
+Kwangmyŏngsŏng-1	Bright Star 1|Gwangmyeongseong-1|KMS-1|Lode Star 1
+FR-1
+TecSAR-1	Polaris|EL/M-2070 TecSAR|Horizon 8|Ofek-8|Ofeq-8|TechSAR
+SuitSat
+EgyptSat 1	MisrSat-1
+Russian Research Module
+GOES-16	GOES-R
+SNAP-10A	Snapshot|OPS 4682|Space Nuclear Auxiliary Power Shot	12
+EgyptSat 2
+Cygnus NG-13	OA-13|CRS OA-13|Cygnus PCM-13|NG-13|Orbital-13|S.S. Robert H. Lawrence
+Cygnus OA-8E	Cygnus CRS Orb-8E|OA-8E|Orbital ATK CRS-8E|Orbital-8E|S.S. Gene Cernan|Cygnus CRS OA-8E
+Tianzhou 3		4
+NanoSail-D2
+Galileo	Galileo orbiter|Galileo spacecraft	2
+Tianzhou 2		4
+Landsat 2		1
+GSAT-7	Rukmini|INSAT-4F|INAV-1	9
+Himawari 8
+Astra 4A	Sirius 4
+Orbital Reef	Orbital Reef Station
+Azerspace-2	Intelsat 38
+Haven-1
+Kounotori 2	HTV-2	7
+Orbiting Carbon Observatory 2	OCO 2|OCO2	1
+LunIR	Lunar InfraRed Imaging|SkyFire
+Kounotori 9	HTV-9	7
+OMOTENASHI
+Kounotori 8	HTV-8	7
+Atmospheric Reentry Demonstrator	ARD	3
+Kosmos 5
+PROBA-V	PROBA-Vegetation|Project for On-Board Autonomy-Vegetation
+Kosmos 9
+Kosmos 7
+Progress M-13M
+Progress MS-11
+ACRIMSAT		2
+Crew Dragon Freedom	C212|Crew Dragon C212|Dragon C212|SpaceX Dragon C212|Freedom	14
+Göktürk-2	GK-2
+EarthCARE	Hakuryū|Earth Clouds, Aerosols and Radiation Explorer|Earth Explorer 6|White Dragon
+SAC-D	Aquarius
+THEOS	Thaichote|Thailand Earth Observation System 1|THEOS-1
+Global Precipitation Measurement	GPM|GPM Core Observatory
+Kosmos 11
+AMOS-6	Affordable Modular Optimized Satellite-6
+INSAT-4E	GSAT-6	9
+AMOS-4
+KA-SAT	Eutelsat Ka-Sat 9A
+Long Duration Exposure Facility	MEM|LDEF|Meteoroid and Exposure Module	1
+Venesat-1	Simón Bolívar|VeneSat1
+Thaicom 6
+Astrid	Astrid-1
+AMOS-3	AMOS-60
+Kosmos 26	DS-MG No.1
+Chang'e 8
+Tianwen-4	Chinese Jupiter probe	4
+Space Reactor‑1 Freedom	SR-1|Space Reactor-1 Freedom	1
+Kosmos 36
+ScatSat-1	Scatterometer Satellite-1	9
+Solwind	P78-1
+Explorer 9	S-56A	1
+Picard
+Habitable Worlds Observatory	HWO
+Advanced Technology Large-Aperture Space Telescope	ATLAST|LUVOIR-B
+KhalifaSat	Khalifa Sat
+6Q0B44E	B44E
+Lunar Polar Hydrogen Mapper	LunaH-Map	1
+Digitized Sky Survey	DSS|DSS2
+Midcourse Space Experiment
+IRNSS-1C		9
+IRNSS-1A		9
+Cartosat-2		9
+GSAT-10
+Orbital propellant depot	propellant depot
+GIOVE-A	Galileo IOV Experiment A|GSAT 0001|GSTB v2A|GSTB-V2/A	3
+Kosmos 31	DS-MT No.2
+Kosmos 461	DS-U2-MT No.1
+Xatcobeo
+Advanced Telescope for High Energy Astrophysics	ATHENA	3
+KOMPSAT-2	Arirang II|Arirang-2|Korean Multi-Purpose Satellite-2
+SUNSAT
+Kosmos 936	Bion 4	13
+Kosmos 1129	Bion 5	13
+Kosmos 1514	Bion 6	13
+Kosmos 2229	Bion 10	13
+AsiaSat 8	AMOS-7
+Sterkh
+PoSAT-1
+Tianlian	Tian Lian 1|Tianlian I
+Axiom Orbital Segment	AOS|Axiom modules|Axiom Segment
+Lunar-A
+Cartosat-1	IRS-P5	9
+Antares A-ONE	Cygnus Mass Simulator
+Jupiter Europa Orbiter
+Mars Telecommunications Orbiter	MTO	1
+Explorer 18	IMP-A
+Mars Surveyor 2001
+Soyuz 7K-TM
+Crew Exploration Vehicle	CEV	1
+Laplace-P	Europa Lander
+SOLRAD 1	Solar Radiation 1|SOLRAD/GRAB 1
+Cygnus NG-14	CRS OA-14|Cygnus PCM-14|NG-14|OA-14|Orbital-14|S.S. Kalpana Chawla
+Kosmos 14
+Gaganyaan-1		9
+Progress 1
+Cygnus NG-10	CRS OA-10E|Cygnus CRS Orb-10E|NG-10|OA-10E|Orbital-10E|S.S. John Young
+Cygnus OA-9E	Cygnus CRS Orb-9E|OA-9E|Orbital ATK OA-9E|Orbital-9E|S.S. J.R. Thompson|Cygnus CRS OA-9E
+Cygnus NG-19	Antares NG-19|CRS OA-19|Cygnus PCM-19|NG-19|OA-19|S.S. Laurel Clark
+GSAT-14		9
+F-1
+Kosmos 1669
+Landsat 6		1
+Kounotori 4	HTV-4	7
+VNREDSat-1	VNREDSat 1A
+ICESat-2	Ice, Cloud, and Land Elevation Satellite-2
+Ionospheric Connection Explorer	Explorer 96|ICON|MIDEX-8
+CHAMP	Challenging Minisatellite Payload
+SES-8
+Thaicom 8
+SES-10
+Astra 5A	GE-1E|Sirius 2
+Túpac Katari 1	TKSat 1
+Chollian	Cheollian|COMS-1|GEO-KOMPSAT-1
+Shenlong
+Kounotori 6	HTV-6	7
+Formosat-5	Formosa Satellite 5
+Kounotori 5	HTV-5
+Near-Earth Asteroid Scout	NEA Scout	1
+EQUULEUS	EQUilibriUm Lunar-Earth point 6U Spacecraft
+Kounotori 7	HTV-7	7
+Earth Observing-1	EO-1	1
+TanDEM-X	TDX
+Low-Density Supersonic Decelerator	LDSD
+Crew Module Atmospheric Re-entry Experiment	CARE	9
+Kosmos 12
+Kosmos 10
+ADEOS I	Midori|Advanced Earth Observing Satellite 1
+Kosmos 13
+Genesis I
+Progress M-12M	44P|Progress 44
+RISAT-1	Radar Imaging Satellite 1	9
+Polar	PPL|GGS/Polar|Global Geospace Science Polar|ISTP/Polar|Polar Plasma Laboratory	1
+Progress MS-16	Progress 77	8
+Progress MS-07	68P|Progress 68	8
+Progress MS-10	71P|Progress 71|Прогресс МC-10	8
+Progress MS-12	73P|Progress 73
+Progress M-25M	57P
+Progress M-26M
+ADEOS II	Advanced Earth Observing Satellite 2|Midori 2|Midori II
+Progress MS-15	Progress 76|Progress 76 76P
+Freja
+Progress MS-17		8
+Arase	ERG|SPRINT-B	7
+ANNA 1B	Flashing Light Geodetic Satellite
+GSAT-3	EDUSAT	9
+Ajisai	EGP|Experimental Geodetic Payload
+TiungSAT-1
+Command module Columbia	Apollo 11 Command Module|CM-107|Columbia	1
+WorldView-1	WV1|WV 01|WV 1|WV01
+Kosmos 382
+HYLAS-1	HYLAS
+Thaicom 4	iPStar-1|MEASAT-5|Synertone-1
+Thor 5	Thor 2R
+Vinasat-2
+Luna E-8 No.201
+Luna E-6 No.3
+Kosmos 2175
+Sich-1
+Kosmos 93
+AMOS-2
+Space Flyer Unit	Infrared Telescope in Space|SFU-1
+Kosmos 149	DS-MO No.1
+Kosmos 49	DS-MG No.2
+DESTINY+		7,10
+Kosmos 101
+Deep Space Atomic Clock
+Hispasat 30W-6	Hispasat 1F
+BulgariaSat-1
+TIROS-2	TIROS-B	1
+GSAT-18
+NOAA-19	NOAA N-Prime|NOAA-N'
+Kosmos 202
+Kosmos 166	Cosmos 166|DS-U3-S #1|DS-U3-S No. 1
+Kosmos 106
+Kosmos 108	DS-U1-G No.1
+Kosmos 119	DS-U2-I No.1
+Kosmos 135	DS-U2-MP No.1
+Kosmos 137	DS-U2-D No.1
+Kosmos 163	DS-U2-MP No.2
+Kosmos 19	DS-P1 No. 3
+Kosmos 321	DS-U2-MG No.1
+INSAT-3DR		9
+IRNSS-1B		9
+Ariel 2	S52|UK2|S-52|UK 2|UK-C	1
+Fajr
+SwissCube-1	SWISSCUBE
+Skylab B
+Türksat 1B
+AMOS-1	IS-24|Intelsat 24
+Badr-1	New Moon-1
+Kosmos 51	DS-MT No.3
+TerreStar-1	EchoStar T1
+Brasilsat A1
+AMOS-5
+Olympus-1		3
+Earth Radiation Budget Satellite	ERBS	1
+Explorer 32	AE-B|Atmosphere Explorer-B	1
+Explorer 61	AEM-3|Applications Explorer Mission-3|Magnetic Field Satellite|MagSat
+TIMED	Solar Terrestrial Probe 1|STP 1	1
+Array of Low Energy X-ray Imaging Sensors	ALEXIS|P89-1B
+Astra 1A
+OICETS	Kirari	7
+Hispasat AG1	H36W1|HAG1|Hispasat Advanced Generation 1|Hispasat 36W-1
+Kosmos 215	DS-U1-A No.1
+Humanity Star
+Mikhailo Lomonosov	MVL-300
+Student Nitric Oxide Explorer	Explorer 72|SNOE|STEDI-1|UNEX-1
+GSAT-12		9
+KazSat-2
+Jason-3	JASON3	1,11
+Discoverer 14
+Formosat-2	Republic of China Satellite 2|ROCSAT-2
+SEOSat-Ingenio	Ingenio|SEOSat|Spanish Earth Observation Satellite-Ingenio
+Cartosat-2A		9
+Gaofen
+GSAT-11		9
+Mars Astrobiology Explorer-Cacher	MAX-C
+Explorer 14	EPE-B|Energetic Particles Explorer-B|S-3A|SERB 53A	1
+Radarsat-2
+INSAT-3D		9
+Intelsat 27
+Apollo Telescope Mount		1
+Deimos-2	GEOSAT-2
+Cartosat-2B		9
+Parasol		11
+RISAT-2		9
+Kosmos 1818
+Kosmos 159
+Explorer 12	Energetic Particles Explorer-A|S-3|EPE-A	1
+Kosmos 142	DS-U2-I No.2
+AngoSat 1	AngoSat No. 1L
+Hellas Sat 2
+Himawari 9
+Beagle 3
+PAGEOS		1
+HTV-X1		7
+GSAT-16		9
+Kosmos 225	DS-U1-Ya No.2
+Kosmos 25	DS-P1 No.4
+Kosmos 259	DS-U2-I No.3
+Kosmos 261	DS-U2-GK No.1
+Kosmos 95	Cosmos 95|DS-U2-V #2
+Türksat 6A
+Kosmos 48
+Moon Impact Probe	MIP	9
+Progress M-02M
+Progress M-04M
+Progress M-MIM2	Progress M-MRM2|Progress M-SO2	8
+Orbiting Geophysical Observatory	Orbiting Geophysical Observatory program|OGO program	1
+Fleet Satellite Communications System
+Progress M-03M
+Progress M-06M	Progress 38P
+Kosmos 16
+Kosmos 15
+Kosmos 18
+Kosmos 20
+Geostationary Satellite for Defense and Strategic Communications	SGDC-1
+Progress M-01M
+Progress M-05M
+Progress M-18M		8
+HL-20 Personnel Launch System
+Kosmos 116
+Kosmos 123
+Kosmos 221
+Progress M-24M
+Progress M-23M
+Progress M-29M	Progress 61|Progress 61P
+PW-Sat	PW-Sat-1
+Progress M-19M
+Telkom-3
+Tianzhou 5		4
+Ariel 3	S53|S-53|UK 3|UK-E|UK3	1
+Tianzhou 6		4
+NigComSat-1
+Progress MS-24	Progress 85|MS-24
+Progress MS-23	MS-23|Progress 84
+Luna E-6 No.8
+Luna E-8-5 No. 405	Luna E-8-5 No.405
+Progress MS-29	ISS 90P|Progress 90|MS-29
+Progress MS-31	MS-31|Progress 92
+Uranus Pathfinder		1,3
+Jupiter Ganymede Orbiter	JGO
+PAS-22	AsiaSat 3|HGS-1
+ETS-VII	Engineering Test Satellite 7 Chaser|ETS VII Chaser|ETS-7 Chaser|Hikoboshi|Kiku-7 Chaser
+US Orbital Segment	ISS National Laboratory|ISSNL|U.S. National Laboratory|United States Orbital Segment|USOS	1,3,7
+Biosatellite 1	Biosat 1|Biosatellite A	1
+DART		1
+Cygnus NG-11	CRS OA-11|NG-11|OA-11|Orbital-11|S.S. Roger Chaffee
+Pandora
+Crew Dragon Grace	C213|Crew Dragon C213|Dragon C213|SpaceX Dragon C213|SpaceX Dragon Grace|Grace	14
+Chinese reusable experimental spacecraft	ke chong fu shi yong shi yan hang tian qi|kechongfushiyong shiyan hangtianqi
+ASTERIA		1
+XPoSat
+Kosmos 314	DS-P1-Yu No.30
+Kosmos 421
+Kosmos 423	DS-P1-Yu No.47
+LituanicaSAT-1	Lituanica SAT-1
+Aalto-1
+Libertad 1
+Progress MS-04
+Progress MS-05
+Progress MS-06	67P|Progress 67	8
+Progress MS-08	69P|Progress 69	8
+Progress MS-09	70P|Progress 70	8
+Progress MS-13	74P|Progress 74
+Geotail	GTL|Geomagnetic Tail Lab|ISTP/Geotail	10
+Kosmos 262	DS-U2-GF No.1
+Kosmos 378	DS-U2-IP No.1
+Kosmos 426	DS-U2-K No.1
+Cygnus NG-15	Antares NG-15|CRS OA-15|Cygnus PCM-15|NG-15|OA-15|S.S. Katherine Johnson
+Cygnus NG-16	Antares NG-16|CRS OA-16|Cygnus PCM-17|NG-16|OA-16|S.S. Ellison Onizuka
+Kosmos 17
+Bion-M No.1	Bion M1	13
+Cygnus NG-12	OA-12|CRS OA-12|NG-12|Orbital-12|S.S. Alan Bean
+Progress MS-14	75P|Progress 75
+Kosmos 1667	Bion 7	13
+Kosmos 2044	Bion 9	13
+Arabsat-6A
+Kosmos 76	DS-P1-Yu No.3
+Progress MS-01
+Landsat 3		1
+Lunar Terrain Vehicle		1
+Explorer 20	Ionosphere 2|Science S-48
+Amazônia-1	SSR-1
+Surface Water and Ocean Topography	Surface Water Ocean Topography|SWOT|SWOT mission	1,11
+IRNSS-1F		9
+IRNSS-1D		9
+ClearSpace-1	ClearSpace One
+Ariel VI	Ariel-6|UK 6|UK6	1
+Ariel 4	UK 4|UK4	1
+GeneSat-1	GENESAT	1
+Aist 1
+Bigelow Commercial Space Station
+Intelsat 15	IS-15
+Astra 2F
+Ekspress-AM22
+Kosmos 145	DS-U2-M No.2
+Kosmos 320
+Kosmos 381
+Kosmos 1241
+Argo		1
+Eutelsat 16B	Nilesat 103
+KOMPSAT-5	Arirang V|Arirang-5|Korean Multi-Purpose Satellite-5
+Demeter
+Ramses	Ramses (spacecraft)	3
+LICIACube	Light Italian CubeSat for Imaging of Asteroids
+CASSIOPE
+Afghansat 1	Eutelsat 28B|Eutelsat 48B|Eutelsat W2M
+Raavana 1
+Athena-Fidus		11
+Spainsat	Spainsat 1|XTAR-LANT
+AsiaSat 6	AsiaSat 6 / Thaicom 7|Thaicom 7
+Lunar IceCube		1
+XEUS		3
+Discoverer 18
+Türksat 2A	Eurasiasat 1
+MIMOSA
+Kosmos 459	DS-P1-M No.5
+STSat-2A
+Formosat-1	Chunghua-1|Republic of China Satellite 1|ROCSAT-1
+Resurs-DK No.1	Resurs-DK|Resurs-DK 1|Resurs-DK 46KS No. 1|Resurs-DK No. 1|Resurs-DK1	8
+Northern Light
+NanoSail-D
+Kosmos 122
+Deci-hertz Interferometer Gravitational wave Observatory	DECIGO
+Luna E-8-5 No. 402	Luna 1969C|Luna Ye-8-5 No.402|Luna E-8-5 No.402
+2010 KQ
+TacSat-3	Joint Warfighting Space-Demonstrator 2|JWS D2	12
+Kosmos 1867
+Soyuz 7K-L1 No.4L
+ATS-2	ATS-A|Applications Technology Satellite 2	1
+Comet Hopper
+Intelsat 708
+TD-1A	TD-1A Satellite Mission|Thor-Delta 1A
+GOES 14	GOES-O
+Spektr-UV	World Space Observatory-Ultraviolet|WSO-UV|World Space Observatory
+DubaiSat-1
+Space Technology 5		1
+Oceansat-2		9
+Kosmos 23
+Kosmos 148	DS-P1-I No.2
+Kosmos 196
+TDRS-11	TDRS-K	1
+Explorer 15	EPE-C|Energetic Particles Explorer-C|S-3B|SERB 53B	1
+ATHLETE
+MICROSCOPE		11
+AMPTE-CCE	CCE|AMPTE 1|AMPTE-Charge Composition Explorer|Explorer 65|Charge Composition Explorer	1
+KazSat-1
+Interstellar Mapping and Acceleration Probe	IMAP|Solar Terrestrial Probe 5	6
+Biomass	Earth Explorer 7
+Akebono	EXOS-D	10
+Tianzhou 9
+Queqiao-2	Queqiao-2 relay satellite	4
+GSAT-19	GSAT-19E	9
+Kosmos 32
+Kedr	ARISSSat-1|RadioSkaf-V
+Telkom-3S
+ALOS-2	Advanced Land Observing Satellite-2|Daichi-2	7
+GSAT-15		9
+Pehuensat-1
+Kosmos 219	DS-U2-D No.2
+Kosmos 348	DS-U2-GK No.2
+Kosmos 356	DS-U2-MG No.2
+Kosmos 197
+Kosmos 335	DS-U1-R No.1
+Kosmos 497	DS-P1-I No.12
+ATS-1	ATS-B|Applications Technology Satellite 1	1
+Kosmos 50
+Kosmos 52
+Transit Research and Attitude Control	TRAAC
+Progress M-11M
+Progress M-10M
+Progress M1-5
+Dragon Spacecraft Qualification Unit	C100|Dragon C100|SpaceX Dragon C100	14
+Koreasat 5A	Hayasat|Mugunghwa 5A
+Eutelsat 5 West B	E5WB|Eutelsat 5WB
+Intelsat 33e	Intelsat IS-33e|IS-33e
+Kosmos 33
+Kosmos 112
+Kosmos 35
+Kosmos 37
+Kosmos 46
+Progress M-14M
+Kosmos 29
+Kosmos 28
+Kosmos 24
+ATS-6	ATS-F|PL-71A|Applications Technology Satellite 6	1
+ESSA-1	OT-3|ESSA1|TIROS OT-3|TIROS-11|TIROS-OT3
+Soyuz 7K-L1 No.5L
+Pishgam
+Progress M-07M
+Kosmos 152
+Kosmos 165
+Kosmos 173
+Kosmos 191
+Kosmos 176
+Kosmos 211
+Kosmos 222	DS-P1-Yu No.12
+Kosmos 233
+Kosmos 257	DS-P1-Yu No.17
+Kosmos 245
+Kosmos 265	DS-P1-Yu No.21
+Kosmos 268	DS-P1-Yu No.18
+Kosmos 277	DS-P1-Yu No.20
+Progress M-63
+Progress M-08M
+Türksat 4B
+Progress M-21M
+Nilesat 101
+Progress M-22M
+Progress M-28M	Progress 60|Progress 60P	8
+Türksat 1C
+Goliat
+Progress M-20M
+Ekspress-AM4
+TIROS-3	TIROS-C	1
+Tianzhou 4		4
+Eutelsat 8 West C	Eutelsat 70D|Eutelsat 33D|Hot Bird 13A|Hot Bird 6|Hotbird 13A|Hotbird 6
+QuetzSat 1
+Kosmos 283	DS-P1-Yu No.19
+Kosmos 285	DS-P1-Yu No.24
+GSAT-4	HealthSat	9
+Amazonas 3
+Progress MS-19	Progress 7K-TGM No. 449|Progress 80P
+Progress MS-25	Progress 86|MS-25
+Progress MS-18	Progress 79P|Progress 7K-TGM No. 447
+Progress MS-26	Progress 87|MS-26
+Progress MS-30	ISS 91P|Progress 91|MS-30
+Progress MS-27	MS-27|Progress 88
+Progress MS-21	Progress 7K-TGM No. 451|Progress 82P|MS-21
+Progress M-UM	Progress MS-UM	8
+Progress MS-20	Progress 7K-TGM No. 450|Progress 81P
+Progress MS-32	MS-32|Progress 93
+Progress MS-28	ISS 89P|Progress 89|MS-28
+Ekspress-AT2	Ekspress AT-2
+Ekspress-AT1	Ekspress AT-1
+Delfi-C3
+Sundancer
+Biosatellite 2	Biosat 2|Biosatellite B	1
+Biosatellite 3	Biosat 3|Biosatellite D	1
+Next Mars Orbiter	Mars 2022 orbiter|NeMO	1
+Dragon 2 DragonFly	C201|Crew Dragon C201|Crew Dragon DragonFly|Dragon C201|SpaceX Dragon C201|DragonFly	14
+Cygnus NG-20	Antares NG-20|CRS OA-20|Cygnus PCM-20|NG-20|OA-20|S.S. Patricia “Patty” Hilliard Robertson|S.S. Patricia Hilliard Robertson|S.S. Patricia Robertson
+Kosmos 53
+Kosmos 295	DS-P1-Yu No.29
+Kosmos 303	DS-P1-Yu No.28
+Kosmos 307
+Kosmos 311	DS-P1-Yu No.27
+Kosmos 319	DS-P1-Yu No.25
+Kosmos 334	Cosmos 334|DS-P1-Yu #31|DS-P1-Yu No.31
+Kosmos 324	DS-P1-Yu No.32
+Kosmos 347	DS-P1-Yu No.35
+Kosmos 351	DS-P1-Yu No.38
+Kosmos 357	DS-P1-Yu No.40
+Kosmos 369	DS-P1-Yu No.42
+Kosmos 380	DS-P1-Yu No.26
+Kosmos 388	DS-P1-Yu No.43
+Kosmos 393	DS-P1-Yu No.34
+Kosmos 408	DS-P1-Yu No.37
+Kosmos 453	DS-P1-Yu No.44
+Kosmos 455	DS-P1-Yu No.54
+Kosmos 467	DS-P1-Yu No.45
+Kosmos 458	DS-P1-Yu No.53
+Kosmos 481	DS-P1-Yu No.46
+Cygnus NG-21	Antares NG-21|CRS OA-21|Cygnus PCM-21|NG-21|OA-21|S.S. Francis R. "Dick" Scobee
+Progress MS-02	63P|Progress 63	8
+Progress MS-03	Progress 64	8
+TianQin
+Cygnus NG-17	Cygnus PCM-17|Antares NG-17|CRS OA-17|NG-17|OA-17|S.S. Piers Sellers
+Kosmos 70	DS-A1 No.7
+Cygnus NG-18	Antares NG-18|CRS OA-18|Cygnus PCM-18|NG-18|OA-18|S.S. Sally Ride
+Above: Space Development Corporation	Voyager Space Station|Voyager Station
+BioSentinel		1
+Kosmos 634	Cosmos 634|DS-P1-Yu No.67
+Kosmos 633	DS-P1-Yu No.71
+SERT-1	SERT I
+Khayyam satellite	Chayyam|Khayyam
+Triton Hopper
+Luna E-6 No.6
+Prisma
+Resourcesat-2		9
+European Venus Explorer	EVE|VEP|Venus Entry Probe
+Eutelsat 21B	EUTE 21B|Eutelsat W6A
+Kosmos 803
+Kosmos 909
+IRNSS-1E		9
+Explorer 38	RAE-A|Radio Astronomy Explorer A
+Eutelsat 8 West B	EUTE 8 WEST B|Nilesat 104B
+DubaiSat-2
+Explorer 46	Meteoroid Technology Satellite	1
+Eutelsat 25B/Es'hail 1	Es'hailSat|EUTE 25B|EUTELSAT 25B
+LitSat-1
+ESRO 2B	IRIS-2
+ALMASat-1	ALMASat
+CryoSat-1		3
+ChinaSat 12	APStar 7B|SupremeSat 1|Zhongxing 12|ZX 12|ZX 15A|Zhongxing 15A
+STRaND-1
+Kosmos 1171
+Kosmos 1375
+Kosmos 839
+Kosmos 880
+Kosmos 959
+Kosmos 967
+Astra 3A
+Astra 1C
+Ekspress-AM7
+Galileo Probe	Jupiter Atmospheric Probe|JEP|JOP|Galileo Atmospheric Probe|Galileo Descent Module|Galileo Entry Probe|Galileo Jupiter Atmospheric Probe|Jupiter Entry Probe|Jupiter Orbiter Probe
+Astra 2E	Eutelsat 28E
+Koreasat 5	ANASIS 1|ANASIS I|Mugunghwa 5
+Hot Bird 13B	Hot Bird 8|Eutelsat 33F
+Intelsat 603
+GSAT-5P		9
+Molniya 1
+Tele-X
+Explorer 19
+Explorer 31	DME|Direct Measurement Explorer
+Explorer 39	AD-C
+Explorer 54	AE-D
+Explorer 55	AE-E|Atmosphere Explorer-E	1
+Explorer 51	AE-C
+SCISAT-1
+Trident	Trident (spacecraft)	1
+Venus Life Finder	Rocket Lab’s Venus probe|VLF|Venus Lifefinder
+Inmarsat-4A F4	Alphasat|Alphasat I-4A F4|Alphasat I-XL|I-4A F4|Inmarsat-XL	3
+Paksat-1R
+ChinaSat 9	Zhongxing 9|ZX 9
+Astra 1D
+Astra 1E
+Astra 1F
+Astra 1L
+Astra 1N
+KazSat-3
+Astra 5B	Astra 3C
+ARSAT-2
+KOMPSAT-1	Arirang I|Arirang-1|Korean Multi-Purpose Satellite-1
+KOMPSAT-3	Arirang III|Arirang-3|Korean Multi-Purpose Satellite-3
+SSOT	FASat-Charlie|Sistema Satelital para Observacion de la Tierra
+Intelsat 21
+Eutelsat 33E	Atlantic Bird 4A|Eutelsat 3C|Hot Bird 10|Hot Bird 13D|Eutelsat Hot Bird 13D
+Eutelsat 139 West A	Eutelsat W3A|Eutelsat 7A
+SES-5	Astra 4B|Sirius 5
+OSCAR 1	OSCAR I
+Türksat 1A
+Communications Technology Satellite	CTS|Hermes|CAS-C|Cooperative Applications Satellite-C
+Hispasat 1C	Hispasat 84W-1|Hispasat 30W-3
+Kosmos 394	DS-P1-M No.2
+Kosmos 400	DS-P1-M No.3
+Kosmos 521	DS-P1-M No.4
+SES-9
+Discoverer 16	Corona 9011
+Magion 1
+WorldView-4	GE2|WV 4|GE02|GeoEye-2|WV 04|WV04|WV4
+Discoverer 2
+Discoverer 17
+Inflatable Antenna Experiment	IAE
+GSAT-2		9
+GSAT-1		9
+SPICA
+Explorer 23
+Explorer 21
+Orbital Technologies Commercial Space Station
+Satcom
+NepaliSat-1
+Lusat	OSCAR 19
+Nanosat 01	Nanosat 1
+Cartosat-2D		9
+Eutelsat 117 West A	Eutelsat 117W A|SATMEX-8
+GOES 15	EWS-G2|GOES-P
+WorldView-3	WV3|WV 3|WV03
+Kosmos 2499	Cosmos 2499
+WorldView-2	WV 02|WV 2|WV02|WV2
+RASAT
+CBERS-4	Ziyuan 1-04|ZY-1 04	4
+Minisat 01
+Azersky	SPOT 7
+Young Engineers' Satellite 2
+Explorer 24	AD-B|Air Density experiment-B|S-56C	1
+Vanguard TV-3BU	Vanguard Test Satellite G|Vanguard Test Vehicle-3 Backup|Vanguard Test Vehicle-Three Backup|Vanguard TV3BU|Vanguard 1B
+ARGOS
+Es'hail 2	AMSAT P4A|Es'hailsat-2|OSCAR 100|Qatar-OSCAR 100|QO-100
+Denpa	REXS	10
+Griffin Mission One	Griffin Mission 1|Griffin-1
+USA-224	KH 11-15|Betty|Crystal 15|Enhanced CRYSTAL 2109|Keyhole 11-15|Keyhole 12-6|KH 12-6|KH11-15|NRO L-49
+Explorer S-46	S-46|S-46A	1
+DODGE	Department of Defense Gravity Experiment	1
+GSAT-29		9
+Saudi-OSCAR 50	Saudisat 1C|SO-50
+GSAT-6A		9
+Space Exploration Vehicle	SEV|LEV|LER|Lunar Electric Rover|Lunar Electric Vehicle|MMSEV|Multi-Mission Space Exploration Vehicle	1
+Intelsat 35e	Intelsat IS-35e|IS-35e
+JCSAT-2B	JCSAT-14
+JCSAT-16	JSAT-144C
+Lapan-TUBsat
+KITSAT-2
+Sentinel-2B		3
+Sentinel-1A		3
+Kosmos 204	DS-P1-I No.3
+Kosmos 242
+Kosmos 275	DS-P1-I No.5
+Kosmos 308	DS-P1-I No.7
+Kosmos 327	DS-P1-I No.8
+Kosmos 362	DS-P1-I No.9
+Kosmos 391	DS-P1-I No.11
+Kosmos 440	DS-P1-I No.10
+Kosmos 124
+Kosmos 136
+Kosmos 132
+GSAT-7A		9
+ABS-3A
+Hellas Sat 3	Europasat|HellasSat 3|HS 3|Inmarsat-S EAN
+GOES-17	GOES S
+Kosmos 662
+Kosmos 615	Cosmos 615|DS-P1-I No.13
+Kosmos 750
+Kosmos 801
+Kosmos 849
+Kosmos 901
+Kosmos 919
+Kosmos 99
+Kosmos 2470	GEO-IK-2 No.1|Geo-IK-2 1|Geo-IK-2 No. 11|Musson-2 1|Musson-2 No. 11|Cosmos 2470
+Progress M-59
+Progress M-57
+Progress M-64
+Sputnik 40	Sputnik Jr
+OREX	Ryūsei|Orbital Re-Entry Experiment
+Kosmos 230	Cosmos 230|DS-U3-S #2|DS-U3-S No. 2
+Progress M-60
+Progress M-61
+Progress M-62
+Progress M-58
+Progress M-09M
+Progress M-66
+Progress DC-1	Progress M-SO1	8
+Kosmos 2312
+B330	BA 330|Nautilus|BA330
+Kosmos 66
+Kosmos 64
+ANUSAT
+Progress M-16M
+Progress M-17M
+Progress M-15M
+Chinese H-alpha Solar Explorer	Xihe|CHASE|Chinese Hα Solar Explorer
+Progress M-65
+Dragon C106	C106|CRS Dragon C106|SpaceX Dragon C106	14
+TacSat-4	CommX|JWS 1
+ViaSat-1
+Ekspress MD2
+INSAT-1B	Indian National Satellite 1B	9
+Progress M-56	Progress 21
+Progress M1-1
+Progress M1-7
+Progress M1-3
+Tianzhou 8
+Arabsat-1A
+TIROS-4	TIROS-D	1
+TIROS-7	TIROS-G	1
+TIROS-5	TIROS-E	1
+TIROS-6	TIROS-F2	1
+Explorer 29	GEOS-A
+Tianzhou 7
+Eutelsat 3D	EUTE 3D|Eutelsat 7B|Eutelsat W3D|Eutelsat 16D
+Progress MS-22	MS-22|Progress 83
+BSAT-3a
+Luna E-6LS No.112
+Kosmos 1030
+Ekspress-AM6	Eutelsat 53A|Ekspress AM-6
+Al Yah 1	Yahsat 1A
+ABS-3	ABS-5|Agila 2|Mabuhay 1
+TDRS-12	TDRS-L	1
+FORTE	P94-1|Fast On-orbit Recording of Transient Events
+Cargo Dragon C209	Dragon C209|SpaceX Dragon C209|C209	14
+Blagovest
+Soyuz 2A		5
+Mazaalai	Mazaalai (satellite)
+Cargo Dragon C208	C208|Dragon C208|SpaceX Dragon C208	14
+Eddington		3
+Kosmos 435	DS-P1-Yu No.41
+Kosmos 485	DS-P1-Yu No.58
+Kosmos 487	DS-P1-Yu No.57
+Kosmos 472	DS-P1-Yu No.52
+Kosmos 498	DS-P1-Yu No.56
+Kosmos 501	DS-P1-Yu No.50
+Kosmos 523	DS-P1-Yu No.63
+Kosmos 526	DS-P1-Yu No.61
+Kosmos 524	DS-P1-Yu No.49
+Kosmos 558	DS-P1-Yu No.65
+Kosmos 545
+Kosmos 553
+Cygnus NG-23	Antares NG-23|Cygnus PCM-23|S.S. William "Willie" C. McCool|S.S. William C. McCool|CRS OA-23|NG-23|OA-23|CRS NG-23
+Cygnus NG-24	Antares NG-24|Cygnus PCM-24|S.S. Steven R. Nagel|NG-24|Cygnus 24|CRS NG-24|CRS OA-24|OA-24
+Calorimetric Electron Telescope	CALET	7
+Zond 3MV-1 No.2
+Axiom Station
+Starlab	Starlab Space Station
+Kosmos 1887	Bion 8	13
+Sentinel-6 Michael Freilich	Jason Continuity of Service A|Jason-CS A|Sentinel-6A
+SaudiGeoSat-1/HellasSat-4	HS-4/SGS-1|SaudiGeoSat-1|SGS-1|Hellas Sat 4
+Kosmos 562	DS-P1-Yu No. 63
+Kosmos 580	Cosmos 580|DS-P1-Yu No.59
+Kosmos 611	Cosmos 611|DS-P1-Yu No.64
+Kosmos 601	DS-P1-Yu No.60
+Kosmos 608	Cosmos 608|DS-P1-Yu No.69
+Kosmos 695	DS-P1-Yu No.73
+Kosmos 703
+Kosmos 668	DS-P1-Yu No.74
+Kosmos 686
+Kosmos 745	DS-P1-Yu No.76
+Kosmos 705	DS-P1-Yu No.75
+Kosmos 725
+Kosmos 818	DS-P1-Yu No.78
+Kosmos 850
+ArgoMoon
+SABIA-Mar	SAC-E|Satélite de Aplicaciones Científicas - E
+Oceansat-1		9
+International X-ray Observatory	IXO
+CubeSat for Solar Particles	CuSP
+Explorer 28
+Zuma	Mission 1390|USA 280|USA280
+Luna E-6 No.5
+Jugnu
+Deimos-1	GEOSAT-1
+AlSAT-1	2002-054A|Algerian Satellite
+FLEX	Earth Explorer 8|Fluorescence Explorer	3
+VRSS-1	Venezuela Remote Sensing Satellite 1
+Tansei
+ANASIS-II
+Advanced Space-based Solar Observatory	ASO-S|Kuafu-1
+IRNSS-1G		9
+PROMISE	Maggie
+Miranda	X-4
+Diwata-1	PHL-Microsat-1
+KickSat
+Cartosat-2C		9
+LiteBIRD		7,10
+Nahid-1	Nahid
+PicoDragon
+MABES
+Genesis II	Genesis 2
+STARSHINE	STARSHINE 4
+BLITS		8
+JCSAT-RA	JCSAT 12|JCSAT-5B
+Intelsat 16
+EchoStar XVI
+Telkom-2
+Kosmos 1124
+Kosmos 862
+E-st@r
+Titan Lake In-situ Sampling Propelled Explorer	TALISE
+Innovative Interstellar Explorer	IIE
+Eutelsat 31A	Eutelsat 33A
+Astra 2A
+Astra 1B
+Eutelsat 5 West A	AB 3|Atlantic Bird 3|E5WA|Stellat 5|Eutelsat 5WA
+Jupiter Magnetospheric Orbiter
+OKEANOS	Jupiter and Trojan Asteroid Explorer|Jupiter Trojan Asteroid Explorer	7
+Proton 1
+Intelsat 23
+Intelsat II F-1
+Eutelsat 16C
+AsiaSat 7
+Heat Capacity Mapping Mission
+PhoneSat
+Kosmos 156
+Lunar Cruiser		7
+Smart Upper Stage for Innovative Exploration
+Hayasat-1
+Coriolis	P98-2|STP P98-2
+Eutelsat 36B	Eutelsat W7
+EchoStar XVII	Jupiter 1
+ABS-2
+Astra 1H
+Astra 1G
+Astra 1KR
+Astra 1M
+Astra 3B
+BSAT-3c	JCSAT-110R
+Ofeq-10	Horizon 10|Ofek-10|TecSAR-2
+IRNSS-1H		9
+Eutelsat 172B
+Intelsat 19
+HYLAS 2
+Eutelsat 33C	Eurobird 1|Europesat 1|Eutelsat 28A|Eutelsat W1R|Eutelsat 133 West A
+Hot Bird 13C	Hot Bird 9|Eutelsat 12 West G
+Ekspress-AM33	Express AM33
+Telstar 12	Orion 2
+INSAT-3A		9
+Thor 6	Intelsat 1W
+Intelsat 22
+Intelsat 20
+ASSET
+Luch 5V		8
+Discoverer 9	Corona 9006
+Discoverer 10	Corona 9007
+TET-1
+Discoverer 11	Corona 9008
+Discoverer 13
+TurkSat-3USat	TURKSAT 3U
+Discoverer 6	Corona 9003
+Discoverer 5	Corona 9002
+Discoverer 7	Corona 9004
+Ofeq-7	Horizon 7|Ofek-7
+Helios 2	Helios 2A|Helios IIA
+PAMELA detector
+Explorer 16
+STSat-1
+TUGSAT-1	BAb|Bright Target Explorer - Austria|Bright-star Target Explorer - Austria|BRITE-A|Can X-3B|Canadian Advanced Nanospace eXperiment 3B|CanX-3B|BRITE-Austria
+Discoverer 3
+Discoverer 4	Corona 9001|KH-1 1
+Discoverer 8	Corona 9005
+Lewis	SSTI-1	1
+USA-225	L-66|RPP|NRO Launch 66|NROL-66|Rapid Pathfinder Program|Rapid Pathfinder Prototype
+Super Low Altitude Test Satellite	Tsubame|SLATS	7
+Radarsat-1
+Garuda 1
+Plankton, Aerosol, Cloud, ocean Ecosystem	PACE	6
+CAS500	CAS500 1
+ESTCube-2
+USA-234	L-25|NRO Launch 25|NROL-25
+Baikal	Baikal-Angara
+ATS-4	ATS-D|PL-683A|Applications Technology Satellite 4	1
+ATS-5	ATS-E|PL-692B|Applications Technology Satellite 5	1
+Kondor
+TanSat	CarbonSat
+Cartosat-2E
+INSAT-3E		9
+ST-1	ST-1 satellite
+MMSAT-1	MMSATS-1|Myanmar Satellite-1|Lawkanat-1
+EChO	Exoplanet Characterisation Observatory	3
+Greenhouse Gases Observing Satellite-2	GOSat-2|Ibuki-2	7
+Ofeq-9	Horizon 9|Ofek-9
+CBERS-3	Earth Resources Satellite 3|Zi Yuan 1-03|Ziyuan 1-03|ZY-1 03	4
+NEE-02 Krysaor	Ecuadorian Space Ship-02|Krysaor
+Sich-2
+Kosmos 144
+USA-223	NRO L-32|NRO Launch 32|Mission 8303|NROL-32|RIO 7|Orion 7
+Kosmos 2480	Cosmos 2480
+Luna 28		8
+Urdaneta-Armsat	ArmSat-1
+JCSAT-2A	JCSAT-8
+Kosmos 1275	Cosmos 1275
+USA-202	L-26|NRO Launch 26|NROL-26|Mission 8302|RIO 6|Orion 6
+VesselSat-1
+Explorer 13
+Geosat Follow-On	GFO
+Explorer 52	Hawkeye-1|IE-D|Injun-F|Ionospheric Explorer-D|Neutral Point Explorer|Injun 6	1
+Explorer 26	Energetic Particles Explorer-D|S-3C|EPE-D	6
+Ekspress-AM4R
+Solar Radiation and Thermospheric Satellite	Taiyo (satellite)
+Chollian-2A	Cheollian 2A|GEO-KOMPSAT 2A|GK-2A|Geostationary Korea Multi Purpose Satellite-2A
+Explorer 50	IMP-8|IMP-J|Interplanetary Monitoring Platform 8
+TDRS-4	TDRS-D|Tracking and Data Relay Satellite 4|Tracking and Data Relay Satellite D	1
+GSAT-31
+Idefix
+SES-11	EchoStar 105/SES-11|SES-11/EchoStar 105
+Kosmos 2485	cosmos 2485|GC 747|GLONASS 747|Uragan-M No. 747
+Kosmos 98
+SpaceX Starfall
+Kosmos 105
+Kosmos 104
+PROCYON
+Koreasat 7	Mugunghwa 7
+UoSAT-12	UO 36|UoSAT-OSCAR 36|WavSat 2
+Sentinel-2A		3
+Kosmos 2424	Cosmos 2424
+Mars Surveyor 2001 Lander
+HAMSAT
+Göktürk-3	GK-3
+Ekspress AM8	Ekspress-AM 8
+Kosmos 107
+Kosmos 115
+Kosmos 117
+Kosmos 129
+Kosmos 138
+Kosmos 143
+Eutelsat 115 West B	EUTE 115 WEST B|SATMEX 7
+SES-16	SES-16/GovSat-1|GovSat-1
+Eutelsat Konnect	African Broadband Satellite
+Intelsat 39	IS-39
+Kosmos 147
+Kosmos 120
+Kosmos 2422
+Kosmos 2282
+GOES 13	GOES-N|EWS-G1
+Kosmos 68
+NOAA-15	NOAA-K
+Nadezhda
+TIROS-10	TIROS OT-1	1
+ATS-3	Applications Technology Satellite 3|ATS-C	1
+Kosmos 78
+Kosmos 2479	Cosmos 2479
+Progress M-35
+Progress M-39
+Progress M-37
+Progress M-34
+Progress M-44
+Progress M-47
+Progress M-48
+Progress M-49
+Progress M-45
+Progress M-53	Progress 18|Progress 18P
+Progress M-50
+Progress M-52	Progress 17
+Mexsat-3	Bicentenario|MEXSAT Bicentenario
+Türksat 3A
+Elektro-L No.1		8
+Interball
+Kosmos 396
+LignoSat
+Thaicom 1	THAICOM 1A
+Meteor-M No.2	Meteor-M No.2-1
+Starlette and Stella	Starlette
+ST-2
+Nilesat 102
+Luch 5B		8
+SICRAL 1B
+Thaicom 5
+XTAR-EUR
+Progress M-15
+Progress M-55
+Progress M1-2
+Progress M1-6
+Progress M1-4
+Progress M-1
+TIROS-9	TIROS-I
+Tianzhou 10
+TIROS-8	TIROS-H	1
+Progress M-51
+SES-6
+MEASAT-3a
+NSS-7
+Meteosat 8	MSG 1
+Kosmos 931
+Ekspress AM5	Ekspress AM-5
+Amazonas 4A	Hispasat 74W-1
+Kosmos 1164
+Discoverer 12
+Kosmos 1109
+Kosmos 2001
+Kosmos 1217
+Shuguang
+EOS SAT-1
+BRAC Onnesha
+IM-3	Intuitive Machines-3|PRISM|CP-11	1
+Cargo Dragon C211	C211|Dragon C211|SpaceX Dragon C211	14
+Kosmos 955
+TigriSat
+Falcon 9 B1048	B1048|Falcon 9 booster B1048|SpaceX Falcon 9 B1048
+Aurora Space Station
+AAUSat-2	AAUSAT-II
+Banxing	Banxing 1|BX-1
+SOLRAD 2
+Explorer 22	Beacon Explorer-B|BE-B|Explorer XXII|S-66B	1
+Explorer 27	Beacon Explorer C|BE-C|Explorer XXVII|S-66C	1
+USA-165		12
+Habitable Exoplanets Observatory	Habitable Exoplanet Imaging Mission|HabEx
+Origins Space Telescope
+Resurs-P No.1	Resurs P1|Resurs-P 47KS No. 1|Resurs-P No. 1	8
+Bion 11		13
+Eutelsat Quantum
+Telkom-4	Merah Putih Satellite|TeIkom-4
+Nusantara Satu	PSN 6|PSN VI
+ViaSat-2
+Technology Experiment Satellite	TES|The Technology Experiment Satellite (TES)	9
+KITSAT-3
+Explorer 45	S-Cubed A|Small Scientific Satellite-A|SSS-A
+Gaofen 1	Gao Fen 1-01|Gaofen 1-01	4
+USA-247	L-39|NRO Launch 39|NROL-39|Topaz 3
+Explorer 34	Interplanetary Monitoring Platform IMP-F
+Explorer 41	IMP G, IMP 5,|Interplanetary Monitoring Platform G
+OPS 5111	GPS 1|GPS 1-1|GPS I-1|Navstar 1|Navstar GPS SVN 1|NDS-1|GPS SVN 1	12
+SOLRAD 8	Explorer 30|Explorer SE-A	1
+Munin
+Explorer S-1	Explorer 7X|NASA S-1|S-1 (satellite)
+VENμS	VENµS	11
+KazEOSat 2
+Hodoyoshi 3
+Hodoyoshi 4
+INSAT-3DS
+JAWSAT
+Eutelsat 70B	EUTE 70B
+Nano-JASMINE
+MOS-1
+OSO 7	OSO H|OSO7|Orbiting Solar Observatory 7	1
+OSO 3	Orbiting Solar Observatory 3|OSO E1|Third Orbiting Solar Observatory	1
+Explorer 60	SAGE I|AEM-2|AEM-B|Applications Explorer Mission 2|Applications Explorer Mission B	1
+INSAT-4B		9
+Niwaka	FITSAT 1
+Alcomsat-1
+Hodoyoshi 1
+ULTRASAT	Ultraviolet Transient Astronomy Satellite
+Cartosat-3
+RELIKT-1
+FASat-Alfa
+Advanced Communications Technology Satellite	ACTS	1
+Star One C3
+Kosmos 917
+Kosmos 2501	Uragan-K #2|Cosmos 2501|GLONASS-K 12L|Uragan-K1 No. 12L
+Tubsat-N
+Astra 2D
+Explorer 47
+LAPLander
+Intelsat 1R	PanAmSat 1R|PAS-1R
+Koreasat 6
+Ekspress-AMU1	Eutelsat 36C
+Arabsat-5A
+Eutelsat 33B	Eutelsat W1|Eutelsat 25C|Eutelsat 3F1|Eutelsat 70A|Eutelsat W5
+Intelsat II F-2
+AsiaSat 5
+Gravity Gradient Technology Satellite	GGTS|GGTS 1|GGTS 2
+CAMEO	Chem Act Mtrls Eject Orb
+MBR Explorer	MBR
+Shensuo	IHP|Interstellar Express|Interstellar Heliosphere Probe	4
+Ziyuan 3-01	Zi Yuan 3-01|ZY 3-01
+Nilesat 201
+T11	DirecTV-11
+AsiaSat 1	Westar 6
+ABS-2A	MongolSat-1
+Astra 2B
+Astra 2C
+TriSat
+Intelsat 36
+PolyITAN	PolyITAN-1
+Discoverer 19
+Eutelsat 36A	Eutelsat 3F4|Eutelsat W4|Eutelsat 70C
+Ekspress-AM1	Express AM1
+Ekspress-A3
+Hispasat 1D	Hispasat 143W-1|Hispasat 30W-4|Hispasat 136W-1
+Skynet 5D
+Transit 5E-1
+Nimbus 7	Nimbus G	1
+Eutelsat 117 West B	Eutelsat 117W B|SATMEX-9
+SES-15
+TACOMSAT	TacSat-1|OPS 0757|Tactical Communications Satellite
+ETS-VIII	Engineering Test Satellite 8|ETS-8|Kiku-8	7
+X-Sat
+SAPPHIRE	Navy-Q2008094 45
+Discoverer 15
+OPTOS
+Supernova/Acceleration Probe		1
+Gravity and Extreme Magnetism Small Explorer	GEMS|Gravity and Extreme Magnetism SMEX	6
+LACE	LOSAT-L|Low-power Atmospheric Compensation Experiment|USA 51
+Cerise
+Sich-2-30	Sich-2-1
+Spaceway-3
+EgyptSat-A
+CSES Mission	China Seismo-Electromagnetic Satellite
+Comet Rendezvous Asteroid Flyby	CRAF|CRAF (Cancelled)
+Resourcesat-2A		9
+Hopkins Ultraviolet Telescope	HUT
+HySIS		9
+VRSS-2
+Kanopus-V-IK	Kanopus-V 2	8
+BHUTAN-1
+GOES 10	GOES-K
+Nanosat-1B
+IRS-1A		9
+Monitor-E
+CBERS-2B	CBERS02B|Zi Yuan 1-02B|Ziyuan 1-2B|ZY-1 02B	4
+Soyuz-V
+Soyuz-B
+Soyuz-A
+KOMPSAT-3A	Arirang IIIA|Arirang-3A|Korean Multi-Purpose Satellite-3A
+Nimbus 1	Nimbus A	1
+Discoverer 28
+TUMnanoSAT
+BSAT-2a
+BSAT-2c
+NSS-703	Intelsat 7-F3|Intelsat 703
+Kosmos 2421
+Kosmos 1379
+Soraya	Sorayya
+TDRS-1	TDRS-A|Tracking and Data Relay Satellite 1|Tracking and Data Relay Satellite A	1
+BSAT-3b
+BSAT-2b
+Kosmos 2445
+Kosmos 2394
+Kosmos 2382
+USA-245	Crystal 16|Enhanced CRYSTAL 2110|Keyhole 11-16|Keyhole 12-7|KH 12-7|KH-11 16|KH11-16|NRO L-65|NRO Launch 65
+HETE 2	High Energy Transient Explorer 2|Explorer 79	1
+Kosmos 2381
+Kosmos 2380
+Kosmos 2396
+Kosmos 2402	Cosmos 2402|GC 794
+Kosmos 2404
+Kosmos 2395
+Kosmos 2411	Cosmos 2411|GC 796
+Kosmos 2419
+Kosmos 2412	Cosmos 2412|GC 797
+Kosmos 2418
+Kosmos 2413	Cosmos 2411|Kosmos 2411|Cosmos 2413
+Automaton Rover for Extreme Environments	AREE
+Kosmos 2403	Cosmos 2403|GC 795
+MINERVA		7
+Lunar Pathfinder
+Kosmos 2494
+Kosmos 2434
+Kosmos 2447
+Tiba 1
+Kosmos 2449
+Kosmos 2448
+Kosmos 2435
+Kosmos 2436
+Kosmos 2432
+Kosmos 2433
+Kosmos 2425	Cosmos 2425
+Kosmos 2426	Cosmos 2426
+Intelsat 34	Hispasat 55W-2|Intelsat IS-34|IS-34
+Yubileiny
+AERCam Sprint		1
+OSCAR 2	OSCAR II
+Chollian-2B	Cheollian 2B|GEO-KOMPSAT 2B|GK-2B|Geostationary Korea Multi Purpose Satellite-2B
+Kosmos 2417	Cosmos 2417|GC 798
+Kosmos 2431
+Project Morpheus	Morpheus lander	1
+Kosmos 2500
+Intelsat 29e	Intelsat IS-29e|IS-29e
+GOES-18	GOES-T
+OV1-8	OV1-08 PasComSat|Gridsphere|Orbiting Vehicle 1-8|Passive Communications Satellite|PasComSat	12
+DSN-2	Kirameki-2
+BSAT-4a
+Kosmos 205	Cosmos 205
+Kosmos 2217
+Kosmos 2232
+Kosmos 2379
+Kosmos 2397	Cosmos 2397
+Kosmos 2222
+Kosmos 2196
+Kosmos 2368
+Kosmos 2342
+Kosmos 2340
+Kosmos 2261
+Kosmos 2224
+Kosmos 2440	Cosmos 2440
+GOES 5	GOES-E	1
+GOES 1	GOES-A|SMS-C
+GOES 4	GOES-D	1
+GOES 3	GOES-C
+GOES 7	GOES-H	1
+Progress M-67
+Luch 5A		8
+UWE-1
+Progress 2
+Progress 3
+NOAA-18	NOAA-N
+Prometheus	BC-303|X-303
+Kosmos 2350
+Kosmos 2351
+Türksat 5B
+Amazonas 5
+Progress M-32
+Progress M-33
+Progress M-38
+Progress M-24
+Progress M-41
+Progress M-42
+Progress M-40
+Progress M-43
+Progress M-46
+INSAT-4C		9
+INSAT-4A		9
+Pegasus 2	Pegasus II|Pegasus B
+Dragon C108	C108|CRS Dragon C108|SpaceX Dragon C108	14
+Pegasus 1	Pegasus I|Pegasus A
+Amazonas 1	Hispasat 55W-1
+Yamal 202
+Ekspress-AM44	Express AM44
+Kosmos 214	Cosmos 214
+Progress M-29
+PAS-4
+SES-7	SES7
+SES-4
+Telstar 11N
+ESSA-3	ESSA3|TIROS TOS-1|TIROS-13|TIROS-TOS1|TOS-1|TOS-A
+ESSA-2	OT-2|ESSA2|TIROS OT-2|TIROS-12|TIROS-OT2
+Ekspress-MD1
+Progress M-12
+Progress M-13
+Progress M-4
+Progress M-5
+Progress M-2
+Progress M-3
+Progress M-7
+Progress M-6
+Progress M-9
+Progress M-8
+Kosmos 2209
+Kosmos 2393
+Kosmos 2345
+Kosmos 2388
+Progress M-54
+Progress M1-10
+Progress M1-11	Progress 13|Progress 13P	8
+Progress M1-8
+Progress M1-9
+Arabsat-1B
+Intelsat 10-02	Intelsat 1002|Intelsat Alpha-2|Intelsat X-02|IS 10-02|IS-1002|Thor 10-02
+Intelsat 901	IS-901
+Intelsat 902
+Intelsat 904
+Telstar 14R
+Kosmos 2155
+Progress M-18
+Progress M-11
+Progress M-10
+Relay 1
+TDRS-3	TDRS-C	1
+TDRS-7	TDRS-G	1
+Apstar 7
+Badr-4	ArabSat 4B
+JCSAT-4B	Lippostar-1|JCSAT-13
+Yamal 201	Jamal 201
+ROBUSTA
+OCEANUS	Ocean god in Greek mythology	1
+Kosmos 903
+Lybid 1
+Yamal-401	Yamal-400 KA-1|Yamal-401 No. P001
+ARSAT-1
+Meteor-1 1
+MUSE	Mission to Uranus for Science and Exploration	3
+Qingzhou	Qingzhou (spacecraft)
+USA-241		12
+XSS-10		12
+Kosmos 2241
+Kosmos 2286
+Kosmos 1348
+Kosmos 2446	Cosmos 2446
+Kosmos 1481
+Kosmos 1382
+Kosmos 1569
+Kosmos 2063
+Kosmos 2084
+Kosmos 2087
+Kosmos 1661
+Kosmos 2105
+Kosmos 1977
+Kosmos 1278
+Kosmos 1172
+Kosmos 2441	Persona No.1
+UWE-2
+Discoverer 22
+BeeSat-1	Berlin Experimental and Educational Satellite 1|TUBSat 8|BEESAT
+Kosmos 1456
+Kosmos 2176
+Kosmos 2097
+Kosmos 2076
+Kosmos 606
+Kosmos 2050
+Kosmos 1317
+Kosmos 1024
+Kosmos 1547
+Kosmos 1774
+Kosmos 1188
+Kosmos 520	Cosmos 520
+Kosmos 775
+Kosmos 1191
+GSAT-30
+Kosmos 1629
+Falcon 9 B1056	B1056|Falcon 9 booster B1056|SpaceX Falcon 9 B1056	14
+O/OREOS		1
+AAUSat-3	AAUSAT3
+Chasqui I
+Falcon 9 B1046	B1046|Falcon 9 booster B1046|SpaceX Falcon 9 B1046
+Star One D1
+GOES-G
+GhanaSat-1
+Kosmos 2430
+Kosmos 1378	Cosmos 1378
+Astra 1K
+CAT-1	Obélix|Ariane Technological Capsule 1|CAT-01|Technological Capsule 1	3
+C/NOFS	P00-3
+PrOP-M	Prop-M Rover
+Cygnus NG-25	Antares NG-25|Cygnus 25|Cygnus PCM-25|CRS NG-25|CRS OA-25|NG-25|OA-25|S.S. James "Jim" A. Lovell
+PRIMA	Probe far-Infrared Mission for Astrophysics|PRIMA (space telescope)	1
+Máni
+THESEUS
+RAIKO
+PharmaSat		1
+Lunar Trailblazer	SIMPLEx 5	2
+Sentinel Space Telescope
+Orbiting Astronomical Observatory 3	Copernicus|OAO-3|OAO-C|Orbiting Astronomical Observatory-C|PL-701D	6
+Kosmos 2126	Cosmos 2126
+Vigil	Lagrange	3
+Telstar 19V	Telstar 19 Vantage
+Telstar 18V	APStar 5C|Telstar 18 Vantage
+JCSAT-17
+Kosmos 1805	Космос-1805
+Kosmos 2221
+Kosmos 291
+JY1-SAT
+PW-Sat2	PWSat2
+TacSat-2	RoadRunner|Joint Warfighting Space-Demonstrator 1|JWS-D1|ST 6ISC
+JERS-1	Japanese Earth Resource Satellite 1
+IMS-1		9
+USA-215	Gladys|L-41|NRO Launch 41|NROL-41|Topaz 1
+Ofek-16	Ofeq-16|Horizon 16
+Mars Excursion Module
+Soyuz P
+ISEE-1
+ISEE-2
+Project Orbiter
+Explorer 43
+Kosmos 2484	Cosmos 2484
+Kosmos 2483
+Kosmos 2482	Cosmos 2482
+Orbiting Frog Otolith	OFO
+Microsat-R
+AISSat-1
+Shin'en	UNISEC Technology Experiment Carrier 1|UNITEC-1
+Challenge-1	Challenge One
+SaudiSat-4
+TabletSat-Aurora
+BugSat 1	Tita
+T14	DirecTV-14
+Yaoki
+EMISAT		9
+VesselSat-2
+STSat-2B
+Space Flight Europe-America 500
+SES-12	SES12
+Astra 2G
+TDRS-13	TDRS-M	1
+FalconSAT-2
+Radsat
+Sky Muster
+Pratham
+Cartosat-2F
+Sphinx		1
+FUNcube-1	AO-73
+ICube-1
+GEOS-3
+UPSat
+OSCAR 44	NO-44|PCSAT
+SACI-1	SACI-I
+Sloshsat-FLEVO
+EROS B	Earth Remote Observation System-B
+UniCubeSat-GG
+SES-2
+Eutelsat 12 West B	Atlantic Bird 2|Eutelsat 8 West A
+UGATUSAT
+AMC-18	AMC-18 (satellite)|Antenna gain-to-noise temperature
+AMC-21
+AMC-23	AMC-13|Eutelsat 172A|GE 23|GE 2i|Worldsat 3|Eutelsat 174A
+EchoStar VI	BermudaSat I|Echostar 6|MCI 2|Sky 1B|BermudaSat-1
+Yamal-300K	Yamal 300 KA-3
+Kosmos 2471	Cosmos 2471|GLONASS-K 11L|Uragan-K #1|Uragan-K1 No. 11L|Glonass-K 701|Glonass-K No. 701
+Pluto Fast Flyby		1
+5VK		5
+AfriStar
+Enceladus Explorer
+TARANIS		11
+Eutelsat 4A	Eutelsat W1|Eurobird 4A
+Intelsat IV F-1
+Intelsat III F-5
+Intelsat III F-4
+Intelsat II F-4
+Intelsat II F-3
+FASTSAT	FASTSAT-HSV 01|FASTSAT-Huntsville 01|USA-220|FASTSAT-HSV01
+Proton 4
+Equator-S
+SPRITE
+Compton Spectrometer and Imager
+T10	DirecTV 10
+USA-207	PAN|Nemesis 1|P360|Palladium At Night|Program 360
+EchoStar XV
+Telstar 2
+Yamal-402	Yamal-400 KA-2
+EchoStar XIV
+Diwata-2	Diwata-2B|PO-101|Philippines-OSCAR 101
+Thuraya 2
+Thuraya-1
+AMC-9	Americom 9|GE-12
+IRNSS-1I	IRNSS-R1I	9
+AsiaSat 9
+Intelsat 903	IS-903
+Ekspress-AM2	Express AM2
+Ekspress-AM3	Express AM3
+Intelsat 7	IS-7|PANAMSAT 7|PAS-7
+JCSAT-3A	JCSAT-10
+Foton-M No.2	Foton-M2	8
+EnMAP
+Tancredo-1
+SRMSAT
+Hermes	Hermes 1
+Negai	Negai-star|Negai☆"|Negai ☆"
+Lem	BLb|Bright Target Explorer - Lem|Bright-star Target Explorer - Lem|BRITE-P1|BRITE-PL|BRITE-PL1|Can X-3C|Canadian Advanced Nanospace eXperiment 3C|CanX-3C
+LES-1	LES1|Lincoln Experimental Satellite 1	12
+OPS 0855
+Galaxy 15
+Galaxy 19
+Galaxy 11
+Galaxy 18
+Galaxy 17
+Galaxy
+Helios 2B	Helios IIB
+Global Observing Satellite for Greenhouse gases and Water cycle	GOSat-GW|Ibuki-GW|GOSAT-3	7
+Carruthers Geocorona Observatory	GLIDE|STP MoO 1A
+SES-3	AMC Ground Spare
+Skynet 5B
+USA-214	AEHF-1
+Andrews Cargo Module
+COSMO-1	SkyMed-1|COSMO-SkyMed 1
+Westar 1
+Exoplanetary Circumstellar Environments and Disk Explorer
+Star One C1	Brasilsat C1|Brazilsat C1|Simon Bolivar 1
+ISRO Pad Abort Test
+ETRSS-1
+ALTIUS		3
+Champollion
+Thuraya 3
+BSAT-1a
+INSAT-2DT	Arabsat-1C|INSAT-2R	9
+INSAT-2E		9
+INSAT-3C		9
+INSAT-4CR		9
+NSS-806	Intelsat 806
+Intelsat 3R
+JCSAT-5A	JCSAT-9|N-STAR d
+Eutelsat 113 West A	Satmex 6
+SWAP
+GOES 9	GOES-J
+GOES 8	GOES-I	1
+GOES 12	GOES-M
+GOES 11	GOES-L
+MEASAT-3
+RemoveDEBRIS	RemDeb
+NSS-9
+Nahuel 1A
+Paksat-1	Anatolia-1|HGS-3|Palapa C1
+High Resolution Coronal Imager
+Dove-2
+Heweliusz	BHr|Bright Target Explorer - Heweliusz|Bright-star Target Explorer - Heweliusz|BRITE-P2|BRITE-PL2|Can X-3D|Canadian Advanced Nanospace eXperiment 3D|CanX-3D|BRITE-Heweliusz
+LOFT		3
+CBERS-1	Zi Yuan 1-01|Ziyuan 1-01|Ziyuan 1A|Ziyuan I-01|ZY-1 01	4
+CBERS-2	Zi Yuan 1-02|Ziyuan 1-02|Ziyuan 1B|Ziyuan I-02|ZY-1 02	4
+Ginrei	ShindaiSat
+Nimbus 2	Nimbus C	1
+OPUSAT	CosMoz|Kosu Mozu|Osaka Prefecture University Satellite
+Green Propellant Infusion Mission	GPIM	1
+UNIFORM-1	University International Formation Mission
+VZLUSAT-2
+BSAT-1b
+Relay 2
+PSLV-C58	Polar Satellite launch Vehicle C58	9
+Agila-1	Mabuhay|Palapa B-2P|Palapa B2-P|Palapa B2P|Palapa B3
+ABS-7	Koreasat 3|Mugungwa 3
+Explorer-1 Prime	Electra|E1P
+USA-184	L-22|NRO Launch 22|NROL-22
+Vanguard TV-5	Vanguard Test Vehicle Five|Vanguard TV5
+Fengyun 2-07	Fengyun 2F
+JCSAT-2
+JCSAT-1
+JCSAT-3
+Telkom-1
+Kosmos 1792
+FedSat	Federation Satellite|FedSat 1
+MATS
+Explorer 25	IE B|Injun 4	1
+Scarab
+Explorer S-66	BE-A|S-66A|Beacon Explorer-A	1
+LOFTI-1
+Explorer 40	IE C|Injun 5	1
+AMOS-17
+SumbandilaSat
+Eutelsat Konnect VHTS	Konnect VHTS|Very High Throughput Satellite
+AMSAT-OSCAR 51	AMSAT AO-51|AMSAT E|AO-51|AMSAT Echo
+Ekspress-80
+Ekspress-103
+Australis-OSCAR 5
+BSAT-4b
+UoSAT-2
+Intelsat 40e	Intelsat IS-40e|IS-40e
+Badr-B	Badr-II|New Moon-2
+GSAT-24	GSAT-N1
+TacSat-6
+Venus In Situ Atmospheric and Geochemical Explorer	VISAGE	1
+Sentinel-3A		3
+MEASAT-3b	Jabiru-2
+EchoStar VII	Echostar 7
+Telstar 12V	Telstar 12 Vantage
+JCSAT-15
+EchoStar XXI	EchoStar T2|TerreStar 2|EchoStar 21
+EuCROPIS	Eu:CROPIS
+SSETI Express	SSETI Express Satellite
+People's Satellite
+AMSAT-OSCAR 7	AO7|AO-7
+BILSAT-1	BİLSAT
+ASUSat-1	ASU-OSCAR 37|ASUSat
+GOES-19	GOES-U
+OSCAR 4
+Kosmos 2514
+Olymp-K	Luch-Kh/Olimp-K 1|Luch-Olymp 1|Olimp-K 11L|Olimp-K No. 11L|Luch-1|Olymp-K 1
+SES-14
+Kosmos 1851
+Kosmos 2133	Cosmos 2133
+GOES 6	GOES-F	1
+Compass-1
+ESSA-9	ESSA9|PL-691L|TIROS-19|TIROS-TOS-7|TIROS-TOS7|TOS-7|TOS-G
+ESSA-8	ESSA8|PL-691A|TIROS-18|TIROS-TOS-6|TIROS-TOS6|TOS-6|TOS-F
+GOES 2	GOES-B
+Progress 18
+Progress 17
+HYFLEX	Hypersonic Flight Experiment
+Kosmos 1806
+Yamal-601
+Progress M-36
+Pegasus 3	Pegasus III|Pegasus C
+Gemini SC-2	Gemini spacecraft No. 2
+Zond L1S-1
+Low-Earth Orbit Flight Test of an Inflatable Decelerator	Bernard Kutter LOFTID|LOFTID
+Boeing Starliner Calypso	Calypso|Boeing Starliner Spacecraft 3|Spacecraft 3|Starliner SC-3|Starliner Spacecraft 3
+Tianlian I-01
+Arctic Weather Satellite	AWS
+Progress M-19
+Progress M-30
+Progress M-31
+Intelsat 28
+SES-1
+Sirius FM-5	Radiosat 5|Sirius CD Radio 5
+Telstar 18	Apstar 5
+Galaxy 25	IA 5|G-25|G25|Intelsat Americas 5|Telstar 5
+ESSA-4	ESSA4|TIROS TOS-2|TIROS-14|TIROS-TOS2|TOS-2|TOS-B
+ESSA-7	ESSA7|PL-683B|TIROS-17|TIROS-TOS-5|TIROS-TOS5|TOS-5|TOS-E
+ESSA-5	TOS-3|ESSA5|TIROS-15|TIROS-TOS-3|TIROS-TOS3|TOS-C
+ESSA-6	ESSA6|TIROS-16|TIROS-TOS-4|TIROS-TOS4|TOS-4|TOS-D
+TIROS-N
+Progress M-16
+Progress M-17
+Kosmos 1484	Resurs-OE No.3-2
+INSAT-1A	Indian National Satellite 1A	9
+Progress 4
+Progress 5
+Progress 9
+Progress 6
+Progress 7
+Sentinel-1B		3
+Intelsat 14
+Intelsat 8
+Intelsat 801
+Intelsat 907
+Intelsat 905
+Explorer 36	GEOS-B
+INSAT-3B		9
+TDRS-10	TDRS-J	1
+TDRS-5	TDRS-E	1
+TDRS-8	TDRS-H	1
+TDRS-9	TDRS-I	1
+USA-243	WGS-5	12
+NOAA-16	NOAA-L
+NSS-6
+NSS-8
+USA-233		12
+Telstar 14	Estrela do Sul 1
+Intelsat 604
+Spaceway-1	Spaceway F1
+AsiaSat 3S
+JCSAT-4	Intelsat 26
+USA-244		12
+NOAA-17	NOAA M
+Transit 3B
+USA-230	SBIRS-GEO 1	12
+Amazonas Nexus	Intelsat 46
+TDRS-6	TDRS-F	1
+AMC-7	GE-7
+Intelsat IVA F-1
+USA-273	SBIRS-GEO 3	12
+Hot Bird 7	Hotbird 7
+Elektro-L No.2		8
+Kosmos 1367
+Kosmos 1701
+Kosmos 1596
+Kosmos 1546
+Kosmos 1541
+Kosmos 1903
+Kosmos 1285
+Kosmos 1518
+Kosmos 1783
+Kosmos 1761
+Kosmos 1687
+Kosmos 1586
+Quakesat
+Raffaello MPLM	MPLM-2|Raffaello
+Kosmos 1581
+Kosmos 1604
+Kosmos 1966
+Kosmos 1793
+Kosmos 1698
+Kosmos 1341
+Kosmos 1729
+Kosmos 1922
+Kosmos 1894
+Kosmos 1658
+Kosmos 1785
+Kosmos 1684
+Kosmos 1849
+Kosmos 1261
+Kosmos 1974
+Kosmos 1675
+Kosmos 1409
+Kosmos 706
+Kosmos 665
+Kosmos 1247
+Kosmos 1223
+Falcon 9 B1058	Falcon 9 booster B1058|SpaceX Falcon 9 B1058|B1058
+AAU CubeSat
+Radio Aurora Explorer	RAX	1
+Advanced Photovoltaic & Electronic Experiment	APEX|P90-6|Advanced Photovoltaic Experiment
+Falcon 9 booster B1049	Falcon 9 B1049|SpaceX Falcon 9 B1049|B1049
+Falcon 9 booster B1021	F9-33|Falcon 9 B1021|SpaceX Falcon 9 B1021|B1021
+Kosmos 1300
+T12	D12|DIRECTV 12
+Neptune Odyssey		1
+Bion-M No.2
+Blue Ghost Mission 2	Blue Ghost 2|CLPS CS-3|Blue Ghost M2
+OSSI-1
+Near Field Infrared Experiment	NFIRE
+ICUBE-Q	ICECUBE-Q|ICUBE-Qamar|Siyuan 2|SJTU Siyuan 2
+Galileo Solar Space Telescope
+SPARCS	Star-Planet Activity Research CubeSat
+INVADER	Artsat-1|CO-77|Cubesat Oscar 77
+TSUBAME
+Orbiting Astronomical Observatory 2	Stargazer|OAO-2|OAO-A2	1
+Test Vehicle Abort Mission-1	TV-D1	9
+Crew Dragon C204	Dragon C204|SpaceX Dragon C204|C204	14
+Crew Dragon C205	Dragon C205|SpaceX Dragon C205|C205	14
+Kosmos 2481	Cosmos 2481
+ChinaSat 9A	Zhongxing-9A
+Molniya-1 No.2
+Tacheles
+ATENEA
+Resurs-P No.2	Resurs P2|Resurs-P 47KS No. 2|Resurs-P No. 2	8
+Kosmos 2553
+NanoDragon
+Solar-C	Solar-C_EUVST
+GuaraníSat-1
+OPTSAT-3000	Optical Satellite-3000|SHALOM
+Apstar 6C
+Team Miles
+Lume-1
+EIRSAT-1
+TRICOM-1R	TRICOM-1
+Irazú	Proyecto Irazú|Batsú-CS1
+MTG-I1	Meteosat Third Generation - Imager 1|MTG-I 1|Meteosat 12
+TopSat	TacSat 0|Tactical Operational Satellite|TopSat 1
+MK-1TS
+PRSS-1	PRS|Pakistan Remote Sensing Satellite
+Samos 2
+USA-10	GPS 1-11|GPS 11|GPS I-11|Navstar 11|Navstar GPS SVN 11|GPS SVN 11	12
+Discoverer 25
+Discoverer 26
+Discoverer 37
+Habitation Extension Modules	Habitation Extension Module
+Hitchhiker 1
+SHALOM	SHALOM (satellite)
+USA-276	L-76|NRO Launch 76|NROL-76
+Resourcesat-1	IRS-P6	9
+MDS-1	Tsubasa|Mission Demonstration Satellite 1
+Sich-1M
+SDS-1	Small Demonstration Satellite	7

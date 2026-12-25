@@ -1,0 +1,183 @@
+Meter	metre
+Inch
+Centimeter	centimetre|cm
+Foot	feet
+Kilogram	kg
+Pound
+Mile
+Gram
+Liter	litre
+Yard
+Kilometer	kilometre
+Second
+Minute
+Hour
+Millimeter	millimetre
+Ounce
+Gallon
+Pint
+Cup
+Tablespoon
+Teaspoon
+Ton	tonne
+Degree
+Celsius
+Fahrenheit
+Kelvin
+Day
+Week
+Month
+Year
+Decade
+Century
+Millennium
+Fortnight
+Joule
+Newton
+Watt
+Volt
+Amp	ampere
+Ohm
+Hertz
+Pascal
+Calorie
+Byte
+Bit
+Megabyte
+Gigabyte
+Kilobyte
+Terabyte
+Petabyte
+Light year
+Parsec
+Astronomical unit
+Nanometer
+Micrometer	micron
+Milliliter
+Milligram
+Kilowatt
+Kilowatt hour
+Horsepower
+Mole
+Candela
+Lumen
+Lux
+Decibel
+Mph	miles per hour
+Knot
+Mach
+Acre
+Hectare
+Square meter
+Cubic meter
+Quart
+Fluid ounce
+Stone
+Hand
+Cubit
+League
+Fathom
+Furlong
+Chain
+Rod
+Nautical mile
+Bar
+Psi
+Atmosphere
+Torr
+Coulomb
+Farad
+Henry
+Tesla
+Weber
+Siemens
+Gauss
+Becquerel
+Curie
+Sievert
+Gray
+Rad
+Rem
+Roentgen
+Katal
+Radian
+Steradian
+Arcminute
+Arcsecond
+Dozen
+Gross
+Score
+Carat
+Karat
+Troy ounce
+Grain
+Dram
+Scruple
+Hundredweight
+Slug
+Bushel
+Peck
+Hogshead
+Barrel
+Firkin
+Gill
+Jigger
+Shot
+Dash
+Pinch
+Smidgen
+Btu
+Therm
+Electronvolt
+Erg
+Dyne
+Poise
+Angstrom
+Planck length
+Planck time
+Barn
+Shake
+Jiffy
+Banana
+Smoot
+Furlong per fortnight
+Scoville
+Ph
+Richter
+Baud
+Pixel
+Dpi
+Em
+Pica
+Point
+Nibble
+Span
+Barleycorn
+Thou	mil
+Ell
+Pace
+League under the sea
+Verst
+Arshin
+Li
+Catty
+Tael
+Tatami
+Shaku
+Talent
+Mina
+Shekel
+Drachma
+Stadion
+Dalton
+Avogadro
+Oersted
+Maxwell
+Gilbert
+Stokes
+Diopter
+Mickey
+Helen
+Olympic swimming pool
+Football field
+Double-decker bus

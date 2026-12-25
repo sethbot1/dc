@@ -1,0 +1,141 @@
+Toilet
+Shower
+Sink
+Toothbrush
+Toothpaste
+Soap
+Towel
+Mirror
+Bath	bathtub
+Toilet paper
+Shampoo
+Conditioner
+Razor
+Toilet brush
+Shower curtain
+Bath mat
+Tap	faucet
+Mouthwash
+Floss	dental floss
+Comb
+Hairbrush
+Deodorant
+Body wash	shower gel
+Shaving cream	shaving foam
+Plunger
+Scale	bathroom scales
+Medicine cabinet
+Makeup
+Perfume	cologne
+Hair dryer
+Cotton swab	q-tip|cotton bud
+Cotton ball	cotton pad
+Tissue	kleenex
+Tampon
+Pad	sanitary towel
+Nail clippers
+Tweezers
+Lotion	moisturizer
+Face wash
+Sponge	loofah
+Rubber duck
+Washcloth	flannel
+Bathrobe	robe|dressing gown
+Laundry basket	hamper
+Trash can	bin
+Air freshener
+Bleach
+Toilet cleaner
+Plaster	band-aid
+Medicine
+Vitamins
+Thermometer
+First aid kit
+Shower head
+Drain
+Tile
+Towel rack	towel rail
+Toilet seat
+Cistern
+Bidet
+Curling iron
+Hair straightener	flat iron
+Electric razor
+Electric toothbrush
+Water flosser
+Tongue scraper
+Pumice stone
+Nail file	emery board
+Nail polish
+Nail polish remover
+Hair gel
+Hairspray
+Hair tie	scrunchie
+Bobby pin
+Hair dye
+Hair mousse
+Pomade
+Aftershave
+Eyelash curler
+Mascara
+Lipstick
+Foundation
+Contact lenses
+Contact lens solution
+Eye drops
+Sunscreen
+Talcum powder	baby powder
+Bath bomb
+Bath salts
+Bubble bath
+Candle
+Magazine
+Book
+Phone
+Plant
+Window
+Extractor fan	fan
+Light
+Radiator
+Heated towel rail
+Hot water bottle
+Squeegee
+Grout
+Caulk
+Pipe
+Shower caddy
+Soap dish
+Toothbrush holder
+Toilet roll holder
+Potpourri
+Diffuser
+Exfoliator	scrub
+Face mask
+Serum
+Toner
+Micellar water
+Wax strips
+Straight razor
+Shaving brush
+Styptic pencil
+Hemorrhoid cream
+Laxative
+Pregnancy test
+Denture tablets
+Dentures
+Retainer
+Shower cap
+Step stool
+Grab bar
+Mold	mildew
+Silverfish
+Spider
+Hair
+Limescale
+Water heater
+Jacuzzi
+Sauna
+Urinal
+Bedpan
+Commode
+Loo roll doll

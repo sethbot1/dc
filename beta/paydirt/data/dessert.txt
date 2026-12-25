@@ -1,0 +1,470 @@
+Ice cream
+Cake
+Chocolate cake
+Cookie	cookies|biscuit|biscuits
+Brownie	chocolate brownie
+Cupcake
+Donut	doughnut
+Cheesecake
+Apple pie
+Pie
+Chocolate	chocolate bar
+Candy	sweets
+Pudding
+Jello	jelly|gelatin
+Milkshake
+Sundae	ice cream sundae
+Cinnamon roll	cinnamon bun
+Muffin
+Lava cake	molten chocolate cake|chocolate lava cake|molten lava cake|chocolate fondant|fondant au chocolat
+Tiramisu
+Carrot cake
+Pumpkin pie
+Macaron
+Macaroon	coconut macaroon
+Waffle	dessert waffle
+Pancake
+Crepe
+Churro
+Creme brulee	crème brûlée
+Banana split
+Chocolate chip cookie	choc chip cookie
+Red velvet cake
+Birthday cake
+Fudge
+Marshmallow
+Cotton candy	candy floss|fairy floss
+Lollipop	sucker
+Gummy bears	gummies|gummy worms
+Popsicle	ice lolly|ice pop
+Frozen yogurt	froyo
+Gelato
+Sorbet
+Sherbet
+S'more
+Rice krispies treat	rice crispy treat
+Key lime pie
+Pecan pie
+Cherry pie
+Lemon meringue pie
+Blueberry pie
+Banana bread
+Strawberry shortcake
+Strawberry cheesecake
+Chocolate mousse	mousse
+Chocolate pudding
+Rice pudding
+Bread pudding
+Banana pudding
+Vanilla ice cream
+Chocolate ice cream
+Oreo
+Truffle	chocolate truffle
+Caramel
+Toffee
+Trifle
+Eclair	chocolate eclair
+Profiterole	cream puff
+Cannoli
+Baklava
+Panna cotta
+Pavlova
+Meringue
+Custard
+Flan	creme caramel
+Sponge cake
+Pound cake
+Angel food cake
+Bundt cake
+Black forest cake	black forest gateau
+Ice cream cake
+Wedding cake
+Coffee cake
+Lemon cake
+Victoria sponge
+Sticky toffee pudding
+Apple crumble	crumble
+Apple crisp	crisp
+Peach cobbler	cobbler
+Blondie
+Cake pop
+Swiss roll
+Yule log	buche de noel
+Fruit cake
+Christmas pudding
+Mince pie
+Gingerbread	gingerbread man
+Gingerbread house
+Shortbread
+Sugar cookie
+Oatmeal raisin cookie	oatmeal cookie
+Peanut butter cookie
+Snickerdoodle
+Fortune cookie
+Biscotti
+Scone
+Danish	danish pastry
+Turnover	apple turnover
+Strudel	apple strudel
+Tart	fruit tart
+Lemon tart
+Custard tart	egg tart|pastel de nata
+Treacle tart
+Bakewell tart
+Banoffee pie
+Mississippi mud pie	mud pie
+Chocolate pie
+Coconut cream pie
+Banana cream pie
+Boston cream pie
+Peach pie
+Rhubarb pie
+Strawberry pie
+Sweet potato pie
+French silk pie
+Grasshopper pie
+Moon pie
+Whoopie pie
+Pop tart
+Toaster strudel
+Twinkie
+Funnel cake
+Fried oreo
+Fried ice cream
+Elephant ear	beaver tail
+Beignet
+Mochi	mochi ice cream
+Dango
+Taiyaki
+Dorayaki
+Daifuku
+Shaved ice	snow cone
+Bingsu
+Halo-halo
+Bubble tea	boba
+Egg waffle
+Mooncake
+Tanghulu
+Mango sticky rice
+Castella
+Gulab jamun
+Jalebi
+Kulfi
+Rasgulla
+Ras malai
+Barfi
+Ladoo
+Kheer
+Gajar ka halwa	carrot halwa
+Halva
+Turkish delight
+Knafeh	kunafa
+Basbousa
+Maamoul
+Lokma
+Chocolate fondue
+Chocolate fountain
+Chocolate covered strawberry	chocolate strawberries
+Candy apple	toffee apple|caramel apple
+Peanut brittle	brittle
+Praline
+Nougat
+Marzipan
+Rock candy
+Licorice
+Cotton cake
+Dulce de leche
+Tres leches cake	tres leches
+Arroz con leche
+Alfajor
+Brigadeiro
+Concha	pan dulce
+Sopapilla
+Buñuelo
+Tarte tatin
+Mille-feuille	napoleon
+Opera cake
+Madeleine
+Financier
+Clafoutis
+Souffle	chocolate souffle
+Ile flottante	floating island
+Croquembouche
+Paris-brest
+Religieuse
+Canele
+Galette des rois	king cake
+Palmier
+Pain au chocolat	chocolate croissant
+Croissant
+Parfait
+Semifreddo
+Affogato
+Granita
+Zabaglione
+Zeppole
+Sfogliatella
+Panettone
+Pandoro
+Torrone
+Amaretti
+Ladyfinger
+Pizzelle
+Sachertorte
+Linzer torte
+Stollen
+Lebkuchen
+Berliner
+Kaiserschmarrn
+Germknodel
+Dobos torte
+Kurtoskalacs	chimney cake
+Medovik	honey cake
+Pastila
+Syrniki
+Stroopwafel
+Oliebollen
+Poffertjes
+Speculoos	biscoff
+Belgian waffle
+Princess cake
+Kladdkaka
+Semla
+Cardamom bun
+Kringle
+Lamington
+Anzac biscuit
+Fairy bread
+Hedgehog slice
+Vanilla slice	nanaimo bar
+Butter tart
+Spotted dick
+Jam roly-poly	roly poly
+Eton mess
+Knickerbocker glory
+Arctic roll
+Battenberg	battenberg cake
+Jaffa cake
+Flapjack
+Rocky road
+Millionaire's shortbread	caramel slice
+Rock cake
+Eccles cake
+Welsh cake
+Simnel cake
+Bannoffee
+Treacle sponge
+Syllabub
+Posset
+Junket
+Blancmange
+Summer pudding
+Queen of puddings
+Semolina pudding
+Tapioca pudding
+Vanilla pudding
+Butterscotch pudding
+Fruit salad
+Poached pear
+Baked apple
+Bananas foster
+Cherries jubilee
+Peach melba
+Baked alaska	glace au four|Norwegian omelette|omelette a la norvegienne|omelette surprise
+Dirt cake	dirt pudding
+Icebox cake
+Dump cake
+Mug cake
+Skillet cookie	pizookie|cookie cake
+Edible cookie dough	cookie dough
+Cookie sandwich	ice cream sandwich
+Choc ice
+Drumstick	ice cream cone|cornetto
+Soft serve	mcflurry|blizzard
+Ice cream float	root beer float
+Dippin' dots
+Dessert pizza
+Puppy chow	muddy buddies
+Monkey bread
+German chocolate cake
+Devil's food cake
+Marble cake
+Coconut cake
+Banana cake
+Upside-down cake	pineapple upside-down cake
+Vanilla cake
+White cake
+Funfetti cake	confetti cake
+Hummingbird cake
+Lane cake
+Cassata
+Gateau
+Torte
+Zabaione	sabayon|zabaglione|zabajone
+Petit four
+Matcha cake
+Crepe cake
+Basque cheesecake
+New york cheesecake
+Chocolate cheesecake
+Yogurt
+Chocolate coin
+Easter egg	chocolate egg
+Candy cane
+Hard candy
+Jelly bean
+Fruit roll-up
+Caramel popcorn
+Fruit pastille
+Kadayif	Engelshaar|Kadayifi
+Christmas cake
+Kogel mogel
+Kakigōri
+Cranachan
+Zuccotto
+Oblea	galletas suizas|oblaten|oblatne|wafer cookie
+Cuajada
+Struffoli
+Pistachio ice cream
+Batik cake	Arretjescake|Hedgehog slice|Kek Batik|Arretje Nof|Arretjes|Kalter Hund
+Castagnaccio
+Bombe glacée	ボンベグラッセ
+Kolak
+Momiji manjū
+Bubur cha cha
+Mazamorra	masamorra
+Café liégeois
+Snow skin mooncake	crystal mooncake|ice skin mooncake|snowy mooncake
+Pastafrola
+Frutta martorana	Frutti di Martorana PAT
+Quindim
+Basundi
+Gethuk	ꦒꦼꦛꦸꦏ|Getuk
+Şambali	Şam tatlısı
+Apfelküchle
+Kūčiukai	slizhyki
+Cold Soup	cold sweet soup
+Zalabiyeh
+Pfeffernüsse
+Medivnyk
+Vínarterta	Randalín
+Cassatella di sant'Agata	cassatedda di sant'Àgata|minnuzzi 'i sant'Àjita
+Zelten
+Dame blanche	coupe Dänemark
+Xuixo
+Haupia
+Sheki halva	Sheki pakhlava|Shaki baklava|Shaki halva|Shaki pakhlava|Sheki baklava
+Shemai
+Dulce de batata	doce de batata doce
+Pasta with strawberries	strawberry spaghetti|strawberry pasta
+Mango float	crema de mangga|mango graham float|mango icebox cake|mango refrigerator cake|mango royale
+Quesada pasiega
+Chocolate-covered fruit
+Mantecada	mantecadas de Astorga
+Neccio
+Bienmesabe
+Pootharekulu	paper sweet
+Pavê
+Zozulia
+Klondike bar
+Bua loi	Khanom bua loi
+Blue moon
+Merveilleux
+Roti sai mai	Ayutthaya's cotton candy|roti-wrapped candy floss
+Café gourmand
+Brutti ma buoni	Bruttiboni|Mandorlati di San Clemente|Brutti e buoni
+Giurgiulena
+Honey toast
+Barazek	barazeq|برازق
+Koe'sister
+Bustrengo
+Pudim Molotov	Molotof
+Abbamele
+Baci di dama
+Ryžový nákyp	Rice pudding cake
+Suspiro de limeña
+Sugolo
+Putu piring	Kueh tutu
+Chajá
+Layali lubnan
+Khoresht mast
+Aletria
+Pane coi santi	pan co' santi|pan coi santi|pan dei santi
+Peanut pie
+Sagu
+Black raspberry ice cream
+Hokey pokey
+'Mpanatigghi
+Crocetta di Caltanissetta	Crocetta of Caltanissetta
+Romeu e Julieta	Romeu and Julieta
+Tigelada
+Tibok-tibok	tibuktíbuk
+Cupeta
+'Nzuddi
+Persimmon pudding
+Unnakai	Kaayada|Unnakkaay
+Fatias de Tomar
+İzmir Bomb Kurabiye	İzmir bombası|praline stuffed cookies|Izmir bomb
+Osmanthus cake	Osmanthus jelly
+Chocolate salo
+Stuffed cookie
+Jello shot	Gelatin shot|Jell-O shot|Jelly shot
+Piada dei morti
+Torcetti
+Bánh phu thê	Phu Thê Cake
+Natas do Céu
+Torta 900	cake 900|torta Novecento
+Sili ice cream
+Pichi-pichi	pitsi-pitsi
+Champús
+Alajú
+Jam tart
+Biscuit cake
+Biscotti di San Martino	San Martino (cookie)|biscuits of Saint Martin
+Lemon ice cream
+Riz à l'impératrice
+Pan meino
+Rollò
+Shirokuma
+Khanom tan
+Chocolate crinkle
+Meghli
+Rogel	Rogel cake
+Cottage pudding
+Imperial ruso
+Marquesita
+Kiamoy
+Cassatella di Agira
+Khanom babin
+Raviola di ricotta di Caltanissetta	raviola di ricotta nissena|raviola di ricotta of Caltanissetta
+Holy Spina
+Torta delle rose
+Nocciolini di Chivasso
+Pistiddu
+Nesselrode pudding	pouding Nesselrode
+Quaking pudding
+Achira
+Dragon's Breath
+Guastedda dolce nissena
+Dutchie
+Dole Whip	Dole Soft Serve|Pineapple whip
+Sno-ball
+Nerikuri	Karaimo-mochi|Nettabo|Nettakuri
+Pudingový koláč
+Lemon bar	Lemon square
+Bulan dan mek
+Kesaria Peda
+Aboukir
+Encharcada
+Thin Mints
+Dre-si
+Givré
+Limber
+Cherry Garcia
+Vacherin glacé	frozen vacherin
+Mergpijpje
+Prague cake	Pražský koláč
+Vinegar pie
+Poi
+Zlevanka	Zlijevka
+Argentine cake	Argentine cake of Dolores|Dolores cake

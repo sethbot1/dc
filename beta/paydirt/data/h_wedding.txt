@@ -1,0 +1,113 @@
+Bride
+Groom
+Ring	rings|wedding ring
+Cake	wedding cake
+Wedding dress	dress
+Flowers	bouquet
+Bridesmaid	bridesmaids
+Best man
+Priest	vicar|minister|officiant
+Guests
+Church
+Veil
+Vows
+Suit	tuxedo
+Champagne
+First dance	dancing
+Speech	speeches|toast
+Photographer	photos|photo
+Music	band
+Kiss	you may kiss the bride
+Confetti	rice
+Maid of honour	maid of honor
+Flower girl
+Ring bearer	page boy
+Dj
+Limo	limousine|car|wedding car
+Food	dinner|wedding breakfast
+Invitation	invitations
+Parents	mother of the bride
+Father of the bride
+Organ
+Aisle	walk down the aisle
+Crying	tears
+Wine
+Presents	gifts
+Altar
+Groomsmen	ushers|usher
+Reception
+Tables
+Centrepiece	centerpieces
+Wedding march	here comes the bride
+Tie	bow tie
+High heels	shoes
+Honeymoon
+Garter
+Something blue
+Something borrowed
+Something old
+Something new
+Tiara
+Candles
+Table plan	seating chart
+Place cards	name cards
+Drunk uncle
+Photo booth
+Videographer	video
+Wedding planner
+Registrar
+Marriage certificate	register
+Bible	reading
+Hymn	hymns
+Bells	church bells
+Doves
+Horse and carriage	horse
+Hats	fascinator|fascinators
+Buttonhole	corsage|boutonniere
+Favours	wedding favors|favors
+Sugared almonds
+Wedding registry	gift list
+Rehearsal dinner
+Cake topper
+Throwing the bouquet
+Cutting the cake
+Chocolate fountain
+Open bar	bar
+Buffet
+Vegetarian option
+Canapes
+Marquee	tent
+Fairy lights
+Balloons
+Fireworks
+Sparklers
+String quartet
+Tin cans	just married sign
+Prenup
+Cufflinks
+Waistcoat
+Train	dress train
+Petticoat
+Makeup artist	makeup
+Hairdresser
+Objection	speak now or forever hold your peace
+Ex-boyfriend	ex
+Mother-in-law	in-laws
+Hangover
+Divorce
+Elvis	elvis impersonator
+Las vegas
+Breaking the glass
+Chuppah
+Henna
+Sari
+Unity candle
+Jumping the broom
+Macarena
+Conga line
+Cha cha slide
+Bouncy castle
+Guest book
+Thank you cards
+Stag do	bachelor party
+Hen party	bachelorette party

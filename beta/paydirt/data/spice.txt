@@ -1,0 +1,160 @@
+Salt
+Pepper	black pepper
+Basil
+Cinnamon
+Garlic	garlic powder
+Oregano
+Paprika
+Parsley
+Rosemary
+Thyme
+Ginger
+Mint
+Cumin
+Turmeric
+Chilli powder	chili powder|chili
+Coriander	cilantro
+Nutmeg	nutmeg seed
+Cayenne	cayenne pepper
+Sage
+Dill
+Vanilla
+Cloves	clove
+Curry powder	curry
+Bay leaf	bay leaves
+Saffron
+Chives
+Cardamom
+Tarragon
+Allspice
+Fennel	fennel seed
+Star anise
+Mustard	mustard seed|mustard plant grain|Sinapis grain
+Onion powder
+Smoked paprika
+Sesame	sesame seeds
+Marjoram
+Lemongrass
+Garam masala
+Five spice
+Pumpkin spice
+Italian seasoning
+Old bay
+Red pepper flakes	chilli flakes
+Caraway
+Anise	aniseed
+Celery salt	celery seed
+Poppy seed
+Fenugreek
+Sumac
+Za'atar
+Lavender
+White pepper
+Pink peppercorn
+Sichuan pepper	szechuan pepper
+Mace
+Juniper	juniper berry|Juniperi pseudo-fructus
+Chervil
+Savory	summer savory
+Lemon balm
+Lovage
+Sorrel
+Borage
+Catnip
+Chamomile
+Epazote
+Curry leaf	curry leaves
+Kaffir lime leaf
+Galangal
+Asafoetida	hing
+Nigella	kalonji
+Ajwain	carom
+Amchur
+Tamarind
+Annatto	achiote
+Grains of paradise
+Long pepper
+Cubeb
+Wasabi
+Horseradish
+Shiso	perilla
+Mitsuba
+Shichimi	togarashi
+Ras el hanout
+Berbere
+Harissa
+Baharat
+Dukkah
+Herbes de provence
+Bouquet garni
+Cajun	cajun seasoning
+Jerk seasoning
+Adobo
+Chipotle
+Ancho
+Aleppo pepper	Halaby pepper
+Urfa biber	Urfa pepper|isot|isot pepper
+Espelette
+Gochugaru
+Thai basil
+Holy basil	tulsi
+Hyssop
+Rue
+Angelica
+Bergamot
+Costmary
+Woodruff
+Tansy
+Wormwood
+Burnet
+Salad burnet
+Culantro
+Vietnamese coriander	rau ram
+Pandan
+Black lime	loomi
+Mahleb
+Mastic
+Tonka bean
+Wattleseed
+Mountain pepper
+Black cardamom
+Alpinia galanga
+Aleurites moluccanus	Indian walnut|Aleurites moluccana|buah keras|candleberry|Candlenut|godou|Kekuna tree|kemiri|kukui nut tree
+Korarima
+Msg
+Everything bagel seasoning
+Vegeta
+File powder
+Hoja santa
+Avens
+Ghost pepper	bih jolokia|Capsicum chinense ‘Bhut Jolokia’|ghost chili|Naga jolokia|U-morok|red naga chili|bhut jolokia
+Cicely	sweet cicely
+Licorice
+Orris root
+Safflower
+Stevia
+Piper retrofractum
+Panch phoron	Pancha Phutana
+Advieh	adviye
+Sesame seed candy	Beniseed candy|Kantun ridi
+Bumbu
+Facing heaven pepper	Capsicum annuum var. conoides ‘Chao Tian Jiao’|Capsicum annuum ‘Chao Tian Jiao’
+Naga Mircha	Naga Morich|Capsicum chinense ‘Naga Morich’
+Mixed spice	pudding spice
+Erős Pista	Strong Steve
+Crushed red pepper	CRP|red pepper flakes
+Sharena sol
+Curing salt	Prague powder|Pink salt
+Quatre épices
+Aromat
+Baklouti pepper
+Old Bay Seasoning
+Montreal steak seasoning
+Qâlat daqqa
+Maldon Sea Salt
+Caraway seed	caraway seeds|caraway fruit
+Kampot sea salt
+Alaea salt	Hawaiian red salt
+Creole mustard
+Paprika Tap de Cortí	Pimentón de Mallorca
+Pickling salt

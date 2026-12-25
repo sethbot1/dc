@@ -8,6 +8,11 @@ import { createWorld, biomeAt, BIOMES, BIOME_LEN, dispose } from './world.js';
 import { createAudio } from './audio.js';
 import { injectCSS, buildDOM } from './ui.js';
 
+// the world curves away over the horizon (never in the shadow pass, which looks from the sun)
+THREE.ShaderChunk.project_vertex = THREE.ShaderChunk.project_vertex.replace('gl_Position =', `#ifndef FLAT_WORLD
+if(projectionMatrix[3][3]<.5){float bz=max(0.,-mvPosition.z-14.);mvPosition.y-=bz*bz*.00052;}
+#endif
+gl_Position =`);
 const LANES = [-2.4, 0, 2.4];
 const G = 40, JUMP_V = 13.2, SUPER_V = 19, ROLL_T = 0.62, STAND_H = 1.75, ROLL_H = 0.85;
 const DUR = { espresso: 4.5, iman: 12, tenis: 12, pizza: 15 };
@@ -22,7 +27,7 @@ export async function boot(host, mount) {
   const ui = buildDOM(mount, T);
   const renderer = new THREE.WebGLRenderer({ canvas: ui.canvas, antialias: !lowEnd, powerPreference: 'high-performance' });
   renderer.setPixelRatio(Math.min(devicePixelRatio || 1, lowEnd ? 1.5 : 2));
-  renderer.outputColorSpace = THREE.SRGBColorSpace; renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+  renderer.outputColorSpace = THREE.SRGBColorSpace; renderer.toneMapping = THREE.NeutralToneMapping; renderer.toneMappingExposure = 1.14;
   renderer.shadowMap.enabled = !lowEnd; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
   const scene = new THREE.Scene();
   const camera = new THREE.PerspectiveCamera(62, 1, 0.1, 1400);
@@ -33,19 +38,20 @@ export async function boot(host, mount) {
 
   // ---- the two people ----
   const P = M.makePerson(M.DUECK), C = M.makePerson(M.WAITER);
+  P.root.scale.setScalar(1.14); C.root.scale.setScalar(1.12);
   scene.add(P.root, C.root);
   // the stolen cannolo in Dueck's hand
-  { const k = new Kit(); k.cyl(0.045, 0.045, 0.2, '#c98a3a', 0, -0.04, -0.04, 8, 1.2, 0, 0); for (const f of [-1, 1]) k.sph(0.045, '#fff8e8', 0, -0.04 + Math.cos(1.2) * f * 0.1, -0.04 + Math.sin(1.2) * f * 0.1, 1, 1, 1, 6); const cn = k.mesh(M.MAT.vs); cn.position.y = -0.3; P.elR.add(cn); }
+  { const k = new Kit(); k.cyl(0.045, 0.045, 0.2, '#c98a3a', 0, -0.04, -0.04, 8, 1.2, 0, 0); for (const f of [-1, 1]) k.sph(0.045, '#fff8e8', 0, -0.04 + Math.cos(1.2) * f * 0.1, -0.04 + Math.sin(1.2) * f * 0.1, 1, 1, 1, 6); const cn = k.mesh(M.MAT.vs); cn.position.y = -0.24; cn.scale.setScalar(1.5); P.elR.add(cn); }
   const shadowBlob = new THREE.Mesh(new THREE.CircleGeometry(0.45, 20), new THREE.MeshBasicMaterial({ color: 0x000000, transparent: true, opacity: 0.3, depthWrite: false }));
   shadowBlob.rotation.x = -Math.PI / 2; scene.add(shadowBlob);
 
   // ---- coins (one instanced mesh) ----
   const MAXC = 420;
-  const coinGeo = new THREE.CylinderGeometry(0.36, 0.36, 0.08, 20); coinGeo.rotateX(Math.PI / 2);
+  const coinGeo = M.coinGeometry();
   const coinMesh = new THREE.InstancedMesh(coinGeo, M.MAT.gold, MAXC); coinMesh.count = 0; coinMesh.frustumCulled = false; scene.add(coinMesh);
   // ---- particles ----
   const MAXP = 500, parts = [];
-  const pMesh = new THREE.InstancedMesh(new THREE.BoxGeometry(0.1, 0.1, 0.1), new THREE.MeshBasicMaterial({ color: 0xffffff }), MAXP);
+  const pMesh = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(0.075, 1), new THREE.MeshBasicMaterial({ color: 0xffffff }), MAXP);
   pMesh.instanceColor = new THREE.InstancedBufferAttribute(new Float32Array(MAXP * 3), 3); pMesh.count = 0; pMesh.frustumCulled = false; scene.add(pMesh);
   const _col = new THREE.Color();
   function burst(x, y, z, n, cols, spd = 5, life = 0.8, grav = 12, size = 1) {
@@ -58,11 +64,11 @@ export async function boot(host, mount) {
   const ch = { gap: 2.2, alert: 0, x: 0, ph: 0, grab: 0 };
   const best = () => save.best || 0;
 
-  function newRun() {
+  function newRun(from = 0) {
     for (const o of obs) { scene.remove(o.mesh); dispose(o.mesh); } obs = [];
     for (const p of powers) { scene.remove(p.mesh); dispose(p.mesh); } powers = []; coins = []; parts.length = 0;
-    W.reset();
-    R = { dist: 0, speed: 15, score: 0, coins: 0, mult: 1, pw: { espresso: 0, iman: 0, tenis: 0, pizza: 0 }, grace: 0, stumbles: 0, jumps: 0, rolls: 0, smashed: 0, beat: false, nextPower: rr(220, 320), biome: 0, combo: 0, comboT: 0 };
+    W.reset(from, from ? 130 : undefined);
+    R = { dist: from, speed: 15, score: 0, coins: 0, mult: 1, pw: { espresso: 0, iman: 0, tenis: 0, pizza: 0 }, grace: 0, stumbles: 0, jumps: 0, rolls: 0, smashed: 0, beat: false, nextPower: rr(220, 320), biome: 0, combo: 0, comboT: 0 };
     Object.assign(pl, { lane: 1, prevLane: 1, x: 0, y: 0, vy: 0, ground: true, roll: 0, slam: false, air: 0, tuck: 0, spin: 0, deadG: 0 });
     Object.assign(ch, { gap: 2.0, alert: 3.5, x: 0, grab: 0 });
     genD = 70;
@@ -201,6 +207,7 @@ export async function boot(host, mount) {
     ch.alert = 7; msg(T('Attenzione! The waiter is right behind you!', 'Attenzione! Il cameriere è proprio dietro di te!'), 2);
   }
   function crash(o, caught) {
+    if (filmOn) return;
     if (st !== 'play') return;
     st = 'dead'; deadT = 0; audio && (audio.crash(), audio.music(false)); ui.shake(true); ui.hud(false);
     burst(pl.x, 1.2, -0.4, 36, ['#ffffff', '#ffd23f', '#ff4f8b', '#2ec4b6'], 6, 1.1);
@@ -316,8 +323,8 @@ export async function boot(host, mount) {
     P.root.position.set(pl.x, pl.y, 0);
     P.spin.rotation.x = running && pl.roll > 0 ? -(1 - pl.roll / ROLL_T) * TAU : 0;
     P.root.rotation.y = st === 'menu' ? -0.4 + Math.sin(t * 0.6) * 0.12 : running ? (LANES[pl.lane] - pl.x) * -0.12 : 0;
-    if (st === 'dead' || st === 'over') { P.spin.rotation.x = lerp(P.spin.rotation.x, 1.35, Math.min(1, dt * 6)); P.root.position.z = Math.min(0.9, (P.root.position.z || 0) + dt * 2); }
-    else P.root.position.z = 0;
+    if (st === 'dead' || st === 'over') { { const f = st === 'over' ? 1 : pl.spin; P.spin.rotation.x = 1.45 * f; P.spin.position.y = 0.7 - 0.44 * f; } P.root.position.z = Math.min(0.9, (P.root.position.z || 0) + dt * 2); }
+    else { P.root.position.z = 0; P.spin.position.y = 0.7; }
     if (R && R.grace > 0) P.root.visible = Math.floor(t * 14) % 2 === 0; else P.root.visible = true;
     // the waiter
     ch.x = lerp(ch.x, pl.x + (st === 'play' ? (pl.x > 0.5 ? -0.85 : 0.85) : 0.7), Math.min(1, dt * 4));
@@ -347,12 +354,12 @@ export async function boot(host, mount) {
     }
     pMesh.count = pn; pMesh.instanceMatrix.needsUpdate = true; if (pMesh.instanceColor) pMesh.instanceColor.needsUpdate = true;
     // the camera: in front of Dueck on the menu, then behind him for the run
-    if (st === 'menu') { const wide = camera.aspect > 1.2; camWant.set(2.3, 1.75, -4.6); lookWant.set(wide ? 1.5 : -0.2, wide ? 1.3 : 1.7, 0.6); }
+    if (st === 'menu') { const wide = camera.aspect > 1.2; camWant.set(1.5, 1.4, -3.9); lookWant.set(wide ? 0.95 : -0.1, wide ? 1.02 : 1.25, 0.4); }
     else {
       camK = Math.min(1, camK + dt * 1.6);
       const ey = st === 'play' ? pl.y : 0;
-      camWant.set(pl.x * 0.75, 3.9 + ey * 0.6, 7.4); lookWant.set(pl.x * 0.85, 1.3 + ey * 0.7, -7);
-      if (st === 'dead' || st === 'over') { camWant.set(pl.x + 2.6, 2.6, 5.6); lookWant.set(pl.x, 0.9, 0.6); }
+      camWant.set(pl.x * 0.78, 3.5 + ey * 0.62, 5.7); lookWant.set(pl.x * 0.86, 1.05 + ey * 0.7, -7);
+      if (st === 'dead' || st === 'over') { const sd = pl.x < -0.5 ? 1 : -1; camWant.set(pl.x + sd * 3.1, 2.1, 3.6); lookWant.set(pl.x - sd * 0.3, 0.85, 0.7); }
     }
     const ck = st === 'menu' ? 1 : Math.min(1, dt * (camK < 1 ? 3.5 : 9));
     camPos.lerp(camWant, ck); camLook.lerp(lookWant, ck);
@@ -363,12 +370,39 @@ export async function boot(host, mount) {
   }
   function groundAtSafe() { return R && st === 'play' ? groundAt() : (pl.deadG || 0); }
 
+  // ---- the intro's camera crew: the real run, a robot at the controls, scripted cameras (called by js/22-intros.js) ----
+  let filmOn = false, fThink = 0;
+  function pilot(dt) {
+    R.grace = 0.5; fThink -= dt;
+    const near = l => obs.filter(o => o.lane === l && !o.ramp && o.d1 > R.dist + 0.3 && o.yt > pl.y + 0.25).sort((a, b) => a.d0 - b.d0)[0];
+    const o = near(pl.lane), gap = o ? o.d0 - R.dist : 99, lead = R.speed * 0.36;
+    if (!o || gap > 30) return;
+    if (o.type === 'bus') { const ramp = obs.find(q => q.ramp && q.lane === pl.lane && q.d1 > R.dist && Math.abs(q.d1 - o.d0) < 2); if (ramp || fThink > 0 || gap > 22) return;
+      const op = [pl.lane - 1, pl.lane + 1].filter(l => l >= 0 && l < 3).sort((a, b) => (near(b) ? near(b).d0 : 1e9) - (near(a) ? near(a).d0 : 1e9)); act(op[0] < pl.lane ? 'left' : 'right'); fThink = 0.25; }
+    else if (gap < lead && gap > 0 && pl.ground) { act(o.type === 'arch' ? 'down' : 'up'); }
+  }
+  const film = {
+    begin() { filmOn = true; resize(); ui.hideAll(); ui.hud(false); if (audio) audio.music(false); ui.root.style.pointerEvents = 'none'; },
+    shot(i) { newRun([0.01, 420, 1850, 960][i]); st = 'play'; paused = false; t = 0; ui.msg(''); R.speed = [17, 26, 34, 24][i]; genD = R.dist + 40; pl.y = 0; ch.gap = i === 0 ? 2.1 : 9; ch.alert = i === 0 ? 9 : 0; for (let k = 0; k < 40; k++) { pilot(1 / 60); step(1 / 60); } },
+    run(dt, i, q) {
+      pilot(dt); step(dt); ui.msg(''); if (i === 0) { ch.gap = 2.1 - q * 0.5; ch.alert = 2; }
+      P.root.visible = true; const k = q * q * (3 - 2 * q), x = pl.x, y = pl.y;
+      const C_ = [[[x - 1.9 + k * 3.2, 0.75 + k * 0.5 + y, -4.4 + k * 0.7], [x * 0.9, 1.25 + y, 1.4], 48], [[x * 0.6 + 1.5 - k * 2.4, 2.5 + y * 0.8 + k * 0.7, 5.2], [x * 0.8, 1.1 + y * 0.8, -8], 74], [[x + 3.4 - k * 1.3, 0.9 + y, 1.9 - k * 3.2], [x, 1.15 + y, -0.9], 62], [[x * 0.5 + Math.sin(t * 0.5) * 1.2, 5.6 + k, 9.5], [x * 0.5, 1.7, -14], 60]][i];
+      camera.position.set(...C_[0]); camera.lookAt(...C_[1]); if (camera.fov !== C_[2]) { camera.fov = C_[2]; camera.updateProjectionMatrix(); }
+      renderer.render(scene, camera);
+    },
+    end() { filmOn = false; st = 'menu'; R = null; pl.lane = 1; pl.x = pl.y = 0; for (const o of obs) scene.remove(o.mesh); obs = []; coins = []; for (const p of powers) scene.remove(p.mesh); powers = []; parts.length = 0; W.reset(); ui.root.style.pointerEvents = ''; ui.hideAll(); ui.hud(false); if (audio) audio.music(false);
+      ui.menu({ best: best(), runs: save.runs || 0, coins: save.coins || 0, far: save.far || 0 }); last = performance.now(); },
+    canvas: renderer.domElement,
+  };
+
   function resize() { const w = ui.root.clientWidth || innerWidth, h = ui.root.clientHeight || innerHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
   addEventListener('resize', resize); resize();
   let running = true;
   function frame(now) {
     if (!running) return; raf = requestAnimationFrame(frame);
     let dt = Math.min(0.05, (now - last) / 1000); last = now;
+    if (filmOn) return;
     if (paused) dt = 0;
     if (dt > 0) step(dt);
     renderer.render(scene, camera);
@@ -386,5 +420,5 @@ export async function boot(host, mount) {
     scene.traverse(o => { if (o.geometry) o.geometry.dispose(); if (o.material) { const ms = Array.isArray(o.material) ? o.material : [o.material]; ms.forEach(m => { if (m.map) m.map.dispose(); m.dispose(); }); } });
     renderer.dispose(); ui.root.remove();
   }
-  return { destroy: teardown, debug: { get st() { return st; }, get R() { return R; }, pl, ch, act, start, get obs() { return obs; }, get coins() { return coins; }, scene, camera, renderer, W, step, crash } };
+  return { destroy: teardown, film, debug: { get st() { return st; }, get R() { return R; }, pl, ch, act, start, get obs() { return obs; }, get coins() { return coins; }, scene, camera, renderer, W, step, crash } };
 }

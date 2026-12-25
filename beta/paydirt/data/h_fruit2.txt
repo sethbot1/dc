@@ -1,0 +1,196 @@
+Apple
+Banana
+Orange
+Strawberry
+Grape
+Pineapple
+Mango
+Watermelon
+Pear
+Peach
+Blueberry
+Kiwi
+Cherry
+Raspberry
+Lemon
+Plum
+Lime
+Melon
+Grapefruit
+Blackberry
+Coconut
+Papaya
+Pomegranate
+Dragon fruit	pitaya
+Tomato
+Apricot
+Fig
+Cantaloupe
+Passion fruit
+Avocado
+Guava
+Lychee
+Nectarine
+Tangerine
+Clementine
+Cranberry
+Honeydew	honeydew melon
+Date
+Starfruit	carambola
+Mandarin	mandarin orange
+Satsuma
+Persimmon	sharon fruit
+Durian
+Jackfruit
+Kumquat
+Olive
+Gooseberry
+Blackcurrant
+Redcurrant
+Whitecurrant
+Elderberry
+Mulberry
+Boysenberry
+Loganberry
+Huckleberry
+Acai
+Goji berry	wolfberry
+Rambutan
+Mangosteen
+Longan
+Quince
+Plantain
+Rhubarb
+Raisin
+Prune
+Sultana
+Currant
+Cucumber
+Pumpkin
+Squash
+Pepper
+Eggplant	aubergine
+Ugli fruit
+Pomelo
+Tangelo
+Blood orange
+Yuzu
+Bergamot
+Citron
+Buddha's hand
+Calamansi	calamondin
+Finger lime
+Key lime
+Kaffir lime	makrut lime
+Sweetie	oroblanco
+Minneola
+Sudachi
+Kabosu
+Cloudberry
+Lingonberry
+Bilberry
+Salmonberry
+Marionberry
+Dewberry
+Tayberry
+Wineberry
+Chokeberry	aronia
+Serviceberry	saskatoon|juneberry
+Sea buckthorn
+Bearberry
+Crowberry
+Honeyberry	haskap
+Damson
+Greengage
+Sloe
+Mirabelle
+Pluot
+Plumcot
+Nashi	asian pear
+Crab apple
+Medlar
+Loquat
+Hawthorn
+Rowan
+Rose hip
+Jujube
+Tamarind
+Sapodilla
+Mamey	mamey sapote
+Black sapote
+White sapote
+Canistel
+Cherimoya
+Custard apple
+Soursop	guanabana
+Sweetsop	sugar apple
+Atemoya
+Breadfruit
+Cempedak
+Marang
+Salak	snake fruit
+Langsat
+Duku
+Santol
+Ackee
+Miracle fruit	miracle berry
+Feijoa	pineapple guava
+Tamarillo
+Naranjilla	lulo
+Cape gooseberry	physalis|goldenberry|ground cherry
+Tomatillo
+Pepino
+Horned melon	kiwano
+Galia
+Casaba
+Canary melon
+Crenshaw
+Winter melon
+Bitter melon
+Cocona
+Camu camu
+Cupuacu
+Acerola
+Jabuticaba
+Surinam cherry	pitanga
+Cashew apple
+Noni
+Pawpaw
+Prickly pear	cactus pear|tuna
+Saguaro
+Barberry
+Mayapple
+Monstera
+Baobab
+Marula
+Kei apple
+Monkey orange
+Gac
+Bael
+Phalsa
+Jamun	java plum
+Rose apple	wax apple
+Ambarella
+Burmese grape
+Muscadine
+Concord grape
+Cotton candy grape
+Wampee
+Yangmei	bayberry
+Osage orange
+Kepel
+Imbe
+Safou
+Black raspberry
+Golden kiwi
+Rangpur
+Limequat
+Akebia
+Emblic	amla|indian gooseberry
+Strawberry tree	arbutus
+Strawberry guava
+Quandong
+Davidson plum
+Lilly pilly
+Muntries
+Riberry

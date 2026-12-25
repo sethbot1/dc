@@ -1,0 +1,152 @@
+Bird
+Plane	airplane|aeroplane
+Helicopter
+Butterfly
+Bee
+Fly
+Kite
+Bat
+Rocket
+Superman
+Drone
+Balloon
+Mosquito
+Eagle
+Dragon
+Wasp
+Hot air balloon
+Insect	bug
+Moth
+Dragonfly
+Jet
+Ladybug	ladybird
+Spaceship
+Paper airplane
+Time
+Seagull
+Pigeon
+Owl
+Witch
+Santa	reindeer|santa's sleigh
+Peter pan
+Tinker bell	fairy
+Flying squirrel
+Flying fish
+Frisbee
+Arrow
+Bullet
+Missile
+Ball
+Boomerang
+Parachute
+Paraglider
+Hang glider
+Glider
+Blimp	airship|zeppelin
+Satellite
+Ufo
+Ghost
+Angel
+Pegasus
+Phoenix
+Griffin
+Iron man
+Thor
+Broomstick
+Magic carpet	flying carpet
+Dumbo
+Buzz lightyear
+Mary poppins
+Time flies
+Pilot
+Flight attendant
+Passenger
+Astronaut
+Flag
+Cloud
+Leaf
+Seed	dandelion seed|sycamore seed
+Pollen
+Dust
+Feather
+Plastic bag
+Confetti
+Bubble
+Snowflake
+Firework
+Cannonball
+Grenade
+Catapult stone
+Javelin
+Discus
+Shuttlecock
+Golf ball
+Clay pigeon
+Jetpack
+Wingsuit	wingsuit flyer
+Seaplane
+Biplane
+Concorde
+Air force one
+Spitfire
+Fighter jet
+Ornithopter
+Autogyro
+Trebuchet projectile
+Pterodactyl	pterosaur
+Archaeopteryx
+Hummingbird
+Albatross
+Falcon
+Crow
+Duck
+Goose
+Swan
+Parrot
+Flamingo
+Stork
+Beetle
+Cockroach
+Locust	grasshopper
+Cicada
+Flying ant
+Termite
+Mayfly
+Firefly
+Cranefly	daddy longlegs
+Gnat
+Midge
+Hornet
+Bumblebee
+Quetzalcoatlus
+Flying lemur	colugo
+Flying fox
+Sugar glider
+Flying snake
+Draco lizard
+Ballooning spider
+Flying squid
+Manta ray
+Cupid
+Hermes
+Icarus
+Cricket ball
+Home run
+Ski jumper
+Trapeze artist
+Rumours
+Sparks
+Millennium falcon
+Tie fighter
+X-wing
+Quidditch player	harry potter
+Golden snitch
+Hippogriff
+Thestral
+Flying monkey
+Flying pig
+Weevil
+Lacewing
+Comet
+Meteor
+Space shuttle

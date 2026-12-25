@@ -1,0 +1,124 @@
+Ant
+Atom
+Mouse
+Bug	insect
+Grain of sand	sand
+Flea
+Pin	needle
+Seed
+Bacteria	germ|germs
+Dust	speck of dust
+Cell	cells
+Molecule
+Baby
+Pea
+Bead
+Button
+Crumb
+Ladybug	ladybird
+Electron
+Fly
+Rice	grain of rice
+Virus
+Screw
+Pebble
+Hamster
+Ring
+Earring
+Freckle
+Sesame seed
+Mosquito
+Spider
+Sugar	grain of sugar
+Salt	grain of salt
+Snowflake
+Raindrop	drop of water
+Diamond
+Tick
+Mite	dust mite
+Eyelash
+Fingernail	toenail
+Pill	tablet
+Proton
+Neutron
+Quark
+Mole	molecule of water
+Microchip	chip
+Sim card
+Nut	bolt
+Coin	penny
+Tooth	baby tooth
+Pore
+Hair
+Mustard seed
+Poppy seed
+Chia seed
+Sprinkle	sprinkles
+Glitter
+Plankton
+Krill
+Tadpole
+Hummingbird
+Bee
+Worm
+Pygmy marmoset
+Chihuahua
+Kitten
+Kiwi seed
+Peppercorn
+Blueberry
+Raisin
+Lentil
+Ear bone	stirrup bone|stapes
+Dna
+Chromosome
+Gene
+Photon
+Neutrino
+Higgs boson	god particle
+Planck length
+Nanobot	nanobots
+Transistor
+Pixel
+Full stop	dot|period
+Pinhole
+Splinter
+Egg cell
+Amoeba
+Tardigrade	water bear
+Pollen
+Spore	spores
+Yeast
+Smurf
+Ant-man
+Borrowers	the borrowers
+Thumbelina
+Tom thumb
+Polly pocket
+Lego	lego head|lego piece
+Tic tac
+Crystal
+Contact lens
+Microbe
+Paramecium
+Lice	nit|nits
+Aphid
+Gnat
+Midge
+Vatican city
+Monaco
+My bank balance	my savings
+My patience
+Mouse's ear
+Dormouse
+Shrew
+Bumblebee bat
+Wren
+Seahorse
+Goldfish
+Snail
+Dollhouse furniture
+Watch battery
+Jewel
+Microphone
+Rhode island

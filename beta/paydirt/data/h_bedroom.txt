@@ -1,0 +1,123 @@
+Bed
+Pillow
+Blanket
+Wardrobe	closet
+Lamp
+Mirror
+Dresser	chest of drawers
+Clothes
+Desk
+Nightstand	bedside table
+Duvet	comforter
+Sheets
+Mattress
+Window
+Door
+Curtains
+Rug	carpet
+Alarm clock
+TV	television
+Phone charger	charger
+Phone
+Book
+Computer	laptop
+Chair
+Poster
+Teddy bear	stuffed animal
+Socks
+Shoes
+Underwear
+Pajamas
+Slippers
+Photo	picture frame
+Hanger	coat hanger
+Laundry basket
+Drawer
+Bookshelf
+Fan
+Blinds
+Light switch
+Headboard
+Bed frame
+Box spring
+Mattress topper
+Pillowcase
+Quilt
+Weighted blanket
+Electric blanket
+Sleep mask	eye mask
+Earplugs
+Diary	journal
+Jewellery	jewelry box
+Necklace
+Makeup
+Vanity
+Hairbrush
+Perfume
+Candle
+Plant
+Guitar
+Game console	xbox|playstation
+Controller
+Headphones
+Speaker
+Toy
+Safe
+Crib	cot
+Bunk bed
+Bean bag
+Ottoman
+Bench
+Dream catcher
+Fairy lights
+Led strip
+Nightlight
+Humidifier
+White noise machine
+Baby monitor
+Tissue
+Water bottle
+Glass of water
+Medicine
+Suitcase
+Under-bed storage
+Monster under the bed
+Dust bunny	dust
+Bed bug
+Skeleton in the closet
+Moth
+Mothballs
+Valet stand
+Chamber pot
+Bed warmer
+Canopy
+Four-poster
+Mosquito net
+Futon
+Hammock
+Waterbed
+Trundle bed
+Throw pillow
+Bolster
+Duvet cover
+Bed skirt	valance
+Coat rack
+Shoe rack
+Dressing gown	robe
+Radiator
+Air conditioner
+Ceiling fan
+Smoke detector
+Outlet	plug socket
+Extension cord
+Lego
+Dumbbell
+Yoga mat
+Typewriter
+Telescope
+Globe
+Trophy
+Vinyl record
+Record player
+Snow globe
+Piggy bank

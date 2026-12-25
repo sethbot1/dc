@@ -1,0 +1,132 @@
+Fish
+Shark
+Whale
+Dolphin
+Octopus
+Crab
+Jellyfish
+Starfish	sea star
+Lobster
+Seahorse
+Squid
+Turtle	sea turtle
+Seal
+Clownfish
+Stingray	ray
+Coral
+Shrimp	prawn
+Eel
+Seaweed	kelp
+Oyster
+Clam
+Tuna
+Sea urchin
+Orca	killer whale
+Walrus
+Salmon
+Swordfish
+Sea lion
+Mussel
+Pufferfish	blowfish
+Blue whale
+Great white shark
+Hammerhead shark	hammerhead
+Manta ray
+Cod
+Plankton
+Barnacle
+Sea anemone	anemone
+Anglerfish
+Sea cucumber
+Scallop
+Manatee
+Narwhal
+Cuttlefish
+Krill
+Sponge	sea sponge
+Barracuda
+Mackerel
+Sardine
+Anchovy
+Herring
+Haddock
+Halibut
+Sole
+Flounder
+Plaice
+Snapper	red snapper
+Grouper
+Sea bass	bass
+Marlin
+Sailfish
+Mahi mahi
+Monkfish
+Moray eel
+Electric ray
+Whale shark
+Basking shark
+Tiger shark
+Bull shark
+Nurse shark
+Humpback whale
+Sperm whale
+Beluga	beluga whale
+Porpoise
+Dugong
+Sea otter
+Penguin
+Polar bear
+Hermit crab
+King crab
+Horseshoe crab
+Spider crab
+Mantis shrimp
+Sea slug	nudibranch
+Sea snail
+Conch
+Cockle
+Limpet
+Whelk
+Winkle	periwinkle
+Abalone
+Nautilus
+Giant squid
+Colossal squid
+Vampire squid
+Dumbo octopus
+Blue-ringed octopus
+Portuguese man o' war	man of war
+Box jellyfish
+Sand dollar
+Brittle star
+Sea cow
+Sea snake
+Marine iguana
+Lionfish
+Stonefish
+Parrotfish
+Angelfish
+Blue tang
+Butterflyfish
+Sunfish	mola mola|ocean sunfish
+Blobfish
+Gulper eel
+Oarfish
+Coelacanth
+Goblin shark
+Remora
+Wrasse
+Flying fish
+Lamprey
+Hagfish
+Sea spider
+Tube worm
+Christmas tree worm
+Sea pen
+Sea squirt
+Copepod
+Isopod
+Phytoplankton
+Algae
+Mermaid
+Spongebob	spongebob squarepants

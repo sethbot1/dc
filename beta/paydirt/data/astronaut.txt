@@ -1,0 +1,784 @@
+Neil Armstrong	Armstrong|Neil A. Armstrong|Neil Alden Armstrong	1
+Yuri Gagarin	Yuriy Gagarin|Yury Gagarin|Yuri Alekseyevich Gagarin|Yuri Alexeyevich Gagarin|Yuriy Alekseyevich Gagarin|Yuriy Alexeyevich Gagarin|Yury Alekseyevich Gagarin|Yury Alexeyevich Gagarin|Юрий Алексеевич Гагарин	2
+Buzz Aldrin	Edwin Eugene Aldrin Jr.|Edwin Aldrin Jr.	1
+Laika	Muttnik|Zhuchka|Kudryavka|Limonchik
+Wonder Woman	Wonder Women|Princess Diana|Diana Prince
+John Glenn	John Herschel Glenn Jr.	1
+Sally Ride	Dr Sally Kristen Ride|Sally K. Ride|Sally Ride- Hawley|Sally Kristen Ride	1
+Valentina Tereshkova	Valentina Vladimirovna Tereshkova	2,3
+Homer Simpson	Homie|Jay Simpson Homer|Homer J. Simpson|Homer Jay Simpson|Max Power|El Homo	1
+Michael Collins		1
+Alexei Leonov	Aleksei Arkhipovich Leonov|Aleksej Arhipovič Leonov|Alexei Arkhipovich Leonov|Alexey Arkhipovich Leonov|Алексей Леонов|Леонов, Алексей Архипович|Alexey Leonov	2,3
+William Shatner	Bill Shatner	1
+Sunita Williams	Sunita L. Williams|Sunita Lyn Williams|Suni Williams	1
+Kalpana Chawla		1
+Alan Shepard	Alan Bartlett Shepard Jr.|Alan Bartlett Shepard	1
+Mae Jemison	Mae C. Jemison|Mae Carol Jemison|Mae EL Jemison	1
+Mark Shuttleworth	Mark Richard Shuttleworth|Mark R. Shuttleworth
+Svetlana Savitskaya	Svetlana Yevgenyevna Savitskaya	2,3
+Jim Lovell	James 'Jim' Arthur Lovell, Jr.|James A. Lovell, Jr.|James Arthur Lovell Jr.|James Lovell Jr.|Jim A. Lovell Jr.|Jim Arthur Lovell Jr.|James Arthur Lovell	1
+Christina Koch	Marie Koch|Christina Hammock|Christina Hammock Koch|Christina Marie Hammock|Christina Marie Hammock Koch|Christina Marie Koch|Marie Hammock|Marie Hammock Koch	1
+Vladimir Komarov	Vladimir Mikhaylovich Komarov	2
+Frank Borman	Frank Borman II|Frank F. Borman II|Frank Frederick Borman II	1
+Anousheh Ansari	Anousheh Raissyan	1
+Alan Bean	Alan LaVern Bean	1
+Gherman Titov	German Titov|German Stepanovich Titov|Gherman Stepanovich Titov	2,3
+Gene Cernan	Eugene A. Cernan|Eugene Andrew Cernan|Eugene Cernan	1
+Pete Conrad	Charles "Pete" Conrad, Jr.|Charles Conrad Jr.	1
+Liu Yang		5
+Julie Payette
+William Anders	Bill A. Anders|William A. Anders|William Alison Anders|Bill Anders	1
+John Young	Captain John Watts Young|John Watts Young	1
+Christa McAuliffe	Christa Corrigan|Sharon Christa McAuliffe|Sharon Christa Corrigan	1
+Gus Grissom	Virgil I. Grissom|Virgil Ivan "Gus" Grissom|Virgil Ivan Grissom	1
+Samantha Cristoforetti	Captain Samantha Cristoforetti|Sam Cristoforetti
+Yang Liwei		5
+Ilan Ramon	Ilan Wolfferman
+Edgar Mitchell	Edgar D. Mitchell|Edgar Dean Mitchell	1
+Ed White	Edward White|Edward Higgins White|Edward H. White II|Edward Higgins White II	1
+Andriyan Nikolayev	Andrian Grigoriyevich Nikolayev|Andriyan Grigoryevich Nikolayev	2,3
+Dennis Tito	Dennis Anthony Tito	1
+Judith Resnik	Judith Arlene Resnik|Judith A. Resnik	1
+Valeri Polyakov	Valeri Vladimirovich Polyakov|Valery Polyakov	2,3
+Eileen Collins	Eileen Marie Collins	1
+David Scott	David Randolph Scott	1
+Laurel Clark	Laurel Blair Clark|Laurel Blair Salton Clark	1
+James Irwin	James B. Irwin|James Benson Irwin|Jim Irwin	1
+Scott Carpenter	Malcolm Carpenter|Malcolm Scott Carpenter	1
+Rakesh Sharma	SQUADRON LEADER RAKESH SHARMA|Wing Commander Rakesh Sharma
+Sigmund Jähn	Sigmund Werner Paul Jähn	6
+Kathryn D. Sullivan	Kathryn Dwyer Sullivan	1
+R2-D2	Artoo-Detoo|R2|R2D2|Artoo
+Wally Schirra	Walter 'Wally' Marty Schirra, Jr.|Walter Marty Schirra, Jr.	1
+Roger B. Chaffee	Roger Bruce Chaffee|Roger Chaffee	1
+Harrison Schmitt		1
+Charles Duke	Charles Moss Duke, Jr.	1
+Peggy Whitson	Peggy A. Whitson|Peggy Annette Whitson	1
+Thomas P. Stafford	Thomas Patten Stafford|Tom Stafford	1
+Jack Swigert	John Leonard "Jack" Swigert, Jr.'''	1
+Reid Wiseman	Gregory Reid Wiseman|G. R. Wiseman|Gregory R. Wiseman|R. Wiseman|Gregory Wiseman|G. Reid Wiseman|GR Wiseman	1
+Valery Bykovsky	Valery Fyodorovich Bykovsky	2,3
+Shannon Lucid	Shannon Matilda Wells Lucid	1
+Wang Yaping		5
+Charles Bolden	Charles F. Bolden|Charles F. Bolden Jr|Charles Frank Bolden|Charles Frank Bolden, Jr|Charlie Bolden	1
+Victor Glover	Victor J. Glover|Victor Glover Jr.|Victor J. Glover Jr.|Victor Jerome Glover|Victor Jerome Glover Jr.	1
+Yi So-yeon
+Pavel Popovich	Pavel Romanovich Popovich	2,3
+Mirosław Hermaszewski
+Chiaki Mukai	Chiaki Naito	4
+Helen Sharman	Helen Patricia Sharman
+Roberta Bondar	Roberta Lynn Bondar
+Gordon Cooper	Leroy Gordon "Gordo" Cooper, Jr.|Leroy Gordon Cooper	1
+Bill Nelson	Clarence William Nelson II	1
+Mark Kelly	Mark E. Kelly|Mark Edward Kelly	1
+Tintin
+Georgy Beregovoy	Beregovoy|Georgy Timofeyevich Beregovoy|Береговой Г. Т.|Береговой Георгий|Береговой Георгий Тимофеевич|Георгий Береговой|Георгий Тимофеевич Береговой	2,3
+Anna Lee Fisher	Anna Fisher|Anna L. Fisher|Anna L. Tingle|Anna Lee Tingle Fisher|Anna Tingle	1
+Bruce McCandless II		1
+Ronald McNair	Ronald Erwin McNair	1
+Bertalan Farkas
+Ken Mattingly	Thomas Kenneth Mattingly II	1
+Toyohiro Akiyama		4
+Deke Slayton	Donald K. Slayton|Donald Kent 'Deke' Slayton|Donald Kent Slayton	1
+Tracy Caldwell Dyson	Tracy Ellen Caldwell	1
+Naoko Yamazaki	Yamazaki Naoko|Naoko Sumino	4
+Richard F. Gordon Jr.	Dick Gordon|Richard Gordon|Richard Francis Gordon, Jr.|Richard F. Gordon	1
+Valery Kubasov	Valery Nikolaevich Kubasov|Valeri Kubasov	2,3
+Sergei Krikalev	Sergei Konstantinovich Krikalev|Sergej Krikalev	2,3
+Marcos Pontes	Marcos Cesar Pontes
+Joseph M. Acaba	Joe Acaba|Joseph Michael Acaba	1
+Yelena Serova	Yelena Olegovna Serova	2,3
+William C. McCool	William Cameron McCool	1
+Rick Husband	Richard Douglas Husband|Rick Douglas Husband	1
+Sandra Magnus	Sandra Hall Magnus	1
+Ellen Ochoa		1
+Georgy Grechko	Georgy Mikhaylovich Grechko	2,3
+Catherine Coleman	Cady Coleman|Catherine Grace "Cady" Coleman	1
+Chris Hadfield	Hadfield|C. A. Hadfield|C. Austin Hadfield|Chris A. Hadfield|Chris Austin Hadfield|Cmdr. Chris Austin Hadfield|Cmdr. Chris Hadfield|Cmdr. Hadfield|Col Chris Austin Hadfield
+Jessica Meir	Jessica Ulrika Meir	1
+Michael P. Anderson	Michael Phillip Anderson	1
+Konstantin Feoktistov	Konstantin Petrovich Feoktistov	2,3
+David M. Brown	David McDowell Brown	1
+Soichi Noguchi	NOGUCHI Soichi|NOGUCHI Souichi|Souichi Noguchi	4
+Lisa Nowak	Lisa Caputo|Lisa Marie Nowak	1
+Pavel Belyayev	Pavel Ivanovich Belyayev	2
+Scott Kelly	Scott Joseph Kelly	1
+Walter Cunningham	Ronnie Walter "Walt" Cunningham|Walt Cunningham|Ronnie Walter Cunningham	1
+Sultan bin Salman Al Saud	Prince Sultan bin Salman al-Saud|Sultan bin Salman bin Abdul-Aziz Al Saud|Sultan bin Salman bin Abdulaziz Al Saud
+Pamela Melroy	Pam Melroy|Pamela Ann Melroy	1
+Ronald Evans	Ronald Ellwin Evans|Ronald Ellwin Evans Jr.	1
+Vladimir Shatalov	Vladimir Aleksandrovich Shatalov	2,3
+Christer Fuglesang	Arne Christer Fuglesang
+Dick Scobee	Francis Richard Scobee	1
+Viktor Gorbatko	Viktor Vasilyevich Gorbatko	2,3
+Alexander Gerst		6
+Arnaldo Tamayo Méndez	Arnaldo Tamayo
+James McDivitt	James A. McDivitt|James Alton McDivitt|Jim McDivitt	1
+Gregory Jarvis	Gregory Bruce Jarvis	1
+Barbara Morgan	Barbara Radding Morgan	1
+Thomas Pesquet	Thomas Gautier Pesquet
+Vladimir Aksyonov	Vladimir Viktorovich Aksyonov	2,3
+Karen Nyberg	Karen Lujean Nyberg|Karen L. Nyberg	1
+Mary Ellen Weber		1
+Sheikh Muszaphar Shukor
+Michael J. Smith	Mike Smith|Michael John Smith	1
+Robert Crippen	Bob Crippen|Robert L. Crippen|Robert Laurel Crippen	1
+Fred Haise	Fred Wallace Haise, Jr.	1
+Vladislav Volkov	Vladislav Nikolayevich Volkov	2
+Fyodor Yurchikhin	Fyodor Nikolayevich Yurchikhin	3
+Captain Haddock	Captain Archibald Haddock|Archibald Haddock
+Boris Yegorov	Boris Borisovich Yegorov	2,3
+Georgy Dobrovolsky	Georgy Timofeyevich Dobrovolsky	2
+Gennady Padalka	Gennady Ivanovich Padalka	2,3
+Stuart Roosa	Stuart Allen Roosa|Stuart Allen Roosa, Stuart A. Roosa	1
+Koichi Wakata		4
+Pedro Duque	Pedro Duque Duque|Pedro Francisco Duque Duque
+Igor Volk	Igor' Petrovich Volk|Volk, I. P.	2,3
+Alfred Worden	Al Worden|Alfred M. Worden|Alfred Merrill Worden	1
+Talgat Musabayev	Talgat Amangeldyuly Musabayev	2,3
+Viktor Patsayev	Viktor Ivanovich Patsayev	2
+Jeremy Hansen	Jeremy Roger Hansen
+Susan Helms	Sue Helms|Susan Jane Helms|Susan J. Helms	1
+Wendy B. Lawrence	Wendy Barrien Lawrence	1
+Ellison Onizuka	Ellison S. Onizuka|Ellison Shoji Onizuka	1
+Jared Isaacman	Rook|"Rook" Isaacman|Jared "Rook" Isaacman|Jared Taylor Isaacman	1
+Abdul Ahad Momand	Abdul-Ahad Mohmand	6
+Stephanie Wilson	Stephanie Diana Wilson	1
+Doug Hurley	Douglas Gerald Hurley|Douglas G. Hurley	1
+Michael Fincke	Edward Michael Fincke|Mike Fincke	1
+Oleg Kononenko	Oleg Dmitriyevich Kononenko	3
+William Pogue	Bill Pogue|William Reid Pogue|William R. Pogue	1
+Vitaly Sevastyanov	Vitaly Ivanovich Sevastyanov	2,3
+Yelena Kondakova	Yelena Vladimirovna Kondakova	2,3
+Yevgeny Khrunov	Yevgeny Vasilyevich Khrunov|Evgeniy Vasilievich Khrunov	2
+Yuri Malenchenko	Yuri Ivanovich Malenchenko	2,3
+Ham	Chop Chop Chang|Ham the Astrochimp|Ham the Chimp|No. 65|Number 65
+Anne McClain	Anne C. McClain|Anne Charlotte McClain|Annimal	1
+Marsha Ivins	Marsha Sue Ivins	1
+Phạm Tuân
+Zhai Zhigang		5
+Story Musgrave	Franklin Story Musgrave	1
+Anatoly Berezovoy	Anatoly Nikolayevich Berezovoy	2,3
+Rusty Schweickart	Russell Louis "Rusty" Schweickart	1
+Jack R. Lousma	Jack Robert Lousma	1
+Nicole Stott	Nicole Scott|Nicole Marie Passonno Stott	1
+Claudie Haigneré	Claudie André-Deshays
+Vladimir Dzhanibekov	Wladimir Alexandrowitsch Kryssin|Vladimir Aleksandrovich Dzhanibekov	2,3
+Toktar Aubakirov	Toktar Ongarbayuly Aubakirov	2
+Shannon Walker		1
+Bob Behnken	Bob L. Behnken|R. L. Behnken|Robert Behnken|Robert Louis Behnken|Robert L. Behnken	1
+Rhea Seddon	M R Seddon|M. Rhea Seddon|M.R. Seddon|Margaret R. Seddon|Margaret Seddon|Margaret Rhea Seddon	1
+Ellen S. Baker	Ellen Baker|Ellen Louise Shulman Baker	1
+Marc Garneau	Joseph Jean-Pierre Marc Garneau
+Paolo Nespoli	Paolo Angelo Nespoli
+Luca Parmitano
+Salizhan Sharipov	Salizhan Shakirovich Sharipov	2,3
+Bonnie J. Dunbar	Bonnie Dunbar|Bonnie Jean Dunbar|Bonnie Jeanne Dunbar	1
+Pavel Vinogradov	Pavel Vladimirovich Vinogradov	3
+Joe Engle	Joe H. Engle|Joe Henry Engle|Joseph Engle|Joseph H. Engle|Joseph Henry Engle	1
+Akihiko Hoshide		4
+Leonid Kadenyuk	Leonid Konstantinovich Kadenyuk|Leonid Kostyantynovych Kadenyuk|Leonid Kadeniuk	2
+Oleg Makarov	Oleg Grigoryevich Makarov	2,3
+Musa Manarov	Musa Khiramanovich Manarov	2,3
+Viktor Afanasyev	Viktor Mikhaylovich Afanasyev|Viktor Mikhailovich Afanasyev	2,3
+Valery Ryumin	Valery Victorovich Ryumin	2,3
+Human Torch	Jonathan Lowell Spencer Storm|Jonathan Storm|Johnny Storm	1
+Ivan Bella
+Yuri Romanenko	Yuri Viktorovich Romanenko|Yury Romanenko	2,3
+Ulf Merbold	Ulf D. Merbold|Ulf Dietrich Merbold	6
+Timothy Kopra	Timothy L. Kopra	1
+Dumitru Prunariu	Dumitru-Dorin Prunariu
+Vladimír Remek
+Donn F. Eisele	Donn Eisele|Donn Fulton Eisele	1
+Barry Wilmore	Butch Vilmore|Barry Eugene Wilmore|Butch Wilmore|Barry E. Wilmore	1
+Oleg Kotov	Oleg Valeriyevich Kotov	3
+Serena Auñón-Chancellor	Serena Maria Auñón-Chancellor|Serena M. Auñón-Chancellor	1
+Jügderdemidiin Gürragchaa
+Valery Rozhdestvensky	Valery Ilyich Rozhdestvensky|Valeri Rozhdestvenski	2
+Leonid Kizim	Leonid Denisovich Kizim	3
+William Shepherd		1
+Franklin Chang-Díaz	Franklin Ramón Chang-Díaz	1
+Aleksandr Serebrov	Aleksandr Aleksandrovich Serebrov	2,3
+Aleksei Gubarev	Aleksei Aleksandrovich Gubarev	2,3
+Owen Garriott	Owen Kay Garriott, PhD|Owen Kay Garriott|Owen K. Garriott	1
+Jean-Loup Chrétien	Jean-Loup Jacques Marie Chrétien	1
+Georgy Shonin	Georgy Stepanovich Shonin|Shonin, G. S.	2,3
+Vyacheslav Zudov	Vyacheslav Dmitriyevich Zudov	2,3
+K. Megan McArthur	Katherine Megan McArthur|Megan McArthur	1
+Clayton Anderson	Clay Anderson|Clayton C. Anderson|Clayton Conrad Anderson	1
+Anatoly Filipchenko	Anatoly Vasilyevich Filipchenko	2,3
+Andreas Mogensen	Andreas Enevold Mogensen
+Paul J. Weitz	Paul Weitz|Paul Joseph Weitz	1
+Oleg Novitsky	Oleg Viktorovich Novitskiy|Oleg Viktorovich Novitsky|Oleg Novitskiy	2,3
+Joan Higginbotham	Joan E. Higginbotham|Joan Elizabeth Higginbotham	1
+Buzz Lightyear		1
+Jasmin Moghbeli		1
+Janice E. Voss	Janice Elaine Voss	1
+Kathleen Rubins	Kate Rubins|Kathleen Hallisey "Kate" Rubins|Kathleen Hallisey Rubins	1
+Thomas Reiter	Thomas Arthur Reiter	6
+Donald Pettit	Don Pettit|Donald R. Pettit|Donald Roy Pettit	1
+Mikhail Tyurin	Mikhail Vladislavovich Tyurin	3
+Scott Altman	Scott Douglas "Scooter" Altman	1
+Vance D. Brand	Vance DeVoe Brand	1
+Vasily Lazarev	Vasily Grigoryevich Lazarev	2
+Jeffrey Williams	Jeffrey Nels Williams	1
+Maksim Surayev	Maksim Viktorovich Surayev	2,3
+Piers Sellers	Piers John Sellers	1
+Shane Kimbrough	Robert S. Kimbrough|Robert Shane Kimbrough	1
+Aleksandr Pavlovich Aleksandrov	Aleksandr Aleksandrov	2
+Michael Barratt	Barratt|Michael Reed Barratt	1
+Thomas Marshburn	Thomas Henry Marshburn|Tom Marshburn	1
+Aleksandr Viktorenko	Aleksandr Stepanovich Viktorenko|Αλεξάντρ Στεπάνοβιτς Βικτορένκο	2,3
+Roberto Vittori
+Yuri Malyshev	Yuri Vasilyevich Malyshev|Yury Vasilyevich Malyshev	2
+Tamara E. Jernigan		1
+Janet L. Kavandi	Janet Lynn Kavandi	1
+Vladimir Lyakhov	Vladimir Afanasyevich Lyakhov	2
+Georgi Ivanov
+Roman Romanenko	Roman Yurievich Romanenko|Roman Yuryevich Romanenko	2,3
+Vladimir Kovalyonok	Uladzimir Kavalyonak|Uladzimir Vasilyevich Kavalyonak|Vladimir Vasiliyevich Kovalyonok	2,3
+Mary L. Cleave	Mary Louise Cleave	1
+Fei Junlong		5
+Aleksandr Kaleri	Aleksandr Yuryevich Kaleri	2,3
+Snowy
+Félicette	C 341
+Kayla Barron	Kayla Jane Barron|Kayla Jane Sax|Kayla Sax	1
+Dorothy Metcalf-Lindenburger	Dorothy M. Metcalf-Lindenburger	1
+Heidemarie Stefanyshyn-Piper	Heidemarie M. Stefanyshyn-Piper|Heidemarie Martha Stefanyshyn-Piper	1
+Frank De Winne
+Jeanette Epps	Jeanette Jo Epps|Jeanette J. Epps	1
+Claude Nicollier
+Garrett Reisman	Garrett Erin Reisman	1
+John M. Grunsfeld	John Mace Grunsfeld	1
+Alan G. Poindexter		1
+Stephen Bowen		1
+Muhammed Faris	Muhammed Ahmed Faris|Muhammed Faris Al-Aqidi
+Michael López-Alegría		1
+Aleksei Yeliseyev	Aleksei Stanislavovich Eliseev	2,3
+Vitaly Zholobov	Vitaly Mikhaylovich Zholobov	2
+Robert Thirsk
+Nie Haisheng		5
+Richard H. Truly	Richard Harrison Truly|Richard Truly	1
+Aleksandr Panayotov Aleksandrov
+Millie Hughes-Fulford	Millie Elizabeth Hughes-Fulford	1
+Steven Lindsey	Steven Wayne Lindsey	1
+Boris Volynov	Boris Valentinovich Volynov	2,3
+Valeri Tokarev	Valeri Ivanovich Tokarev	3
+Steven Swanson	Steven Roy Swanson	1
+André Kuipers
+Lev Dyomin	Lev Stepanovich Dyomin	2
+Henry Hartsfield		1
+Gerald Carr	Gerald P. Carr|Gerald Paul Carr	1
+Michael Foale	C. Michael Foale|Colin Michael Foale	1
+Stephen Robinson	Stephen Kern Robinson	1
+Richard Garriott	Lord British|General British|Richard Allen Garriott|Richard Allen Garriott de Cayeux|Richard Garriott de Cayeux	1
+Nancy J. Currie-Gregg	Nancy J. Currie|Nancy Jane Currie-Gregg	1
+Kathryn P. Hire	Kathryn Patricia Hire|Kathryn Patricia Kay Hire|Kay Hire	1
+Susan Kilrain	Susan Still Kilrain	1
+Randolph Bresnik	Randolph J. Bresnik|Randolph James "Komrade" Bresnik|Randolph James Bresnik|Randy Bresnik	1
+Flash Gordon		1
+Edward Gibson	Edward George Gibson|Ed Gibson|Edward G. Gibson	1
+Jing Haipeng		5
+Tim Peake	Major Timothy Nigel Peake|Timothy Peake
+Jake Garn	Edwin Garn|Edwin Jacob Garn	1
+Mikhail Kornienko	Mikhail Borisovich Kornienko|Mikhail Borisovich Korniyenko|Mikhail Korniyenko	3
+Viktor Savinykh	Viktor Petrovich Savinykh	2,3
+Pyotr Klimuk	Klimuk|Pyotr Ilyich Klimuk|Пётр Ільіч Клімук	2,3
+Gennady Strekalov	Gennady Mikhailovich Strekalov|Gennady Mikhaylovich Strekalov|Gennadi Strekalov	2,3
+Christopher Ferguson	Christopher J. Ferguson	1
+Joseph P. Kerwin	Joseph Peter Kerwin	1
+Lee Archambault		1
+Thing	Ben Grimm|Benjamin Jacob Grimm	1
+Vladimir Solovyov	Vladimir Alekseyevich Solovyov	2,3
+Wubbo Ockels	Wubbo Johannes Ockels
+Nikolai Rukavishnikov	Nikolai Nikolayevich Rukavishnikov|Rukavishnikov, Nikolay|Nikolay Rukavishnikov	2,3
+Yuri Artyukhin	Yuri Petrovich Artyukhin|Yury Artyukhin	2
+Boris Morukov	Boris V. Morukov|Boris Vladimirovich Morukov	2,3
+Sergey Volkov	Sergei Aleksandrovich Volkov|Sergey Aleksandrovich Volkov|Sergey Alexandrovich Volkov	3
+Satoshi Furukawa		4
+Leroy Chiao		1
+Anna Kikina	Anna Yuryevna Kikina	2,3
+Wally Funk	Mary Wallace Funk	1
+Léopold Eyharts
+Mike Hopkins	Michael Scott Hopkins|Mike Hopkins (astronaut)	1
+Richard R. Arnold	Richard R. Arnold II	1
+Yuri Glazkov	Yury Nikolayevich Glazkov|Yury Glazkov	2,3
+Vladimir Titov	Vladimir Georgiyevich Titov	2,3
+Eric Boe	Eric Allen Boe	1
+C. Gordon Fullerton	Charles Gordon Fullerton|Gordon Fullerton	1
+Gregory Olsen	Gregory Hammond Olsen	1
+Leonid Popov	Leonid Ivanovich Popov	2,3
+Michael E. Fossum	Michael Edward Fossum	1
+Gennady Sarafanov	Gennady Vasiliyevich Sarafanov|Gennadi Sarafanov	2
+George D. Zamka	George David Zamka|George Zamka|Zambo Zamka	1
+Aleksandr Aleksandrovich Volkov		2,3
+Dominic A. Antonelli	Dominic Anthony "Tony" Antonelli	1
+John L. Phillips	John Lynch Phillips	1
+Sergey Avdeev	Sergei Avdeyev|Sergey Avdeyev	2,3
+Kathryn C. Thornton	K R Cordell|Kathryn R Cordell|Kathryn Ryan Cordell|Kathryn Ryan Cordell Thornton|Kathryn Thornton	1
+Jan Davis	Nancy Jan Davis|Nancy Jan Smotherman	1
+Nicole Aunapu Mann	Nicole A. Mann|Nicole Mann|Nicole V. Aunapu|Nicole Victoria Aunapu|Nicole Victoria Aunapu Mann	1
+Yusaku Maezawa	Maezawa Yusaku	4
+Dirk Frimout	Dirk Dries David Damiaan, Viscount Frimout
+Jessica Watkins	J. Watkins|J A Watkins|J.A. Watkins|Jessica A Watkins|Jessica Andrea Watkins	1
+Douglas H. Wheelock		1
+Dale Gardner	Dale Allan Gardner	1
+Daniel M. Tani	Daniel Michio Tani	1
+Daniel C. Burbank	Daniel Christopher Burbank	1
+Linda M. Godwin	Linda Maxine Godwin	1
+Rex J. Walheim	Rex Joseph Walheim	1
+Anton Shkaplerov	Anton Nikolaevich Shkaplerov	3
+Aleksandr Samokutyaev	Aleksandr Mikhailovich Samokutyaev|Aleksandr Mikhaylovich Samokutyayev|Aleksandr Samokutyayev	3
+Ronald J. Garan Jr.	Ronald John Garan Jr.|Ronald J. Garan	1
+Robert L. Gibson	Hoot Gibson|Robert Lee "Hoot" Gibson|Robert Lee Gibson	1
+Kenneth Ham	Hock|Kenneth Todd Ham	1
+Yuri Gidzenko	Yuri Guidzenko	2,3
+Steve MacLean	Steven Glenwood MacLean
+Richard Mastracchio		1
+Yury Lonchakov	Yury Valentinovich Lonchakov	2,3
+Aleksandr Skvortsov	Aleksandr Aleksandrovich Skvortsov	2,3
+Frank L. Culbertson Jr.	Frank L. Culbertson	1
+Aleksey Ovchinin	Aleksey Nikolayevich Ovchinin	3
+Aidyn Aimbetov	Aidyn Akanuly Aimbetov|Aydyn Aimbetov
+Oleg Atkov		2,3
+Valery Korzun	Valery Grigoryevich Korzun	3
+Professor Calculus	Professor Cuthbert Calculus|Cuthbert Calculus
+Franz Viehböck	Franz Artur Viehböck
+Christopher Cassidy	Chris Cassidy|Christopher J. Cassidy|Christopher John Cassidy	1
+Takao Doi		4
+Gregory Chamitoff	Gregory Errol Chamitoff	1
+Jerry L. Ross	Jerry Lynn Ross	1
+Yuri Usachov	Yury Vladimirovich Usachov|Yury Usachov	3
+David Wolf	David Alexander Wolf	1
+John M. Lounge		1
+Andrey Borisenko	Andrei Borisenko|Andrey Ivanovich Borisenko	3
+Mark L. Polansky	Mark Lewis Polansky|Mark Polansky	1
+Anatoly Ivanishin	Anatoli Alekseyevich Ivanishin|Anatoli Ivanishin	3
+Anatoly Artsebarsky	Anatoli Artsebarski|Anatoly Pavlovich Artsebarsky	2,3
+Anatoly Solovyev	Anatoly Yakovlevich Solovyev	2,3
+Joseph P. Allen	Joseph P. Allen IV|Joseph Percival Allen	1
+Valentin Lebedev	Valentin Vitalyevich Lebedev	2,3
+Leland D. Melvin	Leland Devon Melvin|Leland Melvin	1
+James C. Adamson	James Craig Adamson	1
+Steven Hawley	Steven Alan Hawley	1
+Terry Virts	Terry W. Virts Jr.|Terry W. Virts	1
+Frederick D. Gregory	Frederick Drew Gregory	1
+Liu Boming		5
+Rodolfo Neri Vela
+Jon McBride	Jon Andrew McBride	1
+James P. Bagian	James Philip Bagian	1
+Ed Lu	Edward Tsang "Ed" Lu|Edward Tsang Lu	1
+Stephen Frick	Stephen Nathaniel Frick	1
+Jonny Kim	Jonathan Yong Kim|Jonathan Kim	1
+Takuya Onishi	Ōnishi Takuya	4
+Charles O. Hobaugh	Scorch|Charles Owen Hobaugh	1
+Oleg Artemyev	Oleg Germanovich Artemyev	3
+Sergey Zalyotin	Sergei Zalyotin|Sergei Viktorovich Zalyotin	3
+Kjell N. Lindgren	Kjell Norwood Lindgren|Kjell Lindgren	1
+Curtis Brown	Curtis Lee "Curt" Brown, Jr.	1
+Andy Thomas	Andrew S. W. Thomas|Andrew Sydney Thomas|Dr Andrew "Andy" Sydney Withiel Thomas AO	1
+Andrew M. Allen	Andrew Michael Allen	1
+Andrew J. Feustel		1
+Gregory H. Johnson		1
+Liu Wang		5
+Dafydd Williams	David R. Williams|David Williams|Dave Williams|Dafydd Rhys Williams
+Yuri Baturin	Yuri Mikhailovich Baturin|Yury Mikhaylovich Baturin	2,3
+Guion Bluford	Guion Bluford, Jr.|Guion S. Bluford Jr.|Guion Stewart Bluford|Guy Bluford	1
+Aleksandr Ivanchenkov	Aleksandr Sergeyevich Ivanchenkov	2
+Brewster H. Shaw	Brewster Hopkinson Shaw, Jr.|Brewster Shaw	1
+Vladimir Dezhurov	Vladimir Nikolayevich Dezhurov	3
+Elliot See	Elliot McKay See|Elliot McKay See, Jr.	1
+Theodore Freeman	Theodore Cordy Freeman	1
+Robert Curbeam		1
+Valentin Bondarenko	Valentin Vasiliyevich Bondarenko|Valentin Vasylovych Bondarenko	2
+Richard O. Covey	Richard Oswalt Covey	1
+Thomas Akers	Thomas Dale Akers	1
+Donald H. Peterson	Donald Herod Peterson	1
+Scott E. Parazynski	Scott Edward Parazynski	1
+Donald E. Williams	Donald Edward Williams	1
+Stanley G. Love	Stanley Glen Love	1
+Nicholas Patrick	Nicholas James MacDonald Patrick	1
+Clifton Williams	'''Clifton 'C.C.' Williams'''	1
+Yury Onufriyenko	Yuri Ivanovich Onufriyenko|Yuri Onufrienko	3
+William S. McArthur		1
+Kimiya Yui		4
+Nick Hague	Tyler N. Hague|Tyler Nicklaus Hague	1
+Loren Acton	Loren Wilber Acton	1
+Sergey Ryzhikov	Sergey Nikolayevich Ryzhikov	3
+Bjarni Tryggvason	Bjarni Valdimar Tryggvason
+Hans Schlegel	Hans Wilhelm Schlegel	6
+Karol J. Bobko	Karol Joseph "Bo" Bobko|Karol Joseph Bobko	1
+Hazza Al Mansouri	Hazza Al Mansoori|Hazza Ali Abdan Khalfan Al Mansouri
+Francisco Rubio	Francisco Carlos Rubio|Frank Rubio	1
+Alexander Misurkin	Alexander Alexanderovich Misurkin	3
+Norman Thagard	Norman Earl Thagard	1
+William B. Lenoir	William Lenoir|Bill Lenoir|William Benjamin "Bill" Lenoir|William Benjamin Lenoir	1
+Timothy Creamer		1
+George Nelson	George Driver Nelson	1
+David Saint-Jacques
+Mamoru Mohri	Mamoru Mōri|Mamoru Mouri|Mohri Mohri|Mōri Mamoru|Mouri Mamoru	4
+James S. Voss	James Shelton Voss	1
+Ken Bowersox	Kenneth Dwane	1
+Oleg Skripochka	Oleg Ivanovich Skripochka	2,3
+Anatoly Levchenko	Anatoliy Levchenko|Anatolii Semenovich Levchenko|Anatoly Semyonovich Levchenko|Anatolii Levchenko	2
+James D. Halsell	James Donald Halsell, Jr.|James Halsell	1
+Yevgeny Tarelkin	Evgeny Igorevich Tarelkin|Evgeny Tarelkin	2,3
+Nikolai Budarin	Nikolai Mikhailovich Budarin|Nikolay Budarin|Nikolay Mikhaylovich Budarin	3
+Alvin Drew		1
+Scott J. Horowitz	Scott Horowitz	1
+Kevin A. Ford	Kevin Ford|Kevin Anthony Ford	1
+Michael L. Gernhardt	Michael Landon Gernhardt	1
+Loren Shriver	Loren James Shriver	1
+Michael T. Good		1
+Sonny Carter	Manley Carter|Manley Lanier Carter	1
+Aleksandr Laveykin	Aleksandr Ivanovich Laveykin	2
+Vladimir Vasyutin	Vladimir Vladimirovich Vasyutin	2
+Michael Coats	Michael Lloyd Coats	1
+Gregory C. Johnson		1
+Aleksandr Nikolayevich Balandin		2,3
+William Oefelein	William Anthony "Bill" Oefelein	1
+Sergey Treshchov	Sergey Yevgenyevich Treshchov|Sergei Treshchov	3
+Patrick G. Forrester	Patrick Graham Forrester|Patrick Forrester	1
+Robert Satcher	Robert L. Satcher|Robert Lee Satcher	1
+John D. Olivas	John Daniel "Danny" Olivas|John Danny Olivas	1
+Joseph R. Tanner		1
+John E. Blaha	John Elmer Blaha	1
+Michael J. Bloomfield		1
+Charles Bassett	Charlie Bassett|Charles Arthur "Art" Bassett II|Charles Arthur Bassett II	1
+Michael Foreman	Mike Foreman|Michael James Foreman	1
+Eugene H. Trinh		1
+Dominic L. Pudwill Gorie	Dominic Lee Pudwill Gorie	1
+Frederick W. Sturckow	CJ Sturckow|Frederick Wilford Sturckow	1
+Don Lind	Don Leslie Lind|Don L. Lind	1
+John Casper	John Howard Casper	1
+José M. Hernández	el frijol espacial	1
+Jeffrey A. Hoffman	Jeff Hoffman|J.A. Hoffman|Jeffrey Alan Hoffman|Jeffrey Hoffman	1
+William E. Thornton	William Thornton|William Edgar Thornton	1
+Frederick Hauck	Frederick Hamilton "Rick" Hauck	1
+Steven R. Nagel	Steven Ray Nagel	1
+Norishige Kanai	Kanai Norishige	4
+Mike Massimino	Mass|Michael James Massimino|Michael J. Massimino	1
+Chen Dong		5
+John Herrington	John Bennett Herrington	1
+Loral O'Hara		1
+Raja Chari	Raja Jon Vurputoor Chari	1
+Dmitri Kondratyev	Dmitry Kondratyev|Dmitri Yur'yevich Kondrat'yev|Dmitry Yuryevich Kondratyev	3
+Daniel Brandenstein	Daniel Charles Brandenstein	1
+Vasily Tsibliyev	Vasily Vasiliyevich Tsibliyev|Vasily Vasilyevich Tsibliyev	3
+James Dutton		1
+Mark T. Vande Hei	Mark Thomas Vande Hei|Mark Vande Hei	1
+Sergey Ryazansky	Sergey Nikolayevich Ryazansky	2,3
+Steven Smith	Steven Lee Smith	1
+Kenneth D. Cameron	Kenneth Donald Cameron	1
+Kenneth Cockrell	Kenneth D. Cockrell|Kenneth Dale Cockrell|Taco Cockrell	1
+Robert F. Overmyer	Robert Franklyn Overmyer	1
+Richard M. Linnehan	Richard Michael Linnehan	1
+Ronald J. Grabe	Ronald John Grabe	1
+Patrick Baudry	Patrick Pierre Roger Baudry
+Robert A. Parker	Robert A. R. Parker|Robert Allan Ridley Parker	1
+Konstantin Kozeyev	Konstantin Mirovich Kozeyev	2,3
+Aleksandr Lazutkin	Aleksandr Ivanovich Lazutkin	2,3
+Franco Malerba	Franco Egidio Malerba
+Gennady Manakov	Gennadi Manakov|Gennady Mikhailovich Manakov	2,3
+Bruce E. Melnick	Bruce Edward Melnick	1
+David C. Hilmers	David Carl Hilmers	1
+Joseph A. Walker	Joseph Walker|Joseph Albert Walker	1
+William G. Gregory		1
+Tatyana Kuznetsova	Tatyana Dmitryevna Kuznetsova	2,3
+John Oliver Creighton		1
+Lodewijk van den Berg		1
+John M. Fabian	John Fabian|John McCreary Fabian	1
+Mike Mullane	Richard Michael Mullane	1
+David M. Walker	David Mathieson Walker	1
+Robert L. Stewart	Robert Lee Stewart	1
+Sidney M. Gutierrez	Sid Gutierrez|Sidney McNeill Gutierrez	1
+Jim Wetherbee		1
+Brent W. Jett Jr.	Brent W. Jett	1
+Umberto Guidoni
+Yuri Shargin	Yuri Georgiyevich Shargin|Yury Georgiyevich Shargin	3
+Sophie Adenot	Sophie Marie-Laurence Adenot
+Jack D. Fischer	Jack David Fischer	1
+Anthony W. England	Anthony Wayne England	1
+Brian Duffy		1
+Paul Scully-Power	Paul Desmond Scully-Power	1
+Carl E. Walz	Carl Erwin Walz	1
+Sergey Revin	Sergei Revin|Sergey Nikolayevich Revin	3
+Byron K. Lichtenberg	Byron Kurt Lichtenberg	1
+Taylor Wang	Taylor Gun-Jin Wang|Taylor G. Wang	1
+Aleksandr Poleshchuk	Aleksandr Fyodorovich Poleshchuk	2,3
+Jeffrey Ashby	Jeffrey Shears Ashby	1
+James M. Kelly	James Kelly|Jim Kelly|James McNeal Kelly|Vegas Kelly	1
+Guy Gardner	Guy Spence Gardner	1
+Kevin P. Chilton		1
+S. David Griggs	Stanley David Griggs	1
+Edward Givens	Edward Galen "Ed" Givens Jr	1
+Zena Cardman	Zena Maria Cardman	1
+Shubhanshu Shukla
+Rayyanah Barnawi
+Marcus Wandt
+Ulrich Walter	Ulrich Hans Walter	6
+Reinhold Ewald		6
+Reinhard Furrer		6
+Daniel W. Bursch	Daniel Wheeler Bursch	1
+James van Hoften		1
+Maurizio Cheli
+Jerome Apt	Jerome Apt, III|Jay Apt	1
+James Buchli	James Frederick Buchli|Jim Buchili	1
+Sherwood C. Spring	Sherwood Clark Spring	1
+Michael J. Adams	Michael Adams|Michael James Adams	1
+Bryan D. O'Connor		1
+Valentina Ponomaryova	Valentina Leonidovna Ponomaryova	2,3
+Terry Hart	Terry Jonathan Hart	1
+John-David F. Bartoe	John-David Francis Bartoe	1
+Jean-Pierre Haigneré
+G. David Low	George David Low	1
+James F. Reilly	James Reilly|James F. Reilly II|James Francis Reilly|James Francis Reilly II|James Reilly II	1
+Andrew R. Morgan	Andrew Richard "Drew" Morgan|Andrew Richard Morgan|Drew Morgan	1
+Michael A. Baker	Michael Allen Baker	1
+Karl Gordon Henize		1
+Charles E. Brady Jr.		1
+Jean-François Clervoy
+Jenni Gibbons	J. A. M. Sidey|J. A. M. Sidey-Gibbons|Jenni Sidey|Jenni Sidey-Gibbons|Jennifer A M Sidey|Jennifer A. M. Sidey-Gibbons|Jennifer Anne MacKinnon Sidey|Jennifer Anne MacKinnon Sidey-Gibbons|Jennifer Sidey
+Patricia Robertson	Patricia Consolatrix Hilliard Robertson	1
+Charles L. Veach	Charles Lacy Veach	1
+Winston E. Scott	Winston Elliott Scott	1
+Carlos I. Noriega	Carlos Noriega|Carlos Ismael Noriega
+Terrence W. Wilcutt	Terrence Wade Wilcutt	1
+Charles D. Walker	Charles Walker|Charles David Walker|Charlie Walker	1
+Daniel T. Barry	Dan Barry|Daniel Thomas Barry	1
+Michael J. McCulley		1
+Paul W. Richards	Paul William Richards	1
+Thomas David Jones	Thomas Jones|Thomas D. Jones	1
+Mark C. Lee	Mark Charles Lee	1
+Irina Solovyova		2,3
+Matthias Maurer	Matthias Josef Maurer	6
+Paul Lockhart		1
+Mario Runco Jr.		1
+Matthew Dominick	Matthew S. Dominick|Matthew Stuart Dominick	1
+Duane G. Carey		1
+Tang Hongbo	Hongbo Tang	5
+Nichole Stilwell	Nichole Ayers|N. Ayers|N. R. Ayers|N. R. Stilwell|Nichole "Vapor" Ayers|Nichole "Vapor" Stilwell|Nichole R. Ayers|Nichole R. Stilwell|Nichole Rhea Ayers	1
+Hayley Arceneaux		1
+Nora Al Matrooshi
+William Frederick Fisher	William F. Fisher	1
+F. Drew Gaffney		1
+Klaus-Dietrich Flade		6
+Robert Henry Lawrence Jr.	Robert Lawrence|Robert Henry Lawrence	1
+Ko San
+Robert R. Gilruth	Robert Rowe Gilruth	1
+Pierre J. Thuot	Pierre Joseph Thuot	1
+Charles D. Gemar		1
+Mark N. Brown	Mark Neil Brown	1
+Michael R. Clifford	Michael Richard Clifford	1
+Stephen S. Oswald	Stephen Scot Oswald	1
+Donald R. McMonagle	Donald Ray McMonagle	1
+Peter Wisoff	Peter Jeffrey Kelsay Wisoff	1
+Robert D. Cabana	Bob Cabana|Robert Cabana|Robert Donald Cabana	1
+Jerry M. Linenger	Jerry Michael Linenger	1
+James H. Newman	James Hansen Newman	1
+Bernard A. Harris Jr.	Bernard Harris|Bernard Anthony Harris, Jr.|Bernard Harris, Jr.	1
+Ye Guangfu		5
+Richard N. Richards		1
+Charles Camarda		1
+Lee Morin	Lee Miller Emile Morin	1
+Warren Hoburg	Warren Woodrow Hoburg|Woody Hoburg	1
+Zhanna Yorkina	Zhanna Dmitriyevna Yorkina	2,3
+Hamish Harding	Capt. Hamish Harding|George Hamish Livingston Harding
+Alper Gezeravcı
+Gerhard Thiele	Gerhard Paul Julius Thiele	6
+Ernst Messerschmid	Ernst Willi Messerschmid	6
+Scott D. Tingle	Scott David Tingle	1
+Sultan Al Neyadi	Sultan AlNeyadi|Sultan Al Niadi
+Mike Melvill	Michael Winston Melvill	1
+Jean-Jacques Favier
+Joe F. Edwards Jr.	Joe Frank Edwards Jr.|Joe F. Edwards	1
+Enos
+Robert J. Cenker		1
+Charles J. Precourt	Charles Joseph Precourt|Charles Precourt, Jr.	1
+Richard A. Searfoss	Richard Alan Searfoss	1
+Michael Strahan	Michael Anthony Strahan	1
+Philippe Perrin
+Kevin R. Kregel	Kevin Richard Kregel	1
+Yvonne Cagle	Yvonne Darlene Cagle	1
+Ronald M. Sega	Ron Sega|Ronald Michael Sega	1
+Roy D. Bridges Jr.	Roy Bridges Jr.|Roy Dubard Bridges Jr.	1
+Samuel T. Durrance	Samuel Thornton Durrance	1
+Terence T. Henricks		1
+William F. Readdy	William Francis Readdy|William Readdy	1
+Carl J. Meade	Carl Joseph Meade	1
+Sian Proctor	Sian Hayley Proctor|Leo Proctor|Sian Leo Proctor|Dr. Sian Proctor	1
+Richard Hieb	Richard J. Hieb|Richard James Hieb	1
+David Leestma	David Cornell Leestma	1
+Donald A. Thomas	Donald Alan Thomas	1
+John S. Bull	John Sumter Bull	1
+Lawrence J. DeLucas	Lawrence DeLucas	1
+Jay C. Buckey		1
+Gregory J. Harbaugh	Gregory Jordan Harbaugh	1
+Roger K. Crouch	Roger Keith Crouch	1
+Sergey Prokopyev	Sergei Valeriyevich Prokopyev|Sergey Valerievich Prokopyev	3
+Zhang Xiaoguang		5
+Cai Xuzhe		5
+Muhammad Zeeshan Ali
+Anna Menon	Anna Wilhelm	1
+Robert Hines	Bob Hines|Robert T. Hines, Jr.|Robert Thomas Hines, Jr.	1
+James A. Pawelczyk	James Anthony Pawelczyk	1
+Kenneth S. Reightler Jr.		1
+Michel Tognini	Michel Ange-Charles Tognini
+Thomas J. Hennen		1
+Grigory Nelyubov	Grigory Grigoryevich Nelyubov|Grigori Nelyubov	2
+Kent Rominger		1
+Deng Qingming		5
+Josh A. Cassada	Josh Aaron Cassada	1
+William H. Dana	William Dana|William Harvey "Bill" Dana|William Harvey Dana|Bill Dana	1
+Gary Payton	Gary E. Payton	1
+Doomguy	Marine|Space Marine|Doom Guy|Doom Marine|Doom Slayer|Doom's protagonist|Doom's protagonists
+Sergey Kud-Sverchkov	Pyotr Dubrov|Sergej Kud'-Sverčkov|Sergey Vladimirovich Kud-Sverchkov	2,3
+L. Blaine Hammond		1
+Martin J. Fettman	M J Fettman|M. Fettman|M.J. Fettman|Martin Joseph Fettman	1
+Robert C. Springer		1
+Pratiwi Sudarmono	Pratiwi Pujilestari Sudarmono
+Christopher Sembroski	Chris Sembroski	1
+Sławosz Uznański-Wiśniewski	Slawosz Uznanski
+Pyotr Dubrov	Pyotr Valerievich Dubrov|Pyotr Valeryevich Dubrov|Pёtr Dubrov	3
+Albert Sacco		1
+Robert Michael White	Robert White|Robert M. White	1
+Oldřich Pelčák
+Marianne Merchez
+Albert Scott Crossfield	Albert Crossfield|Albert S. Crossfield|Scott Crossfield	1
+Frederick W. Leslie	Fred Weldon Leslie	1
+Alisa Seleznyova	Alice Selezneva|Alisa Selezneva
+William A. Pailes		1
+Nadezhda Kuzhelnaya	Nadezhda Vasilyevna Kuzhelnaya	3
+Andre Douglas		1
+Zhu Yangzhu		5
+Gui Haichao	Haichao Gui	5
+Zhang Lu	Lu Zhang	5
+Eytan Stibbe	Eytan Meir Stibbe
+Sarah Gillis	Sarah Gilis	1
+Sara García Alonso
+Philip K. Chapman	Philip Kenyon Chapman	1
+Curt Michel	F. Curtis Michel|Frank Curtis Michel	1
+Woodstock
+Sergei Anokhin	Sergey Anokhin|Sergei Nikolaevich Anokhin|Sergey Nikolaevich Anokhin|S. N. Anokhin	2,3
+Gregory T. Linteris	Gregory Thomas Linteris	1
+Ronald Parise	Ronald Anthony Parise|Ronald A. Parise	1
+Wang Haoze		5
+Major Tom
+Faiz Khaleed	Faiz bin Khaleed
+Sergey Korsakov	Sergei Korsakov|Sergey Vladimirovich Korsakov	3
+Jack Hathaway		1
+Ivan Vagner	Ivan Viktorovich Vagner	3
+Nikolai Tikhonov	Nikolay Vladimirovich Tikhonov	3
+Mary Helen Johnston	Mary Helen McCay	1
+Mariam Fardous	Mariam H. Fardous|Mariam Hamed Fardous|Maryam Hamed Al-Firdous|Maryam Hamed Firdous
+Maidarjavyn Ganzorig	Maidarzhavyn Ganzorig
+Charles Edward Jones	Charles  Jones|Charles E. Jones	1
+Ravish Malhotra
+Eberhard Köllner		6
+Nikolai Chub	Nikolay Aleksandrovich Chub|Nikolay Chub	3
+Li Guangsu		5
+John Jameson	Colonel Jupiter|John Jonah Jameson III|Man-Wolf|Stargod	1
+Sirisha Bandla		1
+Ali AlQarni	Ali Al-Qarni
+Alexey Zubritsky		3
+Andrey Fedyaev	Andrey Fediaev|Andrey Valerievich Fediaev|Andrey Valeryevich Fedyayev|Andrey Fedyayev	3
+Anil Menon		1
+Deniz Burnham	Deniz Melissa Burnham	1
+Jiang Xinlin		5
+Christopher Williams	Christopher L. Williams|Christopher Leigh Williams|Christopher Williams (astronaut)	1
+Denis Matveev	Denis Matveyev|Denis Vladimirovich Matveev|Denis Vladimirovich Matveyev	3
+Namira Salim
+Zenon Jankowski
+Boris Andreyev	Boris Dmitriyevich Andreyev	2,3
+Brian O'Leary	Brian T. O'Leary|Brian Todd O'Leary	1
+Dan Dare	Colonel Daniel McGregor Dare
+Joshua Kutryk
+Victor Vescovo	Victor L. Vescovo|Victor Lance Vescovo	1
+Duane Graveline	Duane Edgar Graveline	1
+Li Cong		5
+Tibor Kapu	Kapu, Tibor|T. Kapu
+Renate Brümmer	Renate Luise Brümmer	6
+Fernando Caldeiro		1
+Konstantin Borisov	Konstantin Sergeevich Borisov	3
+Tang Shengjie		5
+Yozo Hirano		4
+Andrei Babkin	Andrei Nikolaevich Babkin|Andrey Babkin|Andrey Nikolayevich Babkin	2,3
+James A. Abrahamson	James Alan Abrahamson	1
+Miguel Sebastián Gascón
+Rosemary Coogan	R. Coogan|R. T. Coogan|Rosemary Theresa Coogan
+Dmitry Petelin	Dmitriy Aleksandrovich Petelin|Dmitriy Petelin|Dmitrij Petelin	2,3
+Meganne Christian	Meganne L Christian|Meganne Louise Christian|Meganne Louise Wyatt|Meganne Wyatt
+Lai Ka-ying	Jiaying Li|Li Jiaying	5
+Chun Wang		5
+Jannicke Mikkelsen	Jannicke Jane Mikkelsen
+Lara	Lora|Lara El|Lara Lor-Van
+Ultraman	Clark Kent|Kal-El|Kal-Il|Ultraman (DC comics)
+Magomed Tolboyev	Magomed Omarovich Tolboev	3
+John B. McKay	John McKay|John Barron McKay	1
+Prasanth Nair	Prasanth Balakrishnan Nair
+Walter Villadei
+Alexander Grebenkin		3
+Kirill Peskov	Kirill A. Peskov|Kirill Alexandrovich Peskov	3
+Larry Connor		1
+Aleksandr Gorbunov	Aleksandr Vladimirovich Gorbunov|Alexander Gorbunov	3
+Ijon Tichy	Jonah Sheket
+William J. Knight	William Knight|Pete Knight|William John Knight	1
+Bùi Thanh Liêm	Liêm Thanh Bùi
+Christina Birch	Christina Marie Birch	1
+Stephen D. Thorne	Stephen Douglas Thorne|Stephen Thorne	1
+Donald Holmquest	Donald Lee Holmquest	1
+Wu Fei		5
+Song Lingdong		5
+Glen de Vries	Glen M. de Vries	1
+John Shoffner		1
+Luke Delaney	Luke Delaney (astronaut)	1
+Pablo Álvarez Fernández
+Scott Poteet	Kidd Poteet	1
+Georgy Katys	Georgi Petrovich Katys|Georgy Petrovich Katys|Georgi Katys	2,3
+Ken Money	Kenneth Eric Money|Kenneth Money
+Neil Woodward		1
+Robert A. Rushworth	Bob Rushworth|Robert Rushworth|Robert Aitken Rushworth	1
+Wu Jie		5
+Red Ghost	Ivan Kragoff
+Anthony Llewellyn	John Anthony Llewellyn	1
+Zhang Hongzhang	Hongzhang Zhang	5
+Suzanna Randall		6
+Angad Pratap	Angad Prathap
+Wang Jie		5
+Oleg Platonov	Oleg Vladimirovich Platonov	3
+Sara Sabry
+Marcos Berríos	Marcos Gabriel Berríos	1
+Jessica Wittner		1
+Sergey Teteryatnikov	Sergej Teterjatnikov	3
+Vanessa O'Brien	Vanessa Audi Rhys O’Brien	1
+Cosmo the Spacedog	Cosmo
+Steve Urkel	Steven Quincy Urkel	1
+John L. Finley		1
+Steven Taylor
+Abdulmohsen Al-Bassam	Abdulmohsen Hamad Al-Bassam
+Steve Austin		1
+Chen Zhongrui		5
+Wu Yi		5
+Zhang Zhiyuan		5
+Hank Henshaw	Henry Henshaw|The Cyborg	1
+Captain Olimar	Olimar
+Ajit Krishnan
+Sergei Mikayev	Sergei Nikolayevich Mikayev	3
+Mohammad Al Mulla
+Nicola Winter	Nicola Baumann	6
+Anatoly Kartashov	Anatoly Yakovlevich Kartashov|Anatoli Kartashov	2
+Richard E. Lawyer		1
+Li Qinglong	Qinglong Li	5
+Mikhail Rasputin	Mikhail Nikolaievitch Rasputin	3
+Jesús Calleja
+Konstantin Valkov	Konstantin Anatolyevich Valkov	3
+Vladimir Pletser
+Carmen Possnig	Carmen Lisa Caroline Possnig
+Makoto Suwa		4
+Raphaël Liégeois
+Harutyun Kiviryan		3
+Marco Sieber	Marco Alain Sieber
+Chen Quan		5
+Christopher Loria		1
+Luca Urbani
+Mukhtar Aymakhanov	Mukhtar Rabatuly Aymakhanov	3

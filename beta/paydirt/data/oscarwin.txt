@@ -1,0 +1,648 @@
+Michael Caine	Maurice Joseph Micklewhite|Sir Michael Caine|Maurice Joseph Micklewhite Jr.|Maurice Micklewhite|Maurice Micklewhite Jr.|Sir Maurice Joseph Micklewhite|Sir Maurice Joseph Micklewhite Jr.|Sir Maurice Micklewhite|Sir Maurice Micklewhite Jr.	2,3
+Robert Downey Jr.	RDJ|Robert John Downey Jr.|RJD|RJDJ	1
+Jennifer Lawrence	JLaw|Jennifer Shrader Lawrence|Jennifer Lawrence Maroney	1
+John Wayne	The Duke|Marion Mitchell Morrison|Marion Morrison|Marion Robert Morrison	1
+Robert De Niro	De Niro|Robert Anthony De Niro	1
+Brad Pitt	Brad Jolie-Pitt|William Bradley Pitt	1
+Angelina Jolie	Angelina Jolie Pitt|Angelina Jolie Voight	1
+Robin Williams	Robin McLaurin Williams	1
+Natalie Portman	Nat Herschlag|Nat Hershlag|Nat Portman|Natalie Herschlag|Natalie Hershlag|Neta-Lee Herschlag|Neta-Lee Hershlag|Neta-Lee Portman	1
+Philip Seymour Hoffman	Philip Hoffman|Phil Hoffman|Philip S. Hoffman	1
+Frank Sinatra	Sinatra|Francis Albert Sinatra|Ol' Blue Eyes|Old Blue Eyes	1
+Anne Hathaway	Anne Jacqueline Hathaway	1
+Sean Connery	Sir Sean Connery|Sir Thomas Sean Connery|Thomas Sean Connery	2
+Bing Crosby	Harry Crosby|Harry Lillis Crosby|Harry Crosby Jr.|Harry Lillis Crosby Jr.	1
+Leonardo DiCaprio	Leo DiCaprio|Leonardo di Caprio|Leonardo Wilhelm DiCaprio|Leo di Caprio|Leonardo Wilhelm di Caprio|Lenny Williams|Di Caprio|DiCaprio	1
+Nicole Kidman	Hōkūlani|Nicole Mary Kidman	1
+Al Pacino	Alfred James Pacino|Alfred Pacino|Alfredo James Pacino|Alfredo Pacino	1
+Jack Nicholson	John Nicholson|John Joseph Nicholson	1
+Helen Mirren	Helen Lydia Mironoff|Illiana Lydia Petrovna Mironova|Dame Helen Lydia Mirren	1,2
+Sandra Bullock	Sandra Annette Bullock	1
+Meryl Streep	Mary Louise Streep|Meryl Louise Streep	1
+James Stewart	Jimmy Stewart|James Maitland Stewart	1
+Julia Roberts	Julia Fiona Roberts	1
+Kate Winslet	Kate Elizabeth Winslet	2,3
+Morgan Freeman	Morgan Porterfield Freeman	1
+Matthew McConaughey	Matthew David McConaughey	1
+Gwyneth Paltrow	Gwyneth Kate Paltrow Falchuk|Gwyneth Kate Paltrow Martin|Gwyneth Paltrow Falchuk|Gwyneth Paltrow Martin|Gwyneth Kate Paltrow	1
+Julie Andrews	Julia Elizabeth Wells|Dame Julie Andrews|Dame Julie Elizabeth Andrews|Julie Elizabeth Andrews	2
+Tom Hanks	Thomas Hanks|Thomas Jeffrey Hanks	1
+Marlon Brando	Marlon Brando Jr.	1
+Nicolas Cage	Nicolas Kim Coppola|Nic Cage|Nicholas Cage|Nicholas Kim Coppola|Nicolas Coppola	1
+Audrey Hepburn	Audrey Kathleen Ruston|Edda Kathleen Ruston|Edda van Heemstra|Audrey Kathleen Hepburn|Audrey Kathleen Hepburn-Ruston	2
+Cate Blanchett	Catherine Blanchett|Catherine Élise Blanchett	1
+Goldie Hawn	Goldie Jean Hawn|Goldie Jeanne Hawn	1
+Heath Ledger	Heath Andrew Ledger|Heathcliff Andrew Ledger
+Penélope Cruz	Penelope Cruz Sanchez
+Cher	Bonnie Jo Mason|Cher Allman|Cher Bono|Cherilyn Sarkisian|Cheryl Sarkisian|Cherilyn Sarkisian LaPiere	1
+Michelle Yeoh	Michelle Khan|Michelle Yeoh Choo Kheng|Michelle Yeoh Chu-Kheng|Tan Sri Michelle Yeoh|Yang Ziqiong|Yeoh
+Gary Oldman	Gary Leonard Oldman	1,2
+Emma Thompson	Dame Emma Thompson	2,3
+Elizabeth Taylor	Liz Taylor|Dame Elizabeth Rosemond Taylor|Dame Elizabeth Taylor|Elizabeth Rosemond Taylor	1,2
+Anthony Hopkins	Philip Anthony Hopkins|Sir Anthony Hopkins|Sir Philip Anthony Hopkins|Sir Anthony Philip Hopkins	1,2
+Charlize Theron		1
+Denzel Washington	Denzel Washington Jr.|Denzel Hayes Washington, Jr.|Denzel Hayes Washington	1
+Diane Keaton	Diane Hall Keaton|Diane Hall	1
+Barbra Streisand	Barbara Joan Streisand|Barbra Joan Streisand|Babs|Barbara Streisand	1
+George Clooney	George Timothy Clooney	1,4
+Julianne Moore	Julianne Anne Smith|Julie Anne Moore Smith|Julie Anne Smith	1,2
+Javier Bardem	Javier Ángel Encinas Bardem
+Jodie Foster	Alicia Christian Foster	1
+Emma Stone	Emily Jean|Emily Jean Stone|Emily Stone	1
+Rachel Weisz	Rachel Hannah Weisz	1,2
+Christian Bale	Christian Charles Philip Bale|Christian Charles Phillip Bale|Christian Morgan Bale	1,2,3
+The Godfather	Godfather Part 1|Godfather Part I
+Will Smith	The Fresh Prince|Willard Carroll Smith II|Willard Smith	1
+Jennifer Connelly	Jennifer Lynn Connelly	1
+Michael Douglas	Michael Kirk Douglas	1,2
+Judi Dench	Dame Judi Dench|Dame Judith Olivia Dench|Judith Olivia Dench	2,3
+Christopher Plummer	Arthur Christopher Orme Plummer	5
+Robert Duvall	Robert Selden Duvall	1
+Jane Fonda	Hanoi Jane|Jane Seymour Fonda|Jayne Seymour Fonda	1
+Dustin Hoffman	Dustin Lee Hoffman|Sam Etic	1
+Catherine Zeta-Jones	Catherine Jones|Catherine Douglas|Catherine Zeta-Jones Douglas|Katherine Zeta-Jones Douglas	2
+Reese Witherspoon	Laura Jeanne Reese Witherspoon	1
+Cillian Murphy	Murphy, Cillian
+Oppenheimer
+Jessica Chastain	Jessica Michelle Chastain|Jessica Michelle Howard	1
+Liza Minnelli	Liza May Minnelli	1
+Colin Firth	Colin Andrew Firth	2,3
+Daniel Day-Lewis	Daniel Michael Blake Day-Lewis|Sir Daniel Michael Blake Day-Lewis	2
+Jon Voight	John Vincent Voight|John Voight|Jon Vincent Voight|Jonathan Voight|Jonathan Vincent Voight	1
+Sophia Loren	Sofia Loren|Sofia Costanza Brigida Villani Scicolon|Sofia Scicolone|Sofia Villani Scicolone|Sophia Villani Scicolone	4
+Halle Berry	Halle Maria Berry|Maria Halle Berry	1
+Paul Newman	Paul Leonard Newman	1
+Sean Penn	Sean Justin Penn	1
+Joaquin Phoenix	Leaf Rafael Phoenix|Joaquin Bottom|Joaquin Rafael Bottom|Joaquin Rafael Phoenix|Leaf Phoenix	1
+Maggie Smith	Dame Maggie Smith|Dame Margaret Nathalie Cross|Margaret Nathalie Cross|Margaret Nathalie Smith|Margaret Nathalie Stephens|Dame Margaret Nathalie Smith	2,3
+Kevin Spacey	Kevin Spacey Fowler	1
+Brie Larson	Brianne Desaulniers|Brianne Larson|Brianne Sidonie Desaulniers	1,5
+Tommy Lee Jones	Thomas Lee Jones|Tom Lee Jones	1
+Russell Crowe	Russell Ira Crowe|Russel Crowe
+Shirley MacLaine	Shirley MacLean Beaty	1
+Jessica Lange	Jessica Phyllis Lange	1
+The Dark Knight	Batman: The Dark Knight
+Sally Field	Sally Margaret Field Mahoney|Sally Margaret Field	1
+Katharine Hepburn	Kate Hepburn|Katharine Houghton Hepburn	1
+Brendan Fraser	Brendan James Fraser	1,5
+Ben Kingsley	Krishna Pandit Bhanji|Sir Ben Kingsley	2,3
+Grace Kelly	Grace of Monaco|Grace Grimaldi|Grace, Princess of Monaco|Princess Grace of Monaco|Grace Patricia Kelly|Grace Patricia Grimaldi|Grazia Patrizia	1
+Susan Sarandon	Susan Tomalin|Susan Abigail Tomalin|Susan Abigail Sarandon	1
+Gene Hackman	Eugene Allen Hackman|Eugene Hackman	1
+Renée Zellweger	Renee Kathleen Zellweger|Renée Kathleen Zellweiger	1
+Ingrid Bergman
+Jeremy Irons	Jeremy John Irons	2
+Gladiator
+Jared Leto	Jared Joseph Leto|Bartholomew Cubbins	1
+Whoopi Goldberg	Caryn Elaine Johnson|Caryn Johnson|Whoopie Goldberg	1
+Forrest Gump
+Humphrey Bogart	Bogie|Humphrey DeForest Bogart	1
+Clark Gable	The King of Hollywood|William Clark Gable|William Gable	1
+Hilary Swank	Hilary Ann Swank	1
+Kim Basinger	Kimila Ann|Kimila Ann Basinger	1
+Laurence Olivier	Baron Olivier of Brighton|Sir Laurence Olivier|The Lord Olivier|Larry Olivier|Laurence Kerr Olivier	2,3
+Kathy Bates	Kathleen Doyle Bates|Bobo Bates	1
+Jeff Bridges	Jeffrey Leon "Jeff" Bridges|Jeffrey Leon Bridges	1
+Gone with the Wind	GWTW
+The Silence of the Lambs
+Vivien Leigh	Leigh|Lady Olivier|Vivien Leigh, Lady Olivier|Vivian Mary Hartley	2
+Viola Davis		1
+Henry Fonda	Henry Jaynes Fonda	1
+Bette Davis	Ruth Davis|Ruth Elizabeth Davis	1
+Gregory Peck	Eldred Peck|Eldred Gregory Peck	1
+Anne Bancroft	Anna Maria Louise Italiano|Anna Maria Louisa Italiano	1
+Joan Crawford	Lucille Fay LeSueur|Lucille LeSueur|Lucille Le Sear	1
+Jamie Foxx	Eric Bishop|Eric Marlon Bishop	1
+The Godfather Part II
+Olivia de Havilland	Dame Olivia Mary de Havilland|Olivia Mary de Havilland	1,2,4
+Glenda Jackson	Glenda May Jackson	2
+Charlton Heston	John Carter|John Charles Carter|John Heston|Charlton Carter|Charlton John Carter	1
+Frances McDormand	Cynthia Ann Smith|Frances Louise McDormand	1
+Sidney Poitier	Sidney L. Poitier|Sir Sidney Poitier	1
+Gary Cooper	Frank Cooper|Frank James Cooper	1
+Burt Lancaster	Burton Lancaster|Burton Stephen Lancaster	1
+Marion Cotillard		4
+A Beautiful Mind
+Alec Guinness	Sir Alec Guinness|Alec Guinness de Cuffe|Sir Alec Guinness de Cuffe	2
+Ginger Rogers	G. Rogers|McMath, Virginia Katherine|Rogers, Ginger|V. McMath|Virginia K. McMath|Virginia Katherine McMath|Virginia McMath	1
+Spencer Tracy	Spencer Bonaventure Tracy	1
+Anthony Quinn	Manuel Antonio Rodolfo Quinn Pallares	1
+James Cagney	James Francis Cagney|James Francis Cagney, Jr.|Jimmy Cagney	1
+Juliette Binoche		4
+Martin Landau	Martin James Landau	1
+Peter Ustinov	Peter Alexander Ustinov|Sir Peter Alexander Ustinov|Sir Peter Alexander von Ustinov	2
+Mary Pickford	Gladys Louise Smith|Gladys Marie Smith|Gladys Mary Moore|Gladys Smith|Gladys Moore	5
+Roberto Benigni	Benigni|Benigni, Roberto Remigio|R. Benigni|R. R. Benigni|Roberto R. Benigni|Roberto Remigio Benigni
+Claudette Colbert	Émilie "Lily" Chauchoin|Lily Chauchoin	1,4
+Jamie Lee Curtis	Jamie Lee Curtis, Lady Haden-Guest	1
+Zoe Saldaña	Zoe Yadira Saldaña Nazario|Zoë Yadira Saldaña-Perego	1
+Rami Malek	Rami Said Malek	1
+Forest Whitaker	Forest Steven Whitaker	1
+Lupita Nyong'o	Lupita Amondi Nyong'o
+Inglourious Basterds	Inglorious Basterds
+Life Is Beautiful	La vita è bella
+American Beauty
+Jack Lemmon	John Lemmon|John Uhler Lemmon|John Uhler Lemmon III	1
+Christoph Waltz	Waltz	1
+No Country for Old Men
+Eddie Redmayne	Edward John David Redmayne	2,3
+The King's Speech
+Joan Fontaine	Joan de Beauvoir de Havilland	1,2
+Ben-Hur
+Adrien Brody	Adrien Nicholas Brody	1
+The Pianist	Le Pianiste
+Geoffrey Rush	Geoffrey Roy Rush
+One Flew Over the Cuckoo's Nest
+12 Years a Slave	Twelve Years a Slave
+Geena Davis	Virginia Elizabeth "Geena" Davis|Virginia Elizabeth Davis	1
+Ernest Borgnine	Ermes Borgnino|Ermes Effron Borgnino	1
+Maximilian Schell
+Joker
+Faye Dunaway	Dorothy Faye Dunaway	1
+Helen Hunt	Helen Elizabeth Hunt	1
+Holly Hunter	Holly Patricia Hunter	1
+Simone Signoret	Simone Henriette Charlotte Kaminker	4
+Julie Christie	Julie Frances Christie	2
+Alicia Vikander	Alicia Amanda Vikander	2
+Christopher Walken	Ronald Walken	1
+Laura Dern	Laura Elizabeth Dern|Laura Elizabeth Dern-Harper|Dern|Dern-Harper|Dern-Harper, Laura Elizabeth|Dern, Laura Elizabeth|Dr. Ellie Sattler|L. Dern|L. Dern-Harper	1
+Rain Man	Rainman
+La La Land	LaLa Land|LaLaLand
+Anna Magnani	Anna Maria Magnani
+Benicio del Toro	Benicio Monserrate Rafael del Toro Sánchez	1
+William Holden	William Franklin Beedle Jr.|William Franklin Beedle Junior|William Beedle|William Beedle Jr.|William Franklin Beedle|William Franklin Holden	1
+William Hurt	William McChord Hurt	1
+Alan Arkin	Alan Wolf Arkin	1
+Django Unchained
+Helen Hayes	Helen Hayes Brown|Helen Hayes MacArthur	1
+Black Swan
+Million Dollar Baby
+Goodfellas	Wise Guy
+Yul Brynner	Taidje Khan|Youl Bryner|Yuliy Borisovich Briner|Yuliy Borisovich Bryner	1
+The Artist
+The Revenant
+Amadeus
+Ellen Burstyn	Edna Rae Gillooly	1
+Vanessa Redgrave	Dame Vanessa Redgrave	2
+The English Patient
+Shakespeare in Love
+Tilda Swinton	Katherine Matilda Swinton|Katherine Matilda "Tilda" Swinton	2
+The Bridge on the River Kwai
+Joe Pesci	Joseph Pesci|Joseph Frank Pesci|Joseph Frank "Joe" Pesci	1
+Jennifer Hudson	J.Hud|Jennifer Kate Hudson	1
+Jean Dujardin	Jean Edmond Dujardin	4
+Green Book
+Joanne Woodward	Joanne Gignilliat Trimmier Woodward	1
+Patricia Neal	Patsy Louise Neal	1
+Marlee Matlin	Marlee Beth Matlin	1
+Good Will Hunting
+Tim Robbins	Timothy Francis Robbins	1
+Anjelica Huston	Angelica Huston	1
+Patricia Arquette	Patricia Tiffany Arquette	1
+Olivia Colman	Sarah Caroline Olivia Sinclair-Colman|Sarah Caroline Olivia Colman	2
+Jane Wyman	Sarah Jane Fulks|Sarah Jane Mayfield	1
+Sissy Spacek	Rainbo|Mary Elizabeth Spacek	1
+Roman Holiday
+Loretta Young	Gretchen Young|Gretchen Michaela Young	1
+Once Upon a Time in Hollywood	Once In Hollywood|OUATIH
+Gandhi
+Casey Affleck	Caleb Casey Affleck|Caleb Casey McGuire Affleck-Boldt	1
+Norma Shearer	Edith Norma Shearer	1,5
+Louise Fletcher	Estelle Louise Fletcher	1
+Janet Gaynor	Laura Gainor	1
+All About Eve
+James Coburn	James Harrison Coburn III	1
+The Usual Suspects
+Marisa Tomei	Marisa Veriga Tomei	1
+Anne Baxter		1
+David Niven	James David Graham Niven	2
+Richard Dreyfuss	Richard Stephen Dreyfuss	1
+Luise Rainer		1
+Walter Matthau	Walter John Matthow|Walter Matthow	1
+Lee Marvin	Lamont Marvin|Lamont Marvin Jr.|Lamont Waltman Marvin|Lamont Waltman Marvin Jr.	1
+Spartacus
+Anna Paquin	Anna Helene Paquin	5
+Cuba Gooding Jr.	Cuba M. Gooding Jr.	1
+J. K. Simmons	J.K. Simmons|Jonathan Kimble "J. K." Simmons|Jonathan Kimble Simmons	1
+Charles Laughton		1,2
+Mahershala Ali	Mahershala Gilmore|Mahershalalhashbaz Ali|Mahershalalhashbaz Gilmore	1
+Kevin Kline	Kline|K. D. Kline|K. Kline|Kevin D. Kline|Kevin Delaney Kline	1
+Mira Sorvino	Mira Katherine Sorvino	1
+Shelley Winters	Shirley Schrift	1
+F. Murray Abraham	Abraham|Abraham, F. M.|Abraham, F. Murray|Abraham, Fahrid Murray|Abraham, M|Abraham, Murray|F. M. Abraham|Fahrid Murray Abraham|Fahrid Murray Al-Ahmad Abraham	1
+Jennifer Jones	Jennifer Jones Simon|Phylis Lee Isley	1
+Annie Hall
+Sam Rockwell	Samuel Rockwell	1
+The Aviator
+The Theory of Everything
+Mikey Madison	Mikaela Madison|Mikaela Madison Rosberg	1
+The Deer Hunter
+Chicago
+Unforgiven
+Octavia Spencer	Octavia L. Spencer|Octavia Lenora Spencer	1
+Allison Janney	Allison Brooks Janney	1
+Bohemian Rhapsody
+Mary Astor	Mary Wheelock|Astor|Lucile Langhanke|Lucile Vasconcellos Langhanke|Mary Del Campo|Mary Hawks|Mary Thorpe	1
+Rita Moreno	Rosa Dolores Alverio Marcano|Rosita Moreno	1
+Mary Poppins
+Jessica Tandy	Jessie Alice Tandy	1,2
+Kramer vs. Kramer
+On the Waterfront
+Hattie McDaniel		1
+Scent of a Woman
+Whiplash
+My Fair Lady
+George C. Scott	George Scott|George Campbell Scott	1
+Milk
+Greer Garson	Eileen Evelyn Greer Garson|Eileen Garson|Greer Garson Fogelson	1,2
+Susan Hayward	Edythe Marrenner	1
+Fargo
+Shirley Booth	Marjory Ford|Thelma Marjorie Ford	1
+From Here to Eternity
+Emil Jannings	Theodor Friedrich Emil Janenz
+Tootsie
+Melissa Leo	Melissa Chessington Leo	1
+Michael B. Jordan	Michael Jordan|Michael Bakari Jordan	1
+Rod Steiger	Rodney Stephen Steiger	1
+John Gielgud	Sir John Gielgud|John Gielguld|Arthur John Gielgud|Sir Arthur John Gielgud	2
+Jack Palance	Jack Brazzo|Volodymyr Palahniuk|Walter J. Palance|Walter Jack Palance|Walter Palance	1
+Moonlight
+Raging Bull
+As Good as It Gets
+There Will Be Blood
+Ghost
+The Help
+Cloris Leachman	Cloris Wallace Leachman	1
+It Happened One Night
+Silver Linings Playbook
+The Reader
+Geraldine Page	Geraldine Sue Page	1
+Teresa Wright	Muriel Teresa Wright|Theresa Wright	1
+Judy Holliday	Judith Tuvim	1
+Jim Broadbent	James "Jim" Broadbent|James Broadbent	2,3
+Mary Steenburgen	Mary Nell Steenburgen	1
+Lincoln
+Donna Reed	Donna Belle Mullenger	1
+Rex Harrison	Reginald Harrison|Reginald Carey Harrison|Sir Reginald Carey "Rex" Harrison|Sir Reginald Carey Harrison|Sir Reginald Harrison|Sir Rex Harrison	2
+Fredric March	Ernest Frederick McIntyre Bickel	1
+Bridge of Spies
+Patton
+Peter Finch	Frederick George Peter Ingle Finch|Frederick Ingle Finch	2
+Lionel Barrymore	Lionel Herbert Blythe	1
+Patty Duke	Anna Marie Duke|Anna Marie-Pearce|Patty Duke Astin|Patty Duke Austin	1
+Jason Robards	Jason Robards, Jr.	1
+West Side Story
+Mystic River
+How Green Was My Valley
+Timothy Hutton	Timothy Tarquin Hutton	1
+Karl Malden	Mladen George Sekulovich	1,2
+Dianne Wiest	Dianne Evelyn Wiest	1
+Three Billboards Outside Ebbing, Missouri	Three Billboards|3 Billboards|3 Billboards Outside Ebbing, Missouri
+Paul Muni	Meshilem Meier Weisenfreund|Muni Weisenfreund	1
+Philadelphia
+The French Connection
+Ethel Barrymore	Ethel Barrymore Colt|Ethel Mae Blythe	1
+The Hours
+Marie Dressler	Leila Marie Koerber	1,5
+George Kennedy	George Harris Kennedy|George Harris Kennedy, Jr.	1
+Walter Brennan	Walter Andrew Brennan	1
+Eva Marie Saint		1
+Marcia Gay Harden		1
+In the Heat of the Night
+Ray Milland	Reginald Jones|Alfred Jones|Alfred Reginald Jones|Reginald Alfred John Truscott-Jones|Reginald Truscott-Jones	1,2
+Art Carney	Arthur Carney|Arthur William Matthew Carney	1
+Dallas Buyers Club
+Olympia Dukakis		1
+Regina King	Regina Rene King	1
+Don Ameche	Dominic Felix Amici	1
+George Burns	George N. Burns|Nathan Birnbaum	1
+The Untouchables
+Bonnie and Clyde
+Daniel Kaluuya		2
+Dorothy Malone	Dorothy Eloise Maloney	1
+To Kill a Mockingbird
+Cliff Robertson	Clifford Parker Robertson III|Clifford Robertson III	1
+Broderick Crawford	Brod Crawford|William Broderick Crawford	1
+Paul Scofield	David Scofield|David Paul Scofield	2
+High Noon
+Maureen Stapleton	Lois Maureen Stapleton	1
+Peggy Ashcroft	Dame Edith Margaret Emily Ashcroft|Dame Peggy (Edith Margaret Emily) Ashcroft|Dame Peggy Ashcroft|Edith Margaret Emily Ashcroft	2
+Driving Miss Daisy
+Erin Brockovich
+L.A. Confidential
+A Streetcar Named Desire
+Jerry Maguire
+Gloria Grahame	Gloria Grahame Hallward	1
+George Arliss	George Augustus Andrews	2,3
+One Battle After Another	BC Project|The Battle of Baktan Cross|Desert Highway|Baktan Cross
+Room
+Jessie Buckley	Jessie Noelle Buckley
+Lee Grant	Lyova Haskell Rosenthal	1
+Shirley Jones	Shirley Mae Jones	1
+The Danish Girl
+Ruth Gordon	Ruth Gordon Jones	1
+Terms of Endearment
+Melvyn Douglas	Melvyn Edouard Hesselberg	1
+Little Miss Sunshine
+The Piano
+Robert Donat	Frederick Robert Donat|Friedrich Robert Donat	2,3
+The Best Years of Our Lives		1
+The African Queen
+Hannah and Her Sisters
+Warner Baxter	Warner Leroy Baxter	1
+José Ferrer	Jose Vicente Ferrer|Jose Vicente Ferrer de Otero y Cintron	1
+A Man for All Seasons
+The Lost Weekend
+Anora
+Nomadland
+Boyhood
+Rosemary's Baby
+Girl, Interrupted	Girl, Interrupted (film)
+Chris Cooper	Christopher Cooper|Christopher W. "Chris" Cooper|Christopher W. Cooper|Christopher Walton "Chris" Cooper|Christopher Walton Cooper|Coop	1
+Les Misérables	Miserables
+Fay Bainter	Fay Okell Bainter	1
+All the President's Men
+Wall Street
+Vicky Cristina Barcelona
+Training Day
+The Iron Lady
+Mrs. Miniver
+Ronald Colman	Ronald Charles Colman	2
+Alice Brady	Alice Brady Crane|Mary Rose Brady	1
+Walter Huston	Walter Thomas Huston|Walter Houghston	1,5
+The Fighter
+Thomas Mitchell		1
+Going My Way
+Mercedes McCambridge	Carlotta Mercedes Agnes McCambridge	1
+All the King's Men
+Darkest Hour
+Margaret Rutherford	Dame Margaret (Taylor) Rutherford|Dame Margaret Rutherford|Margaret Taylor Rutherford	2
+The Blind Side
+Linda Hunt	Lydia Susanna Hunter	1
+Claire Trevor	Claire Wemlinger	1
+Stagecoach
+Kim Hunter	Janet Cole	1
+Kieran Culkin	Kieran K. Culkin|Kieran Kyle Culkin	1
+Celeste Holm		1
+Wallace Beery	Wallace Fitzgerald Beery	1
+Cabaret
+Mo'Nique	Imes|Mo'Nique Imes	1
+Katina Paxinou
+The Great Ziegfeld
+The Last King of Scotland
+Misery
+Paul Lukas		1
+Jane Darwell	Patti Woodard	1
+La Vie en Rose	La môme|Vie en Rose
+Mercedes Ruehl		1
+Cold Mountain
+The Fugitive
+Martin Balsam	Martin Henry Balsam	1
+Burl Ives	Burl Icle Ivanhoe Ives	1
+Ordinary People
+Ke Huy Quan	Jonathan Ke Quan|Jonathan Luke Ke Huy Quan	1
+The Life of Emile Zola
+Victor McLaglen	Victor Andrew de Bier Everleigh McLaglen|Vic McLaglen|Victor MacLaglen	1,2
+Blue Jasmine
+Marty
+The Favourite
+Two Women	La ciociara
+Brenda Fricker
+Wendy Hiller	Dame Wendy Hiller|Dame Wendy Margaret Hiller	2,3
+Gale Sondergaard	Edith Holm Sondergaard	1
+The Grapes of Wrath
+Zorba the Greek	Zorba
+George Sanders	George Henry Sanders	2
+Louis Gossett Jr.	Gossett, Lou, 1936-|Gossett, Louis, 1936-|Lou Gossett|Lou Gossett, Jr.|Louis C. Gossett Jr.|Louis Cameron Gossett Jr.|Louis Gossett	1
+Ed Wood
+A Fish Called Wanda		1,2
+Traffic
+Network
+Monster
+Walk the Line
+Murder on the Orient Express
+Josephine Hull	Josephine Sherwood Hull|Marie Josephine Hull|Mary Josephine Sherwood|Josephine Sherwood	1
+The Cider House Rules
+Cool Hand Luke
+My Left Foot	My Left Foot: The Story of Christy Brown
+The Lion in Winter
+The Father
+Sinners
+I, Tonya
+Jo Van Fleet	Catherine Josephine Van Fleet	1
+The Treasure of the Sierra Madre		1
+Adaptation	The Orchid Thief
+Hamlet
+Red Buttons	Aaron Chwatt	1
+Donald Crisp	George William Crisp|Donald William Crisp	2,3
+Who's Afraid of Virginia Woolf?
+Sunrise: A Song of Two Humans	Sunrise
+Guess Who's Coming to Dinner
+Gaslight
+Manchester by the Sea
+Tatum O'Neal	Tatum Beatrice O’Neal	1
+The Queen
+Precious	Precious: Based on the Novel "Push" by Sapphire
+Gentleman's Agreement
+Barry Fitzgerald	William Joseph Shields
+Mark Rylance	Sir David Mark Rylance Waters|Sir Mark Rylance|David Mark Rylance Waters	2,3
+Ben Johnson	Ben Johnson, Jr.|Francis Benjamin Johnson	1
+Van Heflin	Emmett Evan Heflin|Emmett Evan Heflin Jr.	1
+John Mills	Lewis Ernest Watts Mills|Sir John Mills	2
+Edmond O'Brien		1
+Judgment at Nuremberg
+The Philadelphia Story
+Dead Man Walking
+Ariana DeBose		1
+Miyoshi Umeki	Myoshi Umeki	1
+Amy Madigan	Amy Marie Madigan	1
+Anne Revere	Ann Revere	1
+East of Eden
+The Constant Gardener
+George Chakiris	George Kerris	1
+John Houseman		1,2
+Dean Jagger	Dean Jeffries|Dean Jeffries Jagger|Ira Dean Jagger|Ira Hope	1
+Capote
+Boys Don't Cry
+Ray
+Leaving Las Vegas
+Marriage Story
+Sandy Dennis	Sandra Dale Dennis	1
+Hugh Griffith	Hugh Emrys Griffith	2
+Ed Begley	Edward James "Ed" Begley, Sr.|Edward James Begley|Edward James Begley Sr.	1
+Joel Grey	Joel Katz|Joel Kaye|Joel David Katz	1
+Jack Albertson	Harold Albertson	1
+Edmund Gwenn	Edmund Kellaway|Edmund John Kellaway	2
+Gig Young	Byron Barr|Byron Elsworth Barr	1
+The Last Picture Show
+The Brutalist
+Sophie's Choice
+Estelle Parsons	Estelle Margaret Parsons	1
+Lila Kedrova		4
+For Whom the Bell Tolls
+The Killing Fields	La Déchirure
+Alice Doesn't Live Here Anymore
+Mildred Pierce
+Suspicion
+The Whale
+Beatrice Straight	Beatrice Whitney Straight	1
+Charles Coburn	Charles Douville Coburn	1
+Joseph Schildkraut		1
+James Dunn	Jimmy Dunn|James Howard Dunn	1
+The Color of Money
+An Officer and a Gentleman
+Born Yesterday
+Still Alice
+Eileen Heckart	Anna Eileen Heckart|Anna Eileen Herbert|Anna Eileen Stark	1
+Dreamgirls
+Reds
+Syriana
+Glory
+They Shoot Horses, Don't They?	They Shoot Horses, Don't They? (film)
+On Golden Pond
+Julia
+7th Heaven	Seventh Heaven
+The Accused
+The Song of Bernadette
+Miracle on 34th Street
+Michael Clayton
+The Year of Living Dangerously
+Harold Russell	Harold John Avery Russell|Harold John Russell	1,5
+Jezebel
+Yankee Doodle Dandy
+Troy Kotsur	Troy Michael Kotsur	1
+Funny Girl
+Harvey
+The Fisher King
+True Grit
+Shine
+The Barefoot Contessa
+Lust for Life
+The Heiress		1
+Moonstruck
+Children of a Lesser God
+Fences
+My Cousin Vinny
+Bullets Over Broadway
+A Passage to India
+Prizzi's Honor
+The Big Country
+Being There	Chauncey Gardiner
+Dr. Jekyll and Mr. Hyde
+Monster's Ball
+Mighty Aphrodite
+Written on the Wind
+Key Largo
+The King and I
+Sayonara
+Viva Zapata!
+Beginners
+Coming Home	1978 film by Hal Ashby
+Kiss of the Spider Woman
+Topkapi
+The Bad and the Beautiful
+Airport
+The Last Command
+The Goodbye Girl
+Hud
+Howards End
+Ryan's Daughter
+Captains Courageous
+Youn Yuh-jung	Yuh-jung Youn|Yun Yeo-jeong
+Paper Moon
+Goodbye, Mr. Chips	Goodbye, Mr. Chips (1939 film)
+The Informer
+Sergeant York
+Iris
+Klute
+The Accidental Tourist
+Cat Ballou
+City Slickers
+The Miracle Worker
+Twelve O'Clock High
+Affliction
+Room at the Top
+Stalag 17
+Elmer Gantry
+Separate Tables
+The Diary of Anne Frank
+Arthur
+Lilies of the Field
+Cocoon
+In Old Arizona
+Anastasia
+Crazy Heart
+Norma Rae
+The Country Girl
+The Rose Tattoo
+Judas and the Black Messiah	Jesus Was My Homeboy
+Darling
+Places in the Heart		2
+If Beale Street Could Talk	If Beale St Could Talk
+Boys Town
+Tender Mercies
+A Free Soul
+The Good Earth
+Reversal of Fortune
+The Fortune Cookie
+Johnny Belinda		1
+Judy
+Da'Vine Joy Randolph		1
+Pollock
+National Velvet
+The Westerner
+The Divorcee
+Dangerous
+Women in Love
+BUtterfield 8
+The Private Life of Henry VIII
+I Want to Live!
+Kitty Foyle	The natural history of a woman
+Barefoot in the Park
+Cactus Flower
+Cyrano de Bergerac
+Morning Glory
+A Touch of Class
+Blue Sky
+Street Angel
+The More the Merrier
+The Story of Louis Pasteur
+Shampoo
+Anthony Adverse
+Watch on the Rhine
+A Double Life
+Sweet Bird of Youth
+To Each His Own
+Mister Roberts
+Coal Miner's Daughter
+The Razor's Edge
+Charly	CHAЯLY|Flowers For Algernon
+The Way of All Flesh
+Harry and Tonto
+Come Back, Little Sheba	Come Back, Little Sheba (1952 film)
+The Three Faces of Eve
+Come and Get It
+Save the Tiger
+The Prime of Miss Jean Brodie
+A Tree Grows in Brooklyn		1
+Min and Bill
+In Old Chicago
+The Champ
+The V.I.P.s
+The Great Lie
+California Suite
+Johnny Eager
+The Farmer's Daughter
+Disraeli
+Coquette
+A Thousand Clowns
+The Sin of Madelon Claudet
+The Sunshine Boys		1
+The Trip to Bountiful
+Butterflies Are Free
+The Paper Chase
+A Patch of Blue
+Melvin and Howard
+None but the Lonely Heart
+The Subject Was Roses
+Kentucky

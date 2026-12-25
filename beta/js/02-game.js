@@ -238,7 +238,7 @@ const SVMIRROR="dueck-fx-cache-beta";
 function load(){const g=svzLoad(SAVEKEY,SVMIRROR);if(g.none)return;if(g.bad){LOADFAIL=true;S=fresh();return}
   try{hydrate(g.o)}catch(e){LOADFAIL=true;S=fresh()}}
 function ser(){return JSON.stringify({...S,up:[...S.up],ach:[...S.ach],hv:[...S.hv],cv:[...S.cv],buffs:[],last:Date.now()})}
-function save(quiet){if(LOADFAIL){if(!quiet)toastAlways(L("Saving is off","Salvataggio disattivato"),L("Your save couldn't be read, so it was left untouched. Nothing will be written over it.","Il salvataggio non è leggibile, quindi non è stato toccato. Non verrà sovrascritto."),8000);return false}
+function save(quiet){if(DEMO)return;if(LOADFAIL){if(!quiet)toastAlways(L("Saving is off","Salvataggio disattivato"),L("Your save couldn't be read, so it was left untouched. Nothing will be written over it.","Il salvataggio non è leggibile, quindi non è stato toccato. Non verrà sovrascritto."),8000);return false}
   try{svzSave(SAVEKEY,SVMIRROR,ser());if(!quiet)toastAlways(L("Saved","Salvato"),L("Progress saved in this browser.","Progressi salvati in questo browser."));return true}catch(e){if(!quiet)toastAlways(L("Save failed","Salvataggio fallito"),L("This browser blocked storage.","Questo browser ha bloccato il salvataggio."));return false}}
 
 // ---------- economics ----------
@@ -263,7 +263,7 @@ function recalc(){
   let cp=hv("h15")?.05:0;U.forEach(u=>{if(u.kind==="c"&&has(u.id))cp+=.01});
   G.click=((Math.pow(2,fd)+fb*nonF)*m+G.cps*cp)*buffMult("km");
 }
-function earn(v){S.d+=v;S.total+=v;S.all+=v;S.ever+=v}
+function earn(v){if(DEMO)return;S.d+=v;S.total+=v;S.all+=v;S.ever+=v}
 function cpsBest(){if(G.cps>S.best)S.best=G.cps}
 
 // ---------- audio ----------

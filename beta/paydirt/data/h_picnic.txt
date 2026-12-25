@@ -1,0 +1,123 @@
+Sandwiches	sandwich
+Blanket	picnic blanket
+Basket	picnic basket|hamper
+Fruit
+Water
+Chips	crisps
+Cheese
+Wine
+Grapes
+Juice
+Apple	apples
+Cake
+Crackers
+Strawberries
+Plates	paper plates
+Cups
+Lemonade
+Napkins
+Cookies	biscuits
+Bread	baguette
+Sausage rolls
+Knife
+Salad
+Forks
+Watermelon
+Ice cream
+Drinks	soda|fizzy drinks
+Ants
+Sun cream	sunscreen|suncream
+Frisbee
+Ball	football
+Cooler	cool box
+Scotch eggs	scotch egg
+Hot dogs
+Potato salad
+Pasta salad
+Coleslaw
+Quiche
+Pork pie	pork pies
+Chicken	fried chicken|chicken legs
+Cupcakes	cupcake
+Muffins
+Brownies	brownie
+Pie
+Champagne	prosecco
+Beer
+Hummus
+Dip	dips
+Carrot sticks
+Celery
+Cherry tomatoes	tomatoes
+Cucumber
+Olives
+Pickles
+Ham
+Salami	cold cuts|cold meats
+Boiled eggs	egg
+Wraps	wrap
+Pizza
+Sushi
+Burgers
+Barbecue	bbq
+Bananas	banana
+Oranges	orange
+Blueberries
+Raspberries
+Peaches
+Plums
+Nuts
+Trail mix
+Popcorn
+Pretzels
+Chocolate
+Marshmallows
+Scones
+Jam
+Cream
+Butter
+Ketchup
+Mayonnaise
+Mustard
+Salt
+Pepper
+Sunglasses
+Hat	sun hat
+Umbrella	parasol
+Chairs	folding chairs|camping chairs
+Cushions	cushion
+Speaker	bluetooth speaker
+Cards	playing cards
+Book
+Camera
+Bin bag	trash bag
+Wet wipes
+Corkscrew	bottle opener
+Bug spray	insect repellent
+Thermos	flask
+Tea
+Coffee
+Straws
+Ice packs	ice
+Tablecloth
+Chopping board
+Cutlery
+Spoons
+Friends
+Family
+Dog
+Teddy bear	teddy bears
+Kite
+Guitar
+Raincoat
+Charcuterie
+Brie
+Caprese skewers
+Falafel
+Samosas	samosa
+Spring rolls
+Vol-au-vents
+Cocktail sausages
+Gazpacho
+Pimm's
+Elderflower cordial

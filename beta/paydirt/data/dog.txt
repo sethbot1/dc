@@ -1,0 +1,637 @@
+Shepherd
+German Shepherd	Alsatian|GSD|Alsatian dog|Alsatian wolf dog|German Shepherd Dog|Berger Allemand|Deutscher Schäferhund|Schäferhund	2
+Dingo	Canis dingo|Canis familiaris dingo|Canis lupus dingo
+Labrador Retriever	Labrador|Lab	1,3
+Dog
+Hound
+Terrier
+Beagle		1
+Chihuahua	Chihuahueño
+Golden Retriever	Goldie|Golden	1,5
+Bulldog	British Bulldog|English Bulldog	1
+Dachshund	badger dog|dackel|sausage dog|teckel|wiener dog	2
+Setter
+Rottweiler	Rottie	2
+Akita	Akita Inu|American Akita|Japanese Akita|Japanese Akitainu	4
+Spitz
+Pug	mops|carlin
+Siberian Husky	Husky|Huskie|Husky dog
+Boxer	German Boxer|Deutscher Boxer
+Poodle
+Dalmatian dog	Dalmatian
+Great Dane	Deutsche Dogge|German Mastiff	2
+Dobermann	Doberman|Doberman Pinscher|Dobermann Pinscher	2
+Border Collie		1,3,5
+Chow Chow	Chow
+St. Bernard	Bernhardiner|St. Bernard dog
+Afghan Hound
+Greyhound		1
+Yorkshire Terrier	Yorkie|Yorkie Terrier	3
+Tosa	Japanese Fighting Dog|Japanese Mastiff|Japanese Tosa|Tosa Fighting Dog|Tosa Inu|Tosa Tōken
+Spaniel
+Basenji
+Shih Tzu	Xi Shi|Xishi
+Samoyed dog	Sammy|Bjelkier|Samoyed
+Newfoundland dog	Newfoundland
+Bull Terrier	English Bull Terrier|Hinks Bull Terrier	3
+Maltese dog	Maltese terrier|Maltese
+Pekingese	Pekinese
+Alaskan Malamute	Malamute
+Shiba Inu
+Tibetan Mastiff	Do-Khyi
+French Bulldog	Frenchie	6
+Shar Pei	Shar-Pei dog|沙皮|沙皮犬|沙皮狗
+Retriever
+Jack Russell Terrier		1
+Airedale Terrier		1
+Caucasian Shepherd Dog	Caucasian Mountain Dog|Caucasian Shepherd
+Australian Shepherd	Aussie	4
+Landseer
+English Setter		3
+Borzoi	Barzoi|Russian Wolfhound|Borzaya
+West Highland White Terrier	Poltallock Terrier|Westie	5
+Dogo Argentino	Dogo|Argentine Dogo|Argentine Mastiff|Argentinian Mastiff
+Bloodhound	Saint Hubert's dog	7
+Cane Corso	Corso|Cane Corso Italiano|Italian Cane Corso|Italian Corso|Italian Corso Dog|Italian Mastiff	8
+Irish Wolfhound
+Central Asian Shepherd Dog	CAO|Alabai|Central Asia Ovcharka|Central Asian Shepherd
+Bullmastiff	English Bullmastiff	1
+Australian Cattle Dog	ACD|Heeler|Australian Heeler|Blue Heeler|Cattle Dog|Queensland Heeler|Red Heeler|Australian Cattle
+Bernese Mountain Dog	Berner Sennenhund|Bernese Mountain
+Basset Hound		6
+Cavalier King Charles Spaniel	Cavalier|Cavi|CKCS	1
+Saluki
+Shetland Sheepdog	Sheltie	1
+Irish Setter	Setter|Red Setter
+Cairn Terrier		5
+English Cocker Spaniel	Cocker Spaniel
+American Pit Bull Terrier	Pit Bull|APBT	4
+Old English Sheepdog	Shepherd's Dog	3
+American Staffordshire Terrier	AST|AmStaff	4
+American Cocker Spaniel	Cocker Spaniel	4
+Lhasa Apso
+Miniature Pinscher	Minpin	2
+Komondor	Hungarian sheepdog
+Czechoslovakian Wolfdog
+Scottish Terrier	Scottie|Aberdeen Terrier|Scotty Dog	5
+Bichon Frisé
+Belgian Shepherd	Belgian Malinois|Belgian Shepherd Dog|Belgian Tervuren	7
+Puli dog	Puli
+Azawakh
+English Mastiff	Mastiff|British Mastiff|Old English Mastiff	3
+Whippet	English Whippet|Snap dog	3
+Irish Terrier
+Boston Terrier		4
+German Shorthaired Pointer	German Shorthair Pointer	2
+Pyrenean Mountain Dog	Great Pyrenees|Pyrenean Mountain	9
+Pointer	English Pointer	3
+Miniature Schnauzer		2
+Affenpinscher	Monkey Dog	2
+Fox Terrier		1
+Vizsla	Hungarian Vizsla
+Gordon Setter		5
+Neapolitan Mastiff	Italian Mastiff
+Pharaoh Hound
+Border Terrier		1
+Bergamasco Shepherd Dog	Bergamasco Shepherd	8
+Briard	Berger de Brie	6
+Chinese Crested Dog	Chinese Crested
+Weimaraner	Grey Ghost|Braco de Weimar|Braque de Weimar	2
+Welsh Corgi	Corgi	1
+Rhodesian Ridgeback	African Lion Dog|Van Rooyen's Lion Dog
+Canaan Dog	Canaan
+Bearded Collie		5
+Staffordshire Bull Terrier	Staffbull|Staffie|Staffy	3
+Xoloitzcuintle	Xolo|Mexican Hairless Dog|Xoloitzquintle
+Beauceron	Bas rouge|Beaucenpaimenkoira|Berger de Beauce|Boseron|Boseronas|Cane da pastore di Beauce|Pastor de Beauce	6
+Italian Greyhound		8
+Leonberger		2
+Brittany Spaniel	Breton|Bretagnenspanieli|Bretoni|Epagneul breton|French Brittany|Spaniel bretão|Spaniel breton|Brittany
+German Wirehaired Pointer		2
+Hovawart		2
+Giant Schnauzer	Munich Schnauzer	2
+Icelandic Sheepdog	Islenskur Fjárhundur
+Bedlington Terrier	Rothbury Terrier	3
+American Bulldog		4
+Bolognese		8
+Tibetan Terrier
+Malinois dog	Malinois|Belgian Shepherd Malinois|Belgian Malinois	7
+Continental Toy Spaniel	Papillon	7
+Maremmano-Abruzzese Sheepdog	Abruzzo-Maremma Sheepdog|Cane da pastore abruzzese maremmano	8
+Greenland Dog	Greenland
+Finnish Spitz	Finnish Hunting Dog|Finnish Pom
+Australian Kelpie
+Kerry Blue Terrier
+Japanese Spitz
+Japanese Chin	Chin|Japanese Spaniel
+Fila Brasileiro	Brazilian Mastiff
+Dogue de Bordeaux	Bordeaux dog|French Mastiff	6
+White Swiss Shepherd Dog	Berger Blanc Suisse|White Swiss Shepherd
+Welsh Terrier
+Pembroke Welsh Corgi
+New Guinea singing dog	New Guinea singing
+Nova Scotia Duck Tolling Retriever
+Anatolian Shepherd	Anatolian Shepherd Dog
+Havanese dog	Havanese Bichon|Havanese
+Aidi	Atlas Mountain Dog
+Jagdterrier	German Hunting Terrier	2
+Kuvasz
+Shikoku dog	Shikoku Ken|Kochi Ken|Shikoku
+Rough Collie		1
+Pumi dog	Hungarian herding terrier|Pumi
+Šarplaninac	Sharplanina|Yugoslavian Shepherd Dog
+American Eskimo Dog	American Eskimo	4
+German Pinscher	Deutscher Pinscher	2
+Coton de Tulear
+German Spitz		2
+Portuguese Water Dog	Portuguese Water	10
+Skye Terrier		5
+Catalan Sheepdog	Pastor Català
+Tibetan spaniel
+American Foxhound		4
+Australian Silky Terrier	Sydney Silky Terrier
+Australian Terrier
+Mastiff
+Presa Canario	Presa|Canary Dog|Canary Mastiff|Dogo Canario|Perro de Presa Canario
+American Water Spaniel	AWS	4
+Scottish Deerhound		5
+Spanish Mastiff	mastín Español	9
+Karelian Bear Dog	Karelian Bear Laika|Karelian Bear
+Hokkaido	Seta|Ainu Dog|Ainu Ken|Hokkaido inu
+Griffon Bruxellois	Brussels Griffon|Petit Brabançon	7
+Saarloos wolfdog	perro enojón
+Norwegian Elkhound
+Polish Lowland Sheepdog
+Akbash	Akbaş|Akbash Dog
+Bracco Italiano	Braque italien|Italian Pointer|Italian Pointing Dog	8
+Norwegian Buhund
+English Foxhound	Foxhound	3
+Manchester Terrier		3
+Sloughi
+Galgo Español	Spanish Greyhound	9
+Schipperke		7
+Mudi
+Black Russian Terrier	Chornyi Terrier|Tchiorny Terrier
+English Springer Spaniel
+Pyrenean Mastiff
+Field Spaniel		3
+Finnish Lapphund	Finnish Lapponian Dog|Lapphund
+American Hairless Terrier		4
+Kai Ken	Tora Inu
+Norfolk Terrier	Norfork Terrier	1
+Lakeland Terrier		1
+Greater Swiss Mountain Dog	Grosse|Gran boyero suizo|Grand bouvier suisse|Grande bovaro svizzero|Great Swiss Mountain Dog|Grosser Schweizer Sennenhund|Isosveitsinpaimenkoira|Swissy|Greater Swiss Mountain
+Alaskan Klee Kai		4
+Ibizan Hound	Mallorquí|Ibizan Podenco|Ca Eivissenc|Charnegue|Charnegui|Chien de Baleares|Ibizan Warren Hound|Mayorquais|Xarnelo
+Kishu	Kishu Inu|Kumano Ken|Taichi Ken
+Austrian Pinscher
+Brazilian Terrier
+Sealyham Terrier
+Canadian Eskimo Dog	Canadian Inuit Dog|Kingmik|Qinmmik|Canis familiaris borealis|Canadian Eskimo
+Flat-coated Retriever		1
+Chesapeake Bay Retriever		4
+Keeshond	Wolfspitz|Perrito bonito	2
+Cur
+Alano Español	Spanish Alano|Spanish Bulldog	9
+Broholmer	Danish Mastiff
+Yakutian Laika
+Irish Water Spaniel
+Dandie Dinmont Terrier		5
+Clumber Spaniel		3
+Groenendael dog	Groenendael|Belgian Shepherd Dog (Groenendael)	7
+Bouvier des Flandres		7
+Kangal Shepherd Dog	Kangal|Kangal Dog|Sivas Kangal Dog|Kangal Shepherd
+South Russian Ovcharka	Ukrainian Vivcharka
+Tornjak
+Eurasier	Eurasian	2
+Cardigan Welsh Corgi
+Berger Picard	Picardy Shepherd	6
+Cocker Spaniel
+Dutch Shepherd	Dutch Shepherd Dog|Hollandse Herdershond
+Standard Schnauzer	Schnauzer	2
+Cirneco dell'Etna	Etnahund|Sicilian Greyhound	8
+Volpino Italiano		8
+Norwich Terrier		3
+Löwchen
+German Spaniel		2
+Spinone Italiano		8
+Swedish Vallhund	Länsigöötanmaanpystykorva|Spitz dos visigodos|Vallhund sueco|Vallhund suedois|Västgötaspets
+Kooikerhondje
+Large Münsterländer		2
+Barbet		6
+Boerboel	South African Mastiff|African Boerboel|African Mastiff|Boerbol|Boerbull|South African Boerboel
+Parson Russell Terrier		1
+Norwegian Lundehund
+Korean Jindo	Jindo|Korean Jindo Dog
+Lagotto Romagnolo	Italian Truffle Dog|Romagna Water Dog	8
+West Siberian Laika
+Wire Fox Terrier		3
+Appenzeller Sennenhund	Blackberry Pink Justice
+Glen of Imaal Terrier
+Mongrel	mutt|mutts|mongrels|muts|mongrel dog|mongrel dogs
+King Charles Spaniel	English Toy Spaniel
+English Toy Terrier	King Charles Spaniel	3
+Pyrenean Sheepdog	Pyrenean Shepherd	6
+Slovak Cuvac
+Croatian Sheepdog	Hrvatski Ovčar
+Sussex Spaniel		3
+Cesky Terrier
+Basque Shepherd Dog	Euskal ardi-txakur|Euskal Artzain Txakurra|Basque Shepherd	9
+Tatra Shepherd Dog	Polish Tatra Sheepdog|Tatra Shepherd
+Polish Greyhound
+Peruvian Hairless Dog	Peruvian Inca Orchid|Peruvian Hairless
+Otterhound	Otter hound	1
+Alpine Dachsbracke	Alpenländische Dachsbracke
+Pudelpointer		2
+Soft-coated Wheaten Terrier
+Estrela Mountain Dog	Portuguese Mountain Dog|Estrela Mountain	10
+Jämthund	Swedish Elkhound
+Lapponian Herder	Lapinporokoira|Lapland Reindeer Dog
+Curly-coated Retriever		1
+Laekenois dog	Belgian Shepherd Laekenois|Laekenois	7
+English Shepherd		4
+German Longhaired Pointer		2
+East Siberian Laika
+Collie		1
+Carpathian Shepherd Dog	Carpathian Shepherd
+Russian Toy	Russkiy Toy|Moscovian Miniature Terrier|Moscow Toy Terrier|Russian Terrier|Russian Toy Terrier
+Karst Shepherd
+Japanese Terrier	Kobe Terrier|Mikado Terrier|Nippon Terrier|Oyuki Terrier
+American Bully	Bully|Bully dog	4
+Dunker	Norwegian Hound
+Bavarian Mountain Hound
+Magyar Agár
+American Akita	Great Japanese Dog	4
+Black and Tan Coonhound	Coonhound	4
+Podenco Canario		9
+Portuguese Sheepdog	Cão da Serra de Aires	10
+Small Münsterländer		2
+Drever	Swedish Beagle|Swedish Dachsbracke
+Transylvanian Hound
+Wetterhoun	Dutch Spaniel|Dutch Water Dog|Frisian Water Dog|Otterhoun
+Swedish Lapphund
+Thai Ridgeback	Mah Thai Lang Ahn|Thai Lang-An
+Porcelaine		6
+Entlebucher Mountain Dog	Entlebucher Sennenhund|Entlebuch Mountain Dogs|Entlebucher Cattle Dogs|Entlebucher Mountain
+Welsh Springer Spaniel
+Stabyhoun	Staby|Beike|Cão de aponte frisão|Frisian Pointer|Frisian Pointing Dog|Perdiguero frison|Stabij|Stabijhoun
+Ca de Bestiar	CA DE BESTIAR, PERRO DE PASTOR MALLORQUIN|Majorca Shepherd Dog
+Smooth Fox Terrier		1
+Russo-European Laika
+Sheepdog
+Ca de Bou	Perro de Presa Mallorquin
+Polish Hound
+Portuguese Pointer		10
+Chinook		4
+Harrier		1
+Finnish Hound
+Kromfohrländer		2
+Moscow Watchdog
+Africanis
+Hamiltonstövare	Hamilton Hound|Swedish Foxhound
+Tervuren dog	Tervuren	7
+Spanish Water Dog	Perro de agua español|Spanish Water
+Taiwan Dog	Huling Bale|Huling Seediq|National Dog|Taiwan Canis|Taiwanese Canis|Taiwanese Dog|Taiwanese Native Dog|Takasago Dog|Formosan Mountain Dog
+Old Danish Pointer	Gammel Dansk Hønsehund
+Prague Ratter	Prager Rattler|Ratier de Prague|Pražský Krysařík
+Danish–Swedish Farmdog	Danish-Swedish Farmdog
+Greek Shepherd	Greek sheepdodg
+Catahoula Leopard Dog	Catahoula Cur|Louisiana Catahoula Leopard Dog|Catahoula Leopard	4
+Australian Stumpy Tail Cattle Dog	Australian Stumpy Tail Cattle
+Toy Fox Terrier	American Toy Terrier	4
+Corgi
+Carolina Dog	American dingo|Dixie dingo|North American native dog|Carolina	4
+Bouvier des Ardennes		7
+Bohemian Shepherd	Chodenhund|Chodský pes|Czech Sheepdog
+Braque d'Auvergne		6
+Picardy Spaniel		6
+Hanover Hound	Hanoverian Hound|Hanoverian Scenthound	2
+Slovenský kopov
+Grand Bleu de Gascogne	Great Gascony Hound|Great Gascony Blue	6
+Blue Picardy Spaniel		6
+Drentse Patrijshond	Drentsche patrijshond|Dutch Partridge Dog|Hollanninpeltopyykoira|Perdiguero de Drenthe|Spaniel perdigueiro de Drente
+Sabueso Español		9
+Bucovina Shepherd Dog	Romanian Bucovina Shepherd Dog|Bucovina Shepherd
+East European Shepherd
+Miniature Bull Terrier		3
+Portuguese Podengo	Podengo Português|Portuguese Warren Hound	10
+Rafeiro do Alentejo	Portuguese Watch Dog|Alentejo Herder|Alentejo Mastiff|Portuguese Mastiff	10
+Billy		6
+Braque du Bourbonnais		6
+Ariégeois		6
+Wirehaired Pointing Griffon		6
+Chortai	Chortaj
+Ariège Pointer	Braque de l’ariège	6
+Český Fousek
+Norrbottenspets	Norbottenspitz|Nordic Spitz|Pohjanpystykorva|Spitz de Norboten
+Castro Laboreiro Dog	Cão de Castro Laboreiro|Portuguese Watch Dog|Portuguese Cattle Dog|Castro Laboreiro	10
+Artois Hound		6
+German Hound	Deutsche Bracke	2
+Boykin Spaniel		4
+Karakachan dog	Karakachan
+Halden Hound
+Kintamani	Bali Berghund
+Briquet Griffon Vendéen		6
+Phalène		7
+French Spaniel
+Smooth Collie		5
+Basset Bleu de Gascogne		6
+Chongqing dog	Chuandong Hound|Chinese Chongqing Dog|Chongqing
+Bolonka	Russian Tsvetnaya Bolonka|Russkaya tsvetnaya bolonka
+Burgos Pointer	Perdiguero de Burgos|Burgos Retriever
+Greek Harehound	Hellenic Hound
+Black Norwegian Elkhound
+Irish Red and White Setter	Setter|Irish Setter|Rossmore Setter
+Romanian Mioritic Shepherd Dog	Mioritic|Romanian Mioritic Shepherd
+Pont-Audemer Spaniel		6
+Rat Terrier		4
+Schapendoes
+Dutch Smoushond
+Lancashire Heeler	Ormskirk Heeler	3
+Petit Basset Griffon Vendéen	PBGV	6
+Basset Fauve de Bretagne	Fawn Brittany Basset	6
+Patterdale Terrier		3
+Barak hound	Bosnian Broken-haired Hound|Bosnian Coarse-haired Hound|Bosnian Rough-coated Hound|Bosnian Rough-haired Hound
+Rampur Greyhound	Rampur Hound
+Poitevin	Poitevin hound	6
+Saint Miguel Cattle Dog	Azores Cow Dog|Cão Fila de São Miguel|São Miguel Catch Dog|São Miguel Cattle Dog|Azores Cattle Dog|Saint Miguel Cattle	10
+Griffon Nivernais		6
+Griffon Bleu de Gascogne	Blue Gascony Griffon	6
+Istrian Shorthaired Hound
+Wirehaired Vizsla	Vizsla|Drotzörü Magyar Vizsla
+Estonian Hound
+Smaland Hound	Smålandsstövare
+Braque Saint-Germain		6
+Biewer Terrier
+Blue Lacy		4
+Bankhar dog	Buryat-Mongolian Wolfhound|Bankhar
+Redbone Coonhound		4
+Taigan	Kyrgyzskaya Borzaya Taigan
+Bully Kutta	Alangu Mastiff|Indian Mastiff|Pakistani Mastiff|Sindh Mastiff
+Mudhol Hound
+Andalusian Terrier	Ratonero Bodeguero Andaluz COOPER|Andalusian Mouse-Hunting Terrier	9
+German Roughhaired Pointer	Stichelhaar	2
+Rajapalayam dog	Rajapalayam Hound|Rajapalayam
+Schweizer Laufhund
+Grand Griffon Vendéen		6
+Posavac Hound
+Slovak Rough-haired Pointer	Slovakian Wirehaired Pointer|Slovakian Rough-haired Pointer
+Molossian hound	Molosser|Molossus|Epirus mastiff
+Basset Artésien Normand		6
+Serbian Hound
+Pungsan dog	Poongsan|Pungsan
+Beagle-Harrier		6
+Alapaha Blue Blood Bulldog		4
+Brasileiro
+Italiano
+Bretagne
+Chippiparai
+Petit Bleu de Gascogne		6
+Armenian Gampr	Armenian Gampr dog
+Kazakh Tazy	Tazi|Central Asian Tazi|Middleasian greyhound
+Serbian Tricolour Hound
+Thai Bangkaew Dog	Bangkaew Dog|Thai Bangkaew
+Grand Basset Griffon Vendéen	GBGV|Large Vendeen Griffon Basset	6
+Westphalian Dachsbracke		2
+Schillerstövare
+Bluetick Coonhound		4
+Welsh Sheepdog
+Sapsali	Sabsal Gae
+Karelo-Finnish Laika	Karelo-Finskaya Laika|Karero-Finnish Laika|Karjalais-suomalainen laika|Laika Karelo-Finskaya|Suomenpystykorva
+Olde English Bulldogge	OEB	4
+Ratonero Valenciano	Gos Rater Valencià	9
+Himalayan Sheepdog	Kinnaur Sheepdog
+Kunming dog	Kunming wolfdog|Kunming
+Hygen Hound	Hygenhund
+Gończy Polski	Polish Hound|Polish Scenthound|Polish Hunting Dog
+Cretan Hound	Cretan Harehound|Cretan Tracker|Kritikos Ichnilatis|Kritikos Lagonikos
+Continental Bulldog
+Nureongi
+Austrian Black and Tan Hound
+Griffon Fauve de Bretagne	Fawn Brittany Griffon	6
+Montenegrin Mountain Hound
+Plott Hound		2
+Styrian Coarse-haired Hound
+Cimarrón Uruguayo	Uruguayan Cimarron
+Aksaray Malaklisi	Anatolian Lion|Anatolian Mastiff|Malaklı Karabaş|Turkish Mastiff
+Anglo-Français de Petite Vénerie	Medium-sized Anglo-French Hound	6
+Treeing Walker Coonhound	TWC|Walker hound	4
+Podenco Andaluz	Andalusian Podenco|Andalusian Warren Hound|Andalusian Hound
+Indian Spitz
+Pachón Navarro	Nafar eper txakurra|Nafarroako eper txakur|Pachón|Pachón de Vitoria|Pachón español|Perdiguero común|Perdiguero navarro	9
+Rastreador Brasileiro
+Chien Français Tricolore	French Tricolour Hound	6
+Huntaway
+Xiasi Dog	Xiasi
+Phu Quoc Ridgeback	Phu Quoc ridgeback dog
+Bull and terrier	Bull-terrier|Half-and-half
+Tyrolean Hound
+Russian Spaniel
+Córdoba fighting dog	Córdoba fighting
+Black and Tan Terrier	Old English Black and Tan Terrier|Old English Terrier	1,3
+Sulimov dog	Sulimov
+Silken Windhound		4
+Braque Dupuy	Braque du Puy	6
+American English Coonhound	English Coonhound	4
+Miniature American Shepherd	Miniature Australian Shepherd|American Shepherd|Mini American|Mini Aussie|North American Shepherd	4
+Pye-dog	Pariah dog
+Istrian Coarse-haired Hound
+Kanni
+Braque Français		6
+Black Mouth Cur	Blackmouth Cur
+Belgian Mastiff	Belgian Drafting Dog	7
+Cão de Gado Transmontano	Transmontano Cattle Dog|Transmontano Mastiff	10
+Markiesje	Dutch Tulip Dog
+Chilean Terrier	Chilean Fox Terrier
+Danish Spitz
+Kokoni	Small Greek Domestic Dog|Κοκονι|Kokoni (dog)
+Telomian
+Argentine Pila	Argentine Pila Dog
+Can de Palleiro	Galician Cattledog|Galician Palleiro Dog|Palleiro|Palleiro Shepherd Dog	9
+Scotch Collie	Scottish collie
+Schnauzer
+Lupo Italiano		8
+Romanian Raven Shepherd Dog	Romanian Raven Shepherd
+Chien Français Blanc et Noir		6
+Campeiro Bulldog	Buldogue campeiro|Pampas Bulldog
+English Water Spaniel		1
+Segugio Italiano a Pelo Raso	Italian Short-haired Segugio	8
+Gascon Saintongeois	Virelade Hound	6
+Hairless dog	Hairless
+Kombai dog	Combai|Kombai
+Cantabrian Water Dog	Cantabrian Water
+Grand Anglo-Français Tricolore	Great Anglo-French Tricolour Hound	6
+Schweizerischer Niederlaufhund	Small Swiss Hound
+Tenterfield Terrier
+Bakharwal dog	Bakharwal
+Macedonian Shepherd Dog	Karaman|Makedonsko ovcharko kuche|караман|Македонско овчарско куче|Macedonian Karaman|Macedonian Shepherd
+Segugio Italiano		8
+Perro Majorero
+Limer	Limier|Lymer|Lime-hound|Lyam
+Alopekis
+Moscow Water Dog	Moscow Water
+Ca Rater Mallorquí	Majorca Ratter|Mallorcan ratter
+Pastor Garafiano	Perro de pastor garafiano
+Koolie
+Bruno Jura Hound	Bruno Saint Hubert français
+Maneto
+Coonhound
+Corsican Dog	Cursinu|Corsican
+Armant	Armant dog
+Chien Français Blanc et Orange	Français Blanc et Orange	6
+Bull Arab
+Georgian Shepherd	Georgian Mountain Dog|Nagazi dog
+Kerry Beagle
+Saint-Usuge Spaniel	St Usuge Spaniel	6
+Grand Anglo-Français Blanc et Noir	Great Anglo-French White and Black Hound	6
+Grand Anglo-Français Blanc et Orange	Great Anglo-French White and Orange Hound	6
+German Spitz Mittel		2
+Nenets Herding Laika	Ненецкая оленегонная лайка|Оленегонный шпиц
+German Spitz Klein	Miniature spitz|Small spitz|Kleinspitz	2
+Shiloh Shepherd dog	Shiloh shepherd	4
+Villano de Las Encartaciones	Villano de carranza	9
+Talbot
+Teddy Roosevelt Terrier		4
+Pinscher
+Laika
+Chukotka sled dog	Chukotka sled
+Treeing Tennessee Brindle		4
+Griffon
+Paisley Terrier	Clydesdale Terrier	5
+Podenco Valenciano	Xarnego Valenciano	9
+Segugio Maremmano		8
+Dogue Brasileiro	Brazilian Dogge|Brazilian Dogo
+Abyssinian sand terrier
+Colombian Fino Hound	Perro fino Colombiano
+Sarabi dog	Iranian Mastiff|Persian Mastiff|Sarabi Mastiff|Sarabi
+Leavitt Bulldog		4
+Hällefors Elkhound	Hälleforshund
+Gaucho sheepdog	Brazilian collie|Brazilian gaucho sheepdog|Ovelheiro gaucho
+Ryukyu dog	Okinawa Native Dog|Ryukyu Inu|Ryukyu
+Zerdava	Kapi Kopegi|Zerdeva
+Fuegian dog	Fuegian
+Lithuanian Hound
+Welsh Hound
+Can de Chira	Pastor altoaragones
+Morkie		4
+Patagonian Sheepdog
+Techichi
+White Shepherd	American white shepherd|White Canadian Shepherd|White german shepherd|White Shepherd Dog
+Lobito Herreño	Hierran Wolfdog
+Toy Manchester Terrier		4
+Gascogne
+Stephens Stock	Stephens Cur	4
+American Leopard Hound		4
+Jeju dog	Jeju
+Gull Terrier	Gull Terr
+Bắc Hà dog	chó Bắc Hà|Vietspitz|Bắc Hà
+Lucas Terrier		3
+Terceira Mastiff		10
+Mountain Cur		4
+King Shepherd	King Shepherd Dog	4
+Segugio Italiano a Pelo Forte	Italian Rough-haired Segugio	8
+Celtic Hounds
+Bulgarian Scenthound
+Qurdbasar	Azerbaijan wolfhound
+Bohemian Spotted Dog	Český strakatý pes|Czech Spotted Dog|Horákův laboratorní pes|Strakáč|Bohemian Spotted
+Veadeiro Pampeano	Gaucho deer-hound|Pampeano Deer-hound|Pampas Deerhound
+Donggyeongi	Daeng gyeong|Dong-gyeong
+Ridgeback
+Elkhound
+Villanuco de Las Encartaciones	Basque Ratter|Enkarterriko billanuko|Ratonero Basco
+Barbado da Terceira	Terceira Cattle Dog	10
+Northern Inuit Dog	Northern Inuit	3
+Segugio dell'Appennino		8
+Calupoh	Mexican wolfdog|Perro lobo mexicano
+Hmong bobtail dog	Hmong bobtail
+Kurdish Mastiff	Pshdar dog|Assyrian Mastiff|Assyrian Shepherd|Kurd Mastiff|Kurdish dog|Mesopotamian Mastiff
+Tang Dog	Chinese dog|Tang Gou|Village dog|Tong gau|Tang
+Ecuadorian Hairless Dog	Ecuadorian Hairless
+Tarsus çatalburun	Çatalburun|Çatalburun Pointer|Tarsus Pointer|Turkish Pointer|Turkish Split-Nosed Pointer|Tarsus Fork-nose|Turkish Fork-nose
+American Staghound
+Cane Fonnese	Sardinian Shepherd Dog|Pastore Fonnese
+Czech Mountain Dog	Bohemian Mountain Dog|Tschechischer Berghund|Český horský pes|Czech Mountain
+Serrano Bulldog	Buldogue Serrano
+Podengo Galego	Galician Warren Hound|galicianpodenco|podenco gallego	9
+Miniature Fox Terrier
+Jonangi
+Laizhou Hong	Laizhou Red Dog
+Dogo Sardesco	Dogo Sardo|Sardinian Dogo|Sardinian Mastiff	8
+Treeing Cur		4
+Ca de Conills	Ca de Conills de Menorca|Can de Conejos de Menorca
+Ca Mè Mallorquí
+Gull Dong
+Original Fila Brasileiro	OFB|Old Brazilian Fila|Old Brazilian Mastiff|Old Fila Brasileiro|Old Fila Dog
+Lài dog	Lài
+Tonya Finosu	Kobi|Fino of Tonya
+Spanish dogo	Dogo español|Spanish bulldog	9
+Ratonero Murciano	Murcian Ratter
+Marquesan Dog	Marquesan
+Cane Paratore	Cane Toccatore
+Bulgarian Hound
+Mantiqueira Shepherd	Pastor da mantiqueira
+Molossus of Epirus	Epirus Molosser
+Xigou
+Cão do Barrocal Algarvio	Algarvian Barrocal Dog|Barrocal Algarvio	10
+Greyster
+Majestic Tree Hound		4
+Treeing Feist
+Tahitian Dog	Tahitian
+Sarail Hound
+Valdueza		9
+Tatra Hound	Tatranský durič
+Dikkulak	Çivikulak|Turkish Dikkulak
+Bakhmull
+Basset
+Small Međimurje Dog	Small Međimurje
+African village dog	African village
+New Zealand Heading Dog	New Zealand Heading
+Kawakami Inu	Kawakami Ken
+Briquet de Provence
+Erbi Txakur
+Smithfield	Smithfield (dog)
+Tibetan Kyi Apso
+Old Croatian Sighthound
+Sporting Lucas Terrier		5
+Argentine polar dog	Argentine polar
+Old Welsh Grey Sheepdog
+Polynesian Dog	Polynesian
+Buckhound
+Staghound	English Staghound
+Liangshan Dog	Liangshan
+Kamchatka Sled Dog	Kamchatka Sled
+Fu Quan
+Mojee
+Australian Cobberdog
+Rize Koyun	Rize Koyan
+Miniature Shar Pei	Mini Pei
+Perdigueiro Galego		9
+Welsh Hillman
+Guicho		9
+Bulgae	Korean fire dog|Korean flame dog
+Boca-preta sertanejo	Sertanejo Dog|Brazilian Black-mouth Dog|Brazilian Cowboy dog
+Seppala Siberian Sleddog
+Double-nosed Andean tiger hound
+Dumfriesshire hound
+Halls Heeler
+Pastore della Lessinia e del Lagorai	Lessinia and Lagorai Shepherd	8
+Carea Castellano Manchego
+Ramanadhapuram Mandai
+Mi-Ki	Miki
+Norman Hound		6
+West Country Harrier	Somerset Harrier	1,3
+Langqing Quan
+Meitei Hui
+Kars dog	Kars
+Königsberger Paukenhund
+Lapponian Shepherd	Cockhill's Finnish Lapphound
+Zuchon		4
+Berner Niederlaufhund	Berner Laufhund
+Miniature Australian Shepherd
+Segugio Cravin
+Rare dog breed	Rare breed
+Irish bull terrier	Irish Staffordshire Bull Terrier
+Grand Fauve de Bretagne
+King's White Hound	Chien Blanc du Roi	6
+Kunma Dog	Kunma
+Red Decoy Dog	Red Decoy	3

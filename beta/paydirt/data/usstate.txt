@@ -1,0 +1,50 @@
+California	The Golden State|State of California|California, United States|Cal.|US-CA|Cali.|Calif.|加州
+Hawaii	SOH|US-HI|Owhyhee|Owyhee|Kaimana Hila|Hawaii State|Hawaii, United States|State of Hawaii|The Aloha State
+Texas	Lone Star State|State of Texas|Tex.|Texas, United States|US-TX
+Florida	Sunshine State|Fla.|Florida, United States|Peninsular State|State of Florida|The Gator State|US-FL
+Alaska	Alaska, United States|US-AK|The Last Frontier|Russian America|State of Alaska
+New York	Empire State|New York (state)|New York, United States|NY state|NYS|State of New York|US-NY
+Pennsylvania	Commonwealth of Pennsylvania|Keystone State|Penna.|Pennsylvania, United States|State of Pennsylvania|US-PA
+Massachusetts	Mass.|Massachusetts, United States|Bay State|Commonwealth of Massachusetts|6th State|Commonwealth of MA|Massachusetts (U.S. state)|Massachusetts state|Masshole Commonwealth
+Ohio	Buckeye State|Ohio, United States|State of Ohio|US-OH
+Georgia	State of Georgia|Georgia, United States|The Empire State of the South|The Goober State|The Peach State|US-GA
+New Jersey	Jersey|Garden State|Iersey|New Iersey|New Jersey, United States|State of New Jersey|US-NJ
+Washington	Evergreen State|State of Washington|US-WA|Washington (state)
+Minnesota	Land of 10,000 Lakes|Minn.|Minnesota, United States|North Star State|State of Minnesota|US-MN
+Michigan	Wolverine State|Great Lakes State|Mich.|Michigan, United States|State of Michigan|US-MI
+North Carolina	NC, United States|North Carolina (US)|North Carolina, United States|State of North Carolina|Tar Heel State|US-NC
+Virginia	Old Dominion|Commonwealth of Virginia|State of Virginia|US-VA|Virginia, United States
+Alabama	Ala|Bama|Heart of Dixie|State of Alabama|The Yellowhammer State|US-AL
+Illinois	US-IL|Prairie State|Land of Lincoln|Ill.|Illinois, United States|Ills.|Lincoln State|State of Illinois
+Arizona	Ariz.|Arizona, United States|Grand Canyon State|State of Arizona|US-AZ
+Wisconsin	Badger State|State of Wisconsin|US-WI|Wis.|Wisconsin, United States
+Colorado	Centennial State|Colo.|Colorado, United States|State of Colorado|US-CO
+Louisiana	Pelican State|18th State|Louisiana, United States|State of Louisiana|US-LA
+Maryland	Maryland, United States|Old Line State|State of Maryland|US-MD
+Tennessee	State of Tennessee|Tenn.|Tennessee, United States|The Volunteer State|US-TN
+Missouri	Missouri, United States|State of Missouri|The Show Me State|US-MO
+Connecticut	Nutmeg State|Constitution State|5th State|Conn.|Connecticut (state)|Connecticut (U.S. state)|Connecticut, U.S.|Connecticut, United States|Conneticut
+Iowa	Hawk-eye State|Iowa, United States|State of Iowa|The Land Between Two Rivers|US-IA
+Utah	Beehive State|State of Utah|US-UT|Mormon State
+Wyoming	Big Wyoming|State of Wyoming|The Cowboy State|The Equality State|US-WY|Wyo|Wyoming, United States
+New Mexico	Land of Enchantment|N. Mex.|New Mexico, United States|State of New Mexico|US-NM
+Montana	Mont.|Big Sky Country|Montana, United States|State of Montana|Treasure State|US-MT
+Oklahoma	Oklahoma Territory|Okla.|Oklahoma, United States|Sooner State|State of Oklahoma|Territory of Oklahoma|Ekelahema|O.T. (Oklahoma Territory)|Ogalahoma
+Mississippi	Magnolia State|Miss.|Mississippi (state)|Mississippi, United States|State of Mississippi|US-MS
+Oregon	Oregon, United States|Ore.|Oreg.|State of Oregon|The Beaver State|US-OR
+Kentucky	Bluegrass State|Commonwealth of Kentucky|Kentucky, United States|US-KY
+Rhode Island	13th State|Little Rhody|Ocean State|Providence Plantations|Rhode Island (state)|Rhode Island (U.S. state)|Rhode Island and Providence Plantations|Rhode Island, United States|Road Island
+Nebraska	Cornhusker State|Neb.|Nebr.|Nebraska, United States|State of Nebraska|US-NE
+Indiana	Hoosier State|Indiana, United States|Ind.|State of Indiana|US-IN
+Maine	State of Maine|Maine, United States|The Pine Tree State|US-ME
+Vermont	State of Vermont|The Green Mountain State|US-VT|Vermont, United States
+Arkansas	AR-kən-saw|Ark.|Arkansas, United States|Arkansaw|Arkensaw|ARkənsaw|State of Arkansas|The Natural State|US-AR
+West Virginia	Almost Heaven|State of West Virginia|The Mountain State|US-WV|W. Va.|W.Va.|West Virginia, United States
+Nevada	The Silver State|Nevada, United States|State of Nevada|US-NV|Nev.
+Delaware	The Diamond State|Blue Hen State|Delaware, United States|State of Delaware|The First State|The Small Wonder|US-DE
+Kansas	Kan.|Kans.|Kansas, United States of America|State of Kansas|Sunflower State|US-KS
+New Hampshire	Granite State|New Hampshire, United States|State of New Hampshire|US-NH
+South Carolina	S. C.|Palmetto State|South Carolina, United States|State of South Carolina|US-SC
+Idaho	Gem State|Idaho, United States|Potato State|State of Idaho|US-ID
+South Dakota	S. Dak.|S. Dakota|SoDak|South Dakota, United States|State of South Dakota|The Coyote State|The Mount Rushmore State|US-SD
+North Dakota	Flickertail State|N. Dak.|N. Dakota|NoDak|North Dakota, United States|Peace Garden State|Roughrider State|State of North Dakota|US-ND

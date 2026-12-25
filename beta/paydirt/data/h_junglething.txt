@@ -1,0 +1,108 @@
+Tree	trees
+Monkey	monkeys
+Snake	snakes
+Parrot
+Frog	tree frog
+Tiger
+Vines	vine|liana
+Spider	spiders
+Rain
+Jaguar
+Insects	bugs
+River
+Sloth
+Toucan
+Leaves
+Mosquito	mosquitoes
+Mud
+Gorilla
+Flowers
+Poison dart frog
+Ants	ant|leafcutter ants
+Waterfall
+Butterfly	butterflies
+Crocodile
+Orchid	orchids
+Fruit
+Bananas	banana
+Fern	ferns
+Orangutan
+Lizard
+Mushrooms	fungi
+Moss
+Tarantula
+Piranha	piranhas
+Anaconda
+Macaw
+Chameleon
+Elephant
+Leopard
+Bat	bats
+Tribe	tribes|indigenous people
+Hut
+Canoe
+Humidity
+Coconut	coconuts
+Bamboo
+Cocoa beans	cacao|cocoa
+Rubber tree	rubber
+Capybara
+Anteater
+Armadillo
+Tapir
+Caiman
+Python
+Boa constrictor
+Gecko
+Iguana
+Beetle	beetles
+Centipede
+Millipede
+Scorpion
+Leech	leeches
+Termites
+Stick insect
+Praying mantis
+Hummingbird
+Harpy eagle
+Hornbill
+Okapi
+Chimpanzee
+Howler monkey
+Spider monkey
+Lemur
+Ocelot
+Puma
+Wild boar	boar
+Pitcher plant
+Venus flytrap
+Rafflesia	corpse flower
+Bromeliad
+Kapok tree
+Palm tree	palm trees
+Brazil nuts	brazil nut
+Avocado
+Pineapple
+Mango
+Coffee
+Cinnamon
+Vanilla
+Machete
+Explorer	explorers
+Temple	temples|ruins
+Lost city
+Treasure
+Quicksand
+Canopy
+Roots
+Buttress roots
+Rope bridge
+Loggers	logging
+Bulldozer
+Scientist	scientists
+Fireflies
+Electric eel
+River dolphin	pink dolphin
+Glass frog
+Glasswing butterfly
+Blue morpho	morpho butterfly

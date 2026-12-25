@@ -1,0 +1,652 @@
+Neanderthal	Neanderthals|Homo neanderthalensis|Homo sapiens neanderthalensis
+Orangutan	orang-utan|orang-utang|orangutang|Pongo
+Bonobo	dwarf chimpanzee|gracile chimpanzee|Pan paniscus|pygmy chimpanzee
+Chimpanzee	chimp|P. troglodytes|common chimpanzee|Pan troglodytes|robust chimpanzee
+Macaque	macaques|Macaca
+Ape	anthropoid ape|anthropoid apes|ape superfamily|hominoid|Hominoidea
+Baboon	baboons|Papio
+Gibbon	Hylobatidae
+Monkey
+Man
+Simian	Anthropoidea|Simiiformes
+Gorilla
+Rhesus macaque	rhesus|M. mulatta|Macaca mulatta|rhesus monkey
+Old World monkey	Old World monkeys|Cercopithecoidea|Cercopithecidae
+Aye-aye	Daubentonia madagascariensis
+Ring-tailed lemur	Lemur catta|ringtailed lemur
+Galago	bush babies|bush baby|bushbabies|bushbaby|galagos|Galagidae
+Barbary macaque	magot|Barbary ape|Barbary monkey|rock ape|rock monkey|Macaca sylvanus
+Proboscis monkey	kahau|kahau nosatý|long-nosed monkey|Nasalis larvatus
+Mandrill	Mandrillus sphinx
+Denisovan	H. longi|Homo longi|H. altaiensis|H. denisova|H. denisovensis|Homo altaiensis|Homo denisovensis|Homo denisova
+Hamadryas baboon	Papio hamadryas
+Japanese macaque	snow monkey|Macaca fuscata
+Java Man	Homo erectus erectus
+Olive baboon	Papio anubis
+Peking Man	Homo erectus pekinensis
+Siamang	Hylobates syndactylus|Symphalangus syndactylus
+Spider monkey	Ateles|spider monkeys
+New World monkey	New World monkeys|platyrrhine monkeys|platyrrhines|Platyrrhini
+Western gorilla	G. gorilla|Gorilla gorilla
+Gelada	Theropithecus gelada
+Indri	Indri indri
+Bornean orangutan	P. pygmaeus|Pongo pygmaeus
+Sumatran orangutan	Pongo abelii|P. abelii
+Drill	Mandrillus leucophaeus
+Tarsier	Tarsiidae
+Yellow baboon	Papio cynocephalus
+Lar gibbon	Hylobates lar|H. lar|White-handed gibbon
+Howler monkey	género de monos aulladores|monos aulladores|Alouatta
+Lemur	lemurs|Lemuroidea
+Lion-tailed macaque	Macaca silenus|wanderoo
+Celebes crested macaque	crested black macaque|Macaca nigra
+Western pygmy marmoset	C. pygmaea|Callithrix pygmaea|dwarf marmoset|Pygmy marmoset
+Golden lion tamarin	golden marmoset|Leontopithecus rosalia
+Eastern gorilla	Gorilla beringei
+Mountain gorilla	Gorilla beringei beringei
+Common patas monkey	Erythrocebus patas|hussar monkey|wadi monkey|patas monkey
+Mantled guereza	Colobus guereza|Guereza
+Night monkey	the night monkeys|Aotus
+Tapanuli orangutan	Pongo tapanuliensis|P. tapanuliensis
+Philippine tarsier	Carlito syrichta
+Squirrel monkey	squirrel monkeys|Saimiri
+Capuchin
+Sifaka	Propithecus
+Sportive lemur	Lepilemur
+Cotton-top tamarin	S. oedipus|cotton-headed tamarin|cottontop tamarin|Saguinus oedipus|Oedipomidas oedipus
+Geoffroy's spider monkey	Ateles geoffroyi|black-handed spider monkey|Central American spider monkey
+Black-and-white ruffed lemur	Varecia variegata variegata|Varecia variegata
+Dmanisi hominins	Homo erectus georgicus|Homo georgicus
+Colombian white-faced capuchin	Cebus capucinus|White-faced capuchin|White-throated capuchin|White-headed capuchin
+Sunda slow loris	greater slow loris|Nycticebus coucang
+Hoolock gibbon	Hoolock gibbon genus|Hoolock
+Guenon	Cercopithecus
+Lesula	Cercopithecus lomamiensis
+Stump-tailed macaque	bear macaque|Macaca arctoides|stumptail macaque
+Golden snub-nosed monkey	Rhinopithecus roxellana
+Southern pig-tailed macaque	Macaca nemestrina|Sunda pig-tailed macaque
+Mouse lemur	Microcebus
+Emperor tamarin	S. imperator|Saguinus imperator
+West African potto	Bosman's potto|Perodicticus potto
+Guinea baboon	Papio papio
+Chacma baboon	Cape baboon|Papio ursinus
+Assam macaque	Macaca assamensis
+Grivet	Chlorocebus aethiops|grivet monkey
+Slow loris	slow lorises|Nycticebus
+Colombian red howler	Alouatta seniculus|Colombian red howler monkey|Red howler Monkey|Venezuelan red howler
+Gracile capuchin monkey	Cebus
+Guianan squirrel monkey	Common squirrel monkey|South American squirrel monkey|Saimiri sciureus
+Diademed sifaka	Propithecus diadema
+Red-faced spider monkey	Black spider monkey|Coaita|Ateles paniscus
+Red ruffed lemur	Varecia rubra|Varecia variegata rubra
+Bald uakari	Bald-headed uakari|Cacajao calvus
+Horsfield's tarsier	Cephalopachus bancanus
+Black lemur	common black lemur|Eulemur macaco
+Gee's golden langur	Trachypithecus geei|Golden langur
+Toque macaque	Macaco sinica|Macaca sinica
+Tufted capuchin	Sapajus apella
+Silvery gibbon	H. moloch|Hylobates moloch|Javan gibbon
+Collared mangabey	white-collared mangabey|Cercocebus torquatus|red-capped mangabey|red-crowned mangabey
+Tamarin	tamarin monkey|Saguinus
+Saki monkey	saki monkey genus|Pithecia
+Goeldi's marmoset	Callimico goeldii|Goeldi's monkey
+Tibetan macaque	Macaca thibetana
+Common marmoset	C. jacchus|Callithrix jacchus
+Diana monkey	Cercopithecus diana|Diana guenon
+Blue monkey	Cercopithecus mitis
+Verreaux's sifaka	Propithecus verreauxi
+Senegal bushbaby	Galago senegalensis|Northern lesser galago
+Brown greater galago	large-eared greater galago|Otolemur crassicaudatus|Thick-tailed greater galago
+Uakari	Cacajao
+Muriqui	Brachyteles
+Red slender loris	Slender loris|Loris tardigradus
+Golden bamboo lemur	Hapalemur aureus
+Southern muriqui	Brachyteles arachnoides
+Greater bamboo lemur	Prolemur simus
+Formosan rock macaque	Macaca cyclopis|Taiwan rock macaque
+Western lowland gorilla	G. gorilla gorilla|Gorilla gorilla gorilla|G. g. gorilla
+Allen's swamp monkey	Allenopithecus nigroviridis
+Bamboo lemur	Hapalemur
+Mohol bushbaby	Galago moholi|Southern lesser galago
+Black howler	Black howler monkey|Alouatta caraya|black-and-gold howler|Black-and-gold Howler Monkey
+Bonnet macaque	Macaca radiata
+De Brazza's monkey	Cercopithecus neglectus
+Pagai Island macaque	Mentawai macaque|Macaca pagensis
+Northern pig-tailed macaque	Macaca leonina|Northern pigtail macaque
+Ceprano Man	Argil|Ceprano Calvarium|Homo cepranensis
+Müller's gibbon	Bornean gibbon|H. muelleri|Hylobates muelleri|southern grey gibbon|Müller's Bornean gibbon
+Pileated gibbon	H. pileatus|Hylobates pileatus
+Three-striped night monkey	Aotus trivirgatus|Northern night monkey|Northern owl monkey|Humboldt's Night Monkey
+Woolly monkey	woolly monkeys|Lagothrix
+Golden-headed lion tamarin	gold and black lion tamarin|Leontopithecus chrysomelas
+Golden-handed tamarin	Saguinus midas|Red-handed tamarin
+White-faced saki	Golden-faced saki|Guianan saki|Pithecia pithecia
+White-bellied spider monkey	Marimonda|White-fronted spider monkey|Ateles belzebuth
+Brown spider monkey	Variegated spider monkey|Ateles hybridus
+Pied tamarin	Brazilian bare-faced tamarin|Saguinus bicolor
+Black-headed spider monkey	Brown-headed spider monkey|Ateles fusciceps
+Common brown lemur	brown lemur|Eulemur fulvus
+Mongoose lemur	Eulemur mongoz
+White-eyelid mangabey	Cercocebus
+Common woolly monkey	Lagothrix lagothricha
+Northern plains gray langur	gray langur|Bengal hanuman langur|Bengal sacred langur|common langur|grey langur|Hanuman langur|northern plains grey langur|sacred langur|Semnopithecus entellus
+Red-shanked douc	Pygathrix nemaeus
+Mona monkey	Cercopithecus mona
+Agile gibbon	black-handed gibbon|H. agilis|Hylobates agilis
+Black crested gibbon	N. concolor|Nomascus concolor
+Capuchin monkey	capuchin monkeys|Cebinae
+Bengal slow loris	Northern slow loris|Nycticebus bengalensis
+Gray mouse lemur	Grey mouse-lemur|Microcebus murinus
+Eastern lesser bamboo lemur	Beanamalao bamboo lemur|eastern Gray Bamboo lemur|Gilbert's Bamboo lemur|Gilbert's gentle lemur|gray bamboo lemur|gray gentle lemur|Ranomafana bamboo lemur|Ranomafana gentle lemur|Hapalemur griseus
+Yucatán black howler	Black howler monkey|Guatemalan black howler|Alouatta pigra
+Silvery marmoset	Mico argentatus
+Vervet monkey	Chlorocebus pygerythrus|vervet
+Red-tailed monkey	black-cheeked white-nosed monkey|Cercopithecus ascanius|red-tailed guenon|redtail monkey|Schmidt's guenon
+Pig-tailed langur	simakobu monkey|Simias concolor
+Olive colobus	Procolobus verus
+Woolly lemur	Avahi
+Ruffed lemur	Varecia
+Slender loris	Loris|Slender lorises
+Lion tamarin	Leontopithecus
+Crowned lemur	Eulemur coronatus
+Fat-tailed dwarf lemur	Cheirogaleus medius|lesser dwarf lemur|spiny forest dwarf lemur|western fat-tailed dwarf lemur
+Tonkin snub-nosed monkey	Dollman's snub-nosed monkey|Rhinopithecus avunculus
+Pygmy slow loris	Xanthonycticebus pygmaeus
+Kipunji	Rungwecebus kipunji
+Zanzibar red colobus	Piliocolobus kirkii
+Northern white-cheeked gibbon	N. leucogenys|Nomascus leucogenys
+Kloss's gibbon	Bilou|H. klossii|Hylobates klossii|Mentawai gibbon
+Angola colobus	Colobus angolensis
+Prosimian	Prosimii
+Eastern woolly lemur	Avahi laniger|Eastern Avahi|Gmelin's Woolly Lemur
+Silky sifaka	Propithecus candidus
+Spectral tarsier	Tarsius spectrum|Tarsius tarsier
+Madame Berthe's mouse lemur	Microcebus berthae
+Red lemur	Red-fronted brown lemur|Eulemur rufus
+Snub-nosed monkey	the snub-nosed monkey genus|Rhinopithecus
+Black lion tamarin	Leontopithecus chrysopygus
+Northern muriqui	Brachyteles hypoxanthus
+Superagüi lion tamarin	Black-faced lion tamarin|Leontopithecus caissara
+Red-bellied lemur	Eulemur rubriventer
+Mantled howler	Alouatta palliata|Mantled howler monkey
+L'Hoest's monkey	Allochrocebus lhoesti
+Hairy-eared dwarf lemur	Allocebus trichotis
+Phayre's leaf monkey	Phayre’s langur|Trachypithecus phayrei
+François' langur	Francois’s langur|Trachypithecus francoisi
+Capped langur	Trachypithecus pileatus
+Grey-cheeked mangabey	gray-cheeked mangabey|grey-cheeked crested mangabey|Lophocebus albigena
+Arunachal macaque	Macaca munzala
+Angolan talapoin	Miopithecus talapoin
+Roloway monkey	Cercopithecus roloway
+Western red colobus	Piliocolobus badius
+Mentawai langur	Presbytis potenziani
+Western hoolock gibbon	H. hoolock|hoolock gibbon|western hoolock|Hoolock hoolock
+Yellow-cheeked gibbon	buffed-cheeked gibbon|Gabriella's crested gibbon|golden-cheeked crested gibbon|golden-cheeked gibbon|N. gabriellae|Nomascus gabriellae|red-cheeked gibbon|yellow-cheeked crested gibbon
+King colobus	Colobus polykomos
+Golden-crowned sifaka	Propithecus tattersalli
+Dwarf lemur	Cheirogaleus
+Pygmy mouse lemur	Microcebus myoxinus
+Collared brown lemur	Eulemur fulvus collaris|red-collared brown lemur|red-collared lemur|Eulemur collaris
+Australopithecine	Australopithecina
+Dusky leaf monkey	Trachypithecus obscurus
+East Javan langur	Javan langur|Trachypithecus auratus|Javan lutung
+Crested mona monkey	Cercopithecus pogonias|Crowned guenon
+Green monkey	Chlorocebus sabaeus
+Moor macaque	Celebes macaque|Macaca maura
+Howler
+Javan slow loris	Nycticebus javanicus
+Loris	Lorisinae
+Calabar angwantibo	Arctocebus calabarensis|Golden potto
+Golden-backed uakari	Cacajao melanocephalus|Golden-backed black uakari|Black-headed uakari
+Red colobus	Piliocolobus
+White-lipped tamarin	Saguinus labiatus
+Blue-eyed black lemur	Sclater's lemur|Eulemur flavifrons
+Tonkean macaque	Macaca tonkeana
+Campbell's mona monkey	Campbell's guenon|Campbell's monkey|Cercopithecus campbelli
+Buffy-headed marmoset	Callithrix flaviceps
+White-headed marmoset	Callithrix geoffroyi|Geoffrey's marmoset|Geoffroy's marmoset|sagüi|saguim|tufted-ear marmoset
+Black-and-white snub-nosed monkey	Black snub-nosed monkey|Yunnan snub-nosed monkey|Rhinopithecus bieti
+Sooty mangabey	Cercocebus atys
+Moustached guenon	Cercopithecus cephus
+Greater spot-nosed monkey	Cercopithecus nictitans|Greater spot-nosed guenon
+Black-capped squirrel monkey	Bolivian squirrel monkey|Peruvian squirrel monkey|Saimiri boliviensis
+Black colobus	Colobus satanas
+Ursine colobus	Colobus vellerosus|Geoffroy’s black-and-white colobus
+Tana River mangabey	Cercocebus galeritus
+True lemur	True lemur genus|Eulemur
+Coquerel's sifaka	Propithecus coquereli
+Perrier's sifaka	Propithecus perrieri
+Peruvian spider monkey	Black-faced black spider monkey|Black-faced spider monkey|Ateles chamek
+Moustached tamarin	Saguinus mystax
+Lac Alaotra bamboo lemur	Alaotran gentle lemur|Hapalemur alaotrensis
+Brown howler	Alouatta guariba|Brown howling monkey
+Black bearded saki	Chiropotes satanas
+Douc	the Douc genus|Pygathrix
+White-footed tamarin	Saguinus leucopus|Silvery-brown bare-face tamarin
+Geoffroy's tamarin	Saguinus geoffroyi
+White-cheeked spider monkey	A. marginatus|White-whiskered spider monkey|Ateles marginatus
+Heck's macaque	Macaca hecki
+Gabon talapoin	Miopithecus ogouensis
+Silvery lutung	Trachypithecus cristatus|Mono de hoja plateada
+Black-tufted marmoset	Callithrix penicillata
+Golden-bellied mangabey	Cercocebus chrysogaster
+Hainan black crested gibbon	Hainan gibbon|N. hainanus|Nomascus hainanus
+Agile mangabey	Cercocebus agilis
+Cross River gorilla	Gorilla gorilla diehli|G. g. diehli|G. gorilla diehli
+Gorontalo macaque	Macaca nigrescens|Macaca nigriscens
+Booted macaque	Macaca ochreata
+Hamlyn's monkey	Cercopithecus hamlyni|Owl-faced guenon
+Raffles' banded langur	banded langur|Presbytis femoralis|banded surili
+Pygmy tarsier	lesser spectral tarsier|Tarsius pumilus
+Lesser bushbaby	Galago
+Prince Demidoff's bushbaby	Galagoides demidoff
+Brown mouse lemur	Microcebus rufus|Rufous mouse lemur
+Gray-bellied night monkey	Aotus lemurinus|Colombian night monkey
+Crested mangabey	the crested mangabey genus|Lophocebus
+Gray-headed lemur	White-collared brown lemur|Eulemur cinereiceps
+Red-handed howler	Alouatta belzebul|Red-handed howler monkey
+Greater dwarf lemur	Cheirogaleus major|Geoffroy's dwarf lemur
+White-headed lemur	white-fronted brown lemur|white-fronted lemur|white-headed brown lemur|Eulemur albifrons
+Golden monkey	Cercopithecus mitis kandti
+Sun-tailed monkey	Allochrocebus solatus
+Emilia's marmoset	Mico emiliae
+Black-mantled tamarin	Leontocebus nigricollis
+Black crested mangabey	Lophocebus aterrimus|northern black-crested mangabey
+Eastern lowland gorilla	Gorilla beringei graueri|Grauer's gorilla|G. b. graueri|G. beringei graueri|eastern lowland gorilla\ Azavin
+Lesser spot-nosed monkey	Cercopithecus petaurista
+Cat Ba langur	Trachypithecus poliocephalus|White-headed langur
+Delacour's langur	Trachypithecus delacouri
+Buffy-tufted marmoset	Buffy-tufted-ear marmoset|Callithrix aurita
+White-throated guenon	Cercopithecus erythrogaster|Red-bellied guenon|Red-bellied monkey
+Red-eared guenon	Cercopithecus erythrotis
+Siberut macaque	Macaca siberu
+Dryas monkey	Dryas Guenon|Chlorocebus dryas
+Hose's langur	Presbytis hosei
+Saki
+Von der Decken's sifaka	Decken’s sifaka|Propithecus deckenii
+Milne-Edwards's sifaka	Propithecus edwardsi|Milne-Edwards' sifaka
+Azara's night monkey	Aotus azarae
+Monk saki	Pithecia monachus
+Bioko Allen's bushbaby	Sciurocheirus alleni
+Bolivian red howler	Alouatta sara
+Purple-faced langur	Purple-faced Leaf Monkey|Semnopithecus vetulus
+Red-bellied titi monkey	Plecturocebus moloch
+Preuss's monkey	Preuss’s guenon|Allochrocebus preussi
+Kashmir gray langur	Semnopithecus ajax
+Golden-mantled tamarin	Leontocebus tripartitus
+Myanmar snub-nosed monkey	Rhinopithecus strykeri
+Gray-shanked douc	Grey-shanked douc|Pygathrix cinerea
+Wolf's mona monkey	Cercopithecus wolfi|Wolf's guenon|Wolf's monkey
+Solo Man	Homo erectus soloensis|Ngandong Man
+Humboldt's white-fronted capuchin	Cebus albifrons
+Golden-bellied capuchin	Sapajus xanthosternos
+Bornean white-bearded gibbon	Hylobates albibarbis
+Black-crested Sumatran langur	Mitred leaf monkey|Presbytis melalophos|Sumatran surili
+Thomas's langur	North Sumatran Leaf Monkey|Northern Sumatran leaf monkey|Presbytis thomasi|Thomas Leaf Monkey|Thomas's Leaf Monkey
+Central American squirrel monkey	Red-backed squirrel monkey|Saimiri oerstedii
+Crowned sifaka	Propithecus coronatus
+Angwantibo	Arctocebus
+Nancy Ma's night monkey	Aotus nancymaae
+Northern greater galago	Garnett's bushbaby|Otolemur garnettii|Small-eared greater galago
+Amazon black howler	Alouatta nigerrima
+Northern sportive lemur	Lepilemur septentrionalis
+Gray slender loris	Grey slender loris|Loris lydekkerianus
+Black tamarin	Saguinus niger
+Sanford's brown lemur	Sanford's lemur|Eulemur sanfordi
+Gold-and-white marmoset	Mico chrysoleucos
+White-eared titi monkey	Plecturocebus donacophilus
+Guyanan red howler	Alouatta macconnelli
+Coppery titi monkey	Plecturocebus cupreus
+Atlantic titi monkey	Callicebus personatus|Masked titi|Atlantic titi
+Nepal gray langur	Himalayan gray langur|Semnopithecus schistaceus
+Wied's marmoset	Callithrix kuhlii|Wied’s black-tufted-ear marmoset
+Nakalipithecus	Ν. nakayamai|Nakalipithecus nakayamai
+Black-shanked douc	Pygathrix nigripes
+Tana River red colobus	eastern red colobus|Piliocolobus rufomitratus
+Southern white-cheeked gibbon	Nomascus siki
+Eastern black crested gibbon	Cao-vit crested gibbon|N. nasutus|Nomascus nasutus
+Malbrouck	Chlorocebus cynosuros|Malbrouck monkey
+Lantian Man	Homo erectus lantianensis
+Yuanmou Man	Homo erectus yuanmouensis
+Wedge-capped capuchin	Cebus olivaceus|Weeper capuchin
+Blond capuchin	Sapajus flavius
+Maroon leaf monkey	maroon langur|P. rubicunda|Presbytis rubicunda|red langur
+Giant mouse lemur	Mirza
+Bearded saki	Chiropotes
+Western woolly lemur	Avahi occidentalis|Lorenz Von Liburnau's Woolly Lemur
+Greater galago	Otolemur
+Needle-clawed bushbaby	Needle-clawed bushbaby genus|Euoticus
+Southern needle-clawed bushbaby	Euoticus elegantulus
+Red-fronted lemur	red-fronted brown lemur|southern red-fronted brown lemur|Eulemur rufifrons
+Talapoin	Miopithecus
+Gerp's mouse lemur	Microcebus gerpi
+White-nosed saki	Chiropotes albinasus
+Ornate titi monkey	Plecturocebus ornatus
+Collared titi monkey	Cheracebus torquatus
+Brown titi monkey	Plecturocebus brunneus
+Prince Bernhard's titi monkey	Plecturocebus bernhardi
+Sclater's guenon	Cercopithecus sclateri|Nigerian monkey|Sclater's monkey
+Gray woolly monkey	Lagothrix lagothricha cana
+Black-footed gray langur	Semnopithecus hypoleucos
+Udzungwa red colobus	Piliocolobus gordonorum
+Sanje mangabey	Cercocebus sanjei
+Pennant's colobus	Piliocolobus pennantii
+Lowe's mona monkey	Cercopithecus lowei
+Black-striped capuchin	Sapajus libidinosus
+Eastern hoolock gibbon	H. leuconedys|Hoolock leuconedys
+Marmoset
+Bemaraha woolly lemur	Avahi cleesei
+Sambirano woolly lemur	Avahi unicolor|Sambirano avahi|Unicolor woolly lemur
+Peruvian night monkey	Andean night monkey|Aotus miconax
+Peleng tarsier	Siling|Lakasinding|Tarsius pelengensis
+Black-headed night monkey	Aotus nigriceps
+Martins's tamarin	Saguinus martinsi
+Sahamalaza sportive lemur	Lepilemur sahamalazensis
+Masoala fork-marked lemur	Phaner furcifer
+Red-tailed sportive lemur	Lesser weasel lemur|Lepilemur ruficaudatus
+White-footed saki	Buffy saki|Pithecia albicans
+Weasel sportive lemur	Lepilemur mustelinus
+Olalla brothers' titi monkey	Plecturocebus olallae
+Coiba Island howler	Alouatta coibensis
+Caquetá titi monkey	Plecturocebus caquetensis
+White marmoset	Mico leucippe
+Santarem marmoset	Black and white tassel-ear marmoset|Mico humeralifer
+Tufted gray langur	Semnopithecus priam
+Southern plains gray langur	Semnopithecus dussumieri
+Tantalus monkey	Chlorocebus tantalus
+Preuss's red colobus	Piliocolobus preussi
+Kaapori capuchin	Cebus kaapori|Ka’apor capuchin
+Black capuchin	Sapajus nigritus
+White-fronted surili	Presbytis frontata
+Javan surili	Grizzled leaf monkey|Presbytis comata
+Betsileo woolly lemur	Avahi betsileo
+Spix's night monkey	Night monkey|Aotus vociferans
+Dian's tarsier	Tarsius dentatus
+Golden angwantibo	Arctocebus aureus
+Northern needle-clawed bushbaby	Euoticus pallidus
+White-footed sportive lemur	Lepilemur leucopus
+Small-toothed sportive lemur	small-toothed weasel lemur|Lepilemur microdon
+Aracá uakari	Ayres black uakari|Cacajao ayresi
+Goodman's mouse lemur	Microcebus lehilahytsara
+Reddish-gray mouse lemur	Grey-brown mouse lemur|Microcebus griseorufus
+Sambirano mouse lemur	Microcebus sambiranensis
+Neblina uakari	Black-headed uakari|Cacajao hosomi
+Rio Mayo titi monkey	Plecturocebus oenanthe
+White-coated titi monkey	Plecturocebus pallescens
+Stephen Nash's titi monkey	Plecturocebus stephennashi
+Black-tailed marmoset	Mico melanurus
+Mottle-faced tamarin	Mottle-face tamarin|Saguinus inustus
+Black-headed marmoset	Mico nigriceps
+Western lesser bamboo lemur	Sambirano lesser bamboo lemur|Hapalemur occidentalis
+Lucifer titi monkey	Cheracebus lucifer
+Coimbra Filho's titi monkey	Callicebus coimbrai|Coimbra's titi|Coimbra Filho's titi
+Furry-eared dwarf lemur	Cheirogaleus crossleyi|Crossley's Dwarf Lemur
+Coastal black-handed titi monkey	Callicebus melanochir|Coastal black-handed titi
+Satéré marmoset	Mico saterei
+Maués marmoset	Mico mauesi
+Gray snub-nosed monkey	Grey snub-nosed monkey|Guizhou snub-nosed monkey|Rhinopithecus brelichi
+Hershkovitz's marmoset	Mico intermedius
+Black-fronted titi monkey	Callicebus nigrifrons|Black-fronted titi
+Dent's mona monkey	Old World monkey|Cercopithecus denti
+Germain's langur	Trachypithecus germaini|Indochinese lutung
+Tarai gray langur	Gray langur|Semnopithecus hector
+Tenasserim lutung	Trachypithecus barbei
+Bale Mountains vervet	Chlorocebus djamdjamensis
+Bare-eared squirrel monkey	Saimiri ustus
+Black squirrel monkey	blackish squirrel monkey|Saimiri vanzolinii
+Peyrieras's woolly lemur	Avahi peyrierasi|Peyrieras' woolly lemur
+Moore's woolly lemur	Avahi mooreorum
+Fork-marked lemur	Phaner
+Somali bushbaby	Galago gallarum|Somali lesser galago
+Sangihe tarsier	Tarsius sangirensis
+Bongolava mouse lemur	Microcebus bongolavensis
+Panamanian night monkey	Aotus zonalis
+Gray-handed night monkey	Aotus griseimembra|Grey-legged night monkey
+Danfoss's mouse lemur	Danfoss' mouse lemur|Microcebus danfossi
+Rio Tapajós saki	Gray monkey saki|Pithecia irrorata
+Coquerel's giant mouse lemur	Coquerel’s mouse lemur|Microcebus coquereli|Mirza coquereli
+Rondo dwarf galago	Paragalago rondoensis
+Equatorial saki	Pithecia aequatorialis
+Northern rufous mouse lemur	Microcebus tavaratra
+Thomas's bushbaby	Galagoides thomasi
+Uta Hick's bearded saki	Chiropotes utahicki (misspelling)|Chiropotes utahickae
+Hershkovitz's titi monkey	Plecturocebus dubius
+Rio Acarí marmoset	Mico acariensis
+Roosmalens' dwarf marmoset	Mico humilis
+White-mantled tamarin	Saguinus melanoleucus
+Ursine howler	Alouatta arctoidea
+Chestnut-bellied titi monkey	Plecturocebus caligatus
+Ashy black titi monkey	Plecturocebus cinerascens
+Black titi monkey	Cheracebus lugens
+Marca's marmoset	Mico marcai
+Barbara Brown's titi monkey	Blond titi monkey|Callicebus barbarabrownae|Barbara Brown's titi
+Shortridge's langur	Trachypithecus shortridgei
+Colombian woolly monkey	Lagothrix lagothricha lugens
+Silvery woolly monkey	Lagothrix lagothricha poeppigii
+Laotian langur	Trachypithecus laotum
+Ugandan red colobus	Piliocolobus tephrosceles|Ashy red colobus
+Sarawak surili	Presbytis chrysomelas
+Foa's red colobus	Central African red colobus|Piliocolobus foai
+Graells's tamarin	Saguinus nigricollis graellsi
+Dusky bushbaby	Galago matschiei
+Wallace's tarsier	Tarsius wallacei
+Brumback's night monkey	Aotus brumbacki
+Golden-brown mouse lemur	Microcebus ravelobensis
+Sibree's dwarf lemur	Cheirogaleus sibreei
+Claire's mouse lemur	Microcebus mamiratra
+Red-backed bearded saki	Bearded saki|Chiropotes chiropotes
+Mittermeier's mouse lemur	Microcebus mittermeieri
+Jolly's mouse lemur	Microcebus jollyae
+Rondon's marmoset	Mico rondoni
+Fleurette's sportive lemur	Lepilemur fleuretae|Fleurete's sportive lemur
+Hoffmanns's titi monkey	Plecturocebus hoffmannsi
+Rio Beni titi monkey	Plecturocebus modestus
+Gray-backed sportive lemur	Grey-backed sportive lemur|Lepilemur dorsalis
+Maranhão red-handed howler	Alouatta ululata
+Spix's red-handed howler	Alouatta discolor
+White-tailed titi monkey	Plecturocebus discolor
+Red-headed titi monkey	Cheracebus regulus
+Baptista Lake titi monkey	Plecturocebus baptista
+Hatinh langur	Ha Tinh langur|Trachypithecus hatinhensis
+Colobus
+Southern woolly lemur	Avahi meridionalis
+Siau Island tarsier	Tarsius tumpara
+MacArthur's mouse lemur	Anjiahely mouse lemur|Microcebus macarthurii
+Daraina sportive lemur	Lepilemur milanoii
+Zanzibar bushbaby	Paragalago zanzibaricus
+Milne-Edwards' sportive lemur	Milne Edwards’s sportive lemur|Lepilemur edwardsi
+James' sportive lemur	Lepilemur jamesi (incorrect original spelling)|Lepilemur jamesorum
+Lesser iron-gray dwarf lemur	Cheirogaleus minusculus
+Randrianasolo's sportive lemur	Lepilemur randrianasoloi
+Likweli	C. congoensis|Colobus congoensis
+Silver monkey	Cercopithecus mitis doggetti
+Crested capuchin	Sapajus robustus
+White-thighed surili	Presbytis siamensis
+Skywalker hoolock gibbon	Gaoligong hoolock gibbon|Hoolock tianxing
+Ramanantsoavana's woolly lemur	Avahi ramanantsoavanai|Avahi ramanantsoavani|Manombo woolly lemur|Ramanantsoavana's avahi|Ramantsoavana’s southern woolly lemur
+Philippine slow loris	Nycticebus menagensis|Phillipine Slow Loris|Nycticebus managensis
+Lariang tarsier	Tarsius lariang
+Hernández-Camacho's night monkey	Aotus jorgehernandezi
+Arnhold's mouse lemur	Microcebus arnholdi
+Grant's bushbaby	Paragalago granti
+Uluguru bushbaby	Paragalago orinus
+Northern giant mouse lemur	Mirza zaza
+AEECL's sportive lemur	Antafia sportive lemur|Lepilemur aeeclis
+Southern lesser bamboo lemur	Hapalemur meridionalis
+Grewcock's sportive lemur	Lepilemur grewcockorum
+Nilgiri langur	Semnopithecus johnii
+Manicore marmoset	Callithrix manicorensis
+Colombian black-handed titi monkey	Cheracebus medemi
+Robust capuchin monkey	Robust capuchin monkey genus|Sapajus
+Vieira's titi monkey	Vieira's titi|Plecturocebus vieirai
+Red-capped tamarin	Saguinus mystax ssp. pileatus|Saguinus pileatus
+Thollon's red colobus	Piliocolobus tholloni
+Northern buffed-cheeked gibbon	N. annamensis|Nomascus annamensis
+Nanjing Man	Homo erectus nankinensis
+Natuna Island surili	Presbytis natunae
+Margot Marsh's mouse lemur	Microcebus margotmarshae
+Silvery greater galago	Otolemur monteiri
+Betsileo sportive lemur	Lepilemur betsileo
+Pale fork-marked lemur	Phaner pallescens
+Ankarana sportive lemur	Lepilemur ankaranensis
+Simmons' mouse lemur	Microcebus simmonsi
+Brown-backed bearded saki	Chiropotes israelita
+Holland's sportive lemur	Lepilemur hollandorum
+Hubbard's sportive lemur	Lepilemur hubbardorum
+Hawks' sportive lemur	Lepilemur tymerlachsoni
+Afropithecus	Afropithecus turkanensis
+Western chimpanzee	P. t. verus|Pan troglodytes verus|West African chimpanzee
+Indochinese black langur	Trachypithecus ebenus
+Florisbad Skull	Homo helmei
+Panamanian white-faced capuchin	Cebus imitator|Panama capuchin monkey
+Popa langur	Trachypithecus popa
+White-cheeked macaque	Macaca leucogenys
+Langur
+Titi monkey	Callicebinae
+Wright's sportive lemur	Lepilemur wrighti
+Ahmanson's sportive lemur	Lepilemur ahmansonorum
+Scott's sportive lemur	Lepilemur scottorum
+Amber Mountain fork-marked lemur	Phaner electromontis
+Pariente's fork-marked lemur	Phaner parienti
+Petter's sportive lemur	Lepilemur petteri
+Seal's sportive lemur	Lepilemur seali
+Juruá red howler	Alouatta juara
+Eastern chimpanzee	Pan troglodytes schweinfurthii
+Opdenbosch's mangabey	Lophocebus opdenboschi
+Uganda mangabey	Lophocebus ugandae
+Niger Delta red colobus	Procolobus epieni|Piliocolobus epieni
+Rio Purus titi	Callicebus purinus
+Large-headed capuchin	Sapajus macrocephalus
+Azaras's capuchin	Hooded Capuchin|Sapajus cay|Azara's capuchin
+Potto	Perodicticus
+Western dwarf galago	Dwarf galago|Galagoides
+Otto's sportive lemur	Lepilemur otto
+Purus red howler	Alouatta puruensis|Purús Red Howler Monkey
+Kinda baboon	Papio kindae
+Lavasoa dwarf lemur	Cheirogaleus lavasoensis
+Madidi titi monkey	golden palace monkey|GoldenPalace.com monkey|Madidi titi|Plecturocebus aureipalatii
+Indochinese grey langur	Indochinese Gray Langur|Trachypithecus crepusculus
+Monkey lemur	Archaeolemuridae
+Sloth lemur	Palaeopropithecidae
+Cross River bushbaby	Galago cameronensis
+Makassar tarsier	Balao Cengke|Tarsius fuscus
+False potto	Pseudopotto martini
+Mittermeier's sportive lemur	Lepilemur mittermeieri
+Miss Waldron's red colobus	Piliocolobus badius waldronae
+Brown-mantled tamarin	Leontocebus fuscicollis
+Central chimpanzee	tschego|P. t. troglodytes|P. troglodytes troglodytes|Pan troglodytes troglodytes
+Anoiapithecus	Anoiapithecus brevirostris
+White-headed langur	Trachypithecus leucocephalus
+Malawi bushbaby	Galago nyasae
+Squirrel galago	Sciurocheirus
+Giant aye-aye	Daubentonia robusta
+Pygmy marmoset	Cebuella
+Marohita mouse lemur	Microcebus marohita
+Gabon bushbaby	Sciurocheirus gabonensis
+Vanzolini's bald-faced saki	Pithecia vanzolinii
+Western grey gibbon	H. abbotti|Hylobates abbotti|Abbot's Gray Gibbon
+Penghu 1	Homo tsaichangensis
+Humboldt's squirrel monkey	Saimiri cassiquiarensis
+Gursky's spectral tarsier	Tarsius spectrumgurskyae
+Kenya coast galago	Paragalago cocos
+Urubamba brown titi monkey	Plecturocebus urubambensis
+Hairy saki	Pithecia hirsuta
+Alta Floresta titi monkey	Alta Floresta titi|Groves's titi monkey|Plecturocebus grovesi
+Milton's titi monkey	Plecturocebus miltoni|Milton's titi
+Eastern pygmy marmoset	Cebuella niveiventris
+Johnston's mangabey	Lophocebus johnstoni|Lophocebus albigena johnstoni
+Osman Hill's mangabey	Lophocebus osmani
+Annamese langur	Trachypithecus margarita
+Wushan Man	Homo erectus wushanensis
+Río Cesar white-fronted capuchin	Cebus cesarae
+Varied white-fronted capuchin	Cebus versicolor
+Shock-headed capuchin	Cebus cuscinus
+White-naped mangabey	Cercocebus lunulatus
+Black Sumatran langur	Presbytis sumatrana
+Eastern grey gibbon	East Bornean Gray Gibbon|northern grey gibbon|Hylobates funereus
+Central African potto	Perodicticus edwardsi
+East African potto	Perodicticus ibeanus
+De Loys's ape	Ateles loysi|De Loys' Ape|Ameranthropoides loysi
+Napo saki	Pithecia napensis
+Isabel's saki	Pithecia isabela
+Jamaican monkey	Xenothrix mcgregori
+Schneider's marmoset	Mico schneideri
+Selangor silvered langur	Selangor silver langur|Trachypithecus selangorensis
+Dali Man	Homo daliensis
+Marañón white-fronted capuchin	Cebus yuracus
+Santa Marta white-fronted capuchin	Cebus malitiosus
+Brown weeper capuchin	Cebus brunneus
+Spix's white-fronted capuchin	Cebus unicolor
+Miller's langur	Presbytis canicrus
+Robinson's banded langur	Presbytis robinsoni
+Oustalet's red colobus	Oubangui red colobus|Piliocolobus oustaleti
+Eastern dwarf galago	Eastern dwarf galagos|Paragalago
+Jatna's tarsier	Mimito|Tarsius jatna|Tarsius supriatnai
+Anosy mouse lemur	Microcebus tanosi
+Mittermeier's Tapajós saki	Pithecia mittermeieri
+Golden-faced saki	Pithecia chrysocephala
+Burnished saki	Pithecia inusta
+Cazuza's saki	Pithecia cazuzai
+Munduruku marmoset	Mico munduruku
+Bouvier's red colobus	Piliocolobus bouvieri
+West Javan langur	Trachypithecus mauritius
+Sierra de Perijá white-fronted capuchin	Cebus leucocephalus
+Black-and-white langur	Presbytis bicolor
+Lomami red colobus	Piliocolobus parmentieri
+Collins' squirrel monkey	Saimiri collinsi
+Niemitz's tarsier	Tarsius niemitzi
+Bemanasy mouse lemur	Microcebus manitatra
+Ganzhorn's mouse lemur	Microcebus ganzhorni
+Saddle-back tamarin	Leontocebus
+Miller's saki	Pithecia milleri
+Rylands' bald-faced saki	Pithecia rylandsi
+Toppin's titi monkey	Plecturocebus toppini
+Reddish-brown bearded saki	Chiropotes sagulatus
+Hispaniola monkey	Antillothrix bernensis
+Yellow-tailed woolly monkey	Lagothrix flavicauda
+Montagne d'Ambre dwarf lemur	Cheirogaleus andysabini
+Nomascus imperialis	Junzi imperialis
+Ecuadorian capuchin	Cebus aequatorialis
+Blue Nile patas monkey	Erythrocebus poliophaeus
+Siberut langur	Presbytis siberu
+Semliki red colobus	Piliocolobus semlikiensis
+Mitered langur	Presbytis mitrata
+Northern brown howler	Alouatta guariba guariba
+Ecuadorian squirrel monkey	Saimiri macrodon
+Nosy Boraha mouse lemur	Boraha mouse lemur|Microcebus boraha
+Angolan dwarf galago	Galagoides kumbirensis
+Pissinatti's saki	Pithecia pissinattii
+Groves' dwarf lemur	Cheirogaleus grovesi
+Cruz Lima's saddle-back tamarin	Leontocebus cruzlimai
+Pliobates	Pliobates cataloniae
+Nigeria-Cameroon chimpanzee	P. t. ellioti|Pan troglodytes ellioti
+Mexican spider monkey	Ateles geoffroyi vellerosus
+Colombian spider monkey	Ateles fusciceps rufiventris
+Brown-headed spider monkey	Ateles fusciceps fusciceps
+Sabah grizzled langur	Presbytis sabana|Saban grizzled langur
+Shan State langur	Trachypithecus melamera
+East Sumatran banded langur	Presbytis percura
+Lang's red colobus	Piliocolobus langi
+Eastern black-handed tamarin	Saguinus ursula
+Thomas' dwarf lemur	Cheirogaleus thomasi
+Ankarana dwarf lemur	Cheirogaleus shethi
+Paralouatta	Paralouatta varonai
+Lesson's saddle-back tamarin	Leontocebus fuscus
+Illiger's saddle-back tamarin	Leontocebus illigeri
+Geoffroy's saddle-back tamarin	Leontocebus nigrifrons
+Malaysian lar gibbon	Hylobates lar lar
+Sumatran lar gibbon	Hylobates lar vestitus
+Chestnut capuchin	Cebus castaneus
+Mangabey
+Bushbaby
+Surili
+Sumatran slow loris	Nycticebus hilleri
+Oligopithecus	Oligopithecus savagei
+Parecis titi monkey	Plecturocebus parecis
+Equatorius	Equatorius africanus
+Weddell's saddle-back tamarin	Leontocebus weddelli
+Nicobar long-tailed macaque	Macaca fascicularis umbrosa|Macaca fascicularis umbrosus
+Yunnan lar gibbon	Hylobates lar yunnanensis
+Ornate spider monkey	Ateles geoffroyi ornatus
+Ulindi River red colobus	Piliocolobus lulindicus
+Sela macaque	Macaca selai

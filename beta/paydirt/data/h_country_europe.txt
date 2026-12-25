@@ -1,0 +1,52 @@
+France
+Germany
+Italy
+Spain
+United Kingdom	uk|great britain|britain|england
+Russia
+Poland
+Greece
+Portugal
+Sweden
+Norway
+Ireland
+Netherlands	holland
+Switzerland
+Belgium
+Austria
+Denmark
+Finland
+Ukraine
+Iceland
+Hungary
+Croatia
+Romania
+Czech Republic	czechia
+Bulgaria
+Serbia
+Scotland
+Wales
+Slovakia
+Albania
+Belarus
+Lithuania
+Estonia
+Latvia
+Slovenia
+Vatican City	vatican
+Malta
+Luxembourg
+Monaco
+Bosnia and Herzegovina	bosnia
+Cyprus
+Moldova
+Montenegro
+Kosovo
+North Macedonia	macedonia
+Andorra
+Liechtenstein
+San Marino
+Georgia
+Armenia
+Azerbaijan
+Turkey	turkiye

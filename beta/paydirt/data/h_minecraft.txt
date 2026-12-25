@@ -1,0 +1,247 @@
+Creeper
+Steve
+Diamond	diamonds
+Pickaxe
+Zombie
+Enderman
+Skeleton
+Sword
+Crafting table
+Dirt
+Wood	oak log
+Pig
+Cow
+Sheep
+Chicken
+Ender dragon
+Nether
+Villager
+Tnt
+Cobblestone	stone
+Obsidian
+Redstone
+Iron	iron ingot
+Gold	gold ingot
+Coal
+Furnace
+Chest
+Torch
+Bed
+Alex
+Spider
+Wolf
+Cat
+Ocelot
+Herobrine
+Wither
+Axe
+Shovel
+Hoe
+Bow
+Arrow
+Shield
+Trident
+Armor	armour
+Elytra
+Netherite
+Emerald
+Lapis lazuli	lapis
+Ghast
+Blaze
+The end
+Ender pearl
+Ender chest
+End portal	nether portal|portal
+Grass block	grass
+Sand
+Gravel
+Glass
+Lava
+Water
+Bucket
+Enchanting table
+Anvil
+Brewing stand
+Potion	potions
+Golden apple
+Apple
+Bread
+Steak
+Cake
+Cookie
+Wheat
+Carrot
+Potato
+Pumpkin
+Melon
+Sugar cane
+Cactus
+Bamboo
+Minecart
+Rails	rail
+Boat
+Horse
+Donkey
+Llama
+Fox
+Panda
+Bee
+Axolotl
+Frog
+Goat
+Turtle
+Dolphin
+Squid
+Glow squid
+Parrot
+Polar bear
+Rabbit
+Bat
+Iron golem
+Snow golem
+Witch
+Pillager
+Evoker
+Vindicator
+Vex
+Ravager
+Phantom
+Drowned
+Husk
+Stray
+Silverfish
+Endermite
+Cave spider
+Slime
+Magma cube
+Shulker
+Guardian
+Elder guardian
+Warden
+Allay
+Sniffer
+Camel
+Armadillo
+Breeze
+Bogged
+Creaking
+Happy ghast
+Piglin
+Zombified piglin	zombie pigman
+Hoglin
+Zoglin
+Strider
+Wither skeleton
+Village
+Mineshaft
+Stronghold
+Desert temple	desert pyramid
+Jungle temple
+Ocean monument
+Woodland mansion
+Igloo
+Shipwreck
+Bastion	bastion remnant
+Nether fortress
+End city
+Ancient city
+Trial chamber
+Pillager outpost
+Bedrock
+Copper
+Amethyst
+Quartz
+Glowstone
+Soul sand
+Netherrack
+End stone
+Deepslate
+Granite
+Diorite
+Andesite
+Basalt
+Terracotta
+Concrete
+Wool
+Ladder
+Door
+Trapdoor
+Fence
+Lever
+Button
+Pressure plate
+Piston
+Hopper
+Dispenser
+Dropper
+Observer
+Comparator
+Repeater
+Note block
+Jukebox
+Music disc
+Bookshelf
+Book and quill
+Lectern
+Composter
+Barrel
+Smoker
+Blast furnace
+Grindstone
+Stonecutter
+Loom
+Cartography table
+Smithing table
+Beacon
+Conduit
+Totem of undying
+Name tag
+Lead
+Saddle
+Fishing rod
+Flint and steel
+Shears
+Compass
+Clock
+Spyglass
+Map
+Mace
+Crossbow
+Firework rocket
+Mushroom island	mushroom fields
+Mooshroom
+Cherry grove
+Swamp
+Desert
+Jungle
+Taiga
+Badlands	mesa
+Savanna
+Creative mode	creative
+Survival mode	survival
+Hardcore
+Exp	xp|experience orb
+Slime block
+Honey block
+Sponge
+Sea lantern
+Prismarine
+Scaffolding
+Lodestone
+Respawn anchor
+Ancient debris
+Nether star
+Nether wart
+Blaze rod
+Gunpowder
+String
+Bone
+Bone meal
+Rotten flesh
+Spider eye
+Ink sac
+Leather
+Feather
+Egg
+Snowball
+Stick

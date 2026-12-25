@@ -1,0 +1,50 @@
+China
+Japan
+India
+Thailand
+South Korea	korea
+North Korea
+Vietnam
+Indonesia
+Philippines
+Russia
+Pakistan
+Israel
+Iran
+Iraq
+Saudi Arabia
+Turkey	turkiye
+Singapore
+Malaysia
+Nepal
+Afghanistan
+Bangladesh
+Mongolia
+United Arab Emirates	uae
+Qatar
+Syria
+Sri Lanka
+Taiwan
+Cambodia
+Lebanon
+Laos
+Jordan
+Kazakhstan
+Myanmar	burma
+Yemen
+Kuwait
+Oman
+Uzbekistan
+Palestine
+Bhutan
+Maldives
+Bahrain
+Georgia
+Armenia
+Azerbaijan
+Brunei
+Turkmenistan
+Tajikistan
+Kyrgyzstan
+Timor-leste	east timor
+Cyprus

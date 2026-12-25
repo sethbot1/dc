@@ -1,0 +1,691 @@
+Cabernet Sauvignon	Cab Sauv	1,2
+Pinot noir		1,2
+Chardonnay		1,2
+Sauvignon blanc	Vitis vinifera ’Sauvignon Blanc’	1,2
+Riesling	Johannisberger|Rossling|White Riesling	1
+Merlot	Merlo|Alicante|Merleau|Bini|Vidal|Pikard|Bigney|Picard|Merle	1,2
+Syrah	Shiraz|Shiraz grape	1,2
+Pinot gris	Grauburgunder|Pinot grigio|Szürkebarát	1,2
+Gewürztraminer		1
+Cabernet Franc		1,2
+Chenin blanc		2
+Zinfandel	Primitivo|ZPC|Zin|Crljenak Kaštelanski	1
+Tempranillo		1,3
+Grenache		1,3
+Silvaner
+Nebbiolo		1
+Grüner Veltliner		1
+Sultana	Sultanina|Sultanina grape|Thompson Seedless|Sultanina Alba|Sultanina Bela|Sultanina Bianca|Sultanina Bijela|Sultanina Blanca|Sultanina Blanche
+Müller-Thurgau		1
+Malbec		1,2
+Gamay		1,2
+Sangiovese	Brunello|Brunello grape|Prugnolo|Prugnolo Gentile|Prugnolo Gentile di Montepulciano|Prugnolo Rosso	1
+Sémillon	Semillon grape|Teisor	2
+Carménère		1,2
+Trebbiano		1
+Saperavi
+Carignan	Bovale Grande|Carignan grape	1,3
+Pinot blanc		1,2
+Barbera		1
+Rkatsiteli
+Albariño	Alvarinho|Alvarinho grape|Azal Blanco	3,4
+Pinot Meunier		2
+Viognier		1,2
+Nero d'Avola		1
+Petit Verdot		1,2
+Mourvèdre	Mataró	3
+Aligoté		2
+Corvina		1
+Kadarka	Kadarka Kek	5
+Welschriesling	Italian Riesling	1
+Cinsaut	Cinsault	1,2
+Aglianico		1
+Chasselas		1
+Furmint		5
+Pinotage
+Muscat of Alexandria		1
+Macabeo		1,3
+Zweigelt		1
+Vranac	Vranec
+Alicante Bouschet		1,2
+Blaufränkisch	Lemberger|Kekfrankos	1
+Negroamaro		1
+Blauer Portugieser		1
+Palomino		3
+Mavrud
+Dolcetto	Dolcetto grape	1
+Concord grape	Ripatella|Concord	6
+Garganega		1
+Assyrtiko	Vitis vinifera ’Asýrtiko’	1
+Vermentino		1
+Colombard
+Kerner		1
+Hárslevelű		5
+Agiorgitiko	Vitis vinifera ’Agiorgítiko’
+Tannat		1,2
+Isabella	Isabelle|Isabella grape|Isabelle grape|Uva fragola	6
+Pedro Ximénez		3
+Xinomavro	Vitis vinifera ’Xinómavro’	1
+Arneis		1
+Torrontés	Torrontés Sanjuanino
+Canaiolo		1
+Fetească regală
+Airén		3
+Rondinella		1
+Bobal		3
+Žilavka	Jilavka|Mostarska|Zilavka Mostarska
+Xarel·lo
+Savagnin	Savagnin blanc
+Plavac Mali
+Fetească albă
+Mencía	Jaen du Dão|Mencia grape	3
+Koshu
+Roussanne		2
+St. Laurent		1,2
+Muscat Ottonel
+Băbească neagră
+Verdicchio		1
+Montepulciano		1
+Fetească neagră	Fetească
+Lagrein		1
+Dornfelder
+Verdejo		1,3
+Solaris
+Ruby Roman
+Blatina
+Graciano		1
+Grenache blanc	garnatxa blanca	3
+Muscat Blanc à Petits Grains	Muscat Canelli|White Frontignan	1
+Marsanne		1,2
+Scheurebe	Sämling 8
+Trousseau	Bastardo	1,2,4
+Mavrodafni	Vitis vinifera ’Mavrodáfni’
+Pecorino		1
+Durif	Petite Sirah	2
+Pošip
+Marselan	INRA 1810-68	1,2
+Tinta Barroca	Tinta Grossa	4
+Baco noir	Baco noir grape	2
+Aleksandrouli	Alexandrouli|Aleksandroouly|Aleksandrouli Shavi|Kabistona|Kabistoni
+Sercial		4
+Grillo	Riddu	1
+Melon de Bourgogne
+Glera		1
+Touriga Nacional		1,4
+Abouriou		2
+Parellada	Vitis vinifera 'Parellada'
+Molinara		1
+Frappato		1
+Mtsvane	Mtsvane Kakhetian
+Marzemino		1
+Auxerrois blanc
+Falanghina	Montecalvo|Biancazita|Biancozita|Biancuzita|Falanchina|Falanchina Bianca|Falanghina Verace|Falenghina|Falernina	1
+Loureiro	Loureiro Blanco|Loureiro Blanco grape|Loureiro Branco|Loureira	3
+Elbling	Elbling grape
+Mavro
+Cardinal	Cardinal grape	6
+Vidal blanc		2
+Regent
+Table grape	table grape variety
+Kyoho	Vitis vinifera ‘Kyoho’|Kioho
+Folle blanche
+Verdelho		4
+Tsolikouri
+Muscadelle
+Trollinger		1
+Aramon	Aramon grape|Aramon noir	2
+Black Muscat	Gulabi|Gamburg|Myrodato|Aleatico|Black Hamburg|Black Hamburg grape|Black Muscat grape|Black Muscat of Alexandria|Black of Alexandria
+Albana		1
+Xynisteri
+Cortese		1
+Croatina		1
+Ribolla Gialla	Rebula	1
+Fiano		1
+Freisa		1
+Sauvignonasse	Sauvignon vert	1
+Pinot Noir Précoce
+Piquepoul	Picpoul
+Irsai Olivér		5
+Rondo
+Delaware	Delaware grape	6
+Ansonica	Inzolia	1
+Sagrantino		1
+Greco		1
+Aleatico		1
+Bacchus	Bacchus grape|Bacchus Weiss grape|Bacchus Weiss
+Grolleau
+Öküzgözü	Okuezgoezue
+Gouais blanc
+Ancellotta		1
+Tinta Cão	Tinto Cao	4
+Athiri	Vitis vinifera ’Athíri’
+Raboso
+Mandilaria	Vitis vinifera ’Mandilariá’
+Ciliegiolo		1
+Pamid
+Vernaccia
+Poulsard
+Prié blanc		1
+Gaglioppo		1
+Erbaluce		1
+Baga
+Pearl of Csaba		5
+Clinton		6
+Cabernet Cortis
+Noah	Noah Bianca|Noah grape	6
+Prokupac
+Sumoll
+Zierfandler
+Neuburger
+Sezão	Souzão	3,4
+Uva di Troia		1
+Grechetto		1
+Clairette blanche		2
+Négrette
+Ruché
+Tinta Amarela	Trincadeira
+Fernão Pires	Maria Gomes
+Boal	Malvasia Fina|Malvasia Fina grape	4
+Acolon
+Bourboulenc
+Treixadura
+Gamaret		1
+Trepat
+Teroldego		1
+Tinta Negra Mole		3
+Grasă de Cotnari	Kövérszőlő	5
+Fumin		1
+Fer	Fer servadou
+Touriga Francesa
+Vespolina		1
+Seyval blanc	Seyve-Villard 5276
+Baco blanc
+Frühroter Veltliner
+Roter Veltliner
+Niagara	Niagara grape	6
+Hibernal
+Thomcord	A29-67	6
+Stanušina Crna
+Prieto Picudo
+Corvinone		1
+Khikhvi
+Ortega
+Kotsifali	Kotsifali grape|Vitis vinifera ’Kotsifáli’
+Arbane		2
+Jacquère
+Abbuoto		1
+Bombino bianco	Bombino|Bombino Bianco grape	1
+Petit Manseng		1
+Gros Manseng
+Len de l'El
+Red Globe	Olmo 10-23 D
+Rhoditis	Roditis|Vitis vinifera ’Rodítis’
+Siegerrebe
+Grignolino		1
+Rieslaner
+Arinto		1
+Refosco	Refosco Nostrano
+Petite Arvine		1
+Žametovka
+Alfrocheiro Preto
+Nosiola		1
+Cabernet Mitos		1
+Caladoc		1
+Aubun
+Hondarrabi Zuri	Txakoli|Courbu blanc|Courbu blanc grape|Hondarribi zuri
+Altesse
+Cabernet Dorsa
+Brachetto		1
+Blauburger
+Baroque
+Kéknyelű		5
+Bogdanuša
+Bombino nero	Bombino|Bombino Nero grape	1
+Caiño tinto		3,4
+Dimiat
+Italia	Idéal|Doña Sofia|Italia grape|Italian Muscat|Moscatel Italia|Moscatel Italiano|Moschato Rozaki|Muscat d'Italie|Pirovano 65	1
+Bianca		5
+Catawba	Singleton|Catawba grape|Red Muncy
+Shine Muscat		1
+Pálava		1
+Maratheftiko	Aloupostaphylo|Mavrospourtiko|Pampakia|Vambakadha|Vambakina
+Babić
+Dobričić
+Bonarda Piemontese	Charbono|Douce noir	1
+Tourbat	Tourbat grape	2
+Verduzzo		1
+Moschofilero	Vitis vinifera ’Moschofílero’
+Listán negro	Mission
+Maraština		1
+Espadeiro		3,4
+Krstač
+Abrusco		1
+Pigato		1
+Picolit		1
+Counoise
+Madeleine Angevine
+Castelão	Periquita
+Savatiano	Vitis vinifera ’Savvatianó’
+Nerello mascalese	Nerello Mascalese grape	1
+Robola	Vitis vinifera ’Rompóla’
+Rotgipfler
+Verduzzo Trevigiano		1
+Domina
+Passerina		1
+Argaman
+Morio Muscat
+Albillo		3
+Terret noir
+Verdiso		1
+Cayetana blanca	Cayetana	1
+Cereza
+Ezerjó		5
+Avanà	Avana grape
+César		1
+Schioppettino		1
+Durella		1
+Doña Blanca	Síria	4
+Timorasso		1
+Mauzac
+Albarola		1
+Duras
+Amigne
+Pelaverga		1
+Bondola
+Dinka	Kövidinka
+Bical
+Perle
+Alvarelhão
+Aurore	Seibel 5279	2
+Phoenix
+Norton	Norton grape|Cynthiana grape|Cynthiana	6
+Léon Millot
+Marechal Foch
+Frontenac	Frontenac grape|MN 1047|Minnesota 1047
+Ives noir	Ives grape|Ives Noir grape|Kittredge|Black Ives|Ives seedling|Ives’ Madeira Seedling|Bordô|Ives
+Marquette	Minnesota 1211|MN 1211
+Tamjanika
+Parraleta
+Zéta		5
+Lacrima		1
+Boğazkere
+Flame Seedless	F32-137
+Caíño blanco		3
+Chinuri
+Malagousia	Malagouzia|Vitis vinifera ’Malagouziá’
+Bayan Shirey
+Merlot blanc		2
+Zalema
+Godello		1,3
+Manseng noir	Espadeiro Mole|Manseng Noir grape
+Bronner		1
+Albalonga
+Malvar
+Ehrenfelser
+Pais
+Merseguera
+Perricone		1
+Garanoir		1
+Valdiguié
+Madrasa
+Moscato Giallo	Yellow Muscat	1
+Petit Meslier		2
+Refosco dal Peduncolo Rosso		1
+Rufete
+Areni	Areni Sev grape|Areni Sev
+Ruby Cabernet
+Bouvier
+Dunkelfelder
+Magliocco Canino		1
+Mondeuse noire		1
+Juhfark		5
+Arrouya noir	Arrouya grape|Arrouya Noir grape|Arrouya
+Kalecik Karası
+Caecuban wine
+Susumaniello		1
+Verdeca		1
+Albarossa		1
+Brun Argenté
+Coda di Volpe	Caprettone	1
+Colorino		1
+Siroka Melniska
+Avesso
+Criolla Grande		1
+Crouchen	Cape Riesling|Clare Riesling
+Montonico bianco	Montonico	1
+Debina	Vitis vinifera ’Ntempína’
+Téoulier
+Grand Noir de la Calmette
+Beba	Eva Beba	3
+Faberrebe
+Alarije
+Freisamer
+Dureza
+Argant	Argant grape|Gaensfuesser Blau|Gaensfuesser Blau grape
+Aidini	Aedani
+Barbaroux	Barbarossa|Barbaroux Rs
+Azal tinto
+Cserszegi fűszeres		5
+Schönburger
+Reichensteiner
+Goldriesling
+Bosco		1
+Bouchalès	Grapput
+Kanzler
+Terret gris
+Muscat bleu	Muscat Bleu grape
+Campbell Early	Campbell Early grape|Boscoso|Island Belle|Campbell’s Early|Early Campbell
+Cabernet blanc
+Canadice	Canadice grape|New York 45625
+Merzling
+Orion	Orion grape
+Triomphe d'Alsace	Triomphe|Triomphe d'Alsace grape
+Plavaie	Plavay
+Usakhelouri	Usakhelauri
+Pione
+Manto negro		3
+Mujuretuli	Mudshurestuli|Keduretuli|Mudzhuretuli
+Agh Shani
+Coronation	Coronation grape|Summerland 361|Sovereign Coronation
+Busuioacă de Bohotin
+Moristel
+Mtevandidi
+Antão Vaz
+Tavkveri
+Çavuş	Chaouch Blanc|Chaouch Blanc grape
+Smederevka	Dimyat
+Aubin blanc
+Beaunoir
+Teran grape	Terrano	1
+Romorantin
+Gouget noir		2
+Limnio	Vitis vinifera ’Limnió’
+Cornalin d'Aoste
+Helfensteiner
+Humagne Blanche
+Huxelrebe
+Muscardin
+Albaranzeuli nero		1
+Sciascinoso		1
+Monica		1
+Liatiko	Vitis vinifera ’Liátiko’
+Madeleine Royale
+Heroldrebe
+Ondenc
+Piedirosso	Taburno Piedirosso Sannio DOC
+Peloursin
+Knipperlé
+Negoska
+Vespaiola	Vespaiolo	1
+Fortana		1
+Tămâioasă românească
+Scuppernong		6
+Picardan
+Pineau d'Aunis
+Rabigato
+Ramisco
+Muscat Rouge à Petits Grains	Brown Muscat
+Arnsburger
+Nobling
+Hondarribi Beltza
+Mammolo		1
+Arrufiac
+Aspiran	Aspiran Noir
+Souvignier gris		1
+Tressot	Tressot noir
+Trousseau gris
+Würzer
+St. Croix
+Regner
+Aubin vert
+Juwel
+Optima
+Dameron		1
+Rabo de Ovelha		1
+Pardillo
+Gamay Blanc Gloriod
+Peurion
+Encruzado
+Tinta Carvalha
+Garrido Fino
+Sciacarello
+Forastera		1
+Vien de Nus		1
+Milgranet
+Chatus		1
+Rouge du Pays		1
+Étraire de la Dui	Beccu de l'Adui|Etraire|Etraire de l'adny|Etraire de l'adui|Etraire de la Dot|Etraire de la du|Etraire de la duy|Gros persan|Grosse Etraire
+Bianchetta Trevigiana	Vernazzola|Bianchetta Trevigiana grape	1
+Biancame	Bianchello	1
+Biancolella		1
+Zarya severa
+Chelois	Seibel 10878
+Diamond
+Alicante Ganzin
+Severny	Severnyi
+Chambourcin
+Himrod	New York 15310
+Traminette	New York 65.533.13
+Corot noir
+Schuyler	Boskoop’s Glory|Boskoop Blue
+Roublot
+Saint-Pierre Doré
+Sauvignon gris
+Ségalin
+Tinta Francisca
+Tazzelenghe		1
+Claverie
+Findling
+Pascal blanc
+Franc Noir de la Haute-Saône
+Malingre Précoce
+Diolinoir		1
+Arvesiniadu		1
+Girò	Girò di Cagliari DOC
+Mantonico bianco		1
+Cienna
+Baboso negro
+Beta
+Juan García
+Kratošija
+Klevner	Clevner grape|Clevner	1
+Lauzet
+Petit Rouge		1
+Graisse	President|Gras|Blanquette|Blanquette grise|Cargo saoumo|Cargo saumo|Chalosse|Cholosse|Clairette egreneuse
+Grk Bijeli
+Terrantez
+Sacy
+Orléans
+Jurançon
+Merille
+Maceratino	Ribona	1
+Mavrotragano
+Meslier-Saint-François
+Molette
+Muscat Rose à Petits Grains		1
+Mourisco tinto	Mourisco|Marufo|Marufo grape
+Ortrugo		1
+Persan
+Pignolo		1
+Wildbacher		1
+Mondeuse blanche
+Tibouren	Tibouren grape
+Braquet
+Terret blanc
+Arbois
+Avarengo		1
+Rotberger
+Ehrenbreitsteiner
+Affenthaler	Affenthaler grape|Blauer Affenthaler|Blauer Affenthaler grape
+Bonamico	Bonamico grape	1
+Borba blanca
+Somerset Seedless	Elmer Swenson 12-7-98|ES 12-7-98|ES 12-7
+Roussin de Morgex
+Vuillermin		1
+Bukettraube		1
+Portan
+Calitor		1
+Camaralet		1
+Drupeggio		1
+Carricante		1
+Castets		1
+Catanese nero		1
+Chasan		1
+Chelva	Montúa	1
+Clairette rose		1
+Cococciola		1
+Completer		1
+Bellone		1
+Bachet noir
+Savagnin rose
+Brun Fourca
+Vilana	Velana|Belana|Vitis vinifera ’Vilána’
+Nuragus	Nuragus grape	1
+Karasakız		1
+Niabell	California concord grapes	1
+Alcañón
+Ġellewża	Gelleuza
+Tintilia		1
+Mornen noir
+Listan Prieto	Mission
+Papazkarası
+Béquignol noir	Bequignol Noir grape
+Rossignola		1
+Malverina
+Chancellor	Seibel 7053|S 70-53
+Canari noir
+Plantet	Seibel 5455|S-8357
+Royalty
+Uva Rara		1
+Verdesse
+Villard grapes	Seyve-Villard 18-315|S.V. 18-315|Villard Noir
+Viosinho		1
+Vital
+Baratuciat	Baratuciat grape	1
+Albaranzeuli bianco		1
+Asprinio bianco		1
+Luglienga
+Aurelius
+Gringet
+Vugava
+Montepila
+Donzelinho branco
+Douce Noire grise
+Pascale di Cagliari
+Listán de Huelva
+Emperor
+Romeiko	Mavroromeiko
+Nasco		1
+Biancone di Portoferraio
+Cayuga White
+Couderc noir
+De Chaunac	Seibel 9549
+Rosette	Seibel 9549
+Edelweiss	ES 40
+Melody
+Flora	California H 59-90
+Flot rouge	Flot Rouge grape
+Kay Gray	Elmer Swenson 1-63|ES 1-63
+Vignoles
+Jaeger 70	Munson
+Landot noir	Landot 4511
+La Crescent	La Crescent grape
+La Crosse	ES 294|LaCrosse
+Landal noir	Landal grape|Landot 244|Landal
+Breidecker
+Chardonel
+Retagliado bianco		1
+Räuschling
+Servanin
+Tamarez
+Tarrango
+Favorita		1
+Negrara		1
+Alexander	Tasker's Grape
+Cabernet Gernischt
+Romé
+Gamay Beaujolais
+Prensal
+Forcallat tinta
+Loureira Tinta
+Emir	Emir wine
+Vigiriega
+Jaén tinto
+Neyret		1
+Rèze
+Oseleta	Oselina|Useleta	1
+Moreto
+Joubertin
+Montù
+Morrastel Bouschet
+Muscat d'Eisenstadt	Muscat Precoce de Saumur
+Nocera		1
+Pampanuto		1
+Petit Bouschet
+Pollera nera		1
+Bouteillan noir	Bouteillan Noir grape
+Aragnan blanc
+Bonda		1
+L'Acadie blanc	Vineland 53261
+Martha
+Valiant	South Dakota 72S15
+Vanessa	Vanessa grape|Vanessa Seedless|Vineland 65164
+Cotton Candy grapes	IFG Seven|IFG 048-221|Cotton Candy
+Carignan Blanc		1
+Chenel		1
+Cesanese Comune		1
+Taminga
+Goldburger		1
+Cornifesto		1
+Colombana nera	Colombana Nera grape	1
+Azal branco
+Barsaglina		1
+Hron
+Magliocco Dolce		1
+Piccola nera		1
+Rimava
+Valentino nero
+Vermentino nero		1
+Tempranillo blanco
+Pedro Giménez
+Österreichisch-Weiß	Oesterreichisch Weiss grape|Oesterreichisch Weiss
+Autumn Royal	Autumn Royal grape|Autumn Royal Seedless	6
+Hebén	Gibi
+Mars grape	Mars seedless grape|Ark. 1508|Arkansas 1508
+Vidiano
+Lagorthi	Vitis vinifera ’Lagórthi’
+Lakemont	New York 15305
+Krasnostop	Krasnostop Zolotovsky
+Amlakhu		1
+Minnesota 78
+Misket Cherven
+Mission
+Caprettone		1
+Onaka
+Karalahna		1
+Uva di Puglia	Apulia grape|Uva di Puglia IGP|Uva di Puglia PGI	1
+Bianco d'Alessano	Bianco d'Alessano grape	1
+Thrapsathiri
+Verdea		1
+Agawam	Agavam|Agawam grape|Rogers 15|Rogers' Hybrid Nr. 15	6
+Goethe	Goethe grape	6
+Roesler
+Albanella
+Oeillade noire
+St. Pepin	Elmer 282
+Vitovska
+Swenson Red	Elmer Swenson 439|ES 439
+Valvin muscat
+Weldra
+Albanello bianco		1
+Massasoit
+Narince	Narince (grape)
+Herbert		6
+Bigolona		1
+Escanyavella		3
+Marechal Joffre
+Acitana
+Addoraca
+Aglianicone		1
+Alionza		1
+Barbera Sarda		1

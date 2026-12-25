@@ -1,0 +1,163 @@
+Carrot
+Broccoli
+Potato
+Onion
+Lettuce
+Cucumber
+Tomato
+Corn	sweetcorn
+Cabbage
+Spinach
+Cauliflower
+Peas
+Celery
+Pepper	bell pepper|capsicum
+Eggplant	aubergine
+Asparagus
+Zucchini	courgette
+Kale
+Radish
+Garlic
+Sweet potato
+Pumpkin
+Beetroot	beet
+Turnip
+Green beans	green bean
+Squash
+Brussels sprouts
+Leek
+Mushroom
+Artichoke
+Parsnip
+Rutabaga	swede
+Okra
+Butternut squash
+Bok choy	pak choi
+Yam
+Ginger
+Avocado
+Chilli	chili pepper
+Scallion	spring onion|green onion
+Shallot
+Fennel
+Chard	swiss chard
+Collard greens
+Arugula	rocket
+Watercress
+Endive
+Radicchio
+Romaine	cos
+Iceberg lettuce
+Kohlrabi
+Jicama
+Cassava	yuca|manioc
+Taro
+Daikon
+Horseradish
+Wasabi
+Celeriac	celery root
+Salsify
+Scorzonera
+Jerusalem artichoke	sunchoke
+Chicory
+Escarole
+Frisee
+Mustard greens
+Turnip greens
+Beet greens
+Dandelion greens	dandelion
+Sorrel
+Purslane
+Samphire
+Sea kale
+Nettle
+Fiddlehead
+Ramps
+Nopales	nopal|cactus
+Chayote
+Bitter melon	bitter gourd
+Bottle gourd	calabash
+Ridge gourd
+Snake gourd
+Winter melon
+Spaghetti squash
+Acorn squash
+Delicata squash
+Kabocha
+Pattypan squash
+Hubbard squash
+Marrow
+Snow peas	mangetout
+Sugar snap peas
+Edamame
+Broad beans	fava beans
+Lima beans
+Kidney beans
+Runner beans
+Chickpeas
+Lentils
+Black-eyed peas
+Soybean
+Bean sprouts
+Bamboo shoots
+Water chestnut
+Lotus root
+Burdock	gobo
+Seaweed
+Kelp
+Nori
+Wakame
+Napa cabbage	chinese cabbage
+Savoy cabbage
+Red cabbage
+Broccolini	tenderstem broccoli
+Broccoli rabe	rapini
+Romanesco
+Gai lan	chinese broccoli
+Choy sum
+Tatsoi
+Mizuna
+Komatsuna
+Water spinach	morning glory
+Amaranth
+Malabar spinach
+New zealand spinach
+Cardoon
+Hearts of palm
+Olive
+Capers
+Tomatillo
+Jalapeno
+Habanero
+Cayenne
+Poblano
+Microgreens
+Cress
+Alfalfa sprouts
+Mache	lamb's lettuce|corn salad
+Rampion
+Skirret
+Oca
+Ulluco
+Mashua
+Yacon
+Arracacha
+Crosne
+Ahipa
+Malanga
+Eddo
+Konjac
+Kai-lan
+Garlic scapes
+Rhubarb
+Red onion
+Cipollini
+Rocambole
+Pea shoots
+Agretti
+Puntarelle
+Tindora	ivy gourd
+Drumstick	moringa
+Cassava leaves
+Celtuce
+Baby corn

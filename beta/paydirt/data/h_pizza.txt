@@ -1,0 +1,204 @@
+Pepperoni
+Cheese	mozzarella
+Mushroom
+Sausage
+Pineapple
+Ham
+Olives	black olives
+Onion
+Bacon
+Peppers	bell pepper|green pepper
+Tomato
+Basil
+Chicken
+Spinach
+Anchovies
+Jalapeno
+Garlic
+Beef	ground beef
+Salami
+Feta
+Red onion
+Parmesan
+Artichoke
+Ricotta
+Tomato sauce	marinara
+Prosciutto
+Arugula	rocket
+Green olives
+Meatball
+Buffalo chicken
+Bbq sauce
+Sun-dried tomato
+Corn	sweetcorn
+Egg
+Goat cheese
+Gorgonzola	blue cheese
+Eggplant	aubergine
+Zucchini	courgette
+Banana pepper
+Broccoli
+Shrimp	prawn
+Tuna
+Pesto
+Oregano
+Chorizo
+Chili flakes	red pepper flakes
+Truffle oil
+Truffle
+Hot honey
+Honey
+Capers
+Provolone
+Burrata
+Roasted red pepper
+Pulled pork
+Steak
+Philly steak
+Canadian bacon
+Turkey
+Duck
+Lamb
+Kebab	doner
+Salmon	smoked salmon
+Crab
+Lobster
+Clams
+Mussels
+Squid	calamari
+Octopus
+Kale
+Asparagus
+Avocado
+Potato
+Sweet potato
+Butternut squash
+Pumpkin
+Caramelized onion
+Leek
+Scallion	green onion|spring onion
+Shallot
+Rosemary
+Thyme
+Sage
+Parsley
+Cilantro	coriander
+Fennel
+Nduja
+Pancetta
+Speck
+Mortadella
+Soppressata
+Capicola	capocollo|coppa
+Bresaola
+Guanciale
+Lardo
+Pecorino	pecorino romano
+Fontina
+Asiago
+Gouda
+Cheddar
+Swiss cheese
+Brie
+Camembert
+Stracciatella
+Scamorza
+Mascarpone
+Cream cheese
+Halloumi
+Paneer
+Gruyere
+Vegan cheese
+Tofu
+Seitan
+Tempeh
+Pickles
+Sauerkraut
+Kimchi
+Pear
+Fig
+Apple
+Grape
+Peach
+Mango
+Banana
+Cranberry
+Pomegranate
+Walnut
+Pine nuts
+Pistachio
+Almond
+Cashew
+Peanut
+Ranch
+Alfredo
+Balsamic glaze
+Sriracha
+Mayonnaise	mayo
+Curry
+Tikka	chicken tikka
+Mac and cheese
+French fries	chips
+Doritos
+Hot dog
+Pastrami
+Corned beef
+Gyro meat
+Al pastor
+Carnitas
+Beans	black beans
+Refried beans
+Salsa
+Sour cream
+Taco meat
+Pepperoncini
+Poblano
+Habanero
+Giardiniera
+Radicchio
+Endive
+Squash blossom	zucchini flower
+Nettle
+Ramps
+Chives
+Dill
+Cauliflower
+Brussels sprouts
+Beetroot	beet
+Carrot
+Peas
+Lentils
+Chickpeas
+Cabbage
+Nori	seaweed
+Caviar
+Sardine
+Herring
+Eel
+Snail	escargot
+Alligator
+Venison
+Elk
+Reindeer
+Bison
+Kangaroo
+Emu
+Crocodile
+Rabbit
+Wild boar
+Liver
+Foie gras
+Nutella
+Marshmallow
+Chocolate
+Chocolate chips
+Oysters
+Scallops
+Furikake
+Bonito flakes
+Mochi
+Natto
+Za'atar
+Tahini
+Hummus
+Labneh

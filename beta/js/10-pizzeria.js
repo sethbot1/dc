@@ -213,20 +213,24 @@ function slash(x0,y0,x1,y1){if(st!=="play")return;const dx=x1-x0,dy=y1-y0,L2=dx*
 // ---------- render ----------
 function scene(g,W,H,dpr,live){g.setTransform(dpr,0,0,dpr,0,0);const sx=shake>0?rr(-1,1)*shake*16*U:0,sy=shake>0?rr(-1,1)*shake*16*U:0;g.translate(sx,sy);
   if(bg&&live)g.drawImage(bg,0,0,W,H);else paintRoom(g,W,H);fire(g,W,H);
-  for(const s of splats){g.globalAlpha=Math.min(.55,s.life/3*.55);g.fillStyle=s.c;circ(g,s.x,s.y,s.r*.55);for(let i=0;i<7;i++){const a=sr(s.seed,i)*TAU,d=s.r*(.5+.6*sr(s.seed,i+7));circ(g,s.x+Math.cos(a)*d,s.y+Math.sin(a)*d,s.r*(.1+.14*sr(s.seed,i+3)))}}g.globalAlpha=1;
+  // comic-book speed lines burst out of the oven, harder while a combo is running
+  {const cy=H*.84,ox=W/2,k=live?R&&R.cn>1?.2:.075:.12;g.save();g.beginPath();g.rect(0,0,W,cy);g.clip();g.globalCompositeOperation="lighter";g.fillStyle=`rgba(255,150,60,${k})`;for(let i=0;i<22;i++){const a=Math.PI+i*Math.PI/22+Math.sin(t*.4)*.03,w=.035+.03*sr(i,3);g.beginPath();g.moveTo(ox+Math.cos(a)*H*.5,cy+Math.sin(a)*H*.5);g.lineTo(ox+Math.cos(a-w)*W,cy+Math.sin(a-w)*W);g.lineTo(ox+Math.cos(a+w)*W,cy+Math.sin(a+w)*W);g.fill()}g.restore()}
+  const g0=g,ik=INK.layer(g);
+  for(const s of splats){g.globalAlpha=Math.min(.55,s.life/3*.55);g.fillStyle=s.c;circ(g,s.x,s.y,s.r*.55);for(let i=0;i<7;i++){const a=sr(s.seed,i)*TAU,d=s.r*(.5+.6*sr(s.seed,i+7));circ(g,s.x+Math.cos(a)*d,s.y+Math.sin(a)*d,s.r*(.1+.14*sr(s.seed,i+3)))}}g.globalAlpha=1;if(ik)g=ik;
   for(const p of pcs){g.save();g.translate(p.x,p.y);g.rotate(p.a);g.globalAlpha=Math.min(1,p.life*2);g.drawImage(p.h.c,-p.h.sz/2,-p.h.sz/2,p.h.sz,p.h.sz);g.restore()}g.globalAlpha=1;
   for(const o of items){g.save();g.translate(o.x,o.y);g.fillStyle="rgba(0,0,0,.18)";g.beginPath();g.ellipse(o.r*.12,o.r*.2,o.r,o.r*.9,0,0,TAU);g.fill();
     if(T[o.k].fx==="gold"){g.fillStyle=`rgba(255,220,90,${.25+.15*Math.sin(t*10)})`;circ(g,0,0,o.r*1.35)}g.rotate(o.a);drawItem(g,o.k,o.r,o.seed,t);g.restore()}
   for(const p of parts){g.globalAlpha=Math.min(1,p.life*2.5);g.fillStyle=p.c;circ(g,p.x,p.y,p.r)}g.globalAlpha=1;
   if(trail.length>1){const k=KN[pzS().kn],now=t;g.lineCap="round";g.lineJoin="round";
     for(const[col,wm,al]of[[k.g,2.6,.35],[k.c,1,1]]){for(let i=1;i<trail.length;i++){const a=trail[i-1],b=trail[i],f=1-(now-b.t)/.14;if(f<=0)continue;g.strokeStyle=col;g.globalAlpha=al*f;g.lineWidth=Math.max(1,(2+7*f*i/trail.length)*U*k.w*wm);g.beginPath();g.moveTo(a.x,a.y);g.lineTo(b.x,b.y);g.stroke()}}g.globalAlpha=1}
+  if(ik){g=g0;INK.show(g,"comic",ik,{t,still:!live})}
   g.setTransform(dpr,0,0,dpr,0,0);
   if(R&&R.fx.freeze>0&&st==="play"){g.fillStyle=`rgba(150,215,255,${Math.min(.22,R.fx.freeze*.1)})`;g.fillRect(0,0,W,H)}
   if(R&&R.fx.frenzy>0&&st==="play"){g.fillStyle=`rgba(255,90,20,${Math.min(.12,R.fx.frenzy*.05)})`;g.fillRect(0,0,W,H)}
   if(flash>0){g.fillStyle=`rgba(255,250,230,${flash*.8})`;g.fillRect(0,0,W,H)}
   for(const p of pops){g.globalAlpha=Math.min(1,p.life*2);g.textAlign="center";g.textBaseline="middle";g.font=`900 ${Math.round((p.big?26:p.sm?17:20)*U)}px 'DM Sans',sans-serif`;g.lineWidth=4;g.strokeStyle="rgba(40,12,6,.75)";g.strokeText(p.txt,p.x,p.y);g.fillStyle=p.c;g.fillText(p.txt,p.x,p.y)}g.globalAlpha=1;
   if(R&&live)hud(g,W,H)}
-function hud(g,W,H){const u=cl(W/900,.7,1.2),out=(s,x,y,f,c,al="left")=>{g.font=f;g.textAlign=al;g.textBaseline="top";g.lineWidth=5;g.strokeStyle="rgba(40,12,6,.7)";g.strokeText(s,x,y);g.fillStyle=c;g.fillText(s,x,y)};
+function hud(g,W,H){if(DEMO)return;const u=cl(W/900,.7,1.2),out=(s,x,y,f,c,al="left")=>{g.font=f;g.textAlign=al;g.textBaseline="top";g.lineWidth=5;g.strokeStyle="rgba(40,12,6,.7)";g.strokeText(s,x,y);g.fillStyle=c;g.fillText(s,x,y)};
   if(st==="play"||st==="end"){const z=pzS();out(nf(R.score),16*u,12*u,`900 ${Math.round(40*u)}px 'DM Sans',sans-serif`,"#ffe9b8");out(L("Best ","Record ")+nf(mode==="rush"?z.br:z.bc),18*u,58*u,`700 ${Math.round(13*u)}px 'DM Sans',sans-serif`,"#f3d6b0");
     if(mode==="rush"){const s=Math.ceil(R.left);out(`0:${String(s).padStart(2,"0")}`,W-16*u,12*u,`900 ${Math.round(34*u)}px 'DM Sans',sans-serif`,s<=10&&s%2?"#ff8a7a":"#ffe9b8","right")}
     else for(let i=0;i<3;i++){const x=W-(26+i*36)*u,y=30*u,on=i<R.strikes;g.save();g.translate(x,y);g.lineCap="round";g.lineWidth=(on?7:5)*u;g.strokeStyle=on?"#e5352a":"rgba(255,233,184,.35)";g.beginPath();g.moveTo(-11*u,-11*u);g.lineTo(11*u,11*u);g.moveTo(11*u,-11*u);g.lineTo(-11*u,11*u);g.stroke();g.restore()}
@@ -236,7 +240,7 @@ function hud(g,W,H){const u=cl(W/900,.7,1.2),out=(s,x,y,f,c,al="left")=>{g.font=
     for(const m of R.miss){g.globalAlpha=Math.min(1,m.life);g.strokeStyle="#ff4a3a";g.lineWidth=6*u;g.lineCap="round";const x=m.x,y2=H-28*u;g.beginPath();g.moveTo(x-12*u,y2-12*u);g.lineTo(x+12*u,y2+12*u);g.moveTo(x+12*u,y2-12*u);g.lineTo(x-12*u,y2+12*u);g.stroke()}g.globalAlpha=1;
     if(pzS().rounds<2&&R.e<6&&st==="play"){g.globalAlpha=.85+Math.sin(t*5)*.15;out(L("SWIPE ACROSS THE FOOD TO SLICE · never the pineapple!","PASSA SOPRA IL CIBO PER TAGLIARE · mai l'ananas!"),W/2,H-62*u,`900 ${Math.round(16*u)}px 'DM Sans',sans-serif`,"#ffffff","center");g.globalAlpha=1}}}
 function render(){if(!cv)return;const g=cv.getContext("2d"),{W,H,dpr}=lay;if(!W)return;scene(g,W,H,dpr,1)}
-function layout(){const f=$("pzField"),dpr=Math.min(2,devicePixelRatio||1),W=f.clientWidth,H=f.clientHeight;if(!W||!H)return;const o=lay.W?{W:lay.W,H:lay.H}:null;
+function layout(F){const f=F&&F.film?F:$("pzField"),dpr=Math.min(2,devicePixelRatio||1),W=f.clientWidth,H=f.clientHeight;if(!W||!H)return;const o=lay.W?{W:lay.W,H:lay.H}:null;
   cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);lay={W,H,dpr};U=cl(Math.min(W,H)/560,.62,1.5);buildBg();
   if(o&&(o.W!==W||o.H!==H)){const sx=W/o.W,sy=H/o.H;for(const a of[items,pcs,parts,splats])for(const p of a){p.x*=sx;p.y*=sy}}}
 function frame(now){raf=0;if(!open)return;const dt=Math.min(.05,(now-(lastF||now))/1000);lastF=now;step(dt);render();uiT-=dt;if(uiT<=0){uiT=.3;ui()}raf=requestAnimationFrame(frame)}
@@ -284,4 +288,15 @@ function mini(c){if(open)return;const sv={items,pcs,parts,splats,pops,trail,R,la
   for(let i=0;i<12;i++){const a=i*.52;parts.push({x:cut.x+Math.cos(a)*rr(10,40)*U,y:cut.y+Math.sin(a)*rr(10,40)*U,r:rr(1.5,3.5)*U,c:"#d23a28",life:1})}
   trail=[];for(let i=0;i<10;i++)trail.push({x:W*(.4+i*.04),y:H*(.55-i*.045),t:t-.13+i*.012});
   const kn=pzS().kn;scene(c.getContext("2d"),W,H,1,0);({items,pcs,parts,splats,pops,trail,R,lay,U,t,st}=sv)}
-return{open:openPZ,close:closePZ,get isOpen(){return open},mini,stats:pzS,_dbg:()=>({get R(){return R},get items(){return items},get st(){return st},get lay(){return lay},toss,slash,newRound,step})}})();
+// the intro's camera crew: real game, scripted shots, on a copy of the save (see js/22-intros.js)
+const film={k:"pz",cv:()=>cv,
+ load(F){cv=$("pzcv");pzS().kn=KN.length-1;layout(F);newRound("rush");splats=[]},
+ shot(i){film.i=i;items=[];pcs=[];pops=[];film.nx=0;film.sw=null;R.next=1e9;R.fx={freeze:0,frenzy:0,gold:i===1?9:0};if(i===2)splats=[]},
+ run(dt,i,q){const{W,H}=lay;R.next=1e9;R.left=60;R.fx.freeze=0;film.nx-=dt;
+  if(i<2&&film.nx<=0){film.nx=i?.1:.17;toss(i?pick(["gold","marg","pep","tom","chz"]):pick(COMMON),i&&Math.random()<.6?(Math.random()<.5?-1:1):0)}
+  if(i===2){if(!film.pine){film.pine=1;toss("pine");const o=items[items.length-1];o.x=W/2;o.y=H*.5;o.vx=0;o.r=Math.min(W,H)*.2}const o=items[0];if(o){o.x=W/2;o.y=H*(.52-.05*q);o.vy=0;o.vx=0;o.va=1.4}}
+  if(i<2){let s=film.sw;if(!s||s.k>=1){const c=items.filter(o=>!o.cut&&T[o.k].fx!=="freeze"&&!T[o.k].bomb&&o.y<H*.86);if(c.length){const o=c[c.length*Math.random()|0],a=rr(-.7,.7)+(Math.random()<.5?Math.PI:0),l=W*.3,x=o.x+o.vx*.05,y=o.y+o.vy*.05;s=film.sw={k:0,x0:x-Math.cos(a)*l,y0:y-Math.sin(a)*l,x1:x+Math.cos(a)*l,y1:y+Math.sin(a)*l}}else s=null}
+   if(s){const n=4;for(let j=0;j<n;j++){const a=s.k,b=Math.min(1,a+dt/(.12*n)),p=k=>[s.x0+(s.x1-s.x0)*k,s.y0+(s.y1-s.y0)*k+Math.sin(k*Math.PI)*-H*.05],A=p(a),B=p(b);slash(A[0],A[1],B[0],B[1]);trail.push({x:B[0],y:B[1],t:t+j*dt/n});s.k=b}}}
+  if(R.cn>=0)R.lx=W/2;step(dt);if(i===2){flash=0;if(q<.05)trail=[]}msgT=9;$("pzMsg").textContent="";pops=pops.filter(p=>!p.big&&i!==2);render()},
+ off(){items=[];pcs=[];parts=[];splats=[];pops=[];trail=[];R=null;st="menu";film.pine=0;shake=flash=0}};
+return{film,open:openPZ,close:closePZ,get isOpen(){return open},mini,stats:pzS,_dbg:()=>({get R(){return R},get items(){return items},get st(){return st},get lay(){return lay},toss,slash,newRound,step})}})();

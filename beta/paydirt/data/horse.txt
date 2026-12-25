@@ -1,0 +1,469 @@
+Arabian horse	Arabian|Arab horse|washin
+Mustang	mustangs	1,9
+Thoroughbred	Thoroughbred horse|Thoroughbred racehorse|Thoroughbred breed	5
+Lipizzan	Lipizzaner|Lipizzan horse
+Akhal-Teke	Akhal-teke horse
+Friesian horse	Friesian
+Andalusian horse	Andalusian	6
+Appaloosa		1
+Shetland pony	Shetland
+Icelandic horse	Icelandic
+Clydesdale horse	Clydesdale
+Standardbred	Standardbred horse	1
+American Quarter Horse	Quarter horse|American Quarter	1
+Percheron		2
+Mongolian horse	breed|Mongolian
+Haflinger		7
+Shire horse	Shire
+Morgan horse	Morgan	1
+Konik
+Karabakh horse	Karabakh
+Falabella
+Bashkir horse	Bashkir|Bashkir pony	3
+Belgian Draught	Brabant|Brabander|Brabançon|Brabants trekpaard|Cheval de trait belge
+Barb horse	Berber horse|Barb
+Fjord horse	Fjord
+Hackney horse	Hackney
+Yakutian horse	Yakutian
+Hucul pony	Huțan|Huțul|Hucul horse|Hucul Ponies|Hucul
+Holsteiner	Holsteiner horse	4
+Trakehner
+Lusitano	Lusitano horse
+Anglo-Arabian
+Ardennais	Ardennes horse	2
+Hanoverian horse	Hanoverian	4
+Camargue horse	Camarguais|Camargue	2
+Russian Don		3
+Orlov Trotter		3
+Brumby
+Connemara pony	Connemara
+Welsh Pony and Cob	Welsh pony
+Exmoor pony	Exmoor	5
+Marwari horse	Marwari
+American Saddlebred		1
+Cleveland Bay
+Kabarda horse	Kabarda	3
+American Paint Horse	American Paint	1
+Finnhorse	Finnish Horse|Finnish Universal
+Tennessee Walking Horse	Walker|TWH|Tennessee walker|Walking horse|Tennessee Walking
+Gypsy horse	Tinker|Gypsy Cob|Gypsy Vanner Horse|Irish Cob|Gypsy	5
+Budyonny horse	Budyonny	3
+New Forest pony	New Forest	5
+Sorraia	Sorraia horse
+Gotland Russ	Gotland Pony
+Selle Français		2
+Suffolk Punch	Suffolk|Punch|Suffolk horse
+Caspian horse	Caspian
+Nonius horse	nonius
+Oldenburger	Oldenburg horse	4
+Noriker	Norico-Pinzgauer|Pinzgauer|Noriker horse
+Zaniskari	Zanskari
+Pottok		2,6
+Boulonnais horse	Boulonnais	2
+Dartmoor pony	Dartmoor
+American Cream Draft		1
+Alter Real
+Vladimir Heavy Draft		3
+Dølehest	Dole|Dølahest|Dole Gudbrandsdal
+Kazakh horse	Kazakh
+Knabstrupper
+Highland pony	Garron|Highland
+Shagya Arabian	Shagya arab
+Dutch Warmblood	Koninklijk Warmbloed Paard Nederland|KWPN
+Breton horse	Breton	2
+Banker horse	Banker	1
+Criollo horse	Criollo|Crioulo	8
+Ferghana horse	Ferghana
+Žemaitukas
+Dales Pony	Dales
+Heck horse	Heck	4
+Fell pony	Fell	5
+Faroe pony	Faroe
+Paso Fino
+Bosnian Mountain Horse	Bosniak|Bosnian Pony|Bosnian Mountain
+Estonian Native horse	Estonian horse|Estonian Native
+Rocky Mountain Horse	Rocky Mountain	1
+Kathiawari horse	Kathiawari
+Turkoman horse	Turkoman
+Altai horse	Altai	3
+Nisean horse	Nesaian horse|Nisaean horse|Nisaian horse|Nisayan horse|Nisean
+Azteca horse	Azteca
+Missouri Fox Trotter		1
+Russian Trotter		3
+Irish Draught
+Jutland horse	Jutland
+Mérens horse	Mérens	2
+Furioso-North Star	Mezőhegyes Halfbred
+Peruvian Paso
+Tersk horse	Tersky|Tersk	3
+Asturcón		6
+Irish Sport Horse	Irish Hunter|Irish Sport
+Kustanai horse	Kustanair|Kustanai
+Poitevin horse	Poitevin	2
+Iomud
+Dülmener	Dülmen Pony	4
+Black Forest Horse	Black Forest	4
+Waler	Waler horse
+Freiberger	Jura|Franches-Montagnes|Cheval du Jura|Franc-Montagnard
+Pindos Pony	Pindos
+Boerperd	Boer pony
+Frederiksborger	Frederiksborg horse
+Aegidienberger		4
+American Bashkir Curly		1
+Međimurje horse	Murakoz horse|Međimurje
+Manipuri pony	Manipuri horse|Meetei horse|Meetei pony|Meitei horse|Meitei pony|Manipuri
+Nordlandshest/Lyngshest
+Mallorquín		6
+Timor Pony	Timor
+Kyrgyz Horse	Kirgiz Horse|Kyrgyz
+Menorquín horse	Menorquín	6
+Maremmano		7
+Murgese		7
+Albanian horse	Albanian
+Java Pony	Java
+Skyros Pony	Skyros
+Karabair
+Australian Pony	Australian
+Nokota horse	Nokota	1
+Canadian horse	Canadian	9
+North Swedish Horse	North Swedish
+Mangalarga Marchador		8
+Bardigiano		7
+Tori horse	Tori
+French Trotter		2
+Bali Pony	Bali
+Garrano	Garrano horse
+Gidran
+Abaco Barb	Abaco Spanish Colonial Horse
+Swedish Warmblood
+Pony of the Americas		1
+Yonaguni horse	Yonaguni pony|Yonaguni
+Kerry Bog Pony	Kerry Bog
+Australian Stock Horse	Stockhorse|Australian Stock
+Chincoteague pony	Chincoteague|Assateague|Assateague horse|Assateague pony|Chincoteague horse|wild pony	1
+Vyatka horse	Vyatka	3
+American Shetland Pony	American Shetland	1
+Soviet Heavy Draft		3
+Kladruber
+Hispano-Árabe		6
+Posavac	Posavac horse
+Tokara horse	Tokara pony|Tokara
+Latvian horse	Latvijas šķirne|Latvian
+Gelderlander	Gelderland horse
+Schleswig Coldblood	Schleswig horse	4
+Kiso Horse	Kiso
+Westphalian horse	Westphalian	4
+Rhenish German Coldblood	Rhenish-German Cold-Blood	4
+Sable Island horse	Sable Island Pony|Sable Island	9
+Giara horse	Giara	7
+Dutch Draft	Dutch Heavy Draft|Zeeland Horse
+Trait du Nord	Ardennais du Nord	2
+Wielkopolski
+Spiti Horse	Spiti
+Jeju horse	Jeju
+Dosanko	Dosanko pony|Hokkaido Pony
+Dongola horse	Dongola
+Galician horse	Galician Pony|Galician	6
+Auxois		2
+Belgian Warmblood	BWP|Belgisch Warmbloed|Belgisch warmbloed paard
+Czech Warmblood	Czech warm blood
+Morab		1
+Galloway pony	Galloway	5
+Tibetan pony	Tibetan horse|Tibetan
+Groninger	Groningen horse
+Lithuanian Heavy Draught	Lithuanian Coldblood
+Landais pony	Landais	2
+Sumbawa Pony	Bima|Sumbawa
+Lokai
+Campolina		8
+Norman Cob	Cob Normand	2
+Italian Heavy Draft	TPR	7
+Misaki horse	Misaki
+Miyako horse	Miyako pony|Miyako
+Ukrainian Riding Horse	Ukrainian Saddle Horse|Ukrainian Riding
+Karachay horse	Karachay	3
+American Walking Pony	American Walking	1
+Adaev
+Galiceno
+Riwoche horse	Riwoche
+Namib Desert Horse	The feral horses of Garub|Namib Desert
+Ostfriesen and Alt-Oldenburger		4
+Eriskay Pony	Eriskay
+Lundy Pony	Lundy	5
+Belarusian Harness Horse	Byelorussian Harness|Belarusian Harness
+Norfolk Trotter
+Taishū horse	Taishuh|Taishū
+Noma horse	Noma pony|Noma
+Hackney pony	Hackney
+Losino horse	Losino	6
+Corsican horse	Corsican	2
+Chilean horse	Chilean
+Riding pony	Riding	5
+Sandalwood Pony	Sandalwood
+Messara horse	Cretan horse|Messara
+Neapolitan horse	Neapolitan	7
+Kentucky Mountain Saddle Horse	Kentucky Mountain Saddle	1
+Salernitano	Salerno horse	7
+German Riding Pony	German Riding	4
+Kurdish horse	Kurd horse|Kurdish
+Pintabian		1
+French Saddle Pony	French Saddle	2
+Silesian Warmblood	Silesian horse
+Indian half-bred
+Anglo-Norman horse	Anglo-Norman	2
+Scandinavian Coldblood Trotter	Coldblood trotter
+Basuto Pony	Basuto
+Batak pony	Batak
+Danish Warmblood
+Sardinian Anglo-Arab		7
+Russian Heavy Draft		3
+Colorado Ranger		1
+Comtois	Comtois horse	2
+Rhinelander horse	Rhinelander	4
+Deliboz
+American Miniature Horse	American Miniature	1
+Florida Cracker Horse	Florida Cracker	1
+Henson horse	Henson	2
+American White and American Creme Horse Registry	American creme and white horse registry	1
+Peneia Pony	Peneia
+Danube Delta horse	Danube Delta
+Kiger mustang		1
+Mangalarga		8
+Zweibrücker		4
+Kisber Felver
+Württemberger		4
+AraAppaloosa		1
+Einsiedler	Cavallo della Madonna
+New Altai	Chara	3
+Quarab		1
+Novokirghiz
+Priob	Ob pony	3
+Australian Riding Pony	Australian Pony|Australian Riding
+Spotted Saddle Horse	Spotted Saddle	1
+Croatian Coldblood
+Pleven horse	Pleven
+East Bulgarian
+Mecklenburger		4
+Bavarian Warmblood	Bayrisches Warmblut	4
+Balochi horse	Baluchi horse|Balochi
+Yili horse	Yili	10
+Hequ horse	Hequ
+Kinsky horse	Kinsky
+Monterufolino		7
+Carthusian Spanish horse	Cartujano|Carthusian|Carthusian Spanish	6
+Pampa Horse	Pampa	8
+Tawleed
+Hungarian Sport Horse	Hungarian Warmblood|Hungarian Sport
+Abyssinian	Abyssinian horse
+Brandenburger		4
+German Classic Pony	German Classic	4
+Senner		4
+Sanfratellano	San Fratello horse	7
+Foutanké	Fouta
+Warlander
+Irish Hobby
+Purebred Spanish horse	PRE|Pura Raza Española|Purebred Spanish	6
+Malopolski
+Kaimanawa horse	Kaimanawa
+Spanish Mustang		1,9
+Catria horse	Catria	7
+Flemish Horse	Flemish
+Cayuse horse	Cayuse	1
+Dutch Harness Horse	Dutch Harness
+Campeiro		8
+Arabo-Friesian
+Sokółka horse	Sokólski|Sokolsky horse|Sokółka
+Arab-Barb
+Arenberg-Nordkirchen		4
+Sarcidano	Sarcidano horse	7
+Monchino		6
+Hispano-Bretón		6
+Persano horse	Persano	7
+Zangersheide
+Pantaneiro	Bahiano|Mimoseano|Poconeano	8
+Newfoundland pony	Newfoundland	9
+Windsor Grey		5
+Slovenian Cold-blood	Slovenian Cold-blooded Horse|Slovenian Coldblood
+Balikun horse	Chinese Kazakh Horse|Balikun	10
+Camarillo White Horse	Camarillo White	1
+Canadian Rustic Pony	Canadian Rustic	9
+French Anglo-Arab		2
+Spanish Jennet Horse	Spanish Jennet	1
+Kalmyk horse	Kalmyk	3
+Argentine Polo Pony	Caballo Polo Argentino|Argentine Polo
+Poney du Logone	Sara|Pagan|Lakka|Kirdi|Mbaï|Poney de la Kabia|Poney Hoho|Poney Mousseye|Poney Musey
+Bhutia Horse	Bhotia horse|Bhutia
+American Indian Horse	American Indian	1
+Anadolu Pony	Anadolu
+Quarter Pony	Quarter	1
+Swiss Warmblood	Cavallo della Svizzera|CH-Warmblut|Demi-Sang CH|Demi-Sang Suisse|Neue Einsiedler|Schweizer Warmblut|Swiss Saddle Horse
+Gayoe	kuda-Gayo
+Jaca Navarra		6
+Narym Pony	Narym	3
+National Show Horse	National Show	1
+Auvergne horse	Auvergne	2
+Nez Perce Horse	Nez Perce	1
+Brazilian Sport Horse	Brazilian Sport	8
+Choctaw Horse	Choctaw	1
+Welara		1
+Orlov-Rostopchin	Orlov-Rostopchin Sport Horse	3
+Danish Sport Pony	Danish Sport
+Baise horse	Guangxi pony|Guangxi|Baise	10
+Cumberland Island horse	Cumberland Island	1
+Czechoslovakian Small Riding Pony	Czechoslovakian Small Riding
+Friesian Sporthorse		1
+Guizhou pony	Guizhou	10
+Spanish Sport Horse	CDE|Spanish Sport	6
+Rottaler	Rottaler Pferd|Rottaler Warmblut	4
+Guoxia	Chinese Guoxia	10
+Calabrese horse	Calabrese	7
+Vlaamperd
+Esperia Pony	Esperia	7
+Indonesian Racing Horse	Kuda Pacu Indonesia|Indonesian Racing
+Lavradeiro	Wild Horse of Roraima	8
+Nordestino	Northeastern horse	8
+Belgian Riding Pony	Poney de selle belge|Belgian Riding
+Sudanese Country-Bred	Sudan Country-Bred
+Nooitgedachter	Nooitgedacht pony
+Old English Black		5
+Lac La Croix Pony	Lac La Croix Indian Pony|Lac La Croix	9
+Tolfetano		7
+Australian Draught	Australian Draught Horse
+Italian Trotter		7
+Virginia Highlander		1
+Purosangue Orientale		7
+Racking Horse	Racking	1
+Pfalz-Ardenner	Palatine Ardennes|Palatinate-Ardennes	4
+Uzunyayla
+Bhimthadi	Deccani|Bhimthadi horse
+Yushu horse	Yushu	10
+Axios horse	Axios horses|Axios
+Dareshuri	Dareshoori|Shirazi
+Estonian Draft	Eston-Arden
+Siciliano Indigeno		7
+British Warmblood		5
+Kundudo horse	Kundido horse|Kundido|Kundudo
+Blazer horse	Blazer	1
+Carolina Marsh Tacky		1
+Castillonnais		2
+Charolais horse	Charolais	2
+Tushetian horse	Tusheti horse|Tushetian
+Spanish Norman	Spanish-Norman horse	1
+Mezen horse	Mezen	3
+Austrian Warmblood
+Sella Italiano		7
+Retuertas	Retuerta horse	6
+British Spotted Pony	British Spotted	5
+M'Bayar	Baol|Poney Mbayar
+Marismeño		6
+American Warmblood		1
+Andravida horse	Andravida
+Anglo-Kabarda		3
+French Chaser	Autre Que Pur Sang|AQPS	2
+North American Sportpony	NorthAmerican Sportpony	1,9
+Deli pony	Deli
+Burmese Horse	Burmese Pony|Burmese
+Karacabey horse	Karacabey
+Narragansett Pacer		1
+Cheval du Morvan		2
+Limousin horse	Limousin	2
+Cheval Lorrain		2
+Navarrin horse	Navarrin	2
+Coffin Bay pony	Coffin Bay
+Basque Mountain Horse	Basque Mountain	6
+Burguete horse	Burguete	6
+Georgian Grande Horse	Georgian Grande	1
+Heihe horse	Heihe	10
+Hirzai	Nukra Stallion
+Haguard horse	La Hague horse|Haguard	2
+Karelian pony	Karelian horse|Karelian	3
+Puruca		8
+Piquira		8
+Ujumqin horse	Ujumqin	10
+Novoolexandrian Draught
+Croatian Warmblood	Hrvatski toplokrvnjak
+Miquelon horse	Miquelon	2
+M'Par
+Polish Half-bred	Polish Halfbred Horse
+Shan Horse	Shan
+Ljutomer Trotter
+Carneddau ponies	Carneddau pony
+South German Coldblood	Oberlander horse	4
+Costa Rican Saddle Horse	Costa Rican Saddle
+Petiso Argentino
+Western Sudan Pony	Western Sudan
+Tiger horse	Tiger	1
+Dombes half-breed	Half-bred horses of Dombes	2
+Chinese Mongolian horse	Chinese Mongolian	10
+Tuva horse	Tuva
+Lombok horse	Lombok Pony|Lombok
+Pirinenc Català	Cavall Pirenenc Català|Pirenenc Català	6
+Yorkshire Coach Horse	Yorkshire Coach
+Mountain Pleasure Horse	Mountain Pleasure	1
+Boer Pony	Boer
+Fleuve	Cheval du Fleuve|Naru Gor
+American Drum Horse	American Drum	1
+Egyptian Arabian
+German warmblood		4
+Strelets Arab	Strelets
+Bhirum Pony	Nigerian Pony|Bhirum
+Baixadeiro		8
+Dutch Miniature	Nederlands Mini Paarden
+Barraquand horse	Vercors horse|Barraquand	2
+Cavallo Romano della Maremma Laziale		7
+Altwürttemberger		4
+Samolaco horse	Samolaco	7
+Breton bidet	Bidet breton	2
+Indian Country-bred
+Lijiang pony	Lijiang ponies|Lijiang	10
+Amourski	Manchurian pony|Amurski horse	3,10
+Swedish Ardennes
+Spanish Trotter		6
+Marajoara	Marajoara (horse breed)	8
+Moyle horse	Moyle	1
+Nangchen horse	Nangchen	10
+Pentro horse	Pentro	7
+Belgian Sport Horse	sBs|Belgian Sport
+Ventasso horse	Ventasso	7
+Merlerault	Merlerault horse	2
+Baroque Pinto	Friesian Pinto|Pinto Barock|Pinto Friesian|Barock Pinto
+Cauchois horse	Cauchois	2
+Trait du Maine	Maine	2
+Venezuelan Criollo horse	Llanero|Venezuelan Criollo
+Polish Coldblood
+Cerbat mustang		1
+Polish Arabian	Polish Arabian horse
+Zakynthos horse	Zanthe horse|Zakynthos
+Abaga horse	Black Abaga|Abaga	10
+Pónei da Terceira
+Unmol	Unmol Horse
+Walkaloosa		1
+Nivernais horse	Nivernais	2
+Chakouyi		10
+Datong horse	Datong	10
+Chaidamu horse	Chaidamu	10
+Shandan horse	Shandan	10
+North American Single-footing Horse	North American Single-footing	1
+Canadian Warmblood		9
+Cuban Paso
+Cuban Trotter
+American Belgian Draft	Belgian|Belgian Draft|Belgian Heavy Draft	1
+Berrichon horse	Berrichon	2
+Canadian Pacer		9
+Charentais horse	Charentais	2
+Romanian Sport Horse	Romanian Sporthorse|Romanian Sport
+Abtenauer
+Chernomor horse	Cherkassky|Black Sea Horse|Chernomor	3
+Erlenbach horse	Erlenbacher|Erlenbach
+Corlay horse	Corlay	2
+Angevin horse	Angevin	2
+Pryor Mountain mustang		1
+Augeron horse	Augeron	2
+German Trotter		4
+Canadian Sport Horse	Canadian Sport	9
+Carrossier noir du Cotentin		2
+Namaqua Pony	Namaqua
+Belgian Trotter
+Xilingol horse	Xilingol	10
+Qatgani
+Luxembourg Warmblood

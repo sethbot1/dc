@@ -433,25 +433,34 @@ function camStep(dt,snapTo){let fx,fy=MID;
   const hh=(lay.H||400)/2/(cam.s*SQ);cam.y=cl(cam.y,Math.min(MID,hh-7),Math.max(MID,FW+7-hh));const hw=(lay.W||800)/2/cam.s;cam.x=hw>60?50:cl(cam.x,-11.5+hw,111.5-hw)}
 // ---------- drawing ----------
 const CROWD=["#e8c9a0","#c98b5a","#8a5a3a","#f1d6b8","#5a3b28","#d9a877"],SHIRT=["#f2b632","#17306a","#ffffff","#c8321f","#2768b3","#f2b632","#17306a","#3b3b3b","#e04646","#4ade80"];
+// the crowd at night: purple in the shade, orange along the edge that faces the floodlights
+const tintN=(c,k,to)=>{const p=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),a=p(c),b=p(to);return"#"+a.map((v,i)=>Math.round(v+(b[i]-v)*k).toString(16).padStart(2,"0")).join("")};
+const SHIRT_N=[0,1,2].map(k=>SHIRT.map(c=>tintN(c,.42+k*.16,"#1a1140"))),CROWD_N=[0,1,2].map(k=>CROWD.map(c=>tintN(c,.3+k*.17,"#24123f")));
+function fans(g,PX,xa,xb,y,rowH,r,seed,s,dim){const sp=.75,i0=Math.floor(xa/sp),i1=Math.ceil(xb/sp),S_=SHIRT_N[dim],C_=CROWD_N[dim],q=Math.min(1,cheer);
+  for(let i=i0;i<=i1;i++){const h=hsh(i,r+seed);if(h%9===0)continue;const x=PX(i*sp+(r%2)*.37),bob=cheer>0?-Math.abs(Math.sin(t*11+h%7))*q*rowH*.35:Math.sin(t*1.6+h%9)*rowH*.03,w=rowH*(.34+(h>>>12)%5*.012),hw=rowH*.21,yy=y+bob;
+    g.fillStyle=S_[(h>>>4)%S_.length];g.fillRect(x-w,yy+rowH*.44,w*2,rowH*.62);
+    if(cheer>0&&h%3===0||h%17===3){g.fillRect(x-w-rowH*.05,yy-rowH*.12,rowH*.15,rowH*.6);g.fillRect(x+w-rowH*.1,yy-rowH*.12,rowH*.15,rowH*.6)}
+    g.fillStyle=C_[(h>>>8)%C_.length];g.fillRect(x-hw,yy+rowH*.05,hw*2,rowH*.42);
+    g.fillStyle=(h>>>16)%4?"#1a0f1e":"#c8321f";g.fillRect(x-hw,yy,hw*2,rowH*.15);
+    g.fillStyle=dim<2?"#ff9a3c":"#a8562c";g.fillRect(x+hw-rowH*.06,yy+rowH*.05,rowH*.07,rowH*.38);g.fillRect(x+w-rowH*.07,yy+rowH*.46,rowH*.08,rowH*.5);
+    // phone cameras going off
+    if((h+Math.floor(t*7))%(cheer>0?170:900)===0){g.fillStyle="#fff";g.fillRect(x-rowH*.16,yy-rowH*.02,rowH*.32,rowH*.32);g.fillStyle="rgba(255,255,255,.35)";g.fillRect(x-rowH*.5,yy-rowH*.36,rowH,rowH)}}}
 const hsh=(i,r)=>{let h=(i*73856093)^(r*19349663);h=(h^(h>>>13))*1274126177;return(h^(h>>>16))>>>0};
 function scene(g,W,H,dpr,hud){const s=cam.s,sx=shake>0?(Math.random()-.5)*shake*14:0,sy=shake>0?(Math.random()-.5)*shake*10:0,X0=W/2-cam.x*s+sx,Y0=H/2-cam.y*s*SQ+sy;
   const PX=x=>X0+x*s,PY=(y,z=0)=>Y0+(y*SQ-z*.85)*s,opp=Gm?Gm.opp:"NAP";
-  g.setTransform(dpr,0,0,dpr,0,0);const sky=g.createLinearGradient(0,0,0,H);sky.addColorStop(0,"#0b1220");sky.addColorStop(1,"#141c2c");g.fillStyle=sky;g.fillRect(0,0,W,H);
+  g.setTransform(dpr,0,0,dpr,0,0);const sky=g.createLinearGradient(0,0,0,H);sky.addColorStop(0,"#0a0720");sky.addColorStop(1,"#1a1036");g.fillStyle=sky;g.fillRect(0,0,W,H);
   const xa=cam.x-W/2/s-3,xb=cam.x+W/2/s+3;
   // far stands, rising away from the field
-  const yb=PY(-5.2),rowH=Math.max(3,s*.5);g.fillStyle="#1a2132";g.fillRect(0,0,W,yb);
-  for(let r=0;r<30;r++){const y=yb-(r+1)*rowH;if(y<-rowH)break;g.fillStyle=r%2?"#1e2638":"#222b3f";g.fillRect(0,y,W,rowH);
-    const sp=.75,i0=Math.floor(xa/sp),i1=Math.ceil(xb/sp);for(let i=i0;i<=i1;i++){const h=hsh(i,r);if(h%9===0)continue;const x=PX(i*sp+(r%2)*.37),bob=cheer>0?-Math.abs(Math.sin(t*11+h%7))*Math.min(1,cheer)*rowH*.35:0;
-      g.fillStyle=SHIRT[(h>>>4)%SHIRT.length];g.fillRect(x-rowH*.32,y+rowH*.42+bob,rowH*.64,rowH*.5);g.fillStyle=CROWD[(h>>>8)%CROWD.length];g.fillRect(x-rowH*.2,y+rowH*.08+bob,rowH*.4,rowH*.38)}}
+  const yb=PY(-5.2),rowH=Math.max(3,s*.62);g.fillStyle="#120c28";g.fillRect(0,0,W,yb);
+  for(let r=0;r<30;r++){const y=yb-(r+1)*rowH;if(y<-rowH)break;g.fillStyle=r%2?"#150e2e":"#1a1238";g.fillRect(0,y,W,rowH);fans(g,PX,xa,xb,y,rowH,r,0,s,r<3?0:r<7?1:2)}
   // stadium lights glow
-  for(let i=Math.floor(xa/40);i<=Math.ceil(xb/40);i++){const x=PX(i*40+5),gr=g.createRadialGradient(x,-10,0,x,-10,s*14);gr.addColorStop(0,"rgba(255,248,220,.35)");gr.addColorStop(1,"rgba(255,248,220,0)");g.fillStyle=gr;g.fillRect(x-s*14,-10,s*28,s*14)}
+  for(let i=Math.floor(xa/40);i<=Math.ceil(xb/40);i++){const x=PX(i*40+5),gr=g.createRadialGradient(x,-10,0,x,-10,s*14);gr.addColorStop(0,"rgba(255,214,140,.75)");gr.addColorStop(.35,"rgba(255,150,60,.25)");gr.addColorStop(1,"rgba(255,120,40,0)");g.fillStyle=gr;g.fillRect(x-s*14,-10,s*28,s*14)}
   // near stands
-  const yn=PY(FW+6.5);if(yn<H){g.fillStyle="#1a2132";g.fillRect(0,yn,W,H-yn);for(let r=0;r<20;r++){const y=yn+r*rowH*1.1+rowH*.3;if(y>H)break;const sp=.75,i0=Math.floor(xa/sp),i1=Math.ceil(xb/sp);
-    for(let i=i0;i<=i1;i++){const h=hsh(i,r+50);if(h%9===0)continue;const x=PX(i*sp+(r%2)*.37),bob=cheer>0?-Math.abs(Math.sin(t*11+h%7))*Math.min(1,cheer)*rowH*.35:0;g.fillStyle=SHIRT[(h>>>4)%SHIRT.length];g.fillRect(x-rowH*.34,y+rowH*.45+bob,rowH*.68,rowH*.6);g.fillStyle=CROWD[(h>>>8)%CROWD.length];g.fillRect(x-rowH*.22,y+rowH*.05+bob,rowH*.44,rowH*.42)}}}
+  const yn=PY(FW+6.5);if(yn<H){g.fillStyle="#0e0922";g.fillRect(0,yn,W,H-yn);for(let r=0;r<20;r++){const y=yn+r*rowH*1.1+rowH*.3;if(y>H)break;fans(g,PX,xa,xb,y,rowH,r,50,s,Math.min(2,r))}}
   // the field, drawn in yards
   g.setTransform(dpr*s,0,0,dpr*s*SQ,dpr*X0,dpr*Y0);
-  g.fillStyle="#2c6a2c";g.fillRect(xa,-5.2,xb-xa,FW+11.7);
-  for(let x=Math.floor(Math.max(xa,0)/5)*5;x<Math.min(xb,100);x+=5){g.fillStyle=(x/5)%2?"#3f8f3c":"#388535";g.fillRect(x,0,5,FW)}
+  g.fillStyle="#1b5a48";g.fillRect(xa,-5.2,xb-xa,FW+11.7);
+  for(let x=Math.floor(Math.max(xa,0)/5)*5;x<Math.min(xb,100);x+=5){g.fillStyle=(x/5)%2?"#33975c":"#288250";g.fillRect(x,0,5,FW)}
   for(let x=Math.floor(xa);x<xb;x++){if(x<0||x>=100)continue;g.fillStyle=(x%2)?"rgba(255,255,255,.018)":"rgba(0,0,0,.025)";g.fillRect(x,0,1,FW)}
   const ez=(x0,c)=>{g.fillStyle=c;g.fillRect(x0,0,10,FW);g.fillStyle="rgba(255,255,255,.06)";for(let y=0;y<FW;y+=4)g.fillRect(x0,y,10,2)};ez(-10,TEAMS[ME].j);ez(100,TEAMS[opp].j);
   g.strokeStyle="rgba(255,255,255,.92)";g.lineWidth=.22;g.beginPath();for(let x=Math.ceil(Math.max(xa,0)/5)*5;x<=Math.min(xb,100);x+=5){g.moveTo(x,0);g.lineTo(x,FW)}g.stroke();
@@ -466,17 +475,25 @@ function scene(g,W,H,dpr,hud){const s=cam.s,sx=shake>0?(Math.random()-.5)*shake*
   if(xa<56&&xb>44){wt("LA META",50,MID-.4,2.4,0,"rgba(242,182,50,.85)");wt("DUECK LEAGUE",50,MID+2.2,1,0,"rgba(255,255,255,.7)","700")}
   g.setTransform(dpr,0,0,dpr,0,0);
   // ad boards along the far sideline
-  const bt=PY(-4.6,1.1),bb=PY(-4.6);g.fillStyle="#0d1526";g.fillRect(0,bt,W,bb-bt);
+  const bt=PY(-4.6,1.1),bb=PY(-4.6);g.fillStyle="#080514";g.fillRect(0,bt,W,bb-bt);
   for(let i=Math.floor(xa/12);i<=Math.ceil(xb/12);i++){const x=PX(i*12),w=12*s-4;g.fillStyle=i%3===0?"#17306a":i%3===1?"#1d2a44":"#7a1f24";g.fillRect(x+2,bt+2,w,bb-bt-4);g.fillStyle=i%3===2?"#ffe08a":"#f2b632";g.font=`800 ${Math.max(8,Math.round((bb-bt)*.5))}px 'DM Sans',sans-serif`;g.textAlign="center";g.textBaseline="middle";g.fillText(i%3===0?"DUECK CLICKER":i%3===1?"LA META":"CASINÒ",x+2+w/2,(bt+bb)/2)}
-  // stadium light pooling on the turf
-  {const lg=g.createLinearGradient(0,PY(0),0,PY(FW));lg.addColorStop(0,"rgba(255,250,225,.10)");lg.addColorStop(.5,"rgba(255,250,225,0)");lg.addColorStop(1,"rgba(0,10,0,.12)");g.fillStyle=lg;g.fillRect(0,PY(0),W,PY(FW)-PY(0))}
+  // floodlights: warm pools on the turf, violet shade between them, a sheen where the grass is wet
+  {const y0=PY(-4.6),y1=PY(FW+6.5);g.save();g.globalCompositeOperation="multiply";g.fillStyle="#a295dc";g.fillRect(0,y0,W,y1-y0);g.globalCompositeOperation="lighter";
+    for(let i=Math.floor(xa/40)-1;i<=Math.ceil(xb/40);i++)for(const[k,yy,c]of[[5,FW*.2,"255,170,80"],[25,FW*.78,"255,130,50"]]){const x=PX(i*40+k),y=PY(yy),r=s*22;g.save();g.translate(x,y);g.scale(1,.55);const q=g.createRadialGradient(0,0,0,0,0,r);q.addColorStop(0,`rgba(${c},.42)`);q.addColorStop(.5,`rgba(${c},.16)`);q.addColorStop(1,`rgba(${c},0)`);g.fillStyle=q;g.fillRect(-r,-r,r*2,r*2);g.restore()}
+    // light standing in the air under each tower
+    for(let i=Math.floor(xa/40)-1;i<=Math.ceil(xb/40);i++){const x=PX(i*40+5),q=g.createLinearGradient(0,0,0,PY(FW*.45));q.addColorStop(0,"rgba(255,200,120,.2)");q.addColorStop(1,"rgba(255,160,80,0)");g.fillStyle=q;g.beginPath();g.moveTo(x-s*1.5,-4);g.lineTo(x+s*1.5,-4);g.lineTo(x+s*13,PY(FW*.45));g.lineTo(x-s*13,PY(FW*.45));g.fill()}
+    g.restore()}
+  // the players' long shadows, one from each tower
+  for(const p of pl){const X=PX(p.x),Y=PY(p.y);g.fillStyle="rgba(8,4,30,.42)";for(const[dx,dy]of[[-1.5,.5],[.9,.42]]){g.beginPath();g.moveTo(X-s*.3,Y);g.lineTo(X+s*.3,Y);g.lineTo(X+dx*s+s*.16,Y+dy*s);g.lineTo(X+dx*s-s*.16,Y+dy*s);g.fill()}}
   for(const q of dust){g.globalAlpha=Math.min(1,q.life/q.max)*.5;g.fillStyle="#d9caa0";g.beginPath();g.ellipse(PX(q.x),PY(q.y),q.r*s,q.r*s*SQ,0,0,Math.PI*2);g.fill()}g.globalAlpha=1;
+  const g0=g,ik=INK.layer(g);if(ik)g=ik;
   // things that stand up, sorted by depth
   const L_=[];for(const p of pl)L_.push([p.y,()=>drawP(g,p,PX(p.x),PY(p.y),s)]);for(const p of bench)if(p.x>xa&&p.x<xb)L_.push([p.y,()=>drawP(g,p,PX(p.x),PY(p.y),s)]);
   for(const [px,py] of[[0,0],[0,FW],[100,0],[100,FW],[-10,0],[-10,FW],[110,0],[110,FW]])if(px>xa-2&&px<xb+2)L_.push([py,()=>{const x=PX(px),y=PY(py);g.fillStyle="#ff7a1a";g.fillRect(x-s*.13,y-s*.75,s*.26,s*.75);g.fillStyle="rgba(255,255,255,.35)";g.fillRect(x-s*.13,y-s*.75,s*.08,s*.75)}]);
   for(const gx of[-10.3,110.3])if(gx>xa-4&&gx<xb+4)L_.push([MID,()=>posts(g,PX,PY,s,gx)]);
   if(ball&&!(car&&ball.done&&!ball.drop))L_.push([ball.drop?ball.ly:ball.y,()=>drawBall(g,PX,PY,s)]);
   L_.sort((a,b)=>a[0]-b[0]);for(const q of L_)q[1]();
+  if(ik){g=g0;INK.show(g,"rimlight",ik,{t,still:!hud})}
   // routes before and just after the snap
   if(Gm&&PLY&&!PLY.run&&(st==="set"||st==="live"&&pt<1.2&&!thrown)){const a=st==="set"?.55:.55*(1-pt/1.2);g.setLineDash([s*.5,s*.4]);g.lineWidth=Math.max(1.5,s*.12);g.strokeStyle=`rgba(255,240,180,${a})`;
     for(const p of pl){if(!p.key||!PLY.r[p.id]||!RT[PLY.r[p.id]])continue;const R=RT[PLY.r[p.id]],inn=p.sy<Gm.by-.1?1:-1;g.beginPath();g.moveTo(PX(p.sx),PY(p.sy));for(const [dx,dy] of R.w)g.lineTo(PX(p.sx+dx),PY(cl(p.sy+dy*inn,1,FW-1)));g.stroke()}g.setLineDash([])}
@@ -489,7 +506,6 @@ function scene(g,W,H,dpr,hud){const s=cam.s,sx=shake>0?(Math.random()-.5)*shake*
     g.strokeStyle="#ffe08a";g.lineWidth=2.5;g.beginPath();g.ellipse(PX(a.x),PY(a.y),s*1.3,s*1.3*SQ,0,0,Math.PI*2);g.stroke();g.beginPath();g.ellipse(PX(a.x),PY(a.y),s*.35,s*.35*SQ,0,0,Math.PI*2);g.fillStyle="#ffe08a";g.fill()}}
   // floating words
   g.textAlign="center";g.textBaseline="middle";for(const p of pops){const a=Math.min(1,p.life/.4),sz=Math.max(12,Math.round(s*.85));g.globalAlpha=a;g.font=`900 ${sz}px 'DM Sans',sans-serif`;g.lineWidth=4;g.strokeStyle="rgba(8,12,24,.75)";const x=PX(p.x),y=PY(p.y,p.z);g.strokeText(p.txt,x,y);g.fillStyle=p.c;g.fillText(p.txt,x,y)}g.globalAlpha=1;
-  const vg=g.createRadialGradient(W/2,H/2,Math.min(W,H)*.45,W/2,H/2,Math.max(W,H)*.75);vg.addColorStop(0,"rgba(0,0,0,0)");vg.addColorStop(1,"rgba(0,0,0,.35)");g.fillStyle=vg;g.fillRect(0,0,W,H);
   for(const q of parts){g.save();g.translate(q.x,q.y);g.rotate(q.a);g.fillStyle=q.c;g.fillRect(-q.r,-q.r*.4,q.r*2,q.r*.8);g.restore()}
   if(hud)drawHud(g,W,H)}
 const SKIN=["#f1c9a5","#c98e62","#8d5a3b","#e0ac7e","#5c3a24","#b97a50"];
@@ -509,7 +525,7 @@ function drawP(g,p,X,Y,u){const T=p.team?TEAMS[Gm?Gm.opp:p.tm||"NAP"]:TEAMS[ME],
     // legs: the far one first, a bit darker
     for(const i of[1,0]){const a=p.ph+i*Math.PI,hx=(i?-.08:.08)*u*w,hy=-u*.62+by,th=-Math.sin(a)*(Math.sin(a)<0?.95:.6)*runk,kn=Math.max(0,-Math.cos(a))*1.6*runk+(big&&(st==="pre"||st==="set")?.5:0);
       const kx=hx+Math.sin(th)*u*.31*f,ky=hy+Math.cos(th)*u*.31,sx=kx+Math.sin(th-kn)*u*.31*f,sy=Math.min(ky+Math.cos(th-kn)*u*.31,0);
-      g.lineCap="round";g.lineWidth=u*.19*w;g.strokeStyle=i?shade(pant,-.25):pant;g.beginPath();g.moveTo(hx,hy);g.lineTo(kx,ky);g.stroke();
+      g.lineCap="round";g.lineWidth=u*.21*w;g.strokeStyle=i?shade(pant,-.25):pant;g.beginPath();g.moveTo(hx,hy);g.lineTo(kx,ky);g.stroke();
       g.lineWidth=u*.15*w;g.strokeStyle=i?shade(sock,-.3):sock;g.beginPath();g.moveTo(kx,ky);g.lineTo(sx,sy);g.stroke();
       g.fillStyle="#141414";g.beginPath();g.ellipse(sx+u*.07*f,sy,u*.13,u*.07,0,0,Math.PI*2);g.fill()}
     // arms: pump while running, reach up for a catch, cradle the ball, throw
@@ -560,7 +576,7 @@ function drawHud(g,W,H){const sc=cl(W/900,.62,1.15);g.setTransform(lay.dpr||1,0,
     const wtxt=Math.abs(kick.wind)<.05?L("No wind","Niente vento"):(kick.wind<0?"← ":"")+L(`Wind ${Math.round(Math.abs(kick.wind)*30)} km/h`,`Vento ${Math.round(Math.abs(kick.wind)*30)} km/h`)+(kick.wind>0?" →":"");
     g.fillText(`${kick.d} yds · ${L("range","gittata")} ${Math.round(kick.rng)} · ${wtxt}`,W/2,by-12*sc);if(kick.d>kick.rng){g.fillStyle="#ffb4a8";g.fillText(L("Out of range: it will likely fall short","Troppo lontano: probabilmente corto"),W/2,by+bh+14*sc)}}}
 function render(){const g=cv.getContext("2d"),{W,H,dpr}=lay;if(!W)return;scene(g,W,H,dpr,1)}
-function layout(){const f=$("fbField"),dpr=Math.min(2,devicePixelRatio||1),W=f.clientWidth,H=f.clientHeight;if(!W||!H)return;cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);lay={W,H,dpr};
+function layout(F){const f=F&&F.film?F:$("fbField"),dpr=Math.min(2,devicePixelRatio||1),W=f.clientWidth,H=f.clientHeight;if(!W||!H)return;cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);lay={W,H,dpr};
   cam.s=Math.min(Math.max(W/(W<600?36:47),H/(FW*SQ+16)),H/(30*SQ))}
 function frame(now){raf=0;if(!open)return;const dt=Math.min(.05,(now-(lastF||now))/1000);lastF=now;for(let i=0;i<SPD;i++)step(dt);
   if(msgT>0){msgT-=dt;if(msgT<=0)$("fbMsg").classList.add("fade")}render();uiT-=dt;if(uiT<=0){uiT=.3;ui()}raf=requestAnimationFrame(frame)}
@@ -615,5 +631,15 @@ function mini(c){if(open)return;const sv={Gm,pl,ball,car,qb,PLY,cam:{...cam},st,
   qb.x=32.5;ball={sx:33,sy:MID,lx:60,ly:MID-14,T:1,k:.55,h:3,x:47,y:MID-7,z:5.5,done:false};car=null;
   const W=c.width,H=c.height;lay={W,H,dpr:1};cam={x:47,y:MID-3,s:W/26};scene(c.getContext("2d"),W,H,1,0);
   ({Gm,pl,ball,car,qb,PLY,st,thrown,pt,lay}=sv);cam=sv.cam}
-return{open:openFB,close:closeFB,get isOpen(){return open},mini,stats:fbS,_dbg:()=>({get Gm(){return Gm},get st(){return st},get pl(){return pl},get car(){return car},get qb(){return qb},get ball(){return ball},get kick(){return kick},get offer(){return offer},get PLY(){return PLY},get pt(){return pt},get res(){return res},get lastArr(){return lastArr},get cam(){return cam},get lay(){return lay},get thrown(){return thrown},set spd(v){SPD=v},
+// the intro's camera crew: real game, scripted shots, on a copy of the save (see js/22-intros.js)
+const film={k:"foot",cv:()=>cv,
+ load(F){film.F=F;film.sv=[Gm,st,pl,ball,car,qb,PLY];layout(F)},
+ shot(i){pops=[];parts=[];dust=[];if(i<2){newGame("NAP");Gm.los=i?66:38;Gm.down=3;Gm.clk=60;PLY=PLAYS.find(p=>i?p.run:p.id==="verts")||PLAYS[0];setup();st="set";stT=i?0:.55;cam.s=Math.max(lay.H/(i?15:21)/SQ,lay.W/(i?34:42));film.th=0;if(!i){for(let k=0;k<200&&!(st==="live"&&pt>.75);k++)step(1/60)}camStep(0,1)}
+  if(i===1){snap();const c=pl.find(p=>p.id==="w1");car=c;ball=null;thrown=true;c.x=74;c.y=MID-3;c.vx=7;c.sp=7.6;pl.filter(p=>p.team).forEach((p,k)=>{p.x=c.x-1.6-k*1.15+(k<3?7+k*4:0);p.y=c.y+(k%2?1:-1)*(1.6+k*.75);p.sp=k<3?4.4:7.1;p.eng=0;p.stun=0});pl.filter(p=>!p.team&&p!==c).forEach((p,k)=>{p.x=c.x-3-k*1.8;p.y=c.y+(k%2?-1:1)*(3+k*.8)});camStep(0,1)}},
+ run(dt,i,q){const s0=st;if(i===0){if(st==="live"&&!film.th&&pt>1.05){film.th=1;const p=pl.find(p=>p.id==="w1");leadTo(p)}step(dt);if(st==="dead"){stT=9}}
+  else{const c=car;t+=dt;if(c){for(const p of pl){if(p===c){p.dvx=c.x<106?p.sp:0;p.dvy=Math.sin(t*3.4)*2.7}else if(p.team)seek(p,c.x-.9,c.y+(p.y>c.y?1.1:-1.1),1,false);else seek(p,c.x-3,p.y,.95,false)}integrate(dt);for(const p of pl)if(p.team&&!p.down&&Math.hypot(p.x-c.x,p.y-c.y)<1.15){p.down=1;p.fallT=0;p.fdir=1;p.dvx=p.dvy=0;p.sp=0;dustAt(p.x,p.y,7)}
+    for(const p of pl)if(p.down&&p.fallT<1)p.fallT=Math.min(1,p.fallT+dt/.3);if(Math.random()<dt*20)dustAt(c.x-.3,c.y,1);for(const q of dust){q.life-=dt;q.r+=dt*.6}dust=dust.filter(q=>q.life>0);if(c.x>100&&cheer<2){cheer=5;confetti();confetti();SFX.crowd(2,.14)}for(const q of parts){q.life-=dt;q.x+=q.vx*dt;q.y+=q.vy*dt;q.a+=q.va*dt}camStep(dt)}}
+  pops=[];const g=cv.getContext("2d");scene(g,lay.W,lay.H,lay.dpr,0)},
+ off(){[Gm,st,pl,ball,car,qb,PLY]=film.sv;pops=[];parts=[];dust=[];cheer=0;shake=0;$("fbPlays").hidden=true;ov().innerHTML="";ptr=null}};
+return{film,open:openFB,close:closeFB,get isOpen(){return open},mini,stats:fbS,_dbg:()=>({get Gm(){return Gm},get st(){return st},get pl(){return pl},get car(){return car},get qb(){return qb},get ball(){return ball},get kick(){return kick},get offer(){return offer},get PLY(){return PLY},get pt(){return pt},get res(){return res},get lastArr(){return lastArr},get cam(){return cam},get lay(){return lay},get thrown(){return thrown},set spd(v){SPD=v},
   choose,throwTo,leadTo,juke,kickNow,callD,pat,kickoff,matchCard,keys,set car(v){car=v},drive,simGame,table,rt,step})}})();

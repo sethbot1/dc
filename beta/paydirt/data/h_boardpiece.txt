@@ -1,0 +1,61 @@
+King
+Queen
+Rook	castle
+Bishop
+Knight	horse
+Pawn
+Ace
+Jack
+Joker
+Flush
+Straight
+Full house
+Royal flush
+Straight flush
+Four of a kind	quads
+Three of a kind	trips|set
+Two pair
+Pair
+High card
+Hearts
+Spades
+Clubs
+Diamonds
+Two	deuce
+Three	trey
+Four
+Five
+Six
+Seven
+Eight
+Nine
+Ten
+Ace of spades
+Queen of hearts
+King of hearts	suicide king
+Jack of diamonds
+Queen of spades	black maria
+Nine of diamonds	curse of scotland
+Ace of hearts
+Ace of clubs
+Ace of diamonds
+Two of hearts
+Seven of diamonds
+King of spades
+King of clubs
+King of diamonds
+Queen of diamonds
+Queen of clubs
+Jack of hearts
+Jack of spades
+Jack of clubs
+Dead man's hand
+Face card	court card|picture card
+Wild card
+Trump card
+Five of a kind
+Pocket aces	pocket rockets
+Cowboys
+Snowmen
+Big slick
+Seven deuce

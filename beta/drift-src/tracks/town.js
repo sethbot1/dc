@@ -1,0 +1,42 @@
+// What every built city needs: which spots are free, pavements, houses along the street, people, boards with lit signs.
+import { THREE, clamp, lerp, mod, hyp, lin, TAU, PI } from '../util.js';
+export const mx = (x, y, z, yaw = 0) => new THREE.Matrix4().makeRotationY(yaw).setPosition(x, y, z);
+export function town(W, o = {}) {
+  const R = W.road, D = W.def, N = R.n, r = W.r, T = { R, N, r, occ: [] };
+  T.idx = u => Math.round(R.corner(u) / R.ds) % N; T.rg = L => (L || []).map(([a, b]) => { const i = T.idx(a); let j = T.idx(b); if (j < i) j += N; return [i, j]; }); T.inR = (L, i, p = 0) => { i = mod(i, N); return L.some(([a, b]) => (i >= a - p && i <= b + p) || (i + N >= a - p && i + N <= b + p)); };
+  let x0 = 1e9, x1 = -1e9, z0 = 1e9, z1 = -1e9; for (let i = 0; i < N; i++) { x0 = Math.min(x0, R.x[i]); x1 = Math.max(x1, R.x[i]); z0 = Math.min(z0, R.z[i]); z1 = Math.max(z1, R.z[i]); } T.box = [x0, x1, z0, z1];
+  T.up = i => R.y[mod(i, N)] > 0.9;
+  T.at = (x, y, z, yaw, f, k = 'std') => W.G[k].at(x, z).with(mx(x, y, z, yaw), f);
+  T.on = (i, d, up, f) => { const p = R.p(i, d, up); T.at(p[0], p[1], p[2], R.yaw[mod(i, N)], f); return p; };
+  const sat = (a, b) => { for (const q of [a, b]) for (const t of [q.yaw, q.yaw + PI / 2]) { const ax = Math.sin(t), az = Math.cos(t), pr = o => { const c = o.x * ax + o.z * az, e = Math.abs(Math.sin(o.yaw) * ax + Math.cos(o.yaw) * az) * o.d / 2 + Math.abs(Math.cos(o.yaw) * ax - Math.sin(o.yaw) * az) * o.w / 2; return [c - e, c + e]; }, [p0, p1] = pr(a), [q0, q1] = pr(b); if (p1 <= q0 + 0.05 || q1 <= p0 + 0.05) return false; } return true; };
+  // keep: places nothing may stand on
+  T.keep = (x, z, w, d, yaw = 0) => T.occ.push({ x, z, w, d, yaw, R: hyp(w, d) / 2 });
+  T.free = (q, gap) => { const cy = Math.cos(q.yaw), sy = Math.sin(q.yaw); q.R = hyp(q.w, q.d) / 2; for (let i = 0; i <= 4; i++) for (let j = 0; j <= 4; j++) { const a = (i / 4 - 0.5) * q.w, b = (j / 4 - 0.5) * q.d, x = q.x + a * cy + b * sy, z = q.z - a * sy + b * cy; if (o.water?.(x, z)) return false; let bad = false; R.around(x, z, 28, (k, e) => { if (Math.sqrt(e) < R.hw[k] + gap) bad = true; }); if (bad) return false; } return !T.occ.some(p => hyp(p.x - q.x, p.z - q.z) < p.R + q.R && sat(q, p)); };
+  // two rows of houses facing the road. size(i) gives [width, depth, distance from the road edge, gap to the next]; f builds one
+  T.rows = (size, f) => { for (const s of [1, -1]) { let i = r() * 5 | 0; while (i < N) { const z = size(i, s); if (!z) { i += 4; continue; } const [w, d, out, gap] = z, q = i + Math.round(w / 2 / R.ds); if (q >= N) break; const p = R.p(q, s * (R.hw[q] + out + d / 2)), h = { x: p[0], z: p[2], w, d, yaw: Math.atan2(-s * R.tz[q], s * R.tx[q]) }; if (T.free(h, out - 0.35)) { T.occ.push(h); f(h, q, s); i += Math.max(2, Math.round((w + gap) / R.ds)); } else i += 2; } } };
+  // the blocks behind them
+  T.blocks = (st, reach, size, f) => { for (let x = x0 - reach; x < x1 + reach; x += st) for (let z = z0 - reach; z < z1 + reach; z += st) { let near = 1e9; R.around(x, z, reach, (k, e) => { if (e < near) near = e; }); if (near > reach * reach) continue; const [w, d] = size(), h = { x: x + (r() - 0.5) * st * 0.2, z: z + (r() - 0.5) * st * 0.2, w, d, yaw: (r() * 4 | 0) * PI / 2 }; if (!T.free(h, 6)) continue; T.occ.push(h); f(h, Math.sqrt(near)); } };
+  // the ground: small squares near the road so the lamps show on them, big ones further out. skip(x, z, size) leaves holes
+  T.ground = (c, m, y = -0.07, skip) => { const S = 48, P = 280; for (let x = Math.floor((x0 - P) / S) * S; x < x1 + P; x += S) for (let z = Math.floor((z0 - P) / S) * S; z < z1 + P; z += S) { let near = false; R.around(x + S / 2, z + S / 2, 74, () => { near = true; }); const G = W.G.std.at(x + 9e4, z); G.paint(c, m); const n = skip ? 6 : near ? 8 : 1, q = S / n; if (!skip) { G.sheet(n, n, (u, v) => [x + u * S, y, z + S - v * S]); continue; } for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) if (!skip(x + (i + 0.5) * q, z + (j + 0.5) * q)) G.quad([x + i * q, y, z + j * q + q], [x + i * q + q, y, z + j * q + q], [x + i * q + q, y, z + j * q], [x + i * q, y, z + j * q]); } };
+  // runs of road where the answer of f stays the same
+  T.runs = (f, g) => { let a = 0; while (a < N) { const k = f(a); let b = a + 1; while (b < N && f(b) === k) b++; g(a, b, k); a = b; } };
+  T.person = (x, y, z, kind) => W.trees[kind || ['manA', 'manB', 'manC', 'manD'][r() * 4 | 0]].push({ x, y, z, s: 0.93 + r() * 0.14 });
+  T.crowd = (n, x, z, w, d, y = 0.12, umb = 0) => { for (let k = 0; k < n; k++) T.person(x + (r() - 0.5) * w, y, z + (r() - 0.5) * d, r() < umb ? 'umb' : 0); };
+  // the raised road: walls, underside, legs
+  T.deck = (o = {}) => { T.runs(T.up, (a, b, e) => { if (!e) return; for (const s of [1, -1]) W.rib(a, Math.min(b, N), s, () => [[0.34, 0], [0.4, 0.35], [0.5, 0.95], [0.78, 0.95], [0.84, -1.3], [-1.6, -1.6]], { c: o.c || [0.4, 0.4, 0.41], m: [0.2, 0, 2, 0] }); W.rib(a, Math.min(b, N - 1), 1, i => [[-R.hw[i], -1.6], [R.hw[i], -1.6]], { abs: true, c: [0.16, 0.16, 0.17], m: [0.2, 0, 2, 0] }); for (let i = a + 4; i < b; i += 14) { const y = R.y[i]; if (y < 3.8) continue; const p = R.p(i, 0); let hit = false; R.around(p[0], p[2], 11, k => { if (R.y[k] < y - 5) hit = true; }); if (hit || o.clear?.(p[0], p[2])) continue; T.at(p[0], 0, p[2], R.yaw[i], g => { g.paint([0.34, 0.34, 0.35], [0.25, 0, 2, 0]); g.cyl(0, -0.3, 0, 1.25, 1.15, y - 2.6, 14, false); g.box(0, y - 2.4, 0, R.hw[i] * 1.8, 1.6, 2.2); g.paint(lin('#d8a51e', 0.6), [0.2, 0, 0, 0.05]); g.cyl(0, 0.3, 0, 1.27, 1.27, 1.1, 14, false); }); T.occ.push({ x: p[0], z: p[2], w: 4, d: 4, yaw: 0, R: 3 }); } }); };
+  // a board that sticks out from a wall, lit on both faces. m: where it hangs; w, h; which picture
+  T.board = (x, y, z, yaw, w, h, uv, k = 1.5, fl = 0) => { T.at(x, y, z, yaw, g => { g.paint([0.05, 0.05, 0.055], [0.4, 0, 4, 0]); g.box(0, 0, 0, w + 0.1, h + 0.1, 0.16); }); W.G.tok.at(x, z).with(mx(x, y, z, yaw), g => { g.paint([1, 1, 1], [k, fl, r(), 1]); const a = w / 2, b = h / 2; g.quad([-a, -b, 0.09], [a, -b, 0.09], [a, b, 0.09], [-a, b, 0.09], uv); g.quad([a, -b, -0.09], [-a, -b, -0.09], [-a, b, -0.09], [a, b, -0.09], uv); }); };
+  T.flat = (x, y, z, yaw, w, h, uv, k = 1.5, fl = 0) => { W.G.tok.at(x, z).with(mx(x, y, z, yaw), g => { g.paint([1, 1, 1], [k, fl, r(), 1]); const a = w / 2, b = h / 2; g.quad([-a, -b, 0], [a, -b, 0], [a, b, 0], [-a, b, 0], uv); }); };
+  // a cable that hangs a little
+  T.cable = (a, b, sag, rad = 0.022, n = 4) => { const G = W.G.std.at(a[0], a[2]); G.paint([0.015, 0.015, 0.018], [0.2, 0, 0, 0]); let p = a; for (let i = 1; i <= n; i++) { const u = i / n, q = [lerp(a[0], b[0], u), lerp(a[1], b[1], u) - sag * 4 * u * (1 - u), lerp(a[2], b[2], u)]; G.bar(p, q, rad, 3); p = q; } };
+  return T;
+}
+// standing people, about 1.7 m
+export function personGeo(G, kind) {
+  const C = { manA: [[0.018, 0.02, 0.03], [0.02, 0.022, 0.034], [0.02, 0.014, 0.01]], manB: [[0.03, 0.034, 0.05], [0.33, 0.25, 0.16], [0.05, 0.025, 0.012]], manC: [[0.07, 0.07, 0.075], [0.35, 0.05, 0.05], [0.015, 0.01, 0.01]], manD: [[0.02, 0.03, 0.07], [0.42, 0.42, 0.44], [0.12, 0.07, 0.03]], umb: [[0.02, 0.02, 0.026], [0.05, 0.07, 0.10], [0.02, 0.014, 0.01]] }[kind], m = [0, 0.5, 0, 0];
+  const lump = (x, y, z, a, b, c, n = 8) => G.sheet(n, 5, (u, v) => { const t = -u * TAU, p = (v - 0.5) * PI; return [x + Math.cos(t) * Math.cos(p) * a, y + Math.sin(p) * b, z + Math.sin(t) * Math.cos(p) * c]; });
+  G.paint(C[0], m); for (const s of [1, -1]) { G.cyl(s * 0.095, 0.05, 0, 0.06, 0.088, 0.82, 6, false); G.box(s * 0.095, 0.04, 0.05, 0.1, 0.09, 0.26); }
+  G.paint(C[1], m); G.cyl(0, 0.72, 0, 0.2, 0.165, 0.28, 9, false); G.cyl(0, 1, 0, 0.165, 0.215, 0.38, 9, false); lump(0, 1.38, 0, 0.215, 0.1, 0.13); for (const s of [1, -1]) G.bar([s * 0.24, 1.38, 0], [s * 0.27, 0.84, 0.06], 0.05, 5);
+  G.paint([0.42, 0.25, 0.17], m); G.cyl(0, 1.42, 0, 0.05, 0.05, 0.12, 6, false); lump(0, 1.6, 0.01, 0.085, 0.115, 0.1); G.paint(C[2], m); lump(0, 1.645, -0.02, 0.098, 0.1, 0.108);
+  if (kind === 'umb') { G.paint([0.3, 0.3, 0.32], m); G.bar([0.2, 1.05, 0.12], [0.12, 2.12, 0.05], 0.012, 4); G.paint([0.5, 0.55, 0.62], [1, 0.5, 0, 0.75]); const s = G.v(0.12, 2.16, 0.05, 0, 1, 0); for (let i = 0; i <= 10; i++) { const a = i / 10 * TAU; G.v(0.12 + Math.cos(a) * 0.55, 1.95, 0.05 + Math.sin(a) * 0.55, Math.cos(a) * 0.5, 0.85, Math.sin(a) * 0.5); } for (let i = 0; i < 10; i++) G.t(s, s + i + 2, s + i + 1); }
+}

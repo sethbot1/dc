@@ -1,0 +1,162 @@
+Crab
+Shrimp
+Lobster	the lobster family|Nephropidae
+Crayfish
+Krill	Euphausiacea
+Decapod	Decapoda
+Hermit crab	hermit crabs|Paguroidea
+Louse
+Barnacle	Cirripedia
+Woodlouse	sow bug|Oniscidea
+Copepod	Copepoda
+Coconut crab	Birgus latro|mipeyso|palm thief|robber crab|tatos
+Spiny lobster	kreef|langouste|langustas|rock lobster|rock lobsters|sea crayfish|spiny lobsters|crayfish|crawfish
+Mantis shrimp	Stomatopoda
+Japanese spider crab	Macrocheira kaempferi|Japanese spider crabs
+Antarctic krill	Euphausia superba
+Chinese mitten crab	Eriocheir sinensis
+Signal crayfish	Pacifastacus leniusculus
+American lobster	Atlantic lobster|Homarus americanus|true lobster
+Fiddler crab	Uca
+Red king crab	Alaskan king crab|Kamchatka crab|Paralithodes camtschaticus
+King crab	Lithodidae
+Slipper lobster	slipper lobster family|Scyllaridae
+Prawn
+Giant isopod	Bathynomus
+Whale louse	whale louse family|Cyamidae
+Whiteleg shrimp	Litopenaeus vannamei
+Christmas Island red crab	Gecarcoidea natalis|Red crab|Red Land Crab
+Northern krill	Meganyctiphanes norvegica
+Velvet crab	Velvet swimming crab|Necora pubertus|Necora puber
+Goose barnacle	Percebes|Eendenmosselen|Goose barnacles|Gooseneck Barnacle|Lepadomorpha|Percebe|Stalked barnacle|Pedunculata
+Porcelain crab	Porcelain crab family|Porcellanidae
+Heikegani	Heike Crab|Heikea japonica|Heikeopsis japonica|Samurai Crab
+Marbled crayfish	Procambarus virginalis
+Atlantic ghost crab	Ocypode quadrata
+Pea crab	Pinnotheres pisum
+Sea louse	Caligidae
+Japanese spiny lobster	Panulirus japonicus
+Alicella	Alicella gigantea
+Raninoida	Raninoidea
+Thenus	flathead lobster|Moreton Bay bug|Thenus orientalis
+Cape lobster	Homarinus capensis
+Reef lobster	reef lobster genus|Enoplometopus
+Caribbean hermit crab	Coenobita clypeatus|soldier crab|purple pincher|tree crab|West Atlantic crab
+Dungeness crab	Cancer magister|Metacarcinus magister
+Gribble	Limnoriidae
+Monoporeia	Pontoporeia affinis|Monoporeia affinis
+Horsehair crab	Erimacrus isenbeckii
+Tasmanian giant crab	Giant-Crab-Tasmania|Pseudocarcinus gigas|southern giant crab
+California spiny lobster	Panulirus interruptus
+Tasmanian giant freshwater crayfish	Astacopsis gouldi|Giant freshwater crayfish
+Polybius holsatus	Liocarcinus holsatus
+Great spider crab	Hyas araneus
+Common yabby	Cherax destructor|Yabbie crayfish|blue yabby|cyan yabby|yabby
+Oriental river prawn	Macrobrachium nipponense
+Salmon louse	Lepeophtheirus salmonis
+Epischurella baikalensis	Epischura baikalensis
+Whale barnacle	Coronulidae
+Sand bubbler crab	Scopimera
+Indian prawn	banana prawn|Fenneropenaeus indicus
+Chinese white shrimp	Fenneropenaeus chinensis
+Parapenaeus longirostris	Luca policastro
+Amphibalanus improvisus	bay barnacle Amphibalanus improvisus|Balanus improvisus
+Gecarcinus quadratus	Hartnollius quadratus
+Purple shore crab	Hemigrapsus nudus
+Ingolfiellida	Ingolfiellidea
+Alabama cave shrimp	Palaemonias alabamae
+Tiger pistol shrimp	Alpheus bellulus
+Hairy stone crab	Lomis hirta
+Acocil	Cambarellus montezumae
+Afruca tangeri	Uca tangeri
+Jonah crab	Cancer borealis
+Polybius vernalis	Liocarcinus vernalis
+Thumbnail crab	Thia scutellata
+Corophiida	Corophiidea
+Furry lobster	Synaxidae
+Ghost crab	the Ghost crabs|Ocypodinae
+Bathynomus doederleini	Bathynomus doederleinii
+Sagmariasus	green rock lobster|Sagmariasus verreauxi
+Corystes	Masked crab|Corystes cassivelaunus
+Polybius marmoreus	Liocarcinus marmoreus
+Florida stone crab	Menippe mercenaria
+Phoratopus	Phoratopus remex
+Chinese spiny lobster	Panulirus stimpsoni
+Grimothea planipes	Pleuroncodes planipes
+Lacunicambarus miltus	Rusty grave digger|Cambarus miltus
+Gammarus roeseli	Gammarus roeselii
+Halloween hermit crab	Ciliopagurus strigatus|orange legged hermit crab|striped hermit crab|Trizopagurus strigatus
+Gecarcinus lateralis	Hartnollius lateralis
+Scorpion spider crab	Inachus dorsettensis
+Arubolana aruboides	Bermudalana aruboides
+Kentucky cave shrimp	Palaemonias ganteri
+Palaemon antrorum	Balcones cave shrimp|Texas cave shrimp|Palaemonetes antrorum
+Creaserinus hortoni	Fallicambarus hortoni
+Butterfly crab	Cryptolithodes typicus
+Rhinolithodes	Rhinolithodes wosnessenskii
+Polybius navigator	Liocarcinus navigator
+Japanese mitten crab	Eriocheir japonica
+Strawberry crab	Neoliomera pubescens
+Desmosoma australis	Desmosoma australe
+Remasellus	Remasellus parvus
+Puget Sound king crab	Lopholithodes mandtii
+Troglocambarus	Troglocambarus maclanei
+Faxonius saxatilis	Orconectes saxatilis
+Faxonius sloanii	Sloan's crayfish|Orconectes sloanii
+Faxonius shoupi	Nashville crayfish|Orconectes shoupi
+Palaemon cummingi	Palaemonetes cummingi
+Japanese porcupine crab	Paralomis hystrix
+Placetron	Placetron wosnessenskii
+Oedignathus	Oedignathus inermis
+Bathyal swimming crab	Bathynectes longispina
+Heterozius	big hand crab|Heterozius rotundifrons
+Rochinia crassa	Minyorhyncha crassa
+Asconiscus	Asconiscus simplex
+Glyptidotea lichtensteini	Glyptidotea lichtensteinii
+Lepas hillii	Lepas (Anatifa) hillii|Lepas hilli
+Bragasellus peltatus	Proasellus peltatus
+Brown box crab	Echidnocerus foraminatus|Lopholithodes foraminatus
+Grimothea princeps	Cervimunida princeps
+Thinstripe hermit crab	Clibanarius vittatus
+Annobodillo	Annobodillo coecus
+Faxonius obscurus	Orconectes obscurus
+Australian land hermit crab	Coenobita variabilis
+Palaemon paludosus	Palaemonetes paludosus
+Palaemon pugio	Palaemonetes pugio
+Spotted cleaner shrimp	Periclimenes yucatanicus
+Palaemon modestus	Exopalaemon modestus
+Austruca mjoebergi	Austruca mjobergi
+Golden ghost crab	Ocypode convexa
+Polybius pusillus	Liocarcinus pusillus
+Sri Lanka tree crab	Perbrinckia scansor
+Bulychevia enigmatica	Transorchestia enigmatica
+Leptograpsus	Leptograpsus variegatus
+Arcopotamonautes raybouldi	East African tree hole crab|Potamonautes raybouldi
+Bellia	Bellia picta
+Jacquinotia edwardsii	Jacquinotia edwardsi
+Tunnelling mud crab	Austrohelice crassa
+Trebius	Trebiidae
+Paramorariopsis	Paramorariopsis anae
+Idiodiaptomus	Idiodiaptomus gracilipes
+Abergasilus	Abergasilus amplexus
+Dussartius	Dussartius baeticus
+Spelaeodiaptomus	Spelaeodiaptomus rouchi
+Ivory barnacle	Amphibalanus eburneus
+Eastern king prawn	Melicertus plebejus
+Chuneola	Chuneolidae
+Trischizostoma	Trischizostomatidae
+Garymunida longipes	Agononida longipes
+Garymunida normani	Agononida normani
+Puerto Rican sand crab	Emerita portoricensis
+Pandalus lucidirimicola	Pandalopsis lucidirimicola
+Faxonius validus	Orconectes validus
+Lacunicambarus acanthura	Cambarus acanthura
+Rotundopotamonautes aloysiisabaudiae	Potamonautes aloysiisabaudiae
+Rotundopotamonautes berardi	Potamonautes berardi
+Rotundopotamonautes loveni	Potamonautes loveni
+Arcopotamonautes gerdalensis	Potamonautes gerdalensis
+Rotundopotamonautes mutandensis	Potamonautes mutandensis
+Arcopotamonautes unisulcatus	Potamonautes unisulcatus
+Charybdis lucifer	Charybdis lucifera
+Pinnixa faba	Scleroplax faba
+Pinnixa chaetopterana	Tubicolixa chaetopterana

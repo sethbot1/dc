@@ -1,0 +1,107 @@
+Cow	cows
+Pig	pigs
+Tractor
+Chicken	chickens|hen
+Horse	horses
+Sheep
+Barn
+Farmer
+Hay	hay bale|hay bales
+Goat	goats
+Field	fields
+Duck	ducks
+Corn	maize
+Wheat
+Fence
+Dog	sheepdog
+Mud
+Crops
+Eggs	egg
+Milk
+Scarecrow
+Rooster	cockerel
+Gate
+Pitchfork
+Cat
+Vegetables
+Manure	muck
+Combine harvester	combine
+Plough	plow
+Turkey
+Goose	geese
+Silo
+Donkey
+Farmhouse
+Stable	stables
+Chicken coop	henhouse
+Straw
+Trough
+Pond
+Wellies	wellington boots|rubber boots|boots
+Bull
+Lamb
+Calf
+Piglet
+Foal
+Trailer
+Potatoes
+Apples	orchard
+Barbed wire
+Electric fence
+Wheelbarrow
+Shovel	spade
+Rake
+Milking machine
+Milk churn	milk pail
+Bucket
+Rats	mice|mouse
+Flies
+Llama
+Alpaca
+Ostrich
+Bees	beehive
+Greenhouse
+Irrigation	sprinkler
+Well
+Windmill
+Weathervane	weather vane
+Quad bike	atv
+Pickup truck	truck
+Land rover
+Shotgun
+Shears
+Saddle
+Horseshoe
+Fertilizer	fertiliser
+Pesticide
+Seeds
+Soybeans	soya
+Barley
+Oats
+Rice
+Sunflowers
+Carrots
+Cabbages
+Pumpkins
+Strawberries
+Cowshed
+Pigsty	sty
+Sheep dip
+Cattle grid
+Crook	shepherd's crook
+Shepherd
+Crop circle
+Farmhand
+Vet
+Drone
+Baler
+Seed drill
+Slurry pit
+Feed	animal feed
+Wool
+Cheese
+Tyre swing	tire swing
+Rooster on the roof
+Guinea fowl
+Peacock
+Rabbit

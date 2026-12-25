@@ -1,0 +1,101 @@
+Sand
+Cactus	cacti
+Camel
+Sand dunes	dunes|dune
+Scorpion
+Snake	rattlesnake
+Sun
+Oasis
+Lizard
+Heat
+Rocks	rock
+Tumbleweed
+Palm tree	palm trees
+Vulture	vultures
+Pyramids	pyramid
+Mirage
+Bones	skull
+Spider	tarantula
+Coyote
+Water
+Fox	fennec fox
+Sandstorm
+Nomads	nomad|bedouin
+Tent
+Road
+Sphinx
+Meerkat	meerkats
+Tortoise
+Gila monster
+Roadrunner
+Kangaroo rat
+Beetle	scarab
+Oil	oil well
+Jeep	truck
+Canyon
+Stars
+Dry river bed	wadi
+Salt flats	salt
+Caravan	camel train
+Lost traveller	lost person
+Jackal
+Antelope
+Oryx
+Gazelle
+Ostrich
+Kangaroo
+Dingo
+Emu
+Hawk
+Eagle
+Owl	burrowing owl
+Sidewinder
+Cobra
+Gecko
+Horned lizard	horned toad
+Jackrabbit
+Armadillo
+Javelina
+Bobcat
+Mule deer
+Donkey
+Ants
+Locusts	locust
+Aloe vera	aloe
+Yucca
+Joshua tree
+Agave
+Prickly pear
+Saguaro
+Creosote bush
+Acacia
+Dates
+Mummy
+Tomb
+Ruins
+Mesa
+Butte
+Ghost town
+Cowboy
+Cattle skull
+Area 51
+Aliens	ufo
+Gas station
+Las vegas
+Solar panels
+Space telescope	telescope|observatory
+Crashed plane
+Abandoned car
+Buried treasure
+Genie
+Sandworm
+Fossils	fossil
+Dinosaur bones
+Meteorite
+Petrified wood
+Sandstone arch	arch
+Thorny devil
+Bearded dragon
+Racing buggy	dune buggy
+Burning man
+Turban	headscarf

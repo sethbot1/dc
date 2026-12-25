@@ -1,0 +1,148 @@
+Sun
+Fire
+Lava	magma
+Oven
+Coffee
+Tea
+Desert
+Volcano
+Pizza
+Soup
+Chili pepper	chilli
+Summer
+Radiator
+Stove	hob
+Boiling water	water
+Kettle
+Iron
+Toaster
+Grill	barbecue
+Sauna
+Hot tub
+Bath
+Shower
+Hot sauce
+Curry
+Hot chocolate
+Candle
+Bonfire	campfire
+Lightning
+Star
+Hell
+Sahara
+Death valley
+Dubai
+Africa
+Equator
+Hot spring	geyser
+Steam
+Frying pan
+Chips	french fries
+Hot dog
+Jalapeño
+Habanero
+Carolina reaper
+Ghost pepper
+Scotch bonnet
+Wasabi
+Vindaloo
+Ramen
+Toast
+Jacket potato	baked potato
+Pie
+Mcdonald's apple pie
+Cheese
+Pop tart
+Microwave meal
+Hair straightener	flat iron
+Curling iron
+Hair dryer
+Light bulb
+Laptop
+Phone charger
+Ps4
+Computer	gpu|graphics card
+Car engine	engine
+Exhaust pipe
+Car bonnet	car hood
+Car seat belt	seat belt
+Metal slide
+Leather car seat
+Sand
+Pavement	sidewalk
+Fever
+Hot water bottle
+Electric blanket
+Heat pack
+Sunburn
+Match
+Lighter
+Blowtorch
+Welding torch	welder
+Soldering iron
+3d printer nozzle	3d printer
+Glue gun
+Kiln
+Furnace
+Forge
+Molten metal	molten steel
+Molten glass
+Branding iron
+Nuclear reactor
+Nuclear explosion	nuclear bomb
+Explosion
+Meteor	meteorite
+Spaceship reentry
+Rocket exhaust
+Earth's core	core of the earth
+Mantle
+Venus
+Mercury
+Supernova
+Quasar
+Big bang
+Plasma
+Bunsen burner
+Incinerator
+Crematorium
+Power station
+Steam train
+Chimney
+Fireplace
+Greenhouse
+Jungle
+Attic
+Thermal vent	hydrothermal vent
+Black smoker
+Fajitas
+Fondue
+Sizzling plate
+Wax
+Tar	asphalt
+Cooking oil
+Sparkler
+Firework
+Jet engine
+Brake disc
+Tyres
+Gun barrel
+Cigarette
+Flamethrower
+Dragon	dragon's breath
+Phoenix
+Charizard
+Ghost rider
+Human torch
+Calcifer
+Towel
+Laundry from the dryer	tumble dryer
+Croissant
+Freshly baked bread	bread
+Cookies
+Pokers
+Embers	coals|coal
+Ashes
+Tin roof
+Car dashboard
+Bus in summer
+Classroom in summer

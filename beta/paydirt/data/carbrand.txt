@@ -1,0 +1,2080 @@
+Toyota	TOYOTA JIDOSHA KABUSHIKI KAISHA|TOYOTA JIDOSHA KABUSHIKI KAISHA (Toyota)|Toyota Motor|Toyota Motor Corporation|Toyota Jidosha|Toyota Jidosha KK	2
+Ford Motor Company	FoMoCo|Ford Motor Corporation|Ford Motors|Ford Motor|Ford Motor Co.|Ford	3
+BMW	Bayerische Motoren Werke AG|Bayerische Motoren Werke Aktiengesellschaft|BMW AG|Bavarian Motor Works|Bayerische Motorenwerke|Bayrische Motoren Werke|BMW Group	1
+General Motors	General Motors Corporation|General Motors Company|GMDL	3
+Ferrari	Ferrari S.p.A.	4
+Volkswagen		1
+Honda	Honda Giken Kōgyō|Honda Giken Kogyo K.K.|Honda Motor Co., Ltd.|Honda Motor Co., Ltd. (Tokyo)|Honda Motor Company, Ltd.	2
+Lamborghini	Automobili Lamborghini S.p.A.|Lamborghini S.p.A.	4
+Porsche	Dr. Ing. h.c. F. Porsche AG|Porsche AG	1
+Audi	Audi AG (Ingolstadt)|Audi AG	1
+Nissan	Nissan Motor Company|Nissan Jidōsha Kabushiki-gaisha|Nissan Motor Co. Ltd.|Nissan Motor Company Ltd|Nissan Motors|Nissan Motor Co.	2
+Renault	Groupe Renault|Renault S.A.	6
+Chevrolet	Chevy|Shevrolet	3
+Mazda	Matsuda Kabushiki-gaisha|Mazda Motor|Mazda Motor Corporation	2
+Opel	Opel Automobile GmbH	1
+Suzuki	Suzuki Kabushiki-Kaisha|Suzuki Loom Works|Suzuki Motor|Suzuki Motor Corporation	2
+Fiat	Fabbrica Italiana Automobili Torino|Fiat Automobiles S.p.A.	4
+Yamaha Motor Company	Yamaha Motor	2
+Škoda Auto	Škoda|Automobilový koncern ŠKODA a.s.|Škoda Auto a.s.|ŠKODA, automobilová a.s.
+Kia	Kia Corp|Kia Corporation|Kia motors|Kia Motors Corporation (Seoul)|Kyungsung Precision Industry|Kia Motors Corporation
+Alfa Romeo	Alfa|Alfa Romeo Automobiles S.p.A.|Anonima Lombarda Fabbrica Automobili	4
+Citroën	Automobiles Citroën S.A.	6
+Hyundai Motor Company	Hyundai|Hyeondae|Hyŏndae|Hyundai Motor|Hyundai Motor Europe	1
+Mercedes-Benz Group	Daimler|MBG|Daimler AG|Daimler Benz|Daimler Chrysler|DaimlerChrysler|Mercedes-Benz Group AG	1
+Volvo	Volvo AB|Volvo Trucks|Aktiebolaget Volvo|Volvo Group|AB Volvo
+Togg	Turkey's Automobile Joint Venture Group Inc.
+Tata Motors	TML Commercial Vehicles|Tata Motors Limited
+Volkswagen Group	Volkswagen|VOLKSWAGEN AG|Volkswagen Aktiengesellschaft|VW AG	1
+Jaguar Cars	Jaguar	5
+Aston Martin	Aston Martin Holdings|Aston Martin Lagonda Global Holdings|Aston Martin Lagonda Holdings|Aston Martin Lagonda Holdings plc|Aston Martin Lagonda Limited|Aston Martin Lagonda	5
+Cadillac	Cadillac Motor Car Division	3
+Jeep		3
+Land Rover	Land Rover Ltd.	5
+Rolls-Royce Motor Cars	Rolls-Royce|Rolls-Royce Motor Cars Limited	5
+Chrysler	Chrysler Group|DaimlerChrysler USA|FCA North America|FCA US|Fiat Chrysler Automobiles North America|Fiat Chrysler Automobiles US|FCA US, LLC|Stellantis North America	3
+Maserati	Maserati S.p.A.	4
+Bentley	Bentley Motors	5
+Lancia	Lancia Automobiles S.p.A.	4
+Mitsubishi Motors	Mitsubishi Jidosha|Mitsubishi Jidōsha Kōgyō|Mitsubishi Jidosha Kogyo KK|Mitsubishi Motors Corporation	2
+Subaru		2
+Lexus		2
+Williams Racing	Williams|Williams F1|Williams Grand Prix Engineering Limited|Williams F1 Team	5
+SEAT	SEAT SA|Sociedad Española de Automóviles de Turismo	9
+Scania AB	Scania-Vabis|AB Scania-Vabis|Scania
+Buick		3
+Volvo Cars	Volvo|Volvo Car AB|Volvo Car Corporation AB|Volvo Car Group
+Dodge	Dodge Brothers	3
+Automobile Dacia	S.C. Automobile Dacia S.A.|Automobile Dacia S.A.|Dacia
+Isuzu	Isuzu Motors|Isuzu Jidōsha Kabushiki-Kaisha	2
+MAN SE	Maschinenfabrik Augsburg-Nuernberg	1
+Harley-Davidson	H-D|Harley-Davidson, Inc.	3
+PSA Group	PSA Peugeot Talbot Citroën|PSA|PSA Peugeot Citroën|Groupe PSA	6
+GAZ		8
+Iveco	Iveco Spa	4
+AvtoVAZ	AutoVAZ|AwtoWAS|VAZ|Volga Automobile Plant|Volzhsky Avtomobilny Zavod	8
+Smart	Micro Compact Car|Swatch Mercedes Art	1
+Geely	Geely Holding Group|Zhejiang Geely Holding Group|Zhejiang Geely Holding Group Co., Ltd.|ZGH	7
+Kamaz	Kamskiy avtomobilny zavod	8
+Stellantis	Stellantis N.V.
+KTM	Bajaj Mobility/KTM
+Ducati	Ducati Motor Holding S.p.A.	4
+Daihatsu		2
+Lincoln Motor Company	Lincoln Ford	3
+Koenigsegg	Koenigsegg AB|Koenigsegg Automotive|Koenigsegg Automotive AB
+BYD Auto	Build Your Dreams	7
+Holden	General Motors-Holden's Ltd|GM Holden Ltd (Holden)|Holden Ltd	10
+Lotus Cars	Lotus Cars Limited	5
+Maybach		1
+Vauxhall Motors	General Motors UK Limited|GMUK|Vauxhall	5
+Borgward		1
+Hellenic Vehicle Industry	ELVO|ELBO
+Saab Automobile	Saab|Project 92|Saab Automobile AB|Svenska Aeroplan Aktiebolaget|X9248
+Automobiles Alpine	Alpine-Renault|Société des automobiles Alpine SAS|Alpine	6
+ZiL	AMO ZiL|Zavod imeni Likhachova	8
+DAF Trucks	DAF|DAF Trucks (Netherlands)|DAF Trucks N.V.
+KG Mobility	KGM|SsangYong
+Piaggio	Gruppo Piaggio|Piaggio & C. S.p.A.|Piaggio Group	4
+Pagani Automobili	Pagani Automobili S.p.A.|Pagani S.p.A.	4
+Mahindra & Mahindra	Mahindra|Mahindra & Mahindra Limited
+Mercedes-AMG	AMG|Mercedes-AMG GmbH	1
+Waymo	Google driverless car|Google Self-Driving Car|Google Self-Driving Car Project|Waymo LLC	3
+Fiat Chrysler Automobiles	FCA|Fiat Chrysler Automobiles N.V.
+Messerschmitt		1
+Moskvitch	Moskvich	8
+FN Herstal	Fabrique Nationale
+Dongfeng Motor Corporation	DFC|Dongfeng Motor|Dongfeng	7
+NSU Motorenwerke	NSU|NSU Motorenwerke AG	1
+Chery	Qirui|Chery Automobile|Chirey	7
+Rolls-Royce Limited		5
+American Motors Corporation	AMC|American Motors	3
+Ikarus
+McLaren Automotive	McLaren|McLaren Automotive Limited|McLaren Cars|McLaren Cars Limited|TAG McLaren Research & Development Limited	5
+Studebaker		3
+Simca	Simca vehicles	6
+Auto Union	Auto Union AG	1
+Oldsmobile		3
+Hino Motors		2
+Aprilia		4
+UAZ	Ulyanovsky Avtomobilny Zavod|УАЗ	8
+Hyundai Motor Group	Hyundai Automotive Group
+Proton Holdings	PHB|Proton Holdings Berhad|PROTON Holdings Bhd|Proton
+Matra	Capra|Mécanique Aviation Traction	6
+Maruti Suzuki	Maruti Suzuki India Limited|Maruti Udyog|Maruti Udyog Limited
+Great Wall Motor	Great Wall|Great Wall Motor Company Limited|Great Wall Motors|GWM	7
+Changan Automobile	Chanag'an|China Changan Automobile Group|Chongqing Changan Automobile Co., Ltd.	7
+Renault Korea	Renault Samsung|Renault Korea Motors
+FAW Group	China FAW Group Corporation Limited|FAW Group Corporation|First Automobile Works	7
+DS Automobiles		6
+Austin Motor Company	Austin|The Austin Motor Company Limited
+Setra	Kässbohrer Fahrzeugwerke|Daimler Buses	1
+MG Cars	Morris Garages|MG Car Company Limited	5
+Heinkel		1
+BelAZ
+XPeng	Xiaopeng Motors|XPeng Inc|XPeng Motors	7
+Donkervoort	Donkervoort Automobielen
+Brabus		1
+Abarth		4
+Cooper Car Company	Cooper Formula One team|CCC F1 team|CCC Formula One team|Cooper F1 team	5
+DKW	Des-Knaben-Wunsch|Deutsche Kinder-Wagen	1
+Miele	Miele & Cie. KG	1
+De Tomaso		4
+BMW M	BMW M GmbH|BMW Motorsport	1
+Horch	August Horch & Cie|Horch AG	1
+Minsk Automobile Plant	MAZ|Minski Autamabilny Zavod|Minsky Avtomobilny Zavod
+TVR		5
+Daimler-Benz	Mercedes-Benz|Daimler-Benz AG	1
+GM Korea	General Motors Korea|GM Daewoo|한국GM
+Wanderer	Wanderer Werke|Wanderer Werke A.G.
+Dallara		4
+Nio Inc.		7
+Neoplan	Neoplan Bus GmbH	1
+Renault Trucks	Renault Véhicules Industriels|Renault VI|RVI	6
+Moto Guzzi	Società Anonima Moto Guzzi	4
+Subaru Corporation	Fuji Heavy Industries|Fuji Jūkōgyō Kabushiki-gaisha	2
+Spyker Cars
+DeLorean Motor Company	DMC	3
+British Leyland		5
+Hanomag		1
+Ligier		6
+Packard	Packard Motor Car Company
+Talbot	Talbot automobiles	5
+Rimac Automobili	Rimac Concept S
+Zeekr	Zhejiang Zeekr Intelligent Technology Co., Ltd.	7
+MV Agusta		4
+Saturn Corporation		3
+British Motor Corporation	BMC|The British Motor Corporation Limited	5
+ARO	Auto Romania
+Riga Autobus Factory	RAF|Rīgas Autobusu Fabrika
+Iran Khodro	Iran Khodro Company|Iran National|IKCO
+Iveco Bus	Irisbus|Irisbus Iveco	4
+Fiat S.p.A.	Fiat|Fabbrica Italiana Automobili Torino|Fiat Group	4
+Perodua
+Polestar	Polestar Racing|Polestar Performance AB
+Hero MotoCorp
+Jawa Moto	Jawa
+Kymco	Kwang Yang Motor
+Ram Trucks	Ram	3
+Polaris Inc.	Polaris (United States)|Polaris Industries Inc.|Polaris	3
+Zastava Automobiles	Yugo|Zastava
+Alpina	Alpina Burkard Bovensiepen	1
+Morris Motors		5
+Rover Company	Rover	5
+Caterham Cars	Caterham Cars Ltd.	5
+Tata Daewoo
+Paccar	PACCAR, Inc.	3
+MAN Truck & Bus	MAN|MAN AG|MAN Nutzfahrzeuge|MAN Nutzfahrzeuge AG|MAN Truck & Bus SE	1
+Lifan Group		7
+Audi Sport GmbH	Audi Sport	1
+Autobianchi	Auto Bianchi|Autobianchi S.p.A.	4
+Gruppo Bertone	Bertone	4
+ZAZ	Proizvodstvennoe Obiedinenie "AvtoZAZ"|Zaporizhzhia Automobile building plant|Zaporozhsky Avtomobilny Zavod "Kommunar"|Saporisky Awtomobilebudiwny Sawod
+Panhard		6
+Morgan Motor Company	Morgan	5
+Daimler Company		5
+International Motors	International Harvester Company|Navistar|International|International Trucks|Navistar International Corporation	3
+Zyle Daewoo Bus	Daewoo Bus|Daewoo Motors Bus Division|Zyle Daewoo Commercial Veicle
+Hongqi	Red Flag	7
+Freightliner Trucks	Freightliner	3
+Italdesign Giugiaro	italdesign	4
+Daimler Motoren Gesellschaft	DMG|Daimler Motors Corporation
+March Engineering	March 761|March Champ|March F1 team|March Formula One team	5
+JAC Group	Anhui Jianghuai Automobile Co., Ltd.|JAC Motors	7
+Nash Motors	Nash Motors Company	3
+Bugatti	Automobiles Ettore Bugatti	6
+Triumph Motor Company	Triumph	5
+Genesis Motor	Genesis|Genesis Motors
+Van Hool	Van Hool NV
+Pegaso		9
+Fuso	Mitsubishi Fuso|Mitsubishi Fuso Truck and Bus|Mitsubishi Fuso Truck and Bus Corporation|三菱ふそうトラック・バス	2
+Rivian	Avera Automotive|Mainstream Motors|Rivian Automotive	3
+Delahaye		6
+Leapmotor	Zhejiang Leapmotor Technology Co., Ltd.
+Zündapp		1
+Derbi		9
+International Harvester	International Harvester Company|IHC|International Trucks	3
+Gordini		6
+Cupra	Seat Cupra	9
+Hudson Motor Car Company		3
+Hindustan Motors
+Brilliance Auto Group	Brilliance|Huachen|Brilliance Automotive Group|Huachen Automotive Group|Huachen Automotive Group Holdings|Brilliance Auto	7
+Magirus	C.D. Magirus AG|Magirus AG
+Fabryka Samochodów Osobowych	FSO
+Marussia Motors		8
+Adler	Adler Works formerly known as Heinrich Kleyer|Adlerwerke vorm. H. Kleyer	1
+Volvo Trucks
+Cadillac Formula 1 Team		3
+Aston Martin F1	Aston Martin Aramco F1 Team|Aston Martin F1 Team	5
+Gilera		4
+Tofaş	Türk Otomobil Fabrikası Anonim Şirketi (Turkey)
+Karmann		1
+Automobiles Gonfaronnaises Sportives	AGS F1|Automobiles Gonfaronaises Sportives	6
+Armstrong Whitworth	Armstrong, Whitworth & Co Ltd|Sir W G Armstrong Whitworth & Co Ltd	5
+Bristol Cars		5
+Lucid Motors	Atieva	3
+Foton Motor	Foton|Beiqi Foton Motor Co., Ltd	7
+Bedford Vehicles	Bedford	5
+Leyland Motors	Leyland|Leyland Motors Ltd.	5
+Mitsuoka	Mitsuoka Motor Co., Ltd.|Mitsuoka Motor	2
+Autosan	Autosan S.A.
+Indian Motorcycle	Indian|Indian Motorcycle Manufacturing Company	3
+Triumph Motorcycles Ltd	Triumph Motorcycles Limited	5
+BMW Motorrad		1
+Steyr-Daimler-Puch	Steyr Bus GmbH
+Magna Steyr	Magna Steyr Fahrzeugtechnik|Magna (Austria)|Maḥmīyat Umm al-Rayḥān
+MG Motor	Morris Garages	5
+AC Cars		5
+Osella	Osella F1 team|Osella Formula One team|Osella Squadra Corse	4
+Automobili Turismo e Sport	ATS F1 team|ATS Formula One team	4
+Avia Motors	Avia
+Ariel Motor Company	Ariel Motor Company Ltd	5
+Delage		6
+Duesenberg		3
+Industrieverband Fahrzeugbau	IFA|Industrial Association for Vehicle Construction
+Lagonda		5
+Volvo Buses	Volvo Bussar
+SSC North America	Shelby SuperCars	3
+Berliet		6
+Isotta Fraschini		4
+Bianchi	F.I.V. Edoardo Bianchi S.p.A|Bianchi Bicycles	4
+Cagiva		4
+Ansaldo	Ansaldo Trasporti|Gio. Ansaldo & C.	4
+English Racing Automobiles	ERA|ERA F1 team|ERA Formula One team	5
+Barkas	Framo
+Wolseley Motors	Wolseley Motor Company	5
+Cisitalia		4
+Renault–Nissan–Mitsubishi Alliance	Renault-Nissan
+REO Motor Car Company		3
+Western Star Trucks		3
+Minerva
+Alta Car and Engineering Company		5
+Norton Motorcycle Company		5
+Benelli		4
+Ruf Automobile		1
+SAIPA	Saipa Corporation|Saipa Motor Co|Saipa Khodro
+Aichi Kokuki	Aichi Aircraft Company|Aichi Kokuki Co., Ltd.|Aichi Machine Industry Co., Ltd.|Aichi Tokei Denki Seizo Co., Ltd.|Aichi Watch and Electric Manufacturing Company|Aichi	2
+Alvis Car and Engineering Company	Alvis|Alvis Car and Engineering Company Ltd	5
+Apollo Automobil	German sports car manufacturer|Gumpert	1
+Abt Sportsline	Audi Sport ABT|ABT Schaeffler Audi Sport	1
+Ascari Cars		5
+Eagle		3
+Officine Meccaniche		4
+Talbot-Lago		6
+Lynk & Co		7
+Rootes Group		5
+Otokar	Otokar Otomotiv ve Savunma Sanayi A.Ş.
+Hafei	HAFEI MOTOR|Hafei Motor Co., Ltd|Hafei Motor Co.
+Volkswagen Commercial Vehicles		1
+Noble Automotive	Noble|Noble Automotive Ltd.	5
+Sisu Auto
+Ural Automotive Plant	Ural (Russia)|Ural Avto|Ural Sound	8
+Humber Limited		5
+LuAZ
+Innocenti		4
+Nanjing Automobile	Nanjing Automobile Corporation	7
+Geely Auto	Geely|Geely Automobile|Geely Automobile Holdings Limited|Geely Automobile Holdings Ltd.	7
+Hotchkiss et Cie		6
+Marcopolo S.A.	Marcopolo Sociedade Anônima|Nicola & Cia|Marcopolo
+Shelby American	Shelby American, Inc|Shelby diecast collectibles|Carroll Shelby International	3
+AM General	AM General Corporation|AM General LLC	3
+Isdera		1
+Farman Aviation Works		6
+Armstrong Siddeley	Armstrong Siddeley Motors Ltd	5
+Vignale	Carrozzeria Vignale	4
+Panoz	Panoz Auto Development	3
+Riley	Riley Motor	5
+De Dion-Bouton	De Dion–Bouton	6
+Detroit Diesel		3
+Saleen		3
+Think Global	Pivco
+Jensen Motors		5
+Alenia Aermacchi		4
+Wuling Motors	Wuling Motors Holdings Limited|Wuling|Wuling Holdings	7
+Eisenacher Motorenwerk	EMW	1
+Austro-Daimler
+IMZ-Ural		8
+Malaguti		4
+Kalex		1
+MZ Motorrad- und Zweiradwerk		1
+Spyker
+Breguet Aviation	Louis Breguet Aviation Workshops	6
+Stanley Motor Carriage Company		3
+Polski Fiat	FSO
+Daewoo Motors
+Faraday Future	Faraday Future Inc.	3
+Dongfeng Peugeot-Citroën	DPCA|Shenlong|Dongfeng Peugeot-Citroën Automobile|Dongfeng Stellantis	7
+Qoros		7
+Daimler Truck	Daimler Truck AG	1
+Pierce-Arrow Motor Car Company	Pierce-Arrow	3
+ZX Auto	Hebei Zhongxing Automobile Co Ltd
+Oltcit
+Büssing		1
+Aiways		7
+Kreidler		1
+Avatr Technology		7
+Omoda	Ecoda	7
+Jaecoo	Lucano	7
+Garelli Motorcycles	Garelli	4
+Saviem	Berliet VXB-170	6
+FB Mondial	Mondial	4
+Volkswagen do Brasil	Volkswagen Brazil|Volkswagen do Brasil Ltda.
+Goliath	Goliath-Werke Borgward & Co.	1
+Agrale	Agrale Brazil
+Simson		1
+AJS	AJS Motorcycles Ltd	5
+Alex von Falkenhausen Motorenbau	AFM F1 constructor|AFM Formula One constructor|Alex von Falkenhausen F1 constructor|Alex von Falkenhausen Formula One constructor|von Falkenhausen F1 constructor|von Falkenhausen Formula One constructor	1
+Ginetta Cars		5
+Kojima Engineering	Kojima F1 team|Kojima Formula One team	2
+Amphicar		1
+Gillet	Gillet Automobiles
+Monteverdi
+Oakland Motor Car Company		3
+Facel Vega	Facel|Facel S.A.	6
+Austin-Healey
+Impéria Automobiles	Impéria
+Kaiser Motors		3
+Sunbeam Motor Car Company	Sunbeam Motor Car Company Limited|Sunbeam	5
+Itala	Ceirano Matteo & C. Vetture Marca Itala|Itala Fabbrica Automobili	4
+BAW	Beijing Automobile Works|Beijing Automobile Works Co., Ltd.
+El Nasr Automotive Manufacturing Company	Nasr|El Nasr|Nasr Automotive
+Fabryka Samochodów Małolitrażowych	FSM
+O.S.C.A.	Officine Specializzate Costruzione Automobili	4
+SAIC Volkswagen	SAIC Volkswagen Automobile Co., Ltd.|SAIC Volkswagen Automotive Co., Ltd|Shanghai Volkswagen	7
+Laurin & Klement
+Willys	Willis Motor Company|Willys – Overland Motors|Willys–Overland Motors	3
+Graham-Paige		3
+Aurus Motors	Aurus	8
+Higer Bus	Higer	7
+Marcos Engineering		5
+Hillman		5
+Ilmor	Ilmor Engineering	5
+Jetour		7
+Morbidelli		4
+China National Heavy Duty Truck Group	Sinotruk Group|CNHTC|Sinotruk HOWO truck A7	7
+GasGas	Gas Gas	9
+Bimota		4
+Kawasaki Motors	Kawasaki Heavy Industries Motorcycle & Engine	2
+Bultaco		9
+Hawker Aircraft	Hawker Aircraft Limited	5
+Laraki
+Fabrique d'armes Émile et Léon Nagant	Nagant
+Iso	Iso Rivolta	4
+Siemens-Schuckert	Siemens & Schuckert|Siemens Schuckertwerke AG	1
+Asia Motors
+Veritas		1
+Soueast	Dongnan Motor Co., Ltd|Soueast Motors|South East (Fujian) Motor Co., Ltd.	7
+Abadal		9
+ErAZ
+VDL Nedcar	NedCar
+Ford of Europe	Ford Europe	1
+Ford Germany	Ford of Germany	1
+Brough Superior		5
+Reliant Motors	Reliant	5
+Glas	Hans Glas GmbH	1
+Ford Otosan	Otosan
+Alexander Dennis	Dennis	5
+Lanchester Motor Company		5
+Vector Motors	Vector Motors Corporation	3
+Karsan
+Saurer	AG Adolph Saurer (Arbon)|Aktiengesellschaft Adolph Saurer|Oesterreichische Saurer-Werke AG.|Saurer AG, Adolph
+FAW-Volkswagen	FAW-Volkswagen Automotive Co. Ltd	7
+LiAZ	LiAZ (Russia)|Likino Bus Plant|Likinskiy Avtobusnyi Zavod	8
+Fiat Professional	Fiat LCV|Fiat Light Commercial Vehicles|Fiat Veicoli Commerciali	4
+Standard Motor Company		5
+Santana Motor		9
+Amilcar		6
+Eicher Motors	EML|EICH.NS|EICHER|Eicher Motors Limited|Eicher Trucks & Buses|EIM IN
+Piëch Automotive
+MZKT	MZKT-5002
+Seres Auto	DFSK (Sokon)|DFSK Motor|Dongfeng Sokon|Seres Automobile (Hubei)|赛力斯汽车|Seres Auto Hubei|Seres Hubei	7
+Darracq and Company London	STD|A Darracq and Company Limited|Darracq and Company|Perpère-Darracq|Darracq	6
+IM Motors		7
+Aermacchi	Macchi|Aeronautica Macchi	4
+Motori Minarelli	Minarelli	4
+Buell Motorcycle Company	Buell	3
+BRP Inc.	BRP|BRP (Bombardier Recreational Products)|Bombardier Recreational Products
+Tomos
+Husqvarna Motorcycles
+Hansa	Hansa-Automobil Gesellschaft m.b.H.|Hansa-Lloyd-Werke A. G.	1
+Rinspeed
+LaSalle		3
+Lea-Francis		5
+Argus Motoren		1
+China South Industries Group	China South Industries Group Co Ltd|China South Industries Group Corporation|CSGC	7
+Mansory		1
+Stutz Motor Car Company	Stutz Motor Company	3
+Sevel	Società europea veicoli leggeri	4
+Stellantis Europe	Fiat Chrysler Automobiles Italy|Fiat Group Automobiles S.p.A.|Stellantis Europe S.p.A.|FGA|FCA Italy|Fiat Group Automobiles	4
+Fabrika automobila Priboj	FAP|FAP Corporation
+Lyncar		5
+Jonckheere
+Getrag		1
+Volkswagen Motorsport		1
+Laverda	Moto Laverda	4
+Rieju		9
+Beta	Beta motorcycles|Beta Motor	4
+Ossa		9
+Husaberg
+Montesa Honda	Montesa (company)|Montesa	9
+Moto Morini		4
+HQM Sachsenring GmbH	Sachsenring
+Albion Motors		5
+Fábrica Nacional de Motores
+Gemballa		1
+Luxgen	Luxgen Motor Co., Ltd.
+Lister Motor Company	Lister Motor Company Ltd.|Lister Cars	5
+Abbott-Detroit		3
+Jiangling Motors	Jiangling|JMC	7
+Carlsson		1
+Velorex
+Allard Motor Company		5
+Checker Motors Corporation		3
+Commer		5
+Wallyscar
+Associated Equipment Company		5
+Haima Automobile	Haima Automobile Group Co., Ltd	7
+Force Motors	Bajaj Tempo
+Troller Veículos Especiais
+FSC Star
+Marmon Motor Car Company		3
+SAIC-GM	Shanghai General Mtoros|Shanghai GM|SAIC General Motors	7
+Industrias Kaiser Argentina	IKA Argentina|IKA Renault
+BharatBenz
+GAC Aion	Aion|GAC NE|GAC New Energy	7
+Matchless		5
+Wilkinson Sword	Henry Wilkinson	1,5
+Velocette	Veloce Limited|Veloce Ltd	5
+Ariel Motorcycles		5
+Scarab	Scarab F1 team|Scarab Formula One team	3
+Fantic Motor	Fantic	4
+Maico		1
+Carrozzeria Fissore		4
+Sungri Motor Plant	Sungri Motor|Sungri Motor Complex|Sungri Motor Works|Tochkon Motor Company|Sungri Motors
+DR Automobiles	DR Motor Company|DR Automobiles Groupe	4
+Tec-Mec	Studio Tecnica Meccanica	4
+Lada Izhevsk	IzhAvto	8
+Automobilwerk Eisenach	AWE|EMW|Eisenacher Motoren Werke|VEB Automobilwerk Eisenach
+Bitter Automotive	Bitter Cars|Bitter Automobile	1
+Irmscher		1
+Changhe		7
+Lorraine-Dietrich	Lorraine|De Dietrich et Cie	6
+Overland Automobile		3
+Stoewer	Stower
+Mowag
+Hennessey Performance Engineering	HPE	3
+Anzani	Fabbrica Motori Anzani	4,5,6
+AC Schnitzer		1
+Cizeta
+Automobiles L. Rosengart		6
+Automotive Industries Ltd.	Automotive Industries
+Ford of Britain	British Ford|Ford Britain|Ford UK|Ford United Kingdom	5
+Nuffield Organization		5
+British Motor Holdings	British Motor Holdings; BMH
+Beijing Benz	Beijing Benz DaimlerChrysler	7
+Jiangsu Yueda Kia Motors	Dongfeng Yueda Kia|Dongfeng Yueda Kia Motors	7
+Fisker Inc.	Fisker	3
+Bizzarrini		4
+Blériot Aéronautique	Bleriot	6
+Switch Mobility	Optare	5
+Microcar
+Liberecké Automobilové Závody	LIAZ (Czech Republic)|LIAZ
+Mathis		6
+Hupmobile		3
+Radical Sportscars	Radical Sportcars	5
+Česká zbrojovka Strakonice
+Scuderia Cameron Glickenhaus	Glickenhaus|SCG	3
+Seres Group	Chongqing Sokon|Chongqing Sokon Industrial Group Co|Sokon	7
+SWM Motorcycles	Speedy Working Motors	4
+JBW	JBW Cars	5
+FTR Moto	FTR Moto Ltd.	5
+Baotian Motorcycle Company		7
+VéloSoleX	The Horse|Solex	6
+QJMotor	QJIANG|Qianjiang Motorcycle	7
+Magyar Suzuki	Magyar Suzuki Corporation
+Melkus		1
+Alta
+Gutbrod		1
+ÖAF	Austro-Fiat|Österreichische Austro-Fiat|Österreichische Automobil-Fabrik
+Shanghai Maple		7
+Valmet Automotive
+Scripps-Booth		3
+Yulon	Yulon Motor
+Oyak-Renault
+Unic		4
+Mors		6
+Chrysler Europe		6
+Peerless Motor Company	Peerless	3
+Mosler Automotive		3
+Venucia
+Brasier		6
+Delaunay-Belleville		6
+Detroit Electric Car Company	Detroit Electric|Anderson Electric Car Company	3
+Zongshen	zonsenmotor
+Peel Engineering Company
+Gordon-Keeble		5
+Biscúter		9
+Singer Motors	Singer (automobile company)	5
+Peugeot Sport	Marlboro Peugeot Total|Peugeot Talbot Sport	6
+Pars Khodro
+Elcat Electric Vehicles	Elcat|Elcat Oy
+Mastretta	Mastretta Cars
+White Motor Company		3
+Zhongtong Bus	Zhongtong|Zhongtong Bus Holding|Zhong Tong Bus	7
+Excalibur		3
+Tianjin FAW	FAW Tianjin	7
+Mercedes	Mercedes brand	1
+Manufacturing Commercial Vehicles
+Ford Brasil	Companhia Ford Industrial do Brasil|Ford Brazil|Ford do Brasil
+Maxwell Motor Company	Maxwell automobile	3
+Winton Motor Carriage Company		3
+Connew	Connew Racing Team	5
+Motobi		4
+Kuzma		3
+Volkswagen Truck & Bus	Volkswagen Caminhões e Ônibus|Volkswagen Trucks and Buses
+Nimbus
+Megola		1
+Martinsyde	Martin & Handasyde	5
+Royal Enfield	Enfield|Royal Enfield India
+Zust		4
+GAZ Group		8
+ABC Motors	All British Engine Company	5
+Elfin Sports Cars	Elfin Sports Cars Pty Ltd	10
+Premier Automobiles Limited
+SeAZ		8
+Casalini		4
+LDV Group	LDV Group now part of SAIC group|LDV	5
+Adria Mobil
+SG Automotive		7
+Ballot		6
+Austin Rover Group	Austin Rover	5
+Troll
+Barreiros		9
+Locomobile Company of America
+Aero
+Chenard-Walcker	Chenard & Walcker|Chenard et Walcker|Chenard & Walker|Chenard et Walker	6
+Chevron Cars Ltd	Chevron Cars	5
+Lloyd	North German Automobile and Engine	1
+Fafnir
+S.P.A.	Societa Piemontese Automobili	4
+Changfeng Motor
+Aquila Italiana		4
+Karosserie Baur		1
+Vivinus
+Le Zèbre		6
+Jonway Automobile		7
+GAC Fiat Chrysler	GAC FCA|GAC Fiat Automobiles Co., Ltd.	4
+DB		6
+Renault Russia	Avtoframos	8
+Zinoro
+Dangel		6
+Thames Ironworks and Shipbuilding Company	Thames Iron Works	5
+Ankai	Anhui Ankai Automobile Co., Ltd.	7
+D. Napier & Son	Napier and Son	5
+Trnavské automobilové závody
+Industrija Motornih Vozil	Adria Mobil|IMV|Revoz
+Bandini Automobili		4
+Puma	Puma Automóveis Ltda.	4
+Foden Trucks	Edwin Foden, Sons & Co.	5
+Ford Australia	Ford of Australia	10
+Arzani-Volpini	Arzani-Volpini F1 team|Arzani-Volpini Formula One team	4
+Hawtai		7
+Excelsior Motor Company		5
+ERF
+Thomas Built Buses	Thomas|Thomas Built Buses, Inc.|Thomas buses	3
+Kutaisi Auto Mechanical Plant	Kutaisi Automobile Plant — KAZ
+Henry Ford Company		3
+GAC Toyota	GTMC
+Global Electric Motorcars	GEM|GEM Vehicles	3
+Mercedes-Benz buses	Mercedes-Benz
+Invicta		5
+Byton	Future Mobility Corporation	7
+Sterling Trucks		3
+Ebro trucks	Ebro Ecopower|Ebro	9
+TagAZ		8
+GAC Honda	ghac.cn|Guangqi Honda	7
+Boss Hoss Cycles	Boss Hoss Motorcycles Inc.
+Hirth		1
+Rudge-Whitworth	Rudge	5
+Italjet	Italjet Moto SpA	4
+Siata		4
+Lepas		7
+Vyrus		4
+Moretti S.p.A.	Moretti Motor Company	4
+Batavus	batafus
+Dnepr
+Trojan		5
+DNA Motors	Daelim|Daelim Motor|Daelim Motor Company, Ltd
+Swallow Sidecar Company		5
+GM-AvtoVAZ	Lada Zapad Tolyatti	8
+Selve		1
+Inokom
+Alldays & Onions		5
+Anadolu Isuzu
+9ff		1
+Stebro
+Ceirano GB & C		4
+Eicher tractor	Eicher	1
+Neckar	NSU-Fiat	1
+William Beardmore and Company	W. Beardmore	5
+Arash Motor	Farboud Limited|Arash Motor Company
+Egg
+Carrosserie Hess	Carrosserie Hess AG
+Rickenbacker	Rickenbacker Motor Company	3
+Shineray Group	Shineray	7
+Elva		5
+Esemka	PT Solo Manufaktur Kreasi|Solo Manufaktur Kreasi
+Gonow	GAC Gonow	7
+Ateliers de Construction Mecanique l'Aster		6
+Crosley Motors	Crosley	3
+Kantanka Automobile	Kantanka|Kantanka cars|Kantanka vehicles
+Diatto		4
+Elmore Manufacturing Company	Elmore automobile|Elmore	3
+Volkswagen Autoeuropa
+Bignan		6
+Baker Motor Vehicle		3
+FSC Lublin Automotive Factory	FSC|Fabryka Samochodów Ciężarowych
+Innoson Vehicle Manufacturing	Innoson Motors
+Premier Automotive Group
+Dürkopp Adler		1
+Dadi Auto	Dadi Automobile Group Co., Ltd.	7
+Automobili Stanguellini		4
+Marquette	Marquette automobiles|Marquette Motor Car Company	3
+Kaipan
+Ford Performance Vehicles	FPV
+Spania GTA	kobee|GTA Motor	9
+Astra Veicoli Industriali	Anonima Sarda Trasporti|Astra Veicoli Industriali S.p.A.|Iveco Astra|Astra	4
+Fiat Industrial		4
+Jinbei		7
+Hyundai Motor India	HMIL|Hyundai Motor India Limited
+Magirus-Deutz		1
+Youngman	YONG MAN
+Kaiyi Auto	Cowin|Cowin Auto|Yibin Kaiyi (Cowin) Automobile Co., Ltd.	7
+Fiat Serbia	FCA Serbia|Fiat automobili Srbija|FCA Srbija
+Bugatti Rimac	Bugatti Rimac LLC
+Rochet-Schneider		6
+Courage Compétition		6
+Zero Motorcycles		3
+Saroléa
+Vincent Motorcycles		5
+Lohia Machinery Limited	LML
+Motobécane
+Sachs Motorcycles	Sachs	1
+Raleigh Bicycle Company	Raleigh	5
+Paton		4
+Cartercar	Cartercar Company	3
+Framo
+Neue Automobil Gesellschaft	NAG|NAG-Presto|NAG-Protos|Nationale Automobil-Gesellschaft|Neue Automobilgesellschaft	1
+Ford SAF	Ford Motor Company|Ford of France|Ford France	6
+David		9
+Somaca
+Antoinette
+Mercedes-Benz U.S. International		3
+Coda Automotive		3
+Qvale		4
+Chiribiri
+Motobloc	Société Centrale de Constructions Mécaniques	6
+Hotchkiss Grégoire		6
+McLaughlin Motor Car Company	GM Canada|McLaughlin Carriage Co.|McLaughlin Carriage Works|McLaughlin Motor Car Co. Ltd.
+Ford Romania	Ford Otosan Romania|Ford Otosan Romania SRL
+Carbodies	Carbodies Limited	5
+Léon Bollée Automobiles		6
+Local Motors		3
+VLF Automotive	VLF|VLF Automotive LLC	3
+Zimmer		3
+Studebaker-Packard Corporation		3
+Ateliers Germain	Germain
+Alcyon		6
+Nyayo Car
+Compagnie Nationale Excelsior	Excelsior|Automobiles Excelsior SA
+Automobiles Grégoire	Gregoire|Automobiles Grégoire (1902-1924)	6
+Auverland		6
+Nanjing Fiat Automobile
+Nissan Motor Ibérica	Motor Ibérica S.A.	9
+Pope Manufacturing Company		3
+Ranger
+Fornasari		4
+Gardner-Serpollet		6
+Phoenix Motorcars	PhoenixEV	3
+Kaiser Jeep		3
+Ralf-Stetysz
+Ford Motor Argentina	Ford Motor Company of Argentina|Ford Argentina
+NAMI		8
+Aspid		9
+Cobus Industries	Contrac Cobus	1
+Leyat		6
+Volkswagen Slovakia	Volkswagen Slovensko
+Uro	URO VAMTAC	9
+Bufori	Bufori Motor Car Company (M) Sdn Bhd
+Bulgarrenault
+Bucciali
+Clément-Bayard		6
+Bombardier Transportation Austria	Lohner-Werke
+Rovin		6
+LTI	London Taxis International|London Taxis International Limited|Haileswood Limited	5
+Ruston & Hornsby		5
+Litex Motors
+ILO-Motorenwerke		1
+Timor Putra Nasional	Timor (car)
+Wielton	"WIELTON" SPÓŁKA AKCYJNA
+Hurtu		6
+GAC Mitsubishi	GAC Mitsubishi Motors
+Hycan	GAC Nio New Energy Automobile Technology|Hycan Automobile Technology
+Megelli Motorcycles		5
+Canoo	Canoo Inc.|Canoo Technologies Inc.|Evelozcity	3
+Vyatka
+Dux Factory		8
+Monark	Cykelfabriken Monark AB|Monark AB
+Lesovsky		3
+Laffly		6
+SAIC Hongyan	SAIC Iveco Hongyan|SAIC Hongyan Automotive Co., Ltd.|SAIC Hongyan Automotive	4
+Vectrix		3
+Ardie		1
+Moto Rumi		4
+Horex		1
+Peugeot Motocycles	Peugeot Scooters	6
+Campion Cycle Company		5
+Carrozzeria Marazzi		4
+Donald Healey Motor Company
+Shuanghuan Auto
+American Austin Car Company		3
+Loremo		1
+Muntz Car Company	Muntz
+AC Propulsion		3
+Kleinschnittger		1
+Karl Kässbohrer Fahrzeugwerke	Kässbohrer Fahrzeugwerke	1
+AGA	AGA (automobily)	1
+Columbia	Columbia Automobile Company
+Lion-Peugeot		6
+Arnolt		3
+Calthorpe cars		5
+Intermeccanica		3
+União Metalo-Mecânica	UMM
+Chalmers Automobile		3
+Turcat-Méry		6
+Automobiles René Bonnet		6
+Holland Car
+Austro-Tatra
+Chamonix NG Cars	Chamonix
+Vest Buss	Vest-Busscar Stryn|Vest-Karosseri
+Avtotor		8
+Cyklon
+Grecav		4
+ASA
+Volkswagen Group China	Volkswagen China|Volkswagen (China) Investment Co., Ltd.	7
+Ader		6
+Durant Motors		3
+Egyptian German Automotive Company
+Automobili Nazzaro	Nazzaro & C.Fabbrica di Automobili|Nazzaro
+Spyker N.V.
+Peerless	Peerless Cars Ltd.	5
+Guy Motors		5
+Diamond-Star Motors		3
+Nacional Pescara	National Pescara	9
+Emgrand
+Jordan Motor Car Company		3
+Belsize Motors
+Arrival	Arrival Limited|Arrival Ltd	5
+Victoria		1
+Kögel Trailer		1
+Matford		6
+Sizaire-Naudin		6
+General Motors Europe	GM Europe
+Gillet Herstal
+Danish Automobile Building	DAB|DAB-Silkeborg|Leyland-DAB|Scania Busser Silkeborg|Vest-Busscar Silkeborg|Dansk Automobil Byggeri
+SS Cars	SS Cars Ltd	5
+Brabham Automotive		10
+London EV Company	LEVC|London Electric Vehicle Company	5
+Dongfeng Liuzhou Motor	Dongfeng Liuzhou Motor Company	7
+Durant		3
+Gurgel
+Ultima Sports Ltd	Ultima Sports	5
+Tecnologia Automotiva Catarinense	CAB Motors
+Hesketh Motorcycles	Hesketh
+MTX	Metalex
+Weslake		5
+Bédélia
+Ruxton
+Century		2,3
+Van Veen
+Fargo Trucks	Fargo vehicles	3
+Norton Manx		5
+Sanglas		9
+Phillips
+Norton Villiers Triumph		5
+Derny		6
+Douglas		5
+Energica Motor Company		4
+Sunbeam Cycles	Sunbeam (motorcycle)
+Cotton	E. Cotton Motorcycles Ltd	5
+Star Motorcycles	DragStar	3
+Triumph	TWN|Triumph-Werke Nürnberg AG	1
+Chang Jiang
+Coventry-Eagle		5
+Serveta		9
+IZh		8
+Young Engineers Sportscar	Yes! Roadster
+Berna
+Mochet		6
+PTV		9
+New-Map		6
+Mars		1
+Covini Engineering		4
+Bleichert	Bleichert Transport systems|Adolf Bleichert & Co.	1
+Brissonneau and Lotz	Brissonneau et Lotz	6
+Mobius Motors
+Cole Motor Car Company		3
+Kriéger Company of Electric Vehicles
+Briggs Automotive Company	BAC Mono	5
+Arrol-Johnston
+Modec		5
+Apal		1
+Centralne Warsztaty Samochodowe
+Chater-Lea		5
+General Motors Egypt
+Bollack Netter and Co
+Barabus TKR
+Protos of Nonnendamm		1
+Bavarian Auto Group
+Rainier Motor Car Company		3
+Bowler Motors	Bowler Manufacturing|Bowler Offroad	5
+Gilbern
+Argyll	Hozier Engineering Company|Argyll Motors Ltd	5
+Enzmann
+Pic-Pic
+Pipe
+Wikov	Wichterle a Kovářík a.s.|Wikov (Czech Republic)|Wikov CZ
+Woojin Industrial Systems	WJIS
+Obvio!
+Tomcar
+Autocars Co.
+Binz	Binz GmbH & Co. KG	1
+LaFayette Motors		3
+Astra Daihatsu Motor
+Oltena	Automobile Craiova
+Tawon Car	PT Super Gasindo Jaya|Super Gasindo Jaya
+GB Corp	Ghabbour
+Dort Motor Car Company		3
+Gladiator Cycle Company	Gladiator vehicles
+Walter	Walter Fiat|Walter vehicles
+Maurer-Union		1
+ALP
+AFA		9
+Baja Bug
+Siddeley-Deasy	Siddeley-Deasy Motorcar Company Limited	5
+Wilson-Pilcher		5
+Namco	National Motor Company|National Motor Company of Greece
+National Motor Vehicle Company		3
+Officine Stampaggi Industriali	OSI	4
+IAME Rastrojero
+Carbuss
+Hurtan		9
+Bellanger	Automobiles Bellanger Freres
+FAMO	Fahrzeug- und Motoren-Werke
+Bromme
+FASA-Renault		9
+Ford Motor Company of Canada	Ford Canada|Ford of Canada
+Brixia-Zust		4
+Denzel
+Franz Brozincevic Wetzikon
+Adami		4
+Georges Irat
+Moreland Motor Truck Company		3
+Cottin & Desgouttes
+De La Chapelle		6
+Corre La Licorne	La Licorne|Licorne
+Subaru of Indiana Automotive	Subaru of Indiana Automotive, Inc.	3
+Carver	Carver Europe B.V.|Carver vehicles
+Dartz
+Thomas B. Jeffery Company		3
+Burton
+Giannini Automobili		4
+Speranza Motors
+Comil
+Stevens
+Squire Car Manufacturing Company		5
+Heibao Auto	Heibao	7
+Teilhol	Teilhol vehicles|Société Établissements Teilhol|Teilhol Voiture Électrique	6
+Renault Geely do Brasil	Renault do Brasil Automoveis|Renault do Brasil
+DeWitt Motor Company		3
+Mia electric		1
+Rolland-Pilain		6
+Guangzhou Peugeot Automobile Company	Guangzhou Peugeot
+Métallurgique
+Venirauto
+Tushek	Tushek&Spigel Supercars
+Kissel Motor Car Company		3
+Little	Little Motor Car Company	3
+Renntech
+Iran Khodro Diesel	IKD|IKCO Diesel
+Millet motorcycle		6
+APIS	APIS (automobiles)
+Christensen
+Express Werke		1
+Meskowski
+Barré	Automobiles Barre	6
+Wetteroth
+Torpado		4
+Henderson Motorcycle		3
+Rokon	Rokon motorcycle	3
+Della Ferrera		4
+Foxtron	Foxtron Vehicle Technologies Co., Ltd.
+Sparta B.V.
+Rox Motor	Jishi|Polestones
+Volkswagen Anhui	Volkswagen (Anhui) Automotive Co., Ltd.	7
+Askam
+Buchet		6
+Marmon-Herrington	Marmon-Herrington Company, Inc.	3
+Miesse
+Riley & Scott		3
+Państwowe Zakłady Inżynierii
+IodaRacing Project		4
+White and Poppe		5
+Alpha		9
+Ghezzi & Brian		4
+Cimatti		4
+Ateliers de construction de motocycles et d'automobiles	ACMA	6
+Hecker		1
+Clúa		9
+Di Blasi Industriale	Di Blasi Industriale S.r.l.	4
+Loncin Holdings	Loncin Holdings, Ltd
+Hodaka		2,3
+Louis Christen Racing
+Excelsior Motor Manufacturing & Supply Company		3
+Malanca	Category:Malanca motorcycles	4
+Voskhod motorcycle	Voskhod
+Lube Motorcycles		9
+Parilla		4
+Harris Performance Products		5
+Bajaj Chetak
+Roper steam velocipede		3
+Brough Motorcycles		5
+Kapi		9
+Wooler		5
+Magni		4
+Francis–Barnett	Francis-Barnett	5
+Biotechnia Ellinikon Trikyklon
+Apperson		3
+Artline Engineering	ArtLine Racing	8
+Belga Rise
+Nardi	Nardi & Danese	4
+Clénet Coachworks		3
+Arnold
+Arola	Arola SARL
+Élan Motorsport Technologies		3
+Velie		3
+Anglo-Dane
+Caparo Vehicle Technologies		5
+Ahrens-Fox Fire Engine Company	Ahrens-Fox
+Lambert Automobile Company		3
+Ariès
+Zhengzhou Nissan	Zhengzhou Nissan Automobile Company	7
+Tornax		1
+Strachan and Brown	Aberdonia Cars	5
+Brennabor		1
+GEA Westfalia Separator		1
+Cudell
+Rex-Acme	Rex	5
+Crespi Automotive	Tulio Crespi S.A.|Crespi Competicion
+AutoAlliance Thailand	AAT|Auto Alliance Thailand
+Smith Electric Vehicles		3,5
+Karenjy
+Lucchini Engineering		4
+ABC		3
+Jehle
+American Simplex		3
+Marlin Sportscars	Marlin	5
+Rickman Motorcycles		5
+Playboy Automobile Company		3
+Powell Manufacturing Company		3
+Messier		6
+Wegmann & Co.	Wegmann	1
+Alexander Leutner & Co.
+Viberti		4
+Coventry Victor		5
+SFM Junak	Junak
+Monotrace	Morgan Monotrace	6
+Gobron-Brillié
+Barr and Stroud	Barr and Stroud (United Kingdom)	5
+Eysink
+FN
+Gitane		6
+Hako GmbH	Hako	1
+Hildebrand & Wolfmüller		1
+Australian Motor Industries		10
+Marot-Gardon		6
+BMW Type 255		1
+Locost
+Hannoversche Waggonfabrik	Hannoversche Waggonfabrik AG	1
+Henriod
+Ner-A-Car		3,5
+Motovespa	Piaggio Espana SA|Moto Vespa SA	9
+Lozier		3
+Eurocar
+Star Motor Company		5
+Advance Motor Manufacturing Company		5
+Beardmore Precision Motorcycles		5
+Tracta		6
+Waaijenberg
+Kynoch		5
+Associated Motor Cycles		5
+Crocker Motorcycles		3
+Rockne		3
+New Imperial Motors		5
+NUT Motorcycles		5
+Shamrock
+Pankratz
+Thornycroft		5
+Flint		3
+Ford Motor Company of Japan	Ford Japan|Ford Japan Limited	2
+Nissan Motor Manufacturing UK
+Automobiles Bernardet	Établissement Bernardet Frères	6
+Frera	Società Anonima Frera|Moto Frera	4
+Paris-Rhône		6
+Donnet
+Du Pont Motors		3
+Frontenac Motor Corporation		3
+Selden Motor Vehicle Company		3
+Junior F.J.T.A.		4
+Baughan		5
+Stevens-Duryea
+Sunbeam-Talbot
+Tiger Racing	Tiger	5
+Avanti	AVX|Avanti II|Avanti Automotive Corporation
+DAC		3
+Neander	Neander (motorcycle)	1
+Knox Automobile Company	Knox Automobile	3
+ATK Motorcycles	ATK	3
+Greeves		5
+Sun	The Sun Cycle & Fittings Co. Ltd.|Sun motorcycles	5
+Tehuelche
+James Cycle Co		5
+Latil
+Haynes Automobile Company		3
+Honda UK Manufacturing	Honda of the UK Manufacturing	5
+Polarsun Automobile
+Hyundai Assan Otomotiv
+Sutton
+Adams
+Snowberger
+Indomobil	IndoMobil Group
+Flxible		3
+General Motors do Brasil
+Mako Shark
+Olson		3
+Puli
+Maudslay Motor Company		5
+Steinmetz Opel Tuning		1
+Bjering
+Charron-Laycock
+Bond Cars	Sharp's Commercials
+Bat Motor Manufacturing Co.		5
+Nymanbolagen
+MotoTrans		9
+Ivy		5
+Can-Am motorcycles	Can-Am
+AIM	Assemblaggio Italiano Motocicli|AIM motorcycles	4
+Ace		3
+Hackett		3
+Guangzhou Automobile Industry Group	GAIG	7
+Maybach-Motorenbau	Luftfahrzeug-Motorenbau GmbH|Maybach-Motorenbau GmbH	1
+Vinot-Deguingand	Vinot & Deguingand|SAAVD
+Mercedes-Maybach	Maybach	1
+Rikuo Motorcycle		2
+Ciimo
+Daimler Truck North America	Daimler Truck North America LLC	3
+David Brown Automotive		5
+Bulgaralpine
+Darmont		6
+Imme R100		1
+Automobiles Talbot France		6
+Johnny Rae	Rae	3
+Brush Motor Car Company	Brush Runabout Company	3
+Ruby Cycle Co Ltd		5
+Rapid Motor Vehicle Company		3
+Simca do Brasil
+Constantinesco
+Prinetti & Stucchi		4
+SCAT	Società Ceirano Automobili Torino	4
+KGM Commercial	Edison Motors|KG Mobility Commercial|KGMC
+Clews Competition Motorcycles	CCM|CCM motorcycles	5
+Borile		4
+Tadano Faun		1
+Radior		6
+The Scott Motorcycle Company		5
+World Championship Motorsports
+Gimson		9
+Agrati		4
+Abingdon Motorcycles	AKD	5
+HRG Engineering Company	HRG
+B Engineering		4
+Nota	Nota Sports and Racing Cars	10
+Derways Automobile Company	Derways
+Micro-Vett		4
+New Hudson Motorcycles	New Hudson	5
+Vanderhall Motor Works
+Ampere	Ampere Electricity, Ampere SAS	6
+Beijing Jeep	Beijing Jeep Corporation	7
+Spark Racing Technology	SPARK	6
+Niutron		7
+Ebro	Ebro Suv	9
+Czinger	Czinger Vehicles	3
+Chapuis-Dornier
+Automoto		6
+Ascot-Pullin Motorcycles	Ascot Motor & Manufacturing|Ascot Motor & Manufacturing Co. Ltd.|Ascot Motor & Manufacturing Company Ltd.|Ascot Motor and Manufacture Co Ltd|Ascot Motor & Manufacturing Company, Limited	5
+Itom	Itom motorcycles	4
+Monet-Goyon		6
+Premier Motor Manufacturing Company		3
+Portaro
+Sofasa
+Derby		6
+Devaux Coupe
+Ambassador Motorcycles		5
+Somua		6
+Scammell	Scammell Lorries	5
+Arab
+Motoren Technik Mayer	MTM - Motoren Technik Mayer	1
+Lomax		5
+Springuel
+Sheffield-Simplex	Sheffield Simplex Motor Works
+Csonka
+Fusi		4
+Jetcar		1
+Arimofa		1
+Straker-Squire		5
+Studebaker-Garford
+Dutton Cars
+Altena
+Amilcar Italiana		4
+Renault Argentina	Renault Argentina S.A.
+Alpha Sports Productions	Alpha Sports	10
+Costruzioni Meccaniche di Saronno	Officine Meccaniche di Saronno|Saronno	4
+MEBEA
+Renault Farma	MAVA-Renault
+MBM	MBM vehicles
+Alba		1,4
+Stellantis India	FCA India Automobiles|Fiat India	4
+Marchese		3
+Tan Chong Motor	Tan Chong Motor Holdings Berhad|TCMH|Tan Chong Motor Holdings Bhd.
+Toyota Motor Manufacturing Canada	TMMC
+Società Torinese Automobili Rapid	S.T.A.R.	4
+Lawil S.p.A.		4
+Lloyd Cars Ltd
+Lurquin-Coudert		6
+Oméga-Six		6
+Dallas
+Dart	Dart (commercial vehicle)
+Sensaud de Lavaud
+Aerocarene		6
+Argo		3
+Fratelli Ceirano		4
+Wolseley Italiana	Wolsit	4
+General Motors Thailand
+Asquith Motors	Asquith	5
+Sénéchal	Sénéchal automobiles	6
+Chappe et Gessalin		6
+Volkswagen Argentina	Volkswagen de Argentina|Volkswagen Group Argentina
+Lafitte	Lafitte vehicles	6
+Pellandini Cars		10
+Modiran Vehicle Manufacturing Company
+Theologou
+Clipper		3
+Hoffmann	Gouverneur	1
+Arista		6
+Flottweg		1
+Hyundai Motor Manufacturing Czech
+Atomette		5
+Audibert & Lavirotte		6
+Crouch Cars		5
+Clyno		5
+Australian Six		10
+Sizaire Frères		6
+ZXMoto		7
+Wasp Motorcycles		5
+Alva
+Alatac
+ADK
+Accossato		4
+Cofersa		9
+Abra	Autobicicletta Brevettata Rodolfi Alfeo	4
+Dollar		6
+Phelon & Moore
+Tulamashzavod	TMZ|Tula Engineering Plant
+Enfield Automotive		5
+Automobiles Lombard		6
+Volkswagen de México	Volkswagen Mexico
+Evante		5
+AJW Motorcycles		5
+Gima		6
+Th. Schneider		6
+Tornado Cars		5
+Town Life
+Toyota Manufacturing UK	Toyota Motor Manufacturing UK|TMUK|Toyota Motor Manufacturing (UK) Ltd
+Chevrolet El Morocco
+Ferves
+Métisse Motorcycles		5
+ASPA
+Anglian automobile		5
+S.C.A.P.		6
+Entreposto
+Austral		6
+Sofia
+Toyota Motor Manufacturing Türkiye	TMMT|Toyota Motor Manufacturing Turkey
+Little Midland
+Apollo		1,3
+Berkeley Cars
+Mego
+Aiglon		6
+Armstrong-CCM Motorcycles		5
+Bradbury Motor Cycles		5
+Doriot, Flandrin & Parant		6
+Dual-Ghia		3
+E-M-F Company		3
+D'Yrsan
+Fial		4
+Fendt Caravan		1
+BMW in the United States	BMW USA|BMW US Manufacturing Company
+Barley Motor Car Co.		3
+Buffum		3
+CIME
+Baby-Brousse
+Blakely Auto Works		3
+Briscoe		3
+Dayton Electric		3
+JPL		3
+Jackson Automobile Company		3
+Jago		5
+Toyota Motor Manufacturing Kentucky	TMMK	3
+Zeta
+Alfi		1
+MOL Trucks
+Ducati Scrambler		4
+Dot Cycle and Motor Manufacturing Company		5
+Hercules
+Superformance		3
+Star
+Honda Canada Inc.	Honda of Canada|Honda Canada
+Hyundai Motor Manufacturing Rus	Sestroretsky Autoworks "Hyundai"	8
+Rollfix-Eilwagen	haresh Kumar	1
+Matchless G50		5
+Norton-Villiers
+B. S. Cunningham Company	Cunningham cars
+Ford Valencia Body and Assembly	Ford de España|Ford of Spain	9
+Vemac Car Company
+Sizaire-Berwick
+Allright		1
+Reichenberger Automobil Fabrik	RAF|Liberecká továrna automobilů
+Penton		3
+HRD Motorcycles		5
+Herdtle & Bruneau		6
+Haden		5
+Levis		5
+Williamson Flat Twin		5
+Avello	Avello (motorcycle)	9
+Zweirad Union		1
+Ace Motor Corporation	Ace (motorcycles)	3
+Münch		1
+Orca Engineering
+Maybach-Manufaktur	Maybach	1
+FAW Oley
+Robert Serf	Automobiles Robert Serf	6
+Midual		6
+Werner Motors		5,6
+Yellow Cab Manufacturing Company		3
+Duzmo Motorcycles		5
+Gleagle
+RAESR
+Bollinger Motors		3
+Triumph Engineering		5
+CTA-Arsenal
+Manufrance	Manufrance Rapid	6
+Hinstin		6
+British Salmson
+O-We-Go		3
+Renault Pars
+MCV Bus and Coach
+Autodromo	Carrozzeria Autodromo Modena	4
+SAVA		9
+Sheridan		3
+Zenith Motorcycles
+Mototri Contal
+Rixe		1
+ABC motorcycles	All British Engine Company Ltd
+Cournil
+Covert	B. V. Covert and Company
+Ford Union
+DIM
+Hopium		6
+Columbus Buggy Company		3
+Forthing	Dongfeng Fengxing
+Toyota South Africa Motors	TSAM
+Sero electric
+EdisonFuture
+Bordrin
+Sono Motors	Sono	1
+Heine-Velox		3
+Keeton	Keeton Motor Company	3
+Delamare-Deboutteville		6
+James Cunningham, Son and Company	James Cunningham, Son and Co.	3
+Jewett		3
+Toyota Argentina	TASA|Toyota Argentina S.A.
+Tokyu Kogyo Kurogane	Kurogane	2
+Jeantaud		6
+Coadou-Fleury	Coadou et Fleury
+Comarth		9
+McFarlan Automobile		3
+Mercedes-Benz Mexico
+Pragoti
+De Bazelaire
+Hering & Richard
+Devin Enterprises	Devin Cars
+Dewan Farooque Motors
+Duple Coachbuilders		5
+Condor SA	Condor
+Bungartz Butz		1
+Ardex
+America		3,9
+André Py
+Grofri
+Libelle
+Luc Court
+Helbé
+Ajax
+Jack Sport	Utilia	6
+Zakład Samochodów Dostawczych
+Altmann		1
+Amazonas Motos Especiais
+American Motor Car Company		3
+Amor		1
+Pieper
+Fonlupt
+Etsong Vehicle Manufacturing
+Helios AG
+AG für Akkumulatoren- und Automobilbau		1
+Micro Cars
+Lacoste & Battmann
+Central Motors		2
+Antoine
+Atlantic		1
+AV	AV Motors
+Abbey	friction drive car	5
+Accles-Turrell		5
+M2		2
+MAN Auto-Uzbekistan
+Malicet et Blin
+Marion-Handley		3
+Marlei
+Marr		3
+Gatter Autowerk Reichstadt
+Custoca
+Petropoulos
+Emporiki Autokiniton
+Autokinitoviomihania Ellados
+Freight Rover
+Inter-State Automobile Company	Inter-State	3
+Moon Motor Car
+General Motors Canada	GM Canada|General Motors of Canada
+Juwel
+Jousset
+Trident Cars	Trident	5
+Keinath
+Kieft Cars		5
+Opperman		5
+Automotive Design and Development
+Doninvest
+Air Navigation and Engineering Company
+RFW
+ASA Aluminium Body	Nestor Salerno
+Alpena Flyer		3
+Amherst
+Aquila Racing Cars
+GM Vietnam
+GTM Cars		5
+Rutenber Motor Company		3
+Gautier–Wehrlé		6
+Thrige	Thrige-Titan
+Isuzu HICOM Malaysia
+Ashley	Ashley Laminates	5
+Scootacar
+Tourey
+Pan-Car
+Pope-Tribune
+Albany
+Bouquet, Garcin & Schivre
+Addison Motor Company	Addison	5
+Martin Motors
+Spijkstaal
+Nissan Motor Australia	Nissan Australia	10
+Western Tool Works
+J-P Wimille
+Woodrow
+AAG
+Calcott Brothers		5
+Le Cabri
+Giocattolo		10
+Glide	Bartholomew Company	3
+Pilotmotorenwerke Bannewitz	Pilot|Pilot-Wagen|Pilot-Wagen AG|Pilotmotorenwerke|Pilotwagen	1
+Gordon
+Atalanta	Atalanta Motors
+HICOM Automotive Manufacturers
+Ateliers d'Automobiles et d'Aviation
+Humber motorcycles
+Seagrave Fire Apparatus		3
+Janoir		6
+Auto-Mixte
+Autobleu
+American IronHorse		3
+Hanzer	Hanzer vehicles
+Automeccanica
+Automobiles Rally
+Automobiles Sans Soupapes	ASS
+TIZ	Taganrogskiy Instrumentalniy Zavod|Tyumenskiy Mototsikletniy Zavod
+McEvoy Motorcycles		5
+Cheney Racing		5
+Phillips Cycles		5
+Acme Motor Co		5
+Renault Tanger Méditerranée
+Dixie Flyer
+Mekong Auto	Mekong Auto Corporation
+Eudelin
+Kühlstein		1
+Ellemobil
+Aurea
+Pearson & Cox		5
+Piatti scooter
+Featherbed frame		5
+Rolux
+Ruska
+AER		5
+Schacht		3
+Wearwell	Wearwell Cycle Company	5
+Secqueville-Hoyau
+Simplicia
+Steiger	Maschinenfabrik Walther Steiger & Co
+Edelsbrunner Automobile München	EAM	1
+SIMA-Violet
+Volkswagen Sarajevo
+Ford Italia	Ford Italy	4
+Dufaux automobile
+Bell Brothers		10
+Zédel
+Société Parisienne
+Hampton
+Soriano-Pedroso
+VELAM
+Excelsior-Mascot
+Tarrant automobile		10
+Officine Ermini Firenze	Ermini vehicles	4
+Autovia		5
+Avolette
+Valveless
+Guerry et Bourguignon
+Toyota Kirloskar Motor	Toyota Kirloskar Motor Private Limited
+Twentieth Century Motor Car Corporation
+Wilson Automobile		3
+Ben Hur	Ben Hur Motor Company
+Brew-Hatcher	B & H	3
+Browniekar		3
+Buffalo		3
+Buffalo Electric Carriage		3
+Buffalo Electric Vehicle Company		3
+California Motor Company		3
+Clément-Talbot		5
+Commonwealth		3
+Commuter Cars
+Correja		3
+Covin
+Cutting		3
+Deal		3
+New British
+Marc Nordon Racing		5
+Acason Motor Truck Co.		3
+Mini Comtesse
+Windhoff	Windhoff Bahn- und Anlagentechnik	1
+Isuzu Astra Motor Indonesia
+St. Louis Motor Company
+Standard
+Stearns Steam Carriage Company		3
+Whizzer		3
+Langley
+DMW Motorcycles
+EMC Motorcycles	Ehrlich Motor Co	5
+ESO
+Hawk		3
+Holden Special Vehicles	HSV
+Honda Türkiye
+Hulas Motors
+Effa Motors
+Lufbery automobile	Lufbery
+Elcar
+Diar
+RCH	Beetlekitcars|Replicar Hellas
+Electromobile		5
+Vinaxuki
+Empire		3
+Falcon-Knight		3
+Ford Lio Ho Motor
+Fredonia		3
+Gadabout		3
+Equus Automotive		3
+Leichtbau Maier		1
+Chrysler Corporation	Chrysler Motors Corporation
+Brütsch		1
+Société des Automobiles Pilain
+Birchfield		10
+Champion
+Juhö		1
+Bright Automotive		3
+Zabel		1
+Simplex Manufacturing Corporation		3
+Cleveland Motorcycle Manufacturing Company	Cleveland Motorcycle	3
+Marman Twin		3
+Abe-Star		2
+Middleby Auto Company
+Shanghai Wanfeng Auto Group
+Gardner Douglas		5
+Glasspar		3
+Grade Automobilwerke
+Grinnall Specialist Cars		5
+Grivel		6
+Falcon Motorsports
+Markranstädter Automobilfabrik	Markranstädter Automobil Fabrik (M.A.F.)	1
+Cedre
+Automobiles ERAD
+Ehrhardt-Szawe
+Nobel
+Ceccato motorcycles		4
+CEMEC		6
+Dalifol		6
+Reliance		3
+Bamby Cars
+Hol-Tan		3
+Silver Hawk		5
+Lincoln Motor Car Works		3
+SiTech		7
+EVO	DR EVO	4
+Apex Motors
+Rollin Motors
+Stewart Motor Corporation
+SGMW Motor Indonesia
+Znen	Zhongneng Vehicle Group	7
+Dresch		6
+Charron, Girardot et Voigt
+Carbon Motors Corporation	Carbon Motors
+Aberdale		5
+Killinger and Freund Motorcycle		1
+General Motors Japan	GM Japan	2
+Kramper & Jørgensen	Krampers
+Albatros
+Sylva Autokits		5
+Buckler Cars
+OK-Supreme
+Osborn Engineering Company	OEC	5
+Quadrant		5
+Ronart Cars		5
+Roush Performance		3
+Royal Motor Company
+Russell Motor Car Company
+Sebring		5
+Traum	Traum vehicles
+Samcor
+Crawford Automobile
+Crow-Elkhart		3
+Cubitt		5
+ICH-X	ICKX	4
+Slate Auto	Re:Car|Slate, Inc.|Slate	3
+City Transformer
+Manta Cars		3
+Shawmut Motor Company		3
+ACE EV Group		10
+Telo Trucks	Telo Trucks Inc|TELO	3
+Havers		3
+Techrules
+Chrysler Fevre Argentina	Chrysler Argentina|Chrysler de Argentina|Chrysler Fevre Argentina S.A.
+Hoffman	Hoffman Automobile and Manufacturing Company	3
+General Motors de Argentina	General Motors Argentina|GM Argentina|General Motors of Argentina
+Iroquois Motor Car Company		3
+James	J&M Motor Car Company	3
+Joel-Rosenthal		5
+Sinogold		7
+OScar
+Liberty Motor Car		3
+Lion		3
+Sportequipe	DR Sportequipe	4
+Tenet		8
+Chaigneau-Brasier	Richard-Brasier
+Chainless		6
+Chambers Motors		5
+Colda
+Reva
+Coey-Mitchell Automobile Company	Coey	3
+Norman Cycles		5
+Bown Manufacturing Company		5
+Orionette	Orion AG für Motorfahrzeuge
+Thor	Thor (motorcycles)	3
+Atterbury Motor Truck Company	Atterbury vehicles
+McIntyre Automobile		3
+Michigan		3
+Midland Motor Company		3
+National Sewing Machine Company		3
+E. A. Nelson Automobile Company	Nelson	3
+Olympian		3
+Partin Manufacturing Company		3
+Paterson		3
+Penn		3
+Petters Limited		5
+Queen		3
+Reliable-Dayton		3
+Renault España	Renault Spain	9
+Asia MotorWorks
+Dauer Sportwagen		1
+Davis Motorcar Company		3
+Dax Cars		5
+De Boisse	Denis de Boisse
+De Riancey
+Delaugère et Clayette		6
+Desande
+MANAŞ
+Fiat Veicoli Industriali	Fiat Industrial Vehicles	4
+Modasa
+Anker
+Chrysler UK
+Adamson	R. Barton Adamson & Co Ltd	5
+Asardo
+Ailloud		6
+Skeoch		5
+Westcott	Westcott automobile
+Aero Car	Aero Car Engineering|Aero Car Engineering Company Ltd.
+Africar		5
+Äskulap		1
+American		3
+Amiot	Amiot et Peneau|Amiot-Peneau
+Hexe		1
+Obus
+Heinis
+Danvignes
+Societé d'Application Electro-Mécanique	AEM (1924 automobile)
+Alma	Alma (1926 automobile)|Alma (car)|Alma (French automobile)|Alma (French car)|Alma 6
+Le Blon		6
+La Lorraine		6
+E.H.P.	Établissements Henry Précloux
+Pope-Toledo
+Zeiller & Fournier
+La Ponette
+Able
+Majola
+Luxior
+L'Ardennais		6
+Maillard
+Malliary
+Manderbach Fahrzeugbau
+Marauder Cars
+Marendaz Special	Marendaz
+Marion		3
+Austro
+Italcar
+Meadows Frisky
+Kenter		1
+Özmaktaş-Özaltın Makina Otomotiv	Özaltin|Ozamktas Özaltin Makina Otomotiv
+Karosseriebau Autenrieth		1
+Kelmark Engineering
+Kevah
+Louis Chenard
+Luverne
+Octo
+Stephens
+Stelka
+Daimler Manufacturing Company	Daimler USA|USA Daimler
+Ales
+Allen		3
+American Napier
+American Steam Car		3
+American Tri-Car		3
+Ames		3
+Anchor Buggy Company	Anchor Buggy	3
+Anderson		3
+Argonne		3
+Arkley
+Whitmore Arrow	Arrow|M. C. Whitmore Company	3
+Astra		3
+GWK
+Aymesa
+Galba
+Galloway
+MMC Automotriz
+Fabbrica Ligure Automobili Genova
+Associated Vehicle Assemblers
+Motorette Corporation
+Kline Kar
+Kombat Armouring
+Palmerston
+Paramount Cars
+The Pick Motor Company
+Piedmont Motor Car Company	Piedmont
+Poinard		6
+Ponts-Moteurs
+Quantum Sports Cars		5
+Raouval
+Dana
+Maximag
+Mercedes-Benz South Africa
+Michel Irat
+Midas Cars		5
+Millot		6
+Motor Bob
+Baer	Baer (car)	1
+Nanceene
+Nu-Klea Starlite		3
+Newton-Bennett
+Norma Auto Concept	Duqueine Automotive	6
+Volugrafo	Volugrafo vehicles	4
+Vulcan
+Wales & Edwards
+Waukesha Engine	Waukesha Engines
+Waverley Cars		5
+Wenkelmobil		1
+Willowvale Motor Industries
+Basil Green Motors
+Izuogu Z-600
+ČAS	ČAS (car)
+Alesbury
+Alfgang
+AKA	AKA (car)
+Allard & Co	Allard	5
+Joswin		1
+Giotti Victoria
+Goujon
+Aster Società Italiana Motori
+Day-Leeds		5
+Dayton		5
+Solidor		1
+Economic	Economic Motors	5
+Mercury Cyclecar Company	Mercury	3
+Jeecy-Vea
+Phoenix		5
+Astatic
+Hanover	Hanover Motor Car Company
+Alliance		1
+Automobiles Boitel		6
+Automobiles Claveau
+Automobiles Julien
+Automobiles Lambert
+Automobiles Marathon		6
+Societé Générale des Voitures Automobiles Otto
+Cooper		3
+Abbotsford motorcycles		5
+Sprite		5
+Red Star Auto
+Entrop
+Taylor-Dunn	Taylor-Dunn Manufacturing
+Pilbeam Racing Designs
+Esculape
+Europestar
+Allen Norton		5
+André
+Tincher		3
+Tony Huber
+Toyota Kenya
+Elfe	Ateliers Defrance Frères
+Fiberfab
+Elswick
+Embo S.p.A.
+Automobilfabrik Orion AG	Automobilfabrik Orion
+Villard
+ABJ		5
+Cabton		2
+Rickett
+Van Gink
+Robin Hood Engineering
+Robinson & Price
+Rodley
+Ruby
+AJR		5
+Ryjan
+Alecto		5
+CCM
+Santax
+Scavas
+Securus
+AEL		5
+Searchmont Motor Company
+Soncin
+Southern Cross		10
+Stearns-Knight		3
+Studillac
+Styl Kar
+Success Automobile Manufacturing Company
+Suère
+Berliner Maschinenfabrik Henschel & Co. GmbH
+E. H. Bentall & Co	Bentall vehicles|Bentall	5
+Eurostar Automobilwerk
+Eagle Engineering	Eagle Engineering & Motor Company	5
+Albar
+Timmis
+Flyer		3
+Foos Gas Engine Company
+Lavie
+Bel Motors
+Alan
+Pawi		1
+Bergmann-Metallurgique		1
+Dominion Motors Frontenac
+Fimer
+Soar Automotive
+Dudly Bug		3
+Marathon Motors Engineering
+Ansbach
+Fairthorpe Cars
+Fal-Car
+Falcon Shells
+Fejes	Fejes Lemezmotor- és Gépgyár
+Staunau		1
+Flaid
+Richard-Brasier		6
+Autozodiaco
+BMW Manufacturing	BMW Manufacturing (Thailand)
+Baguley Cars Ltd	Baguley Cars
+Bangchan General Assembly
+Beauford automobiles		5
+Tribelhorn
+Triouleyre
+Vermorel
+The Great Horseless Carriage Company		5
+Tilling-Stevens
+Toyota Motor Engineering & Manufacturing North America	TEMA
+Toyota Motor Manufacturing Mississippi	TMMMS
+Travco
+Wayne Corporation
+Yorkshire Patent Steam Wagon Co.
+Zoe Motors		3
+Atla
+Atlas-Knight Automobile Company	Atlas Motor Car Company	3
+Atlas
+Attila
+Autoette		3
+Bachelle Electric		3
+Belmont		3
+Benham		3
+Beisel		3
+Binghamton Electric		3
+Binney & Burnham		3
+Bourassa
+Bradley		3
+California Automobile Company		3
+Campbell Motor Car Company	Campbell	3
+Canda		3
+Cannon		3
+Car de Luxe		3
+Carhartt	Carhartt Automobile Corporation	3
+Cavac		3
+Church-Field		3
+Clarkmobile		3
+Coates-Goshen		3
+Colonial		3
+Continental Automobile Manufacturing Company		3
+Crane & Breed		3
+Cricket		3
+De La Vergne		3
+De Mot		3
+De Schaum		3
+Desberon		3
+Tholomé
+Edison Motors
+JG Sport
+Jean Gras
+Jewell	Forest City Motor Company|Jewell Motor Car Company
+Malcolm Jones
+Mohs
+Kelly-Springfield Motor Truck Company	Kelly Motor Truck Company|Kelly-Springfield Motor Truck Co.
+La Va Bon Train
+Isuzu Trucks South Africa	Isuzu Motors South Africa|Isuzu Truck South Africa
+Silk 700S		5
+Willème		6
+Stanwood		3
+Steamobile	Steamobile Company of America	3
+Dunelt Motorcycles
+Henney Motor Company
+Karosseriewerke Weinsberg
+Frank E. Baker Motorcycles Ltd		5
+Houlberg
+Hult Healey
+Hyundai Automotive South Africa
+Vilvoorde Renault Factory
+Vauxhall Luton		5
+Honda Cub F
+Britannia
+Universal Power Drives
+Montgomery Motorcycles
+Staver	Staver Motor Company	3
+Dingfelder		3
+Etnyre		3
+Detroit-Dearborn		3
+Detroit Cyclecar		3
+Downing-Detroit		3
+Eagle Cars	Eagle Cars Limited
+Elgin		3
+Engler		3
+Excel		3
+Facansa	Fabrica de Carrocerías Andres Nemer S.A
+Farner		3
+Fischer		3
+GM Defense		3
+Madelvic Motor Carriage Company		5
+T.B.	T.B. (Thompson Brothers)
+Lech
+Vehicle Production Group		3
+Bocar
+Black Motor Company		3
+Bij 't Vuur
+Bluebird Automotive		5
+Bradley Automotive
+Brems
+De Marçay
+Titan Motorcycle Company		3
+Abendsonne		1
+Wigan-Barlow		5
+Sinclair Motor Works
+Aeromere/Capriolo		4
+Higgs "Champion" Car Syndicate		5
+Blackjack Cars		5
+Moss Cars	Moss vehicles
+Mercedes-Benz Argentina
+Gareau
+Gaylord		3
+Gem		3
+George W. Davis Motor Car Company		3
+Ghia-Aigle
+Gray–Dort Motors	Gray-Dort Motors
+Gray		3
+Gray Light Car		3
+Greenleaf		3
+Halladay		3
+Spaulding Manufacturing Company		3
+Carrosserie Worblaufen
+Rotinoff Motors
+Acme motorcycle		10
+Kirk Manufacturing Company
+Turicum
+Akkens		5
+Albert		1
+Aldbert		4
+Krasny Oktyabr
+JMC Yusheng
+Neale	Neale (electric car)	5
+Carmichael	SIG|YONGQIANG-CARMICHAEL TECHNOLOGY LIMITED	5
+Alert		5
+Ackland Motorcycles Co		5
+Dennis Brothers	Dennis	5
+Berkeley		5
+Volkswagen Australia		10
+Elkhart Motor Truck Company	Huffman Bros. Motor Co	3
+Holly		3
+King		3
+Logan		3
+Huayang Auto	Huayang
+Roberts Motor Company	Roberts Motor Manufacturing Company|Roberts Motor Co.|Roberts Motors	3
+Simplex Automobile Company
+Keohwa
+Flint Automobile Company
+Ohio Electric Car Company
+Henry Ford & Son Ltd.	Ford Ireland
+Toyota Ireland
+Napoleon Motors Company
+Bessemer Motor Truck Company
+C.R. Patterson and Sons	C.R. Patterson and Sons Carriage Company|C.R. Patterson, Son & Company|Gallia Body Company|Greenfield Bus Body Co.|Greenfield Bus Body Company|Patterson-Greenfield automobiles|Patterson-Greenfield vehicles
+Pan-American Motor Company		3
+Pilot Motor Car Company	Pilot
+Tata Zambia
+GAC Motor	GAC Trumpchi	7
+Runner Automobiles
+Yankee		3
+Car-Nation		3
+Delecroix
+BMW South Africa
+Citroën Chile
+Briton Motor Company
+Brooke Cars
+DiVolvo
+Buchanan		10
+SML Mahindra	SML Isuzu
+Ronn Motor Group	Ronn Motor Company|RMC	3
+Ross		3
+Sandusky Automobile Company		3
+Shawmobile		3
+Sigma Motors
+Smith Automobile Company		3
+Xenia
+Simplo		3
+Sipani
+Samsung Motors
+Cooper Motor Corporation
+Crayford Engineering
+Rodae
+Dagmar	M. P. Moller Motor Car Company
+Dalgliesh-Gullane
+Reber	Reber Manufacturing Company	3
+Korn et Latil
+S.R. Bailey & Co.
+Laffite Automobili		4
+Nova Scotia Carriage and Motor Car Company
+Voiturettes Automobiles A.S.		6
+Adams Brothers Manufacturing Company	The Adams Brothers Company	3
+Hammer		3
+Handley-Knight		3
+Harvard		3
+Herreshoff		3
+Hewitt-Lindstrom		3
+Hidley Steam Car		3
+Hitchcock		3
+Hobbie Accessible		3
+Industria Argentina Vehículos de Avanzada	IAVA|Industria Argentina de Vehículos de Avanzada
+Hudson		3
+Juzan
+Honda Australia	Honda of Australia	10
+Koppin		3
+Toyota Motor Manufacturing Russia	TMMR	8
+Kidder		3
+Lincoln		3
+Cirelli Motor Company		4
+Honda Benly	Honda C92, CB92, C95 Benly
+Ceirano Fabbrica Automobili
+Weichai (Chongqing) Automotive		7
+Fiat Chrysler Australia	Chrysler Australia|FCA Australia|Stellantis Australia
+MV Agusta 350 racers
+MV Agusta 500 racers
+Cleveland	Cleveland Motor Car Company
+Gaokin	Chongqing Gaokin Industry Co., Ltd.	7
+Geely Ming Industrial	Jiming|Geely Ming|GM Motor|Zhejiang Geely Ming Industrial Co., Ltd.	7
+Brixton motorcycles
+Tamburini Corse		4
+Hazlewoods Limited
+Little Princess		3
+Lone Star
+Lyons-Knight		3
+MPM		3
+Maison Parisienne
+Marble-Swift		3
+Marie de Bagneux
+McBurnie Coachcraft	McBurnie
+Media		3
+Menominee		3
+Mitsubishi Motors North America	Mitsubishi North America|Mitsubishi USA	3
+Mobile Company of America
+Monocar
+Monroe		3
+Myers EV	Myers Motors
+Nichols and Shepard
+Nyberg Automobile		3
+Pierce-Racine
+Ponsard-Ansaloni
+Pungs-Finch		3
+Rauch and Lang
+ACOMA	Acoma Sarl|Ateliers de Construction de Matériaux
+Augé
+Dansk
+Davrian		5
+De Wandre
+Deep Sanderson
+Deguingand
+Cylinder head porting
+Ford Caminhões	Ford Nutzfahrzeuge	1
+Rossa Cars		8

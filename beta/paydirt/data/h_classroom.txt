@@ -1,0 +1,140 @@
+Desk
+Chair
+Teacher
+Whiteboard
+Students	pupils|kids
+Pencil
+Book
+Pen
+Blackboard	chalkboard
+Paper
+Computer
+Backpack	bag
+Eraser	rubber
+Clock
+Ruler
+Projector
+Chalk
+Marker
+Notebook	exercise book
+Textbook
+Poster
+Map
+Globe
+Calculator
+Scissors
+Glue	glue stick
+Pencil sharpener
+Pencil case
+Stapler
+Bookshelf
+Trash can	bin
+Window
+Door
+Smartboard	interactive whiteboard
+Flag
+Crayons
+Coloured pencils
+Paint
+Tape	sellotape
+Folder
+Binder	ring binder
+Paper clip
+Hole punch
+Highlighter
+Protractor
+Compass
+Set square
+Laptop
+Chromebook
+Tablet	ipad
+Homework
+Worksheet
+Test	exam
+Report card
+Gold star
+Stickers
+Alphabet chart
+Periodic table
+Number line
+Abacus
+Skeleton
+Microscope
+Bunsen burner
+Test tube
+Sink
+Cupboard
+Locker
+Filing cabinet
+Bulletin board	noticeboard
+Register	attendance sheet
+Seating plan
+Dunce cap
+Detention slip
+Whiteout	tippex|correction fluid
+Sticky notes	post-it
+Index cards	flash cards
+Rubber bands
+Gum under the desk	chewing gum
+Note
+Paper airplane
+Lunchbox
+Water bottle
+Apple
+Hand sanitizer
+Tissues
+Class pet	hamster
+Goldfish
+Plants
+Cushions	beanbag
+Rug	carpet
+Blocks
+Lego
+Puzzles
+Board games
+Toys
+Dictionary
+Thesaurus
+Encyclopedia
+Atlas
+Speaker
+Intercom
+Bell
+Fire alarm
+Fire extinguisher
+First aid kit
+Radiator
+Air conditioner
+Fan
+Lights
+Blinds
+Overhead projector
+Tv on a cart
+Vhs player
+Printer
+Coat hooks
+Phone
+Confiscated phone
+Mug
+Red pen
+Rubric
+Lesson plan
+Class photo
+Trophy
+Graffiti
+Boredom
+Noise
+Recorder
+Piano
+Triangle
+Easel
+Smock
+Clay
+Pipe cleaners
+Glitter
+Googly eyes
+Macaroni art
+Whiteboard eraser
+Pointer
+Laser pointer
+Podium	lectern

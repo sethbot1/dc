@@ -1,0 +1,3005 @@
+Himalayas	the Himálaya|Himmaleh|Snowy Mountains|Himalaya Mountains|Himalayan Mountains	1,4,8,19
+Appalachian Mountains	Appalachians|Apalaches|Appalachian	3,5,9
+Rocky Mountains	Rockies|Rocky	3,9
+Alps	Alpine|European Alps|Alpeia|Alpeis|Central European Alps|European Alpine Region	5,6,7,12,16,17,31
+Andes	Andes Mountains|Andes mountain range|Ecuadorian Andes
+Carpathian Mountains	Carpathians|Carpathian	10,11,12,14,17,22,27,30
+Ural Mountains	Urals|Ural	2
+Pyrenees	Pyrenean Mountains	5,13
+Hindu Kush	Paropamisadae|Hindukush|Pāriyātra Parvata	8,19
+Atlas Mountains	Atlas	25
+Caucasus Mountains	Caucasus	2
+Karakoram	Karakorum|Karakoram Mountains|Karakoram Range|Karakoroum|Karakoroum Mountains|Karakorum Mountains	1,4,8,18,19
+Pamir Mountains	Pamir Plateau|Pamirs|Pamir	1,4,8,18,19,21
+Western Ghats	Tamhini Ghat|Sahayadri|Sahayadri Hills|Sahya Mountains|Sahya Parvat|Sahya Parvatam|Sahya Parvatham|Sahyadri|Sahyadri mountain range	4
+Tian Shan	Tianshan|Celestial Mountains|Heavenly Mountains|Mountains of Heaven|T'han-Shan|T'ien-shan|T'ien-shan Mountains|T'ien-shan Range|Tengir-Too	1,21,24
+Altai Mountains	Altai|Altay	1,2,24
+Zagros Mountains	Zagros	15,34
+Apennine Mountains	Apennines|Apennine	6
+Taurus Mountains	Mount Taurus|Taurus	15
+Sierra Nevada	High Sierra|Santa Lucia Range|Snowy Mountains|Blaue Berge|Sierra San Marcos|California Range|Cordilleras of California|Kay-o-pha|Sierra Neauados	3,13
+Alborz	Elburz|Albourz|Alburz|Elburs|Reshteh-ye Kūhhā-ye Alborz|Alborz mountain range	34
+Dolomites	Dolomite Alps	6
+Kunlun Mountains	Kunlun|Kuen-Lun|Kuen-lun Mountains|Kunluns	1
+Drakensberg	Drakenberg|Drakenberg Mountains|Ukhahlamba
+Vinson Massif	Mount Vinson
+Southern Alps	Kā Tiritiri o te Moana|New Zealand Alps|Southern Alps / Kā Tiritiri o te Moana
+Scandinavian Mountains	Scandes|Scandinavian
+Tatra Mountains	Tatry|Tatra	10,14
+Cascade Range	Cascade|The Cascades|California Cascade Range|Cascade loop|Cascade Mountain Range|Cascade mountains|Cascades Mountains|Cascades Range|High Cascades	3,9
+Tassili n'Ajjer		25
+Sayan Mountains	Sayan	2
+Great Dividing Range	Eastern Highlands|Dividing Range|East Australian Cordillera|Great Dividing	29
+Greater Caucasus		2,28
+Eifel		7
+Huangshan	Yellow Mountain|Yellow Mountains	1
+Balkan Mountains	Balkan mountain range|the Balkans|Balkan	22
+Ethiopian Highlands	Abyssinian Highlands|Roof of Africa
+Rhodope Mountains	Rhodopes|Rhodope	20
+Sudetes	Sudeten|Sudetic mountains|Sudety Mountains	7,10,11
+Vosges	Vogesen|Vosges Mountains	5
+Hoggar Mountains	Hoggar	25
+Harz	Harz Mountains	7
+Lesser Caucasus		28
+Pontic Mountains	Pontic	15
+Dinaric Alps	Dinaric Massif|Dinaric Mountains|Dinarides	22,23,31,35
+Armenian highlands	Armenia (region)|Armenian Plateau|Armenian tableland|Armenian Upland|Eastern Anatolian highlands|Javakheti-Armenian Uplands	15,28,34
+Anti-Lebanon Mountains	Anti-Lebanon
+Transantarctic Mountains	Transantarctic
+Massif Central	Central Massif	5
+Mount Lebanon	Lebanon
+Annapurna	Annapurna (Himalayas)|Annapurna Himal|Annapurna Massif
+Adirondack Mountains	Adirondacks|Adirondack	3,9
+Crimean Mountains	Crimean	2,30
+Pennines	Pennine Chain	26
+Giant Mountains	Krkonoše|Karkonosze|Riesengebirge|Giant	10,11
+Rwenzori Mountains	Ruwenzori Mountains|Ruwenzori Range|Rwenzoris|The Rain Maker|Mt. Rwenzori|Rwenzori
+Eastern Ghats	Pūrva Ghaṭ	4
+Rila
+Pindus	Mount Pindus|Πίνδος	20
+Rif
+Aïr Mountains	Aïr
+Monte Rosa	Mount Rose|Mont Rose|Monte Rosa Massif	6,16
+Julian Alps		6,31
+Troodos Mountains	Troodos
+Kopet Dag	Turkmen-Khorasan Mountain Range	34
+Beskids		10,11,14,30
+Sikhote-Alin		2
+Acacus Mountains	Tadrart Akakus|Tadrart Acacus|Acacus
+Wuyi Mountains	Wuyishan|Mount Wuyi|Bohea Hills|Wuyi Shan|Wuyi	1
+Black Hills	Black Mountains|Costa Negra|Paha Sapa	3,32
+Shirakami-Sanchi	Kōsei Mountains|Shirakami Mountains	33
+Cantabrian Mountains	Cantabrian	13
+Verkhoyansk Range	Verkhoyansk	2
+Aravalli Range	Aravalli Hills|Aravalli Mountains|Aravalli	4
+Bohemian Forest	Šumava	7,11,12
+Vindhya Range	Vindhya Mountains|Vindhya	4
+Valdai Hills		2
+Serra do Mar
+Sivalik Hills	Shivalik Hills|Shivalik Mountains	4,8
+High Tatras	Tatry|Vysoké Tatry|High Tatra Mountains|Tatry Wysokie	10,14
+Wudang Mountains	Wudan|Mount Wudang|Wudang Mountain|Wudang Shan|Vo Dang|Võ Đang|Wangdangshan|Wudangshan|Wudang	1
+Blue Mountains	Blue	3,29
+Baikal Mountains	Baikal	2
+Cévennes	Cevenas	5
+Australian Alps		29
+Talysh Mountains	Talysh	34
+Alaska Range	Alaska	3
+Tibesti Mountains	Tibesti
+Pirin Mountains	Pirin
+Hajar Mountains	Al Hajar Mountains|Hajar
+Stanovoy Range	Stanovoy	2
+Greater Khingan	Da Hinggan Ling|Khingans	1
+Bavarian Forest		7
+Judaean Mountains	Judean Mountains|Judaean Hills|Judaean
+Karst Plateau	Karst|Dinaric Karst|Karst region|Kras	6,23,31
+Accursed Mountains	Albanian Alps|Accursed	22
+Virunga Mountains	Virunga
+Annamite Range	Annamite
+Velebit		23
+Ozarks	Ozark Mountains|Ozark Plateau|Ozark Highlands	3
+Serra de Tramuntana		13
+Šar Mountains	Sharr Mountains|Šar Planina|Šar
+Fouta Djallon	Fuuta Jaloo
+Dinara		23,35
+Durmitor
+Japanese Alps	Japan Alps	33
+High Atlas	Grand Atlas
+Sierra Morena		13
+Snowdonia	Eryri	26
+Qinling	Qin Ling|Qinling Mountains|Tsinling Mountains	1
+Blue Ridge Mountains	Blue Ridge	3
+Adrar des Ifoghas		25
+Khangai Mountains	Khangai
+Chersky Range	Khrebet Cherskogo|Chersky	2
+Nilgiri Mountains	Neilgherries|Neilgherry Hills|Neilgherry Mountains|Nilgiri Hills|Nilgiri	4
+Yablonovy Mountains	Yablonovyy Khrebet|Yablonoi Mountains|Yablonovy	2
+Taygetus	Oros Taigetos	20
+Khentii Mountains	Khentii
+Southern Carpathians	South Carpathians|Transylvanian Alps	27
+Middle Atlas	Moyen Atlas
+Canadian Rockies	Canadian Rocky Mountains|Rocheuses canadiennes	9
+Mount Kumgang	Diamond Mountain|Kumgang Mountains|Mount Geungang|Mt. Geumgang|Mt. Kŭmgang
+Jotunheimen
+Grampian Mountains	Grampians|Grampian	26
+Taihang Mountains	Taihang Shan|Taihang Shan Mountains|Taihang	1
+Catskill Mountains	Catskills|Catskills Mountains|Catskill	3
+Changbai Mountains	Changbai	1
+Serra da Estrela	Herminius
+Anti-Atlas
+Altyn-Tagh	Altun Shan	1
+Mátra		17
+Mulanje Massif
+Alay Range	Alaï|Alay|Alai Mountains|Alai Range|Alai T.|Alai Tau|Kokan Mountains|Kokan Range|Kokand Mountains	18,21
+Mount Hua	Huashan	1
+Western Alps		5,6,16
+Kopaonik	Srebrna planina	22
+Saxon Switzerland	Sächsische Schweiz	7
+The Twelve Apostles		29
+Hunsrück	Hunsrück mountains	7
+Ötztal Alps	Ötztaler Alpen|Alpi Venoste|Oetztal Alpen|Oetztal Alps|Oetztaler Alpen|Oetztaler Alps|Otztal Alpen|Otztaler Alps	6,12
+Strandzha	Yıldız|Istranca|Yildiz Daglari	15
+Iberian System	Iberian Range|Sistema Iberico	13
+Swiss Alps		16
+Sulaiman Mountains	Kōh-e Sulaymān|Sulaimān Range|Suleiman Mountains|Sulemaan range|Suliman Mountains|Sulaiman	8,19
+Baba	Varnountas|Varnountas Mountain|Baba Mountain	20
+Cilento		6
+Saharan Atlas	Atlas Saharien	25
+Sierra Madre Occidental	Sierra Madre	32
+Satpura Range	Satpura	4
+Sierra Maestra
+Vogelsberg	Vogelsberg Mountains	7
+Jahorina		35
+Mount Kōya	Kōya-san|Koyasan	33
+Belasica	Kerkini|Belles Mountains	20
+Sierra Nevada de Santa Marta	Sierra de coco
+Khibiny Mountains	Khibiny massif|Khibiny	2
+Sistema Central	Central System	13
+Kyrenia Mountains	Kyrenia
+Eastern Alps	Alps Orie|East Alps	6,7,12,16,31
+Rhön Mountains	Rhön	7
+Alban Hills	Colli Albani	6
+Ellsworth Mountains	Ellsworth
+Apuseni Mountains	Apuseni	27
+Fichtel Mountains	Fichtel Hills|Smrčiny|Fichtel	7,11
+Low Tatras	Nizke Tatry	14
+Odenwald		7
+Tell Atlas	Tell	25
+Hisar Range	Hisor Tizmasi|Hisar	18
+Cordillera Blanca
+Wicklow Mountains	Wicklow
+Aurès Mountains	Aurès	25
+Mexican Plateau	Altiplanicie Mexicana|Central Mexican Plateau|Central Plateau (Altiplano)|Mexican Altiplano	32
+Nuba Mountains	Nuba
+Mount Gilboa	Gilboa
+Trans-Mexican Volcanic Belt	Cordillera Neo-Volcánica|Eje Volcánico Transversal	32
+Tannu-Ola mountains	Khrebet Tannu-Ola	2
+Western Caucasus		2
+Transhimalaya		1
+Lovćen
+Saint Elias Mountains	Saint Elias	3,9
+Byrranga Mountains	Gory Byrranga|Byrranga	2
+Fruška gora		22,23
+Mount Ida	Ida	15
+East Pacific Rise
+Witwatersrand
+Sierra de Guadarrama		13
+Ennedi Plateau	Ennedi
+Cordillera de Talamanca
+Murovdağ	Murov|Murovdag ridge|Mrav range|Murovdagh
+Cardamom Mountains	Krâvanh Mountains|Cardamom
+Anti-Taurus Mountains	Aladag|Ala Dağlar|Aladağlar|Anti-Taurus	15
+Sierra Madre Oriental		32
+Dzungarian Alatau		1,24
+Gegham mountains	Gegham Ridge|Geghama mountains|Ghegam Ridge
+Nur Mountains	Gavur|Gâvur Dağları|Nur Dağları|Amanus|Amanos Dağları|Nur	15
+Little Carpathians	Malé Karpaty	14
+Hengduan Mountains	Hengduan	1
+Malá Fatra	Little Fatra	14
+Medvednica	Zagrebačka gora	23
+Aleutian Range	Aleutian	3
+Chiltern Hills	The Chilterns	26
+Zlatibor		22
+Baetic System		13,26
+Făgăraș Mountains	Făgăraș	27
+Gasherbrum		1,8
+Snowy Mountains	Snowy	29
+Cambrian Mountains	Elenydd|Cambrian	26
+French Alps	Alpes françaises	5
+Qilian Mountains	Chilian Mountains|Qilian	1
+Turkestan Range	Turkestanskiy Khrebet|Turkestan	18,21
+Pir Panjal Range	Panjal Range|Per-Panjal|Pir Punjal|Pir Punjal Range|Pir Panjal	4
+Adamawa Plateau
+Allgäu Alps	II/B-22.II|Allgäu Alps in the broader sense	7,12
+Barisan Mountains	Barisan Mountains, Sumatra|Barisan
+Elbe Sandstone Mountains	Děčínská vrchovina|Elbe Sandstone	7,11
+Pieniny	Pieniny Mountains	10,14
+Lusatian Mountains	Lusatian	7,11
+Brooks Range	Brooks	3,9
+Coast Mountains	Coast	9
+Mugalzhar	Mugodzhar Hills	24
+Hauran	Hawran|Southwestern Syria
+Bismarck Range	Bismarck
+Chaîne des Puys		5
+Bieszczady Mountains	Poloninské Karpaty|Bieszczady	10
+Likhi Range	Likhi	28
+Bohemian Paradise		11
+Lesser Khingan	Khrebet Malyy Khingan|Lesser Khingan Mountains	2
+Dauphiné Alps	Alpes du Dauphiné|I/A-5	5
+High Fens	Hautes Fagnes|Hoge Venen|Hohes Venn	7
+Sredinny Range	Sredinny	2
+Wasatch Range	Wasatch Mountains|Wasatch	3
+Jizera Mountains	Góry Izerskie|Jizera	10,11
+Dzhugdzhur	Jugjur	2
+Bükk		17
+Bjelašnica	Mount Bjelašnica	35
+Kolyma Mountains	Kolymskoye Nagor'ye|Kolyma	2
+Tre Cime di Lavaredo	Drei Zinnen|Tre Cime	6
+Southern Ural	Yuzhnyy Ural	2
+Allegheny Mountains	Allegany|Alleghany Mountains|Alleghenies|Allegheny	3
+Koh-i-Baba	Koh-e Baba	19
+Franconian Forest	Frankenwald	7
+Arakan Mountains	Rakhine Yoma|Arakan Hills|Arakan Range|Arakan Roma|Arakan Yoma|Rakhine Mountains|Rakhine Range|Rakhine Roma|Arakan
+Rhaetian Alps		6,12,16
+Westerwald		7
+Green Mountains	Green	3,9
+Sierra Madre de Chiapas		32
+Veľká Fatra	Greater Fatra	14
+Jos Plateau	Bauchi Plateau
+Bayuda Desert	Bajuda
+White Carpathians	Bílé Karpaty|Biele Karpaty	11,14
+Biokovo		23
+Hardangervidda
+Kyrgyz Ala-Too Range	Alataou-Kirghiz|Alatau Kyrgyz|Alexander Mountains|Alexander Mtns.|Alexander Range|Kirgizskij Chrebet|Kirgizskiy Chrebet|Kirgizsky Chrebet|Kyrgyz Ala-Too	21,24
+Hymettus	Hymettos|Mount Hymettus	20
+Sinjar Mountains	Shengal Mountains|Shengar Mountains|Shingar Mountains|Sinjar
+Picos de Europa		13
+Cithaeron	Kithairon	20
+Olympic Mountains	Olympic	3
+Świętokrzyskie Mountains	Góry Świętokrzyskie|Holy Cross Moutains|Polish Mid-mountains|Świętokrzyskie	10
+Wrangell Mountains	Wrangell	3
+Adrar Plateau
+Zhiguli Mountains	Gory Zhiguli|Zhiguli|Zhiguli Height	2
+Sredna Gora
+Togo Mountains	Atakora Mountains|Togo-Atakora Mountains|Togo
+Franconian Jura	Fränkische Alb	7
+Central Indian Ridge
+Saint-Gotthard Massif	St. Gothard	16
+MacGillycuddy's Reeks	Na Cruacha Dubha|The Black Stacks
+Obshchy Syrt	Obshchiy Syrt	2
+Western Carpathians		10,11,12,14,17
+Lebombo Mountains	Montes Libombos|Lebombo
+Maya Mountains	Maya
+Great Smoky Mountains	Smoky Mountains|Great Smokey Mountains|Great Smokies|Smokey Mountains|Smokies|Great Smoky	3
+Zangezur Mountains	Zangezur
+Osogovo
+Sierra Madre del Sur		32
+Mandara Mountains	Mandara Hills|Mandara
+Sierra de Gredos		13
+Zarafshan Range	Zarafshan	18
+Chatyr-Dag	Khrebet Chatyrdag-Yayla	2,30
+Trans-Alay Range	Zaalayskiy Khrebet|Trans-Alay	18,21
+Abakan Range	Abakan mountains|Abakan	2
+Tur Abdin	Tor Abdin	15
+Koryak Mountains	Koryak	2
+Copper Canyon		32
+Titiwangsa Mountains	Sankalakhiri Range|Titiwangsa
+Usambara Mountains	Usambara
+Trialeti Range	Trialeti	28
+Mantiqueira Mountains	Mantiqueira
+Bucegi Mountains	Bucegi	27
+MacDonnell Ranges	MacDonnell Ranges bioregion|Tjoritja	29
+Palatinate Forest		7
+Sudirman Range	Sudirmanbergen|Sudirman
+Southern Uplands	Am Monadh a Deas	26
+Aldan Highlands	Aldanskoye Nagor'ye|Highland of Aldan	2
+Khamar-Daban	Khrebet Khamar-Daban|Chamar-Daban	2
+Dângrêk Mountains	Dângrêk
+Galičica
+Kuznetsk Alatau	Kuznetskiy Alatau	2
+Hida Mountains	Hida-sammyaku|Northern Alps|Hida	33
+Chugach Mountains	Chugach	3
+Cordillera Real
+Simien Mountains	Samen Mountains|Semien Mountains|Simien
+Salt Range	Salt	8
+Lefka Ori	White Mountains	20
+Shan Hills	Shan Mountains
+Aspromonte		6
+Southwest Indian Ridge
+Bogd Khan Mountain
+Silesian Beskids	Beskid Śląski	10,11,14
+Siebengebirge	Seven Mountains|Sieben Mountains	7
+Akaishi Mountains	Southern Alps|Minami Alps|Akaishi	33
+Taebaek Mountains	Taebaeksanmaek|Taebaek
+Serra dos Aimorés, Minas Gerais	Serra dos Aimores
+Mount Hombori
+Helan Mountains	Neimengguhelanshan National Natural Reserve|Helan	1
+Parnitha		20
+Yan Mountains	Yanshan|Yan	1
+Brecon Beacons	Bannau Brycheiniog|Brecknock Beacons|Central Beacons	26
+Brandberg Mountain	Brandberg
+Western Tatras	Západné Tatry	10,14
+Mackenzie Mountains	Mackenzie	9
+Cordillera Oriental
+Schneeberg		12
+Lomonosov Ridge		2,9
+Basse-Terre Island		5
+Forest of Argonne	Argonne Forest|Argonne	5
+Trans-Ili Alatau	Ila Alatau|Zailijskij Alatau	21,24
+Aberdare Range	Aberdare
+Žumberak Mountains	Gorjanci|Žumberak	23,31
+Mitumba Mountains	Monts Mitumba|Mitumba
+Maoke Mountains	Maokebergen|Maoke
+Teton Range	Tetons|Grand Teton Mountains|Grand Tetons|Teton Mountain Range|Teton Mountains|Teton	3
+Appenzell Alps		16
+Lower Tauern	Niedere Tauern	12
+Mourne Mountains	Mountains of Mourne|the Mournes|Mourne	26
+San Gabriel Mountains	San Gabriel	3
+Vercors Massif		5
+Mount Othrys	Othrys|Orthrys	20
+Eastern Carpathians		10,14,27,30
+Baltoro Muztagh	Baltoro Karakoram	8
+Barguzin Range	Barguzinskiy Khrebet|Barguzin	2
+Jebel Marra	Jebel Mara|Marrah Mountains
+Kiso Mountains	Central Alps|Chūō Alps|Kiso	33
+Tarbagatai Mountains	Tarbagatai	1,24
+Cordillera Central	Andes Central Cordillera|Central Cordillera of Colombia	3
+Chukotka Mountains	Chukotka Upland|Chukotskoye Nagor'ye|Chukotka	2
+Mount Heng	Heng Shan	1
+Karatau Mountains	Nanshan|Nanshan Mountains|Karatau|Qaratau|Kara Tau|Kara Tau Mountains|Nan Shan|Nan Shan Mountains|Qara Tau	24
+Sarawat Mountains	Sarat|Sarawat
+Safed Koh	Spin Ghar|Indian Caucasus|Koh-i-Safed|Morga Range|Safid Mountain Range	8,19
+Meskheti Range	Meskhetis Kedi|Meskheti	28
+Tajik National Academy of Sciences Range	Хребет Академии Наук|Qatorkuhi Akademiyai Fanho|Tajik National Academy of Sciences	18
+Voras Mountains	Nidze|Voras	20
+Timan Ridge	Timanskiy Kryazh	2
+Albula Alps		16
+Cordillera Darwin
+Cordillera Occidental
+Anadyr Highlands	Anadyr plateau|Anadyrskoye Ploskogor'ye	2
+Uluguru Mountains	Uluguru
+Nafusa Mountains	Nafusa
+Rothaar Mountains	Rothaar	7
+Sierra Nevada de Lagunas Bravas
+Slovak Ore Mountains	Slovenské rudohorie|Slovak Ore	14
+Rätikon		12,16
+Tumuk Humak Mountains	Tumuk Humak	5
+Bakony		17
+Kaiser Mountains	Kaisergebirge|Kaiser	12
+Lechtal Alps		12
+Upper Palatine Forest	Oberpfälzer Wald	7,11
+Cordillera de Mérida
+Bihor Mountains	Bihor	27
+Matobo Hills	Matopos
+Mecsek		17
+Bohemian-Moravian Highlands	Českomoravská Vysočina	11
+Rodna Mountains	Rodna	27
+Chornohora	Khrebet Chornohora	30
+Chartreuse Mountains	Chartreuse	5
+Main Caucasian Range	Glavnyy Kavkazskiy Khrebet|Main Caucasus Range|Main Caucasian	2
+Pamir-Alay	Pamiro-Alai|Pamiro-Alaya	18,21
+Dachstein Mountains	Dachstein	12
+Hawaiian–Emperor seamount chain	Hawaiian Ridge|Hawaiian-Emperor Chain|Hawaiian-Emperor seamount chain	3
+Apuan Alps	Alpi Apuane	6
+Retezat Mountains	Retezat	27
+Chilean Coast Range	Chilean Coast
+Stanovoy Highlands		2
+South Downs		26
+Columbia Mountains	Columbia	3,9
+Slovak Karst	Slovenský kras	14
+Flinders Ranges		29
+Gilf Kebir	Gilf el-Kebir
+Jinggang Mountains	Chingkang Mountains|Jinggang	1
+Gorgany		30
+Kverkfjöll
+Mount Erymanthos	Erymanthos	20
+Cameroon line
+Bohemian Switzerland		11
+Terskey Alatoo	Terskey-Alatau|Teskey Ala|Teskey Ala-Too|Teskey Alatoo|Ulabas|Ulabas Mountains	21
+Pay-Khoy Range	Khrebet Paykhoy|Pay-Khoy Ridge|Pay-Khoy	2
+Queen Maud Mountains	Queen Maud Range|Queen Maud
+Serranía del Perijá	Serrania de Perija
+Sarikol Range	Sarikol	1,18
+Yin Mountains	Yin	1
+Patom Highlands	Patom Highland	2
+Cheviot Hills		26
+Stołowe Mountains	Stołowe	10,11
+Tanggula Mountains	Tanggula	1
+Majevica		35
+Admiralty Mountains	Admiralty Range|Admiralty
+Jebel Akhdar
+Plessur Alps		16
+Abarim
+Arjuno-Welirang	Gunung Arjuna|Gunung Arjuno
+Gagra Range	Gagris Kedi|Gagra	28
+Salair Ridge	Salairskiy Kryazh	2
+Tenasserim Hills
+Bergamasque Alps	Orobie Alps|Orobic Alps|Bergamo Alps|Alpi Orobie	6
+Northern Ridge	Severnyye Uvaly	2
+Gamburtsev Mountain Range	Gamburtsev
+Cordillera Huayhuash
+Belianske Tatras	Belianske Tatry	14
+Cardamom Hills		4
+Laurentian Mountains	Laurentides|Laurentians|Laurentian	9
+La Sila		6
+Silvretta Alps	Silvretta Group	12,16
+Papuk		23
+Patkai		4
+Santa Monica Mountains	Santa Monica	3
+Kirthar Mountains	Kirthar Range|Kirthar	8
+Vitim Plateau		2
+Khasi Hills		4
+Slovak Paradise	Slovenský raj	14
+Flaming Mountains	Huoyan Shan|Huoyan Mountains|Flaming	1
+Kraków-Częstochowa Upland	Jura Mountains|Polish Jura|Wyżyna Krakowsko-Częstochowska	10
+Uinta Mountains	Uintah Mountains|Uinta	3
+Atherton Tableland	Atherton Plateau	29
+Börzsöny		17
+Montagne Sainte-Victoire		5
+Maple Mountains	Javorníky|Maple	11,14
+Mycale		15
+Yergeni		2
+Transdanubian Mountains	Transdanubian	17
+Syrian Coastal Mountain Range	Jabal al Ansariya|An-Nusayriyah Mountains|Syrian Coastal
+North Hungarian Mountains	North Hungarian	14,17
+Romanija		35
+Torngat Mountains	Torngat	9
+Klamath Mountains	Klamath	3
+Sentinel Range	Sentinel	9
+Moravian Karst	Moravský Kras	11
+Učka		23
+Eastern Highlands	Manica Highlands
+Talas Ala-Too	Khrebet Talasskiy Alatau|Talas Alatau	21,24
+Kipengere Range	Livingstone Mountains|Kipengere
+Hindu Raj		8
+Polar Urals	Polar Ural|Poljarny Ural	2
+Nanling Mountains	Nanling Mountain Range|Nanling	1
+Küngöy Ala-Too Range	Kungoy Ala-Too	21,24
+Doi Nang Non
+Makhonjwa Mountains	Makhonjwa
+Hejaz Mountains	Hijaz mountains|Hejaz
+Hrubý Jeseník		11
+Montes de Toledo		13
+Măcin Mountains	Măcin	27
+Bayan Har Mountains	Bajan Char Uul|Bayan Hars|Bayankala Mountains|Bayankalas|Bayen-kara Mountains|Bayen-karas|Bayenkara Mountains|Bayenkaras|Bayan Har	1
+Ćićarija		23,31
+Lička Plješivica	Plješivica	23,35
+Cairngorms	Cairngorm Mountains|Cairngorms Mountains	26
+Gakkel Ridge
+Ennstal Alps		12
+Kyffhäuser		7
+Sibillini Mountains	Monti Sibillini|Sibillini	6
+Nyenchen Tanglha Mountains	Nianqingtangla Shan|Nyenchen Tanglha	1
+Queen Alexandra Range	Queen Alexandra
+Central Mountain Range	Central
+Sobaek Mountains	Sobaeksanmaek|Sobaek
+Bié Plateau
+Ōu Mountains	Ou Mountain Range|Ōu-sanmyaku	33
+Moravian-Silesian Beskids		11
+Livigno Alps		16
+Sakar	Sakar Mountain
+Wind River Range	Wind River	3
+Sierra de Gata		13
+Loma Mountains	Loma
+Kudremukha	Kuduremukha	4
+Ediacara Hills		29
+Cordillera Negra
+Ouachita Mountains	Ouachita	3
+Yalnızçam Mountains	Arsiani Range|Yalnızçam	15,28
+Mounts of Cantal	Cantal volcano|Cantal mountains	5
+Fergana Range	Fergana	21
+Lower Himalayan Range	Lower Himalayan
+Mount Danxia		1
+Dikti	Dicte|Dikte|Lasithian Mountains|Mount Dikte	20
+Chatyr-Tau	Khrebet Chatyr-Tau|Çatır taw	2
+Anabar Plateau	Anabarskoye Plato	2
+Aroania	Chelmos|Mount Helmos	20
+Leogang Mountains	Leogang	12
+Owen Stanley Range	Owen Stanley
+Parnon	Kronion|Malevos|Parnonas	20
+Jayawijaya Mountains	Pegunungan Jayawijaya|Jayawijaya
+Buda Hills		17
+Montagne Noire		5
+Pacaraima Mountains	Serra Pacaraima|Sierra Pacaraima|Pakaraima Mountains|Pacaraima
+Nebrodi		6
+Asir Mountains	Asir
+Escambray Mountains	Escambray
+White Mountains	White	3,9
+San Bernardino Mountains	San Bernardino Mountains, California|San Bernardino	3
+Chatkal Range	Chatkalskiy Chrebet|Chatkal	21
+Nun Kun	Nun-Kun Massif	4
+Alazeya Plateau	Alazeyskoye Ploskogor'ye	2
+Bureya Range	Bureinsky Ridge|Bureya	2
+Gorce Mountains	Gorce	10
+Pilis Mountains	Pilis	17
+Madonie		6
+Zambales Mountains	Zambales
+Ceraunian Mountains	Ceraunian
+Orjen		35
+Karabakh Range	Karabakh
+Corbières Massif	Corbieres	5
+Mendip Hills	Mendips	26
+Crocker Mountains	Crocker Range|Crocker
+San Juan Mountains	San Juan	3
+Sierra Madre		3
+Darvoz Range	Darvazskiy Khrebet|Darwaz Range|Darwoz Range|Darvaz Range|Darvoz	18
+Pensacola Mountains	Pensacola
+Hakkōda Mountains	Hakkōda|Mount Hakkōda|Hakkōda Mountains Volcanic Group|Hakkōda-san|Hakkōda-sankei	33
+Baltic Uplands	Baltic Lake Ridges	2
+Mount Zaō	Zaō Mountains	33
+Arfak Mountains	Pegunungan Arfak|Arfak
+Mount Myohyang	Myohyang-san|Myohyangsan
+Orlické Mountains	Eagle Mountains|Orlicke hory|Orlické	10,11
+Absaroka Range	Snowy Mountains|Snowy Range|Sierra Shoshone|Snow Mountains|Yellowstone Mountains|Absaroka	3
+Venediger Group		12
+Cederberg
+Gurktal Alps		12
+Wiehen Hills		7
+Tangra Mountains	Tangra
+Peloritani		6
+Carbet Mountains	Carbet	5
+Qandil Mountains	Silsilat Jibāl Qandīl|Qandil	34
+Velika Kapela		23
+Suntar-Khayata Range	Khrebet Suntar-Khayata|Suntar-Khayata	2
+Cordillera Central, Dominican Republic	Cordillera Central of Hispaniola|Cordillera Central of the Dominican|Dominican Alps|Dominican Central Cordillera|Cordillera Central
+Vihorlat Mountains	Vihorlatské vrchy|Vihorlat	14
+Yenisey Range	Yeniseyskiy Kryazh|Yenisei Range|Yenisey	2
+Weser Uplands	Weserbergland	7
+Piatra Craiului Mountains	Piatra Craiului	27
+Saltoro Mountains	Saltoro	4,8
+Vilyuy Plateau	Viljuy plateau	2
+Saylyugem Mountains	Saylyugem	2
+Ilmensky Mountains	Ilmen mountains|Ilmensky	2
+De syv søstre	The Seven Sisters
+Alpilles	Les Alpilles|Chaîne des Alpilles	5
+Rosengarten group	Catinaccio	6
+Catalan Mediterranean System	Catalanid System	13
+Javakheti Range	Javakheti	28
+Kodar Mountains	Khrebet Kodar|Kodar	2
+Ilgaz Mountains	Ilgaz Dağları|Olgassys|Ilgaz	15
+Dabie Mountains	Dabie	1
+Roztocze	Roztochia|Roztochya|Roztocze Hills	30
+Hamrin Mountains	Hamrin
+Asterousia Mountains	Asterousia	20
+Éislek	Osling|Oesling	7
+Adršpach-Teplice Rocks	Teplicko-Adršpašské Skály	11
+Serbian Carpathians		22
+Swartberg
+Macizo de Anaga	Macizo de Anaga Biosphere Reserve	13
+Central Uplands		5,7
+Ankaratra
+Maanselkä
+Bzyb Range	Bzyb Mountain Range|Bzyb	28
+Leitha Mountains	Leitha Hills|Leitha	12
+Totes Gebirge		12
+Dong Phaya Yen Mountains	Dong Phaya Yen
+Zittau Mountains	Lausitzer Kamm|Lusatian Ridge|Žitavské hory|Zittau	7
+Min Mountains	Min Shan|Min	1
+Owl Mountains	Owl	10
+Beşparmak Mountains	Beşparmak	15
+Palani Hills		4
+Uly Balkan
+Kenai Mountains	Kenai	3
+Gornaya Shoriya	Mountain Shoriya	2
+Sierra Nevada de Mérida	Sierra Nevada
+Siberian Uvaly	Sibirskiye Uvaly|Siberian ridges	2
+Batura Muztagh		8
+Three Sisters		3
+Lovozero Massif	lovozero tundra	2
+Montseny Massif	Massís del Montseny	13
+Santa Catalina Mountains	Sierra de la Saint Catarina|Santa Catalina	3
+Prince Charles Mountains	Prince Charles
+Sierra de los Cuchumatanes
+Santa Cruz Mountains	Santa Cruz	3
+Sierras de Córdoba
+Kaçkar Mountains	Kaçkar Dağları|Kaçkar	15,28
+Rax		12
+Ukrainian Carpathians		30
+Mosor		23
+Kozara		35
+Rumija
+Slieve Bloom Mountains	Slieve Bloom
+Bjelasica	Bjelasica range
+Svaneti Range	Svanetis Kedi|Svaneti	28
+Suva planina		22
+Mount Aigaleo	Egaleo	20
+Ganesh Himal
+Naga Hills		4
+Borohoro Mountains	Borohoro Shan|Borohoro	1
+Mount Qaf	Cafcuh|Djebel Qaf|Jabal Qaf|Kafkuh|Koh-i-Qaf|Koh-Qaf|Kuh-e Qaf|Kuh-i-Qaf|Qaf-Kuh
+Volujak
+Chin Hills
+Yazgulem Range	Yazgulem	18
+New Guinea Highlands	Central Cordillera|Central Range|Pegunungan Tengah
+Shakhdara Range	Shakhdara	18
+Maloti Mountains	Maloti
+Samsari Range	Abul-Samsari Range|Samsari	28
+Peter I Range	Peter the First Range|Peter the Great Range|Peter I	18
+Saur Mountains	Saur	1,24
+Mount Rokkō	Rokko San	33
+Cordillera Vilcanota	Cordillera de Vilcanota
+Western Romanian Carpathians		27
+Bighorn Mountains	Big Horn Mountains|Bighorn	3
+Hyblaean Mountains	Monti Iblei|Hyblaean	6
+Sainte-Baume	Massif de la Sainte-Baume	5
+Arctic Cordillera		9
+Vatnafjöll
+Mischabel	Mischabel group	16
+Sperrins		26
+Štiavnica Mountains	Štiavnické vrchy|Štiavnica	14
+Kamešnica		23,35
+Králický Sněžník Mountains	Śnieżnik Mountains|Králický Sněžník	10,11
+Sacramento Mountains	Sacramento	3
+Shackleton Range	Shackleton
+Kakshaal Too		1,21
+Vtáčnik Mountains	Vtáčnik	14
+Hamersley Range	Hamersley Range, W.A.|Hamersley Range, Western Australia|Hamersley Range, Western Australia, Australia|Hamersley	29
+Moma Range	Momskiy Khrebet|Moma	2
+Gennargentu		6
+Petrova Gora		23
+Taita Hills
+Langeberg
+Espinhaço Mountains	Espinhaço
+Călimani Mountains	Căliman Mountains|Călimani	27
+Magaliesberg	Cashan Mountains|Macalisberg
+Yun Range	Yun Ling|Yung-ling|Yunling Mountains|Yun	1
+Chapada Diamantina
+Basque Mountains	Euskal Herriko arkua|Basque	13
+Twelve Bens	Twelve Pins
+Musgrave Ranges		29
+Vardousia		20
+Yukaghir Highlands	Jukagiren plateau	2
+Ljubišnja		35
+Bogda Shan		1
+Pare Mountains	Pare
+Mala Kapela		23
+Wilhelmina Mountains	Wilhelmina
+Eastern Range	Chaîne Orientale|Vostochnyy Khrebet|Eastern	2
+Ladakh Range	Ladakh	4
+Great Himalayas		1
+Cuillin		26
+Daba Mountains	Dabashan National Natural Reserve|Daba	1
+Mount Haruna	Haruna Sa|Harunasan|Mount Harunasan	33
+Komovi	Komovi range
+Kuray Mountains	Kurayskiy Khrebet|Kuray	2
+Venezuelan Coastal Range	Venezuelan Coastal
+Fann Mountains	Fann	18
+Vermio Mountains	Vermio	20
+Acarai Mountains	Acarai
+Cordillera de Guanacaste
+Dena	Kūh-e Dīnār|Mount Dena	34
+Sopron Mountains	Sopron	12,17
+Ulytau	Ulytau mountains	24
+Thuringian Highland		7
+Serranía de la Macarena
+Andringitra Massif
+Outeniqua Mountains	Outeniqua
+Mount Akita-Komagatake	Komaga Dake|Mount Akita-Koma|Akita-Komagatake	33
+Aurunci Mountains	Aurunci	6
+Kondyor Massif	Konder alkaline-ultrabasic massif|Konder mine|Konder placers	2
+Alpokalja		17
+Bavarian Prealps		7,12
+Kőszeg Mountains	Kőszeg	12,17
+Front Range	Front	3
+Albis		16
+Sylan
+Wohlthat Mountains	Wohlthat
+Monti Lattari	Lattari Mountains	6
+Sierra de la Demanda	Demanda mountain range	13
+Lakmos		20
+Dzhagdy Range	Khrebet Dzhagdy|Dzhagdy	2
+Long Range Mountains	Long Range	9
+Svilaja		23
+Sierra Nevada del Cocuy	Sierra el Cocuy|El Cocuy National Park
+Chiricahua Mountains	Chi-ri-ca-hua Mountain|Chiricahua	3
+Sierra de los Tuxtlas		32
+Ngong Hills
+Moslavačka gora		23
+Naukluft Mountains	Naukluft
+Cordillera Domeyko
+Lechkhumi Range	Lechkhumi	28
+Chablais Alps	Chablais Prealps|Chablais Massif	5,16
+Mokra Gora		22
+Velež	Velež Mountain	35
+Qian Mountains	Qian Shan|Qian	1
+Ikat Range	Ikat Mountains|Ikatskiy Khrebet|Ikatsky khrebet|Ikat	2
+Abkhaz Range	Abkhaz	28
+Foja Mountains	Pegunungan Foja|Foja
+Racha Range	Racha	28
+Eastern Beskids	East Beskids	10,14,27,30
+Star Mountains	Pegunungan Bintang|Star mountains, New Guinea|Sterrengebergte|Star
+Bale Mountains	Bale
+Rushan Range	Rushan	18
+Skalisty Range, Caucasus	Skalistiy Ridge|Skalisty khrebet|Skalisty Range	2
+Hissaro-Alay	Hissar-Alai	18
+Northern Muya Range	Severo-Muyskiy Khrebet|Severomuysky Range|Northern Muya	2
+John Crow Mountains	John Crow
+Mount Kujū	Kuju renzan|Kuju Mountains	33
+Darling Scarp	Darling Range|Darling Range, Western Australia|Darling Ranges|Darling Scarp, Western Australia	29
+Tuwaiq	Jabal Tuwaiq|Tuwaiq Mountain
+Amour Range	Djebel Amour|Amour	25
+Western Himalayas	Punjab Himalayas|Western Himalaya	4,8
+Anaimalai Hills	Aanaimalai Hills|Anamalah Mountains	4
+Executive Committee Range	Executive Committee
+Ishkoshim Range	Ishkoshim	18
+Watkins Range	Watkins
+Vardenis mountain range	Vardenis Mountains
+Sirwa	Jebel Siroua|Jbel Siroua
+Gerecse Mountains	Gerecse	17
+Lusatian Highlands		7,11
+California Coast Ranges		3
+Žďárské vrchy		11
+Serra de Monchique	Monchique
+Lateral Range	Bokovoy Range|Lateral	2
+Savoy Prealps		5,16
+Kaczawskie Mountains	Gory Kaczawskie|Kaczawskie	10
+Brandenberg Alps		12
+Ybbstal Alps		12
+Baekdu-daegan	Baekdudaegan
+Geraneia	Geraneia Mountains|Geraneia Ori|Yerania Ori	20
+Alishan Range	Alǐ Shān Shānmài|Ali Shan Shanmo|Jarissang|Alishan
+Rtanj		22
+Nanos		31
+Grmeč		35
+Ravna Gora		22
+Gangdise Shan		1
+Bauges Mountains	Bauges	5
+Pekulney Range	Khrebet Pekul'ney|Pekulney	2
+Cariboo Mountains	Karibu|Cariboo	9
+Tehachapi Mountains	Tehachapi	3
+Masherbrum Mountains	Masherbrum	8
+Transverse Ranges		3
+Finisterre Range	Finisterre
+Lechquellen Mountains	Lechquellengebirge|Lechquellen	12
+Caraballo Mountains	Caraballo
+Luang Prabang Range	Luang Prabang
+Cserhát		17
+Zemplén Mountains	Tokaj Mountains|Zemplén	17
+Tianmu Mountain	Tianmushan|Tian Mu Shan|Tianmu Shan|Mount T'ien-mu|Mt T'ien-mu|Mt Tianmu|T'ien Mu Mountain|T'ien Mu Shan|Tian Mu Mountain	1
+Bvumba Mountains	Bvumba
+Haruj
+Tribeč		14
+Comeragh Mountains	Comeragh
+Mansiri Himal	Manaslu Himal
+Serra da Chela
+Cordillera Apolobamba
+Mato Grosso Plateau	Planalto do Mato Grosso
+Udzungwa Mountains	Udzungwa
+Pierian Mountains	Pierian	20
+Agrafa		20
+Termit Massif
+French Prealps		5
+Uraltau range	Khrebet Uraltau|Uraltau	2
+Verno	Oros Verno	20
+Angara Range	Angarskiy Kryazh|Angara	2
+Cordillera Carabaya	Carabaya mountain range|Cordillela Carabata|Cordillera de Carabaya
+Pskem Mountains	Pskem	21
+Thanon Thong Chai Range	Thanon Thong Chai
+Nicholas Range	Selselehi-i Koh-i-Wakhan|Silsilah-ye Kōh-e Wākhān|Nicholas	18,19
+Kitakami Mountains	Kitakami Highlands|Kitakami-kōchi|Kitakami	33
+Tiantai Mountain	Mount Tiantai	1
+Djurdjura		25
+Shughnon Range	Shughnon	18
+Żywiec Beskids	Beskid Żywiecki	10,14
+Colombian Massif	Gran Macizo Colombiano
+Serra Malagueta	Serra da Malagueta
+Bakossi Mountains	Bakossi
+Guinea Highlands
+Southern Muya Range	Yuzhno-Muyskiy Khrebet|Southern Muya	2
+Vanj Range	Vanj	18
+Köýtendag Range	Kuhitang Mountains|Köýtendag
+Qurama Mountains	Qurama	18
+Eastern Tatras	Východné Tatry	10,14
+Baffin Mountains	Baffin	9
+Köroğlu Mountains	Köroğlu	15
+Crystal Mountains	Crystal
+Ogilvie Mountains	Ogilvie	3,9
+Margalla Hills	Margala Hills|Margalla Mountains|Margalla Range|Mārgallā	8
+Trollheimen
+Parâng Mountains group	Parang|Parîng	27
+Ailao Mountains	Ailao	1
+Mafinga Hills
+Hispar Muztagh	Hispar Karakoram|Hisper Muztagh	8
+Kremnica Mountains	Kremnické vrchy|Kremnica	14
+Allardyce Range	Allardyce	26
+Wuling Mountains	Wuling Shan|Wuling	1
+Guadalupe Mountains	Guadalupe	3,32
+Villgraten Mountains	Defereggengebirge|Deferegg Alps|Villgraten	6,12
+Lavanttal Alps		12
+Sandia Mountains	Sandia	3
+Xueshan Range	Xueshan Shanmo|Xueshan
+Esjufjöll
+Heritage Range	Heritage
+Mount Bozdağ	Bozdag
+Serra del Cadí	Cadí mountain range	13
+Central Iranian Range	Central Iranian	34
+Belledonne	Chaîne de Belledonne	5
+Aiguilles Rouges		5
+Ochi	Ochi Mountains	20
+Monti Cimini	Cimini Hills	6
+Belgica Mountains	Belgica
+Nallamala Hills		4
+Hurrungane
+Imatong Mountains	Imatong
+Saser Muztagh		4
+Albera Massif		5,13
+Ulakhan-Sis Range	Khrebet Ulakhan-Sis|Ulakhan-Sis	2
+Monti Sabini	Sabini Mountains	6
+Slanské Hills	Slanské vrchy	14
+Strážov Mountains	Strážovské vrchy|Strážov	14
+Mount Luofu		1
+Poiana Ruscă Mountains	Poiana Ruscă	27
+Derryveagh Mountains	Derryveagh
+Kodori Range	Kodori	28
+San Francisco Peaks		3
+Vidzeme Upland	Central Vidzeme Upland|Vidzeme Highland
+Borborema Plateau	Planalto da Borborema
+Pocono Mountains	Poconos|Pocono	3
+Itbay	Red Sea Hills|Red Sea Mountains
+Blue Stack Mountains	Bluestack Mountains|Blue Stack
+Sangre de Cristo Mountains	La Sierra|Sierra Madre|Sangre de Cristo Range|La Sierra Madre|La Sierra Nevada|S de Sangre de Christo|The Snowies|Sangre de Cristo	3
+Dâmrei Mountains	Dâmrei
+San Jacinto Mountains	San Jacinto	3,32
+Vilcabamba mountain range	Cordillera de Vilcabamba|Vilcabamba range|Willkapampa mountain range
+Chaillu Massif	Massif du Chaill|Chaillu Mountains
+Western Beskids		10,11,14
+Tas-Kystabyt	Khrebet Tas-Kystabyt	2
+Daxue Mountains	Daxue	1
+Tröllaskagi
+Purcell Mountains	Percell Mountains|Purcell	3,9
+Mount Lofty Ranges	Mount Lofty Ranges, South Australia	29
+Garo Hills		4
+Tadrart Rouge	Algerian Tadrart|Meridional Tadrart|Red Tadrart|Southern Tadrart|تادرارت الحمراء	25
+Aras Mountains	Aras	15
+Ksour Range	Ksour	25
+Queen Fabiola Mountains	Yamato Mountains|Queen Fabiola
+Egrisi Range	Samegrelo Range|Egrisi	28
+Obarenes Mountains	Obarenes	13
+Horlick Mountains	Horlick
+Montes de León		13
+Qionglai Mountains	Qionglai Shan|Qionglai	1
+Goldberg Group	Goldberggruppe	12
+Monti Sabatini		6
+Colline Metallifere		6
+Royal Society Range	Royal Society
+Cadini di Misurina	Cadini group	6
+Kaikōura Ranges
+Karkas Mountains	Kūh-e Karkas|Karkas	34
+Metaliferi Mountains	Metaliferi	27
+Antarctandes	Antarctic Andes
+Serra Gaúcha
+Mogollon Rim		3
+Vestfold Hills
+Richardson Mountains	Richardson	9
+Považský Inovec		14
+Ochil Hills	Ochils|Monach Oicheal	26
+Panamint Range	Panamint	3
+Vranica		35
+Polousny Range	Kryazh Polousnyy|Polousny	2
+Mali i Thatë
+Vršac Mountains	Vršac	22
+Galtee Mountains	Galty Mountains|Galtee
+Gaoligong Mountains	Gaoligong	1
+Walvis Ridge
+Campsie Fells		26
+Villány Mountains	Villány	17
+Nordkette		12
+Sierra de Guara		13
+Monashee Mountains	Monashee	3,9
+Bukovec Mountains	Bukovské vrchy|Bukovec	14
+Black Mountains, United Kingdom	Black Mountains, Wales|Bryniau Duon|Black Mountains	26
+Bongo Massif
+Choč Mountains	Chočské vrchy|Choč	14
+Sør Rondane Mountains	Sør Rondane
+East Siberian Mountains	Eastern Siberian Bergland|East Siberian	2
+Kisten Ridge	Andiyskiy Khrebet|Kisten Geb	2
+Low Beskids		10,14
+Doupov Mountains	Doupovské Hory|Doupov	11
+Kular Range	Khrebet Kular|Kular	2
+Itombwe Mountains	Itombwe
+Diablo Range	Diablo	3
+Siachen Muztagh		1,8
+Tunka Goltsy	Tunka range|Tunkinskiye Gol'tsy	2
+Chisos Mountains	Chisos	3
+Saltfjellet
+Allahuekber Mountains	Allahuekber	15
+Babatag Range	Babatag	18
+Eritrean Highlands
+Fatra-Tatra Area		14
+Suusamyr Too		21
+Mount Tmolus	Boz Dağlar|Tmolus	15
+Baisuntau	Boysuntov Tizmasi
+Mogollon Mountains	Mogollon	3
+Nuratau Mountains	Khrebet Nurata|Nuratau
+Ulan-Burgas	Khrebet Ulan-Burgasy	2
+Ulakhan-Chistay Range	Khrebet Ulakhan-Chistay|Ulakhan-Chistay	2
+Pentland Hills		26
+Yandang Mountains	Mount Yandang|Yandangshan|Yandangshan Geopark|Yandang	1
+Luoxiao Mountains	Luoxiao Shan|Luoxiao	1
+Dandenong Ranges	The Dandenongs	29
+Orvin Mountains	Orvinfjella|Orvin
+Hudson Mountains	Hudson
+Jack Hills		29
+Ford Ranges
+Swartruggens
+Ugam Range	Ugam	24
+Ouarsenis		25
+Gurvan Saikhan Mountains	Gurvan Saikhan
+Carraleva	Crnoljeva
+Kharaulakh Range	Kharaulakhskiy Khrebet|Kharaulakh	2
+Banat Mountains	Banat	22,27
+Cézallier Massif	Cézallier	5
+Rieserferner Group		6,12
+Siskiyou Mountains	Siskiyou	3
+Sierra de San Pedro Mártir		32
+Anyuy Mountains	Anyuyskiy Khrebet|Anyuy	2
+Askio	Siniatsiko	20
+Bregenz Forest Mountains	Bregenzerwaldgebirge|Bregenz Forest	12
+Kellerwald		7
+Karkaraly Range	Karkaraly	24
+Sierra de las Minas
+Notre Dame Mountains	Notre Dame	3,9
+Mühlig-Hofmann Mountains	Mühlig-Hofmann
+Liupan Mountains	Liupan Shan|Liupan	1
+Trnovo Forest Plateau	Trnovski Gozd	31
+Mali i Gjerë
+Kaimanawa Range	Kaimanawa Mountains|Kaimanawa
+Radstadt Tauern	Radstädter Tauern	12
+Sawatch Range	Saguache Range|Sawatch	3
+Hai'an Range	Hai'an
+Yushan Range	Jade Mountain Range|Niitaka Sanmyaku|Yü-shan Shan-mai|Yùshān Shānmài|Yushan
+Visegrád Mountains	Visegrád	17
+Atakor volcanic field	Atakor	25
+Yuelu Mountain		1
+Berkshires	Berkshire Hills|Berkshire Mountains	3
+Tordrillo Mountains	Tordrillo	3
+Zrinska gora		23
+Opawskie Mountains	Zlatohorská Highlands|Opawskie	10,11
+Flemish Ardennes
+South Siberian Mountains	South Siberian	2
+Sierra de Juárez	Sierra Juárez	32
+Selkirk Mountains	Selkirk Range|Selkirkovo pohoří|Selkirk	9
+Ox Mountains	Slieve Gamph
+Davis Mountains	Davis	3
+Cang Mountain	Cangshan	1
+Vértes Hills	Vertes Mountains	17
+Chūgoku Mountains	Chugoku Mountain Range|Chūgoku	33
+Meratus Mountains	Meratus Range|Pegunungan Meratus|Meratus
+Sierra Blanca		3,13
+Gallatin Range	Gallatin	3
+Chingiztau		24
+Mount Kalatungan	Catatungan
+Kaimur Range	Kaimur	4
+Mambilla Plateau
+Montsec Range	el Montsec|Serra del Montsec|Montsec	13
+McPherson Range	McPherson	29
+Poľana		14
+Fairweather Range	Fairweather Ranges|Fairweather	3,9
+Laramie Mountains	Black Mountains|Laramie Range|Sherman Mountains|Laramie	3
+Santa Ana Mountains	Santa Ana	3,32
+Salvesen Range	Salvesen	26
+Meili Snow Mountains	Meili Xue Shan|Meili Snow	1
+Demirci yayla	Demirci|Demirji|Khrebet Demerdzhy-Yayla|Demerdji	30
+Mount Akhun	Gora Akhun	2
+Qarabiy yayla	Karabi yayla	2,30
+Presidential Range	Presidential	3
+Parima Mountains	Parima
+Iran Mountains	Pegunongan Iran|Iran
+Peninsular Ranges		32
+Pre-Pyrenees		5,13
+Serra do Buçaco	Busaco|Serra do Bussaco
+Chaîne de la Selle
+Taconic Mountains	Taconic Range|Taconic	3
+Western Hills	Xi Shan	1
+Henry Mountains	Dirty Devil Mountains|Unknown Mountains|Henry	3
+Penibaetic System	Cordillera Penibetica	13
+Eastern Arc Mountains	Eastern Arc Mountains Forests of Tanzania|Eastern Arc
+Maumturks	Maaumturks
+Paropamisus Mountains	Safed Koh|Selseleh-ye Safid Kuh|Paropamisus	19
+Trzy Korony	Three Crowns	10
+Udokan Range	Khrebet Udokan|Udokan	2
+Dimitor		35
+Bibans		25
+Markotkh Range	Markotkh|Markotkhskiy Khrebet	2
+Montes Universales		13
+North Cascades		3
+Eastern Himalayas	Eastern Himalaya	1,4
+Knuckles Mountain Range	Tunhisgala|Knuckles
+Vakhsh Range	Vakhsh	18
+Acarnanian Mountains	Acarnanian	20
+Aitana	Alto de Aitana|Sierra de Aitana	13
+Brahmagiri	Brahmagiri (hill), Karnataka	4
+Dartry Mountains	Dartry
+Prince Albert Mountains	Prince Albert
+Ak-Shyrak Massif	Ak-Shiyrak Range	21
+Thiel Mountains	Thiel
+Queen Elizabeth Range	Queen Elizabeth Range (Antarctica)|Queen Elizabeth
+Forez mountains	Monts du Forez	5
+Galician Massif		13
+Mali Kozjak		23
+Elster Mountains	Elster	7,11
+Black Mountain, Slovakia	Čierna hora|Black Mountain	14
+Sette-Daban	Khrebet Sette-Daban	2
+Egge	Eggegebirge	7
+La Sal Mountains	LaSal Mountains|Sierra La Sal|La Sal	3
+Rangrim Mountains	Rangrim
+Yana Plateau		2
+Panachaiko	Vodias	20
+Pegu Range	Pegu
+Preseli Mountains	Mynydd Preseli|Preseli Hills|Preseli	26
+Reinhardswald		7
+Antillanca Group
+Monteregian Hills	Collines Monteregiennes	9
+Ankogel Group		12
+Southeast Indian Ridge
+Zhongnan Mountains	Zhongnanshan|Zhongnan Shan|Chung-nan Mountains|Chung-nan Shan|Zhongnan	1
+Cindrel Mountains	Szeben Alps|Cindrel	27
+Erean Mountains	Erean	6
+Homolje Mountains	Homoljske Planine|Homolje	22
+Upper Austrian Prealps		12
+Kintail		26
+Monti Ausoni		6
+Noric Alps		12
+Quantock Hills	Quantocks	26
+Hășmaș Mountains	Hășmaș	27
+Wallowa Mountains	Wallowa	3
+Slavkov Forest	Slavkovský Les|Kaiserwald	11
+Santa Rita Mountains	Santa Rita	3
+Emmental Alps	Emmengruppe|Emmentaler Alpen	16
+Vizovice Highlands	Vizovické vrchy	11
+Vihorlat-Gutin Area	Vigorlat-Gutinskiy Khrebet	30
+Ougarta Range	Ougarta	25
+La Pedriza	Pedriza massif	13
+Nyika Plateau
+Jastrebac	Veliki Jastrebac	22
+Solling		7
+Bunya Mountains	Bunya Mountains (Queensland)|Bunya	29
+Matese		6
+Bitterroot Range	Bitterroot	3
+Franconian Heights	Frankenhöhe	7
+Monti Volsini	Monti Vulsini	6
+Sneeuberge
+Levoča Mountains	Levočské vrchy|Levoča	14
+Nguru Mountains	Nguru
+Bilogora		23
+Eilat Mountains	Eilat
+Waitākere Ranges
+Shehy Mountains	Shehy
+United States Range	United States	9
+Roggeveld Mountains	Roggeveld
+Cal Madow
+Mount Imeon	Imaos|Imaus|Emodon	1,8,18,19,21,24
+Chic-Choc Mountains	Chic-Choc	9
+Golden Mountains	Rychlebské Hory|Golden	10,11
+Selennyakh Range	Selennyakhskaya Gryada|Selennyakh	2
+Macizo de la Maladeta	Maladeta Massif	13
+Phetchabun Mountains	Thiu Khao Phetchabun|Phetchabun
+Saghro	Jbel Saghro
+Spring Mountains	Charleston|Spring Mountain|Timber Mountain|Buckskin Range|Charleston Mountain|Silver Buttes|Spring Mountain Range|Washington Mountains|Spring	3
+Massif de la Hotte
+Carajás Mountains	Serra dos Carajás|Carajás
+Riphean Mountains	Rhipaei montes|Riphean
+Muránska planina		14
+Slieve Mish Mountains	Slieve Mish
+East African Plateau
+Hami Desert		1
+Monts d'Arrée		5
+Tsiv-Gombori Range	Tsiv-Gombori	28
+Jetim Range	Khrebet Dzhetim|Jetim	21
+Jumgal Too	Khrebet Dzhumgoltau	21
+Ergak-Targak-Taiga	Ergak-Targak-Taiga Range|Ergak-Targak-Tajga|Khrebet Yergak-Targak-Tayga|Tazarama	2
+Garhwal Himalayas	Garhwal Himal	4
+Kalar Range	Kalarskiy Khrebet|Kalar	2
+Tsaghkunyats Mountains	Tsaghkunyatc range|Tsaghkunyats
+Imeon Range	Imeon
+Turkmen Mountain	Jebel Turkman
+Jemez Mountains	Jemez	3
+Simandou
+Little San Bernardino Mountains	Little San Bernardino	3
+Miller Range	Miller
+Ahmar Mountains	Ahmar
+Parecis Plateau	Chapada dos Parecis
+Sinjajevina
+Hodna Mountains	Monts du Hodna|Hodna	25
+Alberta's Rockies	Alberta Rockies	9
+Ames Range	Ames
+Sultan Mountains	Sultan Dağları|Sultan	15
+Britannia Range	Britannia	9
+Bush Mountains	Bush
+Commonwealth Range	Commonwealth
+Craigieburn Range	Craigieburn mountains|Craigieburn
+Holland Range	Holland
+Hughes Range	Hughes	9
+Dhofar Mountains	Dschabal al-Qarah|Gara mountains|Dhofar
+Serranía de Hornocal
+Victorian Alps		29
+Hart Ranges		9
+Humboldt Mountains	Humboldt
+At-Bashy Range	Khrebet Atbashi|At-Bashy	21
+Borkoldoy Too		21
+Wunaamin Miliwundi Ranges	King Leopold Ranges	29
+Biligiriranga Hills	Biligiriranganaswamy Tiger Reserve|Billigirangana Swamy Tiger Reserve|Biligiriranga Hills Tiger Reserve	4
+Kanuku Mountains	Kanukugebergte|Montanhas Canucu|Kanuku
+Naryn Too	Gory Naryntau	21
+Sierra Madre de Oaxaca		32
+Bambouto Massif	Monts Bambouto
+Toba Kakar	Toba Kakar Range	8
+Churchill Mountains	Churchill
+Cyclops Mountains	Cyclops
+Hallingskarvet
+Granatspitze Group		12
+Soutpansberg	Zoutspansberg
+Monts du Toura
+Ruahine Range	Ruahine
+Hundsheimer Berge		12
+Polonynian Beskids	Polonina|Poloniny	10,14,30
+Ždánice Forest	Ždánický Les	11
+Codru-Moma Mountains	Codru-Moma	27
+Catalan Pre-Coastal Range	Catalan Pre-Coastal	13
+Chekanovsky Ridge	Kryazh Chekanovskogo	2
+Höllengebirge		12
+Damme Hills	Dammer Berge	7
+Glockner Group		12
+Hidaka Mountains	Hidaka Sanmyaku|Hidaka	33
+Branisko		14
+Catalan Coastal Range	Catalan Coastal	13
+George R. Dennis	George Robertson Dennis
+Monte Massico	Mons Massicus	6
+Trascău Mountains	Trascău	27
+Blackstairs Mountains	Blackstairs
+Zemplín Mountains	Zemplín	14
+Karkaar
+Tanzawa Mountains	Tanzawa	33
+Remutaka Range	Rimutaka Range|Remutaka
+Wesergebirge		7
+Haardt		7
+Borja		35
+Monti della Laga		6
+Monti Sicani		6
+Waputik Mountains	Waputik	9
+Sierra de Alcaraz		13
+Kitanglad Mountain Range	Kitanglad
+Steigerwald		7
+Kreuzeck group		12
+Svydovets	Khrebet Svydovets'	30
+Bingöl Mountains	Byurakan Highland|Bingöl Dağları|Bingöl	15
+Victory Mountains	Victory
+Sierra de la Ventana
+Teffedest Mountains	Tefedest|Teffedest	25
+Dusse-Alin	Khrebet Dusse-Alin'	2
+Ketmen Ridge	Ketpen	24
+Serre Calabresi		6
+Lazarev Mountains, Antarctica	Lazarev Mountains
+Clwydian Range	Clwydian Hills|Clwydian	26
+Chimanimani Mountains	Chimanimani
+Cassiar Mountains	Cassiar	9
+Bowers Mountains	Bowers
+Hex River Mountains	Hexrivierberge|Hex River
+Ruby Mountains	Ruby	3
+Neacola Mountains	Neacola Mountains of the Alaska Range|Neacola Mountains of the Aleutian Range|Neacola	3
+Hostýn-Vsetín Mountains	Hostýnsko-vsetínská hornatina|Hostýn-Vsetín	11
+Binalud Mountains	Reshteh Kūh-e Bīnālūd|Kūhestān-e Bīnālūd|Binalud	34
+Kolli Hills		4
+Urubamba mountain range	Cordillera Urubamba
+Iron Mountains	Železné hory|Iron	3,11
+Bolkar Mountains	Bolkar	15
+Torricelli Range	Torricelli Mountains|Torricelli
+Shoshone Mountains	Shoshone	3
+Banjšice Plateau	Banjšice	31
+Dalou Mountains	Dalou Shan|Dalou	1
+Gratzen Mountains	Novohradské Hory|Gratzen	11,12
+De Long Mountains	De Long	3
+Lammermuir Hills	Lammermoors|Lammermuirs	26
+Dinkelberg		7,16
+Ulaan Taiga
+Adelbert Range	Adelbert
+Wisconsin Range	Wisconsin
+Kitami Mountains	Kitami Sanchi|Kitami	33
+Serranía del Aguaragüe
+Bastien Range	Bastien
+Aramis Range	Aramis
+Czerwone Wierchy	Červené vrchy	10,14
+Sierra de Callosa		13
+Dahra Range	Dahra	25
+Guilleries		13
+The Remarkables
+Dawna Range	Dawna Hills|Dawna
+Black Mountains	Black Mountain Range|Dungshing Gang|Jobo Gdungshing Gangrgyud|ཇོ་བོ་གདུང་ཤིང་གངས་རྒྱུད|Black	3
+Denfeld Mountains	Denfeld
+Great Karas Mountains	Karas Mountains|Great Karas
+Salzburg Slate Alps		12
+Kuwolsan
+Hajhir Mountains	Haggier mountains|Haghier Mountains|Hajhir massif|Hajhir
+Glass House Mountains	Glass House	29
+Țarcu Mountains	Țarcu	27
+Nimba Range	Nimba
+Moscow Uplands		2
+Bregaglia Range	Bregaglia	16
+Sierra de Aracena and Picos de Aroche Natural Park		13
+Otish Mountains	Otish	9
+Rasos de Peguera		13
+Groot Winterhoek	Winterhoek|Groot-Winterhoekberge
+British Empire Range	British Empire	9
+Volovec Mountains	Volovské vrchy|Volovec	14
+Eternity Range	Eternity
+Flood Range	Flood
+Knockmealdown Mountains	Knockmealdown
+Caha Mountains	Caha
+Staré Hory Mountains	Starohorské vrchy|Staré Hory	14
+Postăvarul Massif	Keresztényhavas|Muntele Postăvarul	27
+Vrancea Mountains	Vrancea	27
+Müller Mountains	Müller
+Mount Myōgi	Myōgi San	33
+Gosaukamm		12
+Santa Rosa Mountains	Santa Rosa	3,32
+Wanda Mountains	Wanda	1
+Sierra de Béjar		13
+Moldo Too	Khrebet Moldotau	21
+Orulgan Range	Khrebet Orulgan|Orulgan	2
+Rarytkin Range	Khrebet Rarytkin|Rarytkin	2
+Chigmit Mountains	Chigmit	3
+Shikoku Mountains	Shikoku-sammyaku|Shikoku	33
+Zuñi Mountains	Zuñi	3
+Drygalski Mountains	Drygalski
+Cordillera de Apaneca	Cordillera de Apaneca-Lamatepec
+Cordillera de Lípez
+Prades Mountains	Prades	13
+Ngũ Hành Sơn	Marble Mountains (Vietnam)
+Longmen Mountains	Longmen	1
+Pohronský Inovec		14
+Rakaposhi-Haramosh Mountains	Rakaposhi-Haramosh	8
+Garraf Massif		13
+Monti Ernici		6
+Sintra Mountains	Sintra
+Sierra del Escudo de Cabuérniga		13
+Neptune Range	Neptune
+Grosvenor Mountains	Grosvenor
+Kraul Mountains	Kraulberge|Vestfjella|Kraul
+Monadhliath Mountains	Monadhliath	26
+Phu Phan Mountains	Phu Phan
+Sangre de Cristo Range	Sangre de Cristo Mountains|Sangre de Cristo	3
+Breheimen
+Bogatyr Ridge	Khrebet Bogatyr'	2
+Kitoy Goltsy	Kitoy range|Kitoyskiye Gol'tsy|Kitoyskie Goltsy	2
+Massif de l'Esterel	Esterel	5
+Vepor Mountains	Veporské vrchy|Vepor	14
+Slovak Central Mountains	Slovenske stredohorie|Slovak Central	14
+Elk Mountains	Elk	3
+Subbaetic System	Cordillera Subbetica	13
+Ishikari Mountains	Ishikari-sanchi|Ishikari	33
+Visočica		35
+Ahr Hills	Ahr Eifel|Ahrgebirge	7
+Aiguilles de Bavella		5
+Grandes Rousses		5
+Șureanu Mountains	Șureanu	27
+Knüll	Knüllgebirge	7
+Ciucaș Mountains	Ciucaș	27
+North Island Volcanic Plateau	Central North Island
+Tararua Range	Tararua Ranges|Tararua
+Anare Mountains	Anare
+Monti Simbruini		6
+Harghita Mountains	Hargita Mountains|Harghita	27
+Nízký Jeseník		11
+Randen		7,16
+Kuskokwim Mountains	Kuskokwim	3
+Kongtong Mountains	Kongtong Shan|Kongtongshan National Park|Kongtong	1
+Schladming Tauern	Schladminger Tauern	12
+Seckau Tauern	Seckau Alps	12
+Kii Mountains	Kii Sanchi|Kii	33
+Skanderbeg Mountains	Vargjet e Skenderbeut|Skanderbeg
+Southern Cross Mountains	Southern Cross
+Chřiby		11
+Monti Prenestini		6
+Nerele	Nurali	2
+Sigriswiler Rothorn		16
+Bitterroot Mountains	Bitterroot	3
+Prealps East of the Mur		12
+Famara		13
+Romsdalsalpane	Romsdal Alps|Romsdalsalpene
+Franklin Mountains	Franklin	3,9
+Supporters Range	Supporters
+Principal Cordillera
+Upper Angara Range	Verkhneangarskiy Khrebet|Verkhneangarsky Khrebet|Upper Angara	2
+Kananaskis Range	Kananaskis	9
+Qixia Mountain	Qixia Shan	1
+Prince Olav Mountains	Prince Olav
+Rainbow Range	Rainbow	9
+Mountains of Tlemcen	Monts de Tlemcen	25
+Rouen Mountains	Rouen
+Rincon Mountains	Rincon	3
+Sverdrup Mountains	Sverdrup
+Central Sudetes	Central Sudeten	10,11
+Brdy		11
+Eastern Sudetes	Eastern Sudeten	11
+Servarayan Hills		4
+Skagit Range	Skagit	3,9
+Winston Churchill Range	Winston Churchill	9
+Abajo Mountains	Blue Mountains|Blues|Sierra Abajo|Abajo	3
+Kukisvumchorr	Kukisvumchorr mount|Mount Kukisvumchorr	2
+Waputik Range	Waputik	9
+Massif des Calanques	Les Calanques	5
+Martial Mountains	Montes Martial|Martial
+Sierra de la Cabrera		13
+Great Dyke	Great Dike
+Torridon Hills		26
+Dentelles de Montmirail		5
+Omineca Mountains	Omineca	9
+Kibara Mountains	Monts Kibara|Kibara
+Wilpena Pound	Ikara	29
+Ziama Massif	Ziama Strict Nature Reserve
+Zanskar Range	Zanskar	4
+Alexandra Mountains	Alexandra
+Alfabia Mountains	Alfabia	13
+Argentina Range	Argentina
+Herbert Range	Herbert
+Warrumbungles	Warrumbungle Range	29
+Oquirrh Mountains	Oquirrh	3
+Krucze Mountains	Gory Krucze|Vraní Hory|Krucze	10,11
+Abukuma Highlands	Abukuma Mountains	33
+Jundu Mountains	Jundu	1
+Sarnoff Mountains	Sarnoff
+Shekerley Mountains	Shekerley
+Cumberland Mountains	Cumberland	3
+Beartooth Mountains	Snowy Mountains|Snow Mountains|Beartooth Plateau|Beartooth Range|Beartooth	3
+Goat Rocks		3
+Limestone Alps		6,7,12,16,31
+Deep Freeze Range	Deep Freeze
+Framnes Mountains	Framnes
+Asgard Range	Asgard
+Lüliang Mountains	Lüliang	1
+Nakhon Si Thammarat Range	Thio Khao Banthat|Nakhon Si Thammarat
+Ballyhoura Mountains	Ballyhoura
+Berkeley Hills		3
+Talkeetna Mountains	Talkeetna	3
+Freyberg Mountains	Freyberg
+Oshtorankuh	Oshtoran Kooh|Oshtoran Kuh|Mount Oshtoran	34
+Brendon Hills		26
+Sierras de Cazorla, Segura y Las Villas Natural Park	Sierras de Cazorla, Segura y las Villas	13
+Massif des Maures		5
+Malësia
+Douglas Range	Douglas
+Oderské vrchy	Oderberge	11
+Napier Mountains	Napier
+Eisenhower Range	Eisenhower
+Meseș Mountains	Meseș	27
+Ciuc Mountains	Ciuc	27
+Bow Range	Bow	9
+Athos Range	Athos
+Montgrí Massif		13
+Filchner Mountains	Filchner
+Forrestal Range	Diamante|Forrestal
+Fosdick Mountains	Fosdick
+Weyprecht Mountains	Weyprecht
+Raura mountain range	Cordillera Raura
+Southern Yatsugatake Volcanic Group	Yatsugatake	33
+Serra de Crevillent		13
+Sutter Buttes		3
+Shaluli Mountains	Shaluli Shan|Shaluli	1
+Monts de Blond		5
+Superstition Mountains	Salt Mountain|Superstition Mountain|Massasal Mountains|Sierra de la Espuma|Superstition	3
+Serra d'Espadà		13
+Chocolate Mountains	Chocolate	3
+Chibagalakh Range	Chibagalakhskiy Khrebet|Chibagalakh	2
+Chu-Ili Range	Chu-Ili	24
+Ezop Range	Khrebet Ezop|Ezop	2
+Echigo Mountains	Echigo	33
+Yam-Alin	Khrebet Yam-Alin'	2
+Cordillera de los Frailes
+Sierra del Lacandón
+Merrick Mountains	Merrick
+Rýchory		11
+Okstindan	Okstindene
+Ovruch Ridge	Ovruchskiy Kryazh	30
+Tucson Mountains	Tucson	3,32
+Serra Geral
+Little Beskids	Beskid Mały	10
+Maikal Hills		4
+Rubeho Mountains	Rubeho
+Sunnagyn Range	Sunnagyn	2
+Darwin Mountains	Darwin
+Lewis Range	Lewis	3,9
+Sierra de Tejeda		13
+Mosquito Range	Mosquito	3
+Mountaineer Range	Mountaineer
+Muskwa Ranges		9
+Tapley Mountains	Tapley
+Northern Range	Northern
+Ohio Range	Ohio
+Gothic Mountains	Gothic
+Pinaleño Mountains	Graham Mountain|Mount Graham|Piloleno Mountain|Pinal Leno|Pinal-Llano Mountains|Pinaleno Range|Pinalino Mountains|Pino-Leno Mountains|Sierra Bonita Mountains	3
+Planet Heights
+Porthos Range	Porthos
+Central Pangean Mountains	Central Pangean
+Concord Mountains	Concord
+Petermann Ranges		29
+Bystrzyckie Mountains	Bystrzyckie	10
+Rudawy Janowickie		10
+Cabinet Mountains	Cabinet	3
+Wooded Carpathians	Eastern Beskids	30
+Gruber Mountains	Gruber
+Stirling Range	Koi Kyeunu-ruff|Koikyennuruff|Stirling	29
+Khokh Range	Khokh	2
+Chuya Belki	Chuya Alps	2,24
+Haines Mountains	Haines
+Hamgyong Mountains	Hamgyong
+Harold Byrd Mountains	Harold Byrd
+Homerun Range	Homerun
+Island Beskids	Beskid Wyspowy	10
+Scott Mountains	Scott
+Tula Mountains	Tula
+Panmah Muztagh		8
+Ardey Hills	Ardey|Ardeygebirge	7
+Haller Mauern		12
+Tarcău Mountains	Tarcău	27
+Čergov		14
+Hümmling		7
+Amathole Mountains	Amatola Mountains|Amathole
+Arnspitze Group		7,12
+North Tyrol Limestone Alps		12
+Lost River Range	Lost River	3
+San Rafael Mountains	San Rafael	3
+Spiš Magura	Spišská Magura	14
+Carson Range	Sierra Nevada Mountains|Carson Spur|Rose Mountain Range|Sierra Nevada Range|Carson	3
+Perșani Mountains	Perșani	27
+Połonina Caryńska		10
+Volcanic Eifel	Vulkan Eifel	7
+Serranía de Chiribiquete
+Caloris Montes	Heat's Mountains
+Havre Mountains	Monte Havre|Montes Le Havre|Havre
+Mackay Mountains	Mackay
+Stauning Alps
+Chonta mountain range	Cordillera Chonta|Cordillera de Chonta
+Rugova	Rugova Mountains
+Ith		7
+Spectrum Range	Rainbow Mountains|Spectrum	9
+Monti Lepini		6
+Daunian Mountains	Monti Dauni|Daunian	6
+Kalkkögel	Kalkkögl	12
+Lippe Uplands		7
+Cordillera Quimsa Cruz	Cordillera Kimsa Cruz
+Thai highlands
+Lappwald		7
+Sierra de las Nieves		13
+Swanson Mountains	Swanson
+Bláfjöll
+Gleichen		7
+Wasgau		7
+Zabarwan Range	Zabarwan	4
+Adzhigardak		2
+Vernadskii Ridge	Khrebet Vernadskogo|Vernadsky Ridge	2
+Pat Sin Leng		1
+Kurze Mountains	Kurze
+Vidin Heights
+Arga-Tas	Khrebet Arga-Tas	2
+Carneddau		26
+Gabilan Range	Gabilan	3
+Gros Ventre Range	Gros Ventre	3
+Okanagan Range	Okanagan	3,9
+Qalamoun Mountains	Qalamoun
+Quartermain Mountains	Quartermain
+Wenatchee Mountains	Wenache Mountains|Wenatche Mountains|Wenatchee	3
+Southeast Hills	Dongnan Qiuling	1
+Sankamphaeng Range	Sankamphaeng
+Tsitsikamma Mountains	Tsitsikamma
+Gjelsvik Mountains	Gjelsvik
+Serranía del Baudó	Baudo Mountains
+Serranía del Darién
+Tengger massif
+Solvay Mountains	Solvay
+Cordillera de Nahuelbuta
+Cordillera de los Maribios	Cordillera de Marrabios|Sierra de Los Marrabios|Cordillera Los Maribios
+San Blas Range	Serranía de San Blas|Cordillera de San Blas|San Blas
+Rockefeller Mountains	Rockefeller
+Read Mountains	Read
+Theron Mountains	Theron
+Cypress Hills		9
+Mount Dallmann	Dallmannfjellet
+Pampa de Achala
+Mount Jizu	Jizhu Mountains	1
+Chasia		20
+Nephin Beg Range	Nephin Beg
+Dhaulagiri	Dhaulāgiri Himāl|Dhaulagiri Himalaya
+Beskid Sądecki		10
+Liverpool Range	Liverpool	29
+Idar Forest	Idarwald	7
+St. Francois Mountains	Saint Francois Mountains|St. Francois	3
+Porcupine Mountains	Porkies|Porcupine	3
+Goda Mountains	Goda
+Entiat Mountains	Entiat	3
+Welch Mountains	Welch
+Witteberg	Witteberge
+Warren Range	Warren
+Willett Range	Willett
+Worcester Range	Worcester
+Laborec Highlands	Laborecká vrchovina	14
+Serra da Cantareira
+Oglakhty	Oglahty|Oglakhty mountain range|Oglakhty mountains	2
+Paps of Jura		26
+Wichita Mountains	Wichita	3
+Kitimat Ranges		9
+Massif de la Clape		5
+Arbuckle Mountains	Arbuckle	3
+Wugong Mountains	Wugong Shan|Wugong	1
+Aorangi Range	Aorangi Mountains|Haurangi Range|Aorangi
+Stolica Mountains	Stolické vrchy|Stolica	14
+Douglas Peaks
+Juan de Fuca Ridge		9
+Sanuki Mountains	Asan Mountains|Sanuki Sanmyaku|Sanuki	33
+Serra de la Vall d'àngel	Sierra de la Valdancha|Sierra de Valdancha	13
+Sheeffry Hills
+Trara Mountains	Trara	25
+Dacht-i-Navar Group		19
+Vakak Group		19
+Jargalant Khairkhan	Jargalant Hairhan|Jargalant Hayrhan
+Trojan Range	Trojan
+San Andres Mountains	San Andres	3
+Gollobordë	Bullgarian and Albanian villages|Golloborda
+Ergaki	Khrebet Yergaki	2
+Şerafettin Mountains	Şerafettin	15
+Boomerang Range	Boomerang
+Bakhuis Mountains	Bakhuys Mountains|Bakhuis
+Auas Mountains	Auasberge|Auas
+Hoel Mountains	Hoel
+Cascade Volcanoes		3
+Gabbro Hills
+Baraolt Mountains	Munții Baraoltului|Barot Mountains|Baraolt	27
+Boston Mountains	Boston	3
+Jiugong Mountains	Jiugong Shan|Jiugong	1
+Mufu Mountains	Mufu	1
+Okuchichibu Mountains	Oku-Chichibu Mountains|Okuchichibu Mountainous Region|Okuchichibu	33
+Kyushu Mountains	Kyushu Mountain Range|Kyushu	33
+Kongō Range	Kongo Mountain Range|Kongo Mountains|Kongō	33
+Chuska Mountains	Boundary Mountains|Choiskai Mountains|Chusca Mountains|Chusgai Mountains|Chushgai Mountains|Chuska	3
+Gawler Ranges		29
+El Coahuilón		32
+Dominion Range	Dominion
+DuBridge Range	DuBridge
+Gastlosen		16
+Duncan Mountains	Duncan
+Spiš-Gemer Karst	Spišsko-gemerský kras	14
+Mayombe	Mayumbe
+Barton Mountains	Barton
+Alabama Hills		3
+Macizo de Teno	Teno massif	13
+Junik Mountains	Bjeshka e Junikut|Junik
+Lienz Dolomites	Lienzer Dolomiten	12
+Partry Mountains	Partry
+Tafjordfjella
+Roosevelt Range	Roosevelt Mountains|Roosevelt
+Sierra de Neiba	Moto Sierra de Neiba
+Schwyz Alps	Schwyzer Alpen|Schwyzer Alps	16
+Medicine Bow Mountains	Medicine Bow	3
+Spantik-Sosbun Mountains	Spantik-Sosbun	8
+Amambai Mountains	Serra de Amambai|Amambai
+Baoruco Mountain Range	Bahoruco Mountain Range|Baoruco
+Omsukchan Range	Omsukchanskiy Khrebet|Omsukchan Ridge|Omsukchan	2
+Phuket Range	Phuket
+Cordillera Isabelia
+Mount Sapun	Sapun Ridge	2,30
+Kirkwood Range	Kirkwood
+Chikokon Range	Chikokonskiy Khrebet|Chikokon	2
+Kachin Hills	Kumon Range|Kumon Bum Mountains
+Kyjov Hills		11
+Millen Range	Millen
+Enterprise Hills
+Dragoon Mountains	Dragoon	3,32
+Whitmore Mountains	Whitmore
+Sierra Espuña		13
+Jadovnik		22
+Mount Xianglu	Mountain Xianglu|Kuaiji Mountains	1
+Sierra de Hornachuelos Natural Park		13
+Ondavská Highlands	Ondavská vrchovina	14
+Songköl Too	Khrebet Sonkël'tau	21
+Rimo Muztagh		4
+Laguna Mountains	Laguna	3,32
+Maków Beskids	Beskid Makowski	10
+Malaya Mountains	Malaya	4
+Heimefront Range	Heimefront
+Ilirney Range	Ilirney	2
+Rosalia Mountains	Rosaliengebirge|Rosalia	12
+Litenčice Hills	Litenčické vrchy	11
+Convoy Range	Convoy
+Cook Mountains	Cook
+Crary Mountains	Crary
+Daen Lao Range	Daen Lao
+David Range	David
+Argus Range	Argus	3
+Morozumi Range	Morozumi
+Mount Henderson	Henderson, Mount
+Namunukula
+Patuxent Range	Patuxent
+Pegasus Mountains	Pegasus
+Phi Pan Nam Range	Thio Khao Phi Pan Nam|Thiukhao Phi Pan Nam|Phi Pan Nam
+Cartographers Range	Cartographers
+Clark Mountains	Clark
+Clark Range	Clark	3,9
+Santa Lucia Range	Santa Lucia Mountain Range|Santa Lucia Mountains|Santa Lucia	3
+Mishmi Hills		4
+Moles de Xert	Mola de Xert	13
+Dhauladhar		4
+Selwyn Range	Selwyn	29
+Seven Mountains	Seven
+Wyville Thomson Ridge		26
+Orava Magura	Oravská Magura	14
+Oregon Coast Range	Oregon Coast	3
+Mesak Settafet
+Stormberg Mountains	Stormberg
+Hays Mountains	Will Hays Mountains|Hays
+Huallanca mountain range	Cordillera Huallanca
+Serra da Barbanza	Serra do Barbanza	13
+Ouaddaï highlands
+Lang Mountains	Mount Lang|Lang	1
+Maracaju Mountain Range	Maracaju
+Dzhvynuv	Zwinin	30
+Monti della Tolfa		6
+Alburni		6
+Odles Group	Odle Group|Geislergruppe|Odles	6
+Deister		7
+Central Moravian Carpathians		11
+Hainich		7
+Asse		7
+Adelegg		7
+Hrušica	ad Pirum|Ad Pirum summas Alpes	31
+Kolovrat	Kolovrat Range|Colovrat	6,31
+Ramapo Mountains	Ramapo	3
+Pădurea Craiului Mountains	Pădurea Craiului	27
+Chila mountain range
+Takht-e Suleyman Massif	Takht-e Soleyman Massif	34
+Zhongtiao Mountains	Zhongtiao Shan|Zhongtiao	1
+Viphya Mountains	Viphya Highlands|Viphya Plateau|Vipya Mountains|Viphya
+Anderson Massif
+Brindabella Range	The Brindabellas|Brindabella Ranges|Brindabella	29
+Baumberge		7
+Ben Lomond	toorbunna|toorerpunner|turapina|turbunna	29
+Gutin Mountains	Gutai Mountains|Gutin	27,30
+Kamiesberge
+Sierra de San Pedro		13
+Grison Alps		16
+Palkonda Hills		4
+Parâng Mountains	Parâng	27
+Mount Langya		1
+Yereymentau Mountains	Ereymentau Mountains|Yereymentau	24
+Adams Mountains	Adams
+Sweet Grass Hills	Sweetgrass Hills	3
+Dupang Mountains	Dupang Ling|Dupang	1
+Aracynthus	Arakynthos|Zygos	20
+Hainleite		7
+Blackall Range	Blackall	29
+Never Summer Mountains	Never Summer	3
+Toquima Range	Smoky Mountains|Belmont Range|Mootay Range|Northumberland Mountains|Toquema Range|Toquima Mountains|Toquima	3
+Akdoğan Mountains	Hamurpet Mountains|Akdoğan	15
+Snake Range	Go-shoot Mountains|Snake Creek Mountains|Tots-arrh Mountains|Snake	3
+Dewa Mountains	Dewa	33
+Kvarkush	Khrebet Kvarkush	2
+Steinwald		7
+Sunnmørsalpane	Sunnmørsalpene
+Xiao Mountains	Xiao	1
+Chapada das Mangabeiras
+Serra dos Órgãos
+Nandi Hills, Kenya	Nandi Hills
+Sweeney Mountains	Sweeney
+Schneifel		7
+Bogong High Plains		29
+Elm		7
+Eastern Rift mountains	East African mountains
+Berwyn range	Berwyn	26
+Fforest Fawr		26
+Waddington Range	Waddington	9
+Baynes Mountains	Baynes
+Quarles Range	Quarles
+Ravens Mountains	Ravens
+Rawson Mountains	Rawson
+Ryōhaku Mountains	Ryohaku Mountain Range|Ryōhaku	33
+Schell Creek Range	Schell Creek	3
+Montes de María	Serranía de San Jacinto
+Svrljig Mountains	Svrljig	22
+Lotru Mountains	Lotru	27
+Toiyabe Range	High Mountains|Big Mountains|Biatoyavi|Pe-er-re-ah Mountain|Reese River Range|To-ya-be Mountains|To-Ya-Be Range|Toi-ya-be Mountains|Toi-Ya-Be-Range	3
+Picket Range	Picket	3
+Tobacco Root Mountains	Tobacco Root	3
+Traverse Mountains	Traverse	3
+Trout Creek Mountains	Trout Creek	3
+Tushar Mountains	Tushar	3
+Usarp Mountains	Usarp
+Victor Emanuel Range	Victor Emanuel
+Prebaetic System		13
+Herbert Mountains	Herbert
+Naftali Mountains	Naftali
+Sierra de Santa Cruz
+Walker Mountains	Walker
+Mount Royal Range	Mount Royal	29
+Göttingen Forest	Göttinger Wald	7
+Mikulov Highlands		11
+Blackwall Mountains	Blackwall
+Tyndall Mountains	Tyndall
+Montagnes Noires		5
+Independence Hills
+Kaw Mountain	Montagne de Kaw	5
+La Cloche Mountains	La Cloche Range|La Cloche	9
+Skeena Mountains	Skeena	9
+Huron Mountains	Huron	3
+Huaiyu Mountains	Huaiyu Shan|Huaiyu	1
+Walton Mountains	Walton
+Wegener Range	Wegener
+Werner Mountains	Werner
+West Quartzite Range	West Quartzite
+Westliche Petermann Range	Westliche Petermannkette|Westliche Petermann
+White Cloud Mountains	White Cloud Peaks|Whitecloud Peaks|White Cloud	3
+Yōrō Mountains	Yoro Mountain Range|Yōrō	33
+Taillefer Massif	I/A-5.IV	5
+Eastern Hills	Eastern Hills, Bogotá
+Hira Mountains	Hira	33
+Hildesheim Forest		7
+Upper Svratka Highlands	Hornosvratecká vrchovina	11
+Massif de l'Étoile	Chaîne de l'Étoile	5
+Metacomet Ridge	Metacomet Ridge Mountains	3
+Arrochar Alps		26
+Raukūmara Range	Raukūmara
+Danubian Hills		14
+Olympus Range	Olympus
+Du Cane Range	Ducane Range|Du Cane	29
+Ukvushvuynen Range	Gory Ukvushvuynen|Ukvushvuynen	2
+Nandewar Range	Nandewar	29
+Tweed Range	Tweed	29
+Glass Mountains	Glass	3
+Brugmann Mountains	Brugmann
+Dyngjufjöll
+Masson Range	Masson
+Desko Mountains	Desko
+Gurghiu Mountains	Gurghiu	27
+Alsek Ranges		9
+Chola Mountains	Chola	1
+Ust-Vilyuy Range	Khrebet Ust'-Vilyuyskiy|Ust-Vilyuy	2
+Kouga Mountains	Kougaberge|Kouga
+Gonville and Caius Range	Gonville and Caius
+Geologists Range	Geologists
+Behrendt Mountains	Behrendt
+Bender Mountains	Bender
+Catalan Transversal Range	Catalan Transversal	13
+Berg Mountains	Berg
+Strzelecki Ranges		29
+Lomonosov Mountains	Lomonosov
+Gagarin Mountains	Kurzefjella|Gagarin
+Payer Mountains	Payer
+Serra Mariola Natural Park	Serra de Mariola|Sierra de Mariola	13
+Mabla Mountains	Mabla
+Baiu Mountains	Baiu	27
+Baird Mountains	Baird	3
+Augusta Mountains	Augusta	3
+Boggeragh Mountains	Boggeragh
+Jetim-Bel Range	Chrebet Dzjetim-Bel|Jetim-Bel	21
+Oban Hills	Oban Hills, Cross-river state
+Kantō Mountains	Kanto Mountain Range|Kantō	33
+Kondakov Plateau		2
+Yatsugatake Mountains	Yatsugatake	33
+Jiuling Mountains	Jiuling Shan|Jiuling	1
+Iide Mountains	Tōhoku Alps|Iide	33
+Mount Takahara	Mount Takaharayama|Takahara-yama|Takaharayama	33
+Ay Petri yayla	Ai-Petri yayla	2,30
+Ještěd–Kozákov Ridge	Ještěd-Kozákov Ridge	11
+Du Toit Mountains	Du Toit
+Eastern Slovak Hills	Východoslovenská pahorkatina	14
+Vâlcan Mountains	Vâlcan	27
+Ball Range	Ball	9
+Barker Range	Barker
+Barkley Mountains	Barkley
+Batterbee Mountains	Batterbee
+Scaife Mountains	Scaife
+Everett Range	Everett
+Fannin Range	Fannin	9
+Findlay Range	Findlay
+Flathead Range	Flathead	3,9
+Imataka Mountains	North Imataka Mountains|Serranía del Imataca Norte|Imataka
+Caribou Mountains	Caribou	9
+Derrynasaggart Mountains	Derrynasaggart
+Gangotri Group		4
+Santa Susana Mountains	Santa Susana	3
+Kozie chrbty		14
+Leaota Mountains	Leaota	27
+Oloy Range	Oloyskiy Khrebet|Oloy	2
+McIlwraith Range	McIlwraith Range, Queensland|McIlwraith	29
+Brno Highlands		11
+Serra de São Mamede	S. Mamede
+Soonwald		7
+Stemweder Berg		7
+Carnarvon Range	Carnarvon	29
+Nassau Mountains	Nassau Gebergte|Nassau range|Nassau
+Shawangunk Ridge	Shawangunk Mountains|Shongum|Shongum Mountains|Shongum Ridge	3
+Tegernsee Mountains	Tegernseer Berge|Tegernsee	7
+Kelter Range	Kel'terskiy Khrebet|Kelter	2
+Sietinden Range	Siyetindenskiy Khrebet|Sietinden	2
+Hezar Masjed Mountains	Kūhhā-ye Hezār Masjed|Hezar Masjed	34
+Mauritanide Belt
+Nurgush	Khrebet Nurgush	2
+Psekhako Ridge	Khrebet Psekhako|Psekhako	2
+Ibuki Mountains	Ibuki	33
+Taburno Camposauro	Taburno|Taburnus	6
+Wolkberg
+Khun Tan Range	Khun Tan
+King Range	King
+Kleinrivier Mountains	Kleinriviersberge|Kleinrivier
+Kohler Range	Kohler
+Pippin Peaks
+Crazy Mountains	Crazy	3
+Pacific Ranges		9
+Edson Hills
+Basegi	Khrebet Basegi	2
+Marshall Mountains	Marshall
+Sierra del Merendón
+Mesa Range	Mesa
+Miller Peak
+Nock Mountains	Nock	12
+Bardzkie Mountains	Bardzkie	10
+Kangnam Mountains	Kangnam
+Scenic Rim		29
+Suor Uyata		2
+Gorizia Hills		6,31
+Plose		6
+Curvature Carpathians		27
+Conrad Mountains	Conrad
+Mullaghareirk Mountains	Mullaghareirk
+Maganik
+Lanterman Range	Lanterman
+Lashly Mountains	Lashly
+Latady Mountains	Monte Latady|Montes Latady|Latady
+Lawrence Peaks	Mount Lawrence
+Leckie Range	Leckie
+Lillie Range	Lillie
+Heuchelberg		7
+Lyttelton Range	Lyttelton
+Marble Hills
+Rumpi Hills
+Amargosa Range	Amargosa	3
+Santa Ynez Mountains	Santa Ynez	3
+Conway Range	Conway
+Coombs Hills
+Sierra del Sueve		13
+Daniels Range	Daniels
+Mount Oputateshike	Oputateshike-yama	33
+Kyzylarai	Gora Kyzylray|Mount Kyzylarai|Kyzylarai mountain ridge	24
+Nash Range	Nash
+Paparoa Range	Te Paparoa|Paparoa
+Paulsen Mountains	Paulsen
+Phillips Mountains	Phillips
+Posey Range	Posey
+Chapada do Araripe
+Casey Range	Casey
+Cayoosh Range	Cayoosh	9
+Central Makran Range	Central Makran	8
+Cerro de las Mitras	Sierra de las Mitras	32
+Cerros de Escazú
+Chester Mountains	Chester
+Clare Range	Clare
+Warner Mountains	Warner	3
+Montes Aquilianos		13
+Moonbi Range	Moonbi	29
+Bukowica Range	Bukowica	10
+Virgin Mountains	Virgin	3
+Patriot Hills
+Peloncillo Mountains	Peloncillo	3
+Pueblo Mountains	Pueblo	3
+Žiar		14
+Erlspitze Group		12
+North Palatine Uplands		7
+Cordillera Septentrional
+Sierra Mazateca		32
+Munzur Mountains	Munzur	15
+Súľov Mountains	Súľovské vrchy|Súľov	14
+Western Ore Mountains	Westerzgebirge|Western Ore	7
+High Rock Range	High Rock	9
+Grove Mountains	Grove
+Gutenko Mountains	Montañas Gutenko|Gutenko
+Sierra de Chuacús
+Hansen Mountains	Hansenfjella|Hansen
+Hauberg Mountains	Hauberg
+Ilgachuz Range	Ilgachuz	9
+Küre Mountains	Küre	15
+Itcha Range	Itcha	9
+Yūbari Mountains	Yubari Mountain Range|Yūbari	33
+Teshio Mountains	Teshio Sanchi|Teshio	33
+Javadhu Hills	Jawadu Hills	4
+Insular Mountains	Insular	9
+Winterberg	Great Winterberg
+Ahlsburg		7
+Inyo Mountains	Inyo	3
+Beckum Hills		7
+Beni-Chougrane		25
+Tottan Hills	Tottanfjella
+Habichtswald		7
+Trzebnickie Hills		10
+Great Western Tiers		29
+Langkofel Group		6
+Süntel		7
+Velence Hills	Velence Mountains	17
+North Shore Mountains	North Shore Mountains, North America|Montagnes du North Shore|North Shore	9
+Belgian Eifel
+Bellenden Ker Range	Wooroonooran Range|Bellenden Ker	29
+Thuringian-Franconian Highlands	Thuringian-Franconian Highland	7
+Silická Plain	Silická planina	14
+Golis Mountains	Golis
+Křižanov Highlands		11
+Mehedinți Mountains	Mehedinți	27
+Mealy Mountains	Mealy	9
+Serra do Pico de Antónia	Serra do Pico da Antónia Important Bird Area
+Insel Range	Insel
+Saguramo Range	Saguramo	28
+Fannichs	Fannaichs	26
+Arra Mountains	Arra
+Rottenmann and Wölz Tauern		12
+South Masson Range	South Masson
+Naasa Hablood
+Moravian-Silesian Foothills	Podbeskydská Pahorkatina|Silesian-Moravian Foothills	11
+Silesian Foothills	Pogórze Śląskie	10
+Sisyphi Montes
+Sofia University Mountains	Sofia Mountains|Sofia University
+Manzano Mountains	Manzano	3
+Hazelton Mountains	Hazelton	9
+Baining Mountains	Baining
+The Bugaboos		9
+Salma Mountains	Aja Salma mountains|Salma and Aja Mountains|Aja and Salma Mountains|Salma
+Thomas Mountains	Lowel Thomas|Thomas
+Wharepapa / Arthur Range	Arthur Range|Wharepapa / Arthur
+Suzuka Mountains	Suzuka	33
+Swithinbank Range	Swithinbank
+São Francisco Ridge	Serra de São Francisco
+Sierra de Cayey		3
+Ouled Naïl Range	Ouled Naïl	25
+Sanok-Turka Mountains	Sanok-Turka	10,30
+Bears Paw Mountains	Bear Paw Mountains|Bears Paw	3
+Kaufungen Forest	Kaufunger Wald	7
+Khao Khiao Massif
+Niyamgiri		4
+Black Mountain		26
+Kisilyakh Range	Khrebet Kisilyakh|Kisilyakh	2
+Chaîne de l'Épine		5
+Hozameen Range	Hozameen	3,9
+President Range	President	9
+Preuschoff Range	Hochlinfjellet|Preuschoff
+Prince de Ligne Mountains	Prince de Ligne
+Princess Margaret Range	Princess Margaret Mountains|Princess Margaret	9
+Raggatt Mountains	Raggatt
+Rare Range	Rare
+Romanian Carpathians		27
+Saint Johns Range	Saint Johns
+Salamander Range	Salamander
+San Rafael Swell		3
+Oranje Mountains	Oranje
+Stribog Mountains	Stribog
+Bailadila Range	Bailadila	4
+Salmon River Mountains	Salmon River	3
+Sawback Range	Sawback	9
+Vermilion Range	Vermilion	9
+Achaean Range	Achaean
+Kogelberg
+Regula Range	Regulakette|Regula
+Mazatzal Mountains	Mazatzal	3
+Sierra de los Órganos
+Belezma Range	Belezma	25
+Chichester Range	Chichester	29
+Mount Valin	Monts Valin	9
+Sierra Carrascosa		13
+Myjava Hills	Myjavská pahorkatina	14
+South-Moravian Carpathians		11,12
+Jebel Dahar
+Graz Highlands	Graz Mountains	12
+Gross Hills
+Kalatungan Mountain Range	Kalatungan
+Hanušovice Highlands	Hanušovická vrchovina	11
+Sierra de Tamaulipas		32
+Boyle Mountains	Boyle
+Massive Range	Massive	9
+Sierra Estrella	Sierra Estrella Wilderness	3
+West Humboldt Range	West Humboldt	3
+Bewani Mountains	Bewani
+Chelan Mountains	Chelan Range|Chelan	3
+Mayacamas Mountains	Mayacamas	3
+Huaytapallana mountain range
+Wilkniss Mountains	Wilkness Mountains|Wilkniss
+Wilson Mountains	Wilson
+Wyoming Range	Wyoming	3
+Cliffs of Vixía Herbeira	Vixia Herbeira	13
+Serra Imeri
+Talaies d'Alcalà		13
+Vancouver Island Ranges		9
+Montagnes Noires, Haiti	Massif des Montagnes Noires
+Redpath Peaks
+Lasörling Group	Lasorlinggruppe	12
+Dunedin Range	Dunedin
+Strawberry Range	Strawberry	3
+Javořice Highlands		11
+Supramonte		6
+Swabian-Franconian Forest		7
+Kaimai Range	Kaimai Ranges|Kaimai
+Pryor Mountains	Pryor	3
+Shebshi Mountains	Shebshi
+Santa Teresa Mountains	Santa Teresa	3
+Schirmacher Massif
+Sawtooth Mountains	Sawtooth	3
+Separation Range	Separation
+Seward Mountains	Seward
+Shcherbakov Range	Shcherbakov
+Balaghat Range	Balaghat	4
+Žar Mountain		22
+Baatar Khairkhan	Baatar Hayrhan
+Gibraltar Range	Gibraltar	29
+Serra da Ibiapaba
+Selwyn Mountains	Selwyn	9
+Barberton Greenstone Belt
+Osterrieth Range	Osterrieth
+Serra do Caparaó	Caparaó Mountains
+Lützelsoon		7
+Carinthian-Styrian Alps	Gurk-Lavanttal Alps	12
+Frankland Range	Frankland	29
+Demas Range	Demas
+Desert de les Palmes Range	Desert de les Palmes	13
+Diamond Mountains	Diamond Mountain|Diamond Hills|Diamond Range|We-Ah-Dah Range|Diamond	3
+Slovak-Moravian Carpathians		11,14
+Yudoma-Maya Highlands		2
+Venezuelan Andes
+Yakupağa Mountains	Yakupağa	15
+Tahtalı Mountain Range	Tahtalı Mountains|Tahtalı	15
+Black Range	Sierra Diablo|Sierra de los Miembres|Black	3
+Black Mount	Am Monadh Dubh|Black Mount - Am Monadh Dubh	26
+Nakas	Khrebet Malyy Nakas	2
+Ulakhan-Bom	Khrebet Ulakhan-Bom	2
+Kaweka Range	Kaweka
+Jing Mountains	Jingshan|Jing Shan|Mount Jing|Jing	1
+Haemus Mons		22
+Betekhtin Range	Betekhtin
+Big Belt Mountains	Big Belt	3
+Pieck Range	Pieck
+Fuentes Carrionas		13
+Făgăraș Mountains group		27
+Ebbe Mountains	Ebbe	7
+Garibaldi Ranges		9
+Bistrița Mountains	Bistrița	27
+Kala Chitta Range	Kala Chitta	8
+Gold Range	Gold	9
+Brown Range	Sortindane Peaks|Brown
+Uccellina Mountains	monti dell'Uccellina|Uccellina Hills|Uccellina	6
+Boulder Mountains	Boulder	3
+Bradshaw Mountains	Bradshaw	3,32
+Bridger Range	Bridger Mountains|Bridger	3
+Bridger Mountains	Bridger	3
+La Raya mountain range	Cordillera La Raya
+Zhangguangcai Range	Zhangguang Cai Mountains|Zhangguangcai Mountains|Zhang Guangcai ridge|Zhangguangcai	1
+Kleiner Deister		7
+Süder Uplands	Süderbergland	7
+Mount Nijō	Nijōsan	33
+Jule Peaks	Juletoppane
+Zaskar Range	Zanskar Range|Zaskar	4
+Camarinal Sill		13
+Angachak Range	Angachak	2
+Weper		7
+Dismal Mountains	Dismal
+Osburger Hochwald		7
+Krausnick hills	Krausnicker Berge	7
+Hakarimata Range	Hakarimata
+Doły Jasielsko-Sanockie		10
+East Quartzite Range	East Quartzite
+Elk Range	Elk	9
+Assam Himalaya		1,4
+Drakenstein	Klein Drakenstein mountains
+Beaufort Range	Beaufort	9
+Atascosa Mountains	Atasco Mountains|Atascosa Mountain|Atascoso Range|Tumacacori Mountains|Atascosa	3
+Yunt Mountains	Yunt Dağı|Yunt	15
+Madra Mountains	Madra Dağı|Pindasos|Madra	15
+Beaverfoot Range	Beaverfoot	9
+Mentasta Mountains	Mentasta	3
+Erta Ale Range	Erta Ale
+Explorers Range	Explorers
+Fairholme Range	Fairholme	9
+Lăpuș Mountains	Lăpuș	27
+Florida Mountains	Florida	3
+Atewa Range Forest Reserve	Atewa Range
+Gablenz Range	Gablenz
+Klinghardt Mountains	Klinghardtberge|Klinghardt
+Leine Uplands		7
+Kratke Range	Kratke
+Princess Elizabeth Alps	Prinsesse Elisabeths Alper
+Cabeza Prieta Mountains	Cabeza Prieta	3,32
+Torugart Range	Torugart-Too|Torugart	1
+Barail Range	Borail Range|Barail	4
+Massif des Monédières		5
+Serra da Boa Viagem
+Steinberg	Stein-Berg	7
+Karen Hills
+Lely Mountains	Lely Gebergte|Lely range|Lely
+Lion Mountains	Lioness Mountains, Peninsula Mountains|Lion
+Oravské Beskydy		14
+Tektek Mountains	Tektek Dağları|Tektek	15
+Kaumajet Mountains	Kaumajet	9
+Podhale-Magura Area		14
+Kelabit Highlands
+Dzhardzhan Range	Dzhardzhan	2
+Muosuchan Range	Muosuchanskiy Khrebet|Muosuchan	2
+Russkiye Mountains	Russkie Mountains|Russkiye
+Kiglapait Mountains	Kiglapait	9
+Tualatin Mountains	Southwest Hills|West Hills|Tualatin	3
+Antarcticfjellet
+La Garita Mountains	La Garita	3
+La Gorce Mountains	La Gorce
+Khentei Range	Khrebet Khentey|Khentei	2
+Alamein Range	Alamein
+Maligne Range	Maligne	9
+Marungu highlands
+Mazartag		1
+McCuddin Mountains	McCuddin
+Endicott Mountains	Endicott	3
+Ergaki Nature Park	Ergaki	2
+Whipple Mountains	Whipple	3
+Silvermine Mountains	Silvermine
+Sulcis Mountains	Sulcis	6
+Van Asch Van Wijck Mountains	Van Asch van Wijck Gebergte|Van Asch Van Wijck
+Xuefeng Mountains	Xuefeng	1
+Willapa Hills		3
+Grzbiet Lasocki	Pomezní hřeben	10,11
+Turan Range	Tuler Mountains|Turan	2
+Kruber Ridge	Khrebet Krubera	2
+La Plata Mountains	La Plata	3
+Lassus Mountains	Lassus
+Mount McCarthy	McCarthy, Mount
+Webster Peaks
+Luncke Range	Luncke
+Madison Range	Madison	3
+Port Hills
+Liberty Hills
+Mount Chepan	Chepan
+Reisseck Group		12
+Saruwaged Range	Sarawaget|Sarawaket|Saruwared|Saruwaged
+Sausal		12
+Schwarzwälder Hochwald	Black Forest High Forest	7
+Selter		7
+Cordillera Sarmiento
+Curlew Mountains	Curlew
+Dana Mountains	Dana
+Daphla Hills		4
+Stone Mountains	Gory Kamienne|Stone	10
+Research Range	Research	2
+Mount Mẫu Sơn	Mẫu Sơn
+Muddy Mountains	Muddy Mountain|Muddy Range|South Muddy Mountains|Tau-um Mountains|Muddy	3
+Pogórze Bukowskie		10
+Niut Range	Niut	9
+North Masson Range	North Masson
+Nye Mountains	Nye
+Organ Mountains	Organ	3
+Panchachuli	Panch Chuli|Panchchuli	4
+Pantheon Range	Pantheon	9
+Park Range	Park	3
+Pastra	Pastra Mountains|Pastra Oros	20
+Patagonia Mountains	Sierra del Pajarito|Arizona Mountains|Bear Valley Mountains|Oro Blanco Mountains|Pajarita Mountains|Pajaritos Mountains|Sierra de Los Pajaritos|Patagonia	3,32
+Gore Range	Gore	3
+Granite Mountains	Granite	3
+Cordillera de Pirulil	Pirulil Range
+Playfair Mountains	Playfair
+Poroto Mountains	Poroto
+Cathedral Range	Cathedral	3,29
+Caliente Range	Caliente	3
+Candy Cane Mountains	Candy Cane
+Capitan Mountains	Capitan	3
+Carnegie Ridge
+Carey Range	Carey
+Cargo Muchacho Mountains	Cargo Muchacho	3
+Castejón Mountains	Castejón	13
+Central section of the Western Beskids	Central Beskids	10,14
+Central Masson Range	Central Masson
+Central Mountain Region	Central Mountain Range, Albania
+Chalce Montes
+Cobham Range	Cobham
+Christmas Mountains	Christmas	9
+Mirabito Range	Mirabito
+Monteath Hills
+Granite and Gneiss Plateau		12
+Pelion Range	Pelion	29
+Pocdol Mountains	Pocdol
+Toko-Stanovik	Tokinsky Stanovik|Tokinskiy Stanovik	2
+Ostrong		12
+Palisades		3
+Yorkshire Wolds		26
+Emma Range	Emma Keten|Emma
+Meyer Hills
+Watlack Hills
+Hess Mountains	Hess
+Guettard Range	Cordon Martin Fierro|Guettard
+Gurans Himal		1,4
+Sierra Vicuña Mackenna
+Huaguruncho mountain range	Cordillera Huaguruncho
+Holyoake Range	Holyoake
+Hualapai Mountains	Hualapai	3
+Huiarau Range	Huiarau
+Hutton Mountains	Hutton
+Geyik Mountains	Geyik Dağları|Geyik	15
+Bilican Mountains	Bilican	15
+Nipe-Sagua-Baracoa
+Annieopsquotch Mountains	Annieopsquotch	9
+Alpi Cusiane		6
+Grinderwald		7
+Moka Range	Moka
+Eilerts de Haan Mountains	Eilerts de Haan
+Dün		7
+Marble Mountains	Marble	3
+Altdorf Forest	Altdorfer Wald	7
+Sierra de Guadalupe, Mexico	Sierra de Guadalupe	32
+Saalhausen Hills		7
+Bramwald		7
+Amtsberge		7
+Piatra Mare Mountains	Piatra Mare	27
+Monts du Lyonnais		5
+Hunua Ranges
+Dunkelsteinerwald	Dunkelsteiner Wald	12
+Tuya Range	Tuya	9
+Victoria Cross Ranges	Victoria Cross Range	9
+Arthur Range	Arthur	29
+Leichhardt Range	Leichhardt	29
+Jestřebí hory	Hawk Mountains	11
+Mogods
+Marshall Ridge
+Herrmann Mountains	Herrmanngebirge|Herrmann
+Huanzo mountain range	Cordillera Huanzo
+Gergovie plateau	Plateau de Gergovie	5
+Grapevine Mountains	Grapevine	3
+Jones Mountains	Jones
+Yuecheng Mountains	Yuecheng Ling|Yuecheng	1
+Weaver Mountains	Weaver	3
+Mecca Hills		3
+Bingen Forest		7
+Țibleș Mountains	Țibleș	27
+Nikolayev Range	Nikolayev
+Surveyors Range	Surveyors
+Thälmann Mountains	Tel'mana|Thälmann
+South Mountain	South Mountain-Catoctin	3
+Stratton Hills
+Vogler		7
+Harburg Hills	Harburger Berge	7
+Geryon Montes
+Hibes Montes
+Sierra de Montánchez		13
+Sincura	Serra do Sincorá
+Sir Sandford Range	Sir Sandford	9
+Trinity Mountains	Trinity	3
+Pah Rah Range	Pyramid Range|Virginia Mountains|Pah Pah Range|Pah-Rah Mountains|Rah-rah Range|Pah Rah	3
+Hahnenkamm		7
+Tatoosh Range	Tatoosh	3
+Tantalus Range	Tantalus	9
+Temblor Range	Temblor	3
+Tenaiko Range	Tenaiko	9
+Terminal Range	Terminal	9
+Spenser Mountains	Spenser
+Tropical Andes
+Sublett Range	Sublett	3
+Sundance Range	Sundance	9
+Sweetwater Mountains	Sweetwater	3
+Tanaica Montes
+Boundary Ranges		3,9
+Haar		7
+Espee Range	Espee	9
+Mitchell Range	Mitchell	9
+Ogo Mountains	Ogo
+Setesdalsheiene
+Noonthorangee Range	Noonthorangee	29
+Okhandya Range	Khrebet Okhandya|Okhandya	2
+Darran Mountains	Darran
+Painted Rock Mountains	Painted Rock	3
+Belknap Mountains	Belknap	3
+Garfield Range	Garfield	9
+Ophthalmia Range	Ophthalmia	29
+Osborn Range	Osborn	9
+Northern Oregon Coast Range	Northern Oregon Coast	3
+Cimarron Ridge	Cimarron Range	3
+Palliser Range	Palliser	9
+Premier Range	Premier	9
+Prince Alexander Mountains	Prince Alexander
+Queen Charlotte Mountains	Queen Charlotte	9
+Queen Elizabeth Ranges		9
+Velay mountains	Monts du Velay	5
+Mounth		26
+Rowley Massif
+Saddle Mountains	Saddle	3
+Salang mountains		19
+Salt River Range	Salt River	3
+San Augustin Mountains	San Augustin	3
+San Rafael Hills		3
+San Ysidro Mountains	San Ysidro	3,32
+Sandwich Range	Sandwich	3
+Sankwala Mountains	Sankwala
+Kookooligit Mountains	Kookooligit	3
+Pachaimalai Hills		4
+Sierra de Almeida	Sierra Almeida|sierra de almeyda
+Pinal Mountains	Pinal	3
+Bryant Range	Bryant
+Dovzhky Range	Khrebet Dovzhky|Mountain Ridge Dovzhky|Dovzhky	30
+Level Mountain Range	Level	9
+Sierra DuFief
+Wall Range	Wall
+Revelation Mountains	Revelation Mountains of the Alaska Range|Revelation Mountains, Alaska|Revelation	3
+Tinajas Altas Mountains	Tinajas Altas	32
+Topatopa Mountains	Topatopa	3
+Tortolita Mountains	Tortolita	3,32
+Tucha Range	Tucha	9
+U.S. Interior Highlands		3
+Van Allen Range	Van Allen
+Ukaguru Mountains	Ukaguru
+Shulaps Range	Shulaps	9
+Sibola Range	Sibola	9
+Sierra de Enguera		13
+Valjevo Mountains	Valjevo	22
+Wah Wah Mountains	Wah Wah Range|Wah Wah	3
+Dorsey Mountains	Dorsey
+Kinnear Mountains	Kinnear
+Devín Carpathians		14
+Ohm Hills	Ohmgebirge	7
+Sieben Berge		7
+Külf		7
+Ahklun Mountains	Ahklun	3
+Bear River Range	Wasatch Range|Bear River Mountains|Bear River	3
+Mahenge Mountains	Mahenge Massif|Mahenge Plateau|Mahenge
+Montes de Málaga		13
+Wellsville Mountains	Wellsville	3
+Wet Mountains	Wet	3
+White Rock Mountains	White Rock	3
+Whitemantle Range	Whitemantle	9
+Whitesail Range	Whitesail	9
+Wilkins Mountains	Wilkins
+Windy Range	Windy	9
+Wolverine Range	Wolverine	9
+Yengisogat		1
+Arves Massif		5
+Néouvielle Massif		5
+Holzberg		7
+Hesse Highlands		7
+Hinterautal-Vomper Chain		12
+Hohe Schrecke		7
+High Fichtel Mountains	High Fichtel	7
+Mountains of Mezenc	massif du Mezenc|Mezenc massif	5
+Amphitheatre Peaks
+Anaconda Range	Pintlar Range|Pintler Range|Anaconda	3
+Anguille Mountains	Anguille	9
+Animas Mountains	Animas	3,32
+Aristotle Mountains	Aristotle
+Arrei Mountains	Arrei
+Arrowhead Range	Arrowhead
+Dollberge		7
+San Emigdio Mountains	San Emigdio	3
+Duinger Berg		7
+Tomkinson Ranges		29
+Santa Renia Mountains	Santa Renia	3
+Santa Rosa Range	Santa Rosa	3
+Sapphire Mountains	Sapphire	3
+Saxby Range	Saxby
+Schwartz Range	Schwartz
+Selamiut Range	Selamiut	9
+Serra del Tallat		13
+Serra do Tiracambu
+Seven Devils Mountains	Seven Devils	3
+Meghamalai		4
+Bricklieve Mountains	Bricklieve
+Atharamura		4
+Sandyk Range	Chrebet Sandyk|Sandyk	21
+Katutau mountains	Gory Katutau	24
+Serras de Sudeste
+Schurwald		7
+Daxiangling	Daxiang Ling	1
+Sauberge	Sau-Berge	7
+Kakanui Range	Kakanui Mountains|Kakanui
+Kangri Karpo	Gangri Garbo|Kangri Garpo|Kangri Karpo range	1
+Watagan Mountains	Watagan	29
+Northern Vosges	Lower Sandstone Vosges|Lower Vosges|North Vosges	5
+Balele Mountains	Balelesberg|Balele
+Blue Range	Blue	9
+Buur Dhaab
+Manlobi Mountains	Manlobi
+Kyllakh Range	Kyllakhskiy Khrebet|Kyllakh	2
+Big Salmon Range	Big Salmon	9
+Serranía de Zapalinamé	Zapalinamé Mountain Range|Zapalinamé Mountains|Zapalinamé Range|Sierra de Zapalinamé	32
+Wulian Feng		1
+Ben Ohau Range	Ben Ohau
+Bendor Range	Bendor	9
+Serra d'Irta	Sierra de Irta	13
+Rock and Pillar Range	Pātearoa|Rock and Pillars|Rock and Pillar
+Atlin Volcanic Field		9
+Frigate Range	Frigate
+Gallipoli Heights
+Gatineau Hills	Collines de la Gatineau	9
+Oaș Mountains	Oaș	27
+Germansen Range	Germansen	9
+Gila Mountains	Gila	3,32
+Gogebic Range	Gogebic	3
+Gold Mountain Range	Gold	3
+Wałbrzych Mountains	Góry Wałbrzyskie|Wałbrzych	10
+Blouberg
+Goat Range	Goat	9
+Chuvanay Range	Chuvanskiy Khrebet|Chuvanay	2
+Bosche Range	Bosche	9
+Boura Mountains	Boura
+Bristol Mountains	Bristol	3
+Budawang Range	Budawang	29
+Buddenbrock Range	Buddenbrock
+Buinaca		13
+Birksgate Range	Birksgate	29
+Mount Kunyu	Kunyu Shan|Kunyushan	1
+Pine Mountain		3
+Olia Chain	The Olias	29
+Niseko Volcanic Group	Niseko Mountains	33
+Hida Highlands	Hida Mountains	33
+Joy Range	Joy	9
+Khoridol Saridag mountains
+New York Mountains	New York	3
+Dos Cabezas Mountains	Dos Cabezas	3
+El Montsec d'Ares		13
+Eland Mountains	Eland
+Bintang Mountains	Bintang
+Bamboesberg
+Ashen Hills		26
+Atlantika Mountains	Atlantika
+Avawatz Mountains	Avawatz	3
+Bald Mountains	Bald	3
+Beaverhead Mountains	Beaverhead	3
+Giesen Hills	Giesener Berge	7
+Gifford Peaks
+Elkhorn Mountains	Elkhorn	3
+Elum Ghar	Mount Ilam	8
+Entoto Mountains	Entoto
+Fishing Range	Fishing	9
+Fitzsimmons Range	Fitzsimmons	9
+Quinchilca	Sierra de Quinchilca
+Deep Creek Mountains	Deep Creek Range|Deep Creek	3
+Roan Cliffs	Brown Cliffs	3
+Broumov Highlands	Broumovská vrchovina	11
+Käyser Mountains	Käyser Gebergte|Käysergebergte|Käyser
+Calapooya Mountains	Calapooya	3
+Buchanan Hills
+Princess Caroline-Mathilde Alps	Prinsesse Caroline-Mathildes Alper
+Cagle Peaks
+Sierra Mixteca	Sierra Mixe	32
+Karoonjhar Mountains	Karunjhar Hills|Karoonjhar	8
+Kasalka Range	Kasalka	9
+Keble Hills
+Menina Pasture Plateau	Menina Planina	31
+Qaflankuh Mountain Range	Qaflankuh	34
+Munni Range	Munniyskiy Khrebet|Munni	2
+Nendelgin Range	Nen'delginskiy Khrebet|Nendelge|Nendelgin	2
+Old Woman Mountains	Old Woman	3
+Chilkat Range	Chilkat	3
+La Mujer Muerta		13
+Kelso Mountains	Kelso	3
+Kettle River Range	Kettle River	3,9
+Kiamichi Mountains	Kiamichi	3
+Kitlope Range	Kitlope	9
+Kootenay Ranges		9
+Kouebokkeveld Mountains	Koue Bokkeveld|Kouebokkeveld
+Kwanika Range	Kwanika	9
+Adam Range	Adam	9
+Mashike Mountains	Mashike	33
+Nimbus Hills
+Monti Reatini		6
+Whetstone Mountains	Whetstones|Whetstone	3
+Academician Ridge		2
+Murrhardt Forest	Murrhardter Wald	7
+Lenne Mountains	Lenne Uplands|Lennegebirge|Lenne	7
+Chuckwalla Mountains	Chuckwalla	3
+Rammert		7
+Rehburg Hills	Rehburger Berge	7
+Sierra Ancha		3
+Clarke Range	Clarke	29
+Mahale Mountains	Mahale
+Conondale Range	Conondale	29
+Lakeside Mountains	Lakeside	3
+Las Vegas Range	Las Vegas Mountain Range|Vegas Range|Las Vegas	3
+Lay Range	Lay	9
+LeMay Range	LeMay
+Lemhi Range	Lemhi	3
+Liebknecht Range	Liebknecht
+Lillooet Ranges		9
+Little Belt Mountains	Little Belt	3
+Lizard Range	Lizard	9
+Luz Range	Luz
+Main Range	Main	29
+Morava Highlands	Morava Mountains|Moravë Mointains
+Leuscheid		7
+Limpurg Hills	Limpurger Berge	7
+Sackwald		7
+San Francisco Mountains	San Francisco	3
+Sauwald		12
+Conger Range	Conger	9
+D'Aguilar Range	D'Aguilar	29
+Cordillera Pelada
+Cordillera Riesco
+Croaghgorm
+Cuyamaca Mountains	Cuyamacas|Cuyamaca	3,32
+Moore Mountains	Moore
+Owl Creek Mountains	Owl Creek	3
+Needle Mountains	Needle	3
+Morice Range	Morice	9
+Malepunyo Mountain Range	Malarayat Range|Malipunyo Range|Malepunyo
+Nahoni Range	Nahoni	9
+Nordwestliche Insel Mountains	Nordwestliche Insel
+Ochoco Mountains	Ochoco	3
+Ossipee Mountains	Ossipee	3
+Östliche Petermann Range	Östliche Petermann
+Pajarito Mountains	Sierra del Pajarito|Arizona Mountains|Bear Valley Mountains|Oro Blanco Mountains|Pajarita Mountains|Pajaritos Mountains|Sierra de Los Pajaritos|Pajarito	3,32
+Granite Wash Mountains	Granite Wash	3,32
+Great Balsam Mountains	Balsam Mountains|Great Balsam	3
+Grinnell Range	Grinnell	9
+Perry Range	Perry
+Pahvant Range	Pahvan Range|Pahvant Plateau|Pahvent Range|Pavant Mountain Range|Pavant Mountains|Pavant Plateau|Pavant Range|Pahvant	3
+Peaks of Otter		3
+Peck Range	Peck
+Pioneer Mountains	Pioneer	3
+Negev Mountains	Negev
+Carnegie Range	Carnegie
+Cerbat Mountains	Cerbat	3
+Chagai Hills		8
+Chismore Range	Chismore	9
+Chiwaukum Mountains	Chiwaukum	3
+Clearwater Mountains	Clearwater	3
+Colbert Mountains	Colbert
+Confusion Range	Perry Range|House Range|Conger Range|Crystal Peak Hills|Heckethorn Hills|Confusion	3
+Mittlere Petermann Range	Mittlere Petermann
+Bundermann Range	Bundermann-Ketten|Bundermann
+Buzău Mountains	Buzău	27
+Pelly Mountains	Pelly	9
+Kysucké Beskydy		14
+North Eifel		7
+Osterwald		7
+Eldon Range	Eldon Range, Tasmania|Eldon	29
+North Pennines		26
+Livingston Range	Livingston	3
+Nagelfluhkette	Hochgrat Chain|Hochgratkette|Mittlere Nagelfluhkette|Rindalphorn-Schichtkamm|Rindalpen	7,12
+Neuburg Forest	Neuburger Wald	7
+Galloway Hills		26
+Voreifel		7
+Serra do Cachimbo
+Humboldt Range	Humboldt	3
+Gustav Bull Mountains	Gustav Bull
+Hayes Peak
+Hoành Sơn Range	Núi Hoành Sơn|Hoành Sơn
+Hornby Mountains	Hornby
+Huachuca Mountains	Huachuca	3
+Hueco Mountains	Hueco	3
+Husky Massif
+Ickes Mountains	Ickes
+Canik Mountains	Canik	15
+Tanjō Mountains	Tanjo Mountain Range|Tanjō	33
+Jarbidge Mountains	Jarbidge	3
+Javornik Hills	Javorniki	31
+Little Ajo Mountains	Little Ajo	3
+Moelwynion	The Moelwyns	26
+Thüster Berg		7
+Mount Tom Range	Mount Tom	3
+Salzgitter Hills		7
+Sivorgfjella
+Bendeleben Mountains	Bendeleben	3
+Bârgău Mountains	Bârgău	27
+Nikanassin Range	Nikanassin	9
+Long Rhön		7
+House Range	Antelope Mountains|House	3
+Hurricane Cliffs	Hurricane Ledge|Hurricane Ridge	3
+Mohave Mountains	Mohave	3,32
+Simi Hills		3
+Pantaron Mountain Range	Pantaron
+Serranía del Pinche
+Clear Lake Hills		3
+Velliangiri Mountains	Velliangiri	4
+Aitau		24
+Jebal Barez		34
+Upper Palatine Hills		7
+Lakeview Mountains	Lakeview	3,32
+Mustang Mountains	Mustang	3
+New River Mountains	New River	3
+Avima	Monts Avima
+Qitian Mountains	Qitian Ling|Qitian	1
+Southern Rocky Mountains	Southern Rockies|Southern Rocky	3
+Sonoma Mountains	Sonoma	3
+South Ghujerab Mountains	Ghujerab Mountains|Ghuzherav|South Ghujerab	1,8
+Southwest Mountains	Southwest	3
+Spearhead Range	Spearhead	9
+Spiller Range	Spiller	9
+Stansbury Mountains	Stansbury	3
+Star Range	Star	3
+Steenkampsberg, Mpumalanga	Steenkampsberg
+Stepladder Mountains	Stepladder	3
+Stikine Ranges		9
+Huy		7
+Waldstein		7
+Velikonda Range	Velikonda	4
+Gardaneh ye Kuli Kash		34
+Oscar Range	Oscar	29
+Sierrita Mountains	Sierrita	3
+Mynydd Bach		26
+Sikanni Range	Sikanni	9
+Silurian Hills		3
+Silver Bell Mountains	Silver Bell	3
+Silver Island Range	Silver Island Mountains|Silver Island|Desert Hills|Desert Mountain|Desert Range|Silver Island Mountain|Silver Islet Range	3
+Slieve Aughty
+Slieve Miskish Mountains	Slieve Miskish
+Smoky Mountains	Smoky Mountains (Idaho)|Smoky	3
+Snowstorm Mountains	Snow Storm Mountains|Snowstorm	3
+Soldier Mountains	Soldier	3
+Solomon Hills		3
+Sonoma Range	Sonoma	3
+Nopah Range	Nopah	3
+Black Pine Mountains	Black Pine	3
+Goshute Mountains	Ferguson Spring Range|Go-sha-utes Mountains|Gooshi-utes Mountains|Gosh-Yuta Mountains|Gosha-utes Mountains|Goship Mountains|Goshoot Mountains|Gosiates Mountains|Gosiute Mountains	3
+Driftwood Range	Driftwood	9
+Kispiox Range	Kispiox	9
+Tower of London Range	Tower of London	9
+Yiwulü Mountain	Yiwulushan National Natural Reserve	1
+Collo Massif	Massif of Collo	25
+Tenakihi Range	Tenakihi	9
+Tenmile Range	Tenmile	3
+Mann Ranges		29
+The Girdle		3
+The Ramparts		9
+Orava Highlands	Oravská vrchovina	14
+Hose Mountains	Hose
+Swisshelm Mountains	Swisshelm	3
+Südliche Petermann Range	Gory Otto Grotevolya|Söre Petermannkjeda|Südliche Petermann
+Tahtsa Ranges		9
+Takla Range	Takla	9
+Delaware Mountains	Delaware	3
+Verblyuzhka		2
+Bombay Hills
+Stuart Range	Stuart	3
+Russel Range	Russel	9
+Wrede Range	Wrede	9
+Mitchell Ranges		29
+Brisbane Range	Brisbane	29
+Volcan Mountains	Volcan	3,32
+Vulture Mountains	Vulture	3,32
+Brassey Range	Brassey
+Takitimu Mountains	Takitimo Mountains|Takitimu Range|Takitimu
+Keledang Range	Keledang
+Mount Mecula	Mecula Mountain|Serra Mecula
+Witti Mountains	Witti Range|Witti
+Taylor Range	Herbert Taylor Range|Taylor	29
+Trévaresse	Chaîne de la Trévaresse	5
+Franconia Range	Franconia	3
+Mahoosuc Range	Mahoosuc	3
+Koonyum Range	Koonyum	29
+Promontory Mountains	Promontory Mountain|Promontory	3
+Providence Mountains	Providence	3
+Pyramid Hills		3
+Pyramid Mountains	Pyramid	3
+Raft River Mountains	Clear Creek Mountains|Raft River	3
+Rampart Range	Rampart	3
+Ras Koh Range	Ras Koh Hills|Ras Koh	8
+Ruby Range	Ruby	3
+San Antonio Mountains	San Antonio	3
+San Pitch Mountains	Gunnison Plateau|San Pete Plateau|Sanpete Mountains|Wales Plateau|San Pitch	3
+Smiubelgin	Smiubelgen
+Cordillera de Cutucú	Cordillera de Kutukú|Kutukú Mountains
+Shaw Massif
+Aubrey Hills		3
+Byron Heights
+Tosham Hill range		4
+San Joaquin Hills		3,32
+Richardson Range	Richardson	9
+San Luis Mountains	San Luis	3,32
+Red Mountains	Red Mountains (Utah)|Red	3
+River Mountains	River	3
+Riviersonderend Mountains	Riviersonderend
+Rodman Mountains	Rodman	3
+Thudaka Range	Thudaka	9
+Truckee Range	Truckee	3
+Tucalota Hills		3,32
+Tuscarora Mountains	Tuscarora	3
+Uncanoonuc Mountains	Uncanoonuc	3
+Unicoi Mountains	Unicoi	3
+Cordillera de Oncol	Valdivian Coast Range
+Valley Mountains	Valley	3
+Verdugo Mountains	Verdugo Hills|Verdugos|Verdugo	3
+Verron Range	Verron
+Manding Mountains	Manding
+Bodie Mountains	Bodie	3
+Karelides
+Toano Range	Toano	3
+Thomas Range	Thomas	3
+Shokanbetsudake Mountains	Shokanbetsu Mountains|Shokanbetsudake	33
+Sierra Aguilada		3
+Sifton Ranges		9
+Sierra Azul		3
+Shoshone Mountain		3
+Sierra de Morones	Sierra Morones	32
+Dial Range	Dial	29
+Innerste Uplands		7
+Sierra Nacimiento	Nacimiento Mountains	3
+Hoosac Range	Hoosac Mountain|Hoosac	3
+Wapack Range	Wapack	3
+Wassuk Range	Walker River Range|Wassuk Mountains|Wassuk	3
+Waterman Mountains	Waterman	3,32
+Wavy Range	Wavy	9
+West Potrillo Mountains	West Potrillo	3
+West Riverside Mountains	West Riverside	3
+Whicher Range	Whicher Range, Western Australia|Whicher Scarp|Whicher	29
+White Pine Range	White Pine	3
+White Tank Mountains	White Tank	3
+Whitefish Range	Whitefish	3,9
+Wimbledon Range	Wimbledon	9
+Worthington Mountains	Worthington	3
+Łysogóry		10
+Hartz Mountains	Hartz	29
+Hintertaunus		7
+Sylvania Mountains	Sylvania	3
+Gallieni Massif	Massif Gallieni	5
+Massif du Mercantour-Argentera	Mercantour Mountains|Mercantour-Argentera massif	5,6
+Albion Mountains	Albion Range|Albion	3
+Aldrich Mountains	Aldrich	3
+Anstey Range	Anstey	9
+Arrow Canyon Range	Arrow Canyon	3
+Artillery Mountains	Artillery	3
+George Gill Range	George Gill	29
+Seulingswald		7
+Ralsko Uplands		11
+Sans Bois Mountains	Sans Bois	3
+Santa Maria Mountains	Santa Maria	3
+Sawtooth Range	Sawtooth	3
+Serra de Vallivana		13
+Sheep Range	Sheep	3
+Sheeprock Mountains	Sheeprock	3
+Ship Mountains	Ship	3
+Kalrayan Hills		4
+Jicarilla Mountains	Jicarilla	3
+Matundwe Range	Matundwe
+Schweizerland
+King William Range	King William	29
+Coso Range	Coso	3
+Piute Range	Piute	3
+Ritter Range	Ritter	3
+Nakh Mountain		34
+Mount Bozgush	Bozqush|Bozqush Kuh	34
+Dickson Range	Dickson	9
+Waldenburg Hills	Waldenburger Berge	7
+Helleberg		7
+De Smet Range	De Smet	9
+Dead Mountains	Dead	3
+Nulato Hills		3
+Frickenhofer Höhe		7
+Deosai Mountains	Deosai	8
+Dezadeash Range	Dezadeash	9
+Koksu Range	Koʻksuv tizmasi|Көк-Суу тоосу|Kök-Suu toosu - Koʻksuv tizmasi|Koksu	21
+Mount Gabar	Mount Küpeli	15
+Komsberg
+Book Cliffs	Azure Cliffs|Book Mountains|Little Book Cliffs	3
+Big Bend Ranges		9
+Big Hatchet Mountains	Big Hatchet	3
+Big Maria Mountains	Big Maria	3
+Big Snowy Mountains	Big Snowy	3
+Bilk Creek Mountains	Trout Creek Mountains|Kings River Range|Bilk Creek	3
+Blackfoot Mountains	Blackfoot Range|Blackfoot	3
+Bodamalai Betta		4
+Bonanza Range	Bonanza	9
+Gowlland Range	Gowlland	9
+Aasvoëlberg
+Maricopa Mountains	Maricopa	3
+Bedded Range	Bedded	9
+Bernasconi Hills		3,32
+Berserker Range	Berserker	29
+Bhander Plateau		4
+Garleton Hills		26
+Gleirsch-Halltal Chain		12
+Lange Berge		7
+Hube		7
+Franklin Range	Franklin	9
+Funeral Mountains	Funeral	3
+Gabbs Valley Range	Gabbs Valley	3
+Galiuro Mountains	Arivaipa Mountains|Arivaypa Mountains|Calitre Mountains|Calitro Mountains|Caliuro Mountains|Calizo Mountains|Saltire Mountains|Sierra Galiuro Mountains|Galiuro	3,32
+Gila Bend Mountains	Gila Bend	3,32
+Gilson Mountains	High Mountains|Canyon Mountains|Canyon Range|Gilson	3
+Glyderau	The Glyders	26
+McGerrigle Mountains	Monts McGerrigle|Tabletop Mountains|McGerrigle	9
+Anthracite Range	Anthracite	3
+Bannock Range	Bannock	3
+Delyun-Uran Range	Delyun-Uran	2
+Akitkan Range	Khrebet Akitkan|Akitkan	2
+Ush-Urekchen	Khrebet Ush-Urekchen|Khrebet Ushurakchan	2
+Maymandzhin Range	Maymandzhinskiy Khrebet|Maymandzhin	2
+Kisilyakh-Tas	Khrebet Kiselyakh-Tas	2
+Box Springs Mountains	Box Springs	3
+Braeburn Range	Braeburn
+Pariacaca mountain range	Huarochiri mountain range
+Tsugaru Mountains	Tsugaru Mountain Range|Tsugaru Range|Tsugaru Sanchi|Tsugaru	33
+Jiuyi Mountains	Jiuyi Shan|Jiuyi	1
+Bohemian Forest Foothills	Šumavské podhůří	11
+Stöttingfjället
+Marys River Range	Marys River	3
+Simhachalam Hill Range	Simhachalam Hills|Simhachalam Hill
+Dunazug Mountains	Dunazug	17
+Kent Downs		26
+Jordanian Highlands
+Hadhramaut Mountains	Mahrat Mountains|Hadhramaut
+Ladder of Tyre	Ladder of the Tyrians
+Tauern		12
+Domenigoni Mountains	Domenigoni	3,32
+Duck Creek Range	Duck Creek	3
+Dugway Range	Dugway	3
+Söhre		7
+Duncan Ranges		9
+East Humboldt Range	East Humboldt	3
+Eastern section of the Western Beskids	Eastern Beskids	14
+Egan Range	Egan	3
+Eldorado Mountains	El Dorado Mountains|Eldorado Range|Opal Mountains|Eldorado	3
+Barrier Ranges	Main Barrier Range|Stanley's Barrier Range|Barrier Range	29
+Atna Range	Atna	9
+Ba Vì mountain range	Núi Tản Viên
+Babine Range	Babine	9
+Bait Range	Bait	9
+Bare Mountain Range	Bare	3
+Battle of Britain Range	Battle of Britain	9
+Beaver Dam Mountains	Beaver Dam	3
+Beaverdell Range	Beaverdell	9
+Expedition Range	Expedition	29
+Excelsior Mountains	Excelsior	3
+Fort Sage Mountains	Fort Sage	3
+Fish Springs Range	Fish Springs	3
+Flint Creek Range	Flint Creek	3
+Fox Creek Range	Fox Creek	3
+Cotterel Mountains	Malta Range|Cotterel Mountain|Cotterel Range|Cotterel	3
+Tumacacori Mountains	Atascosa Mountains|Atacosa Mountains|Atascoso Mountains|Atoscos Mountains|Santa Atascoso Mountains|Santa Atoscos Mountains|Sierra Atascosa|Tumacacori Range|Tumacacori	3
+Jim Sage Mountains	Malta Range|Cotterel Range|Jim Sage	3
+Portneuf Range	Portneuf	3
+Butler Range	Butler	9
+Koh e Alburz		19
+Aladagh Mountains	Aladagh	34
+Russefjella
+Boise Mountains	Boise	3
+Fawnie Range	Fawnie	9
+Mbeya Range	Mbeya
+Melle Hills	Meller Berge	7
+Hann Range	Hann	29
+El Paso Mountains	El Paso	3
+Brushy Mountains	Brushy Mountain|Tryon Mountains|Brushy	3
+Massif du Nord	North Massif
+Stromberg		7
+Sierra de Famatina	Famatina Mountains|Sierras de Famatina
+Polhov Gradec Hills	Polhograjski Dolomiti	31
+Tynnyrilaki
+Silyap Range	Silyap	2
+Holy Mountains	Holy	30
+Pizes de Cir	Cirspitzen	6
+Kichatna Mountains	Kichatna Mountains of the Alaska Range|Kichatna Mountains, Alaska|Kichatna	3
+Kenosha Mountains	Kenosha	3
+Toba Achakzai	Amran range|Khwaja Amran	8
+Kigluaik Mountains	Kigluaik	3
+Kingston Range	Kingston	3
+Kofa Mountains	Cina`agaiva|Kofa Range|S H Mountains|SH Mountains|Short Horn Montains|Short Horn Mountains|Sierra del Agua Nueva|Kofa	3
+Lukachukai Mountains	Lukachukai	3
+Sunset Mountains	Sunset	3
+Adobe Hills		3
+Adobe Range	Adobe	3
+Agua Dulce Mountains	Agua Dulce	3,32
+Alamo Hueco Mountains	Alamo Hueco	3
+Coromandel Range	Coromandel
+Marble Range	Marble	9
+McConnell Range	McConnell	9
+Mesquite Mountains	Mesquite	3
+Malton Range	Malton	9
+Mamores		26
+McCoy Mountains	McCoy	3
+Meadow Valley Mountains	Meadow Valley	3
+Engineer Range	Engineer Range, Tasmania|Engineer	29
+Slate Range	Slate	9
+Bolshoy Khapton		2
+Osnabrück Uplands		7
+Kunisch Mountains	Kunisch	7,11
+Rabbit Ears Range	Rabbit Ears	3
+Khvalynsk Hills	Khvalynsk Mountains	2
+Lake Mountains	Lake Mountain|Lake	3
+Lake Range	Lake	3
+Last Chance Range	Last Chance	3
+Vegglifjell	Vegglifjell mountains
+Little Harquahala Mountains	Little Harquahala	3
+Livingstone Range	Livingstone	9
+Luera Mountains	Luera	3
+MacIntyre Mountains	MacIntyre	3
+Magdalena Mountains	Magdalena	3
+Majuba Mountains	Majuba	3
+Malaya Rata	Central Highlands|Central Massif
+Vorberge		7
+Löwenstein Hills	Löwensteiner Berge	7
+Makonde Plateau
+Bullion Mountains	Bullion	3
+Richelsdorf Hills	Richelsdorfer Gebirge	7
+Rotenberg		7
+Sand Springs Range	Sandy Spring Range|Sandy Springs Range|Sand Springs	3
+Seaview Range	Seaview	29
+Crestones	Crestone range	3
+Coyote Mountains	Coyote Mountains (California)|Coyote	3
+Copper Mountains	Copper	3
+Cottonwood Mountains	Cottonwood	3
+Coxcomb Mountains	Coxcomb	3
+Coyote Hills		3
+Cricket Mountains	Beaver Mountains|Beaver River Range|Cricket	3
+Cristal Mountains	Serra do Cristal|Cristal
+Darwin Hills		3
+Ord Mountains	Ord	3
+Murphy Range	Murphy	9
+Denbigh Moors	Mynydd Hiraethog	26
+Kyundyulyun	Кюндюлюн	2
+Mountain Home Range	Mountain Range|Needle Range|Hone Range|Mountain Home	3
+Mule Mountains	Mule	3,32
+Niphates
+Palo Verde Mountains	Palo Verde	3
+Mormon Mountains	Juniper Mountains|Mormon Range|Mormon	3
+Mount Irish Range	Mount Irish	3
+Mowdish Range	Mowdish	9
+Napier Range	Napier	29
+Retezat-Godeanu Mountains group		27
+Newfoundland Mountains	Rocky Range|Newfoundland	3
+Northern Yatsugatake Volcanic Group		33
+Obudu Plateau
+Pangong Range	Pangong	4
+Panoche Hills		3
+Papoose Range	Papoose	3
+Park Ranges		9
+Pattullo Range	Pattullo	9
+Great Craggy Mountains	Great Craggy	3
+Great Western Divide		3
+Greenhorn Mountains	Greenhorn	3
+Groom Range	Groom	3
+Pilot Range	Buel Range|Ombe Mountains|Ombe Range|Pilot Peak Range|Pilot	3
+Phoenix Mountains	Phoenix	3
+Pine Valley Mountains	Pine Valley	3
+Pinto Mountains	Pinto	3
+Plomosa Mountains	Palomas Mountains|New Water Mountains|Plomas Mountains|Plomas Mounttains|Plomosa	3
+Plott Balsams		3
+Clear Range	Clear	9
+Cape Range	Cape	9
+Caribou Range	Caribou Mountains|Caribou	3
+Chalk Hills		3
+Cadwallader Range	Cadwallader	9
+Camelsfoot Range	Camelsfoot	9
+Cane Creek Mountains	Cane Creek	3
+Cantilever Range	Cantilever	9
+Canyon Mountains	Canyon Range|Canyon	3
+Cariboo Heart Range	Cariboo Heart	9
+Castle Dome Mountains	Castle Dome	3
+Castle Mountains	Castle	3
+Cedar Mountains	Cedar|Cedar Mountains (Tooele County, Utah)	3
+Centennial Mountains	Centennial	3
+Central European Highlands		5,7,11,12,16
+Chehalem Mountains	Chehalem	3
+Chicauma
+Chongon Colonche Range	Cerros de Colonche|Chongon Colonche
+Chuckanut Mountains	Chuckanut	3
+Clachnacudainn Range	Clachnacudainn	9
+Clark Mountain Range	Clark	3
+Cobequid Mountains	Cobequid	9
+Colin Range	Colin	9
+Philip Smith Mountains	Philip Smith	3
+Misquah Hills		3
+Misty Range	Misty	9
+Monte Cristo Range	Wasatch Mountains|Wasatch Range|Monte Cristo	3
+Bull Mountains	Bull	3
+Bull Run Mountains	Bull Run	3
+Bōsō Hill Range	Bōsō Hill	33
+Harrl		7
+Plackwald		7
+Sanglakh Range	Sanglakh	19
+Lower Saxon Hills		7
+Wöllmisse		7
+Nesselberg		7
+Montabaur Heights		7
+West Coast Range	West Coast Range, Tasmania|West Coast	29
+Uwharrie Mountains	the Uwharries|Uwharrie	3
+Anterior Taunus		7
+West Eifel		7
+West Lusatian Hill Country and Uplands		7
+Hervey Range	Hervey	29
+La Panza Range	La Panza	3
+Guijarral Hills		3
+Haddington Range	Haddington	9
+Hansel Mountains	Hansel	3
+Hanthana Mountain Range	Hanthana
+Harcuvar Mountains	Harcuvar	3,32
+Harquahala Mountains	Harquahala	3,32
+Henrys Lake Mountains	Henrys Lake	3
+Herzog Mountains	Herzog
+Highland Range	Highland Spring Range|Highland	3
+Orocopia Mountains	Orocopia	3
+Hot Creek Range	Hot Creek	3
+Howson Range	Howson	9
+Independence Mountains	Independence	3
+Ivanpah Mountains	Ivanpah	3
+Jacalitos Hills		3
+Jacumba Mountains	Jacumba	3
+Jamul Mountains	Jamul	3,32

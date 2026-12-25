@@ -1,0 +1,105 @@
+PlayStation 5	ps5
+Xbox
+Nintendo Switch
+PlayStation	ps1
+Wii
+Xbox 360
+PlayStation 4	ps4
+Game Boy
+PlayStation 2	ps2
+PlayStation 3	ps3
+Xbox One
+Nintendo Ds
+Nintendo 64	n64
+GameCube
+NES	nintendo entertainment system
+SNES	super nintendo
+3DS	nintendo 3ds
+Xbox Series X	xbox series s
+Wii U
+Sega Genesis	mega drive|sega mega drive
+Dreamcast
+Game Boy Advance
+Game Boy Color
+PSP	playstation portable
+Nintendo Switch 2
+PS Vita	playstation vita
+Atari 2600	atari
+Steam Deck
+Sega Saturn
+Master System	sega master system
+Game Gear
+Switch Lite
+2DS
+DSi
+Atari Jaguar
+Atari Lynx
+Neo Geo
+TurboGrafx-16	pc engine
+ColecoVision
+Intellivision
+Commodore 64
+ZX Spectrum
+Amiga
+Virtual Boy
+3do
+Philips CD-i	cd-i
+Magnavox Odyssey	odyssey
+Vectrex
+Atari 5200
+Atari 7800
+Sega Cd	mega cd
+Sega 32x	32x
+Sega Pico
+SG-1000
+Famicom
+Game & Watch
+N-gage
+Ouya
+Wonderswan
+Neo Geo Pocket
+Neo Geo Pocket Color
+Gp2x
+Playdate
+ROG Ally
+Evercade
+Nvidia Shield
+Google Stadia	stadia
+Amazon Luna
+Leapfrog Leapster	leapster
+V.smile
+Zeebo
+Pippin	apple bandai pippin
+Amiga Cd32
+FM Towns Marty
+PC-FX
+Supergrafx
+Casio Loopy
+Playdia
+Fairchild Channel F	channel f
+Coleco Telstar	telstar
+Rca Studio Ii
+Bally Astrocade
+Arcadia 2001
+Watara Supervision
+Game.com
+Gizmondo
+Tapwave Zodiac
+Hyperscan
+Dendy
+Pong
+Action Max
+Gamate
+Mega Duck
+Super A'can
+Nuon
+Xavixport
+Intellivision Amico
+Atari Vcs
+Analogue Pocket
+Polymega
+MSX
+BBC Micro
+Oculus	meta quest
+PlayStation Classic
+NES Classic

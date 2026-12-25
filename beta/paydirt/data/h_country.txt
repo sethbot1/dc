@@ -1,0 +1,199 @@
+United States	usa|america|us|united states of america
+Canada
+France
+Germany
+China
+Italy
+Spain
+United Kingdom	uk|great britain|britain|england
+Mexico
+Japan
+Brazil
+Russia
+India
+Australia
+Ireland
+Greece
+Egypt
+South Africa
+Portugal
+Sweden
+Poland
+Argentina
+Norway
+Switzerland
+Netherlands	holland
+Turkey	turkiye
+Thailand
+South Korea	korea
+North Korea
+Belgium
+New Zealand
+Cuba
+Jamaica
+Iceland
+Israel
+Iran
+Iraq
+Ukraine
+Austria
+Denmark
+Finland
+Colombia
+Peru
+Chile
+Vietnam
+Nigeria
+Kenya
+Morocco
+Pakistan
+Indonesia
+Philippines
+Saudi Arabia
+Singapore
+Malaysia
+Scotland
+Wales
+Hungary
+Croatia
+Venezuela
+Romania
+Madagascar
+Czech Republic	czechia
+Afghanistan
+Ethiopia
+Ghana
+Ecuador
+Costa Rica
+Nepal
+Syria
+Bangladesh
+Qatar
+Mongolia
+Dominican Republic
+United Arab Emirates	uae
+Bulgaria
+Somalia
+Serbia
+Panama
+Haiti
+Algeria
+Libya
+Congo	democratic republic of the congo|drc|dr congo
+Sudan
+Uganda
+Tunisia
+Taiwan
+Sri Lanka
+Bolivia
+Cambodia
+Lebanon
+Tanzania
+Zimbabwe
+Jordan
+Uruguay
+Paraguay
+Guatemala
+Slovakia
+Albania
+Fiji
+Vatican City	vatican
+Kazakhstan
+Belarus
+Laos
+Chad
+Luxembourg
+Monaco
+Malta
+Estonia
+Latvia
+Lithuania
+Slovenia
+Honduras
+El Salvador
+Nicaragua
+Bahamas
+Georgia
+Kuwait
+Yemen
+Oman
+Cameroon
+Senegal
+Rwanda
+Angola
+Zambia
+Mali
+Niger
+Cyprus
+Armenia
+Barbados
+Belize
+Palestine
+Myanmar	burma
+Maldives
+Bhutan
+Uzbekistan
+Azerbaijan
+Bosnia and Herzegovina	bosnia
+Namibia
+Botswana
+Mozambique
+Ivory Coast	cote d'ivoire
+Papua New Guinea
+North Macedonia	macedonia
+Moldova
+Montenegro
+Kosovo
+Sierra Leone
+Liberia
+Gambia	the gambia
+Trinidad and Tobago	trinidad
+Bahrain
+South Sudan
+Andorra
+Liechtenstein
+San Marino
+Samoa
+Tonga
+Malawi
+Eritrea
+Guyana
+Suriname
+Mauritius
+Seychelles
+Togo
+Benin
+Burkina Faso
+Guinea
+Gabon
+Burundi
+Brunei
+Turkmenistan
+Tajikistan
+Kyrgyzstan
+Grenada
+Dominica
+Saint Lucia	st lucia
+Mauritania
+Republic of the Congo	congo-brazzaville
+Central African Republic
+Lesotho
+Eswatini	swaziland
+Djibouti
+Equatorial Guinea
+Cape Verde	cabo verde
+Solomon Islands
+Vanuatu
+Palau
+Antigua and Barbuda	antigua
+Timor-leste	east timor
+Guinea-bissau
+Comoros
+Saint Kitts and Nevis	st kitts and nevis|st kitts
+Saint Vincent and the Grenadines	st vincent
+Sao Tome and Principe
+Kiribati
+Micronesia	federated states of micronesia
+Marshall Islands
+Nauru
+Tuvalu

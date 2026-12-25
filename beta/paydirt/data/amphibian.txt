@@ -1,0 +1,2030 @@
+Axolotl	Ambystoma mexicanum|Axolotus pisciformis|Mexican salamander|mud-puppy|siredon
+Frog	frog order|Anura
+Salamander	salamanders|Urodela|Caudata
+Toad
+True toad	Bufonidae|the true toads
+Fire salamander	Salamandra salamandra|common fire salamander
+Common toad	toad|Bufo bufo|European toad|Bufo spinosus
+Newt
+Caecilian	Gymnophiona|Apoda|Caecilian worm|Caecilians|Caecillian|Cicilian worm|Coecilians
+Common frog	Rana temporaria|European brown frog|European common brown frog|European common frog|European grass frog|European Holarctic true frog|European pond frog|grass frog
+Olm	Proteus anguinus|blind salamander|Cave salamander|human fish|proteus|white salamander
+Marsh frog	Rana ridibunda|Pelophylax ridibundus
+Poison dart frog	poison dart frog family|Dendrobatidae
+European green toad	Bufo viridis
+European tree frog	Common Tree Frog|Hyla arborea
+Cane toad	Bufo marinus|Giant toad|giant neotropical toad|marine toad|King toad|Rhinella marina
+Smooth newt	Lissotriton vulgaris
+American bullfrog	bullfrog|bull frog|Lithobates catesbeianus|Rana catesbeiana
+Goliath frog	Conraua goliath
+Siren
+Edible frog	common water frog|green frog|Pelophylax esculentus|Pelophylax kl. esculentus|water frog
+Golden toad	Bufo periglenes|Incilius periglenes|Monte Verde golden toad|Alajuela toad|Monte Verde toad|orange toad
+Moor frog	swamp frog|Rana arvalis
+European fire-bellied toad	Bombina bombina
+Northern crested newt	GCN|Great Crested Newt|Turanomolge mensbieri|warty newt|Triturus cristatus
+Japanese giant salamander	Andrias japonicus|Cryptobranchus japonicus
+Northern alpine newt	Ichthyosaura alpestris|Triturus alpestris|Alpine newt
+Chinese giant salamander	Andrias davidianus
+Natterjack toad	Epidalea calamita
+Golden poison frog	Phyllobates terribilis
+Glass frog	Glass frog family|Centrolenidae
+Australian green tree frog	L. caerulea|R. caerulea|H. irrorata|D. caeruleus|Rana caerulea|H. cyanea|green tree frog|White's tree frog|Dryopsophus caeruleus
+Giant salamander	Cryptobranchidae
+African clawed frog	African claw-toed frog|African clawed toad|platanna|plattie|xenopus|South African clawed frog|Xenopus laevis
+Asiatic salamander	the Asiatic salamander family|Hynobiidae
+Midwife toad	the midwife toad genus|Alytes
+Yellow-bellied toad	Bombina variegata
+Common Surinam toad	Pipa pipa|Suriname toad|Surinam toad
+Strawberry poison dart frog	Flaming poison-arrow frog|Oophaga pumilio|Strawberry poison frog
+Darwin's frog	Rhinoderma darwinii
+Agile frog	Rana dalmatina
+Alpine salamander	Salamandra atra
+Common midwife toad	Alytes obstetricans
+Hellbender	mud-puppy|Cryptobranchus alleganiensis|Cryptobranchus alleghaniensis|water-dog|water-puppy
+Pool frog	Pelophylax lessonae
+Purple frog	Nasikabatrachus sahayadrensis|Nasikabatrachus sahyadrensis
+Bullfrog
+European spadefoot toad	European spadefoot toad family|Pelobatidae
+Green and black poison dart frog	Dart poison frog|Dendrobates auratus|Green and black dart-poison frog|Green and black poison arrow frog|Green and black poison frog|Green poison-arrow frog
+Blue poison dart frog	blue poison arrow frog|Dendrobates azureus|okopipi
+Wood frog	Lithobates sylvaticus
+Mexican burrowing toad	burrowing toad|cone-nosed frog|Middle American burrowing toad|Rhinophrynus dorsalis
+Mole salamander	Ambystoma
+Tiger salamander	Ambystoma tigrinum
+Hairy frog	Horror frog|Trichobatrachus robustus|Wolverine frog
+American green tree frog	Dryophytes cinereus|Hyla cinerea
+Dyeing poison dart frog	Dendrobates tinctorius|D. tinctorius|tinc|cobalt poison frog|dyeing poison frog|Suriname cobalt poison frog|dyeing dart frog
+African bullfrog	Giant Bullfrog|Highveld Bullfrog|South African burrowing frog|Pyxicephalus adspersus
+Palmate newt	Lissotriton helveticus
+Fire-bellied toad	Bombina
+Japanese fire-bellied newt	Cynops pyrrhogaster|Japanese fire belly newt
+Hula painted frog	Israel painted frog|Latonia nigriventer
+Yellow-banded poison dart frog	bumblebee poison frog|Dendrobates leucomelas|yellow-headed poison dart frog
+Common tree frog	Polypedates leucomystax
+Northern leopard frog	Lithobates pipiens
+Chlorohyla chloris	Litoria chloris
+Panamanian golden frog	Atelopus zeteki|Golden arrow poison frog|Panama golden poison dart frog|Zetek's golden frog
+Ghost frog	ghost frogs|Heleophrynidae
+American spadefoot toad	Scaphiopodidae|American spadefoot toads
+Tailed frog	Ascaphus
+Parsley frog	Pelodytes
+Iberian ribbed newt	Pleurodeles waltl|Sharp-ribbed salamander
+Chinese fire belly newt	Hypselotriton orientalis
+Green and golden bell frog	green and golden swamp frog|green bell frog|Litoria aurea|Ranoida aurea
+Banded bullfrog	Banded bull frog|Painted Kaloula|Kaloula pulchra
+Bornean flat-headed frog	Barbourula kalimantanensis
+Tomato frog	Dyscophus
+Gray treefrog	Gray tree frog|Hyla versicolor
+Argentine horned frog	Ceratophrys ornata|Ornate horned frog
+Wallace's flying frog	Rhacophorus nigropalmatus
+Golden mantella	Golden frog|Mantella aurantiaca
+Greek stream frog	Rana graeca
+Majorcan midwife toad	Alytes muletensis|Mallorcan midwife toad
+Rough-skinned newt	roughskin newt|Taricha granulosa
+Marbled newt	Triturus marmoratus
+Spotted salamander	yellow-spotted salamander|Ambystoma maculatum
+Gold-striped salamander	Chioglossa lusitanica|Golden-striped Salamander
+Italian tree frog	Hyla intermedia
+Japanese tree frog	Dryophytes japonicus|Hyla japonica
+Crab-eating frog	Fejervarya cancrivora
+Colorado River toad	Sonoran Desert toad|Incilius alvarius
+American toad	Anaxyrus americanus
+Oriental fire-bellied toad	Bombina orientalis
+Shovelnose frog	Hemisus
+Southern corroboree frog	píčaaa|corroboree frog|Pseudophryne corroboree
+Fire belly newt	Cynops|Fire belly newts
+Caucasian salamander	Mertensiella caucasica
+Calyptocephalella	Calyptocephallela gayi|Helmeted water toad|Calyptocephalella gayi
+Texas blind salamander	Eurycea rathbuni
+Long-nosed horned frog	Megophrys nasuta
+Surinam horned frog	Ceratophrys cornuta
+Iberian frog	Rana iberica
+African dwarf frog	Hymenochirus
+Southern crested newt	Triturus karelinii
+Iberian midwife toad	Alytes cisternasii
+Cricket frog	Cricket frog genus|Acris
+Sardinian brook salamander	Euproctus platycephalus|Sardinian brook newt
+Sardinian tree frog	Hyla sarda|Tyrrhenian Tree Frog
+Common parsley frog	Pelodytes punctatus
+Mission golden-eyed tree frog	Blue milk frog|Kunawalu casque-headed frog|Trachycephalus resinifictrix|Milk frog|Amazon Milk Frog
+White-lipped tree frog	Giant Tree Frog|Litoria infrafrenata
+Pyrenean brook salamander	Calotriton asper
+Levant water frog	Pelophylax bedriagae
+Rentapia hosii	Boulenger's Asian tree toad|common tree toad|Pedostibes hosii
+Asiatic toad	Bufo gargarizans
+Western toad	boreal toad|Anaxyrus boreas
+Saddleback toad	Brachycephalus
+Gastric-brooding frog	Rheobatrachus
+Betic midwife toad	Alytes dickhilleni
+Italian crested newt	Triturus carnifex
+Danube crested newt	Triturus dobrogicus
+Mediterranean tree frog	Hyla meridionalis
+Common mudpuppy	Necturus maculosus
+Red-backed salamander	Plethodon cinereus|Eastern Red-backed Salamander
+Northern red-legged frog	Rana aurora
+Corsican brook salamander	Euproctus montanus
+Sword-tail newt	Cynops ensicauda|Sword-tailed newt
+Two-toed amphiuma	Amphiuma means
+Torrent salamander	Rhyacotriton
+Greater siren	Siren lacertina
+Caucasian parsley frog	Pelodytes caucasicus
+Hamilton's frog	Leiopelma hamiltoni
+Carpathian newt	Lissotriton montandoni
+Iberian painted frog	Discoglossus galganoi
+Bosca's newt	Lissotriton boscai
+Pumpkin toadlet	Brachycephalus ephippium
+Red salamander	Pseudotriton ruber
+Cuban tree frog	Cuban treefrog|Osteopilus septentrionalis
+African red toad	African split-skin toad|Schismaderma carens|Strawberry toad
+Perez's frog	Pelophylax perezi
+Madagascan mantella	Mantella madagascariensis|Malagasy Painted Mantella
+Green mantella	Mantella viridis
+Long-legged wood frog	Rana macrocnemis
+Cowan's mantella	Mantella cowanii
+Italian cave salamander	Speleomantes italicus
+Eastern spadefoot toad	Eastern spadefoot toad genus|Leptobrachium
+Slender salamander	Batrachoseps
+Abe's salamander	Hynobius abei
+Pacific giant salamander	Dicamptodon
+Chorus frog	Chorus frogs|Pseudacris
+California tiger salamander	Ambystoma californiense
+Smoky jungle frog	Leptodactylus pentadactylus|South American Bullfrog
+Myobatrachus gouldi	Myobatrachus gouldii
+Dryophytes gratiosus	Giant tree frog|barking tree frog|Florida hyla|Florida tree frog|Georgia tree frog|Hyla gratiosa
+Corsican painted frog	Discoglossus montalentii
+Hochstetter's frog	Leiopelma hochstetteri
+Southern banded newt	Banded newt|Ommatotriton vittatus
+Eastern newt	broken-striped newt|central newt|peninsula newt|red-spotted newt|Notophthalmus viridescens
+Brook salamander	Brook salamanders|Eurycea
+Desert rain frog	Breviceps macrops
+Yunnan lake newt	Hypselotriton wolterstorffi
+Southern brown tree frog	Ewing's tree frog|Litoria ewingii|whistling tree frog|Brown tree frog
+Phantasmal poison frog	Epipedobates tricolor
+Anthony's poison arrow frog	Epipedobates anthonyi
+Pacific tree frog	northern Pacific chorus frog|northern Pacific tree frog|northern Pacific treefrog|Pseudacris regilla|Pacific treefrog
+Japanese brown frog	Rana japonica
+Common green frog	Hylarana erythraea
+Blue-legged mantella	Mantella expectata
+Central Asiatic frog	Asian frog|Rana asiatica
+Caucasian toad	Bufo verrucosissimus
+Common coquí	Eleutherodactylus coqui
+Wyoming toad	Anaxyrus baxteri
+Lanza's alpine salamander	Large alpine salamander|Salamandra lanzai
+Near Eastern fire salamander	Salamandra infraimmaculata|Kurdistan Newt
+California newt	Taricha torosa
+Anderson's crocodile newt	Anderson's Salamander|Echinotriton andersoni
+Canebrake tree frogs	Aplastodiscus|canebrake treefrogs|canebrake treefrog
+Tukeit Hill frog	Allophryne ruthveni
+Slender-legged tree frog	Osteocephalus|slender-legged treefrog
+Natal ghost frog	Hadromophryne natalensis
+Western clawed frog	Silurana tropicalis|Xenopus tropicalis
+Iberian parsley frog	Pelodytes ibericus
+Tusked frog	Adelotus brevis
+Bruno's casque-headed frog	Aparasphenodon brunoi|Nyctimantis brunoi
+Cape rain frog	Breviceps gibbosus|Giant rain frog
+Spencer's river tree frog	Litoria spenceri|Ranoidea spenceri|Spotted tree frog
+Magnificent tree frog	Splendid tree frog|Litoria splendida
+Montseny brook newt	Montseny Newt|Calotriton arnoldi
+Spring peeper	Pseudacris crucifer
+Blue-sided leaf frog	blue-sided tree frog|orange-eyed leaf frog|Phyllomedusa annae|Agalychnis annae
+Dybowski's frog	Rana dybowskii
+Imperial cave salamander	Speleomantes imperialis
+Climbing mantella	Mantella laevigata
+Oregon spotted frog	Rana pretiosa
+Italian agile frog	Rana latastei
+Bicolored frog	Clinotarsus curtipes
+Japanese common toad	Bufo japonicus
+Corsican fire salamander	Salamandra corsica
+Southern marbled newt	Triturus pygmaeus
+Apennine yellow-bellied toad	Neotomys ebriosus|Appenine yellow-bellied toad|Bombina pachypus
+Anderson's salamander	Achoque|Ambystoma andersoni
+Túngara frog	Engystomops pustulosus
+Marbled salamander	Ambystoma opacum
+Horned marsupial frog	Gastrotheca cornuta
+Clawed salamander	Onychodactylus
+Central Asian salamander	Ranodon sibiricus|Semirechensk salamander
+Lehmann's poison frog	red-banded poison frog|Oophaga lehmanni
+Hallowell's tree frog	Hyla hallowellii
+Couch's spadefoot toad	Scaphiopus couchii
+Pine woods tree frog	Dryophytes femoralis|Hyla femoralis|Pine woods treefrog
+Cope's gray treefrog	Cope's chameleon tree frog|Dryophytes chrysoscelis|Hyla chrysoscelis|southern gray tree frog|western common tree frog|Central Texas tree frog
+Tyrrhenian painted frog	Discoglossus sardus
+Motorbike frog	Ranoidea moorei|Litoria moorei
+Mascarene grass frog	Mascarene Ridged Frog|Ptychadena mascareniensis
+Veined tree frog	Amazon milk frog|common tree frog|Laurenti's brown treefrog|pepper tree frog|Trachycephalus typhonius
+African giant toad	Sclerophrys superciliaris
+Southern cricket frog	Acris gryllus
+Mongolian toad	Pseudepidalea raddei|Strauchbufo raddei
+Cranwell's horned frog	Ceratophrys cranwelli
+Grey foam-nest tree frog	Chiromantis xerampelina|Southern Foam Nest Frog|Grey Foam-nest Treefrog
+Ryukyu Kajika Frog	Buergeria japonica
+Kajika frog	Buergeria buergeri
+Epirus water frog	Pelophylax epeiroticus
+Karpathos frog	Pelophylax cerigensis
+Brown cave salamander	Sardinian cave salamander|Speleomantes genei
+Black-eared mantella	Mantella milotympanum
+Yellow mantella	Mantella crocea
+Pyrenean frog	Rana pyrenaica
+Southern toad	Bufo terrestris|Anaxyrus terrestris
+Yosemite toad	Anaxyrus canorus
+Amargosa toad	Anaxyrus nelsoni|Bufo nelsoni
+Barred frog	Mixophyes|Barred frogs
+Chuxiong fire-bellied newt	Cynops cyanurus
+Spikethumb frog	Plectrohyla|Spikethumb Frogs
+Mexican burrowing tree frog	Smilisca|Mexican Treefrogs
+Spectacled salamander	Salamandrina terdigitata
+Insuetophrynus	Barrio's frog|Insuetophrynus acarpicus
+Harlequin poison frog	Oophaga histrionica
+Pine Barrens tree frog	Dryophytes andersonii|Hyla andersonii|Pine Barrens treefrog
+Hylambates maculatus	Kassina maculata|Red-legged kassina
+Shensi tree frog	Tsinling tree toad|Hyla tsinlingensis
+Dryophytes eximius	Mountain tree frog|Madrean tree frog|Hyla eximia
+Emerald-eyed tree frog	Boana crepitans|Hypsiboas crepitans
+Chile Darwin's frog	Rhinoderma rufum
+Archey's frog	Leiopelma archeyi
+Common Chinese tree frog	Hyla chinensis
+Tam Dao salamander	Paramesotriton deloustali|Vietnamese salamander
+White-lipped bright-eyed frog	Bright-eyed frog|Boophis albilabris
+Arum frog	Arum lily frog|Horstock’s reed frog|Yellow-striped Reed Frog|Hyperolius horstockii
+Water-holding frog	Eastern water-holding frog|Flat-headed frog|Ranoidea platycephala|Litoria platycephala
+Green bright-eyed frog	Boophis viridis
+Javelin frog	Litoria microbelos
+Western spotted frog	Heleioporus albopunctatus
+Banded rubber frog	Phrynomantis bifasciatus
+New Granada cross-banded tree frog	Central American smilisca|Tarraco tree frog|Smilisca phaeota
+Arboreal salamander	Aneides lugubris
+Chinese edible frog	Hoplobatrachus rugulosus
+Morelet's tree frog	Agalychnis moreletii
+Northern cricket frog	Acris crepitans
+Arabian toad	Sclerophrys arabica
+Malabar gliding frog	Rhacophorus malabaricus
+Four-digit toad	Didynamipus sjostedti
+Blacksmith tree frog	Boana faber
+Concave-eared torrent frog	Odorrana tormota
+Kihansi spray toad	Nectophrynoides asperginis
+Italian pool frog	Pelophylax bergeri
+Japanese wrinkled frog	Glandirana rugosa
+Sahara frog	Moroccan Green Frog|North African Green Frog|North African Water Frog|Pelophylax saharicus
+Brown mantella	Mantella betsileo
+Chiricahua leopard frog	Lithobates chiricahuensis
+Bernhard's mantella	Mantella bernhardi
+Supramonte cave salamander	Speleomantes supramontis
+Nyctixalus pictus	Theloderma pictum
+California red-legged frog	Rana draytonii
+Hokkaidō frog	Ezo Brown Frog|Rana pirica
+Korean crevice salamander	Karsenia koreana
+Ambrosi's cave salamander	Speleomantes ambrosii
+Firouzophrynus stomaticus	Bufo stomaticus
+Marbled reed frog	Hyperolius marmoratus|Painted reed frog
+Luschan's salamander	Lyciasalamandra luschani
+Hida salamander	Hynobius kimurae
+Lichuan bell toad	Bombina lichuanensis
+Blue-spotted salamander	Ambystoma laterale
+Lesser siren	Siren intermedia
+California slender salamander	Batrachoseps attenuatus
+Long-toed salamander	Ambystoma macrodactylum
+Bird-voiced tree frog	Dryophytes avivoca|Hyla avivoca|Bird-voiced treefrog
+Greenhouse frog	Eleutherodactylus planirostris
+Brown banana frog	Afrixalus dorsalis
+Walker's tree frog	Dryophytes walkeri|Hyla walkeri
+Dryophytes immaculatus	Chinese immaculate tree frog|north China tree toad|spotless tree frog|Hyla immaculata
+Crucifix toad	Catholic frog|holy cross frog|holy cross toad|Notaden bennettii|crucifix frog
+Spanish painted frog	Discoglossus jeanneae
+Pouched frog	Assa darlingtoni
+California giant salamander	Dicamptodon ensatus
+Yellow-striped poison frog	Dendrobates truncatus
+Bokermann's casque-headed frog	Aparasphenodon bokermanni|Nyctimantis bokermanni
+Mozambique rain frog	Breviceps mossambicus
+Dryadobates olfersioides	Colostethus olfersioides|Allobates olfersioides
+Growling grass frog	Green and gold frog|Raniodea raniformis|Southern bell frog|Litoria raniformis
+Dahl's aquatic frog	Litoria dahlii|Ranoidea dahlii
+Gardiner's Seychelles frog	Sechellophryne gardineri
+Marañón poison frog	Excidobates mysteriosus|MaraOUn poison frog
+Yellow-spotted bell frog	Litoria castanea
+Wandolleck's white-lipped tree frog	Litoria albolabris
+Horst's tree frog	Litoria amboinensis
+Platypelis grandis	Cophyla grandis
+Climbing salamander	Aneides
+Green salamander	Aneides aeneus
+Angola river frog	Common river frog|Amietia angolensis
+Red-cheeked salamander	Plethodon jordani
+Nasutixalus jerdonii	Frankixalus jerdonii|Philautus jerdonii|Polypedates jerdonii
+California tree frog	Pseudacris cadaverina
+Antilles coquí	Eleutherodactylus johnstonei|Lesser Antillean whistling frog|Coqui Antillano
+Golfodulcean poison frog	Golfo Dulce Poison-Dart Frog|Phyllobates vittatus
+African tree toad	Nectophryne afra
+Rio Grande leopard frog	Rana berlandieri|Lithobates berlandieri
+Blyth's river frog	Limnonectes blythii
+Nyctimantis siemersi	Red spotted Argentina frog|Argenteohyla siemersi
+Sehuencas water frog	Telmatobius yuracare
+Albanian water frog	Pelophylax shqipericus
+Amazonian poison frog	Ranitomeya ventrimaculata|Reticulated poison frog
+Korean brown frog	Rana coreana
+Foothill yellow-legged frog	Rana boylii
+Cascades frog	Rana cascadae
+Italian stream frog	Rana italica
+Micro frog	Cape Flats Frog|Microbatrachella capensis
+Monte Albo cave salamander	Speleomantes flavus
+Golden coquí	Eleutherodactylus jasperi
+Chinese flying frog	Zhangixalus dennysi|Chinese gliding frog|Blanford's Whipping Frog
+Plains leopard frog	Blair's leopard frog|Lithobates blairi
+North African fire salamander	Salamandra algira
+Korean salamander	Hynobius leechii
+Marbled snout-burrower	Hemisus marmoratus
+Oita salamander	Hynobius dunni
+Common reed frog	Hyperolius viridiflavus
+Lake Patzcuaro salamander	Ambystoma dumerilii
+Merlin's dwarf gray frog	Pseudhymenochirus merlini
+Northwestern salamander	Ambystoma gracile
+Dwarf siren	Pseudobranchus
+Granular poison frog	Oophaga granulifera
+Bocourt's tree frog	Dryophytes bocourti|Hyla bocourti
+Common squeaker	Arthroleptis stenodactylus|Shovel-footed squeaker
+Dryophytes arboricola	Arboreal tree frog|Hyla arboricola
+Annam tree frog	Hyla simplex
+Wright's mountain tree frog	Arizona tree frog|Baird's Mexican hyla|Mountain tree frog|Sonora tree frog|Sonoran tree toad|Wright's tree frog|Dryophytes wrightorum|Hyla wrightorum
+Italian newt	Lissotriton italicus
+Lake Oku clawed frog	Savannah clawed frog|Xenopus longipes
+Müller's platanna	Müller's clawed frog|Xenopus muelleri
+Cape platanna	Xenopus gilli|Cape clawed toad
+Chaco tree frog	Boana raniceps|Roeschmann's tree frog|Hypsiboas raniceps
+White-edged tree frog	Hypsiboas albomarginatus|White-banded tree frog|Boana albomarginata
+Map tree frog	Boana geographica|Hypsiboas geographicus
+Edible bullfrog	lesser bullfrog|Peter's bullfrog|pixie frog|Pyxicephalus edulis
+Great barred frog	Mixophyes fasciolatus
+Brazil-nut poison frog	Adelphobates castaneoticus
+Costa Rica brook frog	Duellmanohyla uranochroa
+Canyon tree frog	Arizona tree frog|Cope's hyla|Dryophytes arenicolor|sonoran tree toad|Hyla arenicolor
+Mountain rain frog	Breviceps montanus
+Hong Kong warty newt	Paramesotriton hongkongensis
+Natal dwarf puddle frog	Phrynobatrachus natalensis
+Pickersgill's reed frog	Avoca Reed Frog|Hyperolius pickersgilli
+Kempholey night frog	Nyctibatrachus kempholeyensis
+Green-eyed treefrog	Fringed tree frog|Litoria genimaculata|Ranoidea genimaculata|Green-eyed tree frog
+Cape Melville tree frog	Litoria andiirrmalin
+Multi-coloured tree frog	Litoria multicolor|Multi-coloured Treefrog
+Lesueur's frog	Litoria lesueuri|Ranoidea lesueurii|stony creek frog|Litoria lesueurii
+Armoured frog	Armoured mistfrog|Litoria lorica|Ranoidea lorica
+Eastern dwarf tree frog	Litoria fallax
+Bumpy rocket frog	Litoria inermis
+Cave-dwelling frog	Ranoidea cavernicola|Litoria cavernicola
+Bombay night frog	Abdulali's night frog|Abdulali's wrinkled frog|Humayun's wrinkled frog|Nyctibatrachus humayuni
+Giant banjo frog	Limnodynastes interioris
+New England tree frog	Ranoidea subglandulosa|Glandular frog|Litoria subglandulosa
+Angiana tree frog	Litoria angiana
+Doflein's salamander	Bolitoglossa dofleini
+Northern slimy salamander	Plethodon glutinosus
+Common Mexican tree frog	Smilisca baudinii
+Gray's stream frog	Strongylopus grayii
+Common sand frog	Cryptic Sand Frog|Tomopterna cryptotis|Tremolo Sand Frog
+Crowned bullfrog	Hoplobatrachus occipitalis
+Colombian four-eyed frog	Pleurodema brachyops|stout four-eyed frog
+Smooth-sided toad	Rhaebo guttatus
+Cayenne slender-legged tree frog	Osteocephalus leprieurii
+Brazilian horned frog	Ceratophrys aurita
+White-lined leaf frog	white-lined monkey frog|Phyllomedusa vaillantii
+Callimedusa tomopterna	Tiger-striped leaf frog|Tiger-striped monkey frog|Phyllomedusa tomopterna
+Pseudepidalea latastii	Baltistan toad|Ladakh toad|vertebral-banded toad|Bufotes latastii
+Lovely poison frog	Phyllobates lugubris
+Platymantis vitiensis	Fiji tree frog|Levuka wrinkled ground frog|Cornufer vitiensis
+Monte Iberia eleuth	Robber frog|Eleutherodactylus iberia
+Ishikawa's frog	Odorrana ishikawae
+Manú poison frog	Ameerega macero
+Cretan frog	Pelophylax cretensis
+Balkan frog	Balkan water frog|Greek marsh frog|Pelophylax kurtmuelleri
+Zhangixalus moltrechti	Rhacophorus moltrechti
+Seoul frog	Pelophylax chosenicus
+Elegant stubfoot toad	Atelopus elegans
+Beautiful mantella	Mantella pulchra
+Mountain yellow-legged frog	Rana muscosa
+Haraldmeier's mantella	Mantella haraldmeieri
+Blaira rubigina	Red Stream Toad|Ghatophryne rubigina
+Montane brown frog	Rana ornativentris
+Red-headed poison frog	Ranitomeya fantastica
+Boehmantis	Boehmantis microtympanum
+Japanese stream toad	Bufo torrenticola
+Taipei tree frog	Zhangixalus taipeianus
+Crawfish frog	Lithobates areolatus
+Pig frog	Lithobates grylio
+Pickerel frog	Lithobates palustris
+Lowland leopard frog	Lithobates yavapaiensis
+Snout-burrower
+Caco
+Spotted snout-burrower	Hemisus guttatus
+Telmatobius macrostomus	Batrachophrynus macrostomus|Lake Junin frog
+Northern dwarf siren	Pseudobranchus striatus
+Ezo salamander	Hokkaido salamander|Hynobius retardatus
+Odaigahara salamander	Hynobius boulengeri
+Golden banana frog	Afrixalus aureus
+Fraser's platanna	Xenopus fraseri|Fraser's clawed frog
+Volcano clawed frog	Xenopus amieti
+Brachytarsophrys intermedius	Brachytarsophrys intermedia
+Alpine stream salamander	Batrachuperus tibetanus
+Leora's stream salamander	Ambystoma leorae
+Jefferson salamander	Ambystoma jeffersonianum
+Blunt-headed salamander	Ambystoma amblycephalum
+Cave splayfoot salamander	Chiropterotriton mosaueri
+Splendid poison frog	splendid poison arrow frog|Oophaga speciosa
+Vicente's poison frog	Oophaga vicentei
+Bush squeaker	Arthroleptis wahlbergii
+Southern highland tree frog	Dryophytes euphorbiaceus|Hyla euphorbiacea
+Maud Island frog	Leiopelma pakeka
+Rockstone poison dart frog	Dendrobates nubeculosus|rockstone poison frog
+Polka-dot tree frog	Hypsiboas punctatus
+Plains spadefoot toad	central plains spadefoot|central plains spadefoot toad|Cope's spea|spadefoot of the western plains|Spea bombifrons|Plains spadefoot
+Desert spadefoot toad	Notaden nichollsi
+Great Basin spadefoot	Spea intermontana
+Surinam golden-eyed tree frog	Trachycephalus coriaceus
+Buzzing tree frog	Litoria electrica
+Boettger's dainty frog	Boettgera's Dainty Frog|Cacosternum boettgeri|Common Caco
+Bilbo's rain frog	Breviceps bagginsi
+Rhyaconastes wilcoxii	Kinghorn tree frog|Ranoidea wilcoxii|Wilcox's frog|Litoria wilcoxii
+Leaf green tree frog	Litoria phyllochroa|Ranoidea phyllochroa
+Tyler's tree frog	Litoria tyleri
+Desert tree frog	Litoria rubella
+Ornate burrowing frog	Platyplectrum ornatum
+Striped rocket frog	Litoria nasuta
+Hyloxalus alessandroi	Montane rocket frog|Allobates alessandroi
+Dayang newt	Hypselotriton orphicus
+Jervis Bay tree frog	Litoria jervisiensis
+Tylototriton shanjing	Emperor newt
+Mountain mist frog	Litoria nyakalensis|Nyakala frog|Ranoidea nyakalensis|Mountain Mistfrog
+Slender tree frog	Litoria adelaidensis
+Moaif tree frog	Litoria mystax
+Sabang tree frog	Nyctimystes sanguinolenta|Litoria sanguinolenta
+Wendessi tree frog	Litoria longicrus
+Everett's tree frog	L. everetti|Litoria everetti
+Platypelis tsaratananaensis	Cophyla tsaratananaensis
+Arfak Mountain tree frog	Litoria chloronota
+Bridled frog	Litoria nigrofrenata
+Chlorohyla kumae	Ranoidea kumae|Litoria kumae
+Rockhole frog	Litoria meiriana
+Chlorohyla auae	Ranoidea auae|Litoria auae
+Faro Island tree frog	Litoria lutea
+Cooloola sedge frog	Cooloola sedgefrog|Litoria cooloolensis
+Northern dwarf tree frog	Litoria bicolor
+Flat-headed frog	Limnodynastes depressus
+Geelvink pygmy tree frog	Litoria pygmaea
+Wallum sedge frog	Litoria olongburensis|Wallum sedgefrog
+Zachaenus parvulus	Cycloramphus parvulus
+La Loma salamander	Bolitoglossa colonnea
+Blackbelly salamander	Desmognathus quadramaculatus|Blackbelly salamader
+Mahogany tree frog	Tlalocohyla loquax
+Painted chorus frog	Microhyla butleri
+Three-lined salamander	Eurycea guttolineata
+Cave salamander	Spotted-tail salamander|Eurycea lucifuga
+Mud salamander	Pseudotriton montanus
+Spring salamander	Gyrinophilus porphyriticus
+Veragua cross-banded tree frog	Veragua Cross-banded Treefrog|Smilisca sordida
+Blue-spotted Mexican tree frog	Smilisca cyanosticta
+Mindanao horned frog	Megophrys stejnegeri
+Panama cross-banded tree frog	Smilisca sila
+Zhangixalus achantharrhena	Rhacophorus achantharrhena
+Knocking sand frog	Sandveld Pyxie|Tomopterna krugerensis
+Western chorus frog	Pseudacris triseriata
+Blomberg's toad	Rhaebo blombergi
+Starry night toad	Atelopus arsyecue
+Three-coloured harlequin toad	Atelopus tricolor
+Minervarya pierrei	Pierre's Cricket Frog|Fejervarya pierrei
+Balearic green toad	Bufotes balearicus
+Harlequin tree frog	Panther flying tree frog|Rhacophorus pardalis
+Manaus slender-legged tree frog	Osteocephalus taurinus
+Guajira stubfoot toad	Atelopus carrikeri|Carrikeri harlequin frog
+Centrolene antioquiensis	Giant glass frog|Centrolene antioquiense
+Rusty tree frog	Boana boans
+Cuban small-eared toad	Bufo empusus|Peltophryne empusa
+Amami tip-nosed frog	Odorrana amamiensis
+Kuhl's creek frog	Limnonectes kuhlii
+Fanged river frog	Limnonectes macrodon
+Puerto Rican crested toad	Peltophryne lemur
+Texas toad	Anaxyrus speciosus
+Sphenophryne thomsoni	Genyophryne thomsoni
+Maldonada redbelly toad	Melanophryniscus moreirae
+Chaperina	Chaperina fusca
+Pleasing poison frog	Ameerega bassleri
+Daruma pond frog	Pelophylax porosus
+Malabar tree toad	Warty Asian tree toad|Pedostibes tuberculosus
+Sulawesian toad	Ingerophrynus celebensis
+Vegas Valley leopard frog	Lithobates fisheri
+Four-toed salamander	Hemidactylium scutatum
+Hole-in-the-head frog	Huia cavitympanum
+Southern leopard frog	Lithobates sphenocephalus
+Javan torrent frog	Huia masonii
+Guibé's mantella	Mantella nigricans
+Mimic poison frog	Ranitomeya imitator
+Tago's brown frog	Rana tagoi
+Beduka koynayensis	Bufo koynayensis|Chrome-yellow Toad|Humbali Village Toad|Koyna toad|Xanthophryne koynayensis
+La Loma tree frog	Hyloscirtus colymba
+Korean water toad	Bufo stejnegeri|Korean toad|water toad
+Romer's tree frog	Liuixalus romeri|Romer's treefrog|Romerus romeri
+Great Plains toad	plains toad|Say's toad|Texas toad|western plains toad|Anaxyrus cognatus
+Amber-colored salamander	Hynobius stejnegeri
+Oki salamander	Hynobius okiensis
+Walkerana phrynoderma	Toad-skinned frog|Warty-skinned Leaping Frog|Indirana phrynoderma
+Kurdistan newt	Neurergus microspilotus
+Amji's salamander	Hynobius amjiensis
+Red-crowned toadlet	Pseudophryne australis
+Peters' platanna	Xenopus petersii
+Andre's clawed frog	Xenopus andrei
+Rabor's forest frog	Rabori's forest frog|Platymantis rabori
+Mexican climbing salamander	Bolitoglossa mexicana
+Peru marsupial frog	Gastrotheca peruana
+Garden slender salamander	Batrachoseps major
+Yenyuan stream salamander	Batrachuperus yenyuanensis
+Small-mouth salamander	small-mouthed salamander|smallmouth salamander|Ambystoma texanum
+Barred tiger salamander	western tiger salamander|Ambystoma mavortium
+Plateau tiger salamander	Ambystoma velasci
+Mountain stream salamander	Ambystoma altamirani
+Ringed salamander	Ambystoma annulatum
+Eungella tinker frog	Liem’s tinker frog|Taudactylus liemi
+Desert froglet	Crinia deserticola
+Andean poison frog	Andinobates opisthomelas
+Blue-bellied poison frog	Andinobates minutus
+Japanese clawed salamander	Onychodactylus japonicus
+Du Toit's torrent frog	Arthroleptides dutoiti
+Bale Mountains tree frog	Balebreviceps hillmani|Ethiopian short-headed frog|Bale Mountains treefrog
+Quacking frog	Crinia georgiana|red-thighed froglet
+Leptobrachella liui	Leptolalax liui
+Cream-backed poison frog	Hyloxalus subpunctatus
+Rose's ghost frog	Heleophryne rosei|Table Mountain ghost frog
+Usina tree frog	Boana lundii|Lund's tree frog|Hypsiboas lundii
+Purcell's ghost frog	Heleophryne purcelli
+White-spotted tree frog	Boana albopunctata|fasciated frog|spotted tree frog|yellow-spotted tree frog|Hypsiboas albopunctatus
+Fletcher's frog	Lechriodus fletcheri
+Horned forest frog	Horned wrinkled ground frog|Platymantis cornutus
+Natal forest tree frog	Leptopelis natalensis
+Cope's giant salamander	Dicamptodon copei
+Stuttering frog	Mixophyes balbus
+Coastal giant salamander	Dicamptodon tenebrosus
+Rio golden-eyed tree frog	Trachycephalus imitatrix
+Highland tree frog	Litoria wollastoni
+Copan brook frog	Duellmanohyla soralia
+Black-spotted casque-headed tree frog	Trachycephalus nigromaculatus|Black-spotted Casque-headed Treefrog
+Jordan's casque-headed tree frog	Trachycephalus jordani
+Suweon tree frog	Dryophytes suweonensis|Hyla suweonensis|Suwon tree frog
+Cameroon clawed frog	Silurana epitropicalis
+Cape caco	Cacosternum capense
+Flat caco	Cacosternum platys|Smooth Dainty Frog|Flat Dainty frog
+Rufous-eyed brook frog	Duellmanohyla rufioculis
+Loveridge's frog	Philoria loveridgei
+Trachycephalus venezolanus	Aparasphenodon venezolanus
+Anchieta's ridged frog	Ptychadena anchietae
+Chinese warty newt	Paramesotriton chinensis
+Hyloxalus picachos	Allobates picachos|Colostethus picacho
+Australian lace-lid	Litoria dayi|Nyctimystes dayi|Ranoidea dayi
+Daly Waters frog	Cyclorana maculosa|Olive water-holding frog|Ranoidea maculosa|Litoria maculosa
+Blue Mountains tree frog	Litoria citropa
+Garman New Guinea tree frog	Litoria jeudii
+Black-dotted tree frog	Litoria nigropunctata
+Coorg night frog	Nyctibatrachus sancitpalustris|Nyctibatrachus sanctipalustris
+Giant wrinkled frog	Wrinkled frog|Nyctibatrachus karnatakaensis
+Efogi tree frog	Litoria prora
+Indian burrowing frog	Magadha burrowing frog|Sphaerotheca breviceps
+Waterfall frog	Litoria nannotis|Ranoidea nannotis|Torrent tree frog
+Sandyrana dux	Nyctimystes dux|Litoria dux
+Pale frog	Litoria pallida
+Samlakki tree frog	Litoria capitula
+Spicicalyx myola	Kuranda tree frog|Myola tree frog|Ranoidea myola|Litoria myola
+Teretistes havina	Litoria havina
+Beck's tree frog	Litoria becki
+Masked frog	Litoria personata
+Northern New Guinea tree frog	Nyctimystes graminea|Nyctimystes gramineus|Litoria graminea
+Western Highland treefrog	Litoria iris
+Snow Mountains tree frog	Ranoidea napaea|Litoria napaea
+Darlington's Madang tree frog	Litoria darlingtoni
+Robust bleating tree frog	Litoria dentata|Bleating tree frog
+Watjulum frog	Litoria watjulumensis
+Nasutibatrachus mucro	Litoria mucro
+Davies' tree frog	Litoria daviesae|Ranoidea daviesae
+Papuahyla rubrops	Litoria rubrops
+Amnihyla macki	Ranoidea macki|Litoria macki
+Long-snouted frog	Litoria longirostris
+Barabuna tree frog	Litoria contrastens
+Dattatreya night frog	Nyctibatrachus dattatreyaensis
+Arfakiana tree frog	Litoria arfakiana
+Aru tree frog	Litoria aruensis
+Kassam tree frog	Litoria multiplica
+Yule Island tree frog	Litoria congenita
+Bulmer's tree frog	Litoria bulmeri|Ranoidea bulmeri
+Southern New Guinea tree frog	Ranoidea impura|Litoria impura
+Kalakad wrinkled frog	Nyctibatrachus vasanthi
+Nodugl tree frog	Litoria micromembrana
+Striped marsh frog	Limnodynastes peronii
+Vera's treefrog	Litoria verae
+Amnihyla spinifera	Ranoidea spinifera|spiny tree frog|Litoria spinifera
+Tornier's frog	Litoria tornieri
+Platypelis tetra	Cophyla tetra
+Imitator salamander	Desmognathus imitator
+Cope's brown treefrog	Fringe-limbed treefrog|Ecnomiohyla miliaria
+Alvarado's salamander	Bolitoglossa alvaradoi|Moravia de Chirripo salamander
+Junaluska salamander	Eurycea junaluska
+Boreal digging frog	Kaloula borealis
+Southern two-lined salamander	Eurycea cirrigera
+Mount Lyell salamander	Hydromantes platycephalus
+Northern two-lined salamander	Eurycea bislineata
+Sarcohyla ameibothalame	Mixteca Alta tree frog|Plectrohyla ameibothalame
+Sarcohyla mykter	Keel-snouted tree frog|Keelsnout tree frog|Plectrohyla mykter
+Ololygon ariadne	Scinax ariadne
+Palawan horned frog	Megophrys ligayae
+Wandering salamander	Aneides vagrans
+Northern frog	Ingerana borealis
+Lowland burrowing tree frog	lowland burrowing treefrog|Smilisca fodiens
+Zhangixalus smaragdinus	Giant Gliding Frog|Rhacophorus maximus
+Kinabalu horned frog	Megophrys baluensis
+Zhangixalus owstoni	Rhacophorus owstoni
+Xenophrys longipes	Megophrys longipes
+Malayan flying frog	Johore Flying Frog|Rhacophorus prominanus
+Hispaniolan common tree frog	Osteopilus dominicensis|Hispaniolan Common Treefrog
+Natal sand frog	Tomopterna natalensis
+Scinax cruentomma	Scinax cruentommus
+Sicilian green toad	Bufotes siculus
+African green toad	Bufotes boulengeri
+Minervarya kirtisinghei	Kirtisinghe's frog|Fejervarya kirtisinghei
+Zhangixalus prasinatus	emerald green tree frog|tributary tree frog|Rhacophorus prasinatus
+Paradactylodon mustersi	Afghanodon mustersi|Paghman stream salamander
+Indian flying frog	Pterorana khare
+Raorchestes sanctisilvaticus	Sacred Grove Bush Frog|Philautus sanctisilvaticus
+"Centrolene" robledoi
+Mindoro tree frog	Philautus schmackeri
+Parker's tree toad	Laurentophryne parkeri
+Cayenne stubfoot toad	Atelope Jaunatre|Atelopus flavescens
+"Centrolene" quindianum	Glass frog
+Pithecopus palliatus	Phyllomedusa palliata
+Striped burrowing frog	Cyclorana alboguttata
+Fairy tree frog	Charadrahyla chaneque
+Pseudophilautus reticulatus	Bubble-nest frog|Philautus reticulatus
+Chirixalus doriae	Chiromantis doriae
+Gulf Coast toad	Incilius valliceps
+Karoo toad	Vandijkophrynus gariepensis
+Tradouw's mountain toad	Capensibufo tradouwi
+Northern sheep frog	Hypopachus variolosus|Sheep frog
+Cape mountain toad	Rose’s mountain toad|Capensibufo rosei
+Hose's frog	Odorrana hosii
+Red-spotted toad	Anaxyrus punctatus
+Sclerophrys blanfordii	Amietophrynus blanfordii|Blanford's toad
+Zhangixalus aurantiventris	Orange-belly tree frog|Rhacophorus aurantiventris
+Herveo plump toad	Osornophryne percrassa
+Sylvirana cubitalis	Siam frog|Siamese frog|Hylarana cubitalis
+Columbia spotted frog	Rana luteiventris
+Red Hills salamander	Phaeognathus hubrichti
+Huanren frog	Rana huanrenensis|Rana huanrensis
+Chevron-spotted brown frog	Rana chevronta
+Chaochiao frog	Rana chaochiaoensis
+Dhofar toad	Bufo dhufarensis|Duttaphrynus dhufarensis
+Rio Chipillico frog	Rana bwana
+Firouzophrynus olivaceus	Duttaphrynus olivaceous|Duttaphrynus olivaceus
+Blaira ornata	Black torrent toad|Ornate Stream Toad|Ghatophryne ornata
+Sira poison dart frog	bamboo poison frog|Biolat poison frog|Pasco poison frog|Sira poison frog|Ranitomeya sirensis
+Oak toad	Anaxyrus quercicus|Bufo quercicus
+Bleeding toad	Leptophryne cruentata
+Ailao toad	Bufo ailaoanus
+Canadian toad	Anaxyrus hemiophrys
+Black toad	Anaxyrus exsul
+Sierra Nevada yellow-legged frog	Rana sierrae
+Woodhouse's toad	Anaxyrus woodhousii
+Gopher frog	Lithobates capito
+Tokyo salamander	Hynobius tokyoensis
+Japanese black salamander	Hynobius nigrescens
+Marsabit clawed frog	Xenopus borealis
+Sierra newt	Taricha sierrae
+Gabilan Mountains slender salamander	Batrachoseps gavilanensis
+Dendy's toadlet	Pseudophryne dendyi
+Magnificent brood frog	Magnificent broodfrog|Pseudophryne covacevichae
+Polillo forest frog	Platymantis polillensis
+Pygmy forest frog	Platymantis pygmaeus
+Inyo Mountains salamander	Batrachoseps campi
+Conant's salamander	Mushroomtongue salamander|Bolitoglossa conanti
+Celaque climbing salamander	Bolitoglossa celaque|Celaque mushroomtongue salamander
+Lozano's salamander	Bolitoglossa lozanoi
+Lake Lerma salamander	Ambystoma lermaense|Lake Lerma salamande
+Taibai stream salamander	Batrachuperus taibaiensis
+Chiala mountain salamander	Batrachuperus karlschmidti
+Northern corroboree frog	Pseudophryne pengilleyi
+Longdong stream salamander	Batrachuperus londongensis
+Frosted flatwoods salamander	Ambystoma cingulatum|Flatwoods salamander
+Tarahumara salamander	Ambystoma rosaceum|common Tarahumara salamander|Durango Tarahumara salamander|El Salto salamander|rosy salamander
+Taylor's salamander	Ambystoma taylori
+Windward ditch frog	Leptodactylus validus
+Mount Tucuche tree frog	Flectonotus fitzgeraldi
+Andean marsupial tree frog	Gastrotheca riobambae|Riobamba marsupial frog
+Odontophrynus alipioi	Bahia forest frog|Macrogenioglottus alipioi
+Toothy splayfoot salamander	Chiropterotriton multidentatus
+Bigfoot splayfoot salamander	Chiropterotriton magnipes
+Leptodactylus marmoratus	marbled tropical bullfrog|Adenomera marmorata
+Common eastern froglet	Crinia signifera
+Wallum froglet	Crinia tinnula
+Leptobrachella bourreti	Leptolalax bourreti
+Persian brook salamander	Paradactylodon persicus
+Leptobrachella arayai	Kinabalu slender litter frog|Leptolalax arayai
+Eastern smooth frog	Geocrinia victoriana|Victorian smooth froglet
+Leopard tree frog	Boana pardalis|Hypsiboas pardalis
+Speckled tree frog	Boana semiguttata|Hypsiboas semiguttatus
+Cope's eastern Paraguay tree frog	Boana polytaenia|Hypsiboas polytaenius
+Striped tree frog	Boana caingua|Hypsiboas caingua
+Mundo Novo tree frog	Boana marginata|Hypsiboas marginatus
+Boana ericae	Hypsiboas ericae
+Fine-lined tree frog	Boana leptolineata|Hypsiboas leptolineatus
+Many-banded tree frog	Boana multifasciata|Hypsiboas multifasciatus
+Ornate tree frog	Boana ornatissima|Hypsiboas ornatissimus
+Cameroon forest tree frog	Leptopelis brevirostris
+Many-lined salamander	Stereochilus marginatus
+Palm forest tree frog	Leptopelis palmatus
+Anstisia alba	White-bellied frog|Geocrinia alba
+Eastern ghost frog	Heleophryne orientalis
+Bombay caecilian	Ichthyophis bombayensis
+Rosenberg's tree frog	Boana rosenbergi|Rosenberg's frog|Rosenberg's gladiator tree frog|Hypsiboas rosenbergi
+Boana guentheri	Gunther's Brazilian tree frog|Hypsiboas guentheri
+Gunther's banded tree frog	Boana fasciata|Hypsiboas fasciatus
+Boana cipoensis	Hypsiboas cipoensis
+Boana atlantica	Hypsiboas atlanticus
+Boana cordobae	Hypsiboas cordobae
+Los Bracitos tree frog	Boana heilprini|Hispaniolan gree tree frog|Hypsiboas heilprini
+Royal ghost frog	Heleophryne regis
+Koh Tao Island caecilian	Ichthyophis kohtaoensis
+Canal Zone tree frog	Canal zone treefrog|Hypsiboas rufitelus
+Hewitt's ghost frog	Heleophryne hewitti
+Boana semilineata	Hypsiboas semilineatus
+Troschel's tree frog	Blue-flanked tree frog|Convict tree frog|Hypsiboas calcaratus
+Basin tree frog	Boana lanciformis|Rocket tree frog|Hypsiboas lanciformis
+Long-toed tree frog	Leptopelis xenodactylus
+Uluguru forest tree frog	Leptopelis uluguruensis
+Southern torrent salamander	Rhyacotriton variegatus
+Olympic torrent salamander	Rhyacotriton olympicus
+Giant barred frog	Mixophyes iteratus
+Northern spadefoot toad	Notaden melanoscaphus
+Hazel's forest frog	Hazel's wrinkled ground frog|Platymantis hazelae
+Striped newt	Notophthalmus perstriatus
+Haswell's frog	Paracrinia haswelli
+Platyplectrum melanopyga	Lechriodus melanopyga
+Poynton's caco	Cacosternum poyntoni
+New River tree frog	Trachycephalus hadroceps
+Schmidt's mountain brook frog	Duellmanohyla schmidtorum
+Striped caco	Cacosternum striatum
+Forest rain frog	Breviceps sylvestris
+Namaqua caco	Cacosternum namaquense
+Stonemason's toadlet	Uperoleia lithomoda
+Plaintive rain frog	Breviceps verrucosus
+Namaqua rain frog	Breviceps namaquensis
+Montane toadlet	Uperoleia altissima
+Mimic toadlet	Uperoleia mimula
+Baw Baw frog	Philoria frosti
+Sierra Juarez brook frog	Duellmanohyla ignicolor
+Savage's brook frog	Duellmanohyla lythrodes
+Spotted-thighed tree frog	Litoria cyclorhyncha
+Whistling tree frog	Litoria verreauxii|Verreaux's tree frog
+Dainty green tree frog	Graceful tree frog|Litoria gracilenta|Ranoidea gracilenta
+Littlejohn's tree frog	Litoria littlejohni
+Copland's rock frog	Litoria coplandi
+Exochohyla chrisdahli	Litoria chrisdahli
+Eastern mountains tree frog	Litoria dorsivena|Ranoidea dorsivena
+Rossell Island tree frog	Roussell Island tree frog|Litoria louisiadensis
+Hyloxalus cepedai	Allobates cepedai
+Flea-frog	Brachycephalus hermogenesi
+Western waterdog	Necturus beyeri
+Neuse River waterdog	Necturus lewisi
+Bloody Bay poison frog	Bloody Bay fragrant frog|Mannophryne olmonae
+Nasutibatrachus pronimius	Peppered pinocchio tree frog|Litoria pronimia
+Jobi tree frog	Litoria obtusirostris
+Kallistobatrachus majikthise	Litoria majikthise
+Fringed tree frog	green-eyed frog|Litoria eucnemis|Lönnberg's tree frog|Ranoidea eucnemis
+Trauna River tree frog	Litoria oenicolen
+Exochohyla humboldtorum	Litoria humboldtorum
+Exedrobatrachus biakensis	Litoria biakensis
+Viridihyla wapogaensis	Litoria wapogaensis
+Papuahyla bibonius	Litoria bibonius
+Platypelis mavomavo	Cophyla mavomavo
+Chlorohyla elkeae	Ranoidea elkeae|Litoria elkeae
+Krefft's warty frog	Callulina kreffti
+Spotted grass frog	Limnodynastes tasmaniensis
+Amnihyla brongersmai	Brongersma's tree frog|Ranoidea brongersmai|Litoria brongersmai
+Spicicalyx exophthalmia	Big-eyed tree frog|Ranoidea exophthalmia|Litoria exophthalmia
+Kallistobatrachus ollauro	Litoria ollauro
+Forest night frog	Nyctibatrachus sylvaticus
+Oruge tree frog	Litoria modica
+Umar treefrog	Litoria umarensis
+West Sepik tree frog	Litoria leucova
+Amnihyla pratti	Pratt's tree frog|Ranoidea pratti|Litoria pratti
+Platypelis milloti	Cophyla milloti
+Painted tree frog	Tlalocohyla picta
+Seal salamander	Desmognathus monticola
+Ouachita dusky salamander	Desmognathus brimleyorum
+Amnihyla megalops	Litoria megalops
+Pygmy salamander	Desmognathus wrighti
+Kalinga narrowmouth toad	Kaloula kalingensis
+Inelegant frog	Cophixalus infacetus
+Boana claresignata	Rio tree frog, Boana claresignata|Bokermannohyla claresignata
+Nauta salamander	Bolitoglossa altamazonica
+Peter's climbing salamander	Bolitoglossa adspersa
+Hooting frog	Western marsh frog|Heleioporus barycragus
+Western grotto salamander	Eurycea spelaea|Grotto salamander
+Sarcohyla cembra	Southern Sierra Madre tree frog|Plectrohyla cembra
+Legler's stream frog	Ptychohyla legleri
+Blaira	Ghatophryne
+Palmated chorus frog	Microhyla palmipes
+Boana clepsydra	São Paulo tree frog|Bokermannohyla clepsydra
+Sarcohyla pentheter	mourning tree frog|Plectrohyla pentheter
+Southern Appalachian salamander	Plethodon teyahalee
+Giant burrowing frog	Heleioporus australiacus
+Cape river frog	Amietia fuscigula
+Sarcohyla celata	Oaxaca tree frog|Plectrohyla celata
+Sarcohyla sabrina	Sierra Juarez tree frog|Plectrohyla sabrina
+Common puddle frog	O. laevis|Occidozyga laevis
+Ololygon argyreornata	Scinax argyreornatus
+Ololygon littoralis	Scinax littoralis
+Ceiba stream frog	Ptychohyla spinipollex
+Copan stream frog	Ptychohyla hypomykter
+Nicaragua cross-banded tree frog	Cross-banded tree-frog|Smilisca puma
+Lightfoot's moss frog	Arthroleptella lightfooti|Cape Peninsula Moss Frog|Lightfoota's Moss Frog|Peninsula Moss Frog
+Clouded salamander	Aneides ferreus
+Tennessee cave salamander	Gyrinophilus palleucus
+Fry's frog	Austrochaperina fryi
+Speckled black salamander	Black salamander|Aneides flavipunctatus
+Zhang's horned toad	Megophrys zhangi
+Gliding tree frog	Agalychnis spurrelli|Gliding treefrog
+Zhangixalus suffry	Rhacophorus suffry
+Little horned toad	Megophrys minor
+Mangshan horned toad	Megophrys mangshanensis
+Leptomantis angulirostris	Masked tree frog|Rhacophorus angulirostris
+Marbled sand frog	Marmorate Pyxie|Russet-backed Sand Frog|Tomopterna marmorata
+Little grass frog	Pseudacris ocularis
+Boreal chorus frog	Pseudacris maculata
+Brimley's chorus frog	Pseudacris brimleyi
+Pseudepidalea brongersmai	Brongersma's toad|Barbarophryne brongersmai
+Ololygon cardosoi	Scinax cardosoi
+Delalande's sand frog	Striped Pyxie|Tomopterna delalandii|Cape Sand Frog
+Callimedusa atelopoides	Terrestrial monkey frog|Toady leaf frog|Phyllomedusa atelopoides
+Tandy's sand frog	Tomopterna tandyi
+Yellow heart-tongued frog	Phyllodytes luteolus
+Western Andes toad	Rhaebo atelopoides
+Ecuador slender-legged tree frog	Osteocephalus verruciger
+Doichang frog	Nanorana aenea
+Whitebelly tree frog	Osteocephalus alboguttatus|Hyla alboguttata
+Ololygon arduoa	Scinax arduous
+Ololygon angrensis	Scinax angrensis
+Ololygon albicans	Scinax albicans
+Guanujo stubfoot toad	Atelopus guanujo|Puca Sapo
+Red-eyed coquí	Eleutherodactylus antillensis
+Fungoid frog	Hydrophylax malabaricus
+Gorgan salamander	Iranodon gorganensis
+Centrolene altitudinalis	Centrolene altitudinale
+Bahia heart-tongued frog	Phyllodytes melanomystax
+Isthmura naucampatepetl	Isthmura naucampateptl
+Taliang knobby newt	Liangshantriton taliangensis
+Ornate chorus frog	Pseudacris ornata
+Centrolene hesperia	Centrolene hesperium
+Centrolene huilensis	Centrolene huilense
+Southern chorus frog	Pseudacris nigrita
+Centrolene savagei	Savage's cochran frog|Cochranella savagei
+Chirixalus dudhwaensis	Dudhwa Bush Frog|Chiromantis dudhwaensis
+African foam-nest tree frog	Chiromantis rufescens
+Chirixalus simus	Assam asian frog|Assam tree frog|Chiromantis simus
+Rohanixalus shyamrupus	Chiromantis shyamrupus|Chirixalus shyamrupus
+Eastern leopard toad	Leopard Toad|Sclerophrys pardalis
+Koh Chang frog	Limnonectes kohchangae|Kohchang Frog
+Cuban spotted toad	Peltophryne taladai
+Ryukyu tip-nosed frog	Odorrana narina
+Powdered glass frog	Teratohyla pulverata
+Eneida's coquí	Eleutherodactylus eneidae
+Western Nimba toad	Mt. Nimba viviparous toad|Nimbaphrynoides occidentalis
+Long-snout torrent frog	Odorrana nasica
+Humerana lateralis	Kokarit Pond Frog|Pelophylax lateralis
+Holdridge's toad	Incilius holdridgei
+Hong Kong cascade frog	Amolops hongkongensis
+Cainarachi poison frog	Ameerega cainarachi
+Lutz's poison frog	Ameerega flavopicta
+Sylvirana nigrovittata	Rana nigrovittata|Hylarana nigrovittata
+Bony-headed toad	Ingerophrynus galeatus
+Crested toad	Ingerophrynus biporcatus
+Zhangixalus dorsoviridis	green-back tree frog|Rhacophorus dorsoviridis
+Peru poison frog	Ameerega petersi
+Spot-legged poison frog	Ameerega picta
+Amazon River frog	Rana palmipes|Lithobates palmipes
+Tarahumara frog	Lithobates tarahumarae
+Transverse volcanic leopard frog	Lithobates neovolcanicus
+Guerreran leopard frog	Lithobates omiltemanus
+Frilled tree frog	Philippine flying frog|southeast Asian tree frog|Kurixalus appendiculatus
+Johns' groove-toed frog	Rana johnsi
+Stream brown frog	Rana sakuraii
+Palmer's tree frog	Hyloscirtus palmeri
+Zimmerman's poison frog	Ranitomeya variabilis|Zimmermann’s poison frog|Splash-back poison frog
+Forrer's grass frog	Lithobates forreri
+Cordillera central tree frog	Cordillera central treefrog|Hyloscirtus larinopygion
+Otton frog	Babina subaspera
+Rohanixalus vittatus	Two-striped Pigmy Tree Frog|Feihyla vittata
+Rohanixalus hansenae	Feihyla hansenae
+Rock skipper	Staurois latopalmatus
+Cross toad	Leptophryne borbonica
+Houston toad	Anaxyrus houstonensis
+Carpenter frog	Lithobates virgatipes
+Vieraella	Vieraella herbstii
+Tōhoku salamander	Hynobius lichenatus
+Guinea snout-burrower	Hemisus guineensis|Guinea shovelnose frog
+Hakuba salamander	Hynobius hidamontanus|Japanese mountain salamander
+Southern dwarf siren	Pseudobranchus axanthus
+Largen's clawed frog	Xenopus largeni
+Red-bellied newt	Taricha rivularis
+Walkerana diplosticta	Günther’s frog|Indirana diplosticta
+Kivu clawed frog	Xenopus vestitus
+De Witte's clawed frog	Xenopus wittei
+Channel Islands slender salamander	Batrachoseps pacificus
+Black-bellied slender salamander	Batrachoseps nigriventris
+Günther's toadlet	Pseudophryne guentheri
+Orange-crowned toadlet	Pseudophryne occidentalis
+Red-backed toadlet	Pseudophryne coriacea
+Julianus pinimus	Scinax pinima
+Ololygon strigilata	Scinax strigilatus
+Medellin climbing salamander	Bolitoglossa phalarosoma
+Veracruz salamander	Bolitoglossa veracrucis|Veracruz mushroomtongue salamander
+Yucatán mushroomtongue salamander	Bolitoglossa yucatana
+Prosalirus	Prosalirus bitis
+Santa Lucia Mountains slender salamander	Batrachoseps luciae
+Sequoia slender salamander	Batrachoseps kawia
+Gregarious slender salamander	Batrachoseps gregarius
+Ololygon perpusilla	Scinax perpusillus
+Ololygon trapicheiroi	Scinax trapicheiroi
+Ololygon v-signata	Scinax v-signatus
+Ololygon berthae	Scinax berthae
+Ololygon carnevallii	Scinax carnevallii
+Ololygon jureia	Scinax jureia
+Ololygon machadoi	Scinax machadoi
+Ololygon centralis	Scinax centralis
+Ololygon hiemalis	Scinax hiemalis
+Bibron's toadlet	Pseudophryne bibronii
+Ololygon rizibilis	Scinax rizibilis
+Granular salamander	Ambystoma granulosum
+Puerto Hondo stream salamander	Ambystoma ordinarium|Michoacan stream salamander
+Yellow-peppered salamander	Ambystoma flavipiperatum|Salamandra de Champala
+Leucostethus argyrogaster	Colostethus argyrogaster
+Leucostethus dysprosium	Colostethus dysprosium
+Leucostethus alacris	Colostethus alacris
+Leucostethus brachistriatus	Stripe-throated rocket frog|Colostethus brachistriatus
+Leucostethus fraterdanieli	Colostethus fraterdanieli
+Spelaeophryne	Spelaeophryne methneri
+Helena's marsupial frog	Gastrotheca helenae|Rana Marsupial Del Tama
+Silver marsupial frog	Gastrotheca plumbea
+Yellow-bellied poison frog	Andinobates fulguritus
+Dwarf coquí	Dull robber frog|Eleutherodactylus unicolor
+Yellow-striped pygmy eleuth	Robber frog|Eleutherodactylus limbatus
+Cauca poison frog	Andinobates bombetes
+Seychelles treefrog	Tachycnemis seychellensis|Seychelle Islands Tree Frog
+Weale's running frog	Rattling Frog|Semnodactylus wealii
+Southern torrent frog	Arthroleptides yakusini|Rocky river frog|Petropedetes yakusini
+Moss froglet	Crinia nimbus
+White-footed frog	Neobatrachus albipes
+Graceful splayfoot salamander	Chiropterotriton cracens
+Wheatbelt frog	Neobatrachus kunapalari|Kunapalari frog
+Primeval splayfoot salamander	Chiropterotriton priscus
+Terrestrial splayfoot salamander	Chiropterotriton terrestris
+Dwarf splayfoot salamander	Bolitoglossa dimidiata|Chiropterotriton dimidiatus
+Leptobrachella gracilis	Slender litter frog|Leptolalax gracilis
+Leptobrachella kajangensis	Leptolalax kajangensis
+Leptobrachella nahangensis	Leptolalax nahangensis
+Bilingual frog	Crinia bilingua
+Leptobrachella ventripunctata	Leptolalax ventripunctatus
+Dwarf squeaker	Arthroleptis xenodactyloides
+Leptobrachella sungi	Leptolalax sungi
+Sabana Surinam toad	Pipa parva|Pipa pequena
+Carvalho's Surinam toad	Pipa carvalhoi
+Leptobrachella pelodytoides	Leptolalax pelodytoides
+Puerto Rican rock frog	Cook’s robber frog|demon of Puerto Rico|Eleutherodactylus cooki
+Makumuno Assumbo caecilian	Idiocranium russeli
+Black-spotted sticky frog	Kalophrynus pleurostigma
+Ethiopian banana frog	Afrixalus enseticola
+Hurter's spadefoot toad	Scaphiopus hurterii
+Upper Orinoco tree frog	Boana wavrini|Hypsiboas wavrini
+Boana joaquini	Hypsiboas joaquini
+Natal banana frog	Afrixalus spinifrons
+Boana exastis	Hypsiboas exastis
+Seychelles frog	Sooglossus sechellensis
+Cagua tree frog	Boana alemani|Hypsiboas alemani
+Anchieta's tree frog	Leptopelis anchietae
+Cascade torrent salamander	Rhyacotriton cascadae
+White-black tree frog	Boana alboniger|Boana allbonigra|Boana riojana|Carrizo's tree frog|Paku Khara tree frog|Hypsiboas alboniger
+Amapa tree frog	Boana dentei|Hypsiboas dentei
+Boana buriti	Hypsiboas buriti
+Boana freicanecae	Hypsiboas freicanecae|Frei Caneca Tree Frog
+Yungas tree frog	Boana balzani|Hypsiboas balzani
+Charuplaya tree frog	Boana callipleura|Hypsiboas callipleura
+Boana pombali	Hypsiboas pombali
+Demerara Falls tree frog	Boana cinerascens|Hypsiboas cinerascens|Rough-skinned green rree frog
+Anstisia rosea	Geocrinia rosea
+Salta tree frog	Boana marianitae|Hypsiboas marianitae
+Barro Branco tree frog	Boana secedens|Hypsiboas secedens
+Anstisia vitellina	Orange-bellied frog|Geocrinia vitellina
+Boana goiana	Hypsiboas goianus
+Eritrea clawed frog	Xenopus clivii
+Bouchia clawed frog	Xenopus pygmaeus
+Battersby's caecilian	Indotyphlus battersbyi
+Platyplectrum aganoposis	Lechriodus aganoposis
+Potamotyphlus kaupii	Potomotyphlus kaupii
+New Mexico spadefoot toad	southern spadefoot|Spea multiplicata|New Mexico spadefoot
+Fleay's barred frog	Mixophyes fleayi
+Puerto Rican wetland frog	Eleutherodactylus juanariveroi
+Uperodon palmatus	Ramanella palmata
+Sky-blue poison frog	Hyloxalus azureiventris
+Bokermann's casque-headed tree frog	Trachycephalus atlas|Bokermann's Casque-headed Treefrog
+Bronze caco	Cacosternum nanum
+Paramesotriton labiatus	Pachytriton labiatus|Paddletail newt
+Karoo dainty frog	Cacosternum karooicum|Karoo Caco
+Mountain frog	Philoria kundagungan|Red and yellow mountain frog
+Flood plain toadlet	Uperoleia inundata
+Aphantophryne nana	Oreophryne nana|Camiguin narrow-mouthed frog
+Sphagnum frog	Philoria sphagnicola|Philoria sphagnicolus
+Sandhill frog	Arenophryne rotunda
+Honduran brook frog	Duellmanohyla salvavida
+Northern toadlet	Uperoleia borealis
+Fat toadlet	Uperoleia crassa
+Blacksoil toadlet	Uperoleia trachyderma
+Mole toadlet	Uperoleia talpa
+Littlejohn's toadlet	Uperoleia littlejohni
+Wrinkled toadlet	Uperoleia rugosa
+Chamula mountain brook frog	Duellmanohyla chamulae
+Centralian tree frog	Ranoidea gilleni|Litoria gilleni
+Roth's tree frog	Litoria rothii
+Peppered tree frog	Litoria piperata|Ranoidea piperata
+Broad-palmed frog	Litoria latopalmata
+Freycinet's frog	Litoria freycineti|Wallum rocketfrog
+Hyalotos singadanae	Litoria singadanae
+Revealed frog	Litoria revelata
+Peron's tree frog	Litoria peronii
+Booroolong frog	Litoria booroolongensis
+Pearson's green tree frog	Litoria pearsoniana|Ranoidea pearsoniana
+Javan caecilian	Ichthyophis javanicus
+Hainan knobby newt	Tylototriton hainanensis
+Red-tailed knobby newt	Tylototriton kweichowensis
+Hyperolius hypsiphonus	Alexteroon hypsiphonus
+Lined tree frog	Litoria quadrilineata
+Black knobby newt	Tylototriton asperrimus
+Grant's big-eyed tree frog	Nyctimystes granti|Litoria granti
+Brazilian gold frog	Brachycephalus didactylus
+Alabama waterdog	Necturus alabamensis
+Southern leaf green tree frog	Litoria nudidigita|Narrow fringed tree frog|Ranoidea nudidigita
+Dwarf rocket frog	Litoria dorsalis
+Wahai tree frog	Litoria vagabunda
+Menemsorae tree frog	Litoria timida
+Baliem River Valley tree frog	Litoria umbonata
+Treasury Island tree frog	Litoria thesaurensis
+Wissel Lakes tree frog	Litoria wisselensis
+Mazumbai warty frog	Callulina kisiwamsitu
+Salmon-striped frog	Limnodynastes salmini|Steindachneras Frog
+Marbled frog	Limnodynastes convexiusculus
+Woodworker frog	Limnodynastes lignarius
+Superb banjo frog	Limnodynastes terraereginae|Northern Banjo Frog
+Cordillera Talamanca salamander	Bolitoglossa sooyorum
+La Palma salamander	Bolitoglossa subpalmata
+Dwarf Mexican tree frog	Tlalocohyla smithii
+Seepage salamander	Desmognathus aeneus
+Narrow-lined tree frog	Isthmohyla angustilineata
+Leptobatrachus flavescens	Litoria flavescens
+Tepuihyla tuberculosa	Ecnomiohyla tuberculosa
+Black Mountain boulder frog	Cophixalus saxatilis
+Georgetown salamander	Eurycea naufragia|San Gabriel Springs salamander
+Tapantí giant salamander	Bolitoglossa obscura
+Shasta salamander	Hydromantes shastae
+Jackson's climbing salamander	Bolitoglossa jacksoni
+El Cusuco salamander	Bolitoglossa diaphora|Mushroomtongue salamander
+Hartweg's climbing salamander	Bolitoglossa hartwegi
+Crater salamander	Bolitoglossa marmorea
+Oaxacan climbing salamander	Bolitoglossa macrinii
+Moaning frog	Heleioporus eyrei
+Two-lined climbing salamander	Bolitoglossa biseriata
+Cocle salamander	Bolitoglossa schizodactyla
+Zapotec salamander	Bolitoglossa zapoteca
+Sarcohyla calvicollina	Cerro Pelón tree frog|Plectrohyla calvicollina
+Victoria night frog	Astylosternus diadematus
+Caddo Mountain salamander	Plethodon caddoensis
+Scott Bar salamander	Scottbar salamander|Plethodon asupak
+Amietia chapini	Amietia amieti
+Round-tongued floating frog	Occidozyga martensii
+Seep frog	Occidozyga baluensis
+Sarcohyla cyanomma	blue-eyed aaquatic tree frog|Plectrohyla cyanomma
+Sarcohyla crassa	aquatic tree frog|Bogert's aquatic tree frog|Plectrohyla crassa
+Sarcohyla psarosema	speckled tree frog|Plectrohyla psarosema
+Sarcohyla siopela	mute tree frog|Voiceless tree frog|Plectrohyla siopela
+Northern gray-cheeked salamander	Plethodon montanus
+Fourche Mountain salamander	Plethodon fourchensis
+Marbled rubber frog	Phrynomantis annectens
+Dunn's salamander	Plethodon dunni
+Drewes' moss frog	Arthroleptella drewesii
+Sarcohyla robertsorum	Robert's tree frog|Plectrohyla robertsorum
+Nanohyla annamensis	Microhyla annamensis
+Philippine narrowmouth toad	Kaloula conjuncta
+Luzon narrow-mouthed frog	Kaloula rigida
+Southeastern dwarf salamander	Eurycea quadridigitata
+Nanohyla petrigena	Microhyla petrigena
+Sarcohyla charadricola	Puebla tree frog|Plectrohyla charadricola
+Sarcohyla labedactyla	grasping tree frog|Plectrohyla labedactyla
+Boulenophrys huangshanensis	Megophrys huangshanensis
+Sumatran puddle frog	Occidozyga sumatrana
+Western redback salamander	Plethodon vehiculum
+Ravine salamander	Plethodon richmondi
+Johnston's river frog	Amietia johnstoni
+Ololygon aromothyella	Scinax aromothyella
+Ayarzaguena's tree frog	white-lipped tree frog|Tepuihyla edelcae
+Schultze's stream frog	Ptychohyla leonhardschultzei
+Cloud forest stream frog	Ptychohyla euthysanota
+Kobayashi's horned frog	Megophrys kobayashii
+Landdros moss frog	Arthroleptella landdrosia|Landdroskop Chirping frog
+De Villiers' moss frog	Arthroleptella villiersi
+Minervarya charlesdarwini	Charles Darwin's frog|Rana charlesdarwini|Ingerana charlesdarwini
+Monte Duida tree frog	Tepuihyla aecii
+Upland burrowing tree frog	Smilisca dentata
+Northern Territory frog	Austrochaperina adelphe
+Brazilian slender-legged tree frog	Osteocephalus subtilis
+Liurana alpina	Ingerana alpina
+Liurana xizangensis	Ingerana xizangensis
+Banded stream frog	Strongylopus bonaespei
+Spiny-fingered horned toad	Megophrys spinata
+Xenophrys aceras	Megophrys aceras
+Omei horned toad	Megophrys omeimontis
+Bainskloof moss frog	Arthroleptella bicolor|Bainskloof Chirping Frog
+Boulenophrys brachykolos	Megophrys brachykolos|Short-legged horned toad
+Convex-tailed horned toad	Megophrys caudoprocta
+Kuatun horned toad	Megophrys kuatunensis
+Robust frog	Austrochaperina robusta|Robust Whistling Frog
+Strecker's chorus frog	Pseudacris streckeri
+Hispaniolan giant tree frog	Osteopilus vastus|Hispaniolan Giant Treefrog
+Marbled poison frog	Epipedobates boulengeri
+Jamaican laughing frog	brown tree frog|Osteopilus brunneus|Osteopilus ocellatus|Savanna-la-Mar tree frog
+Carchi Andes toad	Rhaebo colomai
+Phyllonastes heyeri	Noblella heyeri
+Phyllonastes myrmecoides	Noblella myrmecoides
+Palawan toadlet	Pelophryne albotaeniata
+Julianus uruguayus	Scinax uruguayus
+Ololygon longilinea	Scinax longilineus
+Zhangixalus chenfui	Rhacophorus chenfui
+Zhangixalus yaoshanensis	Rhacophorus yaoshanensis
+Zhangixalus hungfuensis	Hungfu whipping frog|Rhacophorus hungfuensis
+Callimedusa baltea	purple-sided leaf frog|Phyllomedusa baltea
+Leptomantis harrissoni	Brown tree frog|Rhacophorus harrissoni
+Jamaican snoring frog	Osteopilus crucialis
+Ololygon alcatraz	Scinax alcatraz
+Ololygon agilis	Scinax agilis
+Scinax elaeochroa	Scinax elaeochrous|Scinax elaeochraoa
+Rio Carauta stubfoot toad	Atelopus carauta
+Bronze coquí	Eleutherodactylus richmondi|Richmond's coqui|Richmond’s robber frog
+Brazilian heart-tongued frog	Phyllodytes kautskyi
+Centrolene peristicta	Glass frog|Centrolene peristictum
+Pithecopus centralis	Mato Grasso leaf frog|Phyllomedusa centralis
+Pacific horned frog	Ceratophrys stolzmanni
+Minervarya greenii	Sri Lanka paddy field frog|Fejervarya greenii
+Blanchard's cricket frog	Acris blanchardi|Acris crepitans blanchardi
+Centrolene pipilata	Amazon giant glass frog|Centrolene pipilatum
+Laos warty newt	Laotriton laoensis
+Centrolene notosticta	cordillera giant glass frog|Centrolene notostictum
+Venezuelan horned frog	Ceratophrys calcarata
+Centrolene lemniscata	Centrolene lemniscatum
+"Centrolene" azulae
+Centrolene bacata	Centrolene bacatum
+Centrolene gemmata	Centrolene gemmatum
+Callimedusa duellmani	purple and orange leaf frog|Phyllomedusa duellmani
+Noblella bagrecito	Psychrophrynella bagrecito
+Porthole tree frog	Charadrahyla taeniopus
+Chirixalus nongkhorensis	Chiromantis nongkhorensis
+Rohanixalus punctatus	Black-spotted bubble-nest frog|Chiromantis punctatus
+Orixalus carinensis	Burmese bubble-nest frog|Karin hills bush frog|Gracixalus carinensis
+Malesian frog	Limnonectes malesianus|Peat swamp frog
+Luzon fanged frog	Limnonectes macrocephalus
+Giant river frog	Limnonectes leporinus
+Southwestern toad	Anaxyrus mexicanus
+Zhangixalus puerensis	Puer treefrog|Rhacophorus puerensis
+Short-nosed green frog	Eleutherodactylus brevirostris
+Small disked frog	Limnonectes leytensis
+Woodworth's frog	L. woodworthi|Limnonectes woodworthi
+Italian edible frog	Pelophylax hispanicus
+Eastern golden frog	Pelophylax plancyi
+Giant Philippine frog	Limnonectes magnus
+Rich Mountain salamander	Plethodon ouachitae
+Sonoran green toad	Anaxyrus retiformis
+Sclerophrys danielae	Amietophrynus danielae
+Siamese cascade frog	Huia melasma
+Wijayarana modiglianii	Huia modiglianii
+Marojejy mantella	Mantella manery
+Zhenhai brown frog	Rana zhenhaiensis
+Peralta frog	Lithobates taylori|Rana taylori
+Montezuma leopard frog	Rana montezumae|Lithobates montezumae
+Highland frog	Rana maculata|Lithobates maculatus
+Imienpo Station frog	Glandirana emeljanovi
+Prince Charles stream tree frog	Hyloscirtus princecharlesi
+Amatola toad	Vandijkophrynus amatolicus
+Wushan horned toad	Megophrys wushanensis|Boulenophrys wushanensis
+Raorchestes andersoni	Anderson's bubble-nest frog|Theloderma andersoni
+Tsushima brown frog	Rana tsushimensis|Tsushima leopard frog
+Holst's frog	Rana holsti
+Hogsback frog	Hogsback Chirping Frog|Rattray's frog|Anhydrophryne rattrayi
+Lago de las Minas frog	Lithobates chichicuahutla
+Tlaloc's leopard frog	Lithobates tlaloci
+Charta tree frog	Hyloscirtus denticulentus
+Red-backed poison frog	Ranitomeya reticulata
+Web-footed coquí	Eleutherodactylus karlschmidti
+Pseudophilautus viridis	Raorchestes viridis
+Arizona toad	Anaxyrus microscaphus
+Mink frog	Lithobates septentrionalis
+Spiny toad	Bufo spinosus
+Arroyo toad	Anaxyrus californicus
+Hokuriku salamander	Hynobius takedai
+Chinese salamander	Hynobius chinensis
+Chinhai spiny newt	Chinhai salamander|Echinotriton chinhaiensis
+Banahao forest frog	Platymantis banahao
+Panay forest frog	Platymantis panayensis
+Uganda clawed frog	Xenopus ruwenzoriensis
+Santa Barbara moss salamander	Moss salamander|Nototriton limnospectator
+Mount Data forest frog	Platymantis subterrestris
+Negros forest frog	Platymantis negrosensis
+Copper-backed brood frog	Pseudophryne raveni
+Naomi's forest frog	Platymantis naomii
+Large toadlet	Pseudophryne major
+Relictual slender salamander	Batrachoseps relictus
+Ololygon ranki	Scinax ranki
+Mabee's salamander	Ambystoma mabeei
+Winter climbing salamander	Bolitoglossa hiemalis
+Cerro Pital salamander	Mushroomtongue salamander|Bolitoglossa synoria
+Walker's salamander	Bolitoglossa walkeri
+Savage's salamander	Bolitoglossa savagei
+Rilett's climbing salamander	Bolitoglossa riletti|Rilett's mushroomtongue salamander
+Yarumal climbing salamander	Bolitoglossa vallecula
+Wake's hidden salamander	Cryptotriton wakei|Hidden salamander
+Cordillera Central salamander	Bolitoglossa nigrescens
+Robust climbing salamander	Bolitoglossa robusta
+Hylambates leonardi	Phlyctimantis leonardi
+San Gabriel slender salamander	Batrachoseps gabrieli
+Ololygon melloi	Scinax melloi
+Ololygon atrata	Scinax atratus
+Ololygon canastrensis	Scinax canastrensis
+Ololygon brieni	Scinax brieni
+Ololygon kautskyi	Scinax kautskyi
+Ololygon littorea	Scinax littoreus
+Ololygon luizotavioi	Scinax luizotavioi
+Rheohyla	Ecnomiohyla miotympanum|small-eared hyla|small-eared tree frog|Rheohyla miotympanum
+Ololygon heyeri	Scinax heyeri
+Ololygon humilis	Scinax humilis
+Ololygon obtriangulata	Scinax obtriangulatus
+Schilluk ridged frog	Ptychadena schillukorum
+Streamside salamander	Ambystoma barbouri
+Durango salamander	Ambystoma silvense
+Niceforo's marsupial frog	Gastrotheca nicefori
+Williamson's marsupial frog	Gastrotheca williamsoni|Rana Marsupial De Williams
+Gold-spotted marsupial frog	Gastrotheca aureomaculata
+Northern tinker frog	Taudactylus rheophilus
+Kroombit tinker frog	Taudactylus pleione
+"Colostethus" ruthveni	Santa Marta poison arrow frog
+Puxiong salamander	Pseudohynobius puxiongensis|Protohynobius puxiongensis
+Asterophrys slateri	Metamagnusia slateri
+Frigate Island caecilian	Hypogeophis rostratus
+Ruiz's marsupial frog	Gastrotheca ruizi
+Mount Glorious day frog	Mount Glorious torrent frog|Taudactylus diurnus
+Walker's marsupial frog	Gastrotheca walkeri|Marsupial frog|Rana Marsupial Cornuda
+Yellow mottled coqui	Eleutherodactylus lentus|Virgin Islands robber frog
+Polkadot poison frog	Oophaga arborea
+Geminis' dart frog	Andinobates geminisae
+Cricket coquí	Cricket robber frog|Eleutherodactylus gryllus
+Melodius coquí	Eleutherodactylus wightmanae|Wightman’s robber frog
+Pristimantis unistrigatus	Eleutherodactylus unistrigatus|Striped Robber Frog
+Tasmanian froglet	Crinia tasmaniensis
+Baoruco burrowing frog	Eleutherodactylus hypostenor
+Virgin Islands coquí	Eleutherodactylus schwartzi
+Goldfield's bull frog	Neobatrachus wilsmorei
+Humming frog	Neobatrachus pelobatoides
+Northern burrowing frog	Neobatrachus aquilonius
+Shoemaker frog	Neobatrachus sutor
+Common splayfoot salamander	Chiropterotriton chiropterus
+Chignahuapan splayfoot salamander	Chiropterotriton orculus
+Gristle-headed splayfoot salamander	Chiropterotriton chondrostega
+Pygmy splayfoot salamander	Chiropterotriton lavae
+Baja Verapaz salamander	Cryptotriton veraepacis|Baja Verepaz' salamander
+Andes giant glass frog	Espadarana andina
+Leptobrachella heteropus	Leptolalax heteropus
+Leptobrachella maura	Leptolalax maurus
+Leptobrachella picta	Painted slender litter frog|Leptolalax pictus
+Leptobrachella tuberosa	Leptolalax tuberosus
+False western froglet	Crinia pseudinsignifera
+Rattling froglet	clinking froglet|Glauert's froglet|Crinia glauerti
+Niceforonia elassodiscus	Cuyuja robber frog|Hypodactylus elassodiscus|Eleutherodactylus elassodiscus
+Niceforonia dolops	Hypodactylus dolops|Eleutherodactylus dolops
+Eastern sign-bearing froglet	Crinia parinsignifera
+Proceratophrys phyllostomus	Proceratophrys phyllostoma
+Sloane's froglet	Crinia sloanei
+Small western froglet	Crinia subinsignifera
+Leptobrachella pluvialis	Leptolalax pluvialis
+Squelching froglet	Crinia insignifera|Sign-bearing froglet
+Remote froglet	Crinia remota
+Proceratophrys salvatori	Odontophrynus salvatori
+Knysna banana frog	Afrixalus knysnae
+Palmar tree frog	Boana pellucens|Palm tree frog|Hypsiboas pellucens
+Boana stenocephala	Hypsiboas stenocephalus
+Banded banana frog	Afrixalus fulvovittatus
+Boana leucocheila	Boana leucocheilus|Hypsiboas leucocheilus
+Imbabura tree frog	Boana picturata|Hypsiboas picturatus
+Rhinatrema nigrum	Epicrionops niger
+Ridge tail salamander	Pseudoeurycea obesa
+Savannah forest tree frog	Leptopelis bufonides
+Bocage's tree frog	Leptopelis bocagii
+Columbia torrent salamander	Rhyacotriton kezeri
+Red tree frog	Leptopelis rufus
+Campo Grande tree frog	Boana cymbalum|Hypsiboas cymbalum
+Boana riojana	Hypsiboas riojanus
+Hoogmoed's tree frog	Hypsiboas roraima
+Boana beckeri	Hypsiboas beckeri
+Boana latistriata	Hypsiboas latistriatus
+Anstisia lutea	Geocrinia lutea
+Thomasset's Seychelles frog	Sooglossus thomasseti|Thomasset’s frog
+Two-coloured caecilian	Epicrionops bicolor
+Algerian ribbed newt	Pleurodeles nebulosus
+Barbour's tree frog	Barbour’s forest tree frog|Leptopelis barbouri
+Idaho giant salamander	Dicamptodon aterrimus
+Tai forest tree frog	Leptopelis occidentalis
+Calabresi's bullfrog	Pyxicephalus obbianus
+Mozambique forest tree frog	Brown-backed Tree Frog|Mozambique Tree Frog|Leptopelis mossambicus
+Platyplectrum platyceps	Lechriodus platyceps
+Serranobatrachus sanctaemartae	Pristimantis sanctaemartae
+Nectocaecilia	Nectocaecilia petersii
+Northern barred frog	Mixophyes schevilli
+Uperodon obscurus	Sri Lanka dot frog|Ramanella obscura
+Niceforonia peraccai	Hypodactylus peraccai
+Niceforonia fallaciosa	Hypodactylus fallaciosus
+Richmond frog	Richmond’s frog|Philoria richmondensis
+Katanga caco	Cacosternum leleupi
+Jabiru toadlet	Uperoleia arenicola
+Pugh's frog	Baw baw frog|Philoria pughi
+Whistling rain frog	Breviceps sopranus
+Tanami toadlet	Uperoleia micromeles
+Russell's toadlet	Uperoleia russelli
+Small toadlet	Uperoleia minima
+Dusky toadlet	Uperoleia fusca
+Glandular toadlet	Uperoleia glandulosa
+Derby toadlet	Uperoleia aspera
+Mjoberg's toadlet	Uperoleia mjobergii
+Alexandria toadlet	Uperoleia orientalis
+Martin's toadlet	Uperoleia martini
+Mozambique ridged frog	Broad-banded Grass Frog,|Ptychadena mossambica
+Spot-tailed warty newt	Paramesotriton caudopunctatus
+Tyler's toadlet	Uperoleia tyleri
+Rose's rain frog	Breviceps rosei|Rose's Blaasop|Rose's rainfrog|Rose's short-headed frog|sand rain frog
+Smooth toadlet	Uperoleia laevigata
+Niceforonia lucida	Cannatella's Andes frog|Hypodactylus lucida
+Plains brown tree frog	Litoria paraewingi
+Hyperolius microps	Hyperolius acuticeps
+Chattering rock frog	Litoria staccato
+Sandyrana hunti	Nyctimystes hunti|Litoria hunti
+Exochohyla hilli	Litoria hilli
+Amnihyla spartacus	Litoria spartacus
+Amnihyla scabra	Litoria scabra
+Golden puddle frog	Phrynobatrachus auritus
+Common mist frog	Ranoidea rheocola|Litoria rheocola
+Chenggong fire belly newt	Hypselotriton chenggongensis
+Upper Laos caecilian	Ichthyophis laosensis
+Pointed-headed caecilian	Ichthyophis acuminatus
+Dwarf waterdog	Necturus punctatus
+Wenxian knobby newt	Tylototriton wenxianensis
+Brown River tree frog	Litoria vocivincens
+Platypelis cowanii	Cophyla cowanii
+Orange-thighed frog	Litoria xanthomera|Ranoidea xanthomera
+Long-thumbed frog	barking marsh frog|Limnodynastes fletcheri
+Platypelis pollicaris	Cophyla pollicaris
+Spencer's burrowing frog	Platyplectrum spenceri
+Atoyac web-footed salamander	Bolitoglossa oaxacensis
+Taylor's climbing salamander	Bolitoglossa taylori
+Allegheny Mountain dusky salamander	Desmognathus ochrophaeus
+Godman's tree frog	Godman's treefrog|Tlalocohyla godmani
+Holbrook's southern dusky salamander	Desmognathus auriculatus
+Continental Divide tree frog	Isthmohyla graceae
+Paramo Frontino salamander	Bolitoglossa hypacra
+Shadowy web-footed salamander	Bolitoglossa sombra
+San Marcos salamander	Eurycea nana
+Sand frog	Heleioporus psammophilus
+Limestone salamander	Hydromantes brunus
+Hosmer's frog	Cophixalus hosmeri
+Oklahoma salamander	Eurycea tynerensis
+Salado Springs salamander	Eurycea chisholmensis
+Scanty frog	Cophixalus exiguus
+Coal-black salamander	Bolitoglossa anthracina
+Magnificent web-footed salamander	Bolitoglossa magnifica
+El Copé giant salamander	Bolitoglossa copia
+Camron climbing salamander	Bolitoglossa lignicolor|Camron mushroomtongue salamander
+Holy-mountain salamander	Bolitoglossa heiroreias
+Ecuadorian climbing salamander	Bolitoglossa equatoriana
+Dwarf climbing salamander	Bolitoglossa minutula|Mushroomtongue salamander
+Lincoln's climbing salamander	Bolitoglossa lincolni
+Amazon climbing salamander	Bolitoglossa palmata
+Cukra climbing salamander	Bolitoglossa striatula
+Cerro Pando salamander	Bolitoglossa compacta
+Camp Sasardi salamander	Bolitoglossa cuna
+Charadrahyla juanitae	Exerodonta juanitae|Juanita's earless treefrog
+Jemez Mountains salamander	Plethodon neomexicanus
+Northern zigzag salamander	Plethodon dorsalis
+Mixtured pygmy frog	Microhyla mixtura
+Sulawesian puddle frog	Occidozyga celebensis
+Pine forest stream frog	Ptychohyla macrotympanum
+Del Norte salamander	Plethodon elongatus
+Ozark zigzag salamander	Plethodon angusticlavius
+Pigeon Mountain salamander	Plethodon petraeus
+Quilticohyla acrochorda	Quiltichrohyla acrochorda|warty mountain stream frog|Ptychohyla acrochorda
+Big Levels salamander	Plethodon sherando
+Nanohyla annectens	Larut Hills Rice Frog|Microhyla annectens
+Painted narrowmouth toad	Kaloula picta
+Nanohyla perparva	Microhyla perparva
+West Virginia spring salamander	Gyrinophilus subterraneus
+Weller's salamander	Plethodon welleri
+Shenandoah salamander	Plethodon shenandoah
+Sarcohyla miahuatlanensis	Sierra Miahuatlan spikethumb tree frog|Plectrohyla miahuatlanensis
+Inyangani river frog	Amietia inyangae
+Atlantihyla panchoi	Ptychohyla panchoi
+Chinamococh stream frog	Quilticohyla sanctaecrucis|Ptychohyla sanctaecrucis
+Guerreran stream frog	Quilticohyla erythromma|Ptychohyla erythromma
+Shaping horned toad	Megophrys shapingensis
+Boulenophrys shuichengensis	Megophrys shuichengensis
+Wawu horned toad	Megophrys wawuensis
+Variegated tree frog	vareigated tree frog|Megastomatohyla mixomaculata
+Great piebald horned toad	Megophrys giganticus
+Xenophrys major	Megophrys major
+Boettger's horned toad	Megophrys boettgeri
+Sacramento Mountain salamander	Aneides hardii
+Slender frog	Austrochaperina gracilipes
+Jade tree frog	Zhangixalus dulitensis|Rhacophorus dulitensis
+Hispaniolan yellow tree frog	Osteopilus pulchrilineatus|Hispaniolan Yellow Treefrog
+Spotted chorus frog	Pseudacris clarkii
+Hylarana glandulosa	Pulchrana glandulosa
+Phyllonastes lynchi	Noblella lynchi
+Chiasmocleis alagoana	Chiasmocleis alagoanus
+Syncope jimi	Chiasmocleis jimi
+Scarlet harlequin toad	Atelopus sorianoi|Cloud forest stubfoot toad
+Green and red venter harlequin toad	Atelopus pinangoi
+Callimedusa ecuatoriana	Agua Rica leaf frog|Phyllomedusa ecuatoriana
+Callimedusa perinesos	orange-spotted leaf frog|Phyllomedusa perinesos
+Phyllonastes lochites	Noblella lochites
+South American common toad	Rhinella margaritifera
+Blue-spotted tree frog	blue-spotted bush frog|Rhacophorus cyanopunctatus
+Ololygon flavoguttata	Scinax flavoguttatus
+Hedrick's coquí	Eleutherodactylus hedricki|Hedrick’s robber frog
+Alagoas heart-tongued frog	Phyllodytes acuminatus
+Maracas heart-tongued frog	Phyllodytes tuberculosus
+Alhandra heart-tongued frog	Phyllodytes brevirostris
+Cycloramphus carvalhoi	Carvalho's Button Frog|Cycloramphus heyeri
+Nymphargus balionotus	Glass frog|Mindo Cochran frog|Cochranella balionota
+Smith's wrinkled frog	Alcalus tasanae
+Minervarya brevipalmata	Fejervarya brevipalmata
+Minervarya rufescens	Reddish Burrowing Frog|Fejervarya rufescens
+"Centrolene" petrophilum
+Stumpffia pygmaea	Rhombophryne pygmaea
+Hyalinobatrachium cappellei	Hyalinobatrachium crurifasciatum
+Microkayla kempffi	Psychrophrynella kempffi
+Centrolene daidalea	Centrolene daidaleum
+Hidden-ear frog	Cyclorana cryptotis
+Nanorana minica	Paa minica
+Leyte tree frog	Philautus leitensis
+Mottled tree frog	Philautus poecilius
+Ectopoglossus atopoglossus	Anomaloglossus atopoglossus
+Appalachian mountain chorus frog	Pseudacris brachyphona|Mountain Chorus Frog
+Upland chorus frog	Pseudacris feriarum
+"Centrolene" guanacarum
+"Centrolene" medemi
+Microkayla wettsteini	Psychrophrynella wettsteini|Phrynopus wettsteini
+Microkayla iatamasi	Andes frog|Psychrophrynella iatamasi
+Main's frog	Cyclorana maini
+Smallskin tree frog	Boana microderma|Hypsiboas microderma
+Microkayla adenopleura	Psychrophrynella adenopleura
+Spine-fingered tree frog	Spinefinger tree frog|Charadrahyla trux
+Microkayla pinguis	Psychrophrynella pinguis
+Southern giant salamander	Isthmura maxima
+Chirixalus cherrapunjiae	Chiromantis cherrapunjiae
+Western tree frog	Charpa tree frog|Nagercoil whipping frog|Western Ghats Tree frog|Polypedates occidentalis
+Cuban pine toad	Peltophryne cataulaciceps
+Eastern Mindanao frog	Limnonectes diuatus
+Corrugated frog	Limnonectes laticeps
+Sand toad	Cape Sand Toad|Vandijkophrynus angusticeps
+Leptomantis rufipes	Malaysian flying frog|Rhacophorus rufipes
+Bates's tree toad	Nectophryne batesii|Bates' tree toad
+La Selle red-legged frog	Eleutherodactylus furcyensis
+Khaki bromeliad frog	Eleutherodactylus fowleri
+La Hotte bush frog	Eleutherodactylus bakeri|La Hotte landfrog
+Grass coquí	Eleutherodactylus brittoni
+Yonahlossee salamander	Plethodon yonahlossee
+La Planada poison frog	Ameerega andina
+Pine toad	Incilius occidentalis
+False green robber frog	Eleutherodactylus chlorophenax
+Orixalus ananjevae	Kurixalus ananjevae|Chirixalus ananjevae
+Amnirana lepus	Hylarana lepus
+Malcolm's Ethiopian toad	Malcolm’s Ethiopia toad|Altiphrynoides malcolmi
+Sumatran torrent frog	Huia sumatrana
+Sphenophryne schlaginhaufeni	Liophryne schlaginhaufeni
+Relict leopard frog	Lithobates onca
+Patzcuaro frog	Lithobates dunni
+Mississippi gopher frog	Dusky gopher frog|Lithobates sevosus
+Island leopard frog	Lithobates miadis
+Papurana celebensis	Celebes frog|Hylarana celebensis
+Confusing poison frog	Ameerega maculata
+Moore's frog	Rana johni
+Rio Chingual Valley tree frog	Hyloscirtus pantostictus
+Bromeliad tree frog	Bromeliohyla bromeliacia|Rana arboricula de bromelia|Bromeliad treefrog
+Morona-Santiago tree frog	Hyloscirtus pacha
+Sierra Madre frog	Lithobates sierramadrensis
+Jahn's tree frog	Hyloscirtus jahni
+Sarrabus' cave salamander	Sette Fratelli cave salamander|Speleomantes sarrabusensis
+Tonkin Asian frog	Quasipaa delacouri
+Romerus hainanus	Hainan small tree frog|Liuixalus hainanus
+Emei music frog	Babina daunchina
+Vaillant's frog	Lithobates vaillanti
+Tibetan toad	Bufo tibetanus
+Florida bog frog	Lithobates okaloosae
+Little Mexican toad	Anaxyrus kelloggi
+Perret's snout-burrower	Hemisus perreti
+Olive snout-burrower	Hemisus olivaceus
+Turkestanian salamander	Hynobius turkestanicus
+Hypogeophis sechellensis	Grandisonia sechellensis
+Hypogeophis larvatus	Grandisonia larvata
+Hypogeophis alternans	Grandisonia alternans
+Douglas' toad	Pseudophryne douglasi
+Northern banana salamander	Bolitoglossa rufescens
+Brame's climbing salamander	Bolitoglossa bramei
+Cortes salamander	Cryptotriton nasalis|Lungless salamander|Cortez' hidden salamander
+Southern banana salamander	Bolitoglossa occidentalis
+Stuart's salamander	Bolitoglossa stuarti
+Alvarez del Toro's hidden salamander	Cryptotriton alvarezdeltoroi
+Silverstone's salamander	Bolitoglossa silverstonei
+Northwestern climbing salamander	Bolitoglossa sima
+Yellow-legged mushroomtongue salamander	Mushroomtongue salamander|Bolitoglossa flavimembris
+O'Donnell's salamander	Mushroomtongue salamander|Bolitoglossa odonnelli
+Hell Hollow slender salamander	Batrachoseps diabolicus
+Kings River slender salamander	Batrachoseps regius
+Kern Plateau salamander	Batrachoseps robustus
+Oregon slender salamander	Batrachoseps wrighti
+Lesser slender salamander	Batrachoseps minor
+San Simeon slender salamander	Batrachoseps incognitus
+Southern toadlet	Pseudophryne semimarmorata
+Rough ridged frog	Ptychadena bunoderma
+Reticulated flatwoods salamander	Ambystoma bishopi
+Delicate-skinned salamander	Ambystoma bombypellum
+Tico salamander	Bolitoglossa tica
+Yellow-spotted salamander	Pseudohynobius flavomaculatus
+Gunther's robber frog	Craugastor omiltemanus
+Asterophrys eurydactyla	Pseudocallulops eurydactylus
+"Prostherapis" dunni	Colostethus dunni
+Sharp snouted day frog	Taudactylus acutirostris
+Leptobrachium liui	Vibrissaphora liui
+Usambara torrent frog	Arthroleptides martiensseni
+Hispaniolan yellow-mottled frog	Eleutherodactylus pictissimus
+Spiny giant frog	Eleutherodactylus nortoni|Spiny green frog
+Barahona rock frog	Eleutherodactylus alcoae
+Mona coqui	Eleutherodactylus monensis
+Spotted paddle-tail newt	Pachytriton brevipes
+Sudell's frog	Neobatrachus sudellae|Neobatrachus sudelli
+Painted burrowing frog	Neobatrachus pictus
+Tawny frog	Neobatrachus fulvus
+Arboreal splayfoot salamander	Chiropterotriton arboreus
+Leptobrachella hamidi	Asian toad|Leptolalax hamidi
+Mount Nimba screeching frog	Arthroleptis nimbaensis
+Eungella torrent frog	Taudactylus eungellensis
+La Brea poison frog	Oophaga occultator
+Myers' Surinam toad	Pipa myersi
+South China giant salamander	Andrias sligoi
+Niceforonia aderca	Hypodactylus adercus|Eleutherodactylus adercus
+Leptobrachella dringi	Leptolalax dringi
+Allobates peruvianus	Peru rocket frog|Hyloxalus peruvianus
+Paruwrobates whymperi	Hyloxalus whymperi|Colostethus whymperi
+Decorated running frog	Kassina decorata
+Arrabal's Suriname toad	Pipa arrabali
+Paramo robber frog	Pristimantis paramerus
+Tachiramantis tayrona	Pristimantis tayrona
+Nigeria banana frog	Afrixalus nigeriensis
+Bischoff's tree frog	Boana bischoffi|Hypsiboas bischoffi
+Serranobatrachus carmelitae	Pristimantis carmelitae
+Musole Forest tree frog	Leptopelis brevipes
+Husain's caecilian	Ichthyophis husaini
+Hobbs' tree frog	Boana hobbsi|Hypsiboas hobbsi
+Boana palaestes	Hypsiboas palaestes
+Lower Andes tree frog	Hypsiboas melanopleura
+Hutchins' tree frog	Boana hutchinsi|Hypsiboas hutchinsi
+La Escalera tree frog	Boana sibleszi|Hypsiboas sibleszi
+Benitez's tree frog	Boana benitezi|Boana pulidoi|Hypsiboas benitezi
+Weigel's toad	Notaden weigeli
+Muscular salamander	Pseudoeurycea papenfussi
+Boana jimenezi	Jimenez' tree frog|Hypsiboas jimenezi
+Smooth-skinned forest frog	Platymantis levigatus
+Aphantophryne parkeri	Oreophryne parkeri
+Mountain caco	Cacosternum parvum
+Wanggao warty newt	Paramesotriton fuzhongensis
+Small-headed toadlet	Uperoleia capitulata
+Niceforonia araiodactyla	Hypodactylus araiodactylus|Eleutherodactylus araiodactylus
+Broadley's ridged frog	Ptychadena broadleyi
+Ansorge's ridged frog	Ptychadena ansorgii
+Viridihyla christianbergmanni	Litoria christianbergmanni
+Sandyrana sauroni	Dryopsophus sauroni|Nyctimystes sauroni|Ranoidea sauroni|Litoria sauroni
+Small frog	bleating water-holding frog|Cyclorana manya|Litoria manya|Ranoidea manya
+Sandyrana purpureolata	Litoria purpureolata|Nyctimystes purpureolatus
+Myersiohyla liliae	Hypsiboas liliae
+Amnihyla rara	Ranoidea rara|Litoria rara
+Nasutibatrachus mareku	Litoria mareku
+Hyalotos richardsi	Litoria richardsi
+Nyctimystes zweifeli	Zweifel's big-eyed tree frog|Litoria zweifeli
+Hyperolius jynx	Alexteroon jynx
+Hyperolius obstetricans	Alexteroon obstetricans
+Seychelles palm frog	Sechellophryne pipilodryas
+Spinular night frog	Nyctibatrachus acanthodermis
+Tapping nursery frog	Cophixalus aenigma
+Cumberland dusky salamander	Desmognathus abditus
+Shovelnose salamander	Desmognathus marmoratus
+Black mountain salamander	Desmognathus welteri
+Carolina mountain dusky salamander	Desmognathus carolinensis
+Santeetlah dusky salamander	Desmognathus santeetlah
+Plectrohyla insolita	Isthmohyla insolita
+McDonald's frog	Cophixalus mcdonaldi
+Buzzing frog	Cophixalus bombiens
+Neglected frog	Cophixalus neglectus
+Cape York frog	Cophixalus peninsularis
+Barton Springs salamander	Eurycea sosorum
+Mérida cable car frog	Pristimantis telefericus
+Mountain-top nursery frog	Cophixalus monticola
+Many-ribbed salamander	Eurycea multiplicata
+Blue Ridge two-lined salamander	Eurycea wilderae
+Chamberlain's dwarf salamander	Eurycea chamberlaini
+Elegant frog	Beautiful nursery-frog|Cophixalus concinnus
+Franklin's climbing salamander	Bolitoglossa franklini|Mushroomtongue salamander
+Guaramacal salamander	Bolitoglossa guaramacalensis
+Cope's climbing salamander	Bolitoglossa morio
+Dunn's climbing salamander	Bolitoglossa dunni|Mushroomtongue salamander
+Hotel Zaracay salamander	Bolitoglossa chica
+Longest climbing salamander	Bolitoglossa longissima
+Orphan salamander	Bolitoglossa capitana
+Tapanti climbing salamander	Bolitoglossa epimela
+Guerreran climbing salamander	Bolitoglossa hermosa
+Finca Chibigui salamander	Bolitoglossa medemi
+Alberch's salamander	Bolitoglossa alberchi
+Oak forest salamander	Bolitoglossa cuchumatana
+Meliana climbing salamander	Bolitoglossa meliana|Mushroomtongue salamander
+Rio Santa Rosa salamander	Bolitoglossa digitigrada
+Cloud forest salamander	Bolitoglossa carri
+Coban climbing salamander	Bolitoglossa helmrichi
+Monte Escondido salamander	Bolitoglossa decora
+Rio Quiri salamander	Bolitoglossa gracilis
+Quebrada Valverde salamander	Bolitoglossa diminuta
+San Gil climbing salamander	Bolitoglossa nicefori
+Millville climbing salamander	Bolitoglossa cerroensis
+Salvin's salamander	Bolitoglossa salvinii|Salvin's mushroomtongue salamander
+Sphenophryne crassa	Oxydactyla crassa
+Larch Mountain salamander	Plethodon larselli
+Blue Ridge gray-cheeked salamander	Plethodon amplus
+Louisiana slimy salamander	Plethodon kisatchie
+Kiamichi slimy salamander	Plethodon kiamichi
+Cumberland Plateau salamander	Plethodon kentucki
+Cheoah Bald salamander	Plethodon cheoah
+Ainsworth's salamander	Plethodon ainsworthi
+Cow Knob salamander	Plethodon punctatus|White-spotted salamander
+Nanohyla nanapollexa	Microhyla nanapollexa
+Nanohyla marmorata	Microhyla marmorata
+Sphenophryne coggeri	Oxydactyla coggeri
+Sphenophryne stenodactyla	Oxydactyla stenodactyla
+Sphenophryne brevicrus	Oxydactyla brevicrus
+Red-legged salamander	Plethodon shermani
+Berry Cave salamander	Gyrinophilus gulolineatus
+Gorzula's Amazon tree frog	Tepuihyla rimarum
+Spotted rubber frog	Phrynomantis affinis
+Leptomantis bimaculatus	Rhacophorus bimaculatus
+Chimanimani stream frog	Strongylopus rhodesianus
+Namaqua stream frog	Strongylopus springbokensis
+Leptomantis fasciatus	banded flying frog|banded tree frog|Rhacophorus fasciatus
+Oaxacan yellow tree frog	Megastomatohyla pellita
+Robinson's tree frog	Rhacophorus robinsonii
+Ectopoglossus lacrimosus	Colostethus lacrimosus|Anomaloglossus lacrimosus
+Xenophrys lekaguli	Megophrys lekaguli
+Rough-skinned horned toad	Megophrys palpebralespinosa
+Green bromeliad frog	Osteopilus wilderi
+Yellow bromeliad frog	Osteopilus marianae
+Zhangixalus jarujini	Rhacophorus jarujini
+Qosqophryne gymnotis	Bryophryne gymnotis
+Werner's toad	Rhaebo nasicus|Sapo Narigudo
+Ololygon peixotoi	Scinax peixotoi
+Cloud forest tree frog	Megastomatohyla nubicola
+Rough sand frog	Tomopterna tuberculosa
+Leptomantis gauni	Inger's flying frog|short-nosed tree frog|Rhacophorus gauni
+Baoruco hammer frog	Robber frog|Eleutherodactylus armstrongi
+Half-stripe bromeliad frog	Eleutherodactylus heminota
+Piping peeping frog	Eleutherodactylus syristes
+Ecuadorian horned frog	Ceratophrys testudo
+Palenque poison frog	Ameerega erythromos
+Hylarana leptoglossa	Hydrophylax leptoglossa
+Hylarana nicobariensis	Amnirana nicobariensis
+Syncope tridactyla	Chiasmocleis tridactyla
+Nymphargus mariae	Maria's Giant Glass Frog|Centrolene mariae
+Bamileke plateau frog	Amnirana longipes
+Ivory Coast Frog	Amnirana occidentalis
+Minervarya teraiensis	Terai Cricket Frog|Fejervarya teraiensis
+Valle tree frog	Boana rubracyla|Hypsiboas rubracylus
+Rueppel's big-eyed tree frog	Nyctimystes rueppelli|Ranoidea rueppelli|Litoria rueppelli
+Zakerana syhadrensis	Sahyadri Cricket Frog|Fejervarya syhadrensis
+Stumpffia gimmeli	Rhombophryne gimmeli
+New Holland frog	Cyclorana novaehollandiae
+Noblella usurpator	Psychrophrynella usurpator
+Knife-footed frog	Cyclorana cultripes|desert collared-frog|olive water-holding frog|Ranoidea cultripes
+Caatinga horned frog	Ceratophrys joazeirensis
+Pithecopus megacephalus	Large-headed leaf frog|Phyllomedusa megacephala
+Yellowbelly voiceless tree frog	Yellow-bellied voiceless tree frog|Charadrahyla altipotens
+Centrolene venezuelensis	Centrolene venezuelense
+Lema tree frog	Boana lemai|Hypsiboas lemai
+Cuetzalan salamander	Aquiloeurycea quetzalanensis
+Pseudophilautus hallidayi	Philautus hallidayi
+Limnonectes ghoshi	Euphlyctis ghoshi
+Samkos bush frog	Chiromantis samkosensis
+Cuban high-crested toad	Peltophryne gundlachi
+Cuban long-nosed toad	Peltophryne longinasus
+Glyphoglossus smithi	Calluella smithi
+Philippine small-disked frog	Limnonectes parvus
+Giant Visayan frog	Limnonectes visayanus
+Limnonectes rhacoda	Limnonectes rhacodus
+Inyanga toad	Vandijkophrynus inyangae
+Phrynoidis juxtasper	Phrynoidis juxtaspera
+Tonkin frog	Odorrana bacboensis
+Stumpffia tetradactyla	Rhombophryne tetradactyla
+Hylophorbus infulatus	Hylophorbus infulata
+Loveridge's tree frog	Myersiohyla loveridgei
+Jeweled toad	Incilius gemmifer
+Nesorohyla	Myersiohyla kanaima
+Western slimy salamander	Plethodon albagula
+Southern red-backed salamander	Plethodon serratus
+Wehrle's salamander	Plethodon wehrlei
+Weining frog	Pseudorana weiningensis
+Eastern crested toad	Peltophryne fracta
+Papurana attigua	Similar frog|Hylarana attigua
+Western giant toad	Peltophryne fustiger
+Mountain toad	Incilius cavifrons
+Sanguirana mearnsi	Sanguirana albotuberculata
+Philippine toad	Ingerophrynus philippinicus
+Cannatella's plump toad	Osornophryne talipes
+Guacamayo plump toad	Osornophryne guacamayo
+Oxapampa poison frog	Ameerega planipaleae
+Silverstone's poison frog	Ameerega silverstonei
+Mexican cascades frog	Lithobates pustulosus|Rana pustulosa
+Osgood's Ethiopian toad	Altiphrynoides osgoodi
+Sphenophryne rhododactyla	Liophryne rhododactyla
+Sphenophryne similis	Liophryne similis
+Sphenophryne rubra	Liophryne rubra
+Sphenophryne allisoni	Liophryne allisoni
+Sphenophryne dentata	Liophryne dentata
+Plateau brown frog	Rana kukunoris
+Sichuan frog	Rana shuchinae
+Sylvirana spinulosa	Fine-spined frog|Spiny frog|Hylarana spinulosa
+Sylvirana maosonensis	Mao-son frog|maoson frog|Hylarana maosonensis
+Warszewitsch's frog	Lithobates warszewitschii|Rana warszewitschii
+Chalcorana raniceps	Hydrophylax raniceps|Hylarana raniceps
+Maya Mountains frog	Lithobates juliani|Rana juliani
+Smooth-backed frog	Lithobates psilonota|Rana psilonota
+El Pepino tree frog	Hyloscirtus torrenticola
+Zweifel's frog	Lithobates zweifeli
+Sumatra toad	Duttaphrynus sumatranus
+Bufo stuarti	Stuart's Toad|Duttaphrynus stuarti
+Cave squeaker	Arthroleptis troglodytes
+Pilalo tree frog	Hyloscirtus ptychodactylus
+Roque tree frog	Hyloscirtus phyllognathus
+Merida Andes tree frog	Hyloscirtus platydactylus
+Western Andes tree frog	Hyloscirtus sarampiona
+Greater bromeliad tree frog	Bromeliohyla dendroscarta|Greater bromeliad treefrog
+Hewitt's moss frog	Natal Chirping Frog|Natal Moss Frog|Anhydrophryne hewitti
+Simmons's tree frog	Simmons' treefrog|Hyloscirtus simmonsi
+Linda's tree frog	Linda's treefrog|Hyloscirtus lindae
+Lynch's Colombian tree frog	Lynch's colombian treefrog|Hyloscirtus lynchi
+Papallacta tree frog	Hyloscirtus psarolaimus
+Guatemala plateau frog	Lithobates macroglossa
+Nidirana chapaensis	Babina chapaensis
+Puebla frog	Lithobates pueblae
+Rio Luisito tree frog	Hyloscirtus piceigularis
+Jondachi tree frog	Hyloscirtus staufferorum
+Tabor tree frog	Hyloscirtus lascinius
+Charazani tree frog	Hyloscirtus charazani
+Cauca tree frog	Hyloscirtus caucanus
+Sardinata tree frog	Hyloscirtus callipeza
+Whistling coquí	Cochran's treefrog|Eleutherodactylus cochranae
+Nidirana lini	Babina lini|Rana lini
+Nidirana pleuraden	Babina pleuraden
+South Island telegraph frog	Eleutherodactylus audanti
+Spiny tree frog	Spiny Indonesian tree frog|Nyctixalus spinosus
+Treefrog
+Masiliwa snout-burrower	Hemisus brachydactylus
+Ethiopian snout-burrower	Hemisus microscaphus
+Tsushima salamander	Hynobius tsuensis
+Xingan salamander	Hynobius maoershanensis
+Walkerana leptodactyla	Thin-limbed frog|Indirana leptodactyla
+Cornufer parilis	Platymantis parilis
+Hypogeophis brevis	Grandisonia brevis
+Large-spined bell toad	Bombina fortinuptialis
+Hylambates keithae	Keith’s striped frog|Phlyctimantis keithae
+Tehachapi slender salamander	Batrachoseps stebbinsi
+Kern Canyon slender salamander	Batrachoseps simatus
+Mimic tree frog	Hyla imitator
+Sierra Juarez hidden salamander	Thorius adelos
+Victoria ridged frog	Ptychadena aequiplicata
+Gómez's web-footed salamander	Bolitoglossa gomezi
+Reticulated siren	leopard eel|Siren reticulata
+Shuicheng salamander	Pseudohynobius shuichengensis
+Kuankuoshui salamander	Pseudohynobius kuankuoshuiensis
+"Colostethus" poecilonotus	Amazonas rocket frog
+Leucostethus fugax	Colostethus fugax
+Leucostethus ramirezi	Colostethus ramirezi
+Leucostethus yaguara	Colostethus yaguara
+La Selle dusky frog	Eleutherodactylus jugans
+Southern pastel frog	Eleutherodactylus leoncei|Hispaniolan robber frog
+Locust coquí	Eleutherodactylus locustus|Interior robber frog
+Streambank froglet	Crinia riparia
+Tachiramantis cuentasi	Pristimantis cuentasi
+Angola forest tree frog	Leptopelis cynnamomeus
+Nyonga forest tree frog	Leptopelis lebeaui
+Zaire forest tree frog	Leptopelis fenestratus
+Carrizo's tree frog	Hypsiboas varelae
+Common forest tree frog	Leptopelis notatus
+Ocellated forest tree frog	Leptopelis ocellatus
+Serranobatrachus delicatus	Pristimantis delicatus
+Wuliangshan horned toad	Xenophrys wuliangshanensis
+Nankiang horned toad	Xenophrys nankiangensis
+Mottled barred frog	Mixophyes coggeri
+Carbine barred frog	Mixophyes carbinensis
+Chunerpeton	Chunerpeton tianyiensis
+"Hyla" nicefori
+Niceforonia mantipus	Hypodactylus mantipus
+Marbled toadlet	Uperoleia marmorata
+Howard Springs toadlet	Darwin sandsheet frog|Davies's toadlet|Howard River toadlet|Uperoleia daviesae
+Niceforonia latens	Hypodactylus latens|Eleutherodactylus latens
+Niceforonia babax	Hypodactylus babax|Eleutherodactylus babax
+Niceforonia nigrovittata	Hypodactylus nigrovittatus|Eleutherodactylus nigrovittatus
+Cyclorana vagitus	Cyclorana vagita|Crying water-holding frog|Ranoidea vagitus|Wailing frog|Litoria vagitus
+Atherton Tablelands whirring tree frog	Litoria corbeni
+Hyperolius bocagei	Hyperolius seabrai
+Boana stellae	Hypsiboas stellae
+Tepui tree frog	Boana tepuiana|Hypsiboas tepuianus
+Boana pugnax	Hypsiboas pugnax
+Boana curupi	Hypsiboas curupi
+Amnihyla rivicola	Litoria rivicola
+Meowing night frog	Nyctibatrachus poocha
+Pristimantis reclusas	Pristimantis reclusus
+Rattling frog	Cophixalus crepitans
+Blue Ridge dusky salamander	Desmognathus orestes
+Apalachicola dusky salamander	Desmognathus apalachicolae
+Ocoee salamander	Desmognathus ocoee
+Dwarf black-bellied salamander	Desmognathus folkertsi
+Pygmy web-footed salamander	Bolitoglossa pygmaea
+Lancini's robber frog	Pristimantis lancinii
+Bromeliohyla melacaena	Isthmohyla melacaena
+Austin blind salamander	Eurycea waterlooensis
+Bicol narrowmouth toad	Kaloula kokacii
+Peaks of Otter salamander	Plethodon hubrichti
+Small-headed frog	Occidozyga diminutiva
+Northern ravine salamander	Plethodon electromorphus
+Georgia blind salamander	Eurycea wallacei
+Jollyville Plateau salamander	Eurycea tonkawae
+Sequoyah slimy salamander	Plethodon sequoyah
+Southern zigzag salamander	Plethodon ventralis
+White-spotted slimy salamander	Plethodon cylindraceus
+Southern gray-cheeked salamander	Plethodon metcalfi
+Webster's salamander	Plethodon websteri
+Fuelleborn's stream frog	Strongylopus fuelleborni
+Wager's stream frog	Strongylopus wageri
+Xenophrys robusta	Megophrys robusta
+Xenophrys serchhipii	Megophrys serchhipii
+Mixe tree frog	Megastomatohyla mixe
+Warren's tree frog	Tepuihyla warreni
+Boulenophrys parva	Megophrys parva
+Zhangixalus dugritei	Rhacophorus dugritei|Polypedates dugritei
+Leptomantis gadingensis	Gading tree frog|Gunung Gading tree frog|Rhacophorus gadingensis
+Hylarana similis	Pulchrana similis
+Tomopterna ahli	Tomopterna damarensis
+Minervarya andamanensis	chestnut-brown frog|Fejervarya andamanensis
+Minervarya nilagirica	Muddu Raja Cricket Frog|Fejervarya mudduraja
+Zakerana nilagirica	Nilgiri frog|Fejervarya nilagirica
+Minervarya nicobariensis	Fejervarya nicobariensis
+Minervarya parambikulamana	Fejervarya parambikulamana
+Stumpffia grandis	Rhombophryne grandis
+"Cochranella" xanthocheridia
+Urrao Cochran frog	Cochranella megista|Cochranella megistra
+"Cochranella" euhystrix
+Baja California chorus frog	Pseudacris hypochondriaca
+Illinois chorus frog	Pseudacris illinoensis
+"Cochranella" geijskesi
+"Cochranella" ramirezi
+Microkayla boettgeri	Psychrophrynella boettgeri
+"Cochranella" duidaeana
+"Cochranella" riveroi
+Stumpffia tridactyla	Rhombophryne tridactyla
+Stumpffia roseifemoralis	Rhombophryne roseifemoralis
+Rana sangzhiensis	Pseudorana sangzhiensis
+Shenandoah Mountain salamander	Plethodon virginia
+Cheat Mountain salamander	Plethodon nettingi
+Almirante Trail toad	Incilius peripatetes
+Van Dyke's salamander	Plethodon vandykei
+Emerald poison frog	Ameerega smaragdina
+Paradise toad	Vandijkophrynus robinsoni
+Firouzophrynus hololius	Malabar Toad|Duttaphrynus hololius
+Chirinda toad	Mertensophryne anotis
+Northwest Mexico leopard frog	Lithobates magnaocularis
+Showy leopard frog	Lithobates spectabilis
+Squeaker
+Balkan crested newt	Buresch's crested newt|Triturus ivanbureschi
+De Witte's snout-burrower	Hemisus wittei
+Cornufer desticans	Platymantis desticans
+Ololygon faivovichi	Scinax faivovichi
+Pará climbing salamander	Bolitoglossa paraensis|Parma climbing salamander
+Robinson's web-footed salamander	Bolitoglossa robinsoni
+Chinanteca salamander	Bolitoglossa chinanteca
+Ridged tree frog	Dryophytes plicatus
+Squirrel tree frog	Dryophytes squirellus|Southern tree frog|Oak tree frog|Southern tree toad
+Leptobrachella sola	Leptolalax solus
+Serranobatrachus ruthveni	Pristimantis ruthveni
+Lesser banana frog	Afrixalus brachycnemis
+Mouhot's litter frog	Leptobrachium mouhoti
+Tiny toadlet	Uperoleia micra
+Chlorohyla robinsonae	Ranoidea robinsonae|Litoria robinsonae
+Boana caipora	Hypsiboas caipora
+Mountain stream tree frog	Litoria barringtonensis|Ranoidea barringtonensis
+Tasmanian tree frog	Litoria burrowsae
+VUB night frog	Nyctibatrachus vrijeuni
+Tapir Valley tree frog	Tlalocohyla celeste
+Fern bank salamander	Eurycea pterophila|Blanco River springs salamander
+Comal blind salamander	Eurycea tridentifera
+Cascade Caverns salamander	Eurycea latitans
+Serranobatrachus megalops	Pristimantis megalops
+Serranobatrachus insignitus	Ground robber frog|Pristimantis insignitus
+Valley and ridge salamander	Plethodon hoffmani
+South Mountain gray-cheeked salamander	Plethodon meridianus
+Coeur d'Alene salamander	Plethodon idahoensis
+Uluguru blue-bellied frog	Hoplophryne uluguruensis
+Raucous toad	Sclerophrys capensis
+Phyllonastes coloma	Noblella coloma
+Minervarya mysorensis	Fejervarya mysorensis
+Zakerana murthii	Fejervarya murthii
+Minervarya sauriceps	Lizard-headed Cricket Frog|Fejervarya sauriceps
+Minervarya kudremukhensis	Fejervarya kudremukhensis|Zakerana kudremukhensis
+Vitreorana oyampiensis	Cochranella oyampiensis
+Feihyla inexpectata	Bornean jelly-nest frog|Bornean opposite-fingered frog|Chiromantis inexpectatus
+Subdesert toad	Sclerophrys xeros
+Astrobatrachus	starry dwarf frog|Astrobatrachus kurichiyana
+Siskiyou Mountains salamander	Plethodon stormi
+Kachin torrent frog	Polypedates afghana|Staurois afghanus|Amolops afghanus
+Jingdong horned toad	Xenophrys jingdongensis|Boulenophrys jingdongensis|Megophrys jingdongensis
+Ryukyu brown frog	Amami Brown Frog|Rana kobai
+Kani bushfrog	Kani brown-eared shrub frog|Kani bush frog|Pseudophilautus kani
+Chalcorana scutigera	Hylarana scutigera
+Lemos-Espinal's leopard frog	Lithobates lemosespinali|Rana lemosespinali
+Mantella
+Toadlet
+Platanna
+Froglet
+Waterdog
+Taiwan lesser salamander	Hynobius fuca|Hynobius fucus
+Electrorana	Electrorana limoae
+Fuding fire belly newt	Cynops fudingensis
+Asterophrys pullifer	Pseudocallulops pullifer|Callulops pullifer
+Leptobrachella applebyi	Leptolalax applebyi
+Franky's narrow-mouthed frog	Mysticellus franki
+Cochranella tangarana	Rulyrana tangarana
+Kala forest tree frog	Leptopelis omissus
+Caucasian smooth newt	Lissotriton lantzi
+Kimberley rockhole frog	Litoria aurifera
+Nyctimantis arapapa	Aparasphenodon arapapa
+Nyctimantis pomba	Aparasphenodon pomba
+Alfaro's tree frog	Hypsiboas alfaroi
+Boana almendarizae	Almendariz's Tree Frog|Hypsiboas almendarizae
+Pinocchio frog	Litoria pinocchio|northern Pinocchio treefrog|Rana pinocho
+Nyctimystes oktediensis	Litoria oktediensis
+Valdina Farms salamander	Eurycea troglodytes
+Spotted dusky salamander	Desmognathus conanti
+Blanco blind salamander	Eurycea robusta
+Brownback salamander	Eurycea aquatica
+Rana brama	Fejervarya brama
+Pink-sided tree frog	Agalychnis litodryas
+Minervarya asmati	Fejervarya asmati
+Noblella chirihampatu	Psychrophrynella chirihampatu
+South Carolina slimy salamander	Plethodon variolatus
+Green-thighed frog	Nyctimystes brevipalmatus
+Western leopard toad	Amietophrynus pantherinus|Leopard Toad|Sclerophrys pantherina
+Mississippi slimy salamander	Plethodon mississippi
+Chalcorana mocquardi	Hylarana mocquardi
+"Bufo" scorteccii
+Dendropsophini	Dendropsophinae
+Amnihyla fuscula	Ranoidea fuscula
+Leptobrachella fritinniens	Leptolalax fritinniens
+Leptobrachella eos	Leptolalax eos
+Leptobrachella fuliginosa	Leptolalax fuliginosus
+Jiangxi giant salamander	Andrias jiangxiensis
+Trilling frog	Neobatrachus centralis
+Broadley's forest tree frog	Leptopelis broadleyi
+Carthaginian tree frog	Hyla carthaginiensis
+Pilbara toadlet	Uperoleia saxatilis
+Nyctimystes bivocalis	Litoria bivocalis
+Nyctimystes cryptochrysos	Litoria cryptochrysos
+Viridihyla gasconi	Litoria gasconi
+Carichyla viranula	Litoria viranula
+Boana poaju	Hypsiboas poaju
+Kroombit tree frog	Ranoidea kroombitensis|Litoria kroombitensis
+Chlorohyla bella	Cape York graceful tree frog|Ranoidea bella|Litoria bella
+Ramanella minor	Uperodon minor
+Flat-headed salamander	Desmognathus planiceps
+Tellico salamander	Plethodon aureolus
+Alcalus rajae	Ingerana rajae
+Cyprus green toad	Bufotes cypriensis
+Chattahoochee slimy salamander	Plethodon chattahoochee
+Rough frog	Woodland water-holding frog|Cyclorana verrucosa
+Rohanixalus marginis	Malaysian bubble-nest frog|Marginal whipping frog|Chiromantis marginis
+Rohanixalus nauli	Feihyla nauli|Nauli bubble-nest frog|Chiromantis nauli
+Tetete's tree frog	Boana tetete
+Southeastern slimy salamander	Plethodon grobmani
+Ocmulgee slimy salamander	Plethodon ocmulgee
+Savannah slimy salamander	Plethodon savannah
+Atlantic Coast slimy salamander	Plethodon chlorobryonis
+Chalcorana labialis	Hylarana labialis

@@ -1,0 +1,124 @@
+Car
+Bike	bicycle
+Bus
+Truck	lorry
+Skateboard
+Train
+Scooter
+Motorcycle	motorbike
+Wheelchair
+Shopping cart	shopping trolley
+Plane
+Suitcase
+Roller skates
+Wagon
+Tractor
+Office chair
+Stroller	pram|pushchair
+Van
+Rollerblades
+Wheelbarrow
+Tricycle
+Unicycle
+Taxi
+Ambulance
+Fire truck
+Toy car
+Hot wheels
+Go-kart
+Trolley
+Cart
+Lawnmower
+Golf cart
+Trash can	wheelie bin
+Hospital bed
+Stretcher	gurney
+Tram
+Subway train
+Trailer
+Caravan
+Camper van
+Tank
+Limo
+Segway
+Quad bike
+Food truck
+Ice cream van
+Steamroller
+Bulldozer
+Forklift
+Crane
+Combine harvester
+Carriage
+Chariot
+Stagecoach
+Rickshaw
+Tuk-tuk
+Penny-farthing
+Heelys
+Hamster cage	hamster wheel
+Roller coaster
+Ferris wheel
+Pizza cutter
+Clock
+Watch
+Mouse
+Luggage cart
+Dolly
+Hand truck
+Piano
+Whiteboard
+Tv stand
+Tea trolley
+Drinks cart
+Walker	zimmer frame
+Baby walker
+Mars rover	rover
+Moon buggy
+Space shuttle
+Cement mixer
+Mobility scooter
+Gear
+Water mill
+Spinning wheel
+Potter's wheel
+Roulette
+Wheel of fortune
+Cheese
+Pulley
+Conveyor belt
+Garage door
+Sliding door
+Drawer
+Office cabinet
+Vacuum cleaner	hoover
+Printer
+Cd player
+Cassette
+Tape dispenser
+Fishing reel
+Measuring wheel
+Cannon
+Trebuchet
+Siege tower
+Trojan horse
+Rocking horse on wheels
+Rollator
+Creeper
+Dishwasher rack
+Barbecue
+Generator
+Pressure washer
+Suitcase scooter
+Tamiya
+Scalextric car
+Matchbox car
+Lego car
+Transformer
+Lightning mcqueen
+Thomas the tank engine
+Mystery machine
+Batmobile
+Popemobile
+Delorean
+Wheels on the bus

@@ -1,0 +1,642 @@
+Python	Python (computer language)|Python (computing)|Python (lang)|Python (language)|Python (Programming Language)|Python (programming)|Python (scripting language)|Python (software)|Python.org
+JavaScript	js|ECMAScript|Java Script
+Java	java programming language
+C++	cpp|cpp
+C	c language|C programming language|C language
+C#	c sharp|Microsoft Java|C♯|CSharp
+HTML	html5
+Scratch	scratch.mit.edu
+CSS	CSS3|Cascading Style Sheets|CSS 1|CSS 2|CSS 3|CSS1|CSS2|Cascading Style Sheet
+PHP	PHP Hypertext Preprocessor|PHP programming language|Hypertext Preprocessor|Personal Home Page
+SQL	Structural Query Language|Structured Query Language
+Ruby	Ruby language|Ruby programming language
+Swift	Apple Swift|Swift (Apple programming language)|Swift language|Swift programming language|Swift.org|Swiftlang
+Go	golang|Go programming language|golang|Google Go
+Rust	Rust language|Rust programming language|Rustlang
+TypeScript	ts
+Kotlin
+R	GNU R|GNU S|R language|R programming language
+Assembly	assembly language|asm|assembly|asm|assembler language|assembly code
+Lua	Lua language
+Perl	Pearl|Perl/CGI|Practical Extraction and Reporting Language
+MATLAB	Matrix Laboratory
+BASIC	BASIC programming language|Symbolic Instruction Code
+Visual Basic	vb|vb.net|visual basic .net|Classic Visual Basic
+Pascal	Pascal programming language|ISO 10206|ISO 7185|ISO/IEC 10206
+Fortran
+COBOL	Common Business-Oriented Language
+Haskell	Haskell programming language
+Dart	ECMA-408|Google Dart
+Scala	Scala programming language
+Bash	shell|shell script
+PowerShell	Microsoft Shell|Monad Shell|MSH|Power Shell|PowerShell Core|PWSH|Windows PowerShell
+Objective-C	Obj-C programming language|Objc|Objective C programming language|Obj-C
+Lisp	ISO/IEC 13816|JIS X 3012|Lisp (programming language)|List Processor
+Julia	Julia programming language|JuliaLang|The Julia Language
+F#	f sharp|F♯|FSharp
+Luau	roblox lua
+GDScript
+Blueprint	unreal blueprints|blueprints
+Clojure
+Elixir
+Erlang
+Groovy
+Ada	Ada programming language
+Prolog	Programming in Logic
+Scheme	Scheme (programming language)
+Smalltalk
+ALGOL	ALGO rithmic L anguage
+Logo	turtle
+Zig	Zig language|Zig programming language|Ziglang
+Nim	Nimrod|Nim programming language
+Crystal	Crystal Lang|Crystal Language
+OCaml
+Delphi	object pascal
+GLSL
+HLSL
+CUDA
+Verilog
+VHDL
+Solidity
+Brainfuck	Brainf***|brainf**k|Brainf*ck|brainfsck|branflakes
+HolyC	holy c|c jesus|jesus c|templeos c
+LOLCODE
+Whitespace	Heeree
+Malbolge
+Befunge
+Piet
+Chef
+Shakespeare	shakespeare programming language|SPL|Shakespeare
+ArnoldC
+Rockstar
+Forth
+APL	A Programming Language|APL (language)|APL programming language|APL programming language family|APL\360|Array Processing Language|X3J10
+D	D language|D programming language|Dlang
+V	The V Programming Language|V Language|vlang
+Mojo	Mojo Lang|Mojo language|Mojo programming language
+Vala
+Hack
+CoffeeScript
+ActionScript	AS3
+Processing	p5|Proce55ing
+Arduino	arduino c
+Wolfram	wolfram language|mathematica|Wolfram|Mathematica|Mathematica language
+SAS
+Simula
+Racket	DrRacket|DrScheme|PLT Scheme
+Common Lisp
+Emacs Lisp	Elisp
+AppleScript
+Batch	batch file
+VBScript	VBS|Microsoft Visual Basic Scripting Edition|VBScript Programming|Visual Basic Script
+VBA	visual basic for applications|VBA
+WebAssembly	wasm|WASM|WebASM
+ColdFusion
+ABAP	ABAP/4|Advanced Business Application Programming|Allgemeiner Berichts Aufbereitungs Prozessor
+Apex
+Tcl	Tool Command Language
+AWK
+Sed	stream editor
+Eiffel	Eiffel (programming language)|Eiffellang|Eiffel lang
+Elm
+PureScript
+ReScript
+Haxe
+Odin
+Carbon	carbon-lang|Carbon language|Carbon programming language|Carbonlang
+Ballerina	Ballerina (programming language)
+Q#	q sharp
+QBasic
+Turbo Pascal
+PL-I	pli
+XML	eXtensible Markup Language
+YAML
+JSON
+Markdown
+LaTeX	tex
+NXT-G
+Snap!	snap|BYOB|Construye tus propios bloques
+Alice	Alice ML
+AutoHotkey	ahk|AHK|Auto Hot Key|Auto Hotkey
+AutoIt
+UnrealScript	UScript
+QuakeC
+Squirrel
+G-code
+OpenSCAD
+Ladder Logic
+Jai
+J	J Language|J Programming Language
+K	K Language|K Programming Language
+B	B (programming language)
+BCPL	Basic Combined Programming Language
+GNU Octave	OCTAVE
+XSLT	Extensible Stylesheet Language Transformations|XSL Transformations
+Wolfram Mathematica	mma|Mathematica
+PostScript
+Modula-2
+Oberon
+Self
+Io
+Pony
+Apache Groovy	Groovy
+SPARQL	Simple Protocol RDF Query Language|SPARQL Protocol and RDF Query Language|SPARQL Query Language
+Red
+Gambas
+Rebol	Relative Expression-Based Object Language
+Maple
+Raku	perl 6|Perl 6|Perl6
+Standard ML	sml|SML
+XPath	XML Path Language
+Idris
+PL/SQL	Procedural Language/Structured Query Language
+Scilab
+Agda
+ABC	ABC programming language|JSON
+Make
+Coq
+Lean	Lean prover
+ML
+Rexx	Restructured Extended Executor
+VisiCalc
+XQuery
+Apache Ant	Ant
+WebGL	Web Graphics Library
+Assembler	assembly program
+FreeBASIC	fbc
+Bourne shell	/bin/sh
+OpenCL	Open Computing Language
+JScript
+Visual FoxPro	Microsoft Visual FoxPro
+Simulink
+XUL	ZOOL|XML User Interface Language
+Common Intermediate Language	CIL|MSIL
+Sass	syntactically awesome style sheets
+Boo
+Plankalkül
+Extensible Application Markup Language	XAML
+IBM RPG	Report Program Generator|RPG
+C shell	csh|csh.1|csh(1)|tcsh
+INTERCAL
+Mathcad
+Extended Backus–Naur form	EBNF
+Altair BASIC
+Visual J Sharp	J#
+Bc	Basic Calculator|UNIX bc
+SNOBOL
+Netwide Assembler	NASM
+Squeak
+X86 assembly language	AT&T syntax|16-bit x86 assembly programming|32-bit x86 assembly programming|64-bit x86 assembly programming|Intel assembly|Intel assembly syntax|Intel syntax|X86 asm|X86 assembly
+Clipper
+GW-BASIC
+OpenJDK	jdk|Oracle OpenJDK
+A+	A (programming language)|A plus programming language
+SCUMM	Script Creation Utility for Maniac Mansion
+CLU	CLU (programming language)
+KornShell	ast-ksh|ksh|ksh93
+QuickBASIC	Microsoft BASIC Professional Development System|Microsoft QuickBASIC
+Ren'Py	rpy
+Dylan
+Transact-SQL	T-SQL
+Svelte	sveltejs
+Synchronized Multimedia Integration Language	SMIL
+Job Control Language	JCL
+Microsoft Small Basic	Small Basic
+OpenGL Shading Language	GLSL|GLslang
+Miranda
+ALGOL 68	ALGOrithmic Language 1968
+Occam
+Cython
+Stata
+ALGOL 60	ALGOrithmic Language 1960
+Metafont
+Pure Data
+Visual J++	Microsoft Visual J++
+CPL	Cambridge Programming Language|Combined Programming Language
+Icon
+Oz	Oz (programming language)
+Printer Command Language
+Limbo
+Business Process Execution Language	BPEL|BPEL4WS|WS-BPEL
+AutoLISP
+Game Maker Language
+Ceylon	Eclipse Ceylon
+AspectJ
+Singularity	Microsoft Singularity
+MetaPost
+Server Side Includes	SSI|Server-parsed HTML|SHTML
+NetLogo
+Modula
+SuperCollider
+Blitz BASIC	Monkey|Blitz2D|BlitzBasic|BlitzMax|BlitzPlus
+Turbo C++	Borland Turbo C++|tcc
+Microsoft BASIC
+S
+Google Apps Script	GAS
+Modelica
+TECO	Tape Editor and COrrector|Text Editor and COrrector
+Microsoft Macro Assembler	MASM
+Paradox	Borland Paradox|Corel Paradox|Corel Paradox 8|Paradox 8|Paradox Database 8
+PL/M	PL/M-86
+CLIPS	C Language Integrated Production System
+Mercury	Mercury programming language
+Rocq	Coq|The Coq proof assistant|The Rocq Prover
+QML	Qt Meta-object Language
+M4	UNIX m4
+AMOS	AMOS BASIC|AMOS BASIC programming language|AMOS Pro|AMOS Professional|Easy AMOS
+High-Level Shader Language	High-level shading language|HLSL
+Caml	Categorical Abstract Machine Language
+Inform
+GNU Guile	GEL|Guile|GNU Extension Language
+Csound
+ROOT	BLUE
+BETA	chhattisgarhi
+C++/CLI	C++/Common Language Infrastructure
+Web
+JOVIAL
+Euphoria	Robert Craig
+Pike
+IDL	Interactive Data Language
+MUMPS	Multi-User Multi-Programming System
+PureBasic
+Clean
+Cg	C for Graphics|NVIDIA Cg
+PowerBASIC	Turob Basic
+Karel	Karel the Robot
+Maclisp
+Modula-3	Modula3
+Max	Max/MSP
+FoxPro
+Datalog
+DRAKON
+CICS	Customer Information Control System|KICS
+Curl
+OpenOffice Basic	OOoBasic|StarBasic|StarOffice Basic
+UCSD Pascal
+Turbo Basic	PowerBASIC
+Factor
+Curry
+Blockly	Google Blockly
+HP-GL	HP-GL/2|HPGL|Hewlett-Packard Graphics Language
+CLISP	GNU clisp
+Integer BASIC
+ScratchJr	Scratch Junior
+QB64
+High Level Assembly	HLA|High Level Assembler
+COMAL
+A Sharp
+BLISS
+FLOW-MATIC	B-0|Business Language version 0
+Sinclair BASIC
+Mizar system	Mizar
+Asymptote
+Unobtrusive JavaScript
+Cobra
+Applesoft BASIC	badgear NT POINT BREAK
+GAP	Groups, Algorithms and Programming
+YAWL	Yet Another Workflow Language
+SQL Plus	SQLPlus, SQL Plus
+SystemVerilog
+PL/pgSQL
+Commodore BASIC	CBM-BASIC|PET Basic
+Stackless Python
+BBC BASIC
+Amiga E
+Java Agent Development Framework	JADE
+ALGOL W
+Structured text	STX
+Unified Parallel C	UPC
+Atari BASIC
+Clarion
+CHILL	CCITT High Level Language
+Quartz Composer
+Unlambda
+Mesa
+LiveCode	Revolution|MetaCard
+MSX BASIC
+IBM BASIC	BASICA
+HyperTalk
+AMPL	A Mathematical Programming Language|AMPL programming language
+Pharo
+Argus
+Xojo
+FRACTRAN
+BeanShell
+LPC
+Alef
+Charm++
+Visual Prolog
+Nyquist
+Arc
+Expect
+E
+GraalVM	Graal|GraalVM Community Edition|Oracle Enterprise Edition|Oracle GraalVM
+Cyclone
+Asm.js
+Autocode
+COMIT
+Etoys
+Uniface
+DataFlex
+ALGOL 58	ALGOrithmic Language 1958
+SETL
+Dartmouth BASIC
+Fantom	Fantom (programming language)
+InterSystems Caché	Caché
+FP
+GFA BASIC
+ISWIM
+Haml	HTML Abstraction Markup Language
+XL
+Euler
+Oxygene
+VisSim	SolidThinking Embed
+Tiny BASIC
+Linden Scripting Language	LSL
+JavaFX Script
+Zebra Programming Language	Zebra|ZPL
+Instruction list
+Jakarta Expression Language	EL 1.1|EL 2.1|EL 2.2|EL 3.0|EL 3.1 (TBD)|Expression Language|Unified Expression Language
+JScript .NET
+GNU Common Lisp	GCL
+Close to Metal	CTM|Close-to-the-Metal|Data Parallel Virtual Machine|THIN|Thin Hardware INterface
+NScripter
+SAS language	SAS
+4DOS	JP Software 4DOS
+Address programming language	APL
+Information Processing Language	IPL
+OpenQASM	Open Quantum Assembly Language
+SWI-Prolog
+Metamath	Metamath Proof Explorer|metamath.org
+Altera Hardware Description Language
+ARexx
+Opa
+Yorick
+LotusScript
+Rc	rc shell|run commands
+TTCN	Testing and Test Control Notation
+PEARL
+Data Language Interface	Data Language/I|Data Language/One|DL/I
+Planner
+ColdFusion Markup Language	CFML
+Jess
+Cilk	Cilk++|Cilk Plus
+Nemerle
+Cω	Comega
+IDEF1X
+GPSS
+JOSS
+Hollywood
+TI-BASIC
+Liberty BASIC
+WMLScript
+GAUSS
+RPL
+Lustre
+Geometric Description Language
+Wiring
+C++/CX	C++ component extensions
+MBASIC
+Action!
+F*	F star|Fstar
+GNU Prolog	Calypso|gprolog
+XACML	Extensible Access Control Markup Language
+Incr Tcl	itcl
+MIRC scripting language	mIRC
+Ratfor	Rational Fortran
+Rapira
+DYNAMO
+SPARK	SPADE Ada Kernel
+Hy
+High Performance Fortran	HPF
+Unicon
+CHIP-8
+Object REXX
+Informix-4GL	IBM Informix-4GL
+Harbour
+DIGITAL Command Language	DCL
+Fortress
+PL/0
+Locomotive BASIC
+Turbo-BASIC XL
+X10
+Seed7
+EGL	Enterprise Generation Language
+Turing
+Sather
+Joy
+Visual Objects
+CLIST
+Sieve
+Lingo
+Stencyl
+KiriKiri	KAG|krkr
+Grasshopper 3D
+MIT/GNU Scheme	MIT Scheme
+JSFuck
+XProc
+OpenModelica
+Chicken	Chicken Scheme
+NesC
+NewLISP
+ChucK
+Interpress
+General algebraic modeling system	GAMS
+4th Dimension
+GnuCOBOL	GNU Cobol|OpenCOBOL
+ISLISP
+Interlisp
+Basic4android	B4A
+PARI/GP
+TurboWarp
+P4
+Stylus
+S-PLUS
+Lasso
+CMU Common Lisp	CMUCL
+FOCAL	FOrmula CALculator
+JAL	Just Another Language
+Microsoft Pascal
+P′′
+Pro*C	Pro-C/C++
+Managed Extensions for C++	Managed C++
+Mozart Programming System
+Component Pascal
+Short Code
+WordBASIC
+Refal	Recursive functions algorithmic language
+Visual DialogScript
+Transaction Application Language	TAL
+Keysight VEE	Agilent VEE|HP VEE|Visual Engineering Environment
+Amiga Basic	AmigaBASIC
+RGSS	Ruby Game Scripting System
+Xtend
+Linda
+Not eXactly C	NXC
+True BASIC
+TTCN-3
+Reaktor
+KiXtart
+Atari Microsoft BASIC
+HAL/S	High-order Assembly Language/Shuttl|HAL/S-360|HAL/S-FC
+ATLAS Transformation Language
+Flowgorithm
+Catrobat	Catroid|Pocket Code
+FAUST	faust.grame.fr
+Bubble
+3DMLW
+LibreOffice Basic
+ESC/P	Escape/P|Epson Standard Code for Printers
+Music Macro Language	MML
+OpenMusic
+Cypher	CQL|Cypher Query Language
+PascalABC.NET
+Absys
+APT	Automatically Programmed Tool
+Script.NET
+AIMMS
+Qalb	Alb|Qlb
+Stan
+PicoLisp
+FreeFem++
+Gremlin
+QUEL query languages	QUEL
+Kojo
+StarLogo
+Text Adventure Development System	TADS
+WQL
+Open Programming Language	OPL
+TLA+	TLA⁺
+Vim script	VimL|Vimscript
+Magik
+Iota and Jot	Iota, Jot
+Linotte
+Gödel
+Z-level programming language	ZPL
+C/AL
+OpenEdge Advanced Business Language	Progress|Progress 4GL
+URBI
+AngelScript
+Vvvv
+FutureBASIC
+TRAC	Text Reckoning And Compiling
+Chipmunk Basic
+Generative Modelling Language
+TMG	TransMoGrifier
+SuperBASIC
+Not Quite C
+LOOP
+Sawzall	Sawzall (programming language)
+STOS BASIC
+ATS
+GT.M
+TACL	Tandem Advanced Command Language
+Kent Recursive Calculator	KRC
+Windows App Studio	Windows Phone App Studio
+Newsqueak
+Kodu Game Lab
+Microsoft Visual Programming Language
+Lucid
+Chapel
+ASIC programming language	ASIC
+Esterel
+Hope
+SIMSCRIPT
+FL
+Open Shading Language
+Gleam	GleamLang
+Tom
+Speedcoding	Speedcode
+PLEX	Programming Language for EXchanges
+Embedded C
+FORMAC
+Scriptol
+XOTcl
+CORAL	Coral 66
+ALTRAN
+AspectC++
+Boomerang
+Ezhil
+Pyrex
+Fjölnir	Fjoelnir
+UCBLogo
+CycL
+B4x
+Dafny
+Reason	ReasonML
+Microsoft Power Fx	Power Fx
+DEC Text Processing Utility	TPU|Text Processing Utility
+Pizza	Pizza (programming language)
+LiveScript
+GeneXus
+Hop	Hop.js
+LSE
+Logtalk	StackPortal-Labs
+Maya Embedded Language	MEL
+Casio BASIC	BASIC
+PILOT	Programmed Instruction, Learning, Or Teaching
+ObjectPAL	Object-Oriented Paradox Application Language
+Averest
+Chinese BASIC
+Concurrent ML	CML
+SR
+Project Builder
+Aldor
+NewtonScript
+BASIC A+
+Gofer
+Kawa	GNU Kawa|Kawa Scheme
+Telescript
+TouchDesigner
+Active Oberon
+WxBasic
+Pascal Script	CajScript|IFPS3|Innerfuse Pascal Script|RemObjects Pascal Script
+Zonnon
+TinyScheme
+MIVA Script
+Control Language	CLLE|IBM i Control Language
+SYCL
+Cangjie
+Cuneiform
+Tea
+Printer Job Language
+RPython
+Coarray Fortran	CAF|co-array Fortran
+Standard ML of New Jersey	SML/NJ|smlnj
+SLIP	Symmetric LIst Processor
+PL360	PL/360
+Flapjax
+Game Oriented Assembly Lisp	GOAL
+Gforth	GNU Forth
+JADE
+SASL	St Andrews Standard Language|St Andrews Static Language
+SQL/PSM
+Analitik
+Atlas Autocode
+MAD	GOM|MAD/I|Michigan Algorithm Decoder
+Robik	Robic
+ACL2
+Advice taker
+Basic4ppc
+Bluespec	Bluespec, Inc.
+COWSEL	POP-1|COntrolled Working SpacE Language
+SmallBASIC	Small Basic
+DIBOL	Digital's Business Oriented Language
+Draco
+PL/Perl	Procedural Language/Perl|plperl
+Wyvern
+Ur	Ur/Web
+Processing.js
+QuickPascal
+STEP-NC
+Handel-C
+Hot Soup Processor	HSP
+MPD
+Cilk Plus
+Bosque
+Cirq
+T
+Ubercode
+Easy Programming Language	EPL
+MATH-MATIC
+XSB

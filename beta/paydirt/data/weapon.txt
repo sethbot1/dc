@@ -1,0 +1,158 @@
+Gun
+Sword
+Knife
+Bomb
+Bow and arrow	bow
+Axe
+Spear
+Rifle
+Pistol	handgun
+Grenade
+Shotgun
+Machine gun
+Cannon
+Missile
+Dagger
+Crossbow
+Tank
+Sniper rifle	sniper
+Baseball bat
+Hammer	war hammer
+Mace
+Nuclear bomb	atomic bomb|nuke
+Catapult
+Slingshot
+Whip
+Ak-47
+Taser
+Pepper spray
+Landmine	mine
+Rocket launcher
+Revolver
+Musket
+Katana
+Shuriken	throwing star
+Nunchucks	nunchaku
+Machete
+Flamethrower
+Trident
+Lance
+Club
+Brass knuckles	knuckleduster
+Bayonet
+Submachine gun
+Uzi
+Glock
+Assault rifle
+M16
+Desert eagle
+Tommy gun
+Blunderbuss
+Flintlock
+Torpedo
+Hand grenade
+Smoke grenade
+Flashbang
+Molotov	molotov cocktail
+C4
+Dynamite
+Mortar
+Howitzer
+Bazooka
+Rpg
+Trebuchet
+Battering ram
+Ballista
+Flail
+Morning star
+Halberd
+Pike
+Poleaxe
+Glaive
+Scythe
+Sickle
+Kama
+Sai
+Bo staff
+Quarterstaff
+Tonfa
+Baton
+Truncheon
+Rapier
+Sabre	saber
+Scimitar
+Cutlass
+Broadsword
+Longsword
+Claymore
+Gladius
+Falchion
+Epee
+Foil
+Estoc
+Zweihander
+Katar
+Kukri
+Kris
+Karambit
+Stiletto
+Switchblade
+Butterfly knife	balisong
+Bowie knife
+Tomahawk
+Boomerang
+Bolas
+Blowgun	blowpipe
+Poison dart
+Javelin
+Atlatl
+Sling
+Net
+Garrote
+Caltrop
+Naginata
+Wakizashi
+Tanto
+Nodachi
+Kusarigama
+Chakram
+Urumi
+Macuahuitl
+Shillelagh
+Cudgel
+War scythe
+Bardiche
+Partisan
+Voulge
+Bec de corbin
+Arquebus
+Harquebus
+Wheellock
+Derringer
+Luger
+Colt
+Beretta
+Winchester
+Thompson
+Mp5
+Gatling gun
+Minigun
+Railgun
+Laser
+Drone
+Napalm
+Mustard gas
+Tear gas
+Sarin
+Agent orange
+Icbm
+Cruise missile
+Cluster bomb
+Depth charge
+Claymore mine
+Greek fire
+Lightsaber
+Phaser
+Excalibur
+Mjolnir
+Death star

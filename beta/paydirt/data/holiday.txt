@@ -1,0 +1,1179 @@
+Christmas	Xmas|X-mas|Christmas celebration
+Thanksgiving	Thanksgiving Day|Turkey Day	2,13
+Hanukkah	Festival of Lights|care Chimbo|Channuka|Chanuka|Chanukah|Chanukka|Chanukkah|Feast of Dedication|Hannukah
+Halloween	All Hallows' Eve|All Saints' Eve|Allhalloween
+Diwali	Festival of Lights|Dewali|Deepavali|Deepawali|Dehardi|Dipavali|Dipawali|Divali|Gadarafubhi	1
+Epiphany	Epiphany (holiday)|Three Kings' Day
+Eid al-Fitr	Eid Nights|Eid ul Fitr|id al-fitr|Sugar Feast|Sweet Eid
+Easter	Pascha|Easter Day|Pasch|Eastre|Feast of the Resurrection|Resurrection Sunday
+Chinese New Year	CNY|Spring Festival|Lunar New Year	4
+Valentine's Day	Saint Valentine Day|Saint Valentine's Day|St Valentine's Day|V-Day
+Christmas Eve
+Pentecost
+Eid al-Adha	Eid Lamb|Feast of the Sacrifice|Greater Eid|Major Festival|Qurban Eid|Bakr-Id|Eidul-Adha|id al-adha|id al-kabir
+Passover	Pesach|Feast of the Passover|Jewish Feast of the Passover
+Yom Kippur	Day of Atonement
+Mother's Day	Mom Day|Mum Day
+New Year's Eve
+Nowruz	Nevruz|Nauroz|Navruz|Nauruz|Nawroz|Newroz|Narooz|Nauryz|Navrez	1,3,4,5,9,11,14,15,18
+Good Friday	Holy Friday
+Ash Wednesday
+All Saints' Day	All Saints|Allhelgonadagen|Hallowmas|All Hallows' Day|Feast of All Saints|Solemnity of All Saints
+Ashura	Ashura Day|Day of Ashura|ʿĀšūrāʾ
+Father's Day	Dad Day|Father's Days
+Annunciation	Annunciation to Mary|Annunciation of Our Lady|Annunciation of the Lord|Annunciation to the Blessed Virgin Mary
+Rosh Hashanah	Jewish New Year|Yom Ha'zikaron|Yom Teruah
+All Souls' Day	Day of the Dead|Commemoration of All Faithful solemne epgarted|Feast of All Souls|Holy Souls
+Feast of the Ascension	Holy Thursday|Ascension Day|Ascension Thursday
+Independence Day	United States Independence Day|4th of July|Fourth of July|July Fourth|July 4|American Independence Day|Independence Day in the United States|Independence from the British Empire	1,2,6,11,14,16
+Maundy Thursday	Covenant Thursday|Great and Holy Thursday|Holy Thursday|Maunday-Thursday|Sheer Thursday|Thursday of Mysteries
+Sukkot	Feast of Tabernacles|Jewish Feast of Tabernacles
+Victory Day	Day of the Victory	3,5,6,9,11,14,15,16
+International Workers' Day	Labor Day|May Day|1 May|May 1|first of May|Workers' Day
+Mawlid	Moulid|Prophet's Day
+Ancient Olympic Games	Olympic Games
+Holy Saturday	Black Saturday|Great Sabbath|Easter Eve|Holy Saturday, Black Saturday
+Black Friday
+Purim	Feast of Esther|Feast of Lots|Feast of Purim|Jewish Feast of Purim
+Holy Week
+Palm Sunday	Passion|Palmarum|Sunday of the Passion|Palm and Passion Sunday|Sixth Sunday of Lent
+International Men's Day	IMD
+Day of the Dead	El Día de Muertos|Dia de los Muertos|Día de Muertos
+Feast of Corpus Christi	Corpus Domini|Kurpus cristiana
+New Year's Day	1 January|January 1
+Candlemas	Feast of the Presentation of our Lord Jesus|Feast of the Presentation of Jesus Christ
+Europe Day	Anniversary Of Robert Schuman's Declaration|Schuman Day
+Walpurgis Night	Valborg|Walpurgisnacht
+Mid-Autumn Festival	Tsukimi|Chuseok|Moon Festival|Mooncake Festival|Otsukimi|Reunion Festival|Tết Trung thu	4
+Easter Monday	Bright Monday|Renewal Monday
+Vesak	Vaisakha|Vesakha|Wesak
+Shavuot	Pentecost|Feast of Pentecost|Holiday of Water
+Bastille Day	July 14|14th July
+Nativity of Mary	Nativity of the Theotokos|Nativity of the Mother of God|birth of Mary
+Isra' and Mi'raj	Night Journey|Bait al-maqdis
+Saturnalia		19
+Navaratri	Navrat|Navratra|Navratri	1
+Maslenitsa		3,5,6
+Republic Day	India Day|India Republic Day	1,9,11,12
+Eleusinian Mysteries
+Islamic holidays	Islamic religious holidays|Muslim holidays
+Maha Shivaratri	Shivaratri	1,12
+Juneteenth	Freedom Day|Emancipation Day|Black Independence Day|Cel-Liberation Day|Jubilee Day|June teenth|Juneteenth Celebration|Juneteenth Day|Juneteenth Independence Day	2
+Samhain	Samhuinn|Samhom
+September 29	29 September|29th of September|Sep 29|September 29th
+Mardi Gras	Fat Tuesday	2
+Australia Day	Anniversary Day|Invasion Day|Foundation Day|Survival Day
+Dragon Boat Festival	Dragonboat Festival|China Dragon Boat Festival|Double Fifth Festival|Duanwu Festival|端午	4
+Tisha B'Av	9. Av
+Night of Power	Night of Destiny|Qadr Night|Night of Power and Excellence|Laylatu l-Qadr|Night of Decree|Night of Determination|Precious Night|Laylat al-Qadr|Shab-e-Qadar
+Day of Arafah	Arafat Day|Wakfet Arafat|Waqf al Arafa|Waqfat Arafat|Day of Arafat
+Bacchanalia
+Imbolc	Imbolg|Lá Fhéile Bríde|St Brigid's Day
+Feast of the Cross	Exaltation of the Holy Cross|Holy Cross Day
+Presentation of Jesus	Presentation of Christ in the Temple|presentation at the temple|presentation in the temple|presentation of Christ|presentation of Christ at the temple|presentation of Jesus in the temple|presentation of the Christ Child|Presentation of the Christ Child at the Temple|Presentation of the Christ Child in the Temple
+Bar and bat mitzvah
+Towel Day
+Buddha's Birthday	Buddha Purnima|Buddha Jayanti	1,8,10
+Lantern Festival	Tết Nguyên Tiêu
+Dormition of the Mother of God	Dormition of the Mother of God Day|Dormition of the Theotokos|Feast of the Dormition of Mary	3
+German Unity Day	Day of German Unity|Tag der Deutschen Einheit|deutscher Nationalfeiertag|Tag der deutschen Wiedervereinigung
+Boxing Day	Offering Day
+Victory in Europe Day	VE Day|V-E Day	16
+Saint George's Day	Feast of Saint George|St. George's Day|St.George's Day|Saint George Day
+Canada Day	Dominion Day|Fete du Canada|Jour de la Confederation	13
+Yalda Night	Yalda|Shab-e Yalda|Shab-e Chelle|Chelleh Night	18
+Cinco de Mayo	5 de mayo	2,17
+Qingming Festival	Ancestors' Day|Chinese Memorial Day|Ching Ming Festival|Tomb Sweeping Day	4
+Hinamatsuri	Girls' Day|Hina matsuri	8
+Ganesh Chaturthi	Ganesha Chaturthi|Pillayar Chaturthi|Vinayaka Chaturthi	1
+Memorial Day	Decoration Day	2,10
+Cosmonautics Day		3
+Saint John's Eve	Eve of John the Baptist|St John's Eve	7,17
+Durga Puja	Durgotsava|Sharadotsava	1
+Visitation	The Visitation of the Blessed Mary
+St. Martin's Day	Feast of St Martin of Martin le Misericordieux|Feast of St Martin of Tours|Feast of St. Martin|Martinmas|Martinstag|Feast of Saint Martin	7
+Anzac Day	Dawn service|Digger Day
+Kwanzaa		2
+Guy Fawkes Night	Bonfire Night|Fireworks Night|Gunpowder Treason Day|Guy Fawkes Day	7
+Festival of San Fermín	San Fermin|Sanfermines	17
+Vijayadashami	Dasara|Dashahara|Dashain|Dashera|Durgotsav|Dussehra|Vijaya dasami	1
+Pongal	Thai Pongal|Poṅkal|Tai Pongal	1
+Reformation Day
+Feast of Saints Peter and Paul	St. Peter and Paul|Saint Peter and Paul|Saint Peter's and Paul's Day|St. Peter's and Paul's Day
+Remembrance Day	Poppy Day	7,13
+Rama Navami	Ram Navami|Ramnavami	1,12
+Groundhog Day	Daks Day|Groundhog's Day	2,13
+Naadam	эрийн 3 наадам
+Yom HaShoah	Yom HaZikaron laShoah ve-laG'vurah	16
+Pythian Games	Delphic Games
+Martin Luther King Jr. Day	Birthday of Martin Luther King, Jr.|King Day|MLK Day|Reverend Dr. Martin Luther King Jr. Day	2
+Gandhi Jayanti	Mahatma Gandhi Jayanti	1
+Saint Lucy's Day	Feast of Saint Lucy|Feast of Saint Lucy (Lucia)|Saint Lucia's Day|St Lucia Day|St Lucy's Day|St. Lucia's Day
+Trinity Sunday
+Independence Day of Ukraine	Independence Day (Ukraine)	5
+Sabantuy		3
+Columbus Day	Indigenous Peoples' Day|Native American Day|Discoverers' Day|Indigenous People's Resistance Day|North American First People's Day	2
+Programmer's Day	Day of the Programmer	5
+Beltane	Bealtaine|Beltain|Beltein	7
+Russia Day
+Isthmian Games
+Dionysia
+Makar Sankranti	Sankranthi|Kumbh Mela|Magha Mela|Maghi|Pedda Panduga|Pongal|Punyakalam|Sankranti|Songkrant Khmer	1,12
+Vaisakhi	Rongali Bihu|Baisakhi|Puthandu|Thapna|Vaishakhi|Vasakhi|Vishu	1
+Islamic New Year	Hijri New Year
+Cyber Monday
+Koningsdag	Koninginnedag|Queen's Day|King's Day
+Battle of Preveza
+Defender of the Fatherland Day		3
+Losar	ལོ་གསར།
+Lag BaOmer	33 BaOmer|Bonfires Holiday|Lag bomer|Lg BaOmer
+Chuseok	Autumn Eve|Hangawi|Korean Mid-autumn Festival|Mid-autumn Festival|Ch'usŏk	10
+Ghost Festival	Yulan Festival|Gui Jie|Hungry Ghost Festival|Spirit Festival|Yulanpen Festival|Zhongyuan Festival|Ulambana
+Qixi Festival	Double Seventh Festival|Night of Sevens|ch'i-hsi|chishih|Magpie Festival|Qi Qiao Festival|Qi Xi|Qiqiao Festival|tanabata	4,8
+Saint Nicholas Day	Eve of Saint Nicholas|Feast of Saint Nicholas of Bari|Feast of St. Nicholas|name day of St. Nicholas|St. Nicholas Eve
+Fat Thursday	Carnival Thursday
+White Day
+Hangul Day	Hangul Proclamation Day	10
+Kupala Night	Ivanа-Kupala|Kupailo|Kupalo festival|Ivan Kupalo|Kupalle	3,5,6
+Presentation of Mary	The Presentation of the Blessed Virgin Mary
+Saint Andrew's Day	St. Andrew's Day|Feast of Saint Andrew|feast of Andrew the Apostle|Feast of Saint Andrew the Apostle|feast of the Apostle Andrew|thistle day	3,5,6,7,15,20
+Constitution Day		1,3,5,10
+Simchat Torah	Simḥat Tora|Simḥat Torah
+Pohela Boishakh	Bangla Noboborsho|Naba Barsho|Pahela Baishakh
+Africa Day	African Liberation Day|African Freedom Day
+Martenitsa
+Singles' Day	November 11|Double Eleven|Chinese Singles' Day|W11	4
+Nemean Games
+Ratha Yatra		1
+Korean New Year	Seollal|Seolnal	10
+Passover Seder
+National Day of Sweden	Sveriges nationaldag
+Intercession of the Theotokos	Pokrov
+Feast of Christ the King	Christ the King
+Vasant Panchami	Basant Panchami|Festival of Kites|Panchmi|Saraswati Puja|Shree Panchami	1
+Star Wars Day	May the 4th Be With You|May the Fourth Be With You
+Chaharshanbe Suri	Red Wednesday|Charshanbe Suri|Persian Festival of Fire	9,14,18
+Old New Year	Vasilica|Hen Galan|Julian New Year|Orthodox New Year
+Michaelmas	Feast of Saint Michael and All Angels|Feast of the Archangels
+Ohi Day	Anniversary of the No
+Buy Nothing Day
+Labor Day		2
+Inti Raymi
+Saint Stephen's Day	St Stephen's Day
+Holy Wednesday
+Armenian Genocide Remembrance Day		9
+Pride Month	Gay Pride Month|Global Pride|LGBT Pride Month|LGBT+ Pride Month|LGBTQ Pride Month|LGBTQ+ Pride Month|LGBTQI Pride Month|LGBTQI+ Pride Month|LGBTQIA Pride Month
+Lughnasadh	Lamaso|Lunaso
+National Independence Day	Narodowe Święto Niepodległości	20
+Ferragosto
+National Day of the People's Republic of China	National Day|guóqìng jié	4
+Children's Day	Kodomo no hi	8
+Slava	Slava (tradition)|Svetets
+Hogmanay		7
+Ugadi	Ougadi|Yugadi
+Bloomsday
+Vidovdan	Saint Vitus Day
+Software Freedom Day
+Jerusalem Day	Reunification of Jerusalem|Yom Yerushalayim	16
+May Day	1 May|May 1|Early Spring Bank holiday|May Day Festival
+Lazarus Saturday
+Hıdırellez	Hidrellez	9,11,14
+National Liberation Day of Korea	Liberation Day|Korean Independence Day|Gwangbokjeol	10
+Setsubun		8
+National Day of Catalonia	Día de Cataluña|Diada Nacional de Catalunya	17
+Heraean Games
+Vigil	eve
+Veterans Day	Armistice Day	2
+Mehregan	Persian Festival of Autumn	18
+Queen of Heaven	Mary Queen of Heaven
+Eid al-Ghadir	Eid al-Ghadeer
+Ólavsøka	Olafsvaka|Olavsvoku|St. Olav's Day
+Roman festivals	ancient Roman festival	19
+Unity Day	National Unity Day|Day of People’s Unity	3
+Thaipusam	Pausha Pushya|ThaiPoosam|Thaipooyam
+Karva Chauth		1
+Knowledge Day		3,5,6
+Beheading of John the Baptist	Beheading of St. John the Baptist|Beheading of Saint John the Baptist|Beheading of the Baptist|Beheading of the Forerunner|Decollation of Saint John the Baptist|Execution of John the Baptist|Decollation of John the Baptist	3,5,6
+Mid-Sha'ban	Laylat al-Bara'ah|Nisfu Syaaban|Shab-e-barat
+Independence of Brazil
+Yuri's Night
+Culture Day	Bunka no Hi	8
+Black History Month	African History Month|African-American History Month|National African American History Month	2,7,13
+Nakba Day
+Festa della Repubblica	National Day|Republic Day|Festa della Repubblica Italiana|Italian National Day|Italy Republic Day
+Rosh Chodesh	Rosh Hodesh
+Guru Purnima
+Bihu	Bohag Bihu|Bhogali Bihu|Kati Bihu|Kongali Bihu|Magh Bihu|Rangali Bihu	1
+Parentalia	dies parentales	19
+Workers' Memorial Day	Day of Mourning|International Workers' Memorial Day
+Golden Week		4,8
+Kakava		9
+The Emperor's Birthday	Tenchō-setsu|Tenchōsetsu|Tennō tanjōbi	8
+Floralia	Ludi Florae
+Day of the Sun	Sun's Day
+Chhath	Dala Chhath|Surya Sashthi|Chhath Parwa	1,12
+Radonitsa	Day of Rejoicing	3,5,6,15,20
+Second Sunday of Easter	first sunday after Easter|Low Sunday|Octave Day of Easter|Quasimodo Sunday|Quasimodogeniti Sunday|St. Thomas Sunday|Thomas Sunday|White Sunday|Dominica in albis
+Double Ninth Festival	Chōyō|Chung Yeung Festival|Sep. 9th|Tết Trùng Cửu|重陽節	4,8,10
+Whit Monday	Pentecost Monday
+Shemini Atzeret
+Holy Monday
+Solemnity
+Busójárás
+Nyepi	Hari Raya Nyepi|Saka New Year
+Saint David's Day	Feast of Saint David of Wales|St David's Day	7
+Pitru Paksha	Mahalaya
+Data Privacy Day	Data Privacy & Protection Day|Data Protection Day
+Hanuman Jayanti		1
+Land Day	Yawm al-ʾArḍ
+Holy Tuesday
+Feast of the Annunciation	Annunciation|Lady Day|Annunciation Day	3,5,6,11,15,20
+Conversion of Paul the Apostle	conversion of Saint Paul|conversion of Paul|conversion of Saul|conversion of St. Paul
+Nativity of John the Baptist	Birth of John the Baptist|Macau City Day|St John's Day|Nativity of the Forerunner|Nativity of Saint John the Baptist|Nativity of St. John the Baptist
+National Foundation Day	Kenkoku Kinen no Hi|National Foundation Day of Japan	8,10
+Marian feast days	Feasts of Blessed Virgin Mary|Feasts of Virgin Mary
+Yom HaZikaron		16
+Waitangi Day	New Zealand Day
+Galician Literature Day	Día das Letras Galegas	17
+Heritage Day
+Tsagaan Sar	White Moon|Mongolian Lunar New Year
+Parents' Day		2,10
+Presidents' Day	George Washington's Birthday|Washington's Birthday	2
+Grandparents' Day	National Grandparents Day
+UN Russian Language Day
+Laetare Sunday	Mothering Sunday|mid-Lent Sunday|Refreshment Sunday|Rose Sunday|Laetare
+Erzya Language Day
+Lenaia
+Burns supper	Burns Night|Rabbie Burns Day|Robbie Burns Day|Robert Burns Day	7
+Tu B'Av	15 B'Av|Hebrew Holiday of Love|Hebrew love day
+Akitu	Akitum
+Ridván
+Twelfth Night	The King Drinks|Epiphany Eve|Epiphany|5th or 6th January|Bean Feast|Kings' Eve|Driekoningenfeest|Le roi boit|Three Kings celebration
+Fast of Gedalia
+Kartika Purnima	Dev Deepawali|Karthik Purnima|Kartik Purnima|Kartik Poornima
+Gẹlẹdẹ
+Asalha Puja	Esala Poya|Dhammacakrā Day|Dhammasekkya Akhadaw Ne|Dhammasekkya Ne
+Coming of Age Day	Seijin no Hi	8
+Lemuria	Lemuralia
+Solemnity of Mary, Mother of God
+Dziady
+Statehood Day		5
+Alaska Day		2
+Rtveli
+Kukeri	kuker
+April 16, 2017	16 April 2017|2017-04-16
+Bayram	Eid|Bairam	9
+National Sovereignty and Children's Day	Children's Day|April 23|April 23, 1920	9
+Malaysia Day	Hari Malaysia
+Liberation Day	Anniversary of the liberation of Italy	5,7
+Matronalia
+Haft-sin	Seven-S
+Neptunalia		19
+Pakistan Day	Republic Day|Pakistan Resolution Day
+Puthandu	Putandu|Puthuvarudam|Puthuvarusham
+Feast of the Immaculate Conception	Immaculate Conception
+Inventors' Day
+Shab-e-Barat	Mid-Shaban
+Gaudete Sunday	Third Advent Sunday
+Siblings Day		2
+Defenders Day	Defender of Ukraine Day|Defenders of Ukraine Day	5
+Kali Puja	Mahanisha Puja|Shyama Puja
+Akshaya Tritiya
+Day of the National Flag	Day of the National Flag of Ukraine	5
+Sámi National Day	Saami National day
+Bhai Dooj	Bhai Tika|Bhaitika|Bhai Phota|Bhau-beej|Bhai Bij|Bhai Beej	1,12
+Meskel	Masqal
+Dhanteras	Dhanatrayodashi	1
+Marine Day	Sea Day|Ocean Day|Umi no Hi	8
+Shōwa Day		8
+Māgha Pūjā	Makha Bucha|Māghapūjā
+Vardavar	Vartavar
+Quinquatria
+Festivus
+Quinquagesima	Quinquagesima Sunday|Shrove Sunday|Estomihi|Pork Sunday|Quinquagesimae|Sunday next before Lent
+Matariki
+Midnight Mass
+World Day for Audiovisual Heritage
+Dożynki	Dozhinki	3,5,6,20
+Tatiana Day		3
+Women's History Month	National Women’s History Month
+Seventeenth of Tammuz
+Portugal Day	Day of Portugal|Dia de Portugal
+Belgian National Day
+Agonalia	Agonia|Agonium Martiale|Agonium
+National Day	Founder's Day|National Day (Qatar)|Qatar National Day
+Anthesteria
+Respect for the Aged Day	Keirō no Hi	8
+Bodhi Day
+Ketikoti	Emancipation Day|Keti Koti|Maspasi|Prisiri Maspasi
+Freedom Day		6
+Rosenmontag	Rose Monday
+Kaṭhina
+Thingyan	Atā Thingyan|Thingyan Water Festival|Arakan Thingyan
+Mimouna
+Ōmisoka		8
+Afghan Independence Day
+Dano	Surinal|Suritnal
+Septuagesima	Septuagesima Sunday
+Octave of Easter	Easter octave
+Day of the Shining Star
+Tihar	Deepawali|Dipavali|Nepalese festival of lights|Tihar (Nepal)|Tihar Festival	12
+National Sports Day
+Hoshana Rabbah
+Tenth of Tevet
+Feast of Orthodoxy
+Liberalia
+Compitalia
+Hùng Kings' Festival	Hung Kings' Temple Festival|Worship of Hùng kings in Phú Thọ|Death anniversary of the Hung Kings
+Mourning of Muharram
+Greenery Day	Midori no Hi	8
+Sizdah Be-dar		18
+Labor Thanksgiving Day	Kinrō Kansha no Hi	8
+Saint-Jean-Baptiste Day	National Holiday|Fete nationale|La fete nationale	13
+Koliada	Kaliady	3,5,6,11,15,20
+Daeboreum	Jongwoldaeborum
+Elijah's day	Elijah Day|Prophet Elijah's day	3,5
+Yhyakh	Ysyakh	3
+Gudi Padwa	Gudhi Padva|Gudhi Padwa	1
+Eid il-Burbara	Feast of Saint Barbara|St. Barbara Day	3,5,6,15,20
+Independence Day of the Republic of Moldova	Ziua Independenței|Independence Day
+Tulasi Vivaha	Tulsi Vivah
+Celestinian Forgiveness	Perdonanza Celestiniana
+Commonwealth Day	Empire Day	7
+Vestalia
+Dashain	Dashera|Bada Dashai|Baḍādaśãi|Bijaya Darsami|Bijayā Daśamī|Dasai|Dashai|Vijaya Darsharmi	12
+Easter Sunday
+Youth Day		4
+Patriot Day	National Day of Service and Remembrance	2
+Rogation days	rogationtide
+Divine Mercy Sunday	Feast of Mercy|Feast of the Divine Mercy
+Saudi National Day	Al-Yawm-Al-Watani Saudi
+Labour Day	Labor Day|International Workers' Day
+Jitiya	Jiutiya|Jivitputrika
+Fast of Esther
+Green week	Rusalka week|Semik	3,5,6,11,15,20
+Śmigus-dyngus	Dyngus Day|lany poniedziałek
+National Cat Day	Cat Day
+Ananta Chaturdashi	Anant Chaturdashi	1
+Ambedkar Jayanti	Ambedkar Birth Anniversary|Bhim Jayanti|birth anniversary of B. R. Ambedkar|birth anniversary of Dr. Babasaheb Ambedkar	1
+Patriots' Day		2
+Great Union Day	Unification Day|Ziua națională a României
+Saint Joseph's Day	Feast of Saint Joseph|Feast of St. Joseph	2,17
+National Day of Spain	Día de la Hispanidad|Fiesta Nacional de España|Fiesta Nacional de Espanholado|Spanish National Day	17
+Constitution Memorial Day	Kenpō Kinenbi	8
+Most Holy Name of the Blessed Virgin Mary	Holy Name of Mary|Feast of the Holy Name of Mary
+Dongzhi Festival	Dongzhi|Dong Chi|Winter Solstice Festival|Dong Chi Festival
+Carnaval de Oruro	The second biggest carnival in South America|Oruro carnival
+Tsukimi		8
+Tirgan	Tiregān	18
+Fast of the Firstborn
+Radio Day		3
+Quartodecimanism
+King's Official Birthday	King's Birthday|Queen's Birthday|Queen's official birthday
+Victoria Day		7
+Reunification Day	Liberation Day|Victory Day|Black April|Fall of Saigon
+Vinalia		19
+Clean Monday	Ash Monday|Green Monday|Monday of Lent|Pure Monday
+Leif Erikson Day		2
+The Twelfth	Battle of the Boyne|Orangeman's Day|Orangemen's Day|The Glorious Twelfth	7
+Consualia		19
+Day of Restoration of Independence
+Cold Food Festival	Hansik|Hanshi Festival|Hanshik
+Ramman	Ramman (festival)
+2019 Japanese imperial transition	Abdication of Akihito|Ceremonies of the Abdication from the Throne|Japanese imperial transition, 2019	8
+Maharashtra Day		1
+Chinese New Year's Eve	Lunar New Year's Eve
+Malanka	Melanka|Shchedra Kutia|Shchedryi Vechir	5
+Teej
+Vessantara Jātaka	Great Birth Sermon
+Sharada Purnima	Sharad Purnima
+Hindi Day	Hindi Diwas|Hindi Divas
+Gibraltar National Day	Dia nacional de Gibraltar
+Jacobean Holy Year		17
+Sadeh		18
+Tasu'a	Tāsūʿāʾ
+Patronal festival	patron day|patronal day|patronal feast|patronal feast day
+National Youth Day	Vivekananda Jayanti	1,14
+Day of Remembrance of the Victims of Political Repressions		3
+Dragobete
+Sinulog	Sinulog-Santo Niño Festival|Sinulog festival
+Jumu'atul-Wida	Jumat-ul-Wida|Jumu'ah-tul-Wida
+Sports Day	Health and Sports Day|Health-Sports Day|Taiiku no hi	8
+Lao New Year
+Fatimiyya	Commemoration of the martyrdom of Fatima|Fatemiyya days|Fatimiyya Mourning|Fatimiyya mourning days
+Radhashtami	Radha Ashtami|Radha Jayanti|Radhastami
+Saint Knut's Day	St. Knut's Day
+Laylat al-Jaiza
+Feast of the Circumcision of Christ
+Bujlood	Bilmawen|Biylmawn|Boujloud|Bujlud
+Vishvakarma Puja	Vishwakarma Puja|Vishwakarma Day	1
+Kargil Vijay Diwas
+National Voters' Day		1
+No Bra Day
+Thargelia
+Equirria
+Icelandic National Day
+Chol HaMoed
+Carmentalia
+Feriae Latinae	Latin Festival (Rome)
+Cambodian New Year	Mesha Sankranti|Choul Chnam Thmey|Khmer New Year|Sangkrant
+Septimontium		19
+Black Day
+Day of Victory in the Great Fatherland Liberation War	Victory Day|Fatherland Liberation War Day
+Feast of the Holy Name of Jesus
+Tshechu	Tsechu
+Feralia		19
+Feast of the Sacred Heart
+Angam Day
+Cassinga Day
+International Day for Mine Awareness and Assistance in Mine Action
+Guru Nanak Gurpurab	Guru Parv|Guru Nanak Jayanti	1,12
+Hola Mohalla
+Roma Holocaust Memorial Day		5,20
+Women's Equality Day		2
+International Day of Charity
+December 31, 2020	2020-12-31|31 December 2020
+Death and funeral of Pope John Paul II	death of Pope John Paul II|funeral of Pope John Paul II
+Heroes' Day	Namibia Day
+Veneralia
+National Women's Day
+Prešeren Day	Prešeren Day, the Slovene Cultural Holiday|Prešernov dan|Prešernov dan, slovenski kulturni praznik
+Anti-Fascist Struggle Day
+Govardhan Puja	Gobardhan Puja	1,12
+Language Movement Day	Language Martyrs' Day|State Language Day
+Indra Jatra	Yenyā Punhi	12
+Advent Sunday	First Advent Sunday|First Sunday of Advent
+Caristia
+Apaturia
+World Osteoporosis Day
+LGBTQ History Month	LGBT+ History Month|LGBT History Month
+Feast of the Transfiguration
+Songkran
+Mercuralia
+Armed Forces Flag Day	Flag Day	1
+Rosalia		19
+Pink Shirt Day	Anti-Bullying Day
+Sweden Finns' Day	Day of Sweden Finns
+Karthika Deepam	Karthikai Vilakkidu|Thrikarthika
+Telangana Day	Telangana Formation Day	1
+Kashmir Solidarity Day	Kashmir Day
+National Flag of Canada Day		13
+Passion Sunday	Judica|Fifth Sunday in Lent|Lent 5
+Mysore Dasara
+Soviet Occupation Day
+Gangaur	Gangor	1
+World Hello Day
+National Unity Day	Rashtriya Ekta Diwas	6
+Sindhi Cultural Day	Ekta Day|Sindhi Sunday
+Mesha Sankranti
+Independence and Unity Day	Dan samostojnosti in enotnosti
+3 May Constitution Day	May 3 Constitution Day|May 3rd Constitution Day	20
+Amphidromia
+Commemoration of Atatürk, Youth and Sports Day	19 Mayıs Bayramı	9
+Regifugium
+Tubilustrium
+Ludi Romani
+Totensonntag
+Naraka Chaturdashi	Bhoot chaturdoshi	1
+National Day of Zumbi and Black Consciousness	Black Consciousness Day|Zumbi Day|Black Awareness Day
+Pioneer Day		2
+Day of Unity of Ukraine		5
+La Mercè	Festa Major de Barcelona|Festes de la Mercè	17
+Sechseläuten
+Memorial	Lord's Evening Meal|Memorial of Christ's Death
+Takanakuy
+Defence Day
+Day of the Little Candles
+Kaamatan	Harvest Festival|Tadau Kaamatan
+Lakshmi Puja
+Autumnal Equinox Day	Shūbun no Hi	8
+Laylat al-Raghaib	Night of Wishes|Regaip Kandili|Regaip
+Remembrance Day of the Latvian Legionnaires	Legionnaire Day
+Sigd	Amata Saww|Mehlella
+Kandy Esala Perahera
+Retrocession Day	Commemoration Day of Taiwan's Restoration|Restoration and Victory Memorial Day|Taiwan Retrocession Day	4
+Kandil
+Saint Sylvester's Day	Feast of Saint Silvester I
+International Fetish Day	IFD
+National Day of Bhutan	Gyalyong Duechen|National Day
+World Religion Day
+Day of Slavonic Alphabet, Bulgarian Enlightenment and Culture	Day of All-Slavic Educators|Day of Slavic Literature|Day of Slavic Literature & Culture|Day of Slavic writing & culture	3,5,6,11,15
+Day of the Foundation of the Republic
+Lajkonik
+Thanksgiving dinner
+Ratha Saptami
+Celebration of the Greek Revolution	25th March
+Cheti Chand	Ceti Cand
+Mysteries of Isis		19
+Gai Jatra	Sa: Paru
+Steak and Blowjob Day	Steak & BJ Day|Steak and Knobber Day|“Chris and Mike” day
+Grand Duke's Official Birthday	Luxembourgish National Day
+Party Foundation Day
+Navigium Isidis	Boat of Isis|Isidis Navigium|The vessel of Isis	19
+Caprotinia		19
+Boedromia
+Martyrs' Day
+Argei		19
+Ras'ken' Ozks
+Bon Om Touk
+Meditrinalia
+Yazidi New Year	Çarşema Serê Nîsanê|Çarşema Serê Salê|Çarşemba sor
+Enkutatash	Kudus Yohannes
+Pesach Sheni	Small Passover
+Yennayer	Amazigh New Year|Berber New Year
+Odisha Day	Orissa Day|Utkal Dibasa	1
+Day of Republika Srpska	Republic Day|Day of Republic Srpska
+Day of Reconciliation
+Day of the Armed Forces of Azerbaijan		14
+Sedantag
+Isru chag	Isru Jag
+Vivaha Panchami
+Lebaran	Eid Al-Mubarak
+Gustavus Adolphus Day	Gustav Adolfsdagen
+Border Guards Day
+Roodmas	Discovery of the Cross|Discovery of the Holy Cross|Finding of the True Cross
+Bibi	Бібі (ромський культ)|Бібіяко Дайв|Тьотя Бібія
+Baháʼí Naw-Rúz	Bahá'í Naw-Rúz
+Moscow City Day	Anniversary of Moscow|Moscow anniversary	3
+World Students' Day		1
+Lāčplēsis Day
+Galungan
+Jinnah's birthday	Quaid-e-Azam Day|Quaid-i-Azam Day
+Kyiv Day
+Easter Tuesday
+Anniversary of the Iranian Revolution	Anniversary of Islamic revolution	18
+Trifon Zarezan	St. Trifon’s Day
+Quadragesima Sunday	first Sunday of Lent|Invocavit|Invocabit Sunday|Invocabit
+Internet Day	World Internet Day
+Kha b-Nisan	Assyrian New Year|Kha b'Nissan	9,18
+Navy Day	Day of the Russian Navy|Navy Day of Russia	3,5,16
+Melon Day
+Ayudha Puja
+Chaturmasya	Chaturmas
+Yom HaAliyah	10 Nisan|Aliyah Day|Nisan 10|Yom HaAliya	16
+Hornbill Festival
+Epulum Jovis
+Saint Barbara's Day	Feast of St Barbara
+Amburbium	Amburbia	19
+National Day of Remembrance and Action on Violence Against Women		13
+Día Nacional de Galicia	National Day of Galicia	17
+Higan		8
+International Solidarity Day of Azerbaijanis	Day of National Solidarity of Azerbaijanis	14
+Flag Day		2
+First day of summer	Sumardagurinn fyrsti
+Augustalia		19
+Tartan Day	National Tartan Day
+Sham Ennessim	Sham Al Nassim|Sham an-Nassim|Sham el-Nessam|Sham el-Nessim
+Pooram
+Pepero Day		10
+Boss's Day		2
+Savitri Vrata	Sabitri Amabasya|Savitri Amavasya|Savitri Brata
+Evacuation Day		2
+Nuakhai		1
+October Revolution Day		6
+Dita e Verës	Summer Day
+Vappu
+Akhiri Chahar Shambah	Rabu pungkasan
+Pyanopsia
+Buß- und Bettag	Day of Penance|Day of Prayer and Repentance
+Dol Purnima	Dol Jatra|Dola Jatra|Doul Utsav
+Volturnalia
+Bisket Jatra	Viskeṭa Jātrā|Biska Jatra	12
+Lebanese Independence Day
+Millennium celebrations
+Romanian Language Day
+Meteņi
+Bohag Bihu	Rongali Bihu	1
+National Day for Truth and Reconciliation	Orange Shirt Day	13
+Jur Sital	Maithili New Year
+Raja	Rojo|Raja Parba|Rajo	1
+Nirjala Ekadashi	Bhimaseni Ekadashi|Pandava Ekadashi
+Sarawak Day	Sarawak Independence Day
+75th Anniversary of Indian Independence	Azadi Ka Amrit Mahotsav|75th Year of Independence Day of India	1
+International Day of Light
+Mahamastakabhisheka
+Ganesh Jayanti	Magha shukla chaturthi|Tilkund chaturthi|Varad chaturthi
+Day of Ukrainian Literature and Language	Day of Ukrainian Writing and Language	5
+Rabindra Jayanti
+GivingTuesday	Giving Tuesday	2
+Sabah Day	North Borneo Self-government Day
+Teeyan
+Sama Chakeva
+Fogueres d'Alacant	Bonfires of Saint John in Alicante	17
+Stations of the Resurrection
+Tynwald Day
+Little Christmas	Nollaig Bheag
+October Horse		19
+Festa del Redentore
+Simbang Gabi	Gift mass|misa de aguinaldo|Night Mass
+Feast of the Ass
+Third Sunday of Easter	Misericordias Domini|Second Sunday after Easter|Good Shepherd Sunday|Misericordia
+Feast of Saint Mark
+Lhabab Duchen	Descending Day of Lord Buddha
+Finland-Swedish Heritage Day	Finnish Swedish Heritage Day
+School Day of Non-violence and Peace		17
+Kalevala Day	Day of Finnish Culture
+Day of the Vow
+Amalaka Ekadashi
+Pravasi Bharatiya Divas
+Vernal Equinox Day		8
+Basant	Basant Kite Festival	1
+Paratroopers' Day		3,5,6
+Day of Remembrance and Sorrow	Day of Remembrance and Grief	3
+Sankashti Chaturthi
+Parinirvana Day	Buddha's Parinirvana|Nirvana Day	4,8
+Durga Ashtami	Mahashtami
+Munichia	Mounichia|Mounychia|Munychia
+Elaphebolia
+Saint Catherine's Day	St. Catherine's Day
+Rizal Day
+Día del Mar
+Pchum Ben
+Sinhalese New Year	Aluth Avurudda
+Liechtenstein National Day	Liechtenstein State Celebration
+Islamic Republic of Iran Army Day		18
+Olsok
+Theoxenia
+Second Day of Christmas
+Sanjhi		1
+Muslim Women Rights Day
+Netaji Jayanti	Parakram Diwas
+Sonepur Cattle Fair		1
+Capital City Day	Day of the Capital
+Shiv Jayanti	Chhatrapati Shivaji Maharaj Jayanti	1
+Indigenous Peoples' Day		2
+Shakambhari Purnima		1
+International Day Commemorating the Victims of Acts of Violence Based on Religion or Belief
+Baltic Unity Day	Balts' Unity Day|Day of Baltic Unity
+Nardoqan
+Mattu Pongal
+Monkey Day
+Sacred Defence Week		18
+Bihar Day		1
+Lammas	Lammas Day
+Dev Deepavali	Dev Deepawali
+Iqbal Day
+Madaraka Day
+Festival of Veles	Saint Blaise's feast day	3,5,6,15,20
+Ben-Gurion Day		16
+Jackie Robinson Day		2
+State Flag Day	State Flag Day of the Azerbaijan Republic	14
+Holodomor Memorial Day	Day of Memory for Victims of the Holodomor|Day of Memory for Victims of the Holodomors|Den pamiati zhertv holodomoriv|Holodomor Remembrance Day	5,13
+Skira	Skirophoria
+Sementivae
+Martyred Intellectuals Day
+Trafalgar Day		7
+Apple Feast of the Saviour	Apple Spas|Feast of the Saviour on the Hill|Savior of the Apple Feast Day	3,5,6
+Renri
+Fornacalia	Feast of Fools|Feast of Ovens	19
+Opiconsivia	Opalia|Opeconsiva
+Festa della Sensa	Fèsta de ƚa Sènsa
+Administrative Professionals Day	Admin Day|Secretaries' Day
+Free Comic Book Day	FCBD
+Berchtoldstag	Berchtold's Day
+Pavāraṇā	Pravāraṇā
+National Religious Freedom Day		2
+Vaikuntha Ekadashi	Vaikunta Ekadashi
+Varalakshmi Vratam	Varalakshmi Vratham
+Bonalu		1
+Baci
+Dhanu jatra
+Transgender Awareness Week
+Quba Apple Festival		14
+Day to Praise	Yom Hallel	16
+Good Governance Day
+National Panchayati Raj Day
+Store bededag	General Prayer Day|All Prayers Day|Common Prayer Day|Dýri biðidagur (Faroe Islands)|Great Day of Prayers
+Day of Dignity and Freedom		5
+Okinawa Memorial Day	Irei no Hi|Okinawa irei no hi|沖縄慰霊の日	8
+Dhammachakra Pravartan Din	Dhammachakra Anupravartan Day|Dhammachakra Anupravartan Din|Dhammachakra Pravartan Day
+Summer services	Suviseurat
+Zaduszki	Zadušnice
+Ambubachi Mela
+Niiname-no-Matsuri	Shinjō-sai|Niiname-sai	8
+Limba noastră	Romanian Language Day|Limba noastră (formerly)|National Language Day (formerly)
+Wigilia		20
+Jamhuri Day
+Day of the Macedonian Uprising	Anti-fascist Day|Revolution Day, 11 October	11
+Karnataka Rajyotsava	Kannada Rajyothsava|Karnataka State Day|Karnataka Day|Karnataka Formation Day	1
+Sette Giugno	Commemoration Day|Sette Guigno
+Omar Koshan	Eid-e-Shuja'|Farhat-ul-Zahra|Jashn-e Hazrat-e Zahra
+Círio De Nazaré	Cirio de Nossa Senhora de Nazare
+Allhallowtide	Allsaintstide|Hallowmas season|Hallowtide|Triduum of All Hallows
+Farmers' Day
+German-American Day
+Võidupüha	Victory Day
+Sarhul	Baha Bonga|Baha Porob|Hadi Bonga|Hadi Porob|Sarhul festival|Sarhul Porob	1
+Goa Liberation Day		1
+Navreh
+Aromanian National Day	National Day of the Aromanians
+Malvinas Day
+National Salvation Day of Azerbaijanis		14
+Tucindan
+Åland's Autonomy Day	Åland's Self-Government Day
+Polish National Flag Day		20
+Ognyena Maria	Oynyena Maria	3,5,6,11,15,20
+Uttar Pradesh Day	UP Day, UP Diwas, Uttar Pradesh Diwas	1
+Medical Worker Day		3,6,14
+Night of the Radishes
+Day of the Macedonian Revolutionary Struggle	Day of VMRO	11
+National Ice Cream Month		2
+Herzl Day		16
+Sita Navami
+Charak Puja
+Festa Junina	festa de São João
+Day of the Canary Islands		17
+Iranian Islamic Republic Day	Islamic Republic Day	18
+Beñesmen		17
+Magh Bihu	Bhogali Bihu	1
+Wangala		1
+National Indigenous Peoples Day	National Aboriginal Day	13
+Fêtes de Bayonne
+Koninkrijksdag	Kingdom Day
+No Smoking Day
+Anniversary of the Unification of Italy	Unification Day|Anniversary of the Italian Unification|Italian Unification Day
+National Memorial Day of the Exiles and Foibe	Giorno del ricordo
+Fiestas Patrias	National Day|El Dieciocho|18 de Septiembre|Chilean National Festivities
+Singmogil	Arbour Day	10
+Day of Remembrance for Truth and Justice
+Wren Day	Day of the Wren|Hunt the Wren Day|Wren's Day	7
+St. Peter ad vincula	St. Peter in Chains|Saint Peter in Chains|Saint Peter ad Vincula
+Racial Harmony Day
+Andalusia Day	Day of Andalusia|Dia de Andalucia	17
+Tamborrada		17
+Lednica 2000		20
+Castile and León Day		17
+Mikael Agricola Day
+Newroz as celebrated by Kurds	Kurdish Nowruz|Nawroz|Newroz|Nowruz as celebrated by Kurds
+Basava Jayanti	Basava Jayanthi	1
+French Community Day	Day of the French Community|French Community Holiday
+Manabasa Gurubara
+Aadi Perukku	Aadi 18|Aadi nōmbi	1
+Midwinter Day	Midwinter
+Family Day
+Cesar Chavez Day	Farmworkers Day|Farm Workers Day	2
+Arattupuzha Pooram
+Nittel Nacht
+State funeral of Elizabeth II		7
+International Visegrád Day
+2023 Indian wrestlers' protest		1
+Chilam Joshi Festival	Chilam Joshi
+Day of the German-speaking Community	Day of the German-speaking Community of Belgium
+Armed Forces Day	Feast of the Polish Armed Forces	10,20
+Harela		1
+Mashramani	Republic Day
+Army Day
+Fourth Sunday of Easter	Jubilate|Fourth Sunday of Eastertide|Good Shepherd Sunday|Third Sunday after Easter
+Fiesta de la Candelaria	Festivity of Virgen de la Candelaria of Puno
+Founders' Day
+Chapchar Kut	Chapchar Kut Festival	1
+Rusalka Week	Green week
+Yap Day	Yap District Day
+Waterloo Day		7
+National Day of Oman	Qaboos's Birthday
+Gifaataa
+Palestinian Child's Day
+Sadar	Sadar (festival)	1
+Sepandārmazgān
+Shakrain
+Triumph of the Revolution
+Vaikuntha Chaturdashi
+National Revival Day		14
+Trndez		3
+Ashenda	Solel|Shadey|The feast of Buhe
+Balipratipada	Padva|Padwa|Bali Padyami|Bestu Baras|Dyutapratipada|Mahabali Padva|Varsha Pratipada|Virapratipada
+Day of Valor	Araw Ng Kagitingan|Corregidor Day|Bataan Day
+Texas Independence Day
+Jerusalem Day march	flags dance in Jerusalem|Jerusalem flag march|Jerusalem flag parade|Dance of Flags
+Vijay Diwas	Bijoy Dibos|Vijay Dibos
+World Wide Knit in Public Day
+Azad Kashmir Day
+National Sleepy Head Day
+Millennium of the Polish State
+International Day of University Sport	International University Sports Day
+International Day of Medical Physics	IDMP
+World Urdu Day
+Jabotinsky Day		16
+National Hispanic Heritage Month	Hispanic Heritage Month	2
+Mauni Amavasya	Mauni amavas
+National Donut Day	National Doughnut Day
+National Pearl Harbor Remembrance Day
+Nemoralia
+Indian Arrival Day
+Police and Internal Affairs Servicemen's Day
+Miķeļi	Mīkaļiem
+Tax Day
+Epiphany season
+National Space Day		1
+Feast of the Baptism of the Lord	Baptism of the Lord
+Democracy Day
+Dinagyang	Dinagyang Festival
+Prathamastami		1
+Maha Bishuba Sankranti	Bisuba Sankranti|Visuba Sankranti|Pana Sankranti
+Revolution of the King and the People
+Ninoy Aquino Day
+Cascamorras		17
+Juhannus		3
+Greenland National Day	National Day of Greenland|Ullortuneq
+Seward's Day
+Augsburg Peace Festival	Grand Peace Festival of Augsburg
+Double Third Festival	Samjinnal|Shangsi Festival|Double Thirdth Day|上巳
+Mysteries of Osiris
+National Unity and Armed Forces Day
+Lykaia	Lycaea|Lycaean Games
+Poplifugia
+Day of the Walloon Region	Wallonia Day
+Whitsun	Pentecost|Whitsunday|Whit|Whit Sunday|Pentecost Sunday	7
+Runeberg Day	Runeberg celebrations
+Minna Canth Day	social equality day
+Udhauli
+Sirimanothsavam
+Blue Christmas	Longest Night
+Telugu Language Day		1
+Pope John Paul II Day		20
+Peter and Fevronia Day		3,5,6
+Geologists Day	Day of Geologists	3,5
+Skydiver day
+Day of Heroes of the Fatherland		3
+Ice Cream for Breakfast Day
+Mohani
+Kharchi puja		1
+Evolution Day
+Bulgarian Armed Forces Day	Day of courage and the Bulgarian Army
+Grandma's Day		3,20
+National Day of Remembrance of the Victims of the Genocide of the Citizens of the Polish Republic Committed by Ukrainian Nationalists		20
+Batik Day
+Jaanipäev
+Heracleia	Herakleia
+World Coconut Day
+Samiljeol	Independence Movement Day|March 1st Day|Three-One Day	10
+Kabir Jayanti	Kabir Prakat Diwas	1
+Dosmoche	Dosmochhey	1
+Imoinu Iratpa		1
+Consecration of the Ram Mandir	Ram Mandir Prana Pratishtha	1
+Ganga puja		1
+Canberra Day
+King Kamehameha Day	Kamehameha Day|King Kamehameha I Day	2
+Boxing Week	twixtmas
+Memorial of the Holy Guardian Angels	Feast of the Guardian Angels(October 2)
+Guru Gaddi
+Sajibu Nongma Panba	Cheiraoba|Cheiraobha	1
+Saint Crispin's Day	St. Crispin's Day|Feast of Saint Crispin|Feast of Saint Crispinian|Saint Crispinian's Day|St. Crispinian's Day
+National Day of Monaco	National Day
+Mōdraniht	Mōdranicht
+Throne Day
+Lombardy Day
+Partition Horrors Remembrance Day
+West Bengal Day	Paschimbanga Dibas|Paschim Banga Dibas	1
+Ayurveda Day
+Galentine's Day	Galentine's|Valentine's Day Eve
+Sakela
+Tazaungdaing festival
+Day of the Restoration of Latvian Independence
+Gawai Dayak	Gawai|Hari Gawai
+Mid-Pentecost
+Super Bowl Sunday		2
+Third Sunday of Lent	Lent 3|Oculi Sunday|Oculi
+Busu Dima	Bushu Dima
+National Elephant Day	Chang Thai Day
+Flag-flying day	flag day
+Kottiyoor Vysakha Mahotsavam	Kottiyoor Ulsavam
+Day of Resistance to Occupation of Crimea and Sevastopol		5
+International Day of Awareness of Food Loss and Waste	IDAFLW
+Sitalsasthi	Sitalsasthi Carnival	1
+Ganga Dussehra
+Feast of Saint George	Feast of Saint George (Palestine)
+Bandna	Badna	1
+Yomari Punhi		12
+Mandi Shivaratri Fair
+Mha Puja		12
+National Sovereignty Day
+Lithuania Independence Restoration Day
+Honey Feast of the Saviour	Medoviy Spas	3,5,11,16
+New Martyrs and Confessors of the Russian Orthodox Church	New Martyrs and Confessors of Russian Church
+Theodore's Saturday	Saint Theodore's Day
+Ashanti Yam Festival
+Ask a Stupid Question Day
+Srivari Brahmotsavam	brahimatsavalai|Brahmotsavam
+Youm-e-Takbir
+Bounty Day
+Waffle Day	Våffeldagen
+Fast of Nineveh
+Vodun Days	Fete du Vodoun|Traditional Day|Traditional Religions Day
+Les Santes		17
+Democracy and National Unity Day		9
+Turkism Day	Turkists' Day	9
+National Education Day	Indonesia National Education Day
+King's Feast
+Translation of the Relics of Saint Nicholas from Myra to Bari		3
+Surhuri
+Day of the Young Combatant
+Federal Day of Thanksgiving, Repentance and Prayer
+National Patriots' Day
+Sammakka Saralamma Jatara		1
+Flag Day of the Finnish Defence Forces
+National Veterans' Day
+Ubhauli
+19 Kislev	Yud Tes Kislev
+Day of the Balearic Islands		17
+Seharane
+Spring day
+Tricolour Day
+Wan Ok Phansa
+Jana Baha Dyah Jatra	Jana Baha Dyah Jatra (chariot festival)
+Festival of Perun	Perunove
+Whit Tuesday		3
+Lady Day		7
+Rato Machindranath Jatra
+Khetpartug	Khet partug
+Machad Mamangam
+100th Anniversary of the Xinhai Revolution and Republic of China	100th Anniversary of the Republic of China
+Easter Saturday
+Kansas Day		2
+Semyk
+First President's Day	Day of the First President|First President Day
+Adwa Victory Day
+Galdan Namchot	rándēng jié
+Iris Festival
+Mothering Sunday
+Siwki		20
+Commemoration Day	Martyrs' Day
+Andhra Pradesh Day	Andhra Pradesh Raashtra Avatharana Dinotsavamu|AP State Formation Day	1
+Marathwada Liberation Day
+Day of the Covenant
+Syrian National Day	Liberation Day
+Narali Poornima	Coconut day
+Day of the Unification of the Romanian Principalities	Little Union Day
+Madeira Day	Dia da Madeira
+Victory over Japan Day	V-J Day in China	4
+Sonam Lhosar	Sonam Losar	12
+Tamu Lhosar		12
+National Police Day
+Festival of Saint Agatha	Festival of Saint Agatha (Catania)|Feast of Saint Agatha
+Days of Military Honour		3
+Day of Neutrality
+Day of Mourning
+Delia
+Thirumandhamkunnu Pooram
+Fifth Sunday of Easter	Cantate Sunday|Fourth Sunday after Easter
+Chitra Pournami	Chaitra Purnima	1
+Eleutheria	Eleutheria at Plataea
+Day of Songun	Military-First Day
+Poya
+Kashmir Martyrs' Day	Youm-e-Shuhada-e-Kashmir	1
+Civic Holiday	Natal Day|Alexander Mackenzie Day|British Columbia Day|Colonel By Day|Founders' Day|George Hamilton Day|Heritage Day|James Cockburn Day|John Galt Day
+Thadingyut Festival	Lighting Festival of Myanmar
+Babinden		3,5,6,15
+Losoong Festival	Namsoong	1
+Independence Day of Cambodia
+Baba Marta Day
+Hosay
+Argentina Independence Day	Argentina’s Independence Day|Independence Day
+Feast of Saint James	Saint James' Day|Feast of Saint James the Greater
+Olokun Festival
+Tết Trung Thu	Tết Đoàn Viên|Tết Hoa Đăng|Tết Thiếu Nhi|Tết Trông Trăng
+Mayfung
+Haya Day
+Rosa Parks Day
+Saba Saba Day
+Kosovo Independence Day	Independence Day
+Susan B. Anthony Day	Susan B Anthony's Birthday	2
+Thursday of the Dead	Thursday of the Eggs|Thursday of the Secrets
+Kazakhstan People's Unity Day	Unity Day
+Saturday of Souls
+Nut Feast of the Saviour	Third Spas|Bread Feast of the Saviour|Third Spas feast	3,5,11
+Confucius' Birthday
+Saint Verhaegen	Saint V|St. V.|St. Vé|St. Verhaegen
+Feast of Christ the Priest
+Poson
+Varuthini Ekadashi
+Day of Sea and River Fleet Workers		3,5
+PLA Day	"August" Army Day|People's Liberation Army Day	4
+Peledysh Payrem	Peledush Payrem	3
+Polish Diaspora Day		20
+Kanya Puja
+Kollam Pooram
+Sat Thai
+Mixed Race Day
+International Survivors of Suicide Loss Day	National Survivors of Suicide Day
+Pregnancy and Infant Loss Remembrance Day
+Day of Tankmen	Tankman's Day
+Apple Day		7
+Golden Eagle Festival	b̥ʉrˈkɘt tʰɔj|purɡɘˈtiŋ ˈnaːtəm|Бүркіт той|Бүргэдийн наадам|Eagle festival
+Awukudae Festival
+California Admission Day		2
+Constitution Day and Citizenship Day	Citizenship Day|Constitution Day in the United States	2
+Elevation of the Holy Cross	Exaltation of the Cross
+Magdalena Festival		17
+Western Australia Day	Foundation Day|Foundation Day holiday|Foundation Day, Western Australia|WA Day
+Culturama	Carnival Tuesday
+Datta Jayanti
+Day of Revenge	Day of Friendship|Italian Evacuation Day
+National Day of Remembrance	Day of Remembrance|National Day of Hatred
+Festa de São João do Porto
+Pascua Militar		17
+Satu Suro
+Feast of Our Lady of the Hens	Feast of Saint Mary the Crowned of Carmel|Feast of the Madonna delle Galline|Feast of the Madonna of the Hens
+Summer Festival of Reus		17
+Aufruf	call
+Rupertikirtag
+National Trans Visibility Day	Trans and Travesti Pride Day|TDOV|Brazil's National Day of Trans Visibility|Brazil's Trans Day of Visibility|National Day of Transgender Visibility|National Day of Transgender Visibility (Brazil)|National Trans Visibility Day in Brazil|Trans Day Of Visibility|Trans Visibility Day
+National Day of the Rebirth of Poland		20
+Sa die de sa Sardigna
+Feast of Ezid	Sultan Yazidis
+First Night
+Christian observance of Passover	Passover
+Yukka Nu Hii		8
+Day of the Finnish Identity	The J.V. Snellman Day|The Finnish Identity Day
+Hartjesdag
+Samvatsari
+Commemoration Day of Fallen Soldiers
+Montreal Winter Carnivals	Carnaval d'hiver de Montréal	13
+International Astrology Day
+Native American Heritage Day	American Indian Heritage Day|National Native American Heritage Day	2
+Woodward Dream Cruise		2
+Day of the Police of Belarus		6
+Chrysanthemum Day	Chōyō|Kiku no sekku	8
+Mullivaikkal Remembrance Day	Mullivaikkal Day
+National Grammar Day
+Kandali Festival	Kangdali Festival
+Shevi'i shel Pesach	Acharon shel Pesach|Seventh day of Passover
+Oeshiki	O-eshiki	8
+Chaiti Festival, Rayagada	Chaiti
+Jhulan Purnima
+Telangana Language Day		1
+Chatar jatra
+Nazrul Jayanti
+Sekrenyi	Sekrenyi festival
+Helen Keller Day
+Grand Magal of Touba
+Afterfeast	Postfeast
+Hillula of Rabbi Shimon bar Yochai		16
+Kannamesai Festival	Kanname-sai|Shinjō-sai|Kanname-no-Matsuri	8
+Birth of Baháʼu'lláh	Birth of Bahá'u'lláh
+Statia Day
+Tamil Nadu Day		1
+Ceuta Day		17
+Prithvi Jayanti	Unity Day	12
+Magha Purnima
+Wanshuwa Festival
+Parwanaya	Panja|Paranāyā|Paruanaiia|Parwanaiia
+Eid al-Mubahila	Eid of the mubahala|Eid al-Mubahala
+Haitian Flag Day	Flag and University Day
+July Uprising Day	July Mass Uprising Day|Julāi Gônô-Ôbhyutthān Dibôs
+Shakta Rash	Pot Purnima|Ras Yatra|Ras-Kali Utsav	1
+Feast of Saint Joseph the Worker	Joseph the Worker
+Madonna di Pietraquaria
+Gustor Festival	Gutor	1
+Proclamation of Independence Day
+Day of the Union of Bessarabia with Romania
+Saudi Founding Day	Founding Day
+Moving Day	jour du déménagement	13
+Ghode Jatra		12
+Jeûne genevois
+National Revolution and Solidarity Day
+Union Day
+Falklands Day
+Festival of the snake-catchers	Festa dei Serpari
+Hong Kong Special Administrative Region Establishment Day		4
+Great Žemaičių Kalvarija Festival
+Proclamation Day
+Sinai Liberation Day
+Garia puja	Busy|Buisu|Biju|Bihu|Boisabi|Sangrain	1
+Ker puja		1
+Lavagem do Bonfim	Festa do Senhor Bom Jesus do Bonfim|Festa do Bonfim
+Missionary Day
+Gyalpo Losar	Gyalbo Losar|Gyallo Loshar|Gyalpo Lhosar	12
+Batman Day
+Pheran Day	International Pheran Day|World Pheran Day
+Bisu Parba	Bisu
+International Day against Violence and Bullying at School, including Cyberbullying
+Trianon Treaty Day
+1500th anniversary of Kiev	1500th anniversary of Kyiv	5
+Nawakhani
+World Backup Day
+European Day of Mourning
+Ethiopian Christmas
+Surjahi Puja
+Madhya Pradesh Day
+Rottela Panduga	Rotiyaan ki eid	1
+Rotuma Day
+Shinjō Matsuri	Shinjō Festival	8
+Shravana Putrada Ekadashi
+Tanduyong Festival
+Tsiknopempti	Barbeque Thursday|Charred Thursday|Smelly Thursday|Smoky Thursday
+Day of Remembrance	Remembrance Day|Commemoration Day|Day of Commemoration and National Mourning
+Accession Day		1
+Optional memorial	memoria ad libitum
+Revolution Day
+United States National Maritime Day	National Maritime Day	2
+Virgen de los Ángeles	La Negrita|La Virgen de los Angeles
+World Freedom Day		2
+Zartosht No-Diso
+Russian Air Force Day		3
+Saudi Flag Day
+Little New Year	Festival of the Kitchen God	4
+Knut's party	Christmas tree plundering|Christmas tree shaking|julgransplundring|julgransskakning|Knut's dance|Nuutinpäivä|Tjugondag knut
+Feast of Sinterklaas	Saint Nicholas and Saint Martin customs|Saint Nicholas and Saint Martin fest
+Loyalty Day	Americanization Day
+Amis Music Festival
+Father–Daughter Day	Father-Daughter Day
+Shabana	Shabana (Hejazi Tradition)
+Maritime Day
+Indiana Day	Indiana Statehood Day
+Mongolian military day	Mens' and Soldiers' Day
+Departure Day
+Carnival of Ovar	Vitamin of Joy
+Székely Freedom Day
+Loving Day		2
+Kullu Dussehra		1
+St Piran's Day		7
+Malcolm X Day
+Mujahideen Victory Day
+Nag Nathaiya
+Nanda Devi Raj Jat		1
+National Cancer Survivors Day
+National Day of Commemoration	La Cuimhneachain Naisiunta
+National Edge Day
+National Freedom Day	Freedom Day
+National Science Fiction Day
+Oktoberfest celebrations
+Parents' Worship Day
+Peerla Panduga
+Rozune
+Prince Kūhiō Day	Kuhio Day	2
+Bocaue Pagoda Festival	Bocaue River Festival
+Captive Nations Week		2
+Cipotegato		17
+Parashurama Jayanti
+Feast of All Saints of Russia	All Russian Saints
+Atla Tadde
+Autism Sunday
+Aztec New Year
+Bahmanagān
+Baltic Freedom Day
+Bhimana Amavasya	Bheemana Amavasya
+Kashubian Unity Day		20
+Calan Mai
+Chandani Padva
+Easter Friday
+Ursynalia	Ursynalia – Warsaw Student Festival	20
+Dashama Vrata	Dashama Vrat
+International Day of the Markhor	International Day of Markhor
+Brahmaputra Festival
+Kortowiada
+Manggahan Festival
+Dia de la Comunitat Valenciana	Valencia Day|Day of Valencian Community	17
+Unification Day
+Day of the Imprisoned Writer
+Çük	Uchuk	3
+J'ouvert
+Garifuna Settlement Day
+General Pulaski Memorial Day		2
+Handsel Monday	Hansel Monday
+Virgen Blanca Festivities		17
+Día de la Canción Criolla
+Freedom and Constitution Day
+Willkakuti
+Lincoln's Birthday		2
+Picnic Day

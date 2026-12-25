@@ -1,0 +1,125 @@
+Pillow	cushion
+Blanket
+Teddy bear	teddy|stuffed animal
+Cotton
+Cat	kitten
+Feather
+Wool
+Bed	mattress
+Fur
+Cotton wool	cotton ball
+Dog	puppy
+Marshmallow
+Silk
+Skin	baby skin|baby's skin
+Towel
+Rabbit	bunny
+Velvet
+Cloud
+Sofa	couch
+Bread
+Butter
+Snow
+Sponge
+Hair
+Carpet	rug
+Fleece
+Tissue	tissues|toilet paper
+Cashmere
+Cake
+Duvet	comforter|quilt
+Slippers
+Sheep	lamb
+Socks
+Sweater	jumper|hoodie
+Dressing gown	bathrobe|robe
+Ice cream
+Moss
+Duckling	chick
+Sand
+Beanbag
+Grass
+Scarf
+Banana
+Cotton candy	candy floss
+Brie	cream cheese|soft cheese
+Chinchilla
+Hamster
+Peach
+Satin
+Suede
+Leather
+Pajamas	pyjamas
+Play-doh	dough|clay
+Jelly	jello
+Mousse
+Pudding
+Custard
+Whipped cream	cream
+Mashed potato	mashed potatoes
+Scrambled eggs
+Tofu
+Sponge cake
+Muffin
+Donut
+Avocado
+Belly	tummy
+Lips
+Cheek	cheeks|baby's cheeks
+Earlobe
+Bum	bottom
+Petal	rose petal|petals
+Lamb's ear
+Dandelion	dandelion fluff
+Fog	mist
+Voice	whisper
+Music	soft rock
+Soft toy	plushie|squishmallow
+Flannel
+Microfibre	microfiber
+Chenille
+Mohair
+Angora	alpaca
+Ugg boots
+Gloves	mittens
+Felt
+Pom-pom	pom pom
+Tennis ball
+Foam	memory foam
+Insulation
+Lint
+Powder puff	powder
+Makeup brush
+Paintbrush
+Mud
+Snowflake
+Koala
+Panda
+Seal	baby seal
+Polar bear
+Red panda
+Squirrel	squirrel's tail
+Otter
+Llama
+Sloth
+Owl
+Penguin	baby penguin
+Bumblebee
+Caterpillar
+Seaweed
+Sea anemone
+Jellyfish
+Talc
+Gypsum
+Gold
+Lead
+Pillowcase
+Sheets	bed sheets
+Nappy	diaper
+Baby wipes
+Bubble bath	bubbles
+Lotion	moisturizer
+Microsoft
+Software
+Drink	soft drink
+Landing

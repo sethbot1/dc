@@ -1,0 +1,25 @@
+// The practice yard: painted rings, a donut circle, a container chicane, cones and floodlights.
+import { THREE, lerp, lin, TAU, PI, mod } from '../util.js';
+import { WARM, COOL, WHITE } from './world.js';
+import { container, mast } from './city.js';
+import { B, H } from './signs.js';
+export function buildLot(W) {
+  const [X, Z] = W.def.box, r = W.r, S = W.G.std; const road = W.G.road; W.box = [X, Z]; W.startS = 0;
+  for (let i = -4; i < 4; i++) for (let j = -3; j < 3; j++) { const w = X / 4, d = Z / 3, G = road.at(i * w, j * d), s = G.count; G.paint([1, 2, 0], [0, 0, 0, 0]); G.sheet(9, 9, (u, v) => [i * w + u * w, 0, (j + 1) * d - v * d]); for (let k = s; k < G.count; k++) { G.c[k * 3] = 60; G.uv[k * 2] = 0.5 + G.p[k * 3] * 0; G.uv[k * 2 + 1] = 1.4; } }
+  const far = S.at(9e4, 0); far.paint([0.055, 0.055, 0.06], [0.3, 0, 2, 0]); for (let i = -5; i < 5; i++) for (let j = -5; j < 5; j++) if (!(i >= -2 && i < 2 && j >= -2 && j < 2)) far.sheet(3, 3, (u, v) => [i * 60 + u * 60, -0.06, (j + 1) * 60 - v * 60]); for (const [a, b, c, d] of [[-120, -120, 120, -Z], [-120, Z, 120, 120], [-120, -Z, -X, Z], [X, -Z, 120, Z]]) far.sheet(12, 6, (u, v) => [lerp(a, c, u), -0.06, lerp(d, b, v)]);
+  const ring = (x, z, R, w, c, a0 = 0, a1 = TAU, dash = 0) => { const G = S.at(x, z), n = 64; G.paint(c, [0.35, 0, 0, 0.12]); for (let i = 0; i < n; i++) { if (dash && i % dash >= dash / 2) continue; const a = lerp(a0, a1, i / n), b = lerp(a0, a1, (i + 1) / n), P = (t, q) => [x + Math.cos(t) * q, 0.016, z + Math.sin(t) * q]; G.quad(P(b, R - w / 2), P(b, R + w / 2), P(a, R + w / 2), P(a, R - w / 2)); } }, W0 = lin('#fff8ea', 0.3), RD = lin('#c9252b', 0.7), OR = lin('#ffb52e', 0.5);
+  W.cones = []; const cone = (x, z) => W.cones.push({ x, z, y: 0 });
+  // figure of eight
+  W.rings = [{ x: -62, z: 26, r: 17 }, { x: -62, z: -26, r: 17 }, { x: 20, z: -34, r: 13 }]; for (const q of W.rings.slice(0, 2)) { ring(q.x, q.z, q.r + 8.5, 0.3, W0); ring(q.x, q.z, q.r - 8.5, 0.3, OR); ring(q.x, q.z, q.r, 0.22, W0, 0, TAU, 4); for (let i = 0; i < 8; i++) cone(q.x + Math.cos(i / 8 * TAU) * (q.r - 9.4), q.z + Math.sin(i / 8 * TAU) * (q.r - 9.4)); }
+  // donut circle with a lamp in the middle
+  { const q = W.rings[2]; ring(q.x, q.z, q.r + 5, 0.35, RD); ring(q.x, q.z, q.r + 4.4, 0.18, W0); ring(q.x, q.z, 3, 0.4, RD); const G = S.at(q.x, q.z); G.paint([0.3, 0.3, 0.3], [0.3, 0, 2, 0]); G.cyl(q.x, 0, q.z, 1.1, 1.0, 0.8, 18); W.cols.push({ x: q.x, z: q.z, r: 1.15 }); G.paint([0.08, 0.08, 0.09], [0.5, 0, 4, 0]); G.cyl(q.x, 0.8, q.z, 0.14, 0.1, 6.4, 8); G.paint(WARM, [0.2, 0, 0, 6]); G.cyl(q.x, 6.9, q.z, 0.5, 0.35, 0.35, 12); W.lamp(q.x, 6.8, q.z, 30, WARM, 2.4, 1); W.shaft(q.x, 7, q.z, 7, 6, WARM, 0.8); }
+  // chicane between containers
+  const C = ['#8a1f1c', '#1c4d7a', '#b0620f', '#1d6a48', '#5a5f66'].map(c => lin(c, 0.75)); [[-10, 26, 0.35], [14, 44, -0.35], [38, 26, 0.35], [62, 44, -0.35]].forEach(([x, z, a], i) => { container(S.at(x, z), x, 0, z, PI / 2 + a, C[i]); if (i % 2) container(S.at(x, z), x, 2.62, z, PI / 2 + a, C[i + 1]); W.cols.push({ x, z, hx: 1.3, hz: 6.2, yaw: PI / 2 + a }); W.clips.push({ x: x + (i % 2 ? -1 : 1) * 1, z: z + (i % 2 ? -5.6 : 5.6), r: 3.4 }); }); for (const c of W.clips) { ring(c.x, c.z, 2.6, 0.24, RD); ring(c.x, c.z, 2.0, 0.16, W0); }
+  for (let i = 0; i < 7; i++) cone(52 + (i % 2) * 5, -58 + i * 8); for (let i = 0; i < 12; i++) cone(-22, -66 + i * 5);
+  // edge: barriers, fence, stacks, floodlights, stand
+  const wall = (ax, az, bx, bz) => { const n = 26; for (let i = 0; i < n; i++) { const x = lerp(ax, bx, (i + 0.5) / n), z = lerp(az, bz, (i + 0.5) / n), l = Math.hypot(bx - ax, bz - az) / n, y = Math.atan2(bx - ax, bz - az), G = S.at(x, z); G.with(new THREE.Matrix4().makeRotationY(y).setPosition(x, 0, z), g => { g.paint(i % 2 ? [0.62, 0.58, 0.54] : RD.map(v => v * 0.8), [0.25, 0, 2, 0]); g.box(0, 0.25, 0, 0.7, 0.5, l); g.box(0, 0.7, 0, 0.34, 0.5, l); }); } }; wall(-X - 0.4, -Z, -X - 0.4, Z); wall(X + 0.4, Z, X + 0.4, -Z); wall(-X, Z + 0.4, X, Z + 0.4); wall(X, -Z - 0.4, -X, -Z - 0.4);
+  for (const [x, z] of [[-X - 4, -Z - 4], [X + 4, -Z - 4], [-X - 4, Z + 4], [X + 4, Z + 4], [-34, Z + 4], [34, Z + 4], [-34, -Z - 4], [34, -Z - 4], [-X - 4, 0], [X + 4, 0]]) mast(W, x, z, 15, Math.abs(x) > 60 ? WHITE : COOL, 13, 105);
+  for (let x = -X; x < X; x += 13.5) for (const s of [1, -1]) { if (r() < 0.18) continue; const n = 1 + (r() * 4 | 0); for (let k = 0; k < n; k++) container(S.at(x, s * Z), x + 6, k * 2.62, s * (Z + 11), PI / 2 + (r() - 0.5) * 0.04, C[r() * 5 | 0]); }
+  for (const [x, z, y, u] of [[X + 9, -30, -PI / 2, 0], [X + 9, 30, -PI / 2, 3], [-X - 9, 0, PI / 2, 2]]) { const G = S.at(x, z); G.with(new THREE.Matrix4().makeRotationY(y).setPosition(x, 0, z), g => { g.paint([0.08, 0.08, 0.09], [0.4, 0, 4, 0]); for (const s of [-6, 6]) g.box(s, 4.5, -0.4, 0.5, 9, 0.5); g.box(0, 9.4, -0.3, 17, 8.8, 0.4); }); W.sign([x, 0, z], y, 0, 9.4, 0, 16.4, 8.2, B(u), 1.3, 0); W.lamp(x + Math.sin(y) * 8, 7, z + Math.cos(y) * 8, 34, WHITE, 1.2, 0); }
+  for (let k = 0; k < 14; k++) W.mist.push([(r() - 0.5) * 340, 6, (r() - 0.5) * 340, 30]);
+}

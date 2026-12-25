@@ -1,0 +1,101 @@
+Tent	tents
+Stage
+Band	bands
+Mud
+Crowd
+Beer
+Toilets	portaloos|porta potty|porta potties
+Food trucks	food van|food stalls
+Wristband	wristbands
+Guitar	guitars
+Speakers
+Drums	drum kit
+Wellies	wellington boots|rain boots
+Flags	flag
+Singer	singers
+Dj
+Glitter	face paint
+Flower crown	flower crowns
+Microphone
+Security	security guards
+Lights	laser lights|lasers
+Rain
+Merch	merchandise stall|t-shirt stall
+Sunburn
+Queue	long queues|line|lines
+Bucket hat	bucket hats
+Mosh pit
+Drunk people
+Phones	people filming
+Campfire
+Camping chair	camping chairs
+Sleeping bag
+Confetti
+Crowd surfing	crowd surfer
+Big screens	screen
+Fireworks
+Ferris wheel
+Poncho	ponchos|rain coat|raincoats
+Sunglasses
+Glow sticks
+Water bottle
+Ticket	tickets
+Backstage pass	lanyard
+Hippies
+Tie-dye
+Portable charger
+Ear plugs
+Hot dogs
+Burgers
+Pizza
+Noodles
+Cider
+First aid tent	medical tent
+Barrier	barriers
+Shoulder rides	people on shoulders
+Inflatable	inflatables
+Fancy dress	costumes
+Smoke machine
+Pyrotechnics	flames
+Amplifier	amps
+Roadie	roadies
+Sound desk	sound engineer
+Car park
+Coaches	shuttle bus
+Trash	litter|rubbish
+Wheelbarrow	trolley|wagon
+Gazebo
+Bunting
+Hammock
+Yoga
+Silent disco
+Acoustic tent
+Comedy tent
+Circus tent
+Headliner
+Setlist
+Encore
+Vip area
+Helicopter
+Drone
+Police
+Sniffer dogs	sniffer dog
+Ambulance
+Showers
+Hand sanitizer
+Wet wipes
+Dry shampoo
+Bum bag	fanny pack
+Sun cream
+Cowboy boots	cowboy hat
+Henna
+Hula hoop
+Stilt walkers
+Didgeridoo
+Bongo drums
+The pyramid stage
+Celebrities
+Mud fight
+Toilet paper
+Lost friend
+Broken tent

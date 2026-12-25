@@ -59,8 +59,10 @@ function raceFrame(now){const R=rRace;if(!R||rState!=="run")return;rRaf=requestA
   try{raceStep(R,now)}catch(e){console.error(e);R.t=R.sim.frames.length-1;cancelAnimationFrame(rRaf);try{finishRace()}catch(x){console.error(x);rState="done";renderRace()}}}
 function raceStep(R,now){const dt=Math.max(0,Math.min(.1,(now-R.last)/1000));R.last=now;
   const speed=rFast?14:4.2;R.t+=dt*speed/RDT;const F=R.sim.frames;if(R.t>=F.length-1){R.t=F.length-1}
-  const ps=RC.hs.map((_,i)=>posAt(R.t,i));const D=RC.dist;
-  RC.hs.forEach((h,i)=>{const sp=posAt(R.t+1,i)-ps[i];R.ph[i]+=dt*(rFast?20:14)*Math.min(1.3,sp/(16.6*RDT))});
+  const D=RC.dist,tN=(R.t+1)*RDT;
+  // past the line they keep galloping and ease off slowly, instead of hitting the brakes
+  const ps=RC.hs.map((_,i)=>{const f=R.sim.st[i].fin,q=tN-f;return q>0?D+16.6*5*(1-Math.exp(-q/5)):posAt(R.t,i)});
+  RC.hs.forEach((h,i)=>{const q=tN-R.sim.st[i].fin,sp=q>0?Math.exp(-q/5):(posAt(R.t+1,i)-posAt(R.t,i))/(16.6*RDT);R.ph[i]+=dt*(rFast?20:15)*Math.max(.62,Math.min(1.25,sp))});
   // commentary
   const ord=ps.map((p,i)=>i).sort((a,b)=>ps[b]-ps[a]);const lead=ord[0];
   if(ps[lead]<D){if(lead!==R.lead&&ps[lead]>40&&now-R.comT>1400){R.lead=lead;R.comT=now;comm(`${RC.hs[lead].nm} ${L("takes the lead!","passa in testa!")}`)}
@@ -88,40 +90,57 @@ function finishRace(){rState="done";const o=rRace.sim.order;let stake=0,back=0;
 // ---- track drawing (side view, camera follows the pack) ----
 function drawTrack(ps){const cv=$("rcv"),r=cv.getBoundingClientRect();if(!r.width||!RC)return;const dpr=Math.min(2,devicePixelRatio||1);
   if(cv.width!==Math.round(r.width*dpr)||cv.height!==Math.round(r.height*dpr)){cv.width=Math.round(r.width*dpr);cv.height=Math.round(r.height*dpr)}
-  const g=cv.getContext("2d"),W=r.width,H=r.height;g.setTransform(dpr,0,0,dpr,0,0);
+  let g=cv.getContext("2d");const W=r.width,H=r.height;g.setTransform(dpr,0,0,dpr,0,0);
   const n=RC.hs.length,D=RC.dist;ps=ps||RC.hs.map(()=>0);
   const R=rRace||{cam:0,ppm:0};const mx=Math.max(...ps),mn=Math.min(...ps);
-  // the camera keeps every horse in shot: it zooms out as the field spreads and never lets anyone run off the edge
-  const span=Math.max(12,mx-mn+10),want=Math.min(W/22,Math.max(W/260,W*.66/span));R.ppm=R.ppm?R.ppm+(want-R.ppm)*.08:want;
-  const camT=(mx*.55+mn*.45);R.cam=R.cam||camT;R.cam+=(camT-R.cam)*.14;if(!rRace)R.cam=0;
-  const lm=W*.1,rm=W*.12;if(rRace){R.ppm=Math.min(R.ppm,(W-lm-rm)/Math.max(1,mx-mn));const lo=mx-(W*.5-rm)/R.ppm,hi=mn+(W*.5-lm)/R.ppm;R.cam=Math.max(lo,Math.min(hi,R.cam))}
-  const ppm=R.ppm,X=m=>(m-R.cam)*ppm+W*.5;
+  // the camera never zooms: the ground always rushes by at the same scale. It rides with the leader, and horses far behind
+  // are drawn closer than they are (the further back, the more), so everyone stays in shot and the order is always right
+  const ppm=W/62;if(!rRace)R.cam=0;else{const ct=mx-19;R.cam=R.on?Math.max(R.cam,ct,0):Math.max(0,ct);R.on=1}
+  const X=m=>(m-R.cam)*ppm+W*.5,XH=m=>{const d=mx-m;return X(d>16?mx-16-26*(1-Math.exp(-(d-16)/26)):m)};
   const skyH=H*.2,standH=H*.12,ty=skyH+standH,th=H-ty-H*.06,lane=th/(n+.6);
-  // sky + hills
-  let gr=g.createLinearGradient(0,0,0,skyH);gr.addColorStop(0,"#6fb6ff");gr.addColorStop(1,"#cfe9ff");g.fillStyle=gr;g.fillRect(0,0,W,skyH);
-  g.fillStyle="#7fae6a";g.beginPath();g.moveTo(0,skyH);for(let x=0;x<=W;x+=20){g.lineTo(x,skyH-10-8*Math.sin((x+R.cam*ppm*.08)/90))}g.lineTo(W,skyH);g.fill();
-  // grandstand with crowd (parallax)
-  g.fillStyle="#3a2a2a";g.fillRect(0,skyH,W,standH);g.fillStyle="#5a1a1a";g.fillRect(0,skyH,W,4);
-  const cs=7,off=(R.cam*ppm*.5)%cs;for(let y=skyH+7;y<ty-4;y+=cs)for(let x=-cs;x<W+cs;x+=cs){const k=Math.floor((x+R.cam*ppm*.5)/cs);g.fillStyle=["#f2c14e","#fff","#c9252b","#1d7a4b","#7fb6ff","#ff9a6a"][Math.floor(hh(k,y|0,5)*6)];g.fillRect(x-off,y,3,3)}
-  // track
-  g.fillStyle=RC.going[0]===GOING[2][0]?"#7a5a3a":"#a07850";g.fillRect(0,ty,W,th);
-  g.fillStyle="#3f8a3a";g.fillRect(0,ty+th,W,H-ty-th);
-  for(let i=1;i<n;i++){g.strokeStyle="rgba(255,255,255,.07)";g.beginPath();g.moveTo(0,ty+lane*(i+.3));g.lineTo(W,ty+lane*(i+.3));g.stroke()}
+  // a golden evening at the races: poster sky, low sun with rays, cypress hills
+  let gr=g.createLinearGradient(0,0,0,skyH);gr.addColorStop(0,"#3b2a78");gr.addColorStop(.45,"#c8486e");gr.addColorStop(1,"#ffb45c");g.fillStyle=gr;g.fillRect(0,0,W,skyH);
+  {const sx=W*.76,sy=skyH*.86;g.save();g.beginPath();g.rect(0,0,W,skyH);g.clip();g.fillStyle="rgba(255,226,140,.16)";for(let i=0;i<14;i++){const a=Math.PI+i*Math.PI/14;g.beginPath();g.moveTo(sx,sy);g.lineTo(sx+Math.cos(a)*W,sy+Math.sin(a)*W);g.lineTo(sx+Math.cos(a+.11)*W,sy+Math.sin(a+.11)*W);g.fill()}
+    g.fillStyle="#fff0b0";g.beginPath();g.arc(sx,sy,skyH*.34,0,7);g.fill();
+    g.fillStyle="rgba(255,214,170,.55)";for(let i=0;i<5;i++){const x=((hh(i,3,1)*1.4*W-R.cam*ppm*.02)%(W*1.4)+W*1.4)%(W*1.4)-W*.2,y=skyH*(.16+.13*i),w=W*(.1+hh(i,5,2)*.12);g.beginPath();g.roundRect(x,y,w,skyH*.05,skyH*.03);g.roundRect(x+w*.2,y-skyH*.045,w*.5,skyH*.05,skyH*.03);g.fill()}
+    for(const[k,c,h,f]of[[.05,"#8a3a78",.42,140],[.1,"#5a2a68",.28,90]]){g.fillStyle=c;g.beginPath();g.moveTo(0,skyH);for(let x=0;x<=W+20;x+=12)g.lineTo(x,skyH-skyH*h*(.6+.4*Math.sin((x+R.cam*ppm*k)/f)));g.lineTo(W,skyH);g.fill()}
+    g.fillStyle="#331a48";for(let i=Math.floor(R.cam*ppm*.1/46)-1;i<(R.cam*ppm*.1+W)/46+1;i++){const x=i*46+hh(i,1,7)*30-R.cam*ppm*.1,h=skyH*(.24+hh(i,2,7)*.26);g.beginPath();g.ellipse(x,skyH-h/2,4+h*.06,h/2,0,0,7);g.fill()}g.restore()}
+  // the grandstand: striped awning, rows of people in the last light, flags
+  g.fillStyle="#2a1236";g.fillRect(0,skyH,W,standH);
+  {const cs=Math.max(8,standH/6),px=R.cam*ppm*.14,rows=Math.ceil(standH/cs)+1,col=["#6a3050","#3f2c66","#7a3a3a","#2c4a66","#8a5a3a","#4a2a5a"];
+    for(let r=0;r<rows;r++){const y=skyH+cs*.9+r*cs*.92,o=r%2*cs*.5,k0=Math.floor((px-o)/cs)-1,n2=W/cs+3;for(let k=k0;k<k0+n2;k++){const x=k*cs+o-px,j=hh(k,r,5),up=rState==="run"&&j>.72?Math.abs(Math.sin(R.cam*.09+j*40))*cs*.3:0;
+      g.fillStyle=col[Math.floor(j*6)];g.beginPath();g.ellipse(x,y+cs*.42-up,cs*.44,cs*.46,0,0,7);g.fill();g.fillStyle="#b0705e";g.beginPath();g.arc(x,y-cs*.12-up,cs*.24,0,7);g.fill();g.fillStyle="#ffb04e";g.beginPath();g.arc(x+cs*.03,y-cs*.14-up,cs*.24,-1.5,.7);g.arc(x-cs*.05,y-cs*.1-up,cs*.22,.7,-1.5,true);g.fill()}}
+    gr=g.createLinearGradient(0,skyH,0,ty);gr.addColorStop(0,"rgba(30,8,50,.55)");gr.addColorStop(.5,"rgba(30,8,50,0)");g.fillStyle=gr;g.fillRect(0,skyH,W,standH);
+    const aw=22,ah=standH*.2;for(let i=Math.floor(px/aw)-1;i<(px+W)/aw+1;i++){g.fillStyle=i&1?"#c9252b":"#fff0d8";g.beginPath();g.moveTo(i*aw-px,skyH-2);g.lineTo((i+1)*aw-px,skyH-2);g.lineTo((i+1)*aw-px,skyH+ah*.6);g.arc((i+.5)*aw-px,skyH+ah*.6,aw/2,0,Math.PI);g.fill()}}
+  // track: warm dirt with furrows and long evening light, turf either side
+  const wetT=RC.going[0]===GOING[2][0];gr=g.createLinearGradient(0,ty,0,ty+th);gr.addColorStop(0,wetT?"#6a4034":"#b8683e");gr.addColorStop(1,wetT?"#8a5a3e":"#e09a58");g.fillStyle=gr;g.fillRect(0,ty,W,th);
+  {const px=R.cam*ppm;const wd=W*1.6;for(let i=0;i<110;i++){const y=ty+hh(i,1,9)*th,w=40+hh(i,2,9)*130,x=((hh(i,3,9)*wd-px)%wd+wd)%wd-w;g.fillStyle=i%3?"rgba(90,34,40,.17)":"rgba(255,214,140,.2)";g.fillRect(x,y,w,1.6+hh(i,4,9)*1.6)}}
+  gr=g.createRadialGradient(W*.76,ty,10,W*.76,ty,W*.55);gr.addColorStop(0,"rgba(255,206,110,.38)");gr.addColorStop(1,"rgba(255,206,110,0)");g.fillStyle=gr;g.fillRect(0,ty,W,th);
+  g.fillStyle="#3c6a3c";g.fillRect(0,ty+th,W,H-ty-th);{const px=R.cam*ppm;const st=ppm*8;for(let i=Math.floor(px/st)-1;i<(px+W)/st+1;i++)if(i&1){g.fillStyle="#497d43";g.fillRect(i*st-px,ty+th,st,H)}g.fillStyle="#6fa24a";for(let i=Math.floor(px/74)-1;i<(px+W)/74+1;i++){const x=i*74+hh(i,2,3)*50-px,h=(H-ty-th)*(.4+hh(i,6,3)*.55);for(const k of[-9,-3,4,10]){g.beginPath();g.moveTo(x+k-3,H);g.lineTo(x+k-5,H-h*(1-Math.abs(k)*.04));g.lineTo(x+k+3,H);g.fill()}}}
+  for(let i=1;i<n;i++){g.strokeStyle="rgba(255,240,210,.12)";g.beginPath();g.moveTo(0,ty+lane*(i+.3));g.lineTo(W,ty+lane*(i+.3));g.stroke()}
   // rails + distance poles
+  // hoof marks in the dirt and raked bands: something big and clear going past at full speed
+  {const px=R.cam*ppm,bw=ppm*12;for(let i=Math.floor(px/bw)-1;i<(px+W)/bw+1;i++){const x=i*bw-px;g.fillStyle="rgba(120,50,40,.13)";g.beginPath();g.moveTo(x,ty);g.lineTo(x+bw*.42,ty);g.lineTo(x+bw*.42-th*.3,ty+th);g.lineTo(x-th*.3,ty+th);g.fill()}}
   g.fillStyle="#fff";g.fillRect(0,ty-3,W,3);g.fillRect(0,ty+th,W,3);
+  {const px=R.cam*ppm,ps_=ppm*5;for(let i=Math.floor(px/ps_)-1;i<(px+W)/ps_+1;i++){const x=i*ps_-px;g.fillStyle="#fff";g.fillRect(x,ty-3,3,12);g.fillStyle="rgba(60,20,50,.3)";g.fillRect(x-3,ty+9,7,2)}}
   const pst=ppm*10<16?(ppm*25<16?100:25):10,m0=Math.floor((R.cam-W*.6/ppm)/pst)*pst,m1=R.cam+W*.6/ppm;
   for(let m=m0;m<=m1;m+=pst){const x=X(m);g.fillStyle="#fff";g.fillRect(x,ty-12,2,10);g.fillRect(x,ty+th,2,8)}
   for(let m=Math.ceil(m0/200)*200;m<=m1;m+=200){if(m<=0||m>=D)continue;const x=X(m);g.fillStyle="#c9252b";g.fillRect(x-1,ty-34,3,32);g.fillStyle="#fff";g.font="bold 11px DM Mono, monospace";g.fillText(`${D-m}`,x+5,ty-24)}
   // start gate
   {const x=X(0);if(x>-50&&x<W+50){g.fillStyle="rgba(40,40,60,.8)";g.fillRect(x-8,ty-18,10,th+18)}}
   // finish line
-  {const x=X(D);if(x>-60&&x<W+60){g.fillStyle="#fff";g.fillRect(x-2,ty,4,th);for(let y=0;y<6;y++)for(let k=0;k<2;k++){g.fillStyle=(y+k)%2?"#111":"#fff";g.fillRect(x-12+k*12,ty-48+y*6,12,6)}
+  {const x=XH(D);if(x>-60&&x<W+60){g.fillStyle="#fff";g.fillRect(x-2,ty,4,th);for(let y=0;y<6;y++)for(let k=0;k<2;k++){g.fillStyle=(y+k)%2?"#111":"#fff";g.fillRect(x-12+k*12,ty-48+y*6,12,6)}
     g.fillStyle="#c9252b";g.fillRect(x-1,ty-50,3,50);g.fillStyle="#fff";g.font="bold 11px DM Sans, sans-serif";g.fillText(L("FINISH","ARRIVO"),x+8,ty-38)}}
   // horses, back lane first
-  const sc=Math.min(lane*2.4,ppm*3.6,100);
-  RC.hs.forEach((h,i)=>{const x=X(ps[i]),y=ty+lane*(i+1);if(x<-80||x>W+80)return;
-    g.fillStyle="rgba(0,0,0,.18)";g.beginPath();g.ellipse(x-sc*.05,y,sc*.42,sc*.06,0,0,7);g.fill();
+  const sc=Math.min(lane*2.4,ppm*5,110);
+  RC.hs.forEach((h,i)=>{const x=XH(ps[i]),y=ty+lane*(i+1);if(x<-80||x>W+80)return;
+    // a long evening shadow and the dust behind the hooves
+    g.fillStyle="rgba(50,10,50,.34)";g.beginPath();g.ellipse(x-sc*.34,y+sc*.03,sc*.72,sc*.075,0,0,7);g.fill();
+    if(rState==="run")for(let k=0;k<7;k++){const q=((rRace.ph[i]*.32+k/7)%1),w=sc*(.06+q*.2);g.globalAlpha=(1-q)*.5;g.fillStyle=k%2?"#ffd49a":"#d98a5a";g.beginPath();g.arc(x-sc*(.3+q*.85),y-sc*(.03+q*.2*hh(k,i,4)),w,0,7);g.fill()}g.globalAlpha=1});
+  const g0=g,ik=INK.layer(g);if(ik)g=ik;
+  RC.hs.forEach((h,i)=>{const x=XH(ps[i]),y=ty+lane*(i+1);if(x<-80||x>W+80)return;
     drawHorse(g,x,y,sc,rRace?rRace.ph[i]:0,h,rState==="run"||rState==="done")});
+  if(ik){g=g0;INK.show(g,"gouache",ik,{t:R.cam*.1,still:rState!=="run",ink:.75})}
   if(!rRace){g.fillStyle="rgba(10,5,5,.55)";g.fillRect(0,H/2-26,W,52);g.fillStyle="#fff6d6";g.font="400 22px Abril Fatface, serif";g.textAlign="center";
     g.fillText(L(`Race ${RC.no}, ${D} m. Place your bets`,`Corsa ${RC.no}, ${D} m. Fate le vostre puntate`),W/2,H/2+8);g.textAlign="left"}}
 function drawHorse(g,x,y,s,ph,h,run){g.save();g.translate(x,y);g.scale(s/100,s/100);const coat=h.coat,dark="rgba(0,0,0,.35)";

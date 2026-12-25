@@ -1,0 +1,142 @@
+Poop	poo
+Fart
+Garbage	rubbish|trash
+Feet
+Skunk
+Socks
+Sweat	body odour|bo
+Rotten egg	eggs
+Fish
+Toilet
+Garlic
+Cheese
+Onion
+Sewage	sewer
+Vomit	sick
+Bad breath
+Armpits
+Wet dog
+Manure
+Nappy	diaper
+Rotten food
+Sour milk	spoiled milk
+Shoes
+Cigarette	smoke|smoking
+Petrol	gasoline
+Pig
+Farm
+Dead body	corpse
+Burnt hair
+Blue cheese
+Durian
+Cabbage
+Brussels sprouts
+Broccoli
+Gym	gym clothes
+Litter box
+Swamp
+Mould	mold
+Sulphur	sulfur
+Ammonia
+Bleach
+Vinegar
+Urine	pee
+Landfill	dump
+Roadkill
+Cow
+Goat
+Stink bug
+Corpse flower	titan arum
+Surstromming
+Kimchi
+Tuna
+Sardines
+Boiled eggs
+Cauliflower
+Asparagus pee
+Paint
+Nail polish remover
+Tar
+Exhaust fumes
+Burnt rubber
+Burnt toast
+Burnt popcorn
+Compost
+Fertilizer
+Dirty laundry	dirty clothes
+Mildew
+Drains
+Pond water
+Seaweed
+Low tide
+Zoo
+Elephant
+Monkey cage
+Ferret
+Camel
+Old people's home
+Hospital
+Portable toilet	porta potty
+Public toilet
+Sauerkraut
+Limburger
+Stinking bishop
+Epoisses
+Fish sauce
+Shrimp paste	belacan
+Natto
+Stinky tofu
+Hakarl	fermented shark
+Lutefisk
+Kiviak
+Century egg
+Vieux boulogne
+Thiol	ethanethiol
+Hydrogen sulfide
+Cadaverine
+Putrescine
+Skatole
+Tear gas
+Ferrets
+Musk ox
+Hoatzin
+Tamandua	anteater
+Bombardier beetle
+Vulture
+Fulmar
+Wolverine
+Stapelia	carrion flower
+Ginkgo	ginkgo fruit
+Skunk cabbage
+Bradford pear	callery pear
+Axe body spray	lynx
+Cheap perfume
+Hot dog water
+Wet wool
+Mothballs
+Paper mill
+Tannery
+Slaughterhouse
+Brewery
+River thames
+Bog of eternal stench
+Teenage boy	teenagers
+Locker room
+Football boots
+Bowling shoes
+Trainers	sneakers
+Your brother	brother
+Marmite
+Fish market
+Kippers
+Curry
+Wet towel
+Sponge
+Bin juice
+Dog breath
+Morning breath
+Tonsil stones
+Ear wax
+Belly button
+Gangrene
+Pus

@@ -1,0 +1,1662 @@
+Mickey Mouse	Mickey
+Mario	Mario Mario|Mr. Video|Jumpman|Super Mario	3,4,6,7,18,26
+Darth Vader	Vader|Anakin Skywalker|Lord Vader	1,2,5
+Donald Duck	Donald Fauntleroy Duck
+Minnie Mouse	Minnie|Minerva Mouse
+Joker	The Comedian|Jack White|Dryad|Red Hood|The Freak|John Doe|Joseph Kerr|Joe Kerr|The Gravedigger	3,8,11,13,14,16,19,30
+Yoda	Grandmaster Yoda|Master Yoda	1,2,5,9,12,20,27
+Luke Skywalker	Luke Starkiller	1,2,5,12
+Sonic the Hedgehog	Sonic|Super Sonic|Sonic Hedgehog	3,4,30
+Princess Leia	Princess Leia Organa|General Organa|Leia Organa|Leia Organa Solo|Princess Leia Organa of Alderaan	1,2,5
+Wolverine	Scarlett|Logan|Patch|Jim Logan|James Howlett|Agent Ten|Experiment X|Weapon X
+Naruto Uzumaki	Hero of Konoha|Lord Seventh|Namikaze Naruto|Naruto Namikaze|Naruto Uzumaki Namikaze|Seventh Hokage|The Child of Prophecy|The Prophecy Child|Uzumaki Naruto
+Obi-Wan Kenobi	Ben Kenobi|General Kenobi|Master Kenobi|Obi Wan|Obi-Wan "Ben" Kenobi|Ratio Tile	1,2,5,9,20,27
+Goofy	Dippy Dawg|George Geef|Goofy Goof
+Tux	Linux mascot|mascot of Linux|Tux the penguin|Linux penguin
+Count Dracula	Dracula|Vlad Prince of Valaquia
+Daisy Duck	Daisy
+Catwoman	The Cat|Selina Kyle|Irena Dubrovna	8,10,11,14,15,16,17,24
+Deadpool	Merc with a Mouth|Wade Winston Wilson|Wade Wilson
+Han Solo		1,5,12
+Luigi	Luigi Mario	3,4,6,7,18,26
+Palpatine	Darth Sidious|The Senate|Chancellor Palpatine|Emperor Palpatine|Sheev Palpatine	1,2,5,9,20,27
+C-3PO	See-Threepio|C3PO|3PO|Threepio	12
+Padmé Amidala	Padme Naberrie|Queen Amidala|Senator Amidala	2,9,12,20,27
+Lara Croft
+Smaug
+Princess Peach	Peach|Peach Toadstool|Princess Toadstool|Princess Peach Toadstool	3,4,6,7
+Chewbacca	Chewie	1,2,5
+Qui-Gon Jinn	Qui-Gon	9,20
+Harley Quinn	Dr. Harleen Frances Quinzel|Harleen Frances Quinzel|Harleen Quinzel	8,10,11,13,14,15,16
+R2-D2	Artoo-Detoo|R2|R2D2|Artoo	12
+Bowser	Koopa|King Koopa|Bowser (character)|Bowser Koopa|Bowser Koopa Sr.|Bowser Sr.|King Bowser Koopa|King Dad|King of the Afternoon	3,4,6,7
+Monkey D. Luffy	Lucy|Luffy|Straw Hat|Mugiwara|Straw Hat Luffy	21,23,25
+Mace Windu		2,9,20,27
+Kirby	Popopo|Kirby of the Stars|Nintendo Kirby	3,4,18
+Donkey Kong	D. Kong|Donkey Kong (DK)	3,4,6,7,18,26
+Robert Langdon
+Two-Face	Harvey Dent	8,10,15,17,24
+Serena
+Darth Maul	Maul	1,20
+Yoshi	Yossy|Yosshi|Green Yoshi|T. Yoshisaur Menjakoopas	3,4,6,7,18
+Kermit the Frog	Kermit
+Gordon Freeman	The Freeman|Mr. Freeman|Anticitizen One|Dr. Freeman|The One Free Man|Dr. Gordon Freeman
+Jean-Luc Picard	Admiral Jean-Luc Picard|Captain Jean-Luc Picard|Captain Picard|Locutus of Borg
+Count Dooku	Tyranus|Count Dooku of Serenno|Darth Tyranus|Dooku|Dooku of Serenno	1,2,9,27
+Wario	Wario Bros	3,4,6,7
+Danica Patrick	Danica Sue Patrick
+Doctor Doom	Dr. Doom|Victor von Doom|Emperor Doom|Victor Domashev
+Slender Man	The Operator
+Tails	Tails the Fox|Miles Tails Prower|Miles “Tails” Prower|Miles Prower|Miles Tails|Tails Prower	30
+Niko Bellic	Niko Belić
+Riddler	Edward Nygma|E. Nigma|Edward Nashton|Edward Nigma	8,10,16,17
+Boba Fett		1,5,9,27
+Doctor Eggman	Robotnik|Dr. Robotnik|Eggman|Doctor Ivo "Eggman" Robotnik|Doctor Ivo Robotnik|Doctor Robotnik|Dr Eggman|Dr. Ivo Robotnik|Ivo Robotnik	30
+Carl Johnson
+Shazam	Captain Thunder|Billy Batson|William Joseph Batson|Captain Marvel	15
+Poison Ivy	Pamela Isley|Dr. Pamela Isley|Pamela Lillian Isley|Pamela Lillian Isley, PhD	8,10,11,14,16,17,24
+General Grievous	Grievous|Qymaen jai Sheelal	1,2,9,12
+Ra's al Ghul	The Demon|Demon's Head|Henri Ducard|Terry Gene Kase	8,10,15,24
+Bane	Eduardo Dorrance	8,10,13,16,17
+Shadow the Hedgehog	Shadow|Shads|The Ultimate life form	30
+Penguin	Oswald Cobblepot|DC Penguin|Oswald Chesterfield Cobblepot|Oz Cobb	8,10,13,14,17
+Link	The Hero|Master Link|Ghost Hunter|Hero of Hyrule|Hero of Legend|Hero of the Skies|Hero of the Wild|Hero of Time|Hero of Twilight	3,4,18,26
+Jar Jar Binks	Jar Jar	2,9,20,27
+Commissioner Gordon	James Gordon|Commissioner James Gordon|Commissioner Jim Gordon|Jim Gordon	8,13,14,16,24
+Beast	Hank McCoy|Henry McCoy
+Ned Flanders	Flanders|Ned|Nedward "Ned" Flanders|Nedward Flanders Jr.
+Roronoa Zoro	Zolo|Zoro|Lorenor Zorro|Pirate Hunter Zoro	21,23,25
+Kingpin	White King|Wilson Fisk|Wilson Grant Fisk
+Geralt of Rivia	White Wolf|Ravix of Fourhorn|Butcher of Blaviken|Geralt Roger Eric du Haute-Bellegarde|Gwynbleidd|Geralt|Geralt z Rivii
+Lando Calrissian	Landonis Balthazar Calrissian III|Landonis Balthazar Calrissian	1,5
+Jabba the Hutt	Jabba|Jabba Desilijic Tiure	5,9,20
+Jango Fett		12,27
+Knuckles the Echidna	KTE|Knuckles|K-T-E	30
+Scooby-Doo	Scooby|Scoob|Scoobert Doo|SD McCrawley
+Moe Szyslak	Morris "Moe" Szyslak|Morris Szyslak
+Toad	Mushroom|Kinopio|Mushroom Retainer	6
+Alfred Pennyworth	Alfred|Alfred Beagle|Alfred Crane Pennyworth|Alfred J. Pennyworth|Alfred Jarvis Pennyworth|Alfred Thaddeus Crane Pennyworth|Alfred Thaddeus Pennyworth|Pennyworth|Thaddeus Crane	8,13,16,17
+Princess Zelda	Sheik|Zelda|Tetra	3,4
+Nami	Cat Burglar|Onami	21,23,25
+Apu Nahasapeemapetilon	Apu Nahasapeemapetilan
+Misty	Kasumi
+Creeper	Creeper mob|MC Creeper|Minecraft Creeper	3,8
+Princess Daisy	Daisy	3,6,7
+Amy Rose	Alias Rose	30
+Hellboy	Anung un Rama|Roger the Homunculus	11
+Ada Wong
+Agent 47	Mr. 47|Tobias Rieper
+Mr. Freeze	Mister Freeze|Mr. Zero|Dr. Schimmell|Dr. Victor Fries|Victor Fries	8,10,11,13,14,15,17
+Brock	Takeshi
+Tommy Vercetti	Thomas Vercetti
+Deadshot	Floyd Lawton	8,11,13,15
+Scorpion	Kuai Liang|Hanzo Hasashi	19,22,28,29
+Ezio Auditore da Firenze	Ezio Auditore
+Oswald the Lucky Rabbit	Oswald Rabbit|Oswald the Rabbit
+Kratos	Ghost of Sparta|GodKiller
+Arthur Morgan	Tacitus Killgore
+Waluigi		6,7,26
+Spawn	Al Simmon	19
+Jill Valentine
+Carnage	Cletus Kasady
+Solid Snake	Snake	3,4
+Sanji	Black Leg|Mr. Prince|Soba Mask|Vinsmoke Sanji	21,23,25
+Crash Bandicoot	Crash
+Deathstroke	The Terminator|Deathstroke the Terminator|Slade Wilson	13,14
+Nico Robin	Robin|Demon Child|Akuma no Ko|Miss All Sunday	21,23,25
+Shaggy Rogers	Norville "Shaggy" Rogers|Shaggy|Norville Rogers
+Krillin	Kuririn
+Master Chief	Chief|“Demon”|John 117|John Halo|Master Chief Petty Officer John-117|Sierra 117
+Leon S. Kennedy	Leon Kennedy|Leon Scott Kennedy
+Tony Tony Chopper	Chopper|Cotton Candy Lover	21,23,25
+Velma Dinkley	Velma Dinkley (Brian Levant films)|Velma Dinkley (Raja Gosnell films)|Velmster|Velma Daisy Dinkley|Velma Dinkley (A Pup Named Scooby-Doo)|Velma Dinkley (LEGO)
+Samus Aran	The Hunter|Samus	3,4,18,26
+Grand Admiral Thrawn	Thrawn|Kivu'raw'nuru|Mitth'raw'nuru|Mitth'raw'nuruodo|Vurawn	12
+Sub-Zero	Kuai Liang|Tundra|Bi-Han|Noob Saibot	11,19,22,28
+Killer Croc	Waylon Jones|Croc|King Croc	8,10,13,14,15
+Fred Jones	Freddie|Fred Jones, Jr.
+Hal Jordan	Green Lantern|Spectre|Parallax|Harold "Hal" Jordan	11,15
+Trevor Philips
+G-Man	G-Man (Half-Life)|gman|the briefcase man
+Daphne Blake	Daphne|Daphne Blake (Brian Levant films)|Daphne Blake (Raja Gosnell films)|Danger-Prone Daphne|Daphne Blake (A Pup Named Scooby-Doo)|Daphne Blake (LEGO)|Daphne Ann Blake
+Ryu	Ryuu|Ryu Hoshi	3
+Shang Tsung		19,22,29
+Steve		3
+Altaïr Ibn-LaʼAhad	Altaïr ibn-La'Ahad
+Bowser Jr.	Bowser Jr. Koopa|Bowser Koopa Jr.|Koopa Jr.|Bowser Junior	3,4,6,7
+Black Adam	Teth-Adam|Theo Adam	15
+Leonardo	Leo|Leonardo (Teenage Mutant Ninja Turtles)	11
+Raiden		11,19,22,28,29
+Asuka Langley Soryu	Asuka Langley Shikinami|Asuka Langley Souryuu|the Second Child|Asuka Langley Sohryu
+Liu Kang		19,22,28
+Admiral Ackbar	Gial Ackbar	12
+Kasane Teto
+Supreme Leader Snoke	Snoke
+Usopp	God Usopp|King of Snipers|Sogeking	21,23,25
+Chun-Li	Chunli
+Apocalypse	Genesis|En Sabah Nur|The First One
+John Marston
+Chris Redfield
+GLaDOS	Genetic Lifeform and Disk Operating System
+Claire Redfield
+Johnny Cage	John Carlton	19,22,28,29
+Mad Hatter	Jervis Tetch	8,10,13,14,17
+Ganon	Gannon|Calamity Ganon|Demon King Ganon|Ganondorf|Ganondorf Dragmire	3,4
+Alyx Vance	Vance subprime
+Rosalina	Rosetta|Princess Rosalina|Rosalina and Luma|Rosetta and Chico	3,4,6,7
+Max Rockatansky	The Bronze|Saint|Mad Max|Max|The Road Warrior|Maximillian Rockatansky|The Man with No Name
+Kano		19,22,28,29
+Shao Kahn	General Shao	19,22,29
+M. Bison	Bison|Vega|Dictator
+Sans	Sans the Skeleton|Sans Undertale
+Ki-Adi-Mundi		12
+Jin Kazama
+Goro		22,28,29
+Buratino
+Cloud Strife	Cloud	3
+Buffy Summers	Buffy the Vampire Slayer|Buffy Anne Summers
+Albert Wesker	Wesker
+Captain Price	John Price|Captain John Price
+Raphael	Raph|Raphael (Teenage Mutant Ninja Turtles)	11
+Stitch	Experiment 626|Stitch 626|X-626
+Kitana		22
+Revan	Darth Revan
+Akuma	Gouki
+Diddy Kong	Diddy	3,6,7
+Big Boss	Naked Snake
+Guybrush Threepwood	Guybrush Ulysses Threepwood|Mighty Pirate
+Michelangelo	Michaelangelo|Mikey|Mike	11
+Donatello	Don|Donnie|Donny	11
+Tifa Lockhart
+Doctor Neo Cortex	Neo Cortex|Doctor Cortex|N. Cortex
+Sephiroth	Safer∙Sephiroth	3
+Damian Wayne	Nightwing|Batman|Robin|Damian al Ghul	11,15,16,24
+Sora		3
+Man-Bat	Dr. Kirk Langstrom|Kirk Langstrom
+Hugo Strange	Doctor Hugo Strange|Dr. Hugo Strange|Doctor Todhunter	8
+Claude	Claude (Grand Theft Auto)
+Ellie	Ellie Williams
+Vega	Claw|Balrog
+Franky	Cutty Flam	21,23,25
+Aerith Gainsborough	Aeris Gainsborough|Aeris|Aerith
+Kung Lao		19,22
+Sonya Blade		19,22,28,29
+Negan	Negan Smith
+Ken Masters	Ken	3
+Koopa Troopa	Koopa|Koopa Troopas|Nokonoko	6,7
+Pyramid Head
+Talia al Ghul	Leviathan|Miranda Tate|Daughter of the Demon's Head|Talia Head	8,10,15
+Sam Fisher	Jean-Pierre Martin
+R.O.B.	Robot|HVC-012|Robotic Operating Buddy|The Ancient Minister|your robot partner	3,4
+Heihachi Mishima	Mishima Heihachi
+Nathan Drake	Nathan Morgan|Nate Drake|Nathan "Nate" Drake
+Dante
+Desmond Miles
+Portgas D. Ace	Fire Fist Ace|Gol D. Ace	21
+Mileena		22
+Lady Dimitrescu	Alcina Dimitrescu
+Carmine Falcone	Falcone|The Roman|Don Falcone	17,24
+Victor Zsasz		8,11
+Birdo	Birdetta	6,7
+Asuna	Asuna Yuki|Asuna Yuuki|Berserk Healer|Yuki Asuna|Yuuki Asuna
+Silver Sable	Silver Sablinova|Silvija Sablinova
+Rayman
+Sarah Kerrigan	Sarah Louise Kerrigan|Queen of Blades|Kerrigan
+Dawn	Hikari
+Kazuya Mishima	Mishima Kazuya	3
+Arceus	Sinnoh|Almighty Sinnoh
+Dhalsim
+Fox McCloud	Fox|Star Fox	3,4,18
+Black Mask	Roman Sionis	8,13,14,15,24
+Mara Jade	Mara Jade Skywalker
+Ash Williams	The King|Evil Ash|Ash Williams (duplicate)|Ash Housewares|Man from Future
+Shanks	Akagami no Shanks|Red-Haired Shanks	21,25
+Noob Saibot	Bi-Han|Original Sub-Zero	19,22,29
+John Stewart	Green Lantern	11
+Natsu Dragneel	Salamander|END|Natsu|Dragneel, Natsu|E. N. D.|Etherious Natsu Dragneel
+Jade		22
+Ethan Winters
+Ermac	Error Macro	22
+Brook	Soul King	21,23,25
+Kirito	Blacky|Beater|Kazuto|Kazuto Kirigaya|Kirigaya Kazuto|Kuro no Kenshi|The Black Swordsman
+Baraka		19,22,28,29
+Amanda Waller	Amanda Blake Waller|the Wall	16
+Meta Knight		3,4
+Max Payne
+Leeroy Jenkins
+Lightning	Claire Farron|Eclair Farron|Lightning (Final Fantasy XIII)
+Guile
+Doomguy	Marine|Space Marine|Doom Guy|Doom Marine|Doom Slayer|Doom's protagonist|Doom's protagonists
+Arthas Menethil	Lich King
+Nemesis	Chaser|Pursuer|Nemesis-T Type
+Sektor		22,28,29
+Jax	Jackson Briggs|Jax Briggs	22,28,29
+Hush	Thomas Elliot|Tommy Elliot|Dr. Thomas Elliot	8,14,16,17
+Metal Sonic	Neo Metal Sonic	30
+Kenshi	Kenshi Takahashi	22,28,29
+Rain		22
+Gol D. Roger	Gold Roger	21,23
+Dipper Pines	Dipper|Mason Pines
+Mega Man	Rock|Rockman|Megaman|DLN-001	3
+Bowsette	Koopa-hime|Peachowser
+Michael De Santa	Michael Townley
+Tracer	Lena Oxton
+Mabel Pines
+Revolver Ocelot	Adamska
+Ciri	Ciri (fictional character)|Cirilla Fiona Elen Riannon|Zireael|Falka|Ciri of Cintra|Lion Cub of Cintra
+King Dedede	King De De De|King DDD|DeDeDe	3,4
+Cream the Rabbit	Cream
+Ho-Oh	Houou
+Zangief	Red Cyclone
+Professor Oak	Ōkido Yukinari|Professor Samuel Oak|Samuel Oak|Yukinari Ōkido
+Tai Kamiya	Taichi Kamiya|Taichi Yagami|Taichi "Tai" Kamiya
+Blaze the Cat	Blaze
+Smoke		22,29
+Kyle Katarn
+Nina Williams
+Jinx	Powder|The Loose Cannon
+Firefly	Garfield Lynns
+Makima
+Lili	Emilie "Lili" De Rochefort|Emilie De Rochefort|Lili De Rochefort|Lili Rochefort
+Jason Duval	Jason|Grand Theft Auto Jason|GTA Jason|Jay
+Shinnok		19,22,28,29
+Anarky	Lonnie Machin
+Rebecca Chambers
+Char Aznable	Casval Deikun|Casval Rem Deikun|Édouard Mass|Quattro Bajeena
+Paul Phoenix
+Cammy	Cammy White
+Yoruichi Shihōin	Shihōin Yoruichi|Shihouin Yoruichi|Yoruichi Shihouin
+Solomon Grundy	Cyrus Gold	8,17
+Sagat
+Blanka
+Illidan Stormrage
+Lupin III	Boss|Wolf|Cliff|Lupin|Arsene Lupin III|Lupin Sansei|Lupin The Third|Rupan III|Wolf III
+Ranma Saotome	Ranma|Saotome Ranma
+Rouge the Bat	Rouge	30
+Eddy Gordo
+Harvey Bullock		17,24
+Boo-Boo Bear	Boo Boo
+Nightwolf	Grey Cloud	19,22,29
+Jim Raynor	James Eugene "Jim" Raynor
+Hammerhead
+Yennefer of Vengerberg	Yen|Yenna
+Lucia Caminos	Lucia|Lucia Maria Rivera Caminos
+Yoshimitsu
+Furina	Furina de Fontaine
+Aloy
+Tom Nook		3,18,26
+B. J. Blazkowicz	B.J. Blazkowicz|William Blazkowicz|William Joseph "B.J." Blazkowicz|Wolfestein Protagonist|William "B.J." Blazkowicz
+Isabelle	Isabelle (Animal Crossing)|Shizue	3
+Joel	Joel Miller
+Pauline	Louise|Lady|Redi|Mayor Pauline
+Toadette	Kinopiko|キノピコ	6
+King K. Rool	Kaptain K. Rool|K Rool	3
+Liquid Snake	Eli
+Franklin Clinton
+Saber	Artoria|Altria|Altria Pendragon|Artoria Pendragon
+Cortana
+Ayane
+Zack Fair
+Stryker	Kurtis Stryker	22
+Christie Monteiro
+Registeel
+Bill Tanner
+Lee Chaolan	Violet|Lee|Chaolan|Chaolan Lee
+Iori Yagami	Yagami Iori
+Martha Wayne	Martha Kane
+Sindel		19,22,29
+Cyrax		19,22
+Falco Lombardi		3,4
+E. Honda	Honda|Edmond Honda
+Phoenix Wright	Ryuichi Naruhodo
+Thomas Wayne
+Vincent Valentine	Vince|Vinnie
+Boa Hancock	Hebihime|Pirate Empress|Snake Princess	21,23
+Kasumi
+Calendar Man	Julian Day|Julian Gregory Day	8,15,24
+Hu Tao	Fragrance in Thaw|Hu Tao (Genshin Impact)
+Squall Leonhart	Leon|Squall|Squall Leonheart
+2B	YoRHa No. 2 Type B|YoRHa No.2 Type B|YorHa number 2 type B
+Morrigan Aensland
+Quan Chi		22,28,29
+Peter Parker	Spider-Man|Peter #2|Peter Two|Sam Raimi's Peter Parker|Sam Raimi's Spider-Man
+Zero
+Edward Kenway	Edward James Kenway
+D.Va	Hana Song
+Marshall Law
+Headcrab	Head-humper|Parasitic
+Sylvanas Windrunner	Sylvanas
+LeChuck
+Mai Shiranui	Shiranui Mai
+Kane
+Chell
+Kyo Kusanagi	Kusanagi Kyo|Kusanagi Kyou|Kyou Kusanagi
+Kabal		19,22,29
+Tracy Bond	Grabiela
+Hwoarang
+Joe Chill	Joseph Chilton	15,17
+Sheeva		22
+Adrian Shephard	Corporal Shephard|Cpl Shephard|Shephard
+Vergil
+Pit		3,4
+Ling Xiaoyu	Ling|Xiaoyu|Xiaoyu Ling
+Captain Falcon	Falcon|Andy Summer|Bart Lemming|C. Falcon|Douglas Jay Falcon	3,18,26
+Vegito	Vegetarot|Vegerot|Vegetto|Vegirot
+Sly Cooper
+Gray Fox	Grey Fox|Perfect Soldier|Null|Frank Hunter|Deepthroat|"That Ninja"|Cyborg Ninja|Frank Jaeger
+Alan Grant
+Commander Shepard	John Shepard|Jane Shepard
+Skarlet		19,22
+Ashley Graham
+Duke Nukem	Duke Nukum
+Spyro	Spyro the Dragon
+Alucard	Adrian Fahrenheit Țepeș|Genya Arikado|Castlevania Alucard
+Pac-Man		3,4
+Dr. Doofenshmirtz	Doofenshmirtz|Dr. Heinz Doofenshmirtz|Professor Time|Heinz Doofenshmirtz
+Cassie Cage	Cassandra Cage|Cassandra Carlton Cage	19,22,28
+Lars Alexandersson	Lars
+Simon Belmont	Simon Belmondo	3
+Ryu Hayabusa	Ryuu Hayabusa
+Thrall	Go'el
+Vicki Vale	Victoria Vale|Victoria "Vicki" Vale	8,15,24
+Amuro Ray
+Yuna
+Kira Yamato
+Terry Bogard		3
+Athena Asamiya	Asamiya Athena
+Pussy Galore
+Sakura Kasugano	Sakura|Kasugano Sakura
+King
+Balrog	Boxer|M. Bison|Mike Bison
+Jimbei	Boss Jinbe|First son of the sea|Jinbei|Knight of the sea|Jinbe	21,25
+Elaine Marley
+Taki
+Tidus
+Cowardly Lion	Lion|Cowardly Lion/Zeke
+Lucy Heartfilia	Lucy|Heartfilia, Lucy
+Vi	Violet|The Piltover Enforcer
+Ridley	Cunning God of Death|Geoform 187|Meta Ridley|Neo Ridley|Omega Ridley|Proteus Ridley	3
+Dracule Mihawk	Hawk Eyes|Hawk Eye|Hawkeye Mihawk	21,23
+Yuffie Kisaragi
+Jun Kazama
+Asuka Kazama	Kazama Asuka
+Smoker	Captain Smoker	21,23
+Barret Wallace
+Lakitu	Jugem	7
+Miles Edgeworth
+Toriel	Goat Mom|Queen Toriel|Toriel Dreemurr
+Giygas	Giegue|Gyiyg
+Regice
+Flowey	Flowey the Flower|Omega Flowey|Photoshop Flowey
+Sheva Alomar
+Professor Pyg	Lazlo Valentin	14,24
+Bayonetta	Cereza	3
+Shirou Emiya	Emiya Shirou|Shirō Emiya
+Cave Johnson
+Toni Cipriani	Antonio Cipriani
+Aya Brea
+Exar Kun
+Dingodile
+Akainu	Sakazuki	21,23,25
+Azrael	Batman|Jean-Paul Valley	8,24
+Bryan Fury
+Dan Hibiki
+Rayne	Agent BloodRayne
+Bastila Shan
+Riku
+Kairi
+Kazuma Kiryu	Kiryu Kazuma
+Motaro		22,29
+Abby	Abby Anderson|Abigail "Abby" Anderson
+Mokujin
+Coco Bandicoot	Coco
+Alisa Bosconovitch
+Monika
+Luna Snow	Luna|Seol Hee
+Raiden Shogun	Baal|Beelzebul|Raiden Ei
+Trafalgar D. Water Law	Surgeon of Death|Traffy|Trafalgar Law	21,23,25
+Zeratul
+Edward Newgate	Shirohige|Whitebeard	21
+Ratchet
+Ness		3,18,26
+Crocodile	Mr. 0|Sir Crocodile	21,23
+Paimon
+Izzy Izumi	Izumi Koushirou|Koushirou Izumi|Koushirou "Izzy" Izumi
+Haohmaru	Haomaru|Haoumaru
+Joe Kido	Jou Kido|Kido Jou
+Mercy	Angela Ziegler|Dr. Angela Ziegler
+Bayek of Siwa	Bayek
+The Postal Dude	The Postal Dude Jr.|The Other Dude
+Shinn Asuka
+James P. Sullivan	James Sullivan|James Patrick Sullivan|Sulley|James Patrick "Sulley" Sullivan
+Dixie Kong
+Otacon	Hal Emmerich
+Eva
+Dr. Wily	Albert W. Wily|Albert W. Wily, OBE, Ph.D.|Doctor Wily
+Soap MacTavish	John MacTavish|Shampoo MacTavish|John "Soap" MacTavish
+Rin Tohsaka	Rin Toosaka|Rin Tōsaka|Rin Tousaka|Tohsaka Rin
+X	Mega Man X
+Felicia
+Anna Williams
+Tingle	Chinkuru|Tincle	3,18
+Alex Hunter
+Quiet
+Kim Kaphwan	El wey de las patadas bajas
+Medivh
+Vaan
+Reimu Hakurei	Hakurei Reimu|Raymoo
+Wheatley
+Ash Crimson
+Juri	Juri Han
+Kain
+Turok
+Elena Fisher
+Ivy Valentine	Ivy
+Wolf O'Donnell	Wolf|Star Wolf	3,4
+Jinpachi Mishima
+Geese Howard
+Matt Ishida	Ishida Yamato|Yamato Ishida|Yamato "Matt" Ishida
+Rupert Giles	Giles|Ripper
+Jaws
+Lacus Clyne
+Barry Burton
+Ike	Emblem of Radiance|Radiant Hero	3,26
+Lei Wulong
+Tanya		22
+K.K. Slider	DJ K.K.|K. K. Slider|K.K.slider|Totakeke Slider
+Connor	Connor Kenway|Ratonhnhaké:ton|Ratonhnaké꞉ton
+Fei Long
+Dash Rendar
+Darth Malak	Malak|Alek
+Regina
+Nahida	Buer|Blessed One of Wisdom, Mahakusaladhamma|Lesser Lord Kusanali|Lord of Verdure
+Cad Bane		9
+Julia Chang
+Prince
+Mr. Game & Watch		3,18,26
+Yuno Gasai	2nd|Second|Gasai Yuno
+Alex	MC Alex|Minecraft Alex	3
+Oddjob	Odd Job
+Lady Shiva	Sandra Woosan|Sandra Wu-San	16
+Huggy Wuggy
+Mike Haggar
+Toro Inoue	Toro|Inoue Toro
+Jack
+Happy	Happy (Fairy Tail)
+Roxas
+Hanzo	Hanzo Shimada
+Mimi Tachikawa	Tachikawa Mimi
+Alicia Masters	Alicia Grimm|Alicia Reiss Grimm|Alicia Reiss Masters
+Ryo Sakazaki	Ryou Sakazaki|Sakazaki Ryo|Sakazaki Ryou
+Athrun Zala
+Navi
+The Boss	Metal Gear
+Yun
+Triss Merigold	Fourteenth of the Hill|Merigold the Fearless|Triss
+Bridget
+Kiritsugu Emiya	Emiya Kiritsugu
+Dogmeat
+Dracula	Castlevania Dracula|Dracula Vlad Ţepeş|Mathias Cronqvist
+Mei	Mei-Ling Zhou
+Noctis Lucis Caelum	Noct
+Nakoruru
+Aku Aku
+Ghost	Simon "Ghost" Riley
+Venom Snake	Snake|Punished "Venom" Snake
+Marth	Mars|Emblem of Beginnings|Hero-King|Marusu	3,18,26
+Jaina Proudmoore
+Tyrande Whisperwind
+Chloe Frazer
+Mulle Meck	Gary Gadget
+Trish	Gloria
+K'	K Dash|K Prime
+Franziska von Karma
+James	Kojiro
+Sophitia Alexandra	Sophitia
+SHODAN
+Larry Laffer	Lawrence Laffer
+April Ryan
+Heero Yuy
+Zidane Tribal
+KOS-MOS
+Uka Uka
+Rikku
+Ogre
+Venti
+Zhongli	Rex Lapis|Morax
+E-123 Omega	Omega	26,30
+Gold Ship	Golshi
+Forest Law
+Asta
+Traveler	Traveller|Aether|Lumine
+William Afton	The Man Behind the Slaughter
+Aurra Sing		9,20
+Takeru Takaishi	T. K. Takaishi|T.K. Takaishi|Takeru "TK" Takaishi
+Steve Fox
+Mavuika	Haborym
+Enderman	Enderman mob|Endermen|MC Enderman|Minecraft Enderman	3
+Papyrus	The Great Papyrus
+Kris	Kris Dreemurr
+Lucas		3,4
+Professor Hershel Layton	Professor Layton|Hershel Layton|Theodore Bronev
+Epona	Aday
+Ventus
+Kafka
+Bruce Irvin
+Lillie
+Max Caulfield	Maxine Caulfield
+Sora Takenouchi	Takenouchi Sora
+Vivian		3,26
+Cagalli Yula Athha
+Baby Bonnie Hood	B. B. Hood|Barreta|Bulleta
+Xenia Onatopp
+William Birkin
+Andy Bogard
+Kari Kamiya	Yagami Hikari
+Cranky Kong
+Grace Ashcroft
+Meryl Silverburgh
+Psycho Mantis
+Sniper Wolf
+Reiko Nagase
+Sol Badguy
+Arno Dorian	Arno Victor Dorian
+Sakura Matou	Sakura Matō
+Eustass Kid	Eustass Kidd	21,23
+Terra Branford	Tina Branford
+Lee Everett
+Arbiter	Ripa Moramee|Thel Vadam
+Captain Olimar	Olimar	3,26
+Charlotte Linlin	Big Mom	21,25
+Bella Goth	Bella Bachelor
+Rinoa Heartilly
+Adon
+Poison
+Kamille Bidan
+Ky Kiske
+Mona Sax
+Angeal Hewley
+Genesis Rhapsodos
+Copperhead	Nathan Prince
+Tatiana Romanova
+Rugal Bernstein	Omega Rugal
+Rena Ryūgū	Rena Ryuuguu|Ryūgū Reina|Ryūgū Rena|Ryuuguu Reina|Ryuuguu Rena|Reina Ryūgū|Reina Ryuuguu
+Michelle and Julia Chang	Michelle Chang|Julia Chang
+Panda
+Voldo
+Heather Mason
+Kefka Palazzo	Cefca Palazzo|Kefka
+Rose
+Darth Sion
+Monokuma
+Vault Boy	Fallout Man|Fallout Mascot
+Teemo	The Swift Scout
+Gwen Stacy	Gwendolyne Maxine Stacy|Gwendolyne Maxine "Gwen" Stacy
+Cal Kestis
+Duo Maxwell
+Genji	Sparrow|Genji Shimada
+Hoshimi Miyabi	Miyabi
+Arcturus Mengsk
+Haruna Sairenji	Haruna Sairenzi|Sairenji Haruna|Sairenzi Haruna
+Mia Fey	Chihiro Ayasato
+Hakan
+Barriss Offee
+Momiji
+Sakuya Izayoi
+Setsuna F. Seiei	Soran Ebrahim
+Terra
+Vivi Ornitier	Vivi Orunitia
+Neuvillette
+Marisa Kirisame	Kirisame Marisa
+Sherry Birkin
+Charlie Nash	Nash|Charlie
+Ryuji Yamazaki	Ryuuji Yamazaki|Yamazaki Ryuji|Yamazaki Ryuuji
+Robert Garcia
+Armor King
+Hawkgirl	Shiera Hall|Shiera Sanders|Shiera Sanders Hall
+Vaas Montenegro
+Klonoa
+SCP-173	The Sculpture|SCP-173 - The Sculpture
+Jewelry Bonney		21,23
+Leifang	Lei Fang
+Cletus Kasady	Carnage|Dark Carnage
+Mamoru Endō	Endou Mamoru|Mark Evans
+Akane Tendo	Akane Tendou|Tendou Akane
+Marrow	Sarah Knuckey|Sarah Rushman
+Aqua
+Shay Patrick Cormac
+Shuya Gouenji	Ishido Shuuji|Shuuya Gouenji|Axel Blaze
+Guy
+Slippy Toad	Slippy	4
+Peppy Hare		4
+Gouken
+Cody
+Soma Cruz
+Yuri Sakazaki	Sakazaki Yuri
+Makoto
+Pigma Dengar
+Funky Kong		7
+Jedah Dohma
+Uuno Turhapuro	Numbskull Emptybrook
+Axl
+Urien
+Leafa	Sugu|Kirigaya Suguha|Suguha|Suguha Kirigaya
+Jessie	Musashi
+Proto Man	Protoman
+Gogeta	Gokuga|Veku|Vekugo
+Roll
+Sigma
+Jibanyan
+Helena Douglas
+Mother Brain
+Sinon	Shinon|Asada Shino|Shino Asada
+Haytham Kenway
+Unknown
+Aki Ross	Ross, Aki
+Miguel Caballero Rojo
+Nightmare
+Rosh Penin
+Nero	Nero (Devil May Cry)
+Rahm Kota
+Mature
+Ibuki
+Goenitz	Leopold Goenitz
+Cate Archer	Catherine “Cate” Anne Archer|Catherine Ann Archer
+Doctor N. Gin	Dr. N.Gin|N. Gin
+Gul'dan
+Demitri Maximoff
+Heidern	Commander Heidern
+Kula Diamond
+Leona Heidern	Leona
+Billy Kane
+Minsc
+Shadowgeist
+Lord British	Lord Cantabrigian British
+Vector the Crocodile	Vector	30
+T. Hawk	Thunder Hawk
+Big the Cat
+Seth
+Cynthia	Shirona
+Cassandra Alexandra	Cassandra
+Dr. Bosconovitch	Doctor Bosconovitch
+Sanae Kochiya
+Junko Enoshima	Queen of Despair|Junko|Ultimate Fashionista|Enoshima Junko|Ultimate Despair
+Raymond
+Tartaglia	Ajax|Childe
+Yukari Yakumo
+Sayori	Sayori Dokidoki|sayori.chr
+Devil Jin
+Foxy	Foxy the Pirate|Withered Foxy
+Makoto Niijima	Queen|Niijima Makoto
+Keine Kamishirasawa
+Reisen Udongein Inaba	Reisen U. Inaba|Udonge
+Ender Dragon	Ender Dragon mob|MC Ender Dragon|Minecraft Ender Dragon	3
+Yae Miko
+Kaedehara Kazuha	Kazuha|Kazuha Kaedehara
+Protagonist of Persona 3	Kotone Shiomi|Makoto Yuki|Minato Arisato|Sakuya Shiomi|Arisato Minato|Makoto Yuuki|Shiomi Kotone|Shiomi Sakuya|Yuki Makoto
+Harry Mason
+Luke Triton
+Relena Darlian	Relena Peacecraft
+Rintaro Okabe	Hōōin Kyōma|Hououin Kyouma|Lab Member 001|LaboMen 001|OkaRin
+Ayu Tsukimiya	Tsukimiya Ayu
+Cyberdemon
+Crimson Viper	Maya|C. Viper
+Tassadar
+Amber
+Fujiwara no Mokou	Fujiyama no Mokou|Huziwara no Mokou|Mokou Fuziwara
+Yang
+Hornet
+Marcus Fenix	Marcus Michael Fenix
+Dee Jay
+Yu Narukami	Narukami Yu|Narukami Yuu|Yuu Narukami
+Christie
+Necro
+Yun Jin	Stage Lucida
+Freddy Fazbear	Withered Freddy
+Meowth	Nyarth
+Electrocutioner
+March 7th	March
+Alhaitham
+Arlecchino	Perrie|Peruere|The Knave
+Andross	Andorf|Star Fox Andross|Starwing Andross
+Sean Matsuda
+Karin Kanzuki
+Trowa Barton
+Hugo	Andore|Hugo Andore
+Kuma
+Kunimitsu
+Yuyuko Saigyouji	Yuyuko Saigyouzi
+Bigby Wolf	Big Bad Wolf
+Impedimenta	Bonemine|Impedimenta / Bonnemine
+Palutena	Lady Palutena	3,26
+Lloyd Irving
+Waddle Dee
+Sabo		21,23
+Tina Armstrong
+Doomfist	Akande Ogundimu
+Ukyo Kuonji	Kuonji Ukyou
+Jolee Bindo
+Jake Muller	Jacob Muller-Wesker
+Helena Harper
+Maki Genryusai	Genryūsai Maki
+Lulu
+Captain Qwark	Copernicus L. Qwark
+Abe
+Joanna Dark
+Yuto Kido	Jude Sharp|Kidō Yūto|Kidou Yuuto|Yuuto Kidou
+Rock Howard
+Chloe Price	Chloe Elizabeth Price
+Globox
+Gravemind
+Joe Higashi	Higashi Jō|Higashi Jou|Jō Higashi|Jou Higashi
+Jaden Korr
+Johnny Klebitz	Johnny K|Jonathan Klebitz|Johnny The Jew
+Sheng Long
+Little Mac		3,4
+Lockon Stratos
+R. Mika	Mika Nanakawa|Rainbow Mika
+Wrinkly Kong
+Candy Kong
+Tiny Kong
+Wriothesley
+Nabbit
+Dizzy	Queen Dizzy
+Lilith	Lilith Aensland
+Rolento	Rolento F. Schugerg
+Twelve
+Chang Wufei
+Andrew Ryan
+Atom	Ryan Choi	11,15
+Illyasviel von Einzbern	Illya
+Amanda Ripley	Amanda McClaren|Amanda Ripley McClaren|Amy McClaren|Amy Ripley|Amy Ripley McClaren
+Maya Fey
+Corvo Attano
+Pearl Fey
+Larry Butz	Laurice Deauxnim|Masashi Yahari|Mashisu Tenryūsai
+Dick Gumshoe	Detective Dick Gumshoe|Detective Gumshoe
+Kung Jin		22
+Hsien-Ko	Lei-Lei
+Kay Faraday
+Hitomi
+Setzer Gabbiani
+Widowmaker	Amélie Guillard|Amelie Lacroix
+Master Hand		4
+Callie and Marie	Sea O'Colors|Squid Sisters	3
+Victor Sullivan	Sully|Victor "Sully" Sullivan
+Shion Uzuki
+Feng Wei
+Fawful		7
+Krystal		4
+Raven
+Danny Phantom	Daniel "Danny" Fenton|Daniel Fenton|Daniel W. "Danny" Fenton|Daniel W. Fenton|Daniel William "Danny" Fenton|Daniel William "Danny" Phantom|Daniel William Fenton|Danny Fenton
+Wolfgang Krauser	Krauser|Wolfgang Krauser von Stroheim
+Juhani
+Bright Noa	Bright Noah
+Jeremiah Arkham	Black Mask
+Zafina
+Roy	Young Lion|Emblem of Binding	3,18
+Allelujah Haptism
+Craig Marduk
+Treize Khushrenada
+Alberto Falcone	The Holiday Killer	13
+Dutch van der Linde
+Tieria Erde
+Q
+Rufus
+Samir Duran	Emil Narud
+Adelheid Bernstein	Adel
+Ángel
+Zerg Overmind	Overmind
+Canderous Ordo	Mandalore the Preserver
+Nitrus Brio	Doctor Nitrus Brio|Dr. N. Brio|Dr. Nitrus Brio|N. Brio
+Naminé	Naminé (Kingdom Hearts)
+Alexei Stukov
+Huang Lee	Huang Lee (Grand Theft Auto)
+Ripper Roo
+Rob Lucci		21,23,25
+Skullomania
+Talim
+Tetsujin
+Vulcano Rosso
+K9999
+Shermie
+Gill
+Lucca Ashtear	Lucca
+A.B.A
+Millia Rage
+Jam Kuradoberi	Kuradoberi Jam
+Ralf Jones
+Ingrid
+Kirei Kotomine	Kotomine Kirei
+Elisabeth Blanctorche	Elisabeth Branctorche
+Moira Burton
+Xion
+Max Guevara	X5-452
+Rika Furude	Furude Rika
+JC Denton
+Xehanort	Ansem|Terra-Xehanort
+Combot
+James McCloud
+Natsuki	natsuki.chr
+Yuri	Yuri Dokidoki|yuri.chr
+Jack Marston	John "Jack" Marston Junior
+Porky Minch	The Pig King|Pokey Minch	26
+Dudley
+Birdie
+Ana	Janina Kowalska|Horus|Ana Amari|Bastet|Shrike
+Lanky Kong
+Emmy Altava	Remi Altava
+Buzzy Beetle
+Makoto Naegi	The Ultimate Lucky Student|Naegi Makoto
+Sombra	Olivia Colomar
+Asgore	The Flower Man|Flower King|Asgore Dreemurr
+Felicity Smoak	Felicity Raymond
+Winston
+Moira	Moira O'Deorain
+Soldier: 76	Jack Morrison
+Kiddy Kong
+Prinny
+Ajunta Pall
+Archer	Heroic Spirit EMIYA|EMIYA
+Rachel
+Deacon Blackfire		14
+Tali'Zorah	Tali|Tali'Zorah vas Neema|Tali’Zorah nar Rayya|Tali’Zorah vas Normandy|Talsi Orah
+Big Smoke	Smoke|Melvin Harris
+Impa
+Arkham Knight	Jason Todd|Robin|Red Hood|Astrid Arkham	14
+Chunky Kong
+Kotal Kahn		19,22,28
+Shiori Fujisaki	Fujisaki Shiori
+Ayla
+Cait Sith
+Celes Chere
+Ran Hibiki
+Blaze Fielding
+Elizabeth	Elizabeth Comstock
+Yuuki	Zekken|Konno Yuuki|Yuuki Konno
+Alex Kidd
+Byleth	Instructor|Ashen Demon|Byleth Eisner|Emblem of the Academy|Fell Star	3
+Exdeath	Ekusudesu|Ex Death
+Garm Bel Iblis
+Garnet	Sarah|Dagger|Garnet Til Alexandros XVII
+Hildegard von Krone	Hilde
+Jack Krauser
+Kate Walker	Katherine Walker
+Kamisato Ayaka	Shirasagi Himegimi|Ayaka Kamisato
+Osmund Saddler	Lord Saddler
+Nights
+Piers Nivans
+Swanky Kong
+Garuda
+Chrom	Emblem of Bonds|Shepherd Exalt	3
+Xiao
+Apollo Justice	Housuke Odoroki
+Juno	Juno Teo Minh
+Bonnie	Bonnie the Bunny|Withered Bonnie
+W.D. Gaster	Gaster|Doctor Gaster|Dr. Gaster|Wing Gaster|Wingdings Gaster|W. D. Gaster
+Clark Still
+Aventurine	Kakavasha
+Kanako Yasaka	Yasaka Kanako
+Eirin Yagokoro
+Conker	Conker T. Squirrel|Conker the Squirrel
+Jago
+Mr. Resetti	Mister Resetti|Resetti
+Sarah Bryant
+Chiaki Nanami
+Kyoko Kirigiri	Kirigiri Kyōko
+Arataki Itto	Itto
+Yoimiya	Naganohara Yoimiya
+Madeline
+Kiriko	Kiriko Kamori|Kiriko Yamagami
+9S	Nines|YorHa number 9 type S
+Fischl	Amy|Fischl von Luftschloss Narfidort|Prinzessin der Verurteilung
+Ann Takamaki	Panther|Ann Takamaki Fan Subreddit|Takamaki An|Anne Takamaki|Takamaki Ann|Takamaki Anne
+Futaba Sakura	Sakura Futaba
+Kasumi Yoshizawa	Sumire Yoshizawa|Yoshizawa Kasumi
+Ganyu
+Naofumi Iwatani	Shield Hero|Tate no Yūsha|Tate no Yuusha
+Kozuki Oden	Kouzuki Oden|Oden Kozuki	21
+Suwako Moriya
+Lord Raptor	Lord Rapter|Zabel Zarock
+Zechs Merquise	Zechs Marquise|Milliardo Peacecraft
+Genma Saotome	Oscar|Mr. Panda|Saotome Genma
+Diana Burnwood
+Jane Doe
+Columbina	Columbina Hyposelenia|Kuutar|Moon Maiden|Damselette
+Goro Majima	Majima Goro
+Shulk		3
+Barbara	Barbara Pegg
+Wendy the Good Little Witch
+Rich Texan	Richard "Rich" Texan|Richard Texan|Senator Shady Bird Johnson
+Selphie Tilmitt
+Haru Okumura	Milady|Astarte|Noir|Beauty Thief|Okumura Haru
+Reinhardt	Reinhardt Wilhelm
+Robin	Robin • Summeretto	3
+Lunafreya Nox Fleuret
+Senator Armstrong	Steven Armstrong
+Garrus	Archangel|Garrus Vakarian
+Captain Sawada	Sawada|Colonel Sawada|Kenzo Sawada
+Mash Kyrielight	Mashu
+Naoto Shirogane	Shirogane Naoto
+Garrett
+Black Orchid	Orchid|B. Orchid
+Ulala	Urara|うらら
+Goro Akechi	Akechi Goro|Akechi Gorou|Gorou Akechi
+Cuphead
+Caitlyn Kiramman	The Sheriff of Piltover|Caitlyn
+Aya Shameimaru
+Acheron	Raiden Bosenmori Mei|Acheron (Honkai: Star Rail)
+Herta	Madam Herta
+Cyrene	Mem|Demiurge|PhiLia093
+Silver Wolf	Silver Wolf LV.999
+Blade	Yingxing|Mortenax Blade|Bladie
+Eve	Eve 07|Eve 7
+Haru Urara
+Marie Rose
+Nagito Komaeda	The Servant|Komaeda Nagito
+Trailblazer
+Brigitte	Brigitte Lindholm|Brigitte Lindholm - Works
+Remilia Scarlet	Remi|The Scarlet Devil
+Flandre Scarlet	Frandle Scarlet
+Android 21	Vomi
+Papu Papu
+Cervantes de Leon
+Geno	♥♪!?
+Mini Bowser	Koopa Kid
+Koala Kong
+Blue Mary	Mary Ryan
+Natalya Simonova
+Lalah Sune	Lalah Sun
+Tira
+May	Mei
+Abigail Roberts	Abigail Marston
+Pentarou
+Captain Commando
+Fenix
+Gerard DuGalle
+Bao-Dur
+Jan Ors
+Jack Carver	Jackal
+Jak	Mar
+Luis Sera
+Ripto
+Sayla Mass	Artesia Som Deikun
+T3-M4	Teethree
+Chai Xianghua
+Zasalamel
+The End
+Hikaru Gosunkugi	Gosunkugi Hikaru
+Sergei Dragunov
+Crono	Chrono
+Garona	Garona Halforcen
+Alice Margatroid
+Elena
+Frog	Glenn|Robo|Kaeru
+Sodom	Katana
+Gen
+Aveline de Grandpré
+Alma Wade
+Balthier
+Ganryu
+I-No
+Eagle
+Kuroko
+Kain R. Heinlein
+Sleggar Law	Slegger Law
+Tizoc	Griffon Mask
+Professor Rowan	Dr. Nanakamado
+Ragna the Bloodedge
+Magus	Janus|Jaki|Maō|Maoh
+Marle	Nadia|Marl|Marldia|Princess Marldia|Princess Nadia
+Abel
+Hopper
+Twintelle
+Kasumi Todoh	Kasumi Tōdō|Kasumi Toudou|Todo Kasumi|Toudou Kasumi
+Torbjörn	Torbjorn Lindholm
+Nova	Nova Terra|November Annabella Terra
+Pharah	Fareeha "Pharah" Amari - Works|Fareeha Amari
+Alessa Gillespie
+Amadeus Arkham
+E-102 Gamma	Gamma|E-102γ
+Edea Kramer	Matron|Sorceress Edea
+Urbosa	Urbosa the Great
+Capone Bege	Gang Bege	21,23
+Adam Jensen
+Donkey Kong Jr.	Donkey Kong Junior
+Morton Koopa, Jr.	Big Mouth Koopa
+Skeleton	MC Skeleton|Minecraft Skeleton|Skeleton (Minecraft)|Skeleton mob|Skelton (Minecraft)	3
+Lucina	Exalt|Emblem of Awakening	3
+Mipha	Princess Mipha
+Ramlethal Valentine
+Elphelt Valentine
+Pagan Min
+Shantae
+Robo	Prometheus|R-66Y
+Shaheen
+Carth Onasi
+Faust
+Athena Cykes	Kokone Kizuki
+Colette Brunel
+Fayt Leingod
+Remy
+Relm Arrowny
+Manfred von Karma	Gō Karuma
+Honey	Candy
+Jack-O Valentine	Jack-O'
+Rimururu	Rimnerel
+Nyssa Raatko	Nyssa al Ghul	14,17
+Proxy	Wise|Phaethon|Belle
+Seabook Arno
+Isaac Clarke
+Keqing
+Jin Kisaragi
+Bob	Robert Richards
+Laguna Loire
+Locke Cole
+Mission Vao
+Moka Akashiya	Akashiya Moka|Outer Moka|Pink Moka
+Morrigan
+Roberto Miura
+Jean	Acting Grand Master|Jean Gunnhildr
+Visas Marr
+Garma Zabi
+Haruka Sawamura	Sawamura Haruka
+Hero	Roto|Loto|Erdrick	3
+Chica	Chica the Chicken|Withered Chica
+Rosalind Lutece
+Juli	Julia
+Takuma Sakazaki	Mr. Karate|Sakazaki Takuma
+Trucy Wright	Minuki Naruhodo
+Decapre
+Ingrid Hunnigan	Ingrid Hannigan
+Liara T'Soni	Liara|The Shadow Broker
+Magolor
+Sunday	Sunny|Wonweek
+Chie Satonaka	Satonaka Chie
+Fulgore
+Madison Paige
+Nilin	Nilin Cartier-Wells
+Yang Xiao Long
+Undyne	Undyne the Undying|StrongFish91
+Chara	Chara (Undertale)|Chara Dreemurr|The Fallen Human|The First Human
+Asriel Dreemurr	Azzy|God of Hyperdeath
+Cid Highwind	Cid
+Cindy Aurum	Cidney Aurum
+Wanderer	The Balladeer|Scaramouche|Kunikuzushi|Hat Guy
+Clementine
+Suika Ibuki	Ibuki Suika
+Freya Crescent	Freya
+Gizor Dellso
+Mitsuru Kirijo	Kirijo Mitsuru|Kirijou Mitsuru|Mitsuru Kirijou
+Juliet Starling
+Yusuke Kitagawa	Fox|Goemon|Yuusuke Kitagawa|Kamu Susano-o|Kitagawa Yūsuke|Kitagawa Yuusuke
+Elegg
+Takayuki Yagami	Yagami Takayuki
+Melinoë
+Mettaton	MTT|Metta
+Wither skeleton	MC Wither Skeleton|Minecraft Wither Skeleton|Wither Skeleton mob
+343 Guilty Spark
+Four Murasame
+Domon Kasshu	Domon "King of Hearts" Kasshu
+Judau Ashta
+Beatrix
+Mukuro Ikusaba	Ultimate Soldier|Ikusaba Mukuro|Ultimate Fashionista
+Lyn	Rin|Lin|Emblem of Blazing|Lady of the Plains|Lyndis	3,26
+Ran Yakumo
+Sackboy	Sack Thing|Sackgirl|Sackling|Sackperson
+Testament
+Edelgard von Hresvelg	Emblem of Rivals|Emperor Edelgard|Flame Emperor|Hegemon Edelgard|Lady Edelgard
+Donovan Baine	Dee
+Sasquatch	Bigfoot
+Joe Musashi
+Welt Yang	Welt|Joachim Nokianvirtanen
+Dan Heng	Dan Heng • Imbibitor Lunae|Dan Heng • Permansor Terrae
+Jeanne d'Arc	Jeanne Alter|Jeanne d'Arc Alter
+Burnice White	Burnice
+Sangonomiya Kokomi	Mimi
+Q-Bee
+Chihaya Kisaragi	Kisaragi Chihaya
+Malenia	Malenia Blade of Miquella
+Eula	Eula Lawrence|Spindrift Knight
+Nitori Kawashiro	Kawashiro Nitori
+Tung Fu Rue
+Makoto Mizoguchi	Mizoguchi Makoto
+Rider	Medusa
+Yasuke
+Shenhe
+Max Dillon	Sparkles|Electro|Maxwell Dillon
+Toyosatomimi no Miko	Prince Shoutoku
+Invisible Woman	Susan Richards|Susan Storm|Susan "Sue" Richards|Susan "Sue" Storm|Susan Storm (Earth-TRN1444)
+Lisa	Lisa Minci
+Ellen Joe
+Ningguang
+Ryuji Sakamoto	Ryuuji Sakamoto|Sakamoto Ryūji|Sakamoto Ryuuji
+Eivor Varinsdottir	Eivør
+Claret Flint	Claret
+Roxy Ifrita Pryce	Roxy
+Nemona	Nemo
+Flea
+Anduin Wrynn
+Kaguya Houraisan
+Lavos
+Oro
+Kim Kitsuragi
+Collei
+Godot	Diego Armando
+Aunn Komano
+Lúcio	Lúcio Correia dos Santos
+Bitores Mendez
+Annette Birkin
+Dorian Pavus
+Fran
+Cassidy	McCree|Cass|Cole Cassidy|Jesse McCree
+Reaper	Gabriel Reyes|Smokey|Reaper (Overwatch)
+Yelan
+El Fuerte
+Alexstrasza
+Jetstream Sam	Samueru Hodorigesu|Samuel Rodrigues
+Rat King
+Mermaid Man
+Castorice	EpieiKeia216
+Cerydra	HubRis504
+Ruan Mei
+Pom-Pom
+Suguru Kamoshida
+Sparkle	Hanami|Sparxie|Sparxicle
+Phainon	Khaslana|NeiKos496
+Zack
+Honoka
+Tamaki
+Lifeweaver	Niran "Bua" Pruksamanee|Niran Pruksamanee|Bua
+Lebanne
+Bayman
+Noel Vermillion
+Nyaruko	Nyarlathotep
+Astarion	Astarion Ancunín
+Aiden Pearce
+Marcus Holloway
+Dehya
+Red	Red Bird (character)|Red Bird
+Sam Drake	Samuel Morgan|Samuel Drake
+Shun'ei
+Symmetra	Satya Vaswani
+Solaire of Astora
+Yuuka Kazami	Yuka Kazami
+Patchouli Knowledge	Patche
+Necalli
+Laura Matsuda
+Lucky Chloe
+Charlotte Katakuri	Katakuri	21,25
+Lady	Mary|Mary Ann Arkham
+Nick Valentine
+True Ogre
+Talking Flower	Talking Flowers|Chatty Flowers
+Cow	Moo Moo
+Kuja	Kuja (Final Fantasy IX)
+Jerec
+HUNK
+Raszagal
+Giovanni	Sakaki
+Necrid
+Hamilton Hill
+Red Arremer	Firebrand
+Edmund Duke
+Adun
+Zasz
+Angus Mengsk
+Daggoth
+Kaloth
+Kraid
+Grace Nakimura
+Vanessa
+Seymour Guado
+Jessica Sherawat
+Aribeth	Aribeth de Tylmarande
+Miranda Lawson	Miranda
+Faith Connors
+Alistair
+Maxima
+Sam Stone	Samuel Stone|Serious Sam
+Master Asia	Shuuji Kurosu|Touhoufuhai Master Asia
+B. Jenet	Jenet|Bonne Jenet|Jenet Behrn
+Carlos Miyamoto
+Kliff Undersn
+Dark Samus		3
+Melchior
+Professor Birch	Dr. Odamaki
+Professor Juniper	Aurea Juniper|Professor Aurea Juniper
+Quina	Quina Quen
+Carlos Oliveira
+Kibosh
+Skull Kid
+Morshu
+Wii Fit Trainer	fittore	3
+Kazooie		3
+Junkrat	Jamison Fawkes
+Whitney	Akane|Pokemon Character #1583
+Crimson Chin	Mandible of Might
+Emporio Ivankov	Iva|Miracle Person|Okama King	21
+Bomberman	White Bomberman
+Lucy Stillman
+Hyperion
+Aerie
+Old Man Jenkins
+Wallace
+Cyrus	Akagi
+Ma Cipriani	Mrs. Cipriani
+Maria Latore	Maria Leone
+Basil Hawkins		21,23
+Roadhog	Mako Rutledge
+Daruk
+Kritter
+Yukiteru Amano	First|Amano Yukiteru
+Ghast	Ghast (Minecraft)|Ghast mob|MC Ghast|Minecraft Ghast	3
+Zombie	MC Zombie|Minecraft Zombie|Zombie mob	3
+Wilhelm "Deathshead" Strasse	Deathshead|General Deathshead|Wilhelm Strasse
+Emily Kaldwin
+Josie Rizal
+Krusha
+Heishiro Mitsurugi
+E.T.	E.T. the Extra-Terrestrial
+Cavendish		21,23
+Lucia	Lucia Morgan
+Soma Peries
+Dragonlord
+Wrex	Urdnot Wrex
+Doctor Nefarious Tropy	Dr. N. Tropy|Dr. Nefarious Tropy|N. Tropy|N.Tropy|Nefarious Tropy
+Lisa Trevor
+Dr. Light	Doctor Light
+Tem Ray
+Torneko	Taloon|Torneko Taloon
+Mundus
+Rain Mikamura
+Loran Cehack
+Cassandra Pentaghast
+Edgar Roni Figaro	Edgar|Gerad|Edgar Figaro
+Genis Sage
+Raine Sage
+Upa
+Viktor Reznov
+Professor Elm	Dr. Utsugi
+Handsome Jack
+Dahlia Hawthorne	Chinami Miyanagi
+Nu
+Leo Whitefang
+Kum Haehyun
+Jace Beleren
+Carmilla
+Roland
+Hayate
+Chrome Dinosaur
+Sander Cohen
+Scissorman
+Mirai Yashima	Mirai Noa
+Missile	Missile (Ghost Trick)
+Leliana
+Demoman	Demoman (Team Fortress 2)|Demoman (TF2)|Tavish Finnegan DeGroot
+Scout	Jeremy|BLU Scout|Red Scout|TF2 Scout
+Soldier	"Mister Jane Doe"
+Pyro
+Heavy	Misha|Mikhail|Heavy Weapons Guy
+Engineer	Dell Conagher
+Medic	Blu Medic|Red Medic
+Sniper
+Spy	Spy (Team Fortress 2)|Spy (TF2)|Blu Spy|Red Spy|TF2 Spy
+Polygon Man
+Rikimaru
+Mandy
+ECO 35-2
+Sissel	Sissel (Ghost Trick)
+Mona	Astrologist Mona Megistus|Mona Megistus
+Snow White	Snow White (Fables)
+Bill	Bill Overbeck|William Bill Overbeck|William Overbeck
+David King
+Richter Belmont		3
+Hanharr
+Goldlewis Dickinson
+James Sunderland
+Mira
+Crazy Dave	Crazetopher David Blazing III
+Professor Kukui	Kukui|The Masked Royal
+Lusamine
+Maxie	Matsubusa
+Archie
+Aether	Traveller|Male Traveller
+Lumine	Traveller|Female Traveller
+Avery Carrington
+Arcueid Brunestud
+Purah
+Ms. Pac-Man	Miss Pac-Man
+Doctor Nefarious	Nefarious|Dr. Nefarious
+Arthur	Sir Arthur
+Elika
+Shun Akiyama	Akiyama Shun
+Ramba Ral
+Anji Mito	Mito Anji
+Crowley Hamon
+Hotaru Futaba
+Ryuji Goda	Gōda Ryūji
+Li Xiangfei	Xiangfei
+Susie	The Girl|Susie (Deltarune)|Suzy
+Noelle Holiday	Noelle (Deltarune)
+Napstablook	Blooky
+Robert Lutece
+Kanaya Maryam	grimAuxiliatrix|Sylph of Space
+Yoyo
+Alena
+Zagreus
+Megaera
+Izuna
+Valentine
+Rose Lalonde	Flighty Broad|Seer of Light|tentacleTherapist
+Dave Strider	Insufferable Prick|Knight of Time|turntechGodhead
+Jade Harley	Farmstink Buttlass|gardenGnostic|Jade English|Witch of Space
+Dusa
+Sumire Yoshizawa	Violet|Girl in Leotard|Kasumi Yoshizawa (False identity)|Student with Ribbon in Hair|Yoshizawa-san
+Johnny Silverhand	Robert John Linder
+Nagase
+Muffet
+Regis	Emiel Regis Rohellec Terzieff-Godefroy|Emiel Regis
+Basim Ibn Ishaq	Basim Bin Ishak|Basim Ibn Ishak
+Miss Monday
+Rika	Chili
+Shiver	Fūka Hohojiro|Fuuka Hohojiro|Hohojiro Fūka|Hohojiro Fuuka
+Healie
+Ralsei	The Prince
+Sweet Tooth	Marcus "Needles" Kane|Needles Kane
+Ashley Williams
+Atton Rand	Jaq
+Kaidan Alenko
+Hazard	Findlay Docherty|Hazard (Overwatch)
+Parker Luciani
+Claptrap	CL4P-TP
+Tala
+Kanji Tatsumi	Tatsumi Kanji
+Mordin Solus	Mordin
+Adol Christin
+Francis	Francis (Left 4 Dead)
+Ruby Rose
+Weiss Schnee	Snow White
+Blake Belladonna
+Vriska Serket	arachnidsGrip|Thief of Light
+Baptiste	Jean-Baptiste Augustin
+Bastion
+Zenyatta	Tekhartha Zenyatta
+Alphys	Doctor Alphys
+Anran	Anran Ye|Ye Anran
+Ichika Hoshino	Ichika|Hoshino Ichika
+Ortensia the Cat	Sadie|Ortensia Whiskers|Ortensia
+Dark Queen
+Rabbid Peach
+Emre	Emre Sarıoğlu|Emre (Overwatch)
+Carmen Sandiego
+Jesse Faden	P7
+Zibai
+Rambi	Rambi the Rhino|Rambi the Rhinoceros	3,26
+Frisk	The Eighth Human|The Human
+Seong Mi-na	Seong Mina
+Emily	Emily the Stirling Engine
+Kenny
+Mia Winters
+Anastasia
+Emma Frost
+Frederica Miyamoto	Miyamoto Frederica
+Bob Page
+Shion	Shion (Overwatch)
+Junker Queen	Dez|Odessa Stone
+Kotori Otonashi	Otonashi Kotori
+Azhdaha
+Big Man	Mantarō|Manda Tarōkizaemon Munekiyo
+Sandrone	Marionette
+Bernadetta von Varley	Bernie|Bernadetta
+Dorothea Arnault	Dorothea
+Petra Macneary	Petra
+Marianne von Edmund	Marianne
+Dion Lesage
+Rebecca
+Travis Touchdown
+Banjo	Banjo the Bear	3
+Kasumi Toyama	Toyama Kasumi
+Dozle Zabi
+Kycilia Zabi
+Elpeo Ple	Elpeo Puru
+Roux Louka
+Ribbons Almark
+Graham Aker	Mister Bushido
+Mineva Lao Zabi	Audrey Burne|Mineva Zabi
+Frau Engel	Irene Engel
+PaRappa	PaRappa Rappa|PaRappa the Rapper
+Koishi Komeiji	Komeiji Koishi
+Piglin	MC Piglin|Minecraft Piglin|Piglin (mob)|Piglins	3
+Mooshroom	MC Mooshroom|Minecraft Mooshroom|Mooshroom Cow|Mooshroom mob
+Nameless One
+Seraphine	The Starry-Eyed Songstress
+Raul Bautista
+Sofia
+Ellis
+Saki Hanami
+Kotone Fujita
+China Kuramoto
+Mao Arimura
+Temari Tsukimura
+Lilja Katsuragi
+Sumika Shiun
+Hiro Shinosawa
+Misuzu Hataya
+Ume Hanami
+Rinami Himesaki
+Uzuki Shimamura	Shimamura Uzuki
+Sagume Kishin	Kishin Sagume|Sagume Kisin
+Rin Kaenbyou	Orin
+Natsu Ayuhara	Ayuhara Natsu
+Sonny Bonds
+Carrot		21
+Ashe	Elizabeth Caledonia Ashe|Calamity|Elizabeth Ashe
+F.A.N.G.
+Tawna
+Hajime Hinata	Izuru Kamukura
+Frye	Onaga Utsuho|Utsuho Onaga
+Nazrin
+Sena Juō
+Utsuho Reiuzi	Utsuho Reiuji
+Luke	Luke Sullivan
+Min Min		3
+Grace Howard	Grace
+Bishamon	Oboro Bishamon
+Merchant	Valdelobos Merchant
+Candace
+Katz Kobayashi	Katz Howan
+Madotsuki
+Doremy Sweet
+Flemeth
+Waver Velvet	Lord El-Melloi II
+Corrin	Avatar|Crux of Fate|Emblem of Fates|Kamui	3
+Alexandrina Sebastiane	Rina
+Corin Wickes	Corin
+Von Lycaon	Lycaon
+Nicole Demara	Nicole
+Anby Demara	Anby
+Nekomiya Mana	Nekomata
+Koleda Belobog	Koleda
+Ben Bigger
+Seth Lowell	Seth
+Soldier 11	Harin
+Caesar King	Caesar
+Pulchra Fellini	Pulchra
+Piper Wheel	Piper
+Bennett	Benny
+Billy Kid	Billy
+Baizhu
+Razor
+Anton Ivanov
+Zhu Yuan
+Qingyi
+Rachel Amber
+Robo-Ky
+Sin Kiske
+Zato-1	Zato-ONE
+Chipp Zanuff
+Axl Low
+Haruka Amami	Amami Haruka
+Yayoi Takatsuki	Takatsuk Yayoi
+Pyra	Homura	3
+Mythra	Hikari	3
+Satori Komeiji	Komeiji Satori
+Venom
+Fanny
+Justice
+Johnny
+Bedman	Romeo F. Neumann
+Potemkin
+Slayer
+Zappa
+Duck King
+Herbert P. Bear	Darth Herbert|Herbert (Club Penguin)|Herbert P. Bear, Esquire|Herbert Percival Bear|Herbert Percival Bear, Esquire
+Marvin Branagh
+Orochi
+Astaroth
+Sae Niijima
+Joseph Seed
+Kainé
+Angela
+Riesz	Lise
+Charlotte	Carlie
+Orisa
+Leon McAffrey
+Momiji Inubashiri	Momizi Inubashiri
+Tavros Nitram	adiosToreador|Page of Breath
+Remielle Dan	Ramiel|Remielle
+Promeia
+Sollux Captor	Mage of Doom|twinArmageddons
+Nepeta Leijon	arsenicCatnip|Rogue of Heart
+Terezi Pyrope	gallowsCalibrator|Seer of Mind
+Gamzee Makara	Bard of Rage|terminallyCapricious
+Eridan Ampora	caligulasAquarium|Prince of Hope
+Feferi Peixes	cuttlefishCuller|Witch of Life
+Cissia
+Velina Airgid	Velina
+Norma Hollowell	Norma
+Sigrid de L'Azur	Sigrid
+Ye Shunguang
+Sunna
+Yuri Kozukata	Yuuri Kozukata	3
+Severian Lowell	Severian
+Banyue
+Zhao
+Chen	Chen Yakumo
+Vanille	Oerba Dia Vanille
+Blathers
+Epoch	Wings of Time
+Legion
+Joshua Graham	Malpais Legate|The Burned Man
+Mr. L	The Green Thunder
+Nicholai Ginovaef	Nicholai Zinoviev
+Buzz Buzz
+Yukiko Amagi	Amagi Yukiko
+Rise Kujikawa	Kujikawa Rise
+Lux	Luxanna Crownguard|The Lady of Luminosity
+Karkat Vantas	carcinoGeneticist|Knight of Blood
+Revali
+Baiken
+General Revil	Revil|Johann Abraham Revil
+Glass Joe
+Alex Wesker
+Akiha Tohno
+Rydia
+Fi	Mistress Fi|Spirit of the Sword|The Goddess Sword
+Demetrius Zaarin
+Ichiban Kasuga	Kasuga Ichiban
+Akira Nishikiyama	Nishiki|Nishikiyama Akira
+Leon	Leon (Pokémon)
+Jimmy Hopkins
+Alexander Ashford
+Zarya	Aleksandra Zaryanova|Zarya Overwatch|Zarya OW
+Pinstripe Potoroo
+Scott Pilgrim	Scott William Pilgrim
+Flint
+Johnny Bravo
+Zipper T. Bunny
+Beckett Mariner	Ensign Beckett Mariner
+John Egbert	John Crocker|ectoBiologist|ghostyTrickster|Heir of Breath|June Egbert|Poppop|Zoosmell Pooplord
+Aradia Megido	apocalypseArisen|Aradiabot|Maid of Time
+Ignis Scientia	Iggy
+Prompto Argentum
+Ardyn Izunia
+Pan Yinhu	Pan
+Ju Fufu
+Ukinami Yuzuha	Yuzuha
+Alice Thymefield	Alice
+Hysilens	ApoRia432|Helektra
+Mydei	Mydeimos|PoleMos600
+Orphie Magnusson & Magus	Orphie|Orphie & Magus|Orpheus Magnusson|Orphie Magnusson
+Lucia Elowen
+Yidhari Murphy
+Komano Manato	Manato
+Yunli
+Trigger
+Yixuan
+Meowscles
+Seed	Flora
+Reina	Reina Mishima
+Raidou	Raido
+Kokoro
+Mila
+Monica
+Bianca, Nera, and Debora
+Dialyn
+Equius Zahhak	Equius|centaursTesticle|Heir of Void
+Tsubame Amaya
+Hinako Shimizu	Shimizu Hinako
+Special Week	Spe-chan
+Tokai Teio
+Gen Fu
+Jann Lee
+Bass Armstrong
+Brad Wong
+Akira Yuki	Akira Yuuki|Yuki Akira|Yuuki Akira
+Pai Chan
+Nyotengu
+Jacky Bryant
+Piper Wright
+Lisa Hamilton	La Mariposa
+Molly O'Shea
+Tae Takemi	Takemi Tae
+Zelos Wilder	Zeros Wilder
+Presea Combatir
+Regal Bryant
+Marta Lualdi
+Skirk
+Tingyun	Fugue
+Minthara	Minthara Baenre
+Himeko	Himeko Murata|Himeko • Nova
+Dark Urge
+Kujou Sara	Sara Kujou
+Ranger	Quakeguy|Quake 1 Protagonist
+Luciana de Montefio	Lucy|Luciana Auxesis Theodoro de Montefio
+Tsukishiro Yanagi	Yanagi
+Soukaku
+Asaba Harumasa	Harumasa
+Vanessa Z. Schneider
+Gaming	Yip Gaming|Gaming (Genshin Impact)
+Astra Yao
+Navia	Navia Caspar
+Evelyn Chevalier
+Beidou
+Dori	Dori Sangemah Bay
+Vivian Banshee	Vivian
+Hugo Vlad	Hugo|Hugo Vlad Ravenlock
+Claude von Riegan	Claude|Emblem of Rivals|Khalid
+Fuzzy Lumpkins
+Abigail
+Nadine Ross
+Alec Holland	Swamp Thing	11
+Wrecking Ball	Hammond
+Kolin
+Astolfo	Kuro no Rider|Knight of Evaporated Sanity|Rider of Black|Sailor Paladin
+The Outsider
+Answer
+Ed
+Herlock Sholmes	Sherlock Holmes
+Johnny Gat	Gat
+Ema Skye	Akane Hōzuki
+Sylvando

@@ -1,0 +1,109 @@
+Seats	seat
+Pilot	pilots
+Wings	wing
+Window	windows
+Passengers	passenger|people
+Flight attendant	flight attendants|cabin crew|air hostess|stewardess
+Engine	engines
+Toilet	toilets|bathroom
+Seat belt	seatbelt|seat belts
+Luggage	hand luggage|bags|suitcase
+Food	meal|airplane food
+Cockpit
+Life jacket	life vest|life jackets
+Oxygen mask	oxygen masks
+Tray table	tray tables
+Wheels	landing gear
+Snacks	peanuts|pretzels
+Drinks
+Overhead locker	overhead bin|overhead compartment
+Sick bag	air sickness bag
+Crying baby	baby
+Tv screen	screen|screens
+Emergency exit	exit
+Blanket
+Black box
+Magazine	in-flight magazine
+Headphones
+Pillow	neck pillow
+Safety card	safety instructions
+Trolley	drinks trolley|food cart
+First class
+Business class
+Economy	economy class
+Aisle
+Armrest
+Propeller
+Tail
+Co-pilot
+Controls	control panel
+Fuel
+Radio
+Call button
+Reading light
+Air vent	air conditioning
+Window blind	window shade
+Wifi
+Passport
+Ticket	boarding pass
+Movies
+Duty free
+Inflatable slide	emergency slide
+Seat back pocket
+Footrest
+Eye mask
+Socks
+Ear plugs
+Curtain
+Rudder
+Flaps	aileron|ailerons
+Fuselage
+Nose cone
+Cargo hold
+Cargo
+Dog
+Air marshal
+Coffee
+Tea
+Wine
+Tomato juice
+Water
+Ice
+Plastic cup
+Plastic knife
+Plastic fork
+Life raft
+First aid kit	defibrillator
+Fire extinguisher
+Fire axe
+Megaphone
+Seat number	row number
+No smoking sign
+Fasten seat belt sign
+Intercom	pa system
+Autopilot
+Yoke	joystick
+Throttle
+Altimeter
+Radar	transponder
+Windscreen
+Wingtip	winglet
+Cabin lights
+Galley	kitchen
+Crew rest area	crew bunk
+Bed	lie-flat seat
+Shower
+Snakes	snake
+Turbulence
+Snorer
+Celebrity
+Nervous flyer
+Window seat
+Middle seat
+Aisle seat
+Usb port	usb charger|plug socket
+Barf
+Hot towel
+Customs form
+Pen
+Row 13

@@ -1,0 +1,5366 @@
+Lake Baikal	Baykal|Baikal|Bajkal|Baikal Sea|Ozero Bajkal	3
+Caspian Sea	Caspic Sea|Khazar Sea	3,8
+Lake Ontario	Lake America|Ontario	1,2
+Lake Superior	Superior	1,2
+Lake Victoria	Lake Nyanza|Victoria Nyanza|Victoria
+Lake Titicaca	Titicaca|Titikaka|Lake Titiqaqa|Titiqaqa	24,29
+Lake Michigan	Michigan	2
+Lake Tanganyika	Tanganyika
+Lake Erie	Erie	1,2
+Lake Ladoga	Laatokka|Ladoga|Lake Nevo|Luadogu	3
+Lake Chad	Chad Lake|Lac Tchad|Tchad Lake|Chad
+Lake Malawi	Lago Niassa|Lake Nyasa|Lake Nyassa|Malawi
+Lake Huron	Huron	1,2
+Lake Maggiore	Lago Maggiore|Verbano|Lake Verbano|Verbannus|Maggiore	5,6
+Lake Garda	Benacus|(Lago) Benaco|Lach de Garda|Lago di Garda|Garda	6
+Loch Ness		10
+Lake Balaton	Balaton|Platten-See
+Vänern	Lake Wener|Wener	7
+Lake Nicaragua	Lake Cocibolca|Lago Cocibolca|Nicaragua
+Saimaa	Lake Saimaa|Saimen|Suur-Saimaa	11
+Lake Tana	Lake Dembea|T’ana Hāyk|Ṭana Ḥäyq|Tsana|Tana
+Lake Sevan	Sevan|Goycha|Lake Goycha|Gokcha
+Lake Winnipeg	Winnipeg	1
+Lake Edward	Edward Nyanza|Rutanzige|Rwicanzige|Rweru|Rwitanzigye|Edward
+Great Bear Lake	Sahtú|Great Bear	1
+Qinghai Lake	Ch'ing-hai L.|Ch'ing-hai Lake|Ch'ing-hai Sea|Chinghai Lake|Koko Nor|Kokonor L.|Kokonor Lake|Kokonor Sea|L. Ch'ing-hai	4
+Lake Maracaibo	Lago de Maracaibo|Maracaibo
+Kati Thanda–Lake Eyre	Lake Eyre|Kati Thanda	15
+Issyk-Kul	Issik-köl|Ri Hai|Rihai|Temu'ertu Nuo'er|Temurtu Lake|Temurtu Nor|Issigh Kul|Issyk-Kol|Ysyk Köl
+Lake Mweru	Mweru
+Lake Kivu	Kivu
+Lake Peipus	Lake Peipsi-Pihkva|Lake Peipus-Pskov|Peipus	3,12
+Poyang Lake	Lake Poyang|Lake P'o-yang|P'o-yang Lake|Poyang	4
+Vättern	Wetter|Lake Wetter	7
+Tonle Sap
+Lake Lugano	Lugano|Ceresio|Lago di Lugano	5,6
+Mälaren	Lake Malar|Lake Mälaren|Mälar Lake	7
+Lake Ohrid	Ohrid|Lake of Ochrida
+Lake Zurich	Lake of Zurich|Zürichsee|Zürisee|Zurich	5
+Lake Balkhash	Balkash|Balkash Lake|Balkhash|Balkhash Lake|Lake Balkash	8
+Lake Manasarovar	Lake Manas|Lake Manosarovar|Lake Mansarovar|Manasa Sarovar|Manosarovar Lake|Mansarovar Lake|Mapam Yum Co|mapang yongcuo|Mapham Yu Tso	4
+Lake Inari	Inari|Aanaarjävri|Aanarjäuʹrr|Anarjavri|Inarijärvi|Inarinjärvi	11
+Lake Lucerne	Lac des Quatre Cantons|Vierwaldstättersee|Lucerne	5
+Lake Athabasca	Athabasca	1
+Lake Prespa	Prespa lakes|Prespa	14
+West Lake	Sihu|Xizihu|Xihu|Xi Hu|Western Lake|Hsi Hu|Qianhu|Lake Si-hu|Lake Si-wu	4
+Lake Trasimeno	Trasimene Lake|Trasimeno	6
+Lake Khanka	Khanka L.|Khanka Lake|L. Khanka|L. Xingkai|Lake Xingkai|Xingkai Hu|Xingkai L.|Xingkai Lake|Xingkaihu	3,4
+Chiemsee	Chiem-see	9
+Lake Neuchâtel	Lac de Neuchâtel|Lake of Neuchâtel|Neuchâtel	5
+Lake Skadar	AL03|Labeatis|Liqeni i Shkodres|Skadar
+Loch Lomond		10
+Lake Bled	Bled
+Crater Lake	Crater	2
+Lough Neagh	Loch Neagh	10
+Dongting Lake	Dongting Hu|Lake Dongting|Tung-t'ing Hu|Dongting	4
+Lake Poopó	Poopo|Poopo Lake	24
+Lake Ilmen	Ilmen	3
+Taihu	Tai Lake|Tai Hu|Lake T'ai|Lake T'ai-hu|Lake Tae|Lake Taihu|T'ai-hu Lake|Tae Lake|Taihu Lake	4
+Lake Iseo	Lago d'Iseo|Sebino|Iseo	6
+Lake Managua	Lake Xolotlán|Lago Xolotlán|Lago de Managua|Managua
+Lake Nyos	Nyos
+Võrtsjärv	Lake Võrtsjärv	12
+Lake Champlain	Champlain	1,2
+Lake Starnberg	Starnberger See|Starnberg	9
+Namtso	Nam Co Lake|Namucuo	4
+Königssee		9
+Sarygamysh Lake	Sarygamysh
+Lake Ülemiste	Ülemiste	12
+Mývatn
+Lake Zaysan	Zaisan|Zhaisang|Zaysan|Lake Zaisan|Lake Zaissan|Lake Zajsan|Lake Zhaisang|Zaisan Lake|Zaissan	8
+Pangong Tso	Bangong Co|Bangong Lake|Pangong Lake|Bangong Hu	4,19
+Lake Taymyr	Taymyr	3
+Lake Ritsa	Ritsa
+Lake Teletskoye	Lake Teletskoe|Teletskoye Ozero|Teletskoye	3
+Lake Bangweulu	Bemba|Bangweolo|Bangweulu
+Lake Chaubunagungamaug	Webster Lake|Lake Webster|Boundary fishing place|Chabunagungamaug|Chargoggagoggmanchaugagoggchaubunagungamaug|Chaubunagungamaug	2
+Śniardwy	Jezioro Śniardwy	20
+Mjøsa	Mjøsen	17
+Lake Biel	Bielersee|Lac de Bienne|Lake Bienne|Lake of Bienne|Biel	5
+Dal Lake	Dal	19
+Müritz		9
+Päijänne		11
+Doiran Lake	Dojran Lake|Doiran	14
+Lake Thun	Thunersee|Thun	5
+Pool Malebo	Stanley Pool|Lake Nkunda
+Lake Argentino	Argentino Lake|Argentino	23
+Lake Onega	Lake Onego|Onega Lake|Onezhskoye Ozero|Onego|Onega	3
+Hjälmaren	Lake Hjalmaren	7
+Bosten Lake	Lake Bosten|Bosten	4
+Hulun Lake	Hulunhu National Natural Reserve|Hulun	4
+Lake Brienz	Brienzersee|Lake of Brienz|Brienz	5
+Lake St. Clair	Lac Sainte-Claire|Lake Saint Clair|St. Clair	1,2,15
+Lake Chilwa	Lake Shirwa|Chilwa
+Þingvallavatn	Lake Thingvalla|Thingvallavatn
+Lake Manitoba	Manitoba	1
+Karakul	Karakul Lake|Kara Kul|Kara Kul Lake|Lake Kara Kul|Lake Karakul|Lake Qarakul|Qarakul|Qarakul Lake	4
+Lake Bohinj	Bohinj
+Ammersee		9
+Lake Okeechobee	Florida's Inland Sea|Okeechobee	2
+Lake Hillier	Hillier	15
+General Carrera Lake	Buenos Aires Lake|Chelenko Lake|Lake Buenos Aires|Lake General Carrera|Lake General Carrera/Buenos Aires|General Carrera	16,23
+Lake Texcoco	Lago de Texcoco|Lake Texcocan|Texcoco
+Lake Alaotra	Alaotra
+Lake Morat	Lac de Morat|Murtensee|Lake Murten|Morat	5
+Lake Mai-Ndombe	Lac Mai-Ndombe|Mai-Ndombe
+Lake Baringo	Baringo
+Blue Lagoon
+Lake Naivasha	Naivasha
+Zorkul
+Lake Zug	Zugersee|Zug	5
+Lake Orta	Lago d'Orta|Orta	6
+Lake of the Woods	Lac des Bois|Big Traverse Bay|Lake of the Wood|Lake Des Isles|Lake du Bois|of the Woods	1,2
+Hornindalsvatnet		17
+Wörthersee		13
+Lake Bogoria	Bogoria
+Lake Trichonida	Trichonida|Trichonida Lake	14
+Aydar Lake	Aydar Kŭl|Aydar
+Oulujärvi		11
+Moraine Lake	Moraine	1
+Sun Moon Lake	Zintun|Dragon Lake|Ji̍t-goa̍t-thâm|Lake Candidius|Lake Riyue|Riyue Lake|Rìyuè tán|Jitsugetsu-tan|Nin-Isivatan Lake
+Lake Moeris	Moeris
+Lake Beloye	White Lake|Beloye Ozero|Beloye Lake|Beloye	3
+Lake Imandra	Imandra	3
+Lake Alakol	Alakol	8
+Lake Beyşehir	Beysehir Golu|Beyşehir	18
+Windermere	lake Windermere	10
+Lake Zell	Zeller See|Zell	13
+Great Bitter Lake	Great Bitter
+Lagoa dos Patos
+Attersee	Kammersee|Lake Atter	13
+Llanquihue Lake	Lago Llanquihue|Llanquihue	16
+Lake Karachay	Karachay	3
+Lough Corrib		26
+Lake Eğirdir	Lake Hoyran|Eğirdir	18
+Lake Albert	Lake Mobutu Sese Seko|Lake Mwitanzige|Albert Nyanza|Albert	15
+Lake Chapala	Chapala
+Paravani Lake	Paravani
+Lake Abaya	Abaya Hayek|Lago Abaya|Lago Margherita|Abaya
+Lake Rakshastal	La’angcuo|La’nga Co|Langacuo|Rakshastal	4
+Narach	Narač
+Lake Winnipegosis	Winnipegosis	1
+Lake Izabal	Izabal
+Storsjön		7
+Walensee	Lake Walen|Lake Walenstadt	5
+Nettilling Lake	Nettilling	1
+Lake Seliger	Seliger	3
+Lake Tengiz	Tengiz	8
+Yamdrok Lake	Yamzho Yumco|Yamdrok	4
+Torneträsk	Duortnosjavri|Torne Träsk|Torniojärvi	7
+Millstätter See	Lake Millstatt	13
+Siljan		7
+Drūkšiai	Lake Druksiai	27
+Traunsee	Gmunden Lake|Gmunden Sea|Gmunder See|Lake Gmunden|Lake Traun|Traun Lake	13
+Lake Elmenteita	Elmenteita
+Näsijärvi		11
+Lago Fagnano	Cami Lake|Lake Cami|Lake Fagnano	16,23
+Lagoon Mirim	Lake Merin|Logoon Mirim|Lagoa Mirim
+Tjörnin
+Lake Manyara	Lake Moya|Manyara
+Achen Lake	Achensee|Achen	13
+Reindeer Lake	Reindeer	1
+Pielinen	Pielisjärvi	11
+Lake Tumba	Lac Ntomba|Tumba
+Lake Mamry	Mamry	20
+Iliamna Lake	Lake Iliamna|Iliamna	2
+Song-Köl	Song Kol Lake|Soŋ-Köl
+Sarez Lake	Sarez
+Pühajärv		12
+Erhai Lake	Lake Dali|Dali L.|Dali Lake|Erhai L.|L. Dali|L. Erhai|L. Ta-li|L. Tali|Lake Erhai	4
+Lake Kasumigaura	Kasumigaura	25
+Lake Topozero	Topozero	3
+Hornavan		7
+Lake Vygozero	Vygozero	3
+Lake Washington	Washington	2
+Lake Pontchartrain	Lac Pontchartrain|Pontchartrain	2
+Sørvágsvatn	Leitisvatn
+Lake Lanao	Lanao|Aranda Lake|Lake Aranda|Lanao Lake
+Lake Schwerin	Schwerin	9
+Taal Lake	Lake Taal|Bombón Lake|Taal
+Lake Sils	Lai da Segl|Lej da Segl|Silsersee|Sils	5
+North Aral Sea		8
+Lake Magadi	Magadi
+Ebi Lake	Ebi Nor|Aibi Lake|Ebi	4
+Hongze Lake	Hung-te-hu|Hung-tze Lake|Hungtze Hu|Hungtze Lake|Lake Hung-tze|Lake Hungtze|Hongze	4
+Phewa Lake	Baidam Tal|Fewa Lake|Fewa Tal|Phewa Tal|Phewa
+Tyrifjorden		17
+Wular Lake	Wolar Lake|Wullar Lake|Wular	19
+Aydingkol	Ayding Lake	4
+Synevyr
+Yellowstone Lake	Lake Eustis|Yellowstone	2
+Lough Derg		26
+Lake Wolfgang	Wolfgangsee|Wolfgang	13
+Rara Lake	Rara
+Lake Junin	Chinchaycocha|Junin	29
+Kurile Lake	Kurile	3
+Lake İznik	Ascania lake|Lake Askania|İznik Gölü|İznik	18
+Lake Nokoué	Nokoué
+Don Juan Pond	Lake Don Juan	21
+Lake of Tunis	Complexe lac de Tunis|of Tunis
+Lake Sempach	Sempachersee|Sempach	5
+Lake Bodom	Bodom Lake|Bodominjärvi|Bodom	11
+Veisjärv		12
+Kanas Lake	Hanas Lake|Hanasi Lake|lake of Hanas|Kanas	4
+Lough Erne		10
+Femunden	Femund	17
+O'Higgins/San Martín Lake	Lago O'Higgins|O'Higgins/San Martín	16,23
+Lesser Slave Lake	Lesser Slave	1
+Sayram Lake	Sayram	4
+Saadjärv		12
+Lake Kubenskoye	Kubenskoe|Kubenskoye	3
+Small Prespa Lake	Lesser Prespa|Mikri Prespa|Prespa e Vogel|Small Prespa	14
+Mondsee		13
+Lake Amadeus	Amadeus	15
+Vištytis		3
+Walchensee	Walchensee (Německo : jezero)|Lake Walchen	9
+Randsfjorden		17
+Lake Nero	Nero	3,6
+Lake Silvaplana	Lej da Silvaplauna|Silvaplanersee|Silvaplana	5
+Buada Lagoon
+Lake Peipsi	Peipsi Lake|Chudskoye Lake|Lake Peipus|Peipsi	3,12
+Lake Te Anau	Te Anau	21
+Salar de Atacama		16
+Lake Vagula	Vagula	12
+Lake Malombe	Malombe
+Lake Lubāns	Lubāns
+Lake Eyasi	Eyasi
+Weissensee		9,13
+Lake Velence	Velence
+Khar-Us Lake	Har Us Nuur|Khar-Us	22
+Laguna Colorada	Colorada Lake|Red Lagoon	24
+Lugu Lake	Lugu	4
+Chatyr-Köl	Chatyr-Kul
+Loch Morar		10
+Lake Simcoe	Simcoe	1
+Lough Ree		26
+Oeschinen Lake	Lake Oeschinen|Oeschinensee|Oeschinen	5
+Lake Chebarkul	Chebarkul Lake|Chebarkul	3
+Lake Ilopango	Ilopango
+Lake Mackay	Wilkinkarra|Wilkin Karra|Mackay	15
+Lake Kaindy	Kaindy	8
+Karujärv		12
+Lake Vivi	Ozero Vivi|Vivi	3
+Lake Ranco	Ranco Lake|Ranco	16
+Bolmen		7
+Lake Yojoa	Yojoa
+Røsvatnet	Reevhtse|Røssvatnet	17
+Lake Matano	Matana|Lake Matana|Matano Lake|Matano	28
+Lake Orestiada	Lake Kastoria|Orestiada	14
+Crescent Lake	Crescent	4
+Lake Pyaozero	Pääjärvi|Ozero Pjaozero|Pyaozero	3
+Loch Tay	Loch Tatha|Loch Tay - Loch Tatha	10
+Rainy Lake	Lac à la Pluie|Lac la Pluie|Rainy	1,2
+Kartsakhi Lake	Lake Aktaş|Lake Khosapin|Kartsakhi	18
+Tegernsee		9
+Lake Varese	Varese	6
+Lake Chany	Chany	3
+Lake Manzala	Manzala
+Lake Syamozero	Säämäjärvi|Seämärvi|Syamozero	3
+Hallstätter See	Hallstatt Lake|Hallstätter lake	13
+Lake Hallwil	Hallwilersee|Hallwil	5
+Lake Tharthar	Tharthar
+Mullutu-Suurlaht		12
+Lake Burdur	Burdur	18
+Dian Lake	Dian	4
+Khyargas Nuur	Hirgis Nuur	22
+Loktak Lake	Loktak	19
+Lake Villarrica	Villarrica Lake|Villarrica	16
+Lake Tekapo	Tekapo	21
+Buir Lake	Buir	4,22
+Lake Khasan	Khasan	3
+Lake Pamvotida	Lake of Ioannina|Pambotis|Pamvotida	14
+Lake Wānaka	Oanaka|Wānaka	21
+Lake Petén Itzá	Petén Itzá
+Lake Sasykkol	Sasykkol Lake|Sasykkol	8
+Achit Lake	Achit	22
+Heavenly Lake of Tian Shan	Heaven Lake of Tian Shan	4
+Lake Manych-Gudilo	Manych-Gudilo	3
+Lisi Lake	Lisi
+Loch Awe	Loch Obha	10
+Lake Vegoritida	Vegoritida|Lake Ostrovo	14
+Lake Çıldır	Cildir Golu|Çıldır Lake|Çıldır See|Çıldır	18
+Lake Lacha	Lacha	3
+Łebsko Lake	Łebsko	20
+Lake Wakatipu	Wakatipu	21
+Lake Volvi	Volvi|Bolbe (name in antiquity)	14
+Steinhuder Meer		9
+Lake George	Lake Dweru|Lake George Uganda|George	1,2,15
+Lac de Joux		5
+Ägerisee	Aegerisee|Lake Aegeri	5
+Černé jezero
+Black Lake	Crno jezero|Black	1
+Lake Sarysu	Sarısu|Sarysu
+Vembanad	Kochi Lake	19
+Lake Pihkva	Lake Pskov|Pihkva|Pskovskoe Lake	3
+Hoàn Kiếm Lake	Sword Lake|Hoàn Kiếm
+Dąbie	Jezioro Dąbie|Dąbie Lake	20
+Hóp
+Donuzlav		3
+Lake Langano	Lake Kore|Langano
+Lake Rweru	Rweru
+Lake Copais	Copaic lake|Kopaida|Copais	14
+Lake Ossiach	Ossiach	13
+Lake Kulunda	Kulundinskoe|Lake Kulundinskoye|Kulunda	3
+Pyramid Lake	Pyramid	1,2
+Songkhla Lake	Lake Songkhla|Songkhla
+Lake Keitele	Keitele|Keitele (lake)|Keitelejärvi	11
+Loch Maree	Loch Ma-Ruibhe	10
+Lake Lovozero	Lovozero	3
+Uddjaure		7
+Hańcza	Jezioro Hańcza	20
+Gazivoda Lake	Gazivoda
+Göygöl	Lake Göygöl
+Iskanderkul
+Atlin Lake	Atlin	1
+Apavatn
+Kochelsee		9
+Tilicho Lake	Tilicho
+Sanabria Lake	Sanabria
+Lake Pyasino	Pyasino Lake|Pyasino	3
+Kleifarvatn
+Wigry Lake	Wigry	20
+Lake Yanisyarvi	Yanisyarvi|Jänisjärvi	3
+Ulungur Lake	Lake Ulungur|Ulungur	4
+Greifensee	Lake Greifen	5
+Kumpupintil Lake	Lake Disappointment|Kumpupintil	15
+Lake Idro	Idro	6
+Lake Chamo	Chamo Hayk|Chamo
+Chao Lake	Chaohu Lake|Chao	4
+Lake Kronotskoye	Kronotskoe Lake|Kronotskoye Lake|Kronotskoye	3
+Lake Plav	Plav
+Müggelsee	Großer Müggelsee|lake Müggelsee|Mugglesee	9
+Lake Fitri	Lac Fitri|Fitri
+Kallavesi		11
+Lake Markakol	Lake Marqaköl|Markakol	8
+Tso Moriri	Tsomoriri Wetland Conservation Reserve	19
+Lake Togo	Togo	25
+Lake Koroneia	Koroneia Lake|Koroneia	14
+Lake Segozero	Segozero	3
+Lonar Lake	Lonar crater|Lonar	19
+Lake Abijatta	Abijatta
+Lake Vodlozero	Vodlozero	3
+Langisjór
+Chungará Lake	Chungará	16
+Lake Karum	Asale|Asahle|Assale|Karum
+Lake No
+Lake Harku	Harku	12
+Lake Toplitz	Toplitzsee|Toplitz	13
+Pyhäjärvi	Pyhäjärvi (Pirkanmaa)|Pyhäjärvi (Tampere)	3,11
+Lake Vozhe	Vozhe	3
+Lake Sarnen	Sarnersee|Sarnen	5
+Loch Lochy		10
+Limassol Salt Lake	Limassol Salt
+Lake Palić	Palić Lake|Palić
+Gopło	Jezioro Gopło	20
+Lake Burtnieks	Burtnieks
+Lake Upemba	Upemba
+Coatepeque Caldera	Caldera De Coatepeque
+Lake Burullus	Burullus Lake|Burullus
+Großer Wannsee	Wannsee	9
+Reschensee	Lake Reschen	6
+Kainji Lake	Kainji
+Jeziorak	Jezioro Jeziorak	20
+Lake Timsah	Crocodile Lake|Buḩayrat at Timsāḩ|Timsah
+Lake Keta	Keta	3
+Labynkyr	Labynkyr Lake	3
+Llyn Tegid	Bala Lake|Lake Bala	10
+Lake Manitou	Manitou	1
+Lake Gairdner	Gairdner	15
+Lake Yalpuh	Lake Yalpug|Lake Ialpuh|Yalpuh
+Lake Lama	Lama	3
+Turtle Lake	Turtle	1
+Lake Nipissing	Nipissing	1
+Lough Allen		26
+Lake Akşehir	Aksehir Golu|Akşehir	18
+Lake Akan	Akan-ko|Akan	25
+Lake Khantayskoye	Khantayskoye Lake|Khantayskoye	3
+Lake Faak	Faaker See|Faak	13
+Lake Mweru Wantipa	Mweru Wantipa
+Miedwie		20
+Lake Gusinoye	Gusinoe Lake|Gusinoye Lake|Gusinoye	3
+Lake Guatavita	Guatavita
+Lake Poso	Rano Poso|Poso	28
+Lake Salda	Salda Golu|Salda	18
+Suurjärv	Rõuge Suurjärv	12
+Lake Ichkeul	Ichkeul
+Uzungöl		18
+Lake Lesina	Lesina	6
+Indawgyi Lake	Indawgyi
+Lake Kuremaa	Kuremaa	12
+Lake Misurina	Misurina	6
+Lake Shikotsu	Shikotsu-ko|Shikotsu	25
+Svitiaz
+Lake Viljandi	Viljandi	12
+Jingpo Lake	Lake Jingpo|Jingpo	4
+Cochrane/Pueyrredón Lake	Cochrane|Cochrane/Pueyrredón	16,23
+Lake Hawassa	Hawassa|Awassa|Lake Awassa|Lake Awasa
+Lake Manapouri	Manapōuri|Moturau	21
+Lake Tota	Tota
+Lake Kezenoyam	Kezenoyam	3
+Lake Saroma	Saroma-ko|Saroma	25
+Elliðavatn
+Tinnsjå	Tinnsjø	17
+Loch Rannoch		10
+Gurudongmar Lake	Gurudongmar	19
+Airag Lake	Ayrag Nuur|Airag	22
+Todos los Santos Lake	Todos los Santos	16
+Khar Lake	Khar	22
+Lake Umbozero	Lake Umb|Lake Umba|Umbozero	3
+Lake Akdoğan	Lake Hamurpert|Akdoğan	18
+Lake Keret	Keret	3
+Alpsee		9
+Okanagan Lake	Lake Okanagan|Okanagan	1
+Lake Tamula	Tamula	12
+Lake Kummerow	Kummerow	9
+Rogen		7,17
+Lake Ermistu	Ermistu	12
+Uru Uru Lake	Lago Uru Uru|Uru Uru	24
+Lake Burgas	Vaya|Burgas
+Lake Pleshcheyevo	Pleshcheyevo Lake|Pleshcheyevo	3
+Lake Varna	Varna Lake|Varna
+Lake Hammar	Lake Hammer|Hammar
+Lake Köyceğiz	Köyceğiz Gölü|Köyceğiz	18
+Møsvatn	Møsvann	17
+Chott Ech Chergui
+Laguna del Carbón	Coal Lagoon	23
+Lake Hauroko	Lake Hauroto|Hauroko	21
+Lake Tengrela	Tengrela
+Attabad Lake	Gojal Lake|Attabad	30
+Lake Bafa	Bafa Gölü|Bafa	18
+Lake Cheko	Cheko	3
+Lake Tsimanampetsotsa	Lake Tsimanampesotse|Tsimanampesotse|Tsimanampetsotsa
+Red Lake	Red	2
+Lake Valdayskoye	Valday|Valdayskoe|Valdai|Valdayskoye	3
+Lake Osveya	Lake Asvieja|Osveyskoye Lake|Asviejskaje Lake|Asviejskaje|Osveya
+Lake Abrau	Abrau	3
+The Serpentine		10
+Hvítárvatn
+Lake Sev	Black Lake|Qaragöl|Garagol|Sevlich|Sev
+Laugarvatn
+Lake Afrera	Lake Afdera|Afrera
+Lake Rāzna	Rāzna
+Almsee		13
+Lake Maninjau	Maninyau|Maninjau	28
+Großer Plöner See		9
+Lake Engure	Engure
+Lake Talkas	Ozero Talkas|Talkas	3
+Pushkar Lake	Pushkar	19
+Étang Saumâtre	Lake Azuei
+Lake Pichola	Pichola	19
+Lake Chiuta	'Chiuta
+Terkhiin Tsagaan Lake	Terkhiin Tsagaan	22
+Yashilkul	Yashikul
+Coniston Water		10
+Lake Chelan	Chelan	2
+Spotted Lake	The Spotted Lake (Kliluk)|Spotted	1
+Lake Tele	Tele
+Loch Shiel	Loch Seile	10
+Loch Katrine	Loch Ceiteirein	10
+Loch Ericht	Loch Eireachd	10
+Dilolo Lake	Dilolo
+Lake Drīdzis	Drīdzis
+Lake Débo	Débo
+Titisee		9
+Böön Tsagaan Lake	Böön Tsagaan	22
+Lake Virmayarvi	Virmayarvi|Virmajärvi	3
+Eemmeer
+Loch Leven	Loch Lìobhann|Lochleven	10
+Aluminé Lake	Lago Alumine|Aluminé	23
+Asveja		27
+Loch Oich	Loch Obhaich|Loch Oich - Loch Obhaich	10
+Lake Vistonida	Vistonida Lake|Vistonida	14
+Lake Pátzcuaro	Pátzcuaro
+Lake Abitibi	Lac Abitibi|Abitibi	1
+Pragser Wildsee	Lago di Braies|Lake Prags	6
+Amadjuak Lake	Amadjuak	1
+Lake Ziway	Dambal|Dembel|Hora-Dambal|Zeway|Ziwai|Ziway|Zoai|Zouai|Lake Zway
+Eibsee		9
+Gooimeer
+Fjallavatn
+Hvalvatn
+Lake Chew Bahir	Stefanie|Basso Naebor|Chuwaha|Lake Istifanos|Chew Bahir
+Jablaničko lake	Jablanica Lake|Jablaničko jezero	31
+Lake Hayq	Lake Haik|Hayq
+Saghamo Lake	Tba Saghamo|Saghamo
+Dümmer		9
+Lake of Gruyère	Greyerzersee|Lac de la Gruyere|of Gruyère	5
+Lake Bunyonyi	Bunyonyi
+Cedar Lake	Cedar	1
+Lake Shinji	Shinji	25
+Frostastaðavatn
+Vesijärvi	Vesijärvi (Lahti)|Vesijärvi (Päijänne Tavastia)	11
+Snåsavatnet		17
+Kootenay Lake	Kootenay	1
+Lake Kuş	Daskylitis|Lake Manyas|Kuş	18
+Drawsko Lake	Drawsko	20
+Schaalsee		9
+Arresø
+Plauer See		9
+Pulicat Lake	Pulicat	19
+Chott el Hodna
+Lough Mask		26
+Blue Lake	Blue	6,15,21
+Puula	Puulavesi	11
+Bucura Lake	Bucura
+Lake Biograd	Biograd
+Grænalón
+Lake Parz	Parz
+Lake Chervonoye	Čyrvonaje|Chervonoye
+Dörgön Lake	Dörgön	22
+Plateliai Lake	Plateliai	27
+Lake Bolon	Bolon	3
+Lake Nyuk	Sok|Nokko|Nuokkijärvi|Nyukka|Nyuko|Nyukozero|Nyuk	3
+Hachirōgata	Lake Hachiro	25
+Lake Esrum	Esrum
+Baker Lake	Baker	1
+Galvė		27
+Lake Orivesi	Orivesi	11
+Lake Roś	Roś	20
+Lake Saiful Muluk	Saif-ul-Muluk Lake|Saiful Muluk Lake|Saiful Muluk	30
+Lake Melville	Melville	1
+Lake Siutghiol	Siutghiol
+Lake Ellsworth	Ellsworth Subglacial Lake|Ellsworth
+Lake Lauerz	Lauerzersee|Lowerzer See|Lauerz	5
+Krøderen	Krøderfjorden	17
+Jack London Lake	Jack London	3
+Lake Vrana	Vrasnko jezero|Vransko Lake|Vrana
+IJmeer
+Shalkarteniz		8
+Lake Galichskoye	Galichskoe|Lake Galichskoe|Galichskoye	3
+Lake Hamana	Hamana	25
+Bolshoye Tokko	Lake Bolshoye Toko	3
+Bustakh		3
+Coipasa Lake	Salar de Coipasa|Lago Coipasa|Coipasa	24
+Lake Krasnoye	Krasnoye Lake|Krasnoye	3
+Lake Labaz	Labaz	3
+Rupanco Lake	Rupanco	16
+Lake Hajikabul	Hajikabul
+Tunnsjøen	Dåtnejaevrie	17
+Lake Vico	Vican volcanic complex|Vico	6
+Lake Ihotry	Ihotry
+Lake Tritriva	Tritriva
+Lake Stymphalia	Stymphalia	14
+Dubawnt Lake	Kamilikuak|Dubawnt	1
+Lake Niegocin	Jezioro Niegocin|Niegocin	20
+Bandak		17
+Dryvyaty	Dryviaty
+Batllava Lake	Batllava
+Schliersee		9
+Lake Yessey	Yessey	3
+Lake Pukaki	Pukaki	21
+Ala-Köl	Ala-Kul
+Lake Sary-Chelek	Sary-Chelek
+Lac Saint-Jean	Lake St. John	1
+Derwentwater	Derwent Water|Llyn Derwennydd	10
+Üüreg Lake	Üüreg	22
+Lake Lukomlskoye	Lukomlskoye|Lukomskaje
+Lake Strusta	Strusta
+Lake Mstino	Mstino	3
+Keurusselkä	Keurusselkä (Keuruu)|Keurusselkä (Mänttä-Vilppula)|Keurusselkä (Mänttä)|Keurusselkä (Vilppula)	11
+Lake Mistassini	Lac Mistassini|Mistassini	1
+Lake Ozhogino	Ozhogino Lake|Ozhogino	3
+Ypacaraí Lake	Ypacaraí
+Aberdeen Lake	Aberdeen	1
+Adams Lake	Adams	1
+Fuxian Lake	Fuxian	4
+Lake Kilpisjärvi	Gilbbesjávri|Kilpisjärvi	7,11
+Gampriner Seele
+Lake Winnipesaukee	Winnipesaukee	2
+Lake Claire	Claire	1
+Spitzingsee		9
+Hreðavatn
+Lake Kisale	Kisale
+Seneca Lake	Seneca	2
+Lac de Guiers	Lake Guiers
+Lake Lysimachia	Lysimacheia|Lysimachia	14
+Lake Liepāja	Lake of Liepāja|Liepāja Lake|Liepāja
+Lake Baldegg	Baldeggersee|Baldegg	5
+Sihlsee		5
+Siletiteniz	Lake Seletyteniz|Selety-tengiz|Seletytengiz|Seletyteniz	8
+Keli Lake	Qeli Lake|Keli
+Lake Acıgöl	Aci Lake|Acıgöl	18
+Morské oko
+Lake Aheru	Aheru	12
+Lake Mapourika	Mapourika	21
+Begnas Lake	Begnās Tāl|Begnastal|Begnas
+Lake Manchar	Manchhar Lake|Manchar Lake|Manchar	30
+Lake Yeak Laom	Yeak Loam|Yak Loum|Yeak Laom
+Sabkhat al-Jabbul	Lake Jabbūl
+Kolleru Lake	Kolleru	19
+Kluane Lake	Kluane	1
+Lake Alexandrina	Alexandrina Lake|Alexandrina	15,21
+Puyehue Lake	Puyehue	16
+Loch Arkaig		10
+Oneida Lake	Oneida Lake, New York|Oneida Lake, USA|Oneida	2
+Tomasee	Lai da Tuma|Lag da Toma|Lake Toma	5
+Vintter Lake	Palena/General Vintter Lake|Vintter	16,23
+Bassenthwaite Lake	Bassenthwaite	10
+Tauragnas		27
+Sperillen		17
+Lake Kanozero	Kanozero	3
+Tenaya Lake	Tenaya	2
+Bras d'Or Lake	Bras d'Or	1
+Lake Yoa	Lac Yoa|Yoa
+Butrint Lagoon	Lake Butrint
+Lake Kournas	Kournas	14
+Salvatnet		17
+Veerse Meer
+Veľké Hincovo pleso	Large Hincovo Lake
+Furesø
+Lake Erçek	Erçek	18
+Lake of Banyoles	Estany de Banyoles|Lake Banyoles|of Banyoles
+Lake Michigan–Huron	Lake Michigan-Huron|Michigan-Huron|Michigan–Huron	1,2
+Lake Nerpichye	Nerpichye Lake|Nerpichye	3
+Tabatskuri Lake	Tabatskuri
+Øyeren		17
+Maligne Lake	Maligne	1
+Wast Water	Wastwater	10
+Gaoyou Lake	Gaoyou|Kao-yu|Kao-yu Lake|Lake Gaoyou|Lake Kao-yu|Lake Peixe|Peixe Lake	4
+Veluwemeer
+Lake Yliki	Yliki	14
+Lake Letas	Letas
+Lünersee	Lüner Lake|Luenersee	13
+Lake Peigneur	Peigneur	2
+Ķīšezers, Riga	Ķīšezers
+Phoksundo Lake	Phoksundo
+Lake Klopein	Klopeiner See|Klopein	13
+Ansoo Lake	Ansu Lake|Ansoo	30
+Rogaguado Lake	Laguna Rojo Aguado|Rogaguado	24
+Haukivesi		11
+Rotsee		5
+Lake Lauricocha	Lauricocha Lake|Lauricocha	29
+Grüner See	Green Lake	9,13
+Lake Batur	Batoer Lake|Danau Batur|Batur	28
+Lämmijärv	Tyoploe	3,12
+Sartai		27
+Bygdin		17
+Lake Szelid	Szelid
+Sartlan	Ozero Sartlan|Lake Sartlan	3
+Vyhanaščanskaje Lake	Vyhanaŭskaje|Vyhanaščanskaje
+Fierza Reservoir	Liqeni i Fierzes|Fierza Lake|Lake Fierza
+Carska Bara
+Kamyslybas	Lake Kamyslybas	8
+Suavjärvi	Ozero Suav-Yarvi|Suavyarvi	3
+Lake Jõksi	Jõksi	12
+Iešjávri		17
+Lake Winnebago	Winnebago	2
+Limingen	Lyjmede	17
+Lac d'Aiguebelette		32
+Lake Hazen	Hazen	1
+Lake Tegel	Tegel	9
+Cold Lake	Cold	1
+Lake Brosno	Brosno	3
+Lake Gardno	Gardno	20
+Ketelmeer
+Fuschlsee		13
+Lake Sapanca	Sapanca Gölü|Sapanca	18
+Lough Conn		26
+Snudy Lake	Snudy
+Lake Tavatui	Tavatuy|Tavatui	3
+Vanajavesi		11
+Lake Tambukan	Tambukan	3
+Dusia	Lake Dusia	27
+Kushmurun	Ozero Kushmurun	8
+Puruvesi		11
+Lake Fianga	Fianga|Guéré Lake
+Siling Lake	Qilin Hu|Selincuo|Tso Ziling|Sêrling Co|Serling tso|Siling Co|Siling	4
+Karersee	Lake of Carezza	6
+Lake Towuti	Towuti	28
+Lake Singkarak	Singkarak	28
+Lake Ahémé	Ahémé
+Lake Gordon	Gordon	15
+Tollensesee		9
+Lake Żarnowiec	Żarnowiec	20
+Lucrinus Lacus		6
+Situ Gintung		28
+Gjende		17
+Schwielochsee		9
+Lake Akna	Akna
+Lake Frome	Frome	15
+Jungfernsee		9
+Babine Lake	Babine	1
+Island Lake	Island	1,2
+Lake Kwania	Kwania
+Lagos Lagoon
+Untersee		5,9
+Gods Lake	Gods	1
+Lake Abashiri	Abashiri-ko|Abashiri	25
+Lake Techirghiol	Techirghiol
+Lake Cohoha	Lake Cyohoha South|Cohoha
+Jandari Lake	Jandara Lake|Jandari
+Madatapa Lake	Madatapa
+Inder	Inder Lake	3,8
+Lake of Two Mountains	of Two Mountains	1
+Roxen		7
+Ivö Lake	Ivö	7
+Lake Sentani	Danau Sentani|Sentani Lake|Sentani	28
+Jamno		20
+Ashtamudi Lake	Ashtamudi Wetland|Ashtamudi	19
+Upper Sûre Lake	Lac de la Haute-Sure|Upper Sûre
+Lake Jipe	Jipe
+Lake Kinkony	Lac Kinkony|Kinkony
+Sangiin Dalai Lake	Sangiin Dalai	22
+Lake Amara	Lacul Amara|Amara
+Lake Mutanda	Mutanda
+Bazaleti Lake	Bazaleti
+Lake Mogotoyevo	Mogotoyevo Lake|Mogotoyevo	3
+Žuvintas	Žuvintas Lake	27
+Selbusjøen	Selbusjø	17
+Lake Vouliagmeni	Vouliagmeni lake|Λίμνη Βουλιαγμένης|Vouliagmeni	14
+Wild Lake	Wild
+Laguna Miscanti	Miscanti Lake	16
+Lake Güija	Güija
+Lake Ağgöl	Ağgöl|Ağ göl
+Boyuk Alagol
+Lake Palcacocha	Palcacocha Lake|Palcacocha	29
+Lesjaskogsvatnet		17
+Yathkyed Lake	Yathkyed	1
+Lake Ngozi	Lake Ngosi|Ngozi
+Baunt		3
+Aursunden	Aursund	17
+Saint Mary Lake	St. Mary Lake|Saint Mary	2
+Bear Lake	Bear River Lake|Bear	2
+Sommen		7
+Höytiäinen		11
+Blidinje Lake	Blidinjsko Lake|Blidinje	31
+Frying Pan Lake	Waimangu Cauldron|Frying Pan	21
+Pihlajavesi		11
+Perućac Lake	Perućac	31
+Kunming Lake	Kunming Hu|Kunming	4
+Totak		17
+Lake Issyk	Ozero Issyk|Issyk	8
+Khoton Lake	Hoton Nuur|Khoton	22
+Lake Hāwea	Hāwea	21
+Yangcheng Lake	Lake Yangcheng|Yangchenghu|Yang Cheng Hu|Yang Cheng Lake|Yangcheng	4
+Moosehead Lake	Moosehead	2
+Lake Habbaniyah	Habbaniyah
+Telmen Lake	Telmen	22
+Bennett Lake	Lake Bennett|Bennett	1
+Kinney Lake	Kinney	1
+Columbia Lake	Columbia	1
+Popradské pleso
+Lake Chukchagir	Lake Chukchagirskoye|Chukchagir	3
+Kenai Lake	Kenai	2
+Úlfljótsvatn
+Żywiec Lake	Żywiec	20
+Lake Waikaremoana	Waikaremoana|Waikaremoana Lake	21
+Lake Mungo	Mungo	15
+Lake Marmara	Marmara Gölü|Marmara	18
+Lago di Varano		6
+Norsjø		17
+Bueng Boraphet	Lake Boraphet
+Lake Glubokoye	Glubokoe|Glubokoye	3
+Dove Lake	Dove	15
+Grevelingen
+Chapo Lake	Chapo	16
+Pfäffikersee	Lake Pfäffikon	5
+Lake Lungern	Lungerersee|Lungerensee|Lungernsee|Lungern	5
+Neor Lake	Daryācheh-ye Nūr|Neor
+Powai Lake	Powai	19
+Nisser		17
+Lachuá Lake	Laguna Lachua|Lachuá
+Pitelis	Pitel	3
+Riffelsee		5
+Lake Hornborga	Hornborgasjön|Hornborga	7
+Ramsko lake	Ramsko Jezero|Rama Lake	31
+Lake Uluabat	Ulubat Golu|Uluabat	18
+Iro Lake	Lac Iro|Iro
+Lough Gill	Loch Gile	26
+Boren		7
+Luodis		27
+Baiyang Lake	Lake Baiyang|Baiyangdian|Baiyangdian Lake|Lake Baiyangdian|Baiyang	4
+Lake Bisina	Lake Salisbury|Bisina
+Lake Boyukshor	Boyukshor
+Dianshan Lake	Dianshan	4
+Svanevatn	Čoalbmejávri|Salmijärvi|Salmiyarvi|Čuäʹlmmjäuʹrr	3,17
+Jugla Lake	Juglas Ezers|Jugla
+Viken		7
+Lake Vyalozero	Vyalozero	3
+Lake Babati	Babati
+Lake Tondano	Tondano Lake|Tondano	28
+Dauphin Lake	Dauphin	1
+Bulunkul
+Lake McDonald	McDonald	2
+Lake Faguibine	Faguibine
+Presidente Ríos Lake	Presidente Ríos	16
+Ubinskoye	Ubinskoe Lake|Ubinskoye Ozero	3
+Senezh Lake	Senezh	3
+Zarivar Lake	Zeribar|Zrebar Lake|Zarivar
+Lake Balık	Balik See|Balık	18
+Lake Leksozero	Lieksajärvi|Leksozero	3
+Lake Küçükçekmece	Küçükçekmece Gölü|Küçükçekmece	18
+Lake Neshcharda	Nyeshcharda|Nieščarda|Neshcharda
+Big Almaty Lake	Ozero Bol'shoye Almaatinskoye|Big Almaty	8
+Gyaring Lake	Gyaring	4
+Lake Kaniere	Lake Kanieri|Kaniere	21
+Trnovačko Lake	Trnovačko
+Southern Indian Lake	Southern Indian	1
+Lake Viverone	Lago di Viverone|Viverone	6
+Sandsvatn
+Blausee	Blausee (Bern)	5
+Kasba Lake	Kasba	1
+Lake Davos	Davoser See|Davosersee|Davos	5
+Lake Argyle	Argyle	15
+Loch Assynt	Loch Asainte|Loch Asainn	10
+Lake Bovilla	Bovilla reservoir|Bovilla
+Ba Bể Lake	Hồ Ba Bể|Ba Bể
+Lake Engozero	Engozero	3
+Lake Pressegg	Pressegger See|Pressegg	13
+Lake Kizi	Kizi	3
+Manasbal Lake	Manasbal	19
+Lake Yezyaryshcha	Lake Ezerische|Ezerische|Yezyaryshcha	3
+Cree Lake	Cree	1
+Sovetskaya
+Petexbatún Lake	Petexbatun
+Lake Udyl	Udyl	3
+Puelo Lake	Puelo	23
+Sognsvann		17
+Lake Bannoye	Bannoye Ozero|Bannoye Lake|Bannoye	3
+Lake Turgoyak	Turgoyak	3
+Laguna Hedionda		24
+Byglandsfjorden		17
+Dysnai		27
+Lake Wamala	Wamala
+Koyashskoye Salt Lake	Koyashskoe|Koyashskoye|Koyashskoye Salt	3
+Khökh Nuur	Höh Nuur	22
+Garibaldi Lake	Garibaldi	1
+Teslin Lake	Teslin	1
+Lake Vida	Vida
+Lake Wairarapa	Wairarapa Moana|Wairarapa	21
+Lough Gur		26
+Lake Saint-Louis	Lac Saint-Louis|Saint-Louis	1
+Bessvatnet		17
+Guaíba	Guaiba Lake|Guaíba river|Lago Guaíba|Rio Guaiba
+Krumme Lanke		9
+Lake Bam	Bam
+Arendsee		9
+Nueltin Lake	Nueltin	1
+Lake Tulos	Tulos	3
+Caburgua Lake	Caburgua	16
+Lake Ipala	Ipala
+Lake Pend Oreille	Pend Oreille	2
+Türlersee		5
+Mauensee		5
+Märjelensee		5
+Mille Lacs Lake	Lake Mille Lacs|Mille Lacs	2
+Tislit Lake	Tislit
+Sobradinho Reservoir	Represa de Sobradinho
+Karin Sea	Karinsko More
+Novigrad Sea	Novigradsko More
+Bellandur Lake	Bellandur	19
+Lake Ihema	Ihema
+Iijärvi		11
+Lake Işıklı	Işıklı	18
+Oguta Lake	Oguta
+Renuka Lake	Renuka	19
+Sasthamcotta Lake	Sasthamkotta Lake|Sasthamcotta	19
+Teke		8
+Klistervatnet	Töllevinjärvi	3,17
+Lake Hino	Hino	12
+Lake Amtkeli	Amtkeli
+Lake Rėkyva	Rėkyvos|Rėkyva	27
+Lago di Muzzano		5
+Lake Õisu	Õisu	12
+Lake Otún	Otún
+Pampa Sarovar		19
+Nakaumi		25
+Lake Fundudzi	Fundudzi
+Lake Rychy	Rychy|Riči|Ryčy
+90 Degrees East	90°E Lake
+Lake Vadkert	Vadkert
+Lake Burera	Lake Bulera|Burera
+Xuanwu Lake	Xuanwu	4
+Buttermere		10
+Lake Büyükçekmece	Büyükçekmece	18
+Tso Kar		19
+Karasor		8
+Aralsor		8
+Arys		8
+Sheshnag Lake	Sheeshnag Lake|Sheshnaag Lake|Shīshram Nāg|Sheshnag	19
+Lake Kuchuk	Kuchukskoe|Kuchukskoye Lake|Kuchuk	3
+Lake Sukhodolskoye	Sukhodolskoye Ozero|Sukhodolskoye Lake|Sukhodolskoye	3
+Ayke	Aike|Әйке көлі|озеро Айке|Äyke köli	3
+Orlovačko Lake	Orlovačko	31
+Lake Beloslav	Beloslav
+Laguna del Diamante	Diamante Lake	23
+Lake Volgo	Ozero Volgo|Volgo	3
+Lake Oku	Lac Oku|Oku
+Ozeros	Galitsa	14
+Ab-i Istada	Ab-e Estada|Āb-e Īstāda|Āb-e Īstādeh-ye Moqor|Lake Istada
+Missolonghi Lagoon	Messolongi Lagoon	14
+San Rafael Lake	San Rafael Lagoon|San Rafael	16
+Lac Gentau		32
+Lake Untersee	Untersee
+Pergusa Lake	Pergusa	6
+Shalkar	Chelkar|Shalqar	8
+Houhai		4
+Lake Placid	Placid	2
+Molson Lake	Molson	1
+Wiñaymarka Lake	Wiñaymarka	24,29
+Grand Lake	Grand	1
+Tagish Lake	Tagish	1
+Druzno	Jezioro Drużno	20
+Kuialnyk Estuary	Kuyalnik Estuary|Kuyalnik Liman|Kuialnyk Liman
+Bistcho Lake	Bistcho	1
+Orog Lake	Orog	22
+Baćina lakes
+Becharof Lake	Becharof	2
+Lake Yonozero	Yonozero	3
+Ngoring Lake	Eling Lake|Ngoring	4
+Lake Bonney	Bonney
+Breimsvatnet		17
+Eikesdalsvatnet		17
+Tolbo Lake	Lake Tolbo|Tolbo	22
+Lake Tamblingan	Danau Tamblingan|Tamblingan	28
+Lautersee	Lauter See	9
+Godzareh Depression	Gowd-e Zerah
+Phayao Lake	Phayao
+Dipor Bil	Deepor Beel|Dipur Bīl	19
+Lake Qaraoun	Qaraaoun Lake|Qaraoun Reservoir|Bhayra al Qaraoun|Qaraoun
+Lake Laka	Pleso|Laka
+Lake Brebeneskul	Brebeneskul|Brebeneskul Lake
+Ganga Talao	Grand Bassin
+Lake Sibaya	Lake Sibayi|Lake Sibhayi|Sibaya
+Rogagua Lake	Rogagua	24
+Lake Clark	Clark	2
+Lake Pomorie	Pomorie
+Lower Kachura Lake	Kachura Lake (Lower)|Shangrila Lake|Lower Kachura	30
+Molochnyi Lyman		3
+Ruppiner See		9
+Buttle Lake	Buttle	1
+Kamloops Lake	Kamloops	1
+Metelys		27
+Staffelsee		9
+Lake Senftenberg	Senftenberger See|Senftenberg	9
+Lake Šas	Šas
+Lake Amaramba	Lago Amaramba|Amaramba
+Sacrower See		9
+Khurgan Lake	Hurgan Nuur|Khurgan	22
+Devils Hole	Ash Meadows Springs	2
+Schwansee		9
+Lake Minto	Lac Minto|Minto	1
+Pink Lake	Pink	1,15
+Cáceres Lake	Cáceres	24
+Sebkha of Oran	Sebkha d'Oran
+Lac La Martre		1
+Lundevatnet		17
+Lake Carnegie	Carnegie	15
+Lake Nzilo	Lac Nzilo|Lac del Commune|Nzilo
+Ana Sagar Lake	Ana Sagar	19
+Lake Kompienga	Lac de la Kompienga|Kompienga
+Lake Tikshozero	Ozero Tiksheozero|Tiikšenjärvi|Tikshozero	3
+Peter Pond Lake	Peter Pond	1
+Lake Whillans	Whillans
+Bizerte Lake	Lake Bizerte|Lake of Bizerte|Bizerte
+Chini Lake	Lake Chini|Chini
+Keenjhar Lake	Kalri Lake|Kinjhar Lake|Malik Lake|Keenjhar	30
+Lake Mogan	Mogan	18
+Kachura Lake	Kachura Lake (Upper)|Upper Kachura Lake|Kachura	30
+Cotacotani Lake	Cotacotani	16
+Zwischenahner Meer		9
+Prashar Lake	Prashar	19
+Lake Buhi	Buhi Lake|Buhi
+Lake Cuitzeo	Cuitzeo
+Lake Orel	Orel	3
+Todzha Lake	Todzha	3
+Wörthsee	Lake Ausee	9
+Lake Porkuni	Porkuni	12
+Lake Sibinacocha	Sibinacocha	29
+Dood Tsagaan Lake	Dood Cagaan nuur|Dood Tsagaan Nuur|Доод Цагаан нуур|下查干湖|Dood Tsagaan	22
+Nal Sarovar Bird Sanctuary		19
+Koka Reservoir
+Lago di Ganna		6
+Lake Kaiavere	Kaiavere	12
+Lake Ogawara	Ogawara-ko|Ogawara	25
+Champagne Pool		21
+Oigon Lake	Oigon	22
+Lake Pyhäselkä	Pyhäselkä (lake)|Pyhäselkä	11
+Lake Aalupi	Aalupi	12
+Yelcho Lake	Yelcho|Lake Yelcho	16
+Lake Tempe	Tempe	28
+Lake Shabla	Shabla
+Sarykopa		8
+Dayan Lake	Dayan	22
+Lake Bolshoye Morskoye	Bolshoye Morskoye	3
+Prestvannet	Báhpajávri	17
+Lake O'Hara	O'Hara	1
+Loch Achray		10
+Lake of Menteith	Lake Monteith|Lake of Monteith|of Menteith	10
+Lake Kutubu	Kutubu
+Orsa Lake	Orsa	7
+Lough Derg, County Donegal	Lough Derg	26
+Playgreen Lake	Playgreen	1
+Oxford Lake	Oxford	1
+Lake Palatinus	Palatinus
+Lake Eber	Eber	18
+Modrac Lake	Modrac	31
+Cayuga Lake	Lake Cayuga|Cayuga	2
+Ennadai Lake	Ennadai	1
+Lake Tuusula	Pitkäjärvi|Kaukajärvi|Lake Tuusulanjärvi|Tuusulanjärvi|Tuusula	11
+Bachalpsee	Bachsee	5
+Rostojávri	Råstojaure|Store Rostavatn|Storrostavatnet	7,17
+Lake Nabugabo	Nabugabo
+Korgalzhyn	Esey Köli|Lake Korgalzhyn|Ozero Isey|Ozero Korgalzhy|Ozero Kurgal’dzhin|Ozero Kurgal’jin	8
+Lake St. Lucia	Saint Lucia Bay|St. Lucia
+Lake Kolvitskoye	Kolvitskoe|Kolvitskoye	3
+Lake Lestijärvi	Lestijärvi (Lestijärvi)|Lestijärvi	11
+Lake Boraboy	Boraboy	18
+Lake Sivers	Sivers
+Nilakka		11
+Lake Pyhäjärvi	Pyhäjärvi (Pyhäjärvi)|Pyhäjärvi	11
+Artillery Lake	Ɂedacho Túe|Artillery	1
+Big Trout Lake	Big Trout	1
+Ögii Lake	Ogii Nuur|Ögii	22
+Obersee	Ober-See	5,9
+Lake Khanskoye	Khanskoye Lake|Khanskoye	3
+Ertso Lake	Ertso
+Lake Timiskaming	Timiskaming	1
+Hurdalsjøen	Hurdalssjøen	17
+Lago di Monate		6
+Beaverhill Lake	Beaverhill	1
+Simpelejärvi	Lake Simpele	3
+Khadzhibey Estuary	Khadzhibey Liman|Khadzhybei Estuary|Khadzhybei Liman
+Imja Tsho	Imja Lake
+Colico Lake	Colico	16
+Lake Seydozero	Ozero Seydozero|Seidozero lake|Seydozero	3
+Lake Bienville	Lac Bienville|Bienville	1
+Lago di Ledro		6
+Lake Kucherla	Kucherla Lake|Kucherlinskoye ozero|Kucherla	3
+Lac La Biche		1
+Lake Koman	Koman
+El Ojo	Eye Island	23
+Christina Lake	Christina	1
+Harrison Lake	Harrison	1
+Schwielowsee	Lake Schwielowsee	9
+Waginger See		9
+Stora Le		7,17
+Wdzydze Lake	Wdzydze	20
+Stuart Lake	Nak'albun|Stuart	1
+Kölpinsee		9
+Selenter See		9
+Lake Alūksne	Alūksne
+Otisco Lake	Otisco	2
+Lake Agnes	Agnes	1,2
+Palü Lake	Lagh da Palü|Lago Palu|Palüsee|Palü	5
+Storuman	Storuman Lake	7
+Storvindeln Lake	Storvindeln	7
+Riessersee	Rießer See	9
+Federsee		9
+Lake Kirikumäe	Kirikumäe	12
+Lake Basaka	Basaka
+Lake Guinas	Guinas
+Lake Kulul	Kulul
+Angikuni Lake	Angikuni	1
+Crummock Water		10
+Mummelsee		9
+Glan		7
+Fleesensee		9
+Berzdorfer See	Lake Berzdorf|Tagebau Berzdorf	9
+Beetzsee		9
+Loch Earn	Loch Èire|Loch Earn - Loch Èire	10
+Fyresvatnet		17
+Tangra Yumco	Tangra Yum Tso|Dangrayum|Dangreyongcuo|Tang Yumco|Tanggula Hu|Tanggulayoumucuo|Tangra tso|Tangra Yum	4
+Grasmere		10
+Mjörn		7
+Lake Pepin	Pepin	2
+Napaktulik Lake	Napaktulik|Takijuq Lake|Takiyuak Lake	1
+Lake Pielavesi	Pielavesi	11
+Lake Miragoâne	Miragoâne
+Lake Itasy	Farihy Itasy|Itasy|Itasy, Lake|Lake Itasihanaka
+Khanchali Lake	Khanchali
+Lake Iset	Isetskoye Lake|Iset	3
+Lake Kenozero	Kenozero	3
+Irrsee	Zeller See|Zellersee	13
+Katzensee	Büsisee	5
+Prokoško Lake	Prokoško	31
+Delio Lake	Lago Delio|Delio	6
+Heiterwanger See		13
+Mogilnoye	Mogilnoe	3
+Koybagar	Ozero Koybagar|Kajbagar	8
+Kulun Lake	Kulun
+Kumisi Lake	Kumisi
+Pirihueico Lake	Lago Pirehueico|Pirihueico	16
+Lake Svetloyar	Svetloyar	3
+Zerendi	Zerenda|Zerendinskoye	8
+Simojärvi		11
+Wägitalersee		5
+Mattmarksee	lake Mattmark|Stausee Mattmark	5
+Ara		17
+Chicabal Lake	Laguna Chicabal|Chicabal
+Balkana Lake	Balkana	31
+Bhimtal Lake	Bhim Tal Lake|Bhimtal Sarovar|Bhimtal	19
+Gangabal Lake	Gangbal Lake|Gangabal	19
+Lake Burabay	Lake Borovoe|Burabay	8
+Onkivesi		11
+Chengcing Lake	Chengcing
+Lake Bagsværd	Bagsværd
+Pekwachnamaykoskwaskwaypinwanik Lake	Pekwachnamaykoskwaskwaypinwanik	1
+Lake Zhalanashkol	Zhalanashköl	8
+Lake Kaņieris	Kaņieris Lake|Kaņieris
+Dudipatsar Lake	Dudipat Lake|Dudipat Sar|Dudipath Lake|Dudi Pat sar|Dudipatsar	30
+Lake Notoro	Notoro	25
+Grand Etang	Grand Etang Lake
+Laguna Catemaco
+Daming Lake	Daminghu|Daming	4
+Lake Sterzh	Sterzh	3
+Lake of Pusiano	Lago di Pusiano|of Pusiano	6
+Lake Umayo	Umayo	29
+Clear Lake	Clear Lake (California)|Clear	2
+Lake Ossa	Ossa
+Lovatnet		17
+Lough Key		26
+Lake Endla	Endla	12
+Lake Kahala	Kahala	12
+Lake Kalli	Kalli	12
+Lake Kazuni	Kazuni
+Kalibek		8
+Kyzylkak		8
+Lough Owel	Lough Houel|Lough Ouel	26
+Båven		7
+Bølling Lake	Bølling Sø|Bøllingsø|Bølling
+Gaładuś Lake	Galadusys|Gaładuś	20,27
+Lake Xau	Xau
+Mare d'Oursi	Mare of Oursi
+Nong Han Lake	Nong Han
+Aksuat		8
+Lake Gummare	Gamari|Gemari|Gummare
+Geneva Lake	Lake Geneva|Geneva Lake, Wisconsin|Geneva	2
+Lake Anosy	Anosy
+Valgjärv		12
+Mossø
+Lake Ranau	Ranau	28
+Lake Molveno	Molveno	6
+Lake Vselug	Vselug	3
+Lake Erastvere	Erastvere	12
+Lake Katam	Katam
+Tashk Lake	Daryācheh-ye Ţashak|Daryācheh-ye Ţashk|Tashk
+Ladik Lake	Ladik	18
+Lough Leane		26
+Lake Kovzhskoye	Kovzhskoye Lake|Kovzhskoye	3
+Ndogo Lagoon	Lagune Ndogo
+Llyn Llydaw		10
+Lake Logipi	Logipi
+Lake Merzbacher	Merzbacher
+Lake Murati	Murati	12
+Lake Tõhela	Tõhela	12
+Suldalsvatnet		17
+Kobbvatnet	Gåpjávrre	17
+Lake Amvrakia	Ambracia|Amvrakia	14
+Zhasylkol Lake	Ozero Zhasylkol'|Zhasylkol	8
+Lake Conococha	Conococha Lake|Laguna Conococha|Conococha	29
+Lake Maardu	Maardu	12
+Lhamo La-tso	lamu lacuo hu|Oracle Lake	4
+Laguna de Gallocanta
+Lough Carra		26
+Uloško Lake	Crvanjsko|Crvanjsko Lake|Uloško	31
+Nedzheli		3
+Lake Prokljan	Prokljan
+Kviteseidvatnet	Kviteseidvatn	17
+Upper Klamath Lake	Upper Klamath	2
+Jølstravatnet	Jølstravatn	17
+Lake Ruovesi	Ruovesi|Ruovesi (lake)	11
+Ranu Kumbolo		28
+Poda Protected Area	The nature conservation site Poda
+Shuswap Lake	Shuswap	1
+Lake Konnevesi	Konnevesi|Konnevesi (lake)	11
+Lake Kivijärvi	Kivijärvi (Kivijärvi)|Kivijärvi	11
+Lake Aguelmam Azegza	Aguelmam Azegza|Aguelmane Azigza|Aguelmam Aziza
+Lake Pekulney	Pekulneyskoe|Pekulney	3
+Del Toro Lake	Lago del Toro|Del Toro	16
+Lake Piva	Piva
+Gori Lake	Gurigöl Lake|Quri-gol Lake|Gori
+Lake Syväri	Syväri	11
+Marsh Lake	Marsh	1
+Lake Laberge	Laberge	1
+Evoron	Lake Evoron	3
+Lake Iruka	Iruka	25
+Lake Baratz	Lago Barazza|Lago di Baratz|Baratz	6
+Lough Sheelin		26
+Lake Segara Anak	Segara Anak	28
+Gander Lake	Gander	1
+Lake Kuhurlui	Kugurluy|Kuhurlui
+Lake Yalchik	Yalchik	3
+Lago di Mergozzo		6
+Oppstrynsvatnet	Oppstrynsvatn	17
+Botkul	Botköl	3
+Pigeon Lake	Pigeon	1
+Karymsky Lake	Karymsky	3
+Lac d'Émosson	Lake of Emosson	5
+Berg Lake	Berg	1
+Chilko Lake	Tŝilhqox Biny|Chilko	1
+Großer Eutiner See		9
+Lake Werbellin	Werbellinsee|Werbellin	9
+Wienerwaldsee		13
+Lake Bato	Bato
+Lac des Bois		1
+Lake Tritonis	Tritonis
+Lago Sfundau		5
+Kleiner Plöner See	Kleine Plöner See	9
+Inkwilersee	paleolithic field station	5
+Lake Ambussel	Ambussel
+Lake Jasybay	Жасыбай|Jasıbay|Jasybay	8
+Lake Evijärvi	Evijärvi	11
+Pilsensee		9
+Schermützelsee		9
+Kalterer See		6
+Lake Ayakkum	Ayakum Lake|Ayakkum	4
+Lake Grundlsee	Grundlsee	13
+Sipiwesk Lake	Sipiwesk	1
+Llanganuco Lakes	Lake Chinancocha|Lake Orcancocha	29
+Plötzensee		9
+Røldalsvatnet		17
+Lake Ruotsalainen	Ruotsalainen	11
+Plansee		13
+Otsego Lake	Otsego	2
+Lac d'Hourtin-Carcans	lac d'Hourtin et de Carcans|Hourtin-Carcans Lake	32
+Lake Boya	Boya
+Kow Ata
+Gerzensee		5
+Schwarzsee	Schwarzsee (Zermatt)	5,13
+Daubensee		5
+Lake Masazir	Masazirgol|Massasyr-Gel|Masazir
+Vansjø		17
+Shalkar-Yega-Kara	Ozero Shalkar-Yega-Kara	3
+Lake Kutcharo	Kutcharo-ko|Kutcharo	25
+Agulu	agulu lake|Igbo
+Hottah Lake	Hottah	1
+Huaytunas Lake	Lago Huaytunas|Huaytunas	24
+Lough Lene		26
+Lake Murray	Murray
+Farris		17
+Lough Ramor		26
+Siiddašjávri	Sijdasjávrre|Sitasjaure	7,17
+Lake Paca	Laguna de Paca|Paca	29
+Lake Kopa	Kopa	8
+Radok Lake	Radok
+Uzunlarske Lake	Uzunlarskoe Lake|Uzunlarskoe|Uzunlarske
+Storsjøen	Storsjø	17
+Lough Derravaragh		26
+Lake Hoare	Hoare
+Tathlina Lake	Tathlina	1
+Del Desierto Lake	Desert Lake|Lago del Desierto|Laguna del Desierto|Del Desierto	23
+La Gaiba Lake	La Gaiba	24
+Bakans
+Borith Lake	Borit Lake|Burit Lake|Borith	30
+Gadsar Lake	Gad Sar|Gadsar	19
+Krishansar Lake	Krisan Sar|Krishan Sar|Krishansar	19
+Gahar Lake	Daryacheh-ye Gohar|Gahar
+Parakrama Samudra
+Lake Ptuj	Ptujsko Jezero|Ptuj
+Storglomvatnet	Stuorraklubmájávvre	17
+Lake Enol	Enol
+Lake Ercina	Lago de la Ercina|Ercina
+Harike Wetland	Hari ke Pattan|Harike Lake|Harike Pattan	19
+Lake Annone	Lago di Annone|Annone	6
+Lake Holiday, Virginia	Lake Holiday|Holiday, Virginia	2
+Lake Pehoé	Pehoé	16
+Vangsmjøse	Kvamsfjorden	17
+Llangorse Lake	Llangors Lake|Llyn Syfaddan|Llyn Syfaddon|Llangorse	10
+Ludaš Lake	Ludaš
+Lake Tonga	Tonga Lake|Tonga
+Tissø
+Ulken-Karoy		8
+Lake Burigi	Burigi
+Lake Burton	Burton	1
+Lake Opeta	Opeta
+Lake Durankulak	Durankulak lake|Durankulak
+Giannitsa Lake	Giannitsa	14
+Lake Vaskna	Vaskna	12
+Taudaha Lake	Taudaha
+Lake Caldonazzo	Lago di Caldonazzo|Caldonazzo	6
+Canelles Reservoir
+Lake Minnetonka	Minnetonka	2
+Pikrolimni	Lake Chalstra (anc.)|Lake Pikrolimni	14
+Zhalauly		8
+Alauksts	Alauksta Ezers
+Lake Fetzara	Gara'et Fzâra|Fetzara Lake|Fetzara
+Silver Lake	Srebrno jezero|Silver
+Rupa Lake	Rupa
+Selawik Lake	Selawik	2
+Shorabil Lake	Shorabil
+Lake Peno	Peno	3
+Cross Lake	Cross	1
+Osensjøen		17
+Mansar Lake	Mansar	19
+Sirdalsvatnet		17
+Bilikol	Ozero Builyu-kul	8
+Lake McKenzie	McKenzie	15
+Quake Lake	Lords Lake|Earthquake Lake|Quake	2
+Lake Laut Tawar	Laut Tawar	28
+Mandioré Lake	Mandioré	24
+Colville Lake	Colville	1
+Conesus Lake	Conesus	2
+Gjeravica Lake	Gjeravica
+Manimahesh Lake	Manimahesh	19
+Nako Lake	Nako	19
+Nordenskjöld Lake	Lake Nordenskjöld|Nordenskjöld	16
+Lake Iguaque	Iguaque
+Wielki Staw Polski		20
+Traful Lake	Traful	23
+Lake Snagov	Snagov
+Tulsi Lake	Tulsi	19
+Lake Amik	Amik Gölü|Amik	18
+Lago di Fondi	Fundanus lacus|Monumento Naturale Lago Di Fondi	6
+Lake Lokve	Omladinsko Jezero|Lokvarsko jezero|Lokve
+Kyyvesi		11
+Lake Kolima	Kolima (Pihtipudas)|Kolima (Viitasaari)|Kolimajärvi|Kolima	11
+Bayan Lake	Bayan Nuur|Bayan	22
+Lough Melvin	Loch Meilbhe	10,26
+Syalyava	Selyava|Sialiava
+Burlinskoye		3
+Lake Durusu	Durusu|Terkos|Lake Terkos	18
+Mundaú Lagoon	Laguna do Norte|Laguna Mandaú|Laguna Mundaú
+Lake Chukhloma	Chukhloma	3
+Loch Affric		10
+Drevviken		7
+Batabat	Batabat Gölü
+Viinijärvi		11
+Lake Massaciuccoli	Lago di Massaciuccoli|Massaciuccoli	6
+Maridalsvannet		17
+Ferchensee		9
+Hvítavatn
+Bočac Lake	Lake Bočac|Bočac	31
+Laguna de Leche
+Jenny Lake	Jenny	2
+Burgäschisee	Burgäschisee (prähistorische Seeufersiedlung)|lake Burgäschi	5
+Dürrensee		6
+Caumasee	Lag la Cauma|Lai da Cauma	5
+Ashuanipi Lake	Ashuanipi	1
+Lake Nasho	Nasho
+Aylmer Lake	Aylmer	1
+Fusaro Lake	Fusaro	6
+Lake Genval	Genval
+Lake Fúquene	Laguna de Fuquene|Fúquene
+Lake Dem	Dem
+Lake Albanel	Lac Albanel|Albanel	1
+Bogstadvannet		17
+Lanalhue Lake	Lanalhue	16
+Chagan Lake	Chagan	4
+Templiner See		9
+Contwoyto Lake	Contwoyto	1
+South Lake	South	4
+Lake Chrissie	Chrissie
+Lake Ejagham	Ejagham
+Suches Lake	Suches	24,29
+Suontee		11
+Mutusjärvi	Muddusjärvi|Muddusjavri|Mudusjavri|Muttusjärvi|Muddusjärvi (Inari)|Mutusjärvi (Inari)|Muttusjärvi (Inari)	11
+Seealpsee		5
+Concepción Lake	Concepción	24
+Vågåvatnet		17
+Seljordsvatn	Seljordsvatnet	17
+Lake Cișmigiu	Cișmigiu
+Cardiel Lake	Lake Cardiel|Cardiel	23
+Lake Chudzyavr	Chudzyavr	3
+Lake Levico	Lago di Levico|Levico	6
+Laguna de Guayatayoc		23
+Nuasjärvi	Rehja	11
+Lake Ptolemy	Northern Darfur Megalake|West Nubian Paleolake|Ptolemy
+Lake Aguelmame Sidi Ali	Aguelmam n’ Sidi Ali|Aguelmame Sidi Ali lake|Aguelmame Sidi Ali
+Sarmiento Lake	Sarmiento	16
+Lac d'Allos		32
+Chaqmaqtin Lake	Kul-e Chaqmaqtin|Lake Chakmaktyn|Chaqmaqtin
+Lake Oubeïra	Ga'raet el Oubeïra|Oubeïra
+Nigeen Lake	Nageen Lake|Nagin lake|Nigeen	19
+Odlezly Lake	Odlezly
+Emerald Lake	Emerald	1,2,19
+Kalamalka Lake	Kalamalka	1
+Great Central Lake	Great Central	1
+Drewitzer See		9
+Åsunden, Västergötland	Åsunden	7
+Zengena Lake	Zengena
+Funtensee		9
+Simssee		9
+Dobbertiner See		9
+Honeoye Lake	Honeoye	2
+Lake Brunner	Brunner Lake|Kōtuku Moana|Kōtukuwhakaoka|Lake Brunner (Moana)|Lake Moana|Brunner	21
+Lake Coleridge	Coleridge Lake|Coleridge	21
+Bertrand Lake	Bertrand	16
+Old Danube	Alte Donau	13
+Dümmer See		9
+Kellersee		9
+Skalnaté Pleso
+Futalaufquen Lake	Lake Futalaufquen|Futalaufquen	23
+Lake Bästeträsk	Bästeträsk	7
+Zavoj Lake	Zavoj
+Niinivesi		11
+Lake Arapa	Arapa	29
+Soitsjärv		12
+Jääsjärvi		11
+Lac de Saint-Point		32
+Loch an Eilein		10
+Songavatnet		17
+Hutt Lagoon		15
+Savalen		17
+Rosskreppfjorden		17
+Rydal Water		10
+Lake St. Joseph	St. Joseph	1
+Voralpsee		5
+Loch Doon	Loch Dùin	10
+Rice Lake	Rice	1
+Aishihik Lake	Aishihik	1
+Khecheopalri Lake	Khecheopalri	19
+Kusawa Lake	Kusawa	1
+Lake Lalolalo	Lalolalo	32
+Lake Muhazi	Mohasi Lake|Mohazi Lake|Muhazi
+Zyuratkul		3
+Lake Itkul	Itkul	3
+Lac des Brenets	Lac de Chaillexon	5,32
+Selwyn Lake	Selwyn	1
+Øvre Sjodalsvatnet		17
+Totesee	Totensee	5
+Trübsee	Truebsee	5
+Lac de Derborence		5
+Lägh dal Lunghin	Lunghinsee	5
+Lake Musters	Lago Musters|Musters Lake|Musters	23
+Swiftcurrent Lake	Swiftcurrent	2
+Lake Cheybek-Kohl	Cheybek-Kohl|Cheybekkyol|Cheybekkol	3
+Lake Tiguelmamine	Tiguelmamine
+Eidfjordvatnet		17
+Femsjøen		17
+Pulmankijärvi	Buolbmátjávri|Polmakvannet	11,17
+Lutvann		17
+Ajinohur	Acınohur Gölü
+Aksai Chin Lake	Aksayqin Hu|Amtogar|Amtogor Tso|Aksai Chin	4
+Lake Vilacota	Vilacota	29
+Lygnern		7
+Budi Lake	Budi	16
+Melchsee		5
+Maralgöl
+Lake Sennitsa	Ozero Sennitsa|Sennitsa	3
+Laguna del Sauce
+Naknek Lake	Naknek	2
+Wholdaia Lake	Wholdaia	1
+MacKay Lake	MacKay	1
+Pinehouse Lake	Pinehouse	1
+Lake Ifni	Ifni Lake|Ifni
+Ånnsjön		7
+Lake Eymir	Eymir	18
+Bhojtal		19
+Chaiwopu Lake	Chaiwopu	4
+Chandubi Lake	Chandubi	19
+Kostonjärvi	Kostonjärvi (Taivalkoski)	11
+Längelmävesi		11
+Isojärvi	Isojärvi (Pomarkku)|Isojärvi (Satakunta)|Isojärvi (Siikainen)	11
+Zeuthener See		9
+Orba Co	Orpa tso|Wo'erba cuo|Worbacuo|Gurmen Cho|Harpa Tso|Horpa Cho	4
+Susqueda Reservoir	Panta de Susqueda
+Porovesi		11
+Putrajaya Lake	Putrajaya
+Naujan Lake	Naujan
+Nakki Lake	Nakki	19
+Sheosar Lake	Blind Lake|Shausar Lake|Shyosar Lake|Sheosar	30
+Maihue Lake	Maihue	16
+Djupvatnet		17
+Mahodand Lake	Mahondand Lake|Mahudand Lake|Mahundand Lake|Mahodand	30
+Dongping Lake	Dongping	4
+Fateh Sagar Lake	Fateh Sagar	19
+Rautavesi		11
+Laguna de Ayarza
+Lägh da Cavloc	Lago di Cavloccio	5
+Laguna Lejía	Lejia Lake	16
+Lake Wolayer	Wolayersee|Wolayer	13
+Lago del Turano		6
+Nainital Lake	Nainital	19
+Lake 69	Laguna 69	29
+Köl-Suu	Kel-Suu Lake|Kol Teckeri|Köl-Suu Lake
+Léré Lake	Lake Léré|Léré
+Lake Alserio	Alserio	6
+Arakhley	Lake Arakhley	3
+Vuolep Sårjåsjávrre		7,17
+Rien		17
+Lake Sammamish	Sammamish	2
+Lake Herăstrău	Herăstrău Lake|Herăstrău
+Lago di Ghirla		6
+Lake Ambadi	Buhayrat Ambadi|Ambadi
+Lake Bario	Adobed|Bario
+Lake Koosa	Koosa	12
+Lake Lagunillas	Lagunillas	29
+Karakoin		8
+Kishi-Karoy		8
+Vouvatusjärvi	Vââggtemjäuʹrr|Vagatamjávri|Vouvatus|Vaggatem	3,17
+Lake Idku	Idku
+Tulian Lake	Tulian Sar|Tuliyan Lake|Tuliyan Sar|Tulian	19
+Thol Lake	Thol Lake Bird Sanctuary|Thol Bird Sanctuary|Thol	19
+Canandaigua Lake	Lake Canandaigua|Canandaigua	2
+Carrowmore Lake	Carrowmore	26
+Zholdybay	Zholdybai	8
+Zhamantuz, Aksu City Administration		8
+Shaglyteniz		8
+Hodgson Lake	Hodgson
+Oberalpsee		5
+Lake Mattamuskeet	Mattamuskeet	2
+Lake Suğla	Suğla	18
+Unnukka	Unnukka (Leppävirta)|Unnukka (Varkaus)|Unnukkajärvi	11
+Kara-Suu Lake	Kara-Suu
+Verijärv		12
+Caohai Lake	Lake Caohai|Caohai	4
+Algae Lake	Algae	20
+Luossajärvi	Luossajávri	7
+Avilys	Ežeras Avilys	27
+Lake Ikazn	Ikazn
+Vellayani Lake	Vellayani	19
+Łuknajno	Łuknajno Lake	20
+Eikeren		17
+Runn		7
+Lake Cyambwe	Cyambwe
+Utikuma Lake	Utikuma	1
+Manas Lake	Manas	4
+Lake Mugesera	Mugesera
+Lake Ruhondo	Ruhondo
+Ailik Lake	Ailik	4
+Kara Lake	Kara	24
+Loch Garry	Garry Loch|Loch Garaidh|Loch Garry - Loch Garaidh	10
+Inspiration Lake	Inspiration	4
+Trou Caïman
+Lake El Golfete	El Golfete
+Lake Nojiri	Nojiri	25
+Big Pehmejärv	Suur Pehmejärv	12
+Laguna del Maule		16
+Lake Parón	Parón	29
+Lake Kahrila	Kahrila	12
+Ähijärv		12
+Uhtjärv		12
+Lake Pulli	Pulli	12
+Lake Klooga	Klooga	12
+Lough Oughter		26
+Canadice Lake	Canadice	2
+Lake Sirio	Sirio	6
+Lake Rotoaira	Rotoaira	21
+Wabamun Lake	Wabamun	1
+Finsevatnet		17
+Goksjø		17
+Konnivesi		11
+Kyrösjärvi		11
+Lac de Gras		1
+Loch Lubnaig		10
+Aqtas Lake	Aqtas	3
+Akush	Akysh	3
+Lake Zhizhitskoye	Ozero Zhizhitskoye|Zhizhitskoe|Zhizhitskoye	3
+Lentua		11
+Leech Lake	Leech	2
+Mallasvesi		11
+Lake Ainslie	Loch Ainslidh|Ainslie	1
+Lake Piso	Piso
+Lake Rotoiti	Rotoiti	21
+Loch Cluanie		10
+Dingevatnet		17
+Point Lake	Point	1
+Doré Lake	Doré	1
+Šatorsko Lake	Šatorsko	31
+Loch Morlich		10
+Spechtensee		13
+Asejire Reservoir
+Laitaure		7
+Kamys-Samar Lakes	Kamish-Samar Lakes	8
+Barmsee	Barm-See	9
+Bannwaldsee		9
+Atikonak Lake	Lac Aticonac|Atikonak	1
+Kingen	Stor-Kingen	7,17
+Primrose Lake	Primrose	1
+Lake Kaulime	Kaulime
+Sysenvatnet		17
+Mingevannet		17
+Gresvatnet	Grasvatnet|Graesiejaevrie|Gräsvattnet	7,17
+Halnefjorden		17
+Rødenessjøen		17
+Prestesteinsvatnet		17
+Frøylandsvatnet		17
+Isesjøen		17
+Nansi Lake	South Four Lake|LakeNansi|Nansi	4
+East Lake	East	4
+Lake Mégantic	Lac Mégantic|Mégantic	1
+Lake Furen	Furen	25
+Bogensee	Bogen Lake|Lake Bogen	9
+Roine		11
+Gothensee		9
+Lake Endine	Lago d'Endine|Endine	6
+Lake Visitor	Visitor
+Kermajärvi		11
+Payne Lake	Lac Payne|Payne	1
+Lake Evans	Lac Evans|Evans	1
+Lohjanjärvi		11
+Skaneateles Lake	Skaneateles	2
+Owasco Lake	Owasco	2
+Kiantajärvi	Kiantajärvi (Suomussalmi)	11
+Lake Union	Union	2
+Keutschacher See		13
+Purmer
+Pagsum Lake	Pagsum Co|Basong cuo|Basong Tso|Draksum tso|Pagsum Tso|Pasang Tso|Pagsum	4
+Lake Narie	Jezioro Narie|Narie	20
+Loch Ard	Loch na h-Àirde	10
+Loch Dùghaill	Loch Doule	10
+Loch Drunkie		10
+Czarny Staw pod Rysami		20
+Zhari Namco	Tashi Namtso|Zharinanmucuo	4
+Holderen	Holdern	7,17
+Lake Sebu	Lanaw Sbù|Sebu
+Calling Lake	Calling	1
+Skilak Lake	Skilak	2
+Lake Pape	Pape
+Lake Sebezhskoye	Sebezhskoye Ozero|Sebezhskoye	3
+Toblacher See		6
+Ulaan Lake	Ulaan	22
+Garry Lake	Garry	1
+Loch Eck		10
+Lago di Tovel		6
+Flåvatn		17
+Frobisher Lake	Frobisher	1
+Helgasjön		7
+Juojärvi		11
+Vinstre		17
+Vombsjön		7
+Lago di Mezzola		6
+Weßlinger See	Lake Weßling	9
+Lake Crescent	Crescent	2
+Eye of Kuruman
+Vuohijärvi	Vuohijärvi (Jaala)|Vuohijärvi (Kouvola)|Vuohijärvi (Mäntyharju)	11
+Lake Drwęca	Drwęckie Lake|Drwęca	20
+Visaginas		27
+Taatsiin Tsagaan Lake	Taatsiin Tsagaan	22
+Lake Mbakaou	Mbakaou reservoir|Mbakaou
+Kobeituz	Kobeytuz	8
+Lake Akfadou	Black Lake|Akfadou
+Tufan Lake	Tufangöl Lake|Tufan
+Zierker See		9
+Goldberger See		9
+Åsnen		7
+Zuidlaardermeer
+Zlaté Piesky
+Cowichan Lake	Cowichan	1
+Lough Dan		26
+Clearwater Lake	Clearwater	1
+Etang de la Gruère	Etang de la Gruyere	5
+Oijärvi	Oijärvi (Ii)|Oijärvi (Kuivaniemi)	11
+Malchiner See	Lake Malchin	9
+Cultus Lake, British Columbia	Cultus Lake	1
+Lake Çavuşçu	Lake Ilgın|Çavuşçu	18
+Krakower See		9
+Cheakamus Lake	Cheakamus	1
+Lochindorb	Loch nan Doirb	10
+Loch Hope	Loch Hòb	10
+Loch of Harray		10
+Abtsdorfer See		9
+Livojärvi		11
+Bärwalder See		9
+Heidsee	Igl Lai	5
+Lago del Narèt	Lago di Naret	5
+Sandy Lake	Sandy	1
+Montreal Lake	Montreal	1
+Jyväsjärvi	Jyväsjärvi (Jyväskylä)	11
+Loch Eilt		10
+Merja Zerga
+Loch Insh		10
+Qullpa Qucha	Qullpaqucha|Salar de Vacas	24
+Lough Ennell		26
+Lake Jasna	Jasna
+Lake Novozero	Novozero	3
+Lac des Quinze		1
+Nares Lake	Nares	1
+Lolog Lake	Lago Lolog|Lolog	23
+Lake Menéndez	Lago Menendez|Menéndez	23
+Lake Altaussee	Altausseer See|Altaussee	13
+Lake Dapao	Dapao
+Amsoldingersee		5
+Onkamojärvi		3,11
+Galenbecker See		9
+Osisko Lake	Lac Osisko|Osisko	1
+Lac des Chavonnes		5
+Dezadeash Lake	Dezadeash	1
+Lieps		9
+Bde Maka Ska	Bde Makaska|Lake Calhoun|Lake Medoza|Lake Mendoza|Mde Maka Ska|Mde Makaska|Mde Med'oza	2
+Lake Callabonna	Lake Mulligan|Callabonna	15
+Lake Higa	Higa
+Lake Monona	Monona	2
+Wolderwijd
+Loch of Stenness		10
+Xingyun Lake	Lake Xingyun|Xingyun	4
+Fjørvatnet	Höyhenjärvi|Bajjeeannu|Buhcajávri|Pâʹjj-jäuʹrr|Pâʹjj-jeänjäuʹrr|Poʒʒjäuʹrr	3,17
+Vaskivesi – Visuvesi	Visuvesi|Vaskivesi	11
+Yli-Kitka		11
+Feren		17
+Balvatnet	Bállávvre	17
+Feragen		17
+Botsvatn		17
+Einavatnet		17
+Weißer See	Weißensee	9
+Drevvatnet		17
+Dokkfløyvatnet	Dokkfløyvatn	17
+Buffalo Lake	Buffalo	1
+Bluenose Lake	Bluenose	1
+Ørsjøen		17
+Luirojärvi		11
+Kvennsjøen		17
+Lake Arbi	Arbi	12
+Åresjön		7
+Brunnsviken		7
+Rengen		7,17
+Laksjøen		17
+Mindelsee		9
+Nussbaumersee	Nussbommersee	5
+Lake Verevi	Verevi	12
+Skaha Lake	Dog Lake|Skaha	1
+Tasi Tolu	Tasitolu
+Great Lake	Great	15
+Tangjiashan Lake	Tangjiashan	4
+Ala-Kitka		11
+Deschambault Lake	Deschambault	1
+Lake Burragorang	Burragorang	15
+Grunewaldsee		9
+Lake Matagami	Lac Matagami|Matagami	1
+Qamanirjuaq Lake	Qamanirjuaq	1
+Snowbird Lake	Snowbird	1
+Griebnitzsee	Griebnitz See	9
+Großer Arbersee	Grosser Arber See	9
+Loch Garten		10
+Brennsee	Feldsee	13
+Lake Sake	Sake
+Lake Zabuye	Zabuye lake|Drangyer|Tabia Tsaka|Tabie|Tchapia|Zabayu|Zhabuye Salt Lake|Zabuye	4
+Chautauqua Lake	Lac Tiadakain|Chautauqua	2
+Lago di Scanno		6
+Lac des Rousses		32
+Alligator Lake	Alligator	1
+Hüttwilersee		5
+Lac de Taney	BLN-1702|IFP-1702|Lake Tanay|Lake Taney	5
+Lake Virelles	Virelles
+Ixelles Ponds	Elsene Ponds
+Lake Sapsho	Sapsho	3
+Lake Pomacochas	Lake Pomacocha|Pomacochas	29
+Windermere Lake	Lake Windermere|Lower Columbia Lake|Windermere	1
+Castle Semple Loch		10
+Lago di Cavazzo		6
+Isteren		17
+Lake Benmore	Benmore	21
+Lake Ponchozero	Ponchozero	3
+Lake Tingstäde	Tingstäde träsk|Tingstäde	7
+Lake Tohmajärvi	Tohmajärvi	11
+Guolehis Suolojávri		17
+Dátkojávri		17
+Gahččanjávri		17
+Čárajávri		17
+Nonacho Lake	Nonacho	1
+Lake Lubie	Jezioro Lubie|Lubie	20
+Henangervatnet		17
+Hallevannet	Hallevatnet	17
+Bjørkelangen		17
+Lauenensee	Lake Lauenen|Louwenesee	5
+Lej da Staz	Lake of Staz|Stazersee	5
+Lake Dyupkun	Dyupkun	3
+Lake Monowai	Manokīwai|Monowai Lake|Monowai	21
+Biggejávri		17
+Granvinsvatnet		17
+Akksjøen		17
+Jazhincë Lake	Big Jažinačko Lake|Jazhincë
+Lago di Saoseo	Lagh da Saoseo	5
+Lake Semyonovskoye	Semyonovskoye Ozero|Semyonovskoye Lake|Semyonovskoye	3
+Lake Kildinskoye	Kildinskoye Lake|Kildinskoye	3
+Lago di Comabbio		6
+Clinton-Colden Lake	Clinton-Colden	1
+Fernsteinsee		13
+Atnsjøen		17
+Breiddalsvatnet		17
+Aspern		17
+Geašjávri		17
+Stuora Galbajávri	Galbajavri	17
+Bajášjávri		17
+Šuoikkatjávri		17
+Schiessrothried		32
+Loch Migdale		10
+Loch Lyon	Loch Lìobhann|Loch Lìomhann|Loch Lyon - Loch Lìobhann	10
+Lake Barrea	lago di Barrea|Barrea	6
+Herefossfjorden		17
+Lake Ashenge	Ashenge
+Hartvikvatnet	Árajávri	17
+Aksdalsvatnet		17
+Gjønavatnet		17
+Kravikfjorden		17
+Uberaba Lake	Uberaba	24
+Devoke Water		10
+Großer Alpsee	Alpsee	9
+Loch Venachar		10
+Enijärvi		11
+Porttipahta Reservoir	Porttipahta	11
+Loch Ossian		10
+Spirit Lake	Spirit	1,2
+West Hawk Lake	West Hawk	1
+Dickson Lake	Dickson	16,23
+Dhebar Lake	Jai Samand|Jaisamand Lake|Dhebar	19
+Dongqian Lake	Dongqian	4
+Crestasee	Lag da Cresta	5
+Moossee	Grosser Moossee	5
+Heddalsvatnet		17
+Waterton Lake	Upper Waterton Lake|Waterton	1,2
+Ay-Kul	Oydinkul
+Botn		17
+Loch Bà		10
+Lake Žovnek	Žovnek
+Antholzer See	Antholzersee|Lake Antholz	6
+Lake Sinoe	Lacul Sinoe|Sinoe
+Jinji Lake	Jinji	4
+Keuka Lake	Crooked Lake|Keuka	2
+Mont-Cenis Lake	Moncenisio Lake|Lac du Mont Cenis|Mont-Cenis	32
+Lake Colac	Colac	15
+Feldsee	Feldbergsee	9
+Vegår		17
+Medicine Lake	Medicine	1
+Lake Brownworth	Brownworth
+Lake Chapman	Chapman
+Storakersvatnet	Akersvatnet	17
+Ellbogensee		9
+Boga Lake	Bagakain Lake|Boga
+Faber Lake	Faber	1
+Miekojärvi		11
+Koitere	Koitere (Ilomantsi)	11
+Tuzkol, Raiymbek District		8
+Anshupa Lake	Anshupa	19
+Pulvermaar		9
+Lake Toftir	Toftir
+Liepnitzsee		9
+Iidesjärvi		11
+Burgumer Mar
+Esthwaite Water		10
+Benna		17
+Breiter Luzin	Breiter Luzinsee	9
+Sabine Lake	Sabine	2
+Puma Yumco	Phuma Yumtso|Phuma Yutso|Pomo Tso|Pomocuo|Pumoyongcuo|Lake Puma Yumco	4
+Lake Rabisha	Rabisha
+Lake Thetis	Lake Thetis, Western Australia|Thetis	15
+Ähtärinjärvi		11
+Nitsijärvi	Njeʹǯǯjäuʹrr|Njižžejávri|Njižžjävri	11
+Ubajärv		12
+Alajärv	Väimela Alajärv	12
+Juurusvesi–Akonvesi	Akonvesi|Juurusvesi	11
+Conguillío Lake	Conguillío	16
+Lake Quinault	Lake Kwinalt|Lake Kwinault|Queniult Lake|Quinaielt Lake|Quinaiult Lake|Quinault Lake|Quiniault Lake|Quinault	2
+Lannevesi		11
+Kulovesi	Kulovesi (Nokia)|Kulovesi (Pirkanmaa)|Kulovesi (Sastamala)	11
+Little Bitter Lake	Small Bitter Lake|Little Bitter
+Badovc Lake	Badoc Lake|Badovc
+Balsam Lake	Balsam	1
+Balıklıgöl	Balıklıgöl and Hz. Ibrahim Maqam	18
+Kodaikanal Lake	Kodaikanal	19
+Kukkarahalli Lake	Kukkarahalli	19
+Lake Venado	Venado
+Mangen	Mangensjøen	17
+Øyangen		17
+Riasten		17
+Tonle Bati
+Lake Raku	Raku	12
+Lake Saarijärvi	Saarijärvi	11
+Lake Tōfutsu	Tōfutsu-ko|Tōfutsu	25
+Lake Konsu	Konsu	12
+Lake Kreda	Kreda
+Lake Liqenat	Lake Lićenat|Liqenat
+Honnamana Kere		19
+Vernagt-Stausee		6
+Kuohijärvi		11
+El Pino Lake	Laguna El Pino|El Pino
+Bateti Lake	Bateti
+Xiechi Lake	Xiechi	4
+23rd July Lake	23rd July
+Laguna del Inca		16
+Lake Kavadi	Kavadi	12
+Kisejärv	Kisõjärv	12
+Lake Komsomolskoye	Kiimajärvi|Komsomolskoye Lake|Komsomolskoye	3
+Lake Buluan	Buluan
+Loch Coruisk		10
+Ratasjärv		12
+Lake Lavassaare	Lavassaare	12
+Lago di Tenno		6
+Lagoa Mangueira	Laguna Mangueira
+Lake Lõõdla	Lõõdla	12
+Lake Nõuni	Nõuni	12
+Bolshoye Topolnoye		3
+Lake Lyokshmozero	Lyokshmozero	3
+Gavdnjajávri		17
+Østensjøvannet		17
+Laguna Celeste		24
+Tuzkan Lake	Tuzkan
+Viiksinselkä		3
+Pikkjärv		12
+Kuusamojärvi		11
+Rush Lake	Rush	30
+Lake Parinacochas	Parinacochas	29
+Lake Sorapiss	Lake Sorapis|Sorapiss	6
+Laguna di Orbetello		6
+Walchsee		13
+Anchar Lake	Anchar	19
+Lake Manouane	Lac Manouane|Manouane	1
+Haleji Lake	Halaji Lake|Haleji Dhand|Haleji	30
+Laguna Brava
+Loch Mealt		10
+Tuyajto Lake	Laguna Tuyajto|Tuyajto	16
+Lake Gunung Tujuh	Danau Gunungtujuh|The Seven Mountain Lake|Gunung Tujuh	28
+Hemlock Lake	Hemlock	2
+Onondaga Lake	Onondaga	2
+Lough Tay		26
+Itishpes	Lake Alakol|Lake Itishpes|Ïtişpestiñ Alaköli|Ïtişpes|Lake Ïtişpes	8
+Lake Suesca	Laguna de Suesca|Suesca
+Llancanelo Lake	Llancanelo	23
+Lake Tolvayarvi	Tolvayarvi|Tolvajärvi	3
+Lake Akkol	Akkol	8
+Kyzylkol		8
+Lake Afennourrir	Afennourir|Afennourrir
+Lac de Gafsa	Gafsa Lake
+Kausar Nag		19
+Lago di Bomba		6
+Lake Tsagan-Khak	Озеро Цаган-Хаг|Цаһан Хаг|Цыган-Хаг|Tsagan-Khak|Цаган-Хаг	3
+Malye Chany		3
+Lake Czorsztyn	Czorsztyn	20
+Sääksjärvi	Lake Sääksjärvi|Lake Sääksjärvi (Hyvinkää)|Lake Sääksjärvi (Nurmijärvi)|Sääksjärvi (Hyvinkää)|Sääksjärvi (Nurmijärvi)|Lake Sääksi	11
+Gour de Tazenat		32
+Lake Utonai	Kim-un-to|Kimke-to|Utnay-to|Utonai-numa|Utsunai-numa|Utonai	25
+Loweswater		10
+Blue Mountain Lake	Blue Mountain	2
+Vishansar Lake	Visan Sar|Vishan Sar|Vishansar	19
+Ełk Lake	Jezioro Ełckie|Ełk	1,20
+Gil Sar		19
+Fälensee	Fählensee	5
+Turracher See		13
+Brennersee		13
+Lake Seyfe	Seyfe	18
+Viddalsdammen		17
+Paravur Lake	Paravur Kayal|Paravur	19
+Vilsalpsee		13
+Woblitzsee		9
+Lake Obernberg	Obernberger See|Obernberg	13
+Großer Wariner See		9
+Jonsvatnet		17
+Küläjärv	Plaani Külajärv	12
+Lake Toho	Lake Toho, Benin|Lac Toho|Toho
+Lake Saint Francis	lac St-François|Saint Francis	1,2
+Vestvannet		17
+Pöyrisjärvi	Bievrrašjávri	11
+Strondafjorden		17
+Vangsvatnet		17
+Nordmannslågen		17
+Lake Nar	Acıgöl|Nar	18
+Pookode Lake	Pookode	19
+Loch Muick		10
+Lelång		7
+Lievestuoreenjärvi		11
+Livadh Lake	Štrbačko Lake|Livadh
+Wood Lake	Wood	1
+Vastrapur Lake	Narsinh Mehta Lake|Vastrapur	19
+Virginia Water	Virginia Water Lake	10
+Lake Bathurst	Lake Bathurst (New South Wales)|Lake Bathurst, New South Wales, Australia|Bathurst	15
+Maota Lake	Maotha Lake|Maota	19
+Kudaikol		8
+Barsakelmes Lake	Barsakelmes	8
+Ulsoor Lake	Halasuru lake|Ulsoor	19
+Lake Bolluk	Bolluk Gölü|Bolluk	18
+Emanda		3
+Mercer Lake	Mercer Subglacial Lake|Mercer	21
+Llyn Cerrig Bach		10
+Kennedy Lake	Kennedy	1
+Haldensee		13
+Öjendorfer See		9
+Massower See		9
+Kleiner Arbersee		9
+Comox Lake	Comox	1
+Canim Lake	Canim	1
+Cameron Lake	Cameron	1,2
+Helenesee		9
+St Mary's Loch	Saint Marys Loch	10
+Lough Arrow		26
+Hopfensee		9
+Oberpfuhl		9
+Loch Dochfour	An Eadarloch|Loch Dabhach a' Phùir	10
+Loch Enoch		10
+Tahiryuaq	Ferguson Lake	1
+Convict Lake	Convict	2
+Lake Xochimilco	Xochimilco
+Lake Leśnia	Leśnia	20
+Lago di Piano		6
+Two Ocean Lake	Two Ocean	2
+Wildensee		13
+Max-Eyth-See		9
+Crivitzer See		9
+Mummy Pond
+Muuratjärvi	Muurajärvi|Muuramejärvi	11
+Western Brook Pond		1
+Deer Lake	Deer	1
+Lake Sandoval	Sandoval	29
+Rondvatnet		17
+Lake Carhuacocha	Carhuacocha	29
+Lake Kanyaboli	Kanyaboli
+Lake Macquarie	Macquarie	15
+Mirror Lake	Mirror|Mirror Lake (Clackamas County, Oregon)	2
+Lake Linow	Danau Linow|Linow	28
+Barniner See		9
+Ströms vattudal		7
+Demenzsee	Demenz-See	9
+Parqu Qucha		24
+Frances Lake	Frances	1
+Lac de Géronde		5
+Lac de Sauvabelin		5
+Gjersjøen		17
+Nøklevann		17
+Lago di Santa Croce		6
+Beothuk Lake	Red Indian Lake|Beothuk	1
+Aïn Hanech	Ain El Ahnech
+Tangeum Lake	Tangeum
+Dziani Dzaha		32
+Lake Khaiyr	Khaiyr	3
+Lake Ballivián	Ballivián	24
+Sproat Lake	Sproat	1
+Leigh Lake	Leigh	2
+Kirchsee		9
+Lake Mendota	Mendota	2
+Laguna Blanca
+Gudelacksee		9
+Kamencové jezero
+Aursjoen		17
+Kalandsvatnet		17
+Kallvatnet	Gaallajaevrie	17
+Øymarksjøen		17
+Bjornesfjorden		17
+Heggmovatnet		17
+Forsvatnet	Gårttjejávrre	17
+Krutvatnet	Kruvhtegenjaevrie	17
+Eimhjellevatnet		17
+Lech dl Dragon		6
+Lake Ngardok	Ngardok
+Bowman Lake	Bowman	2
+Lomivatnet	Loamejávrre|Låmivatnet	17
+Nuevo Mundo Lake	Nuevo Mundo	24
+Lake Ardibbo	Ardibbo
+Einfelder See		9
+Eidvatnet	Eidevatnet|Eidsvatnet	17
+Loch Tulla		10
+Haidersee		6
+Loch Laidon	Loch Lydon	10
+Åraksfjorden		17
+Langvatnet		7,17
+Korssjøen		17
+Geavdnjajávri		17
+MacAlpine Lake	MacAlpine	1
+Sylvan Lake	Sylvan	1,2
+Lago di Tom		5
+Seeburger See		9
+Tarjanne	Tarjannevesi	11
+Neuklostersee	Neukloster See	9
+Tulemalu Lake	Tulemalu	1
+Tüttensee		9
+Schlachtensee		9
+Cospudener See	Lake Cospuden	9
+Goossee	Goos See	9
+Windebyer Noor		9
+Rachelsee	Rachel See	9
+Breitlingsee		9
+Lago di Cei		6
+Chenghai Lake	Chenghai	4
+Walker Lake	Walker|Walker Lake (Northwest Arctic, Alaska)	2
+Mare aux Vacoas
+Lac de Payolle	Payolle Lake	32
+Lac de Sylans		32
+Lotus Pond, Kaohsiung	Liân-tî-thâm|Rentanha|Lotus Pond
+Honey Lake	Lake Derby|Honey	2
+Lago di Canterno		6
+Lac du Bouchet		32
+Lake Ter	Lac Ter|Ter	5
+Lützelsee		5
+Lake Waikare	Waikare	21
+Kjemåvatnet	Giebbnejávrre	17
+Nelaug		17
+Lai da Palpuogna	Palpuognasee	5
+Lake Yurkhyamyayarvi	Yurkhyamyayarvi|Jyrhämäjärvi	3
+Kintla Lake	Kintla	2
+Gákkajávri	Gaggajavri	17
+Albysjön		7
+Store Bjørnevatn		17
+Alnsjøen	Alungen|Alungsjøen	17
+Wandlitzer See		9
+Ingeringsee		13
+Hettefjorden		17
+Geađgejávri		17
+Alsvågvatnet		17
+Kalvvatnet	Gaejsienjaevrie	17
+Lochinvar		10
+Anderson Lake	Anderson	1
+Iffigsee		5
+Boračko jezero	Boračko Lake	31
+Shannon Pot	Log na Sionna	26
+Hovsvatnet		17
+Feforvatnet		17
+Lac de Champex		5
+Holmevatnet	Holmevatn	17
+Gusvatnet	Stoerenjuananjaevrie	17
+Famvatnet	Faepmiejaevrie|Famnvatnet	17
+Gangåsvatnet	Gagnåsvatnet	17
+Gyvatn		17
+Andkjelvatnet		17
+Holskardvatnet		17
+Botnsvatnet		17
+Virdnejávri		17
+Láhpojávri		17
+Sálganjávri		17
+Hartevatn		17
+Lac de Grand-Lieu		32
+Loch Scaven	Loch Sgamhain	10
+Loch Watten		10
+Lough Eske		26
+Kilefjorden		17
+Sibbersdorfer See		9
+Bolagen		17
+Daningen	Daarenege	17
+Almåsgrønningen		17
+Flakavatnet		17
+Nilsebuvatnet		17
+Arstaddalsdammen		17
+Juklavatnet		17
+Blåmannsisvatnet		17
+Hopvatnet		17
+Patenggang Lake	Situ Patengan|Patenggang	28
+Deoria Tal		19
+Yngaren		7
+Tasersuatsiaq	Lake Ferguson|Taserssuatsiaq
+Hiidenvesi		11
+Edlandsvatnet		17
+Elter Water	Elterwater	10
+Engeren		17
+Rubikiai Lake	Rubikiai	27
+Holmavatnet		17
+Väsman	Lake Väsman	7
+Lake Karapiro	Karapiro	21
+Vidra Lake	Vidra
+Lac de Remoray		32
+Lago di Chiusi	Lake Chiusi	6
+Grand Large
+Lake Yedigei	Jodzi|Yedigei
+Oberblegisee		5
+Egelsee	Egelsee (Aargau)|Ägelsee	5
+Sämtisersee		5
+Lac des Taillères		5
+Shoshone Lake	Shoshone	2
+Lake Turner	Turnersee|Turner	13
+Alksnaitis	Lake Alksnaitis	27
+Soluntakh		3
+Lake Suigetsu	Suigetsu	25
+Lemonsjøen		17
+Øvre Hein		17
+Skogseidvatnet		17
+Großes Meer		9
+Großer Priepertsee		9
+Falcon Lake	Falcon	1
+Forlidas Pond
+Cololo Lake	Laguna Cololo|Cololo	24
+Cucao and Huillinco		16
+Ontojärvi – Nurmesjärvi		11
+Bhrigu Lake	Bhrigu	19
+Lossivatnet	Loasejávri	17
+Feldberger Haussee	Haussee	9
+Lake Balinsasayao	Balinsasayao
+Lake Bulusan	Bulusan
+Lake Choclococha	Laguna Choclococha|Choclococha	29
+Nong Fa Lake	Nong Fa
+Bernic Lake	Bernic	1
+Lake Järlepa	Järlepa	12
+Namsvatnet	Nååmesjenjaevrie	17
+Tebesjuak Lake	Tebesjuak	1
+Mallery Lake	Mallery	1
+Shchuchye	Shchuch'ye Ozero	8
+Ebeyty		3
+Baalensee		9
+Ewiges Meer		9
+Melincué Lake	Melincué	23
+Mochou Lake	Lake Mochou|Mochou	4
+Iisvesi		11
+Muojärvi	Muojärvi (Kuusamo)	11
+Lake Gunn	Ōtāpara|Gunn	21
+Lake Heron	Heron	21
+Nuorajärvi	Nuorajärvi (Ilomantsi)	11
+Tristacher See		13
+Tobechytske Lake	Tobechytske|Tobechikskoe	3
+Ajawaan Lake	Ajawaan	1
+Leppävesi		11
+Kaminak Lake	Kaminak	1
+Luoma Lake	Luoma	4
+Madum Lake	Madum
+Mananchira		19
+Diamond Lake	Diamond	2
+Ranseren	Bije-Ransarn|Bijjie Raentsere	7,17
+Geatnjajávri	Gednjevannet	17
+Litlumvatnet	Jovsjaevrie|Lill-Uman|Litle Umvatnet	7,17
+Steinslandsvatnet		17
+Leirvatnet		7,17
+Kleinpritzer See	Klein Pritzer See	9
+Lake Nüpli	Nüpli	12
+Lake Tihu	Tihu	12
+Lake Tissongo	Lac Tinsogo|Tissongo
+Nugguren		17
+Samsjøen		17
+Vuotjärvi	Vuotjärvi (Kuopio)	11
+Ukonvesi		11
+Ullavanjärvi	Ullavanjärvi (Kokkola)|Ullavanjärvi (Ullava)	11
+Toisvesi	Toisvesi (Virrat)	11
+Upvan Lake	Upavan Lake|Upvan	19
+Undu Bay		12
+Lake Räätsma	Räätsma	12
+Wendsee		9
+Großer Mützelburger See		9,20
+Jabelscher See		9
+Väinjärv		12
+Vesijako	Vesijakaa|Vesijakojärvi	11
+Karijärv		12
+Lake Acucocha	Aququcha|Acucocha	29
+Tinnhølen		17
+Vavatn		17
+Juparanã Lagoon	Lagoa Juparanã
+Lake Sulunga	Bahi Swamp|Sulunga
+Lammasjärvi	Lammasjärvi (Kuhmo)	11
+Lake Balanan	Balanan
+Langesjøen		17
+Kaylana Lake	Kaylana	19
+Khanbulanchay reservoir	Xanbulaq Su Anbarı
+Kikkajärv	Suurjärv	12
+Kotychi	Kotychi lagoons|Limnothalassa Kotychi - Alyki Lechainon	14
+Krok Lake	Krok
+Kroner Lake	Kroner
+Lake Uljaste	Uljaste	12
+Lake Urru	Adacuo|Addan-tso|Chuke Hu|Jagok Co|Jagok Tso|Urru Co|Uru tso|Wurucuo|Urru Lake	4
+Lake Zvezda	Zvezda
+Busani		3
+Rotvatnet	Nervatnet|Ruohtsajávrre	17
+Čorotjávri	Čårutjavri	17
+Russvatnet		17
+Lysvatnet	Čáhppesjávri	17
+Gjesåssjøen		17
+Vurrusjøen		17
+Lago di Toblino		6
+Lago della Busalletta		6
+Karna Lake	Karna	19
+Lake Sevettijärvi	Čeʹvetjäuʹrr|Čeavetjávri|Čevetjävri|Sevettijärvi (Inari)|Sevettijärvi	11
+Lago di Cama	Lagh de Cama	5
+Pastos Grandes Lake	Hatun Wayllaqucha|Laguna Pastos Grandes|Pastos Grandes	24
+Tustumena Lake	Tustumena	2
+Lake Kamnarok	Kamnarok
+Lake Kauru	Kauru	12
+Lake Miers	Miers
+Shamkir reservoir	Shamkhorskoye Vodokhranilishche
+Khummi		3
+Lake Sonfon	Sonfon
+Lyseren		17
+Immalanjärvi		3,11
+Kuolimo		11
+Kvesjøen		17
+Vestre Bjonevatnet		17
+Leksdalsvatnet		17
+Sjælsø
+Rauddalsvatnet	Rauddalsvatn	17
+Kenon	Lake Kenon	3
+Lake Smaller Ritsa	Smaller Ritsa
+Lake Bile	Bile Ozero|Bile
+Røyrvatnet	Rávddojávrre	17
+Kaiafas Lake	Kaiafas	14
+Lake Afambo	Afambo
+Lake Kozhozero	Kozhozero	3
+Loch Chon	Loch a Choin	10
+Lake Ōmāpere	Ōmāpere	21
+Lake Temagami	Lake Tamigami|Lake Timagami|Temagami	1
+Kamilukuak Lake	Kamilukuak	1
+Buresø
+Lake Käsmu	Käsmu	12
+Sutlepa Sea	Sutlepa meri	12
+Lake Meelva	Meelva	12
+Kurgjärv		12
+Kärnjärv		12
+Bakhira Sanctuary		19
+Lakhtinsky Razliv	Konnunlahti|Lake Lakhta	3
+Mirower See		9
+Eldrevatnet	Eldrevatn	17
+Lago di Candia		6
+Saarijärvi crater		11
+Lac Lioson		5
+Milluni Lake	Milluni	24
+Princess Mary Lake	Princess Mary	1
+Lake Elistvere	Elistvere	12
+Gaspereau Lake	Gaspereau	1
+Juovvajávri		17
+Rágesjávri		17
+Bajit Spielgajávri		17
+Stuorajávri		17
+Vuolit Spielgajávri		17
+Nuorbejávri		17
+Lille Lungegårdsvannet		17
+Gardsjøen	Gárddebealjávri|Gardebæljavri|Lille Garsjøen	17
+Quenzsee		9
+Lake Kerinci	Kerinchi|Danau Kerinci|Kerinci	28
+Gull Lake	Gull	1
+Lake Tașaul	Tașaul
+Gjevillvatnet	Gjevilvatnet	17
+Lake Kundi	Kundi
+Käbelicksee		9
+Labussee		9
+Burgseeli	Burgseewli	5
+Ranu Pani	Ranupani|Ranu Pane	28
+Stensjön, Tyresta	Stensjön	7
+Klinje Lake	Klinje	31
+Zasavica Special Nature Reserve	Zasavica
+Lake Paralimni	Paralimni|Lake Ougria|Ougria	14
+Lake Dystos	Dystos lake|Dystos	14
+Seebensee		13
+Llyn Idwal		10
+Lough Sillan		26
+Hankavesi	Hankavesi (Hankasalmi)	11
+Lake Kitezh	Kitezh
+Hahnensee	Lej dals Chöds	5
+Hallangen		17
+Hamirsar Lake	Hamirsar	19
+Lago di Santa Giustina		6
+Llyn Padarn		10
+Ulansuhai Nur	Lake Ulansuhai	4
+Lake Rożnów	Rożnów	20
+Rudrasagar Lake	Rudrasagar	19
+Arojärv	Arujärv	12
+Lake Auksi	Auksi	12
+Širvėna Lake	Širvėnos Lake|Širvėna	27
+Donje Bare		31
+Štirinsko Lake	Štirinsko	31
+Chaka Salt Lake	Caka Yanhu|Chaka Salt	4
+Åmänningen		7
+Palokkajärvi	Palokkajärvi (Jyväskylä)|Palokkajärvi (Jyväskylän maalaiskunta)	11
+Lej da la Tscheppa		5
+Doo Lough, County Mayo	Doo Lough	26
+Enonvesi	Ala-Enonvesi|Enonvesi (Enonkoski)|Enonvesi (Saimaa)	11
+Chiriquí Lagoon	Laguna Chiriquí
+Farum Lake	Farum Sø|Farum
+Loch Veyatie	Loch Mheathadaidh	10
+Qalghanlu
+Lago del Barbellino Naturale		6
+Lake Predil	Lago del Predil|Predil	6
+Lake Alleghe	lago d'Alleghe|Alleghe	6
+Lake Paidra	Paidra	12
+Laguna Glaciar	Glaciar Lake	24
+Laguna de la Cocha
+Zhaksykylysh		8
+Köyliönjärvi	Lake Köyliö|Lake Köyliönjärvi|Köyliönjärvi (Köyliö)|Köyliönjärvi (Säkylä)	11
+Lake Diatas	Diatas	28
+Kishi Torangyl		8
+Lough Gowna		26
+Lough Cullin		26
+Lake Hala	Har Lake|Hala	4
+Spanggur Tso	Bangkor Co|Maindung Co|Mandongcuo|Mendong tso|Spanggur Co|Spanggur Lake|Maindong Co	4
+Kulykol		8
+Lake Lizhmozero	Ozero Lizhmozero|Lizhmozero	3
+Upper Lough Erne		10
+Sorsavesi	Sorsavesi (Leppävirta)|Sorsavesi (Pieksämäki)	11
+Aculeo Lagoon		16
+Sädvvájávrre	Sädvajaure	7
+Puttalam Lagoon
+Rotelsee	Rotelschsee	5
+Lake Paatari	Paadar|Pááđáár|Paadarjärvi|Paatari|Paatari (Inari)	11
+Lake Bant	Bant	9
+Ashchykol	Ashchikol	8
+Lake Kretuonas	Kretuonas	27
+Amisk Lake	Amisk	1
+Brûlé Lake	Brûlé	1
+Lake Couchiching	Couchiching	1
+Leekstermeer
+Laguna de los Pozuelos Natural Monument		23
+Parsteiner See		9
+Diexi Lake	Diexi	4
+Kaukajärvi		11
+Lake Manzherok	Manzherokskoye Lake|Manzherok	3
+Sea Eye Lake	Sea Eye	3
+Kathleen Lake	Kathleen	1
+Rakwa Tso		4
+Kak		8
+Lake Samilpo	Samil Lagoon|Samilpo
+Lake Rawa Pening	Rawa Pening Lake|Rawa Pening	28
+Isa Lake	Isa	2
+Lake Jūsan	Jusanko|Lake Jusanko|Jūsan	25
+Lake Akkeshi	Akkeshi-ko|Akkeshi	25
+Khushal Sar		19
+Agzybirchala	Davachi limany
+Hechtsee	Hecht See	13
+Neustädter See		9
+Laguna de Rocha
+Lake Karataş	Karataş Gölü|Karataş	18
+Lake Haçlı	Lake Bulanık|Haçlı	18
+Osoyoos Lake	Forks Lake|Osooyos Lake|Osoyos Lake|Osoyoos	1,2
+Palak Dil		19
+Dabusun Lake	Dabasun Lake|Dabasun Nor|Dabsan Hu|Dabsan Lake|Dabsun Hu|Dabsun Lake|Dabusun Nor|Dabuxun Hu|Dabuxun Lake	4
+Kishi Shabakty	Small Chebachye	8
+Barak Kol	Ozero Barakkol'	8
+Blindsee		13
+Laudachsee		13
+Grünsee		5,9
+Borgwallsee		9
+Stolpsee		9
+Cambser See		9
+Groß Glienicker See		9
+Skjerjavatnet		17
+Lake Palas Tuzla	Palas Tuzla	18
+Cona Lake	Tso Nak|Cuona Hu|Cuona Lake|Nag Co|Tsonag Lake|Cona	4
+Chełmża Lake	Jezioro Chełmżyńskie|Chełmża	20
+Lake Rudnickie Wielkie	Jezioro Wielkie Rudnickie|Rudnickie Wielkie	20
+Skjervangen		17
+Pieksänjärvi	Pieksäjärvi	11
+Medvezhye		3
+Tajzara Lake	Lake of Taxara|Tajzara	24
+Yangzong Lake	Lake Yangzong|Yangzong	4
+Venna Lake	Venna	19
+Yulton Lake	Yulton	16
+Lake Aricota	Aricota	29
+Lake Neepaulin	Neepaulin	2
+Rore		17
+Lille Rostavatnet	Vuolit Rostojávri|Lille Rostavatn	17
+Losna		17
+Syndle		17
+Skasen		17
+Valldalsvatnet		17
+Sølensjøen		17
+Torfinnsvatnet		17
+Ørsdalsvatnet		17
+Lygne		17
+Muanenguba Lakes	Manengouba Lakes
+Posadas Lake	Posadas	23
+Tule Lake	Tule	2
+Øgderen	Hemnessjøen	17
+Lleulleu Lake	Lago Ranquilhue|Lleulleu	16
+Lake Mitococha	Mituqucha|Mitococha	29
+Loch Na Fooey		26
+Loch Treig		10
+Longmu Lake	Longmucuo|Lungmu Tso|Tsaggar Tso|Lungmu Co|Longmu	4
+Noodasjärv		12
+Lulusar	Lulu Sar|Lalusar|Lulu Sir|Lulusar Jheel|Lulusir|Lulusar Lake	30
+Rasikbil		19
+Sattal	Sat Tal	19
+Senchal Lake	Senchal	19
+Veeranpuzha		19
+Laguna Miñiques	Lago Miniques	16
+Glencar Lough		26
+Lough Beagh		26
+Durga Sagar
+Lake Gistova	Drakolimni of Gistova|Drakolimni of Grammos|Gistova|Gkistova|Lake Gkistova	14
+Altybaysor		8
+Karasor, May District	Karasor	8
+Laknavaram Lake	Laknāvaram Cheruvu|Laknavaram	19
+Kyzyltuz		8
+Teniz, Mendykara District		8
+Gadisar Lake	Gadaria Lake|Gadhisar Lake|Gadi Sagar|Gadisagar|Gadsisar Lake|Jaisalasar Lake|Gadisar	19
+Lake Mulehe	Mulehe
+Lake Mihindi	Mihindi
+Suturuokha	Ozero Suturuokha	3
+Tortum Gölü		18
+Suolojávri		17
+Surinsar Lake	Surinsar	19
+Lake R'Kiz	Lake Cayar|Lake Cayor|Lac Cayor|Lac Rkîz|بحيرة اركيز|R'Kiz
+Maguri Motapung Beel	Maguri Beel	19
+Samaguri Beel		19
+Lake Mellah	Ga'raet el Melha|Mellah
+Ziernsee		9
+Gun Lake	Gun	1
+Lac Blanc	Lac Blanc (Orbey)	32
+Lake Otradnoye	Otradnoe|Otradnoye	3
+Peetzsee		9
+Zireiner See		13
+Alouette Lake	Lillooet Lake|Alouette	1
+Aasee		9
+François Lake	François	1
+Alta Lake	Alta	1
+Loch Loyal	Loch Laghail	10
+Lostener See		9
+Lower Buckhorn Lake	Lower Buckhorn	1
+Luckower See		9
+Längsee		9,13
+Chilliwack Lake	Chilliwack	1
+Ekityki	Lake|Lake Ekityki	3
+Loch Eigheach		10
+Lake Poteriteri	Poteriteri Lake|Potiritiri|Poteriteri	21
+Conventer See		9
+Lake Malchow	Malchower See|Malchow	9
+Corani Lake	Laguna Corani|Corani	24
+Madhobpur Lake	Madhabpur Lake|Madhobpur
+Afritzer See		13
+Ozette Lake	Swan Lake|Lake of the Sun|Lake Webster|Ka-houk|Lake Ozette|O-se-ilth|Osette Lake|Ozette	2
+Taypi Chaka Quta		24
+Garsjøen	Gárddajávri	17
+Lac de Chalain		32
+Schwendisee		5
+Malheur Lake	Malheur	2
+Mowich Lake	Crater Lake|Mowich	2
+Lac Leamy		1
+Lake Libanda	Libanda lake|Libanda
+Magaguadavic Lake	Magaguadavic	1
+Lake Massawippi	Lac Massawippi|Massawippi	1
+Lake Maurepas	Maurepas	2
+McArthur Lake	McArthur	1
+Meech Lake	Lac Meech|Meech	1
+Brielse Meer
+Dabelowsee		9
+Lake Dai	Dai Hai|Lake Daihai|Dai	4
+Dambecker See		9
+Lake Danao	Danao
+Dittligsee		5
+Mormon Lake	Mormon	2
+Zeller See		9
+Frillensee	Frillen-See	9
+Winefred Lake	Winefred	1
+Soppensee		5
+Seeli	Seeli (Seelisberg)|Seelisbergsee	5
+Uebeschisee		5
+Lake Frías	Laguna Frías|Frías	23
+Chibougamau Lake	Lake Chibougamau|Chibougamau	1
+Lake Dâmbovița	Dâmbovița
+Lake Hyōko	Hyō Ko|Hyōko	25
+Lake Tornow	Tornowsee|Tornow	9
+Lake Blanche	Blanche	15
+Lagoa de Óbidos
+Aleknagik Lake	Lake Aleknagik|Aleknagik	2
+Lake Bacalar	Bacalar
+Lake Rivadavia	Lago Rivadavia|Rivadavia	23
+Redberry Lake	Redberry	1
+Lake Rerewhakaaitu	Lake Rere|Rerewhakaaitu	21
+Lake Turna	Keşiş Gölü|Turna Lake|Turna	18
+Kirch Stücker See	Kirchstücker See	9
+Klostersee	Kloster-See	9
+Emma Matilda Lake	Emma Matilda	2
+Lake Muskoka	Muskoka	1
+Niedersonthofener See	Niedersonthofner See|Niedersonthofen Lake	9
+Neves-Stausee	Lake Neves|Lake Lappach	6
+Lake Matheson	Matheson	21
+Lake Vermilion	Vermilion	2
+Wallersee		13
+Lake Rotomā	Rotomā	21
+Børsvatnet	Bođatjávri	17
+Soinsee	Soin See	9
+Günzer See		9
+Hafnersee		13
+Hafravatn
+Moorsee		9
+Faulvatnet	Låddejávrre	17
+Austdalsvatnet		17
+Funnsjøen		17
+Vigdarvatnet		17
+Leinavatnet	Leinavatn	7,17
+Bleikvatnet		17
+Hamlagrøvatnet		17
+Ingelsvatnet		17
+Havdalsvatnet	Haavhtere	17
+Fjergen		17
+Lankower See		9
+Lech Sant		6
+Wellsee		9
+Weinfelder Maar	Totenmaar	9
+Fuhlensee		9
+Dieksee		9
+Eidsvatnet		17
+Heidensee		9
+Hammervatnet		17
+Andorsjøen	Aantesjaevrie	17
+Bjølsegrøvvatnet		17
+Höftsee		9
+Straussee		9
+Sturgeon Lake	Sturgeon	1
+Gravatn	Gravatnet	17
+Juvatn	Gjuvvatnet	17
+Fustvatnet		17
+Lough Bane		26
+Lake Eiði	Eiði
+Squam Lake	Asquam Lake|Squam	2
+Stappitzer See	Stappitzersee	13
+Stempflesee		9
+Wildsee		9,13
+Juyan Lake	Juyan	4
+Burgsee		9
+Heiliger See		9
+Bolzer See		9
+Höglwörther See		9
+Loch Einich	Loch Eanaich	10
+Lewis Lake	Lewis	2
+Hintersteiner See		13
+Ostorfer See		9
+Boocksee	Book See	9
+Borkower See		9
+Loch Naver	Loch Nabhair	10
+Takla Lake	Takla	1
+Camminer See		9
+Domjüchsee		9
+Medeweger See		9
+Windgfällweiher		9
+Wolgastsee		9
+Lake Way	Way	15
+Lac La Loche		1
+Lake Sidenreng	Taparang Sidenreng|Sidenreng	28
+Lac de Montbel		32
+Lac de Nantua		32
+Lac de Paladru		32
+Lago di Piediluco		6
+Lake Sidi Mohamed Benali	Sidi Mohamed Benali lake|Lac de Sidi Mohamed Benali|Sidi Mohamed Benali
+Kirkjuvatn
+Drewensee		9
+Lake Walker	lac Walker|Walker	1
+Lake Waiau	Waiau	2
+Snag Lake	Snag	2
+North Tea Lake	North Tea	1
+Tominé Reservoir
+Slender West Lake	West Lake|Slender Lake|Baoyang Creek|Baoyang River|Baozhang Canal|Baozhang Creek|Baozhang River|Changchun River|Narrow West Lake	4
+Lac du Lauvitel		32
+Canower See		9
+Carwitzer See		9
+Hubbard Lake	Hubbard	2
+Nordre Bjøllåvatnet	Bajep Ruovdajávrre	17
+Laghi del Gorzente		6
+Lake Lupche	Lupche	3
+Ältasjön		7
+Ältaren		7
+Cazenovia Lake	Cazenovia	2
+Fisklausvatnet	Guoledisjávrre|Fiskeløysvatnet	17
+Besenreepsee	Besenreep-See	9
+Inner-Sildvikvatnet	Ruoidnajávri	17
+Horndalsvatnet	Tjoarvekjávrre	17
+Grindsjön		7
+Öran		7
+Hammarby Sjö		7
+Fellvatnet		17
+Stolper See		9
+Årsjön, Tyresta	Årsjön	7
+Hüttnersee	Hüttenerweiher|Hüttnerseeli	5
+Dämeritzsee		9
+See Döpe	Döpe	9
+Hjertvatnet	Vájmmojávrre	17
+Evangervatnet		17
+Grovatnet		17
+Iptojávri		17
+Andfiskvatnet		17
+Grønvatnet		17
+Holden		17
+Gebidumsee	Gibidumsee	5
+Krivoye Lake	Krivoye	3
+Gilten		17
+Kilvatnet	Ráhpukjávrre	17
+Hoklingen		17
+Båvrojávrre	Bovrojávri	7,17
+Grøningen		17
+Gjømmervatnet		17
+Flatningen		17
+Flensjøen		17
+Skogvollvatnet		17
+Birkelandsvatnet	Byrkjelandsvatnet	17
+Loch Trool	Loch an t-Sruthail	10
+Loch Ruthven		10
+Jengelvatnet	Giengelvihke	17
+Geitsjøen		17
+Lago di Occhito		6
+Gåsvatnet	Sarvejællanjaevrie	17
+Fleinsendin		17
+Kjelvatnet	Kjelvatnet i Ballangen	17
+Kvitvatnet		17
+Elsvatnet	Aalesjaevrie	17
+Finnknevatnet	Saemienboelve	17
+Hostovatnet		17
+Austrumdalsvatnet		17
+Endestadvatnet		17
+Storskogvatnet		17
+Innsvatnet		17
+Bogvatnet	Tjoamodisjávrre	17
+Bleiksvatnet	Storvatnet|Bleikvatnet	17
+Kumlevollvatnet	Kongevollvatnet	17
+Fossemvatnet		17
+Håsjøen		17
+Hofreistæ		17
+Kjerringvatnet	Aahkanjaevrie	17
+Damdama Lake	Damdama	19
+Dawa Lake	Dawa tso|Dawacuo|Dawa Co|Dawa	4
+Karwowo Lake	Karwowo	20
+Dhanmondi Lake	Dhanmondi
+Tullingesjön		7
+Tullan		7
+Öljaren		7
+Tisnaren		7
+Långsjön, Älvsjö	Långsjön	7
+Stora Skogssjön		7
+Getaren		7
+Fiskelausvatnet	Guelehtsjaevrie	17
+Chamcook Lake	Chamcook	1
+Club Lake	Club
+Waskesiu Lake	Waskesiu	1
+Annasee		9
+Lake Inba	Imba-numa|Inbanuma|Lake Imba|Inba	25
+Großer Stadtsee		9
+Nehmitzsee		9
+Nussensee		13
+Malmsjön		7
+Karats		7
+Romer Lake	Romer
+Gobenowsee		9
+Goldensee		9
+Lake Wilkie	Wilkie	21
+Grimkesee		9
+Grimnitzsee		9
+Kivesjärvi	Kivesjärvi (Paltamo)	11
+Pillersee	Piller See	13
+Ankarvattnet		7
+Lake Lidzbark	Lidzbark	20
+Loch of Strathbeg		10
+Askjelldalsvatnet	Askjellsdalsvatnet	17
+Beaver Lake	Lac aux Castors|Beaver	1
+Lake Yastrebinoye	Yastrebinoye Lake|Yastrebinoye	3
+Palovesi	Palovesi-Jäminginselkä|Palovesi (Ruovesi)	11
+Dingle Lake	Dingle
+Hasensee		5
+Dlinnoye Lake	Langen|Dlinnoye
+Werdenbergersee		5
+Laaxersee	Lag Grond	5
+Lej da Vadret		5
+Bettenauer Weiher	Bettenauerweier	5
+Trollvatnet		17
+Raudvatnet		17
+Vinjevatn		17
+Sluŋkajávrre	Sluņkajávrre|Šluŋkkajávri	17
+Langavatnet		17
+Tordsvatnet		17
+Glaswaldsee	Glaswald-See	9
+Groß Upahler See	Upahler See	9
+Großer Fürstenseer See		9
+Großer Peetscher See	Großer Peetschersee	9
+Großer Plessower See		9
+Großer Pälitzsee		9
+Großer Wummsee		9
+Kukkia	Kukkiajärvi	11
+Fena Lake	Fena	2
+Høvringsvatnet		17
+Colleen Lake	Lake Colleen|Colleen
+Collerson Lake	Collerson
+Concordia Subglacial Lake	Concordia Subglacial
+Cormorant Lake	Cormorant	1
+Mechower See		9
+Spilauersee	Spilauer See	5
+Besh-Tash Lake	Besh-Tash
+Bjørnsjøen		17
+Lake Carey	Carey	15
+Lake Apo	Apo
+Lake Boeckella	Boeckella
+Lake Buddha	Buddha
+Lake Cachí	Cachí
+Sandsjøen		17
+Ullerentjernet		17
+Rokosjøen		17
+Skjærsjøen		17
+Basalt Lake	Basalt
+Juklevatnet		17
+Østernvann		17
+Engervannet		17
+Fahrlander See		9
+Fauler See		9
+Feisnecksee		9
+Riemer See		9
+Muskrat Lake	Muskrat	1
+Storvatnet		17
+Arch Pond		10,16
+Attawapiskat Lake	Attawapiskat	1
+Lake Tasiujaq	lac Guillaume-Delisle|lac Tasiujaq|Richmond Gulf|Tasiujaq	1
+Mara Lake	Mara	1
+Midge Lake	Midge
+Lake Pabra	Pabra	3,12
+Mir Alam Tank		19
+Missinaibi Lake	Missinaibi	1
+Forstsee		13
+Gemündener Maar		9
+Lake Joyce	Joyce
+Lake Petersdorf	Petersdorfer See|Petersdorf	9
+Nostoc Lake	Nostoc
+Triftsee		5
+Lake Usvyaty	Ozero Usvyatskoye|Usvyaty	3
+Ablation Lake	Ablation
+Aitoliko Lagoon		14
+Alalay Lake	Alalay	24
+Frösjön		7
+Trúc Bạch Lake	Trúc Bạch
+Maaninkajärvi		11
+Arreskov Lake	Arreskov
+Behler See		9
+Oppheimsvatnet		17
+Sandvinvatnet		17
+Varvara reservoir	Varvara Su Anbarı
+Zarzar Lake	Zarzar
+Great Pliva Lake	Veliko Plivsko Jezero|Veliko Plivsko Lake|Great Pliva	31
+Otrøvatnet	Støgofjorden	17
+Søre Vistvatnet	Åårjel Væstanjaevrie	17
+Gutulisjøen		17
+Råsån	Råsen	17
+Falningsjøen		17
+Joutsijärvi		11
+Galup	Triangle Lake|Lake Monger|Keiermulu	15
+Kogeler See		9
+Sillen		7
+Hemmelsdorfer See		9
+Lake Pelku	Paikü Co|Baikü Co|Lhamcoxên Co|Paiku Lake|Pekhü tso|Pelkhu Lake|Pelkhu Tso|Pelku Tso|Pelku	4
+Lake Péwé	Péwé
+Lake Porkchop	Porkchop
+Lake Priyadarshini	Priyadarshini
+Q'ara Quta		24
+Lappalanjärvi		11
+Lednica		20
+Tso Lhamo Lake	Tso Lhamo	19
+Tunhovdfjorden		17
+Äkäsjärvi		11
+Iso Lamujärvi	Lamujärvi|Iso Lamujärvi (Pyhäntä)|Lamujärvi (Pyhäntä)	11
+Vuosjärvi		11
+Kuttajärvi		11
+Nammijärvi		11
+Rutajärvi		11
+Sapsojärvet	Pieni Sapsojärvi|Iso Sapsojärvi|Sapsojärvi	11
+Surnujärvi		11
+Synsiä		11
+Lake Sysmä	Sysmäjärvi|Sysmä (lake)|Sysmä (Joroinen)|Sysmäjärvi (Joroinen)|Sysmä	11
+Syvänsi		11
+Lake Räpina	Räpina	12
+Särkijärvi		11
+Rusanda
+Vuontisjärvi	Vuottesjávri	11
+Vuokkijärvi		11
+Stordalsvatnet		17
+Soløyvatnet		17
+Litlverivatnet	Bassejávrre	17
+Itaipu Lake	Represa de Itaip|Itaipu Reservoir|Itaipu
+Lake Baao	Baao
+Lake Keeri	Keeri	12
+Keetham Lake	Keetham	19
+Khindsi Lake	Khindsi	19
+Lake Oesa	Oesa	1
+Lake Waswanipi	Lac Waswanipi|Waswanipi	1
+Lake Zimbambo	Zimbambo
+Lama Dal	Lama Dal and Chander Naun	19
+Nasvatn	Nasvatnet	17
+Skaupsjøen		17
+Norefjorden		17
+Tysdalsvatnet		17
+Ormsetvatnet		17
+Måvatn		17
+Votna		17
+Vermunden	Vermundsjøen	17
+Stortissvatnet	Vuallerenjaevrie	17
+Store Erte		17
+Horstsee		9
+Karijärvi		11
+Lykilsvatnet	Løkjelsvatnet	17
+Farka Lake	Ujembledeshi i Farkes|Lake Farka|Farka
+Karanji Lake	Karanji	19
+Kareri Lake	Kareri	19
+Lake Raigastvere	Raigastvere	12
+Lake Sauce	Sauce	29
+Lake Tabina	Tabina	12
+Sannihit Sarovar		19
+Stinear Lake	Stinear
+Köthener See		9
+Azure Lake	Azure	1
+Lake Kamome	Kamome Ike|Kamome
+Lake Keyhole	Keyhole
+Lake Kipawa	Lac Kipawa|Kipawa	1
+Lake Kiuruvesi	Kiuruvesi	11
+Lake Lagernoye	Lagernoye
+Lake Macleod	Macleod	15
+Lake Menmecho	Menmecho Lake|Menmecho	19
+Terrace Lake	Terrace
+San Jorge Lake	Laguna San José|Laguna Conguagua|Laguna San Jorge|San Jorge	24
+Yenikend reservoir
+Wedgemount Lake	Wedgemount	1
+Tandovo		3
+Badkhal Lake	Badkhal	19
+Zama Lake	Zama	1
+Lake Illawarra	Illawarra	15
+Inselsee		9
+Kuorinka	Kuorinkajärvi	11
+Muncho Lake	Muncho	1
+Kuortaneenjärvi	Lake Kuortaneenjärvi	11
+Lake Nedlouc	Lac Nedlouc|Nedlouc	1
+Lac la Plonge		1
+Semsvannet		17
+El Océano Lake	El Océano	24
+Lake Babyna	Babyna
+Kakisa Lake	Kakisa	1
+Neumühler See		9
+Lake Fehér	Fehér Lake|Fehér-tó|Fehér
+Lake Kubija	Kubija	12
+Lake Lohja	Lohja	12
+Lake Imatu	Imatu	12
+Lough Talt		26
+Damhus Lake	Damhus
+Setu Babakan Betawi Cultural Village	Setu Babakan	28
+Brothers Water		10
+Karhijärvi	Karhijärvi (Lavia)|Karhijärvi (Pori)	11
+Hafslovatnet		17
+Askevatnet		17
+Kaldvågvatnet	Kallvågvatnet	17
+Ruunaanjärvi		11
+Groß Labenzer See		9
+Kolindsund	The Sound of Kolind
+Wawa Lake	Wawa	1
+Lac Belot		1
+Malinovoye	Malinovoye Ozero	3
+Bolshoye Yeravnoye	Bolshoy Yeravna|Bolshoe Eravnoe	3
+Ganga Lake	Ganga	22,30
+Nissojávri		17
+Kovvannet	Buođgajávri|Kovvatnet	17
+Latnetjávri		17
+Soagŋojávri		17
+Woseriner See		9
+Avalsjøen		17
+Dælivannet		17
+Putzarer See		9
+Rauschelesee		13
+Reintaler See		13
+Lake Vahtsõkivi	Vahtsõkivi	12
+Panch Pokhari	Paanchpokhari|Panchpokhari
+Qiwllaqucha	Laguna Jeullacocha	29
+Bolshoye Yarovoye		3
+Gorkoye-Peresheyechnoye		3
+Gorkoye		3
+Lake Gölcük	Gölcük	18
+Vesturhópsvatn
+Great Salt Pond
+Ghadhasaru Lake	Ghadhasaru and Mahakali Lake|Ghadhasaru	19
+Lake Kyyjärvi	Kyyjärvi	11
+Lake Sahun	Daryācheh-ye Sāhūn|Sahun Lake|Sahun
+Röblinsee		9
+Husemersee	Hausersee	5
+Lac de Lussy	Lac Lussy	5
+Øyangsvatnet		17
+Jugovo Lake	Borilovačko Lake|Jugovo	31
+Gornje Bare		31
+Lake Cootapatamba	Cootapatamba	15
+Lake Oponona	Oponona
+Lake Vereteno	Vereteno Lake|Vereteno
+Nundkol Lake	Nundkol	19
+Satsar Lake	Satsar	19
+Son Beel		19
+Hesaraghatta Lake	Hesaraghatta	19
+Hiirenvesi		11
+Lake Chichoj	Laguneta Chichoj|Chichoj
+Schmollensee		9
+Schwarzensee		13
+Schwedtsee	Schwedt-See	9
+Loch Lurgainn		10
+Seddinsee		9
+Seehamer See		9
+Lagunas de Ruidera
+Øyungen		17
+Great Dąbrowa		20
+Llyn y Fan Fawr		10
+Llyn Alwen		10
+Llyn Llywenan		10
+Kaavinjärvi	Kaavinjärvi (Kaavi)|Kaavinjärvi (Tuusniemi)	11
+Great St Bernard Lake	Lago del Gran San Bernardo|Lac du Grand-Saint-Bernard|Great St Bernard	5,6
+Gull Lake, South Georgia	Gull Lake	10
+Guozha Lake	Lake Lighten, Kotra Tso|Guozha	4
+Głuszyńskie Lake	Głuszyńskie	20
+Arjan Lake	Arzhan Lake|Arjan
+Hebbal Lake, Bengaluru	Hebbal Lake	19
+Samji Lake	Samjiyŏn|Samji
+Liangzi Lake	Lake Liangzi|Liangzi	4
+Waña Quta	Laguna Huaña Khota|Laguna Huayñacota|Laguna Waña Quta|Laguna Wañaquta	24
+Lake Milada	Chabařovice Lake|Milada Lake|Milada
+Harlem Meer		2
+Tazlina Lake	Tazlina	2
+Lake Immeln	Immeln	7
+Xuân Hương Lake	Xuân Hương
+Seton Lake	Seton	1
+Zdwórz Lake	Jezioro Zdworskie|Zdwórz	20
+El Junco		23
+Tso Ngön	Co Ngoin|Cuo’e|Co Ngön|Nagtsang Tso|Ngön Lake|Tsongon tso	4
+Portmore Lough	Lough Portmore	10
+Lago Nero		5,6
+Lake Pistono	Lago Pistono|Pistono	6
+Lago Retico		5
+Lago d'Ampola		6
+Lago del Mucrone		6
+Lago del Segrino		6
+Lago della Serraia	lago di Serraia	6
+Lake Bilancino	Lago di Bilancino|Bilancino	6
+Lago di Coca		6
+Lake Lavarone	Lavarone	6
+Lago di Lases	lake Lases	6
+Lago di Loppio	Lake Loppio|Loppio Lake	6
+Lago di Lentini	Bivieri di Lentini|Bliveri ri Lintini|Lentini Lake	6
+Wolverine Lake	Wolverine	1
+Buhlbachsee		9
+Balyktykol		8
+Zhamantuz, Taiynsha District		8
+Zhaksy-Zhalgyztau		8
+Zhokey	Zhukey	8
+Imantau		8
+Lake Dibawah	Danau Dibaruh|Dibawah	28
+Lough Beg		10
+Lochan na h-Achlaise		10
+Donggi Cona		4
+Huishue Lake	Huishue	16
+Tuomiojärvi	Tuomiojärvi (Jyväskylä)|Tuomiojärvi (Jyväskylän maalaiskunta)	11
+Ala-Kintaus	Ala-Kintausjärvi|Lake Ala-Kintaus|Ala-Kintaus (Petäjävesi)|Ala-Kintausjärvi (Petäjävesi)	11
+Alvajärvi	Alvajärvi (Pihtipudas)	11
+Kuusvesi		11
+Kynsivesi – Leivonvesi	Kynsivesi	11
+Kazy		8
+Toraigyr		8
+Tyuntyugur	Timtūir Köli|Lake Tyuntyugur	8
+Shelegino		8
+Sholakshalkar		8
+Shoshkaly		8
+Kamysty	Kamyshlovo	8
+Lenore Lake	Lenore	1
+Lake Yaglyayarvi	Ägläjärvi|Yaglyayarvi	3
+Pautujärvi		11
+Peschanoye		3
+Großer Sternberger See		9
+Kleine Müritz		9
+Brome Lake	Lac Brome|Brome	1
+Svitavsko Lake	Donje Blato|Svitavsko Blato|Svitavsko Jezero|Svitavsko	31
+Lake Wabby	Wabby	15
+Belgrano Lake	Belgrano	23
+Lake Boomanjin	Boomanjin	15
+Lake Kamennoye	Kamennoe|Kamennoye	3
+Kachyk Lake	Kachik|Kachyk	3
+Eiavatnet		17
+Togavatnet	Tågavatni|Taugevatn|Tangavatnet	17
+Selker Noor		9
+Ivenacker See		9
+Castle Lake	Castle	2
+Byrtevatn		17
+Žeimenys		27
+Lower Klamath Lake	Lower Klamath	2
+Moose Lake	Moose	1
+Nydalasjön		7
+Mynäjärvi		11
+Kozhakol	Qozhaköl	8
+Kypshak	Azhibeksor	8
+Kurdym		8
+Ulken Torangyl		8
+Lake Aqqikkol	Aqqikkol Lake|Aqqikkol	4
+Lake Yarinacocha	Lake Yarinaqucha|Laguna Yarinacocha|Yarinaqucha|Yarinaucha|Yarinacocha	29
+Bommer Weiher		5
+Brahma Sarovar		19
+Braunsteffer Lake	Lake Braunsteffer|Braunsteffer
+Łańskie Lake	Jezioro Łańskie|Lake Łańskie|Łańskie	20
+Orzysz	Jezioro Orzyskie	20
+Brusdalsvatnet		17
+Khaptad Lake	Khaptad
+Lake Kitangiri	Kitangiri
+Oldevatnet		17
+Llyn Bochlwyd	Lake Australia|Lake Grey Cheek|Lake Greycheek	10
+Cadotte Lake	Cadotte Lake, Alberta|Cadotte	1
+Magelungen		7
+Bornsjön		7
+Växjö Lake	Växjö	7
+Lac de Fully	Lac superieur de Fully	5
+Caragh Lake	Caragh	26
+Canovasee	Lag da Canova|Leg da Canova	5
+Wurlsee		9
+Farchtensee		13
+Langsjøen		17
+Icalma Lake	Icalma	16
+Kashkanteniz		8
+Lake Çöl	Çöl	18
+Mamay		8
+Taldykol		8
+Bulbula
+Otermanjärvi	Otermajärvi	11
+Pappjärv		12
+Lake Pangodi	Pangodi	12
+Balykty Sarkyl	Rybnyy Sakryl	8
+Menkeser	Ozero Mengisor	8
+Black Loch		10
+Veivatnet		17
+Gösselsdorfer See		13
+Lake Lans	Lans	13
+Schmaler Luzin	Schmaler Luzinsee	9
+Großer Labussee		9
+Teterower See		9
+Iso-Kiimanen	Kiimasjärvi|Iso-Kiimanen (Sotkamo)|Kiimasjärvi (Sotkamo)|Iso Kiimasjärvi|Iso Kiimasjärvi (Sotkamo)	11
+Iso-Pyhäntä		11
+Valevatn		17
+Jerisjärvi		11
+Pitt Lake	Pitt	1
+Jiesa Lake	Gyesar Tso|Jiesa	4
+Selura		17
+Rekvatnet	Goajvojávrre	17
+Sørungen		17
+Ruhijärv		12
+Patricia Lake	Patricia	1
+Pavilion Lake	Pavilion	1
+Pedu Lake	Pedu
+Phelps Lake	Phelps	2
+Ch'iyar Quta	Laguna Charcota	24
+Alph Lake	Alph
+Zemra Lake	Zemra
+Yellowhead Lake	Yellowhead	1
+Lake Langui Layo	Laguna Langui Layo|Langui Layo	29
+Kylemore Lough		26
+Orrevatnet		17
+Øyarvatn	Øyarvatnet	17
+Setten		17
+Mochrum Loch		10
+Store Urevatn		17
+Meltingvatnet		17
+Møkeren		17
+Rihpojávri		17
+Øvre Tysdalsvatnet		17
+Nedre Heimdalsvatn		17
+Nedre Fiplingvatnet	Fijhpelogkoe	17
+Mathisleweiher		9
+Portage Lake	Portage	2
+Lake Rwihinda	Rwihinda
+Lake Kanzigiri	Lac Kanzigiri|Kanzigiri
+Lake Narungazi	Narungazi
+Pyyvesi		11
+Župica Lake	Župica	31
+Lenglingen		17
+Lentiira	Lentiira (Kuhmo)	11
+Loch Laggan		10
+Lindeman Lake	Lindeman	1
+Lingambudhi Lake	Lingambudhi	19
+Little Shuswap Lake	Little Shuswap	1
+Loch Achall		10
+Loch Achaidh na h-Inich		10
+Loch Spey		10
+Longgan Lake	Longgan	4
+Lough Gara		26
+Lumajangdong Co	Lumajangdong Lake|Lumajangtong tso|Lumajiangdongcuo|Lumaqangdong Co	4
+Rajsamand Lake	Rajsamand	19
+Rama Lake	Rama	30
+Ramgarh Tal Lake	Ramgarh Tal	19
+Rangeley Lake	Rangeley	2
+Red Deer Lake	Red Deer	1
+Tarrabool Lake	Tarrabool	15
+Zapadnoye Lake	Zapadnoye
+Wallowa Lake	Wallowa	2
+Vaseux Lake	Vaseux	1
+Lough Finn		26
+Yilong Lake	Lake Yilong|Yilong	4
+Loch Ken	Loch Càin|Loch Cein	10
+Zub Lake	Zub
+Sambaa K'e	Trout Lake	1
+Laguna del Negro Francisco		16
+Derryclare Lough	Lough Derryclare	26
+Kerey		8
+Veskijärv		12
+Choghakhor Wetland	Daryācheh-ye Chaghākhvor|Choghakhor Lake
+Lake Tauca	Tauca	29
+Lake Balangida	Balangida
+Lake Wey	Lac Ouey|Lac Wey|Wey
+Loch Dionard	Loch Dìonaird	10
+Castle Loch, Lochmaben	Castle Loch	10
+Réghaïa lake
+Ulken Koskol		8
+Zhaltyr		8
+Ulken Tobylzhan	Bolshoi Tavolzhan|Ozero Bol'shoy Tavolzhan	8
+Koksengirsor		8
+Kumdykol		8
+Maraldy		8
+Saumalkol, Aiyrtau District	Saumalkol|Саумалкөл көлі|Saumalköl lake|Sawmalköl köli	8
+Shuga		8
+Shoshkakol		8
+Shureksor		8
+Siverga		3
+Teniz, Yereymentau District		8
+Zhaksytuz		8
+Zhamantuz, Aktogay District		8
+Karakol, Shalkar District		8
+Tebez		8
+Agara Lake	Agara	19
+Lake Kömüşini	Lake Uyuz|Kömüşini	18
+Lake Tuzla	Tuzla Golu|Tuzla	18
+Shubarteniz		8
+Lake Kijanebalola	Kijanebalola
+Lake Cavedine	lago di Cavedine|Cavedine	6
+Lake Mpanga	Lake Rwampanga|Mpanga
+Lake Oron	Oron	3
+Drumkul
+Membartsho	Burning Lake|Mebar Tsho|Mebar Tsho (Bumthang)
+Lake Birira	Birira
+Hashmat Khan Lake	Hashmat Khan Park|Kol-e Hashmat Khan|Kol-i-Hashmat Khan Waterfowl Sanctuary|Qala-e Hashmat Khan|Hashmat Khan
+Zethner See		9
+Zieskensee		9
+Postsee		9
+Ångardsvatnet		17
+Zotzensee		9
+Świdwie		20
+White Rock Lake	White Rock	2
+Zootzensee		9
+Lanker See		9
+Arum Lake	Arum	1
+Kawkawa Lake	Kawkawa	1
+Green Lake	Green	1,2,4
+Baberowsee		9
+Aalkistensee		9
+Lac de l'Abbaye		32
+Ödseen		13
+Hawthorn Lake	Hawthorn	1
+Tietzowsee		9
+Hobson Lake	Hobson	1
+Howard Lake	Howard	1
+Charlie Lake	Charlie	1
+Dease Lake	Dease	1
+Evans Lake	Evans	1,10
+Hucuktlis Lake	Henderson Lake|Hucuktlis	1
+Greendrop Lake	Greendrop	1
+Como Lake	Como	1
+Priest Lake	Priest	2
+Loch of the Lowes	Loch of Lowes	10
+Ludwigshofer See		9
+Magdalensee	Magdalenensee	13
+Brewster Lake	Brewster	1
+Father and Son Lake	Father and Son	1
+Trammer See		9
+Scharsee		9
+Laguna de las Momias	Laguna Las Momias	29
+Alplersee		5
+Malliner See		9
+Geistsee		5
+Markkleeberger See	Lake Markkleeberg	9
+Meerfelder Maar		9
+Melzer See		9
+Mickowsee		9
+Ahornsee		13
+Cramoner See		9
+Juri Quta		24
+Momela Lakes	Momella Lakes
+Mountain Lake	Mountain	2
+Murner See		9
+Mössensee		9
+Müritzarm		9
+Müritzsee		9
+Lago delle Trote		6
+Cämmerer See		9
+Pusticamica Lake	Lac Pusticamica|Pusticamica	1
+Goéland Lake	Lac au Goéland|Goéland	1
+Lake Magog	Lac Magog|Magog	1
+Kejimikujik Lake	Kejimkujik Lake|Kejimikujik	1
+Lake Kissimmee	Kissimmee	2
+Lake Macatawa	Black Lake|Macatawa	2
+Lac Marville		32
+Lake Matapedia	Matapedia Lake|Lac Matapédia|Matapedia	1
+Lake Misérin	Lago Misérin|Misérin	6
+Lake Naococane	Lac Naococane|Naococane	1
+Lake Nicolet	Lac Nicolet|Nicolet	1
+Maltschacher See		13
+Lake Apopka	Apopka	2
+Vettasjärvi		7
+Demminer See	Demmin-See	9
+Doda Lake	Lac Doda|Doda	1
+Lac Le Jeune		1
+Lake Eppalock	Eppalock	15
+Asiru Qucha		24
+Lac Deschênes	Deschênes Lake	1
+Lac Dumoine		1
+Lake Dayet Ifrah	Daït Ifrah|Dayet Ifrah
+Eagle Lake	Eagle	1,2
+Elbow Lake	Elbow	1
+Lake Floreasca	Floreasca
+Lake Fundeni	Fundeni
+Ziegelsee		9
+Lake Bullen Merri	Bullen Merri	15
+Lake Dora	Ngayartakujarra|Dora	15
+Loch Voil		10
+Wallatani Lake	Wallatani	24
+Lake Ry de Rome	Ry de Rome
+Byers Lake	Byers	2
+Chott Tinsilt
+Lake Plétipi	Lac Plétipi|Plétipi	1
+Quiet Lake	Quiet	1
+Keezer See		9
+Vilzsee		9
+Lake Meston	Meston	15
+Lake Ohakuri	Ohakuri	21
+Lake of Bays	of Bays	1
+Urisee		13
+Langer See		9
+Plätlinsee		9
+Hundålvatnet		17
+Lake Horowhenua	Horowhenua Lake|Horowhenua	21
+Weitmannsee		9
+Weitsee		9
+Lake Garancsi	Garancsi
+Surprise Lake	Lac Surprise|Surprise	1
+Serbonian Bog
+Heart Lake	Heart	2
+Luchsee		9
+Heideweiher		9
+Kronsee		9
+Buckhorn Lake	Buckhorn	1
+Summer Lake	Summer	2
+Sumpfsee		9
+Swan Lake	Swan	1
+Wonder Lake	Deenaalee Bene|Wonder	2
+Buchsee		9
+Kulkwitzer See		9
+Resko Przymorskie	Jezioro Resko Przymorskie	20
+Lenzener See	Lenzer See	9
+Leopoldsteinersee	Leopoldsteiner See	13
+Leppinsee	Leppin-See	9
+Stony Lake	Stony	1
+Wockersee		9
+Derchinger Baggersee		9
+Borkener See		9
+Herrenwieser See		9
+Hohen Sprenzer See		9
+Bordesholmer See		9
+Lake Neufchâteau	Neufchâteau
+Taschensee		9
+Taubensee		9,13
+Opiscoteo Lake	Lac Opiscotéo|Opiscoteo	1
+Tempziner See		9
+Bültsee		9
+Bützower See		9
+Caarpsee		9
+Laguna Negra, Uruguay	Laguna Negra, Rocha
+Lago di Montepulciano	Riserva naturale Lago di Montepulcian	6
+Schmachter See		9
+Haddebyer Noor		9
+Bramfelder See		9
+Brant Lake	Brant	2
+Teupitzer See		9
+Lago di Pilato		6
+Lac des Allemands		2
+Garrensee	Garren-See	9
+Lac des Autannes		5
+Hofsee		9
+Lake Poukawa	Poukawa	21
+Lac Santé		1
+Shoal Lake	Shoal|Shoal Lake (Kenora District, Ontario)	1
+Lac de Roy		32
+Lac de Saint-Andéol		32
+Ulmener Maar		9
+Dreifelder Weiher		9
+Illmensee		9
+Lag Prau Pulté		5
+Lag da Laus		5
+Tasiujarjuaq	Soper Lake	1
+Spednic Lake	Spednic	1,2
+Mar Chiquita	Mar Chiquito	23
+Lake Stukely	Lac Stukely|Stukely	1
+Lake Utopia	Utopia	1
+Wapizagonke Lake	Wapizagonke	1
+Lac d'Aude		32
+Lac de Bareilles		32
+Lac des Mille Lacs		1
+Lac des Nations		1
+Laguna de los Padres		23
+Fernan Vaz Lagoon	Fernan Vaz|Lagune Nkomi
+Butte Lake	Butte	2
+Tooms Lake	Tooms Lake, Tasmania|Tooms Lake, Tasmania, Australia|Tooms	15
+Ellenvatnet	Ealjejávri|Ellenvatn|Ellijärvi	17
+Ramsjön, Haninge Municipality	Ramsjön	7
+Järlasjön	Järla lake	7
+Hallbosjön		7
+Dammträsk		7
+Gömmaren		7
+Aspen		7
+Söderbysjön		7
+Sicklasjön	Sickla sjö	7
+Kvarnsjön, Gladö	Kvarnsjön	7
+Övre Rudasjön		7
+Trehörningen, Hanveden	Trehörningen	7
+Dammtorpssjön		7
+Aspen, Katrineholm Municipality	Aspen	7
+Ågestasjön		7
+Öringesjön		7
+Ormputten		7
+Chalan Beel	Chalan Bil
+Fjærvatnet	Indre Fjærvatn	17
+Kolsvatnet		17
+Fatburen		7
+Kärrsjön		7
+Nävsjön		7
+Durnholzer See		6
+Dösener See		13
+Helgåvatnet		17
+Yaxhá Lake	Laguna Yaxha|Yaxhá
+Wolf Lake	Wolf	1
+Presqu'île Lake	Lac de la Presqu'île|Presqu'île	1
+Duckwitzer See		9
+Duddingston Loch		10
+Flacher See		9
+Fjellvatnet		17
+Grungstadvatnet		17
+Baugevatnet		17
+Kjæsvannet	Stuorrajávri|Keaisajavri	17
+Luktvatnet		17
+Loch Valley		10
+Großer Segeberger See		9
+Lac de Lovenex		5
+Drenova Lake	Drenova	31
+Breštica Lake	Breštica	31
+Fegen		7
+Bistarac Lake	Bistarac	31
+Alagovac Lake	Aligovac Lake|Alagovac	31
+Bašigovačko Lake	Bašigovačko	31
+Großer Müllroser See		9
+Donkmeer
+Finnvollvatnet		17
+Grøsfjellvatnet		17
+Blerekvatnet		17
+Flatisvatnet	Bjørnefossvatnet	17
+Tjårdavatnet	Čoađgejávri|Kjårdavatnet	7,17
+Geitvatnet		17
+Nedre Rudasjön		7
+Trekanten		7
+Tornbergssjön		7
+Måsnaren		7
+Kvarnsjön, Lissma	Kvarnsjön	7
+Mörtsjön, Tyresta	Mörtsjön	7
+Yngern		7
+Somran		7
+Segersjön		7
+Svartsjön, Hanveden	Svartsjön	7
+Tyresö-Flaten		7
+Naten		7
+Källtorpssjön		7
+Saltskogsfjärden		7
+Långsjön, Tyresta	Långsjön	7
+Lilla Skogssjön		7
+Lissmasjön		7
+Lycksjön		7
+Lac qui Parle		2
+Chipping Norton Lake	Chipping Norton	15
+Coast Lake	Coast
+Changing Lake	Changing
+Cleawox Lake	Cleawox	2
+Stockelache		9
+Neuhofer See		9
+Newfound Lake	Newfound	2
+Nimpo Lake	Nimpo	1
+Lake Ober-See	Ober-See
+Labbas		7
+Little Limestone Lake	Little Limestone	1
+Mörtsjön		7
+Ulvsjön		7
+Sanningasoq
+Calich Pond	estany del Càlic	6
+Gnadensee		9
+Gombether See		9
+Pieni-Onkamo	Pieni Onkamojärvi|Pieni-Onkamo (Joensuu)|Pieni-Onkamo (Rääkkylä)|Pieni-Onkamo (Tohmajärvi)	11
+Pinnower See		9
+Kipahigan Lake	Kipahigan	1
+Radipole Lake	Radipole	10
+Lago de Oviedo
+Little Dąbrowa	Dąbrowa Mała	20
+Loughborough Lake	Loughborough (Ontario : jezero)|Loughborough	1
+Kritzower See		9
+Lai da Tarasp	Taraspsee	5
+Homstølvatn	Homstølvatnet	17
+Lake Ariana	Ariana
+La Brava Lake	Laguna La Brava|La Brava	23
+Lake Zumpango	Zumpango Lagoon|Zumpango
+Linkmenas		27
+Parumer See		9
+Pelze		9
+Lac de Lona		5
+Chüebodensee		5
+Trübtensee	Triebtenseewli	5
+Glammsee		9
+Natterer See		13
+Mürtzsee		9
+Foldsjøen	Follsjøen	17
+Vehkajärvi		11
+Øre	Ørevatn	17
+Lomnessjøen		17
+Ormsavatnet		17
+Mokkavatnet		17
+Sandnesvatnet	Sáttonjárgjávrre	17
+Storsvenningvatnet	Svijjege	17
+Veresvatnet	Veressjøen	17
+Muorkkejávrre	Eidevatnet|Eidvatnet	17
+Livsejávrre		17
+Latschensee		9
+Lac de Narlay		32
+Sungul		3
+Groß Tessiner See	Großer Tessiner See	9
+Große Wünnow		9
+Großer Brückentinsee		9
+Großer Prebelowsee		9
+Großer See		9
+Großer Teufelssee		9
+Großer Varchentiner See		9
+Großer Wostevitzer Teich		9
+Großer Wünsdorfer See		9
+Fish Lake	Fish	2
+Ganzepoot
+Rödliner See		9
+Kachliner See		9
+Collect Pond	Collect Pond (historical)|Fresh Water Pond	2
+Commanda Lake	Commanda	1
+Cooking Lake	Cooking	1
+Coruto Lake	Caruto Lake|Coruto	24
+Lübbesee		9
+Dazecuo	Dagzê Co|Dagtse Tso|Dagze Lake|Taktse tso	4
+Øljusjøane	Øljusjøen	17
+Bewl Water	Bell Water	10
+Bichelsee		5
+Bindusagar Lake	Bindusagar	19
+Lake Clearwater	Clearwater	21
+Schulensee	Schulen-See	9
+Fichtsee	Ficht-See	9
+Trenntsee		9
+Lake Benalla	Benalla	15
+Lake Bermen	Lac Bermen|Bermen	1
+Lake Buchanan	Buchanan	15
+Lake Canopus	Canopus
+Lake Cole	Cole
+Wet Lake	Jezioro Mokre|Wet	20
+Uggleviken		7
+Nejanilini Lake	Nejanalini Lake|Nejanilini	1
+Harrsjøen		17
+Bangda Lake	Pangtak tso|Pantak tso|Yeshil Kul|Bangda Co|Bangda	4
+Belasagar Lake	Belasagar	19
+Bera Lake	Bera
+Berijam Lake	Berijam	19
+Keller Lake	Keller	1
+Süseler See		9
+Falkertsee		13
+Lake Gradišče	Gradišče
+Moss Lake	Moss
+Lake Sorell	Sorell	15
+Mofwe Lagoon
+Musselman Lake, Ontario	Musselman Lake	1
+Muuruejärvi		11
+The Loe	Loe Pool	10
+Čertoks	Velnezers|Čortoks
+Baghsar Lake	Baghsar	30
+Lillooet Lake	Lillooet	1
+Kastorfer See		9
+Last Mountain Lake	Long Lake|Last Mountain	1
+Gülper See		9
+May Lake	May	2
+Minnitaki Lake	Minnitaki	1
+Lower Lough Erne		10
+Mitchell Lake	Mitchell	1
+Specker See		9
+Lake Cowal	Cowal	15
+Wanzkaer See		9
+Flückigersee	Flückiger Lake	9
+Geiseltalsee		9
+Lake Elsinore	Elsinore	2
+Manzanita Lake	Manzanita	2
+Lake Discovery	Discovery
+Lake Eggers	Eggers
+Lake Elphinstone	Elphinstone	15
+Lake Gregory	Gregory	15
+Lake Hope	Hope	15
+Lake Jabs	Jabs
+Lake Jargö	Jargö Lake|Qiagui Co|Chago tso|Jagö tso|Qagoi Co|Qiaguicuo|Jargö	4
+Nordre Puttjern		17
+Nuoramoisjärvi		11
+Näläntöjärvi		11
+Oguni-numa Pond	Oguni Pond	25
+Ooty Lake	Ooty	19
+Tuya Lake	Tuya	1
+Joutjärvi	Möysänjärvi	11
+Umbagog Lake	Umbagog	2
+Abyss Lake	Abyss	2
+Achiri Lake	Achiri	24
+Awallamaya Lake	Aguallamaya Lake|Awallamaya	24
+Aknajärv		12
+Albert Park and Lake	Albert Park|Albert Park Lake|Albert Park and	15
+Algal Lake	Algal
+Amos Lake	Amos
+Amphitheatre Lake	Amphitheatre
+Stellbergsee		9
+Eissee		13
+Mühlenteich		9
+Wangenitzsee		13
+Nonnensee	Nonnen See	9
+Gadarene Lake	Gadarene
+Mabel Lake	Mabel	1
+Maavesi		11
+Mahood Lake	Mahood	1
+Mangrove Lake	Mangrove	10
+Belauer See		9
+Bergsee	Berg-See	9
+Berliner See		9
+Wizard Lake	Wizard	1
+Siksjøen		17
+Vostervatnet		17
+Frøyningen	Storfrøyningen|Freavnanjaevrie, stoerre	17
+Marsjøen		17
+Markvatnet	Markavatnet	17
+Hukusjøen		17
+Slettningen		17
+Rundvatnet		17
+Vibhutipura Lake	Vibhutipura	19
+Victoria Upper Lake	Victoria Upper
+Ward Lake	Ward
+Øvresetertjern		17
+Sønningen		17
+Saglivatnet		17
+Ramsgjelvatnet		17
+Virvatnet	Viresjávrre	17
+Topsæ		17
+Nedre Veikvatnet	Vuolep Viejekjávrre	17
+Digeren		17
+Opsangervatnet	Onarheimsvatnet	17
+Kaliveli Lake	Kaliveli	19
+Kapka Tash Lake	Kapka Tash
+Lake Minami	Minami Ike|Minami
+Nyer Tso	Lake Nyer|Nie’ercuo|Nyer Co|Nyer Lake	4
+Lake O-ike	O-ike
+Orcococha	Lago Orcoccocha|Lake Orcococha	29
+Lake Profound	Profound Lake|Profound
+Lake Pías	Pías	29
+Twisted Lake	Twisted
+Autobahnsee Augsburg		9
+Lake Thomas	Thomas
+Lake Tarachine	Taratine Ike|Tarachine
+Lake Tear of the Clouds	Tear of the Clouds	2
+Lake Tiriara	Tiriara
+Lake Troilus	Lac Troilus|Troilus	1
+Lake Tudu	Tudu	12
+Loughrigg Tarn		10
+Las Habras Lake	Las Habras	24
+Lava Lake	Lava	1,2
+Litle Sokumvatnet		17
+Oltedalsvatnet		17
+Malmsjøen		17
+Shounter Lake	Shaunter Lake|Shonter Lake|Shounter	30
+Iso-Roine		11
+Yli-Suolijärvi		11
+Vanttausjärvi	Vanttausjärvi (Rovaniemen maalaiskunta)|Vanttausjärvi (Rovaniemen mlk)|Vanttausjärvi (Rovaniemi)	11
+Vuokalanjärvi		11
+Tallusjärvi		11
+Lampaanjärvi		11
+Saraavesi	Saraavesi (Laukaa)	11
+Summasjärvi	Summanen	11
+Suuri-Onkamo	Suuri Onkamojärvi|Suuri-Onkamo (Rääkkylä)|Suuri-Onkamo (Tohmajärvi)	11
+Suuri-Pieksä		11
+Huzenbacher See		9
+Roofensee		9
+Priesterbäker See		9
+Passower See		9
+Syysjärvi		11
+Urajärvi		11
+Tuusjärvi		11
+Tyräjärvi		11
+Vaalajärvi	Vaalajärvi (Sodankylä)	11
+Suolisjärvi		11
+Suurijärvi		11
+Sherbrooke Lake	Sherbrooke	1
+Geassájávri	Gæssejav'ri|Store Sommervannet|Sommervannet	17
+Uldalsåna		17
+Sausvatnet		17
+Straumfjordvatnet		17
+Åbjørvatnet	Diedtjienjaevrie	17
+Ytre Øydnavatnet		17
+Olstappen		17
+Svorksjøen		17
+Mellingsvatnet	Veelnjesjaevrie	17
+Korpijärvi		11
+Keyritty	Ala-Keyritty	11
+Kiteenjärvi		11
+Baggersee Innsbruck	Baggersee|Badesee Rossau	13
+Kenosee Lake	Kenosee	1
+Krokų Lanka		27
+Lake Ukiel	Krzywe|Ukiel	20
+Lake Unari	Unari|Lake Unarijärvi|Lake Unarinjärvi|Unari (lake)|Unari (Sodankylä)|Unarijärvi|Unarinjärvi	11
+Lake Wahtopanah	Wahtopanah	1
+Lake Weyba	Weyba	15
+Doggejávri		17
+Rambergssjøen		17
+Lønavatnet		17
+Øyingen		17
+Havvannet	Vuolit Áhpelanjávri	17
+Holsavatnet		17
+Våvatnet		17
+Sealggajávri		17
+Makkvatnet	Suoksavuomjávrre	17
+Skyvatn		17
+Simskardvatnet	Sijdurrienjaevrie	17
+Straumsfjorden, Agder	Straumsfjorden	17
+Visterflo		17
+Vatnvatnet		17
+Brooksee		9
+Brabrand Lake	Brabrand
+Lake Dey Dey	Dey Dey	15
+Kastjärv		12
+Karambar Lake	Qurumbar Lake|Karambar	30
+Lake Ratva	Ratva	12
+Lake Sidihoni	Sidihoni	28
+Lake Tūtira	Tūtira	21
+Karjatse Sea	Karjatse meri	12
+Barner Stücker See		9
+Baslerweiher		5
+Kundol Lake	Kandol Lake|Kondolsar|Kundol Dand|Kundolsar|Kundol	30
+Sand Point Lake	Sand Point Lake, Ontario|Sand Point	1,2
+Sbrosovoye Lake	Sbrosovoye
+Årungen		17
+Slalom Lake	Slalom
+Smith Lake	Smith
+Sortedam Lake	Sortedams Sø|Sortedam
+Spirogyra Lake	Spirogyra
+St Georges Basin, New South Wales	St Georges Basin|Saint Georges Basin|St Georges Basin, New South Wales, Australia	15
+Starr Lake	Starr
+Tioga Lake	Tioga
+Wolziger See		9
+Friedberger Baggersee		9
+Teksevatnet		17
+Secret Lake	Secret
+Tröndelsee	Tröndel See	9
+Lake Kashiba	Kashiba
+Lake Kuorevesi	Kuorevesi	11
+Lake Mahinapua	Mahinapua	21
+Lake Mallos	Mallos	11
+Orwell Lake	Orwell
+Tranquil Lake	Tranquil
+Sunk Lake	Sunk
+San Francisco Lake	Laguna San Francisco|San Francisco	24
+Võngjärv		12
+Saroornagar Lake	Saroornagar	19
+Lipno	Jezioro Lipno	20
+Maloye Yeravnoye	Maloe Eravnoe|Maly Yeravna	3
+Batticaloa Lagoon
+Unkervatnet	Åanghkejaevrie	17
+Vööla Sea	Vööla meri	12
+Zerkalnoye	Zerkalnoe	3
+Kyrksjön		7
+Laakajärvi	Laakajärvi (Sotkamo)|Laakajärvi (Kajaani)|Laakajärvi (Sonkajärvi)	11
+Lac Brochet	Lac Brochet, Manitoba	1
+Kleinvielener See	Kleinvieler See	9
+Ogge		17
+Kuuhankavesi	Kuuhankavesi (Hankasalmi)	11
+La Pêche Lake	Lac la Pêche|La Pêche	1
+Simard Lake	Lac Simard|Simard	1
+Lac Ste. Anne	Manitou Sakahigan	1
+Lac des Arcs		1
+Lac Île-à-la-Crosse		1
+Lady Evelyn Lake	Lady Evelyn	1
+Lago d'Alzasca		5
+Strindvatnet	Tjoalmejávrre	17
+Nedre Roasten		17
+Nåvatn	Nåvatnet	17
+Guachuna Lake	Guachuna	24
+Lake Vizcacha	Laguna Viscacha|Vizcacha	29
+Lake Arareco	Arareco
+Lake Zirahuén	Zirahuén
+Lake Pacucha	Pacucha	29
+Lake Alcacocha	Alcacocha	29
+Lake Abakrytseli	Abakryteli|Abakrytseli
+Kakagi Lake	Kakagi	1
+Steinberger See		9
+Tiefwarensee	Tiefwaren	9
+Mikołajskie Lake	Mikołajskie	20
+Isirere Lake	Isireri Lake|Isirere	24
+Lahnavesi		11
+Lake Alabaster	Lake Alabaster/Wāwāhi Waka|Waiwahuika|Wāwāhi Waka|Alabaster	21
+Lake Aloha	Aloha	2
+Lake Jaala	Jaala	12
+Koolen	Lake Koolen	3
+Loppiner See		9
+Salso Lake	Lago Salso|Salso	6
+Stubensee		6
+Bellavista Lake	Bellavista	24
+Lyngby Lake	Lyngby Sø|Lyngby
+Lake Loosu	Loosu	12
+Escondido Lake	Escondido	23
+Taitema Lake	Taitema	4
+Fjerdvatnet	Kråkmovatnet|Skilggajávri	17
+Kulivatnet		17
+Sildhopvatnet	Silldavuopjávrre	17
+Klenzsee		9
+Großes Heiliges Meer		9
+Stilling-Solbjerg Lake	Solbjerg Sø|Stilling Sø|Stilling-Solbjerg
+Tystrup Sø
+Gjerstadvatnet	Gjerstadvannet	17
+Blackwater Lake	Blackwater	1
+Bakhmatovskoye	Borovskoye	3
+Boyd Lake	Boyd	1
+Lake Stropu	Stropu ezers|Stropu
+Maynits		3
+Maloye Yarovoye		3
+Ge Lake	Gehu Lake|Lake Gehu	4
+Ødevatnet	Ávdinjávri|Ávvedanjávri|Evettijærvi|Evettijärvi|Ødevatn	17
+Byavatnet		17
+Lake Lovering	Lac Lovering|Lovering	1
+Pätzer Vordersee		9
+Rederangsee		9
+Loch Achtriochtan	Loch Trìochatan	10
+Lake Sentarum	Danau Sentarum|Lake Sentaroen|Sentarum	28
+Lake Agnococha	Aknuqucha|Agnococha	29
+Lake Aricoma	Aricoma's lake|Aricoma Lake|Aricoma	29
+Lake Sarapococha	Laguna Sarapacocha|Sarapococha	29
+Lake Singrenacocha	Laguna Singrenacocha|Sinkrinaqucha|Singrenacocha	29
+Kanjia Lake	Kanjia	19
+Night Hawk Lake	Night Hawk	1
+Golden Lake	Golden	1
+Gillies Lake	Gillies	1
+Lake Jesuit	Lac du Jésuite|Jesuit	1
+Gneiss Lake	Gneiss
+Teufelssee	Devil's Lake	9
+Geisspfadsee		5
+Goat's Water		10
+Golzerensee	Golzernsee	5
+Gorewada Lake	Gorewada	19
+Lake Chalco	Chalco lake|Chalco
+Richtenberger See		9
+Morgetshofsee		5
+Bristensee		5
+Mettmenhaslisee		5
+Oberstockensee		5
+Shutman Lake	Šutmansko Lake|Shutman
+Mørsvikvatnet	Murgosjávrre	17
+Heywood Lake	Heywood
+Schurmsee		9
+Lake Catani	Catani	15
+Loch Calder		10
+Lake Mamacocha	Mamacocha	29
+Skua Lake	Skua
+Sombre Lake	Sombre
+Henderson Lake	Henderson	2
+Hidden Lake	Hidden
+Lake Ñahuimpuquio	Ñahuimpuquio	29
+Veisiejis		27
+Lake Uspaccocha	Uspaccocha Lagoon|Uspaccocha	29
+Schwarzer See	Kleiner See	9
+Schweingartensee		9
+Grand Canal of Versailles		32
+Glaslyn	Llyn Glaslyn	10
+Hickling Broad		10
+Bužim Lake	Bužimsko Lake|Bužim	31
+Idovačko Lake	Idovačko	31
+Llyn y Fan Fach		10
+Llyn Dinas		10
+Llyn Nantlle Uchaf		10
+Tal-y-llyn Lake	Talyllyn|Llyn Mwyngi|Llyn Myngul|Tal-y-llyn	10
+Dvuhyurtochnoe Lake	Dvuhyurtochnoe	3
+Gullrock Lake	Gullrock	1
+Missionary Lake	Lac du Missionnaire|Missionary	1
+Murtle Lake	Murtle	1
+Lake Brompton	Lac Brompton|Brompton	1
+Lake Midori	Midori
+Carlingwark Loch		10
+Futala Lake	Futala	19
+Greenlee Lough		10
+Howchin Lake	Howchin	21
+Gulbrandsen Lake	Gulbrandsen	10
+Guraletschsee		5
+Lake Garwood	Garwood
+Lake House	House
+Gásadatjávri		17
+Hamal Lake	Hamal	30
+Röggeliner See		9
+Santower See		9
+Sarchinger Weiher		9
+Llyn Gwynant		10
+Shijiu Lake	Shijiu	4
+Wabu Lake	Wa-Fou Hu|Wabu Hu|Wabu	4
+Loch A'an	Loch Avon	10
+Split Lake	Split	1
+Taruo Lake	Taro Co|Tarog Co|Tarok Tso|Taruocuo|Tharo tso|Taruo	4
+Siri Lake	Siri	30
+Tong Tso	Dong Co|Dong Hu|Dung tso|Tung Co	4
+Janq'u Quta		24
+Salim Ali Lake	Salim Ali	19
+Lake Akste	Akste	12
+Lake Nuijamaa	Nuijamaa	3
+Sengli Co	Senlicuo|Sanglicuo|Sengli tso	4
+Tammijärvi		11
+Teshekpuk Lake	Teshekpuk	2
+Möckeln		7
+Lake Usori	Lake Osorezan|Lake Usoriyama|Usori	25
+Huascacocha		29
+Hong Lake	Honghu Lake|Hong	4
+Talalpsee		5
+Tschingelsee	former lake Tschingel|former Tschingelsee	5
+Lago di Val Viola	Lagh da Val Viola	5
+Wilersee		5
+El Burguillo Reservoir	Embalse del Burguillo
+Honnemaradu		19
+Horseshoe Lake	Horseshoe|Horseshoe Lake (Shasta County, California)	2
+Singliser See		9
+Shanti Sagara		19
+Lake Vert	Lac Vert|Vert	5
+Salerno Lake	Salerno	1
+Aviolo Lake	Lago Aviolo|Aviolo	6
+Boracifero Lake	Lago Boracifero|Boracifero	6
+Umm al Binni lake
+Lago d'Arno		6
+Lake Auronzo	Auronzo Lake|Lake of Auronzo|Auronzo	6
+Lago di Burano		6
+Lago di Malciaussia		6
+Lake Sabaudia	Lago di Paola|Saturae palus|Sabaudia	6
+Liinjärv		12
+Lake Maloye Miassovo	Maloee Miassovo|Maloye Miassovo	3
+Lac Pivabiska		1
+Lake Kiskissink	Lac Kiskissink|Kiskissink	1
+Itemgen		8
+Kishi Tobylzhan	Maly Tavolzhan|Ozero Malyy Tavolzhan	8
+Lake Kurtkowiec	Kurtkowiec Lake|Kurtkowiec	20
+Loch Dochart		10
+Musquaro Lake	Lac Musquaro|Musquaro	1
+North Hulsan Lake	Bei Hulsan Hu|Bei Hulsan Lake|Bei Huobuxun Hu|Bei Huobuxun Lake|Beihuobuxun Hu|Beihuobuxun Lake|North Hollusun Nor|North Holuhsün Hu|North Hulsan Hu	4
+Taiping Lake	Chencun Shuiku|Taiping	4
+Hourglass Lake	Hourglass
+Tangxun Lake	Tangxunhu|Tangxun	4
+Enonjärvi		11
+Inhottu	Inhottujärvi	11
+Köhniönjärvi	Köhniö	11
+Ranuanjärvi	Ranuanjärvi (Ranua)	11
+Aydabol	Aydabul	8
+Baitakkol	Baytaqköl	8
+Luru Mayu Lake	Loromayu Lake|Luru Mayu	24
+Kalina Lake	Kalina	24
+Little Lake Palkna	Lake Mazais Baltiņš|Lake Väike-Palkna	12
+Malybay		8
+Rudnichnoye		8
+Sholaksor	Sholaqsor	8
+Lac aux Araignées		1
+Surha Tal	Surha	19
+Loch Buidhe		10
+Peerless Lake	Peerless	1
+Lake Sarpa	Sarpa|Sarpa Lake	3
+Lake Svyatoye	Svyatoye Ozero|Svyatoye	3
+Blanca Lake	Blanca	2
+Archambault Lake	Lac Archambault|Archambault	1
+Baptiste Lake	Baptiste	1
+Lac Chauvet		32
+Moke Lake	Moke	21
+Lake Sachavacayoc	Lago Sachavacayoc|Sachavacayoc	29
+Loch Beannach, Assynt	Loch Beannach	10
+Loch Leitir Easaidh		10
+Loch Beannacharan	Beannacharan reservoir|Beannachran reservoir|Loch Beanacharan|Loch Beannachran|Loch Bunacharan	10
+Conestogo Lake	Conestogo	1
+Lake Kuyucuk	Kuyucuk	18
+Lake Smerdyachye	Lake Smerdiacheje|Smerdyachye	3
+Lake Veluyoc Cocha	Laguna Veluyoc Cocha|Veluyoc Cocha	29
+Kuvansi		11
+Paviken		7
+Loch of Forfar		10
+Loch Callater		10
+Dushu Lake	Dushu	4
+Laguna Vilama	Laguna de Vilama	23
+Koryakovka	Ozero Koryakovskoye	8
+Bor Lake	Borsko Jezero|Borsko Lake|Bor
+Lake Patria	Lago di Patria|Patria	6
+Lake of Rascino	Lago di Rascino|of Rascino	6
+Lake Vadimo	Vadimo	6
+Laguna del Mort		6
+Negombo Lagoon
+Nichatka		3
+Vesankajärvi		11
+Mégiscane Lake	Lac Mégiscane|Mégiscane	1
+Lac des Commissaires		1
+Como Chamling		4
+Aweng Cuo	Along Tso|Aong Tso|A’ong Co	4
+Ake Kule Lake	Aqkol|Ake Kule	4
+Lake Malik	Lake Maliki|Lake Maliq|Malik
+Lake Lessing	Lessing
+Karakol		8
+Kotyrkol	Katarkol	8
+Uzynkol		8
+Grand lac Saint François		1
+Gugang Lake	Gugang
+Skoddebergvatnet		17
+Lake Kamo	Kamo Ko|Kamo	25
+Bothy Lake	Bothy
+Kasmere Lake	Kasmere	1
+Bibowsee	Bibowee	9
+Bulbule Lake	Bulbule
+Ramaroshan Site		19
+Binnenmüritz		9
+Lake Galela	Danau Galela|Galela	28
+Lake Macamic	Lac Macamic|Macamic	1
+Man Sagar Lake	Man Sagar, Jaipur|Mansagar lake|Man Sagar	19
+Naltar Lakes	Bashkiri Lakes|Nalter Lakes	30
+Oranju Poika		19
+Loch Shurrery		10
+Yanragytgyn		3
+Baga Nuur		22
+Châteauvert Lake	Lac Châteauvert|Châteauvert	1
+Qiong Lake	Lake Qionghai|Qiong Hai|Qiong	4
+Kernaalanjärvi	Kernalanjärvi	11
+Lake Moore	Moore	15
+Lough Mahon		26
+Minneriya Tank
+Lake Caracocha	Q'araqucha|Caracocha	29
+Surigh Yilganing Kol	Saliji Qingannan Kuqin|Salikyila Genzhi Tso|Sarigh Jilganang Kol|Sarigh Jilgang Kol|Sarigh Jilganing Kol|Sarigh Yilganing Kol	4
+Patok Lagoon	Gryka e Patogut|Patoku Lagoon
+Karaivetti Bird Sanctuary		19
+Ambazari Lake	Ambazari	19
+Burt Lake	Burt	2
+Rissajaure		7
+Bullseye Lake	Bullseye
+Trummen	Lake Trummen	7
+Canoe Lake	Canoe	1
+Nesselpfuhl		9
+Thiersee Lake	Thiersee	13
+Breiavatnet		17
+Innerdalsvatnet		17
+Lake Dil	Dil Gölü|Karine Lagoon|Dil	18
+Ayer Keroh Lake	Ayer Keroh
+Lake Aygır	Aygır Gölü|Aygır	18
+Lake Yay	Yay	18
+Saumalkol	Саумалкөл|Sawmalköl	8
+Zhaksybay		8
+Castiñeiras Lake	Castiñeiras
+Llyn Aled		10
+Osmankajärvi	Osmankajärvi (Puolanka)	11
+Otter Lake	Otter	1
+Paljavesi		11
+Lake Parinacota	Parinacota	24,29
+West Dabusun Lake	Hsi Ta-pu-hsün Hu|Hsi Ta-pu-hsün Lake|West Dabusun|West Dabuxun|West Dabuxun Lake|West Ta-pu-hsün Lake|Xi Dabuxun Hu|Xi Dabuxun Lake|Xidabuxun Hu	4
+Alua		8
+Kishi Koskopa	Malaya Koskopa	8
+Auliekol		8
+Gavys		27
+Øyvatnet		17
+Straumvatnet		17
+Iso Lohijärvi		11
+Useriner See		9
+Ukleisee		9
+Isle Lake	Lake Isle|Isle	1
+Iso-Vietonen	Iso-Vietonen (Ylitornio)|Vietonen|Vietonen (Ylitornio)	11
+Głębokie Lake	Jezioro Głębokie|Głębokie	20
+Myśliborskie Lake	Jezioro Myśliborskie|Myśliborskie	20
+Sokumvatnet		17
+Ømmervatnet		17
+Olefjorden		17
+Piispajärvi	Piispajärvi (Suomussalmi)	11
+Loch Awe, Inchnadamph	Loch Awe, Highland|Loch Awe	10
+Orotko		3
+Drolet Lake	Lac Drolet|Drolet	1
+Lake Wenatchee	Wenatchee	2
+Podprudnoye Lake	Podprudnoevatnet|Podprudnoye
+Laguna Capina		24
+Lake Austin	Austin	15
+Mehman	Mekhman
+Garanohur	Lake Garanohur|Qaranohur
+Albreda Lake	Albreda	1
+Lake Magenta	Magenta	15
+Lake Macdonald	Karrkurutinyja|Macdonald	15
+Lake Darlot	Darlot	15
+Tatlayoko Lake	Telhiqox Biny|Tatlayoko	1
+Ropar Wetland		19
+White Cloud Lake	Baiyunhu|White Cloud	4
+Taborga Lake	Taborga	24
+Huichicocha	Huichicocha Lake	29
+Lake Querococha	Querococha	29
+Berford Lake	Berford	1
+Profile Lake	Profile	2
+Lac Louise		1
+Lyster Lake	Lac Lyster|Lyster|Lyster Lake (Estrie, Canada)	1
+Øvervatnet		17
+Tryvann		17
+Lee Lake	Lee
+Mykle	Møkle	17
+Stormålvatnet		17
+Murusjøen		17
+Solbjørnvatnet		17
+Whitton Lake	Lac Whitton|Whitton	1
+Pumphouse Lake	Pumphouse
+Manno Lake	Manno	25
+Lake Gacamirindi	Lac Gacamirinda|Gacamirindi
+Prilednikovoye Lake	Prilednikovoye
+Puhosjärvi	Puhosjärvi (Pudasjärvi)	11
+Puslinch Lake	Puslinch	1
+Pälkänevesi		11
+Pääjärvi		11
+Lake Tsopa	Lake Põrmu|Tsopa	12
+Petit lac Saint-François		1
+Larder Lake	Larder	1
+Light Lake	Light
+Lough Island Reavy		10
+Raanujärvi		11
+Quidi Vidi Lake	Quidi Vidi	1
+Loch Kinord	Loch Cannor|Loch Ceander	10
+Ulen		17
+Rømsjøen		17
+Licancabur Lake	Licancabur	16
+Limavatnet		17
+Loch Fannich		10
+Loch Duntelchaig	Loch Dùn na Seilcheig|Loch Dùn Seilcheig	10
+Loch Mhòr	Loch Mohr	10
+Loch McNess	Wagardu Lark	15
+Loch Moy	Loch na Moighe	10
+Loch Neldricken		10
+Loch Sgadabhagh	Loch Scadavay	10
+Loch of Skene		10
+Loppijärvi	Lopenjärvi	11
+Lower Kananaskis Lake	Lower Kananaskis	1
+Raquette Lake	Raquette	2
+Lummene	Lummenne	11
+Lac du Rat Musqué		1
+Qilu Lake	Lake Qilu|Qilu	4
+Rankala Lake	Rankala	19
+Ranworth Broad		10
+Relict Lake	Relict
+Loch Killin		10
+Kokanee Lake	Kokanee	1
+Lake of No Return	of No Return
+Tolken		7
+String Lake	String	2
+Storgrønningen		17
+Riistavesi	Lake Riistavesi	11
+Rikkavesi		11
+Herdsman Lake	Herdsman	15
+Majavatnet	Maajehjaevrie	17
+Wapta Lake	Wapta	1
+Temenggor Lake	Temenggor
+Payee Lake	Paaye Lake|Paye Lake|Payee	30
+Rock Lake	Rock	2
+Thousand Island Lake	Thousand Island	2
+Wimbleball Lake	Wimbleball	10
+Lake Joondalup	Joondalup	15
+Lake Anza	Anza	2
+Summit Lake	Summit|Summit Lake (Reading Peak, Shasta County)	1,2
+Simmons Lake	Simmons
+Słupca Lake	Słupca	20
+Slocan Lake	Slocan	1
+Opabin Lake	Opabin	1
+Stoke Lake	Lac Stoke|Stoke	1
+Ventadour Lake	Lac Ventadour|Ventadour	1
+Natri Lake	Lago de Natri|Natri	16
+Tarahuín Lake	Lago Tarahuin|Tarahuín	16
+Burnaby Lake	Burnaby	1
+Bouteroue Lake	Lac Bouteroue|Bouteroue	1
+Lake Văcărești	Văcărești
+Lough Scur		26
+Gartan Lough	Lough Beagh South	26
+Lough Inagh		26
+Inchiquin Lough		26
+Øvre Leirungen		17
+Grasset Lake	Lac Grasset|Grasset	1
+Khatuniyah, al-Hasakah
+Puujärvi		11
+Jämsänvesi–Petäjävesi	Jämsänvesi-Petäjävesi (Petäjävesi)|Jämsänvesi-Petäjävesi	11
+Søndersø
+Easky Lough		26
+Loch Bad a' Ghaill		10
+Loch Beoraid		10
+St. John's Loch		10
+Mata Menge		28
+Loch of Yarrows	Loch of Yarehouse	10
+Loch Sionascaig	Loch Sionasgaig|Loch Skinaskink	10
+Loch Meiklie		10
+Loch Morie		10
+Loch Heilen	Loch of Hayland	10
+Fionn Loch		10
+Loch Eye		10
+Lake Agia	Limni Agias (Chania)|Agia lake|Agia	14
+Kalmakkol		8
+Saryaydyn		8
+Katynkol		8
+Shyganak	Ozero Shyganak	8
+Seiten		8
+Shybyndy		8
+Taldyaral		8
+Zhaltyrsor		8
+Zhamantuz	Zhamantuz (lake, Akmola Region)	8
+Katpagan		8
+Jili Lake	Jili	4
+Luttensee	Lutten-See	9
+Madiwala Lake	Madiwala	19
+Kiyakty	Qīyaqty	8
+Lake Ulken Shabakty	Ülken Shabaqty Köli|Ulken Shabakty	8
+Herrensee	Herrensee (Strausberg)	9
+Itzelberger Lake	Itzelberger See|Itzelberger	9
+Barshyn	Barsen	8
+Ulken Koskopa	Bolshaya Koskopa	8
+Bura		3,8
+Lake Kachera	Lake Kacheera|Lake Kachira|Lake Kachra|Lake Kakyera|Kachera
+Lake Cyohoha North	Cyohoha North
+Lake Mantasoa	Mantasoa
+Pyala Lake	Pakka 71 Lake|Pyala	30
+Ovrejaevrie		17
+Turumtaykul
+Tjeggelvas		7
+Gegeen Lake	Gegeen	22
+Lake of Ghosts	Mamraz Lake|Ghost Lake|of Ghosts
+Deniz Gölü	Peshevit	18
+Mitrovica Lake	Lake of Mitrovica|Mitrovica
+Lake Lemuria	Pink Lake|Lemurian Lake|Lemuria
+Munsar Lake	Munsar Talav and Shrines|Munsar lake and shrines|Munsar	19
+Ousteri Lake	Ossudu Lake|Ousteri	19
+Khar Zurkhnii Khokh Lake	Blue Lake|Khukh Lake|Khar Zurkhnii Khokh	22
+Lake Quill	Quill	21
+Ghora Katora		19
+Lake Tréné	Lac de Tréné|Tréné
+Lakhota Lake	Lakhota	19
+Lagh Doss	Lago Dosso|Lagh de Pian Doss	5
+Lahartara Pond		19
+Morikalang Beel		19
+Urpad Beel		19
+Silsako Lake	Silsako	19
+Lake Rwanyakazinga	Rwanyakazinga
+Lake Bujuku	Bujuku
+Zenssee		9
+Ziegeleisee		9
+Beaufort Lake	Beaufort	1
+Elsie Lake	Elsie	1
+Bacon Lake	Bacon	1
+Horne Lake	Horne	1
+Darlington Lake	Darlington	1
+Horsefly Lake	Horsefly	1
+Divers Lake	Divers	1
+Hellebore Lake	Hellebore	1
+Globe Flower Lake	Globe Flower	1
+Lake Errock	Errock	1
+Kildonan Lake	Kildonan	1
+Jack Shark Lake	Jack Shark	1
+Consinka Lake	Consinka	1
+Bolton Lake	Bolton	1
+Schiederweiher		13
+Große Karausche		9
+Auensee		9
+Suttle Lake	Suttle	2
+Berglsteiner See		13
+Amor Lake	Amor	1
+Amedroz Lake	Amedroz	1
+Ambrose Lake	Ambrose	1
+Angus Horne Lake	Angus Horne	1
+Silbersee		9
+Lake Leynar	Leynar
+Lago di San Casciano		6
+Baggersee Lutz		9
+Arrowsmith Lake	Arrowsmith	1
+Brigade Lake	Brigade	1
+Angus Lake	Angus	1
+Effingham Lake	Effingham	1
+Gracie Lake	Gracie	1
+Faith Lake	Faith	1
+Circlet Lake	Circlet	1
+Ball Lake	Ball	1
+Capes Lake	Capes	1
+Angora Lake	Angora	1
+Kammat Lake	Kammat	1
+Forbush Lake	Forbush	1
+Chehalis Lake	Chehalis	1
+Floe Lake	Floe	1
+Bewlay Lake	Bewlay	1
+Cheẑichʼed Biny	Cheẑich'ed Biny|Chilcotin Lake	1
+Clendinning Lake	Clendinning	1
+Battleship Lake	Battleship	1
+Gunanoot Lake	Gunanoot	1
+Devils Den Lake	Devils Den	1
+Zarrenthiner Kiessee		9
+Lough Graney		26
+Charity Lake	Charity	1
+Croteau Lake	Croteau	1
+Gates Lake	Tenass Lake|Gates	1
+John Brown Lake	John Brown	1
+Esary Lake	Esary	1
+Chadsey Lake	Chadsey	1
+Manguaba Lagoon
+Loch Druidibeg	Loch Druidibeag	10
+Halbendorfer See		9
+Yanawayin Lake	Yanawayin	29
+Murgseen		5
+Lake Drummond	Drummond	2
+Nietingsee		9
+Lake Loriscota	Laguna Loriscota|Loriscota	29
+Lake Agali	Agali	12
+Minzower See		9
+Ch'uxña Quta		24
+Lough Sheever		26
+Lauchsee		13
+Styhead Tarn		10
+Warnker See		9
+Aindlinger Baggersee		9
+Lake Aýböwür	Lake Aibugir|Lake Kernay|Lake Kerneý|Aýböwür
+Lake Poncheville	Lac Poncheville|Poncheville	1
+Lac de Bonlieu		32
+Braakman
+Damodar Kund		19
+Bela Crkva lakes
+Mississippi Lake	Mississippi	1
+Lake Jeannine	Lac Jeannine|Jeannine	1
+Juniper Lake	Juniper	2
+Lac La Belle		2
+Lake Michigamme	Michigamme	2
+Mékinac Lake	Lac Mekinac|Mékinac	1
+Darnsee		9
+Loch Fada		10
+Amperveilsee	Ampervreilsee	5
+Olga Lake	Lake Olga|Lac Olga|Olga	1
+Parent Lake	Lac Parent|Parent	1
+Lake Dayet-Aoua	Daït Aoua|Dayet-Aoua
+Lake Dayet Iffer	Dayet Iffer
+Deseado Lake	Lago Deseado|Deseado	16,23
+Lake Julius	Julius	15
+Lago di Vagli		6
+Lagoa da Fajã dos Cubres
+Chemong Lake	Lake Chemong|Chemong	1
+Lake Euramoo	Euramoo	15
+Chambly Basin	Bassin de Chambly	1
+Odell Lake	Odell	2
+Lake Ouiouane	Ouiouane
+Lake Ouareau	Lac Ouareau|Ouareau	1
+Kiessee Dreenkrögen		9
+Kraaker Kiessee	Kraaker Badesee	9
+Kleiner Dambecker See		9
+Kleiner Pälitzsee		9
+Kleines Meer		9
+Lake Kununurra	Kununurra	15
+Lake King William	King William	15
+Lake Mackintosh	Lake Mackintosh, Tas.|Lake Mackintosh, Tasmania|Mackintosh	15
+Lake Matahina	Matahina	21
+Lake Nuga Nuga	Nuga Nuga	15
+Lake Rotoroa	Hamilton Lake|Lake Rotoroa (Hamilton Lake)|Rotoroa	21
+Lake Sumner	Sumner	21
+Radersdorfer Baggersee		9
+Deransko Blato	Deransko Jezero|Deransko Lake	31
+Lanzer See		9
+Wardersee	Warder See	9
+Wangnitzsee		9
+Wassersportsee Zülpich	Lake Zülpich|Zülpicher See	9
+Werbeliner See		9
+Bullowsee		9
+Harrington Sound		10
+Hayeswater	Hayes Water	10
+Bleaberry Tarn		10
+Bleibtreusee		9
+Loch Tollaidh	Loch Tollie	10
+Lac de l'Eychauda		32
+Hainer See		9
+Speicherbecken Lohsa		9
+Sprinkling Tarn		10
+Steinfortsee		9
+Woezer See		9
+Hall Lake	Hall	1
+Herzsee		13
+Hirzkar Lake	Hirzkar	13
+Hohnsensee		9
+Laguna Grande		24
+Tangahnsee		9
+Devils Lake	Devils|Devils Lake (Lincoln County, Oregon)	2
+Lake Naplás	Naplás
+Dolgener See		9
+Hornsjön		7
+Bothkamper See		9
+Langensee		9
+Passader See		9
+Dennenloher See		9
+Lai Lung		5
+Ferguson Lake	Ferguson	1
+Lac Beauvert	Beauvert Lake	1
+Selby Lake	Lac Selby|Selby	1
+Lac de Montcineyre		32
+Lac de Saint-Pée-sur-Nivelle		32
+Lac de Suyen		32
+Lac de Villeneuve-de-la-Raho		32
+Lake Mackenzie	Mackenzie	15
+Drüsensee		9
+Lej Minor		5
+Lej da Gravatscha		5
+Lagoa da Conceição
+Lac Vieux Desert		2
+Lac du Fou		1
+Togiak Lake	Togiak	2
+Triangle Lake	Triangle	1
+Toolibin Lake	Toolibin Lake (also known as Lake Toolibin)|Toolibin	15
+Alma Gol Lake	Alma Gol
+Waldo Lake	Waldo	2
+Wabatongushi Lake	Wabatongushi	1
+Allumette Lake	Lac aux Allumettes|Allumette	1
+Lake Armor	Lac d'Armor|Armor	32
+Lac d'Enghien		32
+Lake of Orient	Lac d'Orient|of Orient	32
+Lac de Caderolles		32
+Lac du Campana		32
+Lake Édouard	Lac Edouard|Édouard	1
+Carpiner See		9
+Castle Rock Lake	Castle Rock	2
+Großer Dambecker See		9
+Arlesheimer See		9
+Riedsee bei Leeheim		9
+Kleiner Labussee		9
+Thüren		9
+Westeinderplassen
+Torgelower See		9
+Visnaren		7
+Grändalssjön		7
+Duveholmssjön		7
+Karptjärn		7
+Trehörningen, Tyresta	Trehörningen	7
+Trylen		7
+Ällmora träsk		7
+Träskaten		7
+Kolsnaren		7
+Trehörningen		7
+Kiessee Neu Zachun		9
+Hacksjön		7
+Amtssee		9
+Lake Rimachi	Rimachi Lake|Rimachi	29
+Lake Anneen	Anneen	15
+Echo Lake Park		2
+Woterfitzsee		9
+Blatačko Lake	Blatačko	31
+Claassee		9
+Dunalastair Water		10
+Arthurs Lake	Arthurs	15
+Lac de Conche		5
+Loch Ettrick		10
+Loch an Sgoltaire	Loch Sgoltair	10
+Großer Zechliner See		9
+Råstasjön		7
+Tiefer Trebbower See		9
+Deknepollvatnet	Degnepollvatnet	17
+Orankesee		9
+Långhalsen		7
+Strålsjön		7
+Axaren		7
+Gölan		7
+Likstammen		7
+Långsjön	Tutviken	7
+Lockvattnet		7
+Långsjön, Hanveden	Långsjön	7
+Charleston Lake	Charleston	1
+Chetpet Lake	Chetput Lake|Chetpet	19
+Chip Lake	Chip	1
+Lago di Giulianello		6
+Clickimin Loch	Loch of Clickhimin|Loch of Clickimin	10
+Rudträsket		7
+Orrhammaren		7
+Lake Saracocha	Saracocha Lake|Laguna Sara Cocha|Saracocha	29
+Elämäjärvi		11
+Egenolf Lake	Egenolf	1
+Mühlsee		13
+Duncan Lake, Quebec	Lac Duncan	1
+Eels Lake	Eels	1
+Großer Binnensee		9
+Enamakkal Lake	Enamakkal	19
+Esnagi Lake	Esnagi	1
+Esnagami Lake	Esnagami	1
+España Lake	España	24
+Pichlinger See		13
+Prelitzsee		9
+Prohner Stausee	Prohner See	9
+Ioni	Yunin	3
+Kosovskoye Lake	Kosovskoe|Lago Kosovskoye|Kosovskoye	3
+Wuhlebecken		9
+Peetschsee		9
+Brown Lake	Brown	15
+Distelsee		5
+Dock Tarn		10
+Dodital		19
+Don Quixote Pond
+Joyuda Lagoon Natural Reserve	Laguna de Joyuda (Puerto Rico)|Laguna Joyuda (Puerto Rico)|Joyuda Lagoon	2
+Sredneye	Sredneye (lake, Altai Krai)	3
+Tazin Lake	Tazin	1
+Valnesvatnet		17
+Fairbank Lake	Fairbank	1
+Fan Lake	Fan	10
+Großer Benzer See		9
+Großer Pönitzer See		9
+Großer Weißer See		9
+Großer Zillmannsee	Zillmannsee	9
+Grünausee		13
+Fallen Leaf Lake	Fallen Leaf	2
+Flassavatnet		17
+Arenós Reservoir	Embalse de Arenoso
+Petit Lac Nominingue		1
+Ausee		13
+Crystal Lake	Crystal|Crystal Lake (Benzie County, Michigan)	2
+Tiefer See		9
+Gleinkersee		13
+Llyn Fanod		10
+Bhoj Wetland	Bhoj Lakes	19
+Grössinsee		9
+Warinsee		9
+Lake Traverse	Traverse Lake|Ga-edawaii-mamiwung Sagaiigun|Pamitchi Gumaug|Traverse	2
+Lake Bernard	Bernard	1
+Niskajärvi	Niskajärvi (Jaala)|Niskajärvi (Kouvola)	11
+Lake Bull	Bull
+Lake Banook	Banook	1
+Lake Belwood	Belwood	1
+Lake Bonney Riverland	Barmera|Bonney Riverland	15
+Lake Cochichewick	Cochichewick	2
+Lake Conache	Laguna Conache|Conache	29
+Nicola Lake	Nicola	1
+Naukuchiatal		19
+Nerkoonjärvi		11
+Beaverlodge Lake	Beaverlodge	1
+Bark Lake	Bark	1
+103 Mile Lake	103 Mile	1
+Balham Lake	Balham
+Baltieji Lakajai		27
+Beauvais Lake	Beauvais	1
+Elfrather See	Lake Elfrath	9
+Falkenhäger See		9
+Settiner See		9
+Idjajávri	Nattvatnet	17
+Mojikit Lake	Mojikit	1
+Mosquito Lake	Mosquito	1
+Mother Goose Lake	Mother Goose	2
+Mount Crosby Weir		15
+Mzima Springs
+Nanyi Lake	Nanyi	4
+Lillsjön		7
+Aylesford Lake	Aylesford	1
+Lake Chusovskoye	Chusovskoye Lake|Chusovskoye	3
+Anvil Pond
+Assean Lake	Assean	1
+Aswapiswanan Lake	Aswapiswanan	1
+Haselbacher See		9
+Hariksee	Harik Lake|Lake Harik	9
+Manitou Lake	Manitou	1
+Many Glaciers Pond
+Mapanuepe Lake	Mapanuepe
+Hatzic Lake	Hatzic	1
+Marchington Lake	Marchington	1
+Martnaham Loch		10
+Mason Lake	Short Lake|Big Mason Lake|Mason	2
+Matabeleland Zambezi Water Project
+Matsumoto Pond
+Meiktila Lake	Meiktila
+Mess Lake	Mess	1
+Middle Saranac Lake	Middle Saranac	2
+Mirabilite Pond
+Moberly Lake	Moberly	1
+Kitkajärvi		11
+Erdfallsee		9
+Lake Ruataniwha	Ruataniwha	21
+Lake Joseph	Joseph	1
+Trappensee		9
+Orajärvi	Orajärvi (Sodankylä)	11
+Trembleur Lake	Trembleur	1
+Lake Dasay	Dasay
+Lake Edgar	Edgar	15
+Lake Firlej	Firlej	20
+Lake Forsyth	Lake Forsyth (Wairewa)|Forsyth	21
+Varun Sagar Lake	Lake Foy Sagar|Varun Sagar	19
+Lake Gilead	Gilead	2
+Lake Grace North	Grace North	15
+Lake Hindmarsh	Hindmarsh	15
+Lake Ishiba Ng'andu	Ishiba Ng'andu
+Lake Jucumarini	Laguna Ucumarini|Jukumarini Lake|Jucumarini	29
+North Caribou Lake	North Caribou	1
+North Lake	North	1
+Norvajärvi	Norvajärvi (Rovaniemi)	11
+Nungesser Lake	Ooshkahtahkahwee Sahkaheekahn|Ooshkahtahkahwee Sahkaheekahn/Nungesser Lake|Nungesser	1
+Obabika Lake	Obabika	1
+Opinicon Lake	Opinicon	1
+Ahmic Lake	Ahmic	1
+Akaitcho Lake	Akaitcho	1
+Anstruther Lake	Anstruther	1
+Anavatapta	Anavatapta Lake
+Abel Lake	Abel	21
+Abram Lake	Abram	1
+Albro Lake	Albro	1
+Torey Lakes	Barun-Torey and Zun-Torey	3
+Lake Tytyl	Tytyl	3
+Lake Undozero	Undozero	3
+Galtsjøen		17
+Firedrake Lake	Firedrake	1
+Acadia Lake	Acadia	1
+Enäjärvi	Enäjärvi (Vihti)	11
+Warawara Lake	Warawara	24
+Ahtriskeloik	Lake Adriska	12
+Agnew Lake	Agnew	1
+Stadtwaldsee	Unisee	9
+Lac du Vernois		32
+Houghton's Pond	Hoosichisick Lake|Hoosicwhisick Lake|Hoosicwhisick Pond|Houghton Pond|Wissahissic Pond|Wissahissick Pond	2
+Fredette Lake	Fredette	1
+Lötsjön		7
+Ngangla Rinco	Ngangla Co|Ngangla Ringco|Ang Laren Lake	4
+Lyell Lake	Lyell	10
+Madge Lake	Madge	1
+Little Pine Lagoon		15
+MacDowell Lake	MacDowell	1
+Mainstay Lake	Mainstay
+Malthouse Broad		10
+Mancornadas Lake	Mancornadas	24
+Kabinakagami Lake	Kabinakagami	1
+Missisa Lake	Missisa	1
+Savant Lake	Savant	1
+Seseganaga Lake	Seseganaga	1
+Smoothrock Lake	Smoothrock	1
+Stoco Lake	Stoco	1
+Wapikopa Lake	Wapikopa	1
+Whiteclay Lake	Whiteclay	1
+Bauerngraben		9
+Baßgeigensee		13
+Weagamow Lake	Weagamow	1
+Severn Lake	Severn	1
+Reingardslivatnet		17
+Lalmsvatnet		17
+Trout Lake	Trout	1
+Vadakkechira	Vadakkechira, Thrissur	19
+Varpan		7
+Whitefish Lake	Whitefish	1
+Winisk Lake	Winisk	1
+Yetholm Loch		10
+Šoderica
+Aapajärvi		11
+Mjåvatnet		17
+Tingvollfjorden		17
+Vatsvatnet		17
+Nystølfjorden		17
+Sefrivatnet	Sohkerde	17
+Lauvnesvatnet		17
+Lake Muir	Muir	15
+Jukajärvi	Jukajärvi (Juva)	11
+Jordalsvatnet		17
+Joukamojärvi		11
+Jualbup Lake	Shenton Park Lake|Jualbup	15
+June Lake	June	2
+Janokjärv	Jänukjärv	12
+Kamaniskeg Lake	Kamaniskeg	1
+Lake Kanariku	Kanariku	12
+Kangasvesi	Kangasvesi (Kontiolahti)	11
+Kanjli Wetland		19
+Kannonselkä		11
+Lake Mindemoya	Mindemoya Lake|Mindemoya	1
+Lake Nagambie	Nagambie	15
+Lake Nemiscau	Lac Nemiscau|Nemiscau	1
+Ogoki Lake	Ogoki	1
+Lake Olomega	Olomega Lagoon|Olomega
+Lake Perris	Perris	2
+Lake Péribonka	Lake Peribonca|Lac Péribonka|Péribonka	1
+Aver See		9
+Lake Tragadero	Laguna Tragadero|Tragadero	29
+Höllerersee		13
+Hücker Moor		9
+Larati Lake	Larati	24
+Lawrawani Lake	Lawrawani	24
+Lake Albacutya	Albacutya	15
+Loch Skeen	Loch Skene	10
+Selassie Lake	Selassie	1
+Saskatoon Lake	Saskatoon	1
+Thunder Lake	Thunder	1
+Touchwood Lake	Touchwood	1
+Ilmoilanselkä		11
+Jonkeri		11
+Kelontekemäjärvi	Kelontekemäjärvi (Kittilä)	11
+Viekijärvi	Viekijärvi (Lieksa)|Viekinjärvi|Viekinjärvi (Lieksa)	11
+Tripoli Lake	Tripoli	1
+Rääkjärv		12
+Üvvärjärv		12
+Mäejärv	Väimela Mäejärv	12
+Saanijärvi		11
+Muurasjärvi		11
+Sälevä		11
+Suininki		11
+Thomsons Lake	Jilbup|Thomsons	15
+Vahvajärvi		11
+Lake Uniamési	Uniamési
+Lagoa do Caiado
+Koivujärvi		11
+Kolkonjärvi		11
+Rusałka	Rusałka (Szczecin)	20
+Szarcz Lake	Szarcz	20
+Kississing Lake	Kississing	1
+Zielony Staw Gąsienicowy		20
+Limerick Lake	Limerick	1
+Kempt Lake	Lac Kempt|Opockoteiak sakihikan|Kempt	1
+Kingsley Lake	Kingsley	2
+Knee Lake	Knee	1
+Lake Vernon	Vernon	2
+Kibbie Lake	Kibbie	2
+Kesagami Lake	Kesagami	1
+Kettle Mucubají
+Krenica Lake	Krenica	31
+Kukavičko Lake	Kukavičko	31
+Lake Uurainen	Uurainen|Uuraistenjärvi	11
+Lake Varsh	Ozero Varsh|Varsh	3
+Lake Viitina	Viitina	12
+Lake Waihola	Waihola	21
+Lake Warden	Lake Warden System|Warden	15
+Lake Whatcom	Whatcom	2
+Lake Wickenden	Lac Wickenden|Wickenden	1
+Lake Yamma Yamma	Yamma Yamma	15
+Lake of Two Islands	Two Islands Lake|of Two Islands	1
+Ūkojas		27
+Lancetes Lake	Lancetes	10
+Skilvatnet		17
+Reinevatn		17
+Stakkastadvatnet		17
+Nygardsvatnet		17
+Storgåsvatnet	Stoerrereetjke	17
+Nodlandsvatnet		17
+Selavatnet	Straumsetervatnet	17
+Unna Guovdelisjávri		7,17
+Storgollomsvatnet	Golmesjaevrieh	17
+Melkevatnet		17
+Bita Lake	Bita	4
+Shudu Lake	Shudu	4
+Lake Yuriria	Yuriria
+Höfðavatn	Hofdavatn
+Austre Grimevannet	Furuøyfjorden|Grimevannet|Østre Grimevatnnet	17
+Lago della Vecchia		6
+Katnosa		17
+Lake Rotopounamu	Greenstone Lake|Rotopounamu	21
+Lake Rosalind	Rosalind	1
+Katepwa Lake	Katepwa	1
+Kawagama Lake	Kawagama	1
+Lake Rosseau	Rosseau	1
+Rämen	Lake Rämen	7
+Lake San Cristobal	Lake San Cristoval|San Cristobal	2
+Lake Sausacocha	Sausacocha	29
+Lake St. Peter	St. Peter	1
+Lake Tahoma	Tahoma	2
+Barkauer See		9
+The Wallows
+Skeleton Lake	Skeleton	1
+Skiff Lake	Skiff	1
+Station Tarn
+Talkin Tarn		10
+Teardrop Pond
+Tony Grove Lake	Tony Grove	2
+Tot Pond
+Küchensee		9
+Frau-Holle-Teich		9
+Freesendorfer See		9
+Fridolfinger See		9
+Lake Lucille	Lucille	2
+Lake Kepwari	Kepwari	15
+Lake Kero	Iso-Kero (Kuusamo)|Isokero|Isokero (Kuusamo)|Keski-Kero|Keski-Kero (Kuusamo)|Keskikero|Keskikero (Kuusamo)|Iso-Kero|Kero	11
+Lake Lenore	Alkali Lake|Lenore|Lenore Lake	2
+Lake Leschenaultia	Chidlow Dam|Chidlow Water Supply|Chidlow's Well Reservoir|Leschenaultia	15
+Lake Liddell	Liddell	15
+Lake Marcapomacocha	Laguna Marcapomacocha|Marcapomacocha	29
+Steep Rock Lake	Steep Rock	1
+Spaulding Pond
+Orchard Lake	Orchard	2
+Oseetah Lake	Oseetah	2
+Lake Juturnaiba	Lagoa Juturnaiba|Juturnaiba
+Laguna de Calderas
+Malé Morské oko
+Medard
+Windigo Lake	Windigo	1
+Two Medicine Lake	Two Medicine	2
+Zionz Lake	Zionz	1
+Ilirney	Lake Ilirney	3
+Oberlübber Bergsee	Bergsee Oberlübbe	9
+Delamar Dry Lake	Delamar Lake|Delamar Dry	2
+Imuruk Lake	Imuruk	2
+Lhagba Pool	Lhakpa Pool	4
+Innominate Tarn		10
+Ungeheuersee		9
+Ira Lalaro
+Lac la Nonne		1
+Kuorasjärvi		11
+Labour Day Lake	Labour Day	1
+Lac Grand		1
+Lac La Blanche		1
+Lac de Louvie		5
+Lac de la Cavayère		32
+Laduviken		7
+Lafarge Lake	Lafarge	1
+La Sarca Lake	Laguna La Sarca|La Sarca	24
+Store Måsvannet	Stuorra Sopmir	17
+Zoommeer
+Verney Lake	Lac du Verney|Verney	6
+Lake Ilmenak	Ilmenak
+Ostrander Lake	Ostrander	2
+Lake McKerrow	Lake McKerrow/Whakatipu Waitai|Ōkare|McKerrow	21
+Malyi Sasyk Lagoon
+Dhaya	Dhaia
+Lake 16 Tishreen	Buḩayrat Sittat ‘Ashar Tishrīn|16 Tishreen
+Al-Asfar Lake	Asfar Lake|Al-Asfar
+Lake Karsna	Karsna	12
+Lake Nigula	Lake Vanamõisa|Nigula	12
+Kotcho Lake	Kotcho	1
+Wiesensee		13
+Rühner See	Großer See	9
+Rubbenbruchsee		9
+Kachess Lake	Kachess	2
+Lake Hüüdre	Hüüdre	12
+Lake Vissi	Vissi	12
+Lake Arreo	Lake Caicedo-Yuso|Arreo
+MacDonalds Lake	MacDonalds	1
+Ploggensee	Ploggen See	9
+Karchower See		9
+Lake Wood	Wood
+Veerse Gat
+Lake Stubbe	Stubbe
+Inahamne		12
+Julma-Ölkky		11
+Bolshoye Ostrovnoye		3
+Topolnoye		3
+Puckinger See		13
+Radener See		9
+Ghow Swamp	Kow Swamp	15
+Lake Udsu	Udsu	12
+Lake Pumacocha	Pumacocha	29
+Lake Bonney SE	Canunda|Lake Bonney|Coonunda|Bonney SE	15
+Vorozheska	Vorozheske
+Lake Beeac	Beeac	15
+Gilmore Lake	Gilmore	2
+Grand Lagoon
+Jara Lake	Jara	24
+Goose Lake	Goose	2
+Lake Purrumbete	Purrumbete	15
+Lake Istokpoga	Istokpoga	2
+Lake Maitland	Maitland	15
+Assinica Lake	Lac Assinica|Assinica	1
+Riebener See		9
+Rittmannshagener See	Rittermannshäger See	9
+Rätzsee		9
+Lägh da Bitabergh		5
+Lac de Lessoc	Lac de Montbovon	5
+Quartz Lake	Quartz	2
+Orlovo Lake	Orlovo	31
+Lake Aabra	Aabra	12
+Bebesiri
+Smiths Lake	Smiths	15
+Shaobo Lake	Shaobo	4
+Kolavai Lake	Kolavai	19
+Humic Lake	Humic	10
+Lac des Chicots		1
+Sultan Dam	Band-e Sultan
+Lake Maladumba	Maladumba
+Loch Humphrey		10
+Lake Niancocha	Laguna Niancocha|Niancocha	29
+Archange Lake	Lac Archange|Archange	1
+Hillier Moss
+Hinterburgsee	Hinterburgseeli	5
+Hinterstockensee		5
+Grand Lake Bostonnais	Grand lac Bostonnais	1
+Lake Wayagamac	Lac Wayagamac|Wayagamac	1
+Lake Roberge	Lac Roberge|Roberge	1
+Orlången		7
+Rescobie Loch		10
+Sankey tank	Sankey Tanky	19
+Bijelo Lake	Bijelo jezero|Bijelo	31
+Grabovica Lake	Grabovičko Lake|Grabovica	31
+Llynnau Mymbyr		10
+Marchlyn Mawr	Marclyn Mawr	10
+Llyn Goddionduon	Llyn Goddion Duon	10
+Donetsk Sea	Donetskoe More
+Upper St. Regis Lake	Upper Saint Regis Lake|Upper St. Regis	2
+Grebe Lake	Grebe	2
+Jinshi Lake	Jinshi
+Hammer Lake	Hammer	1
+Lake Aylmer	Lac Aylmer|Aylmer	1
+Jennings Lake	Jennings
+Lake Allicocha	Allicocha	29
+Lake Acchicocha	Laguna Achicocha|Acchicocha	29
+Lake Auquiscocha	Laguna Auquishcocha|Auquiscocha	29
+Chitlapakkam Lake	Chitlapakkam aeri|Chitlapakkam	19
+Lake Ciecere	Ciecere
+Gryttjen		7
+Gunnarsbosjön		7
+Lake Morning	Morning Lake|Morning
+Lake Moeraki	Moeraki	21
+Gwiazdy	Jezioro Gwiazdy|Gwiazda Lake	20
+Hadero Lake	Hadero	30
+Hakkloa		17
+Haller Lake, Seattle	Haller Lake	2
+Harvard Tarn
+Hatchet Lake	Hatchet	1
+Emerald Pool		2
+Kagerplassen
+Schalkenmehrener Maar		9
+Schladitzer See		9
+Schloonsee	Schloon See	9
+Junshan Lake	Junshan	4
+Tam Dil		19
+Sura Quta		24
+Six Mile Lake	Sixmile Lake|Six Mile	2
+Aastejärv	Aastajärv	12
+Yngen	Yngen lake	7
+Lak Lake	Lak
+Gongzhucuo	Gongzhu Cuo|Konggyu Tso|Kunggyü Co	4
+Lac aux Biscuits		1
+Lake of the Cross	Lac à la Croix|of the Cross	1
+Croche Lake	Lac Croche|Croche	1
+Lai da Rims		5
+Spaneggsee		5
+Lag Tuleritg	Lag Prau Tuleritg	5
+Hornsea Mere		10
+Lac du Val-Joly		32
+Lake Chicot, Arkansas	Lake Chicot|Chicot, Arkansas	2
+Kralingse Plas	Kralingen Lake
+Rum Pond
+Saratoga Lake	Saratoga	2
+Laghi Gemelli		6
+Becco Lake	Lago Becco|Becco	6
+Casere Lake	Lago Casere|Casere	6
+Colombo Lake	Lago Colombo|Colombo	6
+Gerundo Lake	Lago Gerundo|Gerundo	6
+Lake Goillet	Goillet Lake|Lac Goillet|Goillet	6
+Lake Moro	Lago Moro|Moro	6
+Santo Lake	Lago Santo parmense|Santo	6
+Serrù Lake	Lago Serru|Serrù	6
+Lago del Frassino		6
+Lago delle Piane		6
+Lago di Caprolace		6
+Cadore Lake	Lago di Centro Cadore|Cadore	6
+Lago di Ceresole		6
+Lake Fogliano	Lago di Fogliano|Fogliano	6
+Lake Osiglia	Lake of Osiglia|Osiglia	6
+Lämsänjärvi		11
+Lake Lasva	Lasva	12
+Iraft		7
+Lake Dunmore	Dunmore	2
+Lake Lescarbot	Lac Lescarbot|Lescarbot	1
+Lake Vlimeux	Lac Vlimeux|Vlimeux	1
+Lake Hackett	Lac Hackett|Hackett	1
+Lake Fontaine	Lac Fontaine|Fontaine	1
+Lake Vashka	Vashka
+Lake Terrien	Lac Terrien|Terrien	1
+Bargana		8
+Botakara		8
+Buralkynyn Tuzy	Buralkynyntuzy	8
+Zhalanash		8
+Jamantuz, May District	Zhamantuz, May District	8
+Zhamantuz, Shalkar District		8
+Zharman		8
+Lochan Sròn Smeur		10
+L'Assomption Lake	Lac de L'Assomption|L'Assomption	1
+Kölükök
+South Hulsan Lake	Huobusun Hu|Huobusun Lake|Nan Holuhsün Hu|Nan Hulsan Hu|Nan Hulsan Lake|Nan Huo-lu-hsün Hu|Nan Huo-lu-hsün Lake|Nan Huo-pu-hsün Hu|Nan Huo-pu-hsün Lake	4
+Dochen Tso	Duoqing Cuo	4
+Mosvatnet		17
+Pakasaivo	Hell of Lapland|Saivo|Pakasaivo (Muonio)|Saivo (Muonio)	11
+Palongcuo	Balung tso|Palung Co	4
+Moon Lake	Crescent Lake|Moon	4
+Gomang Co		4
+Liyu Lake	Carp Lake, Hualien|Carp Lake|Liyu
+Białe Augustowskie	Jezioro Białe	20
+Huachi Lake	Laguna Huachi|Huachi	24
+Morzycko Lake	Morzycko	20
+Pogubie Wielkie	Jezioro Pogubie Wielkie	20
+Kankarisvesi		11
+Vallonjärvi		11
+Gentofte Lake	Gentofte
+Gillsvannet	Gillsvann|Gjelsvatnet	17
+Landvikvannet		17
+Linnévatnet		17
+Jilantai Salt Lake	Jilantai Salt	4
+Alakol		8
+Sabyndykol		8
+Stanovoye
+Kabyrshakty		8
+Kalatuz	Yamyshevskoye	8
+Kalkaman		8
+Bouchette Lake	Lac Bouchette|Bouchette	1
+Ouiatchouan Lake	Lac Ouiatchouan|Ouiatchouan	1
+Lac des Joncs		1,5
+Paoay Lake	Dacquel a Danum|Paoay
+Sursagar Lake	Chandan Lake|Sursagar	19
+Phander Lake	Nango Chatt|Phandar Lake|Phunder Lake|Phander	30
+Waskhaqucha	Laguna Huascocha	29
+Bijoy Sagar		19
+Allqa Quta		24
+Drielaker See		9
+Lake Pille	Pille	12
+Boundary Lake	Boundary	1,2
+Company Lake	Company	1
+Akalamm Abkhane	Aguelmame Abakhane
+Battle Lake	Battle	1
+Lac Bersau		32
+Lac Bleu d'Ilhéou		32
+Lac Chambon	Lac de Chambon|Chambon lake	32
+Puttenahalli Lake	Puttenahalli	19
+Lake Palujüri	Palujüri	12
+Loch Bad an Sgalaig		10
+Loch Bràigh Horrisdale		10
+Loch Davan		10
+Sept Îles Lake	Lake Sept-Iles|Lac de la Morelle|Sept Îles	1
+La Angostura Lake	Laguna La Angostura|La Angostura	24
+Koktinkoli	Koktynkoli	8
+Flaten		7
+Lake Grivița	Grivița Lake|Grivița
+Angren	Angrensor	8
+Lago di Pietra del Pertusillo		6
+Mundal Lagoon
+Khaste Lake	Khaste
+Dipang Lake	Depang lake|Dipang
+Shakoor Lake	Shakoor	30
+Iivantiira		11
+Lake Charest	Lac Charest|Charest	1
+Lake Heihai	Black Sea|Black Lake|Hei Hai|Xiwangmu Yaochi|Heihai	4
+Yövesi	Yövesi (Mikkeli)|Yövesi (Ristiina)	11
+Bangecuo	Bangkog Co|Pangkog Co|Bange Hu|Bangge Hu|Panggok Tso|Pengsha Hu	4
+Tadlac Lake	Alligator Lake|Tadlac
+Lake Trenche	Lac Trenche|Trenche	1
+Alendan lake	Pele Azni Lake|Pelleh Azni Lake|Alandan Lake
+Ranu Tompe		28
+Kamkalykol		8
+Ulykol		8
+Big Rideau Lake	Big Rideau	1
+Grand Lac Nominingue		1
+Shubenacadie Grand Lake	Shubenacadie Grand	1
+Mondonac Lake	Lac Mondonac|Mondonac	1
+Holmvatnet, Rana	Nedre Fagervollvatnet|Holmvatnet	17
+Lake Yogo	Yogo	25
+Ozenuma	Lake Oze|Oze-numa	25
+Lake Pierre-Paul	Lac Pierre-Paul|Pierre-Paul	1
+Blue Sea Lake	Lac Blue Sea|Blue Sea	1
+Block Lake	Block	10
+Lake Shi	Stone Lake|Shihu Lake|Shi	4
+Upper Blateštičko Lake	Blateško Lake|Upper Blateštičko
+Booragoon Lake	Booragoon	15
+Boot Lake	Boot	1
+Brantingham Lake	Brantingham	2
+Bride's Pool		4
+Brodie Ponds
+Raduńskie Lake	Jezioro Raduńskie|Raduńskie	20
+Reddalsvannet		17
+Lac des Écorces		1
+Branigan Lake	Branigan	2
+Lake Sülüklü	Sülüklü	18
+Lake Miccosukee	Miccosukee	2
+Bindersee		9
+Lake Magpie	Lac Magpie|Magpie	1
+Sleaford Mere	Kuyabidni	15
+Brari Nambal		19
+Ukkadam Lake	Ukkadam	19
+Yunlong Lake	Yunlong	4
+Turtmannsee		5
+Lake Sacracocha	Sacracocha	29
+Yanacocha	Lake Yanacocha|Yana qucha|Laguna Yanacocha	29
+Cam Loch	An Locha Cham	10
+Calabogie Lake	Calabogie	1
+Candle Lake	Candle	1
+Carreras Lake	Carreras	24
+Catahoula Lake	Catahoula	2
+Sandungen		17
+Pfaffenteich		9
+Rifflsee		13
+Breidvatn		17
+Stora Stokkavatnet		17
+Lake Poyrazlar Nature Park	Lake Poyrazlar|Poyrazlar Nature Park	18
+Laguna de Castillos
+Siecha Lakes
+Lake Simenit	Simenit	18
+Karakaska		8
+Karaungir		8
+Lake Pellaud	lac Pellaud|lacs du Pellaud|Pellaud	6
+Seven Lakes
+Over Water		10
+Ostrowskie Lake	Ostrowskie	20
+Owikeno Lake	Owikeno	1
+Pachpadra Lake	Pachpadra	19
+Pakowki Lake	Pakowki	1
+Panther Lake	Panther	1
+Parochlus Lake	Parochlus	10
+Rauðavatn
+Zhamantuz, Zhangeldi District		8
+Zhyngyldy	Zhyngyldysor	8
+Nicabau Lake	Lac Nicabau|Nicabau	1
+Nicobi Lake	Lac Nicobi|Nicobi	1
+Upper Campbell Lake	Upper Campbell	1
+Kivijärv	Pillapalu Kivijärv	12
+Blaue Lacke		13
+Jonku	Jongunjärvi	11
+Ivanhoe Lake	Ivanhoe	1
+Lichtsee		13
+Stendorfer See		9
+Black Canyon Lake	Black Canyon	2
+Peruvesi		11
+Lake Karamık	Karamık Marshes|Karamık	18
+Patience Lake	Patience	1
+Jasper Lake	Jasper	1
+Pinantan Lake	Pinantan	1
+Paulina Lake	Paulina	2
+Stormyrbassenget	Avan|Stormyraven	17
+Paterson Lake	Paterson	1
+Peninsula Lake	Peninsula	1
+Pony Lake	Home Lake|Lake Pony|Pony
+Mill Lake	Mill	1
+Quamichan Lake	Quamichan	1
+Loch Stack	Loch an Staca	10
+Pashan Lake	Pashan	19
+Passel Pond
+Paukjärv		12
+Pelican Lake	Pelican|Pelican Lake (Kenora District, Ontario)	1,2
+Penny Lake	Lake Penny|Penny
+Persian Lake	Persian	1
+Laguna Petrel	Petrel Lake	16
+Petruma		11
+Pierce Lake	Pierce	1
+Laguna Socompa		23
+Aguacate Lagoon
+Seal Lake	Lakse Sø|Sæl Lake|Sælsø|Sælsöen|Selvatn|Store Sø|Seal
+Lake Towerrinning	Towerrining Lake|Towerrinning	15
+Parkeyerring Lake	Parkeyerring	15
+Jilakin Lake	Jilakin	15
+Lake Ewlyamartup	Ewlyamartup	15
+Lake Gnangara	Gnangara Lake|Gnangara	15
+Lake Cordeaux	Cordeaux Reservoir|Cordeaux	15
+Jackadder Lake	Jackadder	15
+Caupichigau Lake	Lac Caupichigau|Caupichigau	1
+Nemenjiche Lake	Lac Nemenjiche|Nemenjiche	1
+Dusaux Lake	Lac Dusaux|Dusaux	1
+Lake Elizabeth	Elizabeth	15
+Volcano Lake	Volcano	1
+Lake Wells	Wells	15
+Lake Coogee	Coogee|Coojee|Koojee|Kou-Gee|Lake Munster	15
+Tschawinersee		5
+Shawnigan Lake	Shawnigan	1
+Winagami Lake	Winagami	1
+Tropojë Lake	Tropoja Lake|Tropojë
+Small Jazhincë Lake	Small Jažinačko Lake|Small Jazhincë
+Yusala Lake	Lago Yusala|Yusala	24
+Bahia Toco Largo Lake	Bahia Toco Largo	24
+Suárez Lake	Suárez	24
+Tacuaral Lake	Tacuaral	24
+Charpeney Lake	Lac Charpeney|Charpeney	1
+Charron Lake	Lac Charron|Charron	1
+Normandin Lake	Lac Normandin|Normandin	1
+Emeraude Lake	Lac Émeraude|Emeraude	1
+Lac de l'Orignal		1
+Lake Vancouver	Naaranyirrap|Vancouver	15
+Lough Nacung Upper		26
+Breeches Lake	Lac Breeches|Breeches	1
+Métabetchouane Lake	Lac Métabetchouane|Métabetchouane	1
+Michwacho Lake	Lac Michwacho|Michwacho	1
+Buade Lake	Lac Buade|Buade	1
+Caopatina Lake	Lac Caopatina|Caopatina	1
+Capichigamau Lake	Lac Capichigamau|Capichigamau	1
+Movatnet		17
+Sundvannet	Sopmirjávri	17
+Reinoksvatnet	Hierggejávrre	17
+Tunnsjøflyan		17
+Powell Lake	Powell	1
+Lac Lancre	Lake Lancre	1
+Montauban Lake	Lac Montauban|Montauban	1
+Lac des Îles		1
+Castle Loch, Port William	Castle Loch, Dumfries and Galloway|Castle Loch, Mochrum|Castle Loch	10
+Eunice Lake	Eunice|Eunice Lake (Pierce County, Washington)	2
+Poudre Lake	Poudre	2
+Lake Mwungere	Mwungere
+Përlepnicë Lake	Prilepnica Lake|Përlepnicë
+Lake Prossa	Prossa	12
+Putahow Lake	Putahow	1
+Parera Pond
+Jasnorzewski Gardens
+Lake Karachi	Karachi	3
+Lake Akgöl	Akgöl	18
+Weghnan Lake	Houz-e Weghnan|Ḩowẕ-e Wīghnān|Wighnan Lake|Weghnan
+Carillon Lake	Lac Carillon|Carillon	1
+Little Fish Lake	Little Fish	1
+Mjøsundvatnet		17
+Leirvogsvatn
+Liesvesi		11
+Little Bolton Lake	Little Bolton	1
+Little Liqenat Lake	Little Lake Lićenat|Little Liqenat
+Little Sachigo Lake	Little Sachigo	1
+Llyn Cwm-y-ffynnon	Llyn Cwm Ffynnon	10
+Loch Etchachan	Loch Etichan	10
+Loch Macaterick		10
+Loch Rusky		10
+Loch of Aboyne		10
+Lost Lake	Lost	1
+Lough Currane		26
+Lough Feeagh		26
+Lower Saranac Lake	Lower Saranac	2
+Rauhajärvi		11
+Ramgarh Lake	Ramgarh	19
+Renqingxiubu Lake	Renqingxiubu cuo|Rinchen Shuptso|Rinqin  Xubco|Shovo Tso|Rinqên Xubco|Renqingxiubu	4
+Lake Winnisquam	Winnisquam Lake|Winnisquam	2
+Lake Nipisso	Lac Nipisso|Nipisso	1
+Wasa Lake	Wasa	1
+Chensagi Lake	Lac Chensagi|Chensagi	1
+Chevrillon Lake	Lac Chevrillon|Chevrillon	1
+Chigoubiche Lake	Lac Chigoubiche|Chigoubiche	1
+Opataca Lake	Lac Opataca|Opataca	1
+Opawica Lake	Lac Opawica|Opawica	1
+Opémisca Lake	Lac Opémisca|Opémisca	1
+Clair Lake	Clair	1
+Oskélanéo Lake	Lac Oskélanéo|Oskélanéo	1
+Belmore Creek Dam	Lake Belmore	15
+Lake Cacaoui	Lac Cacaoui|Cacaoui	1
+Cachisca Lake	Lac Cachisca|Cachisca	1
+Moncouche Lake	Lac Moncouche|Moncouche	1
+Struthers Lake	Struthers	1
+Loch Lee		10
+Bradley Lake	Bradley	2
+Taggart Lake	Taggart	2
+Vitus Lake	Vitus	2
+Upper Saranac Lake	Upper Saranac	2
+Go Home Lake	Go Home	1
+Lake Nabberu	Nabberu	15
+Yew Tree Tarn		10
+Sea Lion Tarn
+Semerwater	Semer Water	10
+Upper Kananaskis Lake	Upper Kananaskis	1
+Lake Independence	Independence	2
+Skootamatta Lake	Skootamatta	1
+Råcksta Träsk	Råckstaträsk	7
+Judarn		7
+Sasamat Lake	Sasamat	1
+Victoria Lake	Victoria	1
+Veliki Galijaš
+Round Lake	Round	1
+Shamirpet Lake	Shamirpet	19
+Lake Wilcox	Wilcox Lake|Wilcox	1
+Thiền Quang Lake	Halais Lake|Thiền Quang
+Vidette Lake	Vidette	1
+Yale Tarn
+Tilyar Lake	Tilyar	19
+Faillon Lake	Lac Faillon|Faillon	1
+Palluau Lake	Lac Palluau|Palluau	1
+Father Lake	Lac Father|Father	1
+Comencho Lake	Lac Comencho|Comencho	1
+F.-X.-Lemieux Lake	Lac F.-X.-Lemieux|F.-X.-Lemieux	1
+Feuquières Lake	Lac Feuquières|Feuquières	1
+Frontenac Lake	Lac Frontenac|Frontenac	1
+Franquelin Lake	Lac Franquelin|Franquelin	1
+Gabriel Lake	Lac Gabriel|Gabriel	1
+Poutrincourt Lake	Lac Poutrincourt|Poutrincourt	1
+Raven Lake	Raven	1
+Quénonisca Lake	Lac Quénonisca|Quénonisca	1
+Robert Lake	Lac Robert|Robert	1
+Jackfish Lake	Jackfish	1
+Tasialuk	Ayr Lake	1
+Salamandre Lake	Lac Salamandre|Salamandre	1
+Saint-Père Lake	Lac Saint-Père|Saint-Père	1
+Saveney Lake	Lac Saveney|Saveney	1
+Delaunay Lake	Lac Delaunay|Delaunay	1
+Eudist Lake	Lac des Eudistes|Eudist	1
+Sunday Lake	Lac Sunday|Sunday	1
+Tessier Lake	Lac Tessier|Tessier	1
+Théodat Lake	Lac Théodat|Théodat	1
+Lac des Trois Caribous		1
+Des Vents Lake	Lac des Vents|Des Vents	1
+Lake Turgeon	Lac Turgeon|Turgeon	1
+Valets Lake	Lac Valets|Valets	1
+Bras Coupé Lake	Lac du Bras Coupé|Bras Coupé	1
+Little Buade Lake	Petit lac Buade|Little Buade	1
+Wachigabau Lake	Lac Wachigabau|Wachigabau	1
+Waconichi Lake	Lac Waconichi|Waconichi	1
+Waposite Lake	Lac Waposite|Waposite	1
+Wetetnagami Lake	Lac Wetetnagami|Wetetnagami	1
+Petit lac Wayagamac		1
+Petit lac Batiscan		1
+Vimont Lake	Lac Vimont|Vimont	1
+Girouard Lake	Lac Girouard|Girouard	1
+Grandbois Lake	Lac Grandbois|Grandbois	1
+Hébert Lake	Lac Hébert|Hébert	1
+Remi Lake	Remi	1
+Aigremont Lake	Lac Aigremont|Aigremont	1
+Lac La Chesnaye	Lac La Chesnaye (Baie-Comeau)	1
+Amédée Lake	Lac Amédée|Amédée	1
+Amisquioumisca Lake	Lac Amisquioumisca|Amisquioumisca	1
+La Trêve Lake	Lac la Trêve|La Trêve	1
+Achepabanca Lake	Lac Achepabanca|Achepabanca	1
+Lichen Lake	Lac Lichen|Lichen	1
+Ashuapmushuan Lake	Lac Ashuapmushuan|Ashuapmushuan	1
+Dorés Lake	Lac aux Dorés|Dorés	1
+Long Lake	Lac Long|Long	1
+Lac au Lard		1
+Frith Lake	Frith	1
+Maicasagi Lake	Lac Maicasagi|Maicasagi	1
+Gammon Lake	Gammon	1
+Blanc Lake	White Lake|Lake Blanc|Lac Blanc|Blanc	1
+Berthelot Lake	Lac Berthelot|Berthelot	1
+Marquette Lake	Lac Marquette|Marquette	1
+Martin-Valin Lake	Lac Martin-Valin|Martin-Valin	1
+Glacier Lake	Glacier	1
+Abbé Huard Lake	Lac de l'Abbé-Huard|Abbé Huard	1
+Irene Lake	Lac Irène|Irene	1
+Belhavel Lough		26
+Lough Fee		26
+Rinn Lough	Lough Rinn|Lough Rynn	26
+Upper Lake, Killarney		26
+Glenbeg Lough		26
+Lough Acoose		26
+Dunglow Lough	Dungloe Lough	26
+Lac d'Ansabère		32
+Gopi Talav		19
+Glanmore Lake	Glanmore	26
+Hankavesi-Välivesi	Hankavesi|Välivesi	11
+Kolonjärvi		11
+Konttajärvi		11
+Luonetjärvi	Luonetjärvi (Jyväskylä)|Luonetjärvi (Jyväskylän maalaiskunta)|Luonetjärvi (Jyväskylän mlk)|Luonetjärvi (Tikkakoski)	11
+Kolkku		11
+Hervantajärvi		11
+Lake Hule	Laguna de Hule|Hule
+Tahkenitch Lake	Tahkenitch	2
+Lake Badi	Badi	19
+Sorkol		8
+Xiangmi Lake	Xiangmi	4
+Lake Lanoto'o	Lanuto|Lanoto'o
+Nandan Sar Lake	Nandan Sar	19
+Loch Borralan		10
+Loch Brora	Loch Bhrùra	10
+Loch Bruicheach		10
+Barhapple Loch		10
+Loch a' Bhainne		10
+Loch Bhac		10
+Loch a' Bhraoin		10
+Loch Arienas		10
+Loch Achnamoine	Loch Ach na Mòine|Loch Achadh na Mòine	10
+Loch Alvie		10
+Loch Achanalt	Loch Achadh nan Allt	10
+Loch Garbhaig, Letterewe Forest	Loch Garbhaig	10
+Loch More	Loch Mòr|Loch More, Sutherland	10
+Kaakkolampi	Kaakkolampi (Jyväskylä, Huhtasuo)	11
+Loch Urigill	Loch Uiriollaich	10
+Loch Vaa		10
+Loch Tarff		10
+Loch of Toftingall		10
+Loch Salachaidh	Loch Sallochy	10
+Loch Osgaig	Loch Owskeich	10
+Loch Restil		10
+Loch Loyne		10
+Loch Merkland		10
+Loch More, Caithness	Loch More	10
+Loch Kernsary		10
+Loch Lundie		10
+Lochaber Loch		10
+Loch Iubhair		10
+Loch Fad		10
+Lochan Fada, Letterewe	Lochan Fada	10
+Lochan na h-Earba		10
+Loch Derculich		10
+Loch Doire nam Mart	Loch Durinemart|Loch Durinemast	10
+Dubh Loch	Dubh Loch, Glen Muick	10
+Loch Clair		10
+Loch Choire	Loch Coir' an Fheàrna|Loch Coire	10
+Loch Coulin	Loch Cùmhlainn	10
+Lake Ha! Ha!	Lac Ha! Ha!|Ha! Ha!	1
+Tacumshin Lake	Tacumshin	26
+Maysor		8
+Rakina Bara
+Zheltau		8
+Aatunselkä	Aatunselkä (Äänekoski)|Aatunselkä (Suolahti)	11
+Hallinjärvi		11
+Keuruun Kaituri		11
+Castlefore Lough		26
+Iron Lake	Iron	2
+Mirik Lake	Sumendu Lake|Mirik	19
+Istikhed	Ystiged	3
+Lake Sünnet Nature Park	Lake Sünnet|Sünnet Nature Park	18
+Lacul Auster	Lake Auster
+Sharbakty		8
+Urymkay	Urumkay	8
+Ulken Kamkaly	Bolshoy Kamkaly	8
+Lake Wahapo	Wahapo	21
+Meshkeysor	Meshkeisor	8
+Chagan	Shagan|Chagan (lake, Kulunda Steppe)	8
+Kondakarla Ava	Kondakarla Ava Lake	19
+Lake Nakivali	Nakivali
+Eyik		3
+Khorosheye		3
+Tavolzhan	Lake Solyonoye (Sladkovsky District)	3
+Tabanda		3
+Lake Ambale	Ambale
+Albufera de Gaianes	Albufera of Gaianes
+Dimna Lake	Dimna	19
+Lake Mandraka	Mandraka
+Mookaneri Lake	Mookaneri	19
+Lake Huangqi	Huangqi Hai|Huangqi	4
+Tulainyo Lake	Tulainyo	2
+Mostovoye	Mostovoe	3
+Karalad Lake	Karalad	19
+Masunda Lake	Talao Pali|Masunda	19
+Paristan Lake	Paristan	30
+Breites Wasser		9
+Jazero
+Mahakali Lake	Mahakali	19
+Dhankar Lake	Dhankar Tso|Dhankar	19
+Lake Chahafi	Chahafi
+Thadlaskein Lake	Thadlaskein	19
+Yele Mallappa Shetty Lake	Yele Mallappa Shetty	19
+Tuzkol, Mendykara District		8
+Balykty		8
+Saputara Lake	Saputara	19
+Mim Lake	Mim
+Mer Beel		19
+Khanpursar	Khanpur Lake|Khanpur Sar|Khanpursar Lake	19
+Sirudavoor Lake	Sirudavoor	19
+Dora Beel		19
+Omuk-Kyuyol		3
+Sorbulak		8
+Tuzkol, Bayanaul District	Tuz
+Shandaksor
+Lake Gabou	Gabou
+Lake Atar	Atar	18
+Lake Nkugute	Lake Rutoto|Nkugute
+Lake Zerrouka	Zerrouka
+Lake Nyaguo	Nyaguo
+Lake Kayumbu	Lake Kayumba|Kayumbu
+Agastya Lake	Agasthya Lake|Vatapi Lake|Agastya	19

@@ -1,0 +1,117 @@
+Computer
+Desk
+Chair	office chair
+Printer
+Pen
+Paper
+Stapler
+Phone	telephone
+Keyboard
+Mouse
+Monitor	screen
+Coffee machine	coffee maker
+Filing cabinet
+Pencil
+Laptop
+Paper clips	paperclip
+Water cooler
+Whiteboard
+Post-it notes	sticky notes
+Notebook	notepad
+Calendar
+Folder	folders
+Boss	manager
+Meeting room	conference room
+Photocopier	copier
+Scissors
+Calculator
+Bin	trash can|wastebasket
+Lamp	desk lamp
+Mug	coffee mug
+Shredder	paper shredder
+Envelope	envelopes
+Clock
+Projector
+Headset	headphones
+Microwave
+Fridge	refrigerator
+Plant	pot plant
+Tape	sellotape|scotch tape
+Hole punch
+Ruler
+Rubber bands
+Staples
+Highlighter
+Marker
+Binder	ring binder
+In tray	inbox tray
+Name badge	id badge
+Lanyard
+Safe
+Window
+Door
+Elevator	lift
+Toilet
+Kitchen
+Cubicle	cubicles
+Receptionist
+Secretary
+Intern
+Accountant
+Fire extinguisher
+Fire alarm
+First aid kit
+Carpet
+Ceiling tiles
+Air conditioning	air conditioner
+Ethernet cable
+Router	wifi
+Server
+USB stick	flash drive|memory stick
+Webcam
+Docking station
+Mouse pad	mouse mat
+Stress ball
+Business cards
+Rolodex
+Briefcase
+Suit
+Tie
+Stamp	rubber stamp
+Ink cartridge	toner
+Laminator
+Label maker
+Fax machine
+Typewriter
+Bulletin board	notice board|cork board
+Thumbtacks	drawing pins|push pins
+Correction fluid	tippex|wite-out
+Eraser	rubber
+Pencil sharpener
+Paperweight
+Letter opener
+Guillotine	paper cutter
+Flip chart
+Standing desk
+Footrest
+Vending machine
+Snacks
+Biscuits	cookies
+Birthday cake	cake
+Desk toy	newton's cradle
+Motivational poster
+Family photo
+Coat rack	coat stand
+Umbrella stand
+Contracts
+Invoices
+Payslip	paycheck
+Swivel chair
+Beanbag
+Ping pong table	table tennis table
+Hr department	hr
+Security guard
+Cleaner	janitor
+Swipe card	key card
+Parking pass
+Suggestion box

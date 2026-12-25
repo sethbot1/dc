@@ -1,0 +1,87 @@
+My dog ate it	dog ate it|the dog ate it
+I forgot	forgot
+I was sick	sick|ill
+I left it at home	left it at home
+I lost it	lost it
+I didn't have time	no time
+I was busy	busy
+I fell asleep	fell asleep|i was tired|tired
+I didn't understand it	didn't understand|too hard
+My computer broke	computer broke|laptop broke
+My printer broke	printer broke|no printer|ran out of ink
+The internet was down	no internet|no wifi|wifi was down
+I didn't know we had homework	didn't know
+I was absent	absent
+I was on holiday	on holiday|on vacation
+My grandma died	grandma died
+Family emergency
+I had practice	football practice|sports
+I had a game	had a match
+I had work	my job
+I was at a party	birthday party
+It was my birthday
+My little brother ripped it	brother ripped it
+My sister drew on it
+My mum threw it away	mom threw it away
+It got wet	it got rained on
+I spilled water on it	spilled something on it
+It's in my locker	in my locker
+It's in my other bag	wrong bag
+I left it on the bus	left it on the bus
+I handed it in already	i already gave it to you|you lost it
+It didn't upload	it didn't submit
+I forgot my password	forgot password
+The file got corrupted	file corrupted
+It didn't save	i forgot to save
+Power cut	power outage
+House fire	my house burned down
+Flood	my house flooded
+I got robbed	my bag was stolen|bag stolen
+The cat peed on it	cat peed on it
+The baby threw up on it
+I hurt my hand	broke my arm|broken arm
+I had a headache	headache
+My eyes hurt	lost my glasses
+I had a doctor's appointment	dentist appointment
+I was in hospital	hospital
+I was at a funeral	funeral
+I was at a wedding	wedding
+We moved house	moving house
+Religious holiday
+I had other homework	too much homework
+I was studying for a test	studying
+I was gaming	playing video games|video games
+I was watching tv	netflix
+I was hanging out with friends	with friends
+I was on my phone
+I was helping my parents	chores
+Babysitting
+I lent it to a friend	friend has it
+Someone stole it	stolen
+Someone copied it
+I did the wrong page	wrong page
+I didn't have the book	no textbook
+I didn't have a pen	no pencil|no pen
+I ran out of paper	no paper
+The bus was late	late bus
+I overslept	overslept
+My alarm didn't go off
+The wind blew it away	blew away
+A bird took it
+Aliens	aliens took it|abducted by aliens
+I used it to start a fire
+I made a paper plane out of it	paper plane
+It self-destructed
+The ai was down	chatgpt was down
+Mental health day
+Homework is against my beliefs	against my religion
+I thought it was due tomorrow	due tomorrow
+The teacher said we didn't have to	substitute teacher
+My dog ran away
+My hamster died	pet died
+I got grounded
+I was arrested	jail
+The zombie apocalypse
+It was a full moon
+I didn't want to	couldn't be bothered|i was lazy
+I'm allergic to homework	allergic

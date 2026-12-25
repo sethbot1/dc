@@ -1,0 +1,135 @@
+Fire alarm	alarm
+Siren
+Thunder
+Car horn	horn
+Plane	jet engine
+Drum
+Baby	crying baby
+Firework	fireworks
+Gun	gunshot
+Bomb	explosion
+Dog	barking
+Ambulance
+Train
+Concert
+Alarm clock
+Speaker
+Chainsaw
+Motorcycle
+Helicopter
+Lion	roar
+Hammer
+Drill
+Vacuum cleaner	hoover
+Blender
+Lawnmower
+Leaf blower
+Truck
+Rocket
+Trumpet
+Electric guitar
+Whistle
+Bell
+Church bells
+Megaphone
+Screaming	scream
+Shouting
+My mum	mom
+Teacher
+Children	kids
+Crowd
+Stadium
+Football match
+Party
+Nightclub
+Neighbours
+Snoring
+Sneeze
+Burp
+Fart
+Clap	clapping
+Laughing
+Rooster
+Elephant
+Monkey	howler monkey
+Whale	sperm whale|blue whale
+Donkey
+Peacock
+Seagull
+Cicada
+Cricket
+Parrot
+Frog	coqui
+Wolf
+Cat fight
+Pistol shrimp
+Volcano	krakatoa
+Earthquake
+Avalanche
+Waterfall
+Hurricane
+Tornado
+Waves
+Hail
+Sonic boom
+Big bang
+Meteor
+Vuvuzela
+Air horn
+Foghorn
+Train whistle
+Cymbals
+Gong
+Bagpipes
+Tuba
+Organ
+Saxophone
+Car alarm
+Smoke detector
+Burglar alarm
+Police car
+Racing car	formula 1 car
+Monster truck
+Jackhammer	pneumatic drill
+Construction site
+Factory
+Steam engine
+Cannon
+Dynamite
+Grenade
+Popping balloon	balloon
+Slamming door	door
+Breaking glass
+Falling plates
+Whoopee cushion
+Washing machine
+Tumble dryer
+Hair dryer
+Coffee grinder
+Food processor
+Garbage disposal
+Garbage truck
+Snowplough
+Generator
+Air conditioner
+Typewriter
+Keyboard
+Printer
+Phone ringing
+Doorbell
+Kettle
+Popcorn
+Crisps	bag of chips
+Velcro
+Chalkboard scratch
+Thx sound
+Opera singer
+Choir
+Cheerleader
+Auctioneer
+Drill sergeant
+Karaoke
+Brian blessed
+Gilbert gottfried
+The who
+Motorhead

@@ -1,0 +1,136 @@
+Shiitake	shiitake mushrooms|shiitake mushroom|Lentinula edodes
+Blusher	Amanita rubescens
+Collybia nuda	blue stalk mushroom|wood blewit|Lepista nuda
+Lactifluus piperatus	Lactarius piperatus
+Matsutake	pine mushroom|Tricholoma matsutake
+Agaricus silvaticus	Agaricus sylvaticus
+Lactifluus vellereus	Lactarius vellereus
+Agaricus silvicola	Agaricus sylvicola
+Collybia odora	aniseed toadstool|Clitocybe odora
+Amanita excelsa var. spissa	Amanita spissa
+Leucocoprinus leucothites	Leucoagaricus leucothites
+Desarmillaria tabescens	Agaricus tabescens|Armillaria tabescens
+Handkea utriformis	Bovistella utriformis
+Inocybe rimosa	Pseudosperma rimosum
+Collybia personata	Lepista personata
+Clavulina cristata	Clavulina coralloides
+Candy cap	Lactarius camphoratus
+Craterellus cinereus	Cantharellus cinereus
+Rhizoctonia solani	Thanatephorus cucumeris
+Clavulinopsis zollingeri	violet coral|Clavaria zollingeri
+Panaeolus semiovatus var. semiovatus	Panaeolus semiovatus
+Panaeolus foenisecii	Panaeolina foenisecii
+Collybia phyllophila	Clitocybe phyllophila
+Hapalopilus rutilans	cinnamon bracket|purple dye polypore|tender nesting polypore|Hapalopilus nidulans
+Collybia sordida	Lepista sordida
+Aseroe rubra	starfish fungus
+Lycoperdon pratense	Vascellum pratense
+Atheniella flavoalba	ivory bonnet|Mycena flavoalba
+Leucocoprinus nympharum	Leucoagaricus nympharum
+Collybia rivulosa	Clitocybe rivulosa
+Saproamanita vittadinii	Amanita vittadinii
+Trametes betulina	Lenzites betulina
+Thaxterogaster purpurascens	Cortinarius purpurascens
+Atheniella adonis	scarlet bonnet|Mycena adonis
+Polyporus ciliatus	Lentinus substrictus
+Inonotus dryadeus	oak bracket|warted oak polypore|weeping conk|weeping polypore|Pseudoinonotus dryadeus
+Polyozellus	Cantharellus multiplex|Polyozellus multiplex
+Phlegmacium triumphans	Birch Webcap|Cortinarius triumphans
+Calonarius splendens	splendid webcap|Cortinarius splendens
+Phellinus ferruginosus	Fuscoporia ferruginosa
+Collybiopsis peronata	Wood Woolly-foot|Gymnopus peronatus
+Psathyrella corrugis	Psathyrella gracilis
+Aureonarius callisteus	Cortinarius callisteus
+Pluteus lutescens	Pluteus romellii
+Neoantrodia serialis	Antrodia serialis
+Trametes trogii	Coriolopsis trogii
+Tulosesus angulatus	Coprinellus angulatus
+Tulosesus impatiens	Coprinellus impatiens
+Turbinellus floccosus	Gomphus floccosus
+Plicatura crispa	Plicaturopsis crispa
+Exsudoporus frostii	apple bolete|Frost's bolete|Butyriboletus frostii
+Inocybe corydalina var. corydalina	Inocybe corydalina
+Aseroe
+Phlegmacium glaucopus	Cortinarius glaucopus
+Gliophorus irrigatus	Gliophorus unguinosus|Hygrocybe irrigata
+Macropsalliota americana	Leucoagaricus americanus
+Leucocoprinus barssii	Leucoagaricus barssii
+Conocybula cyanopus	Conocybe cyanopus
+Descidia thuretiana	Exidia thuretiana
+Agaricus brunneofibrillosus	Agaricus fuscofibrillosus
+Inonotus dryophilus	Inocutis dryophila
+Thaxterogaster multiformis	Cortinarius multiformis
+Cystoderma carcharias var. fallax	Cystoderma fallax
+Plicatura pendula	Irpicodon pendulus
+Ulocolla saccharina	Exidia saccharina
+Phellinus ellipsoideus	Fomitiporia ellipsoidea
+Phellinus ferreus	Fuscoporia ferrea
+Flavidoporia pulvinascens	Antrodia pulvinascens
+Lopharia crassa	Porostereum crassum
+Neohygrocybe ingrata	Hygrocybe ingrata
+Pyrrhulomyces astragalinus	Pholiota astragalina
+Tulosesus subimpatiens	Coprinellus subimpatiens
+Leucocoprinus badhamii	Blushing Dapperling|Leucoagaricus badhamii
+Mycena cyanorrhiza	Mycena cyanorhiza
+Boletus separans	Xanthoconium separans
+Banded japalure	Diploderma fasciatum
+Gloeostereum	Gloeostereum incarnatum
+Pholiota nubigena	Nivatogastrium nubigenum
+Descidia repanda	Exidia repanda
+Poriella subacida	Perenniporia subacida
+Tyromyces odorus	Skeletocutis odora
+Thaxterogaster talus	Cortinarius talus
+Chamonixia pachydermis	Leccinum pachyderme
+Lactifluus corrugis	Lactarius corrugis
+Tulosesus pellucidus	Coprinellus pellucidus
+Tulosesus plagioporus	Coprinellus plagioporus
+Tulosesus ephemerus	Coprinellus ephemerus
+Tulosesus bisporiger	Coprinellus bisporiger
+Bovista dermoxantha	Lycoperdon dermoxanthum
+Leucocoprinus gongylophorus	Leucoagaricus gongylophorus
+Cyptotrama chrysopepla	Cyptotrama chrysopeplum
+Aseroe floriformis
+Agroathelia delphinii	Sclerotium delphinii
+Bridgeoporus	noble polypore|Bridgeoporus nobilissimus
+Pyrrhoderma noxium	Phellinus noxius
+Cerioporus leptocephalus	Polyporus leptocephalus
+Erythricium salmonicolor	Phanerochaete salmonicolor
+Lepiota hystrix	Echinoderma hystrix
+Dermocybe	Cortinarius subg. Dermocybe
+Tulosesus heterosetulosus	Coprinellus heterosetulosus
+Tulosesus hiascens	Coprinellus hiascens
+Tulosesus amphithallus	Coprinellus amphithallus
+Tulosesus bisporus	Coprinellus bisporus
+Tulosesus callinus	Coprinellus callinus
+Macropsalliota meleagris	Leucoagaricus meleagris
+Cynema	Cynema alutacea
+Clavomphalia	Clavomphalia yunnanensis
+Pseudolasiobolus	Pseudolasiobolus minutissimus
+Dictyocephalos	Dictyocephalos attenuatus
+Gloeocorticium	Gloeocorticium cinerascens
+Lepistella	Lepistella ocula
+Austroomphaliaster	Austroomphaliaster nahuelbutensis
+Lentinus meridionalis	Polyporus meridionalis
+Hydnellum glaucopus	Sarcodon glaucopus
+Hydnellum joeides	Sarcodon joeides
+Cuphophyllus cheelii	Cantharellus lilacinus
+Hexagonia hydnoides	Cerrena hydnoides
+Trametes elegans	Lenzites elegans
+Austrocortinarius australiensis	Cortinarius australiensis
+Thaxterogaster causticus	Cortinarius causticus
+Tulosesus marculentus	Coprinellus marculentus
+Tulosesus subdisseminatus	Coprinellus subdisseminatus
+Tulosesus velatopruinatus	Coprinellus velatopruinatus
+Leucocoprinus sericifer	Leucoagaricus sericifer
+Termitomyces eurrhizus	Termitomyces eurhizus
+Aseroe coccinea
+Harrya chromapes	Harrya chromipes
+Merulicium	Merulicium fusisporum
+Peglerochaete	Peglerochaete setiger
+Mycaureola	Mycaureola dilseae
+Pegleromyces	Pegleromyces collybioides
+Stanglomyces	Stanglomyces taxophilus
+Exsudoporus permagnificus	Suillellus permagnificus
+Ampulloclitocybe avellaneialba	Ampulloclitocybe avellaneoalba
+Pseudotyphula	Pseudotyphula ochracea
+Psiloboletinus	Psiloboletinus lariceti

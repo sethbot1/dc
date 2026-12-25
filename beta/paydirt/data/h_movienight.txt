@@ -1,0 +1,85 @@
+Popcorn
+Screen	big screen
+Seats	seat
+Movie	film
+Drinks	soda|coke
+Tickets	ticket
+Candy	sweets
+People	audience
+Projector
+3d glasses
+Nachos
+Ice cream
+Hot dogs	hot dog
+Posters	poster|movie poster
+Speakers	surround sound
+Trailers	trailer
+Lights	dim lights
+Curtain	curtains
+Adverts	ads|commercials
+Usher
+Box office	ticket booth|ticket office
+Slushie	icee
+Cup holder	cup holders
+Toilets	toilet|bathroom|restroom
+Exit sign	fire exit
+Stairs	steps
+Carpet	sticky floor|sticky carpet
+Chocolate
+Imax
+Snack bar	concession stand
+Noisy people	person talking
+Someone on their phone	phone
+Crying baby	babies
+Couple kissing	couple|couples
+Tall person in front
+Empty seats	empty seat
+M&ms
+Skittles
+Pick and mix
+Water
+Straw	straws
+Chewing gum	gum under the seat
+Cheese sauce
+Trash can	bin
+Rubbish	litter
+Vip seats	vip seating
+Reclining seats	recliner
+Booster seat
+Armrest	armrests
+Arcade machine	arcade machines
+Photo booth
+Cardboard cutout	cardboard cutouts
+Queue	line
+Escalator
+Ticket scanner
+Ticket machine	kiosk
+Gift card
+Staff
+Manager
+Cleaner
+Film reel	reel
+Credits	end credits
+Subtitles
+Premiere	red carpet
+Movie star
+Age rating	age rating certificate
+Intermission
+Double feature
+Opening night
+Late comers
+Snorer	person sleeping
+Smuggled snacks
+Maltesers
+Butter
+Torch	flashlight
+Row numbers	seat numbers
+Loyalty card
+Car park	parking lot
+Velvet rope
+Black walls
+Ice cubes
+Spilled drink
+Lost property
+Kids	children
+Organ

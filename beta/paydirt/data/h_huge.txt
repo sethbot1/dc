@@ -1,0 +1,144 @@
+Elephant
+Whale	blue whale
+Planet	planets
+Sun	the sun
+Universe	the universe
+Mountain	mountains
+Ocean	the ocean|sea
+Building	skyscraper
+Dinosaur
+Earth	the earth
+Ship	cruise ship
+Space
+Mount everest	everest
+Jupiter
+Giant
+Galaxy	milky way
+House
+Russia
+Godzilla
+Plane	airplane
+Truck
+Burj khalifa
+Giraffe
+Eiffel tower
+Pyramid	pyramids
+Statue of liberty
+Titanic	the titanic
+Stadium
+Castle
+Mansion
+Tree	redwood|giant sequoia
+Black hole
+Moon	the moon
+King kong
+Iceberg
+Tyrannosaurus rex	t-rex
+Megalodon
+Brontosaurus
+Rhino
+Hippo
+Shark	whale shark
+Colossal squid
+Hot air balloon
+Rocket
+Aircraft carrier
+Submarine
+Oil tanker
+Cathedral
+Grand canyon
+Great wall of china
+Sahara desert	desert
+Antarctica
+Asia
+Africa
+Canada
+China
+Texas
+Continent
+Star	betelgeuse
+Saturn
+Crane
+Bus	double decker bus
+Train
+Tank
+Monster truck
+Combine harvester
+Bulldozer
+Excavator	bagger 288
+Wind turbine
+Dam	hoover dam
+Bridge	golden gate bridge
+Volcano
+Tsunami
+Hurricane
+Cloud
+Rainbow
+Glacier
+Canyon
+Forest	amazon rainforest
+Lake
+Waterfall	niagara falls
+Great barrier reef
+Blimp	airship|zeppelin
+Ferris wheel
+Roller coaster
+Airport
+Shopping mall
+University
+Library
+Theme park
+Pacific ocean
+Nebula
+Solar system
+Supernova
+Quasar
+Observable universe
+Olympus mons
+Uranus
+Neptune
+Solar flare
+Asteroid
+Meteor
+Hagrid
+Shaquille o'neal	shaq
+The bfg	bfg
+Cyclops
+Troll
+Dragon
+Kraken
+Titan
+Colossus
+Ogre
+Bigfoot
+Clifford
+The hulk	hulk
+Optimus prime
+Death star	the death star
+My ego	ego
+My debt	debt
+World war ii
+Infinity
+Internet	the internet
+Problem
+Feast
+Buffalo
+Moose
+Polar bear
+Anaconda
+Ostrich
+Mammoth
+Argentinosaurus
+Titanosaur
+Diplodocus
+Large hadron collider
+Pumpkin	prize pumpkin
+Whale's heart
+Great pyramid of giza
+Sphinx
+Mount rushmore
+Uluru
+Pentagon
+Vehicle assembly building
+General sherman
+International space station

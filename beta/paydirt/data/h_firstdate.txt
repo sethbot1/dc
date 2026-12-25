@@ -1,0 +1,105 @@
+Dinner	go to dinner|eat|go to a restaurant
+Cinema	movies|watch a film|go to the movies
+Talk	chat|conversation
+Kiss
+Drinks	go for a drink|bar|pub
+Coffee	get coffee
+Walk	go for a walk
+Hold hands
+Flirt
+Bowling
+Laugh	tell jokes
+Dance	dancing
+Ice cream
+Picnic
+Split the bill	argue over the bill
+Bring flowers	flowers
+Mini golf	crazy golf
+Get nervous	panic|sweat
+Pay	pay the bill
+Dress up
+Compliment each other	give compliments
+Museum	art gallery
+Ask questions
+Beach	walk on the beach
+Ice skating
+Zoo
+Theme park	amusement park
+Concert	gig
+Hug
+Theatre	theater
+Aquarium
+Lie	exaggerate
+Check their phone
+Awkward silence
+Exchange numbers	swap numbers
+Karaoke
+Arcade
+Escape room
+Get drunk
+Run away	leave early|escape through the bathroom window
+Talk about their ex	talk about exes
+Spill food	spill a drink
+Wear perfume	wear aftershave
+Arrive late	turn up late|be late
+Brush their teeth
+Shave
+Cook
+Play pool	pool|darts
+Hike	go hiking
+Stargazing
+Go shopping
+Drive around	drive
+Fair	funfair
+Comedy club	comedy show
+Pottery class	pottery
+Cooking class
+Wine tasting
+Horse riding
+Roller skating
+Swimming	swim
+Surfing
+Rock climbing	climbing
+Boat ride	rowing boat
+Horse and carriage ride
+Museum tour
+Library
+Bookshop
+Dog walk	walk the dog
+Share a dessert	share food
+Share a milkshake
+Order the lobster
+Eat spaghetti
+Have garlic
+Text their friends
+Go to the bathroom	go to the toilet
+Look in the mirror
+Stalk them on social media
+Take a selfie	take photos
+Play footsie
+Share an umbrella
+Offer their jacket	give them their coat
+Pull out the chair	hold the door open
+Play 20 questions
+Talk about work	talk about jobs
+Talk about family
+Talk about star signs
+Meet the parents
+Fall in love
+Propose
+Plan a second date	arrange a second date
+Ghost them
+Get catfished	get stood up
+Skydiving
+Hot air balloon ride
+Paintball
+Laser tag
+Go-karting
+Trampolining
+Quiz night	pub quiz
+Video games	play video games
+Cheese tasting
+Volunteering
+Sunset watching	watch the sunset
+Burp
+Cry

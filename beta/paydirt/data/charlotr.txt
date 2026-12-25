@@ -1,0 +1,291 @@
+Middle-earth	Dark Lands|Endor|Ennor|Endóre|Ennorath|Great Lands|Hither Lands
+Gandalf	Gandalf the Grey|Gandalf the White|Grey Pilgrim|Incánus|Mithrandir|Olorin|Tharkûn|The White Rider
+Quenya	qya
+Hobbit	halflings|periannath|Hobbit (fictional race)
+Bilbo Baggins	Bilbo
+Sauron	Artano|Lord of the Rings|Necromancer|Aulendil|Annatar|Gorthaur|Mairon
+Frodo Baggins	Frodo
+Aragorn	Aragorn II|Telcontar|Thorongil|Elessar|Strider
+Gollum	Sméagol
+Legolas	Greenleaf|Legolas Greenleaf
+Smaug
+Mordor	Black Land|Land of Shadow|Nargûn
+Sindarin	sjn
+Galadriel
+One Ring	Ash nazg|Isildur's Bane|Master-ring|My precious|One Ring to rule them all
+Saruman	Curunír|Saruman of Many Colors|Saruman the White
+Arwen	Arwen Evenstar|Arwen Undómiel|Evenstar|Undómiel
+The Shire
+Gondor
+Samwise Gamgee	Sam|Sam Gamgee|Samwise
+Elrond
+Elves in Middle-earth	Firstborn|Elves|Elv|Quendi|Middle-earth elf
+Gimli
+Morgoth	Melko|Bauglir|Melkor
+Boromir
+Dwarves in Middle-earth	dwarf|Gonnhirrim|Middle-earth dwarf
+Tengwar	Teng|Tengwar alphabet
+Ent
+Moria, Middle-earth	Hadhodrond|Khazad-dûm|Moria
+Eru Ilúvatar	One|Eru|Ilúvatar
+Arda
+Nazgûl	Dark Riders|Ringwraiths|Black Riders|Nine Riders|Ring-wraiths|the Nine
+Thorin Oakenshield	Thorin|Thorin II|Thorin son of Thráin son of Thrór
+Rivendell	Imladris
+Númenor	Andor|Akallabêth|Elenna|Yôzâyan|Anadûnê|Atalantë|Westernesse
+Faramir
+Pippin Took	Peregrin|Pippin|Peregrin Took
+Rohan, Middle-earth	Riddermark|Rohan
+Wizards in Middle-earth	Istari
+Valar	Vala|Valier
+Isildur
+Isengard
+Balrog	Valaraukar|Valarauko|Balrogs
+Théoden	Théoden Ednew
+Éowyn	Dernhelm
+Fëanor	Curufinwë
+Mithril
+Merry Brandybuck	Merry|Meriadoc|Meriadoc Brandybuck
+Minas Tirith	Mundburg|Minas Anor
+Lothlórien	Lórien|Lórinand
+Maiar	Maia
+Thranduil
+Éomer	Éomer Éadig
+Fingolfin	Nolofinwë
+Ainur in Middle-earth	Ainu|Ainur
+Black Speech
+Men in Middle-earth	man|woman|apanónar|Engwar|Fírimar|Middle-earth woman|Middle-earth man
+Arnor	Northern Kingdom
+Denethor	Denethor II
+Radagast	Aiwendil|Radagast the Brown
+Lonely Mountain	Erebor
+Minas Morgul	Minas Ithil|Tower of Sorcery|Tower of the Moon|Tower of the Rising Moon
+Tom Bombadil
+Silmarils	Silmaril|Silmarilli|Three Jewels
+Celeborn
+Finwë and Míriel	Finwë Nölome|Finwë
+Barad-dûr
+Valinor
+Gondolin
+Treebeard	Fangorn
+Rings of Power
+Mirkwood
+Gil-galad	Ereinion
+Eärendil and Elwing	Eärendil
+Elendil	Elendil the Tall|Elendil Voronda|Nimruzîr
+Beleriand
+Gríma Wormtongue
+Mount Doom	Orodruin|Amon Amarth
+Witch-king of Angmar	Black Captain|Lord of the Nazgûl|Witch-king
+Palantír
+Dúnedain	Numenóreans
+Adûnaic	Númenórean
+Orc	Orc (Middle-earth)|Orks|Orcs in Tolkien's legendarium
+Noldor	Gnome|High Elves|Golug|Aulendur|Deep Elves|Golodhrim|Lachend|Noldoli|Tatyar
+Anduin
+Angmar
+Misty Mountains	Hithaeglir
+Finarfin
+Languages constructed by Tolkien	languages constructed by J. R. R. Tolkien
+Glorfindel
+Lúthien	Lúthien Tinúviel|Tinúviel
+Finrod Felagund	Felagund|Finrod
+Círdan	Shipwright
+Thingol	Elu|Elu Thingol|Elwë|Elwë Singollo|Singollo
+Osgiliath	Citadel of the Stars
+Trolls in Middle-earth	Trolls
+Harad
+Westron	Adûni|Common Language|Common Speech|Sôval Phârë
+Balin
+Túrin Turambar	Turin|Thurin|Turambar|Adanedhel|Agarwaen|Bane of Glaurung|Blacksword of Nargothrond|Dagnir Glaurunga|Gorthol
+Ungoliant
+Bree
+Two Trees of Valinor	Laurelin and Telperion|Telperion and Laurelin|Trees of Valinor
+Aman	Blessed Realm|Uttermost West
+First Age	Elder Days
+Nargothrond
+Beren	Camlost|Erchamion
+Second Age
+Dol Guldur
+Maedhros
+Uruk-hai
+Doriath	Eglador
+Shelob
+Eriador
+Glaurung
+Beorn
+Ulmo
+Oromë	Aldaron
+Aulë	Mahal
+Angband
+Dragons in Middle-earth	Draci|dragons of Middle-earth
+Melian
+Hithlum	Hísilómë
+Fangorn
+Bard the Bowman
+Mouth of Sauron	Lieutenant of Barad-dur
+Elvish languages of Middle-earth	Elvish languages|Elvish
+Celebrimbor
+Narsil
+Helm's Deep
+Sindar	Grey Elves|Grey People
+Dáin II Ironfoot
+Eregion	Hollin
+Khuzdul	Dwarfish|Dwarvish
+Eagles in Middle-earth	eagle of Middle-earth
+Fourth Age
+Elros	Elros Tar-Minyatur|Minyatur|Tar-Minyatur
+Tuor and Idril	Tuor
+Weathertop	Amon Sûl
+Battle of the Pelennor Fields	Battle of Pelennor Fields
+Ancalagon the Black
+Esgaroth	Bourg-du-Lac|Esgaroth upon the Long Lake|Lacville|Lake-town
+Company of the Ring	the Fellowship of the Ring
+Húrin	Hurin Thalion
+Celebrían
+War of the Ring
+Rohirrim	Eorlingas
+Battle of Helm's Deep	Battle of the Helm's Deep|Battle of the Hornburg
+Old Forest
+Vanyar
+Three Rings
+War of Wrath	Great Battle
+Lindon
+Teleri
+Edain	Adan|Atan|Atani
+Eldar	Elda|Eldalië
+Beleg	Cúthalion
+Edoras
+Dol Amroth
+Morannon	Black Gate
+Cirth	Cirt
+Ithilien
+Yavanna	Kementári
+Gothmog
+Oliphaunt	Mûmakil
+Tauriel	Captain Tauriel of the Mirkwood guard
+Rhûn
+Nienna
+Orthanc
+Bag End
+Umbar
+Eönwë
+Glóin
+Glamdring
+Thráin II
+Sting
+Rohirric	Rohanese
+Carcharoth	Anfauglir
+Elwing
+Tol Eressëa	Eressëa
+Rhovanion	Wilderland
+Déagol
+Battle of the Morannon
+Lembas
+Years of the Trees
+Battle of Five Armies	proeza de zorin
+Lurtz
+Goldberry
+Telerin	Lindárin
+Thangorodrim
+Celegorm
+Avari
+Nessa
+Valarin
+Barrow-wight
+Red Book of Westmarch
+The Council of Elrond
+Ecthelion II	Ecthelion
+White Mountains	Ered Nimrais
+Gladden Fields	Loeg Ningloron
+Sarati	Sara
+Stewards of Gondor	Ruling Steward of Gondor
+Huorn	Huorns
+Watcher in the Water
+Dead Marshes
+Half-elven
+Calaquendi	High Elves|Elves of the Light
+Iron Hills
+Children of Ilúvatar
+Cosmology of Tolkien's legendarium	cosmology of J. J. R. Tolkien's legendarium
+Belegaer	Great Sea
+Durin's folk	Longbeards
+Miriel	Míriel Þerinde
+Dwalin
+White Tree of Gondor
+Vilya	Blue Ring|Ring of Air|Ring of Firmament|Ring of Sapphire
+Ar-Pharazôn	Ar-Pharazôn the Golden|Calion|Pharazôn|Tar-Calion
+Nenya	White Ring|Ring of Adamant|Ring of Water
+Helm Hammerhand	Hammerhand|Helm
+Rangers of the North
+Years of the Lamps
+Caradhras	Redhorn
+Drúedain
+Barliman Butterbur
+Narya	Ring of Fire|Red Ring
+Niënor Níniel
+Gilraen
+Shadowfax	Shadowfax  of Rivendell
+Lake Evendim	Nenuial
+Thain
+Mallorn	malinornë|mellyrn
+Old Man Willow
+Pelargir
+Entish
+Years of the Sun
+Óin, son of Gróin	Oin
+Bombur
+Bolg
+Bofur
+Warg
+Dori
+Common Eldarin
+Tar-Aldarion	Aldarion|Anardil|Anardilya|Great Captain
+Éothéod
+Bifur
+Middle-earth calendar
+Dunharrow
+Rosie Cotton	Rose Gardner|Rosie Gardner|Rose Cotton
+Gildor Inglorion
+Scatha the Worm	Scatha
+Secret Fire
+Taliska
+Nori
+Nandor
+Moriquendi
+Ori
+Finduilas of Dol Amroth	Finduilas
+Ælfwine	Ælfwine of England
+Calenardhon
+Black Númenóreans
+Phial of Galadriel	Star-glass
+Corsairs of Umbar
+Silvan Elves
+Sundering of the Elves
+Kíli
+Primitive Quendian
+Fíli
+Gelion
+Great Goblin
+Ciryon
+Halbarad
+Figwit	Melpomaen
+Fíli and Kíli
+Magic in Middle-earth	magic
+The Hornburg
+Caras Galadhon
+Long Lake
+Ghân-buri-Ghân
+Mirrormere	Kheled-zaram
+Sharku
+Fathers of the Dwarves
+Northmen
+Mayor of the Shire	mayor of Michel Delving
+Esgalduin
+Goldogrin	Gnomish
+Mathom
+Ringwil
+Middle-earth peoples	Middle-earth people
+Fell beast
+Marach
+Ranger	Ranger in Tolkien's legendarium
