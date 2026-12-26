@@ -1280,7 +1280,7 @@ html[data-dir=marmo] .stage{background-color:#ecebe8;background-image:linear-gra
 #skw .td{--fd:Limelight,'Abril Fatface',serif;--bg:#183a68;--bg2:#10294d;--rule:#3f6a9c;--paper:#fbeed3;--paper2:#f0dcb4;--ink:#17305c;--imt:#5a6a88;--mute:#5a6a88;--line:#d8c496;--verde:#c8472c;--a1:#e2602f;--a2:#f7c45e;--btn:#d2512a;--psh:0 0 0 3px #fbeed3,0 0 0 6px #17305c;--pbd:2px solid #17305c}
 #skw .tdlogo i{color:#ffc46a!important}#skw .tdside{gap:22px;padding:20px}
 #fbw .td{--fd:Anton,Impact,sans-serif;--bg:#120a26;--bg2:#0c0719;--rule:#3a2766;--paper:#1d1238;--paper2:#2b1b52;--ink:#fff3e2;--imt:#b9a8d6;--mute:#b9a8d6;--mt:#b9a8d6;--dim:#8f7fb0;--line:#43307a;--verde:#ff9a3c;--rosso:#ff6a6a;--a1:#ff8f2e;--a2:#7b4dff;--btn:#ff8f2e;--btx:#1a0c26;--psh:5px 5px 0 rgba(255,143,46,.55);--pbd:2px solid #05030b}
-#mfw .td{--fd:Anton,Impact,sans-serif;--bg:#120a26;--bg2:#0c0719;--rule:#3a2766;--paper:#1d1238;--paper2:#2b1b52;--ink:#fff3e2;--imt:#b9a8d6;--mute:#b9a8d6;--mt:#b9a8d6;--line:#43307a;--verde:#ff9a3c;--rosso:#ff6a6a;--a1:#ff7a3c;--a2:#7b4dff;--btn:#ff7a3c;--btx:#1a0c26;--pbd:2px solid #05030b}
+#mfw .td{--fd:Anton,Impact,sans-serif;--bg:#15171b;--bg2:#0e0f12;--rule:#3a3e46;--paper:#1f2227;--paper2:#2d3138;--ink:#fff3e2;--imt:#b5b8be;--mute:#b5b8be;--mt:#b5b8be;--line:#444952;--verde:#ff9a3c;--rosso:#ff6a6a;--a1:#ff7a3c;--a2:#ffb04a;--btn:#ff7a3c;--btx:#1c120a;--pbd:2px solid #060708}
 #pzw .td{--fd:Bangers,Impact,sans-serif;--bg:#b3261a;--bg2:#7d130c;--rule:#1a0420;--paper:#fff3c4;--paper2:#ffe07a;--ink:#1a0420;--imt:#6a4040;--mute:#6a4040;--mt:#ffe9c0;--line:#e0c070;--verde:#d22b1f;--a1:#ffd23a;--a2:#ff7a1a;--btn:#d22b1f;--psh:5px 5px 0 #1a0420;--pbd:3px solid #1a0420}
 #pzw .tdside{background:radial-gradient(circle,#8f1a10 22%,transparent 24%) 0 0/14px 14px,#b3261a}#pzw .tdcard h2 i{color:#d22b1f}#pzw .tdp h4{font-size:25px;letter-spacing:.03em}#pzw .tdhelp{background:#1a0420;padding:10px;border-radius:4px}
 #nsw .td{--fd:Creepster,'Abril Fatface',serif;--bg:#07070c;--bg2:#040408;--rule:#2a1414;--paper:#14131b;--paper2:#201d2a;--ink:#f1dcb4;--imt:#9a8f88;--mute:#9a8f88;--mt:#9a8f88;--dim:#6a6060;--line:#3a3038;--verde:#ff5a40;--rosso:#ff5a40;--a1:#ff4a2a;--a2:#4a0a08;--btn:#a3201a;--pbd:2px solid #000;--psh:inset 0 0 0 1px #3a2a2a}
@@ -1300,10 +1300,11 @@ html[data-dir=marmo] .stage{background-color:#ecebe8;background-image:linear-gra
 #kwin .tdseg button.on,#kwin .kpanel :is(button.on){background:#e8bd5c;color:#1f1404}
 /* the 3D games' menus: a poster of the game behind, its own lettering in front */
 .dcui.on.poster:has(.dcp.menu){background-size:cover!important;background-position:center!important;backdrop-filter:none;-webkit-backdrop-filter:none}
-#famw .dcui.on.poster:has(.dcp.menu){background-image:linear-gradient(90deg,rgba(10,5,24,.35),rgba(10,5,24,.82)),url(../assets/games/mf.jpg?v=1)!important}
+#famw .dcui.on.poster:has(.dcp.menu){background-image:linear-gradient(90deg,rgba(10,11,14,.35),rgba(10,11,14,.82)),url(../assets/games/mf.jpg?v=2)!important}
 #codw .dcui.on.poster:has(.dcp.menu){background-image:linear-gradient(90deg,rgba(18,8,8,.35),rgba(18,8,8,.82)),url(../assets/games/cod.jpg?v=1)!important}
 :is(#famw,#codw) .dcp.menu{background:linear-gradient(180deg,rgba(18,10,38,.94),rgba(9,6,20,.96));border:3px solid #05030b;border-radius:4px;box-shadow:8px 8px 0 #ff7a3c}
 #codw .dcp.menu{background:linear-gradient(180deg,rgba(40,20,16,.95),rgba(16,9,9,.97));box-shadow:8px 8px 0 #c8402a}
+#famw .dcp.menu{background:linear-gradient(180deg,rgba(24,26,30,.94),rgba(14,15,18,.96))}
 :is(#famw,#codw) .dcp.menu h2{font:400 clamp(48px,8vw,92px)/.95 Anton,Impact,sans-serif;text-transform:uppercase;transform:skewX(-5deg);color:#fff3e2;text-shadow:2px 2px 0 #ff7a3c,4px 4px 0 #b8361a,6px 6px 0 #05030b}
 :is(#famw,#codw) .dcp.menu h2 i{color:#ffb04a}
 :is(#famw,#codw) .dcp h3{font-family:Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.02em}
