@@ -27,7 +27,7 @@ const ST={
   // Dueck Blast: jewels on a jeweller's table
   jewel:{ink:2.6,rim:2.6,rimA:"#ffd98a",rimB:"#7a5cff",rimK:.6,edge:.12,edgeBg:.1,bloom:.7,th:.68,con:.18,vig:.4,sat:1.18,shadow:.55},
   // La Famiglia on phones and old computers: noir from above
-  noir:{ink:2.6,rimA:"#ff8a30",rimB:"#8a3cff",edge:.55,edgeBg:.5,shC:"#0c0826",liC:"#ffd9a0",grade:.38,bloom:.6,th:.66,con:.35,vig:.5,sat:1.12,shadow:.3},
+  noir:{ink:2.6,inkC:"#101114",rimA:"#ffe2bc",rimB:"#66788c",edge:.55,edgeBg:.5,shC:"#12161e",liC:"#fff0dc",grade:.15,bloom:.6,th:.66,con:.35,vig:.5,sat:1.12,shadow:.3},
   // the horses: a painted racetrack poster
   gouache:{ink:2.4,inkC:"#1a0f14",rimA:"#ffc46a",rimB:"#5a4dff",rimK:.7,edge:.35,edgeBg:.15,kuwa:3,shC:"#241030",liC:"#ffe2b0",grade:.26,bloom:.45,th:.75,con:.22,vig:.35,grain:.035,paper:.3,sat:1.2}};
 const V=`#version 300 es
@@ -121,8 +121,8 @@ function show(g,name,L_,o={}){if(!on()){return false}const S_=ST[name]||BASE,s=k
 // ink3() draws the outlines from the depth picture: 1/distance is a straight line across any flat wall, so wherever it bends
 // there is an edge. Then flat colour bands, hatching in the shadows, and a warm and a cool rim on whatever stands in front.
 const S3={
-  // La Famiglia: a street comic at night, orange rim light against violet
-  rim:{ink:1.45,inkC:"#120826",k:.8,far:200,rimA:"#ff9238",rimB:"#7a45ff",rimK:.95,rim:6.5,steps:0,shC:"#1c0f4a",liC:"#ffdcae",grade:.3,hatch:0,sat:1.22,con:.3,black:.02},
+  // La Famiglia: ink outlines over natural colours
+  rim:{ink:1.45,inkC:"#101114",k:.8,far:200,rimA:"#ffe2bc",rimB:"#66788c",rimK:.3,rim:3.5,steps:0,shC:"#1a1e26",liC:"#fff4e4",grade:.12,hatch:0,sat:1.06,con:.2,black:.01},
   // Call of Dueck: a war comic, heavy ink and hatching
   novel:{ink:1,inkC:"#1c1210",k:.42,far:90,rimA:"#ffe2a6",rimB:"#3f6a8c",rimK:.28,rim:3,steps:0,shC:"#15202e",liC:"#ffe9c4",grade:.26,hatch:0,sat:1.14,con:.2,black:.01},
   // DueckCraft: an illustrated storybook

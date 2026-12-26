@@ -44,7 +44,7 @@ const famS=()=>{if(!S.fam||typeof S.fam!=="object"||Array.isArray(S.fam))S.fam={
   if(!z.am||typeof z.am!=="object"||Array.isArray(z.am))z.am={};for(const k of GUNS)z.am[k]=cl(Math.floor(+z.am[k]||0),0,WP[k].res*3);
   if(!Array.isArray(z.can))z.can=[];z.can=[...new Set(z.can.filter(i=>Number.isInteger(i)&&i>=0&&i<30))];
   if(!Array.isArray(z.fits))z.fits=[0];z.fits=[...new Set([0,...z.fits.filter(i=>Number.isInteger(i)&&i>=0&&i<FITS.length)])];z.fit=z.fits.includes(z.fit)?z.fit:0;
-  if(z.gq!=null)z.gq=[0,1,2,3].includes(z.gq)?z.gq:2;z.sens=cl(+z.sens||1,.3,3);z.sauce=[0,1,2].includes(z.sauce)?z.sauce:2;z.tod=[0,1,2].includes(z.tod)?z.tod:2;if(!z.ink){z.ink=1;z.tod=2}/* the new look starts at night; the menu and the bed still change it */z.cam=z.cam?1:0;
+  if(z.gq!=null)z.gq=[0,1,2,3].includes(z.gq)?z.gq:2;z.sens=cl(+z.sens||1,.3,3);z.sauce=[0,1,2].includes(z.sauce)?z.sauce:2;z.tod=[0,1,2].includes(z.tod)?z.tod:1;z.cam=z.cam?1:0;
   if(!z.done||typeof z.done!=="object"||Array.isArray(z.done))z.done={};
   z.gym=cl(Math.floor(+z.gym||0),0,5);z.arm=cl(Math.floor(+z.arm||0),0,100);z.drift=Math.max(0,Math.floor(+z.drift||0));if(!["none","hair","bun","fedora","flat","cap","toque"].includes(z.hat))z.hat=null;z.robs=Math.max(0,Math.floor(+z.robs||0));
   if(!Array.isArray(z.lots))z.lots=[];z.lots=[...new Set(z.lots.filter(i=>Number.isInteger(i)&&i>=0&&i<6))];if(!Array.isArray(z.garage))z.garage=[];z.garage=[...new Set(z.garage.filter(m=>["vespa","small","sedan","van","sport","limo","tempesta","fulmine","diavolo"].includes(m)))];
@@ -600,8 +600,8 @@ function plant(x,z,s=1){withM(5,()=>B(x-.3*s,z-.3*s,x+.3*s,z+.3*s,.6*s,"#b86a4a"
 // tod: 0 day, 1 sunset, 2 night
 const TODS=[
  {top:"#3a7ed8",hor:"#f2dcb6",sun:[.45,.75,.3],sunC:[1.55,1.4,1.12],sky:[.42,.5,.66],gnd:[.36,.32,.27],fog:.0022,fogC:"#d9d0bc",stars:0,cloud:.7,grade:{exp:1,sat:1.1,lift:[0,0,.01],gain:[1.03,1,.96],con:.16,bloom:.45,shaft:.5,vig:.45}},
- {top:"#3a5fa8",hor:"#ffb27a",sun:[-.62,.3,.36],sunC:[1.9,1.2,.72],sky:[.45,.42,.55],gnd:[.36,.27,.22],fog:.0026,fogC:"#e6b08a",stars:0,cloud:.8,grade:{exp:1.02,sat:1.15,lift:[.012,.004,0],gain:[1.06,.99,.9],con:.2,bloom:.65,shaft:.85,vig:.55}},
- {top:"#0b0626",hor:"#6a2f78",sun:[-.3,.62,.42],sunC:[.34,.34,.72],sky:[.2,.16,.4],gnd:[.17,.09,.12],fog:.0034,fogC:"#3a1f58",stars:1,cloud:.45,grade:{exp:1.3,sat:1.15,lift:[.01,.004,.022],gain:[1.05,.98,1.06],con:.16,bloom:1.35,shaft:0,vig:.55}}];
+ {top:"#3f86cc",hor:"#ffcb8c",sun:[-.62,.3,.36],sunC:[1.9,1.2,.72],sky:[.44,.46,.52],gnd:[.36,.27,.22],fog:.0026,fogC:"#e6b08a",stars:0,cloud:.8,grade:{exp:1.02,sat:1.15,lift:[.012,.004,0],gain:[1.06,.99,.9],con:.2,bloom:.65,shaft:.85,vig:.55}},
+ {top:"#050a18",hor:"#22304a",sun:[-.3,.62,.42],sunC:[.36,.41,.54],sky:[.17,.2,.28],gnd:[.12,.115,.11],fog:.0034,fogC:"#1a2334",stars:1,cloud:.35,grade:{exp:1.3,sat:1.05,lift:[.005,.006,.01],gain:[1,1,1.01],con:.16,bloom:1.1,shaft:0,vig:.55}}];
 function city(tod){const T_=TODS[tod],night=tod===2;
   newWorld({size:480,ground:"#3c3c40",ground2:"#b3a690",gm:19,tile:1.6,gspec:.1,start:[0,0,0],shadow:1,wet:night?1:0,...T_,grade:{...T_.grade}});
   W.night=night;W.bld=[];W.npcs=[];W.occ=[];W.props=[];W.ramps=[];W.flats=[];W.icons=[];W.ints=[];W.spots=[];W.park=[];W.pw=[];W.cops=[];W.cannoli=[];W.labels=[];sr.seed(2027);
